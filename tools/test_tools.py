@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Tests for find_skill.py and check_skills.py with small temp fixtures."""
+"""Tests for the skill library tools with small temp fixtures."""
 
+import csv
+import io
 import json
 import os
 import subprocess
@@ -13,6 +15,7 @@ sys.path.insert(0, TOOLS_DIR)
 
 import check_skills  # noqa: E402
 import find_skill  # noqa: E402
+import list_by_tag  # noqa: E402
 import skill_meta  # noqa: E402
 
 
@@ -128,8 +131,45 @@ class ParserTests(unittest.TestCase):
         self.assertFalse(check_skills.is_date("2026-3-6"))
         self.assertFalse(check_skills.is_date("March 6, 2026"))
 
+    def test_format_scalar_roundtrip(self):
+        values = [
+            "Plain text.",
+            'Has: colon and "quotes".',
+            "Backslash \\ path",
+            "it's fine",
+            "ends with colon:",
+            "hash # tag",
+            "- dash start",
+            "007",
+            "true",
+            '"quoted start',
+            'Say "hi" now',
+        ]
+        for value in values:
+            text = "---\nname: alpha\ndescription: " + check_skills.format_scalar(value) + "\n---\n"
+            fields, _, error = skill_meta.parse_front_matter(text)
+            self.assertIsNone(error)
+            self.assertEqual(fields["description"], value, value)
+        self.assertEqual(check_skills.format_scalar("Plain text."), "Plain text.")
+        self.assertEqual(check_skills.format_scalar("Has: colon"), '"Has: colon"')
+        self.assertEqual(check_skills.format_scalar("007"), '"007"')
+
 
 class CheckTests(TempRootCase):
+    def test_large_front_matter_fallback(self):
+        pad = "x" * 5000
+        text = "---\nname: big\ndescription: Big one.\nnotes: " + pad + "\n---\nBody\n"
+        write_skill(self.root, "big", text)
+        fields, _, error = skill_meta.read_front_matter(
+            os.path.join(self.root, "big", "SKILL.md")
+        )
+        self.assertIsNone(error)
+        self.assertEqual(fields["name"], "big")
+        self.assertEqual(fields["description"], "Big one.")
+        write_skill(self.root, "huge", "---\nname: huge\ndescription: x\nnotes: " + ("y" * 70000))
+        parsed = skill_meta.read_front_matter(os.path.join(self.root, "huge", "SKILL.md"))
+        self.assertEqual(parsed[2], "front matter is not closed")
+
     def test_valid_skills_are_clean(self):
         write_skill(self.root, "alpha", skill_text(
             "alpha", risk="low", date="2026-03-06", author="alice",
@@ -180,9 +220,11 @@ class CheckTests(TempRootCase):
         write_skill(self.root, "bad", skill_text("bad", risk="safe"))
         write_skill(self.root, "missing", skill_text("missing", risk=None))
         write_skill(self.root, "upper", skill_text("upper", risk="HIGH", tags=["a"], tools=["b"]))
+        write_skill(self.root, "good", skill_text("good", risk="high", tags=["a"], tools=["b"]))
         result = check_skills.check_root(self.root)
         self.assertEqual(result["error_kinds"]["risk is not low, medium, high or critical"], 1)
         self.assertEqual(result["warning_kinds"]["missing risk"], 1)
+        self.assertEqual(result["warning_kinds"]["risk is not lowercase"], 1)
         self.assertEqual(result["clean"], 1)
 
     def test_date_checks(self):
@@ -365,6 +407,441 @@ class FindTests(TempRootCase):
         self.assertEqual(proc.returncode, 2)
         proc = run_tool("find_skill.py", ["--root", os.path.join(self.root, "nope"), "web"])
         self.assertEqual(proc.returncode, 2)
+
+    def test_counts(self):
+        counts = find_skill.count_skills(self.root)
+        self.assertEqual(counts["total"], 4)
+        self.assertEqual(
+            list(counts["risk"].items()),
+            [("critical", 1), ("low", 1), ("medium", 1), ("no risk", 1)],
+        )
+        self.assertEqual(
+            list(counts["tags"].items()),
+            [("web", 2), ("api", 1), ("search", 1), ("tools", 1)],
+        )
+        counts = find_skill.count_skills(self.root, query="web")
+        self.assertEqual(counts["total"], 2)
+        self.assertEqual(counts["risk"], {"critical": 1, "medium": 1})
+        self.assertEqual(list(counts["tags"].items()), [("web", 2), ("api", 1)])
+        counts = find_skill.count_skills(self.root, risk="low")
+        self.assertEqual(counts["total"], 1)
+        self.assertEqual(list(counts["tags"].items()), [("search", 1), ("tools", 1)])
+        counts = find_skill.count_skills(self.root, tag="web")
+        self.assertEqual(counts["total"], 2)
+        counts = find_skill.count_skills(self.root, author="alice")
+        self.assertEqual(counts["total"], 1)
+        counts = find_skill.count_skills(self.root, query="zzz")
+        self.assertEqual(counts, {"total": 0, "risk": {}, "tags": {}})
+
+    def test_counts_cli(self):
+        proc = run_tool("find_skill.py", ["--root", self.root, "--counts"])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("Total: 4", proc.stdout)
+        self.assertIn("Risk:", proc.stdout)
+        self.assertIn("no risk", proc.stdout)
+        self.assertIn("Tags:", proc.stdout)
+        self.assertIn("web", proc.stdout)
+        proc = run_tool("find_skill.py", ["--root", self.root, "--counts", "--top", "1"])
+        self.assertIn("Tags (top 1 of 4):", proc.stdout)
+        self.assertIn("web", proc.stdout)
+        self.assertNotIn("api", proc.stdout)
+        proc = run_tool("find_skill.py", ["--root", self.root, "--counts", "--top", "0", "--json"])
+        data = json.loads(proc.stdout)
+        self.assertEqual(data["total"], 4)
+        self.assertEqual(list(data["tags"]), ["web", "api", "search", "tools"])
+        self.assertEqual(data["risk"]["no risk"], 1)
+        proc = run_tool("find_skill.py", ["--root", self.root, "--counts", "--json", "--top", "1"])
+        self.assertEqual(list(json.loads(proc.stdout)["tags"]), ["web"])
+        proc = run_tool("find_skill.py", ["--root", self.root, "--counts", "--risk", "low"])
+        self.assertIn("Total: 1", proc.stdout)
+        self.assertIn("search", proc.stdout)
+        self.assertNotIn("web", proc.stdout)
+        proc = run_tool("find_skill.py", ["--root", self.root, "zzz", "--counts"])
+        self.assertIn("Total: 0", proc.stdout)
+        self.assertEqual(proc.stdout.count("(none)"), 2)
+        proc = run_tool("find_skill.py", ["--root", self.root, "--counts", "--top", "-1"])
+        self.assertEqual(proc.returncode, 2)
+
+
+class FixTests(TempRootCase):
+    def read_bytes(self, folder):
+        with open(os.path.join(self.root, folder, "SKILL.md"), "rb") as handle:
+            return handle.read()
+
+    def read_text(self, folder):
+        return self.read_bytes(folder).decode("utf-8")
+
+    def parsed(self, folder):
+        return skill_meta.parse_front_matter(self.read_text(folder))
+
+    def test_fix_name_from_folder(self):
+        write_skill(self.root, "alpha", skill_text("other", tags=["a"], tools=["b"]))
+        write_skill(self.root, "beta", (
+            "---\r\ntitle: No name\r\ndescription: Fine text.\r\nrisk: low\r\n"
+            "date_added: '2026-03-06'\r\ntags: [a]\r\ntools: [b]\r\n---\r\nBody\r\n"
+        ))
+        write_skill(self.root, "007", skill_text("wrong", tags=["a"], tools=["b"]))
+        result = check_skills.check_root(self.root, fix=True)
+        self.assertEqual(result["fixed"], 3)
+        self.assertEqual(result["fix_kinds"][check_skills.FIX_NAME], 3)
+        self.assertEqual(result["errors"], 0)
+        self.assertEqual(result["warnings"], 0)
+        self.assertEqual(result["clean"], 3)
+        self.assertEqual(self.parsed("alpha")[0]["name"], "alpha")
+        self.assertEqual(self.parsed("007")[0]["name"], "007")
+        self.assertIn('name: "007"', self.read_text("007"))
+        beta = self.read_bytes("beta")
+        self.assertTrue(beta.startswith(b"---\r\nname: beta\r\n"))
+        self.assertEqual(beta.count(b"\n"), beta.count(b"\r\n"))
+        self.assertIn(b"title: No name\r\n", beta)
+        self.assertFalse(os.path.exists(os.path.join(self.root, "alpha", "SKILL.md.fix.tmp")))
+
+    def test_fix_description_one_line(self):
+        write_skill(self.root, "block", skill_text(
+            "block", description='>-\n  First line: with "quotes".\n  Second line.',
+            tags=["a"], tools=["b"],
+        ))
+        write_skill(self.root, "wrapped", skill_text(
+            "wrapped", description="Starts here\n  and ends here.", tags=["a"], tools=["b"],
+        ))
+        write_skill(self.root, "quoted", (
+            "---\r\nname: quoted\r\ndescription:\r\n  \"Line one\r\n  line two.\"\r\n"
+            "risk: low\r\ndate_added: '2026-03-06'\r\ntags: [a]\r\ntools: [b]\r\n---\r\nBody\r\n"
+        ))
+        result = check_skills.check_root(self.root, fix=True)
+        self.assertEqual(result["fixed"], 3)
+        self.assertEqual(result["fix_kinds"][check_skills.FIX_DESCRIPTION], 3)
+        self.assertEqual(result["errors"], 0)
+        self.assertEqual(result["warnings"], 0)
+        fields, multiline, _ = self.parsed("block")
+        self.assertEqual(fields["description"], 'First line: with "quotes". Second line.')
+        self.assertNotIn("description", multiline)
+        self.assertIn('description: "First line: with \\"quotes\\". Second line."', self.read_text("block"))
+        fields, multiline, _ = self.parsed("wrapped")
+        self.assertEqual(fields["description"], "Starts here and ends here.")
+        self.assertNotIn("description", multiline)
+        fields, multiline, _ = self.parsed("quoted")
+        self.assertEqual(fields["description"], "Line one line two.")
+        self.assertNotIn("description", multiline)
+        quoted = self.read_bytes("quoted")
+        self.assertEqual(quoted.count(b"\n"), quoted.count(b"\r\n"))
+        self.assertIn(b"Body\r\n", quoted)
+
+    def test_fix_risk_case(self):
+        write_skill(self.root, "upper", skill_text("upper", risk="HIGH", tags=["a"], tools=["b"]))
+        write_skill(self.root, "spaced", skill_text("spaced", risk='" Low "', tags=["a"], tools=["b"]))
+        write_skill(self.root, "bad", skill_text("bad", risk="safe", tags=["a"], tools=["b"]))
+        write_skill(self.root, "missing", skill_text("missing", risk=None, tags=["a"], tools=["b"]))
+        result = check_skills.check_root(self.root, fix=True)
+        self.assertEqual(result["fixed"], 2)
+        self.assertEqual(result["fix_kinds"][check_skills.FIX_RISK], 2)
+        self.assertEqual(result["errors"], 1)
+        self.assertEqual(result["error_kinds"]["risk is not low, medium, high or critical"], 1)
+        self.assertEqual(result["warnings"], 1)
+        self.assertEqual(result["warning_kinds"]["missing risk"], 1)
+        self.assertEqual(result["clean"], 2)
+        self.assertEqual(self.parsed("upper")[0]["risk"], "high")
+        self.assertEqual(self.parsed("spaced")[0]["risk"], "low")
+        self.assertIn("risk: safe", self.read_text("bad"))
+        self.assertNotIn("risk:", self.read_text("missing"))
+
+    def test_fix_preserves_bom_crlf_body_and_extra_keys(self):
+        raw = (
+            "\ufeff---\r\n"
+            "# keep this comment\r\n"
+            "name: wrong-name\r\n"
+            "description: >-\r\n"
+            "  Line one.\r\n"
+            "  Line two: \"quoted\".\r\n"
+            "risk: Critical\r\n"
+            "date_added: '2026-03-06'\r\n"
+            "author: alice\r\n"
+            "tags:\r\n"
+            "- web\r\n"
+            "tools:\r\n"
+            "- claude\r\n"
+            "metadata:\r\n"
+            "  version: '1.0.0'\r\n"
+            "---\r\n"
+            "\r\n"
+            "# Body\r\n"
+            "\r\n"
+            "Keep this text.\r\n"
+        )
+        write_skill(self.root, "bom-skill", raw)
+        result = check_skills.check_root(self.root, fix=True)
+        self.assertEqual(result["fixed"], 1)
+        self.assertEqual(result["fix_kinds"][check_skills.FIX_NAME], 1)
+        self.assertEqual(result["fix_kinds"][check_skills.FIX_DESCRIPTION], 1)
+        self.assertEqual(result["fix_kinds"][check_skills.FIX_RISK], 1)
+        self.assertEqual(result["errors"], 0)
+        self.assertEqual(result["warnings"], 0)
+        self.assertEqual(result["clean"], 1)
+        fixed = self.read_bytes("bom-skill")
+        self.assertTrue(fixed.startswith(b"\xef\xbb\xbf---\r\n"))
+        self.assertEqual(fixed.count(b"\n"), fixed.count(b"\r\n"))
+        self.assertIn(b"# keep this comment\r\n", fixed)
+        self.assertIn(b"  version: '1.0.0'\r\n", fixed)
+        self.assertIn(b"# Body\r\n\r\nKeep this text.\r\n", fixed)
+        fields, multiline, _ = self.parsed("bom-skill")
+        self.assertEqual(fields["name"], "bom-skill")
+        self.assertEqual(fields["risk"], "critical")
+        self.assertEqual(fields["description"], 'Line one. Line two: "quoted".')
+        self.assertNotIn("description", multiline)
+        self.assertEqual(fields["tags"], ["web"])
+        self.assertEqual(fields["tools"], ["claude"])
+        self.assertFalse(os.path.exists(os.path.join(self.root, "bom-skill", "SKILL.md.fix.tmp")))
+
+    def test_fix_skips_unsafe_files(self):
+        cases = {
+            "no-fm": "# Just a title\n",
+            "safe-risk": skill_text("safe-risk", risk="safe", tags=["a"], tools=["b"]),
+            "no-desc": (
+                "---\nname: no-desc\nrisk: low\ndate_added: '2026-03-06'\n"
+                "tags: [a]\ntools: [b]\n---\n"
+            ),
+            "unclosed": "---\nname: unclosed\ndescription: x\n",
+            "empty-block": (
+                "---\nname: empty-block\ndescription: >\nrisk: low\n"
+                "date_added: '2026-03-06'\ntags: [a]\ntools: [b]\n---\n"
+            ),
+            "list-string": (
+                "---\nname: list-string\ndescription: x\nrisk: low\n"
+                "date_added: '2026-03-06'\ntags: web, api\ntools: [b]\n---\n"
+            ),
+        }
+        for folder, text in cases.items():
+            write_skill(self.root, folder, text)
+        before = {folder: self.read_bytes(folder) for folder in cases}
+        result = check_skills.check_root(self.root, fix=True)
+        self.assertEqual(result["fixed"], 0)
+        self.assertEqual(result["fixes"], 0)
+        self.assertEqual(result["errors"], 6)
+        self.assertEqual(result["warnings"], 0)
+        for folder in cases:
+            self.assertEqual(self.read_bytes(folder), before[folder], folder)
+
+    def test_fix_dry_run_and_cli(self):
+        write_skill(self.root, "alpha", skill_text(
+            "wrong", description=">-\n  One line.\n  Two line.", risk="HIGH",
+            tags=["a"], tools=["b"],
+        ))
+        original = self.read_bytes("alpha")
+        dry = check_skills.check_root(self.root, fix=True, dry_run=True)
+        self.assertTrue(dry["dry_run"])
+        self.assertEqual(dry["fixed"], 1)
+        self.assertEqual(dry["fixes"], 3)
+        self.assertEqual(dry["errors"], 0)
+        self.assertEqual(dry["warnings"], 0)
+        self.assertEqual(self.read_bytes("alpha"), original)
+
+        proc = run_tool("check_skills.py", ["--root", self.root, "--dry-run"])
+        self.assertEqual(proc.returncode, 2)
+        proc = run_tool("check_skills.py", ["--root", self.root, "--fix", "--dry-run", "--show", "0"])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("Would fix: 1 skills (3 changes)", proc.stdout)
+        self.assertIn("name from folder: 1", proc.stdout)
+        self.assertIn("description one line: 1", proc.stdout)
+        self.assertIn("risk case: 1", proc.stdout)
+        self.assertEqual(self.read_bytes("alpha"), original)
+
+        proc = run_tool("check_skills.py", ["--root", self.root, "--fix", "--show", "0"])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("Fixed: 1 skills (3 changes)", proc.stdout)
+        fields, multiline, _ = self.parsed("alpha")
+        self.assertEqual(fields["name"], "alpha")
+        self.assertEqual(fields["description"], "One line. Two line.")
+        self.assertEqual(fields["risk"], "high")
+        self.assertNotIn("description", multiline)
+
+        proc = run_tool("check_skills.py", ["--root", self.root, "--fix", "--show", "0"])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("Fixed: 0 skills (0 changes)", proc.stdout)
+
+    def test_cli_fix_leaves_unfixable_errors(self):
+        write_skill(self.root, "alpha", skill_text("wrong", tags=["a"], tools=["b"]))
+        write_skill(self.root, "broken", "# No front matter\n")
+        write_skill(self.root, "unsafe", skill_text("unsafe", risk="safe", tags=["a"], tools=["b"]))
+        proc = run_tool("check_skills.py", ["--root", self.root, "--fix", "--show", "5"])
+        self.assertEqual(proc.returncode, 1)
+        self.assertIn("Fixed: 1 skills (1 changes)", proc.stdout)
+        self.assertIn("no front matter: 1", proc.stdout)
+        self.assertIn("risk is not low, medium, high or critical: 1", proc.stdout)
+        self.assertIn("broken: error: no front matter", proc.stdout)
+        self.assertIn("name: alpha", self.read_text("alpha"))
+
+
+class ReportTests(TempRootCase):
+    def setUp(self):
+        super().setUp()
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["a"], tools=["b"]))
+        write_skill(self.root, "beta", skill_text("other", risk="HIGH", tags=["a"], tools=["b"]))
+        write_skill(self.root, "broken", "# No front matter\n")
+
+    def test_summary_cli(self):
+        proc = run_tool("check_skills.py", ["--root", self.root])
+        self.assertEqual(proc.returncode, 1)
+        self.assertIn("First 3 issues:", proc.stdout)
+        self.assertIn("beta: error: name does not match folder", proc.stdout)
+        self.assertIn("broken: error: no front matter", proc.stdout)
+        proc = run_tool("check_skills.py", ["--root", self.root, "--summary"])
+        self.assertEqual(proc.returncode, 1)
+        self.assertIn("Checked 3 skills", proc.stdout)
+        self.assertIn("Errors: 2", proc.stdout)
+        self.assertIn("name does not match folder: 1", proc.stdout)
+        self.assertIn("no front matter: 1", proc.stdout)
+        self.assertIn("Warnings: 1", proc.stdout)
+        self.assertIn("risk is not lowercase: 1", proc.stdout)
+        self.assertNotIn("First", proc.stdout)
+        self.assertNotIn("broken: error", proc.stdout)
+
+    def test_csv_stdout(self):
+        proc = run_tool("check_skills.py", ["--root", self.root, "--csv"])
+        self.assertEqual(proc.returncode, 1)
+        rows = list(csv.reader(io.StringIO(proc.stdout)))
+        self.assertEqual(rows[0], ["level", "kind", "count"])
+        self.assertEqual(rows[1:], [
+            ["error", "name does not match folder", "1"],
+            ["error", "no front matter", "1"],
+            ["warning", "risk is not lowercase", "1"],
+        ])
+        self.assertNotIn("Checked", proc.stdout)
+
+    def test_csv_file_and_error(self):
+        out = os.path.join(self.root, "report.csv")
+        proc = run_tool("check_skills.py", ["--root", self.root, "--csv", out, "--show", "0"])
+        self.assertEqual(proc.returncode, 1)
+        self.assertIn("Checked 3 skills", proc.stdout)
+        self.assertIn("Wrote CSV report to", proc.stdout)
+        with open(out, encoding="utf-8", newline="") as handle:
+            rows = list(csv.reader(handle))
+        self.assertEqual(rows[0], ["level", "kind", "count"])
+        self.assertEqual(len(rows), 4)
+        proc = run_tool("check_skills.py", ["--root", self.root, "--csv", self.root])
+        self.assertEqual(proc.returncode, 2)
+        self.assertIn("Cannot write CSV", proc.stderr)
+
+    def test_csv_with_fix_dry_run(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            write_skill(tmp, "beta", skill_text("other", risk="HIGH", tags=["a"], tools=["b"]))
+            proc = run_tool("check_skills.py", ["--root", tmp, "--fix", "--dry-run", "--csv"])
+            self.assertEqual(proc.returncode, 0, proc.stderr)
+            rows = list(csv.reader(io.StringIO(proc.stdout)))
+            self.assertEqual(rows, [
+                ["level", "kind", "count"],
+                ["fix", "name from folder", "1"],
+                ["fix", "risk case", "1"],
+            ])
+            with open(os.path.join(tmp, "beta", "SKILL.md"), encoding="utf-8") as handle:
+                self.assertIn("name: other", handle.read())
+
+
+class ListByTagTests(TempRootCase):
+    def setUp(self):
+        super().setUp()
+        write_skill(self.root, "alpha", skill_text(
+            "alpha", description="Find widgets.", risk="low",
+            tags=["search", "tools"], tools=["claude-code"],
+        ))
+        write_skill(self.root, "beta", skill_text(
+            "beta", description="Build pages.", risk="critical",
+            tags=["web", "api"], tools=["cursor"],
+        ))
+        write_skill(self.root, "gamma", skill_text(
+            "gamma", description="Check pages.", risk="medium",
+            tags=["web"], tools=["codex"],
+        ))
+        write_skill(self.root, "delta", "---\nname: delta\ndescription: No tags here.\n---\n")
+        write_skill(self.root, "tools", skill_text(
+            "tools", description="Skipped folder.", risk="low",
+            tags=["web"], tools=["x"],
+        ))
+
+    def test_index_counts(self):
+        total, counts = list_by_tag.tag_counts(self.root)
+        self.assertEqual(total, 4)
+        self.assertEqual(counts, {"web": 2, "api": 1, "search": 1, "tools": 1})
+        self.assertEqual(list(counts), ["web", "api", "search", "tools"])
+        total, counts = list_by_tag.tag_counts(self.root, risk="low")
+        self.assertEqual(total, 1)
+        self.assertEqual(counts, {"search": 1, "tools": 1})
+
+    def test_index_cli(self):
+        proc = run_tool("list_by_tag.py", ["--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("Skills: 4", proc.stdout)
+        self.assertIn("Tags:", proc.stdout)
+        for tag in ("web", "api", "search", "tools"):
+            self.assertIn(tag, proc.stdout)
+        proc = run_tool("list_by_tag.py", ["--root", self.root, "--top", "1"])
+        self.assertIn("Tags (top 1 of 4):", proc.stdout)
+        self.assertIn("web", proc.stdout)
+        self.assertNotIn("api", proc.stdout)
+        proc = run_tool("list_by_tag.py", ["--root", self.root, "--top", "0"])
+        self.assertIn("api", proc.stdout)
+        proc = run_tool("list_by_tag.py", ["--root", self.root, "--risk", "low"])
+        self.assertIn("Skills with risk low: 1", proc.stdout)
+        self.assertIn("search", proc.stdout)
+        self.assertNotIn("web", proc.stdout)
+        proc = run_tool("list_by_tag.py", ["--root", self.root, "--json", "--top", "2"])
+        self.assertEqual(json.loads(proc.stdout), {"total": 4, "tags": {"web": 2, "api": 1}})
+        proc = run_tool("list_by_tag.py", ["--root", self.root, "--json", "--top", "0", "--risk", "medium"])
+        self.assertEqual(json.loads(proc.stdout), {"total": 1, "tags": {"web": 1}})
+
+    def test_list_skills_by_tag(self):
+        self.assertEqual(
+            list_by_tag.clean_tags([" Web ", "", "web", "API"]), ["web", "api"]
+        )
+        items, total = list_by_tag.list_by_tags(self.root, ["web"])
+        self.assertEqual(total, 2)
+        self.assertEqual([item["name"] for item in items], ["beta", "gamma"])
+        items, total = list_by_tag.list_by_tags(self.root, ["web", "api"])
+        self.assertEqual(total, 1)
+        self.assertEqual([item["name"] for item in items], ["beta"])
+        items, total = list_by_tag.list_by_tags(self.root, ["WEB", "web"])
+        self.assertEqual(total, 2)
+        items, total = list_by_tag.list_by_tags(self.root, ["web"], risk="medium")
+        self.assertEqual([item["name"] for item in items], ["gamma"])
+        items, total = list_by_tag.list_by_tags(self.root, ["web"], limit=1)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(total, 2)
+        self.assertEqual(list_by_tag.list_by_tags(self.root, ["nope"]), ([], 0))
+        self.assertEqual(list_by_tag.list_by_tags(self.root, ["   "]), ([], 0))
+
+    def test_list_cli(self):
+        proc = run_tool("list_by_tag.py", ["--root", self.root, "web"])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("beta  [critical]  Build pages.", proc.stdout)
+        self.assertIn("gamma  [medium]  Check pages.", proc.stdout)
+        self.assertIn("Found 2 skills with tag: web.", proc.stdout)
+        proc = run_tool("list_by_tag.py", ["--root", self.root, "web", "--limit", "1"])
+        self.assertIn("Showing 1 of 2 skills with tag: web.", proc.stdout)
+        self.assertIn("beta  [critical]", proc.stdout)
+        self.assertNotIn("gamma", proc.stdout)
+        proc = run_tool("list_by_tag.py", ["--root", self.root, "web", "--risk", "medium"])
+        self.assertIn("Found 1 skill with tag: web.", proc.stdout)
+        self.assertIn("gamma  [medium]", proc.stdout)
+        self.assertNotIn("beta", proc.stdout)
+        proc = run_tool("list_by_tag.py", ["--root", self.root, "web", "api"])
+        self.assertIn("Found 1 skill with tags: web, api.", proc.stdout)
+        self.assertIn("beta  [critical]", proc.stdout)
+        proc = run_tool("list_by_tag.py", ["--root", self.root, "web", "--json"])
+        data = json.loads(proc.stdout)
+        self.assertEqual([row["name"] for row in data], ["beta", "gamma"])
+        self.assertEqual(data[0]["path"], "beta/SKILL.md")
+        self.assertEqual(data[0]["tags"], ["web", "api"])
+        proc = run_tool("list_by_tag.py", ["--root", self.root, "nope"])
+        self.assertEqual(proc.returncode, 0)
+        self.assertIn("No skills found.", proc.stdout)
+        proc = run_tool("list_by_tag.py", ["--root", self.root, "nope", "--json"])
+        self.assertEqual(json.loads(proc.stdout), [])
+
+    def test_bad_args(self):
+        self.assertEqual(run_tool("list_by_tag.py", ["--root", self.root, "--top", "-1"]).returncode, 2)
+        self.assertEqual(run_tool("list_by_tag.py", ["--root", self.root, "web", "--limit", "-1"]).returncode, 2)
+        self.assertEqual(
+            run_tool("list_by_tag.py", ["--root", os.path.join(self.root, "nope")]).returncode, 2
+        )
 
 
 if __name__ == "__main__":

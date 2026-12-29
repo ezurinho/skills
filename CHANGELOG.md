@@ -2,6 +2,21 @@
 
 All notable changes to this repo.
 
+## 1.2.0 - 2026-12-29
+
+- Add `--fix` and `--dry-run` to `tools/check_skills.py`. It fixes three
+  safe issues: name from folder, description on one line, and risk in
+  lowercase.
+- `tools/check_skills.py` now warns when `risk` is not lowercase.
+- Add `--summary` and `--csv` to `tools/check_skills.py` for counts by type.
+- Add `--counts` and `--top` to `tools/find_skill.py` for counts by risk
+  and tag.
+- Add `tools/list_by_tag.py` to list tags with counts and list skills by tag.
+- Make the tools faster: read the first 4 KB of each file, skip extra
+  parsing for plain values, and use 8 workers.
+- Add 20 more tests in `tools/test_tools.py` (44 in total).
+- Update `tools/README.md` and `README.md`.
+
 ## 1.1.0 - 2026-12-29
 
 - Add `tools/find_skill.py` to search skills by word, risk, tag or author.

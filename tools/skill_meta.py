@@ -3,11 +3,12 @@
 import os
 from concurrent.futures import ThreadPoolExecutor
 
-READ_BYTES = 16384
+READ_BYTES = 4096
 MAX_FRONT_MATTER_BYTES = 65536
 LIST_KEYS = ("tags", "tools")
 SKIP_DIRS = ("tools",)
-WORKERS = 4
+WORKERS = 8
+QUOTES = ("'", '"')
 
 
 def unquote(value):
@@ -77,18 +78,19 @@ def parse_front_matter(text):
             value = value.strip()
             current = key
             block = None
-            if value[:1] in (">", "|"):
+            first = value[:1]
+            if first in (">", "|"):
                 fields[key] = ""
                 multiline.add(key)
                 block = key
             elif key in LIST_KEYS:
-                unquoted = unquote(value)
+                unquoted = unquote(value) if first in QUOTES else value
                 if unquoted.startswith("[") and unquoted.endswith("]"):
                     fields[key] = parse_inline_list(unquoted)
                 else:
-                    fields[key] = unquote(value)
+                    fields[key] = unquoted
             else:
-                fields[key] = unquote(value)
+                fields[key] = unquote(value) if first in QUOTES else value
             continue
 
         if current is None:
@@ -99,7 +101,8 @@ def parse_front_matter(text):
             fields[current] = (old + " " + stripped).strip() if old else stripped
             continue
         if stripped == "-" or stripped.startswith("- "):
-            item = unquote(stripped[1:].strip())
+            part = stripped[1:].strip()
+            item = unquote(part) if part[:1] in QUOTES else part
             if not isinstance(fields.get(current), list):
                 fields[current] = []
             if item:

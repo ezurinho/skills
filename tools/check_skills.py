@@ -1,18 +1,24 @@
 #!/usr/bin/env python3
-"""Check every SKILL.md in the library and print a short summary."""
+"""Check, fix and report on every SKILL.md in the library."""
 
 import argparse
 import collections
+import csv
 import datetime
 import os
 import sys
 import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from skill_meta import map_skills, read_front_matter  # noqa: E402
+from skill_meta import map_skills, parse_front_matter, read_front_matter  # noqa: E402
 
 DEFAULT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RISKS = ("low", "medium", "high", "critical")
+QUOTES = ("'", '"')
+FIX_NAME = "name from folder"
+FIX_DESCRIPTION = "description one line"
+FIX_RISK = "risk case"
+CSV_HEADER = ["level", "kind", "count"]
 
 
 def is_date(value):
@@ -49,8 +55,12 @@ def check_skill(folder, fields, multiline, fm_error):
     risk = fields.get("risk")
     if not isinstance(risk, str) or not risk.strip():
         warnings.append("missing risk")
-    elif risk.strip().lower() not in RISKS:
-        errors.append("risk is not low, medium, high or critical")
+    else:
+        risk_lower = risk.strip().lower()
+        if risk_lower not in RISKS:
+            errors.append("risk is not low, medium, high or critical")
+        elif risk != risk_lower:
+            warnings.append("risk is not lowercase")
 
     date_added = fields.get("date_added")
     if not isinstance(date_added, str) or not date_added.strip():
@@ -74,20 +84,294 @@ def check_skill(folder, fields, multiline, fm_error):
     return errors, warnings
 
 
-def check_one(item):
-    """Check one skill folder and return (folder, errors, warnings)."""
+def needs_name_fix(folder, fields):
+    """Return True when name is missing or does not match the folder."""
+    name = fields.get("name")
+    return not isinstance(name, str) or not name.strip() or name != folder
+
+
+def needs_description_fix(fields, multiline):
+    """Return True when description is there but spans many lines."""
+    description = fields.get("description")
+    return (
+        isinstance(description, str)
+        and bool(description.strip())
+        and "description" in multiline
+    )
+
+
+def needs_risk_fix(fields):
+    """Return True when risk is valid but not in lowercase."""
+    risk = fields.get("risk")
+    if not isinstance(risk, str) or not risk.strip():
+        return False
+    return risk.strip().lower() in RISKS and risk != risk.strip().lower()
+
+
+def fix_kinds_for(folder, fields, multiline):
+    """Return the list of safe fixes that apply to one skill."""
+    kinds = []
+    if needs_name_fix(folder, fields):
+        kinds.append(FIX_NAME)
+    if needs_description_fix(fields, multiline):
+        kinds.append(FIX_DESCRIPTION)
+    if needs_risk_fix(fields):
+        kinds.append(FIX_RISK)
+    return kinds
+
+
+def looks_numeric(value):
+    """Return True when a value would read as a number in YAML."""
+    try:
+        float(value)
+    except ValueError:
+        return False
+    return True
+
+
+def format_scalar(value):
+    """Return a value as a safe one-line front matter value."""
+    if not value:
+        return "''"
+    lower = value.lower()
+    needs_quote = (
+        value[0] in "-?:,[]{}#&*!|>'\"%@`~="
+        or ": " in value
+        or value.endswith(":")
+        or " #" in value
+        or "\t" in value
+        or value != value.strip()
+        or lower in ("true", "false", "null", "~", "yes", "no", "on", "off")
+        or looks_numeric(value)
+    )
+    if not needs_quote:
+        return value
+    escaped = value.replace("\\", "\\\\").replace('"', '\\"')
+    return '"' + escaped + '"'
+
+
+def clean_description(value, raw_value):
+    """Collapse a description to one line and drop YAML quote wrappers."""
+    clean = " ".join(value.split())
+    if raw_value == "" and len(clean) >= 2 and clean[0] == clean[-1] and clean[0] in QUOTES:
+        quote = clean[0]
+        inner = clean[1:-1]
+        if quote == '"':
+            inner = inner.replace('\\"', '"').replace("\\\\", "\\")
+        else:
+            inner = inner.replace("''", "'")
+        clean = " ".join(inner.split())
+    return clean
+
+
+def split_eol(line):
+    """Split one line into its text and its line ending."""
+    if line.endswith("\r\n"):
+        return line[:-2], "\r\n"
+    if line.endswith("\n"):
+        return line[:-1], "\n"
+    if line.endswith("\r"):
+        return line[:-1], "\r"
+    return line, ""
+
+
+def front_matter_end(lines):
+    """Return the index of the closing --- line, or None."""
+    if not lines or split_eol(lines[0])[0].strip() != "---":
+        return None
+    for index in range(1, len(lines)):
+        if split_eol(lines[index])[0].strip() == "---":
+            return index
+    return None
+
+
+def find_key_lines(lines, end, key):
+    """Return (index, value, eol) for top-level front matter keys."""
+    found = []
+    for index in range(1, end):
+        content, eol = split_eol(lines[index])
+        if not content or content[0] in " \t" or content.startswith("-"):
+            continue
+        if ":" not in content:
+            continue
+        name, value = content.split(":", 1)
+        if name.strip() == key:
+            found.append((index, value.strip(), eol))
+    return found
+
+
+def span_drops(lines, start, end):
+    """Return indices of value lines that belong to the key at start."""
+    drops = []
+    index = start + 1
+    while index < end:
+        content, _ = split_eol(lines[index])
+        stripped = content.strip()
+        if not stripped:
+            index += 1
+            continue
+        if content.startswith("#"):
+            index += 1
+            continue
+        if content[0] in " \t" or stripped == "-" or stripped.startswith("- "):
+            drops.append(index)
+            index += 1
+            continue
+        break
+    return drops
+
+
+def plan_fixes(text, folder, fields, kinds):
+    """Build the fixed text for one skill.
+
+    Returns (new_text, applied) or (None, []) when nothing can be fixed.
+    """
+    bom = "\ufeff" if text.startswith("\ufeff") else ""
+    body = text[len(bom):]
+    lines = body.splitlines(keepends=True)
+    end = front_matter_end(lines)
+    if end is None:
+        return None, []
+
+    opening_eol = split_eol(lines[0])[1] or "\n"
+    replace = {}
+    drop = set()
+    insert_after = {}
+    applied = []
+
+    if FIX_NAME in kinds:
+        keys = find_key_lines(lines, end, "name")
+        value = "name: " + format_scalar(folder)
+        if keys:
+            first_index, _, eol = keys[0]
+            replace[first_index] = value + (eol or opening_eol)
+            drop.update(span_drops(lines, first_index, end))
+            for extra_index, _, _ in keys[1:]:
+                drop.add(extra_index)
+                drop.update(span_drops(lines, extra_index, end))
+        else:
+            insert_after.setdefault(0, []).append(value + opening_eol)
+        applied.append(FIX_NAME)
+
+    if FIX_DESCRIPTION in kinds:
+        keys = find_key_lines(lines, end, "description")
+        if keys:
+            index, raw_value, eol = keys[0]
+            clean = clean_description(fields.get("description", ""), raw_value)
+            if clean:
+                replace[index] = "description: " + format_scalar(clean) + (eol or opening_eol)
+                drop.update(span_drops(lines, index, end))
+                applied.append(FIX_DESCRIPTION)
+
+    if FIX_RISK in kinds:
+        keys = find_key_lines(lines, end, "risk")
+        if keys:
+            index, _, eol = keys[0]
+            new_risk = fields.get("risk", "").strip().lower()
+            replace[index] = "risk: " + new_risk + (eol or opening_eol)
+            drop.update(span_drops(lines, index, end))
+            applied.append(FIX_RISK)
+
+    if not applied:
+        return None, []
+
+    out = []
+    for index, line in enumerate(lines):
+        if index in replace:
+            out.append(replace[index])
+        elif index not in drop:
+            out.append(line)
+        if index in insert_after:
+            out.extend(insert_after[index])
+    return bom + "".join(out), applied
+
+
+def verify_fix(new_text, folder, old_errors, old_warnings, kinds):
+    """Check that a fix removes issues and does not add new ones."""
+    fields, multiline, fm_error = parse_front_matter(new_text)
+    if fm_error:
+        return False
+    errors, warnings = check_skill(folder, fields, multiline, fm_error)
+    if not set(errors).issubset(set(old_errors)):
+        return False
+    if not set(warnings).issubset(set(old_warnings)):
+        return False
+    if FIX_NAME in kinds and fields.get("name") != folder:
+        return False
+    if FIX_DESCRIPTION in kinds:
+        description = fields.get("description")
+        if not isinstance(description, str) or not description.strip():
+            return False
+        if "description" in multiline:
+            return False
+    if FIX_RISK in kinds:
+        risk = fields.get("risk")
+        if not isinstance(risk, str) or risk != risk.strip().lower():
+            return False
+    return True
+
+
+def read_skill_text(path):
+    """Read a full SKILL.md file as text, or None on error."""
+    try:
+        with open(path, "rb") as handle:
+            raw = handle.read()
+    except OSError:
+        return None
+    try:
+        return raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return None
+
+
+def write_fix(path, new_text):
+    """Write fixed text to a temp file and swap it in."""
+    tmp = path + ".fix.tmp"
+    try:
+        with open(tmp, "wb") as handle:
+            handle.write(new_text.encode("utf-8"))
+        os.replace(tmp, path)
+    except OSError:
+        try:
+            os.remove(tmp)
+        except OSError:
+            pass
+        raise
+
+
+def check_one(item, fix=False, dry_run=False):
+    """Check one skill folder and return (folder, errors, warnings, fixes)."""
     folder, path = item
     parsed = read_front_matter(path)
     if parsed is None:
         if os.path.isfile(path):
-            return folder, ["cannot read SKILL.md"], []
-        return folder, ["missing SKILL.md"], []
+            return folder, ["cannot read SKILL.md"], [], []
+        return folder, ["missing SKILL.md"], [], []
     fields, multiline, fm_error = parsed
     errors, warnings = check_skill(folder, fields, multiline, fm_error)
-    return folder, errors, warnings
+    fixes = []
+    if fix and not fm_error:
+        kinds = fix_kinds_for(folder, fields, multiline)
+        if kinds:
+            text = read_skill_text(path)
+            if text is not None:
+                new_text, applied = plan_fixes(text, folder, fields, kinds)
+                if new_text is not None and applied and verify_fix(
+                    new_text, folder, errors, warnings, applied
+                ):
+                    if not dry_run:
+                        try:
+                            write_fix(path, new_text)
+                        except OSError:
+                            applied = []
+                    if applied:
+                        fixes = applied
+                        new_fields, new_multiline, new_error = parse_front_matter(new_text)
+                        errors, warnings = check_skill(folder, new_fields, new_multiline, new_error)
+    return folder, errors, warnings, fixes
 
 
-def check_root(root):
+def check_root(root, fix=False, dry_run=False):
     """Check every skill under root and return a result dict."""
     started = time.perf_counter()
     total = 0
@@ -100,9 +384,22 @@ def check_root(root):
     warning_kinds = collections.Counter()
     error_samples = []
     warning_samples = []
+    fix_kinds = collections.Counter()
+    fix_samples = []
+    fixed = 0
+    fix_total = 0
 
-    for folder, errors, warnings in map_skills(root, check_one):
+    def worker(item):
+        return check_one(item, fix, dry_run)
+
+    for folder, errors, warnings, fixes in map_skills(root, worker):
         total += 1
+        if fixes:
+            fixed += 1
+            fix_total += len(fixes)
+            for kind in fixes:
+                fix_kinds[kind] += 1
+                fix_samples.append((folder, kind))
         if errors:
             with_errors += 1
             error_total += len(errors)
@@ -129,6 +426,12 @@ def check_root(root):
         "warning_kinds": warning_kinds,
         "error_samples": error_samples,
         "warning_samples": warning_samples,
+        "fixed": fixed,
+        "fixes": fix_total,
+        "fix_kinds": fix_kinds,
+        "fix_samples": fix_samples,
+        "fix_mode": fix,
+        "dry_run": dry_run,
         "seconds": time.perf_counter() - started,
     }
 
@@ -145,11 +448,48 @@ def print_summary(result, show=5):
     print(f"Warnings: {result['warnings']:,}")
     for message, count in result["warning_kinds"].most_common():
         print(f"  {message}: {count:,}")
+    if result.get("fix_mode"):
+        verb = "Would fix" if result.get("dry_run") else "Fixed"
+        print(f"{verb}: {result['fixed']:,} skills ({result['fixes']:,} changes)")
+        for message, count in result["fix_kinds"].most_common():
+            print(f"  {message}: {count:,}")
     samples = result["error_samples"] + result["warning_samples"]
     if show > 0 and samples:
         print(f"First {min(show, len(samples))} issues:")
         for folder, level, message in samples[:show]:
             print(f"  {folder}: {level}: {message}")
+    fix_samples = result.get("fix_samples") or []
+    if show > 0 and fix_samples:
+        print(f"First {min(show, len(fix_samples))} fixes:")
+        for folder, kind in fix_samples[:show]:
+            print(f"  {folder}: {kind}")
+
+
+def csv_rows(result):
+    """Return (level, kind, count) rows sorted by count then kind."""
+    rows = []
+    groups = [("error", "error_kinds"), ("warning", "warning_kinds")]
+    if result.get("fix_mode"):
+        groups.append(("fix", "fix_kinds"))
+    for level, key in groups:
+        counter = result.get(key) or {}
+        for kind, count in sorted(counter.items(), key=lambda item: (-item[1], item[0])):
+            rows.append((level, kind, count))
+    return rows
+
+
+def write_csv(result, target):
+    """Write counts by type as CSV to stdout ("-") or a file."""
+    rows = csv_rows(result)
+    if target == "-":
+        writer = csv.writer(sys.stdout, lineterminator="\n")
+        writer.writerow(CSV_HEADER)
+        writer.writerows(rows)
+        return
+    with open(target, "w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle, lineterminator="\n")
+        writer.writerow(CSV_HEADER)
+        writer.writerows(rows)
 
 
 def main(argv=None):
@@ -172,16 +512,53 @@ def main(argv=None):
         default=5,
         help="how many sample issues to print (default: 5, 0 hides them)",
     )
+    parser.add_argument(
+        "--fix",
+        action="store_true",
+        help="fix safe issues in place: name from folder, one-line description, risk case",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="with --fix, show what would change and write nothing",
+    )
+    parser.add_argument(
+        "--summary",
+        action="store_true",
+        help="print counts by type only, with no sample issues",
+    )
+    parser.add_argument(
+        "--csv",
+        nargs="?",
+        const="-",
+        default=None,
+        metavar="FILE",
+        help="print counts by type as CSV, or write them to FILE",
+    )
     args = parser.parse_args(argv)
 
+    if args.show < 0:
+        parser.error("--show must be 0 or more")
+    if args.dry_run and not args.fix:
+        parser.error("--dry-run needs --fix")
+    if args.summary:
+        args.show = 0
     if not os.path.isdir(args.root):
         print("Not a folder: %s" % args.root, file=sys.stderr)
         return 2
-    if args.show < 0:
-        parser.error("--show must be 0 or more")
 
-    result = check_root(args.root)
-    print_summary(result, args.show)
+    result = check_root(args.root, fix=args.fix, dry_run=args.dry_run)
+    if args.csv == "-":
+        write_csv(result, "-")
+    else:
+        print_summary(result, args.show)
+        if args.csv:
+            try:
+                write_csv(result, args.csv)
+            except OSError as exc:
+                print("Cannot write CSV: %s" % exc, file=sys.stderr)
+                return 2
+            print("Wrote CSV report to %s" % args.csv)
     return 1 if result["errors"] else 0
 
 

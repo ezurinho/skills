@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Find skills by word, risk, tag or author."""
+"""Find skills by word, risk, tag or author, and count skills by risk and tag."""
 
 import argparse
+import collections
 import json
 import os
 import sys
@@ -11,6 +12,7 @@ from skill_meta import map_skills, read_front_matter  # noqa: E402
 
 DEFAULT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SNIPPET_CHARS = 160
+NO_RISK = "no risk"
 
 
 def clean_text(value):
@@ -28,8 +30,8 @@ def snippet(text, limit=SNIPPET_CHARS):
     return text[:limit].rstrip() + "..."
 
 
-def search_skills(root, query="", risk=None, tag=None, author=None, limit=20):
-    """Return (results, total_matches) for the given search."""
+def load_matches(root, query="", risk=None, tag=None, author=None):
+    """Return sorted (score, folder_lower, item) rows for the filters."""
     words = [word.lower() for word in query.split() if word]
     risk_filter = risk.strip().lower() if risk else None
     tag_filter = tag.strip().lower() if tag else None
@@ -55,7 +57,8 @@ def search_skills(root, query="", risk=None, tag=None, author=None, limit=20):
         risk_text = risk_value.strip().lower()
         if risk_filter is not None and risk_text != risk_filter:
             return None
-        if tag_filter is not None and tag_filter not in [value.lower() for value in tags]:
+        tags_lower = [value.lower() for value in tags]
+        if tag_filter is not None and tag_filter not in tags_lower:
             return None
         if author_filter is not None and author_value.strip().lower() != author_filter:
             return None
@@ -96,11 +99,58 @@ def search_skills(root, query="", risk=None, tag=None, author=None, limit=20):
 
     matches = [row for row in map_skills(root, check_one) if row is not None]
     matches.sort(key=lambda item: (item[0], item[1]))
+    return matches
+
+
+def search_skills(root, query="", risk=None, tag=None, author=None, limit=20):
+    """Return (results, total_matches) for the given search."""
+    matches = load_matches(root, query=query, risk=risk, tag=tag, author=author)
     total = len(matches)
     results = [item[2] for item in matches]
     if limit > 0:
         results = results[:limit]
     return results, total
+
+
+def count_skills(root, query="", risk=None, tag=None, author=None):
+    """Return counts by risk and tag for all matching skills."""
+    matches = load_matches(root, query=query, risk=risk, tag=tag, author=author)
+    risk_counts = collections.Counter()
+    tag_counts = collections.Counter()
+    for _, _, item in matches:
+        risk_counts[item["risk"] or NO_RISK] += 1
+        for value in item["tags"]:
+            tag_counts[value.strip().lower()] += 1
+    return {
+        "total": len(matches),
+        "risk": dict(sorted(risk_counts.items(), key=lambda kv: (-kv[1], kv[0]))),
+        "tags": dict(sorted(tag_counts.items(), key=lambda kv: (-kv[1], kv[0]))),
+    }
+
+
+def print_counts(counts, top=20):
+    """Print risk and tag counts as short text."""
+    print("Total: %s" % f"{counts['total']:,}")
+    print("Risk:")
+    risk_items = list(counts["risk"].items())
+    if risk_items:
+        width = max(len(name) for name, _ in risk_items)
+        for name, count in risk_items:
+            print("  %-*s  %s" % (width, name, f"{count:,}"))
+    else:
+        print("  (none)")
+    tags = list(counts["tags"].items())
+    shown = tags if top <= 0 else tags[:top]
+    if top > 0 and len(tags) > top:
+        print("Tags (top %d of %d):" % (len(shown), len(tags)))
+    else:
+        print("Tags:")
+    if shown:
+        width = max(len(name) for name, _ in shown)
+        for name, count in shown:
+            print("  %-*s  %s" % (width, name, f"{count:,}"))
+    else:
+        print("  (none)")
 
 
 def print_results(results, total):
@@ -109,7 +159,7 @@ def print_results(results, total):
         print("No skills found.")
         return
     for item in results:
-        risk = item["risk"] or "no risk"
+        risk = item["risk"] or NO_RISK
         print("%s  [%s]" % (item["name"], risk))
         text = snippet(item["description"])
         print("  " + (text if text else "(no description)"))
@@ -138,6 +188,17 @@ def main(argv=None):
         default=20,
         help="how many skills to show (default: 20, 0 shows all)",
     )
+    parser.add_argument(
+        "--counts",
+        action="store_true",
+        help="print counts by risk and tag instead of a skill list",
+    )
+    parser.add_argument(
+        "--top",
+        type=int,
+        default=20,
+        help="how many tags to show with --counts (default: 20, 0 shows all)",
+    )
     parser.add_argument("--json", action="store_true", help="print JSON")
     parser.add_argument(
         "--root",
@@ -148,11 +209,35 @@ def main(argv=None):
 
     if args.limit < 0:
         parser.error("--limit must be 0 or more")
+    if args.top < 0:
+        parser.error("--top must be 0 or more")
     if not os.path.isdir(args.root):
         print("Not a folder: %s" % args.root, file=sys.stderr)
         return 2
 
     query = " ".join(args.words)
+    if args.counts:
+        counts = count_skills(
+            args.root,
+            query=query,
+            risk=args.risk,
+            tag=args.tag,
+            author=args.author,
+        )
+        if args.json:
+            tags = list(counts["tags"].items())
+            if args.top > 0:
+                tags = tags[:args.top]
+            data = {
+                "total": counts["total"],
+                "risk": counts["risk"],
+                "tags": dict(tags),
+            }
+            print(json.dumps(data, indent=2, ensure_ascii=False))
+        else:
+            print_counts(counts, args.top)
+        return 0
+
     results, total = search_skills(
         args.root,
         query=query,

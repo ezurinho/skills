@@ -2,8 +2,16 @@
 
 Small Python tools for the skills library. No extra packages are needed.
 
-Keep the files in this folder together. `find_skill.py` and `check_skills.py`
-both use `skill_meta.py` to read the front matter.
+Keep the files in this folder together. All tools use `skill_meta.py` to read
+the front matter.
+
+| Tool | What it does |
+| --- | --- |
+| `find_skill.py` | Search skills, and count skills by risk and tag. |
+| `list_by_tag.py` | List tags with counts, or list skills with a tag. |
+| `check_skills.py` | Check every `SKILL.md`, fix safe issues and print a report. |
+| `skill_meta.py` | Read front matter. Used by the other tools. |
+| `test_tools.py` | Tests for all tools. |
 
 ## Find a skill
 
@@ -26,6 +34,8 @@ Every word in the search must match. Words are not case sensitive.
 | `--tag TAG` | Only skills with this tag. |
 | `--author NAME` | Only skills with this author. |
 | `--limit N` | How many skills to show. Default is 20. Use 0 for all. |
+| `--counts` | Show counts by risk and tag instead of a skill list. |
+| `--top N` | How many tags `--counts` shows. Default is 20. Use 0 for all. |
 | `--json` | Print JSON instead of text. |
 | `--root DIR` | Search another folder. Default is the repo root. |
 
@@ -36,6 +46,43 @@ with the word in tags, then the rest.
 You can use filters with no word. For example,
 `python tools/find_skill.py --risk high --limit 10` lists high risk skills.
 
+### Count by risk and tag
+
+Add `--counts` to get a count for each risk value and each tag:
+
+```bash
+python tools/find_skill.py --counts
+python tools/find_skill.py --risk critical --counts --top 10
+python tools/find_skill.py "code review" --counts --json
+```
+
+Words and filters work with `--counts` too. Tags are counted in lowercase.
+Skills with no risk value are counted as `no risk`. With `--json` the output
+is one object with `total`, `risk` and `tags`.
+
+## List by tag
+
+`list_by_tag.py` is a short way to see tags and the skills that use them:
+
+```bash
+python tools/list_by_tag.py                  # top tags with counts
+python tools/list_by_tag.py security         # skills with the tag security
+python tools/list_by_tag.py web api          # skills with both tags
+python tools/list_by_tag.py web --risk high
+python tools/list_by_tag.py --top 0 --json   # all tags as JSON
+```
+
+| Flag | What it does |
+| --- | --- |
+| `--risk RISK` | Only count or list skills with this risk value. |
+| `--top N` | How many tags the index shows. Default is 50. Use 0 for all. |
+| `--limit N` | How many skills to show for a tag. Default is 0 (all). |
+| `--json` | Print JSON instead of text. |
+| `--root DIR` | Search another folder. Default is the repo root. |
+
+With no tags, the tool prints the tag index. With one or more tags, it lists
+the skills that have all of them. Tag names are not case sensitive.
+
 ## Check the library
 
 `check_skills.py` reads every `SKILL.md` and checks the front matter:
@@ -43,7 +90,7 @@ You can use filters with no word. For example,
 - Front matter starts and ends with `---`.
 - `name` matches the folder name.
 - `description` is there and fits on one line.
-- `risk` is `low`, `medium`, `high` or `critical`.
+- `risk` is `low`, `medium`, `high` or `critical`, in lowercase.
 - `date_added` is a real date like `2026-03-06`.
 - `tags` and `tools` are lists.
 
@@ -54,12 +101,48 @@ when there are no errors.
 ```bash
 python tools/check_skills.py
 python tools/check_skills.py --show 20
+python tools/check_skills.py --summary
+python tools/check_skills.py --csv
+python tools/check_skills.py --csv report.csv
 python tools/check_skills.py --root path/to/skills
 ```
 
 The summary shows counts for clean skills, files with errors, files with
 warnings, and a count for each problem type. `--show N` prints the first N
-issues (default 5). Use `--show 0` to hide them.
+issues (default 5). Use `--show 0` to hide them. `--summary` prints the counts
+by type only, with no sample issues.
+
+### Fix safe issues
+
+Add `--fix` to fix three safe issues in place:
+
+- `name` from the folder name (when it is missing or does not match).
+- `description` on one line (wrapped lines and `>` or `|` blocks are joined).
+- `risk` in lowercase (for example `HIGH` becomes `high`).
+
+```bash
+python tools/check_skills.py --fix --dry-run
+python tools/check_skills.py --fix
+```
+
+`--dry-run` shows what would change and writes nothing. After each fix the
+tool checks the file again. If a fix would add a new issue, the file is left
+alone. The tool does not add missing fields, does not change bad risk values
+like `safe`, and does not touch files without front matter. Line endings,
+BOM, comments and the body of the file stay the same.
+
+### CSV report
+
+`--csv` prints the counts by type as CSV with the columns `level,kind,count`:
+
+```bash
+python tools/check_skills.py --csv
+python tools/check_skills.py --csv report.csv
+```
+
+With no file name, the CSV goes to stdout and nothing else is printed. With a
+file name, the normal summary prints too and the CSV goes to that file. In
+fix mode the CSV also has `fix` rows.
 
 ## Tests
 
@@ -72,6 +155,7 @@ touch the real library.
 
 ## Speed
 
-Both tools read only `SKILL.md` files. They parse the simple front matter by
-hand, with no YAML library. On 16,220 skills, `check_skills.py` runs in about
-10 seconds.
+All tools read only the front matter of each `SKILL.md`. They parse it by
+hand, with no YAML library. The reader takes the first 4 KB of each file
+(99.9% of front matter fits there) and reads more only when needed. On 16,220
+skills, `check_skills.py` runs in about 2-4 seconds.

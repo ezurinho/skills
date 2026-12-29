@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""List tags with counts, or list the skills that have a tag."""
+
+import argparse
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import find_skill  # noqa: E402
+
+DEFAULT_ROOT = find_skill.DEFAULT_ROOT
+LINE_CHARS = 80
+
+
+def clean_tags(tags):
+    """Return tags in lowercase, in order, with no blanks or repeats."""
+    result = []
+    for value in tags:
+        tag = value.strip().lower()
+        if tag and tag not in result:
+            result.append(tag)
+    return result
+
+
+def tag_counts(root, risk=None):
+    """Return (total_skills, {tag: count}) sorted by count then tag."""
+    counts = find_skill.count_skills(root, risk=risk)
+    return counts["total"], counts["tags"]
+
+
+def list_by_tags(root, tags, risk=None, limit=0):
+    """Return (items, total) for skills that have every tag in tags."""
+    wanted = clean_tags(tags)
+    if not wanted:
+        return [], 0
+    items, _ = find_skill.search_skills(root, tag=wanted[0], risk=risk, limit=0)
+    if len(wanted) > 1:
+        rest = wanted[1:]
+        items = [
+            item for item in items
+            if all(tag in [value.lower() for value in item["tags"]] for tag in rest)
+        ]
+    total = len(items)
+    if limit > 0:
+        items = items[:limit]
+    return items, total
+
+
+def print_tag_index(total, counts, top=50, risk=None):
+    """Print the tag index as short text."""
+    if risk:
+        print("Skills with risk %s: %s" % (risk.strip().lower(), f"{total:,}"))
+    else:
+        print("Skills: %s" % f"{total:,}")
+    items = list(counts.items())
+    shown = items if top <= 0 else items[:top]
+    if not shown:
+        print("No tags found.")
+        return
+    if top > 0 and len(items) > top:
+        print("Tags (top %d of %d):" % (len(shown), len(items)))
+    else:
+        print("Tags:")
+    width = max(len(name) for name, _ in shown)
+    for name, count in shown:
+        print("  %-*s  %s" % (width, name, f"{count:,}"))
+
+
+def print_items(items, total, wanted, limit=0):
+    """Print skills for a tag search as short lines."""
+    if not items:
+        print("No skills found.")
+        return
+    for item in items:
+        risk = item["risk"] or find_skill.NO_RISK
+        line = "%s  [%s]" % (item["name"], risk)
+        text = find_skill.snippet(item["description"], LINE_CHARS)
+        if text:
+            line += "  " + text
+        print(line)
+    noun = "skill" if total == 1 else "skills"
+    label = "tag" if len(wanted) == 1 else "tags"
+    names = ", ".join(wanted)
+    if len(items) < total:
+        print("Showing %d of %d %s with %s: %s." % (len(items), total, noun, label, names))
+    else:
+        print("Found %d %s with %s: %s." % (total, noun, label, names))
+
+
+def main(argv=None):
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    if hasattr(sys.stderr, "reconfigure"):
+        sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+
+    parser = argparse.ArgumentParser(
+        description="List tags with counts, or list the skills that have a tag."
+    )
+    parser.add_argument(
+        "tags",
+        nargs="*",
+        help="tags to list skills for (all must match; no tags shows the tag index)",
+    )
+    parser.add_argument("--risk", help="only skills with this risk value")
+    parser.add_argument(
+        "--top",
+        type=int,
+        default=50,
+        help="how many tags to show in the index (default: 50, 0 shows all)",
+    )
+    parser.add_argument(
+        "--limit",
+        type=int,
+        default=0,
+        help="how many skills to show for a tag (default: 0 shows all)",
+    )
+    parser.add_argument("--json", action="store_true", help="print JSON")
+    parser.add_argument(
+        "--root",
+        default=DEFAULT_ROOT,
+        help="skills folder to scan (default: the repo root)",
+    )
+    args = parser.parse_args(argv)
+
+    if args.top < 0:
+        parser.error("--top must be 0 or more")
+    if args.limit < 0:
+        parser.error("--limit must be 0 or more")
+    if not os.path.isdir(args.root):
+        print("Not a folder: %s" % args.root, file=sys.stderr)
+        return 2
+
+    if not args.tags:
+        total, counts = tag_counts(args.root, risk=args.risk)
+        shown = list(counts.items())
+        if args.top > 0:
+            shown = shown[:args.top]
+        if args.json:
+            data = {"total": total, "tags": dict(shown)}
+            print(json.dumps(data, indent=2, ensure_ascii=False))
+        else:
+            print_tag_index(total, counts, args.top, args.risk)
+        return 0
+
+    wanted = clean_tags(args.tags)
+    items, total = list_by_tags(args.root, args.tags, risk=args.risk, limit=args.limit)
+    if args.json:
+        print(json.dumps(items, indent=2, ensure_ascii=False))
+    else:
+        print_items(items, total, wanted, args.limit)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

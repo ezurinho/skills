@@ -74,17 +74,39 @@ python tools/find_skill.py --author renat
 Add `--json` for machine-readable output. Use `--limit 0` to show every
 match. The default limit is 20. See `tools/README.md` for all flags.
 
+Count skills by risk and tag with `--counts`:
+
+```bash
+python tools/find_skill.py --counts
+python tools/find_skill.py --risk critical --counts --top 10
+```
+
+List tags with counts, or list the skills that have a tag:
+
+```bash
+python tools/list_by_tag.py
+python tools/list_by_tag.py security
+python tools/list_by_tag.py web api --risk high
+```
+
 ## Check the library
 
 Use `tools/check_skills.py` to check every `SKILL.md`:
 
 ```bash
 python tools/check_skills.py
+python tools/check_skills.py --summary
+python tools/check_skills.py --fix --dry-run
+python tools/check_skills.py --fix
 ```
 
 It prints a short summary with counts, errors and warnings. It exits with
-code 1 when it finds errors. Add `--show 20` to list the first issues. See
-`tools/README.md` for details.
+code 1 when it finds errors. Add `--show 20` to list the first issues.
+
+Add `--fix` to fix safe issues in place: name from folder, description on one
+line, and risk in lowercase. Use `--dry-run` first to see what would change.
+Add `--summary` for counts by type only. Add `--csv` for a CSV report of
+counts by type. See `tools/README.md` for details.
 
 To run the tests:
 
