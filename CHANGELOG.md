@@ -2,6 +2,30 @@
 
 All notable changes to this repo.
 
+## 1.4.0 - 2026-12-29
+
+- Improve the repo agent learning: recency-weighted success rates,
+  context-aware rates for each action scope, a failure streak that resets
+  on success, and a cooldown before a blocked action is retried.
+- Add per-kind and per-context rate, confidence and streak to
+  `python tools/agent.py status`.
+- Add two actions: `compact_memory` (repair memory counts, duplicate
+  blocks, missing cooldowns and long history) and `fix_changelog_date`
+  (add or fix the date of the newest CHANGELOG entry).
+- Add two checks: `memory_health` and `docs_commands` (every
+  `python tools/<tool>.py` command in the docs points to a real tool).
+- Explore the next best action when the top one is blocked, and keep a
+  small observation snapshot in memory on every real cycle.
+- Make observation faster: one skill scan returns the current state and
+  the fix plan, and a scan cache in `.agent/scan-cache.json` skips the
+  scan when no `SKILL.md` changed.
+- Add a fourth safe fix to `tools/check_skills.py`: `tags` or `tools`
+  stored as one text line become a list (`list from text`).
+- Add 12 tests to `tools/test_tools.py` (67 in total).
+- Update `README.md` and `tools/README.md` for 1.4.0.
+- Real agent run: fixed 32 skills with the new list fix (34 values
+  converted). Errors in `tools/check_skills.py` drop from 1,680 to 1,646.
+
 ## 1.3.0 - 2026-12-29
 
 - Add `tools/agent.py`, the repo agent. It runs one OBSERVE, DECIDE, ACT,

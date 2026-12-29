@@ -1,7 +1,13 @@
 ---
 name: motion-language-designer
 description: Define a product's motion design language -- duration and easing scales, choreography rules, and signature moves -- and export it as tokens plus ready-to-use Framer Motion variants and CSS. The difference between animations and a motion system: everything moves like it belongs to the same product.
-tools: Read, Glob, Grep, Write, Edit, Bash
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Edit
+- Bash
 model: inherit
 ---
 

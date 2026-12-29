@@ -4,7 +4,13 @@ description: Optimize and verify latency-sensitive systems — realtime dashboar
 license: MIT
 metadata:
   origin: ECC
-tools: Read, Write, Edit, Bash, Grep, Glob
+tools:
+- Read
+- Write
+- Edit
+- Bash
+- Grep
+- Glob
 ---
 
 # Latency Critical Systems

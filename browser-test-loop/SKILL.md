@@ -1,7 +1,13 @@
 ---
 name: browser-test-loop
 description: Use to actually verify a web change in a real browser instead of assuming it works — click through a flow, catch console errors, check a form submits, confirm a fix on the page. Trigger when a UI change needs proof, a bug only reproduces in the browser, or the user asks to test, check, or screenshot the running app.
-tools: Read, Write, Edit, Bash, Glob, Grep
+tools:
+- Read
+- Write
+- Edit
+- Bash
+- Glob
+- Grep
 ---
 
 # Browser Test Loop

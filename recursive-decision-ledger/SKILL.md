@@ -4,7 +4,13 @@ description: Run repeated rollouts ("Prime Gauss" style recursive prompting) whi
 license: MIT
 metadata:
   origin: ECC
-tools: Read, Write, Edit, Bash, Grep, Glob
+tools:
+- Read
+- Write
+- Edit
+- Bash
+- Grep
+- Glob
 ---
 
 # Recursive Decision Ledger

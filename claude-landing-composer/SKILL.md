@@ -1,7 +1,15 @@
 ---
 name: claude-landing-composer
 description: Compose a premium, animated landing page section by section in Next.js + Tailwind + Motion (Framer Motion) — built on a real design system, with editorial copy and motion that feels human-crafted, not template-generated. Use when building or rebuilding a landing page, marketing site, or hero/feature/pricing/CTA sections that need to look production-ready and bespoke from day one.
-tools: Read, Write, Bash, Glob, Grep, WebSearch, WebFetch, Agent
+tools:
+- Read
+- Write
+- Bash
+- Glob
+- Grep
+- WebSearch
+- WebFetch
+- Agent
 model: inherit
 ---
 

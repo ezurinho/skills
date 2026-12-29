@@ -1,7 +1,14 @@
 ---
 name: design-style-installer
 description: Install a complete design-token theme into any project in one pass -- pulls a style from the Open Agent Stack design-styles collection (aurora-mesh, cirrus, liquid-glass, mono-brutalist, neo-terminal, sand-terra, tidal) or a local tokens.json, wires it into Tailwind/CSS, and repaints existing components to match.
-tools: Read, Glob, Grep, Write, Edit, Bash, WebFetch
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Edit
+- Bash
+- WebFetch
 model: inherit
 ---
 

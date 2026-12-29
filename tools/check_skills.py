@@ -18,6 +18,8 @@ QUOTES = ("'", '"')
 FIX_NAME = "name from folder"
 FIX_DESCRIPTION = "description one line"
 FIX_RISK = "risk case"
+FIX_LIST = "list from text"
+LIST_KEYS = ("tags", "tools")
 CSV_HEADER = ["level", "kind", "count"]
 
 
@@ -108,6 +110,37 @@ def needs_risk_fix(fields):
     return risk.strip().lower() in RISKS and risk != risk.strip().lower()
 
 
+def split_list_text(value):
+    """Split a one-line tags or tools text value into list items."""
+    text = value.strip()
+    if not text:
+        return []
+    if text.startswith("- "):
+        parts = text[2:].split(" - ")
+    else:
+        parts = text.split(",")
+    items = []
+    for part in parts:
+        item = part.strip()
+        if len(item) >= 2 and item[0] == item[-1] and item[0] in QUOTES:
+            item = item[1:-1].strip()
+        if item:
+            items.append(item)
+    return items
+
+
+def list_fixes_for(fields):
+    """Return {key: items} for tags or tools stored as plain text."""
+    fixes = {}
+    for key in LIST_KEYS:
+        value = fields.get(key)
+        if isinstance(value, str) and value.strip():
+            items = split_list_text(value)
+            if items:
+                fixes[key] = items
+    return fixes
+
+
 def fix_kinds_for(folder, fields, multiline):
     """Return the list of safe fixes that apply to one skill."""
     kinds = []
@@ -117,6 +150,8 @@ def fix_kinds_for(folder, fields, multiline):
         kinds.append(FIX_DESCRIPTION)
     if needs_risk_fix(fields):
         kinds.append(FIX_RISK)
+    if list_fixes_for(fields):
+        kinds.append(FIX_LIST)
     return kinds
 
 
@@ -272,6 +307,29 @@ def plan_fixes(text, folder, fields, kinds):
             drop.update(span_drops(lines, index, end))
             applied.append(FIX_RISK)
 
+    if FIX_LIST in kinds:
+        list_fixes = list_fixes_for(fields)
+        list_applied = False
+        for key in LIST_KEYS:
+            if key not in list_fixes:
+                continue
+            keys = find_key_lines(lines, end, key)
+            if not keys:
+                continue
+            index, _, eol = keys[0]
+            newline = eol or opening_eol
+            replace[index] = key + ":" + newline
+            drop.update(span_drops(lines, index, end))
+            insert_after.setdefault(index, []).extend(
+                "- " + format_scalar(item) + newline for item in list_fixes[key]
+            )
+            for extra_index, _, _ in keys[1:]:
+                drop.add(extra_index)
+                drop.update(span_drops(lines, extra_index, end))
+            list_applied = True
+        if list_applied:
+            applied.append(FIX_LIST)
+
     if not applied:
         return None, []
 
@@ -286,7 +344,7 @@ def plan_fixes(text, folder, fields, kinds):
     return bom + "".join(out), applied
 
 
-def verify_fix(new_text, folder, old_errors, old_warnings, kinds):
+def verify_fix(new_text, folder, old_errors, old_warnings, kinds, old_fields=None):
     """Check that a fix removes issues and does not add new ones."""
     fields, multiline, fm_error = parse_front_matter(new_text)
     if fm_error:
@@ -308,6 +366,13 @@ def verify_fix(new_text, folder, old_errors, old_warnings, kinds):
         risk = fields.get("risk")
         if not isinstance(risk, str) or risk != risk.strip().lower():
             return False
+    if FIX_LIST in kinds and old_fields is not None:
+        for key in LIST_KEYS:
+            old_value = old_fields.get(key)
+            if isinstance(old_value, str) and old_value.strip():
+                value = fields.get(key)
+                if not isinstance(value, list) or not value:
+                    return False
     return True
 
 
@@ -340,15 +405,23 @@ def write_fix(path, new_text):
 
 
 def check_one(item, fix=False, dry_run=False):
-    """Check one skill folder and return (folder, errors, warnings, fixes)."""
+    """Check one skill folder and return (folder, errors, warnings, fixes, before).
+
+    errors and warnings are the state after a fix. before is the pair of
+    (errors, warnings) before the fix, so one pass reports both.
+    """
     folder, path = item
     parsed = read_front_matter(path)
     if parsed is None:
         if os.path.isfile(path):
-            return folder, ["cannot read SKILL.md"], [], []
-        return folder, ["missing SKILL.md"], [], []
+            errors = ["cannot read SKILL.md"]
+        else:
+            errors = ["missing SKILL.md"]
+        return folder, errors, [], [], (list(errors), [])
     fields, multiline, fm_error = parsed
     errors, warnings = check_skill(folder, fields, multiline, fm_error)
+    before_errors = list(errors)
+    before_warnings = list(warnings)
     fixes = []
     if fix and not fm_error:
         kinds = fix_kinds_for(folder, fields, multiline)
@@ -357,7 +430,7 @@ def check_one(item, fix=False, dry_run=False):
             if text is not None:
                 new_text, applied = plan_fixes(text, folder, fields, kinds)
                 if new_text is not None and applied and verify_fix(
-                    new_text, folder, errors, warnings, applied
+                    new_text, folder, errors, warnings, applied, fields
                 ):
                     if not dry_run:
                         try:
@@ -368,7 +441,7 @@ def check_one(item, fix=False, dry_run=False):
                         fixes = applied
                         new_fields, new_multiline, new_error = parse_front_matter(new_text)
                         errors, warnings = check_skill(folder, new_fields, new_multiline, new_error)
-    return folder, errors, warnings, fixes
+    return folder, errors, warnings, fixes, (before_errors, before_warnings)
 
 
 def check_root(root, fix=False, dry_run=False):
@@ -388,11 +461,19 @@ def check_root(root, fix=False, dry_run=False):
     fix_samples = []
     fixed = 0
     fix_total = 0
+    clean_before = 0
+    with_errors_before = 0
+    with_warnings_before = 0
+    errors_before_total = 0
+    warnings_before_total = 0
+    error_kinds_before = collections.Counter()
+    warning_kinds_before = collections.Counter()
 
     def worker(item):
         return check_one(item, fix, dry_run)
 
-    for folder, errors, warnings, fixes in map_skills(root, worker):
+    for folder, errors, warnings, fixes, before in map_skills(root, worker):
+        before_errors, before_warnings = before
         total += 1
         if fixes:
             fixed += 1
@@ -414,6 +495,18 @@ def check_root(root, fix=False, dry_run=False):
                 warning_samples.append((folder, "warning", message))
         if not errors and not warnings:
             clean += 1
+        if before_errors:
+            with_errors_before += 1
+            errors_before_total += len(before_errors)
+            for message in before_errors:
+                error_kinds_before[message] += 1
+        if before_warnings:
+            with_warnings_before += 1
+            warnings_before_total += len(before_warnings)
+            for message in before_warnings:
+                warning_kinds_before[message] += 1
+        if not before_errors and not before_warnings:
+            clean_before += 1
 
     return {
         "total": total,
@@ -426,6 +519,13 @@ def check_root(root, fix=False, dry_run=False):
         "warning_kinds": warning_kinds,
         "error_samples": error_samples,
         "warning_samples": warning_samples,
+        "clean_before": clean_before,
+        "with_errors_before": with_errors_before,
+        "with_warnings_before": with_warnings_before,
+        "errors_before": errors_before_total,
+        "warnings_before": warnings_before_total,
+        "error_kinds_before": error_kinds_before,
+        "warning_kinds_before": warning_kinds_before,
         "fixed": fixed,
         "fixes": fix_total,
         "fix_kinds": fix_kinds,

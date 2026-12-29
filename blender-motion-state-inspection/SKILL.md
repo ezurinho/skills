@@ -3,7 +3,13 @@ name: blender-motion-state-inspection
 description: Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough.
 metadata:
   origin: ECC
-tools: Read, Write, Edit, Bash, Grep, Glob
+tools:
+- Read
+- Write
+- Edit
+- Bash
+- Grep
+- Glob
 ---
 
 # Blender Motion State Inspection

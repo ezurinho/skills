@@ -3,7 +3,11 @@ name: repo-audit
 description: "Deep analysis of Git history: identify frequently changed hotspot files, analyze code ownership by contributor, and scan for leaked secrets. Triggered when users ask about Git analysis, code hotspots, who owns what code, secret scanning, security audits of commit history, or optimizing code review assignments."
 type: "tool"
 license: "MIT"
-tags: "- git - security - analysis - devops"
+tags:
+- git
+- security
+- analysis
+- devops
 ---
 
 

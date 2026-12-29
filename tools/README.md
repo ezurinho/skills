@@ -115,11 +115,13 @@ by type only, with no sample issues.
 
 ### Fix safe issues
 
-Add `--fix` to fix three safe issues in place:
+Add `--fix` to fix four safe issues in place:
 
 - `name` from the folder name (when it is missing or does not match).
 - `description` on one line (wrapped lines and `>` or `|` blocks are joined).
 - `risk` in lowercase (for example `HIGH` becomes `high`).
+- `tags` or `tools` written as one text line, split into a list (by commas
+  or by `- item` parts).
 
 ```bash
 python tools/check_skills.py --fix --dry-run
@@ -130,7 +132,9 @@ python tools/check_skills.py --fix
 tool checks the file again. If a fix would add a new issue, the file is left
 alone. The tool does not add missing fields, does not change bad risk values
 like `safe`, and does not touch files without front matter. Line endings,
-BOM, comments and the body of the file stay the same.
+BOM, comments and the body of the file stay the same. The check result also
+keeps the counts before and after a fix pass (`errors_before`,
+`warnings_before` and their kind counters), so one scan reports both.
 
 ### CSV report
 
@@ -150,27 +154,37 @@ fix mode the CSV also has `fix` rows.
 `agent.py` runs one small agent cycle with no LLM. It reads the real
 checks, picks one safe action, applies it and saves the result:
 
-- OBSERVE: version, tests, `check_skills.py`, README count and version,
-  tools README, stdlib imports, deps and CI.
-- DECIDE: rank actions with rules and the learned success rate.
-- ACT: safe skill fixes (`--fix`), README skill count, README version or
-  the tools README table.
-- LEARN: update `.agent/memory.json`. After two failures of the same
-  action and scope, the agent leaves it alone. A success clears the block.
+- OBSERVE: version, tests, one skill scan (with a scan cache), README count
+  and version, tools README, docs commands, memory health, stdlib imports,
+  deps and CI.
+- DECIDE: rank actions with rules and the learned success rate. The rate is
+  recency weighted and context aware (each action scope uses its own
+  history when it has one).
+- ACT: safe skill fixes (`--fix`), README skill count, README version,
+  tools README table, CHANGELOG date or compact the agent memory.
+- LEARN: update `.agent/memory.json`. A failure streak counts failures in a
+  row and resets on success. After two failures of the same action and
+  scope, the action is blocked for a cooldown (24 hours, longer after more
+  failures). While the top action is blocked, the agent tries the next best
+  one. After the cooldown it retries once. A success clears the block.
+  Every real run keeps a small observation snapshot in memory.
 
 ```bash
 python tools/agent.py run
 python tools/agent.py run --dry-run
 python tools/agent.py run --json
+python tools/agent.py run --refresh-scan
 python tools/agent.py status
 python tools/agent.py reset-memory
 ```
 
 The memory file is `.agent/memory.json` in the repo root. `--root DIR`
-runs against another folder. The one-line report looks like:
+runs against another folder. `status` shows the learned rate, confidence
+and failure streak for each action kind and scope. The one-line report
+looks like:
 
 ```text
-agent: Fix safe skill issues · hit rate 100% (1/1) · 0 blocked
+agent: Fix safe skill issues · hit rate 100% (2/2) · 0 blocked
 ```
 
 ## Tests
@@ -187,4 +201,7 @@ touch the real library. They also test the repo agent on small temp folders.
 All tools read only the front matter of each `SKILL.md`. They parse it by
 hand, with no YAML library. The reader takes the first 4 KB of each file
 (99.9% of front matter fits there) and reads more only when needed. On 16,220
-skills, `check_skills.py` runs in about 2-4 seconds.
+skills, `check_skills.py` runs in about 2-4 seconds. The repo agent gets the
+current state and the fix plan from one scan, and saves the result in
+`.agent/scan-cache.json` (not committed) keyed by the size and time of every
+`SKILL.md`, so a repeat cycle skips the scan when nothing changed.

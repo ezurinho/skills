@@ -1,7 +1,13 @@
 ---
 name: design-tokens-sync
 description: Audit and sync design tokens between the source of truth (tokens.json, Figma variables export) and the code that should consume them (Tailwind config, CSS custom properties, theme files). Finds drift -- hardcoded values, orphan tokens, out-of-date copies -- and fixes it in the right direction.
-tools: Read, Glob, Grep, Write, Edit, Bash
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Edit
+- Bash
 model: inherit
 ---
 

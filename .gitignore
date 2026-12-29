@@ -1,4 +1,6 @@
 __pycache__/
 *.pyc
 .agent/test-results.json
+.agent/scan-cache.json
 .agent/memory.archive-*.json
+.agent/memory.corrupt-*.json

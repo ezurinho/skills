@@ -3,7 +3,7 @@
 Agent skills collected by the Capy crew. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
-Current version: 1.3.0
+Current version: 1.4.0
 
 ## Layout
 
@@ -106,7 +106,8 @@ It prints a short summary with counts, errors and warnings. It exits with
 code 1 when it finds errors. Add `--show 20` to list the first issues.
 
 Add `--fix` to fix safe issues in place: name from folder, description on one
-line, and risk in lowercase. Use `--dry-run` first to see what would change.
+line, risk in lowercase, and `tags` or `tools` written as one text line (it
+becomes a list). Use `--dry-run` first to see what would change.
 Add `--summary` for counts by type only. Add `--csv` for a CSV report of
 counts by type. See `tools/README.md` for details.
 
@@ -121,14 +122,21 @@ python tools/test_tools.py
 This repo has its own small agent. It has no LLM and is not a chatbot. It
 runs one loop:
 
-- OBSERVE: read the real repo state (version, tests, `check_skills.py`
-  results, README counts, tools docs, stdlib imports, deps and CI).
-- DECIDE: rank actions with simple rules and the learned success rate.
+- OBSERVE: read the real repo state: version, tests, one skill scan (with a
+  scan cache), README counts, tools docs, docs commands, memory health,
+  stdlib imports, deps and CI.
+- DECIDE: rank actions with simple rules and the learned success rate. The
+  rate is recency weighted and context aware, so each action scope learns
+  from its own results.
 - ACT: apply one safe action: safe skill fixes (`check_skills.py --fix`),
-  README skill count, README version or the tools README table.
-- LEARN: save the outcome in `.agent/memory.json`. The score uses the
-  learned success rate. After two failures of the same action and scope,
-  the agent leaves it alone. A success clears the block.
+  README skill count, README version, tools README table, CHANGELOG date or
+  compact the agent memory.
+- LEARN: save the outcome in `.agent/memory.json`. A failure streak counts
+  failures in a row and resets on success. After two failures of the same
+  action and scope, the action is blocked for a cooldown (24 hours, longer
+  after more failures). While the top action is blocked, the agent tries the
+  next best one. After the cooldown it retries once. A success clears the
+  block. Every real run keeps a small observation snapshot in memory.
 
 Run one cycle or check the memory:
 
@@ -136,17 +144,19 @@ Run one cycle or check the memory:
 python tools/agent.py run
 python tools/agent.py run --dry-run
 python tools/agent.py run --json
+python tools/agent.py run --refresh-scan
 python tools/agent.py status
 python tools/agent.py reset-memory
 ```
 
 Memory file: `.agent/memory.json` (committed). Dry run writes nothing and
-does not change memory.
+does not change memory. `status` shows the learned rate, confidence and
+failure streak for each action kind and scope.
 
 Example report line:
 
 ```text
-agent: Fix safe skill issues · hit rate 100% (1/1) · 0 blocked
+agent: Fix safe skill issues · hit rate 100% (2/2) · 0 blocked
 ```
 
 The agent module is `tools/agent.py`. It exposes `observe`, `decide`,

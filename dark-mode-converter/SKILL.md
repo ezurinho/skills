@@ -1,7 +1,13 @@
 ---
 name: dark-mode-converter
 description: Convert a light-only site or app to a real dark mode -- semantic token mapping, elevation-based surfaces, recalibrated shadows and imagery -- not a naive inversion. Handles Tailwind, CSS variables, and styled-components, plus the toggle, persistence, and no-flash boot.
-tools: Read, Glob, Grep, Write, Edit, Bash
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Edit
+- Bash
 model: inherit
 ---
 

@@ -1,7 +1,15 @@
 ---
 name: brand-voice-analyzer
 description: Analyzes a company's content to extract and codify their brand voice into a comprehensive style guide. Reads website copy, blog posts, emails, and social media to identify tone, vocabulary patterns, sentence structure, personality traits, and word preferences. Generates a brand-voice-guide.md and reviews new content against it.
-tools: Read, Write, Edit, Glob, Grep, Bash, WebFetch, WebSearch
+tools:
+- Read
+- Write
+- Edit
+- Glob
+- Grep
+- Bash
+- WebFetch
+- WebSearch
 model: inherit
 ---
 

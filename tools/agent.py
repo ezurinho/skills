@@ -4,6 +4,7 @@
 import argparse
 import ast
 import datetime
+import hashlib
 import json
 import os
 import re
@@ -11,6 +12,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import check_skills  # noqa: E402
@@ -19,12 +21,20 @@ import skill_meta  # noqa: E402
 DEFAULT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MEMORY_VERSION = 1
 HISTORY_LIMIT = 200
+RECENCY_WINDOW = 12
+RECENCY_DECAY = 0.75
+BLOCK_LIMIT = 2
+BLOCK_COOLDOWN_SECONDS = 24 * 3600
+MAX_COOLDOWN_SECONDS = 7 * 24 * 3600
+CONFIDENCE_PRIOR = 4
+SCAN_CACHE_VERSION = 1
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 3600
 TEST_TIMEOUT = 120
 VERSION_RE = re.compile(r"^##\s+(\d+\.\d+\.\d+)(?:\s+-\s+(\d{4}-\d{2}-\d{2}))?\s*$", re.M)
 README_COUNT_RE = re.compile(r"([\d,]+)\s+skills in total")
 README_VERSION_RE = re.compile(r"(Current version:\s*)(\d+\.\d+\.\d+)")
+DOC_COMMAND_RE = re.compile(r"python\s+tools/([A-Za-z0-9_.\-]+\.py)")
 TOOL_DESCRIPTIONS = {
     "agent.py": "Run one repo agent cycle and show its memory.",
     "check_skills.py": "Check every `SKILL.md`, fix safe issues and print a report.",
@@ -35,19 +45,58 @@ TOOL_DESCRIPTIONS = {
 }
 
 
-def utc_now():
-    """Return the current UTC time as an ISO 8601 string."""
+def format_ts(when):
+    """Return a datetime as an ISO 8601 UTC string."""
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=datetime.timezone.utc)
     return (
-        datetime.datetime.now(datetime.timezone.utc)
+        when.astimezone(datetime.timezone.utc)
         .replace(microsecond=0)
         .isoformat()
         .replace("+00:00", "Z")
     )
 
 
+def utc_now():
+    """Return the current UTC time as an ISO 8601 string."""
+    return format_ts(datetime.datetime.now(datetime.timezone.utc))
+
+
+def parse_ts(value):
+    """Parse an ISO 8601 string into an aware UTC datetime, or None."""
+    if not value:
+        return None
+    if isinstance(value, datetime.datetime):
+        when = value
+    else:
+        try:
+            when = datetime.datetime.fromisoformat(str(value).strip().replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=datetime.timezone.utc)
+    return when.astimezone(datetime.timezone.utc)
+
+
+def _now_dt(options=None):
+    opts = _options(options)
+    if opts.get("now"):
+        when = parse_ts(opts["now"])
+        if when is not None:
+            return when
+    return datetime.datetime.now(datetime.timezone.utc)
+
+
+def _int(value, default=0):
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return default
+
+
 def new_memory():
     """Return an empty memory object."""
-    return {"version": MEMORY_VERSION, "stats": {}, "blocked": [], "history": []}
+    return {"version": MEMORY_VERSION, "stats": {}, "contexts": {}, "blocked": [], "history": []}
 
 
 def _options(options):
@@ -101,15 +150,16 @@ def normalize_memory(data):
     """Return a memory object with every required key."""
     if not isinstance(data, dict):
         return new_memory()
-    stats = data.get("stats")
-    blocked = data.get("blocked")
-    history = data.get("history")
-    return {
+    memory = {
         "version": MEMORY_VERSION,
-        "stats": stats if isinstance(stats, dict) else {},
-        "blocked": blocked if isinstance(blocked, list) else [],
-        "history": history if isinstance(history, list) else [],
+        "stats": data.get("stats") if isinstance(data.get("stats"), dict) else {},
+        "contexts": data.get("contexts") if isinstance(data.get("contexts"), dict) else {},
+        "blocked": data.get("blocked") if isinstance(data.get("blocked"), list) else [],
+        "history": data.get("history") if isinstance(data.get("history"), list) else [],
     }
+    if isinstance(data.get("last_observation"), dict):
+        memory["last_observation"] = data["last_observation"]
+    return memory
 
 
 def load_memory(path):
@@ -129,23 +179,79 @@ def save_memory(path, memory):
     write_text(path, json.dumps(memory, indent=2, ensure_ascii=False) + "\n")
 
 
-def rate(kind, memory):
-    """Return the learned success rate for one action kind."""
-    stats = memory.get("stats", {}).get(kind, {})
-    wins = int(stats.get("wins", 0))
-    losses = int(stats.get("losses", 0))
+def _scope_entries(history, kind, context=None):
+    entries = []
+    for entry in history or []:
+        if not isinstance(entry, dict) or entry.get("kind") != kind:
+            continue
+        if context is not None and entry.get("context") != context:
+            continue
+        entries.append(entry)
+    return entries
+
+
+def _recency_rate(entries):
+    window = entries[-RECENCY_WINDOW:]
+    weight = 1.0
+    wins = 0.0
+    total = 0.0
+    for entry in reversed(window):
+        total += weight
+        if entry.get("ok"):
+            wins += weight
+        weight *= RECENCY_DECAY
+    return (wins + 1.0) / (total + 2.0)
+
+
+def _laplace(wins, losses):
+    wins = max(_int(wins), 0)
+    losses = max(_int(losses), 0)
     return (wins + 1) / (wins + losses + 2)
+
+
+def rate(kind, memory, context=None):
+    """Return the learned success rate for one action kind or scope.
+
+    Newer outcomes count more (recency weighted). A scope with its own
+    history uses that history, so the same action can score differently
+    in different contexts. With no history it uses the Laplace rate.
+    """
+    memory = memory or {}
+    history = memory.get("history") or []
+    if context is not None:
+        ctx_entries = _scope_entries(history, kind, context)
+        if ctx_entries:
+            return _recency_rate(ctx_entries)
+        ctx_stats = ((memory.get("contexts") or {}).get(kind) or {}).get(context)
+        if isinstance(ctx_stats, dict):
+            cw = _int(ctx_stats.get("wins"))
+            cl = _int(ctx_stats.get("losses"))
+            if cw + cl > 0:
+                return _laplace(cw, cl)
+    entries = _scope_entries(history, kind)
+    if entries:
+        return _recency_rate(entries)
+    stats = (memory.get("stats") or {}).get(kind, {})
+    if not isinstance(stats, dict):
+        stats = {}
+    return _laplace(stats.get("wins"), stats.get("losses"))
+
+
+def confidence(tries):
+    """Return how much the stats can be trusted (0..1) from the try count."""
+    tries = max(_int(tries), 0)
+    return tries / (tries + CONFIDENCE_PRIOR)
 
 
 def totals(memory):
     """Return total wins and tries across every action kind."""
     wins = 0
     tries = 0
-    for stats in memory.get("stats", {}).values():
+    for stats in (memory or {}).get("stats", {}).values():
         if not isinstance(stats, dict):
             continue
-        wins += int(stats.get("wins", 0))
-        tries += int(stats.get("tries", 0))
+        wins += max(_int(stats.get("wins")), 0)
+        tries += max(_int(stats.get("tries")), 0)
     return wins, tries
 
 
@@ -155,16 +261,72 @@ def hit_rate(memory):
     return wins / tries if tries else 0.0
 
 
-def summarize(memory):
+def summarize(memory, now=None):
     """Return the memory summary used by status and reports."""
+    memory = memory or {}
     wins, tries = totals(memory)
+    now_dt = parse_ts(now) if now else datetime.datetime.now(datetime.timezone.utc)
+    per_kind = {}
+    stats_map = memory.get("stats") or {}
+    for kind in sorted(stats_map):
+        stats = stats_map[kind]
+        if not isinstance(stats, dict):
+            continue
+        k_tries = max(_int(stats.get("tries")), 0)
+        per_kind[kind] = {
+            "wins": max(_int(stats.get("wins")), 0),
+            "losses": max(_int(stats.get("losses")), 0),
+            "tries": k_tries,
+            "last": stats.get("last", ""),
+            "streak": max(_int(stats.get("streak")), 0),
+            "rate": round(rate(kind, memory), 4),
+            "confidence": round(confidence(k_tries), 4),
+        }
+    contexts = {}
+    ctx_map = memory.get("contexts") or {}
+    if isinstance(ctx_map, dict):
+        for kind in sorted(ctx_map):
+            scopes = ctx_map[kind]
+            if not isinstance(scopes, dict):
+                continue
+            for context in sorted(scopes):
+                stats = scopes[context]
+                if not isinstance(stats, dict):
+                    continue
+                c_tries = max(_int(stats.get("tries")), 0)
+                contexts.setdefault(kind, {})[context] = {
+                    "wins": max(_int(stats.get("wins")), 0),
+                    "losses": max(_int(stats.get("losses")), 0),
+                    "tries": c_tries,
+                    "last": stats.get("last", ""),
+                    "streak": max(_int(stats.get("streak")), 0),
+                    "rate": round(rate(kind, memory, context), 4),
+                    "confidence": round(confidence(c_tries), 4),
+                }
+    blocked = []
+    for item in memory.get("blocked", []):
+        if not isinstance(item, dict):
+            continue
+        entry = dict(item)
+        until = parse_ts(item.get("until"))
+        if until is None:
+            entry["active"] = True
+            entry["cooldown_left"] = None
+        else:
+            active = now_dt < until
+            entry["active"] = active
+            entry["cooldown_left"] = int((until - now_dt).total_seconds()) if active else 0
+        blocked.append(entry)
+    history = memory.get("history") or []
     return {
         "hit_rate": hit_rate(memory),
         "wins": wins,
         "tries": tries,
-        "per_kind": memory.get("stats", {}),
-        "blocked": memory.get("blocked", []),
-        "last": memory["history"][-1] if memory.get("history") else None,
+        "per_kind": per_kind,
+        "contexts": contexts,
+        "blocked": blocked,
+        "last": history[-1] if history else None,
+        "last_observation": memory.get("last_observation"),
     }
 
 
@@ -295,6 +457,49 @@ def imports_info(root):
     }
 
 
+def docs_commands_info(root):
+    """Check that python tools commands in the docs point to real tools."""
+    _, names = tool_files(root)
+    known = set(names)
+    referenced = set()
+    missing = set()
+    scanned = 0
+    for rel in ("README.md", os.path.join("tools", "README.md")):
+        path = os.path.join(root, rel)
+        if not os.path.isfile(path):
+            continue
+        try:
+            text = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            continue
+        scanned += 1
+        for match in DOC_COMMAND_RE.finditer(text):
+            name = match.group(1)
+            referenced.add(name)
+            if name not in known:
+                missing.add(name)
+    if missing:
+        return {
+            "ok": False,
+            "referenced": sorted(referenced),
+            "missing": sorted(missing),
+            "detail": "docs mention missing tools: " + ", ".join(sorted(missing)),
+        }
+    if not referenced:
+        return {
+            "ok": True,
+            "referenced": [],
+            "missing": [],
+            "detail": f"no python tools commands in {scanned} doc files",
+        }
+    return {
+        "ok": True,
+        "referenced": sorted(referenced),
+        "missing": [],
+        "detail": f"{len(referenced)} documented tools all exist",
+    }
+
+
 def ci_info(root):
     """Return workflow files and the last CI state when known."""
     folder = os.path.join(root, ".github", "workflows")
@@ -365,10 +570,10 @@ def _load_test_cache(root):
     if age < 0 or age > TEST_CACHE_SECONDS:
         return None
     clean_tests = {
-        "total": int(tests.get("total", 0)),
-        "passed": int(tests.get("passed", 0)),
-        "failed": int(tests.get("failed", 0)),
-        "skipped": int(tests.get("skipped", 0)),
+        "total": _int(tests.get("total")),
+        "passed": _int(tests.get("passed")),
+        "failed": _int(tests.get("failed")),
+        "skipped": _int(tests.get("skipped")),
         "command": str(tests.get("command", TEST_COMMAND)),
     }
     return {
@@ -451,38 +656,270 @@ def _run_tests(root, timeout=TEST_TIMEOUT):
     return {"tests": tests, "ok": ok, "detail": detail, "cached": False, "ran": True}
 
 
+def _skill_fingerprint(root):
+    """Hash skill folder names and SKILL.md stats so a scan cache can expire."""
+    rows = []
+    try:
+        with os.scandir(root) as entries:
+            for entry in entries:
+                if entry.name.startswith(".") or entry.name in skill_meta.SKIP_DIRS:
+                    continue
+                try:
+                    if not entry.is_dir():
+                        continue
+                    try:
+                        skill_stat = os.stat(os.path.join(entry.path, "SKILL.md"))
+                        size, mtime = skill_stat.st_size, skill_stat.st_mtime_ns
+                    except OSError:
+                        size, mtime = -1, 0
+                    rows.append(f"{entry.name}|{size}|{mtime}")
+                except OSError:
+                    continue
+    except OSError:
+        return None
+    rows.sort()
+    return hashlib.sha1("\n".join(rows).encode("utf-8")).hexdigest()
+
+
+def _scan_cache_path(root):
+    return os.path.join(root, ".agent", "scan-cache.json")
+
+
+def _load_scan_cache(path, fingerprint):
+    if not path or not os.path.isfile(path):
+        return None
+    try:
+        with open(path, "r", encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
+        return None
+    if (
+        not isinstance(data, dict)
+        or data.get("version") != SCAN_CACHE_VERSION
+        or data.get("fingerprint") != fingerprint
+    ):
+        return None
+    scan = data.get("scan")
+    if not isinstance(scan, dict):
+        return None
+    clean = {}
+    for key in (
+        "total",
+        "clean",
+        "with_errors",
+        "with_warnings",
+        "errors",
+        "warnings",
+        "fixed",
+        "fixes",
+        "errors_after",
+    ):
+        clean[key] = _int(scan.get(key))
+    clean["error_kinds"] = {str(k): _int(v) for k, v in (scan.get("error_kinds") or {}).items()}
+    clean["fix_kinds"] = {str(k): _int(v) for k, v in (scan.get("fix_kinds") or {}).items()}
+    try:
+        clean["seconds"] = float(scan.get("seconds", 0.0))
+    except (TypeError, ValueError):
+        clean["seconds"] = 0.0
+    clean["cached"] = True
+    return clean
+
+
+def _save_scan_cache(path, fingerprint, scan):
+    payload = {
+        "version": SCAN_CACHE_VERSION,
+        "fingerprint": fingerprint,
+        "timestamp": utc_now(),
+        "scan": {key: value for key, value in scan.items() if key != "cached"},
+    }
+    try:
+        write_text(path, json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
+    except OSError:
+        pass
+
+
+def _scan_skills(root, opts):
+    """Scan every skill once and return both the current state and fix plan."""
+    dry_run = is_dry_run(opts)
+    fingerprint = None if opts.get("refresh_scan") else _skill_fingerprint(root)
+    cache_path = _scan_cache_path(root)
+    if fingerprint:
+        cached = _load_scan_cache(cache_path, fingerprint)
+        if cached is not None:
+            return cached
+    result = check_skills.check_root(root, fix=True, dry_run=True)
+    scan = {
+        "total": _int(result.get("total")),
+        "clean": _int(result.get("clean_before", result.get("clean"))),
+        "with_errors": _int(result.get("with_errors_before", result.get("with_errors"))),
+        "with_warnings": _int(result.get("with_warnings_before", result.get("with_warnings"))),
+        "errors": _int(result.get("errors_before", result.get("errors"))),
+        "warnings": _int(result.get("warnings_before", result.get("warnings"))),
+        "error_kinds": {
+            str(k): _int(v)
+            for k, v in (result.get("error_kinds_before") or result.get("error_kinds") or {}).items()
+        },
+        "fixed": _int(result.get("fixed")),
+        "fixes": _int(result.get("fixes")),
+        "fix_kinds": {str(k): _int(v) for k, v in (result.get("fix_kinds") or {}).items()},
+        "errors_after": _int(result.get("errors")),
+        "seconds": round(float(result.get("seconds", 0.0)), 3),
+        "cached": False,
+    }
+    if not dry_run and fingerprint:
+        _save_scan_cache(cache_path, fingerprint, scan)
+    return scan
+
+
+def _memory_issues(raw):
+    """Return a list of problems found in a raw memory object."""
+    issues = []
+    if not isinstance(raw, dict):
+        return ["memory file is not an object"]
+    stats = raw.get("stats")
+    if not isinstance(stats, dict):
+        issues.append("stats is not an object")
+    else:
+        for kind in sorted(stats):
+            entry = stats[kind]
+            if not isinstance(entry, dict):
+                issues.append(f"stats.{kind} is not an object")
+                continue
+            wins = _int(entry.get("wins"), -1)
+            losses = _int(entry.get("losses"), -1)
+            tries = _int(entry.get("tries"), -1)
+            if wins < 0 or losses < 0 or tries < 0:
+                issues.append(f"stats.{kind} has a bad count")
+                continue
+            if tries != wins + losses:
+                issues.append(f"stats.{kind} tries do not match wins + losses")
+            if _int(entry.get("streak"), -1) < 0:
+                issues.append(f"stats.{kind} has no valid streak")
+    contexts = raw.get("contexts", {})
+    if not isinstance(contexts, dict):
+        issues.append("contexts is not an object")
+    else:
+        for kind in sorted(contexts):
+            scopes = contexts[kind]
+            if not isinstance(scopes, dict):
+                issues.append(f"contexts.{kind} is not an object")
+                continue
+            for context in sorted(scopes):
+                entry = scopes[context]
+                if not isinstance(entry, dict):
+                    issues.append(f"contexts.{kind}.{context} is not an object")
+                    continue
+                wins = _int(entry.get("wins"), -1)
+                losses = _int(entry.get("losses"), -1)
+                tries = _int(entry.get("tries"), -1)
+                if wins < 0 or losses < 0 or tries < 0:
+                    issues.append(f"contexts.{kind}.{context} has a bad count")
+                elif tries != wins + losses:
+                    issues.append(f"contexts.{kind}.{context} tries do not match wins + losses")
+                if _int(entry.get("streak"), -1) < 0:
+                    issues.append(f"contexts.{kind}.{context} has no valid streak")
+    blocked = raw.get("blocked")
+    if not isinstance(blocked, list):
+        issues.append("blocked is not a list")
+    else:
+        seen = set()
+        for item in blocked:
+            if not isinstance(item, dict) or not item.get("kind"):
+                issues.append("blocked entry is not valid")
+                continue
+            key = (str(item.get("kind")), str(item.get("context") or ""))
+            label = f"{key[0]} [{key[1]}]"
+            if key in seen:
+                issues.append(f"duplicate blocked entry: {label}")
+                continue
+            seen.add(key)
+            failures = _int(item.get("failures"), 0)
+            if failures < BLOCK_LIMIT:
+                issues.append(f"blocked {label} has fewer than {BLOCK_LIMIT} failures")
+            if item.get("until") is None:
+                issues.append(f"blocked {label} has no cooldown")
+            elif parse_ts(item.get("until")) is None:
+                issues.append(f"blocked {label} has a bad cooldown date")
+    history = raw.get("history")
+    if not isinstance(history, list):
+        issues.append("history is not a list")
+    else:
+        if len(history) > HISTORY_LIMIT:
+            issues.append(f"history has {len(history)} entries (limit {HISTORY_LIMIT})")
+        bad = 0
+        for entry in history:
+            if not isinstance(entry, dict) or not entry.get("kind") or "ok" not in entry:
+                bad += 1
+        if bad:
+            issues.append(f"history has {bad} bad entries")
+    if "last_observation" in raw and not isinstance(raw.get("last_observation"), dict):
+        issues.append("last_observation is not an object")
+    return issues
+
+
+def memory_health(path):
+    """Check the memory file for shape, counts and cooldown problems."""
+    if not path or not os.path.isfile(path):
+        return {
+            "ok": True,
+            "exists": False,
+            "issues": [],
+            "detail": "no memory file yet",
+            "history": 0,
+            "blocked": 0,
+        }
+    try:
+        with open(path, "r", encoding="utf-8") as handle:
+            raw = json.load(handle)
+    except (OSError, ValueError) as exc:
+        return {
+            "ok": False,
+            "exists": True,
+            "issues": ["memory file is not valid JSON"],
+            "detail": "memory file is not valid JSON: " + str(exc),
+            "history": 0,
+            "blocked": 0,
+        }
+    issues = _memory_issues(raw)
+    history = len(raw.get("history", [])) if isinstance(raw, dict) and isinstance(raw.get("history"), list) else 0
+    blocked = len(raw.get("blocked", [])) if isinstance(raw, dict) and isinstance(raw.get("blocked"), list) else 0
+    if issues:
+        detail = "; ".join(issues[:3])
+        if len(issues) > 3:
+            detail += f" (+{len(issues) - 3} more)"
+    else:
+        detail = f"memory is clean ({history} history entries, {blocked} blocked)"
+    return {
+        "ok": not issues,
+        "exists": True,
+        "issues": issues,
+        "detail": detail,
+        "history": history,
+        "blocked": blocked,
+    }
+
+
 def observe(options=None):
     """Read the real repo state: version, tests, checks, CI, errors and deps."""
     opts = _options(options)
     root = repo_root(opts)
     dry_run = is_dry_run(opts)
+    started = time.perf_counter()
     checks = []
     metrics = {}
 
     version, changelog_date, changelog_error = changelog_info(root)
     version_text = version or "unknown"
 
+    scan = None
+    skills_failure = None
     try:
-        skills = check_skills.check_root(root)
-        skills_failure = None
+        scan = _scan_skills(root, opts)
     except Exception as exc:  # noqa: BLE001
-        skills = None
         skills_failure = str(exc)
 
     fixable = {"skills": 0, "changes": 0, "kinds": {}, "errors_after": 0}
-    if skills is not None and skills["errors"] > 0:
-        try:
-            plan = check_skills.check_root(root, fix=True, dry_run=True)
-            fixable = {
-                "skills": int(plan["fixed"]),
-                "changes": int(plan["fixes"]),
-                "kinds": dict(plan["fix_kinds"]),
-                "errors_after": int(plan["errors"]),
-            }
-        except Exception as exc:  # noqa: BLE001
-            fixable["error"] = str(exc)
-
-    if skills is None:
+    if scan is None:
         checks.append({"name": "skills_check", "ok": False, "detail": "check failed: " + (skills_failure or "unknown")})
         skills_metrics = {
             "total": 0,
@@ -494,22 +931,30 @@ def observe(options=None):
         }
         error_kinds = {}
     else:
+        skills_metrics = {
+            key: _int(scan.get(key))
+            for key in ("total", "clean", "with_errors", "with_warnings", "errors", "warnings")
+        }
+        error_kinds = dict(scan.get("error_kinds") or {})
+        fixable = {
+            "skills": _int(scan.get("fixed")),
+            "changes": _int(scan.get("fixes")),
+            "kinds": dict(scan.get("fix_kinds") or {}),
+            "errors_after": _int(scan.get("errors_after")),
+        }
         detail = (
-            f"{skills['total']:,} skills: {skills['with_errors']:,} with errors, "
-            f"{skills['with_warnings']:,} with warnings; {skills['errors']:,} errors, "
-            f"{skills['warnings']:,} warnings"
+            f"{skills_metrics['total']:,} skills: {skills_metrics['with_errors']:,} with errors, "
+            f"{skills_metrics['with_warnings']:,} with warnings; {skills_metrics['errors']:,} errors, "
+            f"{skills_metrics['warnings']:,} warnings"
         )
         if fixable["changes"]:
             detail += (
                 f"; {fixable['skills']:,} skills can be fixed safely "
                 f"({fixable['changes']:,} changes)"
             )
-        checks.append({"name": "skills_check", "ok": skills["errors"] == 0, "detail": detail})
-        skills_metrics = {
-            key: int(skills[key])
-            for key in ("total", "clean", "with_errors", "with_warnings", "errors", "warnings")
-        }
-        error_kinds = dict(skills["error_kinds"])
+        if scan.get("cached"):
+            detail += " (cached scan)"
+        checks.append({"name": "skills_check", "ok": skills_metrics["errors"] == 0, "detail": detail})
 
     run_tests_option = opts.get("run_tests")
     refresh_tests = bool(opts.get("refresh_tests"))
@@ -575,10 +1020,14 @@ def observe(options=None):
     checks.append({"name": "tools_readme", "ok": tools["ok"], "detail": tools["detail"]})
     imports = imports_info(root)
     checks.append({"name": "stdlib_only", "ok": imports["ok"], "detail": imports["detail"]})
+    docs = docs_commands_info(root)
+    checks.append({"name": "docs_commands", "ok": docs["ok"], "detail": docs["detail"]})
+    health = memory_health(memory_path(opts))
+    checks.append({"name": "memory_health", "ok": health["ok"], "detail": health["detail"]})
     ci = ci_info(root)
 
     error_strings = []
-    if skills is not None:
+    if scan is not None:
         for message, count in sorted(error_kinds.items(), key=lambda item: (-item[1], item[0])):
             error_strings.append(f"skills: {message} ({count:,})")
     elif skills_failure:
@@ -603,7 +1052,21 @@ def observe(options=None):
         "changelog": version,
         "readme": readme["version"] if readme["exists"] else None,
     }
+    metrics["changelog"] = {"version": version, "date": changelog_date, "error": changelog_error}
     metrics["tools"] = {"files": tools["files"], "missing": tools["missing"]}
+    metrics["docs"] = {"referenced": docs["referenced"], "missing": docs["missing"]}
+    metrics["memory"] = {
+        "exists": health["exists"],
+        "clean": health["ok"],
+        "issues": health["issues"],
+        "history": health["history"],
+        "blocked": health["blocked"],
+    }
+    metrics["timings"] = {
+        "observe": round(time.perf_counter() - started, 3),
+        "skills_scan": round(float(scan.get("seconds", 0.0)) if scan else 0.0, 3),
+        "scan_cached": bool(scan and scan.get("cached")),
+    }
 
     return {
         "version": version_text,
@@ -619,7 +1082,7 @@ def observe(options=None):
 
 def make_candidate(kind, context, title, reason, expected, base, memory):
     """Build one ranked candidate with the learned success rate."""
-    learned = rate(kind, memory)
+    learned = rate(kind, memory, context)
     score = base * (0.25 + 0.75 * learned)
     return {
         "id": f"{kind}:{context}" if context else kind,
@@ -641,13 +1104,13 @@ def decide(observation, memory=None, options=None):
     metrics = observation.get("metrics") or {}
     skills = metrics.get("skills") or {}
     fixable = metrics.get("fixable") or {}
-    errors = int(skills.get("errors", 0))
-    total = int(skills.get("total", 0))
-    fix_skills = int(fixable.get("skills", 0))
-    changes = int(fixable.get("changes", 0))
+    errors = _int(skills.get("errors"))
+    total = _int(skills.get("total"))
+    fix_skills = _int(fixable.get("skills"))
+    changes = _int(fixable.get("changes"))
     if errors > 0 and fix_skills > 0 and changes > 0:
         kinds = fixable.get("kinds") or {}
-        risk_fixes = int(kinds.get(check_skills.FIX_RISK, 0))
+        risk_fixes = _int(kinds.get(check_skills.FIX_RISK))
         error_fixes = max(changes - risk_fixes, 0)
         errors_after = fixable.get("errors_after")
         if errors_after is None:
@@ -696,6 +1159,21 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    changelog = metrics.get("changelog") or {}
+    changelog_error = changelog.get("error")
+    if changelog_error in ("latest version has no date", "latest version date is not a valid date"):
+        candidates.append(
+            make_candidate(
+                "fix_changelog_date",
+                "CHANGELOG.md",
+                "Fix CHANGELOG date",
+                f"CHANGELOG {changelog.get('version') or 'latest'}: {changelog_error}",
+                "latest CHANGELOG version has a valid date",
+                0.6,
+                memory,
+            )
+        )
+
     tools = metrics.get("tools") or {}
     missing = tools.get("missing") or []
     if missing:
@@ -707,6 +1185,21 @@ def decide(observation, memory=None, options=None):
                 "tools/README.md does not list: " + ", ".join(missing),
                 "tools/README.md lists every tool",
                 0.65,
+                memory,
+            )
+        )
+
+    memory_metrics = metrics.get("memory") or {}
+    issues = memory_metrics.get("issues") or []
+    if memory_metrics.get("exists") and issues:
+        candidates.append(
+            make_candidate(
+                "compact_memory",
+                "memory",
+                "Compact agent memory",
+                f"{len(issues)} memory issue(s): " + "; ".join(issues[:2]),
+                "memory passes the health check",
+                0.4,
                 memory,
             )
         )
@@ -857,11 +1350,205 @@ def _act_tools_readme(root, dry_run):
     return {"ok": True, "changed": True, "detail": change}
 
 
+def _act_changelog_date(root, dry_run, now_dt):
+    path = os.path.join(root, "CHANGELOG.md")
+    if not os.path.isfile(path):
+        return {"ok": False, "changed": False, "detail": "CHANGELOG.md not found"}
+    text = read_text(path)
+    match = VERSION_RE.search(text)
+    if not match:
+        return {"ok": False, "changed": False, "detail": "no version heading in CHANGELOG.md"}
+    version = match.group(1)
+    old_date = match.group(2)
+    if old_date and check_skills.is_date(old_date):
+        return {"ok": True, "changed": False, "detail": f"CHANGELOG {version} already has date {old_date}"}
+    today = now_dt.strftime("%Y-%m-%d")
+    line_end = text.find("\n", match.start())
+    if line_end == -1:
+        line_end = len(text)
+    line = text[match.start() : line_end]
+    eol = "\r" if line.endswith("\r") else ""
+    heading = f"## {version} - {today}{eol}"
+    new_text = text[: match.start()] + heading + text[line_end:]
+    if dry_run:
+        return {"ok": True, "changed": True, "detail": f"would set CHANGELOG {version} date to {today}"}
+    write_text(path, new_text)
+    return {"ok": True, "changed": True, "detail": f"set CHANGELOG {version} date to {today}"}
+
+
+def _clean_scope(entry):
+    wins = max(_int(entry.get("wins")), 0)
+    losses = max(_int(entry.get("losses")), 0)
+    streak = max(_int(entry.get("streak")), 0)
+    if streak > losses:
+        streak = losses
+    return {
+        "wins": wins,
+        "losses": losses,
+        "tries": wins + losses,
+        "last": str(entry.get("last", "") or ""),
+        "streak": streak,
+    }
+
+
+def _compact_memory(raw, now_dt):
+    """Return a clean memory object and notes about what changed."""
+    notes = []
+    memory = new_memory()
+    stats = raw.get("stats") if isinstance(raw, dict) else None
+    if isinstance(stats, dict):
+        for kind in sorted(stats):
+            entry = stats[kind]
+            if not isinstance(entry, dict):
+                notes.append(f"dropped bad stats for {kind}")
+                continue
+            clean = _clean_scope(entry)
+            if clean["tries"] != _int(entry.get("tries"), clean["tries"]):
+                notes.append(f"fixed counts for {kind}")
+            memory["stats"][str(kind)] = clean
+    elif stats is not None:
+        notes.append("reset stats")
+    contexts = raw.get("contexts") if isinstance(raw, dict) else None
+    if isinstance(contexts, dict):
+        for kind in sorted(contexts):
+            scopes = contexts[kind]
+            if not isinstance(scopes, dict):
+                notes.append(f"dropped bad contexts for {kind}")
+                continue
+            clean_scopes = {}
+            for context in sorted(scopes):
+                entry = scopes[context]
+                if not isinstance(entry, dict):
+                    notes.append(f"dropped bad context {kind} [{context}]")
+                    continue
+                clean_scopes[str(context)] = _clean_scope(entry)
+            if clean_scopes:
+                memory["contexts"][str(kind)] = clean_scopes
+    elif contexts is not None:
+        notes.append("reset contexts")
+    blocked = raw.get("blocked") if isinstance(raw, dict) else None
+    merged = {}
+    if isinstance(blocked, list):
+        for item in blocked:
+            if not isinstance(item, dict) or not item.get("kind"):
+                notes.append("dropped bad blocked entry")
+                continue
+            kind = str(item.get("kind"))
+            context = str(item.get("context") or "")
+            failures = max(_int(item.get("failures"), 0), 0)
+            if failures < BLOCK_LIMIT:
+                notes.append(f"dropped weak block {kind} [{context}]")
+                continue
+            since = parse_ts(item.get("since"))
+            until = parse_ts(item.get("until"))
+            if until is None:
+                base = since or now_dt
+                until = base + datetime.timedelta(seconds=BLOCK_COOLDOWN_SECONDS * max(1, failures - 1))
+                notes.append(f"added cooldown to {kind} [{context}]")
+            key = (kind, context)
+            existing = merged.get(key)
+            if existing is None:
+                merged[key] = {
+                    "kind": kind,
+                    "context": context,
+                    "failures": failures,
+                    "since": format_ts(since or now_dt),
+                    "until": format_ts(until),
+                }
+            else:
+                notes.append(f"merged duplicate block {kind} [{context}]")
+                existing["failures"] = max(existing["failures"], failures)
+                old_since = parse_ts(existing["since"])
+                if since and old_since and since < old_since:
+                    existing["since"] = format_ts(since)
+                old_until = parse_ts(existing["until"])
+                if old_until is None or until > old_until:
+                    existing["until"] = format_ts(until)
+    elif blocked is not None:
+        notes.append("reset blocked list")
+    memory["blocked"] = sorted(merged.values(), key=lambda item: (item["kind"], item["context"]))
+    history = raw.get("history") if isinstance(raw, dict) else None
+    if isinstance(history, list):
+        clean_history = []
+        dropped = 0
+        for entry in history:
+            if not isinstance(entry, dict) or not entry.get("kind") or "ok" not in entry:
+                dropped += 1
+                continue
+            clean_history.append(entry)
+        if dropped:
+            notes.append(f"dropped {dropped} bad history entries")
+        if len(clean_history) > HISTORY_LIMIT:
+            notes.append(f"trimmed history to {HISTORY_LIMIT} entries")
+            clean_history = clean_history[-HISTORY_LIMIT:]
+        memory["history"] = clean_history
+    elif history is not None:
+        notes.append("reset history")
+    if isinstance(raw, dict) and isinstance(raw.get("last_observation"), dict):
+        memory["last_observation"] = raw["last_observation"]
+    elif isinstance(raw, dict) and "last_observation" in raw:
+        notes.append("dropped bad last_observation")
+    return memory, notes
+
+
+def _act_compact_memory(root, opts, dry_run, now_dt):
+    path = memory_path(opts)
+    if not path or not os.path.isfile(path):
+        return {"ok": True, "changed": False, "detail": "no memory file to compact"}
+    try:
+        with open(path, "r", encoding="utf-8") as handle:
+            raw = json.load(handle)
+    except (OSError, ValueError):
+        raw = None
+        broken = True
+    else:
+        broken = not isinstance(raw, dict)
+    if broken:
+        if dry_run:
+            return {
+                "ok": True,
+                "changed": True,
+                "detail": "would archive broken memory and start fresh",
+            }
+        folder = os.path.dirname(path) or "."
+        os.makedirs(folder, exist_ok=True)
+        stamp = now_dt.strftime("%Y%m%dT%H%M%SZ")
+        archived = os.path.join(folder, f"memory.corrupt-{stamp}.json")
+        counter = 2
+        while os.path.exists(archived):
+            archived = os.path.join(folder, f"memory.corrupt-{stamp}-{counter}.json")
+            counter += 1
+        try:
+            shutil.copy2(path, archived)
+        except OSError:
+            pass
+        save_memory(path, new_memory())
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": "archived broken memory to " + os.path.basename(archived) + " and started fresh",
+        }
+    issues = _memory_issues(raw)
+    if not issues:
+        return {"ok": True, "changed": False, "detail": "memory is already clean"}
+    memory, notes = _compact_memory(raw, now_dt)
+    summary = ", ".join(notes[:3]) if notes else "; ".join(issues[:3])
+    if len(notes) > 3:
+        summary += f" (+{len(notes) - 3} more)"
+    verb = "would repair" if dry_run else "repaired"
+    detail = f"{verb} {len(issues)} memory issues: {summary}"
+    if dry_run:
+        return {"ok": True, "changed": True, "detail": detail}
+    save_memory(path, memory)
+    return {"ok": True, "changed": True, "detail": detail}
+
+
 def act(candidate, options=None):
     """Apply one safe action, or compute what would change in dry-run mode."""
     opts = _options(options)
     root = repo_root(opts)
     dry_run = is_dry_run(opts)
+    now_dt = _now_dt(opts)
     kind = candidate.get("kind")
     try:
         if kind == "fix_skills_safe":
@@ -872,6 +1559,10 @@ def act(candidate, options=None):
             return _act_readme_version(root, dry_run)
         if kind == "fix_tools_readme":
             return _act_tools_readme(root, dry_run)
+        if kind == "compact_memory":
+            return _act_compact_memory(root, opts, dry_run, now_dt)
+        if kind == "fix_changelog_date":
+            return _act_changelog_date(root, dry_run, now_dt)
     except (OSError, UnicodeDecodeError, ValueError) as exc:
         return {"ok": False, "changed": False, "detail": f"{kind} failed: {exc}"}
     return {"ok": False, "changed": False, "detail": f"unknown action kind: {kind}"}
@@ -892,12 +1583,24 @@ def _failure_streak(history, kind, context):
     return count, since
 
 
+def _update_scope(entry, ok, stamp):
+    entry["tries"] = max(_int(entry.get("tries")), 0) + 1
+    if ok:
+        entry["wins"] = max(_int(entry.get("wins")), 0) + 1
+        entry["streak"] = 0
+    else:
+        entry["losses"] = max(_int(entry.get("losses")), 0) + 1
+        entry["streak"] = max(_int(entry.get("streak")), 0) + 1
+    entry["last"] = stamp
+
+
 def learn(candidate, result, options=None):
     """Save the outcome in memory and return the new memory summary."""
     opts = _options(options)
     path = memory_path(opts)
+    now_dt = _now_dt(opts)
+    stamp = format_ts(now_dt)
     memory = load_memory(path)
-    stamp = utc_now()
     kind = str(candidate.get("kind", "unknown"))
     context = str(candidate.get("context", ""))
     ok = bool(result.get("ok"))
@@ -907,14 +1610,19 @@ def learn(candidate, result, options=None):
 
     stats = memory["stats"].get(kind)
     if not isinstance(stats, dict):
-        stats = {"wins": 0, "losses": 0, "tries": 0, "last": stamp}
+        stats = {"wins": 0, "losses": 0, "tries": 0, "last": stamp, "streak": 0}
         memory["stats"][kind] = stats
-    stats["tries"] = int(stats.get("tries", 0)) + 1
-    if ok:
-        stats["wins"] = int(stats.get("wins", 0)) + 1
-    else:
-        stats["losses"] = int(stats.get("losses", 0)) + 1
-    stats["last"] = stamp
+    _update_scope(stats, ok, stamp)
+
+    scopes = memory["contexts"].get(kind)
+    if not isinstance(scopes, dict):
+        scopes = {}
+        memory["contexts"][kind] = scopes
+    ctx_stats = scopes.get(context)
+    if not isinstance(ctx_stats, dict):
+        ctx_stats = {"wins": 0, "losses": 0, "tries": 0, "last": stamp, "streak": 0}
+        scopes[context] = ctx_stats
+    _update_scope(ctx_stats, ok, stamp)
 
     history = list(memory["history"])
     history.append(
@@ -931,23 +1639,29 @@ def learn(candidate, result, options=None):
         history = history[-HISTORY_LIMIT:]
     memory["history"] = history
 
-    blocked = list(memory["blocked"])
+    blocked = [item for item in memory["blocked"] if isinstance(item, dict)]
     if ok:
         blocked = [
             item
             for item in blocked
-            if not (isinstance(item, dict) and item.get("kind") == kind and item.get("context") == context)
+            if not (item.get("kind") == kind and item.get("context") == context)
         ]
     else:
-        failures, since = _failure_streak(history, kind, context)
-        if failures >= 2:
+        streak = max(_int(ctx_stats.get("streak")), 0)
+        if streak >= BLOCK_LIMIT:
+            failures = streak
+            _, first_ts = _failure_streak(history, kind, context)
+            since = first_ts or stamp
+            raw_cooldown = opts.get("cooldown_seconds")
+            base = BLOCK_COOLDOWN_SECONDS if raw_cooldown is None else max(_int(raw_cooldown), 0)
+            cooldown = min(base * max(1, failures - 1), MAX_COOLDOWN_SECONDS)
+            until = format_ts(now_dt + datetime.timedelta(seconds=cooldown))
             found = False
             for item in blocked:
-                if not isinstance(item, dict):
-                    continue
                 if item.get("kind") == kind and item.get("context") == context:
                     item["failures"] = failures
-                    item["since"] = since or item.get("since") or stamp
+                    item["since"] = item.get("since") or since
+                    item["until"] = until
                     found = True
                     break
             if not found:
@@ -956,12 +1670,56 @@ def learn(candidate, result, options=None):
                         "kind": kind,
                         "context": context,
                         "failures": failures,
-                        "since": since or stamp,
+                        "since": since,
+                        "until": until,
                     }
                 )
     memory["blocked"] = blocked
     save_memory(path, memory)
-    return summarize(memory)
+    return summarize(memory, now_dt)
+
+
+def blocked_keys(memory, now_dt=None):
+    """Return (kind, context) pairs with an active block or cooldown."""
+    keys = set()
+    for item in (memory or {}).get("blocked", []):
+        if not isinstance(item, dict):
+            continue
+        until = parse_ts(item.get("until"))
+        if until is not None and now_dt is not None and now_dt >= until:
+            continue
+        keys.add((item.get("kind"), str(item.get("context") or "")))
+    return keys
+
+
+def observation_snapshot(observation):
+    """Return a small copy of an observation to keep in memory."""
+    metrics = observation.get("metrics") or {}
+    checks = observation.get("checks") or []
+    skills = metrics.get("skills") or {}
+    tests = observation.get("tests") or {}
+    fixable = metrics.get("fixable") or {}
+    return {
+        "timestamp": observation.get("timestamp"),
+        "version": observation.get("version"),
+        "checks_ok": sum(1 for check in checks if check.get("ok")),
+        "checks_failed": [check.get("name") for check in checks if not check.get("ok")],
+        "skills": {
+            "total": _int(skills.get("total")),
+            "errors": _int(skills.get("errors")),
+            "warnings": _int(skills.get("warnings")),
+        },
+        "fixable": {
+            "skills": _int(fixable.get("skills")),
+            "changes": _int(fixable.get("changes")),
+        },
+        "tests": {
+            "total": _int(tests.get("total")),
+            "passed": _int(tests.get("passed")),
+            "failed": _int(tests.get("failed")),
+        },
+        "errors": list(observation.get("errors") or [])[:3],
+    }
 
 
 def run_cycle(options=None):
@@ -969,18 +1727,20 @@ def run_cycle(options=None):
     opts = _options(options)
     dry_run = is_dry_run(opts)
     path = memory_path(opts)
+    now_dt = _now_dt(opts)
     observation = observe(opts)
     memory = load_memory(path)
     candidates = decide(observation, memory)
-    blocked = {
-        (item.get("kind"), item.get("context"))
-        for item in memory.get("blocked", [])
-        if isinstance(item, dict)
-    }
+    active = blocked_keys(memory, now_dt)
+    skipped = [
+        candidate["id"]
+        for candidate in candidates
+        if (candidate.get("kind"), candidate.get("context")) in active
+    ]
     open_candidates = [
         candidate
         for candidate in candidates
-        if (candidate.get("kind"), candidate.get("context")) not in blocked
+        if (candidate.get("kind"), candidate.get("context")) not in active
     ]
     chosen = open_candidates[0] if open_candidates else None
     result = None
@@ -991,14 +1751,19 @@ def run_cycle(options=None):
         result = act(chosen, act_options)
         if not dry_run:
             learn(chosen, result, opts)
-            memory = load_memory(path)
-    summary = summarize(memory)
+    if not dry_run:
+        memory = load_memory(path)
+        memory["last_observation"] = observation_snapshot(observation)
+        save_memory(path, memory)
+    summary = summarize(memory, now_dt)
     title = chosen["title"] if chosen else "nothing to do"
     return {
         "observation": observation,
         "candidates": candidates,
         "chosen": chosen,
         "result": result,
+        "explored": bool(skipped and chosen is not None),
+        "skipped_blocked": skipped,
         "memory": {
             "hit_rate": summary["hit_rate"],
             "per_kind": summary["per_kind"],
@@ -1010,7 +1775,9 @@ def run_cycle(options=None):
 
 def status(options=None):
     """Return the memory summary."""
-    return summarize(load_memory(memory_path(options)))
+    opts = _options(options)
+    now_dt = _now_dt(opts)
+    return summarize(load_memory(memory_path(opts)), now_dt)
 
 
 def reset_memory(options=None):
@@ -1050,6 +1817,7 @@ def main(argv=None):
     p_run.add_argument("--json", action="store_true", help="print the full report as JSON")
     p_run.add_argument("--refresh-tests", action="store_true", help="run the full test suite again")
     p_run.add_argument("--skip-tests", action="store_true", help="use the saved test result only")
+    p_run.add_argument("--refresh-scan", action="store_true", help="scan every skill again and ignore the scan cache")
     add_common(p_run)
 
     p_status = sub.add_parser("status", help="show the memory summary")
@@ -1070,6 +1838,8 @@ def main(argv=None):
             options["refresh_tests"] = True
         if args.skip_tests:
             options["run_tests"] = False
+        if args.refresh_scan:
+            options["refresh_scan"] = True
         report = run_cycle(options)
         if args.json:
             print(json.dumps(report, indent=2, ensure_ascii=False))
@@ -1081,6 +1851,8 @@ def main(argv=None):
                 else:
                     print("  nothing to do")
             else:
+                if report.get("explored"):
+                    print("  explored a lower action; blocked: " + ", ".join(report.get("skipped_blocked", [])))
                 result = report["result"] or {}
                 print(f"  {report['chosen']['kind']}: {result.get('detail', '')}")
                 if args.dry_run:
@@ -1112,15 +1884,38 @@ def main(argv=None):
                     stats = summary["per_kind"][kind]
                     print(
                         f"    {kind}: {stats.get('wins', 0)} wins, "
-                        f"{stats.get('losses', 0)} losses, {stats.get('tries', 0)} tries"
+                        f"{stats.get('losses', 0)} losses, {stats.get('tries', 0)} tries · "
+                        f"rate {int(round(stats.get('rate', 0.0) * 100))}% · "
+                        f"confidence {int(round(stats.get('confidence', 0.0) * 100))}% · "
+                        f"streak {stats.get('streak', 0)}"
                     )
+                    for context in sorted((summary.get("contexts") or {}).get(kind, {})):
+                        ctx = summary["contexts"][kind][context]
+                        print(
+                            f"      [{context}] {ctx.get('wins', 0)} wins, "
+                            f"{ctx.get('losses', 0)} losses, {ctx.get('tries', 0)} tries · "
+                            f"rate {int(round(ctx.get('rate', 0.0) * 100))}% · "
+                            f"confidence {int(round(ctx.get('confidence', 0.0) * 100))}% · "
+                            f"streak {ctx.get('streak', 0)}"
+                        )
             if summary["blocked"]:
                 print("  blocked:")
                 for item in summary["blocked"]:
-                    print(
+                    state = "active" if item.get("active") else "expired"
+                    line = (
                         f"    {item.get('kind')} [{item.get('context')}]: "
                         f"{item.get('failures', 0)} failures since {item.get('since', '')}"
                     )
+                    if item.get("until"):
+                        line += f" · cooldown until {item.get('until')} ({state})"
+                    print(line)
+            observation = summary.get("last_observation")
+            if isinstance(observation, dict):
+                print(
+                    f"  last observation: {observation.get('timestamp')} · "
+                    f"version {observation.get('version')} · "
+                    f"{observation.get('checks_ok')} checks ok"
+                )
         return 0
 
     result = reset_memory(options)

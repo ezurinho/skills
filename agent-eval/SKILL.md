@@ -2,7 +2,13 @@
 name: agent-eval
 description: カスタムタスクでコーディングエージェント（Claude Code、Aider、Codex など）をヘッドツーヘッドで比較し、合格率、コスト、時間、一貫性のメトリクスを測定します
 origin: ECC
-tools: Read, Write, Edit, Bash, Grep, Glob
+tools:
+- Read
+- Write
+- Edit
+- Bash
+- Grep
+- Glob
 ---
 
 # エージェント評価スキル
