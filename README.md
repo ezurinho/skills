@@ -11,6 +11,7 @@ skills/
 │   └── SKILL.md
 ├── 100x/
 │   └── SKILL.md
+├── tools/       # small helper tools, see tools/README.md
 └── ...
 ```
 
@@ -58,6 +59,38 @@ for every thread in that scope. In Claude Code, the folder goes in
 
 Read the `SKILL.md` before you start the task. It holds the tested workflow
 for that job.
+
+## Find a skill
+
+Use `tools/find_skill.py` to search by word, risk, tag or author:
+
+```bash
+python tools/find_skill.py security
+python tools/find_skill.py "code review" --limit 5
+python tools/find_skill.py --risk critical --tag security
+python tools/find_skill.py --author renat
+```
+
+Add `--json` for machine-readable output. Use `--limit 0` to show every
+match. The default limit is 20. See `tools/README.md` for all flags.
+
+## Check the library
+
+Use `tools/check_skills.py` to check every `SKILL.md`:
+
+```bash
+python tools/check_skills.py
+```
+
+It prints a short summary with counts, errors and warnings. It exits with
+code 1 when it finds errors. Add `--show 20` to list the first issues. See
+`tools/README.md` for details.
+
+To run the tests:
+
+```bash
+python tools/test_tools.py
+```
 
 ## Add a skill
 
