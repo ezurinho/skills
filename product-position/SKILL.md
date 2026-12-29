@@ -1,9 +1,6 @@
 ---
 name: product-position
-description: |
-  B2B SaaS product positioning, messaging hierarchy, and differentiation advisor.
-  Applies Dunford, JTBD, Raskin, and Lochhead frameworks to produce positioning docs,
-  messaging matrices, competitive framing, and strategic narratives.
+description: B2B SaaS product positioning, messaging hierarchy, and differentiation advisor. Applies Dunford, JTBD, Raskin, and Lochhead frameworks to produce positioning docs, messaging matrices, competitive framing, and strategic narratives.
 triggers:
   - "product positioning"
   - "positioning strategy"

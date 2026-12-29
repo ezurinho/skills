@@ -1,11 +1,6 @@
 ---
 name: ux-writing-skill
-description: |
-  Systematic UX writing for digital products — applies four quality standards
-  (Purposeful, Concise, Conversational, Clear) to all interface copy. Covers
-  microcopy patterns for buttons, error messages, empty states, form labels,
-  notifications, tooltips, and onboarding. Includes accessibility writing
-  guidelines, voice/tone framework, and before/after examples.
+description: Systematic UX writing for digital products — applies four quality standards (Purposeful, Concise, Conversational, Clear) to all interface copy. Covers microcopy patterns for buttons, error messages, empty states, form labels, notifications, tooltips, and onboarding. Includes accessibility writing guidelines, voice/tone framework, and before/after examples.
 triggers:
   - "UX writing"
   - "microcopy"

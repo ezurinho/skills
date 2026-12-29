@@ -1,11 +1,6 @@
 ---
 name: lenny-skills
-description: |
-  Product management and design-adjacent skills distilled from Lenny Rachitsky's podcast and
-  newsletter archive, with named frameworks, checklists, and templates per skill. The catalogue
-  installs the design-relevant ones: customer interviews, continuous discovery, feedback analysis,
-  product reviews, onboarding and activation, PRDs, growth model, product taste, AI-native UX, and
-  AI-assisted prototyping. The full library covers strategy, hiring, growth, and leadership too.
+description: "Product management and design-adjacent skills distilled from Lenny Rachitsky's podcast and newsletter archive, with named frameworks, checklists, and templates per skill. The catalogue installs the design-relevant ones: customer interviews, continuous discovery, feedback analysis, product reviews, onboarding and activation, PRDs, growth model, product taste, AI-native UX, and AI-assisted prototyping. The full library covers strategy, hiring, growth, and leadership too."
 triggers:
   - "lenny skills"
   - "lenny-skills"

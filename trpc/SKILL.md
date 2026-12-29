@@ -1,15 +1,8 @@
 ---
 name: trpc
-description: |
-  tRPC for type-safe APIs. Covers routers, procedures, and React Query
-  integration. Use for end-to-end type-safe APIs.
+description: "tRPC for type-safe APIs. Covers routers, procedures, and React Query integration. Use for end-to-end type-safe APIs. USE WHEN: user mentions \"tRPC\", \"type-safe API\", \"end-to-end types\", \"procedures\", \"tRPC router\", \"tRPC React Query\", asks about \"how to build type-safe API\", \"tRPC with Next.js\", \"tRPC middleware\", \"tRPC context\" DO NOT USE FOR: REST APIs - use `rest-api` instead; GraphQL - use `graphql` instead; OpenAPI specs - use `openapi` instead; Non-TypeScript projects"
 
-  USE WHEN: user mentions "tRPC", "type-safe API", "end-to-end types", "procedures",
-  "tRPC router", "tRPC React Query", asks about "how to build type-safe API",
-  "tRPC with Next.js", "tRPC middleware", "tRPC context"
 
-  DO NOT USE FOR: REST APIs - use `rest-api` instead; GraphQL - use `graphql` instead;
-  OpenAPI specs - use `openapi` instead; Non-TypeScript projects
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # tRPC Core Knowledge

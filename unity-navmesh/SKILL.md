@@ -1,11 +1,6 @@
 ---
 name: unity-navmesh
-description: >
-  Unity 6.7 and 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking,
-  NavMeshAgent, NavMeshLink jumps and runtime rebakes. Use when a Unity enemy should chase or
-  patrol, an agent will not move or warps, a path is partial, or the Bake tab is missing. Not
-  for deciding when NPCs move (`game-ai`, `ai-behavior-trees-utility-ai`) or force-driven
-  movement (`unity-physics`).
+description: "Unity 6.7 and 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking, NavMeshAgent, NavMeshLink jumps and runtime rebakes. Use when a Unity enemy should chase or patrol, an agent will not move or warps, a path is partial, or the Bake tab is missing. Not for deciding when NPCs move (`game-ai`, `ai-behavior-trees-utility-ai`) or force-driven movement (`unity-physics`)."
 ---
 
 # Unity NavMesh (AI Navigation)

@@ -1,9 +1,6 @@
 ---
 name: pm-interview-prep
-description: >
-  Plans PM interview prep across product sense, execution, strategy, behavioral and
-  technical rounds, calibrated to level. Use when a PM loop is scheduled, you are
-  running mock interviews, or you are moving up a level.
+description: Plans PM interview prep across product sense, execution, strategy, behavioral and technical rounds, calibrated to level. Use when a PM loop is scheduled, you are running mock interviews, or you are moving up a level.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

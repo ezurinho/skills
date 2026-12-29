@@ -1,7 +1,6 @@
 ---
 name: multi-tenant-llm-hosting
-description: Design secure, multi-tenant LLM hosting platforms with tenant isolation,
-  quotas, billing attribution, noisy-neighbor protection, and per-tenant policy controls.
+description: Design secure, multi-tenant LLM hosting platforms with tenant isolation, quotas, billing attribution, noisy-neighbor protection, and per-tenant policy controls.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

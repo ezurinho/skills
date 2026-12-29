@@ -1,7 +1,6 @@
 ---
 name: square-import
-description: >
-  Import Square sales CSV exports with tips, refunds, and fee handling.
+description: Import Square sales CSV exports with tips, refunds, and fee handling.
 ---
 
 # Square Import

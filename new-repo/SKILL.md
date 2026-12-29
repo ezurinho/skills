@@ -1,10 +1,6 @@
 ---
 name: new-repo
-description: >-
-  Create a Codex-hosted repo for the current project and push it. Use when a
-  project has no git remote yet and the user asks to create a repo on Codex,
-  push the project to Codex, or set up a Codex-hosted remote; installs and
-  signs in the origin CLI when needed.
+description: Create a Codex-hosted repo for the current project and push it. Use when a project has no git remote yet and the user asks to create a repo on Codex, push the project to Codex, or set up a Codex-hosted remote; installs and signs in the origin CLI when needed.
 disabled-environments:
   - cloud
 ---

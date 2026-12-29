@@ -1,5 +1,5 @@
 ---
-name: claude-reflect
+name: ccplugins__awesome-claude-code-plugins
 description: Self-learning system that captures corrections during sessions and reminds users to run /reflect to update CLAUDE.md. Use when discussing learnings, corrections, or when the user mentions remembering something for future sessions.
 ---
 

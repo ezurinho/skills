@@ -1,22 +1,6 @@
 ---
 name: extension-forge
-description: >
-  Build and launch a complete Chrome (Manifest V3) browser extension by copying two vendored
-  starters — a @crxjs + React + TypeScript extension skeleton and a Remotion-in-Docker demo
-  project — then customizing them for the user's idea. Handles the parts an LLM fumbles: Chrome
-  Web Store setup (manifest justifications, per-permission privacy policy, packaged zip), a
-  reproducible demo video (demo.mp4 + palette-optimized GIF) plus all CWS marketing assets
-  (icons, 1280×800 screenshots, 1400×560 marquee, 440×280 promo tile, 1280×720 YouTube
-  thumbnail), a badged README, and GitHub Actions that test on every change and cut a GitHub
-  Release on version bump + passing tests. Works on a fresh idea (scaffold), wraps an existing
-  extension (add what's missing), OR conforms an existing, already-equipped extension to a
-  consistent canonical layout + workflows (reorganize assets into docs/, retarget the build to
-  dist/, unify the test/release/package pipeline). Use when the user says "create a chrome
-  extension", "build a browser extension", "publish to the chrome web store", "make a chrome
-  extension with a demo video", "set up CWS assets", "package my extension for the store", "ship
-  my extension", "add a demo + release pipeline to my extension", "standardize/normalize my
-  extension(s)", "make my extensions consistent", "put the assets in a consistent spot", or
-  "fix/standardize my test and release workflow".
+description: "Build and launch a complete Chrome (Manifest V3) browser extension by copying two vendored starters — a @crxjs + React + TypeScript extension skeleton and a Remotion-in-Docker demo project — then customizing them for the user's idea. Handles the parts an LLM fumbles: Chrome Web Store setup (manifest justifications, per-permission privacy policy, packaged zip), a reproducible demo video (demo.mp4 + palette-optimized GIF) plus all CWS marketing assets (icons, 1280×800 screenshots, 1400×560 marquee, 440×280 promo tile, 1280×720 YouTube thumbnail), a badged README, and GitHub Actions that test on every change and cut a GitHub Release on version bump + passing tests. Works on a fresh idea (scaffold), wraps an existing extension (add what's missing), OR conforms an existing, already-equipped extension to a consistent canonical layout + workflows (reorganize assets into docs/, retarget the build to dist/, unify the test/release/package pipeline). Use when the user says \"create a chrome extension\", \"build a browser extension\", \"publish to the chrome web store\", \"make a chrome extension with a demo video\", \"set up CWS assets\", \"package my extension for the store\", \"ship my extension\", \"add a demo + release pipeline to my extension\", \"standardize/normalize my extension(s)\", \"make my extensions consistent\", \"put the assets in a consistent spot\", or \"fix/standardize my test and release workflow\"."
 ---
 
 # Extension Forge

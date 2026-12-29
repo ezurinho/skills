@@ -1,7 +1,6 @@
 ---
 name: flutter-animating-apps
-description: |
-  Implement animated effects, transitions, and motion in Flutter apps. Useful for native iOS/Android motion design.
+description: Implement animated effects, transitions, and motion in Flutter apps. Useful for native iOS/Android motion design.
 triggers:
   - "flutter animation"
   - "flutter motion"

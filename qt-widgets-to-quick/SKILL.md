@@ -1,16 +1,6 @@
 ---
 name: qt-widgets-to-quick
-description: >-
-  Ports Qt Widgets (QtWidgets, QWidget, QMainWindow, QDialog, .ui files,
-  QPainter paintEvent) applications to Qt Quick: UI becomes QML with Qt Quick
-  Controls and Qt Quick Layouts, custom QPainter widgets become
-  QCanvasPainterItem + QCanvasPainterItemRenderer using QCanvasPainter (Qt
-  6.12+). Use whenever the user wants to migrate, port, convert, modernize or
-  rewrite a Widgets application, window, dialog, custom widget or layout to
-  QML / Qt Quick / Qt Quick Controls, or asks what the Qt Quick equivalent of a
-  widget, layout, QAction, model view, QSS style sheet or paintEvent is. Do NOT
-  trigger for new Qt Quick work with no Widgets source, for QPainter code that
-  must stay on QtWidgets, or for Canvas2D (QML) drawing only (use qt-canvas2d).
+description: "Ports Qt Widgets (QtWidgets, QWidget, QMainWindow, QDialog, .ui files, QPainter paintEvent) applications to Qt Quick: UI becomes QML with Qt Quick Controls and Qt Quick Layouts, custom QPainter widgets become QCanvasPainterItem + QCanvasPainterItemRenderer using QCanvasPainter (Qt 6.12+). Use whenever the user wants to migrate, port, convert, modernize or rewrite a Widgets application, window, dialog, custom widget or layout to QML / Qt Quick / Qt Quick Controls, or asks what the Qt Quick equivalent of a widget, layout, QAction, model view, QSS style sheet or paintEvent is. Do NOT trigger for new Qt Quick work with no Widgets source, for QPainter code that must stay on QtWidgets, or for Canvas2D (QML) drawing only (use qt-canvas2d)."
 license: LicenseRef-Qt-Commercial OR BSD-3-Clause
 compatibility: >-
   Designed for Claude Code, GitHub Copilot, and similar agents. Visual

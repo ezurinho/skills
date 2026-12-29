@@ -1,5 +1,5 @@
 ---
-name: chrome-webstore-screenshots
+name: claude-skill-chrome-webstore-screenshots
 description: Generate high-converting Chrome Web Store screenshots and promo tiles by analyzing your extension's codebase, discovering core benefits, and creating store-optimized images using Nano Banana Pro.
 user-invocable: true
 ---

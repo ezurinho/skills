@@ -1,7 +1,6 @@
 ---
 name: artifact-yylo
-description: Capture and retrieve durable YYLO Ledger artifact Records with intentional
-  profiles, payload modes, provenance, retention, and secret-safe immutable evidence.
+description: Capture and retrieve durable YYLO Ledger artifact Records with intentional profiles, payload modes, provenance, retention, and secret-safe immutable evidence.
 category: project-management
 risk: safe
 source: https://github.com/yylo-dev/yylo-skills

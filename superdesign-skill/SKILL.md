@@ -1,9 +1,6 @@
 ---
 name: superdesign-skill
-description: |
-  AI design agent for coding agents: design or redesign frontend UI, presentations and marketing
-  graphics on the hosted Superdesign infinite canvas, with project context read from your code
-  and branchable drafts you refine. Works through the @superdesign/cli package.
+description: "AI design agent for coding agents: design or redesign frontend UI, presentations and marketing graphics on the hosted Superdesign infinite canvas, with project context read from your code and branchable drafts you refine. Works through the @superdesign/cli package."
 triggers:
   - "superdesign"
   - "infinite canvas"

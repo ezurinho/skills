@@ -1,7 +1,6 @@
 ---
 name: writing-graph
-description: |
-  Load when drafting, revising, or reviewing a fiction or nonfiction piece: inline comments explaining why each beat, paragraph, and wording choice is there, links to everything it relies on, `.context/` working notes, clean reads for blind reviewers, and margin comments.
+description: "Load when drafting, revising, or reviewing a fiction or nonfiction piece: inline comments explaining why each beat, paragraph, and wording choice is there, links to everything it relies on, `.context/` working notes, clean reads for blind reviewers, and margin comments."
 metadata:
   type: reference
 ---

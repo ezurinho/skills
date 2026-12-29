@@ -1,8 +1,6 @@
 ---
 name: aws-cost-optimization
-description: Reduce AWS spend with rightsizing, autoscaling, commitment planning,
-  and storage lifecycle policies. Use when running FinOps reviews, lowering cloud
-  bills, or improving cost-per-request metrics.
+description: Reduce AWS spend with rightsizing, autoscaling, commitment planning, and storage lifecycle policies. Use when running FinOps reviews, lowering cloud bills, or improving cost-per-request metrics.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

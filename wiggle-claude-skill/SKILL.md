@@ -1,8 +1,6 @@
 ---
 name: wiggle-claude-skill
-description: |
-  Animates static logo images (PNG, SVG, JPG) into Lottie JSON, then renders them as animated
-  GIFs and MP4s, with perfect-loop validation. Specialised for logo animation workflows.
+description: Animates static logo images (PNG, SVG, JPG) into Lottie JSON, then renders them as animated GIFs and MP4s, with perfect-loop validation. Specialised for logo animation workflows.
 triggers:
   - "logo animation"
   - "wiggle"

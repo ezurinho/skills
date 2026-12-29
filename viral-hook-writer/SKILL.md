@@ -1,9 +1,6 @@
 ---
 name: viral-hook-writer
-description: >
-  Write scroll-stopping hooks for a short-form video (the first 1-3 seconds).
-  Use when the user says "hook", "reel hook", "opening line", "scroll stopper",
-  "first three seconds", "TikTok hook", or "how do I start this video".
+description: Write scroll-stopping hooks for a short-form video (the first 1-3 seconds). Use when the user says "hook", "reel hook", "opening line", "scroll stopper", "first three seconds", "TikTok hook", or "how do I start this video".
 user-invokable: true
 argument-hint: "[reel topic / what the video is about]"
 license: MIT

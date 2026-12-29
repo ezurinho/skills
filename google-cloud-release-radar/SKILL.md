@@ -4,15 +4,7 @@ metadata:
   version: "1.0.2"
   publisher: google
   category: CloudInfrastructureAndServices
-description: >-
-  Tracks, queries, and summarizes official Google Cloud release notes across
-  360+ products and curated product bundles using a customizable watchlist. Use
-  when the user asks what shipped recently in Google Cloud, wants to check
-  release notes, deprecations, security bulletins, or breaking changes for
-  specific services or curated bundles, or wants to set up, add, remove, or view
-  products on their release watchlist. Don't use when deploying infrastructure,
-  troubleshooting runtime errors, or writing product release notes for internal
-  codebases.
+description: Tracks, queries, and summarizes official Google Cloud release notes across 360+ products and curated product bundles using a customizable watchlist. Use when the user asks what shipped recently in Google Cloud, wants to check release notes, deprecations, security bulletins, or breaking changes for specific services or curated bundles, or wants to set up, add, remove, or view products on their release watchlist. Don't use when deploying infrastructure, troubleshooting runtime errors, or writing product release notes for internal codebases.
 ---
 
 # Google Cloud Release Radar

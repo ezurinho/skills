@@ -1,9 +1,6 @@
 ---
 name: comment-mining
-description: >
-  Reads your comments and DMs to surface the questions, objections and exact phrases your audience
-  uses — and turns them into content ideas.
-  Use when the user says "what should I post about", "mine my comments", "what is my audience asking", "turn my DMs into ideas".
+description: Reads your comments and DMs to surface the questions, objections and exact phrases your audience uses — and turns them into content ideas. Use when the user says "what should I post about", "mine my comments", "what is my audience asking", "turn my DMs into ideas".
 user-invokable: true
 argument-hint: "[paste comments/DMs, or point at a post]"
 license: MIT

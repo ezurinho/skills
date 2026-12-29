@@ -1,4 +1,5 @@
 ---
+name: taishi-i__awesome-ChatGPT-repositories
 description: Search 2500+ curated ChatGPT and LLM open-source repositories. Use when the user asks to find tools, libraries, or repos related to ChatGPT, LLMs, RAG, agents, langchain, NLP, AI development, or any open-source AI tooling.
 ---
 

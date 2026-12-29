@@ -1,5 +1,5 @@
 ---
-name: document-code
+name: codeaholicguy__ai-devkit
 description: AI DevKit · Document a code entry point with structured analysis, dependency mapping, and saved knowledge docs. Use when users ask to document, understand, or map code for a module, file, folder, function, or API.
 ---
 

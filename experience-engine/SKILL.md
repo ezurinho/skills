@@ -1,17 +1,6 @@
 ---
 name: experience-engine
-description: >-
-  Game design, critique, systems architecture, balancing, narrative/agency, multiplayer Yomi,
-  motivation/retention, UI/game-feel, market positioning, and agile iteration methodology distilled
-  from Tynan Sylvester's "Designing Games: A Guide to Engineering Experiences" (《体验引擎：游戏设计全景探秘》).
-  Use this skill whenever the user asks to design a game or game mechanic, review a GDD/prototype,
-  diagnose boredom/difficulty/balance/pacing/flow issues, design narrative or player agency, build
-  PvP game-theory or Yomi mind-games, evaluate retention/dopamine loops or monetization ethics,
-  improve UI/HUD clarity or control feel/latency, craft a market value curve, plan playtesting/greyboxing/
-  dependency stacks, or solve game-team process, authority, and studio climate problems.
-  当用户请求进行游戏立项构思、核心玩法/机制设计、GDD或原型评审、手感/节奏/心流/难度诊断、叙事与代理权设计、
-  数值与策略平衡、多人博弈与心理战、激励留存与商业化伦理审查、UI/信号噪声优化、市场定位与价值曲线分析、
-  灰盒测试与迭代规划、依赖堆栈拆解或游戏研发团队管理决策时，激活此 Skill。
+description: "Game design, critique, systems architecture, balancing, narrative/agency, multiplayer Yomi, motivation/retention, UI/game-feel, market positioning, and agile iteration methodology distilled from Tynan Sylvester's \"Designing Games: A Guide to Engineering Experiences\" (《体验引擎：游戏设计全景探秘》). Use this skill whenever the user asks to design a game or game mechanic, review a GDD/prototype, diagnose boredom/difficulty/balance/pacing/flow issues, design narrative or player agency, build PvP game-theory or Yomi mind-games, evaluate retention/dopamine loops or monetization ethics, improve UI/HUD clarity or control feel/latency, craft a market value curve, plan playtesting/greyboxing/ dependency stacks, or solve game-team process, authority, and studio climate problems. 当用户请求进行游戏立项构思、核心玩法/机制设计、GDD或原型评审、手感/节奏/心流/难度诊断、叙事与代理权设计、 数值与策略平衡、多人博弈与心理战、激励留存与商业化伦理审查、UI/信号噪声优化、市场定位与价值曲线分析、 灰盒测试与迭代规划、依赖堆栈拆解或游戏研发团队管理决策时，激活此 Skill。"
 license: MIT
 metadata:
   author: Justin-sky

@@ -1,14 +1,6 @@
 ---
 name: shorts-remix
-description: >-
-  Take a reel or short the user sends (Instagram, TikTok, Facebook, YouTube
-  Shorts link, or a video file) and break down why it works - the hook as
-  said and as shown, the formula, the structure, cut pace, length, the ask, and
-  how far it beat its own account - then write the user's own version in the
-  same shape with their story and numbers. Use when the user pastes a video
-  link, says "make me a script like this", "remix this", "why did this go
-  viral", "break this video down", "steal the format", or drops several links
-  and wants scripts from them.
+description: Take a reel or short the user sends (Instagram, TikTok, Facebook, YouTube Shorts link, or a video file) and break down why it works - the hook as said and as shown, the formula, the structure, cut pace, length, the ask, and how far it beat its own account - then write the user's own version in the same shape with their story and numbers. Use when the user pastes a video link, says "make me a script like this", "remix this", "why did this go viral", "break this video down", "steal the format", or drops several links and wants scripts from them.
 ---
 
 # remix

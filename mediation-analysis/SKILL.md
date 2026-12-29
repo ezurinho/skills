@@ -1,11 +1,6 @@
 ---
 name: mediation-analysis
-description: >
-  Dispute analysis and mediation preparation: reads a dispute description
-  for parties, claims, amounts, dates and evidence gaps, and computes BATNA,
-  WATNA, ZOPA and three settlement scenarios from your own numbers. Use when
-  preparing for mediation, checking whether a dispute write-up is complete,
-  sizing a settlement range, or mapping party interests.
+description: "Dispute analysis and mediation preparation: reads a dispute description for parties, claims, amounts, dates and evidence gaps, and computes BATNA, WATNA, ZOPA and three settlement scenarios from your own numbers. Use when preparing for mediation, checking whether a dispute write-up is complete, sizing a settlement range, or mapping party interests."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

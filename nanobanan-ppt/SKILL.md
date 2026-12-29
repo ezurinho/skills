@@ -1,9 +1,6 @@
 ---
 name: nanobanan-ppt
-description: |
-  AI-powered PowerPoint generation with document analysis and styled image generation.
-  Analyzes input documents, structures content into slides, and generates matching
-  visual assets. Requires API credentials for image generation features.
+description: AI-powered PowerPoint generation with document analysis and styled image generation. Analyzes input documents, structures content into slides, and generates matching visual assets. Requires API credentials for image generation features.
 triggers:
   - "NanoBanana"
   - "nanobanan ppt"

@@ -1,11 +1,8 @@
 ---
 name: typescript-eslint
-description: |
-  typescript-eslint - ESLint plugin for TypeScript
+description: "typescript-eslint - ESLint plugin for TypeScript USE WHEN: user mentions \"typescript-eslint\", \"TypeScript linting\", \"type-aware rules\", asks about \"no-floating-promises\", \"TypeScript ESLint config\", \"@typescript-eslint rules\" DO NOT USE FOR: ESLint 9 full setup - use `eslint-biome` skill, Biome - use `eslint-biome`, general quality - use `quality-common`"
 
-  USE WHEN: user mentions "typescript-eslint", "TypeScript linting", "type-aware rules", asks about "no-floating-promises", "TypeScript ESLint config", "@typescript-eslint rules"
 
-  DO NOT USE FOR: ESLint 9 full setup - use `eslint-biome` skill, Biome - use `eslint-biome`, general quality - use `quality-common`
 allowed-tools: Read, Grep, Glob
 ---
 # typescript-eslint - Quick Reference

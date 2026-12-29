@@ -1,13 +1,6 @@
 ---
 name: web-design
-description: >-
-  One command for all website and interface design. New company, product, shop and SaaS sites,
-  landing pages, hero sections, dashboards and app screens; redesign, polish, critique and audit;
-  fixing a UI that looks generic or AI-made; typography, colour, usability, micro-interactions and
-  motion; claude.ai artifacts and prompts for Lovable, Bolt or v0. Picks one lead design system for
-  the job, uses the others only where they agree with it, and checks the finished build in a real
-  browser. Use whenever a website or interface is being designed, built, restyled, reviewed or
-  animated.
+description: One command for all website and interface design. New company, product, shop and SaaS sites, landing pages, hero sections, dashboards and app screens; redesign, polish, critique and audit; fixing a UI that looks generic or AI-made; typography, colour, usability, micro-interactions and motion; claude.ai artifacts and prompts for Lovable, Bolt or v0. Picks one lead design system for the job, uses the others only where they agree with it, and checks the finished build in a real browser. Use whenever a website or interface is being designed, built, restyled, reviewed or animated.
 ---
 
 # Web design

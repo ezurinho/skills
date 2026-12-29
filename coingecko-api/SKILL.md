@@ -1,9 +1,6 @@
 ---
 name: coingecko-api
-description: >
-  Broad crypto market data from CoinGecko covering 13,000+ tokens. Global market
-  stats, historical price data going back years, exchange volumes, trending tokens,
-  and category filters. Best for macro analysis and long-term historical data.
+description: Broad crypto market data from CoinGecko covering 13,000+ tokens. Global market stats, historical price data going back years, exchange volumes, trending tokens, and category filters. Best for macro analysis and long-term historical data.
 dependencies:
   - httpx
   - pandas

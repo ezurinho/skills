@@ -1,11 +1,6 @@
 ---
 name: gke-golden-path
-description: >-
-  Provides GKE golden path configuration defaults, production readiness
-  checklists, and cluster default patterns. Use when designing GKE clusters,
-  verifying GKE production readiness, or checking configurations against
-  GKE defaults. Don't use for setting up workload autoscaling specifically (use
-  gke-workload-scaling instead).
+description: Provides GKE golden path configuration defaults, production readiness checklists, and cluster default patterns. Use when designing GKE clusters, verifying GKE production readiness, or checking configurations against GKE defaults. Don't use for setting up workload autoscaling specifically (use gke-workload-scaling instead).
 metadata:
   version: "1.1.3"
   publisher: google

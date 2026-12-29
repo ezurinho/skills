@@ -1,10 +1,6 @@
 ---
 name: cicd-specialist
-description: CI/CD pipeline design and configuration for GitHub Actions, GitLab CI,
-  Jenkins, CircleCI, and Azure DevOps. Use when asked to write a pipeline, set up
-  automated testing or deployment, configure build caching, add security scanning
-  to CI, implement blue-green or canary deployments, set up artifact publishing, or
-  fix a broken pipeline.
+description: CI/CD pipeline design and configuration for GitHub Actions, GitLab CI, Jenkins, CircleCI, and Azure DevOps. Use when asked to write a pipeline, set up automated testing or deployment, configure build caching, add security scanning to CI, implement blue-green or canary deployments, set up artifact publishing, or fix a broken pipeline.
 allowed-tools:
 - Read
 - Write

@@ -4,14 +4,7 @@ metadata:
   version: "1.1.1"
   publisher: google
   category: DevOps
-description: >-
-  Onboarding entrypoint for agents-cli on Google Cloud (Gemini Enterprise Agent
-  Platform). It should be used when the user wants to "create a new agent",
-  "develop an agent", "build an agent using ADK", "build an agent using
-  LangChain, LangGraph, or the Claude Agent SDK", "run the agent locally",
-  "debug agent code", "test an agent", "evaluate an agent", "deploy an agent",
-  "publish an agent", "monitor an agent", or needs the end-to-end production
-  agent development lifecycle.
+description: Onboarding entrypoint for agents-cli on Google Cloud (Gemini Enterprise Agent Platform). It should be used when the user wants to "create a new agent", "develop an agent", "build an agent using ADK", "build an agent using LangChain, LangGraph, or the Claude Agent SDK", "run the agent locally", "debug agent code", "test an agent", "evaluate an agent", "deploy an agent", "publish an agent", "monitor an agent", or needs the end-to-end production agent development lifecycle.
 ---
 
 # Google Agents CLI Onboarding

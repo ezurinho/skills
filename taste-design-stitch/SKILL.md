@@ -1,9 +1,6 @@
 ---
 name: taste-design-stitch
-description: |
-  Generates agent-friendly DESIGN.md files for Google Stitch that enforce premium, anti-generic
-  UI standards: strict typography, calibrated color, asymmetric layouts, and perpetual micro-motion.
-  The DESIGN.md then steers Stitch's screen generation away from generic AI defaults.
+description: "Generates agent-friendly DESIGN.md files for Google Stitch that enforce premium, anti-generic UI standards: strict typography, calibrated color, asymmetric layouts, and perpetual micro-motion. The DESIGN.md then steers Stitch's screen generation away from generic AI defaults."
 triggers:
   - "taste design"
   - "stitch taste"

@@ -1,9 +1,6 @@
 ---
 name: revealjs-skill
-description: |
-  Generates professional Reveal.js presentations as standalone HTML and CSS: themed designs,
-  multi-column layouts, Chart.js charts, code highlighting, speaker notes, animations and
-  PDF export through decktape. No build step required.
+description: "Generates professional Reveal.js presentations as standalone HTML and CSS: themed designs, multi-column layouts, Chart.js charts, code highlighting, speaker notes, animations and PDF export through decktape. No build step required."
 triggers:
   - "Reveal.js"
   - "revealjs-skill"

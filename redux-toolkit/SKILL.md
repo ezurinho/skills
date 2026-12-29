@@ -1,12 +1,8 @@
 ---
 name: redux-toolkit
-description: |
-  Redux Toolkit for React state management. Covers slices, thunks,
-  and RTK Query. Use for complex global state.
+description: "Redux Toolkit for React state management. Covers slices, thunks, and RTK Query. Use for complex global state. USE WHEN: user mentions \"redux\", \"redux toolkit\", \"RTK\", \"createSlice\", asks about \"complex state management\", \"time-travel debugging\", \"middleware\", \"thunks\", \"RTK Query\", \"global state with DevTools\", \"enterprise state management\" DO NOT USE FOR: simple state - use `zustand`; server data - prefer `tanstack-query`; Vue apps - use `pinia`; small projects - overhead not justified"
 
-  USE WHEN: user mentions "redux", "redux toolkit", "RTK", "createSlice", asks about "complex state management", "time-travel debugging", "middleware", "thunks", "RTK Query", "global state with DevTools", "enterprise state management"
 
-  DO NOT USE FOR: simple state - use `zustand`; server data - prefer `tanstack-query`; Vue apps - use `pinia`; small projects - overhead not justified
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Redux Toolkit Core Knowledge

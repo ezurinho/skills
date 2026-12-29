@@ -1,11 +1,6 @@
 ---
 name: investor-updates
-description: >-
-  Write investor updates that build confidence and surface help — monthly format,
-  board deck structure, fundraising narrative, and metrics dashboards. Use when
-  writing investor updates, preparing board meetings, or communicating with
-  stakeholders. Triggers on: "investor update", "board deck", "monthly update",
-  "investor communication", "fundraising update", or any stakeholder reporting.
+description: "Write investor updates that build confidence and surface help — monthly format, board deck structure, fundraising narrative, and metrics dashboards. Use when writing investor updates, preparing board meetings, or communicating with stakeholders. Triggers on: \"investor update\", \"board deck\", \"monthly update\", \"investor communication\", \"fundraising update\", or any stakeholder reporting."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

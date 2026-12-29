@@ -1,10 +1,6 @@
 ---
 name: audio-jingle
-description: |
-  Audio generation skill — jingles, beds, voiceover, and sound effects.
-  Routes music requests to Suno V5 / Udio / Lyria, speech to MiniMax
-  TTS / FishAudio / ElevenLabs V3, and SFX to ElevenLabs SFX or
-  AudioCraft. Output is one MP3/WAV file saved to the project folder.
+description: Audio generation skill — jingles, beds, voiceover, and sound effects. Routes music requests to Suno V5 / Udio / Lyria, speech to MiniMax TTS / FishAudio / ElevenLabs V3, and SFX to ElevenLabs SFX or AudioCraft. Output is one MP3/WAV file saved to the project folder.
 triggers:
   - "music"
   - "jingle"

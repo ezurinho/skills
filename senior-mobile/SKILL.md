@@ -1,10 +1,6 @@
 ---
 name: senior-mobile
-description: >
-  Mobile development across SwiftUI, Jetpack Compose, React Native (Expo) and Flutter:
-  scaffolding, feature architecture, static performance checks and store listings. Use when
-  starting a mobile project, scanning a mobile codebase for leaks, re-renders and oversized
-  assets, or drafting App Store / Play Store metadata.
+description: "Mobile development across SwiftUI, Jetpack Compose, React Native (Expo) and Flutter: scaffolding, feature architecture, static performance checks and store listings. Use when starting a mobile project, scanning a mobile codebase for leaks, re-renders and oversized assets, or drafting App Store / Play Store metadata."
 license: MIT + Commons Clause
 metadata:
   version: 1.1.0

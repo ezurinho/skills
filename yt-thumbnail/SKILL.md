@@ -1,7 +1,6 @@
 ---
 name: yt-thumbnail
-description: >-
-  Generate an original 1280x720 YouTube thumbnail for a video project - bold 3-word text that does not repeat the title, colour grade, accent burst - and lint the title+thumbnail pairing. Use for "make a thumbnail", "thumbnail text", /yt-thumbnail.
+description: Generate an original 1280x720 YouTube thumbnail for a video project - bold 3-word text that does not repeat the title, colour grade, accent burst - and lint the title+thumbnail pairing. Use for "make a thumbnail", "thumbnail text", /yt-thumbnail.
 ---
 
 # yt-thumbnail

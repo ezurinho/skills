@@ -1,12 +1,6 @@
 ---
 name: leadmagic-cli
-description: >-
-  Use the LeadMagic CLI for enrichment automation — find emails, validate contacts,
-  enrich CSVs in batch, find decision-makers by role, and push to outbound platforms
-  (Smartlead, Instantly). Use when automating enrichment from the command line,
-  batch-processing contacts, or integrating LeadMagic into scripts. Triggers on:
-  "LeadMagic CLI", "lm find", "lm validate", "lm enrich", "LeadMagic command line",
-  or any request about CLI-based enrichment.
+description: "Use the LeadMagic CLI for enrichment automation — find emails, validate contacts, enrich CSVs in batch, find decision-makers by role, and push to outbound platforms (Smartlead, Instantly). Use when automating enrichment from the command line, batch-processing contacts, or integrating LeadMagic into scripts. Triggers on: \"LeadMagic CLI\", \"lm find\", \"lm validate\", \"lm enrich\", \"LeadMagic command line\", or any request about CLI-based enrichment."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

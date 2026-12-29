@@ -1,15 +1,8 @@
 ---
 name: sse
-description: |
-  Server-Sent Events for real-time server-to-client streaming. Express, Fastify,
-  FastAPI, Spring WebFlux SSE implementations. Event streams, reconnection,
-  and EventSource API.
+description: "Server-Sent Events for real-time server-to-client streaming. Express, Fastify, FastAPI, Spring WebFlux SSE implementations. Event streams, reconnection, and EventSource API. USE WHEN: user mentions \"SSE\", \"Server-Sent Events\", \"EventSource\", \"event stream\", \"text/event-stream\", \"live feed\", \"streaming updates\" DO NOT USE FOR: bidirectional communication - use `socket-io`; WebRTC - use `webrtc`; LLM streaming - use AI SDK skills"
 
-  USE WHEN: user mentions "SSE", "Server-Sent Events", "EventSource",
-  "event stream", "text/event-stream", "live feed", "streaming updates"
 
-  DO NOT USE FOR: bidirectional communication - use `socket-io`;
-  WebRTC - use `webrtc`; LLM streaming - use AI SDK skills
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Server-Sent Events (SSE)

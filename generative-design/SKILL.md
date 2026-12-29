@@ -1,4 +1,5 @@
 ---
+name: generative-design
 title: Generative Design
 description: Evolutionary algorithms, multi-objective optimization, design space exploration, fitness function design, population-based methods, and generative workflows for AEC computational design
 version: 1.0.0

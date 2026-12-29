@@ -1,15 +1,8 @@
 ---
 name: ruff
-description: |
-  Ruff Python linter and formatter. Covers configuration in pyproject.toml,
-  rule selection, auto-fix, and integration with editors and CI.
-  Use when configuring or troubleshooting Python code quality tooling.
+description: "Ruff Python linter and formatter. Covers configuration in pyproject.toml, rule selection, auto-fix, and integration with editors and CI. Use when configuring or troubleshooting Python code quality tooling. USE WHEN: user mentions \"ruff\", \"ruff check\", \"ruff format\", \"python linting\", \"pyproject.toml linting\", \"isort alternative\", \"black alternative\", \"flake8 replacement\", \"python formatter\" DO NOT USE FOR: ESLint/Prettier (JavaScript), mypy type checking"
 
-  USE WHEN: user mentions "ruff", "ruff check", "ruff format", "python linting",
-  "pyproject.toml linting", "isort alternative", "black alternative",
-  "flake8 replacement", "python formatter"
 
-  DO NOT USE FOR: ESLint/Prettier (JavaScript), mypy type checking
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Ruff: Python Linter & Formatter

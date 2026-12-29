@@ -1,7 +1,6 @@
 ---
 name: stripe-import
-description: >
-  Import Stripe payment CSV exports with charges, fees, and refund handling.
+description: Import Stripe payment CSV exports with charges, fees, and refund handling.
 ---
 
 # Stripe Import

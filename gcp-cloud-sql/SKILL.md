@@ -1,7 +1,6 @@
 ---
 name: gcp-cloud-sql
-description: Provision Cloud SQL databases. Configure high availability,
-  backups, and security. Use when deploying managed databases on GCP.
+description: Provision Cloud SQL databases. Configure high availability, backups, and security. Use when deploying managed databases on GCP.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

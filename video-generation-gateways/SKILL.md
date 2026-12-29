@@ -1,17 +1,6 @@
 ---
 name: video-generation-gateways
-description: >-
-  Select, integrate, and operate multi-model video-generation gateways —
-  hosted inference aggregators such as fal.ai, Replicate, and WaveSpeed that
-  expose many third-party video (and video-adjacent audio) models behind one
-  account, one API surface, and one bill. Use when deciding whether to route
-  video generation through a gateway versus a direct model-provider API; when
-  comparing gateways on catalog, async/queue job design, webhooks, pricing,
-  schema discovery, and version pinning; and when operating gateway workloads
-  in production — spend controls, retries, cross-gateway failover, content-
-  safety differences, data retention, and commercial-rights passthrough of the
-  underlying model. Not for direct model-provider APIs, local/self-hosted
-  inference, model training/fine-tuning, or image-only gateway use.
+description: Select, integrate, and operate multi-model video-generation gateways — hosted inference aggregators such as fal.ai, Replicate, and WaveSpeed that expose many third-party video (and video-adjacent audio) models behind one account, one API surface, and one bill. Use when deciding whether to route video generation through a gateway versus a direct model-provider API; when comparing gateways on catalog, async/queue job design, webhooks, pricing, schema discovery, and version pinning; and when operating gateway workloads in production — spend controls, retries, cross-gateway failover, content- safety differences, data retention, and commercial-rights passthrough of the underlying model. Not for direct model-provider APIs, local/self-hosted inference, model training/fine-tuning, or image-only gateway use.
 ---
 
 # Video-generation gateways

@@ -1,11 +1,6 @@
 ---
 name: coding
-description: >-
-  One command for software work. Building features, fixing bugs, tests and TDD, code review,
-  refactoring and legacy code, architecture and system design, data modelling and SQL, security
-  review, performance, production readiness, web app testing, MCP servers, understanding an
-  unfamiliar codebase, reverse engineering and technical documentation. Use on any coding,
-  debugging, review, design or "is this done" request.
+description: One command for software work. Building features, fixing bugs, tests and TDD, code review, refactoring and legacy code, architecture and system design, data modelling and SQL, security review, performance, production readiness, web app testing, MCP servers, understanding an unfamiliar codebase, reverse engineering and technical documentation. Use on any coding, debugging, review, design or "is this done" request.
 ---
 
 # Coding

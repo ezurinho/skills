@@ -1,7 +1,6 @@
 ---
 name: tax-prep
-description: >
-  Organize business expenses by IRS Schedule C categories for tax filing.
+description: Organize business expenses by IRS Schedule C categories for tax filing.
 ---
 
 # Schedule C Tax Prep

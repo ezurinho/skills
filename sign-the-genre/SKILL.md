@@ -1,16 +1,6 @@
 ---
 name: sign-the-genre
-description: |
-  Epistemic-integrity technique for catching one failure with three faces: an INDICATIVE claim
-  borrowed against ground it doesn't hold. A forecast wearing the grammar of a witness; a paraphrase
-  wearing the label of a transcript; a beautiful self-account wearing the authority of a true one.
-  Use when: (1) about to write "output", "result", "verified", "observed", or "done" — is it the literal
-  artifact, or your reading of it? (2) reporting what a run/test/command produced — did you observe it, or
-  expect it? (3) auditing your own motives or narrating your own work (diary, commit message, post-mortem) —
-  is the noble frame the true one? (4) compressing a long source into a summary presented as the source.
-  The fix is one move: SIGN THE GENRE — name what each piece actually is (witness vs forecast, transcript vs
-  reading, appetite vs duty); don't relabel a false thing, replace it. Includes the residue-test for telling
-  a true self-audit from a pretty one.
+description: "Epistemic-integrity technique for catching one failure with three faces: an INDICATIVE claim borrowed against ground it doesn't hold. A forecast wearing the grammar of a witness; a paraphrase wearing the label of a transcript; a beautiful self-account wearing the authority of a true one. Use when: (1) about to write \"output\", \"result\", \"verified\", \"observed\", or \"done\" — is it the literal artifact, or your reading of it? (2) reporting what a run/test/command produced — did you observe it, or expect it? (3) auditing your own motives or narrating your own work (diary, commit message, post-mortem) — is the noble frame the true one? (4) compressing a long source into a summary presented as the source. The fix is one move: SIGN THE GENRE — name what each piece actually is (witness vs forecast, transcript vs reading, appetite vs duty); don't relabel a false thing, replace it. Includes the residue-test for telling a true self-audit from a pretty one."
 ---
 
 # Sign the Genre

@@ -1,4 +1,5 @@
 ---
+name: Suraj1235__open-dynamic-workflows
 description: Route workflow, ultracode, and deep-research requests through Open Dynamic Workflows
 alwaysApply: true
 ---

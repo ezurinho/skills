@@ -1,11 +1,6 @@
 ---
 name: copywriting-skill
-description: |
-  Copywriting toolkit for product and web: persuasion-driven copy for landing
-  pages, feature pages, pricing pages, email sequences, and CTAs, with a built-in
-  anti-AI-pattern layer and reference files for hooks, proof, and concision. The repo also
-  bundles SEO, social (LinkedIn and X), French, career, and tone-of-voice sub-skills.
-  Works with Claude Code, Cursor, and Windsurf.
+description: "Copywriting toolkit for product and web: persuasion-driven copy for landing pages, feature pages, pricing pages, email sequences, and CTAs, with a built-in anti-AI-pattern layer and reference files for hooks, proof, and concision. The repo also bundles SEO, social (LinkedIn and X), French, career, and tone-of-voice sub-skills. Works with Claude Code, Cursor, and Windsurf."
 triggers:
   - "copywriting"
   - "landing page copy"

@@ -1,11 +1,6 @@
 ---
 name: trading-analysis-dashboard-template
-description: |
-  Professional trading analysis dashboard template (single-file HTML) with
-  light/dark theme switch, dense market panels, chart interactions, demo/live
-  playback, and command palette behavior.
-  Use when users ask for a Wall-Street-style analytics terminal, trading cockpit,
-  or high-tech financial dashboard template with realistic data layout.
+description: Professional trading analysis dashboard template (single-file HTML) with light/dark theme switch, dense market panels, chart interactions, demo/live playback, and command palette behavior. Use when users ask for a Wall-Street-style analytics terminal, trading cockpit, or high-tech financial dashboard template with realistic data layout.
 triggers:
   - "trading analysis dashboard template"
   - "wall street dashboard template"

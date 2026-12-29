@@ -1,5 +1,5 @@
 ---
-name: workflow-authoring
+name: tintinweb__pi-subagents
 description: Reference for writing a SubagentWorkflow script (script API and gotchas, resume, quality patterns, worked examples). Load before authoring a script for a workflow the user already opted into; it does not itself authorize running one. Applies only when the SubagentWorkflow tool is available.
 ---
 # Workflow authoring reference

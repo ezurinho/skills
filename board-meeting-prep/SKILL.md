@@ -1,10 +1,6 @@
 ---
 name: board-meeting-prep
-description: >-
-  Board meeting preparation for B2B SaaS founders. Use when preparing quarterly
-  board meetings, building board decks, selecting metrics to present, crafting
-  narrative, managing board relationships, or handling difficult board
-  conversations (down rounds, missed targets, CEO transitions).
+description: Board meeting preparation for B2B SaaS founders. Use when preparing quarterly board meetings, building board decks, selecting metrics to present, crafting narrative, managing board relationships, or handling difficult board conversations (down rounds, missed targets, CEO transitions).
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

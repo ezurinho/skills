@@ -1,11 +1,6 @@
 ---
 name: codebase-onboarding
-description: >-
-  Map an unfamiliar codebase before changing it: read manifests and CI for the
-  real run and test commands, find entry points, trace module boundaries, and
-  record conventions and gotchas. Use when opening a new or unfamiliar
-  repository, when asked "how does this work", "where is X", "how do I run or
-  test this", or before planning a change in code you have not touched yet.
+description: "Map an unfamiliar codebase before changing it: read manifests and CI for the real run and test commands, find entry points, trace module boundaries, and record conventions and gotchas. Use when opening a new or unfamiliar repository, when asked \"how does this work\", \"where is X\", \"how do I run or test this\", or before planning a change in code you have not touched yet."
 ---
 
 # Codebase onboarding

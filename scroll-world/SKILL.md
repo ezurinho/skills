@@ -1,10 +1,6 @@
 ---
 name: scroll-world
-description: |
-  Build a scroll-scrubbed "fly through the world" landing page: AI-generated scenes wired
-  into one continuous camera flight, where scrolling only drives time. Use when someone
-  wants a 3D world hero, a diorama landing page, a scroll cinematic, or to turn a brand or
-  industry into a scrollable world. Bills per generated clip.
+description: "Build a scroll-scrubbed \"fly through the world\" landing page: AI-generated scenes wired into one continuous camera flight, where scrolling only drives time. Use when someone wants a 3D world hero, a diorama landing page, a scroll cinematic, or to turn a brand or industry into a scrollable world. Bills per generated clip."
 triggers:
   - "scroll scrubbed landing page"
   - "3d scroll landing page"

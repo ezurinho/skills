@@ -1,7 +1,6 @@
 ---
 name: model-registry-governance
-description: Establish model registry standards, governance controls, metadata schemas,
-  approvals, and lifecycle policies for enterprise AI deployments.
+description: Establish model registry standards, governance controls, metadata schemas, approvals, and lifecycle policies for enterprise AI deployments.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

@@ -1,14 +1,8 @@
 ---
 name: socket-io
-description: |
-  Socket.IO real-time bidirectional communication. Rooms, namespaces,
-  acknowledgments, middleware, scaling with Redis adapter, and TypeScript types.
+description: "Socket.IO real-time bidirectional communication. Rooms, namespaces, acknowledgments, middleware, scaling with Redis adapter, and TypeScript types. USE WHEN: user mentions \"Socket.IO\", \"socket.io\", \"real-time chat\", \"live updates\", \"bidirectional WebSocket\", \"rooms\", \"namespaces\" DO NOT USE FOR: SSE (server-sent events) - use `sse`; WebRTC - use `webrtc`; raw WebSocket without Socket.IO - use framework WS skills"
 
-  USE WHEN: user mentions "Socket.IO", "socket.io", "real-time chat",
-  "live updates", "bidirectional WebSocket", "rooms", "namespaces"
 
-  DO NOT USE FOR: SSE (server-sent events) - use `sse`;
-  WebRTC - use `webrtc`; raw WebSocket without Socket.IO - use framework WS skills
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Socket.IO

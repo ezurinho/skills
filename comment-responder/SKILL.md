@@ -1,10 +1,6 @@
 ---
 name: comment-responder
-description: >
-  Turn every comment into a lead on autopilot. Claude watches your new comments, posts a friendly
-  public reply (never a link), and DMs the commenter your lead magnet / resource — then logs them as a
-  lead. Use when the user says "auto reply to comments", "DM everyone who comments", "comment to DM",
-  "lead magnet automation", "turn comments into leads", "auto-respond", or "capture leads from a reel".
+description: Turn every comment into a lead on autopilot. Claude watches your new comments, posts a friendly public reply (never a link), and DMs the commenter your lead magnet / resource — then logs them as a lead. Use when the user says "auto reply to comments", "DM everyone who comments", "comment to DM", "lead magnet automation", "turn comments into leads", "auto-respond", or "capture leads from a reel".
 user-invokable: true
 argument-hint: "[the comment keyword + what to DM, e.g. SKILLS → the repo link]"
 license: MIT

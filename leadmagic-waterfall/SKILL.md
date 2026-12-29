@@ -1,12 +1,6 @@
 ---
 name: leadmagic-waterfall
-description: >-
-  Build Clay enrichment waterfalls with LeadMagic as the primary provider — 95%+
-  email coverage, multi-provider chaining, verification integration, catch-all
-  resolution. Use when setting up LeadMagic in Clay workflows, building enrichment
-  waterfalls, or optimizing data coverage for outbound prospecting. Triggers on:
-  "LeadMagic waterfall", "LeadMagic in Clay", "waterfall enrichment LeadMagic",
-  "Clay LeadMagic setup", or any request about LeadMagic-based enrichment pipelines.
+description: "Build Clay enrichment waterfalls with LeadMagic as the primary provider — 95%+ email coverage, multi-provider chaining, verification integration, catch-all resolution. Use when setting up LeadMagic in Clay workflows, building enrichment waterfalls, or optimizing data coverage for outbound prospecting. Triggers on: \"LeadMagic waterfall\", \"LeadMagic in Clay\", \"waterfall enrichment LeadMagic\", \"Clay LeadMagic setup\", or any request about LeadMagic-based enrichment pipelines."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

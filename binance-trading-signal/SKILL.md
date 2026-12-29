@@ -1,17 +1,6 @@
 ---
 name: binance-trading-signal
-description: |
-  On-chain trading signals and custom signal strategy management on Binance Web3. Three signal
-  sources: smart money (wallet buy/sell events), platform strategies, and user-created strategies
-  (meme / fomo). Four scenario domains: (A) Reports — daily report, monthly backtest
-  review (BSC vs Solana, protocol comparison); (B) Signal discovery — feed, sort by maxGain or
-  multi-strategy hit, token buyability ("can I still buy"); (C) Analysis — backtest interpretation,
-  strategy comparison by golden/silver/bronze rate, indicator impact (KOL holdings, protocol,
-  liquidity); (D) Management — create/update/delete strategies, enable/disable strategies,
-  trigger/schedule backtests, query credits, auto-scan, copy strategies from the strategy hall.
-  Trigger whenever the user mentions trading signals, smart money, custom signal strategies,
-  backtesting, strategy management, daily or monthly reports, token buyability, or indicator
-  impact analysis — even if they don't say "signal" or "strategy".
+description: "On-chain trading signals and custom signal strategy management on Binance Web3. Three signal sources: smart money (wallet buy/sell events), platform strategies, and user-created strategies (meme / fomo). Four scenario domains: (A) Reports — daily report, monthly backtest review (BSC vs Solana, protocol comparison); (B) Signal discovery — feed, sort by maxGain or multi-strategy hit, token buyability (\"can I still buy\"); (C) Analysis — backtest interpretation, strategy comparison by golden/silver/bronze rate, indicator impact (KOL holdings, protocol, liquidity); (D) Management — create/update/delete strategies, enable/disable strategies, trigger/schedule backtests, query credits, auto-scan, copy strategies from the strategy hall. Trigger whenever the user mentions trading signals, smart money, custom signal strategies, backtesting, strategy management, daily or monthly reports, token buyability, or indicator impact analysis — even if they don't say \"signal\" or \"strategy\"."
 metadata:
   author: binance-web3-team
   version: "3.5"

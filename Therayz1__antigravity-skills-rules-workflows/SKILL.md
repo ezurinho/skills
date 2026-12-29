@@ -1,5 +1,5 @@
 ---
-name: frontend-glassmorphism
+name: Therayz1__antigravity-skills-rules-workflows
 description: Builds premium glassmorphism (3D-like, soft blur) frontend UI components and landing pages using React/Next.js + Tailwind conventions. Use when designing modern SaaS pages, hero sections, pricing, navbars, feature grids, and animations with accessible contrast and performance constraints.
 ---
 

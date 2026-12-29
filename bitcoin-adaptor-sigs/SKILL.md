@@ -1,12 +1,6 @@
 ---
 name: bitcoin-adaptor-sigs
-description: |
-  Adaptor signatures: pre-signature paired with a "secret" such that
-  publishing a valid signature reveals the secret, and vice versa.
-  Foundational for atomic swaps, scriptless scripts, DLCs, Submarine
-  Swaps trustless variants, PTLCs (Point Time-Locked Contracts).
-  USE WHEN: designing atomic swaps, evaluating PTLCs vs HTLCs,
-  building DLCs, understanding scriptless scripts.
+description: "Adaptor signatures: pre-signature paired with a \"secret\" such that publishing a valid signature reveals the secret, and vice versa. Foundational for atomic swaps, scriptless scripts, DLCs, Submarine Swaps trustless variants, PTLCs (Point Time-Locked Contracts). USE WHEN: designing atomic swaps, evaluating PTLCs vs HTLCs, building DLCs, understanding scriptless scripts."
 allowed-tools: Read, Grep, Glob
 ---
 

@@ -1,11 +1,6 @@
 ---
 name: bio-link-deployer
-description: >
-  Create a Linktree-style bio link hub page as a single self-contained HTML file.
-  Triggers on: "create a bio link page", "make a linktree", "link in bio page",
-  "bio link", "link hub", "create my link page", "all my links on one page",
-  "linktree alternative", "build a link page", "bio page for my affiliate links",
-  "I need a link in bio", "make a page with all my links", "link aggregator page".
+description: "Create a Linktree-style bio link hub page as a single self-contained HTML file. Triggers on: \"create a bio link page\", \"make a linktree\", \"link in bio page\", \"bio link\", \"link hub\", \"create my link page\", \"all my links on one page\", \"linktree alternative\", \"build a link page\", \"bio page for my affiliate links\", \"I need a link in bio\", \"make a page with all my links\", \"link aggregator page\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "distribution", "deployment", "email-marketing", "bio-link", "linktree"]

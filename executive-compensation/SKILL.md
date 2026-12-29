@@ -1,15 +1,6 @@
 ---
 name: executive-compensation
-description: >-
-  Canonical GTM compensation strategy — philosophy, role-by-role plans, stage-
-  appropriate OTE, accelerators, SPIFs, and executive gates. VP/CRO offer clauses,
-  variable gates, equity, severance, clawback, and Pavilion-style revenue-quality
-  comp. Grounded in Sam Jacobs (Pavilion), Mark Roberge, McMahon, Bridge Group,
-  and CRO Council benchmarks. Use when designing comp plans, OTE/quota, annual
-  comp review, VP/CRO offers, or board comp approval. Triggers on: "GTM comp
-  strategy", "comp plan design", "OTE calculator", "quota design", "executive
-  comp", "CRO compensation", "VP Sales offer", "accelerators", "SPIF vs plan
-  change", "Pavilion comp", "Sam Jacobs comp", "revenue leader compensation".
+description: "Canonical GTM compensation strategy — philosophy, role-by-role plans, stage- appropriate OTE, accelerators, SPIFs, and executive gates. VP/CRO offer clauses, variable gates, equity, severance, clawback, and Pavilion-style revenue-quality comp. Grounded in Sam Jacobs (Pavilion), Mark Roberge, McMahon, Bridge Group, and CRO Council benchmarks. Use when designing comp plans, OTE/quota, annual comp review, VP/CRO offers, or board comp approval. Triggers on: \"GTM comp strategy\", \"comp plan design\", \"OTE calculator\", \"quota design\", \"executive comp\", \"CRO compensation\", \"VP Sales offer\", \"accelerators\", \"SPIF vs plan change\", \"Pavilion comp\", \"Sam Jacobs comp\", \"revenue leader compensation\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

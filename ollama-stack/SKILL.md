@@ -1,7 +1,6 @@
 ---
 name: ollama-stack
-description: Run local LLM workloads with Ollama, Open WebUI, and GPU-aware tuning
-  for private development environments.
+description: Run local LLM workloads with Ollama, Open WebUI, and GPU-aware tuning for private development environments.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

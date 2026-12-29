@@ -1,5 +1,5 @@
 ---
-name: release-notes-from-git-log
+name: drafted-skill
 description: "Turn a git log into user-facing release notes grouped by feature and fix. Use when asked for release notes from this git log, a changelog entry from these commits, or to turn commits into release notes. Produces a grouped changelog with one line per change and a short headline."
 version: 1.0.0
 ---

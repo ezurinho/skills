@@ -1,9 +1,6 @@
 ---
 name: best-time-scheduler
-description: >
-  Recommends the posting times and weekly cadence that fit your audience's actual activity
-  windows.
-  Use when the user says "when should I post", "best time to post", "posting schedule", "how often should I post".
+description: Recommends the posting times and weekly cadence that fit your audience's actual activity windows. Use when the user says "when should I post", "best time to post", "posting schedule", "how often should I post".
 user-invokable: true
 argument-hint: "[your audience and timezone, or your insights]"
 license: MIT

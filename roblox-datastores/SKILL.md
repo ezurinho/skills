@@ -1,10 +1,6 @@
 ---
 name: roblox-datastores
-description: >
-  Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs
-  SetAsync, session locking and OrderedDataStore leaderboards. Use for lost player data, items
-  duplicating after teleport, or "too many requests" errors. Not for engine-neutral saves
-  (`save-systems`), Luau basics (`roblox-luau`) or economy numbers (`roblox-simulator-economy`).
+description: "Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs SetAsync, session locking and OrderedDataStore leaderboards. Use for lost player data, items duplicating after teleport, or \"too many requests\" errors. Not for engine-neutral saves (`save-systems`), Luau basics (`roblox-luau`) or economy numbers (`roblox-simulator-economy`)."
 ---
 
 # Roblox DataStores

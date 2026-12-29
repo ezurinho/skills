@@ -1,5 +1,5 @@
 ---
-name: ry-init
+name: NDDev-it-com__rldyour-antigravity-cli
 description: "Инициализируй Antigravity CLI adapter scope без изменений. EN: initialize Antigravity CLI adapter scope read-only."
 ---
 

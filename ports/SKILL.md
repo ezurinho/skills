@@ -1,12 +1,6 @@
 ---
 name: ports
-description: >-
-  Allocate and record TCP ports from one committed registry, so none is guessed or shared.
-  TRIGGER when: a project needs a port (dev server, sidecar, database, probe server, tailnet front
-  port); a collision or EADDRINUSE is diagnosed; a port's owner is in question ("what is on 3942?", "can
-  I use 8000?"); a port is retired; or the registry needs checking.
-  DO NOT TRIGGER when: the port is inside a Docker network, or publishing on the tailnet
-  (`shared/tailnet_publish.py`) beyond picking its front port.
+description: "Allocate and record TCP ports from one committed registry, so none is guessed or shared. TRIGGER when: a project needs a port (dev server, sidecar, database, probe server, tailnet front port); a collision or EADDRINUSE is diagnosed; a port's owner is in question (\"what is on 3942?\", \"can I use 8000?\"); a port is retired; or the registry needs checking. DO NOT TRIGGER when: the port is inside a Docker network, or publishing on the tailnet (`shared/tailnet_publish.py`) beyond picking its front port."
 allowed-tools: Bash, Read, Edit, Glob, Grep
 ---
 

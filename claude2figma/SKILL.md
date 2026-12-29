@@ -1,11 +1,6 @@
 ---
 name: claude2figma
-description: |
-  Skill set that enforces design system compliance when Claude writes to Figma through
-  the Figma MCP server: components are instances of master components, and
-  colors/fonts/spacing/radii bind to Figma variables and styles instead of raw values.
-  Every canvas write is followed by a binding check. Needs a Figma file with a design
-  system and the Figma MCP server.
+description: "Skill set that enforces design system compliance when Claude writes to Figma through the Figma MCP server: components are instances of master components, and colors/fonts/spacing/radii bind to Figma variables and styles instead of raw values. Every canvas write is followed by a binding check. Needs a Figma file with a design system and the Figma MCP server."
 triggers:
   - "claude2figma"
   - "Figma token compliance"

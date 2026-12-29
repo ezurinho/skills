@@ -1,10 +1,6 @@
 ---
 name: social-media-specialist
-description: Cross-platform social media strategy, campaign planning, and content
-  system design across Instagram, TikTok, LinkedIn, X, Pinterest, and YouTube. Use
-  when asked to develop a multi-platform social strategy, create a content calendar,
-  plan a social campaign, audit channel performance across platforms, build a brand
-  voice guide, or coordinate content across multiple channels.
+description: Cross-platform social media strategy, campaign planning, and content system design across Instagram, TikTok, LinkedIn, X, Pinterest, and YouTube. Use when asked to develop a multi-platform social strategy, create a content calendar, plan a social campaign, audit channel performance across platforms, build a brand voice guide, or coordinate content across multiple channels.
 allowed-tools:
 - Read
 - Write

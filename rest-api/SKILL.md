@@ -1,15 +1,8 @@
 ---
 name: rest-api
-description: |
-  REST API design principles. Covers resources, methods, and status codes.
-  Use when designing or reviewing REST APIs.
+description: "REST API design principles. Covers resources, methods, and status codes. Use when designing or reviewing REST APIs. USE WHEN: user mentions \"REST API\", \"RESTful\", \"HTTP methods\", \"status codes\", \"resource naming\", \"API endpoints\", \"pagination\", \"versioning\", asks about \"how to design REST API\", \"REST best practices\", \"API documentation\", \"HTTP verbs\" DO NOT USE FOR: GraphQL APIs - use `graphql` instead; tRPC - use `trpc` instead; OpenAPI specs - use `openapi` instead; Spring Boot REST - combine with `springdoc-openapi`"
 
-  USE WHEN: user mentions "REST API", "RESTful", "HTTP methods", "status codes", "resource naming",
-  "API endpoints", "pagination", "versioning", asks about "how to design REST API",
-  "REST best practices", "API documentation", "HTTP verbs"
 
-  DO NOT USE FOR: GraphQL APIs - use `graphql` instead; tRPC - use `trpc` instead;
-  OpenAPI specs - use `openapi` instead; Spring Boot REST - combine with `springdoc-openapi`
 allowed-tools: Read, Grep, Glob
 ---
 # REST API Core Knowledge

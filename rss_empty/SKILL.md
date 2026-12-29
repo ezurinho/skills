@@ -1,5 +1,5 @@
 ---
-name: golden-rss-empty
+name: rss_empty
 description: Use when testing the empty rss golden build
 ---
 

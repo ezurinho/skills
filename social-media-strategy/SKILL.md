@@ -1,12 +1,6 @@
 ---
 name: social-media-strategy
-description: >-
-  Build and execute social media strategy for B2B — LinkedIn, X/Twitter, posting
-  cadence, engagement tactics, content formats, sizing guides, and platform-specific
-  best practices. Use when building social presence, planning content, or optimizing
-  engagement. Triggers on: "social media", "LinkedIn strategy", "Twitter strategy",
-  "X strategy", "posting guide", "social content", "engagement", "content calendar",
-  "image sizes", "social graphics", or any social media planning request.
+description: "Build and execute social media strategy for B2B — LinkedIn, X/Twitter, posting cadence, engagement tactics, content formats, sizing guides, and platform-specific best practices. Use when building social presence, planning content, or optimizing engagement. Triggers on: \"social media\", \"LinkedIn strategy\", \"Twitter strategy\", \"X strategy\", \"posting guide\", \"social content\", \"engagement\", \"content calendar\", \"image sizes\", \"social graphics\", or any social media planning request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

@@ -1,5 +1,5 @@
 ---
-name: langchain
+name: Sameeh07__AGENT-SKILLS
 description: LangChain skill for building LLM orchestration, agents, RAG pipelines, tools, memory, callbacks, and deployment.
 ---
 

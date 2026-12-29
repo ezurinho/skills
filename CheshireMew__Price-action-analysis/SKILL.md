@@ -1,5 +1,5 @@
 ---
-name: price-action-analysis
+name: CheshireMew__Price-action-analysis
 description: 基于 Al Brooks/阿布价格行为学，把用户提供的 K 线截图或 OHLC 数据做成专业价格行为训练标注图：先逐根分段，判断市场周期、Always In、通道/区间/突破/反转，再标出推数、信号 K、入场 K、跟进 K、测量目标、复盘证据和下一步交易计划。Use when the user provides a candlestick chart screenshot or OHLC data and asks to mark up the chart, learn from price action, review a trade, identify market cycle/Always In/breakouts/channels/ranges/reversals, or build a chart-based trade plan; excludes pure fundamental analysis, news-only forecasts, automated strategy coding, and investment recommendations without chart context.
 ---
 

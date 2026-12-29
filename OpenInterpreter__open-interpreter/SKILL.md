@@ -1,5 +1,5 @@
 ---
-name: test-tui
+name: OpenInterpreter__open-interpreter
 description: Guide for testing Codex TUI interactively
 ---
 

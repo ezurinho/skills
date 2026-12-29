@@ -1,7 +1,6 @@
 ---
 name: service-mesh
-description: Implement Istio and Linkerd service meshes. Configure mTLS, traffic management,
-  and observability. Use when managing microservices communication.
+description: Implement Istio and Linkerd service meshes. Configure mTLS, traffic management, and observability. Use when managing microservices communication.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

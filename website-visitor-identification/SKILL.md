@@ -1,14 +1,6 @@
 ---
 name: website-visitor-identification
-description: >-
-  Design website visitor identification and deanonymization programs — company
-  vs person-level ID, vendor selection (Clearbit/Breeze, RB2B, 6sense, etc.),
-  privacy guardrails (GDPR/CCPA operational), Slack alert triage, and ICP routing
-  to MQL or outbound triggers. Use when implementing visitor ID, reverse-IP reveal,
-  intent data, or person-level LinkedIn visitor tracking. Triggers on: "visitor
-  identification", "deanonymization", "website intent", "Clearbit Reveal", "RB2B",
-  "who visited our website", "reverse IP", "WebSights", "Leadfeeder", "visitor ID
-  privacy".
+description: "Design website visitor identification and deanonymization programs — company vs person-level ID, vendor selection (Clearbit/Breeze, RB2B, 6sense, etc.), privacy guardrails (GDPR/CCPA operational), Slack alert triage, and ICP routing to MQL or outbound triggers. Use when implementing visitor ID, reverse-IP reveal, intent data, or person-level LinkedIn visitor tracking. Triggers on: \"visitor identification\", \"deanonymization\", \"website intent\", \"Clearbit Reveal\", \"RB2B\", \"who visited our website\", \"reverse IP\", \"WebSights\", \"Leadfeeder\", \"visitor ID privacy\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

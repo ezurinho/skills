@@ -1,8 +1,6 @@
 ---
 name: gcp-secret-manager
-description: Secure secrets in Google Cloud Secret Manager. Configure IAM policies,
-  integrate with GKE, and manage secret versions. Use when managing secrets in GCP
-  environments.
+description: Secure secrets in Google Cloud Secret Manager. Configure IAM policies, integrate with GKE, and manage secret versions. Use when managing secrets in GCP environments.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

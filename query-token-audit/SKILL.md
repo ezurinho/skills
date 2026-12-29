@@ -1,9 +1,6 @@
 ---
 name: query-token-audit
-description: |
-  Query token security audit to detect scams, honeypots, and malicious contracts before trading.
-  Returns comprehensive security analysis including contract risks, trading risks, and scam detection.
-  Use when users ask "is this token safe?", "check token security", "audit token", or before any swap.
+description: Query token security audit to detect scams, honeypots, and malicious contracts before trading. Returns comprehensive security analysis including contract risks, trading risks, and scam detection. Use when users ask "is this token safe?", "check token security", "audit token", or before any swap.
 metadata:
   author: binance-web3-team
   version: "1.4"

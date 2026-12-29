@@ -1,9 +1,6 @@
 ---
 name: ai-feature-prd
-description: >
-  Extends a PRD with model choice, eval and safety plan, guardrails, cost model and
-  rollout gates for an AI or ML feature. Use when specifying any LLM, RAG, agent or ML
-  feature, or replacing a rules-based flow with a model.
+description: Extends a PRD with model choice, eval and safety plan, guardrails, cost model and rollout gates for an AI or ML feature. Use when specifying any LLM, RAG, agent or ML feature, or replacing a rules-based flow with a model.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

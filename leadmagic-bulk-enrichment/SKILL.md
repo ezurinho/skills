@@ -1,10 +1,6 @@
 ---
 name: leadmagic-bulk-enrichment
-description: >-
-  Process CSV files with LeadMagic at scale — input cleanup, batch sizing,
-  validation status handling, webhook callbacks, CRM export, error recovery, and
-  quality checks. Use when enriching a list, bulk validating contacts, or pushing
-  LeadMagic-enriched data into GTM systems.
+description: Process CSV files with LeadMagic at scale — input cleanup, batch sizing, validation status handling, webhook callbacks, CRM export, error recovery, and quality checks. Use when enriching a list, bulk validating contacts, or pushing LeadMagic-enriched data into GTM systems.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

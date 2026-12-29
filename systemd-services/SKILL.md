@@ -1,7 +1,6 @@
 ---
 name: systemd-services
-description: Create and manage systemd services and timers. Configure service dependencies
-  and resource limits. Use when managing system services.
+description: Create and manage systemd services and timers. Configure service dependencies and resource limits. Use when managing system services.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

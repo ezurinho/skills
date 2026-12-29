@@ -1,8 +1,6 @@
 ---
 name: mobile-app-ui-design
-description: |
-  Professional mobile app UI design skill focused on creating intentional,
-  smooth, personal, and alive interfaces modeled on patterns from top-tier apps.
+description: Professional mobile app UI design skill focused on creating intentional, smooth, personal, and alive interfaces modeled on patterns from top-tier apps.
 triggers:
   - "mobile UI"
   - "mobile-app-ui-design"

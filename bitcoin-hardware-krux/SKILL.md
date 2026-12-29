@@ -1,9 +1,6 @@
 ---
 name: bitcoin-hardware-krux
-description: |
-  Krux: DIY airgap signer running on Sipeed M5StickV / Maix Amigo.
-  Open-source, multi-language, stateless.
-  USE WHEN: integrating Krux, evaluating M5StickV-based signers.
+description: "Krux: DIY airgap signer running on Sipeed M5StickV / Maix Amigo. Open-source, multi-language, stateless. USE WHEN: integrating Krux, evaluating M5StickV-based signers."
 allowed-tools: Read, Grep, Glob
 ---
 

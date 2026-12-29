@@ -1,9 +1,6 @@
 ---
 name: value-proposition-canvas
-description: >
-  Maps one segment's jobs, pains and gains against your product's relievers and creators
-  and checks fit. Use when testing whether an offer matches what customers care about,
-  or positioning a product for one segment.
+description: Maps one segment's jobs, pains and gains against your product's relievers and creators and checks fit. Use when testing whether an offer matches what customers care about, or positioning a product for one segment.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

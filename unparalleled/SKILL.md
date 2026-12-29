@@ -1,11 +1,6 @@
 ---
 name: unparalleled
-description: >-
-  Command router and creative direction for the Unparalleled design skills. Use when the user types
-  /unparalleled <command> (upgrade, polish, audit, intent, brandkit, palette, copy, motion, brief, review) or asks to
-  upgrade, polish or audit an existing website or interface, read the design intent of a brief, or build a brand kit.
-  Routes new public websites to unparalleled-website and application screens to unparalleled-ui. Do NOT trigger for
-  backend-only work.
+description: Command router and creative direction for the Unparalleled design skills. Use when the user types /unparalleled <command> (upgrade, polish, audit, intent, brandkit, palette, copy, motion, brief, review) or asks to upgrade, polish or audit an existing website or interface, read the design intent of a brief, or build a brand kit. Routes new public websites to unparalleled-website and application screens to unparalleled-ui. Do NOT trigger for backend-only work.
 user-invocable: true
 argument-hint: "<upgrade|polish|audit|intent|brandkit|palette|copy|motion|brief|review> [target or brief]"
 version: 1.4.0

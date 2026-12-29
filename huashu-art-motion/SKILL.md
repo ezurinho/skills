@@ -1,7 +1,6 @@
 ---
 name: huashu-art-motion
-description: |
-  Art and explainer video animation driven by code. Storyboard-first pipeline with many implemented art styles, reusable explainer-animation grammars that render from voice-over parameters, QA gates, and a delivery check. Docs are in Chinese.
+description: Art and explainer video animation driven by code. Storyboard-first pipeline with many implemented art styles, reusable explainer-animation grammars that render from voice-over parameters, QA gates, and a delivery check. Docs are in Chinese.
 triggers:
   - "huashu art motion"
   - "art style animation"

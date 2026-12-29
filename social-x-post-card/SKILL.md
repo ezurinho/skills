@@ -1,9 +1,6 @@
 ---
 name: social-x-post-card
-description: |
-  Render a realistic X (Twitter) post card — avatar, name, handle, post copy and
-  engagement metrics — as a shareable image or a video overlay. A single template
-  from the open-design catalogue, installable without the OpenDesign daemon.
+description: Render a realistic X (Twitter) post card — avatar, name, handle, post copy and engagement metrics — as a shareable image or a video overlay. A single template from the open-design catalogue, installable without the OpenDesign daemon.
 triggers:
   - "X post card"
   - "social post card"

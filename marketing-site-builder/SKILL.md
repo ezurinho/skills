@@ -1,9 +1,6 @@
 ---
 name: marketing-site-builder
-description: >
-  Build company, product and landing sites that do not look generic: one system, plain copy,
-  real imagery, restrained motion, a static finish gate. Use when building, restyling or
-  reviewing a marketing site, or a page reads as templated.
+description: "Build company, product and landing sites that do not look generic: one system, plain copy, real imagery, restrained motion, a static finish gate. Use when building, restyling or reviewing a marketing site, or a page reads as templated."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

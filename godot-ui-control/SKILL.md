@@ -1,10 +1,6 @@
 ---
 name: godot-ui-control
-description: >
-  Godot 4 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus
-  neighbours and stretch settings, with a headless layout check. Use when Godot UI overlaps or
-  drifts on resize, buttons ignore the gamepad, or an invisible panel swallows clicks. Not for
-  screen flow between menus (`game-ui-ux`) or rebinding (`input-systems`).
+description: "Godot 4 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and stretch settings, with a headless layout check. Use when Godot UI overlaps or drifts on resize, buttons ignore the gamepad, or an invisible panel swallows clicks. Not for screen flow between menus (`game-ui-ux`) or rebinding (`input-systems`)."
 ---
 
 # Godot UI / Control nodes (4.x)

@@ -1,8 +1,6 @@
 ---
 name: strategy-translator
-description: >
-  Translate trading strategies between different frameworks and languages.
-  Use when converting Pine Script to Python, porting strategies to NautilusTrader, or cross-platform migration.
+description: Translate trading strategies between different frameworks and languages. Use when converting Pine Script to Python, porting strategies to NautilusTrader, or cross-platform migration.
 version: "1.0.0"
 allowed-tools: Read, Write, Edit
 ---

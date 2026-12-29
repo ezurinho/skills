@@ -1,13 +1,6 @@
 ---
 name: huashu-pentagram-grid
-description: |
-  Pentagram Info-Architecture (信息建筑·红) — rational Swiss-grid data decks
-  adapted from the ppt-pentagram showcase of 花叔 (alchaincyf)'s huashu-design.
-  Black-and-white restraint on a 1920×1080 canvas, Helvetica Neue hierarchy,
-  one red (#E63946), 64px black chrome bars, 5%-opacity grid hairlines, giant
-  900-weight numerals anchoring red/dark/grey comparison bar charts. Use when
-  the user wants a data report, benchmark deck, annual report, KPI review,
-  数据报告, 基准对比, or a Swiss-grid / Pentagram-style presentation.
+description: Pentagram Info-Architecture (信息建筑·红) — rational Swiss-grid data decks adapted from the ppt-pentagram showcase of 花叔 (alchaincyf)'s huashu-design. Black-and-white restraint on a 1920×1080 canvas, Helvetica Neue hierarchy, one red (#E63946), 64px black chrome bars, 5%-opacity grid hairlines, giant 900-weight numerals anchoring red/dark/grey comparison bar charts. Use when the user wants a data report, benchmark deck, annual report, KPI review, 数据报告, 基准对比, or a Swiss-grid / Pentagram-style presentation.
 triggers:
   - "pentagram"
   - "swiss grid"

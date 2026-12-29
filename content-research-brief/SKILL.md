@@ -1,15 +1,6 @@
 ---
 name: content-research-brief
-description: >
-  Research trending topics, collect source articles, and generate a structured research
-  brief for content creation. Stop writing from thin air — write from real sources.
-  Use this skill when the user wants to research a topic before writing, collect sources
-  for an article, create a research-backed content brief, or says "research [topic] for
-  me", "find sources about [keyword]", "content brief for [topic]", "what's the latest
-  on [product]", "research before writing", "collect articles about [keyword]",
-  "trending news about [topic]", "gather sources for my article", "brief me on [topic]",
-  "what are people saying about [product]", "news roundup for [keyword]",
-  "research brief", "source collection", "content research", "prep research for writing".
+description: Research trending topics, collect source articles, and generate a structured research brief for content creation. Stop writing from thin air — write from real sources. Use this skill when the user wants to research a topic before writing, collect sources for an article, create a research-backed content brief, or says "research [topic] for me", "find sources about [keyword]", "content brief for [topic]", "what's the latest on [product]", "research before writing", "collect articles about [keyword]", "trending news about [topic]", "gather sources for my article", "brief me on [topic]", "what are people saying about [product]", "news roundup for [keyword]", "research brief", "source collection", "content research", "prep research for writing".
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "content-creation", "research", "content-brief", "source-collection"]

@@ -1,5 +1,5 @@
 ---
-name: ii-commons
+name: Intelligent-Internet__II-Commons-Skills
 description: Use II-Commons for deterministic search across arXiv, PubMed, and policy corpora. Use for evidence comparison, metadata lookup, corpus freshness checks, or full-document markdown.
 ---
 

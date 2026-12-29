@@ -1,7 +1,6 @@
 ---
 name: mongodb
-description: Administer MongoDB databases. Configure replica sets, sharding, and backups.
-  Use when managing MongoDB deployments.
+description: Administer MongoDB databases. Configure replica sets, sharding, and backups. Use when managing MongoDB deployments.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

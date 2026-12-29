@@ -1,11 +1,6 @@
 ---
 name: roblox-physics
-description: >
-  Handles Roblox physics, assemblies, constraints, collision groups, raycasts,
-  shapecasts and network ownership. Use for jitter, tunnelling, unreliable Touched
-  events, migrating BodyMovers or slowdowns with many moving parts. Not for hit
-  legitimacy (`roblox-networking`), Humanoid movement (`roblox-characters`) or
-  engine-neutral tuning (`physics-tuning`).
+description: Handles Roblox physics, assemblies, constraints, collision groups, raycasts, shapecasts and network ownership. Use for jitter, tunnelling, unreliable Touched events, migrating BodyMovers or slowdowns with many moving parts. Not for hit legitimacy (`roblox-networking`), Humanoid movement (`roblox-characters`) or engine-neutral tuning (`physics-tuning`).
 ---
 
 # Roblox physics

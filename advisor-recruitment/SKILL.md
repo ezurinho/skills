@@ -1,10 +1,6 @@
 ---
 name: advisor-recruitment
-description: >-
-  Strategic advisor recruitment for B2B SaaS founders. Use when building
-  advisory board, recruiting individual advisors, structuring advisor
-  compensation (equity grants), defining advisory scope, leveraging advisors
-  for intros/references/customers, and managing ongoing advisor relationships.
+description: Strategic advisor recruitment for B2B SaaS founders. Use when building advisory board, recruiting individual advisors, structuring advisor compensation (equity grants), defining advisory scope, leveraging advisors for intros/references/customers, and managing ongoing advisor relationships.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

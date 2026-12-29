@@ -1,11 +1,6 @@
 ---
 name: support-toolkit
-description: >-
-  Complete customer support tools toolkit — Intercom, Zendesk, Front, Help
-  Scout deep-dive configuration, AI agent setup, knowledge base optimization,
-  and support analytics. Use when selecting, setting up, or optimizing a
-  customer support platform. Triggers on: "support toolkit", "Intercom deep
-  setup", "Zendesk configuration", "support platform comparison".
+description: "Complete customer support tools toolkit — Intercom, Zendesk, Front, Help Scout deep-dive configuration, AI agent setup, knowledge base optimization, and support analytics. Use when selecting, setting up, or optimizing a customer support platform. Triggers on: \"support toolkit\", \"Intercom deep setup\", \"Zendesk configuration\", \"support platform comparison\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

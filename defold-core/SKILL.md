@@ -1,11 +1,6 @@
 ---
 name: defold-core
-description: >
-  Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post
-  messaging, factories, collection proxies and Bob builds. Use for .collection or .script files,
-  on_input never firing, a proxy that never loads, or "could not be found when dispatching
-  message". Not for LÖVE (`love2d-core`), HUD rules (`game-ui-ux`) or physics feel
-  (`physics-tuning`).
+description: "Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, factories, collection proxies and Bob builds. Use for .collection or .script files, on_input never firing, a proxy that never loads, or \"could not be found when dispatching message\". Not for LÖVE (`love2d-core`), HUD rules (`game-ui-ux`) or physics feel (`physics-tuning`)."
 ---
 
 # Defold Core

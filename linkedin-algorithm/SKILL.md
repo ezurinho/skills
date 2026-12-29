@@ -1,13 +1,6 @@
 ---
 name: linkedin-algorithm
-description: >-
-  Optimize LinkedIn organic reach using Richard van der Blom's Algorithm Insights
-  Report (Just Connecting) — interest graph mechanics, format rankings, post anatomy,
-  dwell time, golden hour engagement, and company page strategy. Use when posts are
-  underperforming, planning LinkedIn content formats, or diagnosing reach drops.
-  Triggers on: "LinkedIn algorithm", "LinkedIn reach", "post not getting impressions",
-  "best time to post LinkedIn", "LinkedIn format", "carousel vs video", "hashtags
-  LinkedIn", "van der Blom", "dwell time", "LinkedIn engagement drop".
+description: "Optimize LinkedIn organic reach using Richard van der Blom's Algorithm Insights Report (Just Connecting) — interest graph mechanics, format rankings, post anatomy, dwell time, golden hour engagement, and company page strategy. Use when posts are underperforming, planning LinkedIn content formats, or diagnosing reach drops. Triggers on: \"LinkedIn algorithm\", \"LinkedIn reach\", \"post not getting impressions\", \"best time to post LinkedIn\", \"LinkedIn format\", \"carousel vs video\", \"hashtags LinkedIn\", \"van der Blom\", \"dwell time\", \"LinkedIn engagement drop\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

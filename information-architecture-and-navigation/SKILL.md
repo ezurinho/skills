@@ -1,8 +1,6 @@
 ---
 name: information-architecture-and-navigation
-description: |
-  Reference-grade information architecture and navigation: organization/labeling/navigation/
-  search systems, taxonomy depth-vs-breadth, every nav pattern per device, wayfinding, findability.
+description: "Reference-grade information architecture and navigation: organization/labeling/navigation/ search systems, taxonomy depth-vs-breadth, every nav pattern per device, wayfinding, findability."
 triggers:
   - "information architecture"
   - "navigation design"

@@ -1,5 +1,5 @@
 ---
-name: game-development-orchestrator
+name: lorenzopapa2_game-development-orchestrator
 description: Game pre-production and cross-discipline design orchestrator — genre-aware strategy, scope reduction, numerical balance, level/art/audio/UI planning, and production alignment. Turns rough game ideas into structured, shippable development plans. Outputs design documents, balance tables, and asset specs by default; can produce engine-level code or pseudocode when explicitly requested. Use when the user needs help with game strategy, design breakdown, or cross-team alignment.
 ---
 

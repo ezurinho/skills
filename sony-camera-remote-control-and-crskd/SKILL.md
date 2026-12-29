@@ -1,13 +1,6 @@
 ---
 name: sony-camera-remote-control-and-crskd
-description: |
-  索尼相机「手机监看/遥控」与「Windows 原生控制」的取证与选型手册。适用于：
-  拿到某个"破解/改造版"索尼相机 App 包要鉴定它改了什么、为什么能绕过机型限制；
-  想搞清索尼相机 Wi-Fi 监看/遥控走什么协议（BLE 配对→SSH 隧道→PTP-IP + 私有 veric 视频流）；
-  要把这套能力做成 Windows 原生应用（官方 CrSDK 路线与协议自研路线的成本对比）；
-  以及 a6700 上 USB Streaming 与网络遥控的功能互斥约束。
-  当用户说"这个索尼改造包是什么/能不能用""a6700 手机监看""Monitor & Control 机型限制"
-  "Windows 上控制索尼相机""CrSDK / Camera Remote SDK 怎么用""相机 Wi-Fi 协议"时使用本 skill。
+description: 索尼相机「手机监看/遥控」与「Windows 原生控制」的取证与选型手册。适用于： 拿到某个"破解/改造版"索尼相机 App 包要鉴定它改了什么、为什么能绕过机型限制； 想搞清索尼相机 Wi-Fi 监看/遥控走什么协议（BLE 配对→SSH 隧道→PTP-IP + 私有 veric 视频流）； 要把这套能力做成 Windows 原生应用（官方 CrSDK 路线与协议自研路线的成本对比）； 以及 a6700 上 USB Streaming 与网络遥控的功能互斥约束。 当用户说"这个索尼改造包是什么/能不能用""a6700 手机监看""Monitor & Control 机型限制" "Windows 上控制索尼相机""CrSDK / Camera Remote SDK 怎么用""相机 Wi-Fi 协议"时使用本 skill。
 metadata:
   source: 2026-09-21 对 brucezhang873/Sony-Monitor-Control-for-other-devices 改造包的完整取证（五层管线）+ 官方文档与 CrSDK 复核
   agent_created: true

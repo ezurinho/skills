@@ -1,8 +1,6 @@
 ---
 name: continuous-learning-pattern-extraction
-description: >
-  Extract and learn patterns from trading data continuously.
-  Use when identifying recurring patterns, building adaptive models, or continuous improvement workflows.
+description: Extract and learn patterns from trading data continuously. Use when identifying recurring patterns, building adaptive models, or continuous improvement workflows.
 version: "1.0.0"
 allowed-tools: Read, Write, Edit, Bash
 ---

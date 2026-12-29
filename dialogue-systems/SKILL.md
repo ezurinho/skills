@@ -1,10 +1,6 @@
 ---
 name: dialogue-systems
-description: >
-  Implements branching dialogue in Ink, Yarn Spinner or JSON. Use for conversation
-  trees, choices, conditions, variables, localization IDs, bark triggers, .ink or
-  .yarn files, or dead ends. Not for writing lines of dialogue alone, visual-novel
-  backlog and skip (`visual-novel`), quests (`rpg`) or text box widgets (`game-ui-ux`).
+description: Implements branching dialogue in Ink, Yarn Spinner or JSON. Use for conversation trees, choices, conditions, variables, localization IDs, bark triggers, .ink or .yarn files, or dead ends. Not for writing lines of dialogue alone, visual-novel backlog and skip (`visual-novel`), quests (`rpg`) or text box widgets (`game-ui-ux`).
 ---
 
 # Dialogue systems

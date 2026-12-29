@@ -1,7 +1,6 @@
 ---
 name: cloudflare-pages
-description: Deploy static sites and full-stack apps on Cloudflare Pages with previews,
-  functions, and custom domains.
+description: Deploy static sites and full-stack apps on Cloudflare Pages with previews, functions, and custom domains.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

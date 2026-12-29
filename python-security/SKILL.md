@@ -1,12 +1,8 @@
 ---
 name: python-security
-description: |
-  Python security patterns for Django, FastAPI, and Flask. Covers Bandit, Safety,
-  secure coding practices, and OWASP for Python ecosystem.
+description: "Python security patterns for Django, FastAPI, and Flask. Covers Bandit, Safety, secure coding practices, and OWASP for Python ecosystem. USE WHEN: user works with \"Python\", \"Django\", \"FastAPI\", \"Flask\", asks about \"Python vulnerabilities\", \"pip security\", \"Bandit\", \"Python injection\", \"Python authentication\" DO NOT USE FOR: general OWASP concepts - use `owasp` or `owasp-top-10` instead, Node.js/Java security - use language-specific skills"
 
-  USE WHEN: user works with "Python", "Django", "FastAPI", "Flask", asks about "Python vulnerabilities", "pip security", "Bandit", "Python injection", "Python authentication"
 
-  DO NOT USE FOR: general OWASP concepts - use `owasp` or `owasp-top-10` instead, Node.js/Java security - use language-specific skills
 allowed-tools: Read, Grep, Glob, Bash
 ---
 # Python Security - Quick Reference

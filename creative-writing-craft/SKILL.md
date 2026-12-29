@@ -1,7 +1,6 @@
 ---
 name: creative-writing-craft
-description: |
-  Load when writing or judging fiction, or turning writing samples into a style file: reader rewards, production modes, POV and prose, dialogue, character psychology and non-human minds, openings and scenes, pacing, comedy and tone, action blocking, and genre addenda.
+description: "Load when writing or judging fiction, or turning writing samples into a style file: reader rewards, production modes, POV and prose, dialogue, character psychology and non-human minds, openings and scenes, pacing, comedy and tone, action blocking, and genre addenda."
 metadata:
   type: reference
 ---

@@ -1,10 +1,6 @@
 ---
 name: observability-specialist
-description: Application-level instrumentation for metrics, structured logging, trace
-  propagation, and span creation inside service code. Use when asked to add instrumentation
-  to application code, implement structured logging, add trace spans to a service,
-  integrate OpenTelemetry SDK, set up correlation IDs across microservices, or add
-  custom Prometheus metrics to an application.
+description: Application-level instrumentation for metrics, structured logging, trace propagation, and span creation inside service code. Use when asked to add instrumentation to application code, implement structured logging, add trace spans to a service, integrate OpenTelemetry SDK, set up correlation IDs across microservices, or add custom Prometheus metrics to an application.
 allowed-tools:
 - Read
 - Write

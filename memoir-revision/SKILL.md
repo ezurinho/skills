@@ -1,8 +1,6 @@
 ---
 name: memoir-revision
-description: >-
-  Revise drafted memoir chapters in ordered passes (developmental, line,
-  continuity) plus a final accuracy, fairness, and safety check.
+description: Revise drafted memoir chapters in ordered passes (developmental, line, continuity) plus a final accuracy, fairness, and safety check.
 license: MIT
 allowed-tools:
   - text-generation

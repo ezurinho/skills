@@ -1,8 +1,6 @@
 ---
 name: openclaw-security-hardening
-description: Harden OpenClaw self-hosted environments with baseline host controls,
-  auth tightening, secret handling, network segmentation, and safe update/rollback
-  workflows.
+description: Harden OpenClaw self-hosted environments with baseline host controls, auth tightening, secret handling, network segmentation, and safe update/rollback workflows.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

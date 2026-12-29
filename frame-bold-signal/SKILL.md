@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-bold-signal
+name: frame-bold-signal
 description: Use this plugin when the user wants a "Bold Signal Frame" HyperFrames motion video — Bold colored card on a dark gradient — big section number, nav breadcrumb, orange card sliding in, title rising.
 license: Apache-2.0
 metadata:

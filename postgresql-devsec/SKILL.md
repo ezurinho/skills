@@ -1,7 +1,6 @@
 ---
 name: postgresql-devsec
-description: Administer PostgreSQL databases. Configure replication, backups, and
-  performance tuning. Use when managing PostgreSQL deployments.
+description: Administer PostgreSQL databases. Configure replication, backups, and performance tuning. Use when managing PostgreSQL deployments.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

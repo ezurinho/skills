@@ -1,14 +1,6 @@
 ---
 name: saas-outcomes
-description: >-
-  SaaS company outcomes — valuation methods, bootstrap vs VC paths, end-goal
-  decision framework, profitable growth vs growth-at-all-costs, secondary sales,
-  and exit timing. Use when choosing bootstrap vs raise, modeling valuation,
-  planning end state, or comparing lifestyle vs venture outcomes. Triggers on:
-  "SaaS valuation", "bootstrap vs VC", "end goal", "sell vs grow", "ARR multiple",
-  "bootstrapped exit", "venture path", "lifestyle business", "when to raise",
-  "founder journey", "stage gates", "exit optionality", "when to sell",
-  "bootstrap founder path", "earn-out", "lifestyle vs exit bootstrap".
+description: "SaaS company outcomes — valuation methods, bootstrap vs VC paths, end-goal decision framework, profitable growth vs growth-at-all-costs, secondary sales, and exit timing. Use when choosing bootstrap vs raise, modeling valuation, planning end state, or comparing lifestyle vs venture outcomes. Triggers on: \"SaaS valuation\", \"bootstrap vs VC\", \"end goal\", \"sell vs grow\", \"ARR multiple\", \"bootstrapped exit\", \"venture path\", \"lifestyle business\", \"when to raise\", \"founder journey\", \"stage gates\", \"exit optionality\", \"when to sell\", \"bootstrap founder path\", \"earn-out\", \"lifestyle vs exit bootstrap\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

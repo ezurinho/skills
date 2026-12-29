@@ -4,12 +4,7 @@ metadata:
   version: "1.0.5"
   publisher: google
   category: CloudObservabilityAndMonitoring
-description: >-
-  Configures Cloud Monitoring PromQL-based Service Level Objective (SLO)
-  alerting policies on Google Cloud for resources registered in App Hub or
-  individually specified. Generates Terraform output.
-  Use when the user asks to configure an SLO or Service Level Objective.
-  Don't use for standard alerting policies.
+description: Configures Cloud Monitoring PromQL-based Service Level Objective (SLO) alerting policies on Google Cloud for resources registered in App Hub or individually specified. Generates Terraform output. Use when the user asks to configure an SLO or Service Level Objective. Don't use for standard alerting policies.
 ---
 
 # SLO Alert Configuration Setup Wizard

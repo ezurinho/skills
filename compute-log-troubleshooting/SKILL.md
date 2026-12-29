@@ -1,19 +1,6 @@
 ---
 name: compute-log-troubleshooting
-description: >-
-  Diagnoses, filters, and resolves in-guest Google Compute Engine virtual
-  machine (VM) OS, boot, agent, storage, and service authorization issues using
-  Cloud Logging, Serial Console output, Cloud Monitoring, gcloud CLI, and MCP
-  tools. Use only when analyzing Compute Engine VM system or application logs,
-  investigating Out-of-Memory (OOM) process kills, full-disk (ENOSPC) or
-  filesystem resize failures, startup-script or systemd unit errors, Ops Agent
-  ingestion failures, or VM service account and OAuth access scope 403 errors.
-  Don't use for creating new VMs (compute-vm-creation), physical host hardware
-  errors (hostError), host maintenance policies or windows, Local SSD recovery
-  timeouts, or Spot preemptions (compute-host-events-troubleshooting), MIG
-  autoscaling (compute-mig-autoscaling-troubleshooting), GKE clusters or Pods,
-  or multi-hop VPC packet-drop and NAT diagnostics
-  (google-cloud-networking-observability).
+description: Diagnoses, filters, and resolves in-guest Google Compute Engine virtual machine (VM) OS, boot, agent, storage, and service authorization issues using Cloud Logging, Serial Console output, Cloud Monitoring, gcloud CLI, and MCP tools. Use only when analyzing Compute Engine VM system or application logs, investigating Out-of-Memory (OOM) process kills, full-disk (ENOSPC) or filesystem resize failures, startup-script or systemd unit errors, Ops Agent ingestion failures, or VM service account and OAuth access scope 403 errors. Don't use for creating new VMs (compute-vm-creation), physical host hardware errors (hostError), host maintenance policies or windows, Local SSD recovery timeouts, or Spot preemptions (compute-host-events-troubleshooting), MIG autoscaling (compute-mig-autoscaling-troubleshooting), GKE clusters or Pods, or multi-hop VPC packet-drop and NAT diagnostics (google-cloud-networking-observability).
 metadata:
   version: "1.0.1"
   publisher: google

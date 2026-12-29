@@ -1,10 +1,6 @@
 ---
 name: resume-tailor
-description: >
-  Tailor a resume to a job description: report keyword coverage, quote the JD
-  line behind each missing keyword and give a fix, then rewrite bullets for
-  impact. Use when applying to a role, checking a resume against a posting
-  before submitting, or pulling evidence for a cover letter.
+description: "Tailor a resume to a job description: report keyword coverage, quote the JD line behind each missing keyword and give a fix, then rewrite bullets for impact. Use when applying to a role, checking a resume against a posting before submitting, or pulling evidence for a cover letter."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

@@ -1,10 +1,6 @@
 ---
 name: animations-native
-description: >
-  Authors performant React Native / Expo animations and gestures with Reanimated
-  and react-native-gesture-handler on the UI thread; web animations go to
-  `animations`. Triggers on "reanimated", "react native animation", "gesture
-  handler", "swipe gesture", "/animations-native".
+description: Authors performant React Native / Expo animations and gestures with Reanimated and react-native-gesture-handler on the UI thread; web animations go to `animations`. Triggers on "reanimated", "react native animation", "gesture handler", "swipe gesture", "/animations-native".
 argument-hint: '[brainstorm]'
 license: MIT
 metadata:

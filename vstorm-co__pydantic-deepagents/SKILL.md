@@ -1,5 +1,5 @@
 ---
-name: systematic-debugging
+name: vstorm-co__pydantic-deepagents
 description: "Systematic approach to diagnosing and fixing errors"
 tags: [debugging, errors, benchmark]
 version: "1.0.0"

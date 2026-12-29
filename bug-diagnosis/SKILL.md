@@ -1,10 +1,6 @@
 ---
 name: bug-diagnosis
-description: >
-  Validates a bug diagnosis log (repro gate, falsifiable hypotheses, one-variable
-  experiments, regression test) and ranks what to test next; scans logs for secrets
-  and writes redacted copies. Use when a bug resists quick fixes, a failure is
-  intermittent, or a regression needs tracing to its cause.
+description: Validates a bug diagnosis log (repro gate, falsifiable hypotheses, one-variable experiments, regression test) and ranks what to test next; scans logs for secrets and writes redacted copies. Use when a bug resists quick fixes, a failure is intermittent, or a regression needs tracing to its cause.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

@@ -1,11 +1,6 @@
 ---
 name: unity-csharp-scripting
-description: >
-  Writes and fixes Unity 6.7 and 6.3 LTS C# gameplay scripts. Use for MonoBehaviour lifecycle,
-  per-frame allocations and GC spikes, serialized fields, missing scripts, .meta/GUID
-  issues or command-line tests. Not for physics (`unity-physics`), input
-  (`unity-input-system`), data assets (`unity-scriptableobjects`) or builds
-  (`unity-build-pipeline`).
+description: Writes and fixes Unity 6.7 and 6.3 LTS C# gameplay scripts. Use for MonoBehaviour lifecycle, per-frame allocations and GC spikes, serialized fields, missing scripts, .meta/GUID issues or command-line tests. Not for physics (`unity-physics`), input (`unity-input-system`), data assets (`unity-scriptableobjects`) or builds (`unity-build-pipeline`).
 ---
 
 # Unity C# Scripting (MonoBehaviour)

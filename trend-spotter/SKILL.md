@@ -1,9 +1,6 @@
 ---
 name: trend-spotter
-description: >
-  Scans what is breaking in your niche right now — formats, sounds, angles — and tells you which
-  trends actually fit your brand, and which to sit out.
-  Use when the user says "what's trending in my niche", "what should I make this week", "is this trend worth doing", "find me a format that's working".
+description: Scans what is breaking in your niche right now — formats, sounds, angles — and tells you which trends actually fit your brand, and which to sit out. Use when the user says "what's trending in my niche", "what should I make this week", "is this trend worth doing", "find me a format that's working".
 user-invokable: true
 argument-hint: "[your niche, or a handful of accounts to watch]"
 license: MIT

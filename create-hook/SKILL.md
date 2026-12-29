@@ -1,8 +1,6 @@
 ---
 name: create-hook
-description: >-
-  Create Codex hooks. Use when you want to create a hook, write hooks.json, add
-  hook scripts, or automate behavior around agent events.
+description: Create Codex hooks. Use when you want to create a hook, write hooks.json, add hook scripts, or automate behavior around agent events.
 ---
 # Creating Codex Hooks
 

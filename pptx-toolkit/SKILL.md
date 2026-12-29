@@ -1,10 +1,6 @@
 ---
 name: pptx-toolkit
-description: >
-  Audit PowerPoint (.pptx) decks for slide count, text density, embedded images
-  hidden slides, speaker notes, and animation effects, with a fix per finding.
-  Use when reviewing a board deck, sales deck, or conference talk before sending
-  or presenting it.
+description: Audit PowerPoint (.pptx) decks for slide count, text density, embedded images hidden slides, speaker notes, and animation effects, with a fix per finding. Use when reviewing a board deck, sales deck, or conference talk before sending or presenting it.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

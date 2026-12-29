@@ -1,5 +1,5 @@
 ---
-name: golden-html-kw
+name: html_kw
 description: Use when testing keyword categorization
 ---
 

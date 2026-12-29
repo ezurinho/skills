@@ -1,14 +1,6 @@
 ---
 name: canva-creator
-description: >
-  Takes an approved content brief and executes a campaign end-to-end: builds
-  the posting calendar, generates Canva designs for social posts, drafts
-  caption and email copy, and stages social sends in HubSpot. Canva is used
-  for social posts only (Instagram, Facebook, X, LinkedIn) — email content
-  is drafted as plain text and surfaced inline for the owner to send from
-  their own tool. Every step requires explicit owner approval. Use when the
-  user says "make the content," "generate the posts," "create the assets,"
-  "turn this into a campaign," or hands off an approved brief for execution.
+description: "Takes an approved content brief and executes a campaign end-to-end: builds the posting calendar, generates Canva designs for social posts, drafts caption and email copy, and stages social sends in HubSpot. Canva is used for social posts only (Instagram, Facebook, X, LinkedIn) — email content is drafted as plain text and surfaced inline for the owner to send from their own tool. Every step requires explicit owner approval. Use when the user says \"make the content,\" \"generate the posts,\" \"create the assets,\" \"turn this into a campaign,\" or hands off an approved brief for execution."
 ---
 
 # Canva Creator

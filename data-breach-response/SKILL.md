@@ -1,11 +1,6 @@
 ---
 name: data-breach-response
-description: >
-  Scores a personal data breach with the ENISA severity formula, lists the
-  notification duties for the regimes you name, and tracks GDPR/NIS2/PCI deadlines
-  with met/late/expired status. Use when a breach has just been discovered, when you
-  must decide whether to notify the supervisory authority or data subjects, or when
-  you need a timestamped response log from the moment of awareness (T0).
+description: Scores a personal data breach with the ENISA severity formula, lists the notification duties for the regimes you name, and tracks GDPR/NIS2/PCI deadlines with met/late/expired status. Use when a breach has just been discovered, when you must decide whether to notify the supervisory authority or data subjects, or when you need a timestamped response log from the moment of awareness (T0).
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

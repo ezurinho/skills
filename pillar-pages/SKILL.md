@@ -1,11 +1,6 @@
 ---
 name: pillar-pages
-description: >-
-  Designs pillar pages and topic clusters: hub page outlines, cluster keyword
-  maps, and internal linking so the hub ranks for high-intent head terms. Use
-  when the user is building cornerstone content, organizing a blog into
-  clusters, or planning a pillar page for a specific topic. Triggers on: "pillar
-  page", "topic cluster", "hub page", "cornerstone content", "SEO pillar".
+description: "Designs pillar pages and topic clusters: hub page outlines, cluster keyword maps, and internal linking so the hub ranks for high-intent head terms. Use when the user is building cornerstone content, organizing a blog into clusters, or planning a pillar page for a specific topic. Triggers on: \"pillar page\", \"topic cluster\", \"hub page\", \"cornerstone content\", \"SEO pillar\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

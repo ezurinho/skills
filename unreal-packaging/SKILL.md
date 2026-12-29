@@ -1,10 +1,6 @@
 ---
 name: unreal-packaging
-description: >
-  Packages and ships Unreal Engine 5 projects: Shipping builds, cooking, pak/IoStore and
-  RunUAT BuildCookRun with UAT and cook log reading. Use for a packaged game with a black screen,
-  a map missing in the build, "BUILD FAILED" or an AutomationTool exit code. Not for store uploads
-  (`steam-publish`, `itch-publish`) or gameplay compile errors (`unreal-cpp-gameplay`).
+description: "Packages and ships Unreal Engine 5 projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun with UAT and cook log reading. Use for a packaged game with a black screen, a map missing in the build, \"BUILD FAILED\" or an AutomationTool exit code. Not for store uploads (`steam-publish`, `itch-publish`) or gameplay compile errors (`unreal-cpp-gameplay`)."
 ---
 
 # Unreal Packaging & Cooking

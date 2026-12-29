@@ -1,12 +1,6 @@
 ---
 name: wireframe-sketch
-description: |
-  A hand-drawn wireframe exploration — graph-paper background, marker /
-  pencil tone, multiple tab labels for variants, sticky-note annotations,
-  scribbled chart placeholders, hatched fills. Reads like a designer's
-  whiteboard before any pixels are committed. Use when the brief asks for
-  "wireframe", "sketch wireframe", "hand-drawn", "lo-fi", "whiteboard",
-  "草稿", or "手绘原型".
+description: A hand-drawn wireframe exploration — graph-paper background, marker / pencil tone, multiple tab labels for variants, sticky-note annotations, scribbled chart placeholders, hatched fills. Reads like a designer's whiteboard before any pixels are committed. Use when the brief asks for "wireframe", "sketch wireframe", "hand-drawn", "lo-fi", "whiteboard", "草稿", or "手绘原型".
 triggers:
   - "wireframe"
   - "sketch wireframe"

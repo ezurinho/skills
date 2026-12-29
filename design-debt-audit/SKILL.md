@@ -1,8 +1,6 @@
 ---
 name: design-debt-audit
-description: |
-  Identify, categorize, and prioritize accumulated design inconsistencies and structural
-  problems. Debt taxonomy, audit process, Severity×Frequency/Effort scoring, debt register.
+description: Identify, categorize, and prioritize accumulated design inconsistencies and structural problems. Debt taxonomy, audit process, Severity×Frequency/Effort scoring, debt register.
 triggers:
   - "design debt audit"
   - "design debt triage"

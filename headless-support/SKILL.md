@@ -1,12 +1,6 @@
 ---
 name: headless-support
-description: >-
-  Design and deploy headless / automated support systems — AI chatbots, Fin AI
-  agents, knowledge base self-serve portals, ticket deflection strategies,
-  automated triage, email auto-responders, and conversational AI. Use when
-  building self-serve support, implementing AI agents for tier-1 deflection,
-  designing knowledge base architecture, or automating support workflows to
-  scale CS without linear headcount growth.
+description: Design and deploy headless / automated support systems — AI chatbots, Fin AI agents, knowledge base self-serve portals, ticket deflection strategies, automated triage, email auto-responders, and conversational AI. Use when building self-serve support, implementing AI agents for tier-1 deflection, designing knowledge base architecture, or automating support workflows to scale CS without linear headcount growth.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

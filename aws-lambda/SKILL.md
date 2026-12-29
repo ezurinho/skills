@@ -1,7 +1,6 @@
 ---
 name: aws-lambda
-description: Build and deploy serverless functions on AWS Lambda. Configure triggers,
-  manage permissions, and optimize performance. Use when implementing serverless applications.
+description: Build and deploy serverless functions on AWS Lambda. Configure triggers, manage permissions, and optimize performance. Use when implementing serverless applications.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

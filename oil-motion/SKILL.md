@@ -1,7 +1,6 @@
 ---
 name: oil-motion
-description: |
-  Turns AI-generated or existing video and image sequences into web animation that responds to scroll, pointer, drag, touch, device orientation, audio, data, or state. Designs the motion, produces keyframes and clips, packs sprite sheets or video, compiles a timeline, and wires up a runtime. Docs are in Chinese.
+description: Turns AI-generated or existing video and image sequences into web animation that responds to scroll, pointer, drag, touch, device orientation, audio, data, or state. Designs the motion, produces keyframes and clips, packs sprite sheets or video, compiles a timeline, and wires up a runtime. Docs are in Chinese.
 triggers:
   - "oil motion"
   - "scroll-driven video animation"

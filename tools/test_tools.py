@@ -13,6 +13,7 @@ import unittest
 TOOLS_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, TOOLS_DIR)
 
+import agent  # noqa: E402
 import check_skills  # noqa: E402
 import find_skill  # noqa: E402
 import list_by_tag  # noqa: E402
@@ -23,6 +24,13 @@ def write_skill(root, folder, text):
     path = os.path.join(root, folder)
     os.makedirs(path, exist_ok=True)
     with open(os.path.join(path, "SKILL.md"), "w", encoding="utf-8", newline="") as handle:
+        handle.write(text)
+
+
+def write_file(root, name, text):
+    path = os.path.join(root, name)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="") as handle:
         handle.write(text)
 
 
@@ -842,6 +850,347 @@ class ListByTagTests(TempRootCase):
         self.assertEqual(
             run_tool("list_by_tag.py", ["--root", os.path.join(self.root, "nope")]).returncode, 2
         )
+
+
+
+class AgentTests(TempRootCase):
+    def make_repo(self, readme_count=2, readme_version="1.2.0", changelog_version="1.2.0"):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_skill(self.root, "beta", skill_text("wrong", risk="HIGH", tags=["web"], tools=["cursor"]))
+        write_file(
+            self.root,
+            "README.md",
+            "# Skills\n\nCurrent version: " + readme_version + "\n\n"
+            + str(readme_count) + " skills in total.\n",
+        )
+        write_file(
+            self.root,
+            "CHANGELOG.md",
+            "# Changelog\n\n## " + changelog_version + " - 2026-12-29\n\n- Start.\n",
+        )
+
+    def test_initial_rate_and_score(self):
+        memory = agent.new_memory()
+        self.assertEqual(agent.rate("fix_skills_safe", memory), 0.5)
+        observation = {
+            "metrics": {
+                "skills": {"total": 2, "errors": 1},
+                "fixable": {
+                    "skills": 1,
+                    "changes": 1,
+                    "kinds": {"name from folder": 1},
+                    "errors_after": 0,
+                },
+            }
+        }
+        candidates = agent.decide(observation, memory=memory)
+        self.assertEqual(len(candidates), 1)
+        candidate = candidates[0]
+        self.assertEqual(candidate["kind"], "fix_skills_safe")
+        self.assertEqual(candidate["context"], "skills")
+        self.assertAlmostEqual(candidate["score"], 0.95 * (0.25 + 0.75 * 0.5))
+
+    def test_learning_raises_rate_and_changes_choice(self):
+        memory = agent.new_memory()
+        observation = {
+            "metrics": {
+                "readme": {"exists": True, "declared": 99, "actual": 2},
+                "tools": {"files": ["agent.py"], "missing": ["agent.py"]},
+            }
+        }
+        first = agent.decide(observation, memory=memory)
+        self.assertEqual([c["kind"] for c in first], ["fix_readme_count", "fix_tools_readme"])
+        count_candidate, tools_candidate = first
+        score_before = tools_candidate["score"]
+        for _ in range(3):
+            agent.learn(tools_candidate, {"ok": True, "changed": True, "detail": "done"}, {"root": self.root})
+            agent.learn(count_candidate, {"ok": False, "changed": False, "detail": "fail"}, {"root": self.root})
+        memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
+        self.assertGreater(agent.rate("fix_tools_readme", memory), 0.5)
+        self.assertLess(agent.rate("fix_readme_count", memory), 0.5)
+        second = agent.decide(observation, memory=memory)
+        self.assertEqual(second[0]["kind"], "fix_tools_readme")
+        self.assertGreater(second[0]["score"], score_before)
+        self.assertEqual(second[0]["id"], "fix_tools_readme:tools/README.md")
+
+    def test_two_failures_block_and_skip(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n99 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        write_file(self.root, "tools/agent.py", "import json\n")
+        count_candidate = {
+            "id": "fix_readme_count:README.md",
+            "kind": "fix_readme_count",
+            "context": "README.md",
+            "title": "Fix README skill count",
+            "reason": "test",
+            "base": 0.8,
+            "score": 0.5,
+            "expected": "test",
+        }
+        for _ in range(2):
+            summary = agent.learn(count_candidate, {"ok": False, "detail": "cannot write"}, {"root": self.root})
+        self.assertEqual(len(summary["blocked"]), 1)
+        self.assertEqual(summary["blocked"][0]["kind"], "fix_readme_count")
+        self.assertEqual(summary["blocked"][0]["failures"], 2)
+        summary = agent.learn(count_candidate, {"ok": False, "detail": "cannot write"}, {"root": self.root})
+        self.assertEqual(len(summary["blocked"]), 1)
+        self.assertEqual(summary["blocked"][0]["failures"], 3)
+        memory_file = os.path.join(self.root, ".agent", "memory.json")
+        blocked_only = {
+            "version": 1,
+            "stats": {},
+            "blocked": [
+                {
+                    "kind": "fix_readme_count",
+                    "context": "README.md",
+                    "failures": 2,
+                    "since": "2026-12-29T00:00:00Z",
+                }
+            ],
+            "history": [],
+        }
+        write_file(self.root, ".agent/memory.json", json.dumps(blocked_only))
+        report = agent.run_cycle({"root": self.root, "dryRun": True})
+        self.assertEqual([c["kind"] for c in report["candidates"]], ["fix_readme_count", "fix_tools_readme"])
+        self.assertEqual(report["chosen"]["kind"], "fix_tools_readme")
+        self.assertIn("agent: Update tools README", report["report_line"])
+        self.assertIn("1 blocked", report["report_line"])
+        tools_candidate = report["chosen"]
+        for _ in range(2):
+            agent.learn(tools_candidate, {"ok": False, "detail": "cannot write"}, {"root": self.root})
+        report = agent.run_cycle({"root": self.root, "dryRun": True})
+        self.assertIsNone(report["chosen"])
+        self.assertIsNone(report["result"])
+        self.assertIn("agent: nothing to do", report["report_line"])
+        self.assertIn("2 blocked", report["report_line"])
+        with open(os.path.join(self.root, "README.md"), encoding="utf-8") as handle:
+            self.assertIn("99 skills in total", handle.read())
+
+    def test_success_clears_block(self):
+        candidate = {"kind": "fix_readme_count", "context": "README.md", "score": 0.4}
+        agent.learn(candidate, {"ok": False, "detail": "fail"}, {"root": self.root})
+        agent.learn(candidate, {"ok": False, "detail": "fail"}, {"root": self.root})
+        self.assertEqual(len(agent.status({"root": self.root})["blocked"]), 1)
+        summary = agent.learn(candidate, {"ok": True, "detail": "fixed"}, {"root": self.root})
+        self.assertEqual(summary["blocked"], [])
+        self.assertEqual(summary["per_kind"]["fix_readme_count"]["wins"], 1)
+        self.assertEqual(summary["per_kind"]["fix_readme_count"]["losses"], 2)
+        self.assertEqual(summary["per_kind"]["fix_readme_count"]["tries"], 3)
+        self.assertAlmostEqual(summary["hit_rate"], 1 / 3)
+
+    def test_memory_persists_across_runs(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n99 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        proc = run_tool("agent.py", ["run", "--json", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        report = json.loads(proc.stdout)
+        self.assertEqual(report["chosen"]["kind"], "fix_readme_count")
+        self.assertTrue(report["result"]["changed"])
+        memory_file = os.path.join(self.root, ".agent", "memory.json")
+        self.assertTrue(os.path.isfile(memory_file))
+        with open(memory_file, encoding="utf-8") as handle:
+            saved = json.load(handle)
+        self.assertEqual(saved["version"], 1)
+        self.assertEqual(saved["stats"]["fix_readme_count"]["wins"], 1)
+        self.assertEqual(saved["stats"]["fix_readme_count"]["tries"], 1)
+        self.assertEqual(len(saved["history"]), 1)
+        self.assertEqual(saved["history"][0]["kind"], "fix_readme_count")
+        self.assertTrue(saved["history"][0]["ok"])
+        proc = run_tool("agent.py", ["status", "--json", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        summary = json.loads(proc.stdout)
+        self.assertEqual(summary["wins"], 1)
+        self.assertEqual(summary["tries"], 1)
+        self.assertEqual(summary["hit_rate"], 1.0)
+        self.assertEqual(summary["per_kind"], saved["stats"])
+        self.assertEqual(summary["last"]["kind"], "fix_readme_count")
+        proc = run_tool("agent.py", ["run", "--json", "--root", self.root, "--skip-tests"])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        report = json.loads(proc.stdout)
+        self.assertIsNone(report["chosen"])
+        self.assertIn("agent: nothing to do", report["report_line"])
+        self.assertIn("hit rate 100% (1/1)", report["report_line"])
+        with open(memory_file, encoding="utf-8") as handle:
+            saved_after = json.load(handle)
+        self.assertEqual(saved_after["stats"], saved["stats"])
+
+    def test_dry_run_writes_nothing(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n99 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        readme_path = os.path.join(self.root, "README.md")
+        with open(readme_path, encoding="utf-8") as handle:
+            before = handle.read()
+        proc = run_tool("agent.py", ["run", "--dry-run", "--json", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        report = json.loads(proc.stdout)
+        self.assertEqual(report["chosen"]["kind"], "fix_readme_count")
+        self.assertTrue(report["result"]["ok"])
+        self.assertTrue(report["result"]["changed"])
+        self.assertIn("would update README skill count", report["result"]["detail"])
+        with open(readme_path, encoding="utf-8") as handle:
+            self.assertEqual(handle.read(), before)
+        self.assertFalse(os.path.exists(os.path.join(self.root, ".agent")))
+        self.assertEqual(report["memory"]["hit_rate"], 0.0)
+        self.assertEqual(report["memory"]["blocked"], [])
+        self.assertEqual(
+            report["report_line"],
+            "agent: Fix README skill count · hit rate 0% (0/0) · 0 blocked",
+        )
+
+    def test_real_run_cycle_fixes_skills(self):
+        self.make_repo()
+        proc = run_tool("agent.py", ["run", "--json", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        report = json.loads(proc.stdout)
+        observation = report["observation"]
+        for key in ("version", "tests", "checks", "ci", "errors", "deps", "timestamp"):
+            self.assertIn(key, observation)
+        self.assertEqual(observation["version"], "1.2.0")
+        self.assertEqual(observation["tests"]["total"], 0)
+        self.assertEqual(observation["ci"]["status"], "unknown")
+        self.assertEqual(observation["deps"]["missing"], 0)
+        self.assertEqual(observation["metrics"]["skills"]["errors"], 1)
+        self.assertEqual(observation["metrics"]["fixable"]["skills"], 1)
+        self.assertEqual(observation["metrics"]["fixable"]["changes"], 2)
+        self.assertEqual(report["chosen"]["kind"], "fix_skills_safe")
+        self.assertTrue(report["result"]["ok"])
+        self.assertTrue(report["result"]["changed"])
+        self.assertIn("fixed 1 skills", report["result"]["detail"])
+        with open(os.path.join(self.root, "beta", "SKILL.md"), encoding="utf-8") as handle:
+            fixed = handle.read()
+        self.assertIn("name: beta", fixed)
+        self.assertIn("risk: high", fixed)
+        memory_file = os.path.join(self.root, ".agent", "memory.json")
+        self.assertTrue(os.path.isfile(memory_file))
+        with open(memory_file, encoding="utf-8") as handle:
+            memory = json.load(handle)
+        self.assertEqual(memory["version"], 1)
+        self.assertEqual(memory["stats"]["fix_skills_safe"]["wins"], 1)
+        self.assertEqual(memory["stats"]["fix_skills_safe"]["tries"], 1)
+        self.assertEqual(len(memory["history"]), 1)
+        self.assertTrue(memory["history"][0]["ok"])
+        self.assertEqual(memory["blocked"], [])
+        self.assertEqual(report["memory"]["hit_rate"], 1.0)
+        self.assertEqual(
+            report["report_line"],
+            "agent: Fix safe skill issues · hit rate 100% (1/1) · 0 blocked",
+        )
+        result = agent.act({"kind": "fix_skills_safe", "context": "skills"}, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertFalse(result["changed"])
+
+    def test_docs_actions(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n99 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.3.0 - 2026-12-29\n")
+        write_file(
+            self.root,
+            "tools/README.md",
+            "# Tools\n\n| Tool | What it does |\n| --- | --- |\n| `skill_meta.py` | Read front matter. |\n",
+        )
+        write_file(self.root, "tools/skill_meta.py", "import os\n")
+        write_file(self.root, "tools/agent.py", "import json\n")
+        result = agent.act(
+            {"kind": "fix_readme_count", "context": "README.md"},
+            {"root": self.root, "dryRun": True},
+        )
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        with open(os.path.join(self.root, "README.md"), encoding="utf-8") as handle:
+            self.assertIn("99 skills in total", handle.read())
+        result = agent.act({"kind": "fix_readme_count", "context": "README.md"}, {"root": self.root})
+        self.assertTrue(result["changed"])
+        self.assertIn("from 99 to 1", result["detail"])
+        result = agent.act({"kind": "fix_readme_count", "context": "README.md"}, {"root": self.root})
+        self.assertFalse(result["changed"])
+        result = agent.act(
+            {"kind": "bump_version_consistency", "context": "README.md"},
+            {"root": self.root, "dryRun": True},
+        )
+        self.assertTrue(result["changed"])
+        self.assertIn("would update README version from 1.2.0 to 1.3.0", result["detail"])
+        with open(os.path.join(self.root, "README.md"), encoding="utf-8") as handle:
+            self.assertIn("Current version: 1.2.0", handle.read())
+        result = agent.act({"kind": "bump_version_consistency", "context": "README.md"}, {"root": self.root})
+        self.assertTrue(result["changed"])
+        self.assertIn("from 1.2.0 to 1.3.0", result["detail"])
+        with open(os.path.join(self.root, "README.md"), encoding="utf-8") as handle:
+            self.assertIn("Current version: 1.3.0", handle.read())
+        result = agent.act(
+            {"kind": "fix_tools_readme", "context": "tools/README.md"},
+            {"root": self.root, "dryRun": True},
+        )
+        self.assertTrue(result["changed"])
+        with open(os.path.join(self.root, "tools", "README.md"), encoding="utf-8") as handle:
+            self.assertNotIn("agent.py", handle.read())
+        result = agent.act({"kind": "fix_tools_readme", "context": "tools/README.md"}, {"root": self.root})
+        self.assertTrue(result["changed"])
+        self.assertIn("agent.py", result["detail"])
+        with open(os.path.join(self.root, "tools", "README.md"), encoding="utf-8") as handle:
+            text = handle.read()
+        self.assertIn("| `agent.py` |", text)
+        self.assertIn("| `skill_meta.py` |", text)
+        result = agent.act({"kind": "fix_tools_readme", "context": "tools/README.md"}, {"root": self.root})
+        self.assertFalse(result["changed"])
+
+    def test_reset_memory_archives(self):
+        candidate = {"kind": "fix_skills_safe", "context": "skills", "score": 0.5}
+        agent.learn(candidate, {"ok": True, "detail": "done"}, {"root": self.root})
+        proc = run_tool("agent.py", ["reset-memory", "--json", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        data = json.loads(proc.stdout)
+        self.assertTrue(os.path.isfile(data["archived"]))
+        self.assertIn("memory.archive-", os.path.basename(data["archived"]))
+        with open(os.path.join(self.root, ".agent", "memory.json"), encoding="utf-8") as handle:
+            fresh = json.load(handle)
+        self.assertEqual(fresh["stats"], {})
+        self.assertEqual(fresh["blocked"], [])
+        self.assertEqual(fresh["history"], [])
+        self.assertEqual(data["status"]["hit_rate"], 0.0)
+
+    def test_status_text_line(self):
+        candidate = {"kind": "fix_skills_safe", "context": "skills", "score": 0.5}
+        agent.learn(candidate, {"ok": True, "detail": "fixed 2 skills"}, {"root": self.root})
+        proc = run_tool("agent.py", ["status", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("agent: fix_skills_safe · hit rate 100% (1/1) · 0 blocked", proc.stdout)
+        self.assertIn("last: fix_skills_safe · ok · fixed 2 skills", proc.stdout)
+
+    def test_observe_shape(self):
+        self.make_repo(readme_count=99)
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        for key in ("version", "tests", "checks", "ci", "errors", "deps", "timestamp"):
+            self.assertIn(key, observation)
+        self.assertEqual(observation["version"], "1.2.0")
+        self.assertTrue(observation["timestamp"].endswith("Z"))
+        self.assertEqual(observation["ci"]["status"], "unknown")
+        self.assertEqual(observation["deps"]["missing"], 0)
+        self.assertEqual(observation["tests"]["command"], "python tools/test_tools.py")
+        names = [check["name"] for check in observation["checks"]]
+        for name in (
+            "skills_check",
+            "tests_runner",
+            "readme_count",
+            "readme_version",
+            "changelog",
+            "tools_readme",
+            "stdlib_only",
+        ):
+            self.assertIn(name, names)
+        self.assertLessEqual(len(observation["errors"]), 10)
+        self.assertTrue(all(isinstance(item, str) for item in observation["errors"]))
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skills_check"]["ok"])
+        self.assertFalse(checks["readme_count"]["ok"])
+        self.assertTrue(checks["readme_version"]["ok"])
+        self.assertTrue(checks["changelog"]["ok"])
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        kinds = [candidate["kind"] for candidate in candidates]
+        self.assertEqual(kinds[0], "fix_skills_safe")
+        self.assertIn("fix_readme_count", kinds)
 
 
 if __name__ == "__main__":

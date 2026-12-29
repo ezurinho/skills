@@ -1,18 +1,6 @@
 ---
 name: secops-logging-best-practices
-description: >-
-  Configures and audits practitioner event logging and priority SIEM ingestion
-  baselines for Google SecOps (DoD/NSA/CISA Priority Logs, NSA DoW OT Zero Trust
-  CSI_HARDENING_OT_WITH_ZT, Joint CSI 2024, CSA 250204 Network Appliances,
-  ASD/ACSC WELF, DISA CC/CSP SRG V1R7 IL4/IL5/IL6, CISA BOD 25-01 and SCuBA).
-  Use when configuring or auditing Windows WEF and Sysmon, WELF SACL noise
-  pruning, Linux AuditD, Debian 12 rsyslog/systemd-journald dual emission,
-  Bindplane OP collector sizing and routing, Kubernetes audit-policy.yaml, OT
-  Engineering Workstations (EWS), WireGuard dump key redaction, or non-EDR
-  network appliances and server BMCs. Don't use for SIEM storage tiering or OTTL
-  data pipeline architecture, authoring YARA-L 2.0 detection rules (use
-  secops-detection-engineering), proactive threat hunting (use secops-hunt), or
-  alert triage (use secops-triage).
+description: Configures and audits practitioner event logging and priority SIEM ingestion baselines for Google SecOps (DoD/NSA/CISA Priority Logs, NSA DoW OT Zero Trust CSI_HARDENING_OT_WITH_ZT, Joint CSI 2024, CSA 250204 Network Appliances, ASD/ACSC WELF, DISA CC/CSP SRG V1R7 IL4/IL5/IL6, CISA BOD 25-01 and SCuBA). Use when configuring or auditing Windows WEF and Sysmon, WELF SACL noise pruning, Linux AuditD, Debian 12 rsyslog/systemd-journald dual emission, Bindplane OP collector sizing and routing, Kubernetes audit-policy.yaml, OT Engineering Workstations (EWS), WireGuard dump key redaction, or non-EDR network appliances and server BMCs. Don't use for SIEM storage tiering or OTTL data pipeline architecture, authoring YARA-L 2.0 detection rules (use secops-detection-engineering), proactive threat hunting (use secops-hunt), or alert triage (use secops-triage).
 license: Apache-2.0
 metadata:
   author: Google LLC

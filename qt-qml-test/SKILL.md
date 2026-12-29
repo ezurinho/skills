@@ -1,9 +1,6 @@
 ---
 name: qt-qml-test
-description: >-
-  Generates Qt Quick Test cases (TestCase, SignalSpy, tryCompare)
-  for QML components. Use for "write QML tests", "qml test",
-  "qt quick test".
+description: Generates Qt Quick Test cases (TestCase, SignalSpy, tryCompare) for QML components. Use for "write QML tests", "qml test", "qt quick test".
 license: LicenseRef-Qt-Commercial OR BSD-3-Clause
 compatibility: >-
   Designed for Claude Code, GitHub Copilot, and similar agents.

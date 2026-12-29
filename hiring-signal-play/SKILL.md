@@ -1,11 +1,6 @@
 ---
 name: hiring-signal-play
-description: >-
-  Runs outbound triggered by hiring signals: VP Sales, RevOps, SDR manager, and
-  CRO postings that indicate new budget or strategy shifts, with role-specific
-  messaging. Use when the user wants to target companies based on job postings
-  or new leadership hires. Triggers on: "hiring signal", "job post outbound",
-  "hiring trigger", "new role outreach".
+description: "Runs outbound triggered by hiring signals: VP Sales, RevOps, SDR manager, and CRO postings that indicate new budget or strategy shifts, with role-specific messaging. Use when the user wants to target companies based on job postings or new leadership hires. Triggers on: \"hiring signal\", \"job post outbound\", \"hiring trigger\", \"new role outreach\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

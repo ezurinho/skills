@@ -1,13 +1,6 @@
 ---
 name: review-platforms
-description: >-
-  B2B review site strategy — G2, Capterra, TrustRadius, Gartner Peer Insights,
-  and Product Hunt. How to collect reviews, respond to negative feedback, rank
-  in categories, and convert review traffic to pipeline. Use when building G2
-  presence, responding to reviews, review generation campaigns, or competitive
-  review intel. Triggers on: "G2 reviews", "TrustRadius", "Capterra", "review
-  site strategy", "respond to negative review", "get more G2 reviews", "G2 badge",
-  "review generation".
+description: "B2B review site strategy — G2, Capterra, TrustRadius, Gartner Peer Insights, and Product Hunt. How to collect reviews, respond to negative feedback, rank in categories, and convert review traffic to pipeline. Use when building G2 presence, responding to reviews, review generation campaigns, or competitive review intel. Triggers on: \"G2 reviews\", \"TrustRadius\", \"Capterra\", \"review site strategy\", \"respond to negative review\", \"get more G2 reviews\", \"G2 badge\", \"review generation\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

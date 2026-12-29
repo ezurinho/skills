@@ -1,5 +1,5 @@
 ---
-name: akka-net-management
+name: akka-management
 description: Akka.Management for cluster bootstrapping, service discovery (Kubernetes, Azure, Config), health checks, and dynamic cluster formation without static seed nodes.
 user-invocable: false
 ---

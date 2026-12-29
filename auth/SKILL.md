@@ -1,12 +1,6 @@
 ---
 name: auth
-description: >-
-  Give a web app real sign-in through the shared sign-in service.
-  TRIGGER when: replacing an edge password, stubbed user or environment password with real sign-in;
-  sign-in fails in an app with the module; `module/signin.ts` is changed or re-installed; or someone
-  asks how a person is admitted to or removed from an app.
-  DO NOT TRIGGER when: operating the sign-in service itself, token auth for a device or API client, or
-  OAuth against a third-party API.
+description: "Give a web app real sign-in through the shared sign-in service. TRIGGER when: replacing an edge password, stubbed user or environment password with real sign-in; sign-in fails in an app with the module; `module/signin.ts` is changed or re-installed; or someone asks how a person is admitted to or removed from an app. DO NOT TRIGGER when: operating the sign-in service itself, token auth for a device or API client, or OAuth against a third-party API."
 allowed-tools: Bash, Read, Edit, Write, Glob, Grep, AskUserQuestion, Skill
 ---
 

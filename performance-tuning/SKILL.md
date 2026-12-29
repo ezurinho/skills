@@ -1,7 +1,6 @@
 ---
 name: performance-tuning
-description: Optimize Linux system performance. Configure kernel parameters, analyze
-  bottlenecks, and tune resources. Use when improving system performance.
+description: Optimize Linux system performance. Configure kernel parameters, analyze bottlenecks, and tune resources. Use when improving system performance.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

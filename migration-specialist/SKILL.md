@@ -1,9 +1,6 @@
 ---
 name: migration-specialist
-description: Database migrations, framework version upgrades, and data transformation
-  workflows. Use when asked to write a database migration, upgrade a framework to
-  a new major version, migrate data between schemas or databases, handle a breaking
-  change in a dependency, or plan a zero-downtime schema change.
+description: Database migrations, framework version upgrades, and data transformation workflows. Use when asked to write a database migration, upgrade a framework to a new major version, migrate data between schemas or databases, handle a breaking change in a dependency, or plan a zero-downtime schema change.
 allowed-tools:
 - Read
 - Write

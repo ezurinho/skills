@@ -1,9 +1,6 @@
 ---
 name: accessibility-catalogue
-description: |
-  Domain navigator for accessibility, WCAG compliance, performance auditing,
-  and code quality skills. Routes to the right skill for a11y remediation,
-  WCAG 2.2 audits, Core Web Vitals, React quality, and motion performance.
+description: Domain navigator for accessibility, WCAG compliance, performance auditing, and code quality skills. Routes to the right skill for a11y remediation, WCAG 2.2 audits, Core Web Vitals, React quality, and motion performance.
 triggers:
   - "accessibility skills"
   - "a11y skill"

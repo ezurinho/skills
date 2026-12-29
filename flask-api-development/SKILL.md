@@ -1,9 +1,6 @@
 ---
 name: flask-api-development
-description: >
-  Develop lightweight Flask APIs with routing, blueprints, database integration,
-  authentication, and request/response handling. Use when building RESTful APIs,
-  microservices, or lightweight web services with Flask.
+description: Develop lightweight Flask APIs with routing, blueprints, database integration, authentication, and request/response handling. Use when building RESTful APIs, microservices, or lightweight web services with Flask.
 ---
 
 # Flask API Development

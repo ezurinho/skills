@@ -1,11 +1,6 @@
 ---
 name: content-led-growth
-description: >-
-  Content-led growth strategy for B2B SaaS founders. Use when building a
-  founder-led content engine, designing content as a GTM channel, scaling
-  content production, measuring content ROI, repurposing across channels,
-  or building a media brand that drives pipeline. Covers newsletter, social,
-  long-form, podcast, and community channels.
+description: Content-led growth strategy for B2B SaaS founders. Use when building a founder-led content engine, designing content as a GTM channel, scaling content production, measuring content ROI, repurposing across channels, or building a media brand that drives pipeline. Covers newsletter, social, long-form, podcast, and community channels.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

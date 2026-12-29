@@ -1,11 +1,6 @@
 ---
 name: reel
-description: >-
-  One command for making reels and short video: Instagram Reels, TikToks, Shorts, launch videos,
-  promos, explainers, animated charts, title sequences, logo stings, looping covers, GIFs and Lottie
-  animation. Covers hook and script, storyboard, build in EffectCraft or in code, motion craft,
-  sound, review, caption and export that uploads cleanly. Use whenever the user wants a reel, video,
-  animation or motion graphic planned, scripted, built, critiqued or exported.
+description: "One command for making reels and short video: Instagram Reels, TikToks, Shorts, launch videos, promos, explainers, animated charts, title sequences, logo stings, looping covers, GIFs and Lottie animation. Covers hook and script, storyboard, build in EffectCraft or in code, motion craft, sound, review, caption and export that uploads cleanly. Use whenever the user wants a reel, video, animation or motion graphic planned, scripted, built, critiqued or exported."
 ---
 
 # Reel and short video

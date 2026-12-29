@@ -1,10 +1,6 @@
 ---
 name: gcp-specialist
-description: Google Cloud Platform infrastructure, services, and architecture using
-  gcloud CLI, Deployment Manager, and Terraform. Use when asked to deploy to GCP,
-  set up Compute Engine or Cloud Run or GKE, configure GCP IAM and service accounts,
-  write Deployment Manager templates, set up Cloud SQL or Cloud Storage, configure
-  Cloud Monitoring, or optimize GCP costs.
+description: Google Cloud Platform infrastructure, services, and architecture using gcloud CLI, Deployment Manager, and Terraform. Use when asked to deploy to GCP, set up Compute Engine or Cloud Run or GKE, configure GCP IAM and service accounts, write Deployment Manager templates, set up Cloud SQL or Cloud Storage, configure Cloud Monitoring, or optimize GCP costs.
 allowed-tools:
 - Read
 - Write

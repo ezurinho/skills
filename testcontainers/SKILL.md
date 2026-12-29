@@ -1,12 +1,8 @@
 ---
 name: testcontainers
-description: |
-  Testcontainers for Docker-based integration testing in Java. Covers database
-  containers, messaging systems, and Spring Boot @ServiceConnection.
+description: "Testcontainers for Docker-based integration testing in Java. Covers database containers, messaging systems, and Spring Boot @ServiceConnection. USE WHEN: user mentions \"testcontainers\", \"docker test\", \"integration test\", asks about \"@ServiceConnection\", \"PostgreSQLContainer\", \"MongoDBContainer\", \"test database\", \"docker compose test\" DO NOT USE FOR: Unit tests - use `junit`; REST API tests - use `rest-assured`; Tests without Docker - use H2 or embedded databases; Non-Java projects - check language-specific tools"
 
-  USE WHEN: user mentions "testcontainers", "docker test", "integration test", asks about "@ServiceConnection", "PostgreSQLContainer", "MongoDBContainer", "test database", "docker compose test"
 
-  DO NOT USE FOR: Unit tests - use `junit`; REST API tests - use `rest-assured`; Tests without Docker - use H2 or embedded databases; Non-Java projects - check language-specific tools
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Testcontainers - Quick Reference

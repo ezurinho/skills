@@ -1,8 +1,6 @@
 ---
 name: memoir-orchestrator
-description: >-
-  Memoir project lead: reads project_state.md, picks the phase and one next action,
-  routes to the right skill, and runs proactive scheduled nudges.
+description: "Memoir project lead: reads project_state.md, picks the phase and one next action, routes to the right skill, and runs proactive scheduled nudges."
 license: MIT
 author: Memoir Agent Skills
 version: 1.0.0

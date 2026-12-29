@@ -1,12 +1,6 @@
 ---
 name: repo-status
-description: >-
-  Cross-machine status of ONE repo, this clone beside the peer's: pending and inbound commits, unadopted
-  conventions, issues, and what each machine is mid-way through.
-  TRIGGER when: /repo-status, where a single repo stands, "what am I doing in this repo", "is this repo
-  clean on the other machine", "does the desktop have unpushed work here", or "is this repo behind on
-  conventions".
-  DO NOT TRIGGER when: about the fleet (`/github-status`), or a plain `git status` answers it.
+description: "Cross-machine status of ONE repo, this clone beside the peer's: pending and inbound commits, unadopted conventions, issues, and what each machine is mid-way through. TRIGGER when: /repo-status, where a single repo stands, \"what am I doing in this repo\", \"is this repo clean on the other machine\", \"does the desktop have unpushed work here\", or \"is this repo behind on conventions\". DO NOT TRIGGER when: about the fleet (`/github-status`), or a plain `git status` answers it."
 allowed-tools: Bash(python ~/.claude/skills/github-status/scripts/repos-status.py:*), Bash(python3 ~/.claude/skills/github-status/scripts/repos-status.py:*), Bash(test -f ~/.claude/skills/github-status/config/config.env:*), Bash(git -C:*), PowerShell, Read(~/.claude/skills/github-status/config/config.env)
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: build-zoom-team-chat-app
+name: team-chat
 description: "Reference skill for Zoom Team Chat. Use after routing to a chat workflow when building user-scoped messaging integrations, chatbot experiences, rich cards, buttons, slash commands, or chat webhooks."
 triggers:
   - "zoom team chat"

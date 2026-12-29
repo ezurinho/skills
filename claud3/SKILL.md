@@ -1,9 +1,6 @@
 ---
 name: claud3
-description: |
-  D3.js data visualization skill based on Edward Tufte principles. Selects the right chart
-  type from a large catalogue by analyzing the data question, then generates single-file HTML with
-  D3 v7, dark theme, responsive layout, direct labels, and annotations.
+description: D3.js data visualization skill based on Edward Tufte principles. Selects the right chart type from a large catalogue by analyzing the data question, then generates single-file HTML with D3 v7, dark theme, responsive layout, direct labels, and annotations.
 triggers:
   - "claud3"
   - "D3 Tufte"

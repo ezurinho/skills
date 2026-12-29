@@ -1,17 +1,6 @@
 ---
 name: twelvelabs-video-understanding
-description: >-
-  Use when an agent must make TwelveLabs do real video-understanding work:
-  indexing footage, semantic/visual search across an archive, generating
-  descriptions, summaries, chapters, highlights, and tags from video, producing
-  multimodal embeddings, or wiring TwelveLabs into a media-production pipeline
-  (NLE panels, logging, compliance review, metadata). Covers the current model
-  families (Marengo for search/embeddings, Pegasus for video-to-text analysis),
-  the v1.3 Video Understanding API (indexes, assets, tasks, search, analyze,
-  embed), prompt construction for analysis, capability and format limits,
-  pricing/quota math, output quality review (hallucination and timestamp
-  accuracy), and privacy/rights obligations when footage shows real people.
-  Not for generating or editing video pixels — this is analysis and retrieval.
+description: "Use when an agent must make TwelveLabs do real video-understanding work: indexing footage, semantic/visual search across an archive, generating descriptions, summaries, chapters, highlights, and tags from video, producing multimodal embeddings, or wiring TwelveLabs into a media-production pipeline (NLE panels, logging, compliance review, metadata). Covers the current model families (Marengo for search/embeddings, Pegasus for video-to-text analysis), the v1.3 Video Understanding API (indexes, assets, tasks, search, analyze, embed), prompt construction for analysis, capability and format limits, pricing/quota math, output quality review (hallucination and timestamp accuracy), and privacy/rights obligations when footage shows real people. Not for generating or editing video pixels — this is analysis and retrieval."
 ---
 
 # TwelveLabs video understanding

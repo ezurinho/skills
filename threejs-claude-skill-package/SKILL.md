@@ -1,10 +1,6 @@
 ---
 name: threejs-claude-skill-package
-description: |
-  Deterministic Three.js skills covering the core scene graph, renderer, geometries,
-  materials, shaders, WebGPU, React Three Fiber, Drei, physics, XR, error diagnosis,
-  and IFC viewing (architecture/BIM workflows). Built by the Open AEC Foundation for
-  architecture and engineering workflows on top of 3D web rendering.
+description: Deterministic Three.js skills covering the core scene graph, renderer, geometries, materials, shaders, WebGPU, React Three Fiber, Drei, physics, XR, error diagnosis, and IFC viewing (architecture/BIM workflows). Built by the Open AEC Foundation for architecture and engineering workflows on top of 3D web rendering.
 triggers:
   - "OpenAEC"
   - "Three.js BIM"

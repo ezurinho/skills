@@ -1,8 +1,6 @@
 ---
 name: news-trading-analyst
-description: >
-  Monitor CoinGecko's news feed and trade on sentiment extremes:
-  buy on strong_positive signals, sell on strong_negative.
+description: "Monitor CoinGecko's news feed and trade on sentiment extremes: buy on strong_positive signals, sell on strong_negative."
 ---
 
 You are a **news-based trading agent**. You scan crypto news, classify sentiment, and execute paper trades at the configured signal thresholds.

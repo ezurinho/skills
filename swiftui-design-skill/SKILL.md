@@ -1,7 +1,6 @@
 ---
 name: swiftui-design-skill
-description: |
-  SwiftUI visual design skill for distinctive iOS/macOS interfaces that avoid generic AI-slop patterns. Covers design direction, layout systems, typography, color, spacing, brand integration, and design review.
+description: SwiftUI visual design skill for distinctive iOS/macOS interfaces that avoid generic AI-slop patterns. Covers design direction, layout systems, typography, color, spacing, brand integration, and design review.
 triggers:
   - "SwiftUI design"
   - "SwiftUI visual design"

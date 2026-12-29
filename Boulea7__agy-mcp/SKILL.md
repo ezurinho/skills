@@ -1,5 +1,5 @@
 ---
-name: collaborating-with-antigravity
+name: Boulea7__agy-mcp
 description: Delegate analytical, sandboxed, or long-running work to the Google Antigravity (agy) CLI via a JSON-bridge wrapper. Use when you need a second opinion, sandboxed execution, or a detached long-running agent loop. Install location is .agents/skills/collaborating-with-antigravity/.
 ---
 

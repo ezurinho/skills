@@ -1,7 +1,6 @@
 ---
 name: media-production
-description: |
-  Experimental. Load to generate images, video clips, music, SFX, or voice, or to assemble a short — guiding a human across tools or driving installed CLIs/MCPs (Higgsfield, commercial APIs, ComfyUI, FFmpeg). Pair with `/screen-and-sound-craft` for creative planning.
+description: Experimental. Load to generate images, video clips, music, SFX, or voice, or to assemble a short — guiding a human across tools or driving installed CLIs/MCPs (Higgsfield, commercial APIs, ComfyUI, FFmpeg). Pair with `/screen-and-sound-craft` for creative planning.
 metadata:
   type: reference
 ---

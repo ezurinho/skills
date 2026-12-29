@@ -1,7 +1,6 @@
 ---
 name: geo-schema
-description: Schema.org structured data audit and generation optimized for AI discoverability
-  — detect, validate, and generate JSON-LD markup
+description: Schema.org structured data audit and generation optimized for AI discoverability — detect, validate, and generate JSON-LD markup
 category: seo
 risk: safe
 source: https://github.com/zubair-trabzada/geo-seo-claude

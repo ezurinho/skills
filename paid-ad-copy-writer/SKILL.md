@@ -1,12 +1,6 @@
 ---
 name: paid-ad-copy-writer
-description: >
-  Write paid ad copy for affiliate offers across ad platforms. Triggers on:
-  "write ad copy", "Facebook ad for affiliate", "Google Ads copy",
-  "TikTok ad script", "Pinterest ad", "paid traffic to affiliate",
-  "create ad campaign", "ad headlines", "ad descriptions",
-  "scale with paid ads", "run ads for my affiliate link",
-  "write Facebook ad", "Google Search ad copy".
+description: "Write paid ad copy for affiliate offers across ad platforms. Triggers on: \"write ad copy\", \"Facebook ad for affiliate\", \"Google Ads copy\", \"TikTok ad script\", \"Pinterest ad\", \"paid traffic to affiliate\", \"create ad campaign\", \"ad headlines\", \"ad descriptions\", \"scale with paid ads\", \"run ads for my affiliate link\", \"write Facebook ad\", \"Google Search ad copy\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "automation", "scaling", "workflow", "ads", "ppc", "copywriting"]

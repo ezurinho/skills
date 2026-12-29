@@ -1,7 +1,6 @@
 ---
 name: gcp-compute
-description: Manage Compute Engine instances and instance templates. Configure managed
-  instance groups and preemptible VMs. Use when deploying compute resources on GCP.
+description: Manage Compute Engine instances and instance templates. Configure managed instance groups and preemptible VMs. Use when deploying compute resources on GCP.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

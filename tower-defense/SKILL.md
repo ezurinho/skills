@@ -1,10 +1,6 @@
 ---
 name: tower-defense
-description: >
-  Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting
-  priorities, armoured and flying counters, and the gold economy, with a wave-curve checker. Use
-  for a Bloons- or Kingdom Rush-like, or late waves that are impossible or trivial or a dominant
-  tower. Not for pathfinding (`game-ai`) or survival base building (`survival-crafting`).
+description: "Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the gold economy, with a wave-curve checker. Use for a Bloons- or Kingdom Rush-like, or late waves that are impossible or trivial or a dominant tower. Not for pathfinding (`game-ai`) or survival base building (`survival-crafting`)."
 ---
 
 # Tower defense

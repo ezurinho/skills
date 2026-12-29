@@ -1,9 +1,6 @@
 ---
 name: neural-training
-description: >
-  Neural pattern training with SONA (Self-Optimizing Neural Architecture), MoE (Mixture of Experts), and EWC++ for knowledge consolidation.
-  Use when: pattern learning, model optimization, knowledge transfer, adaptive routing.
-  Skip when: simple tasks, no learning required, one-off operations.
+description: "Neural pattern training with SONA (Self-Optimizing Neural Architecture), MoE (Mixture of Experts), and EWC++ for knowledge consolidation. Use when: pattern learning, model optimization, knowledge transfer, adaptive routing. Skip when: simple tasks, no learning required, one-off operations."
 ---
 
 # Neural Training Skill

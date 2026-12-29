@@ -1,5 +1,5 @@
 ---
-name: "engineering-skills"
+name: engineering-team
 description: "23 production-ready engineering skills covering architecture, frontend, backend, fullstack, QA, DevOps, security, AI/ML, data engineering, computer vision, and specialized tools like Playwright Pro, Stripe integration, AWS, and MS365. 30+ Python automation tools (all stdlib-only). Works with Claude Code, Codex CLI, and OpenClaw."
 version: 1.1.0
 author: Alireza Rezvani

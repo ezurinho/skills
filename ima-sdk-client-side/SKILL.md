@@ -1,10 +1,6 @@
 ---
 name: ima-sdk-client-side
-description: >-
-  Supports Interactive Media Ads (IMA) SDK.
-  Use this skill for client-side ad insertion when you are requesting video ads
-  for websites, apps, TVs or other platforms using VAST or VMAP.
-  Do not use for Dynamic Ad Insertion (DAI), SSAI, or SGAI.
+description: Supports Interactive Media Ads (IMA) SDK. Use this skill for client-side ad insertion when you are requesting video ads for websites, apps, TVs or other platforms using VAST or VMAP. Do not use for Dynamic Ad Insertion (DAI), SSAI, or SGAI.
 license: Apache-2.0
 metadata:
   author: Google LLC

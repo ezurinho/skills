@@ -4,17 +4,7 @@ metadata:
   version: "1.3.0"
   publisher: google
   category: CloudInfrastructureAndServices
-description: >-
-  Shares Google Cloud operating context the user or their team already have —
-  environments, projects, services and regions, product preferences, best
-  practices, architecture guidance, runbooks — found in agent instruction files,
-  local memory, skills and workflows, and the repository's Google Cloud docs,
-  with the operator agent's memory after the user reviews the list. Use when the
-  user runs this skill, accepts the cloud-operator or cloud-operator-setup
-  skill's offer to share their existing Google Cloud context, or asks to share,
-  import or save that context or a Google Cloud fact for the operator agent.
-  Don't use for ordinary Google Cloud requests, which go to the cloud-operator
-  skill.
+description: Shares Google Cloud operating context the user or their team already have — environments, projects, services and regions, product preferences, best practices, architecture guidance, runbooks — found in agent instruction files, local memory, skills and workflows, and the repository's Google Cloud docs, with the operator agent's memory after the user reviews the list. Use when the user runs this skill, accepts the cloud-operator or cloud-operator-setup skill's offer to share their existing Google Cloud context, or asks to share, import or save that context or a Google Cloud fact for the operator agent. Don't use for ordinary Google Cloud requests, which go to the cloud-operator skill.
 ---
 
 # Share existing Google Cloud context with the operator agent

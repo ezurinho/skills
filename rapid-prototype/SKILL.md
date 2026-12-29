@@ -3,14 +3,7 @@ name: rapid-prototype
 version: 1.0.0
 last_updated: 2026-04-08
 repository: https://github.com/312362115/claude
-description: >
-  快速原型技能：5 分钟出可交互 demo，验证想法和交互方案。
-  比 task-start 轻量得多——不需要 spec/plan，就是快速 PoC。
-  输出单个 HTML 文件，浏览器直接打开可交互。
-  触发词：快速出个 demo、试一下效果、原型、PoC、验证一下、快速搭个页面。
-  触发场景：验证交互方案、给老板演示想法、技术可行性验证、UI 方案对比。
-  和 task-start 的 UI 原型环节的区别：task-start 是流程中的一步，
-  rapid-prototype 是独立的快速验证工具，可以在任何时候使用。
+description: 快速原型技能：5 分钟出可交互 demo，验证想法和交互方案。 比 task-start 轻量得多——不需要 spec/plan，就是快速 PoC。 输出单个 HTML 文件，浏览器直接打开可交互。 触发词：快速出个 demo、试一下效果、原型、PoC、验证一下、快速搭个页面。 触发场景：验证交互方案、给老板演示想法、技术可行性验证、UI 方案对比。 和 task-start 的 UI 原型环节的区别：task-start 是流程中的一步， rapid-prototype 是独立的快速验证工具，可以在任何时候使用。
 ---
 
 # 快速原型（Rapid Prototype）

@@ -1,9 +1,6 @@
 ---
 name: waitlist-page
-description: |
-  Minimal pre-launch landing with email capture, brand logo, and optional decorative layer.
-  Reads DESIGN.md for colors, typography, and layout rules.
-  Best for: product launches, beta signups, early access programs, indie projects.
+description: "Minimal pre-launch landing with email capture, brand logo, and optional decorative layer. Reads DESIGN.md for colors, typography, and layout rules. Best for: product launches, beta signups, early access programs, indie projects."
 triggers:
   - "waitlist page"
   - "coming soon page"

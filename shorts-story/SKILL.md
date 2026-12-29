@@ -1,11 +1,6 @@
 ---
 name: shorts-story
-description: >-
-  Write the day's Stories on Instagram, Facebook or TikTok - the frame-by-frame sequence, which
-  stickers to use where, and the one that moves people into the DMs. Use when
-  the user says "stories", "what do I post on my story", "story sequence",
-  "poll idea", "I have nothing to story about", or wants to sell something
-  without making a post about it.
+description: Write the day's Stories on Instagram, Facebook or TikTok - the frame-by-frame sequence, which stickers to use where, and the one that moves people into the DMs. Use when the user says "stories", "what do I post on my story", "story sequence", "poll idea", "I have nothing to story about", or wants to sell something without making a post about it.
 ---
 
 # story

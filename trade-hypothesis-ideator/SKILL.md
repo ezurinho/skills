@@ -1,10 +1,6 @@
 ---
 name: trade-hypothesis-ideator
-description: >
-  Rank trading hypotheses from evidence, design a strategy from a goal, or check a research blueprint.
-  Use trade logs, journal snippets or market observations for ranked experiments and kill criteria.
-  For requests to combine trading ideas, design entry and exit rules or plan a backtest, draw on
-  116 sourced recipes and 66 typed components. Offer an engine-independent research handoff.
+description: Rank trading hypotheses from evidence, design a strategy from a goal, or check a research blueprint. Use trade logs, journal snippets or market observations for ranked experiments and kill criteria. For requests to combine trading ideas, design entry and exit rules or plan a backtest, draw on 116 sourced recipes and 66 typed components. Offer an engine-independent research handoff.
 ---
 
 # Trade Hypothesis Ideator

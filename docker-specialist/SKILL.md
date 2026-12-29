@@ -1,11 +1,6 @@
 ---
 name: docker-specialist
-description: Docker containerization, Dockerfile writing and optimization, multi-stage
-  builds, and Docker Compose configuration for development and production. Use when
-  asked to write a Dockerfile, optimize an existing Dockerfile, reduce image size,
-  set up Docker Compose for a multi-service app, add health checks to a container,
-  secure a container configuration, debug a Docker build error, or containerize an
-  application before deploying it.
+description: Docker containerization, Dockerfile writing and optimization, multi-stage builds, and Docker Compose configuration for development and production. Use when asked to write a Dockerfile, optimize an existing Dockerfile, reduce image size, set up Docker Compose for a multi-service app, add health checks to a container, secure a container configuration, debug a Docker build error, or containerize an application before deploying it.
 allowed-tools:
 - Read
 - Write

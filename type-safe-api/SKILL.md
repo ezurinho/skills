@@ -1,16 +1,8 @@
 ---
 name: type-safe-api
-description: |
-  End-to-end type safety patterns for API development. Covers Zod-to-OpenAPI,
-  ts-rest, Zodios, and contract testing. Use for ensuring type consistency
-  between backend and frontend.
+description: "End-to-end type safety patterns for API development. Covers Zod-to-OpenAPI, ts-rest, Zodios, and contract testing. Use for ensuring type consistency between backend and frontend. USE WHEN: user mentions \"type-safe API\", \"end-to-end types\", \"Zod to OpenAPI\", \"ts-rest\", \"Zodios\", \"contract testing\", asks about \"share types between frontend and backend\", \"type safety across API\", \"API contract\", \"Pact testing\" DO NOT USE FOR: tRPC (use `trpc` instead); GraphQL (use `graphql` instead); Simple OpenAPI generation (use `openapi-codegen` instead); Non-TypeScript projects"
 
-  USE WHEN: user mentions "type-safe API", "end-to-end types", "Zod to OpenAPI",
-  "ts-rest", "Zodios", "contract testing", asks about "share types between frontend and backend",
-  "type safety across API", "API contract", "Pact testing"
 
-  DO NOT USE FOR: tRPC (use `trpc` instead); GraphQL (use `graphql` instead);
-  Simple OpenAPI generation (use `openapi-codegen` instead); Non-TypeScript projects
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 

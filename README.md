@@ -3,6 +3,8 @@
 Agent skills collected by the Capy crew. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
+Current version: 1.3.0
+
 ## Layout
 
 ```
@@ -113,6 +115,42 @@ To run the tests:
 ```bash
 python tools/test_tools.py
 ```
+
+## Repo agent
+
+This repo has its own small agent. It has no LLM and is not a chatbot. It
+runs one loop:
+
+- OBSERVE: read the real repo state (version, tests, `check_skills.py`
+  results, README counts, tools docs, stdlib imports, deps and CI).
+- DECIDE: rank actions with simple rules and the learned success rate.
+- ACT: apply one safe action: safe skill fixes (`check_skills.py --fix`),
+  README skill count, README version or the tools README table.
+- LEARN: save the outcome in `.agent/memory.json`. The score uses the
+  learned success rate. After two failures of the same action and scope,
+  the agent leaves it alone. A success clears the block.
+
+Run one cycle or check the memory:
+
+```bash
+python tools/agent.py run
+python tools/agent.py run --dry-run
+python tools/agent.py run --json
+python tools/agent.py status
+python tools/agent.py reset-memory
+```
+
+Memory file: `.agent/memory.json` (committed). Dry run writes nothing and
+does not change memory.
+
+Example report line:
+
+```text
+agent: Fix safe skill issues · hit rate 100% (1/1) · 0 blocked
+```
+
+The agent module is `tools/agent.py`. It exposes `observe`, `decide`,
+`act`, `learn`, `run_cycle` and `status`.
 
 ## Add a skill
 

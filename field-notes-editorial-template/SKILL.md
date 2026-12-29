@@ -1,10 +1,6 @@
 ---
 name: field-notes-editorial-template
-description: |
-  Editorial "Field Notes" report template with soft paper background, serif hero
-  typography, rounded pastel insight cards, and a retention chart panel.
-  Use when users ask for a premium magazine-style business report, board memo
-  one-pager, or elegant data storytelling layout.
+description: Editorial "Field Notes" report template with soft paper background, serif hero typography, rounded pastel insight cards, and a retention chart panel. Use when users ask for a premium magazine-style business report, board memo one-pager, or elegant data storytelling layout.
 triggers:
   - "field notes editorial template"
   - "editorial report template"

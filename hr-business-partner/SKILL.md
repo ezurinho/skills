@@ -1,11 +1,6 @@
 ---
 name: hr-business-partner
-description: >
-  HR business partnership across talent strategy, org development, and employee
-  relations, with scripts that check department health metrics, pay bands and
-  pay gaps, and HRIS exports. Use when building workforce plans, preparing
-  calibration, reviewing compensation or offers, resolving employee relations
-  cases, or advising leadership on org change.
+description: HR business partnership across talent strategy, org development, and employee relations, with scripts that check department health metrics, pay bands and pay gaps, and HRIS exports. Use when building workforce plans, preparing calibration, reviewing compensation or offers, resolving employee relations cases, or advising leadership on org change.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

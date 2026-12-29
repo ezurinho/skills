@@ -1,12 +1,6 @@
 ---
-name: direct
-description: >
-  Yandex Direct (API v5/v501) advertising audit, management, and optimization for
-  Unified Performance Campaigns (ЕПК) and combinatorial ads. Full account audits,
-  campaign management, keyword and autotargeting operations, reports with Metrika goals,
-  weekly budget analysis, and optimization recommendations for Russian market PPC.
-  Triggers on: "Яндекс Директ", "Yandex Direct", "директ", "ЕПК", "РСЯ", "YAN",
-  "direct audit", "direct campaigns", "direct report", "direct optimize".
+name: Silverov__yandex-direct-skill
+description: "Yandex Direct (API v5/v501) advertising audit, management, and optimization for Unified Performance Campaigns (ЕПК) and combinatorial ads. Full account audits, campaign management, keyword and autotargeting operations, reports with Metrika goals, weekly budget analysis, and optimization recommendations for Russian market PPC. Triggers on: \"Яндекс Директ\", \"Yandex Direct\", \"директ\", \"ЕПК\", \"РСЯ\", \"YAN\", \"direct audit\", \"direct campaigns\", \"direct report\", \"direct optimize\"."
 argument-hint: "audit | campaigns | create | keywords | report | optimize | budget | negative"
 allowed-tools:
   - Read

@@ -1,11 +1,6 @@
 ---
 name: awesome-design-skills
-description: |
-  Registry of visual aesthetic and style skills for Claude Code, Cursor, Codex, and other agents.
-  Each style is its own skill shipping SKILL.md + DESIGN.md (tokens, components, accessibility,
-  tone, quality gates) for an aesthetic such as glassmorphism, brutalism, claymorphism,
-  neumorphism, editorial, bento, retro, or riso. The catalogue installs a few popular styles;
-  any other style can be added by name.
+description: Registry of visual aesthetic and style skills for Claude Code, Cursor, Codex, and other agents. Each style is its own skill shipping SKILL.md + DESIGN.md (tokens, components, accessibility, tone, quality gates) for an aesthetic such as glassmorphism, brutalism, claymorphism, neumorphism, editorial, bento, retro, or riso. The catalogue installs a few popular styles; any other style can be added by name.
 triggers:
   - "awesome-design-skills"
   - "design aesthetic skill"

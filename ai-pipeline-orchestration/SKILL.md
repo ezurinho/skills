@@ -1,7 +1,6 @@
 ---
 name: ai-pipeline-orchestration
-description: Orchestrate AI/ML pipelines for data ingestion, model training, batch
-  inference, and RAG indexing using Prefect, Airflow, or Dagster.
+description: Orchestrate AI/ML pipelines for data ingestion, model training, batch inference, and RAG indexing using Prefect, Airflow, or Dagster.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

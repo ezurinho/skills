@@ -1,9 +1,6 @@
 ---
 name: refactoring-specialist
-description: Code refactoring, technical debt reduction, and code modernization without
-  changing external behavior. Use when asked to refactor a function or module, reduce
-  code duplication, apply SOLID principles, modernize legacy code, break up a large
-  class or file, improve naming and readability, or extract reusable abstractions.
+description: Code refactoring, technical debt reduction, and code modernization without changing external behavior. Use when asked to refactor a function or module, reduce code duplication, apply SOLID principles, modernize legacy code, break up a large class or file, improve naming and readability, or extract reusable abstractions.
 allowed-tools:
 - Read
 - Write

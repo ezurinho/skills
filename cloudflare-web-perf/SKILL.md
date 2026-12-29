@@ -1,9 +1,6 @@
 ---
 name: cloudflare-web-perf
-description: |
-  Audit Core Web Vitals and render-blocking resources. Official skill published by Cloudflare
-  for diagnosing and fixing LCP, INP, CLS and Lighthouse performance issues, driven by
-  Chrome DevTools performance traces.
+description: Audit Core Web Vitals and render-blocking resources. Official skill published by Cloudflare for diagnosing and fixing LCP, INP, CLS and Lighthouse performance issues, driven by Chrome DevTools performance traces.
 triggers:
   - "web performance"
   - "Core Web Vitals"

@@ -1,7 +1,6 @@
 ---
 name: reverse-proxy
-description: Configure nginx and Traefik as reverse proxies. Implement SSL termination
-  and routing. Use when setting up application gateways.
+description: Configure nginx and Traefik as reverse proxies. Implement SSL termination and routing. Use when setting up application gateways.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

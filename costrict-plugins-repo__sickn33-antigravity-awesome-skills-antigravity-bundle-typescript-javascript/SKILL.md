@@ -1,5 +1,5 @@
 ---
-name: typescript-expert
+name: costrict-plugins-repo__sickn33-antigravity-awesome-skills-antigravity-bundle-typescript-javascript
 description: TypeScript and JavaScript expert with deep knowledge of type-level programming, performance optimization, monorepo management, migration strategies, and modern tooling.
 category: framework
 risk: critical

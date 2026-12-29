@@ -1,7 +1,6 @@
 ---
 name: monthly-digest
-description: >
-  Generate a monthly financial summary with metrics, trends, and anomalies.
+description: Generate a monthly financial summary with metrics, trends, and anomalies.
 ---
 
 # Monthly Digest

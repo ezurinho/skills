@@ -1,5 +1,5 @@
 ---
-name: golden-jupyter-kw
+name: jupyter_kw
 description: Use when testing the golden_jupyter_kw golden build
 ---
 

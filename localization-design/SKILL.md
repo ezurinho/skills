@@ -1,9 +1,6 @@
 ---
 name: localization-design
-description: |
-  Design interfaces that survive translation, RTL scripts, and cultural difference.
-  Per-language text-expansion table, full RTL mirroring rules, non-Latin typography,
-  logical CSS properties, and cultural color/icon traps.
+description: Design interfaces that survive translation, RTL scripts, and cultural difference. Per-language text-expansion table, full RTL mirroring rules, non-Latin typography, logical CSS properties, and cultural color/icon traps.
 triggers:
   - "localization design"
   - "RTL layout design"

@@ -4,15 +4,7 @@ metadata:
   version: "1.3.1"
   publisher: google
   category: CloudInfrastructureAndServices
-description: >-
-  Sets up and manages the organization-wide settings of the Google Cloud
-  operator agent ("Gemini for Google Cloud operations" in the console): turning
-  it on or off for the organization, its settings, and user access. Use when an
-  organization administrator wants to set it up for the whole organization or
-  change it, or when Google Cloud operator is turned off for the organization or
-  the user has no access there. Don't use when someone asks to set up Google
-  Cloud operator or their operator agent for themselves, even in a named
-  organization (use `cloud-operator-setup`).
+description: "Sets up and manages the organization-wide settings of the Google Cloud operator agent (\"Gemini for Google Cloud operations\" in the console): turning it on or off for the organization, its settings, and user access. Use when an organization administrator wants to set it up for the whole organization or change it, or when Google Cloud operator is turned off for the organization or the user has no access there. Don't use when someone asks to set up Google Cloud operator or their operator agent for themselves, even in a named organization (use `cloud-operator-setup`)."
 ---
 
 # Set up Google Cloud operator for an organization

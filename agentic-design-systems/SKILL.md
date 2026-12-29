@@ -1,9 +1,6 @@
 ---
 name: agentic-design-systems
-description: |
-  Scaffold or audit a component library whose main consumer is an AI agent:
-  machine-readable metadata for props, variants, relationships, component-scoped
-  tokens, and anti-patterns.
+description: "Scaffold or audit a component library whose main consumer is an AI agent: machine-readable metadata for props, variants, relationships, component-scoped tokens, and anti-patterns."
 triggers:
   - "agentic design system"
   - "AI-readable design system"

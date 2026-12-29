@@ -1,14 +1,6 @@
 ---
 name: vibe-marketing
-description: >-
-  AI-powered marketing at scale — vibe marketing workflows for rapid content
-  generation, creative iteration, campaign launches, and growth experiments
-  using ChatGPT, Claude, Midjourney, Runway, HeyGen, ElevenLabs, and AI
-  video tools. Based on the "vibe coding" philosophy applied to marketing.
-  Use when scaling content production with AI, launching campaigns fast,
-  generating creative variants, or building a marketing engine that runs
-  on prompts. Triggers on: "vibe marketing", "AI marketing", "AI content",
-  "scale content with AI", "AI campaign generation".
+description: "AI-powered marketing at scale — vibe marketing workflows for rapid content generation, creative iteration, campaign launches, and growth experiments using ChatGPT, Claude, Midjourney, Runway, HeyGen, ElevenLabs, and AI video tools. Based on the \"vibe coding\" philosophy applied to marketing. Use when scaling content production with AI, launching campaigns fast, generating creative variants, or building a marketing engine that runs on prompts. Triggers on: \"vibe marketing\", \"AI marketing\", \"AI content\", \"scale content with AI\", \"AI campaign generation\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

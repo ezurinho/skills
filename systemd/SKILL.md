@@ -1,24 +1,8 @@
 ---
 name: systemd
-description: |
-  systemd unit file authoring and system management skill: service units,
-  timer units, socket activation, drop-in overrides, journalctl, and security
-  hardening options.
+description: "systemd unit file authoring and system management skill: service units, timer units, socket activation, drop-in overrides, journalctl, and security hardening options. USE WHEN: - Writing or modifying systemd service unit files for Node.js, Python, Go, or other apps - Setting up automatic restarts, dependency ordering, and environment variable loading - Creating timer units as a cron replacement for periodic tasks - Hardening a service with PrivateTmp, NoNewPrivileges, ProtectSystem=strict, etc. - Using drop-in overrides to modify upstream package-provided unit files - Debugging service startup failures, missing env vars, or timer misfires - Managing logs with journalctl (filtering, following, exporting) DO NOT USE FOR: - Docker container orchestration (use docker or kubernetes skill) - Application-level scheduling (job queues, cron-based business logic — use job-queues skill) - Full init system replacement on non-systemd distros (Alpine uses OpenRC) - Windows Task Scheduler or macOS launchd equivalents"
 
-  USE WHEN:
-  - Writing or modifying systemd service unit files for Node.js, Python, Go, or other apps
-  - Setting up automatic restarts, dependency ordering, and environment variable loading
-  - Creating timer units as a cron replacement for periodic tasks
-  - Hardening a service with PrivateTmp, NoNewPrivileges, ProtectSystem=strict, etc.
-  - Using drop-in overrides to modify upstream package-provided unit files
-  - Debugging service startup failures, missing env vars, or timer misfires
-  - Managing logs with journalctl (filtering, following, exporting)
 
-  DO NOT USE FOR:
-  - Docker container orchestration (use docker or kubernetes skill)
-  - Application-level scheduling (job queues, cron-based business logic — use job-queues skill)
-  - Full init system replacement on non-systemd distros (Alpine uses OpenRC)
-  - Windows Task Scheduler or macOS launchd equivalents
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash
 ---
 

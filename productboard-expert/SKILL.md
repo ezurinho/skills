@@ -1,9 +1,6 @@
 ---
 name: productboard-expert
-description: >
-  Sets up Productboard workspaces, insight triage, driver scoring, releases
-  and roadmaps, and writes v2 REST API calls. Use when administering
-  Productboard, scoring features, or scripting the Productboard API.
+description: Sets up Productboard workspaces, insight triage, driver scoring, releases and roadmaps, and writes v2 REST API calls. Use when administering Productboard, scoring features, or scripting the Productboard API.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

@@ -1,5 +1,5 @@
 ---
-name: golden-jupyter
+name: jupyter
 description: Use when testing the golden_jupyter golden build
 ---
 

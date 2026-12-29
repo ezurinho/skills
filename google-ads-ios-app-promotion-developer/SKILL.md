@@ -1,16 +1,6 @@
 ---
 name: google-ads-ios-app-promotion-developer
-description: >-
-  Routes and executes native iOS deep linking, URL routing, and Google
-  Analytics for Firebase (GA4F) conversion tracking tasks in Swift and
-  Objective-C. Use when implementing iOS Universal Links or custom URL schemes,
-  validating or generating Apple App Site Association (AASA) files, configuring
-  Associated Domains, matching URLs against routing patterns, verifying deep
-  links on the iOS Simulator, or setting up, updating, and instrumenting the
-  native iOS Firebase Analytics SDK in Swift or Objective-C (screen views,
-  online sales, ecommerce, or conversion events). Strictly native iOS only —
-  don't use or load for Android, web frontend routing, Flutter, Dart, React
-  Native, Unity, Cordova, Capacitor, or Xamarin/.NET MAUI.
+description: Routes and executes native iOS deep linking, URL routing, and Google Analytics for Firebase (GA4F) conversion tracking tasks in Swift and Objective-C. Use when implementing iOS Universal Links or custom URL schemes, validating or generating Apple App Site Association (AASA) files, configuring Associated Domains, matching URLs against routing patterns, verifying deep links on the iOS Simulator, or setting up, updating, and instrumenting the native iOS Firebase Analytics SDK in Swift or Objective-C (screen views, online sales, ecommerce, or conversion events). Strictly native iOS only — don't use or load for Android, web frontend routing, Flutter, Dart, React Native, Unity, Cordova, Capacitor, or Xamarin/.NET MAUI.
 compatibility: >-
   Requires macOS with Xcode command-line tools for building and Simulator
   verification. Conversion tracking tasks optionally use the Firebase CLI to

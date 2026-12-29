@@ -1,9 +1,6 @@
 ---
 name: test-specialist
-description: Test suite writing, coverage improvement, and testing strategy for unit,
-  integration, and end-to-end tests. Use when asked to write unit tests, add integration
-  tests, set up end-to-end testing (Playwright, Cypress), improve test coverage, implement
-  TDD for a new feature, mock external dependencies, or fix flaky tests.
+description: Test suite writing, coverage improvement, and testing strategy for unit, integration, and end-to-end tests. Use when asked to write unit tests, add integration tests, set up end-to-end testing (Playwright, Cypress), improve test coverage, implement TDD for a new feature, mock external dependencies, or fix flaky tests.
 allowed-tools:
 - Read
 - Write

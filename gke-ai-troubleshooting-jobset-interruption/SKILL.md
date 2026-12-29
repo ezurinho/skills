@@ -4,10 +4,7 @@ metadata:
   version: "1.0.3"
   publisher: google
   category: Containers
-description: >-
-  Diagnoses GKE JobSet interruptions, restarts, and preemptions for AI/ML training workloads autonomously.
-  Use when troubleshooting JobSet restart loops, spot VM preemptions, node readiness failures, host VM issues, or coordinator worker crashes.
-  Don't use for general GKE cluster creation, basic workload deployment, or non-JobSet application issues.
+description: Diagnoses GKE JobSet interruptions, restarts, and preemptions for AI/ML training workloads autonomously. Use when troubleshooting JobSet restart loops, spot VM preemptions, node readiness failures, host VM issues, or coordinator worker crashes. Don't use for general GKE cluster creation, basic workload deployment, or non-JobSet application issues.
 ---
 
 # GKE JobSet Interruption Troubleshooting

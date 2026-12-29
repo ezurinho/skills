@@ -1,12 +1,6 @@
 ---
 name: integration-partnerships
-description: >-
-  Builds go-to-market for technology integration partnerships: partner
-  selection, integration launch plans, marketplace listings, and co-selling
-  motions. Use when the user is launching an integration, getting listed on a
-  partner marketplace, or turning an integration into pipeline. Triggers on:
-  "integration partnership", "tech partnership", "API partnership", "marketplace
-  listing".
+description: "Builds go-to-market for technology integration partnerships: partner selection, integration launch plans, marketplace listings, and co-selling motions. Use when the user is launching an integration, getting listed on a partner marketplace, or turning an integration into pipeline. Triggers on: \"integration partnership\", \"tech partnership\", \"API partnership\", \"marketplace listing\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

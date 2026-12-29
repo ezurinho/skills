@@ -6,15 +6,7 @@ metadata:
   version: "1.2.2"
   publisher: google
   status: published
-description: >-
-  Expert guidance for proactive threat hunting in Google SecOps. Use when
-  proactively hunting for threats, retroactively analyzing indicators of
-  compromise (IoCs), performing prevalence searches across enterprise events,
-  hunting for MITRE ATT&CK techniques, or detecting behavioral and statistical
-  outliers using UDM queries. Don't use for incoming alert triage (use
-  secops-triage), active incident response and timeline deep-dives on a known
-  breach (use secops-investigate), or detection rule authoring (use
-  secops-detection-engineering).
+description: Expert guidance for proactive threat hunting in Google SecOps. Use when proactively hunting for threats, retroactively analyzing indicators of compromise (IoCs), performing prevalence searches across enterprise events, hunting for MITRE ATT&CK techniques, or detecting behavioral and statistical outliers using UDM queries. Don't use for incoming alert triage (use secops-triage), active incident response and timeline deep-dives on a known breach (use secops-investigate), or detection rule authoring (use secops-detection-engineering).
 ---
 
 # Google SecOps Threat Hunting Skill

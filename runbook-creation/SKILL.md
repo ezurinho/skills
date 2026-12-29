@@ -1,8 +1,6 @@
 ---
 name: runbook-creation
-description: Create operational runbooks and standard operating procedures. Document
-  troubleshooting guides and recovery procedures. Use when documenting operational
-  knowledge.
+description: Create operational runbooks and standard operating procedures. Document troubleshooting guides and recovery procedures. Use when documenting operational knowledge.
 category: security
 risk: safe
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

@@ -1,9 +1,6 @@
 ---
 name: hand-drawn-diagrams
-description: |
-  Generate hand-drawn Excalidraw diagrams from a text prompt. Produces animated SVG,
-  a hosted edit link, and PNG export. Lightweight alternative to excalidraw-diagram
-  with a focus on quick ideation sketches.
+description: Generate hand-drawn Excalidraw diagrams from a text prompt. Produces animated SVG, a hosted edit link, and PNG export. Lightweight alternative to excalidraw-diagram with a focus on quick ideation sketches.
 triggers:
   - "hand drawn diagram"
   - "sketch diagram"

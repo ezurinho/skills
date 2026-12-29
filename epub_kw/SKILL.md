@@ -1,5 +1,5 @@
 ---
-name: golden-epub-kw
+name: epub_kw
 description: Use when testing keyword categorization
 ---
 

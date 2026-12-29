@@ -1,7 +1,6 @@
 ---
 name: writing-principles
-description: |
-  Reader trust, economy, and the habits models fall into when writing (defending what's already there, AI tells), for fiction and nonfiction. Load when drafting, revising, critiquing, or diagnosing why prose feels flat.
+description: Reader trust, economy, and the habits models fall into when writing (defending what's already there, AI tells), for fiction and nonfiction. Load when drafting, revising, critiquing, or diagnosing why prose feels flat.
 metadata:
   type: principle
 ---

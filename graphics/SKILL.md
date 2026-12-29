@@ -1,11 +1,6 @@
 ---
 name: graphics
-description: >-
-  One command for graphic design, photo and figure work. Logos, brand marks and icons; photo editing,
-  retouching, cutouts and compositing in PhotoCraft; culling and developing raw photos in
-  LightCraft; page layout in DesignCraft; posters and art pieces; generative art; architecture,
-  flow, sequence and data-model diagrams; isometric explanatory figures. Use whenever a logo, image,
-  photo, printed page, poster, diagram or technical illustration is being made or edited.
+description: One command for graphic design, photo and figure work. Logos, brand marks and icons; photo editing, retouching, cutouts and compositing in PhotoCraft; culling and developing raw photos in LightCraft; page layout in DesignCraft; posters and art pieces; generative art; architecture, flow, sequence and data-model diagrams; isometric explanatory figures. Use whenever a logo, image, photo, printed page, poster, diagram or technical illustration is being made or edited.
 ---
 
 # Graphics, photo and figures

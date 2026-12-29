@@ -1,11 +1,6 @@
 ---
 name: godot-2d-movement
-description: >
-  Godot 4 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction
-  motion, slopes and one-way platforms, with a headless landing test. Use when a 2D controller
-  will not move, falls through the floor or is_on_floor() is always false. Not for coyote time and
-  jump feel (`platformer`), RigidBody2D, raycasts or 3D (`godot-physics`) or tile levels
-  (`godot-tilemap`).
+description: "Godot 4 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-way platforms, with a headless landing test. Use when a 2D controller will not move, falls through the floor or is_on_floor() is always false. Not for coyote time and jump feel (`platformer`), RigidBody2D, raycasts or 3D (`godot-physics`) or tile levels (`godot-tilemap`)."
 ---
 
 # Godot 2D Movement (4.x)

@@ -1,11 +1,6 @@
 ---
 name: legal-red-team
-description: >
-  Pattern-screens AI-generated legal text for out-of-range article numbers, guidance
-  stated as law, outdated instruments, speculation and missing disclaimers, and gates
-  distribution at 4/5. Use when fact-checking a legal memo or policy, validating
-  citations before distribution, or hunting hallucinated legal references. It does
-  not check sources itself; it produces the checklist for a human to do so.
+description: Pattern-screens AI-generated legal text for out-of-range article numbers, guidance stated as law, outdated instruments, speculation and missing disclaimers, and gates distribution at 4/5. Use when fact-checking a legal memo or policy, validating citations before distribution, or hunting hallucinated legal references. It does not check sources itself; it produces the checklist for a human to do so.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

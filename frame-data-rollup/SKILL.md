@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-data-rollup
+name: frame-data-rollup
 description: Use this plugin when the user wants a "Data Rollup Frame" HyperFrames motion video — A native Remotion data frame — bars grow from zero by real data via spring physics while the figures roll 0→target in sync.
 license: Apache-2.0
 metadata:

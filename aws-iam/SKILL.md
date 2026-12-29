@@ -1,7 +1,6 @@
 ---
 name: aws-iam
-description: Manage IAM users, roles, and policies. Implement least-privilege access
-  and security best practices. Use when configuring AWS identity and access management.
+description: Manage IAM users, roles, and policies. Implement least-privilege access and security best practices. Use when configuring AWS identity and access management.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

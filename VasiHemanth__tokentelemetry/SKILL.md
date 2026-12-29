@@ -1,5 +1,5 @@
 ---
-name: bug-audit
+name: VasiHemanth__tokentelemetry
 description: Weekly multi-agent audit for serious bugs (data integrity, silent caps, staleness, timestamp math, trust boundaries). Fans out Sonnet scanners + Opus deep auditors, adversarially verifies every finding, files GitHub issues for confirmed critical/high bugs. Trigger: /bug-audit
 ---
 

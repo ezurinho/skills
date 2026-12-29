@@ -1,7 +1,6 @@
 ---
 name: fal-vision
-description: |
-  Analyze images — segment objects, detect, run OCR, describe, and answer visual questions via fal.ai vision models.
+description: Analyze images — segment objects, detect, run OCR, describe, and answer visual questions via fal.ai vision models.
 triggers:
   - "fal vision"
   - "image analysis"

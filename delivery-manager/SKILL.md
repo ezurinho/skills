@@ -1,9 +1,6 @@
 ---
 name: delivery-manager
-description: >
-  Plans releases, picks deployment strategies, runs incidents and tracks DORA metrics
-  and error budgets. Use when preparing a Go/No-Go, choosing canary or blue-green,
-  handling a production incident or reporting delivery health.
+description: Plans releases, picks deployment strategies, runs incidents and tracks DORA metrics and error budgets. Use when preparing a Go/No-Go, choosing canary or blue-green, handling a production incident or reporting delivery health.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

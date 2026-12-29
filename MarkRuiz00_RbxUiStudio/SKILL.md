@@ -1,5 +1,5 @@
 ---
-name: rbxui-studio
+name: MarkRuiz00_RbxUiStudio
 description: Design high-quality Roblox game UI (shops, inventories, HUDs, settings menus, loading screens, reward popups) and build it as real Roblox Instances with RbxUI Studio, a "Figma for AI" editor. Use whenever the user asks to make, redesign, review or fix a Roblox interface, a ScreenGui, a menu or a button style, wants "simulator / cartoony / stud style" UI, mentions rbxui, RbxUI Studio, UDim2, AnchorPoint, UIListLayout, UIGradient or 9-slice, wants a design pasted from Figma turned into Roblox UI, or asks for UI "like" a hit game (Grow a Garden, Pet Simulator 99, Adopt Me, Blox Fruits, Steal a Brainrot, RIVALS, DOORS, Brookhaven, Dress to Impress, Anime Vanguards, Fisch, 99 Nights, BedWars, Blade Ball, MM2).
 ---
 

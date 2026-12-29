@@ -1,7 +1,6 @@
 ---
 name: azure-devops
-description: Set up Azure Pipelines for CI/CD, configure build and release pipelines,
-  manage Azure DevOps projects, and integrate with Azure services.
+description: Set up Azure Pipelines for CI/CD, configure build and release pipelines, manage Azure DevOps projects, and integrate with Azure services.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

@@ -1,11 +1,6 @@
 ---
 name: ux-ui-mastery
-description: |
-  Sumi (formerly ux-ui-mastery), a UX/UI design-intelligence skill suite from Phazur Labs: a router
-  skill plus deep skills for cognitive psychology UX, Nielsen Norman Group heuristics, UX research methods,
-  interaction and motion design, accessibility and inclusive design, mobile and desktop UX,
-  cross-cultural i18n UX, agentic AI and generative UX, ambient/zero UI, spatial and voice UX,
-  design systems and tokens, component code, and reference-grounded visual design.
+description: "Sumi (formerly ux-ui-mastery), a UX/UI design-intelligence skill suite from Phazur Labs: a router skill plus deep skills for cognitive psychology UX, Nielsen Norman Group heuristics, UX research methods, interaction and motion design, accessibility and inclusive design, mobile and desktop UX, cross-cultural i18n UX, agentic AI and generative UX, ambient/zero UI, spatial and voice UX, design systems and tokens, component code, and reference-grounded visual design."
 triggers:
   - "ux mastery"
   - "phazurlabs"

@@ -1,12 +1,6 @@
 ---
 name: gtm-system-architecture
-description: >-
-  Design a complete GTM operating system — revenue model, data model, operating
-  model, growth model, and GTM model per WbD's 6-model framework. Use when designing
-  a GTM system from scratch, auditing an existing one, or aligning teams around
-  a unified revenue architecture. Triggers on: "GTM system", "revenue architecture",
-  "operating model", "GTM model", "revenue system", "go-to-market design", "GTM
-  audit", or any request about designing how GTM works end-to-end.
+description: "Design a complete GTM operating system — revenue model, data model, operating model, growth model, and GTM model per WbD's 6-model framework. Use when designing a GTM system from scratch, auditing an existing one, or aligning teams around a unified revenue architecture. Triggers on: \"GTM system\", \"revenue architecture\", \"operating model\", \"GTM model\", \"revenue system\", \"go-to-market design\", \"GTM audit\", or any request about designing how GTM works end-to-end."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

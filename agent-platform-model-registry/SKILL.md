@@ -4,11 +4,7 @@ metadata:
   version: "1.0.3"
   publisher: google
   category: AiAndMachineLearning
-description: >-
-  Agent Platform Model Registry Management. Use when you need to upload, list,
-  describe, update, or delete machine learning models (and their versions)
-  in the Agent Platform Model Registry. Don't use for model training, model
-  deployment to endpoints, or managing non-Agent Platform models.
+description: Agent Platform Model Registry Management. Use when you need to upload, list, describe, update, or delete machine learning models (and their versions) in the Agent Platform Model Registry. Don't use for model training, model deployment to endpoints, or managing non-Agent Platform models.
 ---
 
 # Agent Platform Model Registry Management

@@ -1,10 +1,6 @@
 ---
 name: bitcoin-hardware-passport
-description: |
-  Foundation Passport: Passport Core is the QR-only airgap HW wallet -
-  no USB connectivity for signing, camera + microSD only. Passport Prime
-  (GA 2026) is the connected KeyOS security platform. Open-source firmware.
-  USE WHEN: integrating Passport, designing strict airgap flows.
+description: "Foundation Passport: Passport Core is the QR-only airgap HW wallet - no USB connectivity for signing, camera + microSD only. Passport Prime (GA 2026) is the connected KeyOS security platform. Open-source firmware. USE WHEN: integrating Passport, designing strict airgap flows."
 allowed-tools: Read, Grep, Glob
 ---
 

@@ -1,15 +1,7 @@
 ---
 name: feishu-notify
-description: |
-  帮助用户将飞书群机器人 Webhook 通知接入 Claude Code，使得每次任务完成后自动发送飞书消息卡片通知。
+description: 帮助用户将飞书群机器人 Webhook 通知接入 Claude Code，使得每次任务完成后自动发送飞书消息卡片通知。 触发场景（当用户提到以下任意内容时激活此 skill）： - "飞书通知"、"接入飞书"、"飞书提醒" - "task 完成通知"、"任务完成提醒" - "claude 完成提醒"、"claude 通知" - "Stop hook 通知"、"hook 通知" - "发飞书消息"、"飞书机器人" - "任务结束通知"、"配置通知"
 
-  触发场景（当用户提到以下任意内容时激活此 skill）：
-  - "飞书通知"、"接入飞书"、"飞书提醒"
-  - "task 完成通知"、"任务完成提醒"
-  - "claude 完成提醒"、"claude 通知"
-  - "Stop hook 通知"、"hook 通知"
-  - "发飞书消息"、"飞书机器人"
-  - "任务结束通知"、"配置通知"
 ---
 
 # Feishu Notify — Claude Code 飞书通知 Skill

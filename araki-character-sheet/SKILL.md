@@ -1,16 +1,6 @@
 ---
 name: araki-character-sheet
-description: |
-  Hirohiko Araki's comprehensive character creation methodology from JoJo's Bizarre Adventure.
-  Creates deeply-realized fictional characters through 90+ fields across 18 sections covering
-  Core Identity, Physical Attributes, Body History & Marks, Distinctive Physical Characteristics,
-  Background & Credentials, Formative Experiences, Sexuality & Romance, Admiration & Enmity,
-  Inner Life, Personality, Relationships, Lifestyle, Temperament Assessment, Skills & Abilities,
-  Hobbies & Recreations, Food/Clothing/Shelter, Habits & Passions, and The Uncanny.
-  Use when creating characters for manga, novels, games, screenplays, or RPGs.
-  Also triggers on: 'create a character', 'character sheet', 'character profile', 'OC template',
-  'develop this character deeper', 'who is this person really', or any request for comprehensive
-  character creation that goes beyond surface traits.
+description: "Hirohiko Araki's comprehensive character creation methodology from JoJo's Bizarre Adventure. Creates deeply-realized fictional characters through 90+ fields across 18 sections covering Core Identity, Physical Attributes, Body History & Marks, Distinctive Physical Characteristics, Background & Credentials, Formative Experiences, Sexuality & Romance, Admiration & Enmity, Inner Life, Personality, Relationships, Lifestyle, Temperament Assessment, Skills & Abilities, Hobbies & Recreations, Food/Clothing/Shelter, Habits & Passions, and The Uncanny. Use when creating characters for manga, novels, games, screenplays, or RPGs. Also triggers on: 'create a character', 'character sheet', 'character profile', 'OC template', 'develop this character deeper', 'who is this person really', or any request for comprehensive character creation that goes beyond surface traits."
 license: Template methodology by Hirohiko Araki; skill adaptation CC BY 4.0
 ---
 

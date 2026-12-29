@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-build-minimal
+name: frame-build-minimal
 description: Use this plugin when the user wants a "Build Minimal Frame" HyperFrames motion video — Luxury-minimal whitespace hero — single word reveals letter by letter, warm-gold hairline, breathing indicators.
 license: Apache-2.0
 metadata:

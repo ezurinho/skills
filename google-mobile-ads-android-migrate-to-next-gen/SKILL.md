@@ -1,11 +1,6 @@
 ---
 name: google-mobile-ads-android-migrate-to-next-gen
-description: Migrates Android applications from the old, legacy Google Mobile
-  Ads (GMA) SDK (com.google.android.gms:play-services-ads) to the new GMA
-  Next-Gen SDK (com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk).
-  Provides comprehensive mapping tables for imports, classes, and method
-  signatures to help determine migration steps. Use when migrating an existing
-  Android codebase from the old, legacy GMA SDK to GMA Next-Gen SDK.
+description: Migrates Android applications from the old, legacy Google Mobile Ads (GMA) SDK (com.google.android.gms:play-services-ads) to the new GMA Next-Gen SDK (com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk). Provides comprehensive mapping tables for imports, classes, and method signatures to help determine migration steps. Use when migrating an existing Android codebase from the old, legacy GMA SDK to GMA Next-Gen SDK.
 metadata:
   version: "1.1.1"
   publisher: google

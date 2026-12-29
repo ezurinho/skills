@@ -1,7 +1,6 @@
 ---
 name: rag-observability-evals
-description: Monitor and evaluate RAG systems with retrieval quality metrics, groundedness
-  checks, hallucination detection, and continuous regression testing.
+description: Monitor and evaluate RAG systems with retrieval quality metrics, groundedness checks, hallucination detection, and continuous regression testing.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

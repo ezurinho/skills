@@ -1,7 +1,6 @@
 ---
 name: prompt-injection-defense
-description: Defend AI systems against prompt injection and indirect prompt attacks
-  using input controls, tool permissions, output validation, and isolation boundaries.
+description: Defend AI systems against prompt injection and indirect prompt attacks using input controls, tool permissions, output validation, and isolation boundaries.
 category: security
 risk: safe
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

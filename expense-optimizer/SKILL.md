@@ -1,7 +1,6 @@
 ---
 name: expense-optimizer
-description: >
-  Find recurring expenses and subscriptions to cut or reduce.
+description: Find recurring expenses and subscriptions to cut or reduce.
 ---
 
 # Expense Optimizer

@@ -1,10 +1,6 @@
 ---
 name: robius-state-management
-description: |
-  CRITICAL: Use for Robius state management patterns. Triggers on:
-  AppState, persistence, theme switch, 状态管理,
-  Scope::with_data, save state, load state, serde,
-  状态持久化, 主题切换
+description: "CRITICAL: Use for Robius state management patterns. Triggers on: AppState, persistence, theme switch, 状态管理, Scope::with_data, save state, load state, serde, 状态持久化, 主题切换"
 risk: critical
 source: community
 date_added: "2026-03-06"

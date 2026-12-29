@@ -1,7 +1,6 @@
 ---
 name: cloudflare-r2
-description: Manage Cloudflare R2 buckets, lifecycle, and signed URLs. Use for low-egress
-  object storage and media delivery.
+description: Manage Cloudflare R2 buckets, lifecycle, and signed URLs. Use for low-egress object storage and media delivery.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

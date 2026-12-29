@@ -1,7 +1,6 @@
 ---
 name: html-ppt-zhangzara-raw-grid
-description: |
-  Raw Grid — Neo-brutalist deck with thick borders, offset shadows, and a pink/sage/ink palette. Anything that should feel direct and graphic-confident: founder pitches, accelerator demos, brand decks, indie launches, creator portfolios.
+description: "Raw Grid — Neo-brutalist deck with thick borders, offset shadows, and a pink/sage/ink palette. Anything that should feel direct and graphic-confident: founder pitches, accelerator demos, brand decks, indie launches, creator portfolios."
 triggers:
   - "raw-grid"
   - "zhangzara-raw-grid"

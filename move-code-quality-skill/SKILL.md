@@ -1,5 +1,5 @@
 ---
-name: move-code-quality
+name: move-code-quality-skill
 description: Analyzes Move language packages against the official Move Book Code Quality Checklist. Use this skill when reviewing Move code, checking Move 2024 Edition compliance, or analyzing Move packages for best practices. Activates automatically when working with .move files or Move.toml manifests.
 ---
 

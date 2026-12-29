@@ -1,12 +1,6 @@
 ---
 name: ad-creative-strategy
-description: >-
-  Develop ad creative strategy for B2B campaigns — creative formats per platform,
-  testing methodology, creative fatigue management, UGC/AI-generated creative,
-  and performance measurement. Use when creating ad creative, managing creative
-  production, testing ad variants, or scaling creative output. Triggers on: "ad
-  creative", "creative strategy", "ad copy", "ad design", "creative testing",
-  "UGC ads", "ad fatigue", or any ad creative request.
+description: "Develop ad creative strategy for B2B campaigns — creative formats per platform, testing methodology, creative fatigue management, UGC/AI-generated creative, and performance measurement. Use when creating ad creative, managing creative production, testing ad variants, or scaling creative output. Triggers on: \"ad creative\", \"creative strategy\", \"ad copy\", \"ad design\", \"creative testing\", \"UGC ads\", \"ad fatigue\", or any ad creative request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

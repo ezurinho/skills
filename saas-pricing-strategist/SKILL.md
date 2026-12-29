@@ -1,8 +1,7 @@
 ---
 name: saas-pricing-strategist
 version: 1.0.0
-description: Design, optimize, and test pricing strategies for SaaS products using
-  data-driven frameworks, competitive analysis, and psychological pricing principles.
+description: Design, optimize, and test pricing strategies for SaaS products using data-driven frameworks, competitive analysis, and psychological pricing principles.
 author: yundu-ai
 tags:
 - saas

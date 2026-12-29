@@ -1,11 +1,6 @@
 ---
 name: paid-social-strategy
-description: >-
-  Builds a B2B paid social plan across LinkedIn, Meta, and TikTok: platform
-  selection, audience building, creative testing, and budget allocation. Use
-  when the user is launching paid social, planning LinkedIn ads, or allocating a
-  paid media budget. Triggers on: "paid social", "LinkedIn ads", "social
-  advertising", "paid media strategy", "B2B ads".
+description: "Builds a B2B paid social plan across LinkedIn, Meta, and TikTok: platform selection, audience building, creative testing, and budget allocation. Use when the user is launching paid social, planning LinkedIn ads, or allocating a paid media budget. Triggers on: \"paid social\", \"LinkedIn ads\", \"social advertising\", \"paid media strategy\", \"B2B ads\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

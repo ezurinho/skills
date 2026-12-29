@@ -1,24 +1,8 @@
 ---
 name: server-hardening
-description: |
-  Linux server security hardening covering CIS Benchmark areas: automatic security
-  updates, AppArmor/SELinux MAC, auditd, intrusion detection, login security (PAM),
-  network hardening sysctl, filesystem security, and service minimization.
+description: "Linux server security hardening covering CIS Benchmark areas: automatic security updates, AppArmor/SELinux MAC, auditd, intrusion detection, login security (PAM), network hardening sysctl, filesystem security, and service minimization. USE WHEN: - Hardening a new Ubuntu/Debian or RHEL/CentOS server before production use - Configuring automatic security updates with unattended-upgrades - Setting up auditd to track privilege escalation and file modifications - Enabling AppArmor enforcement or writing custom profiles - Running rkhunter or Wazuh for intrusion detection - Locking down PAM login policies (account lockout, password quality) - Auditing SUID/SGID binaries and open ports DO NOT USE FOR: - Application-layer WAF rules (use the waf skill instead) - Network firewall and UFW/iptables rules (use the firewall skill instead) - SSL/TLS certificate management (use the ssl-tls skill instead) - Container security (seccomp profiles, AppArmor with Docker — use the docker skill)"
 
-  USE WHEN:
-  - Hardening a new Ubuntu/Debian or RHEL/CentOS server before production use
-  - Configuring automatic security updates with unattended-upgrades
-  - Setting up auditd to track privilege escalation and file modifications
-  - Enabling AppArmor enforcement or writing custom profiles
-  - Running rkhunter or Wazuh for intrusion detection
-  - Locking down PAM login policies (account lockout, password quality)
-  - Auditing SUID/SGID binaries and open ports
 
-  DO NOT USE FOR:
-  - Application-layer WAF rules (use the waf skill instead)
-  - Network firewall and UFW/iptables rules (use the firewall skill instead)
-  - SSL/TLS certificate management (use the ssl-tls skill instead)
-  - Container security (seccomp profiles, AppArmor with Docker — use the docker skill)
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash
 ---
 

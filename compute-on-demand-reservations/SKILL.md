@@ -4,13 +4,7 @@ metadata:
   version: "1.0.3"
   publisher: google
   category: Compute
-description: >-
-  Inspects, verifies, and manages Google Compute Engine (GCE) On-Demand reservations
-  and analyzes consumed versus available reserved capacity. Use when checking active
-  reservation capacity, determining whether reserved VMs are available or exhausted,
-  verifying reservation targeting (automatic versus specific reservation), or sharing
-  reservations across projects. Don't use for Spot capacity advice (use
-  gcloud compute advice capacity --provisioning-model=SPOT) or future calendar bookings (use compute-future-reservations).
+description: Inspects, verifies, and manages Google Compute Engine (GCE) On-Demand reservations and analyzes consumed versus available reserved capacity. Use when checking active reservation capacity, determining whether reserved VMs are available or exhausted, verifying reservation targeting (automatic versus specific reservation), or sharing reservations across projects. Don't use for Spot capacity advice (use gcloud compute advice capacity --provisioning-model=SPOT) or future calendar bookings (use compute-future-reservations).
 ---
 
 # Compute Engine On-Demand Reservations

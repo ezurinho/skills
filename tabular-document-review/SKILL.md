@@ -1,7 +1,6 @@
 ---
 name: tabular-document-review
-description: >
-  Inventories a folder of legal documents and merges per-document extraction JSONs into one cited comparison matrix, flagging conflicts, missing citations, LOW-confidence and NOT FOUND cells. Use when reviewing many contracts, NDAs, leases or employment agreements side by side, or when parallel agents have produced extraction files that must be reconciled.
+description: Inventories a folder of legal documents and merges per-document extraction JSONs into one cited comparison matrix, flagging conflicts, missing citations, LOW-confidence and NOT FOUND cells. Use when reviewing many contracts, NDAs, leases or employment agreements side by side, or when parallel agents have produced extraction files that must be reconciled.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

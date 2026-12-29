@@ -1,10 +1,6 @@
 ---
 name: love2d-core
-description: >
-  Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps,
-  crisp pixel-art scaling, love.filesystem saves and a scripted run. Use when main.lua calls
-  love.*, or on blurry pixel art, the blue error screen or speed tied to frame rate. Not for
-  Defold (`defold-core`) or engine-neutral saves and input (`save-systems`, `input-systems`).
+description: "Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling, love.filesystem saves and a scripted run. Use when main.lua calls love.*, or on blurry pixel art, the blue error screen or speed tied to frame rate. Not for Defold (`defold-core`) or engine-neutral saves and input (`save-systems`, `input-systems`)."
 ---
 
 # LÖVE (Love2D) Core

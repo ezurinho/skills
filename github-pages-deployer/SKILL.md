@@ -1,12 +1,6 @@
 ---
 name: github-pages-deployer
-description: >
-  Deploy affiliate content to GitHub Pages for free hosting. Triggers on:
-  "deploy to GitHub Pages", "host on GitHub Pages", "free hosting for my affiliate site",
-  "push to GitHub Pages", "GitHub Pages setup", "deploy my landing page to GitHub",
-  "host my bio link on GitHub", "free affiliate website hosting", "github pages affiliate",
-  "set up GitHub Pages for my site", "deploy HTML to GitHub", "free static hosting",
-  "publish my affiliate page for free", "github pages custom domain".
+description: "Deploy affiliate content to GitHub Pages for free hosting. Triggers on: \"deploy to GitHub Pages\", \"host on GitHub Pages\", \"free hosting for my affiliate site\", \"push to GitHub Pages\", \"GitHub Pages setup\", \"deploy my landing page to GitHub\", \"host my bio link on GitHub\", \"free affiliate website hosting\", \"github pages affiliate\", \"set up GitHub Pages for my site\", \"deploy HTML to GitHub\", \"free static hosting\", \"publish my affiliate page for free\", \"github pages custom domain\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "distribution", "deployment", "email-marketing", "github-pages", "static-site"]

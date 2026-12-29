@@ -4,11 +4,7 @@ metadata:
   version: "1.0.5"
   publisher: google
   category: BigDataAndAnalytics
-description: >-
-  Summarizes data lineage graphs on Google Cloud to help users debug data quality issues and understand data provenance for BigQuery and Cloud Storage.
-  Use when summarizing upstream and downstream data flows, and presenting complex lineage data as an intuitive Markdown report.
-  Don't use for generic BigQuery queries, editing lineage relationships, or downstream deprecation.
-  Don't use for downstream blast-radius impact analysis (use datalineage-bigquery-asset-impact-analysis skill instead).
+description: Summarizes data lineage graphs on Google Cloud to help users debug data quality issues and understand data provenance for BigQuery and Cloud Storage. Use when summarizing upstream and downstream data flows, and presenting complex lineage data as an intuitive Markdown report. Don't use for generic BigQuery queries, editing lineage relationships, or downstream deprecation. Don't use for downstream blast-radius impact analysis (use datalineage-bigquery-asset-impact-analysis skill instead).
 ---
 
 # Data Lineage Summary

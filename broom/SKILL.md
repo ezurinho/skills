@@ -1,12 +1,6 @@
 ---
 name: broom
-description: >-
-  Reclaim disk space and keep it from filling again; owns `claude/scripts/reclaim-disk.sh` and the
-  low-space alarm.
-  TRIGGER when: the volume is low or a command hit ENOSPC; a build directory, cache or VM image grew
-  large; the alarm fired or needs installing; or the user asks how to stop something refilling the disk.
-  DO NOT TRIGGER when: uninstalling an app (that is `cleanup`), a project's Docker volume, or deleting a
-  file the user named.
+description: "Reclaim disk space and keep it from filling again; owns `claude/scripts/reclaim-disk.sh` and the low-space alarm. TRIGGER when: the volume is low or a command hit ENOSPC; a build directory, cache or VM image grew large; the alarm fired or needs installing; or the user asks how to stop something refilling the disk. DO NOT TRIGGER when: uninstalling an app (that is `cleanup`), a project's Docker volume, or deleting a file the user named."
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep
 ---
 

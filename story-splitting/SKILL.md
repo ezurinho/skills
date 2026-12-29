@@ -1,9 +1,6 @@
 ---
 name: story-splitting
-description: >
-  Splits oversized epics and stories into thin vertical slices with nine named
-  patterns and a decision tree. Use when a story is too big, overruns cycle
-  time, or fails the Small test of INVEST.
+description: Splits oversized epics and stories into thin vertical slices with nine named patterns and a decision tree. Use when a story is too big, overruns cycle time, or fails the Small test of INVEST.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

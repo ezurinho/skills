@@ -1,10 +1,6 @@
 ---
 name: animations
-description: >
-  Authors performant CSS-first web animations and picks the right feedback for
-  an interaction — transitions, View Transitions, scroll-driven motion, Motion
-  for React, reduced motion, and perceived performance. Triggers on "animate
-  this", "hover effect", "feel faster", "skeleton loader", "/animations".
+description: Authors performant CSS-first web animations and picks the right feedback for an interaction — transitions, View Transitions, scroll-driven motion, Motion for React, reduced motion, and perceived performance. Triggers on "animate this", "hover effect", "feel faster", "skeleton loader", "/animations".
 argument-hint: '[brainstorm|decision-flow]'
 license: MIT
 metadata:

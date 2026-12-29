@@ -1,5 +1,5 @@
 ---
-name: lookdev-auto
+name: connerkward__lookdev-auto-skill
 description: Tune a visual/animation/render parameter by eye using a VISION or VIDEO model as the judge — render several labeled variants into ONE artifact, ask the model to rate them and suggest better values, render the suggestions, ask it to pick the best, repeat until good. Use whenever "looks/feels right" is the success criterion and there's no cheap numeric metric — animation easing/timing, zoom/camera feel, color grade, layout/spacing, design params, render/encoder settings, prompt params. The model is the eye; you do the rendering and the loop.
 author: Conner K Ward
 ---

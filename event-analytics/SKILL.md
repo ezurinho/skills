@@ -1,13 +1,6 @@
 ---
 name: event-analytics
-description: >-
-  Customer event analytics across every GTM system — Intercom, Zendesk,
-  Salesforce, HubSpot, Segment, Amplitude, Mixpanel, PostHog, and custom
-  event pipelines. Covers event taxonomy design, tracking implementation,
-  event-driven workflows, and unified customer views. Use when implementing
-  event tracking, building a customer data pipeline, or designing event-driven
-  GTM automations. Triggers on: "event analytics", "customer events", "event
-  tracking", "product analytics", "Segment setup", "event pipeline".
+description: "Customer event analytics across every GTM system — Intercom, Zendesk, Salesforce, HubSpot, Segment, Amplitude, Mixpanel, PostHog, and custom event pipelines. Covers event taxonomy design, tracking implementation, event-driven workflows, and unified customer views. Use when implementing event tracking, building a customer data pipeline, or designing event-driven GTM automations. Triggers on: \"event analytics\", \"customer events\", \"event tracking\", \"product analytics\", \"Segment setup\", \"event pipeline\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

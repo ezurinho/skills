@@ -1,9 +1,6 @@
 ---
 name: brainstorm-ideas
-description: >
-  Generates product ideas from PM, design and engineering angles, ties each to an
-  opportunity and ranks the top five. Use when brainstorming features for an outcome,
-  exploring a new product, or choosing which ideas to test first.
+description: Generates product ideas from PM, design and engineering angles, ties each to an opportunity and ranks the top five. Use when brainstorming features for an outcome, exploring a new product, or choosing which ideas to test first.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

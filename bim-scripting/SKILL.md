@@ -1,4 +1,5 @@
 ---
+name: bim-scripting
 title: BIM Scripting
 description: Revit API fundamentals, Dynamo for Revit, pyRevit framework, IFC schema and openBIM, model checking, automated documentation, clash detection, and BIM interoperability tools for AEC computational design
 version: 1.0.0

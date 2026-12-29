@@ -1,7 +1,6 @@
 ---
 name: smart-split
-description: >
-  Split a single transaction across multiple categories with custom amounts.
+description: Split a single transaction across multiple categories with custom amounts.
 ---
 
 # Smart Split

@@ -4,10 +4,7 @@ metadata:
   version: "1.0.3"
   publisher: google
   category: MultiProductSolutions
-description: >-
-  Designs, deploys, and secures Google Cloud Agent Gateway solutions.
-  Use when the user needs to configure multi-agent security, ingress (CLIENT_TO_AGENT), or egress (AGENT_TO_ANYWHERE) patterns involving Model Armor, IAP, and Agent Registry.
-  Don't use for general Cloud Load Balancing or basic VPC setup not related to Agent Gateways.
+description: Designs, deploys, and secures Google Cloud Agent Gateway solutions. Use when the user needs to configure multi-agent security, ingress (CLIENT_TO_AGENT), or egress (AGENT_TO_ANYWHERE) patterns involving Model Armor, IAP, and Agent Registry. Don't use for general Cloud Load Balancing or basic VPC setup not related to Agent Gateways.
 ---
 
 # Agent Gateway multi-agent security

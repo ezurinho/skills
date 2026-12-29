@@ -1,18 +1,8 @@
 ---
 name: traefik
-description: |
-  Traefik v3 cloud-native reverse proxy. Covers providers, entrypoints, routers,
-  middlewares, services, Docker labels, TLS/ACME, dashboard, and metrics.
+description: "Traefik v3 cloud-native reverse proxy. Covers providers, entrypoints, routers, middlewares, services, Docker labels, TLS/ACME, dashboard, and metrics. USE WHEN: user mentions \"traefik\", \"traefik v3\", \"traefik docker\", \"traefik labels\", \"traefik middleware\", \"traefik dashboard\", \"traefik tls\", \"traefik acme\", \"traefik router\", \"traefik entrypoint\", \"traefik reverse proxy\", \"traefik cloudflare\", \"traefik let's encrypt\", \"traefik rate limit\" DO NOT USE FOR: Caddy-based setups - use `caddy` skill, Nginx load balancing - use `load-balancer` skill, Kubernetes ingress with nginx-ingress - use `kubernetes` skill, Application-level TLS inside app code"
 
-  USE WHEN: user mentions "traefik", "traefik v3", "traefik docker", "traefik labels",
-  "traefik middleware", "traefik dashboard", "traefik tls", "traefik acme",
-  "traefik router", "traefik entrypoint", "traefik reverse proxy",
-  "traefik cloudflare", "traefik let's encrypt", "traefik rate limit"
 
-  DO NOT USE FOR: Caddy-based setups - use `caddy` skill,
-  Nginx load balancing - use `load-balancer` skill,
-  Kubernetes ingress with nginx-ingress - use `kubernetes` skill,
-  Application-level TLS inside app code
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash
 ---
 # Traefik v3 Core Knowledge

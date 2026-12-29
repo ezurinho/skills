@@ -1,5 +1,5 @@
 ---
-name: doc-sync-tool
+name: littleben__awesomeAgentskills
 description: 自动同步项目中的 Agents.md、claude.md 和 gemini.md 文件，保持内容一致性。支持自动监听和手动触发。
 ---
 

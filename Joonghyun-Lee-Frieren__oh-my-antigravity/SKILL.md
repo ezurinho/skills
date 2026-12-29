@@ -1,4 +1,5 @@
 ---
+name: Joonghyun-Lee-Frieren__oh-my-antigravity
 # REFACTORED: Integrated interactive selective save functionality into the learn skill.
 # The extraction process now prioritizes common reusable patterns over simple chat logs.
 # Default behavior is to save all identified patterns, allowing users to opt into selective saving.

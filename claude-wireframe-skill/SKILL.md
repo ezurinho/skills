@@ -1,9 +1,6 @@
 ---
 name: claude-wireframe-skill
-description: |
-  Generates 5 UX design approaches as interactive prototypes — 1 safe design-system extension
-  and 4 exploratory variants — starting as B&W wireframes then producing color variants via
-  parallel agents. Scans codebase on first run to build persistent design context.
+description: Generates 5 UX design approaches as interactive prototypes — 1 safe design-system extension and 4 exploratory variants — starting as B&W wireframes then producing color variants via parallel agents. Scans codebase on first run to build persistent design context.
 triggers:
   - "claude-wireframe-skill"
   - "5 UX approaches"

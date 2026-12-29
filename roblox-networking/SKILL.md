@@ -1,10 +1,6 @@
 ---
 name: roblox-networking
-description: >
-  Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts,
-  server authority, rate limits, hit validation and replication. Use when a remote trusts the
-  client, exploiters spam remotes or gain items, or hits register wrongly. Not for Luau basics
-  (`roblox-luau`), saving (`roblox-datastores`) or force and raycast APIs (`roblox-physics`).
+description: "Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts, server authority, rate limits, hit validation and replication. Use when a remote trusts the client, exploiters spam remotes or gain items, or hits register wrongly. Not for Luau basics (`roblox-luau`), saving (`roblox-datastores`) or force and raycast APIs (`roblox-physics`)."
 ---
 
 # Roblox networking

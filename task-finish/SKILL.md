@@ -4,11 +4,7 @@ version: 1.1.0
 last_updated: 2026-04-08
 repository: https://github.com/312362115/claude
 changelog: skills/task-finish/CHANGELOG.md
-description: >
-  提交前质量门禁：CR 自检（快速/深度）。在 commit 之前触发。
-  只负责代码质量自检，不负责复盘——复盘在需求标 done 时由 task-manager 触发。
-  触发词：提交代码、自检、准备提交。
-  工作流位置：task-start → task-execute → task-finish（自检）→ task-manager（需求关闭时复盘）
+description: 提交前质量门禁：CR 自检（快速/深度）。在 commit 之前触发。 只负责代码质量自检，不负责复盘——复盘在需求标 done 时由 task-manager 触发。 触发词：提交代码、自检、准备提交。 工作流位置：task-start → task-execute → task-finish（自检）→ task-manager（需求关闭时复盘）
 ---
 
 # 提交前自检（Task Finish）

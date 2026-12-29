@@ -1,11 +1,6 @@
 ---
 name: guizang-ppt
-description: |
-  Generates horizontal-swipe web decks as a single HTML file: WebGL backgrounds, presenter view,
-  synced audience screen, speaker notes, section covers, big-number data slides, and image grids.
-  Two visual systems: "electronic magazine x e-ink" (serif, fluid background, warm) and
-  "Swiss international" (sans-serif, grid, high-saturation accent colors). Also produces slide
-  images and platform covers. Output is HTML, not .pptx. The skill text is Chinese-first.
+description: "Generates horizontal-swipe web decks as a single HTML file: WebGL backgrounds, presenter view, synced audience screen, speaker notes, section covers, big-number data slides, and image grids. Two visual systems: \"electronic magazine x e-ink\" (serif, fluid background, warm) and \"Swiss international\" (sans-serif, grid, high-saturation accent colors). Also produces slide images and platform covers. Output is HTML, not .pptx. The skill text is Chinese-first."
 triggers:
   - "guizang ppt"
   - "web ppt single HTML"

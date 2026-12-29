@@ -1,13 +1,6 @@
 ---
 name: objection-handling
-description: >-
-  Build comprehensive objection handling playbooks — 6-category taxonomy, AER
-  framework, battlecards per competitor, pre-handling in outreach. Use when
-  creating objection responses, building an objection playbook, or preparing
-  reps for tough conversations. Triggers on: "objection handling", "objection",
-  "how to respond to", "they said", "pushback", "handle objection", "what to
-  say when", "objection playbook", or any request about responding to prospect
-  pushback.
+description: "Build comprehensive objection handling playbooks — 6-category taxonomy, AER framework, battlecards per competitor, pre-handling in outreach. Use when creating objection responses, building an objection playbook, or preparing reps for tough conversations. Triggers on: \"objection handling\", \"objection\", \"how to respond to\", \"they said\", \"pushback\", \"handle objection\", \"what to say when\", \"objection playbook\", or any request about responding to prospect pushback."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

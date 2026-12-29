@@ -1,13 +1,8 @@
 ---
 name: python-quality
-description: |
-  Python static analysis with ruff, mypy, pyright. Type checking and linting best practices.
+description: "Python static analysis with ruff, mypy, pyright. Type checking and linting best practices. USE WHEN: \"type checking\", \"mypy\", \"pyright\", \"ruff\", \"linting\", \"static analysis\", \"type error\", \"type hints\", \"pylint\", \"flake8\", \"black\", \"isort\", \"code quality\" DO NOT USE FOR: Basic type hint syntax - use languages/python skill DO NOT USE FOR: Runtime validation - use Pydantic"
 
-  USE WHEN: "type checking", "mypy", "pyright", "ruff", "linting", "static analysis",
-  "type error", "type hints", "pylint", "flake8", "black", "isort", "code quality"
 
-  DO NOT USE FOR: Basic type hint syntax - use languages/python skill
-  DO NOT USE FOR: Runtime validation - use Pydantic
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash
 ---
 # Python Code Quality

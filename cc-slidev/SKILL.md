@@ -1,9 +1,6 @@
 ---
 name: cc-slidev
-description: |
-  Claude Code plugin and skills for creating developer-focused technical presentations (tech talks,
-  conference content) with Slidev, with evidence-based design guardrails for slide quality.
-  Adds opinionated constraints on top of raw Slidev for presentation polish.
+description: Claude Code plugin and skills for creating developer-focused technical presentations (tech talks, conference content) with Slidev, with evidence-based design guardrails for slide quality. Adds opinionated constraints on top of raw Slidev for presentation polish.
 triggers:
   - "cc-slidev"
   - "rhuss slidev"

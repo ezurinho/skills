@@ -1,9 +1,6 @@
 ---
 name: digits-fintech-swiss-template
-description: |
-  Swiss-grid fintech deck template in black / warm paper / neon-lime contrast.
-  Use when users ask for premium data-story slides with strict modular layout,
-  bold numeric cards, restrained motion, and keyboard/click navigation in one HTML file.
+description: Swiss-grid fintech deck template in black / warm paper / neon-lime contrast. Use when users ask for premium data-story slides with strict modular layout, bold numeric cards, restrained motion, and keyboard/click navigation in one HTML file.
 triggers:
   - "swiss fintech template"
   - "data-driven finance deck"

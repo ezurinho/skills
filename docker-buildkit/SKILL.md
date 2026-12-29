@@ -1,16 +1,6 @@
 ---
 name: docker-buildkit
-description: >
-  Deep BuildKit operational intuition — frontend pinning, RUN --mount
-  (cache/secret/ssh), cache export/import backends, multi-platform
-  QEMU vs native, buildx drivers, image hardening, SBOM/SLSA
-  attestations, rootless caveats. Load for BuildKit tuning, cache miss
-  diagnosis, multi-platform builds, build secrets, registry cache, or
-  image hardening. Skip for basic Dockerfile syntax, `docker run`/
-  compose runtime, or orchestration. Triggers on: "RUN --mount",
-  "syntax=docker/dockerfile", "cache-to registry", "cache-from gha",
-  "buildx bake", "COPY --link", "distroless", "SLSA provenance",
-  "rootless buildkit".
+description: "Deep BuildKit operational intuition — frontend pinning, RUN --mount (cache/secret/ssh), cache export/import backends, multi-platform QEMU vs native, buildx drivers, image hardening, SBOM/SLSA attestations, rootless caveats. Load for BuildKit tuning, cache miss diagnosis, multi-platform builds, build secrets, registry cache, or image hardening. Skip for basic Dockerfile syntax, `docker run`/ compose runtime, or orchestration. Triggers on: \"RUN --mount\", \"syntax=docker/dockerfile\", \"cache-to registry\", \"cache-from gha\", \"buildx bake\", \"COPY --link\", \"distroless\", \"SLSA provenance\", \"rootless buildkit\"."
 ---
 
 # BuildKit Operational Guide

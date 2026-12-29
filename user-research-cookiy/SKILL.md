@@ -1,10 +1,6 @@
 ---
 name: user-research-cookiy
-description: |
-  End-to-end user research assistant, qualitative and quantitative. Covers study planning,
-  discussion guide creation, transcript synthesis, thematic analysis and research reports,
-  and optionally runs AI-moderated interviews (real or synthetic) and surveys on the Cookiy
-  AI platform. Published by Cookiy.
+description: End-to-end user research assistant, qualitative and quantitative. Covers study planning, discussion guide creation, transcript synthesis, thematic analysis and research reports, and optionally runs AI-moderated interviews (real or synthetic) and surveys on the Cookiy AI platform. Published by Cookiy.
 triggers:
   - "user research"
   - "user interview"

@@ -4,13 +4,7 @@ metadata:
   version: "1.0.4"
   publisher: google
   category: ApplicationDevelopment
-description: >-
-  Builds, versions, publishes, tests, and executes Google Cloud Application Integration
-  workflows through the REST API and Python discovery client, and promotes versions across
-  environments. Use when listing integrations, downloading or uploading integration versions
-  as JSON, configuring API triggers or config variables, publishing drafts, invoking
-  integrations, or automating CI/CD promotion. Do not use for initial region provisioning
-  and IAM setup (use application-integration-basics) or diagnosing failed runs and logs (use application-integration-troubleshooting).
+description: Builds, versions, publishes, tests, and executes Google Cloud Application Integration workflows through the REST API and Python discovery client, and promotes versions across environments. Use when listing integrations, downloading or uploading integration versions as JSON, configuring API triggers or config variables, publishing drafts, invoking integrations, or automating CI/CD promotion. Do not use for initial region provisioning and IAM setup (use application-integration-basics) or diagnosing failed runs and logs (use application-integration-troubleshooting).
 ---
 
 # Application Integration Authoring

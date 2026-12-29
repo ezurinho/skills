@@ -1,10 +1,6 @@
 ---
 name: linkedin-thread-tracker
-description: >
-  Keeps a local log of LinkedIn comments you left, records who replied, and
-  reports follow-ups due, overdue, or dead. Use when logging a comment you
-  posted, recording a reply, checking which threads need an answer today, or
-  reviewing reply rates. Exits 1 when a reply is overdue or lapsed.
+description: Keeps a local log of LinkedIn comments you left, records who replied, and reports follow-ups due, overdue, or dead. Use when logging a comment you posted, recording a reply, checking which threads need an answer today, or reviewing reply rates. Exits 1 when a reply is overdue or lapsed.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

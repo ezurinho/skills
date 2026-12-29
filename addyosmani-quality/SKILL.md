@@ -1,9 +1,6 @@
 ---
 name: addyosmani-quality
-description: |
-  Web quality skills from Google Chrome's Addy Osmani: a measurement-first
-  web quality audit (Lighthouse-style), accessibility (WCAG 2.2), Core Web
-  Vitals (LCP/INP/CLS), performance, SEO, and security/modern-web best practices.
+description: "Web quality skills from Google Chrome's Addy Osmani: a measurement-first web quality audit (Lighthouse-style), accessibility (WCAG 2.2), Core Web Vitals (LCP/INP/CLS), performance, SEO, and security/modern-web best practices."
 triggers:
   - "Addy Osmani"
   - "web quality"

@@ -1,5 +1,5 @@
 ---
-name: pencilplaybook
+name: stevembarclay_pencilplaybook
 description: "PencilPlaybook is the UI Skills / Taste-Skill for Pencil.dev + Claude Code — a design playbook that gives Claude real perceptual psychology and senior-level guardrails so it stops producing averaged-out AI slop."
 version: 1.1.0
 ---

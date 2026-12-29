@@ -1,11 +1,6 @@
 ---
 name: mql-nurture
-description: >-
-  Builds MQL nurture programs: lead scoring, nurture tracks by persona and
-  stage, email drips, and MQL-to-SQL handoff rules. Use when leads are not
-  converting to sales conversations, or the user is designing lead nurture or
-  lead scoring. Triggers on: "MQL nurture", "lead nurture", "nurture tracks",
-  "MQL to SQL", "lead scoring".
+description: "Builds MQL nurture programs: lead scoring, nurture tracks by persona and stage, email drips, and MQL-to-SQL handoff rules. Use when leads are not converting to sales conversations, or the user is designing lead nurture or lead scoring. Triggers on: \"MQL nurture\", \"lead nurture\", \"nurture tracks\", \"MQL to SQL\", \"lead scoring\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

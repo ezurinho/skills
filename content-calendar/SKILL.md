@@ -1,10 +1,6 @@
 ---
 name: content-calendar
-description: >
-  Turn a batch of ideas (or your content pillars) into a 2-week reel posting
-  calendar with hooks, formats, and a daily plan. Use when the user says
-  "content calendar", "posting schedule", "plan my content", "what should I post
-  this week", "content plan", or "batch my reels".
+description: Turn a batch of ideas (or your content pillars) into a 2-week reel posting calendar with hooks, formats, and a daily plan. Use when the user says "content calendar", "posting schedule", "plan my content", "what should I post this week", "content plan", or "batch my reels".
 user-invokable: true
 argument-hint: "[your niche + ideas or content pillars]"
 license: MIT

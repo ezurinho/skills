@@ -1,7 +1,6 @@
 ---
 name: block-storage
-description: Manage block storage volumes and LVM. Configure cloud block storage and
-  local disks. Use when managing disk storage.
+description: Manage block storage volumes and LVM. Configure cloud block storage and local disks. Use when managing disk storage.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

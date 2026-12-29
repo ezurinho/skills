@@ -1,5 +1,5 @@
 ---
-name: dotnet-local-tools
+name: local-tools
 description: Managing local .NET tools with dotnet-tools.json for consistent tooling across development environments and CI/CD pipelines.
 user-invocable: false
 ---

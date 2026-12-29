@@ -1,7 +1,6 @@
 ---
 name: google-ads-api-account-diagnostics
-description: >-
-  Diagnoses Google Ads account performance issues via the public Google Ads API (GAQL) and the Google Ads MCP Server, including conversion loss (value or volume), low lead flow/volume, and lost impression share (opportunities) due to ad rank, bids, or budgets. Use when troubleshooting sudden performance drops, analyzing campaign impression share metrics, investigating low lead flow, or searching for bidding and budget constraints through the Google Ads MCP Server. Don't use for setting up new campaigns, uploading conversion events directly, general Google Mobile Ads SDK integration issues (use google-mobile-ads-get-started instead), or workflows that do not target the public Google Ads API.
+description: Diagnoses Google Ads account performance issues via the public Google Ads API (GAQL) and the Google Ads MCP Server, including conversion loss (value or volume), low lead flow/volume, and lost impression share (opportunities) due to ad rank, bids, or budgets. Use when troubleshooting sudden performance drops, analyzing campaign impression share metrics, investigating low lead flow, or searching for bidding and budget constraints through the Google Ads MCP Server. Don't use for setting up new campaigns, uploading conversion events directly, general Google Mobile Ads SDK integration issues (use google-mobile-ads-get-started instead), or workflows that do not target the public Google Ads API.
 compatibility: "Google Ads MCP Server (tools: search, list_accessible_customers, get_resource_metadata); see the google-ads-api-mcp-setup skill."
 metadata:
   publisher: google

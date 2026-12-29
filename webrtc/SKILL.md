@@ -1,14 +1,8 @@
 ---
 name: webrtc
-description: |
-  WebRTC peer-to-peer communication. Signaling, ICE/STUN/TURN, media streams,
-  data channels, screen sharing, and SFU integration (mediasoup, LiveKit).
+description: "WebRTC peer-to-peer communication. Signaling, ICE/STUN/TURN, media streams, data channels, screen sharing, and SFU integration (mediasoup, LiveKit). USE WHEN: user mentions \"WebRTC\", \"video call\", \"peer-to-peer\", \"P2P\", \"screen sharing\", \"data channel\", \"STUN\", \"TURN\", \"mediasoup\", \"LiveKit\" DO NOT USE FOR: server-to-client streaming - use `sse`; chat messaging - use `socket-io`"
 
-  USE WHEN: user mentions "WebRTC", "video call", "peer-to-peer", "P2P",
-  "screen sharing", "data channel", "STUN", "TURN", "mediasoup", "LiveKit"
 
-  DO NOT USE FOR: server-to-client streaming - use `sse`;
-  chat messaging - use `socket-io`
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # WebRTC

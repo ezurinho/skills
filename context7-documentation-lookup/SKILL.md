@@ -1,8 +1,6 @@
 ---
 name: context7-documentation-lookup
-description: >
-  Look up documentation using Context7 for code and API references.
-  Use when finding documentation, API references, or technical guides.
+description: Look up documentation using Context7 for code and API references. Use when finding documentation, API references, or technical guides.
 version: "1.0.0"
 allowed-tools: Read, Write, WebSearch, WebFetch
 ---

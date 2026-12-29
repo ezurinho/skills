@@ -1,5 +1,5 @@
 ---
-name: build-zoom-video-sdk-app
+name: video-sdk
 description: Reference skill for Zoom Video SDK. Use after routing to a custom-session workflow when the user needs full control over the video experience rather than an actual Zoom meeting.
 triggers:
   - "custom video"

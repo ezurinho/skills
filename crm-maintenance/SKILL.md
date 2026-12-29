@@ -1,11 +1,6 @@
 ---
 name: crm-maintenance
-description: >
-  Keeps HubSpot current without the owner opening it: creates and updates
-  contacts and deals from email and calendar context, logs notes and calls,
-  and flags stale records. The "stop doing data entry" skill. Use when the
-  user asks to update the CRM, log a call, clean up HubSpot, or add context
-  to a deal.
+description: "Keeps HubSpot current without the owner opening it: creates and updates contacts and deals from email and calendar context, logs notes and calls, and flags stale records. The \"stop doing data entry\" skill. Use when the user asks to update the CRM, log a call, clean up HubSpot, or add context to a deal."
 ---
 
 # CRM Maintenance

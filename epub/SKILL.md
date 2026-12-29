@@ -1,5 +1,5 @@
 ---
-name: golden-epub
+name: epub
 description: Use when testing the epub golden build
 ---
 

@@ -1,19 +1,8 @@
 ---
 name: waf
-description: |
-  Web Application Firewall configuration. Covers ModSecurity v3 with Nginx
-  and Cloudflare WAF: managed rulesets, custom rules, rate limiting, and tuning.
+description: "Web Application Firewall configuration. Covers ModSecurity v3 with Nginx and Cloudflare WAF: managed rulesets, custom rules, rate limiting, and tuning. USE WHEN: user mentions \"waf\", \"web application firewall\", \"modsecurity\", \"owasp crs\", \"core rule set\", \"cloudflare waf\", \"cloudflare firewall rules\", \"cloudflare rate limiting\", \"cloudflare custom rules\", \"modsecurity nginx\", \"secruleengine\", \"false positive waf\", \"waf exclusion\", \"waf bypass\", \"cloudflare bot fight mode\", \"cloudflare managed ruleset\", \"waf tuning\" DO NOT USE FOR: Network-layer firewalls (iptables, nftables, ufw) — those are not WAF, DDoS volumetric protection at ISP level, API authentication / authorization — use `authentication` skill, Input validation in application code — use application-level validation"
 
-  USE WHEN: user mentions "waf", "web application firewall", "modsecurity",
-  "owasp crs", "core rule set", "cloudflare waf", "cloudflare firewall rules",
-  "cloudflare rate limiting", "cloudflare custom rules", "modsecurity nginx",
-  "secruleengine", "false positive waf", "waf exclusion", "waf bypass",
-  "cloudflare bot fight mode", "cloudflare managed ruleset", "waf tuning"
 
-  DO NOT USE FOR: Network-layer firewalls (iptables, nftables, ufw) — those are not WAF,
-  DDoS volumetric protection at ISP level,
-  API authentication / authorization — use `authentication` skill,
-  Input validation in application code — use application-level validation
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash
 ---
 # WAF Core Knowledge

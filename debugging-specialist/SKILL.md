@@ -1,9 +1,6 @@
 ---
 name: debugging-specialist
-description: Systematic bug detection, root cause analysis, and error resolution across
-  languages and systems. Use when code is throwing an error, a test is failing unexpectedly,
-  behavior is wrong but no error is thrown, a race condition is suspected, memory
-  is leaking, or you need help reading a stack trace or crash log.
+description: Systematic bug detection, root cause analysis, and error resolution across languages and systems. Use when code is throwing an error, a test is failing unexpectedly, behavior is wrong but no error is thrown, a race condition is suspected, memory is leaking, or you need help reading a stack trace or crash log.
 allowed-tools:
 - Read
 - Write

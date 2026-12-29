@@ -1,9 +1,6 @@
 ---
 name: ugc-creator-brief
-description: >
-  Writes a clear brief for a creator or freelancer to film a reel for you — hook, beats, dos and
-  don'ts.
-  Use when the user says "brief a creator", "UGC brief", "write a brief for my videographer", "creator brief for this reel".
+description: Writes a clear brief for a creator or freelancer to film a reel for you — hook, beats, dos and don'ts. Use when the user says "brief a creator", "UGC brief", "write a brief for my videographer", "creator brief for this reel".
 user-invokable: true
 argument-hint: "[the reel concept and who is filming it]"
 license: MIT

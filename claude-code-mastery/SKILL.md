@@ -1,9 +1,6 @@
 ---
 name: claude-code-mastery
-description: >
-  Optimizes CLAUDE.md files, scaffolds skills and subagents, wires hooks and measures context
-  budget for Claude Code. Use when writing or trimming a CLAUDE.md, creating a skill, subagent
-  or hook, or auditing token usage.
+description: Optimizes CLAUDE.md files, scaffolds skills and subagents, wires hooks and measures context budget for Claude Code. Use when writing or trimming a CLAUDE.md, creating a skill, subagent or hook, or auditing token usage.
 license: MIT
 metadata:
   version: 1.2.0

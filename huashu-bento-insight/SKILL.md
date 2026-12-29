@@ -1,16 +1,6 @@
 ---
 name: huashu-bento-insight
-description: |
-  Bento Insight Grid (便当格洞见) — Apple Keynote / QBR-school bento decks
-  generated from the「Bento便当格模块网格 / Bento Grid」spec (neutral school
-  #1, 95% fidelity) in 花叔 (alchaincyf)'s huashu-design design-styles.md.
-  Light-grey #F5F5F7 / cream pages, unequal-height rounded cards with 1px
-  hairlines and micro shadows, one insight per card (big tabular numeral /
-  linear inline-SVG icon / SVG sparkline), oversized display headlines with
-  hard weight contrast, Inter/Geist + Geist Mono. Use when the user wants a
-  QBR, business review, product feature summary, sales results deck, town
-  hall metrics deck, 季度汇报, 业务回顾, 数据汇报, or an Apple-keynote /
-  bento-grid style presentation.
+description: "Bento Insight Grid (便当格洞见) — Apple Keynote / QBR-school bento decks generated from the「Bento便当格模块网格 / Bento Grid」spec (neutral school #1, 95% fidelity) in 花叔 (alchaincyf)'s huashu-design design-styles.md. Light-grey #F5F5F7 / cream pages, unequal-height rounded cards with 1px hairlines and micro shadows, one insight per card (big tabular numeral / linear inline-SVG icon / SVG sparkline), oversized display headlines with hard weight contrast, Inter/Geist + Geist Mono. Use when the user wants a QBR, business review, product feature summary, sales results deck, town hall metrics deck, 季度汇报, 业务回顾, 数据汇报, or an Apple-keynote / bento-grid style presentation."
 triggers:
   - "bento"
   - "bento grid"

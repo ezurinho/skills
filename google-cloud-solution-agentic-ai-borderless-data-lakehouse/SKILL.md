@@ -4,15 +4,7 @@ metadata:
   version: "1.0.3"
   publisher: google
   category: MultiProductSolutions
-description: >-
-  Discovers requirements and designs a borderless open data lakehouse using
-  Lakehouse for Apache Iceberg and BigQuery data agents. Use when architecting
-  multi-cloud storage infrastructure (Cloud Storage, AWS S3, Azure Blob),
-  establishing ingestion and AI serving subsystems, configuring Cross-Cloud
-  Interconnect, or deploying Gemini Enterprise Agent Platform and BigQuery data
-  agents. Don't use for single-cloud data warehouses, or when the focus is on
-  Knowledge Catalog metadata governance and Spark-driven IDE analytics workflows
-  (use google-cloud-solution-agentic-analytics-spark-knowledge-catalog instead).
+description: Discovers requirements and designs a borderless open data lakehouse using Lakehouse for Apache Iceberg and BigQuery data agents. Use when architecting multi-cloud storage infrastructure (Cloud Storage, AWS S3, Azure Blob), establishing ingestion and AI serving subsystems, configuring Cross-Cloud Interconnect, or deploying Gemini Enterprise Agent Platform and BigQuery data agents. Don't use for single-cloud data warehouses, or when the focus is on Knowledge Catalog metadata governance and Spark-driven IDE analytics workflows (use google-cloud-solution-agentic-analytics-spark-knowledge-catalog instead).
 ---
 
 # Borderless open data lakehouse agentic AI system

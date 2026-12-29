@@ -1,10 +1,6 @@
 ---
 name: linkedin-story-interviewer
-description: >
-  Interviews a person to surface what they actually have to say, and keeps the
-  answers in a local story bank file that later LinkedIn drafts draw on. Use
-  when someone has never posted, when drafts keep coming out generic, or when
-  the story bank is thin or stale.
+description: Interviews a person to surface what they actually have to say, and keeps the answers in a local story bank file that later LinkedIn drafts draw on. Use when someone has never posted, when drafts keep coming out generic, or when the story bank is thin or stale.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

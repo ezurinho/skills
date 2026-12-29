@@ -1,7 +1,6 @@
 ---
 name: building-components
-description: |
-  Vercel's guide for building modern, accessible, and composable UI components: accessibility, composable APIs, design tokens, publishing to npm or a registry, and writing component docs. From the components.build project.
+description: "Vercel's guide for building modern, accessible, and composable UI components: accessibility, composable APIs, design tokens, publishing to npm or a registry, and writing component docs. From the components.build project."
 triggers:
   - "building components"
   - "build accessible components"

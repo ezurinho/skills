@@ -1,10 +1,6 @@
 ---
 name: threejs-scene-setup
-description: >
-  Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera
-  and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer. Use on
-  "Failed to resolve module specifier three", a black canvas or nothing animating. Not for GLB
-  loading (`threejs-gltf-loading`), materials (`threejs-materials-lighting`) or React Three Fiber.
+description: "Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer. Use on \"Failed to resolve module specifier three\", a black canvas or nothing animating. Not for GLB loading (`threejs-gltf-loading`), materials (`threejs-materials-lighting`) or React Three Fiber."
 ---
 
 # three.js scene setup

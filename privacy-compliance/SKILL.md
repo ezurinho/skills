@@ -1,10 +1,6 @@
 ---
 name: privacy-compliance
-description: >
-  Multi-regulation privacy compliance navigator (GDPR, CCPA, LGPD, POPIA, PIPEDA, PDPA, Privacy
-  Act AU, PIPL, UK GDPR). Use when you need to know which privacy laws apply to an organization
-  and which practices are missing, to log data subject requests and track their deadlines, or to
-  review a DPA.
+description: Multi-regulation privacy compliance navigator (GDPR, CCPA, LGPD, POPIA, PIPEDA, PDPA, Privacy Act AU, PIPL, UK GDPR). Use when you need to know which privacy laws apply to an organization and which practices are missing, to log data subject requests and track their deadlines, or to review a DPA.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

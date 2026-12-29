@@ -1,7 +1,6 @@
 ---
 name: pricing-optimizer
-description: >
-  Analyze pricing against costs and margins to optimize profitability.
+description: Analyze pricing against costs and margins to optimize profitability.
 ---
 
 # Pricing Optimizer

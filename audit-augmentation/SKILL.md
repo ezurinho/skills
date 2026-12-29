@@ -1,15 +1,6 @@
 ---
 name: audit-augmentation
-description: >
-  Augments Trailmark code graphs with external audit findings from SARIF static
-  analysis results, weAudit annotation files, and version-gated Trailmark 0.4.x
-  binary-analysis graph exports. Maps findings to graph nodes by
-  file and line overlap, creates severity-based subgraphs, and enables
-  cross-referencing findings with pre-analysis data (blast radius, taint, etc.).
-  Use when projecting SARIF results onto a code graph, overlaying weAudit
-  annotations, importing binary graph findings, cross-referencing Semgrep,
-  CodeQL, or binary-analysis findings with call graph data, or visualizing audit
-  findings in the context of code structure.
+description: Augments Trailmark code graphs with external audit findings from SARIF static analysis results, weAudit annotation files, and version-gated Trailmark 0.4.x binary-analysis graph exports. Maps findings to graph nodes by file and line overlap, creates severity-based subgraphs, and enables cross-referencing findings with pre-analysis data (blast radius, taint, etc.). Use when projecting SARIF results onto a code graph, overlaying weAudit annotations, importing binary graph findings, cross-referencing Semgrep, CodeQL, or binary-analysis findings with call graph data, or visualizing audit findings in the context of code structure.
 ---
 
 # Audit Augmentation

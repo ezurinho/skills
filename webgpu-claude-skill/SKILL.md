@@ -1,8 +1,6 @@
 ---
 name: webgpu-claude-skill
-description: |
-  WebGPU-enabled Three.js skill covering TSL (Three.js Shading Language), node-based materials,
-  GPU compute shaders, post-processing effects, and WGSL integration. Aligned with Three.js r183+.
+description: WebGPU-enabled Three.js skill covering TSL (Three.js Shading Language), node-based materials, GPU compute shaders, post-processing effects, and WGSL integration. Aligned with Three.js r183+.
 triggers:
   - "WebGPU"
   - "TSL Three.js"

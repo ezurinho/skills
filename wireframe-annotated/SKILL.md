@@ -1,14 +1,6 @@
 ---
 name: wireframe-annotated
-description: |
-  An annotated / redline lo-fi wireframe — a desktop landing/marketing page
-  drawn as flat greyboxes inside a browser chrome frame, overlaid with numbered
-  annotation pins (①②③④⑤) in a single accent color, paired with a right-hand
-  SPEC PANEL that lists each numbered pin with a short engineering / UX note.
-  This is the "wireframe + redline spec" style — clean, flat, low-fidelity, NOT
-  hand-drawn. Use when the brief asks for "annotated wireframe", "redline
-  wireframe", "wireframe with spec", "lo-fi landing wireframe", "low fidelity",
-  "线框图", "标注线框", or "redline".
+description: An annotated / redline lo-fi wireframe — a desktop landing/marketing page drawn as flat greyboxes inside a browser chrome frame, overlaid with numbered annotation pins (①②③④⑤) in a single accent color, paired with a right-hand SPEC PANEL that lists each numbered pin with a short engineering / UX note. This is the "wireframe + redline spec" style — clean, flat, low-fidelity, NOT hand-drawn. Use when the brief asks for "annotated wireframe", "redline wireframe", "wireframe with spec", "lo-fi landing wireframe", "low fidelity", "线框图", "标注线框", or "redline".
 triggers:
   - "annotated wireframe"
   - "redline"

@@ -1,7 +1,6 @@
 ---
 name: yt-analytics
-description: >-
-  Show channel and per-video performance for videos uploaded by the platform (views, likes, comments, daily views, average view duration) via the YouTube Data and Analytics APIs. Use for "how are my videos doing", "analytics", "stats", /yt-analytics.
+description: Show channel and per-video performance for videos uploaded by the platform (views, likes, comments, daily views, average view duration) via the YouTube Data and Analytics APIs. Use for "how are my videos doing", "analytics", "stats", /yt-analytics.
 ---
 
 # yt-analytics

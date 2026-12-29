@@ -1,5 +1,5 @@
 ---
-name: family-history-planning
+name: claude-family-history-research-skill
 description: Provides assistance with planning family history and genealogy research projects.
 ---
 

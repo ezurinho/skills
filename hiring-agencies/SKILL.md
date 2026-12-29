@@ -1,13 +1,6 @@
 ---
 name: hiring-agencies
-description: >-
-  Evaluate, hire, and manage GTM agencies — outbound, RevOps/Clay, demand gen,
-  design, and dev shops. Agency vs in-house decision framework, pilot structure,
-  scorecards, kill switches, and handoff to internal teams. Use when outsourcing
-  GTM execution, evaluating an outbound agency, or deciding agency vs first hire.
-  Triggers on: "hire agency", "outbound agency", "GTM agency", "Clay agency",
-  "RevOps agency", "agency vs in-house", "outsource GTM", "marketing agency",
-  "dev shop", "manage agency".
+description: "Evaluate, hire, and manage GTM agencies — outbound, RevOps/Clay, demand gen, design, and dev shops. Agency vs in-house decision framework, pilot structure, scorecards, kill switches, and handoff to internal teams. Use when outsourcing GTM execution, evaluating an outbound agency, or deciding agency vs first hire. Triggers on: \"hire agency\", \"outbound agency\", \"GTM agency\", \"Clay agency\", \"RevOps agency\", \"agency vs in-house\", \"outsource GTM\", \"marketing agency\", \"dev shop\", \"manage agency\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

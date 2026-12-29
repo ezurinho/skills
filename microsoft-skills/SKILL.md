@@ -1,9 +1,6 @@
 ---
 name: microsoft-skills
-description: |
-  Two official Microsoft frontend skills: frontend design review for distinctive,
-  design-system-compliant interfaces, and dark-themed React with Tailwind and
-  Framer Motion animations. Both target production-quality UI with strong visual identity.
+description: "Two official Microsoft frontend skills: frontend design review for distinctive, design-system-compliant interfaces, and dark-themed React with Tailwind and Framer Motion animations. Both target production-quality UI with strong visual identity."
 triggers:
   - "Microsoft skill"
   - "frontend design review"

@@ -1,9 +1,6 @@
 ---
 name: ink-google
-description: |
-  Ink terminal renderer for json-render: turns JSON specs (including AI-generated ones) into
-  interactive terminal UIs with standard components, data binding, visibility rules, actions
-  and dynamic props. Use for building terminal UIs from JSON or component catalogs.
+description: "Ink terminal renderer for json-render: turns JSON specs (including AI-generated ones) into interactive terminal UIs with standard components, data binding, visibility rules, actions and dynamic props. Use for building terminal UIs from JSON or component catalogs."
 triggers:
   - "json-render Ink"
   - "Ink terminal renderer"

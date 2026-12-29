@@ -1,13 +1,6 @@
 ---
 name: huashu-annual-letter
-description: |
-  Annual Letter · 年度信笺 — Stripe-annual-letter style single-file HTML decks
-  from the editorial-longform line of 花叔 (alchaincyf)'s huashu-design skill.
-  Cream #FBFAF8 paper, one Stripe-purple #635BFF accent, serif prose at a 65ch
-  publication measure, inline data cards inside the running text, and giant
-  tabular display-number anchor pages. Use when the user wants an annual
-  letter, shareholder letter, founder memo, 年度信, 股东信, or a longform
-  letter-style deck.
+description: "Annual Letter · 年度信笺 — Stripe-annual-letter style single-file HTML decks from the editorial-longform line of 花叔 (alchaincyf)'s huashu-design skill. Cream #FBFAF8 paper, one Stripe-purple #635BFF accent, serif prose at a 65ch publication measure, inline data cards inside the running text, and giant tabular display-number anchor pages. Use when the user wants an annual letter, shareholder letter, founder memo, 年度信, 股东信, or a longform letter-style deck."
 triggers:
   - "annual letter"
   - "shareholder letter"

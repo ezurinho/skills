@@ -1,10 +1,6 @@
 ---
 name: fal-ai-skills
-description: |
-  Official fal.ai agent skills for AI image, video, and 3D generation. A genmedia CLI
-  core plus model routing, prompting, and recipe skills, production skills (character
-  design, cinematography, commercial, marketing, storytelling, UGC), and verticals such
-  as website redesign and 2D game assets. Requires a fal.ai API key.
+description: Official fal.ai agent skills for AI image, video, and 3D generation. A genmedia CLI core plus model routing, prompting, and recipe skills, production skills (character design, cinematography, commercial, marketing, storytelling, UGC), and verticals such as website redesign and 2D game assets. Requires a fal.ai API key.
 triggers:
   - "fal.ai"
   - "fal generate"

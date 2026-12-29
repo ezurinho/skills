@@ -1,13 +1,6 @@
 ---
 name: niche-opportunity-finder
-description: >
-  Find untapped affiliate niches with real earning potential.
-  Use this skill when the user asks about picking a niche, finding a niche to start
-  affiliate marketing, what niche to get into, niche research, niche ideas,
-  beginner niche selection, low competition niches, profitable niches, or says
-  "I don't know what to promote", "help me pick a niche", "what niche should I
-  start with", "find me a niche with less competition", "niche ideas for affiliate",
-  "is X a good niche for affiliate marketing", "best niches 2024", "untapped niches".
+description: Find untapped affiliate niches with real earning potential. Use this skill when the user asks about picking a niche, finding a niche to start affiliate marketing, what niche to get into, niche research, niche ideas, beginner niche selection, low competition niches, profitable niches, or says "I don't know what to promote", "help me pick a niche", "what niche should I start with", "find me a niche with less competition", "niche ideas for affiliate", "is X a good niche for affiliate marketing", "best niches 2024", "untapped niches".
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "research", "niche-analysis", "program-discovery", "niche", "opportunity"]

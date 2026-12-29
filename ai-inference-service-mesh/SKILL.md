@@ -1,7 +1,6 @@
 ---
 name: ai-inference-service-mesh
-description: Use verified service mesh patterns for AI inference traffic management, mTLS,
-  canary releases, policy enforcement, and cross-cluster resilience.
+description: Use verified service mesh patterns for AI inference traffic management, mTLS, canary releases, policy enforcement, and cross-cluster resilience.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

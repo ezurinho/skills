@@ -1,12 +1,6 @@
 ---
 name: cs-playbooks
-description: >-
-  Build customer success playbooks — onboarding, health scoring, CSQLs, expansion
-  plays, QBRs, and churn intervention. Use when building a CS function, designing
-  customer journeys, or creating playbooks for retention and expansion. Triggers
-  on: "customer success", "CS playbook", "onboarding", "health score", "CSQL",
-  "expansion play", "customer retention", "QBR", or any request about post-sale
-  customer engagement.
+description: "Build customer success playbooks — onboarding, health scoring, CSQLs, expansion plays, QBRs, and churn intervention. Use when building a CS function, designing customer journeys, or creating playbooks for retention and expansion. Triggers on: \"customer success\", \"CS playbook\", \"onboarding\", \"health score\", \"CSQL\", \"expansion play\", \"customer retention\", \"QBR\", or any request about post-sale customer engagement."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

@@ -1,7 +1,6 @@
 ---
 name: ecspowerup
-description: >-
-  Architecture and code-quality rules for Godot 4 GDScript. Use whenever writing, changing or reviewing game code — new features, systems, components, refactors, bug fixes. Enforces the project's entity model (node composition, ECS-lite or GECS), proven game patterns (components, signal up / call down, event bus, Resource data, state machines, service autoloads, input actions, testable logic, versioned saves), search-before-writing reuse, static typing, no Godot 3 APIs, and verification before "done". Modes: (default) apply to the current task, audit, review, patterns, configure.
+description: "Architecture and code-quality rules for Godot 4 GDScript. Use whenever writing, changing or reviewing game code — new features, systems, components, refactors, bug fixes. Enforces the project's entity model (node composition, ECS-lite or GECS), proven game patterns (components, signal up / call down, event bus, Resource data, state machines, service autoloads, input actions, testable logic, versioned saves), search-before-writing reuse, static typing, no Godot 3 APIs, and verification before \"done\". Modes: (default) apply to the current task, audit, review, patterns, configure."
 when_to_use: >-
   Implementing or fixing gameplay/system code; "add a mechanic/system/component"; refactoring; "is this good architecture?"; before reporting code work as done; a hook message starting with "GDScript check".
 argument-hint: "[audit | review [files] | patterns | configure]"

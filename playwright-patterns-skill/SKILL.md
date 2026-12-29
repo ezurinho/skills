@@ -1,14 +1,6 @@
 ---
 name: playwright-patterns-skill
-description: >
-  Review and hardening rules for Playwright tests: locator priority, web-first
-  assertions, test isolation, network mocking, config and a pre-merge
-  checklist. Use when reviewing, fixing or stabilising existing Playwright
-  specs, page objects, fixtures or playwright.config, or when the user says
-  "review my Playwright test", "Playwright best practices", "locator
-  strategy", "strict mode violation" or "my Playwright test keeps timing out".
-  To scaffold a new Playwright project or run on TestMu AI cloud, use
-  playwright-skill.
+description: "Review and hardening rules for Playwright tests: locator priority, web-first assertions, test isolation, network mocking, config and a pre-merge checklist. Use when reviewing, fixing or stabilising existing Playwright specs, page objects, fixtures or playwright.config, or when the user says \"review my Playwright test\", \"Playwright best practices\", \"locator strategy\", \"strict mode violation\" or \"my Playwright test keeps timing out\". To scaffold a new Playwright project or run on TestMu AI cloud, use playwright-skill."
 license: MIT
 metadata:
   author: TestMu AI

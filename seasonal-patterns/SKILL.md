@@ -1,7 +1,6 @@
 ---
 name: seasonal-patterns
-description: >
-  Detect seasonal revenue and expense patterns across 12+ months of data.
+description: Detect seasonal revenue and expense patterns across 12+ months of data.
 ---
 
 # Seasonal Pattern Detection

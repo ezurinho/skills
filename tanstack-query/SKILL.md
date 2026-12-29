@@ -1,12 +1,8 @@
 ---
 name: tanstack-query
-description: |
-  TanStack Query for data fetching. Covers queries, mutations, and
-  caching. Use for server state management in React.
+description: "TanStack Query for data fetching. Covers queries, mutations, and caching. Use for server state management in React. USE WHEN: user mentions \"tanstack query\", \"react query\", \"data fetching\", \"API calls\", asks about \"cache management\", \"mutations\", \"infinite scroll\", \"optimistic updates\", \"prefetching\", \"server state\", \"useQuery\", \"useMutation\" DO NOT USE FOR: client state - use `zustand` or `redux-toolkit`; Vue apps - use `pinia` with composables; static data - use React context"
 
-  USE WHEN: user mentions "tanstack query", "react query", "data fetching", "API calls", asks about "cache management", "mutations", "infinite scroll", "optimistic updates", "prefetching", "server state", "useQuery", "useMutation"
 
-  DO NOT USE FOR: client state - use `zustand` or `redux-toolkit`; Vue apps - use `pinia` with composables; static data - use React context
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # TanStack Query Core Knowledge

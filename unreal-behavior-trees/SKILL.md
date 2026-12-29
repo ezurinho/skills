@@ -1,10 +1,6 @@
 ---
 name: unreal-behavior-trees
-description: >
-  Unreal Engine 5 NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators
-  with Observer Aborts, C++ BTTask nodes and running trees from an AIController. Use for UE enemy
-  AI, BT_, BB_ or EQS_ assets, "my AI just stands there" or "MoveTo fails". Not for engine-neutral
-  BT or utility code (`ai-behavior-trees-utility-ai`) or choosing FSM vs BT (`game-ai`).
+description: "Unreal Engine 5 NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts, C++ BTTask nodes and running trees from an AIController. Use for UE enemy AI, BT_, BB_ or EQS_ assets, \"my AI just stands there\" or \"MoveTo fails\". Not for engine-neutral BT or utility code (`ai-behavior-trees-utility-ai`) or choosing FSM vs BT (`game-ai`)."
 ---
 
 # Unreal Behavior Trees, EQS and StateTree

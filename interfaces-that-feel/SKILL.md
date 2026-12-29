@@ -1,8 +1,6 @@
 ---
 name: interfaces-that-feel
-description: |
-  An emotional-resonance lens for UI that is technically correct but flat. Translates
-  a user’s felt state into specific copy, motion, and interaction changes.
+description: An emotional-resonance lens for UI that is technically correct but flat. Translates a user’s felt state into specific copy, motion, and interaction changes.
 triggers:
   - "interfaces that feel"
   - "emotional interface design"

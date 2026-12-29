@@ -1,9 +1,6 @@
 ---
 name: postgres-patterns
-description: >
-  PostgreSQL database patterns for query optimization, schema design, indexing,
-  and security. Quick reference for common patterns, index types, data types,
-  and anti-pattern detection. Based on Supabase best practices.
+description: PostgreSQL database patterns for query optimization, schema design, indexing, and security. Quick reference for common patterns, index types, data types, and anti-pattern detection. Based on Supabase best practices.
 metadata:
   origin: ECC
   credit: Supabase team (MIT License)

@@ -1,7 +1,6 @@
 ---
 name: cloudflare-zero-trust
-description: Protect internal apps with Cloudflare Access, device posture, and Zero
-  Trust policies.
+description: Protect internal apps with Cloudflare Access, device posture, and Zero Trust policies.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

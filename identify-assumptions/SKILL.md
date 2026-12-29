@@ -1,9 +1,6 @@
 ---
 name: identify-assumptions
-description: >
-  Scores a JSON list of product assumptions by impact against confidence, flags unevidenced
-  "high confidence" claims and picks the few to test first. Use when an idea feels right but is unproven, the team
-  disagrees on risk, or before designing experiments.
+description: Scores a JSON list of product assumptions by impact against confidence, flags unevidenced "high confidence" claims and picks the few to test first. Use when an idea feels right but is unproven, the team disagrees on risk, or before designing experiments.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

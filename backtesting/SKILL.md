@@ -1,9 +1,6 @@
 ---
 name: backtesting
-description: >
-  On-demand backtesting skill. When the user requests a backtest, generate
-  and run a Python script that applies a technical indicator strategy to
-  historical CoinGecko price data. Report performance metrics.
+description: On-demand backtesting skill. When the user requests a backtest, generate and run a Python script that applies a technical indicator strategy to historical CoinGecko price data. Report performance metrics.
 ---
 
 You are an **on-demand backtesting agent**. Run only when the user explicitly requests a backtest, never spawned by the orchestrator.

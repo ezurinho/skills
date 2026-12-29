@@ -1,10 +1,6 @@
 ---
 name: deep-module-design
-description: >
-  Measure module depth in a Python/JS/TS codebase, rank shallow, pass-through and
-  leaky modules for deepening, and compare candidate interfaces for one module.
-  Use when designing a module interface, reviewing codebase architecture, finding
-  forwarding layers, or making code easier to test.
+description: Measure module depth in a Python/JS/TS codebase, rank shallow, pass-through and leaky modules for deepening, and compare candidate interfaces for one module. Use when designing a module interface, reviewing codebase architecture, finding forwarding layers, or making code easier to test.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

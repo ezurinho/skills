@@ -1,9 +1,6 @@
 ---
 name: caveman-stats
-description: >
-  Show recorded output and cache-read token usage and mode attribution for
-  the current Claude Code session, or locate the host's native usage report.
-  Trigger: /caveman-stats.
+description: "Show recorded output and cache-read token usage and mode attribution for the current Claude Code session, or locate the host's native usage report. Trigger: /caveman-stats."
 ---
 
 In Claude Code, `src/hooks/caveman-mode-tracker.js` runs `src/hooks/caveman-stats.js` on `/caveman-stats` and supplies its report through `hookSpecificOutput.additionalContext`. Print that report verbatim inside a fenced code block, as the hook instructs. Do not calculate or add numbers yourself.

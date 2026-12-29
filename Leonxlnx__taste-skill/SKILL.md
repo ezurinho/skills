@@ -1,5 +1,5 @@
 ---
-name: taste-style-index
+name: Leonxlnx__taste-skill
 description: Use with index directions in Taste Skill for a portfolio, catalogue, publication or schedule.
 ---
 

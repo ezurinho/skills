@@ -1,5 +1,5 @@
 ---
-name: commit
+name: nbsp1221__agent-skills
 description: Detect the repo's commit convention (Conventional Commits, Gitmoji, or a custom template) and create commits. Use when asked to commit, write a commit message, stage and commit changes, or commit and push work.
 ---
 

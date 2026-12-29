@@ -1,7 +1,6 @@
 ---
 name: revenue-concentration
-description: >
-  Assess client concentration risk using revenue share and Herfindahl index.
+description: Assess client concentration risk using revenue share and Herfindahl index.
 ---
 
 # Revenue Concentration Risk

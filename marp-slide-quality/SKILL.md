@@ -1,9 +1,6 @@
 ---
 name: marp-slide-quality
-description: |
-  Analyzes and improves Marp Markdown presentations using SlideGauge quality scoring —
-  checks accessibility (alt text, contrast), code, color, content density and layout on the
-  Markdown source. Use as a companion to marp-slides, run after slide creation.
+description: Analyzes and improves Marp Markdown presentations using SlideGauge quality scoring — checks accessibility (alt text, contrast), code, color, content density and layout on the Markdown source. Use as a companion to marp-slides, run after slide creation.
 triggers:
   - "marp slide quality"
   - "SlideGauge"

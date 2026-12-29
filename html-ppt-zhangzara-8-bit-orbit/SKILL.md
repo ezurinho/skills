@@ -1,7 +1,6 @@
 ---
 name: html-ppt-zhangzara-8-bit-orbit
-description: |
-  8-Bit Orbit — Pixel-art neon arcade aesthetic on a deep navy void. Anything that should feel like a CRT screen at 2am: cyberpunk, gaming, web3, indie dev tools, hackathon demos.
+description: "8-Bit Orbit — Pixel-art neon arcade aesthetic on a deep navy void. Anything that should feel like a CRT screen at 2am: cyberpunk, gaming, web3, indie dev tools, hackathon demos."
 triggers:
   - "8-bit-orbit"
   - "zhangzara-8-bit-orbit"

@@ -1,15 +1,6 @@
 ---
 name: infographic-generator
-description: >
-  Generate branded infographic specifications from any content or data. Outputs structured
-  layout, copy, data visualization, and color scheme — ready to render as HTML/CSS,
-  Satori, Canva, or any design tool. Use this skill when the user wants an infographic,
-  data visual, social media image, comparison chart, stat card, or says "create an
-  infographic for [content]", "make a visual for my LinkedIn post", "design an image
-  for [topic]", "stat graphic for [data]", "comparison infographic", "branded image",
-  "social media graphic", "infographic for [blog post]", "data visualization",
-  "visual content", "image for my post", "LinkedIn carousel image", "feature comparison
-  chart", "pricing table image".
+description: Generate branded infographic specifications from any content or data. Outputs structured layout, copy, data visualization, and color scheme — ready to render as HTML/CSS, Satori, Canva, or any design tool. Use this skill when the user wants an infographic, data visual, social media image, comparison chart, stat card, or says "create an infographic for [content]", "make a visual for my LinkedIn post", "design an image for [topic]", "stat graphic for [data]", "comparison infographic", "branded image", "social media graphic", "infographic for [blog post]", "data visualization", "visual content", "image for my post", "LinkedIn carousel image", "feature comparison chart", "pricing table image".
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "content-creation", "infographic", "visual", "design", "branded"]

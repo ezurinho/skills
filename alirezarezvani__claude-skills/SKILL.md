@@ -1,5 +1,5 @@
 ---
-name: "scrum-master"
+name: alirezarezvani__claude-skills
 description: "Use for sprint and team analytics: velocity forecasts, sprint health, retrospectives, burndown or blockers. Forecasts with velocity_analyzer.py (Monte Carlo), scores with sprint_health_scorer.py and tracks retro actions with retrospective_analyzer.py."
 license: MIT
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: ralph-loop-yylo
-description: Execute exactly one explicitly assigned YYLO Ledger task through the
-  Ralph loop to a validated queued commit. Use only when the user explicitly requests
-  ralph-loop-yylo.
+description: Execute exactly one explicitly assigned YYLO Ledger task through the Ralph loop to a validated queued commit. Use only when the user explicitly requests ralph-loop-yylo.
 category: agent-orchestration
 risk: critical
 source: https://github.com/yylo-dev/yylo-skills

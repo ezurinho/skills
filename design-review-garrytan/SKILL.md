@@ -1,9 +1,6 @@
 ---
 name: design-review-garrytan
-description: |
-  Designer Who Codes: visual audit followed by atomic commits fixing each issue.
-  Garry Tan's design review skill — treats UI like code, identifies and fixes
-  design debt systematically.
+description: "Designer Who Codes: visual audit followed by atomic commits fixing each issue. Garry Tan's design review skill — treats UI like code, identifies and fixes design debt systematically."
 triggers:
   - "design review"
   - "visual audit"

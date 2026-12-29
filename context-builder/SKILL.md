@@ -1,15 +1,6 @@
 ---
 name: context-builder
-description: >
-  Structured context-gathering workflow that interviews the user before executing their prompt.
-  Use this skill whenever the user invokes `/context-builder`, `/cb`, or says
-  "gather context first", "ask me questions before you start", "interview me",
-  or "I need help thinking through this before you build it." Also trigger when
-  a user's request is clearly underspecified and they'd benefit from clarification
-  before Claude commits to a direction. This skill pauses execution, runs a
-  focused interview, and only proceeds once sufficient context exists. If the
-  user's answers reveal the prompt itself needs restructuring, hand off to the
-  kernel-angus skill for refinement before executing.
+description: Structured context-gathering workflow that interviews the user before executing their prompt. Use this skill whenever the user invokes `/context-builder`, `/cb`, or says "gather context first", "ask me questions before you start", "interview me", or "I need help thinking through this before you build it." Also trigger when a user's request is clearly underspecified and they'd benefit from clarification before Claude commits to a direction. This skill pauses execution, runs a focused interview, and only proceeds once sufficient context exists. If the user's answers reveal the prompt itself needs restructuring, hand off to the kernel-angus skill for refinement before executing.
 ---
 
 # Context Builder

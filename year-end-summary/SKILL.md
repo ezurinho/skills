@@ -1,7 +1,6 @@
 ---
 name: year-end-summary
-description: >
-  Generate an annual financial review with totals, trends, and highlights.
+description: Generate an annual financial review with totals, trends, and highlights.
 ---
 
 # Year-End Summary

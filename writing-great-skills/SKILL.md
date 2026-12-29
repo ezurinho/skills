@@ -1,9 +1,6 @@
 ---
 name: writing-great-skills
-description: >-
-  Reference for writing and editing agent skills well — the vocabulary and
-  principles that make a skill predictable. Consult when authoring, reviewing,
-  or pruning a SKILL.md.
+description: Reference for writing and editing agent skills well — the vocabulary and principles that make a skill predictable. Consult when authoring, reviewing, or pruning a SKILL.md.
 disable-model-invocation: true
 allowed-tools:
   - Read

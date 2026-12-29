@@ -1,7 +1,6 @@
 ---
 name: threejs
-description: |
-  Three.js skills for creating 3D elements and interactive experiences in the browser — scenes, materials, controls, and post-processing.
+description: Three.js skills for creating 3D elements and interactive experiences in the browser — scenes, materials, controls, and post-processing.
 triggers:
   - "threejs"
   - "three.js"

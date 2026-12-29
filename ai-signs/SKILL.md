@@ -1,16 +1,7 @@
 ---
 name: ai-signs
 version: 1.0.0
-description: |
-  Strip the telltale signs of AI-generated writing from any prose before it is
-  shown to a user or written to a file. Enforces an opinionated banned-words
-  list, caps em-dash usage, kills rule-of-three filler, rewrites superficial
-  "-ing" gerunds and vague attributions, removes promotional vocabulary,
-  collapses negative parallelisms ("not just X, it is Y"), and prunes the
-  hedging stems ("it is important to note", "it is worth mentioning"). Runs
-  silently — the user sees only the cleaned text, never a change-log. Use on
-  any drafted paragraph, report section, email, blog post, or assembled
-  document text.
+description: Strip the telltale signs of AI-generated writing from any prose before it is shown to a user or written to a file. Enforces an opinionated banned-words list, caps em-dash usage, kills rule-of-three filler, rewrites superficial "-ing" gerunds and vague attributions, removes promotional vocabulary, collapses negative parallelisms ("not just X, it is Y"), and prunes the hedging stems ("it is important to note", "it is worth mentioning"). Runs silently — the user sees only the cleaned text, never a change-log. Use on any drafted paragraph, report section, email, blog post, or assembled document text.
 allowed-tools:
   - Read
   - Write

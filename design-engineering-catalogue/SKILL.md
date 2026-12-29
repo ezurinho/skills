@@ -1,10 +1,6 @@
 ---
 name: design-engineering-catalogue
-description: |
-  Domain navigator for UI craft, visual design, brand, color, typography,
-  mobile design, and interactive design engineering skills. Routes to skills
-  for taste-driven UI, platform design (iOS/Android), components, color
-  science, and the full visual design stack.
+description: Domain navigator for UI craft, visual design, brand, color, typography, mobile design, and interactive design engineering skills. Routes to skills for taste-driven UI, platform design (iOS/Android), components, color science, and the full visual design stack.
 triggers:
   - "UI design skills"
   - "visual design skills"

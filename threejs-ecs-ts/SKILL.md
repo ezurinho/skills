@@ -1,9 +1,6 @@
 ---
 name: threejs-ecs-ts
-description: |
-  Three.js combined with Entity Component Systems (ECS) and TypeScript: structured architecture
-  patterns for games and complex interactive scenes with many independent objects, from the
-  Nice Wolf Studio skill collection.
+description: "Three.js combined with Entity Component Systems (ECS) and TypeScript: structured architecture patterns for games and complex interactive scenes with many independent objects, from the Nice Wolf Studio skill collection."
 triggers:
   - "Three.js ECS"
   - "entity component"

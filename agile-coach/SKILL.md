@@ -1,11 +1,6 @@
 ---
 name: agile-coach
-description: >
-  Expert agile coaching: framework selection, maturity assessment, retrospective
-  facilitation, transformation roadmaps, plus evidence-checking tools for maturity
-  scores, team-health surveys and sprint velocity. Use when selecting an agile
-  framework, coaching teams, facilitating retrospectives, designing a transformation,
-  or when you have a maturity assessment, health survey or sprint history to check.
+description: "Expert agile coaching: framework selection, maturity assessment, retrospective facilitation, transformation roadmaps, plus evidence-checking tools for maturity scores, team-health surveys and sprint velocity. Use when selecting an agile framework, coaching teams, facilitating retrospectives, designing a transformation, or when you have a maturity assessment, health survey or sprint history to check."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

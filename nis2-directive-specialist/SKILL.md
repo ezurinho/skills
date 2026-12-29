@@ -1,10 +1,6 @@
 ---
 name: nis2-directive-specialist
-description: >
-  NIS2 Directive (EU 2022/2555) scope check and Article 21 gap assessment. Use when
-  deciding whether an organisation is an essential or important entity, when scoring
-  answers against the 10 minimum security measures, incident-reporting readiness and
-  management accountability, or when planning NIS2 remediation.
+description: NIS2 Directive (EU 2022/2555) scope check and Article 21 gap assessment. Use when deciding whether an organisation is an essential or important entity, when scoring answers against the 10 minimum security measures, incident-reporting readiness and management accountability, or when planning NIS2 remediation.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

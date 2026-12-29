@@ -1,9 +1,6 @@
 ---
 name: activation-funnel
-description: >
-  Designs and analyzes activation funnels from a JSON of stage counts: conversion, drop-off,
-  bottlenecks, grounded findings with fixes. Use when a funnel leaks, signups grow but
-  activation is flat, or you must pick an activation event.
+description: "Designs and analyzes activation funnels from a JSON of stage counts: conversion, drop-off, bottlenecks, grounded findings with fixes. Use when a funnel leaks, signups grow but activation is flat, or you must pick an activation event."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

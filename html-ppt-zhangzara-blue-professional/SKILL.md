@@ -1,7 +1,6 @@
 ---
 name: html-ppt-zhangzara-blue-professional
-description: |
-  Blue Professional — Cream paper background with electric cobalt blue accents; clean modern professional. Anything that should feel modern-considered and lightly authoritative: B2B SaaS pitches, consulting deliverables, advisory updates, investor reports.
+description: "Blue Professional — Cream paper background with electric cobalt blue accents; clean modern professional. Anything that should feel modern-considered and lightly authoritative: B2B SaaS pitches, consulting deliverables, advisory updates, investor reports."
 triggers:
   - "blue-professional"
   - "zhangzara-blue-professional"

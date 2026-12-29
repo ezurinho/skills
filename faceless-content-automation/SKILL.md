@@ -1,12 +1,6 @@
 ---
 name: faceless-content-automation
-description: >
-  Strategie, taktiky a platform-specific pravidla pro automatizovanou produkci faceless video obsahu
-  na YouTube, TikTok, Instagram a Facebook. Použij při práci na UGC Engine / Antigravity World,
-  plánování content pipeline, nastavování multi-platform schedulingu, nebo definování content strategie
-  pro velký fleet profilů. Obsahuje agnostické platform taktiky použitelné bez Syllaby —
-  přímo integrovatelné do vlastního Python/FastAPI stacku.
-  Trigger: faceless content, UGC pipeline, social media automatizace, video content scheduling.
+description: "Strategie, taktiky a platform-specific pravidla pro automatizovanou produkci faceless video obsahu na YouTube, TikTok, Instagram a Facebook. Použij při práci na UGC Engine / Antigravity World, plánování content pipeline, nastavování multi-platform schedulingu, nebo definování content strategie pro velký fleet profilů. Obsahuje agnostické platform taktiky použitelné bez Syllaby — přímo integrovatelné do vlastního Python/FastAPI stacku. Trigger: faceless content, UGC pipeline, social media automatizace, video content scheduling."
 ---
 
 # Faceless Content Automation

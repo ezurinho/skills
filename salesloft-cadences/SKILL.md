@@ -1,10 +1,6 @@
 ---
 name: salesloft-cadences
-description: >-
-  Builds and optimizes Salesloft cadences: Rhythm, Conversations, multi-channel
-  orchestration, and analytics. Use when the user is setting up or improving
-  cadences in Salesloft. Triggers on: "Salesloft", "Salesloft cadence",
-  "Rhythm", "Salesloft automation".
+description: "Builds and optimizes Salesloft cadences: Rhythm, Conversations, multi-channel orchestration, and analytics. Use when the user is setting up or improving cadences in Salesloft. Triggers on: \"Salesloft\", \"Salesloft cadence\", \"Rhythm\", \"Salesloft automation\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

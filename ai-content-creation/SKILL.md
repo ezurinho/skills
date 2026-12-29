@@ -1,13 +1,6 @@
 ---
 name: ai-content-creation
-description: >-
-  AI-powered content creation workflows — step-by-step processes for using
-  Claude, ChatGPT, Jasper, Copy.ai, Writesonic, and Perplexity to generate,
-  edit, and optimize blog posts, social media content, email sequences, ad
-  copy, landing page copy, and SEO content. Use when scaling content
-  production, building an AI-assisted content pipeline, or teaching
-  non-writers to produce high-quality content with AI. Triggers on: "AI
-  content", "ChatGPT for blog", "AI copywriting", "scale content with AI".
+description: "AI-powered content creation workflows — step-by-step processes for using Claude, ChatGPT, Jasper, Copy.ai, Writesonic, and Perplexity to generate, edit, and optimize blog posts, social media content, email sequences, ad copy, landing page copy, and SEO content. Use when scaling content production, building an AI-assisted content pipeline, or teaching non-writers to produce high-quality content with AI. Triggers on: \"AI content\", \"ChatGPT for blog\", \"AI copywriting\", \"scale content with AI\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

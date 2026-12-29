@@ -1,5 +1,5 @@
 ---
-name: api-design
+name: KbWen__agentic-os
 description: Design or review REST/GraphQL APIs when endpoints or contracts change.
 ---
 

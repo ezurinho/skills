@@ -1,10 +1,6 @@
 ---
 name: data-science-specialist
-description: Machine learning pipelines, data analysis, statistical modeling, and
-  data visualization in Python. Use when asked to build an ML model, analyze a dataset,
-  create data visualizations, write a Jupyter notebook, implement a data pipeline,
-  tune hyperparameters, evaluate model performance, or work with pandas, scikit-learn,
-  PyTorch, or TensorFlow.
+description: Machine learning pipelines, data analysis, statistical modeling, and data visualization in Python. Use when asked to build an ML model, analyze a dataset, create data visualizations, write a Jupyter notebook, implement a data pipeline, tune hyperparameters, evaluate model performance, or work with pandas, scikit-learn, PyTorch, or TensorFlow.
 allowed-tools:
 - Read
 - Write

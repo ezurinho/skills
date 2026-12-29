@@ -1,10 +1,6 @@
 ---
 name: mobile-specialist
-description: iOS, Android, React Native, and Flutter mobile app development. Use when
-  asked to build a mobile screen or component, implement native device features (camera,
-  GPS, push notifications, biometrics), fix a React Native or Flutter issue, set up
-  mobile CI/CD, optimize mobile app performance, or handle platform-specific behavior
-  differences.
+description: iOS, Android, React Native, and Flutter mobile app development. Use when asked to build a mobile screen or component, implement native device features (camera, GPS, push notifications, biometrics), fix a React Native or Flutter issue, set up mobile CI/CD, optimize mobile app performance, or handle platform-specific behavior differences.
 allowed-tools:
 - Read
 - Write

@@ -1,10 +1,6 @@
 ---
 name: github-issue-to-pr
-description: >
-  Create an automation that implements GitHub issues when a configurable
-  trigger label is applied. Polls one or more repositories deterministically,
-  clones the default branch, starts one OpenHands conversation per label event,
-  then commits, pushes, and opens the pull request itself.
+description: Create an automation that implements GitHub issues when a configurable trigger label is applied. Polls one or more repositories deterministically, clones the default branch, starts one OpenHands conversation per label event, then commits, pushes, and opens the pull request itself.
 triggers:
   - /issue-to-pr:setup
 ---

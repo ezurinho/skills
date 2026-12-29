@@ -1,25 +1,9 @@
 ---
 name: zero-downtime-deploy
 disable-model-invocation: true
-description: |
-  Zero-downtime deployment strategies and automation: blue-green, rolling, and canary
-  deployments with Nginx upstream switching, symlink-based atomic deploys, rsync
-  deploy scripts, GitHub Actions SSH deploy workflows, health check polling, and
-  rollback runbooks.
+description: "Zero-downtime deployment strategies and automation: blue-green, rolling, and canary deployments with Nginx upstream switching, symlink-based atomic deploys, rsync deploy scripts, GitHub Actions SSH deploy workflows, health check polling, and rollback runbooks. USE WHEN: - Implementing blue-green deployment with Nginx upstream swapping - Writing a production deploy script with symlink-based atomic release management - Configuring canary traffic splitting with Nginx split_clients - Setting up a GitHub Actions workflow that deploys via SSH with health check polling - Writing or testing a rollback runbook - Planning database migration strategy alongside zero-downtime deploys DO NOT USE FOR: - Kubernetes rolling updates and canary with Argo Rollouts (use the kubernetes skill) - Container image building and registry management (use the docker skill) - Cloud-specific deployment (AWS CodeDeploy, GCP Cloud Deploy — use the cloud skill) - Frontend-only CDN cache invalidation strategies"
 
-  USE WHEN:
-  - Implementing blue-green deployment with Nginx upstream swapping
-  - Writing a production deploy script with symlink-based atomic release management
-  - Configuring canary traffic splitting with Nginx split_clients
-  - Setting up a GitHub Actions workflow that deploys via SSH with health check polling
-  - Writing or testing a rollback runbook
-  - Planning database migration strategy alongside zero-downtime deploys
 
-  DO NOT USE FOR:
-  - Kubernetes rolling updates and canary with Argo Rollouts (use the kubernetes skill)
-  - Container image building and registry management (use the docker skill)
-  - Cloud-specific deployment (AWS CodeDeploy, GCP Cloud Deploy — use the cloud skill)
-  - Frontend-only CDN cache invalidation strategies
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash
 ---
 

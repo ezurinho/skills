@@ -1,13 +1,6 @@
 ---
 name: aeo-strategy
-description: >-
-  Builds an answer engine optimization (AEO/GEO) plan so content gets cited by
-  ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews: answer-first
-  structure, entity coverage, citation-worthy data, and AI-visibility
-  measurement. Use when the user wants to rank in AI search results or get their
-  brand cited by AI assistants. Triggers on: "AEO", "answer engine
-  optimization", "AI search", "generative engine optimization", "GEO", "optimize
-  for AI search", "get cited by ChatGPT".
+description: "Builds an answer engine optimization (AEO/GEO) plan so content gets cited by ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews: answer-first structure, entity coverage, citation-worthy data, and AI-visibility measurement. Use when the user wants to rank in AI search results or get their brand cited by AI assistants. Triggers on: \"AEO\", \"answer engine optimization\", \"AI search\", \"generative engine optimization\", \"GEO\", \"optimize for AI search\", \"get cited by ChatGPT\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

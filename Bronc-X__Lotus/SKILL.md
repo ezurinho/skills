@@ -1,5 +1,5 @@
 ---
-name: anysearch
+name: Bronc-X__Lotus
 description: 检索实时网页事实、新闻或股票、CVE、DOI 等结构化标识符。
 metadata:
   version: 2.2.0

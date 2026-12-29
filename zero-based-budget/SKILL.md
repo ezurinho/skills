@@ -1,7 +1,6 @@
 ---
 name: zero-based-budget
-description: >
-  Allocate every dollar of income to a category using zero-based budgeting.
+description: Allocate every dollar of income to a category using zero-based budgeting.
 ---
 
 # Zero-Based Budget

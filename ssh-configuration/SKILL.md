@@ -1,7 +1,6 @@
 ---
 name: ssh-configuration
-description: Configure SSH servers and clients securely. Manage keys, tunnels, and
-  config files. Use when setting up secure remote access.
+description: Configure SSH servers and clients securely. Manage keys, tunnels, and config files. Use when setting up secure remote access.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

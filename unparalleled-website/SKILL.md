@@ -1,13 +1,6 @@
 ---
 name: unparalleled-website
-description: >-
-  Designs, builds, redesigns and audits public websites, landing pages, portfolios and
-  immersive product stories, including 2D, 3D, scroll-driven and audio-synchronized
-  motion work. Triggers on requests to make a page distinctive, award-level, premium,
-  experimental or less templated, on hero and narrative composition, Three.js, Blender
-  or Remotion site work, and on pages that look generic or AI-made. Do NOT trigger for
-  application screens people work in (dashboards, tables, forms, settings, editors:
-  use unparalleled-ui), backend-only work or copy-only edits.
+description: "Designs, builds, redesigns and audits public websites, landing pages, portfolios and immersive product stories, including 2D, 3D, scroll-driven and audio-synchronized motion work. Triggers on requests to make a page distinctive, award-level, premium, experimental or less templated, on hero and narrative composition, Three.js, Blender or Remotion site work, and on pages that look generic or AI-made. Do NOT trigger for application screens people work in (dashboards, tables, forms, settings, editors: use unparalleled-ui), backend-only work or copy-only edits."
 user-invocable: true
 version: 1.4.0
 ---

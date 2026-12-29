@@ -4,12 +4,7 @@ metadata:
   version: "1.0.1"
   publisher: google
   category: BigDataAndAnalytics
-description: >-
-  Sets up the Google Earth Engine Python client: installation, authentication,
-  and Cloud project registration. Use when initializing Earth Engine or when
-  ee.Initialize() fails with credential, quota project, disabled API, IAM, or
-  registration errors. Don't use for help authoring Earth Engine analysis
-  scripts or for the Earth Engine Code Editor (JavaScript).
+description: "Sets up the Google Earth Engine Python client: installation, authentication, and Cloud project registration. Use when initializing Earth Engine or when ee.Initialize() fails with credential, quota project, disabled API, IAM, or registration errors. Don't use for help authoring Earth Engine analysis scripts or for the Earth Engine Code Editor (JavaScript)."
 ---
 
 # Earth Engine Basics

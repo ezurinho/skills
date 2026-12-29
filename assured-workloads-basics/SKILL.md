@@ -1,14 +1,6 @@
 ---
 name: assured-workloads-basics
-description: >-
-  Provisions, inspects, updates, and deletes Google Cloud Assured Workloads V1
-  compliant folders, CMEK settings, Sovereign Controls by Partners, and service
-  usage restrictions. Use when creating, listing, describing, updating, or
-  deleting an Assured Workloads workload for any compliance regime or data boundary
-  (FedRAMP, DoD IL2/IL4/IL5, ITAR, CJIS, Healthcare, Sovereign Controls by
-  Partners, or Regional Data Boundaries). Don't use for brownfield assessments
-  or custom frameworks (use assuredworkloads-environment-assessor or
-  assuredworkloads-frameworks-*), or non-compliant folders.
+description: Provisions, inspects, updates, and deletes Google Cloud Assured Workloads V1 compliant folders, CMEK settings, Sovereign Controls by Partners, and service usage restrictions. Use when creating, listing, describing, updating, or deleting an Assured Workloads workload for any compliance regime or data boundary (FedRAMP, DoD IL2/IL4/IL5, ITAR, CJIS, Healthcare, Sovereign Controls by Partners, or Regional Data Boundaries). Don't use for brownfield assessments or custom frameworks (use assuredworkloads-environment-assessor or assuredworkloads-frameworks-*), or non-compliant folders.
 metadata:
   version: "1.0.3"
   publisher: google

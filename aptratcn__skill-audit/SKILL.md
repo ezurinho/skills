@@ -1,5 +1,5 @@
 ---
-name: skill-audit
+name: aptratcn__skill-audit
 description: Pre-install security audit for third-party AI agent skills. Detect malicious patterns, social engineering, and permission overreach in SKILL.md files before you install them. Trigger on: install skill, add skill, new skill, audit skill, check skill safety, is this skill safe.
 ---
 

@@ -1,20 +1,6 @@
 ---
 name: litert-google-tensor
-description: >-
-  Compiles LiteRT (.tflite) models ahead-of-time for Google Tensor TPUs
-  (Tensor G5 on Pixel 10, Tensor G6 on Pixel 11) on Linux x86_64 or Google
-  Colab (--colab on macOS, Windows, ARM), benchmarks them with benchmark_model
-  on a USB Pixel or a remote Pixel in Developer Device Platform (DDP) (NPU
-  latency, memory, TPU tile time and energy, CPU baseline), benchmarks
-  Tensor-compiled LiteRT-LM (.litertlm) LLM bundles (tokens per second, time
-  to first token, memory), and packages models for an Android Gradle app as a
-  Google Play AI pack with the NPU runtime and a Kotlin loader. Use when the
-  user asks to compile a .tflite model for the Pixel TPU/NPU, check whether a
-  .tflite or .litertlm is Tensor-compiled, measure NPU performance or LLM
-  tokens per second on a phone or without one, or package or deploy a
-  compiled model into their Android app. Don't use for Qualcomm, MediaTek or
-  Samsung NPUs, GPU-only benchmarking, compiling .litertlm bundles, on-device
-  JIT compilation, non-Gradle builds, or publishing to Google Play.
+description: Compiles LiteRT (.tflite) models ahead-of-time for Google Tensor TPUs (Tensor G5 on Pixel 10, Tensor G6 on Pixel 11) on Linux x86_64 or Google Colab (--colab on macOS, Windows, ARM), benchmarks them with benchmark_model on a USB Pixel or a remote Pixel in Developer Device Platform (DDP) (NPU latency, memory, TPU tile time and energy, CPU baseline), benchmarks Tensor-compiled LiteRT-LM (.litertlm) LLM bundles (tokens per second, time to first token, memory), and packages models for an Android Gradle app as a Google Play AI pack with the NPU runtime and a Kotlin loader. Use when the user asks to compile a .tflite model for the Pixel TPU/NPU, check whether a .tflite or .litertlm is Tensor-compiled, measure NPU performance or LLM tokens per second on a phone or without one, or package or deploy a compiled model into their Android app. Don't use for Qualcomm, MediaTek or Samsung NPUs, GPU-only benchmarking, compiling .litertlm bundles, on-device JIT compilation, non-Gradle builds, or publishing to Google Play.
 metadata:
   version: "2.0.2"
   publisher: google

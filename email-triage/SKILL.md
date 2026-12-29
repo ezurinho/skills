@@ -1,10 +1,6 @@
 ---
 name: email-triage
-description: >
-  Classify a batch of emails into action categories (reply now, reply later,
-  archive, delete, unsubscribe) and surface unsubscribe candidates. Use when
-  you have an exported inbox CSV to triage after a busy week, an inbox-zero
-  reset, or an unsubscribe pass.
+description: Classify a batch of emails into action categories (reply now, reply later, archive, delete, unsubscribe) and surface unsubscribe candidates. Use when you have an exported inbox CSV to triage after a busy week, an inbox-zero reset, or an unsubscribe pass.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

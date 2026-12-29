@@ -1,12 +1,6 @@
 ---
 name: notion
-description: >-
-  Work with Notion through MCP, or the internal v3 API (token_v2, /api/v3/) for what MCP cannot do: select-option recolour, reminders, grouped views, bulk writes.
-  TRIGGER when: reading or writing Notion pages, databases, rows, schemas or views; an
-  mcp__plugin_Notion_notion__* call failed, was rejected or did nothing; or changing how a Notion table
-  looks.
-  DO NOT TRIGGER for Notion-bound prose with no API call, or a database a task skill owns
-  (flightradar24, update-conventions).
+description: "Work with Notion through MCP, or the internal v3 API (token_v2, /api/v3/) for what MCP cannot do: select-option recolour, reminders, grouped views, bulk writes. TRIGGER when: reading or writing Notion pages, databases, rows, schemas or views; an mcp__plugin_Notion_notion__* call failed, was rejected or did nothing; or changing how a Notion table looks. DO NOT TRIGGER for Notion-bound prose with no API call, or a database a task skill owns (flightradar24, update-conventions)."
 ---
 
 # Notion: two APIs, one decision table

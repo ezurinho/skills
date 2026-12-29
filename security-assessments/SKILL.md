@@ -1,13 +1,6 @@
 ---
 name: security-assessments
-description: >-
-  Security assessment and vendor risk management for B2B SaaS — penetration
-  testing, vulnerability scanning, bug bounty programs, security questionnaires
-  (VSAQ/SIG/CAIQ), incident response planning, disaster recovery, and passing
-  enterprise security reviews. Use when responding to vendor security
-  assessments, preparing for enterprise procurement, or building a security
-  program. Triggers on: "security assessment", "penetration test", "bug bounty",
-  "security questionnaire", "VSAQ", "incident response", "vendor review".
+description: "Security assessment and vendor risk management for B2B SaaS — penetration testing, vulnerability scanning, bug bounty programs, security questionnaires (VSAQ/SIG/CAIQ), incident response planning, disaster recovery, and passing enterprise security reviews. Use when responding to vendor security assessments, preparing for enterprise procurement, or building a security program. Triggers on: \"security assessment\", \"penetration test\", \"bug bounty\", \"security questionnaire\", \"VSAQ\", \"incident response\", \"vendor review\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

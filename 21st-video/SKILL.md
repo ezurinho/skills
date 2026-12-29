@@ -1,12 +1,6 @@
 ---
 name: 21st-video
-description: >-
-  Create and edit a product, launch, demo, or social video from the current
-  project with 21st video MCP tools. Open the editable project alongside the
-  chat, apply small revision-aware edits, check rendered frames, offer visual
-  variants, and export the result. Use when the user asks for a video, says
-  "make a launch video for this repo", "edit this video", or points to a
-  selected layer in the 21st video editor. Requires the 21st MCP server.
+description: Create and edit a product, launch, demo, or social video from the current project with 21st video MCP tools. Open the editable project alongside the chat, apply small revision-aware edits, check rendered frames, offer visual variants, and export the result. Use when the user asks for a video, says "make a launch video for this repo", "edit this video", or points to a selected layer in the 21st video editor. Requires the 21st MCP server.
 ---
 
 # 21st Video

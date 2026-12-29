@@ -3,16 +3,7 @@ name: writing
 version: 2.0.0
 last_updated: 2026-05-07
 repository: https://github.com/312362115/claude
-description: >
-  通用写作技能：以"内容→组件→组合"的方式产出技术文档、产品文档、汇报材料。
-  覆盖 spec / plan / PRD / 用户手册 / 项目汇报 / 方案路演 / 调研报告 等所有结构化文档场景。
-  核心理念：组件驱动，不预设模板。先看内容形态，再挑能装这种形态的组件，
-  组合自然成文——不强制章节结构、不预设"必备模块"。
-  组件库（HTML / Markdown / 图示）见 references/components.md，
-  常见组合范式（spec / plan / PRD 等）见 references/templates/——但模板是参考不是规定。
-  触发词：写文档、写方案、写计划、写 PRD、写汇报、项目总结、写指南、帮我写、文档、方案设计。
-  即使用户没有明确说"写"，只要意图是"产出一份结构化的文档/报告/材料"，都应触发此技能。
-  本 skill 只负责"写"，不负责"调研"（调研由 deep-research 承担）和"调度"（流程由 task-start 承担）。
+description: 通用写作技能：以"内容→组件→组合"的方式产出技术文档、产品文档、汇报材料。 覆盖 spec / plan / PRD / 用户手册 / 项目汇报 / 方案路演 / 调研报告 等所有结构化文档场景。 核心理念：组件驱动，不预设模板。先看内容形态，再挑能装这种形态的组件， 组合自然成文——不强制章节结构、不预设"必备模块"。 组件库（HTML / Markdown / 图示）见 references/components.md， 常见组合范式（spec / plan / PRD 等）见 references/templates/——但模板是参考不是规定。 触发词：写文档、写方案、写计划、写 PRD、写汇报、项目总结、写指南、帮我写、文档、方案设计。 即使用户没有明确说"写"，只要意图是"产出一份结构化的文档/报告/材料"，都应触发此技能。 本 skill 只负责"写"，不负责"调研"（调研由 deep-research 承担）和"调度"（流程由 task-start 承担）。
 ---
 
 # 通用写作（Writing）

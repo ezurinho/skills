@@ -1,8 +1,6 @@
 ---
 name: llm-fine-tuning
-description: Set up infrastructure for fine-tuning LLMs with QLoRA, LoRA, and full
-  fine-tuning using Hugging Face TRL, Axolotl, and distributed training with DeepSpeed
-  or FSDP.
+description: Set up infrastructure for fine-tuning LLMs with QLoRA, LoRA, and full fine-tuning using Hugging Face TRL, Axolotl, and distributed training with DeepSpeed or FSDP.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

@@ -1,7 +1,6 @@
 ---
 name: dividend-growth-ranker
-description: >-
-  Screen and rank US dividend growers using the researched G1 rules: four completed calendar years of regular dividends, at least 5% three-year DPS growth, no annual decrease, and at least 0.5% previous-year dividend yield. Use for G1 stock selection, dated dividend-growth screens, transparent rejection audits, or reproducing historical G1 selections from a documented snapshot. Produce an indicative top-ten allocation and residual BIL weight without RSI, valuation, cash-flow filters, or broker orders.
+description: "Screen and rank US dividend growers using the researched G1 rules: four completed calendar years of regular dividends, at least 5% three-year DPS growth, no annual decrease, and at least 0.5% previous-year dividend yield. Use for G1 stock selection, dated dividend-growth screens, transparent rejection audits, or reproducing historical G1 selections from a documented snapshot. Produce an indicative top-ten allocation and residual BIL weight without RSI, valuation, cash-flow filters, or broker orders."
 ---
 
 # Dividend Growth Ranker

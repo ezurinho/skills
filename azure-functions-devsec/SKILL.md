@@ -1,7 +1,6 @@
 ---
 name: azure-functions-devsec
-description: Build serverless applications on Azure Functions. Configure triggers,
-  bindings, and deployment. Use when implementing serverless workloads on Azure.
+description: Build serverless applications on Azure Functions. Configure triggers, bindings, and deployment. Use when implementing serverless workloads on Azure.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

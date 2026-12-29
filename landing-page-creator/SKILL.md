@@ -1,11 +1,6 @@
 ---
 name: landing-page-creator
-description: >
-  Build high-converting affiliate landing pages as single self-contained HTML files.
-  Triggers on: "create a landing page for", "build a landing page", "product landing page",
-  "affiliate landing page", "comparison page for", "vs page", "single product page",
-  "conversion page", "sales page for affiliate", "landing page HTML", "build me a page for",
-  "create a page to promote [product]", "I need a landing page", "make a page for [product]".
+description: "Build high-converting affiliate landing pages as single self-contained HTML files. Triggers on: \"create a landing page for\", \"build a landing page\", \"product landing page\", \"affiliate landing page\", \"comparison page for\", \"vs page\", \"single product page\", \"conversion page\", \"sales page for affiliate\", \"landing page HTML\", \"build me a page for\", \"create a page to promote [product]\", \"I need a landing page\", \"make a page for [product]\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "landing-pages", "conversion", "offers", "html", "tailwind"]

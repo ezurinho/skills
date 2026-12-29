@@ -1,5 +1,5 @@
 ---
-name: zoom-general
+name: general
 description: Cross-product Zoom reference skill. Use after the workflow is clear when you need shared platform guidance, app-model comparisons, authentication context, scopes, marketplace considerations, or API-vs-MCP routing.
 user-invocable: false
 triggers:

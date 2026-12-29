@@ -1,9 +1,6 @@
 ---
 name: dm-script-writer
-description: >
-  Writes the DM flow that turns an inbound comment or lead-magnet request into a booked call or a
-  sale.
-  Use when the user says "write my DM script", "what do I send after they comment", "DM flow", "turn DMs into calls".
+description: Writes the DM flow that turns an inbound comment or lead-magnet request into a booked call or a sale. Use when the user says "write my DM script", "what do I send after they comment", "DM flow", "turn DMs into calls".
 user-invokable: true
 argument-hint: "[what they commented for, and what you sell]"
 license: MIT

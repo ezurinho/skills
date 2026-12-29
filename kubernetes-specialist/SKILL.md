@@ -1,10 +1,6 @@
 ---
 name: kubernetes-specialist
-description: Kubernetes manifest writing, Helm chart development, cluster configuration,
-  auto-scaling, and cloud-native deployment patterns. Use when asked to write Kubernetes
-  YAML, create a Helm chart, set up HPA or VPA, configure ingress, write RBAC policies,
-  implement network policies, set up cert-manager, debug a failing pod, configure
-  persistent storage, or deploy to EKS/AKS/GKE.
+description: Kubernetes manifest writing, Helm chart development, cluster configuration, auto-scaling, and cloud-native deployment patterns. Use when asked to write Kubernetes YAML, create a Helm chart, set up HPA or VPA, configure ingress, write RBAC policies, implement network policies, set up cert-manager, debug a failing pod, configure persistent storage, or deploy to EKS/AKS/GKE.
 allowed-tools:
 - Read
 - Write

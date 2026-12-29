@@ -4,16 +4,7 @@ metadata:
   version: "1.1.1"
   publisher: google
   category: Databases
-description: >-
-  Assists in provisioning instances/tables, designing performant schemas,
-  querying data, and analyzing workload access patterns in Bigtable. Use when
-  designing Bigtable row keys, configuring column families, writing SQL queries
-  or client library code (Java, Go, Python) for Bigtable, diagnosing
-  performance, latency, or hotspotting issues, analyzing Data API access
-  patterns (`query_type` metrics, sparse reads, reverse scans, read efficiency),
-  or qualifying workloads for the in-memory tier or Data Boost. Also use when
-  provisioning Bigtable clusters using gcloud or cbt CLIs. Don't use for generic
-  Cloud SQL administration.
+description: Assists in provisioning instances/tables, designing performant schemas, querying data, and analyzing workload access patterns in Bigtable. Use when designing Bigtable row keys, configuring column families, writing SQL queries or client library code (Java, Go, Python) for Bigtable, diagnosing performance, latency, or hotspotting issues, analyzing Data API access patterns (`query_type` metrics, sparse reads, reverse scans, read efficiency), or qualifying workloads for the in-memory tier or Data Boost. Also use when provisioning Bigtable clusters using gcloud or cbt CLIs. Don't use for generic Cloud SQL administration.
 ---
 
 # Bigtable Basics

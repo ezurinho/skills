@@ -1,8 +1,6 @@
 ---
 name: vllm-server
-description: Deploy and manage vLLM for high-throughput LLM inference. Configure continuous
-  batching, tensor parallelism, quantization, and OpenAI-compatible API endpoints
-  for production LLM serving.
+description: Deploy and manage vLLM for high-throughput LLM inference. Configure continuous batching, tensor parallelism, quantization, and OpenAI-compatible API endpoints for production LLM serving.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

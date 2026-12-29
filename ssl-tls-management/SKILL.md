@@ -1,8 +1,6 @@
 ---
 name: ssl-tls-management
-description: Manage SSL/TLS certificates with Let's Encrypt and internal PKI. Configure
-  secure HTTPS, certificate renewal, and cipher suites. Use when implementing secure
-  communications.
+description: Manage SSL/TLS certificates with Let's Encrypt and internal PKI. Configure secure HTTPS, certificate renewal, and cipher suites. Use when implementing secure communications.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

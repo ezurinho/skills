@@ -1,5 +1,5 @@
 ---
-name: run-skill-generator
+name: asgeirtj__system_prompts_leaks
 description: Author or improve the run-<unit> skill - a per-project skill that tells agents how to build, launch, and drive this project's app. Use when the user asks to set up the project, get it running, write run instructions, or verify build/run steps work from a clean environment.
 disable-model-invocation: true
 ---

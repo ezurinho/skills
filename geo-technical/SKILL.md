@@ -1,7 +1,6 @@
 ---
 name: geo-technical
-description: Technical SEO audit with GEO-specific checks — crawlability, indexability,
-  security, performance, SSR, and AI crawler access
+description: Technical SEO audit with GEO-specific checks — crawlability, indexability, security, performance, SSR, and AI crawler access
 category: seo
 risk: safe
 source: https://github.com/zubair-trabzada/geo-seo-claude

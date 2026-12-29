@@ -1,7 +1,6 @@
 ---
 name: yt-schedule
-description: >-
-  Schedule an approved video to go public at a chosen time (uploads private with publishAt), or change the publish time of an uploaded private video. Use for "schedule this", "publish Friday 5pm", "content calendar", /yt-schedule.
+description: Schedule an approved video to go public at a chosen time (uploads private with publishAt), or change the publish time of an uploaded private video. Use for "schedule this", "publish Friday 5pm", "content calendar", /yt-schedule.
 ---
 
 # yt-schedule

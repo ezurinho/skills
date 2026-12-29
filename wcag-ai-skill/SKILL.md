@@ -1,7 +1,6 @@
 ---
 name: wcag-ai-skill
-description: |
-  Turns WCAG 2.2 into practical guidance for web design, frontend implementation, content review, accessibility QA, remediation planning, and conformance documentation. Different focus from wcag-audit-patterns — covers the full WCAG guidance workflow from design through documentation.
+description: Turns WCAG 2.2 into practical guidance for web design, frontend implementation, content review, accessibility QA, remediation planning, and conformance documentation. Different focus from wcag-audit-patterns — covers the full WCAG guidance workflow from design through documentation.
 triggers:
   - "WCAG 2.2 guidance"
   - "wcag-ai-skill"

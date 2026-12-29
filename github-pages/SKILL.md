@@ -1,11 +1,6 @@
 ---
 name: github-pages
-description: >-
-  Lay out a project's README and GitHub Pages docs user-first: short README, just-the-docs Jekyll site,
-  a page per feature, a developer guide.
-  TRIGGER when: setting up docs/ or a GitHub Pages site, restructuring a README that links to GH Pages,
-  adding a feature page, or aligning docs with this layout or bga-assistant.
-  DO NOT TRIGGER when: docs outside docs/, or another docs framework (Docusaurus, MkDocs, VitePress).
+description: "Lay out a project's README and GitHub Pages docs user-first: short README, just-the-docs Jekyll site, a page per feature, a developer guide. TRIGGER when: setting up docs/ or a GitHub Pages site, restructuring a README that links to GH Pages, adding a feature page, or aligning docs with this layout or bga-assistant. DO NOT TRIGGER when: docs outside docs/, or another docs framework (Docusaurus, MkDocs, VitePress)."
 allowed-tools: Read, Edit, Write, Glob, Grep, Bash(git rev-parse:*)
 ---
 

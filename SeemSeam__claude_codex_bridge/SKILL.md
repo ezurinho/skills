@@ -1,5 +1,5 @@
 ---
-name: ccb-self-diagnose
+name: SeemSeam__claude_codex_bridge
 description: Diagnose CCB runtime, mounted daemon graph, tmux namespace and panes, provider context, queue/inbox/trace, replies/artifacts, config drift, and storage boundaries. Use when the user asks what is broken, which agent is stuck, whether CCB is mounted, why a reply did not arrive, or what to check first.
 ---
 

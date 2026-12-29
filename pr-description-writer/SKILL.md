@@ -1,10 +1,6 @@
 ---
 name: pr-description-writer
-description: >
-  Write PR descriptions with evidence, verification steps and a one-way/two-way
-  merge-risk call, and lint the body against the real changed files. Use when
-  opening a PR, when asked to write or fix a PR body, when a PR touches a
-  migration, API contract or deletion, or before requesting review.
+description: Write PR descriptions with evidence, verification steps and a one-way/two-way merge-risk call, and lint the body against the real changed files. Use when opening a PR, when asked to write or fix a PR body, when a PR touches a migration, API contract or deletion, or before requesting review.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

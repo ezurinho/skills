@@ -1,17 +1,6 @@
 ---
 name: odyssey-interactive-video
-description: >-
-  Plan and scope production work with Odyssey's real-time interactive video
-  world models (odyssey.ml — Odyssey-1/Odyssey-2/Starchild-1/Agora-1). Use when
-  a request involves generating video that a user steers live with keyboard,
-  text, speech, or controller input (streamed frames that respond in the
-  moment), or when someone must decide between Odyssey-style interactive
-  generation and offline clip generators (Sora/Veo/Kling) or downloadable 3D /
-  game engines. Covers what is verified versus announced, current access routes,
-  latency and coherence limits, feasible-now versus speculative use cases,
-  pricing/access terms, and content/rights considerations. This is a
-  fast-moving research-stage product; the skill teaches honest scoping, not a
-  promise of production reliability.
+description: Plan and scope production work with Odyssey's real-time interactive video world models (odyssey.ml — Odyssey-1/Odyssey-2/Starchild-1/Agora-1). Use when a request involves generating video that a user steers live with keyboard, text, speech, or controller input (streamed frames that respond in the moment), or when someone must decide between Odyssey-style interactive generation and offline clip generators (Sora/Veo/Kling) or downloadable 3D / game engines. Covers what is verified versus announced, current access routes, latency and coherence limits, feasible-now versus speculative use cases, pricing/access terms, and content/rights considerations. This is a fast-moving research-stage product; the skill teaches honest scoping, not a promise of production reliability.
 ---
 
 # Odyssey interactive video (world models)

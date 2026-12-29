@@ -1,16 +1,6 @@
 ---
 name: huashu-golden-circle
-description: |
-  Golden Circle Diagram (黄金圆环图解) — Sinek/TED-school diagrammatic
-  minimalism, generated from the 中性派「单图母图概念图解 / Diagrammatic
-  Minimalism」spec of 花叔 (alchaincyf)'s huashu-design. Warm-white paper,
-  ink, and exactly one gold accent (#E8860C); a single nested concentric
-  WHY/HOW/WHAT circle — pure border-radius divs — carries every page through
-  fill / highlight / grey / outline modes; uppercase Jost labels embedded in
-  the figure, Manrope headlines, zero charts and zero images. Use when the
-  user wants a methodology deck, framework explainer, TED-style talk,
-  manifesto, 方法论 PPT, 理论框架讲解, 黄金圆环, or a one-diagram concept
-  keynote.
+description: Golden Circle Diagram (黄金圆环图解) — Sinek/TED-school diagrammatic minimalism, generated from the 中性派「单图母图概念图解 / Diagrammatic Minimalism」spec of 花叔 (alchaincyf)'s huashu-design. Warm-white paper, ink, and exactly one gold accent (#E8860C); a single nested concentric WHY/HOW/WHAT circle — pure border-radius divs — carries every page through fill / highlight / grey / outline modes; uppercase Jost labels embedded in the figure, Manrope headlines, zero charts and zero images. Use when the user wants a methodology deck, framework explainer, TED-style talk, manifesto, 方法论 PPT, 理论框架讲解, 黄金圆环, or a one-diagram concept keynote.
 triggers:
   - "golden circle"
   - "diagrammatic minimalism"

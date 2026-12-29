@@ -1,7 +1,6 @@
 ---
 name: yc-ecosystem
-description: >-
-  Navigate the public YC ecosystem for founder GTM: company research, batch mapping, outreach angles, application positioning, founder network use, and launch leverage. Use when researching YC companies, preparing YC applications, planning YC-style launch motion, or mapping startup ecosystem opportunities.
+description: "Navigate the public YC ecosystem for founder GTM: company research, batch mapping, outreach angles, application positioning, founder network use, and launch leverage. Use when researching YC companies, preparing YC applications, planning YC-style launch motion, or mapping startup ecosystem opportunities."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

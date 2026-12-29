@@ -1,10 +1,6 @@
 ---
 name: session-retro
-description: >
-  Review a coding-agent session and turn its failures and waste into ranked fixes to
-  the agent's environment. Use when a session went slow or wrong, after a messy
-  agent run, or to tune CLAUDE.md or AGENTS.md. Run session_log_analyzer.py on the
-  JSONL transcript and action_item_linter.py on the drafted action list.
+description: Review a coding-agent session and turn its failures and waste into ranked fixes to the agent's environment. Use when a session went slow or wrong, after a messy agent run, or to tune CLAUDE.md or AGENTS.md. Run session_log_analyzer.py on the JSONL transcript and action_item_linter.py on the drafted action list.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

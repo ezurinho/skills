@@ -1,9 +1,6 @@
 ---
 name: golang-testing
-description: >
-  Go testing best practices including table-driven tests, test helpers,
-  benchmarking, race detection, coverage analysis, and integration testing
-  patterns. Use when writing or improving Go tests.
+description: Go testing best practices including table-driven tests, test helpers, benchmarking, race detection, coverage analysis, and integration testing patterns. Use when writing or improving Go tests.
 metadata:
   origin: ECC
   globs: ["**/*.go", "**/go.mod", "**/go.sum"]

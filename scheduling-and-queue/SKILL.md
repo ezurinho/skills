@@ -1,15 +1,6 @@
 ---
 name: scheduling-and-queue
-description: >-
-  Use to schedule, queue, or publish FINISHED social media posts to the user's connected
-  accounts through WoopSocial. This is a BRIDGE skill — it turns ready content into real
-  scheduled or published posts, the step that separates advice from action. Run when the user
-  says "schedule this," "queue these," "post this," "publish to my channels," "add to my
-  calendar," "schedule for [time]," "fan this out to all platforms," or right after a content
-  skill has produced posts that are ready to go out. ALWAYS confirms before scheduling or
-  publishing. If WoopSocial isn't connected, it produces a ready-to-use schedule and explains
-  how to connect — it never pretends to post. It does NOT write content (use the content
-  skills) or interpret analytics (route measurement to analytics-and-reporting; do not invent best times).
+description: Use to schedule, queue, or publish FINISHED social media posts to the user's connected accounts through WoopSocial. This is a BRIDGE skill — it turns ready content into real scheduled or published posts, the step that separates advice from action. Run when the user says "schedule this," "queue these," "post this," "publish to my channels," "add to my calendar," "schedule for [time]," "fan this out to all platforms," or right after a content skill has produced posts that are ready to go out. ALWAYS confirms before scheduling or publishing. If WoopSocial isn't connected, it produces a ready-to-use schedule and explains how to connect — it never pretends to post. It does NOT write content (use the content skills) or interpret analytics (route measurement to analytics-and-reporting; do not invent best times).
 metadata:
   version: 1.0.0
 license: MIT

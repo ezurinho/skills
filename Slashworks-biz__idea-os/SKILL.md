@@ -1,5 +1,5 @@
 ---
-name: idea-os
+name: Slashworks-biz__idea-os
 description: Use when a user shares a raw product idea or problem statement and wants a structured pipeline from clarifying questions through deep research, a PRD, and a phased execution plan — written as files they can take forward. This is an end-to-end idea-to-build-ready workflow, not a quick-feedback skill (use `idea-refine` for that) and not a PRD editor (use `product-management` for that). Trigger phrases include "I have an idea for…", "help me build X", "validate and plan this concept", "what should I build?" — when the user clearly wants the full multi-phase artifact output, not a one-shot answer. Covers market sizing, SWOT, JTBD, competitor mapping, positioning, distribution, MVP slicing, metrics, platform and stack recommendations, a user-journey diagram (mermaid), phased build with kill criteria, and adapts depth to idea complexity.
 ---
 

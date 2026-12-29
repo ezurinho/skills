@@ -1,12 +1,6 @@
 ---
 name: huashu-slides
-description: |
-  Huashu Slides — publication-grade single-file HTML decks, distilled from the
-  slides workflow of 花叔 (alchaincyf)'s huashu-design skill. Editorial grammar
-  (masthead / kicker / giant serif H1 / footer), a fixed 1920×1080 canvas with
-  auto-fit scaling, keyboard navigation and hash routing, strict anti-AI-slop
-  rules, and an optional editable-PPTX export path. Use when the user wants a
-  presentation, slides, PPT, deck, 演示文稿, or 幻灯片.
+description: Huashu Slides — publication-grade single-file HTML decks, distilled from the slides workflow of 花叔 (alchaincyf)'s huashu-design skill. Editorial grammar (masthead / kicker / giant serif H1 / footer), a fixed 1920×1080 canvas with auto-fit scaling, keyboard navigation and hash routing, strict anti-AI-slop rules, and an optional editable-PPTX export path. Use when the user wants a presentation, slides, PPT, deck, 演示文稿, or 幻灯片.
 triggers:
   - "slides"
   - "deck"

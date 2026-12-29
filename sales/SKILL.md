@@ -1,11 +1,6 @@
 ---
 name: sales
-description: >-
-  One command for selling. Finding and qualifying prospects, researching them, cold email and
-  outreach, follow-ups, booking calls, call coaching and objections, negotiation, proposals,
-  contracts, pipeline and CRM upkeep, forecasting, winning back quiet deals and sales collateral.
-  Use whenever the user wants leads, outreach, a follow-up, a call prepared or coached, a proposal,
-  a deal moved forward or a pipeline reviewed.
+description: One command for selling. Finding and qualifying prospects, researching them, cold email and outreach, follow-ups, booking calls, call coaching and objections, negotiation, proposals, contracts, pipeline and CRM upkeep, forecasting, winning back quiet deals and sales collateral. Use whenever the user wants leads, outreach, a follow-up, a call prepared or coached, a proposal, a deal moved forward or a pipeline reviewed.
 ---
 
 # Sales

@@ -1,5 +1,5 @@
 ---
-name: "engineering-advanced-skills"
+name: engineering
 description: "25 advanced POWERFUL-tier engineering skills covering agent design, RAG architecture, MCP servers, CI/CD pipelines, database design, observability, security auditing, release management, and platform operations. Works with Claude Code, Codex CLI, and OpenClaw."
 version: 1.1.0
 author: Alireza Rezvani

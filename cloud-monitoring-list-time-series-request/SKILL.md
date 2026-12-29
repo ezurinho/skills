@@ -4,12 +4,7 @@ metadata:
   version: "1.0.4"
   publisher: google
   category: CloudObservabilityAndMonitoring
-description: >-
-  Generates valid Cloud Monitoring ListTimeSeries requests and aggregation
-  specifications from metric descriptors and resource parameters. Use when asked
-  to create, generate, format, or build ListTimeSeries requests, JSON payloads,
-  filter expressions, or aligner/reducer aggregations for Cloud Monitoring
-  metrics and charts. Don't use for metric discovery or metric selection.
+description: Generates valid Cloud Monitoring ListTimeSeries requests and aggregation specifications from metric descriptors and resource parameters. Use when asked to create, generate, format, or build ListTimeSeries requests, JSON payloads, filter expressions, or aligner/reducer aggregations for Cloud Monitoring metrics and charts. Don't use for metric discovery or metric selection.
 ---
 
 # Cloud Monitoring ListTimeSeries Request Generator

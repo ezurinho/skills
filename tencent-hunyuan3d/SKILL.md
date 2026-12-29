@@ -1,15 +1,6 @@
 ---
 name: tencent-hunyuan3d
-description: >-
-  Generate 3D assets with Tencent's Hunyuan3D family — open-weight self-hosted
-  models (Hunyuan3D-2.0/2.1 and HunyuanWorld / HY-World for scenes) and the
-  hosted, closed API tiers (2.5, PolyGen, 3.0/3.1 via Tencent Cloud and third-party
-  hosts). Use when a task involves image-to-3D or text-to-3D mesh generation, the
-  shape-then-texture (DiT + Paint / PBR) workflow, choosing between self-hosting
-  and a hosted API, checking the Community License's Territory (EU/UK/South Korea)
-  and 1M-MAU commercial gate, sizing GPU/VRAM for local inference, ComfyUI
-  integration, or reviewing and post-processing (retopology, UVs, decimation) the
-  meshes these models produce. Not for image, video, or general LLM tasks.
+description: Generate 3D assets with Tencent's Hunyuan3D family — open-weight self-hosted models (Hunyuan3D-2.0/2.1 and HunyuanWorld / HY-World for scenes) and the hosted, closed API tiers (2.5, PolyGen, 3.0/3.1 via Tencent Cloud and third-party hosts). Use when a task involves image-to-3D or text-to-3D mesh generation, the shape-then-texture (DiT + Paint / PBR) workflow, choosing between self-hosting and a hosted API, checking the Community License's Territory (EU/UK/South Korea) and 1M-MAU commercial gate, sizing GPU/VRAM for local inference, ComfyUI integration, or reviewing and post-processing (retopology, UVs, decimation) the meshes these models produce. Not for image, video, or general LLM tasks.
 ---
 
 # Tencent Hunyuan3D

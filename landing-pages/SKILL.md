@@ -1,13 +1,6 @@
 ---
 name: landing-pages
-description: >-
-  Audit and optimize landing pages for conversion — hero/offer/proof/CTA patterns,
-  CRO audits, A/B testing, signup flow optimization. Use when the user wants to
-  improve conversion rates, audit a landing page, optimize a signup flow, or
-  increase demo requests. Triggers on: "landing page", "conversion rate", "CRO",
-  "optimize page", "signup flow", "conversion optimization", "hero section",
-  "improve conversions", "A/B test landing", or any request about improving
-  page conversion.
+description: "Audit and optimize landing pages for conversion — hero/offer/proof/CTA patterns, CRO audits, A/B testing, signup flow optimization. Use when the user wants to improve conversion rates, audit a landing page, optimize a signup flow, or increase demo requests. Triggers on: \"landing page\", \"conversion rate\", \"CRO\", \"optimize page\", \"signup flow\", \"conversion optimization\", \"hero section\", \"improve conversions\", \"A/B test landing\", or any request about improving page conversion."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

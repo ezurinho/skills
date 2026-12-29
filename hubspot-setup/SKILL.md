@@ -1,11 +1,6 @@
 ---
 name: hubspot-setup
-description: >-
-  Set up HubSpot for B2B SaaS GTM — CRM configuration, deal pipelines, lifecycle
-  stages, marketing automation, sequences, reporting dashboards, and enrichment
-  integration. Use when configuring HubSpot for sales, marketing, or revops.
-  Triggers on: "HubSpot setup", "configure HubSpot", "HubSpot CRM", "HubSpot
-  pipeline", "HubSpot marketing", or any HubSpot configuration request.
+description: "Set up HubSpot for B2B SaaS GTM — CRM configuration, deal pipelines, lifecycle stages, marketing automation, sequences, reporting dashboards, and enrichment integration. Use when configuring HubSpot for sales, marketing, or revops. Triggers on: \"HubSpot setup\", \"configure HubSpot\", \"HubSpot CRM\", \"HubSpot pipeline\", \"HubSpot marketing\", or any HubSpot configuration request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

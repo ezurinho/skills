@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "stats": {
+    "fix_skills_safe": {
+      "wins": 1,
+      "losses": 0,
+      "tries": 1,
+      "last": "2026-12-29T20:14:44Z"
+    }
+  },
+  "blocked": [],
+  "history": [
+    {
+      "ts": "2026-12-29T20:14:44Z",
+      "kind": "fix_skills_safe",
+      "context": "skills",
+      "score": 0.59375,
+      "ok": true,
+      "detail": "fixed 2,617 skills (2,672 changes) in 6.2s; 1,680 errors left [description one line: 2,196, name from folder: 476]"
+    }
+  ]
+}

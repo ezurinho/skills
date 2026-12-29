@@ -1,17 +1,6 @@
 ---
 name: tripo-3d
-description: >-
-  Produce 3D assets with Tripo (tripo3d.ai / Tripo AI by VAST) through its OpenAPI and Studio
-  platform — text-to-3D, image-to-3D, and multiview-to-3D generation; PBR texturing; auto-rigging
-  and preset animation; retopology/low-poly and quad remesh; format conversion (GLB/FBX/OBJ/USDZ/STL/3MF)
-  and engine import (Unity/Unreal/Blender/3D printing). Use when an agent must drive the async task-based
-  Tripo API (create task, poll or webhook, download), choose a model version (v3.0 / v3.1 / P1), write
-  prompts or prepare input images, control mesh/texture parameters, estimate credits and respect rate
-  limits, review generated mesh quality (topology, UVs, poly count, texture fidelity), run iteration and
-  repair workflows, or reason about the rights/licensing of Tripo-generated assets. Trigger on requests to
-  generate, texture, rig, animate, retopologize, convert, or evaluate a 3D model with Tripo, or to integrate
-  the Tripo API into a pipeline. Not for choosing a 3D renderer, editing meshes by hand, or non-Tripo
-  generators.
+description: Produce 3D assets with Tripo (tripo3d.ai / Tripo AI by VAST) through its OpenAPI and Studio platform — text-to-3D, image-to-3D, and multiview-to-3D generation; PBR texturing; auto-rigging and preset animation; retopology/low-poly and quad remesh; format conversion (GLB/FBX/OBJ/USDZ/STL/3MF) and engine import (Unity/Unreal/Blender/3D printing). Use when an agent must drive the async task-based Tripo API (create task, poll or webhook, download), choose a model version (v3.0 / v3.1 / P1), write prompts or prepare input images, control mesh/texture parameters, estimate credits and respect rate limits, review generated mesh quality (topology, UVs, poly count, texture fidelity), run iteration and repair workflows, or reason about the rights/licensing of Tripo-generated assets. Trigger on requests to generate, texture, rig, animate, retopologize, convert, or evaluate a 3D model with Tripo, or to integrate the Tripo API into a pipeline. Not for choosing a 3D renderer, editing meshes by hand, or non-Tripo generators.
 ---
 
 # Tripo 3D asset generation

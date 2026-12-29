@@ -1,7 +1,6 @@
 ---
 name: lifestyle-creep
-description: >
-  Detect spending increases across categories over 6-12 months.
+description: Detect spending increases across categories over 6-12 months.
 ---
 
 # Lifestyle Creep Detector

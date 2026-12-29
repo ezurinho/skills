@@ -1,10 +1,6 @@
 ---
 name: golang-patterns
-description: >
-  Go-specific design patterns and best practices including functional options,
-  small interfaces, dependency injection, concurrency patterns, error handling,
-  and package organization. Use when working with Go code to apply idiomatic
-  Go patterns.
+description: Go-specific design patterns and best practices including functional options, small interfaces, dependency injection, concurrency patterns, error handling, and package organization. Use when working with Go code to apply idiomatic Go patterns.
 metadata:
   origin: ECC
   globs: ["**/*.go", "**/go.mod", "**/go.sum"]

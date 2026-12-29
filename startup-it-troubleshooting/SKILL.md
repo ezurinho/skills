@@ -1,7 +1,6 @@
 ---
 name: startup-it-troubleshooting
-description: Practical IT troubleshooting playbooks for small teams without dedicated
-  IT staff.
+description: Practical IT troubleshooting playbooks for small teams without dedicated IT staff.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

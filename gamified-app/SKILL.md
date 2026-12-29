@@ -1,12 +1,6 @@
 ---
 name: gamified-app
-description: |
-  A multi-frame gamified mobile-app prototype — three phone frames on a dark
-  showcase stage. Frame 1: cover / poster, Frame 2: today's quests with XP
-  ribbons and a level bar, Frame 3: quest detail. Vivid quest tiles, level
-  ribbon, bottom tab bar. Use when the brief asks for a "gamified app",
-  "habit tracker", "RPG-style life app", "level-up app", "daily quests",
-  "XP / streak app", or "ELI5-style explainer app".
+description: "A multi-frame gamified mobile-app prototype — three phone frames on a dark showcase stage. Frame 1: cover / poster, Frame 2: today's quests with XP ribbons and a level bar, Frame 3: quest detail. Vivid quest tiles, level ribbon, bottom tab bar. Use when the brief asks for a \"gamified app\", \"habit tracker\", \"RPG-style life app\", \"level-up app\", \"daily quests\", \"XP / streak app\", or \"ELI5-style explainer app\"."
 triggers:
   - "gamified app"
   - "habit tracker"

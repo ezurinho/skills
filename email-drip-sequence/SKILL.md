@@ -1,12 +1,6 @@
 ---
 name: email-drip-sequence
-description: >
-  Write an email drip sequence for affiliate marketing. Triggers on:
-  "write me an email sequence", "create a drip campaign", "email nurture sequence",
-  "affiliate email funnel", "welcome email series", "email onboarding sequence",
-  "write emails for my list", "set up a drip sequence", "email campaign for [product]",
-  "nurture my subscribers", "email follow-up sequence", "build my email funnel",
-  "write 5 emails promoting [product]", "email automation sequence".
+description: "Write an email drip sequence for affiliate marketing. Triggers on: \"write me an email sequence\", \"create a drip campaign\", \"email nurture sequence\", \"affiliate email funnel\", \"welcome email series\", \"email onboarding sequence\", \"write emails for my list\", \"set up a drip sequence\", \"email campaign for [product]\", \"nurture my subscribers\", \"email follow-up sequence\", \"build my email funnel\", \"write 5 emails promoting [product]\", \"email automation sequence\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "distribution", "deployment", "email-marketing", "email", "drip-campaign"]

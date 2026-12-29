@@ -1,11 +1,6 @@
 ---
 name: monopoly-niche-finder
-description: >
-  Find intersection niches where you're the ONLY voice. Thiel's "competition is for losers" lens.
-  Triggers on: "find my monopoly niche", "blue ocean niche", "unique niche", "niche intersection",
-  "where am I the only one", "zero competition niche", "untapped niche", "category of one",
-  "Thiel monopoly", "dominate a niche", "niche nobody else covers", "cross two domains",
-  "find a niche with no competition", "monopoly positioning", "unique angle for affiliate".
+description: "Find intersection niches where you're the ONLY voice. Thiel's \"competition is for losers\" lens. Triggers on: \"find my monopoly niche\", \"blue ocean niche\", \"unique niche\", \"niche intersection\", \"where am I the only one\", \"zero competition niche\", \"untapped niche\", \"category of one\", \"Thiel monopoly\", \"dominate a niche\", \"niche nobody else covers\", \"cross two domains\", \"find a niche with no competition\", \"monopoly positioning\", \"unique angle for affiliate\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "research", "niche-analysis", "program-discovery", "monopoly", "blue-ocean"]

@@ -4,17 +4,7 @@ metadata:
   version: "1.1.2"
   category: BigDataAndAnalytics
   publisher: google
-description: >-
-  Generates type-safe, schema-aligned database data export SQL files (.sql) for
-  Snowflake, Databricks, Teradata, Oracle, PostgreSQL, and Amazon Redshift
-  directly from BigQuery Migration Service translation_output/metadata configs,
-  exporting into target file formats (such as Parquet). Use when generating
-  source database export SQL scripts for BigQuery ingestion without connecting
-  to the source database. Don't use for executing SQL against source databases
-  or streaming/staging exported files, extracting source database catalog
-  metadata, translating SQL queries or DDL schemas (use
-  bigquery-migration-sql-translator), loading staged Parquet files into
-  BigQuery, or running post-migration data validation.
+description: Generates type-safe, schema-aligned database data export SQL files (.sql) for Snowflake, Databricks, Teradata, Oracle, PostgreSQL, and Amazon Redshift directly from BigQuery Migration Service translation_output/metadata configs, exporting into target file formats (such as Parquet). Use when generating source database export SQL scripts for BigQuery ingestion without connecting to the source database. Don't use for executing SQL against source databases or streaming/staging exported files, extracting source database catalog metadata, translating SQL queries or DDL schemas (use bigquery-migration-sql-translator), loading staged Parquet files into BigQuery, or running post-migration data validation.
 ---
 
 # BigQuery Migration Data Exporter

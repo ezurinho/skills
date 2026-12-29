@@ -1,10 +1,6 @@
 ---
 name: content-repurposer
-description: >
-  Turn one long-form source (blog post, podcast, YouTube video, webinar,
-  transcript) into a batch of short-form reel ideas and scripts. Use when the
-  user says "repurpose", "turn this into reels", "atomize", "clip this",
-  "content from my blog/podcast", or "make videos from this".
+description: Turn one long-form source (blog post, podcast, YouTube video, webinar, transcript) into a batch of short-form reel ideas and scripts. Use when the user says "repurpose", "turn this into reels", "atomize", "clip this", "content from my blog/podcast", or "make videos from this".
 user-invokable: true
 argument-hint: "[paste the source, transcript, or link summary]"
 license: MIT

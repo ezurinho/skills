@@ -1,10 +1,6 @@
 ---
 name: program-manager
-description: >
-  Runs multi-project programs: charters, governance, cross-project dependencies,
-  benefits tracking and steering-committee reporting. Use when standing up a
-  program, or when you have milestone, allocation or portfolio JSON and need
-  overdue work, over-allocated people and RAG status with a fix for each.
+description: "Runs multi-project programs: charters, governance, cross-project dependencies, benefits tracking and steering-committee reporting. Use when standing up a program, or when you have milestone, allocation or portfolio JSON and need overdue work, over-allocated people and RAG status with a fix for each."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

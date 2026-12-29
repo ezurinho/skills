@@ -1,14 +1,8 @@
 ---
 name: smoke-test
-description: |
-  Smoke testing patterns for verifying backend implementations end-to-end.
-  Covers build verification, service health checks, authentication flows,
-  test data setup, and HTTP endpoint validation.
+description: "Smoke testing patterns for verifying backend implementations end-to-end. Covers build verification, service health checks, authentication flows, test data setup, and HTTP endpoint validation. USE WHEN: user mentions \"smoke test\", \"verify implementation\", \"test endpoints\", \"check if it works\", \"end-to-end verification\", \"does it actually run\" DO NOT USE FOR: Unit test writing - use `vitest` or `junit`; E2E browser tests - use `playwright`; Load testing - use `performance-expert`; Static API validation - use `integration-validator-expert`"
 
-  USE WHEN: user mentions "smoke test", "verify implementation", "test endpoints",
-  "check if it works", "end-to-end verification", "does it actually run"
 
-  DO NOT USE FOR: Unit test writing - use `vitest` or `junit`; E2E browser tests - use `playwright`; Load testing - use `performance-expert`; Static API validation - use `integration-validator-expert`
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 

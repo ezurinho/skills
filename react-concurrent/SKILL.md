@@ -1,16 +1,8 @@
 ---
 name: react-concurrent
-description: |
-  React Concurrent Features for responsive UIs. Covers useTransition,
-  useDeferredValue, Suspense, startTransition, concurrent rendering patterns,
-  and priority-based updates.
+description: "React Concurrent Features for responsive UIs. Covers useTransition, useDeferredValue, Suspense, startTransition, concurrent rendering patterns, and priority-based updates. USE WHEN: user mentions \"useTransition\", \"useDeferredValue\", \"startTransition\", \"concurrent rendering\", \"non-urgent updates\", asks about \"keeping UI responsive\", \"priority updates in React\" DO NOT USE FOR: React 17 and earlier (concurrent mode not available), Simple applications without heavy rendering, Non-React frameworks"
 
-  USE WHEN: user mentions "useTransition", "useDeferredValue", "startTransition",
-  "concurrent rendering", "non-urgent updates", asks about "keeping UI responsive",
-  "priority updates in React"
 
-  DO NOT USE FOR: React 17 and earlier (concurrent mode not available),
-  Simple applications without heavy rendering, Non-React frameworks
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # React Concurrent Features

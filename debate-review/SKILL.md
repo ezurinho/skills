@@ -1,8 +1,6 @@
 ---
 name: debate-review
-description: Two-model debate review of a GitHub PR, GitLab MR, Azure DevOps PR, or
-  local working tree, posted as inline comments or printed. Use for any PR/MR review
-  request, or a local review before a PR exists.
+description: Two-model debate review of a GitHub PR, GitLab MR, Azure DevOps PR, or local working tree, posted as inline comments or printed. Use for any PR/MR review request, or a local review before a PR exists.
 risk: critical
 category: code-quality
 source: https://github.com/amElnagdy/review-skills

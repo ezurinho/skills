@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-nyt-graph
+name: frame-nyt-graph
 description: Use this plugin when the user wants a "NYT Graph" HyperFrames motion video — Animated data chart in print editorial style
 license: Apache-2.0
 metadata:

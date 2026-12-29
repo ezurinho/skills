@@ -1,9 +1,6 @@
 ---
 name: git-guardrails
-description: >
-  Install a hook that blocks destructive git commands before an AI agent runs them.
-  Use when an agent force-pushed or ran reset --hard, when adding git safety hooks,
-  or when protecting main from agent pushes.
+description: Install a hook that blocks destructive git commands before an AI agent runs them. Use when an agent force-pushed or ran reset --hard, when adding git safety hooks, or when protecting main from agent pushes.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

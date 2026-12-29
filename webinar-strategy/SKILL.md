@@ -1,11 +1,6 @@
 ---
 name: webinar-strategy
-description: >-
-  Plans demand-gen webinars: topic selection, speaker sourcing, promotion
-  cadence, run-of-show, and post-event follow-up sequences. Use when the user is
-  planning a single webinar or a webinar series intended to generate pipeline.
-  Triggers on: "webinar", "webinar strategy", "virtual event", "demand gen
-  webinar", "webinar promotion".
+description: "Plans demand-gen webinars: topic selection, speaker sourcing, promotion cadence, run-of-show, and post-event follow-up sequences. Use when the user is planning a single webinar or a webinar series intended to generate pipeline. Triggers on: \"webinar\", \"webinar strategy\", \"virtual event\", \"demand gen webinar\", \"webinar promotion\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

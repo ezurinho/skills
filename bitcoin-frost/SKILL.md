@@ -1,13 +1,6 @@
 ---
 name: bitcoin-frost
-description: |
-  FROST (Flexible Round-Optimised Schnorr Threshold): t-of-n threshold
-  signing on secp256k1. n participants share a key via Distributed Key
-  Generation (DKG) or trusted dealer; any t can produce a Schnorr
-  signature. Differs from MuSig2 (which is n-of-n).
-  USE WHEN: t-of-n threshold custody (e.g., 3-of-5 board signatures)
-  with single-sig appearance on chain, federated services, multi-sig
-  with availability.
+description: "FROST (Flexible Round-Optimised Schnorr Threshold): t-of-n threshold signing on secp256k1. n participants share a key via Distributed Key Generation (DKG) or trusted dealer; any t can produce a Schnorr signature. Differs from MuSig2 (which is n-of-n). USE WHEN: t-of-n threshold custody (e.g., 3-of-5 board signatures) with single-sig appearance on chain, federated services, multi-sig with availability."
 allowed-tools: Read, Grep, Glob
 ---
 

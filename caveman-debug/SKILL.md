@@ -1,12 +1,6 @@
 ---
 name: caveman-debug
-description: >
-  Primitive print-statement debugging — instrument code with strategic log
-  statements to expose runtime state, then strip them after the bug is found.
-  Use when: "caveman", "caveman debug", "caveman this", "add print statements",
-  "log everything", "just add logs", "I can't attach a debugger",
-  "print-driven debugging", or any situation where a proper debugger is
-  unavailable or overkill.
+description: "Primitive print-statement debugging — instrument code with strategic log statements to expose runtime state, then strip them after the bug is found. Use when: \"caveman\", \"caveman debug\", \"caveman this\", \"add print statements\", \"log everything\", \"just add logs\", \"I can't attach a debugger\", \"print-driven debugging\", or any situation where a proper debugger is unavailable or overkill."
 ---
 
 # Caveman Debug

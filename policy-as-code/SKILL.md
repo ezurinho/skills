@@ -1,7 +1,6 @@
 ---
 name: policy-as-code
-description: Implement policy as code with OPA, Sentinel, and Kyverno. Automate policy
-  enforcement in CI/CD and infrastructure. Use when enforcing compliance through automation.
+description: Implement policy as code with OPA, Sentinel, and Kyverno. Automate policy enforcement in CI/CD and infrastructure. Use when enforcing compliance through automation.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

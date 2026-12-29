@@ -1,11 +1,6 @@
 ---
 name: skill-outputs
-description: >-
-  Collect what a skill actually printed across all projects' sessions since a given moment onto one
-  tailnet page.
-  TRIGGER when: seeing or comparing a skill's real outputs across sessions or projects ("show every
-  wrap-up summary since we changed it").
-  DO NOT TRIGGER when: one session's transcript, or reply style in general (`tune-output`).
+description: "Collect what a skill actually printed across all projects' sessions since a given moment onto one tailnet page. TRIGGER when: seeing or comparing a skill's real outputs across sessions or projects (\"show every wrap-up summary since we changed it\"). DO NOT TRIGGER when: one session's transcript, or reply style in general (`tune-output`)."
 allowed-tools: Bash(python3 ~/.claude/skills/skill-outputs/scripts/collect.py:*), Bash(python ~/.claude/skills/skill-outputs/scripts/collect.py:*), Bash(python3 ~/.claude/skills/shared/tailnet_publish.py:*), Bash(python ~/.claude/skills/shared/tailnet_publish.py:*), Bash(git -C ~/.claude/skills/wrap-up log:*), Read, Edit, Write
 ---
 

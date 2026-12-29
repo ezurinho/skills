@@ -1,13 +1,6 @@
 ---
 name: commission-calculator
-description: >
-  Calculate realistic affiliate earnings projections before committing to a program.
-  Use this skill when the user asks about affiliate earnings, projecting income,
-  calculating commissions, estimating how much they can make, comparing program
-  payouts, or says "how much can I make promoting X", "calculate my affiliate income",
-  "is this commission worth it", "how long to first $1000", "compare earnings
-  between programs", "traffic to income calculator", "what conversion rate should
-  I expect", "earnings estimate for affiliate program", "how many sales do I need".
+description: Calculate realistic affiliate earnings projections before committing to a program. Use this skill when the user asks about affiliate earnings, projecting income, calculating commissions, estimating how much they can make, comparing program payouts, or says "how much can I make promoting X", "calculate my affiliate income", "is this commission worth it", "how long to first $1000", "compare earnings between programs", "traffic to income calculator", "what conversion rate should I expect", "earnings estimate for affiliate program", "how many sales do I need".
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "research", "niche-analysis", "program-discovery", "commission", "revenue"]

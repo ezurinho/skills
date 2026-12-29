@@ -1,11 +1,6 @@
 ---
 name: using-gtm-skills
-description: >-
-  Route a go-to-market request to the right GTM Skills, install or verify the
-  catalog, and compose multi-skill workflows without loading the entire library.
-  Use when first installing gtm-skills, discovering which skill fits a task,
-  checking available categories, or planning a workflow that spans multiple
-  sales, marketing, RevOps, SEO, customer-success, or automation skills.
+description: Route a go-to-market request to the right GTM Skills, install or verify the catalog, and compose multi-skill workflows without loading the entire library. Use when first installing gtm-skills, discovering which skill fits a task, checking available categories, or planning a workflow that spans multiple sales, marketing, RevOps, SEO, customer-success, or automation skills.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

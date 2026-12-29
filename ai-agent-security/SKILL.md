@@ -1,7 +1,6 @@
 ---
 name: ai-agent-security
-description: Secure AI agents against prompt injection, tool abuse, and data exfiltration
-  with defense-in-depth controls.
+description: Secure AI agents against prompt injection, tool abuse, and data exfiltration with defense-in-depth controls.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

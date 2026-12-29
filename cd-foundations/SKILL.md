@@ -1,4 +1,5 @@
 ---
+name: cd-foundations
 title: Computational Design Foundations
 description: Auto-activating foundation layer providing computational design paradigms, key pioneers, tools landscape, core concepts, and skill routing for all AEC computational design tasks
 version: 1.0.0

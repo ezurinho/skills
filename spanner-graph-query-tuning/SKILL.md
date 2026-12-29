@@ -4,17 +4,7 @@ metadata:
   version: "1.0.2"
   publisher: google
   category: Databases
-description: >-
-  Tunes and troubleshoots Spanner Graph on Google Cloud ISO GQL queries and
-  execution plans. Use when optimizing slow Spanner Graph GQL queries,
-  diagnosing distributed cross apply versus hash join execution operators and
-  index seek prefixes, eliminating multi-arm star query Cartesian products with
-  chained query aggregation, bounding super-node fan-out, decorrelating slow
-  subqueries or optional matches, optimizing deep quantified variable-length
-  paths, or applying join method, index, and path factorization query hints.
-  Don't use for relational-to-property-graph schema mapping over existing
-  relational tables (use spanner-relational-to-graph) or physical schema,
-  table, and interleaving design (use spanner-graph-schema-best-practices).
+description: Tunes and troubleshoots Spanner Graph on Google Cloud ISO GQL queries and execution plans. Use when optimizing slow Spanner Graph GQL queries, diagnosing distributed cross apply versus hash join execution operators and index seek prefixes, eliminating multi-arm star query Cartesian products with chained query aggregation, bounding super-node fan-out, decorrelating slow subqueries or optional matches, optimizing deep quantified variable-length paths, or applying join method, index, and path factorization query hints. Don't use for relational-to-property-graph schema mapping over existing relational tables (use spanner-relational-to-graph) or physical schema, table, and interleaving design (use spanner-graph-schema-best-practices).
 ---
 
 # Spanner Graph Query Tuning Best Practices

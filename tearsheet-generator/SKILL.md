@@ -1,9 +1,6 @@
 ---
 name: tearsheet-generator
-description: >
-  Generate professional tearsheets with custom SVG visualizations using the QuantStats library.
-  Creates performance reports with MAE analysis, leverage recommendations, and trade lists.
-  Use when analyzing strategy performance or generating visual reports.
+description: Generate professional tearsheets with custom SVG visualizations using the QuantStats library. Creates performance reports with MAE analysis, leverage recommendations, and trade lists. Use when analyzing strategy performance or generating visual reports.
 version: "1.1.0"
 allowed-tools: Read, Write, Edit, Bash, Glob
 ---

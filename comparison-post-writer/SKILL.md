@@ -1,11 +1,6 @@
 ---
 name: comparison-post-writer
-description: >
-  Write "X vs Y" comparison blog posts that help readers choose between two competing products.
-  Triggers on: "write a comparison post", "X vs Y blog post", "compare [product A] and [product B]",
-  "which is better [A] or [B]", "head to head comparison", "[product] vs [product] article",
-  "comparison review", "write a versus article", "side by side comparison blog",
-  "which should I choose [A] or [B]", "compare these two products for my blog".
+description: "Write \"X vs Y\" comparison blog posts that help readers choose between two competing products. Triggers on: \"write a comparison post\", \"X vs Y blog post\", \"compare [product A] and [product B]\", \"which is better [A] or [B]\", \"head to head comparison\", \"[product] vs [product] article\", \"comparison review\", \"write a versus article\", \"side by side comparison blog\", \"which should I choose [A] or [B]\", \"compare these two products for my blog\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "blogging", "seo", "content-writing", "comparison", "versus"]

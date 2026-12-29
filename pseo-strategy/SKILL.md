@@ -1,11 +1,6 @@
 ---
 name: pseo-strategy
-description: >-
-  Plans programmatic SEO: template-driven pages for long-tail keyword patterns,
-  data sources, quality thresholds that avoid thin content, and indexation
-  control. Use when the user wants to generate landing pages at scale from a
-  dataset or keyword pattern. Triggers on: "pSEO", "programmatic SEO", "scalable
-  SEO", "template SEO", "landing pages at scale".
+description: "Plans programmatic SEO: template-driven pages for long-tail keyword patterns, data sources, quality thresholds that avoid thin content, and indexation control. Use when the user wants to generate landing pages at scale from a dataset or keyword pattern. Triggers on: \"pSEO\", \"programmatic SEO\", \"scalable SEO\", \"template SEO\", \"landing pages at scale\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

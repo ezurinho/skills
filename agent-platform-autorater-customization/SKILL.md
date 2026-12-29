@@ -4,14 +4,7 @@ metadata:
   version: "1.0.4"
   publisher: google
   category: AiAndMachineLearning
-description: >-
-  Customizes an autorater (evaluation metric) for an AI agent so its grades
-  match the user's own judgment, starting from the agent's real trajectories.
-  Use when a user wants a metric tailored to their agent, wants to turn failing
-  trajectories into rubrics, says an existing autorater grades their agent
-  wrong, or wants an autorater to agree with human labels (autorater
-  hillclimbing, judge calibration). Don't use for quick evals with built-in
-  metrics or for improving the agent itself (use agent-platform-eval-flywheel).
+description: Customizes an autorater (evaluation metric) for an AI agent so its grades match the user's own judgment, starting from the agent's real trajectories. Use when a user wants a metric tailored to their agent, wants to turn failing trajectories into rubrics, says an existing autorater grades their agent wrong, or wants an autorater to agree with human labels (autorater hillclimbing, judge calibration). Don't use for quick evals with built-in metrics or for improving the agent itself (use agent-platform-eval-flywheel).
 ---
 
 # Agent Platform Autorater Customization

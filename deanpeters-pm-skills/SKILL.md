@@ -1,11 +1,6 @@
 ---
 name: deanpeters-pm-skills
-description: |
-  Product management skills using canonical frameworks: NNGroup customer journey
-  maps, Lean UX Canvas, Teresa Torres opportunity-solution trees, proto-personas,
-  6-frame storyboards, user stories with acceptance criteria, user story mapping,
-  full discovery cycle, and structured PRD process. Part of a larger PM library;
-  this pointer installs only these skills.
+description: "Product management skills using canonical frameworks: NNGroup customer journey maps, Lean UX Canvas, Teresa Torres opportunity-solution trees, proto-personas, 6-frame storyboards, user stories with acceptance criteria, user story mapping, full discovery cycle, and structured PRD process. Part of a larger PM library; this pointer installs only these skills."
 triggers:
   - "customer journey map"
   - "lean UX canvas"

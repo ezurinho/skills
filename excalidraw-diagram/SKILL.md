@@ -1,8 +1,6 @@
 ---
 name: excalidraw-diagram
-description: |
-  Generate Excalidraw diagrams from natural language. Diagrams that "argue visually", with a
-  built-in Playwright render-and-validate loop and a brand-customizable color palette. By coleam00.
+description: Generate Excalidraw diagrams from natural language. Diagrams that "argue visually", with a built-in Playwright render-and-validate loop and a brand-customizable color palette. By coleam00.
 triggers:
   - "excalidraw diagram"
   - "excalidraw"

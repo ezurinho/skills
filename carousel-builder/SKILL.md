@@ -1,9 +1,6 @@
 ---
 name: carousel-builder
-description: >
-  Turns one idea into a swipeable carousel — slide-by-slide copy, a slide 1 that stops the scroll,
-  and a last slide worth saving.
-  Use when the user says "make this a carousel", "turn this into slides", "build a carousel about X".
+description: Turns one idea into a swipeable carousel — slide-by-slide copy, a slide 1 that stops the scroll, and a last slide worth saving. Use when the user says "make this a carousel", "turn this into slides", "build a carousel about X".
 user-invokable: true
 argument-hint: "[your idea or topic]"
 license: MIT

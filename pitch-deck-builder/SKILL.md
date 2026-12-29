@@ -1,12 +1,6 @@
 ---
 name: pitch-deck-builder
-description: >-
-  Build investor-ready pitch decks and sales presentations — 10-11 slide structure,
-  persona-customized per role, storytelling frameworks, speaker notes, and visual
-  direction. Use when creating pitch decks, sales decks, investor decks, board
-  presentations, or any slide-based narrative. Triggers on: "pitch deck", "sales
-  deck", "investor deck", "presentation", "slide deck", "build a deck", "board
-  deck", or any request for a structured presentation.
+description: "Build investor-ready pitch decks and sales presentations — 10-11 slide structure, persona-customized per role, storytelling frameworks, speaker notes, and visual direction. Use when creating pitch decks, sales decks, investor decks, board presentations, or any slide-based narrative. Triggers on: \"pitch deck\", \"sales deck\", \"investor deck\", \"presentation\", \"slide deck\", \"build a deck\", \"board deck\", or any request for a structured presentation."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

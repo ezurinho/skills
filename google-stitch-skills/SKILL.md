@@ -1,9 +1,6 @@
 ---
 name: google-stitch-skills
-description: |
-  Official Google Stitch skills for the design-to-code pipeline: generate and edit Stitch screens,
-  DESIGN.md and SITE.md management, prompt enhancement, React / React Native / shadcn/ui component
-  generation, code-to-design upload, and iterative Stitch build loops.
+description: "Official Google Stitch skills for the design-to-code pipeline: generate and edit Stitch screens, DESIGN.md and SITE.md management, prompt enhancement, React / React Native / shadcn/ui component generation, code-to-design upload, and iterative Stitch build loops."
 triggers:
   - "Stitch skill"
   - "google stitch"

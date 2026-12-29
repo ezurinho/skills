@@ -1,9 +1,6 @@
 ---
 name: apple-hig-skills
-description: |
-  Apple Human Interface Guidelines as agent skills covering iOS, macOS,
-  visionOS, watchOS, and tvOS. From raintree-technology, makers of the
-  Apple HIG compliance website.
+description: Apple Human Interface Guidelines as agent skills covering iOS, macOS, visionOS, watchOS, and tvOS. From raintree-technology, makers of the Apple HIG compliance website.
 triggers:
   - "Apple HIG"
   - "Human Interface Guidelines"

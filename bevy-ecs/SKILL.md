@@ -1,11 +1,6 @@
 ---
 name: bevy-ecs
-description: >
-  Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules,
-  States, observers and headless tests. Use when Cargo.toml depends on bevy, on a B0001
-  query-conflict panic, or pre-0.20 code (EventReader, SpriteBundle). Not for engine-neutral AI,
-  generation, physics or shaders (`game-ai`, `procedural-gen`, `physics-tuning`,
-  `shader-programming`).
+description: "Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, observers and headless tests. Use when Cargo.toml depends on bevy, on a B0001 query-conflict panic, or pre-0.20 code (EventReader, SpriteBundle). Not for engine-neutral AI, generation, physics or shaders (`game-ai`, `procedural-gen`, `physics-tuning`, `shader-programming`)."
 ---
 
 # Bevy ECS

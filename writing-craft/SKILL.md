@@ -1,12 +1,6 @@
 ---
 name: writing-craft
-description: >-
-  Write and edit technical content that sounds like a human expert, not like AI output.
-  Combines classic copywriting craft (Ogilvy, Sugarman, Zinsser) with a 24-pattern AI
-  detection checklist. Use when writing articles, blog posts, documentation, LinkedIn posts,
-  or editing any text to sound less like AI and more like a practiced author. Activates on
-  "write," "edit," "review," "rewrite," "make this sound human," "check for AI patterns,"
-  or "improve this draft."
+description: Write and edit technical content that sounds like a human expert, not like AI output. Combines classic copywriting craft (Ogilvy, Sugarman, Zinsser) with a 24-pattern AI detection checklist. Use when writing articles, blog posts, documentation, LinkedIn posts, or editing any text to sound less like AI and more like a practiced author. Activates on "write," "edit," "review," "rewrite," "make this sound human," "check for AI patterns," or "improve this draft."
 ---
 
 # Writing craft: write well, not just "not like AI"

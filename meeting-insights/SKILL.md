@@ -1,11 +1,6 @@
 ---
 name: meeting-insights
-description: >
-  Extracts decisions, action items, owners, due dates, open questions, risks
-  and pains from a "Speaker: text" meeting transcript and flags action items
-  that lack an owner or date. Use when you have a transcript from a meeting,
-  sales call, customer interview or planning session and need a recap or
-  decision log.
+description: "Extracts decisions, action items, owners, due dates, open questions, risks and pains from a \"Speaker: text\" meeting transcript and flags action items that lack an owner or date. Use when you have a transcript from a meeting, sales call, customer interview or planning session and need a recap or decision log."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

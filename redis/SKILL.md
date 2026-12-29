@@ -1,14 +1,8 @@
 ---
 name: redis
-description: |
-  Redis in-memory data store. Covers data structures, caching,
-  and pub/sub. Use for caching and real-time features.
+description: "Redis in-memory data store. Covers data structures, caching, and pub/sub. Use for caching and real-time features. USE WHEN: user mentions \"redis\", \"caching\", \"session storage\", \"rate limiting\", \"pub/sub\", \"sorted sets\", \"in-memory database\", \"cache invalidation\" DO NOT USE FOR: relational data - use `postgresql` or `mysql` instead, document storage - use `mongodb` instead, full-text search - use `elasticsearch` instead"
 
-  USE WHEN: user mentions "redis", "caching", "session storage", "rate limiting",
-  "pub/sub", "sorted sets", "in-memory database", "cache invalidation"
 
-  DO NOT USE FOR: relational data - use `postgresql` or `mysql` instead,
-  document storage - use `mongodb` instead, full-text search - use `elasticsearch` instead
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Redis Core Knowledge

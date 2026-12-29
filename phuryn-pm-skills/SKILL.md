@@ -1,12 +1,6 @@
 ---
 name: phuryn-pm-skills
-description: |
-  PM Skills Marketplace — product-management skills and chained workflows across
-  nine plugins: product discovery, product strategy, execution (PRDs, OKRs,
-  roadmaps, sprints, retros, release notes), market research, data analytics
-  (SQL, cohort analysis, A/B testing), go-to-market, marketing & growth, a PM
-  toolkit, and an AI shipping kit. Encodes proven frameworks for discovery →
-  strategy → execution → launch → growth.
+description: "PM Skills Marketplace — product-management skills and chained workflows across nine plugins: product discovery, product strategy, execution (PRDs, OKRs, roadmaps, sprints, retros, release notes), market research, data analytics (SQL, cohort analysis, A/B testing), go-to-market, marketing & growth, a PM toolkit, and an AI shipping kit. Encodes proven frameworks for discovery → strategy → execution → launch → growth."
 triggers:
   - "phuryn"
   - "PM skills marketplace"

@@ -1,7 +1,6 @@
 ---
 name: yt-generate
-description: >-
-  Generate the scene images (and optional AI video clips) for a video project from its script, with consistent characters. Use for "generate the visuals", "make the scenes", "create images for my video", /yt-generate.
+description: Generate the scene images (and optional AI video clips) for a video project from its script, with consistent characters. Use for "generate the visuals", "make the scenes", "create images for my video", /yt-generate.
 ---
 
 # yt-generate

@@ -1,14 +1,6 @@
 ---
 name: aerospike-getting-started
-description: >-
-  Getting started with Aerospike Database locally and in application code: run
-  Docker, install official client SDKs (Python, Node.js, Go, Java, C#), verify
-  put/get, and learn defaults. Covers namespaces, ports, TTL/NSUP, and Community
-  vs Enterprise images. Use when the user is new to Aerospike, starts local
-  development, wants a real-time or low-latency NoSQL store, uses Docker-based
-  Aerospike, replaces Redis or Memcached, builds feature stores or user-profile
-  caches, or needs Aerospike client connectivity and correct defaults. Core
-  database only (not Aerospike Graph).
+description: "Getting started with Aerospike Database locally and in application code: run Docker, install official client SDKs (Python, Node.js, Go, Java, C#), verify put/get, and learn defaults. Covers namespaces, ports, TTL/NSUP, and Community vs Enterprise images. Use when the user is new to Aerospike, starts local development, wants a real-time or low-latency NoSQL store, uses Docker-based Aerospike, replaces Redis or Memcached, builds feature stores or user-profile caches, or needs Aerospike client connectivity and correct defaults. Core database only (not Aerospike Graph)."
 license: Apache-2.0
 metadata:
   last_verified: "2026-04-21"

@@ -4,15 +4,7 @@ metadata:
   version: "0.1.1"
   publisher: google
   category: Security
-description: >-
-  Scans a user's Python code, including ADK agents, for the Google Cloud API
-  calls it makes and derives the IAM permissions needed to run it. Can return a
-  list of permissions, a list of roles, a partial allow policy, or Terraform
-  IAM bindings. Use when the user asks what permissions, roles, or allow policy
-  their specific app, repo, file, commit, or service account needs, or whether
-  existing grants match what the code uses. Don't use for general IAM questions
-  that don't point at the user's own code. Don't use for code scanning unrelated
-  to IAM roles, permissions, or allow policies.
+description: Scans a user's Python code, including ADK agents, for the Google Cloud API calls it makes and derives the IAM permissions needed to run it. Can return a list of permissions, a list of roles, a partial allow policy, or Terraform IAM bindings. Use when the user asks what permissions, roles, or allow policy their specific app, repo, file, commit, or service account needs, or whether existing grants match what the code uses. Don't use for general IAM questions that don't point at the user's own code. Don't use for code scanning unrelated to IAM roles, permissions, or allow policies.
 ---
 
 # IAM Helper for Code Aware Access

@@ -1,7 +1,6 @@
 ---
 name: business-continuity
-description: Develop business continuity plans and impact analysis. Implement BCP
-  testing and communication procedures. Use when building organizational resilience.
+description: Develop business continuity plans and impact analysis. Implement BCP testing and communication procedures. Use when building organizational resilience.
 category: security
 risk: safe
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

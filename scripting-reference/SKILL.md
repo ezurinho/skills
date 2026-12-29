@@ -1,4 +1,5 @@
 ---
+name: scripting-reference
 title: Scripting Reference
 description: Python for Rhino and Grasshopper (RhinoCommon, rhinoscriptsyntax, ghpythonlib), C# for Grasshopper components, Python for Revit (pyRevit, RevitPythonShell), JavaScript for web 3D (Three.js), and code patterns for AEC computational design
 version: 1.0.0

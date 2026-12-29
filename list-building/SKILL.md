@@ -1,12 +1,6 @@
 ---
 name: list-building
-description: >-
-  Build qualified B2B prospect lists using Clay, LinkedIn Sales Navigator, and
-  multi-source discovery. Use when the user wants to build a prospect list,
-  create a target account list, find companies matching an ICP, scrape lead
-  sources, or compile a list for outbound. Triggers on: "build a list", "prospect
-  list", "target accounts", "find companies", "scrape leads", "list building",
-  "who should we reach out to", or any request to compile prospect data.
+description: "Build qualified B2B prospect lists using Clay, LinkedIn Sales Navigator, and multi-source discovery. Use when the user wants to build a prospect list, create a target account list, find companies matching an ICP, scrape lead sources, or compile a list for outbound. Triggers on: \"build a list\", \"prospect list\", \"target accounts\", \"find companies\", \"scrape leads\", \"list building\", \"who should we reach out to\", or any request to compile prospect data."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

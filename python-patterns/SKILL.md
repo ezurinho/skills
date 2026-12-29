@@ -1,10 +1,6 @@
 ---
 name: python-patterns
-description: >
-  Python-specific design patterns and best practices including protocols,
-  dataclasses, context managers, decorators, async/await, type hints, and
-  package organization. Use when working with Python code to apply Pythonic
-  patterns.
+description: Python-specific design patterns and best practices including protocols, dataclasses, context managers, decorators, async/await, type hints, and package organization. Use when working with Python code to apply Pythonic patterns.
 metadata:
   origin: ECC
   globs: ["**/*.py", "**/*.pyi"]

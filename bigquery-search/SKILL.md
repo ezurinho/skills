@@ -4,16 +4,7 @@ metadata:
   version: "1.0.0"
   category: BigDataAndAnalytics
   publisher: google
-description: >-
-  Manages and queries BigQuery AI indexes (CREATE AI INDEX, DROP AI INDEX) for
-  semantic search across one or more text columns. Use when finding BigQuery
-  rows by meaning rather than exact words, checking AI index status, coverage,
-  or metadata (INFORMATION_SCHEMA.AI_INDEXES, AI_INDEX_COLUMNS), or writing
-  AI.SEARCH queries on AI-indexed tables. Don't use for AI.SEARCH on tables
-  with an AI.EMBED generated column (use bigquery-ai-ml, which owns AI.SEARCH
-  on AI.EMBED columns and VECTOR_SEARCH; this skill is only for CREATE AI
-  INDEX); for SEARCH() keyword lookups (use bigquery-optimization); or for
-  finding datasets and tables.
+description: Manages and queries BigQuery AI indexes (CREATE AI INDEX, DROP AI INDEX) for semantic search across one or more text columns. Use when finding BigQuery rows by meaning rather than exact words, checking AI index status, coverage, or metadata (INFORMATION_SCHEMA.AI_INDEXES, AI_INDEX_COLUMNS), or writing AI.SEARCH queries on AI-indexed tables. Don't use for AI.SEARCH on tables with an AI.EMBED generated column (use bigquery-ai-ml, which owns AI.SEARCH on AI.EMBED columns and VECTOR_SEARCH; this skill is only for CREATE AI INDEX); for SEARCH() keyword lookups (use bigquery-optimization); or for finding datasets and tables.
 ---
 
 # BigQuery Search

@@ -1,10 +1,6 @@
 ---
 name: bitcoin-hardware-jade
-description: |
-  Blockstream Jade: open-source HW wallet. Optional offline mode via
-  QR, or SD / USB on Jade Plus. Liquid + Bitcoin support, "Pinserver"
-  online mode for blind signing.
-  USE WHEN: integrating with Jade, supporting Liquid + Bitcoin signing.
+description: "Blockstream Jade: open-source HW wallet. Optional offline mode via QR, or SD / USB on Jade Plus. Liquid + Bitcoin support, \"Pinserver\" online mode for blind signing. USE WHEN: integrating with Jade, supporting Liquid + Bitcoin signing."
 allowed-tools: Read, Grep, Glob
 ---
 

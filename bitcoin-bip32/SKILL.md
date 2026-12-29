@@ -1,11 +1,6 @@
 ---
 name: bitcoin-bip32
-description: |
-  BIP32 hierarchical deterministic key derivation: master key from seed,
-  hardened vs unhardened derivation, xpub/xprv encoding, fingerprints,
-  child-key chaining, key origin paths.
-  USE WHEN: building HD wallets, deriving addresses, parsing xpubs,
-  validating descriptors with key origin.
+description: "BIP32 hierarchical deterministic key derivation: master key from seed, hardened vs unhardened derivation, xpub/xprv encoding, fingerprints, child-key chaining, key origin paths. USE WHEN: building HD wallets, deriving addresses, parsing xpubs, validating descriptors with key origin."
 allowed-tools: Read, Grep, Glob
 ---
 

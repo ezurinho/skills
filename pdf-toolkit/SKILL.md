@@ -1,10 +1,6 @@
 ---
 name: pdf-toolkit
-description: >
-  Audit a PDF for metadata leakage (author, working title, forbidden client
-  names), encryption, JavaScript, launch actions and embedded files, with a
-  fix per finding and exit codes 0/1/2. Use before sending a PDF externally,
-  when triaging an inbound PDF, or running a PDF security review.
+description: Audit a PDF for metadata leakage (author, working title, forbidden client names), encryption, JavaScript, launch actions and embedded files, with a fix per finding and exit codes 0/1/2. Use before sending a PDF externally, when triaging an inbound PDF, or running a PDF security review.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

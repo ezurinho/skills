@@ -1,7 +1,6 @@
 ---
 name: venice-image-edit
-description: |
-  Image edits, upscaling, and background removal via the Venice.ai API.
+description: Image edits, upscaling, and background removal via the Venice.ai API.
 triggers:
   - "venice image edit"
   - "venice upscale"

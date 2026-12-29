@@ -1,12 +1,6 @@
 ---
 name: windows-pwsh
-description: >-
-  Run shell commands on Windows 11 with PowerShell 7 (pwsh) without bash-isms:
-  quoting paths with spaces, translating bash commands, UTF-8 and JSON handling,
-  exit codes, process and port management, and file operations. Use whenever
-  executing commands on Windows, debugging pwsh errors, handling Windows paths or
-  encoding issues, finding or killing a process, freeing a port, running npm or
-  node or python CLIs, or when a command that works in bash fails in PowerShell.
+description: "Run shell commands on Windows 11 with PowerShell 7 (pwsh) without bash-isms: quoting paths with spaces, translating bash commands, UTF-8 and JSON handling, exit codes, process and port management, and file operations. Use whenever executing commands on Windows, debugging pwsh errors, handling Windows paths or encoding issues, finding or killing a process, freeing a port, running npm or node or python CLIs, or when a command that works in bash fails in PowerShell."
 ---
 
 # Windows + PowerShell 7

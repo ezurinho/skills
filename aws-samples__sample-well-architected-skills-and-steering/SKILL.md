@@ -1,5 +1,5 @@
 ---
-name: reliability-improvement-plan
+name: aws-samples__sample-well-architected-skills-and-steering
 description: Identify single points of failure, assess recovery capabilities, and produce a prioritized remediation plan by analyzing IaC, scaling configs, and resilience patterns in the codebase.
 not_for: security assessment, cost optimization, performance tuning, migration planning, full cross-pillar WA review
 version: 2.0.0

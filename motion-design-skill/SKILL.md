@@ -1,9 +1,6 @@
 ---
 name: motion-design-skill
-description: |
-  Official LottieFiles motion design principles — timing curves, easing, choreography,
-  Disney's 12 principles adapted for UI. Implementation-agnostic: works with CSS, GSAP,
-  Framer Motion, Lottie, and spring-based animation.
+description: "Official LottieFiles motion design principles — timing curves, easing, choreography, Disney's 12 principles adapted for UI. Implementation-agnostic: works with CSS, GSAP, Framer Motion, Lottie, and spring-based animation."
 triggers:
   - "motion design"
   - "animation principles"

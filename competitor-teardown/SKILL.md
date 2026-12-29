@@ -1,9 +1,6 @@
 ---
 name: competitor-teardown
-description: >
-  Reverse-engineers a rival account's best posts into the patterns, hooks, and posting cadence
-  actually driving their growth.
-  Use when the user says "break down this account", "why is this competitor growing", "what is @x doing right", "teardown their content".
+description: Reverse-engineers a rival account's best posts into the patterns, hooks, and posting cadence actually driving their growth. Use when the user says "break down this account", "why is this competitor growing", "what is @x doing right", "teardown their content".
 user-invokable: true
 argument-hint: "[competitor handle or a few of their post links]"
 license: MIT

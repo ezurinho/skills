@@ -1,9 +1,6 @@
 ---
-name: Context Hygiene & Session Management
-description: >
-  Monitors conversation complexity and manages session boundaries.
-  Proactively secures state and memory before advising the user to 
-  split work across separate chat sessions, preventing context bloat.
+name: Kingdaddy007__my-os
+description: Monitors conversation complexity and manages session boundaries. Proactively secures state and memory before advising the user to split work across separate chat sessions, preventing context bloat.
 trigger_patterns:
   - long implementation sessions
   - multi-step feature builds

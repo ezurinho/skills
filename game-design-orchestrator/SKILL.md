@@ -1,9 +1,6 @@
 ---
 name: game-design-orchestrator
-description: >-
-  游戏设计全景协同中枢与总指挥导师（Game Director & Master Orchestrator）。
-  一键协同与调度 4 大专业设计引擎（《游戏设计梦工厂》体验与形式元素、《任天堂设计哲学》核心玩具与起承转合、《关卡设计大师》空间拓扑与锯齿心流、《透镜之书》四元组与 113+ 全景透镜），并集成 Python 定量工具箱（game_design_suite.py）。
-  支持从 0 到 1 全景流水线推演、多专家圆桌联合会诊（Keep/Cut/Tune 清单）、多 AI Agent 集群调度派发与生产导向 GDD 草案生成；最终方案仍需原型和玩家测试验证。
+description: 游戏设计全景协同中枢与总指挥导师（Game Director & Master Orchestrator）。 一键协同与调度 4 大专业设计引擎（《游戏设计梦工厂》体验与形式元素、《任天堂设计哲学》核心玩具与起承转合、《关卡设计大师》空间拓扑与锯齿心流、《透镜之书》四元组与 113+ 全景透镜），并集成 Python 定量工具箱（game_design_suite.py）。 支持从 0 到 1 全景流水线推演、多专家圆桌联合会诊（Keep/Cut/Tune 清单）、多 AI Agent 集群调度派发与生产导向 GDD 草案生成；最终方案仍需原型和玩家测试验证。
 ---
 
 # 游戏设计全景协同中枢与总指挥导师 (Game Design Master Orchestrator) 🎮🌐

@@ -1,10 +1,6 @@
 ---
 name: content-catalogue
-description: |
-  Domain navigator for presentations, diagrams, wireframes, data visualization,
-  design review, product strategy, copywriting, UX writing, content design, and
-  design research skills. Routes to the right skill for slides, charts, UX strategy,
-  PM frameworks, email, microcopy, product copy, user research, and design sprints.
+description: Domain navigator for presentations, diagrams, wireframes, data visualization, design review, product strategy, copywriting, UX writing, content design, and design research skills. Routes to the right skill for slides, charts, UX strategy, PM frameworks, email, microcopy, product copy, user research, and design sprints.
 triggers:
   - "presentation skills"
   - "slides skill"

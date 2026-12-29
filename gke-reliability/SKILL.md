@@ -1,11 +1,6 @@
 ---
 name: gke-reliability
-description: >-
-  Improves GKE workload reliability, using PDBs, health probes, and topology
-  spread constraints. Use when configuring GKE workload reliability, setting up
-  PDBs, or configuring GKE health probes (liveness, readiness, startup). Don't
-  use for generating K8s YAML manifests (use gke-manifest-generation) or
-  disaster recovery and cluster backups (use gke-backup-dr).
+description: Improves GKE workload reliability, using PDBs, health probes, and topology spread constraints. Use when configuring GKE workload reliability, setting up PDBs, or configuring GKE health probes (liveness, readiness, startup). Don't use for generating K8s YAML manifests (use gke-manifest-generation) or disaster recovery and cluster backups (use gke-backup-dr).
 metadata:
   version: "1.0.3"
   publisher: google

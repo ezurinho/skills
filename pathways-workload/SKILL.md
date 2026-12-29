@@ -1,16 +1,6 @@
 ---
 name: pathways-workload
-description: >-
-  Debugs failed, crashing, slow, or hung Pathways on Cloud workloads (JAX
-  training or inference on Cloud TPU in GKE, run as a JobSet, PathwaysJob, or
-  LeaderWorkerSet). Use when a Pathways workload fails to start, crashes,
-  restarts, slows down, or hangs; when elastic training recovery, in-memory
-  Snapshotter restores, or Suspend-Resume with colocated Python fail; or when
-  troubleshooting IFRT proxy or ALTS handshake errors, multi-slice MXLA latency
-  spikes, DEADLINE_EXCEEDED lost connection to peer, host OOM kills, persistent
-  compilation cache errors, ImagePullBackOff, or JAX and Pathways version
-  mismatches. Don't use for GKE workloads that don't use Pathways, or for
-  creating clusters or deploying new Pathways workloads.
+description: Debugs failed, crashing, slow, or hung Pathways on Cloud workloads (JAX training or inference on Cloud TPU in GKE, run as a JobSet, PathwaysJob, or LeaderWorkerSet). Use when a Pathways workload fails to start, crashes, restarts, slows down, or hangs; when elastic training recovery, in-memory Snapshotter restores, or Suspend-Resume with colocated Python fail; or when troubleshooting IFRT proxy or ALTS handshake errors, multi-slice MXLA latency spikes, DEADLINE_EXCEEDED lost connection to peer, host OOM kills, persistent compilation cache errors, ImagePullBackOff, or JAX and Pathways version mismatches. Don't use for GKE workloads that don't use Pathways, or for creating clusters or deploying new Pathways workloads.
 metadata:
   version: "1.2.0"
   publisher: google

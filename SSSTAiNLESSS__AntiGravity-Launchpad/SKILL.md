@@ -1,5 +1,5 @@
 ---
-name: backend-agent
+name: SSSTAiNLESSS__AntiGravity-Launchpad
 description: Backend specialist for APIs, databases, authentication using FastAPI with clean architecture (Repository/Service/Router pattern)
 ---
 

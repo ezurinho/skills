@@ -1,10 +1,6 @@
 ---
 name: github-dashboard
-description: |
-  GitHub repository analytics dashboard — stars, forks, contributors,
-  issues, pull requests, recent activity, and top contributors. Use when
-  the brief asks for a GitHub repo dashboard, open-source growth report,
-  repository health page, or GitHub analytics view.
+description: GitHub repository analytics dashboard — stars, forks, contributors, issues, pull requests, recent activity, and top contributors. Use when the brief asks for a GitHub repo dashboard, open-source growth report, repository health page, or GitHub analytics view.
 triggers:
   - "github dashboard"
   - "repo dashboard"

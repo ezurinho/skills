@@ -1,10 +1,6 @@
 ---
 name: roblox-luau
-description: >
-  Writes and debugs Roblox Luau scripts, services and modules. Use for LocalScript
-  execution, task scheduling, nil after joining, typed Luau, selene or luau-lsp errors.
-  Not for remotes (`roblox-networking`), saving (`roblox-datastores`), place structure,
-  tags, attributes or choosing where to put instances (`roblox-studio-workflow`).
+description: Writes and debugs Roblox Luau scripts, services and modules. Use for LocalScript execution, task scheduling, nil after joining, typed Luau, selene or luau-lsp errors. Not for remotes (`roblox-networking`), saving (`roblox-datastores`), place structure, tags, attributes or choosing where to put instances (`roblox-studio-workflow`).
 ---
 
 # Roblox Luau scripting

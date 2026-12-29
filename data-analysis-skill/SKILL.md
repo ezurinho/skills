@@ -1,9 +1,6 @@
 ---
 name: data-analysis-skill
-description: |
-  Multi-expert parallel analysis workflow that selects domain expert subagents to analyze
-  datasets in parallel, synthesizes findings into interactive HTML reports with charts, and
-  exports to PowerPoint on request. Requires Python packages: pandas, openpyxl, tabulate, chardet.
+description: "Multi-expert parallel analysis workflow that selects domain expert subagents to analyze datasets in parallel, synthesizes findings into interactive HTML reports with charts, and exports to PowerPoint on request. Requires Python packages: pandas, openpyxl, tabulate, chardet."
 triggers:
   - "data analysis skill"
   - "parallel data analysis"

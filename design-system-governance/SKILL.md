@@ -1,8 +1,6 @@
 ---
 name: design-system-governance
-description: |
-  Define how a design system evolves: ownership models, contribution lifecycle,
-  semantic versioning as a contract, deprecation policy, and quality gates.
+description: "Define how a design system evolves: ownership models, contribution lifecycle, semantic versioning as a contract, deprecation policy, and quality gates."
 triggers:
   - "design system governance"
   - "design system contribution model"

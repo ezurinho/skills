@@ -1,11 +1,6 @@
 ---
 name: reel-director
-description: >-
-  Edits, reframes, scores, voices, captions, and verifies vertical 9:16 Instagram
-  Reels, YouTube Shorts, and TikTok videos from local mp4/mov assets using typed
-  FFmpeg scripts, HyperFrames GSAP graphics, and EBU two-tier QA. Trigger on
-  reels, shorts, mov/mp4, 9:16, HDR-to-SDR, Hindi/Punjabi VO, captions, or LUFS.
-  Don't use for generative AI video synthesis, 3D VFX, or audio-only podcasts.
+description: Edits, reframes, scores, voices, captions, and verifies vertical 9:16 Instagram Reels, YouTube Shorts, and TikTok videos from local mp4/mov assets using typed FFmpeg scripts, HyperFrames GSAP graphics, and EBU two-tier QA. Trigger on reels, shorts, mov/mp4, 9:16, HDR-to-SDR, Hindi/Punjabi VO, captions, or LUFS. Don't use for generative AI video synthesis, 3D VFX, or audio-only podcasts.
 license: MIT
 compatibility: >-
   Requires FFmpeg 6+ (with zscale, libx264, loudnorm, and -fps_mode), ffprobe,

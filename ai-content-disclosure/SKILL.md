@@ -1,10 +1,6 @@
 ---
 name: ai-content-disclosure
-description: >
-  Check AI-generated marketing content and reviews for required disclosures under
-  the EU AI Act, FTC rules and platform AI-label policies. Use when you have a
-  list of AI-made ads, deepfakes, chatbots, influencer posts or testimonials to
-  clear before publishing, or a set of customer reviews to vet for fakes.
+description: Check AI-generated marketing content and reviews for required disclosures under the EU AI Act, FTC rules and platform AI-label policies. Use when you have a list of AI-made ads, deepfakes, chatbots, influencer posts or testimonials to clear before publishing, or a set of customer reviews to vet for fakes.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

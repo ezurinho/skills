@@ -1,7 +1,6 @@
 ---
 name: cloudformation
-description: Deploy AWS resources with CloudFormation templates. Create stacks, use
-  nested stacks, and implement drift detection. Use when deploying AWS-native IaC.
+description: Deploy AWS resources with CloudFormation templates. Create stacks, use nested stacks, and implement drift detection. Use when deploying AWS-native IaC.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

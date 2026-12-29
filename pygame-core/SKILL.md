@@ -1,11 +1,6 @@
 ---
 name: pygame-core
-description: >
-  Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw
-  loop, delta time, Surfaces and Rects, Sprite groups and headless tests. Use when code imports
-  pygame, or a window says not responding, speed differs per PC or pygame and pygame-ce conflict.
-  Not for engine-neutral input or saves (`input-systems`, `save-systems`) or jump feel
-  (`platformer`).
+description: "Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta time, Surfaces and Rects, Sprite groups and headless tests. Use when code imports pygame, or a window says not responding, speed differs per PC or pygame and pygame-ce conflict. Not for engine-neutral input or saves (`input-systems`, `save-systems`) or jump feel (`platformer`)."
 ---
 
 # pygame Core

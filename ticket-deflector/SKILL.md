@@ -1,11 +1,6 @@
 ---
 name: ticket-deflector
-description: >
-  Reads a forwarded customer email or ticket, pulls order/refund status from
-  PayPal and account history from HubSpot, drafts a tone-matched reply in the
-  owner's writing voice, and can issue a PayPal refund with explicit owner
-  approval. Use when the user says "draft a response," "answer this customer,"
-  "where's my order," or "I want a refund."
+description: Reads a forwarded customer email or ticket, pulls order/refund status from PayPal and account history from HubSpot, drafts a tone-matched reply in the owner's writing voice, and can issue a PayPal refund with explicit owner approval. Use when the user says "draft a response," "answer this customer," "where's my order," or "I want a refund."
 compatibility: "Requires PayPal, HubSpot, Mail. Optional: Intercom, Square."
 ---
 

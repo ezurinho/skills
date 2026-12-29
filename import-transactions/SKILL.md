@@ -1,7 +1,6 @@
 ---
 name: import-transactions
-description: >
-  Import transactions from CSV, OFX, or QIF bank exports and deduplicate.
+description: Import transactions from CSV, OFX, or QIF bank exports and deduplicate.
 ---
 
 # Import Transactions

@@ -1,7 +1,6 @@
 ---
 name: azure-vms
-description: Manage Azure Virtual Machines and scale sets. Configure availability
-  sets and managed disks. Use when deploying compute resources on Azure.
+description: Manage Azure Virtual Machines and scale sets. Configure availability sets and managed disks. Use when deploying compute resources on Azure.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

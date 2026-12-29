@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+.agent/test-results.json
+.agent/memory.archive-*.json

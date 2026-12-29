@@ -1,5 +1,5 @@
 ---
-name: verify-libreuiux
+name: HermeticOrmus__LibreUIUX-Claude-Code
 description: Install the LibreUIUX-Claude-Code plugin pack the way a user does, into a clean Claude Code config and a clean Grok Build home, prove every plugin validates, installs and loads its components, and keep the transcripts. Use when proving a LibreUIUX-Claude-Code PR's Done-when, checking that a plugin change still installs in both CLIs, or reproducing an install bug.
 ---
 

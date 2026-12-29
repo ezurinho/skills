@@ -1,4 +1,5 @@
 ---
+name: optimization-methods
 title: Optimization Methods
 description: Genetic algorithms, simulated annealing, particle swarm optimization, gradient-based methods, topology optimization, shape optimization, size optimization, and benchmark problems for AEC computational design
 version: 1.0.0

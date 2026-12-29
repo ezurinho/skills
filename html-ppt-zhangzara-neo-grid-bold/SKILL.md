@@ -1,7 +1,6 @@
 ---
 name: html-ppt-zhangzara-neo-grid-bold
-description: |
-  Neo-Grid Bold — Editorial neo-brutalism with a single neon yellow accent on off-white paper. Anything that should feel confident and editorial-graphic: design-led pitches, brand work, founder talks, conference keynotes.
+description: "Neo-Grid Bold — Editorial neo-brutalism with a single neon yellow accent on off-white paper. Anything that should feel confident and editorial-graphic: design-led pitches, brand work, founder talks, conference keynotes."
 triggers:
   - "neo-grid-bold"
   - "zhangzara-neo-grid-bold"

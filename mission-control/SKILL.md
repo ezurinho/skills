@@ -1,13 +1,6 @@
 ---
 name: mission-control
-description: >
-  Master orchestrator for all 949 installed skills. Invoke at session start,
-  when starting any new task, or when you're unsure which skill to use.
-  Classifies the task, selects the right skills in the right order, and resolves
-  conflicts when multiple skills overlap. Use when: "start working on", "help me build",
-  "let's begin", "where do I start", "which skill should I use for", "new session",
-  "new project", or any task where the right skill isn't obvious.
-  Also invoke when skills seem to conflict or give contradictory guidance.
+description: "Master orchestrator for all 949 installed skills. Invoke at session start, when starting any new task, or when you're unsure which skill to use. Classifies the task, selects the right skills in the right order, and resolves conflicts when multiple skills overlap. Use when: \"start working on\", \"help me build\", \"let's begin\", \"where do I start\", \"which skill should I use for\", \"new session\", \"new project\", or any task where the right skill isn't obvious. Also invoke when skills seem to conflict or give contradictory guidance."
 ---
 
 # Mission Control — Skill Orchestrator

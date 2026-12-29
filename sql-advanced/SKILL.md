@@ -1,15 +1,8 @@
 ---
 name: sql-advanced
-description: |
-  Advanced SQL patterns including CTEs, window functions, recursive queries,
-  query optimization, and EXPLAIN analysis. Use for complex query writing
-  and performance tuning.
+description: "Advanced SQL patterns including CTEs, window functions, recursive queries, query optimization, and EXPLAIN analysis. Use for complex query writing and performance tuning. USE WHEN: user mentions \"CTE\", \"window functions\", \"recursive queries\", \"EXPLAIN\", \"query optimization\", \"ROW_NUMBER\", \"RANK\", \"PARTITION BY\", \"running totals\" DO NOT USE FOR: basic SQL - use `sql-fundamentals` instead, database-specific features - use `postgresql`, `mysql`, or `sqlserver` instead"
 
-  USE WHEN: user mentions "CTE", "window functions", "recursive queries", "EXPLAIN",
-  "query optimization", "ROW_NUMBER", "RANK", "PARTITION BY", "running totals"
 
-  DO NOT USE FOR: basic SQL - use `sql-fundamentals` instead,
-  database-specific features - use `postgresql`, `mysql`, or `sqlserver` instead
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 

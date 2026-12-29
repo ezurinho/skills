@@ -1,12 +1,6 @@
 ---
 name: chrome-store-publish
-description: >
-  Prepare any Chrome extension for Chrome Web Store publishing. Complete end-to-end workflow
-  from audit to submission. Use when user wants to publish, submit, or release a Chrome
-  extension, or needs help with store review, manifest optimization, permission audit,
-  privacy policy, extension packaging, store screenshots, or promotional images. Triggers:
-  "publish extension", "Chrome Web Store", "store review", "audit permissions", "extension ZIP",
-  "store listing", "extension privacy policy", "store screenshots", "promotional images".
+description: "Prepare any Chrome extension for Chrome Web Store publishing. Complete end-to-end workflow from audit to submission. Use when user wants to publish, submit, or release a Chrome extension, or needs help with store review, manifest optimization, permission audit, privacy policy, extension packaging, store screenshots, or promotional images. Triggers: \"publish extension\", \"Chrome Web Store\", \"store review\", \"audit permissions\", \"extension ZIP\", \"store listing\", \"extension privacy policy\", \"store screenshots\", \"promotional images\"."
 ---
 
 # Chrome Web Store Publishing Workflow

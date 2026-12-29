@@ -1,9 +1,6 @@
 ---
 name: founder-sales
-description: >-
-  Founder-led sales playbook for $0-5M ARR stages. Use when founder is primary
-  seller, building sales process from scratch, transitioning from founder-led to
-  AE-led, or designing demo/negotiation/close motions as a technical founder.
+description: Founder-led sales playbook for $0-5M ARR stages. Use when founder is primary seller, building sales process from scratch, transitioning from founder-led to AE-led, or designing demo/negotiation/close motions as a technical founder.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

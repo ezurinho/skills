@@ -1,16 +1,6 @@
 ---
 name: social-intent-monitoring
-description: >-
-  Build a social intent monitoring system that turns public social conversations
-  into qualified outbound triggers. Use when the user wants to monitor LinkedIn,
-  X, Reddit, or other platforms for buying signals — competitor engagement,
-  hiring intent posts, pain-point mentions, funding reactions, or public
-  recommendation requests — and automatically route those signals into outreach
-  workflows. Triggers on: "social listening", "social signals", "monitor LinkedIn
-  for intent", "Trigify", "agentic social listening", "competitor mention
-  monitoring", "social intent", "signal-led outbound", "signal infrastructure",
-  "social buying signals", or any request to detect intent from public social
-  content.
+description: "Build a social intent monitoring system that turns public social conversations into qualified outbound triggers. Use when the user wants to monitor LinkedIn, X, Reddit, or other platforms for buying signals — competitor engagement, hiring intent posts, pain-point mentions, funding reactions, or public recommendation requests — and automatically route those signals into outreach workflows. Triggers on: \"social listening\", \"social signals\", \"monitor LinkedIn for intent\", \"Trigify\", \"agentic social listening\", \"competitor mention monitoring\", \"social intent\", \"signal-led outbound\", \"signal infrastructure\", \"social buying signals\", or any request to detect intent from public social content."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

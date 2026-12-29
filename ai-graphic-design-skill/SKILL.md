@@ -1,9 +1,6 @@
 ---
 name: ai-graphic-design-skill
-description: |
-  Guide for creating logos, brand identities, and visual assets with AI tools: which tool fits which
-  scenario (Recraft, Midjourney, Firefly, DALL-E, Stable Diffusion), prompt engineering per tool,
-  vectorization pipelines, mockups, Python automation, and IP safety. The skill text is in Portuguese.
+description: "Guide for creating logos, brand identities, and visual assets with AI tools: which tool fits which scenario (Recraft, Midjourney, Firefly, DALL-E, Stable Diffusion), prompt engineering per tool, vectorization pipelines, mockups, Python automation, and IP safety. The skill text is in Portuguese."
 triggers:
   - "AI graphic design"
   - "AI design tools"

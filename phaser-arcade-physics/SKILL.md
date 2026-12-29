@@ -1,11 +1,6 @@
 ---
 name: phaser-arcade-physics
-description: >
-  Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs
-  overlaps, groups and bullet pools. Use for a Phaser platformer or top-down controller, or a
-  sprite that ignores physics, onFloor() always false or bodies passing through walls. Not for
-  scenes and the loader (`phaser-core`), coyote time (`platformer`) or tunnelling theory
-  (`physics-tuning`).
+description: "Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, groups and bullet pools. Use for a Phaser platformer or top-down controller, or a sprite that ignores physics, onFloor() always false or bodies passing through walls. Not for scenes and the loader (`phaser-core`), coyote time (`platformer`) or tunnelling theory (`physics-tuning`)."
 ---
 
 # Phaser 4 Arcade Physics

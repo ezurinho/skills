@@ -1,15 +1,8 @@
 ---
 name: resilience-patterns
-description: |
-  Application resilience patterns. Circuit breakers, retries with backoff,
-  bulkheads, timeouts, fallbacks, and health checks. Polly (.NET),
-  resilience4j (Java), cockatiel (Node.js).
+description: "Application resilience patterns. Circuit breakers, retries with backoff, bulkheads, timeouts, fallbacks, and health checks. Polly (.NET), resilience4j (Java), cockatiel (Node.js). USE WHEN: user mentions \"circuit breaker\", \"retry\", \"backoff\", \"bulkhead\", \"resilience\", \"fault tolerance\", \"Polly\", \"resilience4j\", \"fallback\" DO NOT USE FOR: error handling basics - use language skills; monitoring - use `opentelemetry`"
 
-  USE WHEN: user mentions "circuit breaker", "retry", "backoff", "bulkhead",
-  "resilience", "fault tolerance", "Polly", "resilience4j", "fallback"
 
-  DO NOT USE FOR: error handling basics - use language skills;
-  monitoring - use `opentelemetry`
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Resilience Patterns

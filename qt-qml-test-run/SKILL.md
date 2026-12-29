@@ -1,9 +1,6 @@
 ---
 name: qt-qml-test-run
-description: >-
-  Builds and runs Qt Quick Test (qmltestrunner / CTest)
-  for a QML project, then writes a Markdown report.
-  Use for "run qml tests", "run qmltestrunner".
+description: Builds and runs Qt Quick Test (qmltestrunner / CTest) for a QML project, then writes a Markdown report. Use for "run qml tests", "run qmltestrunner".
 license: LicenseRef-Qt-Commercial OR BSD-3-Clause
 compatibility: >-
   Designed for Claude Code, Codex CLI, and similar agents

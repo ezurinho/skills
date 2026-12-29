@@ -1,10 +1,6 @@
 ---
 name: crypto-backtest
-description: |
-  Backtest crypto trading strategies from natural language ideas.
-  Use when: user describes trading ideas, wants to validate strategies, mentions
-  "backtest", "trading strategy", "buy low sell high", "RSI", "MACD", "oversold",
-  "overbought", "crypto strategy", "validate strategy", "backtest", "DCA", or similar.
+description: "Backtest crypto trading strategies from natural language ideas. Use when: user describes trading ideas, wants to validate strategies, mentions \"backtest\", \"trading strategy\", \"buy low sell high\", \"RSI\", \"MACD\", \"oversold\", \"overbought\", \"crypto strategy\", \"validate strategy\", \"backtest\", \"DCA\", or similar."
 allowed-tools: Bash, Read, Write, Edit, Grep, Glob
 ---
 

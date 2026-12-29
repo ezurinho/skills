@@ -1,7 +1,6 @@
 ---
 name: yt-characters
-description: >-
-  Manage the channel's recurring ORIGINAL cartoon characters - personality, exact visual DNA for consistent images, seed, palette and per-provider voices - and build reference sheets. Use for "create a character", "keep characters consistent", "character sheet", /yt-characters.
+description: Manage the channel's recurring ORIGINAL cartoon characters - personality, exact visual DNA for consistent images, seed, palette and per-provider voices - and build reference sheets. Use for "create a character", "keep characters consistent", "character sheet", /yt-characters.
 ---
 
 # yt-characters

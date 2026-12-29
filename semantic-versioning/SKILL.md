@@ -1,7 +1,6 @@
 ---
 name: semantic-versioning
-description: Automate versioning and changelog generation using semantic versioning
-  principles.
+description: Automate versioning and changelog generation using semantic versioning principles.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

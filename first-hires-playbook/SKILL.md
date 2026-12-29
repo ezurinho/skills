@@ -1,10 +1,6 @@
 ---
 name: first-hires-playbook
-description: >-
-  Complete playbook for founder's first 10 hires beyond sales. Use when hiring
-  first engineer, first CS, first marketer, first product manager, or building
-  founding team. Covers when to hire each role, job description architecture,
-  compensation benchmarking, interview process design, and offer construction.
+description: Complete playbook for founder's first 10 hires beyond sales. Use when hiring first engineer, first CS, first marketer, first product manager, or building founding team. Covers when to hire each role, job description architecture, compensation benchmarking, interview process design, and offer construction.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

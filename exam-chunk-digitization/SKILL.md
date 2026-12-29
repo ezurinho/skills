@@ -1,5 +1,5 @@
 ---
-name: exam-highlight-chunk-digitization
+name: exam-chunk-digitization
 description: 扫描版试卷绿色荧光词块→Word 电子化的完整管线（裁块精读→三列表格→docx skill 生成→LibreOffice 渲染→visual-judge 验收）
 metadata:
   type: project

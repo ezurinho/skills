@@ -1,9 +1,6 @@
 ---
 name: framer-motion-skills
-description: |
-  Dedicated Framer Motion skills for React: React and Next.js integration,
-  variants and orchestration, scroll animations, gestures (drag/tap/hover), and
-  layout/shared transitions. Community-published, not by the Motion team.
+description: "Dedicated Framer Motion skills for React: React and Next.js integration, variants and orchestration, scroll animations, gestures (drag/tap/hover), and layout/shared transitions. Community-published, not by the Motion team."
 triggers:
   - "Framer Motion"
   - "framer animation"

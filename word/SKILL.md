@@ -1,5 +1,5 @@
 ---
-name: golden-word
+name: word
 description: Use when testing the word golden build
 ---
 

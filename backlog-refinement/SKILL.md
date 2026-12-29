@@ -1,9 +1,6 @@
 ---
 name: backlog-refinement
-description: >
-  Grades the stories in a JSON backlog against INVEST (each failure quotes the story and gives a fix),
-  splits them vertically or as tracer bullets, and enforces Definition of Ready and Done.
-  Use when refining a backlog, splitting an oversized story, or checking sprint readiness.
+description: Grades the stories in a JSON backlog against INVEST (each failure quotes the story and gives a fix), splits them vertically or as tracer bullets, and enforces Definition of Ready and Done. Use when refining a backlog, splitting an oversized story, or checking sprint readiness.
 license: MIT + Commons Clause
 metadata:
   version: 1.1.0

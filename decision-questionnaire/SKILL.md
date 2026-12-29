@@ -1,10 +1,6 @@
 ---
 name: decision-questionnaire
-description: >
-  Turn a blocked decision into an async questionnaire a stakeholder can answer
-  without a meeting. Lints the draft before sending and consolidates replies into
-  a decision record. Use when you need someone else's input to decide, a meeting
-  would be overkill, or answers from several people must be consolidated.
+description: Turn a blocked decision into an async questionnaire a stakeholder can answer without a meeting. Lints the draft before sending and consolidates replies into a decision record. Use when you need someone else's input to decide, a meeting would be overkill, or answers from several people must be consolidated.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

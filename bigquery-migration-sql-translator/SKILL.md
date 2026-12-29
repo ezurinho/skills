@@ -4,15 +4,7 @@ metadata:
   version: "1.0.4"
   category: BigDataAndAnalytics
   publisher: google
-description: >-
-  Translates SQL queries, DDL schemas, and stored procedures from legacy database
-  dialects (Teradata, Oracle, Redshift, Snowflake, SparkSQL, HiveQL) to BigQuery
-  GoogleSQL using the BigQuery Migration Service MCP server. Use when
-  translating legacy SQL queries, migrating schemas or metadata zip archives,
-  or configuring BigQuery Migration Service YAML translation settings.
-  Don't use for executing BigQuery queries or managing datasets and tables (use
-  bigquery-basics), diagnosing runtime job errors (use bigquery-troubleshooting),
-  or tuning slot reservations (use bigquery-optimization).
+description: Translates SQL queries, DDL schemas, and stored procedures from legacy database dialects (Teradata, Oracle, Redshift, Snowflake, SparkSQL, HiveQL) to BigQuery GoogleSQL using the BigQuery Migration Service MCP server. Use when translating legacy SQL queries, migrating schemas or metadata zip archives, or configuring BigQuery Migration Service YAML translation settings. Don't use for executing BigQuery queries or managing datasets and tables (use bigquery-basics), diagnosing runtime job errors (use bigquery-troubleshooting), or tuning slot reservations (use bigquery-optimization).
 ---
 
 # BigQuery Migration Service SQL Translator

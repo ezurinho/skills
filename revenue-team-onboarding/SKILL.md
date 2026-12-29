@@ -1,12 +1,6 @@
 ---
 name: revenue-team-onboarding
-description: >-
-  Revenue team onboarding — security access provisioning, ramp schedules, 30-60-90
-  plans, Slack engagement, shadowing, certification, and time-to-first-meeting
-  reduction. Use when onboarding SDRs, AEs, managers, or RevOps hires. Triggers on:
-  "sales onboarding", "SDR ramp", "30-60-90 sales", "reduce ramp time", "Slack
-  for sales team", "security onboarding employees", "new rep onboarding", "sales
-  bootcamp".
+description: "Revenue team onboarding — security access provisioning, ramp schedules, 30-60-90 plans, Slack engagement, shadowing, certification, and time-to-first-meeting reduction. Use when onboarding SDRs, AEs, managers, or RevOps hires. Triggers on: \"sales onboarding\", \"SDR ramp\", \"30-60-90 sales\", \"reduce ramp time\", \"Slack for sales team\", \"security onboarding employees\", \"new rep onboarding\", \"sales bootcamp\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

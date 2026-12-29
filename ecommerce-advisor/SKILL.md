@@ -1,10 +1,6 @@
 ---
 name: ecommerce-advisor
-description: >
-  Strategic advisory for e-commerce founders on unit economics, fulfillment models,
-  payments, and channel strategy, with a calculator that returns contribution margin,
-  CAC payback and a fix per finding. Use when evaluating an ecommerce idea, modeling
-  unit economics from real order costs, or when DTC, Shopify, Amazon, 3PL, or CAC come up.
+description: Strategic advisory for e-commerce founders on unit economics, fulfillment models, payments, and channel strategy, with a calculator that returns contribution margin, CAC payback and a fix per finding. Use when evaluating an ecommerce idea, modeling unit economics from real order costs, or when DTC, Shopify, Amazon, 3PL, or CAC come up.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

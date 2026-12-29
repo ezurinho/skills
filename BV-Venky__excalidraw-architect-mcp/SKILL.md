@@ -1,5 +1,5 @@
 ---
-name: excalidraw-diagram-design
+name: BV-Venky__excalidraw-architect-mcp
 description: Guide for structuring graph input (nodes and edges) for the Excalidraw Architect MCP tool to produce clean, readable diagrams. Use when generating architecture diagrams, flow diagrams, or any visual diagram via create_diagram or mermaid_to_excalidraw.
 ---
 

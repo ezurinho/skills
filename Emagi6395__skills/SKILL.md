@@ -1,17 +1,6 @@
 ---
-name: evo-search
-description: >
-  Solves complex, open-ended problems using an evolutionary search mechanism inspired by
-  genetic algorithms. Generates a diverse population of candidate answers, scores them
-  against a rubric, then iteratively applies selection, crossover, and mutation to breed
-  progressively better solutions. Use this skill whenever the user wants to explore a
-  solution space deeply, asks for the "best" answer to a subjective or multi-dimensional
-  problem, wants to evaluate competing approaches and distill the strongest, or uses any
-  of these triggers: "evolutionary search", "genetic algorithm", "evolve an answer",
-  "breed solutions", "population-based search", or phrases like "give me multiple
-  approaches and refine the best one". Also trigger when the problem is complex,
-  open-ended, or has no obvious single correct answer and the user wants a high-quality,
-  well-explored result, not just a quick response.
+name: Emagi6395__skills
+description: "Solves complex, open-ended problems using an evolutionary search mechanism inspired by genetic algorithms. Generates a diverse population of candidate answers, scores them against a rubric, then iteratively applies selection, crossover, and mutation to breed progressively better solutions. Use this skill whenever the user wants to explore a solution space deeply, asks for the \"best\" answer to a subjective or multi-dimensional problem, wants to evaluate competing approaches and distill the strongest, or uses any of these triggers: \"evolutionary search\", \"genetic algorithm\", \"evolve an answer\", \"breed solutions\", \"population-based search\", or phrases like \"give me multiple approaches and refine the best one\". Also trigger when the problem is complex, open-ended, or has no obvious single correct answer and the user wants a high-quality, well-explored result, not just a quick response."
 ---
 
 # Evo-Search

@@ -1,8 +1,6 @@
 ---
 name: windows-hardening
-description: Harden Windows servers per security baselines and CIS benchmarks. Configure
-  Group Policy, Windows Defender, and security features. Use when securing Windows
-  Server environments.
+description: Harden Windows servers per security baselines and CIS benchmarks. Configure Group Policy, Windows Defender, and security features. Use when securing Windows Server environments.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

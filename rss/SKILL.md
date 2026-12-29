@@ -1,5 +1,5 @@
 ---
-name: golden-rss
+name: rss
 description: Use when testing the rss golden build
 ---
 

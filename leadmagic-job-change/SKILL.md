@@ -1,9 +1,6 @@
 ---
 name: leadmagic-job-change
-description: >-
-  Use LeadMagic job-change signals for pipeline intelligence — champion tracking,
-  account risk alerts, new-role outreach, replacement mapping, and CRM routing.
-  Use when monitoring career moves or building trigger-based sales plays.
+description: Use LeadMagic job-change signals for pipeline intelligence — champion tracking, account risk alerts, new-role outreach, replacement mapping, and CRM routing. Use when monitoring career moves or building trigger-based sales plays.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

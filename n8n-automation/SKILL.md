@@ -1,9 +1,6 @@
 ---
 name: n8n-automation
-description: >-
-  Build n8n workflows for GTM automation — triggers, webhook-to-enrichment-to-CRM
-  pipelines, error handling, Clay export replacement for complex cases. Use when
-  building n8n workflows or automating GTM processes beyond Clay.
+description: Build n8n workflows for GTM automation — triggers, webhook-to-enrichment-to-CRM pipelines, error handling, Clay export replacement for complex cases. Use when building n8n workflows or automating GTM processes beyond Clay.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

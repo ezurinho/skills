@@ -1,12 +1,6 @@
 ---
-name: llm-arch
-description: Generate a detailed computational dataflow diagram as a draw.io XML file
-  for any LLM model by reading its Python implementation. ALWAYS trigger when user says
-  "draw architecture", "generate diagram", "visualize model", "draw dataflow", or references
-  a model .py file with "architecture/diagram/dataflow". Also trigger for "/llm-arch".
-  Reads actual model source code to extract class hierarchy and forward() data flow.
-  Output is a .drawio XML file showing tensors as dashed-border rounded rectangles,
-  operations as solid-border nodes, and directed edges with tensor shape labels.
+name: llm-arch-drawer
+description: Generate a detailed computational dataflow diagram as a draw.io XML file for any LLM model by reading its Python implementation. ALWAYS trigger when user says "draw architecture", "generate diagram", "visualize model", "draw dataflow", or references a model .py file with "architecture/diagram/dataflow". Also trigger for "/llm-arch". Reads actual model source code to extract class hierarchy and forward() data flow. Output is a .drawio XML file showing tensors as dashed-border rounded rectangles, operations as solid-border nodes, and directed edges with tensor shape labels.
 ---
 
 ## When to Use

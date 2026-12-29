@@ -1,13 +1,6 @@
 ---
 name: clay-loops-toolkit
-description: >-
-  Clay Loops GTM toolkit — recurring signal monitors, trigger-to-action
-  loops, LeadMagic enrichment waterfalls on signal rows, funding/job-change/hiring
-  routing, and sequencer handoff. Use when building Clay Loops for outbound triggers,
-  signal prospecting, or account monitoring. Not for one-time tables (clay-toolkit)
-  or process design (clay-automation). Triggers on: "Clay Loops", "Clay loop",
-  "signal loop", "funding loop Clay", "job change loop", "account monitor Clay",
-  "GTM loops", "Clay signal routing".
+description: "Clay Loops GTM toolkit — recurring signal monitors, trigger-to-action loops, LeadMagic enrichment waterfalls on signal rows, funding/job-change/hiring routing, and sequencer handoff. Use when building Clay Loops for outbound triggers, signal prospecting, or account monitoring. Not for one-time tables (clay-toolkit) or process design (clay-automation). Triggers on: \"Clay Loops\", \"Clay loop\", \"signal loop\", \"funding loop Clay\", \"job change loop\", \"account monitor Clay\", \"GTM loops\", \"Clay signal routing\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

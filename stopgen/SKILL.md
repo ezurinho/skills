@@ -1,7 +1,6 @@
 ---
 name: stopgen
-description: >-
-  Content-generation policy for Godot projects ("no slop"). Use BEFORE creating or changing any asset (sprites, textures, UI art, 3D models, animation, shaders/VFX, fonts, SFX, music, voice), any player-facing text (UI copy, dialogue, lore, names, store text), any design content (new mechanics, enemies, items, levels, balance numbers), and BEFORE building any level, location, menu or scene. Decides whether the agent may create it, must use a placeholder, must ask, or must not create it, and makes scenes get authored as .tscn files the way a person builds them instead of being assembled in code. Modes: check (default), configure, audit, setup-mcp.
+description: "Content-generation policy for Godot projects (\"no slop\"). Use BEFORE creating or changing any asset (sprites, textures, UI art, 3D models, animation, shaders/VFX, fonts, SFX, music, voice), any player-facing text (UI copy, dialogue, lore, names, store text), any design content (new mechanics, enemies, items, levels, balance numbers), and BEFORE building any level, location, menu or scene. Decides whether the agent may create it, must use a placeholder, must ask, or must not create it, and makes scenes get authored as .tscn files the way a person builds them instead of being assembled in code. Modes: check (default), configure, audit, setup-mcp."
 when_to_use: >-
   Adding art, sound, text or content to the game; "make a level/location/menu/HUD"; "generate a texture/icon/sound"; a hook message starting with "STOPGEN"; setting up a Godot MCP (GoPeak).
 argument-hint: "[check <what> | configure | audit | setup-mcp]"

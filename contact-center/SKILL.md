@@ -1,5 +1,5 @@
 ---
-name: build-zoom-contact-center-app
+name: contact-center
 description: "Reference skill for Zoom Contact Center. Use after routing to a contact-center workflow when implementing app, web, or native integrations; engagement context and state handling; campaigns; callbacks; or version-drift troubleshooting."
 triggers:
   - "contact center sdk"

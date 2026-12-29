@@ -1,11 +1,6 @@
 ---
 name: funnel-planner
-description: >
-  Plan a complete affiliate funnel from research to revenue. Triggers on:
-  "plan my affiliate funnel", "create a funnel strategy", "affiliate business plan",
-  "how to start affiliate marketing", "full funnel roadmap", "plan from scratch",
-  "week by week affiliate plan", "chain skills together", "build my funnel",
-  "affiliate marketing roadmap", "step by step affiliate plan", "onboarding plan".
+description: "Plan a complete affiliate funnel from research to revenue. Triggers on: \"plan my affiliate funnel\", \"create a funnel strategy\", \"affiliate business plan\", \"how to start affiliate marketing\", \"full funnel roadmap\", \"plan from scratch\", \"week by week affiliate plan\", \"chain skills together\", \"build my funnel\", \"affiliate marketing roadmap\", \"step by step affiliate plan\", \"onboarding plan\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "meta", "planning", "compliance", "funnel", "strategy"]

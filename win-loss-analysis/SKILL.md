@@ -1,7 +1,6 @@
 ---
 name: win-loss-analysis
-description: >-
-  Build a neutral B2B win-loss program that interviews recent buyers, codes decision drivers and sentiment, separates buyer evidence from CRM opinion, and produces a recurring insight report plus owned GTM actions. Use when a team needs to understand why deals are won, lost, stalled, or displaced by competitors.
+description: Build a neutral B2B win-loss program that interviews recent buyers, codes decision drivers and sentiment, separates buyer evidence from CRM opinion, and produces a recurring insight report plus owned GTM actions. Use when a team needs to understand why deals are won, lost, stalled, or displaced by competitors.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

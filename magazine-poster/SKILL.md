@@ -1,12 +1,6 @@
 ---
 name: magazine-poster
-description: |
-  An editorial-style poster — newsprint paper, dateline, oversized serif
-  headline with a struck-through word and italic accent, a 2-column body
-  block, and 6 numbered sections with annotated pull-quote captions.
-  Reads like a Sunday-paper full-page essay or a thoughtful launch poster.
-  Use when the brief asks for "magazine poster", "editorial poster",
-  "newsprint", "essay layout", or "manifesto".
+description: An editorial-style poster — newsprint paper, dateline, oversized serif headline with a struck-through word and italic accent, a 2-column body block, and 6 numbered sections with annotated pull-quote captions. Reads like a Sunday-paper full-page essay or a thoughtful launch poster. Use when the brief asks for "magazine poster", "editorial poster", "newsprint", "essay layout", or "manifesto".
 triggers:
   - "magazine poster"
   - "editorial poster"

@@ -1,9 +1,6 @@
 ---
 name: pm-onboarding
-description: >
-  Builds a new PM's 30-60-90 day plan from a situation diagnosis: stakeholder map, 1:1
-  questions, early wins and a first PRD. Use when starting a PM job, moving to a new
-  team, or taking on new scope.
+description: "Builds a new PM's 30-60-90 day plan from a situation diagnosis: stakeholder map, 1:1 questions, early wins and a first PRD. Use when starting a PM job, moving to a new team, or taking on new scope."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

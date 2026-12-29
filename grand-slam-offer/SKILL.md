@@ -1,11 +1,6 @@
 ---
 name: grand-slam-offer
-description: >
-  Design irresistible affiliate offers using the Hormozi Grand Slam framework.
-  Triggers on: "create an offer for", "design my offer", "grand slam offer", "make an irresistible offer",
-  "why should someone buy through my link", "offer framework", "value proposition for",
-  "Hormozi offer", "offer stack", "make my offer irresistible", "craft an offer",
-  "what makes my offer different", "offer design", "increase perceived value".
+description: "Design irresistible affiliate offers using the Hormozi Grand Slam framework. Triggers on: \"create an offer for\", \"design my offer\", \"grand slam offer\", \"make an irresistible offer\", \"why should someone buy through my link\", \"offer framework\", \"value proposition for\", \"Hormozi offer\", \"offer stack\", \"make my offer irresistible\", \"craft an offer\", \"what makes my offer different\", \"offer design\", \"increase perceived value\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "landing-pages", "conversion", "offers", "hormozi"]

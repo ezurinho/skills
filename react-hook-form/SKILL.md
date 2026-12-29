@@ -1,15 +1,8 @@
 ---
 name: react-hook-form
-description: |
-  React Hook Form with Zod validation. Covers form setup, validation schemas,
-  field components, error handling, and submission with shadcn/ui integration.
+description: "React Hook Form with Zod validation. Covers form setup, validation schemas, field components, error handling, and submission with shadcn/ui integration. USE WHEN: user mentions \"React Hook Form\", \"RHF\", \"Zod validation\", \"shadcn/ui forms\", \"zodResolver\", \"FormField\", asks about \"form validation with Zod\", \"shadcn form components\" DO NOT USE FOR: React 19 Server Actions - use `react-19` skill instead, basic form handling - use `react-forms` skill instead, controlled/uncontrolled patterns - use `react-forms` skill instead"
 
-  USE WHEN: user mentions "React Hook Form", "RHF", "Zod validation", "shadcn/ui forms",
-  "zodResolver", "FormField", asks about "form validation with Zod", "shadcn form components"
 
-  DO NOT USE FOR: React 19 Server Actions - use `react-19` skill instead,
-  basic form handling - use `react-forms` skill instead,
-  controlled/uncontrolled patterns - use `react-forms` skill instead
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # React Hook Form with Zod

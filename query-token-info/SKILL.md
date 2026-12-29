@@ -1,13 +1,6 @@
 ---
 name: query-token-info
-description: |
-  Per-token details for a specific token identified by keyword, symbol, or contract address:
-  (1) search — find tokens by keyword/symbol/contract;
-  (2) meta — static info: name, symbol, logo, social links, creator, official website;
-  (3) dynamic — real-time market data: price, 24h change, volume, holder count, liquidity;
-  (4) kline — OHLCV candlestick data for technical analysis.
-  Use for: "price of $X", "search for token Y", "kline chart for $Z", "who created $W",
-  "social links for $V", "holder count of $U", "candlestick data", "find the contract address of <token>".
+description: "Per-token details for a specific token identified by keyword, symbol, or contract address: (1) search — find tokens by keyword/symbol/contract; (2) meta — static info: name, symbol, logo, social links, creator, official website; (3) dynamic — real-time market data: price, 24h change, volume, holder count, liquidity; (4) kline — OHLCV candlestick data for technical analysis. Use for: \"price of $X\", \"search for token Y\", \"kline chart for $Z\", \"who created $W\", \"social links for $V\", \"holder count of $U\", \"candlestick data\", \"find the contract address of <token>\"."
 metadata:
   author: binance-web3-team
   version: "2.0"

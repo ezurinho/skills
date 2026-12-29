@@ -1,7 +1,6 @@
 ---
 name: html-ppt-zhangzara-soft-editorial
-description: |
-  Soft Editorial — Cormorant Garamond serif on warm paper with sage, blush, and lemon accents. Anything that should feel literary, elegant, and unhurried: editorial features, longform brand stories, gallery / museum decks, advisory deliverables, wedding / lifestyle media, founder essays.
+description: "Soft Editorial — Cormorant Garamond serif on warm paper with sage, blush, and lemon accents. Anything that should feel literary, elegant, and unhurried: editorial features, longform brand stories, gallery / museum decks, advisory deliverables, wedding / lifestyle media, founder essays."
 triggers:
   - "soft-editorial"
   - "zhangzara-soft-editorial"

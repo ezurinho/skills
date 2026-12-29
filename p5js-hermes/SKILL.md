@@ -1,10 +1,6 @@
 ---
 name: p5js-hermes
-description: |
-  Production pipeline for interactive and generative visual art using p5.js.
-  Covers 2D/3D rendering, noise and particle systems, flow fields, GLSL shaders,
-  pixel manipulation, kinetic typography, WebGL, and audio-reactive visuals, with
-  headless export to HTML, PNG, GIF, MP4 or SVG. From NousResearch's Hermes agent.
+description: Production pipeline for interactive and generative visual art using p5.js. Covers 2D/3D rendering, noise and particle systems, flow fields, GLSL shaders, pixel manipulation, kinetic typography, WebGL, and audio-reactive visuals, with headless export to HTML, PNG, GIF, MP4 or SVG. From NousResearch's Hermes agent.
 triggers:
   - "p5js"
   - "p5.js"

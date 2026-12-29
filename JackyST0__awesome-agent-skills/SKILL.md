@@ -1,5 +1,5 @@
 ---
-name: unit-test-generator
+name: JackyST0__awesome-agent-skills
 description: Automatically generate unit tests based on source code, supporting multiple languages and testing frameworks.
 license: CC0-1.0
 ---

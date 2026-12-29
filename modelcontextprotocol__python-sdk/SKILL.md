@@ -1,5 +1,5 @@
 ---
-name: refunds
+name: modelcontextprotocol__python-sdk
 description: Handle a refund. Use when a customer wants to return a book.
 ---
 

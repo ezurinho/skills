@@ -1,5 +1,5 @@
 ---
-name: google-antigravity-sdk-rust
+name: codeitlikemiley__antigravity-sdk-rust
 description: "Design, implement, and debug autonomous AI agents and multi-agent systems in Rust using the Google Antigravity (AGY) Rust SDK. ACTIVATE this skill when the user wants to create, configure, or orchestrate Google Antigravity agents in Rust."
 ---
 

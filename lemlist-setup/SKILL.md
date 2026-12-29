@@ -1,11 +1,6 @@
 ---
 name: lemlist-setup
-description: >-
-  Sets up and optimizes Lemlist: personalized images and videos, multi-channel
-  sequences, warmup, and deliverability settings. Use when the user is building
-  Lemlist campaigns or running personalized cold email at scale in Lemlist.
-  Triggers on: "Lemlist", "Lemlist setup", "Lemlist campaigns", "personalized
-  cold email".
+description: "Sets up and optimizes Lemlist: personalized images and videos, multi-channel sequences, warmup, and deliverability settings. Use when the user is building Lemlist campaigns or running personalized cold email at scale in Lemlist. Triggers on: \"Lemlist\", \"Lemlist setup\", \"Lemlist campaigns\", \"personalized cold email\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

@@ -1,11 +1,6 @@
 ---
 name: abm-1-to-few
-description: >-
-  Runs ABM at scale (1-to-few) for 15-50 clustered accounts: industry or persona
-  clusters, semi-custom campaigns, and cluster-level content. Use when
-  named-account ABM needs to reach more accounts without bespoke work per
-  account. Triggers on: "1-to-few ABM", "ABM scale", "cluster ABM", "industry
-  ABM".
+description: "Runs ABM at scale (1-to-few) for 15-50 clustered accounts: industry or persona clusters, semi-custom campaigns, and cluster-level content. Use when named-account ABM needs to reach more accounts without bespoke work per account. Triggers on: \"1-to-few ABM\", \"ABM scale\", \"cluster ABM\", \"industry ABM\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

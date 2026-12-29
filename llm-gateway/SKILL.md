@@ -1,7 +1,6 @@
 ---
 name: llm-gateway
-description: Deploy an API gateway for LLM traffic with load balancing, rate limiting,
-  key management, semantic caching, fallback routing, and cost tracking.
+description: Deploy an API gateway for LLM traffic with load balancing, rate limiting, key management, semantic caching, fallback routing, and cost tracking.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

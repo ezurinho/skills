@@ -1,11 +1,6 @@
 ---
 name: email-automation-builder
-description: >
-  Build multi-sequence email automation flows with branching logic. Triggers on:
-  "build email automation", "create email funnel", "email automation flow",
-  "welcome series with branches", "conditional email sequence", "set up automation",
-  "email workflow builder", "segmented email flow", "advanced email sequence",
-  "nurture funnel", "cart abandonment sequence", "win-back email flow".
+description: "Build multi-sequence email automation flows with branching logic. Triggers on: \"build email automation\", \"create email funnel\", \"email automation flow\", \"welcome series with branches\", \"conditional email sequence\", \"set up automation\", \"email workflow builder\", \"segmented email flow\", \"advanced email sequence\", \"nurture funnel\", \"cart abandonment sequence\", \"win-back email flow\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "automation", "scaling", "workflow", "email"]

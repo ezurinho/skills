@@ -1,13 +1,6 @@
 ---
 name: twitter-thread-writer
-description: >
-  Write X/Twitter threads that get bookmarked, shared, and drive affiliate clicks.
-  Use this skill when the user asks about writing Twitter threads, X threads, tweet
-  threads for affiliate marketing, or says "write a thread about X", "Twitter thread
-  promoting X", "X thread for affiliate", "write tweets that go viral", "thread that
-  sells without selling", "educational thread with affiliate CTA", "Twitter content
-  for affiliate marketing", "how to promote X on Twitter", "write a thread my
-  audience will bookmark", "tweet storm about affiliate product".
+description: Write X/Twitter threads that get bookmarked, shared, and drive affiliate clicks. Use this skill when the user asks about writing Twitter threads, X threads, tweet threads for affiliate marketing, or says "write a thread about X", "Twitter thread promoting X", "X thread for affiliate", "write tweets that go viral", "thread that sells without selling", "educational thread with affiliate CTA", "Twitter content for affiliate marketing", "how to promote X on Twitter", "write a thread my audience will bookmark", "tweet storm about affiliate product".
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "content-creation", "social-media", "copywriting", "twitter", "threads"]

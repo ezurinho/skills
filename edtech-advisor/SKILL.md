@@ -1,11 +1,6 @@
 ---
 name: edtech-advisor
-description: >
-  Strategic advisory for edtech founders on FERPA/COPPA compliance, K-12 vs higher-ed
-  vs L&D dynamics, district sales, and pricing. Includes a scanner that checks a product
-  description for FERPA/COPPA/GDPR-K/state-law exposure and missing safeguards. Use when
-  scoping an edtech product, preparing a district privacy review or navigating
-  procurement, or when edtech, K-12, FERPA, COPPA or LMS comes up.
+description: Strategic advisory for edtech founders on FERPA/COPPA compliance, K-12 vs higher-ed vs L&D dynamics, district sales, and pricing. Includes a scanner that checks a product description for FERPA/COPPA/GDPR-K/state-law exposure and missing safeguards. Use when scoping an edtech product, preparing a district privacy review or navigating procurement, or when edtech, K-12, FERPA, COPPA or LMS comes up.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

@@ -1,14 +1,6 @@
 ---
 name: godot-ai-code-perf
-description: >-
-  Find the ten FPS-drop patterns that AI-generated game code falls into, translated from the
-  andrew_game_perf web-game checklist to Godot 4 (GDScript): quadratic lookups in _process,
-  per-frame UI mutations, per-event scene-tree churn, fresh containers in hot paths, node-per-item
-  lists, per-frame allocations, leaked references to GPU resources, unbatched draw calls,
-  create/destroy entity churn without pooling, and physics run in _process with a variable
-  timestep. Use this whenever generated GDScript feels stuttery, when FPS drops scale with entity
-  count, when the profiler shows _process cost or growing memory, or when reviewing AI-written
-  gameplay code for performance before shipping.
+description: "Find the ten FPS-drop patterns that AI-generated game code falls into, translated from the andrew_game_perf web-game checklist to Godot 4 (GDScript): quadratic lookups in _process, per-frame UI mutations, per-event scene-tree churn, fresh containers in hot paths, node-per-item lists, per-frame allocations, leaked references to GPU resources, unbatched draw calls, create/destroy entity churn without pooling, and physics run in _process with a variable timestep. Use this whenever generated GDScript feels stuttery, when FPS drops scale with entity count, when the profiler shows _process cost or growing memory, or when reviewing AI-written gameplay code for performance before shipping."
 license: MIT (see LICENSE)
 ---
 

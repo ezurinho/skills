@@ -1,13 +1,6 @@
 ---
 name: smb-onboard
-description: >
-  Claude as the trainer. Walks an SMB owner through connecting their first two
-  tools, runs one recipe to prove immediate value, interviews them about their
-  business (industry, size, top three headaches), stores that context
-  persistently so every other skill benefits, and sets a weekly check-in
-  cadence. Use when the owner is getting started or says any of: "set me up,"
-  "setup," "help me get set up," "get started," "help me get started," "get me
-  started," "what can you do," "I'm new to this," or is in their first session.
+description: "Claude as the trainer. Walks an SMB owner through connecting their first two tools, runs one recipe to prove immediate value, interviews them about their business (industry, size, top three headaches), stores that context persistently so every other skill benefits, and sets a weekly check-in cadence. Use when the owner is getting started or says any of: \"set me up,\" \"setup,\" \"help me get set up,\" \"get started,\" \"help me get started,\" \"get me started,\" \"what can you do,\" \"I'm new to this,\" or is in their first session."
 ---
 
 # SMB Onboard

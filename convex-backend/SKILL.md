@@ -1,8 +1,6 @@
 ---
 name: convex-backend
-description: Build reactive backends with Convex functions, schema validation, auth
-  integration, and deployment workflows. Use when building real-time apps with type-safe
-  server functions and automatic caching.
+description: Build reactive backends with Convex functions, schema validation, auth integration, and deployment workflows. Use when building real-time apps with type-safe server functions and automatic caching.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

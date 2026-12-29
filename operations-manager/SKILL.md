@@ -1,11 +1,6 @@
 ---
 name: operations-manager
-description: >
-  Operations management: analyzes process-step CSVs for bottlenecks and flow
-  efficiency, compares staffed hours with forecast demand, and checks ticket
-  SLA compliance, with a concrete fix per finding. Use when you have process
-  steps, team capacity and demand, or a ticket export to analyze, or when
-  designing workflows, running Lean Six Sigma DMAIC projects, or scoring vendors.
+description: "Operations management: analyzes process-step CSVs for bottlenecks and flow efficiency, compares staffed hours with forecast demand, and checks ticket SLA compliance, with a concrete fix per finding. Use when you have process steps, team capacity and demand, or a ticket export to analyze, or when designing workflows, running Lean Six Sigma DMAIC projects, or scoring vendors."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

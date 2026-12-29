@@ -1,12 +1,6 @@
 ---
 name: design-system-gtm
-description: >-
-  Define brand-context for AI agents — visual identity systems, voice/tone
-  guides, color palettes with hex/RGB/HSL, typography systems with font stacks
-  and type scales, logo usage rules, asset templates, and brand guardrails.
-  Use when creating a design system for AI-generated GTM content, ensuring
-  brand consistency across agent outputs, or implementing Google DESIGN.md
-  specification. Includes Claude Code design patterns via claude-design skill.
+description: Define brand-context for AI agents — visual identity systems, voice/tone guides, color palettes with hex/RGB/HSL, typography systems with font stacks and type scales, logo usage rules, asset templates, and brand guardrails. Use when creating a design system for AI-generated GTM content, ensuring brand consistency across agent outputs, or implementing Google DESIGN.md specification. Includes Claude Code design patterns via claude-design skill.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

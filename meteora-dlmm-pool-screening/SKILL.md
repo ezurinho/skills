@@ -5,9 +5,7 @@ source: community
 source_repo: romankurnovskii/etemaro
 source_type: community
 date_added: "2026-09-17"
-description: >
-  Screen and rank Meteora DLMM pools for LP quality using public Meteora APIs (fee/TVL,
-  bin step, organic score). Read-only: never deploys, swaps, or signs.
+description: "Screen and rank Meteora DLMM pools for LP quality using public Meteora APIs (fee/TVL, bin step, organic score). Read-only: never deploys, swaps, or signs."
 metadata:
   version: "1.0.0"
   author: etemaro

@@ -1,7 +1,6 @@
 ---
 name: rental-property
-description: >
-  Track rental income, expenses, ROI, and cap rate per property.
+description: Track rental income, expenses, ROI, and cap rate per property.
 ---
 
 # Rental Property Analysis

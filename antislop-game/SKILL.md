@@ -1,7 +1,6 @@
 ---
 name: antislop-game
-description: >-
-  Game-design and process discipline for Godot projects: the development cycle (concept, prototype, vertical slice, alpha, beta, release) with gates, versions and MoSCoW roadmaps, scope control, design analysis (pillars, MDA, 3 Cs, core loop, difficulty, choices), balance methods with simulation, playtest notes, cleanup of unneeded features and dead weight, and an evidence protocol that stops rushing, skipped steps and invented results. Use before starting any game task (scope check), before reporting work as done, when planning a version, proposing or reviewing a feature, tuning numbers, or cleaning up. Modes: start, report, plan, gate, audit, design, balance, playtest.
+description: "Game-design and process discipline for Godot projects: the development cycle (concept, prototype, vertical slice, alpha, beta, release) with gates, versions and MoSCoW roadmaps, scope control, design analysis (pillars, MDA, 3 Cs, core loop, difficulty, choices), balance methods with simulation, playtest notes, cleanup of unneeded features and dead weight, and an evidence protocol that stops rushing, skipped steps and invented results. Use before starting any game task (scope check), before reporting work as done, when planning a version, proposing or reviewing a feature, tuning numbers, or cleaning up. Modes: start, report, plan, gate, audit, design, balance, playtest."
 when_to_use: >-
   "what should we do next", "plan the next version", "is this feature worth it", "balance this", "clean up the project", "are we ready for alpha/beta", "write up the playtest", before saying a task is done.
 argument-hint: "[start <task> | report | plan <version> | gate [phase] | audit | design <feature> | balance <topic> | playtest]"

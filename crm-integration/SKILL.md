@@ -1,9 +1,6 @@
 ---
 name: crm-integration
-description: >-
-  Configure CRM systems for GTM — lifecycle stages, deal stages, field ownership,
-  enrichment sync, dedupe, required fields, and reporting. Use when setting up
-  HubSpot, Salesforce, Attio, or any CRM integration for sales and marketing teams.
+description: Configure CRM systems for GTM — lifecycle stages, deal stages, field ownership, enrichment sync, dedupe, required fields, and reporting. Use when setting up HubSpot, Salesforce, Attio, or any CRM integration for sales and marketing teams.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

@@ -1,10 +1,6 @@
 ---
 name: roblox-characters
-description: >
-  Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and
-  custom rigs, respawn and Tools. Use when a character script breaks after respawn, animations do
-  not play or replicate, or sprint code fights the Humanoid. Not for hit validation
-  (`roblox-networking`), forces and raycasts (`roblox-physics`) or cameras (`camera-systems`).
+description: "Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and custom rigs, respawn and Tools. Use when a character script breaks after respawn, animations do not play or replicate, or sprint code fights the Humanoid. Not for hit validation (`roblox-networking`), forces and raycasts (`roblox-physics`) or cameras (`camera-systems`)."
 ---
 
 # Roblox characters

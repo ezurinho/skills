@@ -1,9 +1,6 @@
 ---
 name: logo-designer-skill
-description: |
-  Conducts a brand interview, proposes 3-5 distinct SVG logo concepts, refines the chosen
-  direction, and exports PNGs at 16px-2048px. Requires resvg, Inkscape, or librsvg for
-  PNG export.
+description: Conducts a brand interview, proposes 3-5 distinct SVG logo concepts, refines the chosen direction, and exports PNGs at 16px-2048px. Requires resvg, Inkscape, or librsvg for PNG export.
 triggers:
   - "logo design"
   - "SVG logo"

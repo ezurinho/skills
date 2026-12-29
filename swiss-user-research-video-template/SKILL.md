@@ -1,10 +1,6 @@
 ---
 name: swiss-user-research-video-template
-description: |
-  Swiss-style user-research narrative template in warm-paper editorial aesthetics.
-  Use when users ask for a premium research deck or story-first live artifact with
-  minimalist typography, high-clarity layout, subtle motion, donut breakdowns,
-  and keyboard/click navigation across slides in a single HTML file.
+description: Swiss-style user-research narrative template in warm-paper editorial aesthetics. Use when users ask for a premium research deck or story-first live artifact with minimalist typography, high-clarity layout, subtle motion, donut breakdowns, and keyboard/click navigation across slides in a single HTML file.
 triggers:
   - "swiss user research template"
   - "editorial research deck template"

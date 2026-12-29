@@ -1,11 +1,6 @@
 ---
 name: onboarding-sequences
-description: >-
-  Designs customer onboarding sequences: time-to-first-value targets, activation
-  milestones, guided setup, and onboarding emails. Use when the user is building
-  onboarding for new customers, reducing time to value, or fixing activation
-  drop-off. Triggers on: "onboarding sequence", "customer onboarding", "time to
-  value", "activation flow", "new customer setup".
+description: "Designs customer onboarding sequences: time-to-first-value targets, activation milestones, guided setup, and onboarding emails. Use when the user is building onboarding for new customers, reducing time to value, or fixing activation drop-off. Triggers on: \"onboarding sequence\", \"customer onboarding\", \"time to value\", \"activation flow\", \"new customer setup\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

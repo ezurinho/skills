@@ -1,15 +1,6 @@
 ---
 name: analytics-and-reporting
-description: >-
-  Social media analytics and reporting — read native platform data honestly and turn it into next actions. Use when someone wants to "check my analytics," "see how my posts
-  are doing," "build a social media report," "which content is working," "what metrics/KPIs should I
-  track," or to turn performance data into next steps. Measures goal-mapped SIGNAL metrics (saves,
-  shares, watch time/retention, engagement-rate-by-reach, follower-growth-rate, CTR, conversions) — not
-  vanity (followers/impressions/likes) — and closes the loop. Uses the METER framework. Reads
-  brand-profile + social-strategy (goals) first. Reads WoopSocial post analytics for TikTok,
-  LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky; native dashboards otherwise.
-  It NEVER fabricates a metric. Feeds content-recycling, experimentation, competitor-analysis, and every growth skill.
-  Distinct from goals-and-kpis (sets targets) and experimentation (runs tests).
+description: Social media analytics and reporting — read native platform data honestly and turn it into next actions. Use when someone wants to "check my analytics," "see how my posts are doing," "build a social media report," "which content is working," "what metrics/KPIs should I track," or to turn performance data into next steps. Measures goal-mapped SIGNAL metrics (saves, shares, watch time/retention, engagement-rate-by-reach, follower-growth-rate, CTR, conversions) — not vanity (followers/impressions/likes) — and closes the loop. Uses the METER framework. Reads brand-profile + social-strategy (goals) first. Reads WoopSocial post analytics for TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky; native dashboards otherwise. It NEVER fabricates a metric. Feeds content-recycling, experimentation, competitor-analysis, and every growth skill. Distinct from goals-and-kpis (sets targets) and experimentation (runs tests).
 version: 1.1.0
 ---
 

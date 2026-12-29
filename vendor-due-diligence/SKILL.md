@@ -1,9 +1,6 @@
 ---
 name: vendor-due-diligence
-description: >
-  Score IT vendors and third-party partners across six risk dimensions from questionnaire JSON,
-  list gaps with a fix each, and compare vendors side by side. Use when onboarding, renewing or
-  choosing a technology vendor, or when a questionnaire has come back and you need a go/no-go with evidence.
+description: Score IT vendors and third-party partners across six risk dimensions from questionnaire JSON, list gaps with a fix each, and compare vendors side by side. Use when onboarding, renewing or choosing a technology vendor, or when a questionnaire has come back and you need a go/no-go with evidence.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

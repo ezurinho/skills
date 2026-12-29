@@ -1,7 +1,6 @@
 ---
 name: mileage-tracker
-description: >
-  Track business mileage and calculate IRS standard mileage deduction.
+description: Track business mileage and calculate IRS standard mileage deduction.
 ---
 
 # Business Mileage Tracker

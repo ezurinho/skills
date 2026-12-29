@@ -1,11 +1,6 @@
 ---
 name: bitcoin-hardware-multi-vendor-multisig
-description: |
-  Multi-vendor multisig: combining HW wallets from different vendors
-  (Trezor + Ledger + Coldcard) for diversification. Coordinator-mediated
-  setup, descriptor sharing, threat model.
-  USE WHEN: designing multi-vendor custody, implementing 2-of-3
-  multisig with diverse hardware.
+description: "Multi-vendor multisig: combining HW wallets from different vendors (Trezor + Ledger + Coldcard) for diversification. Coordinator-mediated setup, descriptor sharing, threat model. USE WHEN: designing multi-vendor custody, implementing 2-of-3 multisig with diverse hardware."
 allowed-tools: Read, Grep, Glob
 ---
 

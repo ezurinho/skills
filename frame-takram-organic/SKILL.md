@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-takram-organic
+name: frame-takram-organic
 description: Use this plugin when the user wants a "Takram Organic Frame" HyperFrames motion video — Soft-tech radial node graph as art — frosted rounded card, curved links drawing in, nodes popping outward, gentle float.
 license: Apache-2.0
 metadata:

@@ -1,9 +1,6 @@
 ---
 name: cross-platform-reformatter
-description: >
-  Reshapes one Instagram reel into a TikTok and a YouTube Short — adjusting hook, length and
-  captions per platform.
-  Use when the user says "repost this to TikTok", "make this a Short", "cross-post this reel", "reformat for YouTube".
+description: Reshapes one Instagram reel into a TikTok and a YouTube Short — adjusting hook, length and captions per platform. Use when the user says "repost this to TikTok", "make this a Short", "cross-post this reel", "reformat for YouTube".
 user-invokable: true
 argument-hint: "[the reel and its script]"
 license: MIT

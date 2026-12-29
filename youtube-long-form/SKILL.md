@@ -1,12 +1,6 @@
 ---
 name: youtube-long-form
-description: >-
-  The growth engine for YouTube long-form video in 2026. Use when someone asks to "grow my
-  YouTube channel," "get more views on my videos," "plan/script a YouTube video," "improve my
-  CTR or retention," "why did my video flop," or wants a long-form strategy. Produces packaging
-  concepts + scripts; the human films/edits/designs the thumbnail; publishing routes through
-  scheduling-and-queue -> WoopSocial; analytics and session features live in YouTube Studio.
-  The opposite engine from, and sibling to, youtube-shorts.
+description: The growth engine for YouTube long-form video in 2026. Use when someone asks to "grow my YouTube channel," "get more views on my videos," "plan/script a YouTube video," "improve my CTR or retention," "why did my video flop," or wants a long-form strategy. Produces packaging concepts + scripts; the human films/edits/designs the thumbnail; publishing routes through scheduling-and-queue -> WoopSocial; analytics and session features live in YouTube Studio. The opposite engine from, and sibling to, youtube-shorts.
 version: 1.0.0
 ---
 

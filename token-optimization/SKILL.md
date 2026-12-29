@@ -1,15 +1,8 @@
 ---
 name: token-optimization
-description: |
-  Token optimization best practices for MCP server and tool interactions.
-  Minimizes token consumption while maintaining effectiveness.
+description: "Token optimization best practices for MCP server and tool interactions. Minimizes token consumption while maintaining effectiveness. USE WHEN: user mentions \"token usage\", \"optimize tokens\", \"reduce API calls\", \"MCP efficiency\", asks about \"how to use less tokens\", \"MCP best practices\", \"limit output size\", \"efficient queries\" DO NOT USE FOR: Code optimization - use `performance` instead, Text compression - this is about API usage patterns, Cost optimization (infrastructure) - use cloud/DevOps skills"
 
-  USE WHEN: user mentions "token usage", "optimize tokens", "reduce API calls", "MCP efficiency",
-  asks about "how to use less tokens", "MCP best practices", "limit output size", "efficient queries"
 
-  DO NOT USE FOR: Code optimization - use `performance` instead,
-  Text compression - this is about API usage patterns,
-  Cost optimization (infrastructure) - use cloud/DevOps skills
 allowed-tools: Read, Grep, Glob
 ---
 

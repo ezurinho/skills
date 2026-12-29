@@ -1,10 +1,6 @@
 ---
 name: viral-carousel
-description: >
-  Finds the carousels that actually went viral in your niche, fetches every slide, breaks down why each
-  one worked, and builds your own carousel on that proven structure in your words and your design.
-  Use when the user says "find viral carousels", "what carousels are working in my niche",
-  "make a carousel like this one", "copy the structure of this carousel", or before posting any carousel.
+description: Finds the carousels that actually went viral in your niche, fetches every slide, breaks down why each one worked, and builds your own carousel on that proven structure in your words and your design. Use when the user says "find viral carousels", "what carousels are working in my niche", "make a carousel like this one", "copy the structure of this carousel", or before posting any carousel.
 user-invokable: true
 argument-hint: "[your niche, a few @handles, or carousel links]"
 license: MIT

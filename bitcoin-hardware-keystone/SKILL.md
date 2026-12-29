@@ -1,9 +1,6 @@
 ---
 name: bitcoin-hardware-keystone
-description: |
-  Keystone 3 Pro: airgap HW wallet with QR + microSD, color touchscreen,
-  multi-currency support, fingerprint auth.
-  USE WHEN: integrating Keystone, evaluating mid-priced HW options.
+description: "Keystone 3 Pro: airgap HW wallet with QR + microSD, color touchscreen, multi-currency support, fingerprint auth. USE WHEN: integrating Keystone, evaluating mid-priced HW options."
 allowed-tools: Read, Grep, Glob
 ---
 

@@ -1,9 +1,6 @@
 ---
 name: jtbd-workshop
-description: >
-  Plans and runs a 2, 4 or 8-hour Jobs-To-Be-Done workshop: switch interviews, forces of
-  progress, scored outcome statements. Use when you need to know why customers switch,
-  or to ground strategy in jobs before writing PRDs.
+description: "Plans and runs a 2, 4 or 8-hour Jobs-To-Be-Done workshop: switch interviews, forces of progress, scored outcome statements. Use when you need to know why customers switch, or to ground strategy in jobs before writing PRDs."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

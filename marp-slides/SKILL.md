@@ -1,10 +1,6 @@
 ---
 name: marp-slides
-description: |
-  Marp presentation skill with a library of curated example decks, SVG charts,
-  dashboard components, and dark/light themes. Teaches slide composition and
-  visual quality patterns for Markdown-based presentations rendered with the
-  Marp framework.
+description: Marp presentation skill with a library of curated example decks, SVG charts, dashboard components, and dark/light themes. Teaches slide composition and visual quality patterns for Markdown-based presentations rendered with the Marp framework.
 triggers:
   - "Marp"
   - "marp-slides"

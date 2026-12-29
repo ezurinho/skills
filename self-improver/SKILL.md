@@ -1,11 +1,6 @@
 ---
 name: self-improver
-description: >
-  Review affiliate campaign results and improve strategy. Triggers on:
-  "review my results", "what went wrong", "how to improve conversions",
-  "analyze my campaign", "affiliate retrospective", "why am I not converting",
-  "improve my strategy", "what should I change", "campaign review",
-  "optimize my approach", "learn from my results", "post-mortem on my campaign".
+description: "Review affiliate campaign results and improve strategy. Triggers on: \"review my results\", \"what went wrong\", \"how to improve conversions\", \"analyze my campaign\", \"affiliate retrospective\", \"why am I not converting\", \"improve my strategy\", \"what should I change\", \"campaign review\", \"optimize my approach\", \"learn from my results\", \"post-mortem on my campaign\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "meta", "planning", "compliance", "improvement", "feedback"]

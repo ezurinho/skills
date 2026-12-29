@@ -1,15 +1,8 @@
 ---
 name: rate-limiting
-description: |
-  Rate limiting and throttling. Token bucket, sliding window, fixed window
-  algorithms. Express rate limit, Spring rate limiting, Redis-based distributed
-  rate limiting, and API quota management.
+description: "Rate limiting and throttling. Token bucket, sliding window, fixed window algorithms. Express rate limit, Spring rate limiting, Redis-based distributed rate limiting, and API quota management. USE WHEN: user mentions \"rate limit\", \"throttle\", \"API quota\", \"too many requests\", \"429\", \"express-rate-limit\", \"sliding window\", \"token bucket\" DO NOT USE FOR: circuit breaker patterns - use `resilience-patterns`; DDoS protection - use infrastructure/WAF solutions"
 
-  USE WHEN: user mentions "rate limit", "throttle", "API quota", "too many requests",
-  "429", "express-rate-limit", "sliding window", "token bucket"
 
-  DO NOT USE FOR: circuit breaker patterns - use `resilience-patterns`;
-  DDoS protection - use infrastructure/WAF solutions
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Rate Limiting

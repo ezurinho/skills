@@ -1,15 +1,8 @@
 ---
 name: wdf-umdf
-description: |
-  User-Mode Driver Framework v2 (UMDF). User-mode driver model that uses the same WDF
-  object model as KMDF but runs in a host process (WUDFHost.exe) protected by the
-  reflector. Required for some categories (Indirect Display Drivers, many sensor and
-  camera drivers) and recommended for any driver that doesn't strictly need kernel mode.
+description: "User-Mode Driver Framework v2 (UMDF). User-mode driver model that uses the same WDF object model as KMDF but runs in a host process (WUDFHost.exe) protected by the reflector. Required for some categories (Indirect Display Drivers, many sensor and camera drivers) and recommended for any driver that doesn't strictly need kernel mode. USE WHEN: user mentions \"UMDF\", \"WUDFHost\", \"user-mode driver\", \"reflector\", \"IDD\", \"ISensor\", \"WDFHOST\", \"UMDF v2\", \"FX2\" DO NOT USE FOR: KMDF (use `wdf-kmdf`), classic UMDF v1 (deprecated, COM-based)"
 
-  USE WHEN: user mentions "UMDF", "WUDFHost", "user-mode driver", "reflector",
-  "IDD", "ISensor", "WDFHOST", "UMDF v2", "FX2"
 
-  DO NOT USE FOR: KMDF (use `wdf-kmdf`), classic UMDF v1 (deprecated, COM-based)
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # UMDF v2 - Quick Reference

@@ -1,10 +1,6 @@
 ---
 name: incident-retrospective
-description: >
-  Create an automation that drafts incident retrospectives. Gathers
-  incident-channel messages from Slack, collects linked tickets and follow-ups
-  from Linear, and publishes a retrospective draft to Notion with a timeline,
-  impact summary, root-cause hypotheses, and action items.
+description: Create an automation that drafts incident retrospectives. Gathers incident-channel messages from Slack, collects linked tickets and follow-ups from Linear, and publishes a retrospective draft to Notion with a timeline, impact summary, root-cause hypotheses, and action items.
 triggers:
   - /incident-retro:setup
 ---

@@ -1,9 +1,6 @@
 ---
 name: github-actions-advanced
-description: >
-  Design, debug, and harden GitHub Actions CI/CD workflows, including reusable
-  workflows, matrix builds, self-hosted runners, OIDC authentication, caching,
-  environments, secrets, and release automation.
+description: Design, debug, and harden GitHub Actions CI/CD workflows, including reusable workflows, matrix builds, self-hosted runners, OIDC authentication, caching, environments, secrets, and release automation.
 category: devops
 risk: critical
 source: community

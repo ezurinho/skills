@@ -1,11 +1,6 @@
 ---
 name: calendar-prep
-description: >
-  Render a one-page meeting briefing from structured JSON (attendees, prior
-  context, decisions needed) and check it for gaps: vague goal, attendees with
-  no stated position, objections with no response, missing fallback. Use when
-  preparing for a customer call, board meeting or 1:1, or to review a briefing
-  you already wrote.
+description: "Render a one-page meeting briefing from structured JSON (attendees, prior context, decisions needed) and check it for gaps: vague goal, attendees with no stated position, objections with no response, missing fallback. Use when preparing for a customer call, board meeting or 1:1, or to review a briefing you already wrote."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

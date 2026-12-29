@@ -1,11 +1,6 @@
 ---
 name: unreal-blueprints
-description: >
-  Unreal Engine 5 Blueprint visual scripting: Blueprint Classes vs the Level Blueprint,
-  Event Graph, and Cast, Interfaces and Event Dispatchers. Use for BP graphs, how one Blueprint
-  calls another, "cast failed", slow Event Tick or Blueprint compile errors. Not for C++
-  (`unreal-cpp-gameplay`), input assets (`unreal-enhanced-input`) or AI trees
-  (`unreal-behavior-trees`).
+description: "Unreal Engine 5 Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast, Interfaces and Event Dispatchers. Use for BP graphs, how one Blueprint calls another, \"cast failed\", slow Event Tick or Blueprint compile errors. Not for C++ (`unreal-cpp-gameplay`), input assets (`unreal-enhanced-input`) or AI trees (`unreal-behavior-trees`)."
 ---
 
 # Unreal Blueprints

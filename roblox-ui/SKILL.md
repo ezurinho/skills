@@ -1,11 +1,6 @@
 ---
 name: roblox-ui
-description: >
-  Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex,
-  safe areas, StyleSheet, gamepad selection and touch controls. Use for Roblox HUDs, shops or
-  settings menus, or UI that clips on phones, resets on respawn or loses controller focus.
-  Not for menu flow across screens (`game-ui-ux`), input mapping (`input-systems`)
-  or purchase checks (`roblox-networking`).
+description: "Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, safe areas, StyleSheet, gamepad selection and touch controls. Use for Roblox HUDs, shops or settings menus, or UI that clips on phones, resets on respawn or loses controller focus. Not for menu flow across screens (`game-ui-ux`), input mapping (`input-systems`) or purchase checks (`roblox-networking`)."
 ---
 
 # Roblox UI

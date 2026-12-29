@@ -1,9 +1,6 @@
 ---
 name: platform-design-skills
-description: |
-  Design rules from Apple HIG, Material Design 3, and WCAG 2.2 for
-  cross-platform apps, one skill per platform: iOS, iPadOS, macOS, watchOS,
-  visionOS, tvOS, Android, and web accessibility and platform conventions.
+description: "Design rules from Apple HIG, Material Design 3, and WCAG 2.2 for cross-platform apps, one skill per platform: iOS, iPadOS, macOS, watchOS, visionOS, tvOS, Android, and web accessibility and platform conventions."
 triggers:
   - "platform design"
   - "Apple HIG rules"

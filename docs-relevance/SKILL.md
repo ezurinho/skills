@@ -1,11 +1,6 @@
 ---
 name: docs-relevance
-description: >-
-  Check that a project's docs still match the code and cover what they should.
-  TRIGGER when: /wrap-up runs it, or the user asks whether the docs are stale, out of date, or missing a
-  feature.
-  DO NOT TRIGGER when: the question is how a document is written (`docs-style`) or whether screenshots
-  are current (`screenshot-relevance`).
+description: "Check that a project's docs still match the code and cover what they should. TRIGGER when: /wrap-up runs it, or the user asks whether the docs are stale, out of date, or missing a feature. DO NOT TRIGGER when: the question is how a document is written (`docs-style`) or whether screenshots are current (`screenshot-relevance`)."
 user-invocable: false
 context: fork
 effort: medium

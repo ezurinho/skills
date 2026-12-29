@@ -1,10 +1,6 @@
 ---
 name: taste-skill
-description: |
-  Anti-slop frontend art direction (tasteskill v2). Deals researched design directions for a
-  page or app screen from a library built from curated gallery sites, enforces a strict
-  no-generic-AI-UI house style with a real-browser inspector, and runs a look-and-fix loop
-  on screenshots. Works in any web stack.
+description: Anti-slop frontend art direction (tasteskill v2). Deals researched design directions for a page or app screen from a library built from curated gallery sites, enforces a strict no-generic-AI-UI house style with a real-browser inspector, and runs a look-and-fix loop on screenshots. Works in any web stack.
 triggers:
   - "design taste"
   - "visual taste"

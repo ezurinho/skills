@@ -1,5 +1,5 @@
 ---
-name: build-go-stack
+name: OlegHQ__agentpack
 description: Structure, implement, refactor, or review Go backend applications using Fiber, cmd-local composition and HTTP transport, component-owned domain and Mongo persistence, contextual error wrapping with final-boundary logging, concrete types, prefixed environment and optional Vault configuration, dependency inversion, official MCP integrations, and fast cached verification. Use for Go module layout, component models, repositories, services, JSON/API contracts, handlers, workers, CLIs, configuration, secrets, logging, startup, shutdown, dependency design, generation, backend builds, tests, performance, or architecture reviews. This skill is backend-only.
 ---
 

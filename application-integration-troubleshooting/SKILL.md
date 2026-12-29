@@ -4,13 +4,7 @@ metadata:
   version: "1.0.3"
   publisher: google
   category: ApplicationDevelopment
-description: >-
-  Diagnoses failed, stuck, or silent Google Cloud Application Integration runs and
-  Integration Connectors tasks using the REST API, Cloud Logging, and Cloud Monitoring.
-  Use when an integration fails, returns HTTP 200 without doing the expected work, hangs
-  in a suspended or retry state, or hits IAM, run-as service account, connector health,
-  or quota errors. Do not use for initial region provisioning (use
-  application-integration-basics) or building and deploying versions (use application-integration-authoring).
+description: Diagnoses failed, stuck, or silent Google Cloud Application Integration runs and Integration Connectors tasks using the REST API, Cloud Logging, and Cloud Monitoring. Use when an integration fails, returns HTTP 200 without doing the expected work, hangs in a suspended or retry state, or hits IAM, run-as service account, connector health, or quota errors. Do not use for initial region provisioning (use application-integration-basics) or building and deploying versions (use application-integration-authoring).
 ---
 
 # Application Integration Troubleshooting

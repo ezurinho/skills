@@ -1,5 +1,5 @@
 ---
-name: unreal-cpp-developer
+name: IliaMerkurev__ue5-cpp-ai-skill
 description: Develop or debug Unreal Engine 5 C++, plugins, build failures, Blueprints and Sequencer, including live Editor work through MCP. Use also when a user asks in any language to establish, import or revise an Unreal project's agent workflow, including project rules, optional project-management skills, documentation, task tracking and Editor access.
 ---
 

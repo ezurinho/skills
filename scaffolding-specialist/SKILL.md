@@ -1,10 +1,6 @@
 ---
 name: scaffolding-specialist
-description: Project scaffolding, boilerplate generation, and new project setup for
-  various languages and frameworks. Use when starting a new project from scratch,
-  setting up a new service in a monorepo, creating a standard project structure, generating
-  a new CLI tool skeleton, or bootstrapping a new microservice with standard tooling
-  (linting, testing, CI).
+description: Project scaffolding, boilerplate generation, and new project setup for various languages and frameworks. Use when starting a new project from scratch, setting up a new service in a monorepo, creating a standard project structure, generating a new CLI tool skeleton, or bootstrapping a new microservice with standard tooling (linting, testing, CI).
 allowed-tools:
 - Read
 - Write

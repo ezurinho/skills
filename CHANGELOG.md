@@ -2,6 +2,22 @@
 
 All notable changes to this repo.
 
+## 1.3.0 - 2026-12-29
+
+- Add `tools/agent.py`, the repo agent. It runs one OBSERVE, DECIDE, ACT,
+  LEARN loop with no LLM: it reads the real checks, picks one safe action,
+  applies it and saves the result in `.agent/memory.json`.
+- Actions: safe skill fixes (`check_skills.py --fix`), README skill count,
+  README version and the tools README table. After two failures of the same
+  action and scope, the agent leaves it alone; a success clears the block.
+- CLI: `python tools/agent.py run [--dry-run] [--json]`,
+  `python tools/agent.py status [--json]` and `reset-memory`.
+- Add `Current version: 1.3.0` and a "Repo agent" section to `README.md`.
+- Add the repo agent section and `agent.py` row to `tools/README.md`.
+- Add 11 agent tests to `tools/test_tools.py` (55 in total).
+- First agent run: fixed 2,617 skills with safe fixes (2,672 changes).
+  Errors in `tools/check_skills.py` drop from 4,352 to 1,680.
+
 ## 1.2.0 - 2026-12-29
 
 - Add `--fix` and `--dry-run` to `tools/check_skills.py`. It fixes three

@@ -1,4 +1,5 @@
 ---
+name: design-automation
 title: Design Automation
 description: Rule-based design systems, constraint satisfaction, space planning algorithms, automated layout generation, drawing automation, code compliance checking, and computational workflows for AEC design automation
 version: 1.0.0

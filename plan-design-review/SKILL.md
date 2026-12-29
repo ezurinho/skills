@@ -1,9 +1,6 @@
 ---
 name: plan-design-review
-description: |
-  Senior designer review of a PLAN before implementation, from Garry Tan's gstack. Interactive:
-  rates the plan's design dimensions 0-10, finds missing design decisions and adds them to the plan,
-  and calls out generic AI-slop patterns.
+description: "Senior designer review of a PLAN before implementation, from Garry Tan's gstack. Interactive: rates the plan's design dimensions 0-10, finds missing design decisions and adds them to the plan, and calls out generic AI-slop patterns."
 triggers:
   - "plan design review"
   - "design plan review"

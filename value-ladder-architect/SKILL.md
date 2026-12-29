@@ -1,11 +1,6 @@
 ---
 name: value-ladder-architect
-description: >
-  Design the complete free-to-premium value ladder for affiliate promotions.
-  Triggers on: "value ladder", "customer journey", "upsell path", "ascension model",
-  "free to paid funnel", "tripwire offer", "upsell strategy", "downsell",
-  "product ladder", "price ladder", "customer ascension", "funnel architecture",
-  "map my funnel", "design my funnel stages", "monetization path".
+description: "Design the complete free-to-premium value ladder for affiliate promotions. Triggers on: \"value ladder\", \"customer journey\", \"upsell path\", \"ascension model\", \"free to paid funnel\", \"tripwire offer\", \"upsell strategy\", \"downsell\", \"product ladder\", \"price ladder\", \"customer ascension\", \"funnel architecture\", \"map my funnel\", \"design my funnel stages\", \"monetization path\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "landing-pages", "conversion", "offers", "value-ladder", "pricing"]

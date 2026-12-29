@@ -1,12 +1,6 @@
 ---
 name: design-motion-principles
-description: |
-  Motion and interaction design expert with two modes: build interactive
-  components with purposeful motion, or audit existing animations for AI-slop
-  patterns. Audit emits a branded HTML report with looping CSS demos per finding.
-  Based on Emil Kowalski (restraint), Jakub Krehel (production polish), and
-  Jhey Tompkins (creative experimentation), with lenses weighted to project context.
-  Works with React, Framer Motion, CSS, and HTML.
+description: "Motion and interaction design expert with two modes: build interactive components with purposeful motion, or audit existing animations for AI-slop patterns. Audit emits a branded HTML report with looping CSS demos per finding. Based on Emil Kowalski (restraint), Jakub Krehel (production polish), and Jhey Tompkins (creative experimentation), with lenses weighted to project context. Works with React, Framer Motion, CSS, and HTML."
 triggers:
   - "add animation"
   - "audit animation"

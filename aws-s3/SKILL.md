@@ -1,7 +1,6 @@
 ---
 name: aws-s3
-description: Configure S3 buckets, policies, and lifecycle rules. Implement versioning,
-  replication, and security. Use when managing object storage on AWS.
+description: Configure S3 buckets, policies, and lifecycle rules. Implement versioning, replication, and security. Use when managing object storage on AWS.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

@@ -1,5 +1,5 @@
 ---
-name: lookdev
+name: connerkward__lookdev-studio-skill
 description: When the user says "lookdev" (or asks to tune/dial/iterate on the look of something, OR to review/edit/annotate a blog post, doc, copy, or media), stand up a local interactive studio — live controls (sliders, pickers, drag handles) for visual params, OR direct inline editing + highlight + margin comments + media annotation for prose/document/media review — instead of guessing values or shipping a static comparison grid. Lookdev = any human tuning of AI output, text and media included, not just sliders.
 author: Conner K Ward
 ---

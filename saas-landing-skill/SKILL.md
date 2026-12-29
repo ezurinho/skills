@@ -1,9 +1,6 @@
 ---
-name: saas-landing
-description: |
-  Single-page SaaS landing with hero, features, social proof, pricing, and CTA.
-  Respects the active DESIGN.md color/typography/layout tokens.
-  Trigger keywords: "saas landing", "marketing page", "product landing".
+name: saas-landing-skill
+description: "Single-page SaaS landing with hero, features, social proof, pricing, and CTA. Respects the active DESIGN.md color/typography/layout tokens. Trigger keywords: \"saas landing\", \"marketing page\", \"product landing\"."
 triggers:
   - "saas landing"
   - "marketing page"

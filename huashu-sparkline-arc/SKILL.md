@@ -1,15 +1,6 @@
 ---
 name: huashu-sparkline-arc
-description: |
-  Narrative Sparkline (叙事波形) — Duarte-style narrative decks generated from
-  the Sparkline叙事波形 spec (中性派, 还原91%) in 花叔 (alchaincyf)'s
-  huashu-design references/design-styles.md. One oscillating SVG bézier
-  waveform spans the full 1920×1080 canvas on every page; brand orange
-  (#FF6B2C) marks only the turning points, greyed ghost lines carry the
-  comparison, and stroke-dashoffset draws each segment progressively. Use when
-  the user wants a change narrative, transformation story, before/after
-  contrast, data story arc, speech-structure deck, 变革叙事, 数据故事,
-  or a Duarte / sparkline-style presentation.
+description: Narrative Sparkline (叙事波形) — Duarte-style narrative decks generated from the Sparkline叙事波形 spec (中性派, 还原91%) in 花叔 (alchaincyf)'s huashu-design references/design-styles.md. One oscillating SVG bézier waveform spans the full 1920×1080 canvas on every page; brand orange (#FF6B2C) marks only the turning points, greyed ghost lines carry the comparison, and stroke-dashoffset draws each segment progressively. Use when the user wants a change narrative, transformation story, before/after contrast, data story arc, speech-structure deck, 变革叙事, 数据故事, or a Duarte / sparkline-style presentation.
 triggers:
   - "sparkline"
   - "narrative arc deck"

@@ -1,9 +1,6 @@
 ---
 name: refine
-description: >-
-  Interview the user about a memo until a fresh session could implement it without asking, then mark it ready.
-  TRIGGER when: /refine, the memo page returns a `refine:` block, or the user asks to detail, spec out or
-  flesh out a memo. DO NOT TRIGGER when: capturing an idea to park it (/memo), or implementing a memo (/memo).
+description: "Interview the user about a memo until a fresh session could implement it without asking, then mark it ready. TRIGGER when: /refine, the memo page returns a `refine:` block, or the user asks to detail, spec out or flesh out a memo. DO NOT TRIGGER when: capturing an idea to park it (/memo), or implementing a memo (/memo)."
 model: opus
 allowed-tools: Read, Glob, Grep, Edit, Agent, AskUserQuestion, Bash(git rev-parse:*), Bash(python ~/.claude/skills/memo/memos.py:*)
 ---

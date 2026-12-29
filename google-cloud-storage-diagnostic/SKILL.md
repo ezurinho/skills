@@ -1,21 +1,6 @@
 ---
 name: google-cloud-storage-diagnostic
-description: >-
-  Troubleshoots and diagnoses Cloud Storage on Google Cloud (also known
-  colloquially as GCS) access and permission denials (403 Permission Denied or
-  Insufficient Permission) and access control conflicts. Use whenever a user
-  encounters or asks
-  to analyze a 403 error on a bucket or object - including analysis-only
-  questions where no commands are run - or needs help with IAM bindings,
-  fine-grained ACLs, Uniform Bucket-Level Access (UBLA), getIamPolicy
-  inspection denials and least-privilege inspection roles, browser
-  storage.cloud.google.com Cookieauth and Data Access Audit Logging conflicts,
-  Signed URL SignatureDoesNotMatch errors, VPC Service Controls (VPC-SC)
-  perimeters, explicit IAM Deny policies, Bucket IP Filtering, Requester Pays,
-  Retention Policy locks, Compute Engine VM access scopes, Application Default
-  Credentials (ADC) mismatches, recursive delete permissions, or recreated
-  service accounts. Don't use for creating buckets, routine uploads/downloads,
-  proactive security audits, or Cloud Storage FUSE mounts.
+description: Troubleshoots and diagnoses Cloud Storage on Google Cloud (also known colloquially as GCS) access and permission denials (403 Permission Denied or Insufficient Permission) and access control conflicts. Use whenever a user encounters or asks to analyze a 403 error on a bucket or object - including analysis-only questions where no commands are run - or needs help with IAM bindings, fine-grained ACLs, Uniform Bucket-Level Access (UBLA), getIamPolicy inspection denials and least-privilege inspection roles, browser storage.cloud.google.com Cookieauth and Data Access Audit Logging conflicts, Signed URL SignatureDoesNotMatch errors, VPC Service Controls (VPC-SC) perimeters, explicit IAM Deny policies, Bucket IP Filtering, Requester Pays, Retention Policy locks, Compute Engine VM access scopes, Application Default Credentials (ADC) mismatches, recursive delete permissions, or recreated service accounts. Don't use for creating buckets, routine uploads/downloads, proactive security audits, or Cloud Storage FUSE mounts.
 license: Apache-2.0
 metadata:
   version: "1.0.1"

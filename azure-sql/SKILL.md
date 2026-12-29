@@ -1,7 +1,6 @@
 ---
 name: azure-sql
-description: Provision Azure SQL Database and Cosmos DB. Configure security, backups,
-  and replication. Use when deploying managed databases on Azure.
+description: Provision Azure SQL Database and Cosmos DB. Configure security, backups, and replication. Use when deploying managed databases on Azure.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

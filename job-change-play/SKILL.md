@@ -1,11 +1,6 @@
 ---
 name: job-change-play
-description: >-
-  Runs outbound triggered by contact job changes: champion tracking, new-role
-  outreach, and "new broom" timing in the first 90 days. Use when a champion or
-  past buyer moves to a new company, or the user wants to set up job-change
-  detection. Triggers on: "job change", "new role", "champion moved", "job
-  change outreach", "contact changed jobs".
+description: "Runs outbound triggered by contact job changes: champion tracking, new-role outreach, and \"new broom\" timing in the first 90 days. Use when a champion or past buyer moves to a new company, or the user wants to set up job-change detection. Triggers on: \"job change\", \"new role\", \"champion moved\", \"job change outreach\", \"contact changed jobs\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

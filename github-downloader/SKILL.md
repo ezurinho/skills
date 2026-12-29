@@ -1,12 +1,6 @@
 ---
 name: github-downloader
-description: |
-  高效地从 GitHub 下载仓库、资源、skills、代码包的工具。适用于任何需要克隆/下载 GitHub 仓库的场景，
-  尤其在网络环境访问 github.com 缓慢或超时（如中国大陆网络）时，自动选择最优加速方案：
-  直接 clone → jsdelivr CDN → 镜像站。包含仓库存在性验证、默认分支探测、点目录文件补齐、
-  失败重试等完整流程。
-  当用户说"通过 GitHub 下载XX"、"克隆XX仓库"、"下载XX资源/模型/代码"、"安装XX skill（从github）"、
-  "下载慢怎么办"、"帮我搞到 github 上的XX" 时使用本 skill。
+description: 高效地从 GitHub 下载仓库、资源、skills、代码包的工具。适用于任何需要克隆/下载 GitHub 仓库的场景， 尤其在网络环境访问 github.com 缓慢或超时（如中国大陆网络）时，自动选择最优加速方案： 直接 clone → jsdelivr CDN → 镜像站。包含仓库存在性验证、默认分支探测、点目录文件补齐、 失败重试等完整流程。 当用户说"通过 GitHub 下载XX"、"克隆XX仓库"、"下载XX资源/模型/代码"、"安装XX skill（从github）"、 "下载慢怎么办"、"帮我搞到 github 上的XX" 时使用本 skill。
 metadata:
   source: 从 2026-08-04 批量安装 11 个 Claude skills 的真实经验提炼
   agent_created: true

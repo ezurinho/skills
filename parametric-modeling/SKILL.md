@@ -1,4 +1,5 @@
 ---
+name: parametric-modeling
 title: Parametric Modeling
 description: Parametric design methodology, data structures, constraint systems, Grasshopper and Dynamo patterns, parameter space exploration, and associative geometry for AEC computational design
 version: 1.0.0

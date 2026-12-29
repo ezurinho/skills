@@ -1,10 +1,6 @@
 ---
 name: edit-brain
-description: >-
-  How to add or edit knowledge in this brain — define doc_types, add or
-  update entities, and correlate them with relationships. Use whenever the user
-  asks to add/update knowledge, define a concept, record a learning, or link two
-  things in the brain.
+description: How to add or edit knowledge in this brain — define doc_types, add or update entities, and correlate them with relationships. Use whenever the user asks to add/update knowledge, define a concept, record a learning, or link two things in the brain.
 ---
 
 # Editing this brain

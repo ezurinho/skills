@@ -1,12 +1,8 @@
 ---
 name: zustand
-description: |
-  Zustand state management for React. Covers stores, actions, and
-  persistence. Use for simple global state management.
+description: "Zustand state management for React. Covers stores, actions, and persistence. Use for simple global state management. USE WHEN: user mentions \"zustand\", \"global state\", \"store\", asks about \"simple state management\", \"lightweight state\", \"create store\", \"persist state\", \"middleware\", \"devtools integration\" DO NOT USE FOR: server data - use `tanstack-query` or `swr` instead; Vue apps - use `pinia`; complex async workflows - use `redux-toolkit`"
 
-  USE WHEN: user mentions "zustand", "global state", "store", asks about "simple state management", "lightweight state", "create store", "persist state", "middleware", "devtools integration"
 
-  DO NOT USE FOR: server data - use `tanstack-query` or `swr` instead; Vue apps - use `pinia`; complex async workflows - use `redux-toolkit`
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Zustand Core Knowledge

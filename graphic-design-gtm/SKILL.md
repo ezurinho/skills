@@ -1,13 +1,6 @@
 ---
 name: graphic-design-gtm
-description: >-
-  Create GTM visual assets — social graphics, ad creatives, pitch deck design,
-  one-pager layouts, email images, data visualization, and brand-consistent
-  templates. Use when creating visual content for GTM, designing social media
-  graphics, building ad creatives, or establishing visual identity for campaigns.
-  Triggers on: "graphic design", "social graphics", "ad creative", "visual design",
-  "banner design", "social image", "presentation design", "brand visuals", "data
-  visualization", "infographic", or any visual asset creation request.
+description: "Create GTM visual assets — social graphics, ad creatives, pitch deck design, one-pager layouts, email images, data visualization, and brand-consistent templates. Use when creating visual content for GTM, designing social media graphics, building ad creatives, or establishing visual identity for campaigns. Triggers on: \"graphic design\", \"social graphics\", \"ad creative\", \"visual design\", \"banner design\", \"social image\", \"presentation design\", \"brand visuals\", \"data visualization\", \"infographic\", or any visual asset creation request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

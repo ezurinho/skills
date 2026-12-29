@@ -1,5 +1,5 @@
 ---
-name: postgres-optimization
+name: rohitg00__awesome-claude-code-toolkit
 description: PostgreSQL optimization including indexes, query plans, partitioning, JSONB operations, and connection pooling
 ---
 

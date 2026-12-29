@@ -1,10 +1,6 @@
 ---
 name: make-interfaces-better
-description: |
-  Design engineering principles for making interfaces feel polished and alive.
-  Covers micro-interactions, typography details, visual refinement, and the small
-  decisions that separate "it works" from "it feels right". By Jakub Krehel
-  (Interfere, Interfaces magazine, oklch.fyi).
+description: Design engineering principles for making interfaces feel polished and alive. Covers micro-interactions, typography details, visual refinement, and the small decisions that separate "it works" from "it feels right". By Jakub Krehel (Interfere, Interfaces magazine, oklch.fyi).
 triggers:
   - "make interfaces better"
   - "interface polish"

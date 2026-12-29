@@ -1,10 +1,6 @@
 ---
 name: puzzle
-description: >
-  Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing,
-  unique-solution grids (nonogram, Sudoku), exact undo and solver-checked levels. Use for a Candy
-  Crush-like, Sokoban or Picross, or broken cascades, drifting undo or unsolvable levels. Not for
-  physics puzzlers (`platformer`, `physics-tuning`) or card games (`card-game`).
+description: "Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram, Sudoku), exact undo and solver-checked levels. Use for a Candy Crush-like, Sokoban or Picross, or broken cascades, drifting undo or unsolvable levels. Not for physics puzzlers (`platformer`, `physics-tuning`) or card games (`card-game`)."
 ---
 
 # Puzzle

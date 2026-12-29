@@ -1,12 +1,6 @@
 ---
 name: bitcoin-descriptors
-description: |
-  Output descriptors: BIP380-385 family. Descriptor language for
-  declaring scriptPubKey templates with key origin info, ranges,
-  checksums. Functions: pkh, wpkh, sh, wsh, tr, multi, sortedmulti,
-  multi_a, addr, raw, combo, rawtr.
-  USE WHEN: importing watch-only wallets, defining multisig,
-  declaring scan ranges, exchanging key info between wallets.
+description: "Output descriptors: BIP380-385 family. Descriptor language for declaring scriptPubKey templates with key origin info, ranges, checksums. Functions: pkh, wpkh, sh, wsh, tr, multi, sortedmulti, multi_a, addr, raw, combo, rawtr. USE WHEN: importing watch-only wallets, defining multisig, declaring scan ranges, exchanging key info between wallets."
 allowed-tools: Read, Grep, Glob
 ---
 

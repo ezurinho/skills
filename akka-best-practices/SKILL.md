@@ -1,5 +1,5 @@
 ---
-name: akka-net-best-practices
+name: akka-best-practices
 description: Critical Akka.NET best practices including message protocol design with C# 15 closed hierarchies and unions, EventStream vs DistributedPubSub, supervision strategies, error handling, Props vs DependencyResolver, work distribution patterns, and cluster/local mode abstractions for testability.
 user-invocable: false
 ---

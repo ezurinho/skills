@@ -1,10 +1,6 @@
 ---
 name: healthtech-advisor
-description: >
-  Strategic advisory for digital health founders on HIPAA scope, FDA SaMD
-  classification, EHR integration, and payor/provider GTM. Use when scoping a
-  healthtech idea, deciding whether a product description puts you in HIPAA scope
-  (Covered Entity, Business Associate or neither), or when HIPAA, FDA SaMD, EHR or telehealth comes up.
+description: Strategic advisory for digital health founders on HIPAA scope, FDA SaMD classification, EHR integration, and payor/provider GTM. Use when scoping a healthtech idea, deciding whether a product description puts you in HIPAA scope (Covered Entity, Business Associate or neither), or when HIPAA, FDA SaMD, EHR or telehealth comes up.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

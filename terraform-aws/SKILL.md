@@ -1,7 +1,6 @@
 ---
 name: terraform-aws
-description: Provision AWS infrastructure with Terraform. Create modules, manage state,
-  and implement IaC best practices. Use when deploying AWS resources declaratively.
+description: Provision AWS infrastructure with Terraform. Create modules, manage state, and implement IaC best practices. Use when deploying AWS resources declaratively.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

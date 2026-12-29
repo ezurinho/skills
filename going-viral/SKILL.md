@@ -1,12 +1,6 @@
 ---
 name: going-viral
-description: >
-  The strategy layer for making short-form video actually go viral — pick the goal, manufacture the
-  emotion that drives it, then build the hook + funnel around it. Use when the user says "go viral",
-  "make it go viral", "why isn't my content getting views", "how do I get more reach / saves / shares /
-  followers", "my reels flop", "viral strategy", "what makes a reel go viral", or "how do I grow on
-  Instagram / TikTok / Shorts". This is the WHY/strategy above the tactical skills (viral-hook-writer
-  writes the hook; this decides what to make it about and why).
+description: The strategy layer for making short-form video actually go viral — pick the goal, manufacture the emotion that drives it, then build the hook + funnel around it. Use when the user says "go viral", "make it go viral", "why isn't my content getting views", "how do I get more reach / saves / shares / followers", "my reels flop", "viral strategy", "what makes a reel go viral", or "how do I grow on Instagram / TikTok / Shorts". This is the WHY/strategy above the tactical skills (viral-hook-writer writes the hook; this decides what to make it about and why).
 user-invokable: true
 argument-hint: "[your reel topic/idea + your goal: saves / shares / followers / leads]"
 license: MIT

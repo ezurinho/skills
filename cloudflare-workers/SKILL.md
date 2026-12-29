@@ -1,7 +1,6 @@
 ---
 name: cloudflare-workers
-description: Build and deploy edge functions with Cloudflare Workers and Wrangler.
-  Use for APIs, cron jobs, and edge middleware.
+description: Build and deploy edge functions with Cloudflare Workers and Wrangler. Use for APIs, cron jobs, and edge middleware.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

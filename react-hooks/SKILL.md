@@ -1,17 +1,8 @@
 ---
 name: react-hooks
-description: |
-  React Hooks patterns, rules, and custom hook development. Covers all built-in
-  hooks (useState, useEffect, useContext, etc.), performance hooks, and patterns
-  for creating reusable custom hooks.
+description: "React Hooks patterns, rules, and custom hook development. Covers all built-in hooks (useState, useEffect, useContext, etc.), performance hooks, and patterns for creating reusable custom hooks. USE WHEN: user mentions \"custom hooks\", \"hook rules\", \"useState\", \"useEffect\", \"useReducer\", \"useCallback\", \"useMemo\", asks about \"hook dependencies\", \"creating hooks\", \"hook patterns\" DO NOT USE FOR: React 19 use() hook - use `react-19` skill instead, Context API details - use `react-context` skill instead, form-specific hooks - use `react-forms` or `react-hook-form` skills instead"
 
-  USE WHEN: user mentions "custom hooks", "hook rules", "useState", "useEffect",
-  "useReducer", "useCallback", "useMemo", asks about "hook dependencies",
-  "creating hooks", "hook patterns"
 
-  DO NOT USE FOR: React 19 use() hook - use `react-19` skill instead,
-  Context API details - use `react-context` skill instead,
-  form-specific hooks - use `react-forms` or `react-hook-form` skills instead
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 

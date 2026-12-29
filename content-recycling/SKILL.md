@@ -1,14 +1,6 @@
 ---
 name: content-recycling
-description: >-
-  Content recycling — resurface, update, and repost proven evergreen content over time. Use when someone wants to "get more mileage out of old posts,"
-  "recycle/repost our best content," "resurface evergreen pieces," "update and republish an old post,"
-  or build a recycling queue of proven winners. Recycles the INSIGHT refreshed (new hook/format/updated
-  data) on a deliberate cadence — never an identical repost. Distinct from cross-platform-repurposing
-  (same moment, many platforms) and captions-and-clipping (long-form -> short clips). Reads
-  brand-profile + voice-builder first. The agent drafts the refresh; a human reviews; WoopSocial
-  schedules/publishes (delete+recreate, no update); winners on the covered platforms are picked from WoopSocial post analytics; nothing
-  is fabricated.
+description: Content recycling — resurface, update, and repost proven evergreen content over time. Use when someone wants to "get more mileage out of old posts," "recycle/repost our best content," "resurface evergreen pieces," "update and republish an old post," or build a recycling queue of proven winners. Recycles the INSIGHT refreshed (new hook/format/updated data) on a deliberate cadence — never an identical repost. Distinct from cross-platform-repurposing (same moment, many platforms) and captions-and-clipping (long-form -> short clips). Reads brand-profile + voice-builder first. The agent drafts the refresh; a human reviews; WoopSocial schedules/publishes (delete+recreate, no update); winners on the covered platforms are picked from WoopSocial post analytics; nothing is fabricated.
 version: 1.0.0
 ---
 

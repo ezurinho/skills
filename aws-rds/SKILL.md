@@ -1,7 +1,6 @@
 ---
 name: aws-rds
-description: Provision and manage RDS databases. Configure backups, replication, and
-  security. Use when deploying managed relational databases on AWS.
+description: Provision and manage RDS databases. Configure backups, replication, and security. Use when deploying managed relational databases on AWS.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

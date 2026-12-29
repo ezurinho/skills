@@ -1,7 +1,6 @@
 ---
 name: venmo-reconciler
-description: >
-  Reconcile Venmo business transactions and separate personal from business.
+description: Reconcile Venmo business transactions and separate personal from business.
 ---
 
 # Venmo Reconciler

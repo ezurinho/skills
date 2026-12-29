@@ -1,10 +1,6 @@
 ---
 name: figma-variables-tokens-generator
-description: |
-  Guides creation of a W3C-compliant token system via an interview, generates
-  a structured ZIP of JSON token files organized by collection tier (Primitives,
-  Theme, Semantic, Component), and relies on a separate Figma plugin that imports
-  them in dependency order.
+description: Guides creation of a W3C-compliant token system via an interview, generates a structured ZIP of JSON token files organized by collection tier (Primitives, Theme, Semantic, Component), and relies on a separate Figma plugin that imports them in dependency order.
 triggers:
   - "Figma variables"
   - "token generator"

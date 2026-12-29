@@ -1,15 +1,8 @@
 ---
 name: streamlit
-description: |
-  Streamlit Python web application framework. Covers session state,
-  caching, layouts, widgets, multipage apps, and deployment.
-  Use when building interactive Python data apps or dashboards.
+description: "Streamlit Python web application framework. Covers session state, caching, layouts, widgets, multipage apps, and deployment. Use when building interactive Python data apps or dashboards. USE WHEN: user mentions \"streamlit\", \"st.session_state\", \"st.cache_data\", \"streamlit app\", \"python dashboard\", \"python web app\", \"streamlit deploy\", \"streamlit form\", \"streamlit component\" DO NOT USE FOR: FastAPI/Flask REST APIs, Django web apps, Jupyter notebooks"
 
-  USE WHEN: user mentions "streamlit", "st.session_state", "st.cache_data",
-  "streamlit app", "python dashboard", "python web app", "streamlit deploy",
-  "streamlit form", "streamlit component"
 
-  DO NOT USE FOR: FastAPI/Flask REST APIs, Django web apps, Jupyter notebooks
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Streamlit Core Knowledge

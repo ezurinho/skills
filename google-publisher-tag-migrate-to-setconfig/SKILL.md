@@ -1,17 +1,6 @@
 ---
 name: google-publisher-tag-migrate-to-setconfig
-description: >-
-  Migrates web publisher JavaScript and TypeScript code from deprecated Google
-  Publisher Tag (GPT) setter and getter methods on googletag.pubads() and
-  googletag.Slot to setConfig() and getConfig(). Use when auditing, updating, or
-  refactoring GPT or googletag code in web scripts, ad wrappers, or frontend
-  components to replace deprecated configuration APIs (such as setTargeting,
-  clearTargeting, updateTargetingFromMap, collapseEmptyDivs,
-  setCollapseEmptyDiv, enableSingleRequest, disableInitialLoad, enableLazyLoad,
-  setSafeFrameConfig, setForceSafeFrame, setCategoryExclusion,
-  clearCategoryExclusions, setVideoContent, setLocation, setCookieOptions,
-  setRequestNonPersonalizedAds, or getTargeting). Don't use for non-GPT ad
-  server integrations.
+description: Migrates web publisher JavaScript and TypeScript code from deprecated Google Publisher Tag (GPT) setter and getter methods on googletag.pubads() and googletag.Slot to setConfig() and getConfig(). Use when auditing, updating, or refactoring GPT or googletag code in web scripts, ad wrappers, or frontend components to replace deprecated configuration APIs (such as setTargeting, clearTargeting, updateTargetingFromMap, collapseEmptyDivs, setCollapseEmptyDiv, enableSingleRequest, disableInitialLoad, enableLazyLoad, setSafeFrameConfig, setForceSafeFrame, setCategoryExclusion, clearCategoryExclusions, setVideoContent, setLocation, setCookieOptions, setRequestNonPersonalizedAds, or getTargeting). Don't use for non-GPT ad server integrations.
 metadata:
   version: "1.0.0"
   publisher: google

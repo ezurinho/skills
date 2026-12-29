@@ -1,13 +1,6 @@
 ---
 name: scenario-analyzer
-description: |
-  Builds 18-month scenarios from a news headline: base, bull and bear cases
-  with probabilities, 1st/2nd/3rd-order sector impacts, the US-listed companies
-  most exposed in each direction, and a second pass that challenges the first.
-  Produces general research, not personalized investment advice.
-  Example: "Fed raises rates by 50bp — what are the 18-month scenarios?"
-  Triggers: headline scenario analysis, 18-month outlook, sector impact of
-  a news event, medium-to-long-term market scenarios
+description: "Builds 18-month scenarios from a news headline: base, bull and bear cases with probabilities, 1st/2nd/3rd-order sector impacts, the US-listed companies most exposed in each direction, and a second pass that challenges the first. Produces general research, not personalized investment advice. Example: \"Fed raises rates by 50bp — what are the 18-month scenarios?\" Triggers: headline scenario analysis, 18-month outlook, sector impact of a news event, medium-to-long-term market scenarios"
 ---
 
 # Scenario Analyzer

@@ -1,16 +1,8 @@
 ---
 name: solid-principles
-description: |
-  SOLID design principles. Covers SRP, OCP, LSP, ISP, DIP.
-  Use when designing classes and modules.
+description: "SOLID design principles. Covers SRP, OCP, LSP, ISP, DIP. Use when designing classes and modules. USE WHEN: user mentions \"SOLID\", \"single responsibility\", \"open closed\", \"Liskov\", \"interface segregation\", \"dependency inversion\", \"dependency injection\", asks about \"class design\", \"OOP principles\", \"extensibility\", \"abstraction\", \"how to design classes\" DO NOT USE FOR: General code quality - use `clean-code` instead, Specific patterns - use design patterns skills, Language-specific OOP - use framework-specific skills"
 
-  USE WHEN: user mentions "SOLID", "single responsibility", "open closed", "Liskov", "interface segregation",
-  "dependency inversion", "dependency injection", asks about "class design", "OOP principles",
-  "extensibility", "abstraction", "how to design classes"
 
-  DO NOT USE FOR: General code quality - use `clean-code` instead,
-  Specific patterns - use design patterns skills,
-  Language-specific OOP - use framework-specific skills
 allowed-tools: Read, Grep, Glob
 ---
 

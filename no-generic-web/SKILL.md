@@ -1,7 +1,6 @@
 ---
 name: no-generic-web
-description: >
-  Design philosophy and execution system for crafted, distinctive web experiences. Apply to: websites, landing pages, marketing sites, portfolios, product marketing pages, and branded web experiences. Do NOT apply to internal tools, admin panels, dashboards, or utility UIs where usability is the only goal. Trigger: "build a website", "create a landing page", "design a portfolio", "make a homepage", or any request for a public-facing web presence. Build immediately — no confirmation needed.
+description: "Design philosophy and execution system for crafted, distinctive web experiences. Apply to: websites, landing pages, marketing sites, portfolios, product marketing pages, and branded web experiences. Do NOT apply to internal tools, admin panels, dashboards, or utility UIs where usability is the only goal. Trigger: \"build a website\", \"create a landing page\", \"design a portfolio\", \"make a homepage\", or any request for a public-facing web presence. Build immediately — no confirmation needed."
 ---
 
 # No Generic Web — v3.2

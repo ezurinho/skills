@@ -1,12 +1,6 @@
 ---
 name: sales-coaching
-description: >-
-  Sales coaching system — REKS diagnosis (Jacco van der Kooij / Winning by Design),
-  MEDDICC deal reviews (Andy Whyte), JOLT for indecision, call coaching (Jon Barrows,
-  Jason Bay), manager cadence (Kevin Dorsey), and founder-as-coach. Use when building
-  coaching programs, 1:1s, deal reviews, call feedback, or improving rep performance.
-  Triggers on: "sales coaching", "coach reps", "REKS", "deal review", "call coaching",
-  "manager 1:1 sales", "coach discovery", "coach SDR", "founder coach sales team".
+description: "Sales coaching system — REKS diagnosis (Jacco van der Kooij / Winning by Design), MEDDICC deal reviews (Andy Whyte), JOLT for indecision, call coaching (Jon Barrows, Jason Bay), manager cadence (Kevin Dorsey), and founder-as-coach. Use when building coaching programs, 1:1s, deal reviews, call feedback, or improving rep performance. Triggers on: \"sales coaching\", \"coach reps\", \"REKS\", \"deal review\", \"call coaching\", \"manager 1:1 sales\", \"coach discovery\", \"coach SDR\", \"founder coach sales team\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

@@ -1,7 +1,6 @@
 ---
 name: planetscale
-description: Operate MySQL-compatible databases on PlanetScale with branching workflows,
-  safe migrations, and production rollouts.
+description: Operate MySQL-compatible databases on PlanetScale with branching workflows, safe migrations, and production rollouts.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

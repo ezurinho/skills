@@ -1,12 +1,6 @@
 ---
 name: analytics-toolkit
-description: >-
-  Complete analytics tools toolkit — Segment CDP, Amplitude, Mixpanel, PostHog,
-  GA4, and HubSpot analytics configuration. Covers implementation patterns,
-  destination routing, event governance, and cross-tool reporting. Use when
-  setting up analytics infrastructure or optimizing an existing analytics stack.
-  Triggers on: "analytics toolkit", "Segment setup", "Amplitude configuration",
-  "Mixpanel vs PostHog", "GA4 for SaaS".
+description: "Complete analytics tools toolkit — Segment CDP, Amplitude, Mixpanel, PostHog, GA4, and HubSpot analytics configuration. Covers implementation patterns, destination routing, event governance, and cross-tool reporting. Use when setting up analytics infrastructure or optimizing an existing analytics stack. Triggers on: \"analytics toolkit\", \"Segment setup\", \"Amplitude configuration\", \"Mixpanel vs PostHog\", \"GA4 for SaaS\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

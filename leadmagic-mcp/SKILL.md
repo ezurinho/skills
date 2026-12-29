@@ -1,10 +1,6 @@
 ---
 name: leadmagic-mcp
-description: >-
-  Set up LeadMagic MCP for AI agents — tool discovery, permission scope, safe
-  enrichment workflows, batch usage, verification steps, and agent handoff patterns.
-  Use when connecting LeadMagic data tools to Claude, Cursor, VS Code, or any MCP
-  compatible client.
+description: Set up LeadMagic MCP for AI agents — tool discovery, permission scope, safe enrichment workflows, batch usage, verification steps, and agent handoff patterns. Use when connecting LeadMagic data tools to Claude, Cursor, VS Code, or any MCP compatible client.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

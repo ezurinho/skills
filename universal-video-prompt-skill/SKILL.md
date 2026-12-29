@@ -1,10 +1,6 @@
 ---
 name: universal-video-prompt-skill
-description: >-
-  Write one model-agnostic video prompt spec, then compile it to whichever
-  video model you can actually call. Use for cross-model prompt work, model
-  comparison matrices, reusing one brief across providers, or when the target
-  model is not yet available and the work must proceed on another one.
+description: Write one model-agnostic video prompt spec, then compile it to whichever video model you can actually call. Use for cross-model prompt work, model comparison matrices, reusing one brief across providers, or when the target model is not yet available and the work must proceed on another one.
 ---
 
 # Universal Video Prompt Skill

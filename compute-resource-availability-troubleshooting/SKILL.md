@@ -1,15 +1,6 @@
 ---
 name: compute-resource-availability-troubleshooting
-description: >-
-  Diagnoses, mitigates, and prevents Google Compute Engine resource
-  availability and capacity stockout errors (ZONE_RESOURCE_POOL_EXHAUSTED,
-  ZONE_RESOURCE_POOL_EXHAUSTED_WITH_DETAILS, and machine type or accelerator
-  unavailable in zone). Use ONLY when VM creation, Managed Instance Group (MIG)
-  scale-out, or stopped instance startup fails due to regional or zonal
-  hardware capacity exhaustion for GPUs, TPUs, or specific CPU shapes. DO NOT
-  read or use for IAM permission errors, project quota limit increases without
-  stockouts, general greenfield VM creation, or unexpected host reboots on
-  already-running VMs.
+description: Diagnoses, mitigates, and prevents Google Compute Engine resource availability and capacity stockout errors (ZONE_RESOURCE_POOL_EXHAUSTED, ZONE_RESOURCE_POOL_EXHAUSTED_WITH_DETAILS, and machine type or accelerator unavailable in zone). Use ONLY when VM creation, Managed Instance Group (MIG) scale-out, or stopped instance startup fails due to regional or zonal hardware capacity exhaustion for GPUs, TPUs, or specific CPU shapes. DO NOT read or use for IAM permission errors, project quota limit increases without stockouts, general greenfield VM creation, or unexpected host reboots on already-running VMs.
 metadata:
   version: "1.0.2"
   publisher: google

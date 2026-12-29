@@ -1,15 +1,6 @@
 ---
 name: margin-analyzer
-description: >
-  Analyzes unit economics by product or service using PayPal merchant
-  insights and QuickBooks cost data, benchmarks against inflation and cost
-  changes, and shows pricing-scenario data (e.g. "a 5% increase historically
-  correlates with ~3% volume drop"). Surfaces analysis only — does not
-  recommend a price. Use when the user asks about raising prices, pricing,
-  margin analysis, what to charge, whether costs are eating into profit, or
-  how a price change might affect their business. Trigger even if the user
-  doesn't say "margin" explicitly — phrases like "am I making enough?",
-  "should I charge more?", or "my costs are going up" all call for this skill.
+description: Analyzes unit economics by product or service using PayPal merchant insights and QuickBooks cost data, benchmarks against inflation and cost changes, and shows pricing-scenario data (e.g. "a 5% increase historically correlates with ~3% volume drop"). Surfaces analysis only — does not recommend a price. Use when the user asks about raising prices, pricing, margin analysis, what to charge, whether costs are eating into profit, or how a price change might affect their business. Trigger even if the user doesn't say "margin" explicitly — phrases like "am I making enough?", "should I charge more?", or "my costs are going up" all call for this skill.
 ---
 
 # Margin Analyzer

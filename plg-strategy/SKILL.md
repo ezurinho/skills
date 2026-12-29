@@ -1,12 +1,6 @@
 ---
 name: plg-strategy
-description: >-
-  Design product-led growth motions — freemium vs free trial, PQL scoring,
-  self-serve conversion, PLG sales hybrid, and product-led marketing. Use when
-  building a PLG motion, transitioning to self-serve, or optimizing product-led
-  acquisition. Triggers on: "product-led growth", "PLG", "freemium", "free trial",
-  "self-serve", "PQL", "product qualified lead", "product-led sales", or any
-  request about product-driven growth.
+description: "Design product-led growth motions — freemium vs free trial, PQL scoring, self-serve conversion, PLG sales hybrid, and product-led marketing. Use when building a PLG motion, transitioning to self-serve, or optimizing product-led acquisition. Triggers on: \"product-led growth\", \"PLG\", \"freemium\", \"free trial\", \"self-serve\", \"PQL\", \"product qualified lead\", \"product-led sales\", or any request about product-driven growth."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

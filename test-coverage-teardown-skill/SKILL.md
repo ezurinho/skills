@@ -1,18 +1,6 @@
 ---
 name: test-coverage-teardown-skill
-description: >
-  Run a Test Coverage Teardown of a web app with Kane CLI. Paste a URL: Kane CLI
-  writes the test plan, runs every safe case in a real browser, and
-  failures are run again so Kane's own verdict can separate a site issue from
-  a test problem and a flaky test. The agent shows Kane's plan within two
-  minutes, posts each result as it lands, and hands over a scored report
-  (score out of 100, site issues, coverage by scenario) built from Kane's
-  results. It adds no findings of its own. Needs a free TestMu AI account
-  (10,000 free credits, no card); the agent asks the user to sign in when it
-  starts. Works in agents that can run commands: Claude Code, Cursor, Codex,
-  Gemini CLI. Use when the user gives a URL and asks for a test coverage
-  teardown, a QA audit, "what's broken on this site", "audit my app", "test
-  this site", or wants to see what Kane finds on a site.
+description: "Run a Test Coverage Teardown of a web app with Kane CLI. Paste a URL: Kane CLI writes the test plan, runs every safe case in a real browser, and failures are run again so Kane's own verdict can separate a site issue from a test problem and a flaky test. The agent shows Kane's plan within two minutes, posts each result as it lands, and hands over a scored report (score out of 100, site issues, coverage by scenario) built from Kane's results. It adds no findings of its own. Needs a free TestMu AI account (10,000 free credits, no card); the agent asks the user to sign in when it starts. Works in agents that can run commands: Claude Code, Cursor, Codex, Gemini CLI. Use when the user gives a URL and asks for a test coverage teardown, a QA audit, \"what's broken on this site\", \"audit my app\", \"test this site\", or wants to see what Kane finds on a site."
 license: MIT
 metadata:
   author: TestMu AI

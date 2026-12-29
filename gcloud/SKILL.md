@@ -4,13 +4,7 @@ metadata:
   version: "1.0.6"
   publisher: google
   category: CloudInfrastructureAndServices
-description: >-
-  Provides safety-critical validation, guardrails, and data reduction for gcloud
-  CLI operations across Google Cloud Platform (GCP) services and infrastructure.
-  Use when planning, generating, constructing, proposing, describing, or
-  executing any gcloud CLI commands - including when answering questions about
-  gcloud syntax, or formatting flags. Don't use when writing Google Cloud
-  client library code or raw REST/gRPC API requests.
+description: Provides safety-critical validation, guardrails, and data reduction for gcloud CLI operations across Google Cloud Platform (GCP) services and infrastructure. Use when planning, generating, constructing, proposing, describing, or executing any gcloud CLI commands - including when answering questions about gcloud syntax, or formatting flags. Don't use when writing Google Cloud client library code or raw REST/gRPC API requests.
 ---
 
 # gcloud CLI Skill for AI Agents

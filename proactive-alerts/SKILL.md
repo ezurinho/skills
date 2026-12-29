@@ -1,13 +1,6 @@
 ---
 name: proactive-alerts
-description: >-
-  Set up proactive GTM alert systems — CRM pipeline alerts, buying signal
-  notifications, Slack/email routing, risk scoring. Use when building alert
-  systems, monitoring pipeline health, detecting buying signals, or setting
-  up automated notifications for GTM teams. Triggers on: "alerts", "notifications",
-  "pipeline alerts", "signal alerts", "monitor pipeline", "deal alerts", "Slack
-  alerts", "pipeline monitoring", "proactive", "warning system", or any request
-  about automated detection and notification.
+description: "Set up proactive GTM alert systems — CRM pipeline alerts, buying signal notifications, Slack/email routing, risk scoring. Use when building alert systems, monitoring pipeline health, detecting buying signals, or setting up automated notifications for GTM teams. Triggers on: \"alerts\", \"notifications\", \"pipeline alerts\", \"signal alerts\", \"monitor pipeline\", \"deal alerts\", \"Slack alerts\", \"pipeline monitoring\", \"proactive\", \"warning system\", or any request about automated detection and notification."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

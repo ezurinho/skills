@@ -1,9 +1,6 @@
 ---
 name: sleek-design-mobile-apps
-description: |
-  AI-powered mobile app design integrated with the Sleek platform — design
-  screens from a brief, create and edit Sleek projects, and implement the
-  designs in React Native or HTML. Requires a Sleek account and API key.
+description: AI-powered mobile app design integrated with the Sleek platform — design screens from a brief, create and edit Sleek projects, and implement the designs in React Native or HTML. Requires a Sleek account and API key.
 triggers:
   - "Sleek design"
   - "sleekdotdesign"

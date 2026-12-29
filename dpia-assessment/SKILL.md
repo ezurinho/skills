@@ -1,10 +1,6 @@
 ---
 name: dpia-assessment
-description: >
-  GDPR Art. 35 DPIA toolkit: screens a processing description against the Art. 35(3)
-  triggers and the nine EDPB criteria, and keeps a DPIA risk register with residual-risk
-  and Art. 36 consultation checks. Use when deciding whether a DPIA is required, or when
-  logging, mitigating and reviewing DPIA risks.
+description: "GDPR Art. 35 DPIA toolkit: screens a processing description against the Art. 35(3) triggers and the nine EDPB criteria, and keeps a DPIA risk register with residual-risk and Art. 36 consultation checks. Use when deciding whether a DPIA is required, or when logging, mitigating and reviewing DPIA risks."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

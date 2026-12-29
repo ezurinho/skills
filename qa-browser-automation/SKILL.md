@@ -1,11 +1,6 @@
 ---
 name: qa-browser-automation
-description: >
-  Live browser QA through Chrome MCP plus Python tools that score recorded QA findings,
-  audit saved HTML for WCAG failures, compare screenshot baselines and write QA reports.
-  Use when running a pre-release QA sweep on a web app, auditing saved HTML for
-  accessibility, tracking visual regressions between releases, or turning a QA session
-  into a report with ranked next actions.
+description: Live browser QA through Chrome MCP plus Python tools that score recorded QA findings, audit saved HTML for WCAG failures, compare screenshot baselines and write QA reports. Use when running a pre-release QA sweep on a web app, auditing saved HTML for accessibility, tracking visual regressions between releases, or turning a QA session into a report with ranked next actions.
 license: MIT + Commons Clause
 metadata:
   version: 2.2.0

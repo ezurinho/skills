@@ -1,5 +1,5 @@
 ---
-name: build-zoom-meeting-sdk-app
+name: meeting-sdk
 description: Reference skill for Zoom Meeting SDK. Use after routing to a meeting-embed workflow when implementing real Zoom meeting joins, platform-specific SDK behavior, auth and join flows, waiting room issues, or meeting bot patterns.
 triggers:
   - "embed meeting"

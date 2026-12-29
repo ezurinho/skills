@@ -1,16 +1,8 @@
 ---
 name: pwa
-description: |
-  Progressive Web App development. Service workers, Web App Manifest,
-  offline-first strategies, caching with Workbox, push notifications,
-  and installability.
+description: "Progressive Web App development. Service workers, Web App Manifest, offline-first strategies, caching with Workbox, push notifications, and installability. USE WHEN: user mentions \"PWA\", \"Progressive Web App\", \"service worker\", \"offline-first\", \"Web App Manifest\", \"Workbox\", \"installable web app\", \"cache-first\", \"add to home screen\" DO NOT USE FOR: native mobile apps - use `react-native`, `flutter`, `expo`; push notification server-side - use `push-notifications`"
 
-  USE WHEN: user mentions "PWA", "Progressive Web App", "service worker",
-  "offline-first", "Web App Manifest", "Workbox", "installable web app",
-  "cache-first", "add to home screen"
 
-  DO NOT USE FOR: native mobile apps - use `react-native`, `flutter`, `expo`;
-  push notification server-side - use `push-notifications`
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Progressive Web Apps

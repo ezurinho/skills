@@ -1,4 +1,5 @@
 ---
+name: ml-for-aec
 title: Machine Learning for AEC
 description: Computer vision for buildings, image-to-floorplan, generative ML models, performance prediction, structural analysis ML, energy prediction, natural language to design, and point cloud ML for AEC computational design
 version: 1.0.0

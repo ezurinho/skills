@@ -1,10 +1,6 @@
 ---
 name: edge-strategy-reviewer
-description: >
-  Critically review strategy drafts from edge-strategy-designer for edge
-  plausibility, overfitting risk, sample size adequacy, and execution realism.
-  Use when strategy_drafts/*.yaml exists and needs quality gate before pipeline
-  export. Outputs PASS/REVISE/REJECT verdicts with confidence scores.
+description: Critically review strategy drafts from edge-strategy-designer for edge plausibility, overfitting risk, sample size adequacy, and execution realism. Use when strategy_drafts/*.yaml exists and needs quality gate before pipeline export. Outputs PASS/REVISE/REJECT verdicts with confidence scores.
 ---
 
 # Edge Strategy Reviewer

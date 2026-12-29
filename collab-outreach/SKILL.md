@@ -1,8 +1,6 @@
 ---
 name: collab-outreach
-description: >
-  Drafts personalized pitches to creators and brands for collab reels, shoutouts and partnerships.
-  Use when the user says "pitch a collab", "outreach to creators", "write a DM to this creator", "partnership pitch".
+description: Drafts personalized pitches to creators and brands for collab reels, shoutouts and partnerships. Use when the user says "pitch a collab", "outreach to creators", "write a DM to this creator", "partnership pitch".
 user-invokable: true
 argument-hint: "[who you want to collab with and what you would make]"
 license: MIT

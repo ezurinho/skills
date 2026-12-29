@@ -1,13 +1,6 @@
 ---
 name: crm-toolkit
-description: >-
-  CRM operations anchor — HubSpot, Salesforce, and Attio selection, contacts vs
-  leads object model, platform blueprints, enrichment integration, implementation
-  partners, pipeline design, and data hygiene. Use when choosing a CRM, setting
-  up Attio/HubSpot/Salesforce, resolving Lead vs Contact architecture, or hiring
-  CRM implementation help. Triggers on: "CRM setup", "HubSpot vs Salesforce",
-  "Attio vs HubSpot", "contacts vs leads", "Salesforce leads", "CRM migration",
-  "CRM implementation partner", "CRM blueprint".
+description: "CRM operations anchor — HubSpot, Salesforce, and Attio selection, contacts vs leads object model, platform blueprints, enrichment integration, implementation partners, pipeline design, and data hygiene. Use when choosing a CRM, setting up Attio/HubSpot/Salesforce, resolving Lead vs Contact architecture, or hiring CRM implementation help. Triggers on: \"CRM setup\", \"HubSpot vs Salesforce\", \"Attio vs HubSpot\", \"contacts vs leads\", \"Salesforce leads\", \"CRM migration\", \"CRM implementation partner\", \"CRM blueprint\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

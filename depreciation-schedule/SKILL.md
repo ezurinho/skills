@@ -1,7 +1,6 @@
 ---
 name: depreciation-schedule
-description: >
-  Track asset depreciation using MACRS schedules and Section 179 expensing.
+description: Track asset depreciation using MACRS schedules and Section 179 expensing.
 ---
 
 # Depreciation Schedule

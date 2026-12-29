@@ -1,8 +1,6 @@
 ---
 name: game-design-workshop
-description: >-
-  基于 Tracy Fullerton 经典著作《游戏设计梦工厂》（Game Design Workshop）的「以玩为中心（Playcentric Design）」全流程游戏设计导师。
-  支持游戏创意构思与头脑风暴、8大形式元素与4大戏剧元素定义、系统动力学与反馈回路调优、纸面/数字灰模原型设计、有声思维玩家测试与问卷协议生成、核心 GDD 编写，以及对现有游戏机制与策划案的深度体检与诊断。
+description: 基于 Tracy Fullerton 经典著作《游戏设计梦工厂》（Game Design Workshop）的「以玩为中心（Playcentric Design）」全流程游戏设计导师。 支持游戏创意构思与头脑风暴、8大形式元素与4大戏剧元素定义、系统动力学与反馈回路调优、纸面/数字灰模原型设计、有声思维玩家测试与问卷协议生成、核心 GDD 编写，以及对现有游戏机制与策划案的深度体检与诊断。
 ---
 
 # 《游戏设计梦工厂》以玩为中心游戏设计导师 (Game Design Workshop Skill)

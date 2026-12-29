@@ -1,9 +1,6 @@
 ---
 name: anthropics-skills
-description: |
-  Official Anthropic skills for frontend design, artifact creation, and presentation.
-  Covers UI/UX development tools, complex HTML artifacts, visual art in PNG/PDF,
-  professional theme application, Anthropic brand guidelines, and PowerPoint creation.
+description: Official Anthropic skills for frontend design, artifact creation, and presentation. Covers UI/UX development tools, complex HTML artifacts, visual art in PNG/PDF, professional theme application, Anthropic brand guidelines, and PowerPoint creation.
 triggers:
   - "Anthropic skill"
   - "Anthropic frontend design"

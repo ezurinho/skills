@@ -1,10 +1,6 @@
 ---
 name: open-design
-description: |
-  Open-source, local-first alternative to Claude Design. A daemon plus web UI or desktop
-  app that runs design skills (web prototypes, SaaS landing pages, dashboards, mobile
-  onboarding, decks, email, social carousels, posters, motion frames, sprite animation)
-  and brand-grade design systems on top of your own coding-agent CLI or API key.
+description: Open-source, local-first alternative to Claude Design. A daemon plus web UI or desktop app that runs design skills (web prototypes, SaaS landing pages, dashboards, mobile onboarding, decks, email, social carousels, posters, motion frames, sprite animation) and brand-grade design systems on top of your own coding-agent CLI or API key.
 triggers:
   - "open-design"
   - "open design platform"

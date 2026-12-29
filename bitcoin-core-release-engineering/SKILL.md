@@ -1,12 +1,7 @@
 ---
 name: bitcoin-core-release-engineering
 disable-model-invocation: true
-description: |
-  Bitcoin Core release engineering: Guix reproducible builds, signed
-  release tarballs, deterministic outputs, code-signing keys, the
-  release process, security disclosure.
-  USE WHEN: building Bitcoin Core from source for verification,
-  understanding release security, contributing to consensus-critical code.
+description: "Bitcoin Core release engineering: Guix reproducible builds, signed release tarballs, deterministic outputs, code-signing keys, the release process, security disclosure. USE WHEN: building Bitcoin Core from source for verification, understanding release security, contributing to consensus-critical code."
 allowed-tools: Read, Grep, Glob
 ---
 

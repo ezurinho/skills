@@ -1,10 +1,6 @@
 ---
 name: composio-artifacts
-description: |
-  Build elaborate multi-component claude.ai HTML artifacts with React, TypeScript, Vite,
-  Tailwind CSS, and shadcn/ui, then bundle them into a single HTML file. This is the
-  artifacts-builder skill from ComposioHQ's awesome-claude-skills collection, a copy of
-  Anthropic's web-artifacts-builder. It does not integrate Composio tools.
+description: Build elaborate multi-component claude.ai HTML artifacts with React, TypeScript, Vite, Tailwind CSS, and shadcn/ui, then bundle them into a single HTML file. This is the artifacts-builder skill from ComposioHQ's awesome-claude-skills collection, a copy of Anthropic's web-artifacts-builder. It does not integrate Composio tools.
 triggers:
   - "composio artifacts"
   - "interactive artifact"

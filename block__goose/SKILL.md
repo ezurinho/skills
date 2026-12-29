@@ -1,5 +1,5 @@
 ---
-name: compare-tasks
+name: block__goose
 description: Compare how two harbor benchmark runs performed on a single shared task
 ---
 

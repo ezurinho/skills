@@ -1,12 +1,8 @@
 ---
 name: testing-library
-description: |
-  Testing Library for UI testing. Covers queries, user events,
-  and async utilities. Use for React/Vue component testing.
+description: "Testing Library for UI testing. Covers queries, user events, and async utilities. Use for React/Vue component testing. USE WHEN: user mentions \"testing library\", \"react testing\", \"component test\", asks about \"screen.getByRole\", \"userEvent\", \"render\", \"fireEvent\", \"waitFor\", \"accessibility testing\" DO NOT USE FOR: E2E tests - use `playwright` or `cypress`; Unit tests - use `vitest` or `jest`; API testing - use framework HTTP clients; Non-UI logic - use unit testing"
 
-  USE WHEN: user mentions "testing library", "react testing", "component test", asks about "screen.getByRole", "userEvent", "render", "fireEvent", "waitFor", "accessibility testing"
 
-  DO NOT USE FOR: E2E tests - use `playwright` or `cypress`; Unit tests - use `vitest` or `jest`; API testing - use framework HTTP clients; Non-UI logic - use unit testing
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Testing Library Core Knowledge

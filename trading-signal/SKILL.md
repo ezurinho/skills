@@ -1,10 +1,6 @@
 ---
 name: trading-signal
-description: |
-  Per-trade smart-money signals — each result is a discrete buy or sell event from a tracked smart-money wallet,
-  with trigger price, current price, max gain since trigger, and exit rate. BSC and Solana only.
-  Use for: "smart money buy signal on $X", "any whale just bought $Y", "alpha signals in the last hour",
-  "copy-trade-worthy signals", "trigger price and max gain on these trades", "on-chain trading signals from smart money".
+description: "Per-trade smart-money signals — each result is a discrete buy or sell event from a tracked smart-money wallet, with trigger price, current price, max gain since trigger, and exit rate. BSC and Solana only. Use for: \"smart money buy signal on $X\", \"any whale just bought $Y\", \"alpha signals in the last hour\", \"copy-trade-worthy signals\", \"trigger price and max gain on these trades\", \"on-chain trading signals from smart money\"."
 metadata:
   author: binance-web3-team
   version: "2.0"

@@ -1,10 +1,6 @@
 ---
 name: doc-drift-detector
-description: >
-  Finds documentation that no longer matches the code: git-history drift, a heuristic staleness
-  score, Python API docs checked against the AST, and broken links/anchors, each finding quoted with
-  a fix. Use when docs may be out of sync with code, before a release, in a CI doc gate, or after a
-  refactor that renamed or moved files.
+description: "Finds documentation that no longer matches the code: git-history drift, a heuristic staleness score, Python API docs checked against the AST, and broken links/anchors, each finding quoted with a fix. Use when docs may be out of sync with code, before a release, in a CI doc gate, or after a refactor that renamed or moved files."
 license: MIT + Commons Clause
 metadata:
   version: 2.2.0

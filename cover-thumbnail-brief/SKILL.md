@@ -1,9 +1,6 @@
 ---
 name: cover-thumbnail-brief
-description: >
-  Writes the cover-frame text and visual brief that makes your reel stop the scroll on the grid
-  and in Explore.
-  Use when the user says "write my cover text", "thumbnail brief", "what should the cover say", "grid cover for this reel".
+description: Writes the cover-frame text and visual brief that makes your reel stop the scroll on the grid and in Explore. Use when the user says "write my cover text", "thumbnail brief", "what should the cover say", "grid cover for this reel".
 user-invokable: true
 argument-hint: "[the reel topic or script]"
 license: MIT

@@ -1,7 +1,6 @@
 ---
 name: model-serving-kubernetes
-description: Deploy ML models on Kubernetes with KServe (formerly KFServing) and NVIDIA
-  Triton Inference Server.
+description: Deploy ML models on Kubernetes with KServe (formerly KFServing) and NVIDIA Triton Inference Server.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

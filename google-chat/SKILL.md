@@ -1,11 +1,6 @@
 ---
 name: google-chat
-description: |
-  Interact with Google Chat - send, read, edit, delete and react to messages, share images
-  and files, reply in threads, and manage spaces and DMs. Use when user asks to: send a
-  message on Google Chat, read chat messages, list chat spaces, find a chat room, send a DM,
-  share a screenshot or file, edit or delete something already sent, or create a new space.
-  Lightweight alternative to full Google Workspace MCP server with standalone OAuth authentication.
+description: "Interact with Google Chat - send, read, edit, delete and react to messages, share images and files, reply in threads, and manage spaces and DMs. Use when user asks to: send a message on Google Chat, read chat messages, list chat spaces, find a chat room, send a DM, share a screenshot or file, edit or delete something already sent, or create a new space. Lightweight alternative to full Google Workspace MCP server with standalone OAuth authentication."
 license: Apache-2.0
 metadata:
   author: sanjay3290

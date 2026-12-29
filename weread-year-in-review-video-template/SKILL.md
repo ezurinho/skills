@@ -1,11 +1,6 @@
 ---
 name: weread-year-in-review-video-template
-description: |
-  WeRead-inspired HyperFrames video template for vertical annual reading reports,
-  personal reading dashboards, book-note recaps, and shareable year-in-review
-  stories. Use when users want a 9:16 HTML-to-MP4 reading report with warm paper
-  texture, editorial Chinese typography, book-page metaphors, data highlights,
-  and deterministic motion.
+description: WeRead-inspired HyperFrames video template for vertical annual reading reports, personal reading dashboards, book-note recaps, and shareable year-in-review stories. Use when users want a 9:16 HTML-to-MP4 reading report with warm paper texture, editorial Chinese typography, book-page metaphors, data highlights, and deterministic motion.
 triggers:
   - "WeRead year in review"
   - "WeRead annual report"

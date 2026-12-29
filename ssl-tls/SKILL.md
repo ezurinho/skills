@@ -1,24 +1,8 @@
 ---
 name: ssl-tls
-description: |
-  SSL/TLS certificate management skill: Let's Encrypt, Certbot, certificate
-  types, TLS version/cipher configuration, HSTS, OCSP stapling, renewal
-  automation, and local development certificates.
+description: "SSL/TLS certificate management skill: Let's Encrypt, Certbot, certificate types, TLS version/cipher configuration, HSTS, OCSP stapling, renewal automation, and local development certificates. USE WHEN: - Obtaining and renewing Let's Encrypt certificates (standalone, webroot, DNS challenge) - Configuring TLS on Nginx or Apache (protocols, cipher suites, session parameters) - Setting up HSTS with preload, OCSP stapling, or DHParam generation - Automating certificate renewal via systemd timer and deploy hooks - Managing multi-domain (SAN) or wildcard certificates - Debugging TLS handshake failures, mixed content, or ACME challenge errors - Setting up mkcert for trusted local HTTPS development DO NOT USE FOR: - mTLS / client certificate authentication (use service-mesh or api-gateway skill) - Application-level JWT or session token management - SSH key management - Internal CA for Kubernetes clusters (use cert-manager)"
 
-  USE WHEN:
-  - Obtaining and renewing Let's Encrypt certificates (standalone, webroot, DNS challenge)
-  - Configuring TLS on Nginx or Apache (protocols, cipher suites, session parameters)
-  - Setting up HSTS with preload, OCSP stapling, or DHParam generation
-  - Automating certificate renewal via systemd timer and deploy hooks
-  - Managing multi-domain (SAN) or wildcard certificates
-  - Debugging TLS handshake failures, mixed content, or ACME challenge errors
-  - Setting up mkcert for trusted local HTTPS development
 
-  DO NOT USE FOR:
-  - mTLS / client certificate authentication (use service-mesh or api-gateway skill)
-  - Application-level JWT or session token management
-  - SSH key management
-  - Internal CA for Kubernetes clusters (use cert-manager)
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash
 ---
 

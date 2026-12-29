@@ -1,10 +1,6 @@
 ---
 name: unity-animation
-description: >
-  Unity 6.7 and 6.3 LTS character animation with the Animator (Mecanim): states and
-  transitions, blend trees, Avatar Mask layers, root motion and humanoid IK. Use for SetTrigger
-  wiring, a transition that lags or never fires, sliding root motion, or an upper-body layer
-  overriding the legs. Not for AI state machines (`game-ai`), juice (`game-feel`) or Godot (`godot-animation`).
+description: "Unity 6.7 and 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layers, root motion and humanoid IK. Use for SetTrigger wiring, a transition that lags or never fires, sliding root motion, or an upper-body layer overriding the legs. Not for AI state machines (`game-ai`), juice (`game-feel`) or Godot (`godot-animation`)."
 ---
 
 # Unity Animation (Animator / Mecanim)

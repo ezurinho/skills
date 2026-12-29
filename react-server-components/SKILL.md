@@ -1,15 +1,8 @@
 ---
 name: react-server-components
-description: |
-  React Server Components (RSC) for server-side rendering without client JS.
-  Covers Server vs Client components, data fetching patterns, Server Actions,
-  streaming, caching, and Next.js App Router integration.
+description: "React Server Components (RSC) for server-side rendering without client JS. Covers Server vs Client components, data fetching patterns, Server Actions, streaming, caching, and Next.js App Router integration. USE WHEN: user mentions \"Server Components\", \"RSC\", \"Next.js App Router\", \"use server\", \"Server Actions\", \"async components\", asks about \"server-side React\", \"zero bundle impact\" DO NOT USE FOR: Client-only React apps (CRA, Vite), Next.js Pages Router, React < 18, Non-Next.js frameworks without RSC support"
 
-  USE WHEN: user mentions "Server Components", "RSC", "Next.js App Router", "use server",
-  "Server Actions", "async components", asks about "server-side React", "zero bundle impact"
 
-  DO NOT USE FOR: Client-only React apps (CRA, Vite), Next.js Pages Router,
-  React < 18, Non-Next.js frameworks without RSC support
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # React Server Components

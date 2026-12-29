@@ -1,12 +1,6 @@
 ---
 name: bitcoin-core-rpc
-description: |
-  Bitcoin Core JSON-RPC interface: authentication (cookie, rpcauth),
-  wallet vs node RPCs, common verbs (getblockchaininfo, getrawtransaction,
-  scantxoutset, importdescriptors, walletprocesspsbt, submitpackage,
-  testmempoolaccept), error handling.
-  USE WHEN: scripting bitcoind, integrating a service, debugging RPC
-  errors.
+description: "Bitcoin Core JSON-RPC interface: authentication (cookie, rpcauth), wallet vs node RPCs, common verbs (getblockchaininfo, getrawtransaction, scantxoutset, importdescriptors, walletprocesspsbt, submitpackage, testmempoolaccept), error handling. USE WHEN: scripting bitcoind, integrating a service, debugging RPC errors."
 allowed-tools: Read, Grep, Glob
 ---
 

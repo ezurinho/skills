@@ -1,14 +1,6 @@
 ---
 name: huashu-luxe-whitespace
-description: |
-  Luxe Whitespace (奢华留白) — quiet-luxury presentation decks adapted from
-  the ppt-build showcase of 花叔 (alchaincyf)'s huashu-design. 70%+ whitespace
-  on a warm off-white #FAFAF8 canvas, Inter 200–600 ultra-thin hierarchy,
-  120px weight-200 floating numerals with gold decimal points, one warm gold
-  (#D4A574) spent on hairlines and winning comparison bars, gradient hairline
-  separators (#E0DCD6). Use when the user wants a premium brand report,
-  high-end product deck, quiet-luxury keynote, 品牌年度报告, 高端发布会,
-  奢侈品风格, or an understated thin-type presentation.
+description: "Luxe Whitespace (奢华留白) — quiet-luxury presentation decks adapted from the ppt-build showcase of 花叔 (alchaincyf)'s huashu-design. 70%+ whitespace on a warm off-white #FAFAF8 canvas, Inter 200–600 ultra-thin hierarchy, 120px weight-200 floating numerals with gold decimal points, one warm gold (#D4A574) spent on hairlines and winning comparison bars, gradient hairline separators (#E0DCD6). Use when the user wants a premium brand report, high-end product deck, quiet-luxury keynote, 品牌年度报告, 高端发布会, 奢侈品风格, or an understated thin-type presentation."
 triggers:
   - "luxe whitespace"
   - "quiet luxury deck"

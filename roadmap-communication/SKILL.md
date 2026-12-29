@@ -1,10 +1,6 @@
 ---
 name: roadmap-communication
-description: >
-  Produce executive, customer and internal versions of one roadmap with
-  consistent framing and the right detail and risk language for each. Use when
-  publishing the quarterly roadmap, a board packet or a customer or sales
-  roadmap.
+description: Produce executive, customer and internal versions of one roadmap with consistent framing and the right detail and risk language for each. Use when publishing the quarterly roadmap, a board packet or a customer or sales roadmap.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.2

@@ -1,9 +1,6 @@
 ---
 name: developer-device-platform-device-streaming
-description: >-
-  Provides guidance and instructions on managing remote devices on Developer Device Platform (DDP).
-  Use when reserving remote Android devices, establishing connection tunnels, checking session status, or extending/cancelling leases.
-  Don't use for running executables or instrumentation tests on devices (use developer-device-platform-device-run), or for iOS or local device/hardware inquiries.
+description: Provides guidance and instructions on managing remote devices on Developer Device Platform (DDP). Use when reserving remote Android devices, establishing connection tunnels, checking session status, or extending/cancelling leases. Don't use for running executables or instrumentation tests on devices (use developer-device-platform-device-run), or for iOS or local device/hardware inquiries.
 metadata:
   version: "0.6.0"
   publisher: google

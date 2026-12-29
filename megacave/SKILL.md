@@ -1,9 +1,6 @@
 ---
 name: megacave
-description: >
-  Caveman in Classical Chinese: 文言文 register, far fewer characters, technical
-  terms verbatim. Invoke only with /megacave or /caveman wenyan. Stays on until
-  "stop caveman" or "normal mode".
+description: "Caveman in Classical Chinese: 文言文 register, far fewer characters, technical terms verbatim. Invoke only with /megacave or /caveman wenyan. Stays on until \"stop caveman\" or \"normal mode\"."
 disable-model-invocation: true
 ---
 

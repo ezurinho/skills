@@ -1,7 +1,6 @@
 ---
 name: figma-generate-library
-description: |
-  Build or update a professional-grade design system library in Figma from a codebase. Useful for keeping the Figma source of truth in sync with shipped components.
+description: Build or update a professional-grade design system library in Figma from a codebase. Useful for keeping the Figma source of truth in sync with shipped components.
 triggers:
   - "figma library"
   - "design system library"

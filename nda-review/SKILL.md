@@ -1,10 +1,6 @@
 ---
 name: nda-review
-description: >
-  Deep clause-by-clause NDA review from Recipient or Discloser perspective.
-  Produces an issue log that quotes the offending clause, with redline, fallback,
-  rationale, owner and deadline. Use when you have the NDA as a .txt or .md file
-  and need to negotiate or approve it; refuses text that is not an NDA (exit 2).
+description: Deep clause-by-clause NDA review from Recipient or Discloser perspective. Produces an issue log that quotes the offending clause, with redline, fallback, rationale, owner and deadline. Use when you have the NDA as a .txt or .md file and need to negotiate or approve it; refuses text that is not an NDA (exit 2).
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

@@ -1,7 +1,6 @@
 ---
 name: tax-penalty-calc
-description: >
-  Estimate IRS underpayment penalties for missed quarterly tax payments.
+description: Estimate IRS underpayment penalties for missed quarterly tax payments.
 ---
 
 # Tax Underpayment Penalty Calculator

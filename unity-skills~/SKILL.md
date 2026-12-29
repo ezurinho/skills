@@ -1,5 +1,5 @@
 ---
-name: unity-skills
+name: unity-skills~
 description: Operate the Unity Editor via local REST API — create, edit and batch-edit GameObjects, components, scripts, scenes, prefabs, assets and materials, run tests — and answer Unity architecture/design questions in any language.
 compatibility: Unity 2022.3+/6000.x with the UnitySkills package (REST on localhost:8090-8100); Python 3 for the optional client
 ---

@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-bold-poster
+name: frame-bold-poster
 description: Use this plugin when the user wants a "Bold Poster Frame" HyperFrames motion video — A 1970s European editorial poster in motion — a red rule draws across, a giant tilted figure drops in, a three-line headline rises line-by-line, an italic serif standfirst fades.
 license: Apache-2.0
 metadata:

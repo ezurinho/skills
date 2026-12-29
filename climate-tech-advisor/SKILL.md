@@ -1,9 +1,6 @@
 ---
 name: climate-tech-advisor
-description: >
-  Strategic advisory for climate-tech founders on carbon markets, GHG accounting,
-  climate regulation, and funding. Use when scoping a climate-tech idea or picking a
-  category, or mentioning climate, carbon, GHG, ESG, IRA, DOE, or net-zero.
+description: Strategic advisory for climate-tech founders on carbon markets, GHG accounting, climate regulation, and funding. Use when scoping a climate-tech idea or picking a category, or mentioning climate, carbon, GHG, ESG, IRA, DOE, or net-zero.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

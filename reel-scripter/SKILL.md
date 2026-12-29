@@ -1,10 +1,6 @@
 ---
 name: reel-scripter
-description: >
-  Turn an idea or hook into a full 30-45 second reel script — hook, value beats,
-  payoff, and CTA, with on-screen text. Use when the user says "reel script",
-  "video script", "script this", "write a reel", "short-form script", or "turn
-  this idea into a video".
+description: Turn an idea or hook into a full 30-45 second reel script — hook, value beats, payoff, and CTA, with on-screen text. Use when the user says "reel script", "video script", "script this", "write a reel", "short-form script", or "turn this idea into a video".
 user-invokable: true
 argument-hint: "[idea or hook to script]"
 license: MIT

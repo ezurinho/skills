@@ -1,11 +1,8 @@
 ---
 name: axe-core
-description: |
-  axe-core - accessibility testing engine for automated WCAG compliance checks.
+description: "axe-core - accessibility testing engine for automated WCAG compliance checks. USE WHEN: user mentions \"axe\", \"automated accessibility testing\", \"a11y tests\", asks about \"integrating accessibility checks\", \"CI/CD accessibility\", \"Playwright accessibility\", \"Jest accessibility\", \"Vitest axe\" DO NOT USE FOR: manual accessibility audits - use `wcag` skill instead"
 
-  USE WHEN: user mentions "axe", "automated accessibility testing", "a11y tests", asks about "integrating accessibility checks", "CI/CD accessibility", "Playwright accessibility", "Jest accessibility", "Vitest axe"
 
-  DO NOT USE FOR: manual accessibility audits - use `wcag` skill instead
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # axe-core - Quick Reference

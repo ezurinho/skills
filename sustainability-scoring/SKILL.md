@@ -1,13 +1,6 @@
 ---
 name: sustainability-scoring
-description: >-
-  Score urban designs against LEED-ND, BREEAM Communities, WELL Community
-  Standard, Green Star Communities, CASBEE Urban Development, and Estidama Pearl
-  Community Rating System. Generates detailed scoring reports with credit-by-credit
-  analysis, achievability assessment, and optimization recommendations. Use when
-  the user asks to score a design for sustainability, assess LEED-ND credits,
-  evaluate BREEAM compliance, check WELL community criteria, calculate a
-  sustainability rating, or optimize a design for green certification.
+description: Score urban designs against LEED-ND, BREEAM Communities, WELL Community Standard, Green Star Communities, CASBEE Urban Development, and Estidama Pearl Community Rating System. Generates detailed scoring reports with credit-by-credit analysis, achievability assessment, and optimization recommendations. Use when the user asks to score a design for sustainability, assess LEED-ND credits, evaluate BREEAM compliance, check WELL community criteria, calculate a sustainability rating, or optimize a design for green certification.
 ---
 
 # Sustainability Scoring Skill

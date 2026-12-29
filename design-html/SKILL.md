@@ -1,10 +1,6 @@
 ---
 name: design-html
-description: |
-  Finalize a design as production-ready HTML/CSS. Garry Tan's gstack
-  design-html skill generates Pretext-native HTML/CSS (computed text layout,
-  so text reflows and heights adjust on resize) from an approved mockup, a
-  plan, or a freeform brief.
+description: Finalize a design as production-ready HTML/CSS. Garry Tan's gstack design-html skill generates Pretext-native HTML/CSS (computed text layout, so text reflows and heights adjust on resize) from an approved mockup, a plan, or a freeform brief.
 triggers:
   - "design html"
   - "design to HTML"

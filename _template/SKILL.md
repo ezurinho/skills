@@ -1,5 +1,5 @@
 ---
-name: example-migration
+name: _template
 description: Replace with what this skill migrates and when an agent should trigger it.
 license: MIT
 compatibility: Requires python3 (3.10+).

@@ -1,24 +1,8 @@
 ---
 name: backup-recovery
-description: |
-  Production backup strategy and disaster recovery planning for Linux servers,
-  covering database backups, file backups, encryption, cloud storage, retention
-  policies, and restore runbooks.
+description: "Production backup strategy and disaster recovery planning for Linux servers, covering database backups, file backups, encryption, cloud storage, retention policies, and restore runbooks. USE WHEN: - Designing or implementing a backup strategy for a production server - Writing pg_dump / mongodump / mysqldump backup scripts - Configuring rclone to sync backups to S3, Backblaze B2, or SFTP - Encrypting backup archives with GPG before uploading offsite - Setting up retention schedules (daily/weekly/monthly rotation) - Writing or testing a disaster recovery runbook - Monitoring backup success/failure with healthchecks.io DO NOT USE FOR: - Kubernetes PersistentVolume snapshots (use cloud-provider CSI snapshot tools) - Application-level data export (e.g., Stripe data export, SaaS data portability) - Code repository backups (use git push to multiple remotes) - Windows Server backup (this skill covers Linux only)"
 
-  USE WHEN:
-  - Designing or implementing a backup strategy for a production server
-  - Writing pg_dump / mongodump / mysqldump backup scripts
-  - Configuring rclone to sync backups to S3, Backblaze B2, or SFTP
-  - Encrypting backup archives with GPG before uploading offsite
-  - Setting up retention schedules (daily/weekly/monthly rotation)
-  - Writing or testing a disaster recovery runbook
-  - Monitoring backup success/failure with healthchecks.io
 
-  DO NOT USE FOR:
-  - Kubernetes PersistentVolume snapshots (use cloud-provider CSI snapshot tools)
-  - Application-level data export (e.g., Stripe data export, SaaS data portability)
-  - Code repository backups (use git push to multiple remotes)
-  - Windows Server backup (this skill covers Linux only)
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash
 ---
 

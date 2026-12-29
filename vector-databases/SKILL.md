@@ -1,15 +1,8 @@
 ---
 name: vector-databases
-description: |
-  Vector database integration for embeddings and similarity search. Pinecone,
-  Weaviate, Qdrant, ChromaDB, pgvector. Index management, metadata filtering,
-  hybrid search, and production optimization.
+description: "Vector database integration for embeddings and similarity search. Pinecone, Weaviate, Qdrant, ChromaDB, pgvector. Index management, metadata filtering, hybrid search, and production optimization. USE WHEN: user mentions \"vector database\", \"embeddings\", \"similarity search\", \"Pinecone\", \"Weaviate\", \"Qdrant\", \"ChromaDB\", \"pgvector\", \"HNSW\", \"ANN\" DO NOT USE FOR: LangChain integration - use `langchain`; RAG architecture - use `rag-patterns`; traditional databases - use database skills"
 
-  USE WHEN: user mentions "vector database", "embeddings", "similarity search",
-  "Pinecone", "Weaviate", "Qdrant", "ChromaDB", "pgvector", "HNSW", "ANN"
 
-  DO NOT USE FOR: LangChain integration - use `langchain`;
-  RAG architecture - use `rag-patterns`; traditional databases - use database skills
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Vector Databases

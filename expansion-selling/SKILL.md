@@ -1,13 +1,6 @@
 ---
 name: expansion-selling
-description: >-
-  Complete expansion and upsell playbook for B2B SaaS — consumption-based
-  upsell triggers, cross-sell identification, seat expansion, tier upgrades,
-  NRR growth strategies, land-and-expand motions, expansion propensity scoring,
-  and measuring expansion revenue. Use when designing expansion motions,
-  identifying upsell opportunities, or growing NRR. Triggers on: "expansion
-  selling", "upsell strategy", "NRR growth", "land and expand", "cross-sell",
-  "expansion revenue", "seat expansion".
+description: "Complete expansion and upsell playbook for B2B SaaS — consumption-based upsell triggers, cross-sell identification, seat expansion, tier upgrades, NRR growth strategies, land-and-expand motions, expansion propensity scoring, and measuring expansion revenue. Use when designing expansion motions, identifying upsell opportunities, or growing NRR. Triggers on: \"expansion selling\", \"upsell strategy\", \"NRR growth\", \"land and expand\", \"cross-sell\", \"expansion revenue\", \"seat expansion\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

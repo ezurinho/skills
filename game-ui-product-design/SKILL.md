@@ -1,10 +1,6 @@
 ---
 name: game-ui-product-design
-description: >-
-  Writes and maintains game design docs (GDD), product requirements (PRD), and
-  UI interaction logic before any page image generation. Use when users ask for
-  游戏策划方案、PRD、产品需求、UI交互逻辑、交互流程、状态机, or say to finish
-  planning before generating UI visuals / 生图前先做策划.
+description: Writes and maintains game design docs (GDD), product requirements (PRD), and UI interaction logic before any page image generation. Use when users ask for 游戏策划方案、PRD、产品需求、UI交互逻辑、交互流程、状态机, or say to finish planning before generating UI visuals / 生图前先做策划.
 ---
 
 # 游戏策划 · PRD · UI 交互（生成第一步）

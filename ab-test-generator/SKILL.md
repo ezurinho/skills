@@ -1,11 +1,6 @@
 ---
 name: ab-test-generator
-description: >
-  Generate A/B test variants for affiliate content. Triggers on:
-  "create A/B test", "test my headline", "optimize my CTA", "generate variants",
-  "split test ideas", "improve click-through rate", "test my landing page copy",
-  "headline alternatives", "CTA variations", "which version is better",
-  "optimize conversions", "test my email subject line", "compare approaches".
+description: "Generate A/B test variants for affiliate content. Triggers on: \"create A/B test\", \"test my headline\", \"optimize my CTA\", \"generate variants\", \"split test ideas\", \"improve click-through rate\", \"test my landing page copy\", \"headline alternatives\", \"CTA variations\", \"which version is better\", \"optimize conversions\", \"test my email subject line\", \"compare approaches\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "analytics", "optimization", "tracking", "ab-testing", "experiments"]

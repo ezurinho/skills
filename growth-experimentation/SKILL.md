@@ -1,12 +1,6 @@
 ---
 name: growth-experimentation
-description: >-
-  Build a growth experimentation system — ICE scoring, growth sprints, experiment
-  design, statistical significance, and learning repositories. Use when building
-  an experimentation program, running growth sprints, prioritizing tests, or
-  establishing a data-driven growth culture. Triggers on: "experimentation",
-  "growth experiments", "A/B testing program", "ICE scoring", "growth sprint",
-  "experiment design", "test velocity", or any growth experimentation request.
+description: "Build a growth experimentation system — ICE scoring, growth sprints, experiment design, statistical significance, and learning repositories. Use when building an experimentation program, running growth sprints, prioritizing tests, or establishing a data-driven growth culture. Triggers on: \"experimentation\", \"growth experiments\", \"A/B testing program\", \"ICE scoring\", \"growth sprint\", \"experiment design\", \"test velocity\", or any growth experimentation request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

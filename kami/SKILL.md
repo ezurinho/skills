@@ -1,7 +1,6 @@
 ---
 name: kami
-description: |
-  Document typesetting skill: resumes, one-pagers, white papers, letters, portfolios, and slide decks laid out on warm paper-like pages with serif type and ink-blue accents. Template and layout rules that produce print-ready output.
+description: "Document typesetting skill: resumes, one-pagers, white papers, letters, portfolios, and slide decks laid out on warm paper-like pages with serif type and ink-blue accents. Template and layout rules that produce print-ready output."
 triggers:
   - "Kami document typesetting"
   - "Kami templates"

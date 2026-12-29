@@ -1,10 +1,6 @@
 ---
 name: unity-tilemap-2d
-description: >
-  Unity 6.7 and 6.3 LTS 2D tilemaps. Use for the Tile Palette, Rule Tiles, runtime SetTile,
-  hex and isometric grids and TilemapCollider2D issues including gaps, characters
-  falling through tiles and Composite Collider setup. Not for level design
-  (`level-design`), algorithms (`procedural-gen`) or Godot tile layers (`godot-tilemap`).
+description: Unity 6.7 and 6.3 LTS 2D tilemaps. Use for the Tile Palette, Rule Tiles, runtime SetTile, hex and isometric grids and TilemapCollider2D issues including gaps, characters falling through tiles and Composite Collider setup. Not for level design (`level-design`), algorithms (`procedural-gen`) or Godot tile layers (`godot-tilemap`).
 ---
 
 # Unity 2D Tilemap

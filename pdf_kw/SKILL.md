@@ -1,5 +1,5 @@
 ---
-name: golden-pdf-kw
+name: pdf_kw
 description: Use when testing keyword categorization
 ---
 

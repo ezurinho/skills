@@ -1,11 +1,6 @@
 ---
 name: buyer-psychology
-description: >-
-  Apply decision science and buyer psychology to GTM — transparency effect
-  (4.2-4.5), Cialdini principles, prediction over persuasion, trust mechanics.
-  Use when designing messaging, building pitch decks, crafting positioning,
-  or understanding why buyers buy. Triggers on: "buyer psychology", "decision
-  science", "why buyers buy", "transparency sale", "Cialdini", "trust selling".
+description: "Apply decision science and buyer psychology to GTM — transparency effect (4.2-4.5), Cialdini principles, prediction over persuasion, trust mechanics. Use when designing messaging, building pitch decks, crafting positioning, or understanding why buyers buy. Triggers on: \"buyer psychology\", \"decision science\", \"why buyers buy\", \"transparency sale\", \"Cialdini\", \"trust selling\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

@@ -1,10 +1,6 @@
 ---
 name: google-mobile-ads-banner
-description: >-
-  Provides instructions to implement, integrate, or configure Google Mobile
-  Ads (GMA) banner ads in Android, iOS, or Unity mobile applications. Use
-  when the task involves setting up banner ads in a mobile application. Don't
-  use for other ad formats like interstitial or rewarded ads.
+description: Provides instructions to implement, integrate, or configure Google Mobile Ads (GMA) banner ads in Android, iOS, or Unity mobile applications. Use when the task involves setting up banner ads in a mobile application. Don't use for other ad formats like interstitial or rewarded ads.
 metadata:
   version: "1.1.3"
   publisher: google

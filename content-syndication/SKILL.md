@@ -1,13 +1,6 @@
 ---
 name: content-syndication
-description: >-
-  Plans content syndication across paid and organic channels: content
-  atomization with Ross Simmonds' distribution framework, NetLine-informed lead
-  follow-up timing, syndication network economics, and channel-user fit. Use
-  when the user wants to promote a report, guide, webinar, or ebook, compare
-  syndication networks, or set a syndication budget. Triggers on: "content
-  syndication", "content distribution", "syndication strategy", "promote
-  content", "content amplification", "distribute our content".
+description: "Plans content syndication across paid and organic channels: content atomization with Ross Simmonds' distribution framework, NetLine-informed lead follow-up timing, syndication network economics, and channel-user fit. Use when the user wants to promote a report, guide, webinar, or ebook, compare syndication networks, or set a syndication budget. Triggers on: \"content syndication\", \"content distribution\", \"syndication strategy\", \"promote content\", \"content amplification\", \"distribute our content\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

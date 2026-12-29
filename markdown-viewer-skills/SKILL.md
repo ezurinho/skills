@@ -1,10 +1,6 @@
 ---
 name: markdown-viewer-skills
-description: |
-  One routing skill for text-driven visuals in Markdown, from the docu.md pipeline:
-  charts and analytics (Vega-Lite, ECharts), UML, BPMN, ArchiMate and cloud, network
-  and security architecture (PlantUML), infographics, system-architecture layouts
-  and cards in HTML/CSS. Figures are text in the Markdown, rendered live by the viewer.
+description: "One routing skill for text-driven visuals in Markdown, from the docu.md pipeline: charts and analytics (Vega-Lite, ECharts), UML, BPMN, ArchiMate and cloud, network and security architecture (PlantUML), infographics, system-architecture layouts and cards in HTML/CSS. Figures are text in the Markdown, rendered live by the viewer."
 triggers:
   - "markdown viewer"
   - "vega chart"

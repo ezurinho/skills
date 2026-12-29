@@ -1,5 +1,5 @@
 ---
-name: lodash-es-runtime-guards
+name: Draculabo__AntigravityManager
 description: Runtime guard refactoring guidance for lodash-es predicates, import style and verification. Use when explicitly refactoring runtime type or empty-string guards.
 ---
 

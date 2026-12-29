@@ -1,11 +1,6 @@
 ---
 name: docs-style
-description: >-
-  How a document is written: its opening, its structure, and which sentences to cut.
-  TRIGGER when: writing, revising or reviewing long-form prose (a docs/ page, README section, learnings
-  file, convention README, memory file body, long comment); invoke BEFORE the first draft.
-  DO NOT TRIGGER when: checking whether a document is still true (`docs-relevance`), a commit message,
-  or Claude's chat reply style (`tune-output`).
+description: "How a document is written: its opening, its structure, and which sentences to cut. TRIGGER when: writing, revising or reviewing long-form prose (a docs/ page, README section, learnings file, convention README, memory file body, long comment); invoke BEFORE the first draft. DO NOT TRIGGER when: checking whether a document is still true (`docs-relevance`), a commit message, or Claude's chat reply style (`tune-output`)."
 allowed-tools: Read, Edit, Write, Grep, Glob
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: "pm-skills"
+name: project-management-bundle
 description: "6 production-ready project management skills for Atlassian users: senior PM with portfolio management, scrum master with velocity forecasting, Jira expert with JQL mastery, Confluence expert, Atlassian admin, and template creator. MCP integration for live Jira/Confluence automation. Works with Claude Code, Codex CLI, and OpenClaw."
 version: 1.0.0
 author: Alireza Rezvani

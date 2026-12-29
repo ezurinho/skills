@@ -1,11 +1,6 @@
 ---
 name: bitcoin-coin-selection
-description: |
-  Coin selection algorithms: branch-and-bound (BnB), knapsack, single
-  random draw (SRD), Murch's waste metric, change avoidance. Determines
-  which UTXOs to spend for a given target.
-  USE WHEN: implementing wallet send flow, choosing which UTXOs to
-  consolidate, optimizing fees, designing privacy-preserving selection.
+description: "Coin selection algorithms: branch-and-bound (BnB), knapsack, single random draw (SRD), Murch's waste metric, change avoidance. Determines which UTXOs to spend for a given target. USE WHEN: implementing wallet send flow, choosing which UTXOs to consolidate, optimizing fees, designing privacy-preserving selection."
 allowed-tools: Read, Grep, Glob
 ---
 

@@ -1,7 +1,6 @@
 ---
 name: user-management
-description: Manage users, groups, and permissions on Linux systems. Configure sudo
-  and access controls. Use when managing system access.
+description: Manage users, groups, and permissions on Linux systems. Configure sudo and access controls. Use when managing system access.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

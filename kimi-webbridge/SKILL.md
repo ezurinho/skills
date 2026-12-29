@@ -1,7 +1,6 @@
 ---
 name: kimi-webbridge
-description: |
-  Operate websites in the user's real browser with existing login sessions: read pages, interact, capture screenshots, and automate browser workflows. Also use when building a reusable website CLI or script through Kimi WebBridge.
+description: "Operate websites in the user's real browser with existing login sessions: read pages, interact, capture screenshots, and automate browser workflows. Also use when building a reusable website CLI or script through Kimi WebBridge."
 metadata:
   version: "2.0.44"
 ---

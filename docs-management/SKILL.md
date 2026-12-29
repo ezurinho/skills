@@ -3,14 +3,7 @@ name: docs-management
 version: 1.0.0
 last_updated: 2026-04-08
 repository: https://github.com/312362115/claude
-description: >
-  项目知识库引擎：持续维护 docs/ 目录作为活的知识库。
-  灵感来源：Karpathy LLM Wiki — LLM 不只是写文档，而是持续维护知识库。
-  五个核心操作：Ingest（摄入新信息）、Query（检索知识）、Lint（健康检查）、Index（索引维护）、Synthesize（聚合全局视图）。
-  触发词：文档检查、清理文档、文档索引、docs 整理、知识库、文档过期了吗、架构文档、用户手册。
-  触发场景：task-manager 标 done 时自动触发 Ingest、定期 Lint 健检、用户查询项目历史、
-  task-finish 提醒后触发 Synthesize 更新 architecture/ 或 user-guide/。
-  即使用户没有说"文档管理"，只要涉及 docs/ 目录的整理/检查/更新，都应触发此技能。
+description: 项目知识库引擎：持续维护 docs/ 目录作为活的知识库。 灵感来源：Karpathy LLM Wiki — LLM 不只是写文档，而是持续维护知识库。 五个核心操作：Ingest（摄入新信息）、Query（检索知识）、Lint（健康检查）、Index（索引维护）、Synthesize（聚合全局视图）。 触发词：文档检查、清理文档、文档索引、docs 整理、知识库、文档过期了吗、架构文档、用户手册。 触发场景：task-manager 标 done 时自动触发 Ingest、定期 Lint 健检、用户查询项目历史、 task-finish 提醒后触发 Synthesize 更新 architecture/ 或 user-guide/。 即使用户没有说"文档管理"，只要涉及 docs/ 目录的整理/检查/更新，都应触发此技能。
 ---
 
 # 项目知识库引擎（Docs Management）

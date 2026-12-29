@@ -1,9 +1,6 @@
 ---
 name: animate-css-skill
-description: |
-  Adds Animate.css (v4.1.1) animations to HTML, React/JSX, and WordPress PHP templates.
-  Includes scroll-trigger via Intersection Observer, RTL directional flipping, and
-  prefers-reduced-motion compliance. Bundles the Animate.css library, so no CDN is needed.
+description: Adds Animate.css (v4.1.1) animations to HTML, React/JSX, and WordPress PHP templates. Includes scroll-trigger via Intersection Observer, RTL directional flipping, and prefers-reduced-motion compliance. Bundles the Animate.css library, so no CDN is needed.
 triggers:
   - "Animate.css"
   - "CSS animation library"

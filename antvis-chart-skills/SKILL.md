@@ -1,9 +1,6 @@
 ---
 name: antvis-chart-skills
-description: |
-  Chart and visualization skills from Ant Group's AntV ecosystem: chart images,
-  G2 chart code, G6 graphs, X6 diagram editors, infographics, GPT-Vis charts,
-  icon search, and narrative text visualization (T8).
+description: "Chart and visualization skills from Ant Group's AntV ecosystem: chart images, G2 chart code, G6 graphs, X6 diagram editors, infographics, GPT-Vis charts, icon search, and narrative text visualization (T8)."
 triggers:
   - "AntV"
   - "antvis"

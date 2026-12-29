@@ -1,10 +1,6 @@
 ---
 name: social-publishing
-description: >
-  Schedule and publish social media posts across 13 platforms (X, LinkedIn, Instagram,
-  Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via
-  the SocialClaw API. Use when the user wants to publish, schedule, or manage social
-  media content programmatically. Requires SC_API_KEY.
+description: Schedule and publish social media posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via the SocialClaw API. Use when the user wants to publish, schedule, or manage social media content programmatically. Requires SC_API_KEY.
 license: MIT
 metadata:
   version: "1.0.0"

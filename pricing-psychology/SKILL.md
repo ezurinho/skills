@@ -1,11 +1,6 @@
 ---
 name: pricing-psychology
-description: >-
-  SaaS pricing psychology and tactics for B2B founders. Use when designing
-  pricing tiers, testing price points, building pricing pages, handling
-  discounting strategy, adding new pricing dimensions, or optimizing
-  monetization. Covers anchoring, decoy effect, charm pricing, framing,
-  versioning, and willingness-to-pay research methodology.
+description: SaaS pricing psychology and tactics for B2B founders. Use when designing pricing tiers, testing price points, building pricing pages, handling discounting strategy, adding new pricing dimensions, or optimizing monetization. Covers anchoring, decoy effect, charm pricing, framing, versioning, and willingness-to-pay research methodology.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

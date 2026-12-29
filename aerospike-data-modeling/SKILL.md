@@ -1,14 +1,6 @@
 ---
 name: aerospike-data-modeling
-description: >-
-  Designs a new Aerospike data model from requirements, producing a schema guide
-  and schema summary: record granularity, key design, bin structure, relationship
-  and consolidation decisions, and index strategy. Use when no schema exists yet,
-  when redesigning an existing model, or when reviewing a proposed schema for
-  structural defects. This is design-time work that precedes code. For writing or
-  reviewing client code against a model that already exists, or for client APIs,
-  policies, CDT operations, and expression usage, use aerospike-development
-  instead. Core database only; not Aerospike Graph.
+description: "Designs a new Aerospike data model from requirements, producing a schema guide and schema summary: record granularity, key design, bin structure, relationship and consolidation decisions, and index strategy. Use when no schema exists yet, when redesigning an existing model, or when reviewing a proposed schema for structural defects. This is design-time work that precedes code. For writing or reviewing client code against a model that already exists, or for client APIs, policies, CDT operations, and expression usage, use aerospike-development instead. Core database only; not Aerospike Graph."
 license: Apache-2.0
 metadata:
   last_verified: "2026-08-06"

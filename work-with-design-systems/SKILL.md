@@ -1,10 +1,6 @@
 ---
 name: work-with-design-systems
-description: |
-  Two-mode Figma design system skill — Inspect mode (read-only WCAG audit,
-  component scoring, detached-instance detection, handoff docs) and Build mode
-  (phased creation with variable bindings, slots, descriptions), with optional sync
-  to tokens.css + AI rules. Needs the figma-use skill and the Figma MCP server.
+description: Two-mode Figma design system skill — Inspect mode (read-only WCAG audit, component scoring, detached-instance detection, handoff docs) and Build mode (phased creation with variable bindings, slots, descriptions), with optional sync to tokens.css + AI rules. Needs the figma-use skill and the Figma MCP server.
 triggers:
   - "work with design systems"
   - "natdexterra"

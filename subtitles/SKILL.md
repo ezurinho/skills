@@ -1,18 +1,6 @@
 ---
 name: subtitles
-description: |
-  Burn timed subtitles onto a finished video or configure Whisper-timed caption
-  burning during faceless-video assembly. Takes video/audio generation jobs or a
-  local finished video, optionally with authored narration text, and returns a
-  captioned video or the exact backend subtitle configuration.
-  Timings always come from Whisper on the video's own audio — never estimated.
-  THREE looks: `paper` (torn cream paper label, handwritten ink), `bold` (UGC
-  ALL-CAPS, white with black stroke, platform safe zones), `clean` (slim white
-  CAPS, no plate, tiny at the bottom — no Pillow needed).
-  Use when: adding/burning subtitles or captions to an existing video, restyling
-  captions, or when a production workflow needs its finished cut subtitled.
-  NOT for: generating the video, translating speech, or live/soft subtitle tracks
-  (this burns them into the picture).
+description: "Burn timed subtitles onto a finished video or configure Whisper-timed caption burning during faceless-video assembly. Takes video/audio generation jobs or a local finished video, optionally with authored narration text, and returns a captioned video or the exact backend subtitle configuration. Timings always come from Whisper on the video's own audio — never estimated. THREE looks: `paper` (torn cream paper label, handwritten ink), `bold` (UGC ALL-CAPS, white with black stroke, platform safe zones), `clean` (slim white CAPS, no plate, tiny at the bottom — no Pillow needed). Use when: adding/burning subtitles or captions to an existing video, restyling captions, or when a production workflow needs its finished cut subtitled. NOT for: generating the video, translating speech, or live/soft subtitle tracks (this burns them into the picture)."
 ---
 
 # Subtitles Skill

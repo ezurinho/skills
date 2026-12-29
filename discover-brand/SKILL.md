@@ -1,13 +1,6 @@
 ---
 name: discover-brand
-description: >
-  This skill orchestrates autonomous discovery of brand materials across enterprise
-  platforms (Notion, Confluence, Google Drive, Box, SharePoint, Figma, Gong, Granola, Slack).
-  It should be used when the user asks to "discover brand materials",
-  "find brand documents", "search for brand guidelines", "audit brand content",
-  "what brand materials do we have", "find our style guide", "where are our brand docs",
-  "do we have a style guide", "discover brand voice", "brand content audit",
-  or "find brand assets".
+description: This skill orchestrates autonomous discovery of brand materials across enterprise platforms (Notion, Confluence, Google Drive, Box, SharePoint, Figma, Gong, Granola, Slack). It should be used when the user asks to "discover brand materials", "find brand documents", "search for brand guidelines", "audit brand content", "what brand materials do we have", "find our style guide", "where are our brand docs", "do we have a style guide", "discover brand voice", "brand content audit", or "find brand assets".
 ---
 
 # Brand Discovery

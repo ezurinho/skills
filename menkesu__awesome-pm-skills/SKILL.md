@@ -1,5 +1,5 @@
 ---
-name: quality-speed
+name: menkesu__awesome-pm-skills
 description: Decides when quality matters vs move fast, based on Dylan Field (Figma) craft philosophy and Brian Chesky (Airbnb) details obsession. Use when balancing shipping speed with excellence, deciding if refactoring is needed, or determining which details create moats vs which to skip.
 ---
 

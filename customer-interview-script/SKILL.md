@@ -1,9 +1,6 @@
 ---
 name: customer-interview-script
-description: >
-  Writes and times a customer interview script that collects past-behavior stories, not
-  opinions. Use when preparing a discovery, solution-validation, journey, churn or
-  win-loss interview, or when interviews keep producing compliments.
+description: Writes and times a customer interview script that collects past-behavior stories, not opinions. Use when preparing a discovery, solution-validation, journey, churn or win-loss interview, or when interviews keep producing compliments.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

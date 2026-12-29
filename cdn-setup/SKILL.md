@@ -1,7 +1,6 @@
 ---
 name: cdn-setup
-description: Configure CDNs for content delivery. Set up CloudFront, Cloudflare, and
-  Fastly. Use when optimizing global content delivery.
+description: Configure CDNs for content delivery. Set up CloudFront, Cloudflare, and Fastly. Use when optimizing global content delivery.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

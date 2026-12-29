@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-electric-studio
+name: frame-electric-studio
 description: Use this plugin when the user wants a "Electric Studio Frame" HyperFrames motion video — Two-panel split with quote as hero — white/blue panels open from center, accent bar grows, quote reveals line by line.
 license: Apache-2.0
 metadata:

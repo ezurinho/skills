@@ -1,10 +1,6 @@
 ---
 name: perform-release
-description: >
-  Trigger a production release via GitHub Actions, monitor the ECS deployment,
-  and verify the release is healthy. Use this skill when it's time to ship —
-  after the PR is merged, CI is green, and staging has been verified. Also use
-  it when asked to deploy, release, or ship to production.
+description: Trigger a production release via GitHub Actions, monitor the ECS deployment, and verify the release is healthy. Use this skill when it's time to ship — after the PR is merged, CI is green, and staging has been verified. Also use it when asked to deploy, release, or ship to production.
 user-invocable: true
 ---
 

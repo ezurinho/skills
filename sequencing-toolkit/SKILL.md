@@ -1,12 +1,6 @@
 ---
 name: sequencing-toolkit
-description: >-
-  Complete outreach sequencing toolkit — Smartlead, Instantly, Salesloft,
-  Outreach, Lemlist setup and optimization. Covers mailbox rotation, warmup,
-  A/B testing, deliverability monitoring, and multi-channel orchestration
-  across all major sequencing platforms. Use when setting up or optimizing an
-  outreach sequencing platform. Triggers on: "sequencing toolkit",
-  "Smartlead setup", "Instantly optimization", "outreach platform comparison".
+description: "Complete outreach sequencing toolkit — Smartlead, Instantly, Salesloft, Outreach, Lemlist setup and optimization. Covers mailbox rotation, warmup, A/B testing, deliverability monitoring, and multi-channel orchestration across all major sequencing platforms. Use when setting up or optimizing an outreach sequencing platform. Triggers on: \"sequencing toolkit\", \"Smartlead setup\", \"Instantly optimization\", \"outreach platform comparison\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

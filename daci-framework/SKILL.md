@@ -1,9 +1,6 @@
 ---
 name: daci-framework
-description: >
-  Assign Driver, Approver, Contributor and Informed roles for the decisions
-  that keep stalling, then roll the chart out. Use when decisions thrash,
-  ownership is unclear after a reorg, or a new team needs decision rights.
+description: Assign Driver, Approver, Contributor and Informed roles for the decisions that keep stalling, then roll the chart out. Use when decisions thrash, ownership is unclear after a reorg, or a new team needs decision rights.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.2

@@ -1,11 +1,6 @@
 ---
 name: query-address-info
-description: |
-  Snapshot of a single wallet's token holdings on a specific chain — list of every token currently held with
-  name, symbol, current price, 24h price change, and holding quantity.
-  Use when the user provides an explicit wallet address (or says "my wallet") and wants the current portfolio:
-  "what does 0x... hold", "wallet balance breakdown", "list positions for this address",
-  "what tokens are in this wallet", "show me the holdings of <address>".
+description: "Snapshot of a single wallet's token holdings on a specific chain — list of every token currently held with name, symbol, current price, 24h price change, and holding quantity. Use when the user provides an explicit wallet address (or says \"my wallet\") and wants the current portfolio: \"what does 0x... hold\", \"wallet balance breakdown\", \"list positions for this address\", \"what tokens are in this wallet\", \"show me the holdings of <address>\"."
 metadata:
   author: binance-web3-team
   version: "2.0"

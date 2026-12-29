@@ -1,11 +1,7 @@
 ---
-name: skill-compass
+name: SkillCompass
 version: 1.0.0
-description: >
-  Evaluate skill quality, find the weakest dimension, and apply directed
-  improvements. Also tracks usage to spot idle or risky skills.
-  Use when: first session after install, or user asks about skill quality,
-  evaluation, inbox, suggestions, or improvement.
+description: "Evaluate skill quality, find the weakest dimension, and apply directed improvements. Also tracks usage to spot idle or risky skills. Use when: first session after install, or user asks about skill quality, evaluation, inbox, suggestions, or improvement."
 commands:
   - skillcompass
   - skill-compass

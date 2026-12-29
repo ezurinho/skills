@@ -4,17 +4,7 @@ metadata:
   category: SecurityAndCompliance
   publisher: google
   version: "1.0.0"
-description: >-
-  Diagnoses and remediates a single Assured Workloads compliance violation,
-  including organization policy violations and resource violations raised by
-  Assured Workloads monitoring or Data Boundary monitoring. Use when a user
-  has a violation ID (such as v-123), a Compliance monitoring link from the
-  Google Cloud console, or a drifted organization policy constraint, and wants
-  to know what is wrong, why it happened, how to fix it, what the fix will
-  affect, and then wants help applying, acknowledging, or verifying the fix.
-  Don't use to list or summarize violations across an organization, to assess
-  overall compliance posture or choose a framework, to create or design
-  Assured Workloads frameworks, or for Security Command Center findings.
+description: Diagnoses and remediates a single Assured Workloads compliance violation, including organization policy violations and resource violations raised by Assured Workloads monitoring or Data Boundary monitoring. Use when a user has a violation ID (such as v-123), a Compliance monitoring link from the Google Cloud console, or a drifted organization policy constraint, and wants to know what is wrong, why it happened, how to fix it, what the fix will affect, and then wants help applying, acknowledging, or verifying the fix. Don't use to list or summarize violations across an organization, to assess overall compliance posture or choose a framework, to create or design Assured Workloads frameworks, or for Security Command Center findings.
 ---
 
 # Assured Workloads violation remediation

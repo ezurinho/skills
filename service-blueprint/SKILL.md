@@ -1,8 +1,6 @@
 ---
 name: service-blueprint
-description: |
-  Generate professional service blueprints (NN/g, GDS, Practical Service Design): the five
-  swim lanes, lines of interaction/visibility/internal-interaction, plus a JSON schema and render pipeline.
+description: "Generate professional service blueprints (NN/g, GDS, Practical Service Design): the five swim lanes, lines of interaction/visibility/internal-interaction, plus a JSON schema and render pipeline."
 triggers:
   - "service blueprint"
   - "service design blueprint"

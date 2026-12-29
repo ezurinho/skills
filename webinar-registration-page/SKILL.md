@@ -1,12 +1,6 @@
 ---
 name: webinar-registration-page
-description: >
-  Build a webinar or live event registration page as a self-contained HTML file with countdown
-  timer, speaker bio, agenda, and registration form. Triggers on: "build a webinar registration page",
-  "create a webinar sign-up page", "event registration landing page", "live training registration page",
-  "workshop sign-up page", "create a webinar page", "build an event page",
-  "free webinar landing page", "live demo registration page", "online event page",
-  "create a registration page for my webinar", "build a training event page".
+description: "Build a webinar or live event registration page as a self-contained HTML file with countdown timer, speaker bio, agenda, and registration form. Triggers on: \"build a webinar registration page\", \"create a webinar sign-up page\", \"event registration landing page\", \"live training registration page\", \"workshop sign-up page\", \"create a webinar page\", \"build an event page\", \"free webinar landing page\", \"live demo registration page\", \"online event page\", \"create a registration page for my webinar\", \"build a training event page\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "landing-pages", "conversion", "offers", "webinar", "registration"]

@@ -1,10 +1,6 @@
 ---
 name: review-manual
-description: >-
-  Read-only review of the current change through the `review-auto` workflow, then fix only the findings
-  the user leaves on fix.
-  TRIGGER when: /review-manual, or a read-only review where the user chooses what gets fixed.
-  DO NOT TRIGGER when: the review should fix its findings on its own (`review-auto`).
+description: "Read-only review of the current change through the `review-auto` workflow, then fix only the findings the user leaves on fix. TRIGGER when: /review-manual, or a read-only review where the user chooses what gets fixed. DO NOT TRIGGER when: the review should fix its findings on its own (`review-auto`)."
 allowed-tools: Workflow
 ---
 

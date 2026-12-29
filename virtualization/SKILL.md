@@ -1,16 +1,8 @@
 ---
 name: virtualization
-description: |
-  Virtualization and isolation architecture: hypervisors (type-1/type-2),
-  container internals (namespaces, cgroups), microVMs, and the
-  isolation-vs-overhead spectrum. Architect-level choice of isolation boundary.
+description: "Virtualization and isolation architecture: hypervisors (type-1/type-2), container internals (namespaces, cgroups), microVMs, and the isolation-vs-overhead spectrum. Architect-level choice of isolation boundary. USE WHEN: choosing an isolation/virtualization boundary, \"hypervisor\", \"KVM\", \"type-1/type-2\", \"container\", \"namespaces\", \"cgroups\", \"microVM\", \"Firecracker\", \"gVisor\", \"Kata\", multi-tenant isolation, sandboxing untrusted workloads. DO NOT USE FOR: Kubernetes/Docker operational config (use infrastructure skills); OS internals (use `os-kernel-architecture`)."
 
-  USE WHEN: choosing an isolation/virtualization boundary, "hypervisor", "KVM",
-  "type-1/type-2", "container", "namespaces", "cgroups", "microVM", "Firecracker",
-  "gVisor", "Kata", multi-tenant isolation, sandboxing untrusted workloads.
 
-  DO NOT USE FOR: Kubernetes/Docker operational config (use infrastructure skills);
-  OS internals (use `os-kernel-architecture`).
 allowed-tools: Read, Grep, Glob
 ---
 # Virtualization & Isolation

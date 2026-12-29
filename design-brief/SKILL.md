@@ -1,10 +1,6 @@
 ---
 name: design-brief
-description: |
-  Turns a structured visual design brief (I-Lang format or plain language) into a
-  concrete DESIGN.md spec plus an HTML preview. Forces the vague parts of a request
-  ("make it professional") into explicit dimensions: palette, accent, typography,
-  layout, mood, density, constraints. Built for OpenDesign; works standalone.
+description: "Turns a structured visual design brief (I-Lang format or plain language) into a concrete DESIGN.md spec plus an HTML preview. Forces the vague parts of a request (\"make it professional\") into explicit dimensions: palette, accent, typography, layout, mood, density, constraints. Built for OpenDesign; works standalone."
 triggers:
   - "design brief"
   - "design spec"

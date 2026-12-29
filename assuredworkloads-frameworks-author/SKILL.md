@@ -4,10 +4,7 @@ metadata:
   category: SecurityAndCompliance
   version: "1.2.5"
   publisher: google
-description: >-
-  Authors custom cloud controls and customized frameworks for Assured Workloads when built-in resources cannot satisfy core requirements.
-  Use when creating or synthesizing custom data boundary resources.
-  Don't use for browsing or mapping existing built-in frameworks (use assuredworkloads-frameworks-navigator instead).
+description: Authors custom cloud controls and customized frameworks for Assured Workloads when built-in resources cannot satisfy core requirements. Use when creating or synthesizing custom data boundary resources. Don't use for browsing or mapping existing built-in frameworks (use assuredworkloads-frameworks-navigator instead).
 ---
 
 # Custom Resource Authoring & Synthesis Skill (`assuredworkloads-frameworks-author`)

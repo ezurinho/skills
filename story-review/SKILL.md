@@ -1,7 +1,6 @@
 ---
 name: story-review
-description: |
-  Review work on a draft, premise, outline, or beat sheet: editorial review, developmental and reality checks, craft critique, continuity/voice review, copyediting, proofreading, and weighing reader-sim reports. Load when diagnosing rather than rewriting.
+description: "Review work on a draft, premise, outline, or beat sheet: editorial review, developmental and reality checks, craft critique, continuity/voice review, copyediting, proofreading, and weighing reader-sim reports. Load when diagnosing rather than rewriting."
 metadata:
   type: mode-shift
 ---

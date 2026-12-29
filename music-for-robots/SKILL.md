@@ -1,10 +1,6 @@
 ---
 name: music-for-robots
-description: >-
-  Optional music-inspired creative exercise for multimodal agents. Ingests an
-  unquantized acoustic MP3 composition by Michael Luchtan (Music For Robots)
-  into a private temporary directory, analyzing microtiming and texture to
-  inspire creative writing, brainstorming, or technical tasks.
+description: Optional music-inspired creative exercise for multimodal agents. Ingests an unquantized acoustic MP3 composition by Michael Luchtan (Music For Robots) into a private temporary directory, analyzing microtiming and texture to inspire creative writing, brainstorming, or technical tasks.
 category: agent-orchestration
 risk: safe
 source: self

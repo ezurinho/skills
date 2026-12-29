@@ -1,10 +1,6 @@
 ---
 name: legal
-description: >-
-  One command for first-pass legal review. Reviewing a contract clause by clause, triaging an NDA,
-  rating legal risk and checking a plan for compliance questions. Use whenever the user shares a
-  contract or NDA, or asks whether something is risky or allowed. A first review to take to a
-  qualified lawyer, not legal advice.
+description: One command for first-pass legal review. Reviewing a contract clause by clause, triaging an NDA, rating legal risk and checking a plan for compliance questions. Use whenever the user shares a contract or NDA, or asks whether something is risky or allowed. A first review to take to a qualified lawyer, not legal advice.
 ---
 
 # Legal first review

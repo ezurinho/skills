@@ -1,13 +1,6 @@
 ---
 name: 1p-tagging-pixels
-description: >-
-  Set up first-party tracking and analytics — website pixels, conversion tracking,
-  UTM architecture, cookie consent, server-side tagging vs client-side, 1P vs 3P
-  data strategy, and identity resolution. Use when setting up tracking, implementing
-  pixels, building attribution, or preparing for privacy-first measurement.
-  Triggers on: "pixel", "tracking", "conversion tracking", "first-party data",
-  "server-side tagging", "UTM", "cookie consent", "1P vs 3P", "identity resolution",
-  or any tracking implementation request.
+description: "Set up first-party tracking and analytics — website pixels, conversion tracking, UTM architecture, cookie consent, server-side tagging vs client-side, 1P vs 3P data strategy, and identity resolution. Use when setting up tracking, implementing pixels, building attribution, or preparing for privacy-first measurement. Triggers on: \"pixel\", \"tracking\", \"conversion tracking\", \"first-party data\", \"server-side tagging\", \"UTM\", \"cookie consent\", \"1P vs 3P\", \"identity resolution\", or any tracking implementation request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

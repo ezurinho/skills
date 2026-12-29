@@ -1,11 +1,6 @@
 ---
 name: gtm-operations
-description: >-
-  Build a GTM operations / RevOps function — tech stack architecture, process
-  design, data governance, operating cadence, and maturity assessment anchored
-  to Gartner and Forrester research. Use when designing or auditing revenue
-  operations, sales ops, or GTM infrastructure. Triggers on: "GTM ops",
-  "RevOps", "revenue operations", "sales ops", "GTM infrastructure".
+description: "Build a GTM operations / RevOps function — tech stack architecture, process design, data governance, operating cadence, and maturity assessment anchored to Gartner and Forrester research. Use when designing or auditing revenue operations, sales ops, or GTM infrastructure. Triggers on: \"GTM ops\", \"RevOps\", \"revenue operations\", \"sales ops\", \"GTM infrastructure\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

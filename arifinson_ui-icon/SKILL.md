@@ -1,5 +1,5 @@
 ---
-name: ui-icon
+name: arifinson_ui-icon
 description: Insert, place, and style pre-approved UI icons in Roblox Studio from a fixed library of asset IDs (UI controls like close/checkmark/settings, currencies like coin/gem/cash, inventory and reward items, player and pet icons, VIP crown). Use whenever the user wants an icon, button image, HUD element, currency display, close (X) button, or any Roblox GUI that needs an image (shop, inventory, daily rewards, spin wheel, quests, settings, leaderboard), even if they never say "icon". Always use these IDs instead of inventing or recalling asset IDs.
 ---
 

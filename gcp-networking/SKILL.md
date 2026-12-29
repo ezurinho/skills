@@ -1,7 +1,6 @@
 ---
 name: gcp-networking
-description: Configure VPCs, firewall rules, and Cloud NAT. Implement shared VPC and
-  private service connect. Use when designing GCP network infrastructure.
+description: Configure VPCs, firewall rules, and Cloud NAT. Implement shared VPC and private service connect. Use when designing GCP network infrastructure.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

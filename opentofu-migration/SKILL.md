@@ -1,8 +1,6 @@
 ---
 name: opentofu-migration
-description: Migrate from Terraform to OpenTofu with state compatibility, provider
-  registry setup, and CI/CD pipeline updates. Use when adopting the open-source Terraform
-  fork or evaluating license-free IaC.
+description: Migrate from Terraform to OpenTofu with state compatibility, provider registry setup, and CI/CD pipeline updates. Use when adopting the open-source Terraform fork or evaluating license-free IaC.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

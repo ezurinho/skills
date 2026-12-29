@@ -1,5 +1,5 @@
 ---
-name: Claude Skill-automation
+name: hub-automation
 description: "Automate Claude Skill tasks via Advanced MCP. Always search tools first for current schemas."
 requires:
   mcp: [rube]

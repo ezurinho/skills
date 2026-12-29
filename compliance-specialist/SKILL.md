@@ -1,9 +1,6 @@
 ---
 name: compliance-specialist
-description: Regulatory compliance implementation for GDPR, HIPAA, SOC 2, PCI-DSS,
-  and audit trail design. Use when asked to make a system GDPR-compliant, implement
-  HIPAA controls, prepare for SOC 2 audit, add audit logging, implement data retention
-  policies, build a right-to-be-forgotten feature, or assess compliance gaps.
+description: Regulatory compliance implementation for GDPR, HIPAA, SOC 2, PCI-DSS, and audit trail design. Use when asked to make a system GDPR-compliant, implement HIPAA controls, prepare for SOC 2 audit, add audit logging, implement data retention policies, build a right-to-be-forgotten feature, or assess compliance gaps.
 allowed-tools:
 - Read
 - Write

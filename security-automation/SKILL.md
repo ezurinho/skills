@@ -1,8 +1,6 @@
 ---
 name: security-automation
-description: Automate security workflows and remediation. Build security pipelines,
-  automate compliance checks, and implement SOAR capabilities. Use when scaling security
-  operations or implementing DevSecOps.
+description: Automate security workflows and remediation. Build security pipelines, automate compliance checks, and implement SOAR capabilities. Use when scaling security operations or implementing DevSecOps.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

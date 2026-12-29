@@ -1,9 +1,6 @@
 ---
 name: analyzing-typosquatting-domains-with-dnstwist
-description: Generate domain permutations with dnstwist and check DNS resolution
-  to detect typosquatting, homograph phishing, and brand impersonation domains registered
-  against your organization. Use when asked to monitor for lookalike domains, investigate
-  a phishing domain, or assess brand-impersonation risk.
+description: Generate domain permutations with dnstwist and check DNS resolution to detect typosquatting, homograph phishing, and brand impersonation domains registered against your organization. Use when asked to monitor for lookalike domains, investigate a phishing domain, or assess brand-impersonation risk.
 domain: cybersecurity
 subdomain: threat-intelligence
 tags:

@@ -1,5 +1,5 @@
 ---
-name: improve-my-agent-setup
+name: data-goblin__power-bi-agentic-development
 description: Audit an existing coding agent setup with Goblin Mode. Review skills, context, tools, permissions and habits in shallow, deep, ultra or yolo mode. Apply fixes only with consent.
 ---
 

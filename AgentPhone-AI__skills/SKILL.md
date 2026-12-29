@@ -1,5 +1,5 @@
 ---
-name: agentphone
+name: AgentPhone-AI__skills
 version: 0.8.0
 description: Get your AI agent a real US/Canada phone number in one API call. Make voice calls, send and receive SMS/iMessage/WhatsApp, and hold actual conversations — all via API or MCP.
 homepage: https://agentphone.ai

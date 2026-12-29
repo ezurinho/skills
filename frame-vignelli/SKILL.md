@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-vignelli
+name: frame-vignelli
 description: Use this plugin when the user wants a "Vignelli" HyperFrames motion video — Bold typography with red accents
 license: Apache-2.0
 metadata:

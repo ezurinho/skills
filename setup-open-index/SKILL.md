@@ -1,9 +1,6 @@
 ---
 name: setup-open-index
-description: >-
-  Install and configure Open Index as the read/write context layer for a
-  domain-specialized agent. Use when setting up a legal, marketing, customer
-  support, sales, infrastructure, or other domain agent with Open Index over MCP.
+description: Install and configure Open Index as the read/write context layer for a domain-specialized agent. Use when setting up a legal, marketing, customer support, sales, infrastructure, or other domain agent with Open Index over MCP.
 ---
 
 # Set up Open Index for a domain agent

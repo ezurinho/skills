@@ -1,12 +1,8 @@
 ---
 name: tailwindcss
-description: |
-  Tailwind CSS utility framework. Covers utility classes, responsive
-  design, and customization. Use for styling web applications.
+description: "Tailwind CSS utility framework. Covers utility classes, responsive design, and customization. Use for styling web applications. USE WHEN: user mentions \"Tailwind\", \"utility CSS\", \"Tailwind classes\", asks about \"responsive design\", \"Tailwind config\", \"utility-first CSS\" DO NOT USE FOR: CSS-in-JS (styled-components, emotion), CSS Modules only projects, traditional CSS/SCSS workflows, component libraries like Material-UI"
 
-  USE WHEN: user mentions "Tailwind", "utility CSS", "Tailwind classes", asks about "responsive design", "Tailwind config", "utility-first CSS"
 
-  DO NOT USE FOR: CSS-in-JS (styled-components, emotion), CSS Modules only projects, traditional CSS/SCSS workflows, component libraries like Material-UI
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Tailwind CSS Core Knowledge

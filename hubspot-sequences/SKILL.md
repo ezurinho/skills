@@ -1,10 +1,6 @@
 ---
 name: hubspot-sequences
-description: >-
-  Designs and optimizes HubSpot sequences: enrollment triggers, multi-channel
-  steps, task creation, analytics, and A/B tests. Use when the user is building
-  or fixing sequences in HubSpot Sales Hub. Triggers on: "HubSpot sequences",
-  "HubSpot automation", "HubSpot cadence", "sales hub sequences".
+description: "Designs and optimizes HubSpot sequences: enrollment triggers, multi-channel steps, task creation, analytics, and A/B tests. Use when the user is building or fixing sequences in HubSpot Sales Hub. Triggers on: \"HubSpot sequences\", \"HubSpot automation\", \"HubSpot cadence\", \"sales hub sequences\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

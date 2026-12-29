@@ -1,7 +1,6 @@
 ---
 name: simota-agent-skills
-description: |
-  Large collection of specialist agent skills coordinated by an orchestrator, with a design suite: Vision (creative direction, design systems), Muse (design tokens, theming, dark mode), Frame (Figma-to-code context via MCP), Pixel (pixel-accurate HTML/CSS from mockups), Echo (simulated persona UX validation), Prose (microcopy and UX writing), and Ink (SVG icons and illustrations). The catalogue installs only these design skills.
+description: "Large collection of specialist agent skills coordinated by an orchestrator, with a design suite: Vision (creative direction, design systems), Muse (design tokens, theming, dark mode), Frame (Figma-to-code context via MCP), Pixel (pixel-accurate HTML/CSS from mockups), Echo (simulated persona UX validation), Prose (microcopy and UX writing), and Ink (SVG icons and illustrations). The catalogue installs only these design skills."
 triggers:
   - "simota"
   - "Vision skill"

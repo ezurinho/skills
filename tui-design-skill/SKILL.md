@@ -1,10 +1,6 @@
 ---
 name: tui-design-skill
-description: |
-  Designs, builds, and reviews clean, professional terminal UIs and CLIs across
-  four ecosystems: Go (Bubble Tea/Lipgloss), Rust (Ratatui), Python (Textual),
-  and TypeScript (Ink). Covers layout patterns, color systems, keybinding
-  conventions, discoverability, and framework-specific design patterns.
+description: "Designs, builds, and reviews clean, professional terminal UIs and CLIs across four ecosystems: Go (Bubble Tea/Lipgloss), Rust (Ratatui), Python (Textual), and TypeScript (Ink). Covers layout patterns, color systems, keybinding conventions, discoverability, and framework-specific design patterns."
 triggers:
   - "TUI design"
   - "terminal UI"

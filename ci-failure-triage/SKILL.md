@@ -1,13 +1,6 @@
 ---
 name: ci-failure-triage
-description: >
-  Diagnose a failing GitHub Actions run. Fetch the failing job's step logs,
-  correlate with recent commits, and produce a ranked top-3 root-cause
-  hypothesis plus a minimal fix proposal. Use when the user says "CI is
-  failing", "why did the build break", "triage this GHA failure", "workflow
-  failed", "what broke CI", or pastes a `gh run` URL / run ID. Read-only — does
-  NOT apply fixes, restart the run, or tail logs. For workflow-file security
-  audits use gha-security-review; for local test failures use fix-loop.
+description: Diagnose a failing GitHub Actions run. Fetch the failing job's step logs, correlate with recent commits, and produce a ranked top-3 root-cause hypothesis plus a minimal fix proposal. Use when the user says "CI is failing", "why did the build break", "triage this GHA failure", "workflow failed", "what broke CI", or pastes a `gh run` URL / run ID. Read-only — does NOT apply fixes, restart the run, or tail logs. For workflow-file security audits use gha-security-review; for local test failures use fix-loop.
 tools: Bash, Read, Grep, Glob, Skill
 model: opus
 color: blue

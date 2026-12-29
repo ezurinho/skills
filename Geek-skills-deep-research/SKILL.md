@@ -1,18 +1,7 @@
 ---
-name: deep-research
+name: Geek-skills-deep-research
 version: 8.1.2
-description: >
-  Use this skill when the user wants an evidence-based research memo, literature
-  review, market/policy/technical landscape, or a multi-source decision brief
-  with citations, trade-offs, and a clear conclusion. Best for tasks that need
-  synthesis across multiple external sources, iterative follow-up research, or
-  a reusable written artifact. Do not use for quick factual lookups,
-  single-source summaries, simple Q&A, summarizing one document the user
-  already provided, plan-only requests where the user explicitly defers the
-  actual research, or when the user wants a short answer with no need for
-  cited evidence (a short but evidence-backed conclusion is still a brief
-  memo, which this skill covers). Chinese trigger examples: "帮我调研",
-  "深度研究", "综述报告", "技术选型分析", "竞品研究", "政策分析".
+description: "Use this skill when the user wants an evidence-based research memo, literature review, market/policy/technical landscape, or a multi-source decision brief with citations, trade-offs, and a clear conclusion. Best for tasks that need synthesis across multiple external sources, iterative follow-up research, or a reusable written artifact. Do not use for quick factual lookups, single-source summaries, simple Q&A, summarizing one document the user already provided, plan-only requests where the user explicitly defers the actual research, or when the user wants a short answer with no need for cited evidence (a short but evidence-backed conclusion is still a brief memo, which this skill covers). Chinese trigger examples: \"帮我调研\", \"深度研究\", \"综述报告\", \"技术选型分析\", \"竞品研究\", \"政策分析\"."
 compatibility: Requires web search plus file read/write. Shell/scripts and subagents are optional accelerators, not hard requirements.
 metadata:
   version: "8.1.2"

@@ -1,12 +1,8 @@
 ---
 name: rust-quality
-description: |
-  Rust code quality with Clippy, rustfmt, and cargo tools.
-  Covers linting, formatting, and idiomatic Rust patterns.
+description: "Rust code quality with Clippy, rustfmt, and cargo tools. Covers linting, formatting, and idiomatic Rust patterns. USE WHEN: user works with \"Rust\", \"Cargo\", \"Actix\", \"Axum\", asks about \"Clippy\", \"rustfmt\", \"Rust linting\", \"Rust best practices\", \"idiomatic Rust\" DO NOT USE FOR: SonarQube - use `sonarqube` skill, security - use `rust-security` skill"
 
-  USE WHEN: user works with "Rust", "Cargo", "Actix", "Axum", asks about "Clippy", "rustfmt", "Rust linting", "Rust best practices", "idiomatic Rust"
 
-  DO NOT USE FOR: SonarQube - use `sonarqube` skill, security - use `rust-security` skill
 allowed-tools: Read, Grep, Glob, Bash
 ---
 # Rust Quality - Quick Reference

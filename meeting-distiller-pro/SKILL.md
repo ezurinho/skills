@@ -1,8 +1,7 @@
 ---
 name: meeting-distiller-pro
 version: 1.0.0
-description: Transform messy meeting notes and transcripts into structured action
-  items, decisions, and follow-ups, with gaps flagged for confirmation.
+description: Transform messy meeting notes and transcripts into structured action items, decisions, and follow-ups, with gaps flagged for confirmation.
 author: yundu-ai
 tags:
 - meeting

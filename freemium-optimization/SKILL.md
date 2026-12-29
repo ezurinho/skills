@@ -1,13 +1,6 @@
 ---
 name: freemium-optimization
-description: >-
-  Freemium and free trial conversion optimization — model selection with
-  full-funnel math, activation design, paywall placement, PQL scoring, and
-  benchmark-anchored experiment planning. Use when optimizing freemium
-  conversion, designing free-to-paid upgrade paths, or choosing between
-  freemium and free trial models. Triggers on: "freemium optimization",
-  "free trial conversion", "PQL scoring", "activation flow", "paywall design",
-  "freemium to paid".
+description: "Freemium and free trial conversion optimization — model selection with full-funnel math, activation design, paywall placement, PQL scoring, and benchmark-anchored experiment planning. Use when optimizing freemium conversion, designing free-to-paid upgrade paths, or choosing between freemium and free trial models. Triggers on: \"freemium optimization\", \"free trial conversion\", \"PQL scoring\", \"activation flow\", \"paywall design\", \"freemium to paid\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

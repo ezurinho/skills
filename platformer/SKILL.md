@@ -1,10 +1,6 @@
 ---
 name: platformer
-description: >
-  Designs 2D platformer movement and levels. Use for jump or dash tutorials, gap
-  sizing, checkpoints, wall jumps, one-way platforms, floaty controls, coyote time,
-  jump buffering and variable height. Pair with the project's movement skill.
-  Not for generic input buffering (`input-systems`) or juice (`game-feel`).
+description: Designs 2D platformer movement and levels. Use for jump or dash tutorials, gap sizing, checkpoints, wall jumps, one-way platforms, floaty controls, coyote time, jump buffering and variable height. Pair with the project's movement skill. Not for generic input buffering (`input-systems`) or juice (`game-feel`).
 ---
 
 # Platformer

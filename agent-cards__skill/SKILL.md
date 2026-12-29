@@ -1,5 +1,5 @@
 ---
-name: agent-card
+name: agent-cards__skill
 description: Manage virtual Visa cards for AI agents with AgentCard. Fund a wallet with Apple Pay or Google Pay, create single-use or multi-use cards, check balances, view credentials, pay for things, shop and check out at merchants like DoorDash, close cards, manage plans, and get support. Use when the user wants to create or manage virtual payment cards for AI agents, fund their AgentCard wallet, pay for online purchases, shop on their behalf, set up agent spending, or configure card billing and limits.
 license: MIT
 compatibility: Requires the AgentCard MCP server (https://mcp.agentcard.sh/mcp).

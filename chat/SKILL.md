@@ -1,5 +1,5 @@
 ---
-name: golden-chat
+name: chat
 description: Use when testing the golden_chat golden build
 ---
 

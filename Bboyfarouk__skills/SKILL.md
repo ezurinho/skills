@@ -1,10 +1,6 @@
 ---
-name: greploop
-description: >
-  Iteratively improves a PR until Greptile gives it a 5/5 confidence score with zero
-  unresolved comments. Triggers Greptile review, fixes all actionable comments, pushes,
-  re-triggers review, and repeats. Use when the user wants to fully optimize a PR against
-  Greptile's code review standards.
+name: Bboyfarouk__skills
+description: Iteratively improves a PR until Greptile gives it a 5/5 confidence score with zero unresolved comments. Triggers Greptile review, fixes all actionable comments, pushes, re-triggers review, and repeats. Use when the user wants to fully optimize a PR against Greptile's code review standards.
 license: MIT
 compatibility: Requires git, gh (GitHub CLI) authenticated, and Greptile installed on the repo.
 metadata:

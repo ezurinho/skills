@@ -1,10 +1,6 @@
 ---
 name: claude-pm-skills
-description: |
-  Product-management decision skills for solo founders and startup PMs: problem
-  clarity, outcome definition, assumption mapping, prioritization, experiment design,
-  PRD critique, launch readiness, and post-launch learning. Focused on deciding
-  what is worth building rather than writing documents faster.
+description: "Product-management decision skills for solo founders and startup PMs: problem clarity, outcome definition, assumption mapping, prioritization, experiment design, PRD critique, launch readiness, and post-launch learning. Focused on deciding what is worth building rather than writing documents faster."
 triggers:
   - "claude PM skills"
   - "pratikshadake PM"

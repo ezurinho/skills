@@ -1,12 +1,6 @@
 ---
 name: bitcoin-dlcs
-description: |
-  Discreet Log Contracts: smart contracts on Bitcoin via oracle
-  attestations + adaptor signatures. Oracle publishes nonces upfront,
-  reveals signed outcomes; CETs (Contract Execution Transactions)
-  enforce payouts. No on-chain footprint of the contract logic.
-  USE WHEN: building betting / prediction markets, parametric
-  insurance, derivatives, oracle-driven settlements on Bitcoin.
+description: "Discreet Log Contracts: smart contracts on Bitcoin via oracle attestations + adaptor signatures. Oracle publishes nonces upfront, reveals signed outcomes; CETs (Contract Execution Transactions) enforce payouts. No on-chain footprint of the contract logic. USE WHEN: building betting / prediction markets, parametric insurance, derivatives, oracle-driven settlements on Bitcoin."
 allowed-tools: Read, Grep, Glob
 ---
 

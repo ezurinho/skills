@@ -1,9 +1,6 @@
 ---
 name: digidai-pm
-description: |
-  Senior product manager skill with SaaS metrics, PRD critique, roadmapping, discovery,
-  PM career coaching, AI-product decisions, and PLG growth strategy. Ships knowledge
-  domains, templates, and an opinionated style that labels assumptions and names tradeoffs.
+description: Senior product manager skill with SaaS metrics, PRD critique, roadmapping, discovery, PM career coaching, AI-product decisions, and PLG growth strategy. Ships knowledge domains, templates, and an opinionated style that labels assumptions and names tradeoffs.
 triggers:
   - "product manager"
   - "PM frameworks"

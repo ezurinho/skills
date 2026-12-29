@@ -1,14 +1,6 @@
 ---
 name: email-deliverability
-description: >-
-  Sets up and monitors email deliverability infrastructure including SPF,
-  DKIM, DMARC configuration, warmup strategy, reputation monitoring, bounce
-  and complaint handling, and ongoing deliverability health. Use when the
-  user asks about email deliverability, SPF/DKIM/DMARC setup, warmup
-  schedules, bounce rate troubleshooting, spam placement issues, or domain
-  reputation. Activates on phrases like "improve deliverability," "emails
-  going to spam," "warmup my domain," "DNS setup for cold email,"
-  "bounce rate," or "DMARC setup."
+description: Sets up and monitors email deliverability infrastructure including SPF, DKIM, DMARC configuration, warmup strategy, reputation monitoring, bounce and complaint handling, and ongoing deliverability health. Use when the user asks about email deliverability, SPF/DKIM/DMARC setup, warmup schedules, bounce rate troubleshooting, spam placement issues, or domain reputation. Activates on phrases like "improve deliverability," "emails going to spam," "warmup my domain," "DNS setup for cold email," "bounce rate," or "DMARC setup."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

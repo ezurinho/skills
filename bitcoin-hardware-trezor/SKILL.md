@@ -1,12 +1,6 @@
 ---
 name: bitcoin-hardware-trezor
-description: |
-  Trezor hardware wallets: Model T, Model One, Trezor Safe 3, Safe 5,
-  Safe 7.
-  Trezor Suite, trezorctl, USB protocol, BIP32 derivation, passphrase
-  support, Shamir Backup.
-  USE WHEN: integrating with Trezor, supporting Trezor in app,
-  troubleshooting Trezor signing.
+description: "Trezor hardware wallets: Model T, Model One, Trezor Safe 3, Safe 5, Safe 7. Trezor Suite, trezorctl, USB protocol, BIP32 derivation, passphrase support, Shamir Backup. USE WHEN: integrating with Trezor, supporting Trezor in app, troubleshooting Trezor signing."
 allowed-tools: Read, Grep, Glob
 ---
 

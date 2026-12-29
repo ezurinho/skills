@@ -1,8 +1,6 @@
 ---
 name: on-screen-text-writer
-description: >
-  Writes the tight caption-style overlays that keep silent viewers watching to the end.
-  Use when the user says "write the on-screen text", "captions for this reel", "text overlays", "what should appear on screen".
+description: Writes the tight caption-style overlays that keep silent viewers watching to the end. Use when the user says "write the on-screen text", "captions for this reel", "text overlays", "what should appear on screen".
 user-invokable: true
 argument-hint: "[your script]"
 license: MIT

@@ -1,7 +1,6 @@
 ---
 name: vercel-deployments
-description: Deploy frontend and full-stack apps on Vercel with previews, edge functions,
-  environment promotion, and production guardrails.
+description: Deploy frontend and full-stack apps on Vercel with previews, edge functions, environment promotion, and production guardrails.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

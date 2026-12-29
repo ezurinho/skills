@@ -1,12 +1,6 @@
 ---
 name: product-showcase-page
-description: >
-  Build a single-product deep-dive showcase page as a self-contained HTML file.
-  Triggers on: "build a product showcase page", "deep dive landing page for [product]",
-  "create a product spotlight page", "product feature page", "single product page",
-  "detailed page about [product]", "build a page showing everything about [product]",
-  "create a long-form product page", "build a sales page for [product]",
-  "product deep dive page", "make a feature breakdown page for [product]".
+description: "Build a single-product deep-dive showcase page as a self-contained HTML file. Triggers on: \"build a product showcase page\", \"deep dive landing page for [product]\", \"create a product spotlight page\", \"product feature page\", \"single product page\", \"detailed page about [product]\", \"build a page showing everything about [product]\", \"create a long-form product page\", \"build a sales page for [product]\", \"product deep dive page\", \"make a feature breakdown page for [product]\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "landing-pages", "conversion", "offers", "showcase", "product-page"]

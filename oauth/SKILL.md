@@ -1,5 +1,5 @@
 ---
-name: zoom-oauth
+name: oauth
 description: Reference skill for Zoom authentication. Use after routing to an auth workflow when choosing app credentials, grant types, scopes, token refresh behavior, or debugging Zoom OAuth failures.
 user-invocable: false
 triggers:

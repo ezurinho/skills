@@ -1,13 +1,6 @@
 ---
 name: bria-ai
-description: >
-  Bria.ai image API — generate from text prompts, edit with natural language,
-  remove backgrounds for transparent PNGs, and create product lifestyle shots.
-  Authenticates via OAuth device flow, caches credentials in ~/.bria/credentials,
-  calls 20+ endpoints. Commercially safe, royalty-free.
-  Triggers on: remove background, transparent PNG, cutout, generate image, create banner,
-  edit photo, product photography, upscale, restyle, inpainting, outpainting,
-  lifestyle shot, background replacement, object removal, photo restoration.
+description: "Bria.ai image API — generate from text prompts, edit with natural language, remove backgrounds for transparent PNGs, and create product lifestyle shots. Authenticates via OAuth device flow, caches credentials in ~/.bria/credentials, calls 20+ endpoints. Commercially safe, royalty-free. Triggers on: remove background, transparent PNG, cutout, generate image, create banner, edit photo, product photography, upscale, restyle, inpainting, outpainting, lifestyle shot, background replacement, object removal, photo restoration."
 license: MIT
 homepage: https://bria.ai
 metadata:

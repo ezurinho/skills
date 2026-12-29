@@ -1,9 +1,6 @@
 ---
 name: ab-hook-tester
-description: >
-  Generates two genuinely distinct hook variants for the same reel so you can post-test which
-  opening actually wins.
-  Use when the user says "give me two hooks to test", "A/B this hook", "which opening should I use", "hook variants".
+description: Generates two genuinely distinct hook variants for the same reel so you can post-test which opening actually wins. Use when the user says "give me two hooks to test", "A/B this hook", "which opening should I use", "hook variants".
 user-invokable: true
 argument-hint: "[the reel idea or script]"
 license: MIT

@@ -3,12 +3,7 @@ name: env-troubleshoot
 version: 1.0.0
 last_updated: 2026-04-08
 repository: https://github.com/312362115/claude
-description: >
-  环境排障技能：结构化排查开发环境问题。
-  覆盖 Node.js/Python/Docker 环境、依赖安装失败、端口冲突、权限问题等。
-  触发词：装不上、跑不起来、报错了、环境问题、npm install 失败、Docker 起不来、端口被占。
-  触发场景：依赖安装失败、服务启动报错、Docker 构建失败、环境变量缺失、版本冲突。
-  即使用户没有说"环境问题"，只要是开发环境配置/启动相关的报错，都应触发此技能。
+description: 环境排障技能：结构化排查开发环境问题。 覆盖 Node.js/Python/Docker 环境、依赖安装失败、端口冲突、权限问题等。 触发词：装不上、跑不起来、报错了、环境问题、npm install 失败、Docker 起不来、端口被占。 触发场景：依赖安装失败、服务启动报错、Docker 构建失败、环境变量缺失、版本冲突。 即使用户没有说"环境问题"，只要是开发环境配置/启动相关的报错，都应触发此技能。
 ---
 
 # 环境排障（Env Troubleshoot）

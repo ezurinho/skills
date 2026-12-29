@@ -1,17 +1,8 @@
 ---
 name: wdf-kmdf
-description: |
-  Kernel-Mode Driver Framework (KMDF), the Microsoft-recommended way to write Windows
-  kernel-mode drivers. Covers DriverEntry, EvtDeviceAdd, IRPs and IOCTLs, I/O queues,
-  PnP and Power state machines, IRQL discipline, memory pools, WPP tracing, SAL
-  annotations, and Driver Verifier.
+description: "Kernel-Mode Driver Framework (KMDF), the Microsoft-recommended way to write Windows kernel-mode drivers. Covers DriverEntry, EvtDeviceAdd, IRPs and IOCTLs, I/O queues, PnP and Power state machines, IRQL discipline, memory pools, WPP tracing, SAL annotations, and Driver Verifier. USE WHEN: user mentions \"KMDF\", \"WDF kernel\", \"Windows kernel driver\", \"DriverEntry\", \"WdfDriverCreate\", \"EvtDeviceAdd\", \"IRP\", \"IOCTL\", \"DISPATCH_LEVEL\", \"PASSIVE_LEVEL\", \"NTSTATUS\", \"PoolTag\", \"WdfRequestComplete\" DO NOT USE FOR: UMDF v2 (use `wdf-umdf`), classic WDM-only drivers, file-system filters (FltMgr is a separate framework)"
 
-  USE WHEN: user mentions "KMDF", "WDF kernel", "Windows kernel driver", "DriverEntry",
-  "WdfDriverCreate", "EvtDeviceAdd", "IRP", "IOCTL", "DISPATCH_LEVEL", "PASSIVE_LEVEL",
-  "NTSTATUS", "PoolTag", "WdfRequestComplete"
 
-  DO NOT USE FOR: UMDF v2 (use `wdf-umdf`), classic WDM-only drivers, file-system
-  filters (FltMgr is a separate framework)
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # KMDF - Quick Reference

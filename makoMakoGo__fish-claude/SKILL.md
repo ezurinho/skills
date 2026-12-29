@@ -1,5 +1,5 @@
 ---
-name: gemini-deep-reasoning
+name: makoMakoGo__fish-claude
 description: Deep reasoning mode with structured planning, risk assessment, abductive reasoning, and persistent problem-solving. Activate when the user requests deeper thinking, complex analysis, multi-step reasoning, or when the task requires methodical problem decomposition.
 ---
 

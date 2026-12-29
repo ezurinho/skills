@@ -1,14 +1,6 @@
 ---
 name: data-privacy-compliance
-description: >-
-  Data privacy compliance for B2B SaaS — GDPR, CCPA/CPRA, ePrivacy Directive,
-  cookie consent, Data Processing Agreements (DPAs), Standard Contractual
-  Clauses (SCCs), Data Protection Impact Assessments (DPIAs), subject access
-  requests (SARs), and privacy-by-design. Covers step-by-step compliance
-  roadmap, privacy tech stack, and when to hire a DPO. Use when implementing
-  GDPR compliance, preparing for enterprise security reviews, or building
-  a privacy program. Triggers on: "GDPR compliance", "CCPA", "data privacy",
-  "DPA", "cookie consent", "privacy policy GDPR", "SCCs", "data protection".
+description: "Data privacy compliance for B2B SaaS — GDPR, CCPA/CPRA, ePrivacy Directive, cookie consent, Data Processing Agreements (DPAs), Standard Contractual Clauses (SCCs), Data Protection Impact Assessments (DPIAs), subject access requests (SARs), and privacy-by-design. Covers step-by-step compliance roadmap, privacy tech stack, and when to hire a DPO. Use when implementing GDPR compliance, preparing for enterprise security reviews, or building a privacy program. Triggers on: \"GDPR compliance\", \"CCPA\", \"data privacy\", \"DPA\", \"cookie consent\", \"privacy policy GDPR\", \"SCCs\", \"data protection\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

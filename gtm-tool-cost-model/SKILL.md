@@ -1,12 +1,6 @@
 ---
 name: gtm-tool-cost-model
-description: >-
-  GTM tool cost modeling — per-seat licensing, usage-based fees, cloud infra,
-  enrichment credits, annual vs monthly contracts, and fully-loaded RevOps stack
-  TCO. Use when budgeting GTM tools, calculating cost per rep, vendor renewal
-  negotiation, or stack ROI. Triggers on: "GTM tool budget", "tool cost calculation",
-  "SaaS stack TCO", "licensing costs", "per seat cost", "enrichment credits cost",
-  "cloud costs GTM", "vendor spend model".
+description: "GTM tool cost modeling — per-seat licensing, usage-based fees, cloud infra, enrichment credits, annual vs monthly contracts, and fully-loaded RevOps stack TCO. Use when budgeting GTM tools, calculating cost per rep, vendor renewal negotiation, or stack ROI. Triggers on: \"GTM tool budget\", \"tool cost calculation\", \"SaaS stack TCO\", \"licensing costs\", \"per seat cost\", \"enrichment credits cost\", \"cloud costs GTM\", \"vendor spend model\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

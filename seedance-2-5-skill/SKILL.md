@@ -1,11 +1,6 @@
 ---
 name: seedance-2-5-skill
-description: >-
-  Plan and generate controllable Seedance video using Seedream 5.0 Pro
-  storyboards and Seedance 2.5 (Seedance 2.0 as the fallback).
-  Use for consistent people, products, objects, food, or scenes; storyboard-to-
-  video; reference-to-video; first-and-last-frame image-to-video; extensions;
-  and Atlas Cloud media generation.
+description: Plan and generate controllable Seedance video using Seedream 5.0 Pro storyboards and Seedance 2.5 (Seedance 2.0 as the fallback). Use for consistent people, products, objects, food, or scenes; storyboard-to- video; reference-to-video; first-and-last-frame image-to-video; extensions; and Atlas Cloud media generation.
 ---
 
 # Seedance 2.5 Skill

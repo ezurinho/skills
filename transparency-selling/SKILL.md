@@ -1,12 +1,6 @@
 ---
 name: transparency-selling
-description: >-
-  Execute Todd Caponi's Transparency Sale methodology — lead with flaws,
-  build the "Our Flaws" slide, negotiate with radical honesty, use the
-  4.2-4.5 effect in positioning. Use when building pitch decks, handling
-  objections, negotiating, or designing sales process. Triggers on: 
-  "transparency sale", "lead with flaws", "Todd Caponi", "radical honesty",
-  "transparent selling", "our flaws slide".
+description: "Execute Todd Caponi's Transparency Sale methodology — lead with flaws, build the \"Our Flaws\" slide, negotiate with radical honesty, use the 4.2-4.5 effect in positioning. Use when building pitch decks, handling objections, negotiating, or designing sales process. Triggers on: \"transparency sale\", \"lead with flaws\", \"Todd Caponi\", \"radical honesty\", \"transparent selling\", \"our flaws slide\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

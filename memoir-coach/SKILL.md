@@ -1,8 +1,6 @@
 ---
 name: memoir-coach
-description: >-
-  Memoir pacing and motivation: shrinks the book into doable steps, works through
-  resistance, sets a sustainable cadence, and marks milestones.
+description: "Memoir pacing and motivation: shrinks the book into doable steps, works through resistance, sets a sustainable cadence, and marks milestones."
 license: MIT
 author: Memoir Agent Skills
 version: 1.0.0

@@ -1,11 +1,6 @@
 ---
 name: image-poster
-description: |
-  Single-image generation skill for posters, key art, and editorial
-  illustrations. Defaults to gpt-image-2 but is provider-agnostic — the
-  same workflow drives Flux, Imagen, or Midjourney via the active
-  upstream tooling. Output is one or more PNG/JPEG files saved to the
-  project folder.
+description: Single-image generation skill for posters, key art, and editorial illustrations. Defaults to gpt-image-2 but is provider-agnostic — the same workflow drives Flux, Imagen, or Midjourney via the active upstream tooling. Output is one or more PNG/JPEG files saved to the project folder.
 triggers:
   - "poster"
   - "key art"

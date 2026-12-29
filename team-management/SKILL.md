@@ -1,12 +1,6 @@
 ---
 name: team-management
-description: >-
-  Team management for startup leaders — 1:1s, performance reviews, goal
-  setting (OKRs), delegation, feedback culture, remote team management,
-  team rituals, and scaling from IC to manager. Use when building team
-  processes, managing first direct reports, or scaling management as the
-  company grows. Triggers on: "team management", "1:1 template", "performance
-  review", "OKR setting", "delegation", "managing remote team".
+description: "Team management for startup leaders — 1:1s, performance reviews, goal setting (OKRs), delegation, feedback culture, remote team management, team rituals, and scaling from IC to manager. Use when building team processes, managing first direct reports, or scaling management as the company grows. Triggers on: \"team management\", \"1:1 template\", \"performance review\", \"OKR setting\", \"delegation\", \"managing remote team\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

@@ -1,11 +1,6 @@
 ---
 name: post-patch-validation
-description: >
-  Validates security patches with reproducible baseline-versus-patched evidence, including
-  original exploits, root-cause variants, behavior preservation, regressions, and newly
-  introduced security failures. Use after a patch exists and before accepting, merging, or
-  reporting it as fixed; also use when an AI-generated patch, remediation commit, pull request,
-  or proposed upstream fix needs adversarial post-patch validation across any language.
+description: Validates security patches with reproducible baseline-versus-patched evidence, including original exploits, root-cause variants, behavior preservation, regressions, and newly introduced security failures. Use after a patch exists and before accepting, merging, or reporting it as fixed; also use when an AI-generated patch, remediation commit, pull request, or proposed upstream fix needs adversarial post-patch validation across any language.
 allowed-tools: Read Write Edit Grep Glob Bash Workflow
 ---
 

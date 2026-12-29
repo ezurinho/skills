@@ -1,5 +1,5 @@
 ---
-name: sample-text-processor
+name: sample-skill
 description: "Reference BASIC-tier skill used as a fixture by skill-tester. Counts words and characters and applies basic text transformations. Use when validating skill-tester itself or when you need a minimal, known-good skill layout to copy. Not a production skill."
 ---
 

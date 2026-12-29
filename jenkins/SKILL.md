@@ -1,7 +1,6 @@
 ---
 name: jenkins
-description: Create and manage Jenkins CI/CD pipelines, configure agents, manage plugins,
-  and automate builds.
+description: Create and manage Jenkins CI/CD pipelines, configure agents, manage plugins, and automate builds.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

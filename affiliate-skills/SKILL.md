@@ -1,11 +1,7 @@
 ---
-name: affiliate-check
+name: affiliate-skills
 version: 1.0.0
-description: |
-  Live affiliate program data from openaffiliate.dev. Search programs, compare commissions,
-  check cookie days, find top performers. Use when researching affiliate programs,
-  comparing options, or checking program details. Persistent daemon with cache — first call
-  starts server (~2s), subsequent calls ~100ms.
+description: Live affiliate program data from openaffiliate.dev. Search programs, compare commissions, check cookie days, find top performers. Use when researching affiliate programs, comparing options, or checking program details. Persistent daemon with cache — first call starts server (~2s), subsequent calls ~100ms.
 allowed-tools:
   - Bash
   - Read

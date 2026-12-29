@@ -1,9 +1,6 @@
 ---
 name: python-testing
-description: >
-  Python testing best practices using pytest including fixtures, parametrization,
-  mocking, coverage analysis, async testing, and test organization. Use when
-  writing or improving Python tests.
+description: Python testing best practices using pytest including fixtures, parametrization, mocking, coverage analysis, async testing, and test organization. Use when writing or improving Python tests.
 metadata:
   origin: ECC
   globs: ["**/*.py", "**/*.pyi"]

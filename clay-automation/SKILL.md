@@ -1,13 +1,6 @@
 ---
 name: clay-automation
-description: >-
-  Build production-grade Clay enrichment workflows — table architecture, waterfall
-  configuration, Claygent AI research, Sculptor table building, CRM push with
-  clay_status properties, credit optimization. Use when building Clay tables,
-  configuring enrichment waterfalls, setting up Claygent, or automating GTM
-  workflows in Clay. Triggers on: "Clay", "Clay workflow", "Clay table", "Claygent",
-  "Sculptor", "Clay enrichment", "Clay waterfall", "Clay automation", or any
-  request about building workflows in Clay.
+description: "Build production-grade Clay enrichment workflows — table architecture, waterfall configuration, Claygent AI research, Sculptor table building, CRM push with clay_status properties, credit optimization. Use when building Clay tables, configuring enrichment waterfalls, setting up Claygent, or automating GTM workflows in Clay. Triggers on: \"Clay\", \"Clay workflow\", \"Clay table\", \"Claygent\", \"Sculptor\", \"Clay enrichment\", \"Clay waterfall\", \"Clay automation\", or any request about building workflows in Clay."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

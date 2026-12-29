@@ -1,11 +1,6 @@
 ---
 name: compliance-checker
-description: >
-  Check affiliate content for FTC compliance and platform rules. Triggers on:
-  "check my content for compliance", "FTC disclosure check", "is this legal",
-  "review for compliance", "check affiliate disclosure", "am I FTC compliant",
-  "audit my content", "compliance review", "legal check", "platform rules check",
-  "check before publishing", "disclosure audit", "review my ad copy".
+description: "Check affiliate content for FTC compliance and platform rules. Triggers on: \"check my content for compliance\", \"FTC disclosure check\", \"is this legal\", \"review for compliance\", \"check affiliate disclosure\", \"am I FTC compliant\", \"audit my content\", \"compliance review\", \"legal check\", \"platform rules check\", \"check before publishing\", \"disclosure audit\", \"review my ad copy\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "meta", "planning", "compliance", "ftc", "disclosure"]

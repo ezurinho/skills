@@ -2,9 +2,7 @@
 name: complexity-killer
 preamble-tier: 1
 version: 0.1.0
-description: |
-  Rank safe simplifications across CI, hooks, rules, and docs: cost, harm,
-  safe cut, and rollback. Read-only. (gstack)
+description: "Rank safe simplifications across CI, hooks, rules, and docs: cost, harm, safe cut, and rollback. Read-only. (gstack)"
 allowed-tools:
   - Bash
   - Read

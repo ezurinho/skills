@@ -1,5 +1,5 @@
 ---
-name: "ppt-content-preserving-redesign26.8.2"
+name: ppt-content-preserving-redesign
 description: "在不改变PPT内容的前提下重新设计课件，包括视觉改版、加动效、调字号、16:9适配和QA检查。当用户要求保持内容不变重新设计PPT、改版课件、美化幻灯片时调用。"
 ---
 

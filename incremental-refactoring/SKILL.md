@@ -1,11 +1,6 @@
 ---
 name: incremental-refactoring
-description: >
-  Use when the user asks to refactor, clean up, restructure, extract methods,
-  reduce complexity, or improve code structure without changing behavior.
-  Triggers on: extract method, move function, simplify conditional, reduce
-  nesting, split class. To FIND duplicates first, use duplicate-code-detector
-  then return here. Not for features, bugs, or performance.
+description: "Use when the user asks to refactor, clean up, restructure, extract methods, reduce complexity, or improve code structure without changing behavior. Triggers on: extract method, move function, simplify conditional, reduce nesting, split class. To FIND duplicates first, use duplicate-code-detector then return here. Not for features, bugs, or performance."
 ---
 
 # Incremental Refactoring

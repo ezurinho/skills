@@ -1,5 +1,5 @@
 ---
-name: image
+name: SinanTufekci__antigravity-intern
 description: Generate an image with Gemini through agent-intern's antigravity_image tool and save it into the project. Use when the user wants an image, icon, illustration, mockup, banner or hero graphic. Claude Code has no image model of its own.
 argument-hint: "<what to draw> [where to save it]"
 ---

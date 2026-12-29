@@ -1,9 +1,6 @@
 ---
 name: story-sequencer
-description: >
-  Plans a multi-frame Instagram Story arc with polls, questions and a clear tap-through to your
-  reel or link.
-  Use when the user says "plan my stories", "story sequence for X", "how do I use stories to drive to this reel".
+description: Plans a multi-frame Instagram Story arc with polls, questions and a clear tap-through to your reel or link. Use when the user says "plan my stories", "story sequence for X", "how do I use stories to drive to this reel".
 user-invokable: true
 argument-hint: "[what you want the story to achieve]"
 license: MIT

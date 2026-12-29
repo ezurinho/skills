@@ -1,13 +1,6 @@
 ---
 name: c-language
-description: >
-  Deep C operational intuition — undefined behavior, sanitizers
-  (ASan/UBSan/TSan/MSan), hardening flags, atomics/memory ordering, fuzzing,
-  ABI quirks. Load when diagnosing UB, configuring sanitizers or hardened
-  builds, investigating data races, or debugging alignment/atomics. Skip for
-  ordinary C coding, malloc/free, or syntax help. Triggers on: "undefined
-  behavior", "strict aliasing", "AddressSanitizer", "UBSan", "Valgrind",
-  "use-after-free", "_FORTIFY_SOURCE", "memory_order", "libFuzzer", "ABI".
+description: "Deep C operational intuition — undefined behavior, sanitizers (ASan/UBSan/TSan/MSan), hardening flags, atomics/memory ordering, fuzzing, ABI quirks. Load when diagnosing UB, configuring sanitizers or hardened builds, investigating data races, or debugging alignment/atomics. Skip for ordinary C coding, malloc/free, or syntax help. Triggers on: \"undefined behavior\", \"strict aliasing\", \"AddressSanitizer\", \"UBSan\", \"Valgrind\", \"use-after-free\", \"_FORTIFY_SOURCE\", \"memory_order\", \"libFuzzer\", \"ABI\"."
 ---
 
 # C Language Operational Guide

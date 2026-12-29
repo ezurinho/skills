@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-swiss-grid
+name: frame-swiss-grid
 description: Use this plugin when the user wants a "Swiss Grid" HyperFrames motion video — Structured grid layout
 license: Apache-2.0
 metadata:

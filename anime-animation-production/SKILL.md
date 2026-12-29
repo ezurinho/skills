@@ -1,17 +1,6 @@
 ---
 name: anime-animation-production
-description: >-
-  Produce anime-style and stylized 2D animation with generative image and video
-  tools as a craft discipline, not a filter. Use when a request asks for anime,
-  manga-style, cel-shaded, sakuga, shonen/shojo/seinen/slice-of-life, mecha, or
-  retro-90s-OVA animation; when planning shots, motion, and cutting rhythm to anime
-  convention; when holding a character on-model and preventing style drift across
-  shots or episodes; when choosing prompting vocabulary that actually controls anime
-  look; when pairing voice, music, and impact SFX to stylized action; and when
-  navigating the cultural, IP, and platform-policy sensitivities of AI anime
-  (studio/artist style imitation, fan-art and IP boundaries, disclosure and
-  monetization). This is provider-neutral; models are named only as illustrative
-  options.
+description: Produce anime-style and stylized 2D animation with generative image and video tools as a craft discipline, not a filter. Use when a request asks for anime, manga-style, cel-shaded, sakuga, shonen/shojo/seinen/slice-of-life, mecha, or retro-90s-OVA animation; when planning shots, motion, and cutting rhythm to anime convention; when holding a character on-model and preventing style drift across shots or episodes; when choosing prompting vocabulary that actually controls anime look; when pairing voice, music, and impact SFX to stylized action; and when navigating the cultural, IP, and platform-policy sensitivities of AI anime (studio/artist style imitation, fan-art and IP boundaries, disclosure and monetization). This is provider-neutral; models are named only as illustrative options.
 ---
 
 # Anime and stylized 2D animation production

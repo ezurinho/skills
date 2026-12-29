@@ -1,7 +1,6 @@
 ---
 name: html-ppt-zhangzara-cobalt-grid
-description: |
-  Cobalt Grid — Electric cobalt italic serifs on a graph-paper canvas, anchored by stair-stepped pixel-glitch decorations and slim hairline rules. Anything that should feel like a quietly serious design / research bulletin, art publication, or curated trend report.
+description: Cobalt Grid — Electric cobalt italic serifs on a graph-paper canvas, anchored by stair-stepped pixel-glitch decorations and slim hairline rules. Anything that should feel like a quietly serious design / research bulletin, art publication, or curated trend report.
 triggers:
   - "cobalt-grid"
   - "zhangzara-cobalt-grid"

@@ -1,11 +1,6 @@
 ---
 name: design-ux
-description: >
-  Reviews and plans UX for web and React Native (Expo) UIs: walks the user's
-  real path through the code, checks what each control actually does, then goes
-  deep on accessibility (WCAG 2.2) and microcopy. Never recommends a dark
-  pattern. Triggers on "ux review", "ux audit", "check accessibility", "is this
-  accessible", "plan the X flow", "improve copy", "/ux".
+description: "Reviews and plans UX for web and React Native (Expo) UIs: walks the user's real path through the code, checks what each control actually does, then goes deep on accessibility (WCAG 2.2) and microcopy. Never recommends a dark pattern. Triggers on \"ux review\", \"ux audit\", \"check accessibility\", \"is this accessible\", \"plan the X flow\", \"improve copy\", \"/ux\"."
 disable-model-invocation: false
 license: MIT
 metadata:

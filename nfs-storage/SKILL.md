@@ -1,7 +1,6 @@
 ---
 name: nfs-storage
-description: Configure NFS servers and clients. Implement network file sharing for
-  Linux systems. Use when setting up shared storage.
+description: Configure NFS servers and clients. Implement network file sharing for Linux systems. Use when setting up shared storage.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

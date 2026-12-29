@@ -1,7 +1,6 @@
 ---
 name: devinit
-description: >-
-  Initializes a Godot 4 game project for AI-assisted development. Auto-detects the project, runs a short interview, and writes AGENTS.md (always-on agent rules), CLAUDE.md (imports AGENTS.md) and .gamedev/config.json (settings for every godot-gamedev skill). MUST run first whenever a Godot project has no .gamedev/config.json, before any other game-development work; the other godot-gamedev skills stop and call it when the config is missing. Also shows, updates or reconfigures project rules.
+description: Initializes a Godot 4 game project for AI-assisted development. Auto-detects the project, runs a short interview, and writes AGENTS.md (always-on agent rules), CLAUDE.md (imports AGENTS.md) and .gamedev/config.json (settings for every godot-gamedev skill). MUST run first whenever a Godot project has no .gamedev/config.json, before any other game-development work; the other godot-gamedev skills stop and call it when the config is missing. Also shows, updates or reconfigures project rules.
 when_to_use: >-
   User says "init", "set up the project for agents", "налаштуй проєкт", "devinit"; a SessionStart notice says the project is not initialized; another skill printed NO_CONFIG; the user wants to change a setting of any godot-gamedev skill.
 argument-hint: "[update | section <skill> | show]"

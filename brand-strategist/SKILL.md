@@ -1,12 +1,6 @@
 ---
 name: brand-strategist
-description: >
-  Brand strategy covering positioning, identity, brand architecture, messaging
-  frameworks, and governance, with three offline checkers that read your own data:
-  a positioning-map check, a brand-architecture naming check and a brand-tracking
-  survey check. Use when developing brand positioning, creating messaging
-  frameworks, auditing brand health survey results, or deciding how to name and
-  structure a brand portfolio.
+description: "Brand strategy covering positioning, identity, brand architecture, messaging frameworks, and governance, with three offline checkers that read your own data: a positioning-map check, a brand-architecture naming check and a brand-tracking survey check. Use when developing brand positioning, creating messaging frameworks, auditing brand health survey results, or deciding how to name and structure a brand portfolio."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

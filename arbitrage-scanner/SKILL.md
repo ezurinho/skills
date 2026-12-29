@@ -1,9 +1,6 @@
 ---
 name: arbitrage-scanner
-description: >
-  Detect cross-exchange arbitrage opportunities using CoinGecko's WebSocket
-  benchmark price and exchange ticker API. Executes paper trades when net
-  spread exceeds the configured threshold.
+description: Detect cross-exchange arbitrage opportunities using CoinGecko's WebSocket benchmark price and exchange ticker API. Executes paper trades when net spread exceeds the configured threshold.
 ---
 
 

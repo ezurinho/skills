@@ -1,7 +1,6 @@
 ---
 name: gdddocs
-description: >-
-  Stable game design documentation (GDD) and code navigation for Godot projects. Use when creating, reading or updating design docs (vision, core loop, one doc per system, content lists, UI flow, art/audio direction, glossary, balance tables, ADRs), when linking code to design with `# GDD:` references, when orienting in an unfamiliar codebase, and to generate the code map (scenes, classes, components, autoloads, event-bus signals, unused files). Modes: status (default), init, new, read, check, codemap, update.
+description: "Stable game design documentation (GDD) and code navigation for Godot projects. Use when creating, reading or updating design docs (vision, core loop, one doc per system, content lists, UI flow, art/audio direction, glossary, balance tables, ADRs), when linking code to design with `# GDD:` references, when orienting in an unfamiliar codebase, and to generate the code map (scenes, classes, components, autoloads, event-bus signals, unused files). Modes: status (default), init, new, read, check, codemap, update."
 when_to_use: >-
   "write/update the GDD", "document this system", "what does the design say about X", a new agent needs to understand the project, after structural code changes, before implementing a system (read its doc), after implementing one (update its status).
 argument-hint: "[status | init | new system|content|adr <name> | read <topic> | check | codemap | update <doc-id>]"

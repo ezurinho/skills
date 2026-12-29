@@ -1,9 +1,6 @@
 ---
 name: e-commerce-orchestrator
-description: E-commerce storefront auditing and improvement planning for Shopify, WooCommerce,
-  and custom storefronts. Use when given an e-commerce site URL and asked to audit
-  it, assess conversion performance, identify quick wins, or create a structured improvement
-  plan before execution begins.
+description: E-commerce storefront auditing and improvement planning for Shopify, WooCommerce, and custom storefronts. Use when given an e-commerce site URL and asked to audit it, assess conversion performance, identify quick wins, or create a structured improvement plan before execution begins.
 allowed-tools:
 - Read
 - Write

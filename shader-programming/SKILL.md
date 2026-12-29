@@ -1,11 +1,6 @@
 ---
 name: shader-programming
-description: >
-  Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel
-  rim and post effects work, and porting GLSL to HLSL. Use when the math of an effect is the
-  question, or for specks or mobile shimmer. To write a shader in one engine, its skill alone is
-  enough (`godot-shaders`, `threejs-materials-lighting`, `pixijs-rendering`). Not for particles
-  (`unreal-niagara`).
+description: "Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post effects work, and porting GLSL to HLSL. Use when the math of an effect is the question, or for specks or mobile shimmer. To write a shader in one engine, its skill alone is enough (`godot-shaders`, `threejs-materials-lighting`, `pixijs-rendering`). Not for particles (`unreal-niagara`)."
 ---
 
 # Shader programming (cross-engine)

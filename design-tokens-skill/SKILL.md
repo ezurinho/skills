@@ -1,10 +1,6 @@
 ---
 name: design-tokens-skill
-description: |
-  Expert in the W3C DTCG token specification — token structure, color spaces
-  (sRGB, Display P3, OKLCH), references/aliasing, theme resolvers, and tools
-  (jq, JSONata, Terrazzo, Figma exports). The authoritative skill for design
-  token architecture.
+description: Expert in the W3C DTCG token specification — token structure, color spaces (sRGB, Display P3, OKLCH), references/aliasing, theme resolvers, and tools (jq, JSONata, Terrazzo, Figma exports). The authoritative skill for design token architecture.
 triggers:
   - "design tokens"
   - "DTCG tokens"

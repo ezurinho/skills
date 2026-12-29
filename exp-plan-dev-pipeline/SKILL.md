@@ -1,7 +1,6 @@
 ---
 name: exp-plan-dev-pipeline
-description: >
-  凡是用 zcode 体验套餐 5.3-Flash（account:bigmodel-start-plan）跑开发/审查/测试子代理任务时加载本 skill：渠道核实矩阵、并发实时探测、断点续作编排、常见坑规避。素材=warfront v5.2.0 全夜班真实案例（2026-11-04~06）。
+description: 凡是用 zcode 体验套餐 5.3-Flash（account:bigmodel-start-plan）跑开发/审查/测试子代理任务时加载本 skill：渠道核实矩阵、并发实时探测、断点续作编排、常见坑规避。素材=warfront v5.2.0 全夜班真实案例（2026-11-04~06）。
 metadata:
   type: project
   version: "2026-11-06.2"

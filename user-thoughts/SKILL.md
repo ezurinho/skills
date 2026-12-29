@@ -1,9 +1,6 @@
 ---
 name: user-thoughts
-description: >-
-  Persist user decisions and project constraints to mdbase across sessions.
-  Use on explicit /user-thoughts or /ustht requests, or within previously authorized
-  project-memory capture scope.
+description: Persist user decisions and project constraints to mdbase across sessions. Use on explicit /user-thoughts or /ustht requests, or within previously authorized project-memory capture scope.
 license: MIT
 source: "https://github.com/JularDepick/user-thoughts.SKILL"
 source_repo: JularDepick/user-thoughts.SKILL

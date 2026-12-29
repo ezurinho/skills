@@ -1,8 +1,6 @@
 ---
 name: firewall-config
-description: Configure iptables, nftables, and cloud firewalls. Implement network
-  segmentation and traffic filtering. Use when securing network perimeters or implementing
-  security zones.
+description: Configure iptables, nftables, and cloud firewalls. Implement network segmentation and traffic filtering. Use when securing network perimeters or implementing security zones.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

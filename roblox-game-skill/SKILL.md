@@ -1,8 +1,6 @@
 ---
 name: roblox-game-skill
-description: >
-  Expert Roblox game development companion — Luau, Roblox Studio, MCP integration,
-  simulator, tycoon, obby, RPG, horror, battle royale, game design, security, performance.
+description: Expert Roblox game development companion — Luau, Roblox Studio, MCP integration, simulator, tycoon, obby, RPG, horror, battle royale, game design, security, performance.
 user-invocable: true
 ---
 

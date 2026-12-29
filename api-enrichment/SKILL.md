@@ -1,10 +1,6 @@
 ---
 name: api-enrichment
-description: >-
-  Build API-first enrichment pipelines — provider selection, batching, retries,
-  rate limits, idempotency, webhooks, cost tracking, and CRM writes. Use when
-  integrating enrichment APIs directly into GTM systems or replacing manual data
-  workflows with programmatic pipelines.
+description: Build API-first enrichment pipelines — provider selection, batching, retries, rate limits, idempotency, webhooks, cost tracking, and CRM writes. Use when integrating enrichment APIs directly into GTM systems or replacing manual data workflows with programmatic pipelines.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

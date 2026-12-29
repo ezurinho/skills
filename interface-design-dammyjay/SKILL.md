@@ -1,10 +1,6 @@
 ---
 name: interface-design-dammyjay
-description: |
-  Craft-first interface design for dashboards, admin panels, SaaS apps, tools, and
-  other information-dense product UI. Applies hierarchy, token, state, and
-  consistency principles to produce interfaces that are both functional and visually
-  coherent. Not for marketing or landing pages.
+description: Craft-first interface design for dashboards, admin panels, SaaS apps, tools, and other information-dense product UI. Applies hierarchy, token, state, and consistency principles to produce interfaces that are both functional and visually coherent. Not for marketing or landing pages.
 triggers:
   - "interface design"
   - "dashboard design"

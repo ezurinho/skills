@@ -1,9 +1,6 @@
 ---
 name: openai-skills
-description: |
-  Official OpenAI skills relevant to design work: image generation and editing,
-  desktop screenshot capture, and Figma skills for design implementation, Code Connect
-  component mapping, and design system rules. Part of a larger curated OpenAI skills repo.
+description: "Official OpenAI skills relevant to design work: image generation and editing, desktop screenshot capture, and Figma skills for design implementation, Code Connect component mapping, and design system rules. Part of a larger curated OpenAI skills repo."
 triggers:
   - "OpenAI skill"
   - "openai imagegen"

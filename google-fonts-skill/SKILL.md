@@ -1,10 +1,6 @@
 ---
 name: google-fonts-skill
-description: |
-  Searches Google Fonts enriched with personality and mood tags, suggests proven
-  pairings, generates CSS custom properties, Tailwind config, and embed links,
-  and offers modular type scales. Works as a skill with bundled Python scripts,
-  or as an MCP server.
+description: Searches Google Fonts enriched with personality and mood tags, suggests proven pairings, generates CSS custom properties, Tailwind config, and embed links, and offers modular type scales. Works as a skill with bundled Python scripts, or as an MCP server.
 triggers:
   - "Google Fonts"
   - "font pairing"

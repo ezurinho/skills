@@ -1,12 +1,6 @@
 ---
 name: infrastructure-compliance-auditor
-description: >
-  Audits a JSON description of your infrastructure (169 controls, 11 domains, 10 frameworks),
-  your identity and access setup (55 controls plus MFA coverage and service-account checks) and a
-  domain's DNS records (SPF, DKIM, DMARC, DNSSEC, CAA, MTA-STS, dangling CNAMEs), then lists each
-  failed control with the value found and the fix. Use when preparing SOC 2, ISO 27001, HIPAA or
-  PCI-DSS technical evidence, reviewing cloud or access-control posture, or checking a domain's
-  email-authentication and takeover risk. Not a scanner: it reads the config or records you give it.
+description: "Audits a JSON description of your infrastructure (169 controls, 11 domains, 10 frameworks), your identity and access setup (55 controls plus MFA coverage and service-account checks) and a domain's DNS records (SPF, DKIM, DMARC, DNSSEC, CAA, MTA-STS, dangling CNAMEs), then lists each failed control with the value found and the fix. Use when preparing SOC 2, ISO 27001, HIPAA or PCI-DSS technical evidence, reviewing cloud or access-control posture, or checking a domain's email-authentication and takeover risk. Not a scanner: it reads the config or records you give it."
 license: MIT + Commons Clause
 metadata:
   version: 1.1.0

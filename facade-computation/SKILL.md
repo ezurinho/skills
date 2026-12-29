@@ -1,4 +1,5 @@
 ---
+name: facade-computation
 title: Facade Computation
 description: Panelization strategies, surface rationalization, attractor-based patterning, double-skin facades, kinetic and responsive facades, environmental performance facades, and fabrication-aware facade design for AEC
 version: 1.0.0

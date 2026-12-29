@@ -1,7 +1,6 @@
 ---
 name: object-storage
-description: Configure object storage with S3, GCS, and MinIO. Implement lifecycle
-  policies and access controls. Use when managing object storage.
+description: Configure object storage with S3, GCS, and MinIO. Implement lifecycle policies and access controls. Use when managing object storage.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

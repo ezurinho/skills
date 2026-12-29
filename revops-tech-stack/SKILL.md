@@ -1,11 +1,6 @@
 ---
 name: revops-tech-stack
-description: >-
-  Design, audit, and consolidate the RevOps technology stack — CRM, enrichment,
-  sequencing, analytics, integration architecture, and cost optimization.
-  Use when auditing GTM tools, designing revenue technology, or consolidating
-  vendor spend. Triggers on: "RevOps stack", "sales tech stack", "GTM tool
-  audit", "revenue technology", "stack consolidation".
+description: "Design, audit, and consolidate the RevOps technology stack — CRM, enrichment, sequencing, analytics, integration architecture, and cost optimization. Use when auditing GTM tools, designing revenue technology, or consolidating vendor spend. Triggers on: \"RevOps stack\", \"sales tech stack\", \"GTM tool audit\", \"revenue technology\", \"stack consolidation\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

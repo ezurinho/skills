@@ -1,4 +1,5 @@
 ---
+name: algorithmic-patterns
 title: Algorithmic Patterns
 description: L-systems, cellular automata, agent-based modeling, swarm intelligence, reaction-diffusion, growth algorithms, packing algorithms, and nature-inspired computation for AEC design
 version: 1.0.0

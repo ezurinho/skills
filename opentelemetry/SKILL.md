@@ -1,7 +1,6 @@
 ---
 name: opentelemetry
-description: Instrument applications and infrastructure with OpenTelemetry for unified
-  traces, metrics, and logs.
+description: Instrument applications and infrastructure with OpenTelemetry for unified traces, metrics, and logs.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

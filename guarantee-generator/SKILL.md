@@ -1,11 +1,6 @@
 ---
 name: guarantee-generator
-description: >
-  Create YOUR personal guarantee on top of the product's guarantee for risk reversal.
-  Triggers on: "create a guarantee", "guarantee for my affiliate", "risk reversal",
-  "money back guarantee", "what guarantee can I offer", "reduce buyer risk",
-  "guarantee copy", "how to guarantee", "affiliate guarantee", "personal guarantee",
-  "risk-free offer", "satisfaction guarantee", "results guarantee".
+description: "Create YOUR personal guarantee on top of the product's guarantee for risk reversal. Triggers on: \"create a guarantee\", \"guarantee for my affiliate\", \"risk reversal\", \"money back guarantee\", \"what guarantee can I offer\", \"reduce buyer risk\", \"guarantee copy\", \"how to guarantee\", \"affiliate guarantee\", \"personal guarantee\", \"risk-free offer\", \"satisfaction guarantee\", \"results guarantee\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "landing-pages", "conversion", "offers", "guarantees", "risk-reversal"]

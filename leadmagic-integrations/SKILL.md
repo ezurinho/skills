@@ -1,12 +1,6 @@
 ---
 name: leadmagic-integrations
-description: >-
-  Integrate LeadMagic with GTM platforms — Clay, Apollo, Smartlead, Instantly,
-  Salesforce, HubSpot, Zapier, Make. Bi-directional data flows, webhook enrichment,
-  CRM automation, and verification-at-send patterns. Use when connecting LeadMagic
-  to your GTM stack. Triggers on: "LeadMagic integration", "connect LeadMagic to",
-  "LeadMagic + Clay", "LeadMagic + HubSpot", "LeadMagic + Salesforce", or any
-  platform integration request.
+description: "Integrate LeadMagic with GTM platforms — Clay, Apollo, Smartlead, Instantly, Salesforce, HubSpot, Zapier, Make. Bi-directional data flows, webhook enrichment, CRM automation, and verification-at-send patterns. Use when connecting LeadMagic to your GTM stack. Triggers on: \"LeadMagic integration\", \"connect LeadMagic to\", \"LeadMagic + Clay\", \"LeadMagic + HubSpot\", \"LeadMagic + Salesforce\", or any platform integration request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: mac-mini-llm-lab
-description: Configure a Mac mini as a reliable local LLM server with remote access,
-  observability, and power-safe operation. Use when building an always-on private
-  AI inference server on Apple Silicon.
+description: Configure a Mac mini as a reliable local LLM server with remote access, observability, and power-safe operation. Use when building an always-on private AI inference server on Apple Silicon.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

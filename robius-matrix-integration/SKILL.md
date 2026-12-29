@@ -1,10 +1,6 @@
 ---
 name: robius-matrix-integration
-description: |
-  CRITICAL: Use for Matrix SDK integration with Makepad. Triggers on:
-  Matrix SDK, sliding sync, MatrixRequest, timeline,
-  matrix-sdk, matrix client, robrix, matrix room,
-  Matrix 集成, 聊天客户端
+description: "CRITICAL: Use for Matrix SDK integration with Makepad. Triggers on: Matrix SDK, sliding sync, MatrixRequest, timeline, matrix-sdk, matrix client, robrix, matrix room, Matrix 集成, 聊天客户端"
 risk: critical
 source: community
 date_added: "2026-03-06"

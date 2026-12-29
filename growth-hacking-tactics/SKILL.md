@@ -1,13 +1,6 @@
 ---
 name: growth-hacking-tactics
-description: >-
-  Tactical growth hacking playbook — rapid experimentation, growth loops,
-  viral mechanics, referral flywheels, PLG hacks, content-led growth loops,
-  community-driven growth, and low-cost acquisition tactics for B2B SaaS.
-  Based on Sean Ellis, Brian Balfour, Andrew Chen, and Reforge frameworks.
-  Use when designing growth experiments, building growth loops, or finding
-  low-cost acquisition channels. Triggers on: "growth hacking", "growth
-  loops", "viral mechanics", "growth experiments", "referral flywheel".
+description: "Tactical growth hacking playbook — rapid experimentation, growth loops, viral mechanics, referral flywheels, PLG hacks, content-led growth loops, community-driven growth, and low-cost acquisition tactics for B2B SaaS. Based on Sean Ellis, Brian Balfour, Andrew Chen, and Reforge frameworks. Use when designing growth experiments, building growth loops, or finding low-cost acquisition channels. Triggers on: \"growth hacking\", \"growth loops\", \"viral mechanics\", \"growth experiments\", \"referral flywheel\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

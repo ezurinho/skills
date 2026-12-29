@@ -1,9 +1,6 @@
 ---
 name: design-direction
-description: >
-  Turns a product brief into a design-system spec: style direction, contrast-checked
-  palette, type pairing, tokens, UX rules and chart choices. Use when starting a new
-  product's UI, picking a palette or fonts, or auditing a token file.
+description: "Turns a product brief into a design-system spec: style direction, contrast-checked palette, type pairing, tokens, UX rules and chart choices. Use when starting a new product's UI, picking a palette or fonts, or auditing a token file."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

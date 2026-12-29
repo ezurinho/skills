@@ -16,8 +16,7 @@ allowed-tools:
   - Grep
   - AskUserQuestion
   - Bash(~/.claude/skills/gstack/bin/gstack-skill-load:*)
-description: |
-  Measure a URL or image into a taste specimen canvas with verified tokens and DESIGN.md. (gstack)
+description: Measure a URL or image into a taste specimen canvas with verified tokens and DESIGN.md. (gstack)
 ---
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->

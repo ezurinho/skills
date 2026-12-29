@@ -1,12 +1,8 @@
 ---
 name: api-versioning
-description: |
-  API versioning strategies for frontend-backend compatibility.
-  Covers URL versioning, header versioning, and migration patterns.
+description: "API versioning strategies for frontend-backend compatibility. Covers URL versioning, header versioning, and migration patterns. USE WHEN: user asks about \"API versioning\", \"v1 v2 API\", \"API migration\", \"breaking changes\", \"backward compatibility\" DO NOT USE FOR: schema versioning - use database skills, feature flags - use deployment skills"
 
-  USE WHEN: user asks about "API versioning", "v1 v2 API", "API migration", "breaking changes", "backward compatibility"
 
-  DO NOT USE FOR: schema versioning - use database skills, feature flags - use deployment skills
 allowed-tools: Read, Grep, Glob, Bash
 ---
 # API Versioning - Quick Reference

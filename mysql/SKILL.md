@@ -1,7 +1,6 @@
 ---
 name: mysql
-description: Administer MySQL/MariaDB databases. Configure replication and optimize
-  performance. Use when managing MySQL deployments.
+description: Administer MySQL/MariaDB databases. Configure replication and optimize performance. Use when managing MySQL deployments.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

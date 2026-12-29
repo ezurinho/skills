@@ -1,11 +1,6 @@
 ---
 name: bitcoin-hardware-ledger
-description: |
-  Ledger hardware wallets: Stax, Flex, Nano Gen5, Nano X, Nano S Plus.
-  BOLOS app architecture, Ledger Wallet (formerly Ledger Live), secure
-  element, anti-klepto.
-  USE WHEN: integrating with Ledger, supporting Ledger in app, debugging
-  PSBT signing or HW Recovery service issues.
+description: "Ledger hardware wallets: Stax, Flex, Nano Gen5, Nano X, Nano S Plus. BOLOS app architecture, Ledger Wallet (formerly Ledger Live), secure element, anti-klepto. USE WHEN: integrating with Ledger, supporting Ledger in app, debugging PSBT signing or HW Recovery service issues."
 allowed-tools: Read, Grep, Glob
 ---
 

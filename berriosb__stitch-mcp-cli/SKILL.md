@@ -1,11 +1,6 @@
 ---
-name: stitch-design-taste
-description: >-
-  Guia al agente para generar interfaces de alta calidad con Google Stitch.
-  Usar cuando se creen pantallas con stitch_generate_screen, se exporte
-  diseño a frameworks, o se necesite un design system coherente.
-  Proporciona criterios de diseño (no valores fijos) para evitar
-  interfaces genericas y producir resultados premium.
+name: berriosb__stitch-mcp-cli
+description: Guia al agente para generar interfaces de alta calidad con Google Stitch. Usar cuando se creen pantallas con stitch_generate_screen, se exporte diseño a frameworks, o se necesite un design system coherente. Proporciona criterios de diseño (no valores fijos) para evitar interfaces genericas y producir resultados premium.
 ---
 
 # Stitch Design Taste — Criterios de Diseño para Agentes

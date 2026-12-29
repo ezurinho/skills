@@ -1,8 +1,6 @@
 ---
 name: supply-chain-attack-response
-description: Detect, respond to, and prevent software supply chain attacks on package
-  registries, container images, and CI/CD pipelines with lockfile auditing, provenance
-  verification
+description: Detect, respond to, and prevent software supply chain attacks on package registries, container images, and CI/CD pipelines with lockfile auditing, provenance verification
 category: security
 risk: offensive
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

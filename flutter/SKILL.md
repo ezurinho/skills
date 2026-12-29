@@ -1,9 +1,6 @@
 ---
-name: zoom-video-sdk-flutter
-description: |
-  Zoom Video SDK for Flutter. Use when building custom video session apps in Flutter with
-  flutter_zoom_videosdk, event-driven architecture, session lifecycle handling, and mobile
-  platform integration patterns.
+name: flutter
+description: Zoom Video SDK for Flutter. Use when building custom video session apps in Flutter with flutter_zoom_videosdk, event-driven architecture, session lifecycle handling, and mobile platform integration patterns.
 user-invocable: false
 triggers:
   - video sdk flutter

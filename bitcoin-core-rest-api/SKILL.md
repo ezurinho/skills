@@ -1,11 +1,6 @@
 ---
 name: bitcoin-core-rest-api
-description: |
-  Bitcoin Core REST interface: read-only HTTP endpoints for blocks,
-  txs, UTXOs, headers, mempool. No auth, no rate limit. Useful for
-  high-throughput read services.
-  USE WHEN: building read-only services that don't need RPC auth,
-  fetching tx/block data efficiently, integrating with explorers.
+description: "Bitcoin Core REST interface: read-only HTTP endpoints for blocks, txs, UTXOs, headers, mempool. No auth, no rate limit. Useful for high-throughput read services. USE WHEN: building read-only services that don't need RPC auth, fetching tx/block data efficiently, integrating with explorers."
 allowed-tools: Read, Grep, Glob
 ---
 

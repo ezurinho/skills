@@ -1,10 +1,6 @@
 ---
 name: finance
-description: >-
-  One command for financial modelling. Three-statement models, comparable company analysis,
-  discounted cash flow valuation, leveraged buyout models and populating a pitch deck from financial
-  data. Use whenever the user wants a financial model, forecast statements, a valuation, comps, an
-  LBO or numbers placed into a pitch deck. Modelling help only, not investment advice.
+description: One command for financial modelling. Three-statement models, comparable company analysis, discounted cash flow valuation, leveraged buyout models and populating a pitch deck from financial data. Use whenever the user wants a financial model, forecast statements, a valuation, comps, an LBO or numbers placed into a pitch deck. Modelling help only, not investment advice.
 ---
 
 # Financial modelling

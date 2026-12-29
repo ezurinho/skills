@@ -1,17 +1,6 @@
 ---
 name: quant-method-selector
-description: >-
-  Choose and combine statistical analysis, feature diagnostics, machine learning,
-  and validation methods for trading edge discovery and backtest research.
-  Use for which statistical test or ML method to use, whether ML is warranted,
-  feature selection or importance, choosing a stock-ranking model or IC test,
-  designing event studies, choosing methods for regime-filter research, judging
-  whether a backtest improvement is statistically credible, or
-  エッジ発掘・特徴量分析・統計と機械学習の使い分け. Not for running a backtest
-  review, screening stocks, or detecting the current regime.
-  Deliver a question-driven method recommendation and an executable experiment
-  specification, including simpler alternatives, dependence-aware validation,
-  costs, and rejection criteria. Do not claim an untested method is optimal.
+description: Choose and combine statistical analysis, feature diagnostics, machine learning, and validation methods for trading edge discovery and backtest research. Use for which statistical test or ML method to use, whether ML is warranted, feature selection or importance, choosing a stock-ranking model or IC test, designing event studies, choosing methods for regime-filter research, judging whether a backtest improvement is statistically credible, or エッジ発掘・特徴量分析・統計と機械学習の使い分け. Not for running a backtest review, screening stocks, or detecting the current regime. Deliver a question-driven method recommendation and an executable experiment specification, including simpler alternatives, dependence-aware validation, costs, and rejection criteria. Do not claim an untested method is optimal.
 ---
 
 # Quant Method Selector

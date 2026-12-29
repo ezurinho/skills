@@ -1,13 +1,6 @@
 ---
 name: shorts-caption
-description: >-
-  Write the caption for a short video or post on Instagram, TikTok, Facebook or
-  YouTube Shorts (title + description for Shorts) - the line that survives the
-  "... more" cut, the body, the single ask, the search terms and the hashtags -
-  and lint it against that platform's limits before it goes out. Use when the
-  user says "write the caption", "caption this", "what do I put in the
-  description", "title for my short", has a video or carousel ready and needs
-  the text, or asks about hashtags.
+description: Write the caption for a short video or post on Instagram, TikTok, Facebook or YouTube Shorts (title + description for Shorts) - the line that survives the "... more" cut, the body, the single ask, the search terms and the hashtags - and lint it against that platform's limits before it goes out. Use when the user says "write the caption", "caption this", "what do I put in the description", "title for my short", has a video or carousel ready and needs the text, or asks about hashtags.
 ---
 
 # caption

@@ -1,5 +1,5 @@
 ---
-name: golden-pdf-ch
+name: pdf_chapters
 description: Use when testing chapter categorization
 ---
 

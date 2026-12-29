@@ -1,5 +1,5 @@
 ---
-name: jpe-submission
+name: brycewang-stanford__Awesome-Journal-Skills
 description: Use when running the final pre-submission preflight for a Journal of Political Economy (JPE) manuscript via Editorial Manager — manuscript format, Chicago author-date references, the $250/$125 submission fee, single-blind review, exhibits, the Micro/Macro companion-journal choice, and supplementary files. Final mechanical gate; it does not improve the economic argument.
 ---
 

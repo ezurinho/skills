@@ -1,13 +1,6 @@
 ---
 name: trade-performance-coach
-description: >-
-  Review closed trades, partial exits, and monthly trade aggregates for process
-  adherence, risk discipline, execution quality, and evidence-based trading
-  behavior patterns. Use after trader-memory-core and signal-postmortem have
-  produced records, or when the user asks for a post-trade coach, risk-manager
-  style review, rule-adherence review, next-session operating rules, or
-  psychology-aware trading behavior feedback. This skill does not provide buy/sell
-  advice, therapy, or broker execution.
+description: Review closed trades, partial exits, and monthly trade aggregates for process adherence, risk discipline, execution quality, and evidence-based trading behavior patterns. Use after trader-memory-core and signal-postmortem have produced records, or when the user asks for a post-trade coach, risk-manager style review, rule-adherence review, next-session operating rules, or psychology-aware trading behavior feedback. This skill does not provide buy/sell advice, therapy, or broker execution.
 ---
 
 # Trade Performance Coach

@@ -4,15 +4,7 @@ metadata:
   publisher: google
   version: "1.0.1"
   category: ApplicationDevelopment
-description: >-
-  Diagnoses Google Cloud Integration Connectors connections that fail to provision, enter
-  ERROR or AUTHORIZATION_REQUIRED state, fail schema refresh, return HTTP 403 or 429, drop
-  events, or incur unexpected node charges. Use when troubleshooting Connectors REST v1 or v2
-  APIs, Secret Manager or OAuth credentials, cross-project service accounts, runtime
-  entityTypes or actions, Cloud Logging trace IDs, or VPC Service Controls. Do not use for
-  Private Service Connect, DNS, load balancer, or CData socket errors 10001-10005 (use
-  integration-connectors-network-troubleshooting) or workflow execution failures (use
-  application-integration-troubleshooting).
+description: Diagnoses Google Cloud Integration Connectors connections that fail to provision, enter ERROR or AUTHORIZATION_REQUIRED state, fail schema refresh, return HTTP 403 or 429, drop events, or incur unexpected node charges. Use when troubleshooting Connectors REST v1 or v2 APIs, Secret Manager or OAuth credentials, cross-project service accounts, runtime entityTypes or actions, Cloud Logging trace IDs, or VPC Service Controls. Do not use for Private Service Connect, DNS, load balancer, or CData socket errors 10001-10005 (use integration-connectors-network-troubleshooting) or workflow execution failures (use application-integration-troubleshooting).
 ---
 
 # Integration Connectors Troubleshooting

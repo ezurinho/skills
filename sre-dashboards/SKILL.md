@@ -1,7 +1,6 @@
 ---
 name: sre-dashboards
-description: Design and operationalize SRE dashboards that surface reliability, latency,
-  error, saturation, and capacity signals across services.
+description: Design and operationalize SRE dashboards that surface reliability, latency, error, saturation, and capacity signals across services.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

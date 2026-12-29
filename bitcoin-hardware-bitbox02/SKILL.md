@@ -1,11 +1,6 @@
 ---
 name: bitcoin-hardware-bitbox02
-description: |
-  BitBox02 and BitBox02 Nova (Shift Crypto, Switzerland): Multi Edition
-  (BTC + altcoins), Bitcoin-Only Edition. BitBoxApp, dual-chip secure
-  element, USB-C; Nova adds an EAL6+ secure chip and Bluetooth LE for
-  iPhone/iPad.
-  USE WHEN: integrating with BitBox02, evaluating European HW options.
+description: "BitBox02 and BitBox02 Nova (Shift Crypto, Switzerland): Multi Edition (BTC + altcoins), Bitcoin-Only Edition. BitBoxApp, dual-chip secure element, USB-C; Nova adds an EAL6+ secure chip and Bluetooth LE for iPhone/iPad. USE WHEN: integrating with BitBox02, evaluating European HW options."
 allowed-tools: Read, Grep, Glob
 ---
 

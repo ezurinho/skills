@@ -1,13 +1,6 @@
 ---
 name: threat-modeling
-description: >
-  Apply STRIDE with DFD trust boundaries and DREAD scoring. Use when
-  implementing auth, file uploads, payments, webhooks, OAuth/SSO, APIs,
-  multi-tenant, or external integrations — or when asked for a security
-  review, audit, hardening, or vulnerability assessment. Triggers on: "is this
-  secure", "security review", "make this secure", "harden this", "threat
-  model", "STRIDE", "trust boundary". Use for ANY feature that handles user
-  data, accepts external input, or crosses trust boundaries.
+description: "Apply STRIDE with DFD trust boundaries and DREAD scoring. Use when implementing auth, file uploads, payments, webhooks, OAuth/SSO, APIs, multi-tenant, or external integrations — or when asked for a security review, audit, hardening, or vulnerability assessment. Triggers on: \"is this secure\", \"security review\", \"make this secure\", \"harden this\", \"threat model\", \"STRIDE\", \"trust boundary\". Use for ANY feature that handles user data, accepts external input, or crosses trust boundaries."
 ---
 
 # Threat Modeling (STRIDE)

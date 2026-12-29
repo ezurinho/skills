@@ -1,14 +1,6 @@
 ---
 name: masterplan-design
-description: >-
-  Generate complete urban masterplans with spatial structure, land use
-  distribution, street network, block layout, density strategy, phasing plan,
-  and implementation framework. Use when the user asks to design a masterplan,
-  create an urban layout, develop a neighborhood plan, design a district, plan a
-  new community, lay out a development, structure an urban area, or create a
-  site plan at the urban scale. Also use when the user provides a site and asks
-  for a development proposal, a design concept, or a spatial framework.
-  Handles greenfield, brownfield, and infill development scenarios.
+description: Generate complete urban masterplans with spatial structure, land use distribution, street network, block layout, density strategy, phasing plan, and implementation framework. Use when the user asks to design a masterplan, create an urban layout, develop a neighborhood plan, design a district, plan a new community, lay out a development, structure an urban area, or create a site plan at the urban scale. Also use when the user provides a site and asks for a development proposal, a design concept, or a spatial framework. Handles greenfield, brownfield, and infill development scenarios.
 disable-model-invocation: true
 ---
 

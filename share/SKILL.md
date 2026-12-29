@@ -1,10 +1,6 @@
 ---
 name: share
-description: >-
-  Save, back up, or share the current project on Codex — creates a repo (a
-  saved, versioned copy that isn't public) even for users who have never used
-  git, handling all setup automatically. Use when the user asks to save, back
-  up, publish, or share their project on Codex, or how to not lose it.
+description: Save, back up, or share the current project on Codex — creates a repo (a saved, versioned copy that isn't public) even for users who have never used git, handling all setup automatically. Use when the user asks to save, back up, publish, or share their project on Codex, or how to not lose it.
 disabled-environments:
   - cloud
 ---

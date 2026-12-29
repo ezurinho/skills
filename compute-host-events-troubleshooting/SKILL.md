@@ -1,17 +1,6 @@
 ---
 name: compute-host-events-troubleshooting
-description: >-
-  Investigates, diagnoses, and mitigates Google Compute Engine virtual
-  machine (VM) host events, including planned infrastructure maintenance
-  (migrateOnHostMaintenance, terminateOnHostMaintenance), physical host hardware
-  errors (hostError), guest OS terminations (guestTerminate), and Spot or
-  Preemptible VM preemptions (compute.instances.preempted) using shutdown-script
-  metadata. Use ONLY when an existing Compute Engine VM unexpectedly reboots,
-  stops, crashes, is preempted, or becomes unresponsive due to physical host
-  maintenance, hardware errors, or Local SSD recovery. DO NOT read or use for
-  creating new standalone VMs, Managed Instance Group (MIG) autoscaler scale-out
-  or scale-in failures, Google Kubernetes Engine (GKE) clusters, application OOM
-  debugging, or VPC firewall issues.
+description: Investigates, diagnoses, and mitigates Google Compute Engine virtual machine (VM) host events, including planned infrastructure maintenance (migrateOnHostMaintenance, terminateOnHostMaintenance), physical host hardware errors (hostError), guest OS terminations (guestTerminate), and Spot or Preemptible VM preemptions (compute.instances.preempted) using shutdown-script metadata. Use ONLY when an existing Compute Engine VM unexpectedly reboots, stops, crashes, is preempted, or becomes unresponsive due to physical host maintenance, hardware errors, or Local SSD recovery. DO NOT read or use for creating new standalone VMs, Managed Instance Group (MIG) autoscaler scale-out or scale-in failures, Google Kubernetes Engine (GKE) clusters, application OOM debugging, or VPC firewall issues.
 metadata:
   version: "1.0.2"
   publisher: google

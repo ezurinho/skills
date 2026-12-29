@@ -1,11 +1,6 @@
 ---
 name: move-project
-description: >-
-  Move or rename the current project folder without losing its Claude Code session logs and memory.
-  TRIGGER when: the user wants to move, rename or relocate the project folder, or asks what happens to
-  its history and memory if they do.
-  DO NOT TRIGGER when: renaming only the GitHub repo, moving files inside the project, or creating a
-  project (`github-create`).
+description: "Move or rename the current project folder without losing its Claude Code session logs and memory. TRIGGER when: the user wants to move, rename or relocate the project folder, or asks what happens to its history and memory if they do. DO NOT TRIGGER when: renaming only the GitHub repo, moving files inside the project, or creating a project (`github-create`)."
 allowed-tools: Read, Glob, Bash(pwd:*), Bash(git rev-parse:*), Bash(test -e:*), Bash(test -d:*), Bash(test -L:*), Bash(readlink:*), Bash(ls:*), Bash(grep:*), Bash(uname:*)
 ---
 

@@ -1,14 +1,6 @@
 ---
 name: domain-infrastructure
-description: >-
-  Designs and provisions the domain and mailbox infrastructure for cold
-  email outreach: secondary domains, mailbox setup (Google Workspace, M365,
-  Zoho), DNS authentication records, inbox rotation, and primary domain
-  isolation. Use when the user asks to set up sending domains, provision
-  mailboxes, configure DNS for cold email, or plan domain rotation for
-  outbound. Activates on phrases like "set up sending domains," "buy
-  secondary domains," "provision mailboxes," "configure email for cold
-  outreach," or "domain rotation plan."
+description: "Designs and provisions the domain and mailbox infrastructure for cold email outreach: secondary domains, mailbox setup (Google Workspace, M365, Zoho), DNS authentication records, inbox rotation, and primary domain isolation. Use when the user asks to set up sending domains, provision mailboxes, configure DNS for cold email, or plan domain rotation for outbound. Activates on phrases like \"set up sending domains,\" \"buy secondary domains,\" \"provision mailboxes,\" \"configure email for cold outreach,\" or \"domain rotation plan.\""
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

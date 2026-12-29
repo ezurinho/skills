@@ -1,9 +1,6 @@
 ---
 name: design-lab
-description: |
-  Interactive design exploration environment: conducts design interviews,
-  generates multiple UI variants in a temporary design lab, collects feedback,
-  and refines the design until the direction is confirmed.
+description: "Interactive design exploration environment: conducts design interviews, generates multiple UI variants in a temporary design lab, collects feedback, and refines the design until the direction is confirmed."
 triggers:
   - "design lab"
   - "design exploration"

@@ -1,10 +1,6 @@
 ---
 name: developing-genkit-dart
-description: >-
-  Provides guidance on developing AI-powered applications using the Genkit Dart
-  SDK. Use when the user asks to build AI agents in Dart, use Genkit flows, or
-  integrate LLMs into Dart/Flutter applications. Don't use for Genkit in
-  JavaScript/TypeScript, Go, or Python.
+description: Provides guidance on developing AI-powered applications using the Genkit Dart SDK. Use when the user asks to build AI agents in Dart, use Genkit flows, or integrate LLMs into Dart/Flutter applications. Don't use for Genkit in JavaScript/TypeScript, Go, or Python.
 metadata:
   version: "1.0.1"
   publisher: google

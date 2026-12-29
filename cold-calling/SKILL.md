@@ -1,14 +1,6 @@
 ---
 name: cold-calling
-description: >-
-  Build and execute B2B cold calling programs — phone intent scoring, disposition
-  bucketing, CRM activity buckets, ColdCall-Market Fit, multi-touch cadences, and
-  conversation-to-meeting conversion. Use when setting up cold calling, training
-  SDRs, improving connect rates, or building a phone outreach motion. Triggers on:
-  "cold calling", "cold call", "phone outreach", "SDR calling", "connect rate",
-  "dialer", "phone prospecting", "calling strategy", "cold call script", "phone
-  intent", "precision dialing", "bucketing", or any request about outbound phone
-  prospecting.
+description: "Build and execute B2B cold calling programs — phone intent scoring, disposition bucketing, CRM activity buckets, ColdCall-Market Fit, multi-touch cadences, and conversation-to-meeting conversion. Use when setting up cold calling, training SDRs, improving connect rates, or building a phone outreach motion. Triggers on: \"cold calling\", \"cold call\", \"phone outreach\", \"SDR calling\", \"connect rate\", \"dialer\", \"phone prospecting\", \"calling strategy\", \"cold call script\", \"phone intent\", \"precision dialing\", \"bucketing\", or any request about outbound phone prospecting."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

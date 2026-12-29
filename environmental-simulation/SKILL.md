@@ -1,4 +1,5 @@
 ---
+name: environmental-simulation
 title: Environmental Simulation
 description: Daylight analysis, solar radiation, energy simulation, CFD wind analysis, thermal comfort, acoustic simulation, and the Ladybug Tools ecosystem for performance-driven AEC computational design
 version: 1.0.0

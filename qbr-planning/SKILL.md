@@ -1,12 +1,6 @@
 ---
 name: qbr-planning
-description: >-
-  Plan and execute Quarterly Business Reviews — value documentation, ROI
-  presentation, executive alignment, and expansion roadmap. Use when preparing
-  for QBRs, business reviews with customers, or executive stakeholder meetings.
-  Triggers on: "QBR", "quarterly business review", "executive business review",
-  "customer review", "value review", or any request about strategic customer
-  meetings.
+description: "Plan and execute Quarterly Business Reviews — value documentation, ROI presentation, executive alignment, and expansion roadmap. Use when preparing for QBRs, business reviews with customers, or executive stakeholder meetings. Triggers on: \"QBR\", \"quarterly business review\", \"executive business review\", \"customer review\", \"value review\", or any request about strategic customer meetings."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

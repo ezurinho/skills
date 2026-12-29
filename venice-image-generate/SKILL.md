@@ -1,7 +1,6 @@
 ---
 name: venice-image-generate
-description: |
-  Image generation endpoints and available styles via the Venice.ai API.
+description: Image generation endpoints and available styles via the Venice.ai API.
 triggers:
   - "venice image"
   - "venice generate"

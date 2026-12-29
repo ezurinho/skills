@@ -1,7 +1,6 @@
 ---
 name: windows-server
-description: Administer Windows Server systems. Manage IIS, Active Directory, and
-  PowerShell automation. Use when administering Windows infrastructure.
+description: Administer Windows Server systems. Manage IIS, Active Directory, and PowerShell automation. Use when administering Windows infrastructure.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

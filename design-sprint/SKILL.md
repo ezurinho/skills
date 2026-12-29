@@ -1,11 +1,6 @@
 ---
 name: design-sprint
-description: |
-  Deeply researches a codebase, designs a feature through an annotated plan file,
-  then decomposes it into an implementable issue hierarchy (parent + sub-issues
-  with dependencies) on GitHub or Backlog. Nothing is published until you approve
-  the exact content. Installs upstream's create-issue skill, which absorbed the
-  earlier design-sprint skill.
+description: Deeply researches a codebase, designs a feature through an annotated plan file, then decomposes it into an implementable issue hierarchy (parent + sub-issues with dependencies) on GitHub or Backlog. Nothing is published until you approve the exact content. Installs upstream's create-issue skill, which absorbed the earlier design-sprint skill.
 triggers:
   - "design sprint"
   - "feature design sprint"

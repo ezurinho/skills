@@ -1,7 +1,6 @@
 ---
 name: writing-sync
-description: |
-  Load when syncing selected local files to a remote reading copy, or bringing remote edits back into those files. Google Drive/Docs only.
+description: Load when syncing selected local files to a remote reading copy, or bringing remote edits back into those files. Google Drive/Docs only.
 metadata:
   type: reference
 ---

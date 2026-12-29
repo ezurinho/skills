@@ -1,13 +1,6 @@
 ---
 name: godot-lights-camera-post
-description: >-
-  Final polish for Godot 4 3D scenes: keep the player character readable in shadow with a cull-masked fill
-  light, add warm local lights from lanterns/windows, frame shots with FOV and depth of field, and finish the
-  image with MSAA + TAA, a subtle vignette, film grain and floating dust. Use this whenever a Godot character
-  disappears in the dark or looks flat against the background, the scene needs lanterns/torches/window glow,
-  someone asks about camera FOV, depth of field, CameraAttributesPractical, anti-aliasing (jagged edges,
-  shimmering), vignette, grain, post-processing or particles for atmosphere in Godot, even if they just say
-  "the final image still looks raw".
+description: "Final polish for Godot 4 3D scenes: keep the player character readable in shadow with a cull-masked fill light, add warm local lights from lanterns/windows, frame shots with FOV and depth of field, and finish the image with MSAA + TAA, a subtle vignette, film grain and floating dust. Use this whenever a Godot character disappears in the dark or looks flat against the background, the scene needs lanterns/torches/window glow, someone asks about camera FOV, depth of field, CameraAttributesPractical, anti-aliasing (jagged edges, shimmering), vignette, grain, post-processing or particles for atmosphere in Godot, even if they just say \"the final image still looks raw\"."
 license: MIT (see LICENSE)
 ---
 

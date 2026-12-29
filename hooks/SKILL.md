@@ -1,10 +1,6 @@
 ---
 name: hooks
-description: >-
-  Author, register and optimize Claude Code hooks.
-  TRIGGER when: writing or editing a hook script, changing a `hooks` entry in `settings.json`, a hook
-  never fires or fires too often, or deciding whether something should be a hook.
-  DO NOT TRIGGER when: git hooks (pre-commit, pre-push), React hooks or Win32 hooks.
+description: "Author, register and optimize Claude Code hooks. TRIGGER when: writing or editing a hook script, changing a `hooks` entry in `settings.json`, a hook never fires or fires too often, or deciding whether something should be a hook. DO NOT TRIGGER when: git hooks (pre-commit, pre-push), React hooks or Win32 hooks."
 ---
 
 # Claude Code hook authoring

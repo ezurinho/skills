@@ -1,15 +1,6 @@
 ---
 name: compute-mig-autoscaling-troubleshooting
-description: >-
-  Diagnoses and resolves Google Compute Engine Managed Instance Group
-  (MIG) autoscaling failures, scale-out blocks, and scale-in stalls. Use ONLY
-  when a Compute Engine MIG fails to add or remove VM instances during load
-  changes, hits quota or zonal stockout limits, reaches maxNumReplicas
-  (CAPPED_AT_MAX_NUM_REPLICAS), conflicts with HTTP(S) load balancer maxRate
-  settings, fails to scale in to zero instances, or fails to read Cloud
-  Monitoring scaling metrics. DO NOT read or use for Google Kubernetes Engine
-  (GKE) Horizontal Pod Autoscaler (HPA), GKE Cluster Autoscaler, standalone
-  single-VM creation, or single-VM host maintenance reboots.
+description: Diagnoses and resolves Google Compute Engine Managed Instance Group (MIG) autoscaling failures, scale-out blocks, and scale-in stalls. Use ONLY when a Compute Engine MIG fails to add or remove VM instances during load changes, hits quota or zonal stockout limits, reaches maxNumReplicas (CAPPED_AT_MAX_NUM_REPLICAS), conflicts with HTTP(S) load balancer maxRate settings, fails to scale in to zero instances, or fails to read Cloud Monitoring scaling metrics. DO NOT read or use for Google Kubernetes Engine (GKE) Horizontal Pod Autoscaler (HPA), GKE Cluster Autoscaler, standalone single-VM creation, or single-VM host maintenance reboots.
 metadata:
   version: "1.0.2"
   publisher: google

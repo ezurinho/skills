@@ -4,14 +4,7 @@ metadata:
   version: "1.0.0"
   publisher: google
   category: CloudObservabilityAndMonitoring
-description: >-
-  Detects anomalies such as spikes, dips, level shifts, and drifts in a metric
-  time series, fetched from Cloud Monitoring or provided by the user as a file,
-  with the TimesFM forecasting model, and reports each anomaly's
-  start time, end time, and deviation from the expected range. Use when asked
-  to detect metric anomalies or to check whether a metric behaved unusually.
-  Don't use for log anomalies, agent trajectory anomalies, metric discovery,
-  PromQL query generation, alerting setup, or root-cause analysis.
+description: Detects anomalies such as spikes, dips, level shifts, and drifts in a metric time series, fetched from Cloud Monitoring or provided by the user as a file, with the TimesFM forecasting model, and reports each anomaly's start time, end time, and deviation from the expected range. Use when asked to detect metric anomalies or to check whether a metric behaved unusually. Don't use for log anomalies, agent trajectory anomalies, metric discovery, PromQL query generation, alerting setup, or root-cause analysis.
 ---
 
 # Cloud Monitoring Metric Anomaly Detection

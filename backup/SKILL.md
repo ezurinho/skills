@@ -1,12 +1,6 @@
 ---
 name: backup
-description: >-
-  Nightly off-box backups for projects on the shared VPS (restic to Backblaze B2).
-  TRIGGER when: a project needs a backup; an existing one needs changing, diagnosing or restoring from;
-  a nightly backup unit failed; a restic repository or B2 bucket/key must be created; or someone asks
-  where a project's snapshots live.
-  DO NOT TRIGGER when: a one-off hand dump for a migration, a git or source-code backup, or a project
-  not hosted on this box.
+description: "Nightly off-box backups for projects on the shared VPS (restic to Backblaze B2). TRIGGER when: a project needs a backup; an existing one needs changing, diagnosing or restoring from; a nightly backup unit failed; a restic repository or B2 bucket/key must be created; or someone asks where a project's snapshots live. DO NOT TRIGGER when: a one-off hand dump for a migration, a git or source-code backup, or a project not hosted on this box."
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep
 ---
 

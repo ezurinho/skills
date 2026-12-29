@@ -1,10 +1,6 @@
 ---
 name: figma-skill
-description: |
-  Figma design bridge for Claude Code: browse Figma files through the figma-developer-mcp server,
-  download assets, extract design tokens, and generate code for Tailwind, React, Vue, Svelte,
-  React Native, Flutter and plain CSS. Also finds Figma Community resources that match the project.
-  Needs a Figma access token and the figma-developer-mcp server.
+description: "Figma design bridge for Claude Code: browse Figma files through the figma-developer-mcp server, download assets, extract design tokens, and generate code for Tailwind, React, Vue, Svelte, React Native, Flutter and plain CSS. Also finds Figma Community resources that match the project. Needs a Figma access token and the figma-developer-mcp server."
 triggers:
   - "figma-skill"
   - "Figma API extract"

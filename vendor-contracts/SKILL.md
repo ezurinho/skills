@@ -1,13 +1,6 @@
 ---
 name: vendor-contracts
-description: >-
-  Vendor contracts, MSAs, DPAs, and procurement for B2B SaaS — master service
-  agreements, service level agreements, data processing agreements, order
-  forms, vendor security assessments, and contract negotiation playbooks.
-  Use when selling to enterprise (inbound contracts), buying from vendors
-  (outbound procurement), negotiating terms, or building standard agreement
-  templates. Triggers on: "MSA", "SLA agreement", "data processing agreement",
-  "order form", "vendor security review", "enterprise contract", "procurement".
+description: "Vendor contracts, MSAs, DPAs, and procurement for B2B SaaS — master service agreements, service level agreements, data processing agreements, order forms, vendor security assessments, and contract negotiation playbooks. Use when selling to enterprise (inbound contracts), buying from vendors (outbound procurement), negotiating terms, or building standard agreement templates. Triggers on: \"MSA\", \"SLA agreement\", \"data processing agreement\", \"order form\", \"vendor security review\", \"enterprise contract\", \"procurement\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

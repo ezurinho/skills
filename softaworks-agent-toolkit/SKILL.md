@@ -1,10 +1,6 @@
 ---
 name: softaworks-agent-toolkit
-description: |
-  Design-adjacent skills picked from the softaworks agent toolkit: mermaid-diagrams,
-  excalidraw, draw-io, c4-architecture, marp-slide, database-schema-designer and
-  design-system-starter. The repo holds many more skills (jira, codex, gemini, commit
-  tooling, ...) that this pointer does not install.
+description: "Design-adjacent skills picked from the softaworks agent toolkit: mermaid-diagrams, excalidraw, draw-io, c4-architecture, marp-slide, database-schema-designer and design-system-starter. The repo holds many more skills (jira, codex, gemini, commit tooling, ...) that this pointer does not install."
 triggers:
   - "agent toolkit"
   - "softaworks"

@@ -1,10 +1,6 @@
 ---
 name: shader-dev
-description: |
-  GLSL shader development: ray marching, SDF modeling, fluid simulation,
-  particle systems, procedural generation, lighting, and post-processing.
-  Official MiniMax skill for creating real-time visual effects in WebGL and
-  creative coding contexts (ShaderToy-compatible techniques).
+description: "GLSL shader development: ray marching, SDF modeling, fluid simulation, particle systems, procedural generation, lighting, and post-processing. Official MiniMax skill for creating real-time visual effects in WebGL and creative coding contexts (ShaderToy-compatible techniques)."
 triggers:
   - "shader"
   - "GLSL"

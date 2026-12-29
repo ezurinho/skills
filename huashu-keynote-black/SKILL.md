@@ -1,16 +1,6 @@
 ---
 name: huashu-keynote-black
-description: |
-  Keynote Black (黑场大数字) — Jobs-2007 / Lei-Jun-launch-event black-stage
-  keynote decks, generated from the「黑底巨型数字剧场 / Black Big-Number
-  Stage」spec in 花叔 (alchaincyf)'s huashu-design design-styles library.
-  Pure black #000000 stage, pure white type, one word or one giant
-  tabular-nums numeral per screen, exactly one brand accent for the whole
-  deck (Mi orange #FF6900 / Spotify green #1ED760 / Apple blue #2997FF),
-  massive negative space, accent-vs-grey spec comparison bars, and a
-  price-reveal climax. Use when the user wants a product launch keynote,
-  发布会 PPT, 主题演讲, town hall, year-in-review, Jobs-style or
-  雷军式 presentation, or a one-word-per-slide black deck.
+description: "Keynote Black (黑场大数字) — Jobs-2007 / Lei-Jun-launch-event black-stage keynote decks, generated from the「黑底巨型数字剧场 / Black Big-Number Stage」spec in 花叔 (alchaincyf)'s huashu-design design-styles library. Pure black #000000 stage, pure white type, one word or one giant tabular-nums numeral per screen, exactly one brand accent for the whole deck (Mi orange #FF6900 / Spotify green #1ED760 / Apple blue #2997FF), massive negative space, accent-vs-grey spec comparison bars, and a price-reveal climax. Use when the user wants a product launch keynote, 发布会 PPT, 主题演讲, town hall, year-in-review, Jobs-style or 雷军式 presentation, or a one-word-per-slide black deck."
 triggers:
   - "keynote"
   - "product launch deck"

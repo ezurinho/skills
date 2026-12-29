@@ -1,5 +1,5 @@
 ---
-name: doncheli-context-health
+name: doncheli__don-cheli-sdd
 description: Report the current state of the context window and recommend compression or cleanup actions. Activate when user mentions "context health", "context window", "how much context", "context full", "running out of context", "compress context".
 ---
 

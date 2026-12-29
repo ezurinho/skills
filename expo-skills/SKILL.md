@@ -1,10 +1,6 @@
 ---
 name: expo-skills
-description: |
-  Official Expo skills for building, deploying, upgrading, and debugging Expo
-  apps, from the Expo team. Covers Expo Router, native UI and animation,
-  data fetching, native modules, SDK upgrades, and Expo Application Services
-  (EAS): builds and store submission, hosting, workflows, and OTA updates.
+description: "Official Expo skills for building, deploying, upgrading, and debugging Expo apps, from the Expo team. Covers Expo Router, native UI and animation, data fetching, native modules, SDK upgrades, and Expo Application Services (EAS): builds and store submission, hosting, workflows, and OTA updates."
 triggers:
   - "Expo"
   - "EAS"

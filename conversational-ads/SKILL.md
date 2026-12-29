@@ -1,9 +1,6 @@
 ---
 name: conversational-ads
-description: >
-  Plan, write and measure ads inside AI assistants and AI search (ChatGPT Ads,
-  Google AI Overviews and AI Mode, Microsoft Copilot). Use when testing ChatGPT
-  ads, answer-adjacent copy, or incrementality for AI placements.
+description: Plan, write and measure ads inside AI assistants and AI search (ChatGPT Ads, Google AI Overviews and AI Mode, Microsoft Copilot). Use when testing ChatGPT ads, answer-adjacent copy, or incrementality for AI placements.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

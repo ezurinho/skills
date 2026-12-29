@@ -1,11 +1,8 @@
 ---
 name: zod
-description: |
-  Zod TypeScript schema validation library for runtime type checking.
+description: "Zod TypeScript schema validation library for runtime type checking. USE WHEN: user mentions \"Zod\", \"schema validation\", \"form validation\", \"API validation\", \"type-safe validation\", asks about \"runtime validation\", \"React Hook Form validation\" DO NOT USE FOR: Yup projects (use yup skill), class-validator/NestJS DTOs (use class-validator skill), PropTypes, compile-time only validation"
 
-  USE WHEN: user mentions "Zod", "schema validation", "form validation", "API validation", "type-safe validation", asks about "runtime validation", "React Hook Form validation"
 
-  DO NOT USE FOR: Yup projects (use yup skill), class-validator/NestJS DTOs (use class-validator skill), PropTypes, compile-time only validation
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Zod - Quick Reference

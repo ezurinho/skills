@@ -1,11 +1,6 @@
 ---
 name: shorts-reply
-description: >-
-  Handle the comments under the user's own videos and posts on Instagram,
-  TikTok, Facebook or YouTube - draft replies to
-  the ones worth answering, sorted by which ones are. Use when the user pastes
-  their comments, says "reply to these", "handle my comments", "someone said X
-  on my video", or is dealing with a critic, a hater or a lead in the comments.
+description: Handle the comments under the user's own videos and posts on Instagram, TikTok, Facebook or YouTube - draft replies to the ones worth answering, sorted by which ones are. Use when the user pastes their comments, says "reply to these", "handle my comments", "someone said X on my video", or is dealing with a critic, a hater or a lead in the comments.
 ---
 
 # reply

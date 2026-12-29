@@ -1,7 +1,6 @@
 ---
 name: platform-engineering
-description: Build internal developer platforms (IDPs) with self-service infrastructure,
-  golden paths, and developer portals using Backstage, Crossplane, and score.
+description: Build internal developer platforms (IDPs) with self-service infrastructure, golden paths, and developer portals using Backstage, Crossplane, and score.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

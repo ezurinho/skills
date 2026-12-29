@@ -1,11 +1,6 @@
 ---
 name: ccpa-cpra-privacy-expert
-description: >
-  Checks a self-reported CCPA/CPRA compliance profile and maps a personal
-  information inventory, with a quoted finding and a fix for every gap. Use
-  when assessing California privacy readiness, building a data inventory,
-  reviewing opt-out/GPC and consumer-request handling, or preparing privacy
-  policy disclosures.
+description: Checks a self-reported CCPA/CPRA compliance profile and maps a personal information inventory, with a quoted finding and a fix for every gap. Use when assessing California privacy readiness, building a data inventory, reviewing opt-out/GPC and consumer-request handling, or preparing privacy policy disclosures.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

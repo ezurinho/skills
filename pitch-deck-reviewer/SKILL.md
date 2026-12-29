@@ -1,9 +1,6 @@
 ---
 name: pitch-deck-reviewer
-description: >
-  Review a pitch deck summary for missing slides and evidence-free slides at
-  seed or Series A, with a rewrite for each gap. Use when preparing a deck to
-  send to investors, practicing a pitch, or checking a deck before a fundraise.
+description: Review a pitch deck summary for missing slides and evidence-free slides at seed or Series A, with a rewrite for each gap. Use when preparing a deck to send to investors, practicing a pitch, or checking a deck before a fundraise.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

@@ -1,8 +1,6 @@
 ---
 name: live-artifact
-description: |
-  Create refreshable, auditable Open Design artifacts backed by connector or local data.
-  Trigger when the user asks for live dashboards, refreshable reports, synced views, or reusable data-backed artifacts.
+description: Create refreshable, auditable Open Design artifacts backed by connector or local data. Trigger when the user asks for live dashboards, refreshable reports, synced views, or reusable data-backed artifacts.
 triggers:
   - "live artifact"
   - "live dashboard"

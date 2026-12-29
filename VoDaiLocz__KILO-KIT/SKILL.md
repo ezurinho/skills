@@ -1,5 +1,5 @@
 ---
-name: documentation-templates
+name: VoDaiLocz__KILO-KIT
 description: Documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentation.
 allowed-tools: Read, Glob, Grep
 ---

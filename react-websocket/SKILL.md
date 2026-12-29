@@ -1,16 +1,8 @@
 ---
 name: react-websocket
-description: |
-  WebSocket integration patterns for React applications. Covers custom hooks,
-  context providers, Socket.IO, and real-time state synchronization with
-  TanStack Query.
+description: "WebSocket integration patterns for React applications. Covers custom hooks, context providers, Socket.IO, and real-time state synchronization with TanStack Query. USE WHEN: user mentions \"WebSocket in React\", \"real-time React\", \"Socket.IO React\", \"useWebSocket hook\", \"live updates\", \"chat application\", \"real-time notifications\", asks about \"how to connect WebSocket in React\" DO NOT USE FOR: NestJS WebSocket gateways - use `nestjs-websocket` instead, Spring WebSocket - use `spring-websocket` instead"
 
-  USE WHEN: user mentions "WebSocket in React", "real-time React", "Socket.IO React",
-  "useWebSocket hook", "live updates", "chat application", "real-time notifications",
-  asks about "how to connect WebSocket in React"
 
-  DO NOT USE FOR: NestJS WebSocket gateways - use `nestjs-websocket` instead,
-  Spring WebSocket - use `spring-websocket` instead
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # React WebSocket Integration

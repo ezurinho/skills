@@ -1,5 +1,5 @@
 ---
-name: web-media-getter
+name: connerkward__web-media-getter-skill
 description: Search FREE image / video / GIF APIs (stock + historical/archival + GIF engines) and download results with attribution. Use when a task needs a REAL or ARCHIVAL photo/clip (hero, texture, reference, historical footage) or a reaction/animated GIF, rather than a generated one. The retrieval peer to muser (local) and fal (generate).
 author: Conner K Ward
 ---

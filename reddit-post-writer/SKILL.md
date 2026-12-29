@@ -1,15 +1,6 @@
 ---
 name: reddit-post-writer
-description: >
-  Write Reddit posts and comments that recommend affiliate products without getting
-  banned or flagged as spam. Subreddit-native content that adds value first.
-  Use this skill when the user asks about Reddit posts for affiliate marketing,
-  writing Reddit comments that mention products, how to promote affiliate links on
-  Reddit, or says "write a Reddit post for X", "how to mention affiliate on Reddit",
-  "Reddit comment promoting product", "Reddit-friendly affiliate content", "post
-  for r/[subreddit] about X", "share affiliate link on Reddit without getting banned",
-  "genuine Reddit recommendation", "organic Reddit affiliate post", "Reddit thread
-  idea for product".
+description: Write Reddit posts and comments that recommend affiliate products without getting banned or flagged as spam. Subreddit-native content that adds value first. Use this skill when the user asks about Reddit posts for affiliate marketing, writing Reddit comments that mention products, how to promote affiliate links on Reddit, or says "write a Reddit post for X", "how to mention affiliate on Reddit", "Reddit comment promoting product", "Reddit-friendly affiliate content", "post for r/[subreddit] about X", "share affiliate link on Reddit without getting banned", "genuine Reddit recommendation", "organic Reddit affiliate post", "Reddit thread idea for product".
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "content-creation", "social-media", "copywriting", "reddit"]

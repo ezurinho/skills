@@ -1,11 +1,6 @@
 ---
 name: churn-prediction
-description: >-
-  Builds churn prediction: leading indicators, account risk scores,
-  early-warning alerts, and intervention playbooks tied to each risk level. Use
-  when the user wants to predict which accounts will churn, score churn risk, or
-  set up a retention early-warning system. Triggers on: "churn prediction",
-  "predict churn", "churn model", "early warning", "risk scoring".
+description: "Builds churn prediction: leading indicators, account risk scores, early-warning alerts, and intervention playbooks tied to each risk level. Use when the user wants to predict which accounts will churn, score churn risk, or set up a retention early-warning system. Triggers on: \"churn prediction\", \"predict churn\", \"churn model\", \"early warning\", \"risk scoring\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

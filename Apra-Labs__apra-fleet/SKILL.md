@@ -1,5 +1,5 @@
 ---
-name: fleet
+name: Apra-Labs__apra-fleet
 description: Fleet infrastructure mechanics  -  member management, permissions, onboarding, provider awareness, and tool usage patterns
 ---
 

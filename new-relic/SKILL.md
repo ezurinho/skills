@@ -1,7 +1,6 @@
 ---
 name: new-relic
-description: Configure New Relic observability platform for infrastructure and application
-  monitoring.
+description: Configure New Relic observability platform for infrastructure and application monitoring.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

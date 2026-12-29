@@ -1,13 +1,6 @@
 ---
 name: tls-openssl
-description: >
-  Deep TLS/openssl debugging — s_client handshake forensics, chain validation,
-  ACME mechanics, OCSP stapling, mTLS, keystore conversion (PEM/DER/PKCS#12/JKS).
-  Load when TLS will not connect, debugging cert chains, ACME failures, OCSP
-  stapling, mTLS setup, or keystore conversion. Skip for "what is HTTPS" or
-  basic crypto. Triggers on: "openssl s_client", "verify error", "SNI mismatch",
-  "OCSP stapling", "ACME challenge", "HTTP-01", "DNS-01", "PKCS12 convert",
-  "mTLS client cert", "missing intermediate".
+description: "Deep TLS/openssl debugging — s_client handshake forensics, chain validation, ACME mechanics, OCSP stapling, mTLS, keystore conversion (PEM/DER/PKCS#12/JKS). Load when TLS will not connect, debugging cert chains, ACME failures, OCSP stapling, mTLS setup, or keystore conversion. Skip for \"what is HTTPS\" or basic crypto. Triggers on: \"openssl s_client\", \"verify error\", \"SNI mismatch\", \"OCSP stapling\", \"ACME challenge\", \"HTTP-01\", \"DNS-01\", \"PKCS12 convert\", \"mTLS client cert\", \"missing intermediate\"."
 ---
 
 # TLS / openssl Operational Guide

@@ -1,13 +1,6 @@
 ---
 name: ml-ops-engineer
-description: >
-  MLOps across model deployment, ML pipelines, monitoring, and feature stores,
-  with three offline tools: a PSI/KS drift check on two CSV files, a pipeline
-  definition validator, and a local model registry with regression-aware version
-  comparison. Use when deploying models to production, validating a training
-  pipeline definition, checking a production dataset for drift against training
-  data, promoting or comparing model versions, setting up a feature store, or
-  automating ML CI/CD workflows.
+description: "MLOps across model deployment, ML pipelines, monitoring, and feature stores, with three offline tools: a PSI/KS drift check on two CSV files, a pipeline definition validator, and a local model registry with regression-aware version comparison. Use when deploying models to production, validating a training pipeline definition, checking a production dataset for drift against training data, promoting or comparing model versions, setting up a feature store, or automating ML CI/CD workflows."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

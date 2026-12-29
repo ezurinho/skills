@@ -15,9 +15,7 @@ triggers:
   - sync port trunk
   - mutation audit port
   - check rewrite slice
-description: |
-  Plan capped migration slices, track trunk drift, verify base syncs, and run
-  isolated mutation audits for large rewrites. Use for /port. (gstack)
+description: Plan capped migration slices, track trunk drift, verify base syncs, and run isolated mutation audits for large rewrites. Use for /port. (gstack)
 ---
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->

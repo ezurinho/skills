@@ -1,7 +1,6 @@
 ---
 name: gameperf
-description: >-
-  Performance work for Godot 4 games, driven by measurement: budgets for frame time, memory and load times on the target hardware, profiling with Godot's profiler, monitors and a benchmark runner, a log of before/after measurements, and an optimization catalog applied only where a measurement points. Modes: budget, profile, bench, optimize, audit.
+description: "Performance work for Godot 4 games, driven by measurement: budgets for frame time, memory and load times on the target hardware, profiling with Godot's profiler, monitors and a benchmark runner, a log of before/after measurements, and an optimization catalog applied only where a measurement points. Modes: budget, profile, bench, optimize, audit."
 when_to_use: >-
   "the game is slow/stutters/lags", "optimize", "will it run on <hardware>", "frame rate", "memory", "loading takes long", setting performance budgets, before alpha and release gates.
 argument-hint: "[budget | profile <scene> | bench [scene] | optimize <problem> | audit]"

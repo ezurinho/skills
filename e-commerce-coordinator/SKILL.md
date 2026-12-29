@@ -1,10 +1,6 @@
 ---
 name: e-commerce-coordinator
-description: Post-audit e-commerce execution coordination across design, storefront,
-  marketing, and automation specialists. Use when an e-commerce audit is complete
-  and you need to sequence the improvement work, track progress across a multi-specialist
-  roadmap, determine which specialist should work next, or manage dependencies between
-  design, Shopify, social media, and automation work.
+description: Post-audit e-commerce execution coordination across design, storefront, marketing, and automation specialists. Use when an e-commerce audit is complete and you need to sequence the improvement work, track progress across a multi-specialist roadmap, determine which specialist should work next, or manage dependencies between design, Shopify, social media, and automation work.
 allowed-tools:
 - Read
 - Write

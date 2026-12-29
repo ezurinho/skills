@@ -1,24 +1,8 @@
 ---
 name: server-performance
-description: |
-  Linux server and application-layer performance tuning for production workloads,
-  covering kernel networking parameters, file descriptor limits, Nginx worker config,
-  database connection pooling (PgBouncer), I/O scheduler tuning, and profiling tools.
+description: "Linux server and application-layer performance tuning for production workloads, covering kernel networking parameters, file descriptor limits, Nginx worker config, database connection pooling (PgBouncer), I/O scheduler tuning, and profiling tools. USE WHEN: - Tuning kernel sysctl parameters for high-concurrency web servers - Increasing file descriptor limits for Nginx, Node.js, or Postgres - Configuring Nginx worker settings for optimal throughput - Setting up PgBouncer as a Postgres connection pool - Diagnosing high TIME_WAIT, OOM kills, or disk I/O bottlenecks - Tuning vm.swappiness, dirty ratios, and I/O schedulers for SSD servers - Profiling with perf, strace, or flamegraphs DO NOT USE FOR: - Application-level code profiling (use language-specific profiling tools) - Kubernetes resource requests/limits (use the kubernetes skill) - Network interface bonding or VLAN configuration - Windows Server performance tuning"
 
-  USE WHEN:
-  - Tuning kernel sysctl parameters for high-concurrency web servers
-  - Increasing file descriptor limits for Nginx, Node.js, or Postgres
-  - Configuring Nginx worker settings for optimal throughput
-  - Setting up PgBouncer as a Postgres connection pool
-  - Diagnosing high TIME_WAIT, OOM kills, or disk I/O bottlenecks
-  - Tuning vm.swappiness, dirty ratios, and I/O schedulers for SSD servers
-  - Profiling with perf, strace, or flamegraphs
 
-  DO NOT USE FOR:
-  - Application-level code profiling (use language-specific profiling tools)
-  - Kubernetes resource requests/limits (use the kubernetes skill)
-  - Network interface bonding or VLAN configuration
-  - Windows Server performance tuning
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash
 ---
 

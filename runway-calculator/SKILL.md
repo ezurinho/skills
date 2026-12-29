@@ -1,7 +1,6 @@
 ---
 name: runway-calculator
-description: >
-  Calculate months of cash runway at current burn rate.
+description: Calculate months of cash runway at current burn rate.
 ---
 
 # Runway Calculator

@@ -1,11 +1,6 @@
 ---
 name: product-launch-play
-description: >-
-  Runs outbound triggered by product launches, either a competitor launch or a
-  target account launch, with timing-based urgency and competitive positioning.
-  Use when a competitor ships a new feature, or a target account announces a
-  product the user can support. Triggers on: "product launch play", "competitor
-  launch response", "launch-based outbound".
+description: "Runs outbound triggered by product launches, either a competitor launch or a target account launch, with timing-based urgency and competitive positioning. Use when a competitor ships a new feature, or a target account announces a product the user can support. Triggers on: \"product launch play\", \"competitor launch response\", \"launch-based outbound\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

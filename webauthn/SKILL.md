@@ -1,15 +1,8 @@
 ---
 name: webauthn
-description: |
-  WebAuthn/FIDO2 passwordless authentication. Passkeys, registration and
-  authentication ceremonies, SimpleWebAuthn library, resident credentials,
-  and platform/cross-platform authenticators.
+description: "WebAuthn/FIDO2 passwordless authentication. Passkeys, registration and authentication ceremonies, SimpleWebAuthn library, resident credentials, and platform/cross-platform authenticators. USE WHEN: user mentions \"WebAuthn\", \"FIDO2\", \"passkey\", \"passwordless\", \"biometric login\", \"security key\", \"fingerprint login\", \"SimpleWebAuthn\" DO NOT USE FOR: password-based auth - use `jwt` or `oauth2`; magic links - different flow; OAuth social login - use `oauth2`"
 
-  USE WHEN: user mentions "WebAuthn", "FIDO2", "passkey", "passwordless",
-  "biometric login", "security key", "fingerprint login", "SimpleWebAuthn"
 
-  DO NOT USE FOR: password-based auth - use `jwt` or `oauth2`;
-  magic links - different flow; OAuth social login - use `oauth2`
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # WebAuthn / Passkeys

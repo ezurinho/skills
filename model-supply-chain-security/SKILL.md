@@ -1,7 +1,6 @@
 ---
 name: model-supply-chain-security
-description: Secure the AI model supply chain with artifact signing, provenance attestation,
-  SBOM workflows, dependency controls, and trusted model promotion.
+description: Secure the AI model supply chain with artifact signing, provenance attestation, SBOM workflows, dependency controls, and trusted model promotion.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

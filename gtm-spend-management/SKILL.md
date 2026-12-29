@@ -1,13 +1,6 @@
 ---
 name: gtm-spend-management
-description: >-
-  GTM spend management — Ramp corporate cards, virtual cards per vendor, SaaS
-  vendor roster, tool spend approvals, bill pay, accounting sync, and shadow-IT
-  cleanup. Use when setting up Ramp, governing GTM tool purchases, tracking vendor
-  renewals, or controlling per-rep software spend. Triggers on: "spend management",
-  "Ramp setup", "corporate card GTM", "vendor spend", "SaaS spend governance",
-  "tool purchase approval", "virtual card per vendor", "Brex vs Ramp", "zombie
-  subscriptions", "vendor roster".
+description: "GTM spend management — Ramp corporate cards, virtual cards per vendor, SaaS vendor roster, tool spend approvals, bill pay, accounting sync, and shadow-IT cleanup. Use when setting up Ramp, governing GTM tool purchases, tracking vendor renewals, or controlling per-rep software spend. Triggers on: \"spend management\", \"Ramp setup\", \"corporate card GTM\", \"vendor spend\", \"SaaS spend governance\", \"tool purchase approval\", \"virtual card per vendor\", \"Brex vs Ramp\", \"zombie subscriptions\", \"vendor roster\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

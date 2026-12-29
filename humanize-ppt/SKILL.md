@@ -1,7 +1,6 @@
 ---
 name: humanize-ppt
-description: |
-  Presentation planner and checker for agent-made decks. Turns raw material into an audience-state-transfer outline with per-page image, diagram, or video decisions, hands a production brief to a downstream renderer, then runs a capped checkup on the rendered deck. It never renders slides itself.
+description: Presentation planner and checker for agent-made decks. Turns raw material into an audience-state-transfer outline with per-page image, diagram, or video decisions, hands a production brief to a downstream renderer, then runs a capped checkup on the rendered deck. It never renders slides itself.
 triggers:
   - "humanize ppt"
   - "presentation outline director"

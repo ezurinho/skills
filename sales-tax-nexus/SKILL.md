@@ -1,7 +1,6 @@
 ---
 name: sales-tax-nexus
-description: >
-  Determine sales tax obligations by state based on economic nexus thresholds.
+description: Determine sales tax obligations by state based on economic nexus thresholds.
 ---
 
 # Sales Tax Nexus Analysis

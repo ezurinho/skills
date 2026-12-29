@@ -1,5 +1,5 @@
 ---
-name: app-ui-slopless
+name: massipetro_app-ui-slopless
 description: Visual design and UX for native app screens in SwiftUI (iOS and macOS), Jetpack Compose and Compose Multiplatform (KMP). Use whenever the user wants to design, build, restyle, redesign, theme or audit how an iOS, Android or Mac screen, window, flow, component or design system looks and feels — e.g. a screen that looks generic, boring, stock Material or "AI-made"; picking a type scale, colour palette or theme code; giving an app a style (warm premium, neo-brutalist, playful, editorial); a UX critique of a mobile or Mac screen or screenshot (hierarchy, tap targets, thumb reach, sidebar and toolbar layout, contrast, error states); or an accessibility audit of an existing app with no restyle (VoiceOver, TalkBack, Dynamic Type, WCAG 2.2, a VPAT or ACR). Trigger even if "design" is never said ("make it less ugly", "give it personality"). Grounded in Apple HIG, Material 3, WCAG and UX research. Not for web/React/HTML pages, Figma tool how-tos, pixel-identical XML-to-Compose ports, or non-visual app work (crashes, scroll performance, navigation/deep links, tests, backend, CI/release, notarization and App Store packaging).
 ---
 

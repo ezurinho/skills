@@ -1,11 +1,6 @@
 ---
 name: shorts-dm
-description: >-
-  Write DMs that get replies on Instagram, TikTok or Facebook Messenger - the keyword delivery, the first
-  message to someone who engaged, the collab pitch, and the two follow-ups. Use
-  when the user says "DM this person", "what do I send them", "outreach
-  message", "how do I follow up", "pitch this brand", or is reaching out to
-  someone specific.
+description: Write DMs that get replies on Instagram, TikTok or Facebook Messenger - the keyword delivery, the first message to someone who engaged, the collab pitch, and the two follow-ups. Use when the user says "DM this person", "what do I send them", "outreach message", "how do I follow up", "pitch this brand", or is reaching out to someone specific.
 ---
 
 # dm

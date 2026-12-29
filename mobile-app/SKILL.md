@@ -1,10 +1,6 @@
 ---
 name: mobile-app
-description: |
-  A mobile-app screen rendered inside a pixel-accurate iPhone 15 Pro frame
-  on the page. Built by copying the seed `assets/template.html` and pasting
-  one screen archetype from `references/layouts.md`. Use when the brief asks
-  for "mobile app", "iOS app", "Android app", "phone screen", or "app UI".
+description: A mobile-app screen rendered inside a pixel-accurate iPhone 15 Pro frame on the page. Built by copying the seed `assets/template.html` and pasting one screen archetype from `references/layouts.md`. Use when the brief asks for "mobile app", "iOS app", "Android app", "phone screen", or "app UI".
 triggers:
   - "mobile app"
   - "ios app"

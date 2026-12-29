@@ -4,11 +4,7 @@ metadata:
   version: "1.0.4"
   publisher: google
   category: CloudObservabilityAndMonitoring
-description: >-
-  Generates valid PromQL queries from Cloud Monitoring metric descriptors and
-  resource parameters. Use when asked to create, generate, write, or format
-  PromQL queries, PromQL strings, or PromQL aggregations for Cloud Monitoring
-  metrics and resources. Don't use for raw metric discovery or metric selection.
+description: Generates valid PromQL queries from Cloud Monitoring metric descriptors and resource parameters. Use when asked to create, generate, write, or format PromQL queries, PromQL strings, or PromQL aggregations for Cloud Monitoring metrics and resources. Don't use for raw metric discovery or metric selection.
 ---
 
 # Cloud Monitoring PromQL Generator

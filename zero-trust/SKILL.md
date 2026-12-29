@@ -1,8 +1,6 @@
 ---
 name: zero-trust
-description: Implement zero-trust network architecture. Configure identity-based access,
-  micro-segmentation, and continuous verification. Use when implementing modern security
-  architectures.
+description: Implement zero-trust network architecture. Configure identity-based access, micro-segmentation, and continuous verification. Use when implementing modern security architectures.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

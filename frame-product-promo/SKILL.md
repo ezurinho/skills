@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-product-promo
+name: frame-product-promo
 description: Use this plugin when the user wants a "Product Promo" HyperFrames motion video — Multi-scene product showcase with SVG assets
 license: Apache-2.0
 metadata:

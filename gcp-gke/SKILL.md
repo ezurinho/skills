@@ -1,7 +1,6 @@
 ---
 name: gcp-gke
-description: Deploy and manage Google Kubernetes Engine clusters. Configure node pools,
-  networking, and workload identity. Use when running Kubernetes on GCP.
+description: Deploy and manage Google Kubernetes Engine clusters. Configure node pools, networking, and workload identity. Use when running Kubernetes on GCP.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

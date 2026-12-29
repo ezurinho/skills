@@ -1,10 +1,6 @@
 ---
 name: itch-publish
-description: >
-  Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel,
-  channel platform tags, HTML5 builds, --userversion and CI uploads. Use for "upload to itch", an
-  HTML5 game that downloads instead of playing, a blank or 403 web build, or "invalid target". Not
-  for Steam (`steam-publish`) or jam scope (`game-jam`).
+description: "Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channel platform tags, HTML5 builds, --userversion and CI uploads. Use for \"upload to itch\", an HTML5 game that downloads instead of playing, a blank or 403 web build, or \"invalid target\". Not for Steam (`steam-publish`) or jam scope (`game-jam`)."
 ---
 
 # itch.io Publish (butler)

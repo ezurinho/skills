@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-kinetic-type
+name: frame-kinetic-type
 description: Use this plugin when the user wants a "Kinetic Type" HyperFrames motion video — Bold kinetic typography promo
 license: Apache-2.0
 metadata:

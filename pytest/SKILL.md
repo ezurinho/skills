@@ -1,12 +1,8 @@
 ---
 name: pytest
-description: |
-  pytest Python testing framework. Covers fixtures, parametrize,
-  and mocking. Use for Python testing.
+description: "pytest Python testing framework. Covers fixtures, parametrize, and mocking. Use for Python testing. USE WHEN: user mentions \"pytest\", \"python test\", \"fixture\", asks about \"@pytest.fixture\", \"@pytest.mark.parametrize\", \"conftest.py\", \"pytest coverage\", \"python unit test\" DO NOT USE FOR: JavaScript/TypeScript - use `vitest` or `jest`; Java - use `junit`; E2E web tests - use `playwright`; Load testing - use locust"
 
-  USE WHEN: user mentions "pytest", "python test", "fixture", asks about "@pytest.fixture", "@pytest.mark.parametrize", "conftest.py", "pytest coverage", "python unit test"
 
-  DO NOT USE FOR: JavaScript/TypeScript - use `vitest` or `jest`; Java - use `junit`; E2E web tests - use `playwright`; Load testing - use locust
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # pytest Core Knowledge

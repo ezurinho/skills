@@ -1,9 +1,6 @@
 ---
 name: design-for-ai
-description: |
-  Design-foundations system for Claude Code built on Design for Hackers: a four-stage workflow
-  (research, plan, mock, build) with a seeded design-DNA dealer, dual-blind review, and doctrine
-  skills for usability, data visualisation and prototyping.
+description: "Design-foundations system for Claude Code built on Design for Hackers: a four-stage workflow (research, plan, mock, build) with a seeded design-DNA dealer, dual-blind review, and doctrine skills for usability, data visualisation and prototyping."
 triggers:
   - "design for AI"
   - "rtd design"

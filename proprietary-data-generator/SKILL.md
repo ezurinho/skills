@@ -1,13 +1,6 @@
 ---
 name: proprietary-data-generator
-description: >
-  Create original surveys, benchmarks, and aggregated data nobody else has. Automate data collection
-  for content moats.
-  Triggers on: "create original data", "proprietary data", "survey design", "benchmark study",
-  "original research", "data-driven content", "create a survey", "industry benchmark",
-  "aggregated data", "unique data", "first-party data", "data moat",
-  "generate research data", "create a study", "original statistics",
-  "data nobody else has", "competitive data advantage".
+description: "Create original surveys, benchmarks, and aggregated data nobody else has. Automate data collection for content moats. Triggers on: \"create original data\", \"proprietary data\", \"survey design\", \"benchmark study\", \"original research\", \"data-driven content\", \"create a survey\", \"industry benchmark\", \"aggregated data\", \"unique data\", \"first-party data\", \"data moat\", \"generate research data\", \"create a study\", \"original statistics\", \"data nobody else has\", \"competitive data advantage\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "automation", "scaling", "workflow", "data", "original-research"]

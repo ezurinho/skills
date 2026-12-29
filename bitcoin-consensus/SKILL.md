@@ -1,11 +1,6 @@
 ---
 name: bitcoin-consensus
-description: |
-  Bitcoin consensus rules: block validation, transaction validation,
-  soft-fork activation mechanics (BIP9, BIP8, Speedy Trial), nLockTime /
-  nSequence semantics, mempool policy vs consensus distinction.
-  USE WHEN: discussing what makes a tx/block valid, soft-fork deployment,
-  reorg handling, "is this consensus-valid".
+description: "Bitcoin consensus rules: block validation, transaction validation, soft-fork activation mechanics (BIP9, BIP8, Speedy Trial), nLockTime / nSequence semantics, mempool policy vs consensus distinction. USE WHEN: discussing what makes a tx/block valid, soft-fork deployment, reorg handling, \"is this consensus-valid\"."
 allowed-tools: Read, Grep, Glob
 ---
 

@@ -1,16 +1,6 @@
 ---
 name: submit-program
-description: >
-  Research an affiliate program and create a verified listing for openaffiliate.dev.
-  Use this skill when the user asks anything about listing a program, adding an affiliate
-  program to the directory, submitting a program to list, creating a listing, documenting
-  an affiliate program, sharing an affiliate program, writing a program profile, posting
-  a program to openaffiliate.dev, or contributing a new program.
-  Also trigger for: "list a program", "add affiliate program", "submit program to list",
-  "create listing for X", "document affiliate program", "share affiliate program",
-  "write a listing", "post to openaffiliate.dev", "add X to the directory",
-  "register an affiliate program", "publish affiliate program", "new program listing",
-  "profile this affiliate program", "catalog this program".
+description: "Research an affiliate program and create a verified listing for openaffiliate.dev. Use this skill when the user asks anything about listing a program, adding an affiliate program to the directory, submitting a program to list, creating a listing, documenting an affiliate program, sharing an affiliate program, writing a program profile, posting a program to openaffiliate.dev, or contributing a new program. Also trigger for: \"list a program\", \"add affiliate program\", \"submit program to list\", \"create listing for X\", \"document affiliate program\", \"share affiliate program\", \"write a listing\", \"post to openaffiliate.dev\", \"add X to the directory\", \"register an affiliate program\", \"publish affiliate program\", \"new program listing\", \"profile this affiliate program\", \"catalog this program\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "research", "listing", "directory", "commission", "program-profile"]

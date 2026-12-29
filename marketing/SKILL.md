@@ -1,11 +1,6 @@
 ---
 name: marketing
-description: >-
-  One command for marketing a product or business. Positioning, brand message, marketing plan,
-  offers, pricing and packaging, page copy, conversion fixes and A/B tests, content strategy, lead
-  magnets and quiz funnels, email sequences, ad creative, case studies and launch runbooks. Use
-  whenever the user wants more customers, better copy, a page that converts, a price, an offer, an
-  email flow, an ad or a launch.
+description: One command for marketing a product or business. Positioning, brand message, marketing plan, offers, pricing and packaging, page copy, conversion fixes and A/B tests, content strategy, lead magnets and quiz funnels, email sequences, ad creative, case studies and launch runbooks. Use whenever the user wants more customers, better copy, a page that converts, a price, an offer, an email flow, an ad or a launch.
 ---
 
 # Marketing

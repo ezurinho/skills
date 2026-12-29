@@ -1,9 +1,6 @@
 ---
 name: customer-feedback-triage
-description: >
-  Cluster, score and route inbound feature requests from support, sales, NPS
-  and exec asks, and draft honest replies. Use when a feedback queue needs
-  triaging or a customer needs a defensible yes, no or exploring answer.
+description: Cluster, score and route inbound feature requests from support, sales, NPS and exec asks, and draft honest replies. Use when a feedback queue needs triaging or a customer needs a defensible yes, no or exploring answer.
 license: MIT + Commons Clause
 metadata:
   version: 1.1.0

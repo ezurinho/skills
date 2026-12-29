@@ -1,7 +1,6 @@
 ---
 name: charitable-giving
-description: >
-  Track charitable donations and estimate their tax deduction value.
+description: Track charitable donations and estimate their tax deduction value.
 ---
 
 # Charitable Giving Tracker

@@ -1,5 +1,5 @@
 ---
-name: golden-jupyter-topics
+name: jupyter_topics
 description: Use when testing the golden_jupyter_topics golden build
 ---
 

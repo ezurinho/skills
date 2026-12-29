@@ -1,8 +1,6 @@
 ---
-name: using-leankg
-description: >-
-  Code search via LeanKG MCP when HTTP :9699 is healthy; otherwise skip LeanKG
-  and use default Grep/Glob/Read. Invoke before code navigation when LeanKG may apply.
+name: FreePeak__LeanKG
+description: Code search via LeanKG MCP when HTTP :9699 is healthy; otherwise skip LeanKG and use default Grep/Glob/Read. Invoke before code navigation when LeanKG may apply.
 ---
 
 # LeanKG Code Search (HTTP-gated)

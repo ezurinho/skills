@@ -1,7 +1,6 @@
 ---
 name: devcontainers-nix
-description: Create reproducible development environments with Dev Containers, Nix
-  flakes, and Devbox for consistent toolchains across teams.
+description: Create reproducible development environments with Dev Containers, Nix flakes, and Devbox for consistent toolchains across teams.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

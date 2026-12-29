@@ -1,10 +1,6 @@
 ---
 name: cowork-package
-description: >
-  Package installed Claude Code skills into Cowork-ready zips. Cowork accepts only
-  ONE skill per zip — a multi-skill bundle is rejected. Use when: "install X into
-  Cowork", "register skill in Cowork", "add these skills to Cowork", "package for
-  Cowork", "make a Cowork zip", or when a Cowork upload fails with a SKILL.md error.
+description: "Package installed Claude Code skills into Cowork-ready zips. Cowork accepts only ONE skill per zip — a multi-skill bundle is rejected. Use when: \"install X into Cowork\", \"register skill in Cowork\", \"add these skills to Cowork\", \"package for Cowork\", \"make a Cowork zip\", or when a Cowork upload fails with a SKILL.md error."
 ---
 
 # Package Skills for Cowork

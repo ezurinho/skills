@@ -1,12 +1,8 @@
 ---
 name: supply-chain
-description: |
-  Software supply chain security. Covers dependency management, SBOM generation,
-  package integrity verification, and CI/CD security. OWASP A03:2025.
+description: "Software supply chain security. Covers dependency management, SBOM generation, package integrity verification, and CI/CD security. OWASP A03:2025. USE WHEN: user mentions \"supply chain\", \"dependencies\", \"npm audit\", \"SBOM\", \"vulnerable packages\", asks about \"dependency scanning\", \"lockfiles\", \"Dependabot\", \"typosquatting\", \"CI/CD security\" DO NOT USE FOR: license compliance - use `license-compliance`, secrets - use `secrets-management`, general OWASP - use `owasp-top-10`"
 
-  USE WHEN: user mentions "supply chain", "dependencies", "npm audit", "SBOM", "vulnerable packages", asks about "dependency scanning", "lockfiles", "Dependabot", "typosquatting", "CI/CD security"
 
-  DO NOT USE FOR: license compliance - use `license-compliance`, secrets - use `secrets-management`, general OWASP - use `owasp-top-10`
 allowed-tools: Read, Grep, Glob
 ---
 

@@ -1,12 +1,8 @@
 ---
 name: typescript-quality
-description: |
-  TypeScript/JavaScript code quality with ESLint, Biome, and strict TypeScript.
-  Covers linting, formatting, type safety, and best practices.
+description: "TypeScript/JavaScript code quality with ESLint, Biome, and strict TypeScript. Covers linting, formatting, type safety, and best practices. USE WHEN: user works with \"TypeScript\", \"JavaScript\", \"ESLint\", \"Biome\", asks about \"TS strict mode\", \"type safety\", \"linting rules\", \"code formatting\" DO NOT USE FOR: SonarQube - use `sonarqube` skill, testing - use Vitest/Jest skills, security - use security skills"
 
-  USE WHEN: user works with "TypeScript", "JavaScript", "ESLint", "Biome", asks about "TS strict mode", "type safety", "linting rules", "code formatting"
 
-  DO NOT USE FOR: SonarQube - use `sonarqube` skill, testing - use Vitest/Jest skills, security - use security skills
 allowed-tools: Read, Grep, Glob, Bash
 ---
 # TypeScript Quality - Quick Reference

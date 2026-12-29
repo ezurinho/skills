@@ -1,11 +1,6 @@
 ---
 name: shorts-repurpose
-description: >-
-  Turn one long asset - a YouTube video, podcast, livestream, newsletter, blog
-  post or client call - into a week of short videos and carousels for Instagram, TikTok,
-  Facebook and YouTube Shorts. Use when the user
-  says "repurpose this", "turn this into reels/TikToks/shorts", "I have a video/podcast/
-  transcript", "cut this up", or pastes something long and wants short-form posts from it.
+description: Turn one long asset - a YouTube video, podcast, livestream, newsletter, blog post or client call - into a week of short videos and carousels for Instagram, TikTok, Facebook and YouTube Shorts. Use when the user says "repurpose this", "turn this into reels/TikToks/shorts", "I have a video/podcast/ transcript", "cut this up", or pastes something long and wants short-form posts from it.
 ---
 
 # repurpose

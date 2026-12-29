@@ -1,18 +1,6 @@
 ---
 name: prompt-audit
-description: >
-  Audits system-level prompts (system prompts, CLAUDE.md files, project
-  instructions, custom style/preferences) against a curated directive library and
-  surface-specific best practices, producing a scored gap report with ranked,
-  copy-ready fixes. Use whenever the user invokes `/prompt-audit`, or asks to
-  "audit," "review," "improve," "optimize," "critique," or "grade" a system
-  prompt, CLAUDE.md, project instructions, custom instructions, agent
-  instructions, or any persistent instruction set. Also trigger when a user
-  pastes a system-level prompt and asks what's wrong with it or how to make it
-  better, even without saying "audit." On request it also outputs a rewritten
-  version with best practices applied — offer this when the user says "fix,"
-  "rewrite," "apply the changes," or wants the improved prompt itself. For
-  persistent prompts, NOT one-off task prompts.
+description: Audits system-level prompts (system prompts, CLAUDE.md files, project instructions, custom style/preferences) against a curated directive library and surface-specific best practices, producing a scored gap report with ranked, copy-ready fixes. Use whenever the user invokes `/prompt-audit`, or asks to "audit," "review," "improve," "optimize," "critique," or "grade" a system prompt, CLAUDE.md, project instructions, custom instructions, agent instructions, or any persistent instruction set. Also trigger when a user pastes a system-level prompt and asks what's wrong with it or how to make it better, even without saying "audit." On request it also outputs a rewritten version with best practices applied — offer this when the user says "fix," "rewrite," "apply the changes," or wants the improved prompt itself. For persistent prompts, NOT one-off task prompts.
 ---
 
 # Prompt Audit

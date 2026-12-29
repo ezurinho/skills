@@ -1,5 +1,5 @@
 ---
-name: video-content-extractor
+name: 274326424__video-content-extractor
 description: Extract key frames and text content from video files using ffmpeg and Tesseract OCR.
 metadata:
   short-description: Extract frames + OCR from videos, output structured MD

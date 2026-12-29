@@ -1,7 +1,6 @@
 ---
 name: azure-networking
-description: Configure Azure VNets, NSGs, and Azure Firewall. Implement hub-spoke
-  topology and private endpoints. Use when designing Azure network infrastructure.
+description: Configure Azure VNets, NSGs, and Azure Firewall. Implement hub-spoke topology and private endpoints. Use when designing Azure network infrastructure.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

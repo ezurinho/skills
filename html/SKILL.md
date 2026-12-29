@@ -1,5 +1,5 @@
 ---
-name: golden-html
+name: html
 description: Use when testing the html golden build
 ---
 

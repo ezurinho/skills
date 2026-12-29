@@ -1,5 +1,5 @@
 ---
-name: golden-chat-empty
+name: chat_empty
 description: Use when testing the golden_chat_empty golden build
 ---
 

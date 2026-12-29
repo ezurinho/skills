@@ -1,11 +1,8 @@
 ---
 name: radix-ui
-description: |
-  Radix UI unstyled accessible React components. Headless primitives.
+description: "Radix UI unstyled accessible React components. Headless primitives. USE WHEN: user mentions \"Radix\", \"Radix UI\", \"headless components\", \"unstyled primitives\", asks about \"accessible components\", \"Radix primitives\" DO NOT USE FOR: shadcn/ui (use shadcn-ui skill), styled component libraries (Material-UI, Chakra), Vue/Svelte (use Headless UI)"
 
-  USE WHEN: user mentions "Radix", "Radix UI", "headless components", "unstyled primitives", asks about "accessible components", "Radix primitives"
 
-  DO NOT USE FOR: shadcn/ui (use shadcn-ui skill), styled component libraries (Material-UI, Chakra), Vue/Svelte (use Headless UI)
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Radix UI - Quick Reference

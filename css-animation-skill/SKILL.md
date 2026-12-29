@@ -1,10 +1,6 @@
 ---
 name: css-animation-skill
-description: |
-  Generates self-contained HTML/CSS animations of app features for walkthroughs,
-  demos, and onboarding. Four-phase workflow: researches your live app's design
-  language in Chrome, interviews you about what to animate, produces a brief and an
-  HTML/CSS animation file, then iterates until approved. Requires Claude-in-Chrome MCP.
+description: "Generates self-contained HTML/CSS animations of app features for walkthroughs, demos, and onboarding. Four-phase workflow: researches your live app's design language in Chrome, interviews you about what to animate, produces a brief and an HTML/CSS animation file, then iterates until approved. Requires Claude-in-Chrome MCP."
 triggers:
   - "CSS animation"
   - "custom animation"

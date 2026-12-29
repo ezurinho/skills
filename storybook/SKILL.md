@@ -1,12 +1,6 @@
 ---
 name: storybook
-description: >
-  Scaffolds, audits, and tests Storybook stories for React and React Native — a
-  visual-regression `Default` story, an interactive `Playground`, jsdom unit
-  tests by default, and Storybook interaction tests only for browser-only
-  behavior and design decisions, with an opt-in adversarial `--validate` pass.
-  Triggers on "scaffold stories", "add storybook", "story for this component",
-  "/storybook".
+description: Scaffolds, audits, and tests Storybook stories for React and React Native — a visual-regression `Default` story, an interactive `Playground`, jsdom unit tests by default, and Storybook interaction tests only for browser-only behavior and design decisions, with an opt-in adversarial `--validate` pass. Triggers on "scaffold stories", "add storybook", "story for this component", "/storybook".
 argument-hint: "[component-path] [--platform web|native] [--no-unit] [--no-interactions] [--no-playground] [--validate] [--auth <profile>]"
 license: MIT
 metadata:

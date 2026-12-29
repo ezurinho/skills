@@ -1,8 +1,6 @@
 ---
 name: agent-evals
-description: Build automated evaluation suites for AI agents using golden datasets,
-  rubrics, and regression gates. Use when shipping agent features, validating prompt
-  changes, or gating deployments on quality.
+description: Build automated evaluation suites for AI agents using golden datasets, rubrics, and regression gates. Use when shipping agent features, validating prompt changes, or gating deployments on quality.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

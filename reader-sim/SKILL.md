@@ -1,7 +1,6 @@
 ---
 name: reader-sim
-description: |
-  Load to criticize a fiction or nonfiction draft, bare premise, outline, or beat sheet strictly as a reader: a blind first read as a specified persona, reporting moment by moment what worked on them and what didn't. Pass the persona, the text under test, and what this reader already knows.
+description: "Load to criticize a fiction or nonfiction draft, bare premise, outline, or beat sheet strictly as a reader: a blind first read as a specified persona, reporting moment by moment what worked on them and what didn't. Pass the persona, the text under test, and what this reader already knows."
 metadata:
   type: mode-shift
 ---

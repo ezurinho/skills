@@ -1,13 +1,6 @@
 ---
 name: ai-video-creation
-description: >-
-  AI-powered video creation for marketing — step-by-step workflows for
-  HeyGen (AI spokespersons), Synthesia (AI avatars), Runway (generative
-  video), Captions (AI editing), Opus Clip (AI clipping), ElevenLabs
-  (AI voiceover), and Descript (AI editing). Use when creating demo
-  videos, personalized outreach videos, social video content, ads, or
-  scaling video production without a video team. Triggers on: "AI video",
-  "HeyGen", "Synthesia", "Runway AI", "AI spokesperson video", "AI ads".
+description: "AI-powered video creation for marketing — step-by-step workflows for HeyGen (AI spokespersons), Synthesia (AI avatars), Runway (generative video), Captions (AI editing), Opus Clip (AI clipping), ElevenLabs (AI voiceover), and Descript (AI editing). Use when creating demo videos, personalized outreach videos, social video content, ads, or scaling video production without a video team. Triggers on: \"AI video\", \"HeyGen\", \"Synthesia\", \"Runway AI\", \"AI spokesperson video\", \"AI ads\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

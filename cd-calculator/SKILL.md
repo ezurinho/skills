@@ -1,4 +1,5 @@
 ---
+name: cd-calculator
 title: Computational Design Calculator
 description: Python calculators for geometry analysis, structural checking, solar calculations, panel optimization, mesh analysis, material estimation, and fabrication cost estimation for AEC computational design
 version: 1.0.0

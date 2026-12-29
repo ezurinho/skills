@@ -1,5 +1,5 @@
 ---
-name: spec-to-board
+name: UrRhb__agentflow
 description: Convert a SPEC.md into a structured Kanban board with atomic tasks, dependencies, and acceptance criteria. Detects which PM tool MCP is available and adapts automatically.
 ---
 

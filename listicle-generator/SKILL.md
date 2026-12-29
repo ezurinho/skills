@@ -1,11 +1,6 @@
 ---
 name: listicle-generator
-description: >
-  Write "Top N best..." listicle articles for affiliate marketing with mini-reviews, pricing,
-  pros/cons, and CTAs per entry. Triggers on: "write a best of list", "top 10 [category] tools",
-  "best [product category] article", "roundup post", "listicle about [category]",
-  "write a top tools article", "best [N] alternatives to [product]", "product roundup",
-  "write a tools comparison list", "best software for [use case]", "top picks for [category]".
+description: "Write \"Top N best...\" listicle articles for affiliate marketing with mini-reviews, pricing, pros/cons, and CTAs per entry. Triggers on: \"write a best of list\", \"top 10 [category] tools\", \"best [product category] article\", \"roundup post\", \"listicle about [category]\", \"write a top tools article\", \"best [N] alternatives to [product]\", \"product roundup\", \"write a tools comparison list\", \"best software for [use case]\", \"top picks for [category]\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "blogging", "seo", "content-writing", "listicle", "top-lists"]

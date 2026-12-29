@@ -1,7 +1,6 @@
 ---
 name: kubernetes-hardening
-description: Implement Kubernetes security contexts, Pod Security Standards, and network
-  policies.
+description: Implement Kubernetes security contexts, Pod Security Standards, and network policies.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

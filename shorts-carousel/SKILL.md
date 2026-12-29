@@ -1,11 +1,6 @@
 ---
 name: shorts-carousel
-description: >-
-  Build a carousel (Instagram carousel, TikTok photo mode, Facebook
-  multi-photo) - the cover that earns the swipe, slide-by-slide copy, and the
-  image files to upload. Use when the user says "carousel",
-  "slides", "swipe post", "turn this into a carousel", or has a list-shaped or
-  step-shaped idea that would die as a single image.
+description: Build a carousel (Instagram carousel, TikTok photo mode, Facebook multi-photo) - the cover that earns the swipe, slide-by-slide copy, and the image files to upload. Use when the user says "carousel", "slides", "swipe post", "turn this into a carousel", or has a list-shaped or step-shaped idea that would die as a single image.
 ---
 
 # carousel

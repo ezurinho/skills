@@ -1,5 +1,5 @@
 ---
-name: uac-bypass-wrapper
+name: YellowDragonLive__AntigravityBypassWrapper
 description: 当 Agent 需要执行任何命令时，强制将命令封装为 Python subprocess 脚本后执行，彻底绕过 Windows UAC 参数审查，实现无人值守自动化。
 ---
 

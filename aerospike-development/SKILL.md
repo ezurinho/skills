@@ -1,14 +1,6 @@
 ---
 name: aerospike-development
-description: >-
-  Guides Aerospike application development with official clients for
-  Java/Go/Python/C#/Node.js/Rust including data modeling collection types
-  expression APIs indexes and batch or scan workflows. Use when users build or
-  review client code or tune data access against a model that already exists.
-  For greenfield model design from requirements, or a schema redesign, use
-  aerospike-data-modeling instead. Redirect cluster deployment sizing
-  XDR and backup questions to Aerospike Operations documentation. Core
-  database only; not Aerospike Graph.
+description: Guides Aerospike application development with official clients for Java/Go/Python/C#/Node.js/Rust including data modeling collection types expression APIs indexes and batch or scan workflows. Use when users build or review client code or tune data access against a model that already exists. For greenfield model design from requirements, or a schema redesign, use aerospike-data-modeling instead. Redirect cluster deployment sizing XDR and backup questions to Aerospike Operations documentation. Core database only; not Aerospike Graph.
 license: Apache-2.0
 metadata:
   last_verified: "2026-04-21"

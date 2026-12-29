@@ -1,14 +1,6 @@
 ---
 name: tracking-plan
-description: >-
-  Master analytics tracking plan for PLG and B2B SaaS — unified event taxonomy,
-  pixel strategy (1P and 3P tagging), marketing attribution architecture, CDP
-  implementation (Segment, Rudderstack), product analytics (Amplitude, Mixpanel,
-  PostHog), CRM tracking (HubSpot, Salesforce), and analytics infrastructure
-  design. Use when building a complete tracking plan, designing analytics
-  architecture, implementing product analytics, or aligning marketing and
-  product tracking. Triggers on: "tracking plan", "analytics plan", "event
-  tracking architecture", "pixel strategy", "analytics for PLG", "SaaS analytics".
+description: "Master analytics tracking plan for PLG and B2B SaaS — unified event taxonomy, pixel strategy (1P and 3P tagging), marketing attribution architecture, CDP implementation (Segment, Rudderstack), product analytics (Amplitude, Mixpanel, PostHog), CRM tracking (HubSpot, Salesforce), and analytics infrastructure design. Use when building a complete tracking plan, designing analytics architecture, implementing product analytics, or aligning marketing and product tracking. Triggers on: \"tracking plan\", \"analytics plan\", \"event tracking architecture\", \"pixel strategy\", \"analytics for PLG\", \"SaaS analytics\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

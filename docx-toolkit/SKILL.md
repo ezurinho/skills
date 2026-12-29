@@ -1,10 +1,6 @@
 ---
 name: docx-toolkit
-description: >
-  Audit Microsoft Word (.docx) documents for heading hierarchy, comments,
-  tracked changes, and style consistency. Use when
-  reviewing a contract draft, preparing a document for handoff, or enforcing a
-  style guide.
+description: Audit Microsoft Word (.docx) documents for heading hierarchy, comments, tracked changes, and style consistency. Use when reviewing a contract draft, preparing a document for handoff, or enforcing a style guide.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

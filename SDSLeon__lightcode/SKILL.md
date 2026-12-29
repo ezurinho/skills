@@ -1,5 +1,5 @@
 ---
-name: provider-chat-smoke
+name: SDSLeon__lightcode
 description: Smoke tests real provider chat threads and ACP sessions end to end in the Poracode app, as an extension of interactive-testing. Use when validating a structured or ACP provider (for example Qwen Code or Kimi Code), or testing chat turns, steer, Stop, question or permission tools, live model changes, session resume, ACP handshake and capabilities, or provider-chat regressions.
 ---
 

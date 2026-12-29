@@ -1,11 +1,6 @@
 ---
 name: developing-genkit-js
-description: >-
-  Provides guidance on developing AI-powered applications using Genkit in
-  Node.js/TypeScript. Use when the user asks about Genkit, AI agents, flows, or
-  tools in JavaScript/TypeScript, or when encountering Genkit errors, validation
-  issues, type errors, or API problems. Don't use for Genkit in Python, Go, or
-  Dart.
+description: Provides guidance on developing AI-powered applications using Genkit in Node.js/TypeScript. Use when the user asks about Genkit, AI agents, flows, or tools in JavaScript/TypeScript, or when encountering Genkit errors, validation issues, type errors, or API problems. Don't use for Genkit in Python, Go, or Dart.
 metadata:
   version: "1.0.1"
   publisher: google

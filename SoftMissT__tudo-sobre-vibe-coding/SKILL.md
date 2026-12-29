@@ -1,16 +1,6 @@
 ---
-name: mozart
-description: >
-  Skill especializada em criação musical completa e prompts para Suno AI. Cobre: letras,
-  briefs de produção, estrutura de canções, identidade vocal, style tags e análise de
-  artistas. Use sempre que o usuário pedir música, letra, hook, refrão, rap verse, bridge,
-  prompt Suno, style tags ou qualquer composição — mesmo pedidos casuais como "escreve
-  uma música sobre X", "cria um prompt Suno de K-pop", "rap de anime no estilo Anirap".
-  Ativa também para análise de estruturas, desconstrução de gêneros e músicas para RPG.
-  Ativar para: música, letra, lyric, song, track, refrão, hook, verso, bridge, produção
-  musical, vocal, rap, canção, trilha, K-pop, J-pop, J-rock, anime opening, anime ending,
-  OST, metalcore, nu metal, rock, trap, R&B, Suno AI, style tags, rap de anime, anisong,
-  anirap, M4rkim, Enygma, Chrono, Linkin Park, Skillet, grupo musical, prompt musical.
+name: SoftMissT__tudo-sobre-vibe-coding
+description: "Skill especializada em criação musical completa e prompts para Suno AI. Cobre: letras, briefs de produção, estrutura de canções, identidade vocal, style tags e análise de artistas. Use sempre que o usuário pedir música, letra, hook, refrão, rap verse, bridge, prompt Suno, style tags ou qualquer composição — mesmo pedidos casuais como \"escreve uma música sobre X\", \"cria um prompt Suno de K-pop\", \"rap de anime no estilo Anirap\". Ativa também para análise de estruturas, desconstrução de gêneros e músicas para RPG. Ativar para: música, letra, lyric, song, track, refrão, hook, verso, bridge, produção musical, vocal, rap, canção, trilha, K-pop, J-pop, J-rock, anime opening, anime ending, OST, metalcore, nu metal, rock, trap, R&B, Suno AI, style tags, rap de anime, anisong, anirap, M4rkim, Enygma, Chrono, Linkin Park, Skillet, grupo musical, prompt musical."
 ---
 
 # Skill: Mozart — Criação Musical Completa

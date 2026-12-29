@@ -1,11 +1,6 @@
 ---
 name: humanize-text
-description: |
-  Scores and rewrites text to remove AI writing patterns. Rates content across
-  seven dimensions (AI vocabulary, content inflation, grammar patterns, UX copy
-  quality, structural tells, punctuation, and meta-content), each on a 1–10
-  scale. Works with raw text, Figma URLs, and UI screenshots. Based on
-  Wikipedia's Signs of AI Writing field guide.
+description: Scores and rewrites text to remove AI writing patterns. Rates content across seven dimensions (AI vocabulary, content inflation, grammar patterns, UX copy quality, structural tells, punctuation, and meta-content), each on a 1–10 scale. Works with raw text, Figma URLs, and UI screenshots. Based on Wikipedia's Signs of AI Writing field guide.
 triggers:
   - "humanize text"
   - "remove AI patterns"

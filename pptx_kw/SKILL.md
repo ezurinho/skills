@@ -1,5 +1,5 @@
 ---
-name: golden-pptx-kw
+name: pptx_kw
 description: Use when testing keyword categorization
 ---
 

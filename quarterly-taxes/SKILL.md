@@ -1,7 +1,6 @@
 ---
 name: quarterly-taxes
-description: >
-  Estimate quarterly tax payments using income totals and safe harbor rules.
+description: Estimate quarterly tax payments using income totals and safe harbor rules.
 ---
 
 # Quarterly Tax Estimator

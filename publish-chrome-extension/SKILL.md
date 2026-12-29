@@ -1,11 +1,6 @@
 ---
 name: publish-chrome-extension
-description: >-
-  Upload a new release of an existing Chrome extension to the Chrome Web Store and submit it for review.
-  TRIGGER when: publishing, republishing or uploading a new extension version to the Web Store, often
-  right after /release.
-  DO NOT TRIGGER when: creating a new store listing, editing listing content, or building/tagging a
-  release (/release).
+description: "Upload a new release of an existing Chrome extension to the Chrome Web Store and submit it for review. TRIGGER when: publishing, republishing or uploading a new extension version to the Web Store, often right after /release. DO NOT TRIGGER when: creating a new store listing, editing listing content, or building/tagging a release (/release)."
 allowed-tools: AskUserQuestion, Read, Write, Edit, Bash(bash ~/.claude/skills/publish-chrome-extension/scripts/cws.sh:*), Bash(gh release download:*), Bash(gh release view:*), Bash(unzip -p:*), Bash(mkdir -p /tmp/cws-publish:*), Bash(ls /tmp/cws-publish:*), Bash(git diff:*), Bash(git log:*), Bash(git tag:*), Bash(git fetch --tags:*)
 ---
 

@@ -1,9 +1,6 @@
 ---
 name: design-catalogue
-description: |
-  Catalogue navigator for design-agent-skills. Lists available design skill stubs,
-  matches user intent to the right stub, and routes to install and invoke.
-  Use when the user wants to browse or find the right design skill.
+description: Catalogue navigator for design-agent-skills. Lists available design skill stubs, matches user intent to the right stub, and routes to install and invoke. Use when the user wants to browse or find the right design skill.
 triggers:
   - "what design skills"
   - "find a design skill"

@@ -1,8 +1,6 @@
 ---
 name: cursor-delegate
-description: Delegate coding tasks to the Cursor Agent CLI (`cursor-agent`) only when
-  the user explicitly requests it, while the orchestrator retains review and landing
-  responsibility.
+description: Delegate coding tasks to the Cursor Agent CLI (`cursor-agent`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility.
 risk: critical
 category: agent-orchestration
 source: https://github.com/amElnagdy/delegate-skills

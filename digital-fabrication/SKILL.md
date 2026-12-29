@@ -1,4 +1,5 @@
 ---
+name: digital-fabrication
 title: Digital Fabrication
 description: CNC milling, robotic fabrication, additive manufacturing, laser cutting, timber joinery, formwork design, assembly sequencing, and file preparation for digitally-fabricated AEC components
 version: 1.0.0

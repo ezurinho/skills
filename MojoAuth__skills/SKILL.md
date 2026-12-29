@@ -1,5 +1,5 @@
 ---
-name: oidc-hosted-page-ios
+name: MojoAuth__skills
 description: Implement passwordless authentication in native iOS/Swift applications using MojoAuth OIDC with AppAuth.
 ---
 

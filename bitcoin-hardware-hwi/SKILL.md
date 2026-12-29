@@ -1,11 +1,6 @@
 ---
 name: bitcoin-hardware-hwi
-description: |
-  HWI (Hardware Wallet Interface): standardized Python API across HW
-  vendors (Trezor, Ledger, Coldcard, BitBox02, Jade, etc.). Used by
-  Bitcoin Core, Sparrow, Specter for cross-vendor signing.
-  USE WHEN: integrating multi-vendor HW signing, building wallets
-  that support several HW.
+description: "HWI (Hardware Wallet Interface): standardized Python API across HW vendors (Trezor, Ledger, Coldcard, BitBox02, Jade, etc.). Used by Bitcoin Core, Sparrow, Specter for cross-vendor signing. USE WHEN: integrating multi-vendor HW signing, building wallets that support several HW."
 allowed-tools: Read, Grep, Glob
 ---
 

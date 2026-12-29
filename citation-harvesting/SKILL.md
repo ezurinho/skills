@@ -1,12 +1,6 @@
 ---
 name: citation-harvesting
-description: >-
-  Builds backlinks and brand citations through digital PR: expert-source
-  platforms (Qwoted, Muck Rack), source-blogger outreach, and data-driven PR
-  assets. Use when the user needs authoritative links or press mentions, wants
-  to answer journalist requests, or is planning a link-building campaign.
-  Triggers on: "citation harvesting", "backlink building", "digital PR", "link
-  building", "get featured in publications".
+description: "Builds backlinks and brand citations through digital PR: expert-source platforms (Qwoted, Muck Rack), source-blogger outreach, and data-driven PR assets. Use when the user needs authoritative links or press mentions, wants to answer journalist requests, or is planning a link-building campaign. Triggers on: \"citation harvesting\", \"backlink building\", \"digital PR\", \"link building\", \"get featured in publications\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

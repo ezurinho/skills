@@ -1,7 +1,6 @@
 ---
 name: net-worth
-description: >
-  Calculate net worth from assets and liabilities with a formatted statement.
+description: Calculate net worth from assets and liabilities with a formatted statement.
 ---
 
 # Net Worth Tracker

@@ -1,5 +1,5 @@
 ---
-name: mmx-cli
+name: MiniMax-AI__cli
 description: Use mmx to generate text, images, video, and speech, and to transcribe audio, via the MiniMax AI platform. Use when the user wants to create media content, chat with MiniMax models, transcribe audio to text, perform web search, or manage MiniMax API resources from the terminal.
 ---
 

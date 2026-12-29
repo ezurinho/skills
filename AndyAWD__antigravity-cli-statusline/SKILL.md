@@ -1,5 +1,5 @@
 ---
-name: agy-app-statusline
+name: AndyAWD__antigravity-cli-statusline
 description: 在 Antigravity App（2.0）開啟 Statusline 即時監控與視覺化分列拖曳排版面板（查看模型額度、脈絡權杖分解、Git 狀態、代理活動與自訂排序／語系）。適用於使用者在 Antigravity App 要求開啟狀態列面板、檢視額度或權杖明細，或輸入 /antigravity-cli-statusline:agy-app-statusline 時。
 ---
 

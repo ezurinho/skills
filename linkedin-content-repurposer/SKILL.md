@@ -1,12 +1,6 @@
 ---
 name: linkedin-content-repurposer
-description: >
-  Turns something made for another channel (a thread, a video or talk
-  transcript, a blog post, a newsletter) into a post that reads as native to
-  LinkedIn, without changing what the source says. Use when existing material
-  should become a LinkedIn post rather than writing one from a blank page, or
-  when a draft made from a source must be checked for invented figures,
-  altered quotations and leftover channel artefacts.
+description: Turns something made for another channel (a thread, a video or talk transcript, a blog post, a newsletter) into a post that reads as native to LinkedIn, without changing what the source says. Use when existing material should become a LinkedIn post rather than writing one from a blank page, or when a draft made from a source must be checked for invented figures, altered quotations and leftover channel artefacts.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

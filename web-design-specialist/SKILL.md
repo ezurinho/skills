@@ -1,10 +1,6 @@
 ---
 name: web-design-specialist
-description: Modern, accessible, and conversion-optimized web design direction, UX
-  guidance, and design system development. Use when asked to improve a website's design,
-  create a component library, audit for accessibility (WCAG), redesign a landing page
-  for conversion, build a design system, give UX feedback on a layout, or improve
-  mobile responsiveness.
+description: Modern, accessible, and conversion-optimized web design direction, UX guidance, and design system development. Use when asked to improve a website's design, create a component library, audit for accessibility (WCAG), redesign a landing page for conversion, build a design system, give UX feedback on a layout, or improve mobile responsiveness.
 allowed-tools:
 - Read
 - Write

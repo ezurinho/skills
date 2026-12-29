@@ -1,18 +1,8 @@
 ---
 name: audio-transcription
-description: |
-  Audio transcription pipeline for RAG. Covers OpenAI Whisper (local via
-  whisper.cpp, faster-whisper, Groq API), AssemblyAI (diarization, sentiment),
-  Deepgram Nova-3 (real-time), timestamped chunking, speaker-aware chunking,
-  multilingual (Whisper large-v3), and embedding transcripts for retrieval.
+description: "Audio transcription pipeline for RAG. Covers OpenAI Whisper (local via whisper.cpp, faster-whisper, Groq API), AssemblyAI (diarization, sentiment), Deepgram Nova-3 (real-time), timestamped chunking, speaker-aware chunking, multilingual (Whisper large-v3), and embedding transcripts for retrieval. USE WHEN: user mentions \"transcribe audio\", \"Whisper\", \"whisper.cpp\", \"faster-whisper\", \"Groq Whisper\", \"AssemblyAI\", \"Deepgram\", \"speaker diarization\", \"podcast transcription\", \"meeting transcript\", \"multilingual audio\" DO NOT USE FOR: video with visuals - use `video-rag`; live voice assistants (streaming to LLM) - not a RAG concern; audio that is actually a phone voicemail attachment in email - handle via `email-ingestion` then reuse this skill"
 
-  USE WHEN: user mentions "transcribe audio", "Whisper", "whisper.cpp",
-  "faster-whisper", "Groq Whisper", "AssemblyAI", "Deepgram", "speaker diarization",
-  "podcast transcription", "meeting transcript", "multilingual audio"
 
-  DO NOT USE FOR: video with visuals - use `video-rag`;
-  live voice assistants (streaming to LLM) - not a RAG concern;
-  audio that is actually a phone voicemail attachment in email - handle via `email-ingestion` then reuse this skill
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Audio Transcription for RAG

@@ -1,12 +1,6 @@
 ---
 name: motion-frames
-description: |
-  A single-frame motion-design composition with looping CSS animations —
-  rotating type ring, animated globe, ticking timer, parallax labels.
-  Renders as a hero video poster you can hand straight to HyperFrames or
-  any keyframe-based exporter. Use when the brief asks for "motion design",
-  "animated hero", "loop", "video poster", "title card", or pairs Open
-  Claude Design with HyperFrames for a kinetic export.
+description: A single-frame motion-design composition with looping CSS animations — rotating type ring, animated globe, ticking timer, parallax labels. Renders as a hero video poster you can hand straight to HyperFrames or any keyframe-based exporter. Use when the brief asks for "motion design", "animated hero", "loop", "video poster", "title card", or pairs Open Claude Design with HyperFrames for a kinetic export.
 triggers:
   - "motion design"
   - "motion graphic"

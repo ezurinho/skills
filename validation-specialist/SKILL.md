@@ -1,10 +1,6 @@
 ---
 name: validation-specialist
-description: Input validation, business rule implementation, and data integrity enforcement
-  in application code. Use when asked to add validation to a form or API endpoint,
-  implement business rules, validate data before database writes, add schema validation
-  (Zod, Joi, Pydantic, JSON Schema), sanitize user input, or prevent invalid state
-  in a domain model.
+description: Input validation, business rule implementation, and data integrity enforcement in application code. Use when asked to add validation to a form or API endpoint, implement business rules, validate data before database writes, add schema validation (Zod, Joi, Pydantic, JSON Schema), sanitize user input, or prevent invalid state in a domain model.
 allowed-tools:
 - Read
 - Write

@@ -1,13 +1,6 @@
 ---
 name: equity-management
-description: >-
-  Complete equity management for SaaS founders — cap tables, 409A valuations,
-  option pools (ISO vs NSO vs RSU), 83(b) elections, equity grants for
-  employees/advisors/contractors, dilution modeling, secondary sales, and
-  equity tools (Carta, Pulley, AngelList Equity). Use when setting up equity,
-  granting options, planning option pools, modeling dilution, or preparing
-  for fundraising. Triggers on: "cap table", "409A valuation", "option pool",
-  "equity grant", "ISO vs NSO", "83(b)", "equity for employees".
+description: "Complete equity management for SaaS founders — cap tables, 409A valuations, option pools (ISO vs NSO vs RSU), 83(b) elections, equity grants for employees/advisors/contractors, dilution modeling, secondary sales, and equity tools (Carta, Pulley, AngelList Equity). Use when setting up equity, granting options, planning option pools, modeling dilution, or preparing for fundraising. Triggers on: \"cap table\", \"409A valuation\", \"option pool\", \"equity grant\", \"ISO vs NSO\", \"83(b)\", \"equity for employees\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

@@ -1,7 +1,6 @@
 ---
 name: dns-management
-description: Configure DNS zones and records. Manage Route53, Cloud DNS, and self-hosted
-  DNS. Use when setting up DNS infrastructure.
+description: Configure DNS zones and records. Manage Route53, Cloud DNS, and self-hosted DNS. Use when setting up DNS infrastructure.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

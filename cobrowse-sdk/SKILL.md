@@ -1,5 +1,5 @@
 ---
-name: zoom-cobrowse-sdk
+name: cobrowse-sdk
 description: "Reference skill for Zoom Cobrowse SDK. Use after routing to a collaborative-support workflow when implementing browser co-browsing, annotation tools, privacy masking, remote assist, or PIN-based session sharing."
 user-invocable: false
 triggers:

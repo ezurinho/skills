@@ -1,9 +1,6 @@
 ---
 name: synthetic-buyer-panel
-description: >
-  Simulated buyer panel: deal reproducible persona cards, run one agent per
-  buyer, tally buy rates, objections and price corridors. Use when asking
-  "would people buy this", pre-testing a pitch, or finding objections fast.
+description: "Simulated buyer panel: deal reproducible persona cards, run one agent per buyer, tally buy rates, objections and price corridors. Use when asking \"would people buy this\", pre-testing a pitch, or finding objections fast."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

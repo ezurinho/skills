@@ -1,9 +1,6 @@
 ---
 name: waterfall-enrichment
-description: >-
-  Design multi-provider enrichment waterfalls — provider ordering by cost-per-hit,
-  3 separate waterfalls for company, email, and phone data, always verify after
-  finding. Use when building enrichment waterfalls or improving data coverage.
+description: Design multi-provider enrichment waterfalls — provider ordering by cost-per-hit, 3 separate waterfalls for company, email, and phone data, always verify after finding. Use when building enrichment waterfalls or improving data coverage.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

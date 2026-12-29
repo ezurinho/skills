@@ -1,9 +1,6 @@
 ---
 name: marketplace-advisor
-description: >
-  Strategic advisory for two-sided marketplace founders on chicken-and-egg, take
-  rates, liquidity, and network effects. Use when scoping a marketplace idea or
-  scoring health, or mentioning marketplace, take rate, liquidity, or network effects.
+description: Strategic advisory for two-sided marketplace founders on chicken-and-egg, take rates, liquidity, and network effects. Use when scoping a marketplace idea or scoring health, or mentioning marketplace, take rate, liquidity, or network effects.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

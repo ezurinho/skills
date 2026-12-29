@@ -1,10 +1,6 @@
 ---
 name: research-documentation
-description: >
-  Unified documentation lookup and academic research skill for quant trading
-  workflows. Covers API/library documentation retrieval, Context7 integration
-  for versioned docs, and arXiv paper search for market microstructure,
-  forecasting, and strategy research.
+description: Unified documentation lookup and academic research skill for quant trading workflows. Covers API/library documentation retrieval, Context7 integration for versioned docs, and arXiv paper search for market microstructure, forecasting, and strategy research.
 version: 1.0.0
 metadata:
   consolidates:

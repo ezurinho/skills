@@ -1,10 +1,6 @@
 ---
 name: roblox-studio-workflow
-description: >
-  Edits and tests a Roblox place or Rojo project. Use for where scripts and assets
-  belong in Studio, CollectionService tags vs Attributes, source of truth, Studio MCP,
-  execute_luau or selecting a playtest mode. Not for installing Studio MCP
-  (`roblox-get-started`) or Luau syntax (`roblox-luau`).
+description: Edits and tests a Roblox place or Rojo project. Use for where scripts and assets belong in Studio, CollectionService tags vs Attributes, source of truth, Studio MCP, execute_luau or selecting a playtest mode. Not for installing Studio MCP (`roblox-get-started`) or Luau syntax (`roblox-luau`).
 ---
 
 # Roblox Studio workflow

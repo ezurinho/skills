@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-creative-voltage
+name: frame-creative-voltage
 description: Use this plugin when the user wants a "Creative Voltage Frame" HyperFrames motion video — Electric split with hand-drawn script — offset panels slide in, display title rises with an outlined word, script strokes itself in.
 license: Apache-2.0
 metadata:

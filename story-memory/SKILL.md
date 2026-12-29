@@ -1,7 +1,6 @@
 ---
 name: story-memory
-description: |
-  Fiction-specific rules for durable story memory: fact extraction, context scoping, reference writing, KB layout, and issue tracking. Load when preserving or retrieving story state, including when recording accepted prose and the author's choices into a story KB.
+description: "Fiction-specific rules for durable story memory: fact extraction, context scoping, reference writing, KB layout, and issue tracking. Load when preserving or retrieving story state, including when recording accepted prose and the author's choices into a story KB."
 metadata:
   type: reference
 ---

@@ -1,15 +1,6 @@
 ---
 name: rb2b-outbound-triggers
-description: >-
-  Convert RB2B person-level website visitor identification into outbound
-  sequences. Build trigger-based workflows that route identified visitors to
-  SDRs, enrich with verified contact data, score ICP fit, and launch
-  time-sensitive multi-channel outreach. Use when setting up RB2B-to-outbound
-  pipelines, configuring Slack-to-SDR handoff, designing visitor-trigger
-  cadences, or optimizing RB2B conversion rates. Triggers on: "RB2B outbound",
-  "visitor trigger outbound", "person-level visitor sequence", "RB2B SDR
-  workflow", "website visitor to outbound", "RB2B Slack alert routing",
-  "identified visitor follow-up", "RB2B to Clay", "visitor-to-meeting".
+description: "Convert RB2B person-level website visitor identification into outbound sequences. Build trigger-based workflows that route identified visitors to SDRs, enrich with verified contact data, score ICP fit, and launch time-sensitive multi-channel outreach. Use when setting up RB2B-to-outbound pipelines, configuring Slack-to-SDR handoff, designing visitor-trigger cadences, or optimizing RB2B conversion rates. Triggers on: \"RB2B outbound\", \"visitor trigger outbound\", \"person-level visitor sequence\", \"RB2B SDR workflow\", \"website visitor to outbound\", \"RB2B Slack alert routing\", \"identified visitor follow-up\", \"RB2B to Clay\", \"visitor-to-meeting\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

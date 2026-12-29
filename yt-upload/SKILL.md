@@ -1,7 +1,6 @@
 ---
 name: yt-upload
-description: >-
-  Upload an approved video project to YouTube with the official Data API v3 - private by default, custom thumbnail, title, description, tags, category, audience settings - and record the result. Use for "upload it", "post to YouTube", /yt-upload.
+description: Upload an approved video project to YouTube with the official Data API v3 - private by default, custom thumbnail, title, description, tags, category, audience settings - and record the result. Use for "upload it", "post to YouTube", /yt-upload.
 ---
 
 # yt-upload

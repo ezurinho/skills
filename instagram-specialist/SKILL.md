@@ -1,10 +1,6 @@
 ---
 name: instagram-specialist
-description: Instagram-specific growth, content planning, Reels and Stories strategy,
-  and Instagram Shopping setup. Use when asked to grow an Instagram account, plan
-  a Reels content strategy, set up Instagram Shopping, develop a hashtag strategy,
-  plan an influencer campaign, audit an Instagram profile, or create a content calendar
-  for Instagram.
+description: Instagram-specific growth, content planning, Reels and Stories strategy, and Instagram Shopping setup. Use when asked to grow an Instagram account, plan a Reels content strategy, set up Instagram Shopping, develop a hashtag strategy, plan an influencer campaign, audit an Instagram profile, or create a content calendar for Instagram.
 allowed-tools:
 - Read
 - Write

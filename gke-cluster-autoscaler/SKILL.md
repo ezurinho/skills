@@ -4,8 +4,7 @@ metadata:
   version: "1.1.1"
   publisher: google
   category: Containers
-description: >-
-  Trigger on mention of GKE Cluster Autoscaler, node autoscaling, node pool auto-creation / node auto-provisioning, Cluster Autoscaler visibility logs (`cluster-autoscaler-visibility`, `noScaleUp`, `no.scale.up.in.backoff`, `noScaleDown`), Cloud Monitoring autoscaler metrics (`kubernetes.io/autoscaler/*`, `*_per_ccc`, `k8s_entity`, `metric.labels.reason`), scale-up backoff cooldown timers, `CapacityQuota`, or `CapacityBuffer`. Provides guidance on enabling and optimizing Cluster Autoscaler, best practices, and troubleshooting nodes not scaling up or down, zonal stockouts, backoff durations, and capacity buffers. Do not use for ComputeClass YAML generation or priority ladder authoring (defer to gke-compute-classes skill).
+description: Trigger on mention of GKE Cluster Autoscaler, node autoscaling, node pool auto-creation / node auto-provisioning, Cluster Autoscaler visibility logs (`cluster-autoscaler-visibility`, `noScaleUp`, `no.scale.up.in.backoff`, `noScaleDown`), Cloud Monitoring autoscaler metrics (`kubernetes.io/autoscaler/*`, `*_per_ccc`, `k8s_entity`, `metric.labels.reason`), scale-up backoff cooldown timers, `CapacityQuota`, or `CapacityBuffer`. Provides guidance on enabling and optimizing Cluster Autoscaler, best practices, and troubleshooting nodes not scaling up or down, zonal stockouts, backoff durations, and capacity buffers. Do not use for ComputeClass YAML generation or priority ladder authoring (defer to gke-compute-classes skill).
 ---
 
 # GKE Cluster Autoscaler

@@ -1,9 +1,6 @@
 ---
 name: onchain-discovery
-description: >
-  Discover early-stage on-chain tokens using GeckoTerminal's Megafilter.
-  Screens pools for honeypots, liquidity, and volume, tracks bonding curve
-  activity on launchpads, then deep-dives on matches before executing a paper trade.
+description: Discover early-stage on-chain tokens using GeckoTerminal's Megafilter. Screens pools for honeypots, liquidity, and volume, tracks bonding curve activity on launchpads, then deep-dives on matches before executing a paper trade.
 ---
 
 # On-Chain Token Discovery

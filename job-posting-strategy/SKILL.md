@@ -1,13 +1,6 @@
 ---
 name: job-posting-strategy
-description: >-
-  Complete job posting and distribution strategy for B2B SaaS companies —
-  where to post by role (engineering, sales, marketing, CS, product, design),
-  job board comparison, posting templates, sourcing channels, and expert
-  recruiting strategies. References Betts Recruiting, SaaStr, YC, and
-  Bridge Group data. Use when hiring for any role and determining where to
-  find the best candidates. Triggers on: "job posting", "where to post jobs",
-  "job boards", "recruiting strategy", "sourcing candidates".
+description: "Complete job posting and distribution strategy for B2B SaaS companies — where to post by role (engineering, sales, marketing, CS, product, design), job board comparison, posting templates, sourcing channels, and expert recruiting strategies. References Betts Recruiting, SaaStr, YC, and Bridge Group data. Use when hiring for any role and determining where to find the best candidates. Triggers on: \"job posting\", \"where to post jobs\", \"job boards\", \"recruiting strategy\", \"sourcing candidates\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

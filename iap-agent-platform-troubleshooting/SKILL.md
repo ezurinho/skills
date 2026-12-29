@@ -4,19 +4,7 @@ metadata:
   version: "1.0.2"
   publisher: google
   category: Security
-description: >-
-  Diagnoses Identity-Aware Proxy (IAP) denials of outbound requests
-  from Gemini Enterprise Agent Platform agents that run on Agent Runtime and
-  send traffic through Agent Gateway. Use when an agent request fails
-  with "Egress request is not authorized", when Cloud Audit Logs show an IAP
-  egressViaIAP decision with granted false, when IAP audit entries are missing
-  while debugging agent egress, or when Access policies, IAP allow policies,
-  policy bindings, or Agent Registry entries might block agent egress. Don't
-  use for Gemini model IAM permission errors (such as
-  aiplatform.endpoints.predict), Agent Platform API errors, or Agent Runtime
-  deployment or 500 errors (use agent-platform-troubleshooting instead). Don't
-  use for setting up, creating, or connecting an Agent Gateway, or for IAP web
-  apps, IAP TCP forwarding, or SSH.
+description: Diagnoses Identity-Aware Proxy (IAP) denials of outbound requests from Gemini Enterprise Agent Platform agents that run on Agent Runtime and send traffic through Agent Gateway. Use when an agent request fails with "Egress request is not authorized", when Cloud Audit Logs show an IAP egressViaIAP decision with granted false, when IAP audit entries are missing while debugging agent egress, or when Access policies, IAP allow policies, policy bindings, or Agent Registry entries might block agent egress. Don't use for Gemini model IAM permission errors (such as aiplatform.endpoints.predict), Agent Platform API errors, or Agent Runtime deployment or 500 errors (use agent-platform-troubleshooting instead). Don't use for setting up, creating, or connecting an Agent Gateway, or for IAP web apps, IAP TCP forwarding, or SSH.
 ---
 
 # IAP troubleshooting for Gemini Enterprise Agent Platform

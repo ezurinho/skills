@@ -1,11 +1,6 @@
 ---
 name: game-loop
-description: >
-  Builds a complete playable game from a short idea, or keeps playing and improving
-  an existing game autonomously. Use for "make me a game", "surprise me with a game",
-  Game Loop, or repeated build, playtest and polish requests in any engine.
-  Not for coding an update/render loop, one focused fix, a throwaway prototype
-  (prototype-fast), a jam deadline (game-jam) or browser QA alone (web-game-playtest).
+description: Builds a complete playable game from a short idea, or keeps playing and improving an existing game autonomously. Use for "make me a game", "surprise me with a game", Game Loop, or repeated build, playtest and polish requests in any engine. Not for coding an update/render loop, one focused fix, a throwaway prototype (prototype-fast), a jam deadline (game-jam) or browser QA alone (web-game-playtest).
 ---
 
 # Game Loop

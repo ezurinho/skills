@@ -1,8 +1,6 @@
 ---
 name: arxiv-research-search
-description: >
-  Search and analyze arXiv papers for quantitative trading research.
-  Use when researching academic papers, finding relevant studies, or literature review.
+description: Search and analyze arXiv papers for quantitative trading research. Use when researching academic papers, finding relevant studies, or literature review.
 version: "1.0.0"
 allowed-tools: Read, Write, WebSearch, WebFetch
 ---

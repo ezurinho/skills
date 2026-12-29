@@ -1,5 +1,5 @@
 ---
-name: 2slides
+name: 2slides__slides-generation-2slides-skills
 description: AI-powered presentation generation using 2slides API and MCP. Create slides from text content, match reference image styles, summarize documents into presentations, add voice narration, and look up how real published decks structure each slide (Slide References) so generated decks do not look like generic AI slides. Use when users request to "create a presentation", "make slides", "generate a deck", "create slides from this content/document/image", "make it look less like AI", "show me how real decks lay out X", or any presentation creation task. Supports theme selection, multiple languages, and both synchronous and asynchronous generation modes.
 ---
 

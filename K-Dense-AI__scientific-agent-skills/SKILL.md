@@ -1,5 +1,5 @@
 ---
-name: diffdock
+name: K-Dense-AI__scientific-agent-skills
 description: DiffDock and DiffDock-L molecular docking. Use for protein-small-molecule pose prediction from PDB or sequence plus SMILES/SDF/MOL2, batch docking, virtual screening, and pose-confidence interpretation. Not for binding affinity prediction.
 allowed-tools:
   - Read

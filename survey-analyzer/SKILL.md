@@ -1,9 +1,6 @@
 ---
 name: survey-analyzer
-description: >
-  Analyse survey CSV exports (completion, Wilson intervals, segment cross-tabs,
-  open-text themes) and vet questionnaires. Use when reporting survey results or
-  checking leading, double-barrelled questions.
+description: Analyse survey CSV exports (completion, Wilson intervals, segment cross-tabs, open-text themes) and vet questionnaires. Use when reporting survey results or checking leading, double-barrelled questions.
 license: MIT
 metadata:
   version: 1.0.0

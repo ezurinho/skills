@@ -1,5 +1,5 @@
 ---
-name: dotnet-project-structure
+name: project-structure
 description: Modern .NET project structure including .slnx solution format, Directory.Build.props, central package management, SourceLink, version management with RELEASE_NOTES.md, and SDK pinning with global.json.
 user-invocable: false
 ---

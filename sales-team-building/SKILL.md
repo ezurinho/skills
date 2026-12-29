@@ -1,13 +1,6 @@
 ---
 name: sales-team-building
-description: >-
-  Build a B2B sales team from first hire to scale — hiring sequence by ARR
-  stage, WbD POD structures, compensation models (linear/accelerated/split),
-  draw mechanics, REKS coaching, and WbD GTM Index for scaling readiness. Use
-  when planning first sales hire, designing sales org, or scaling a team.
-  Triggers on: "build sales team", "first sales hire", "sales org design",
-  "sales compensation", "sales POD", "scale sales team", "hire AE", "hire SDR",
-  "SDR economics", "Tito Bohrt", or any sales team building request.
+description: "Build a B2B sales team from first hire to scale — hiring sequence by ARR stage, WbD POD structures, compensation models (linear/accelerated/split), draw mechanics, REKS coaching, and WbD GTM Index for scaling readiness. Use when planning first sales hire, designing sales org, or scaling a team. Triggers on: \"build sales team\", \"first sales hire\", \"sales org design\", \"sales compensation\", \"sales POD\", \"scale sales team\", \"hire AE\", \"hire SDR\", \"SDR economics\", \"Tito Bohrt\", or any sales team building request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

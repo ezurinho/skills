@@ -1,11 +1,6 @@
 ---
 name: unreal-cpp-gameplay
-description: >
-  Unreal Engine 5 C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay
-  Framework, GC-safe pointers, Build.cs and command-line builds. Use for GENERATED_BODY, Live
-  Coding, "unresolved external symbol" or UHT errors. Not for Blueprints (`unreal-blueprints`),
-  Enhanced Input (`unreal-enhanced-input`) or packaging (`unreal-packaging`); engine source builds
-  are out of scope.
+description: "Unreal Engine 5 C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointers, Build.cs and command-line builds. Use for GENERATED_BODY, Live Coding, \"unresolved external symbol\" or UHT errors. Not for Blueprints (`unreal-blueprints`), Enhanced Input (`unreal-enhanced-input`) or packaging (`unreal-packaging`); engine source builds are out of scope."
 ---
 
 # Unreal C++ Gameplay

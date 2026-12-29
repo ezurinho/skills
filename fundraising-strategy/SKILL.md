@@ -1,10 +1,6 @@
 ---
 name: fundraising-strategy
-description: >-
-  Complete fundraising strategy for B2B SaaS founders. Use when preparing to
-  raise seed/Series A, deciding VC vs bootstrapped path, building pitch deck,
-  running a fundraise process, evaluating term sheets, or planning fundraising
-  timeline. Covers SAFE, priced rounds, and bootstrapper alternatives.
+description: Complete fundraising strategy for B2B SaaS founders. Use when preparing to raise seed/Series A, deciding VC vs bootstrapped path, building pitch deck, running a fundraise process, evaluating term sheets, or planning fundraising timeline. Covers SAFE, priced rounds, and bootstrapper alternatives.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

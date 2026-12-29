@@ -1,9 +1,6 @@
 ---
 name: huashu-design
-description: |
-  HTML-native design skill for high-fidelity prototypes, slide decks, animations, data visualizations
-  and expert design review, with a library of named design styles and PPTX, PDF, MP4 and GIF export.
-  Agent-agnostic; its own prompts are written in Chinese.
+description: HTML-native design skill for high-fidelity prototypes, slide decks, animations, data visualizations and expert design review, with a library of named design styles and PPTX, PDF, MP4 and GIF export. Agent-agnostic; its own prompts are written in Chinese.
 triggers:
   - "huashu"
   - "magazine typography"

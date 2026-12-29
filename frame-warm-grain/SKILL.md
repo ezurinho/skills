@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-warm-grain
+name: frame-warm-grain
 description: Use this plugin when the user wants a "Warm Grain" HyperFrames motion video — Cream aesthetic with grain texture
 license: Apache-2.0
 metadata:

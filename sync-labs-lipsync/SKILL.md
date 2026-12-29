@@ -1,14 +1,6 @@
 ---
 name: sync-labs-lipsync
-description: >-
-  Generate AI lip sync and visual dubbing with Sync Labs (sync.so) — choose the
-  right model (sync-3, lipsync-2, lipsync-2-pro, lipsync-1.9.0-beta, react-1),
-  build the POST /v2/generate request, host inputs, handle async jobs via polling
-  or webhooks, run batch dubbing/localization, and review output for sync accuracy
-  and identity preservation. Use when an agent must re-voice, dub, translate,
-  personalize, or re-time the mouth of a talking-head video (or animate a still
-  face from audio), or must debug a failed/rejected Sync generation. Also covers
-  consent, likeness, and rights obligations for editing a real person's face.
+description: Generate AI lip sync and visual dubbing with Sync Labs (sync.so) — choose the right model (sync-3, lipsync-2, lipsync-2-pro, lipsync-1.9.0-beta, react-1), build the POST /v2/generate request, host inputs, handle async jobs via polling or webhooks, run batch dubbing/localization, and review output for sync accuracy and identity preservation. Use when an agent must re-voice, dub, translate, personalize, or re-time the mouth of a talking-head video (or animate a still face from audio), or must debug a failed/rejected Sync generation. Also covers consent, likeness, and rights obligations for editing a real person's face.
 ---
 
 # Sync Labs lip sync and visual dubbing

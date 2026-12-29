@@ -1,7 +1,6 @@
 ---
 name: html-ppt-zhangzara-cartesian
-description: |
-  Cartesian — Quiet warm-neutral palette with classical Playfair serifs; tasteful and unhurried. Anything that should feel quiet, considered, and grown-up: investment theses, white papers, advisory work, longform research, gallery / cultural decks.
+description: "Cartesian — Quiet warm-neutral palette with classical Playfair serifs; tasteful and unhurried. Anything that should feel quiet, considered, and grown-up: investment theses, white papers, advisory work, longform research, gallery / cultural decks."
 triggers:
   - "cartesian"
   - "zhangzara-cartesian"

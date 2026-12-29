@@ -1,13 +1,6 @@
 ---
 name: transcript-history
-description: >-
-  Search and read past Claude Code conversations from either machine, deleted ones included, and list
-  recently worked projects.
-  TRIGGER when: the user refers to an earlier session ("what did we decide about X", "the script we
-  fixed last month", "the usual config"); the reasoning behind a past change is not in the repo, memory
-  or git; CLAUDE.md's search-before-asking rule applies; or which projects were worked in recently.
-  DO NOT TRIGGER when: the answer is in this conversation, the repo, memory or git log, or the history
-  wanted is Perplexity's.
+description: "Search and read past Claude Code conversations from either machine, deleted ones included, and list recently worked projects. TRIGGER when: the user refers to an earlier session (\"what did we decide about X\", \"the script we fixed last month\", \"the usual config\"); the reasoning behind a past change is not in the repo, memory or git; CLAUDE.md's search-before-asking rule applies; or which projects were worked in recently. DO NOT TRIGGER when: the answer is in this conversation, the repo, memory or git log, or the history wanted is Perplexity's."
 allowed-tools: Bash(readlink -f ~/.claude/skills), Bash(test -f:*), Bash(python:*), Bash(python3:*), Read
 ---
 

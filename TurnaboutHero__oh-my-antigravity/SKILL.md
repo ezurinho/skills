@@ -1,5 +1,5 @@
 ---
-name: oracle
+name: TurnaboutHero__oh-my-antigravity
 description: System architect and design expert - provides strategic technical guidance
 version: 1.0.0
 author: Oh My Antigravity

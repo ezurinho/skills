@@ -1,14 +1,6 @@
 ---
 name: sales-navigator-prospecting
-description: >-
-  Run LinkedIn Sales Navigator prospecting using Morgan J. Ingram's AMP playbook —
-  high-intent filters, filter-specific messaging, insight+question executive
-  engagement, saved-search alerts, and a 15-minute daily workflow. Use when Sales
-  Nav underperforms, reps blast one template, or you need executive response on
-  LinkedIn. Triggers on: "Sales Navigator", "Sales Nav", "Morgan Ingram", "AMP Social",
-  "posted in last 30 days", "filter-specific messaging", "LinkedIn prospecting",
-  "book meetings LinkedIn", "saved search Sales Nav", "insight plus question",
-  "social selling prospecting".
+description: "Run LinkedIn Sales Navigator prospecting using Morgan J. Ingram's AMP playbook — high-intent filters, filter-specific messaging, insight+question executive engagement, saved-search alerts, and a 15-minute daily workflow. Use when Sales Nav underperforms, reps blast one template, or you need executive response on LinkedIn. Triggers on: \"Sales Navigator\", \"Sales Nav\", \"Morgan Ingram\", \"AMP Social\", \"posted in last 30 days\", \"filter-specific messaging\", \"LinkedIn prospecting\", \"book meetings LinkedIn\", \"saved search Sales Nav\", \"insight plus question\", \"social selling prospecting\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

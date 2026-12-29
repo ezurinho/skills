@@ -1,11 +1,6 @@
 ---
 name: unity-input-system
-description: >
-  Wires Unity 6.7 and 6.3 LTS player input with the Input System package: .inputactions assets, action
-  maps, PlayerInput and control schemes. Use when input does nothing or fires under a menu,
-  FindAction returns null, the old Input class throws, or Input.GetAxis code needs porting. Not
-  for engine-neutral buffering, remapping or deadzones (`input-systems`) or jump feel
-  (`platformer`).
+description: "Wires Unity 6.7 and 6.3 LTS player input with the Input System package: .inputactions assets, action maps, PlayerInput and control schemes. Use when input does nothing or fires under a menu, FindAction returns null, the old Input class throws, or Input.GetAxis code needs porting. Not for engine-neutral buffering, remapping or deadzones (`input-systems`) or jump feel (`platformer`)."
 ---
 
 # Unity Input System

@@ -1,7 +1,6 @@
 ---
 name: identity-access-management
-description: Set up and manage SSO, SCIM provisioning, and MFA for startup teams using
-  Google Workspace, Okta, or Azure AD.
+description: Set up and manage SSO, SCIM provisioning, and MFA for startup teams using Google Workspace, Okta, or Azure AD.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

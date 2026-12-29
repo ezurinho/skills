@@ -1,10 +1,6 @@
 ---
 name: bitcoin-ecdsa
-description: |
-  ECDSA signatures over secp256k1: sign/verify, deterministic-k (RFC6979),
-  low-s (BIP146), DER encoding, malleability, recoverable signatures.
-  USE WHEN: signing legacy/SegWit-v0 inputs, verifying legacy signatures,
-  debugging "non-canonical signature" errors.
+description: "ECDSA signatures over secp256k1: sign/verify, deterministic-k (RFC6979), low-s (BIP146), DER encoding, malleability, recoverable signatures. USE WHEN: signing legacy/SegWit-v0 inputs, verifying legacy signatures, debugging \"non-canonical signature\" errors."
 allowed-tools: Read, Grep, Glob
 ---
 

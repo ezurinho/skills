@@ -1,13 +1,6 @@
 ---
 name: vibe-coding
-description: >-
-  AI-powered development for GTM — vibe coding workflows using v0, Cursor,
-  Claude Code, Lovable, Bolt.new, Replit Agent, and Tempo Labs for rapidly
-  building landing pages, marketing sites, tools, dashboards, and prototypes.
-  Based on Andrej Karpathy's "vibe coding" philosophy. Use when building GTM
-  assets with AI, shipping marketing sites fast, or teaching non-technical
-  team members to build with AI. Triggers on: "vibe coding", "AI dev tools",
-  "build with AI", "v0 by Vercel", "Lovable", "Bolt", "Cursor".
+description: "AI-powered development for GTM — vibe coding workflows using v0, Cursor, Claude Code, Lovable, Bolt.new, Replit Agent, and Tempo Labs for rapidly building landing pages, marketing sites, tools, dashboards, and prototypes. Based on Andrej Karpathy's \"vibe coding\" philosophy. Use when building GTM assets with AI, shipping marketing sites fast, or teaching non-technical team members to build with AI. Triggers on: \"vibe coding\", \"AI dev tools\", \"build with AI\", \"v0 by Vercel\", \"Lovable\", \"Bolt\", \"Cursor\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

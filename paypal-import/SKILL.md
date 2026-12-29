@@ -1,7 +1,6 @@
 ---
 name: paypal-import
-description: >
-  Import PayPal CSV exports with fee, refund, and currency handling.
+description: Import PayPal CSV exports with fee, refund, and currency handling.
 ---
 
 # PayPal Import

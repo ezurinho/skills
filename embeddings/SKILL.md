@@ -1,9 +1,6 @@
 ---
 name: embeddings
-description: >
-  Vector embeddings with HNSW indexing, sql.js persistence, and hyperbolic support. 75x faster with agentic-flow integration.
-  Use when: semantic search, pattern matching, similarity queries, knowledge retrieval.
-  Skip when: exact text matching, simple lookups, no semantic understanding needed.
+description: "Vector embeddings with HNSW indexing, sql.js persistence, and hyperbolic support. 75x faster with agentic-flow integration. Use when: semantic search, pattern matching, similarity queries, knowledge retrieval. Skip when: exact text matching, simple lookups, no semantic understanding needed."
 ---
 
 # Embeddings Skill

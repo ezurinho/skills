@@ -1,5 +1,5 @@
 ---
-name: antigravity-tla-guard
+name: MuLIAICHI__pydanticai-tla-guard
 description: "Implements formal mathematical verification for Python AI agents. Use when generating agent code like PydanticAI or LangGraph, or when user asks to add TLA+ verification, make the agent safe, prevent hallucinations, or implement antigravity guardrails."
 ---
 

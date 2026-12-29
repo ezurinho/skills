@@ -1,9 +1,6 @@
 ---
 name: series-planner
-description: >
-  Designs a recurring, named reel series — a repeatable format viewers come back for and follow so
-  they do not miss.
-  Use when the user says "plan a series", "recurring format", "what series should I run", "make this a weekly thing".
+description: Designs a recurring, named reel series — a repeatable format viewers come back for and follow so they do not miss. Use when the user says "plan a series", "recurring format", "what series should I run", "make this a weekly thing".
 user-invokable: true
 argument-hint: "[your niche and what you want to be known for]"
 license: MIT

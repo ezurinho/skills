@@ -1,12 +1,6 @@
 ---
 name: doppler
-description: >-
-  Store, read and wire up env-style secrets in Doppler without leaking values into the transcript.
-  TRIGGER when: a task touches secrets, API keys, tokens, passwords or `.env` files; before deciding
-  where a key lives, handing over a command carrying a secret, or running any `doppler` command; or a
-  secret is on the clipboard.
-  DO NOT TRIGGER when: a whole document is to be committed encrypted (`/transcrypt`), or the project
-  uses another secret manager.
+description: "Store, read and wire up env-style secrets in Doppler without leaking values into the transcript. TRIGGER when: a task touches secrets, API keys, tokens, passwords or `.env` files; before deciding where a key lives, handing over a command carrying a secret, or running any `doppler` command; or a secret is on the clipboard. DO NOT TRIGGER when: a whole document is to be committed encrypted (`/transcrypt`), or the project uses another secret manager."
 allowed-tools: Bash(command -v doppler:*), Bash(doppler:*), Bash(test:*), Bash(grep:*), Bash(printf:*), Bash(node:*), Bash(python:*), Read, Write, Edit
 ---
 

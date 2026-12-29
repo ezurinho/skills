@@ -1,15 +1,8 @@
 ---
 name: audit-logging
-description: |
-  Audit logging for compliance and security. Structured audit events, immutable
-  logs, user action tracking, database change tracking, and regulatory
-  compliance (SOC2, HIPAA, GDPR).
+description: "Audit logging for compliance and security. Structured audit events, immutable logs, user action tracking, database change tracking, and regulatory compliance (SOC2, HIPAA, GDPR). USE WHEN: user mentions \"audit log\", \"audit trail\", \"activity log\", \"change tracking\", \"compliance logging\", \"who changed what\", \"SOC2 logging\" DO NOT USE FOR: application logging - use logging skills; error tracking - use observability skills"
 
-  USE WHEN: user mentions "audit log", "audit trail", "activity log",
-  "change tracking", "compliance logging", "who changed what", "SOC2 logging"
 
-  DO NOT USE FOR: application logging - use logging skills;
-  error tracking - use observability skills
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Audit Logging

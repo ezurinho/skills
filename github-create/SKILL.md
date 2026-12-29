@@ -1,12 +1,6 @@
 ---
 name: github-create
-description: >-
-  Create a GitHub repo for a local project with no remote: LICENSE-only first commit, origin wired, none
-  of the project's files pushed.
-  TRIGGER when: asked to "create a github repo", "publish this to github" or "put this project on
-  github", or /github-create in a project with no origin.
-  DO NOT TRIGGER when: an origin exists (push with /yolo or /wrap-up), cloning or forking a repo, or
-  cutting a release (/release).
+description: "Create a GitHub repo for a local project with no remote: LICENSE-only first commit, origin wired, none of the project's files pushed. TRIGGER when: asked to \"create a github repo\", \"publish this to github\" or \"put this project on github\", or /github-create in a project with no origin. DO NOT TRIGGER when: an origin exists (push with /yolo or /wrap-up), cloning or forking a repo, or cutting a release (/release)."
 allowed-tools: AskUserQuestion, Read, Bash(git init:*), Bash(git rev-parse:*), Bash(git status:*), Bash(git log:*), Bash(git rev-list:*), Bash(git branch:*), Bash(git remote:*), Bash(git fetch:*), Bash(git pull:*), Bash(git config:*), Bash(git rm:*), Bash(gh auth status:*), Bash(gh config get:*), Bash(gh repo create:*), Bash(gh repo view:*), Bash(gh repo list:*), Bash(gh api:*), Bash(bash ~/.claude/skills/github-create/scripts/seed-license.sh:*), Bash(rm LICENSE:*)
 ---
 

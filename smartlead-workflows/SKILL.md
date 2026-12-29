@@ -1,11 +1,6 @@
 ---
 name: smartlead-workflows
-description: >-
-  Sets up and runs Smartlead: mailbox connection and auto-rotation, A/B testing,
-  the master inbox, and AI reply categorization. Use when the user is
-  configuring Smartlead, adding mailboxes, or optimizing Smartlead campaigns.
-  Triggers on: "Smartlead", "Smartlead setup", "Smartlead campaigns", "unlimited
-  mailboxes".
+description: "Sets up and runs Smartlead: mailbox connection and auto-rotation, A/B testing, the master inbox, and AI reply categorization. Use when the user is configuring Smartlead, adding mailboxes, or optimizing Smartlead campaigns. Triggers on: \"Smartlead\", \"Smartlead setup\", \"Smartlead campaigns\", \"unlimited mailboxes\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

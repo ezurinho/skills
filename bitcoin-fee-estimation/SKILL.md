@@ -1,11 +1,6 @@
 ---
 name: bitcoin-fee-estimation
-description: |
-  Fee estimation strategies: local mempool-based (estimatesmartfee),
-  external APIs (mempool.space, BlockCypher), bitcoind's smart-fee
-  algorithm, replacement bidding, fee-rate floor (incremental relay).
-  USE WHEN: choosing a fee for a new tx, evaluating fee-bump amounts,
-  designing fee policy for a service.
+description: "Fee estimation strategies: local mempool-based (estimatesmartfee), external APIs (mempool.space, BlockCypher), bitcoind's smart-fee algorithm, replacement bidding, fee-rate floor (incremental relay). USE WHEN: choosing a fee for a new tx, evaluating fee-bump amounts, designing fee policy for a service."
 allowed-tools: Read, Grep, Glob
 ---
 

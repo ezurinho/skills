@@ -1,9 +1,6 @@
 ---
-name: "r00-ComposioHQ-awesome-claude-skills--seo"
-description: >
-  📈 SEO & Content Marketing skill suite derived from ComposioHQ/awesome-claude-skills.
-  Keyword research, content audits, SERP analysis, technical SEO and content strategy.
-  Provides 10 specialised commands for seo, content, marketing workflows.
+name: ColonyShopkeeper__r08-composiohq-awesome-claude-skills-seo
+description: 📈 SEO & Content Marketing skill suite derived from ComposioHQ/awesome-claude-skills. Keyword research, content audits, SERP analysis, technical SEO and content strategy. Provides 10 specialised commands for seo, content, marketing workflows.
 version: "1.0.0"
 domain: seo
 tags: ["seo", "content", "marketing", "serp", "keywords"]

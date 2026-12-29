@@ -1,7 +1,6 @@
 ---
 name: gcp-cloud-functions
-description: Deploy serverless functions on Google Cloud Functions. Configure triggers
-  and manage deployments. Use when implementing serverless workloads on GCP.
+description: Deploy serverless functions on Google Cloud Functions. Configure triggers and manage deployments. Use when implementing serverless workloads on GCP.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

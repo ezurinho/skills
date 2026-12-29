@@ -1,5 +1,5 @@
 ---
-name: "finance-skills"
+name: finance-bundle
 description: "Production-ready financial analyst skill with ratio analysis, DCF valuation, budget variance analysis, and rolling forecast construction. 4 Python tools (all stdlib-only). Works with Claude Code, Codex CLI, and OpenClaw."
 version: 1.0.0
 author: Alireza Rezvani

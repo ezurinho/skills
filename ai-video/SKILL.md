@@ -1,14 +1,6 @@
 ---
 name: ai-video
-description: >-
-  The model-agnostic AI-video router and brief — the counterpart to image-prompt. Use when
-  someone asks "which AI video tool should I use," "make an AI video," "generate B-roll / a
-  talking-head / a voiceover," "turn this long video into Shorts," or needs a video brief.
-  Routes the job to the right tool by fit and writes a portable brief; the tool generates,
-  the human assembles, WoopSocial schedules/publishes. Sits above the tool skills: veo-3,
-  kling, luma (generative scenes), heygen, synthesia (avatars), ai-voiceover,
-  captions-and-clipping. A real human on camera routes to talking-head-and-piece-to-camera.
-  Never routes to discontinued tools.
+description: "The model-agnostic AI-video router and brief — the counterpart to image-prompt. Use when someone asks \"which AI video tool should I use,\" \"make an AI video,\" \"generate B-roll / a talking-head / a voiceover,\" \"turn this long video into Shorts,\" or needs a video brief. Routes the job to the right tool by fit and writes a portable brief; the tool generates, the human assembles, WoopSocial schedules/publishes. Sits above the tool skills: veo-3, kling, luma (generative scenes), heygen, synthesia (avatars), ai-voiceover, captions-and-clipping. A real human on camera routes to talking-head-and-piece-to-camera. Never routes to discontinued tools."
 version: 1.0.0
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: ss-feedback
+name: bitjaru__styleseed
 description: Add appropriate user feedback states (loading, success, error, empty) to a component or page
 argument-hint: "[file-path]"
 allowed-tools: Read, Write, Edit, Grep, Glob

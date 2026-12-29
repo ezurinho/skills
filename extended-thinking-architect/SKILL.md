@@ -1,10 +1,6 @@
 ---
 name: extended-thinking-architect
-description: >
-  Recommend a reasoning-effort level or thinking budget for an LLM task, or a cheaper model
-  plus a better prompt, and split effort across agent-loop phases under a budget cap.
-  Use when tuning reasoning vs cost or latency, setting thinking budgets, or checking an agent
-  loop's planned reasoning spend against a cap.
+description: Recommend a reasoning-effort level or thinking budget for an LLM task, or a cheaper model plus a better prompt, and split effort across agent-loop phases under a budget cap. Use when tuning reasoning vs cost or latency, setting thinking budgets, or checking an agent loop's planned reasoning spend against a cap.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

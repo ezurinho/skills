@@ -1,10 +1,6 @@
 ---
 name: brand-design-md
-description: |
-  Looks up the design spec (a DESIGN.md of colors, type weights, letter-spacing, radii,
-  shadows) for well-known brands such as Stripe, Linear, Apple, Figma, Notion and Nike
-  from getdesign.md at runtime, then applies it to your project. The installed skill is
-  written in Chinese but accepts English brand names.
+description: Looks up the design spec (a DESIGN.md of colors, type weights, letter-spacing, radii, shadows) for well-known brands such as Stripe, Linear, Apple, Figma, Notion and Nike from getdesign.md at runtime, then applies it to your project. The installed skill is written in Chinese but accepts English brand names.
 triggers:
   - "brand tokens"
   - "brand design"

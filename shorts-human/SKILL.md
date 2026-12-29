@@ -1,12 +1,6 @@
 ---
 name: shorts-human
-description: >-
-  Strip the machine fingerprint out of any script, caption, comment, reply or
-  DM - em dashes, AI slop words, invisible watermark characters - and score it
-  against a five-check panel before it goes out. Use whenever text needs to
-  sound human, when the user says humanize, "does this sound like AI", "remove
-  the em dashes", "de-slop this", "this sounds like ChatGPT", or before any
-  caption, script, comment, reply or DM in this kit is shown to the user.
+description: Strip the machine fingerprint out of any script, caption, comment, reply or DM - em dashes, AI slop words, invisible watermark characters - and score it against a five-check panel before it goes out. Use whenever text needs to sound human, when the user says humanize, "does this sound like AI", "remove the em dashes", "de-slop this", "this sounds like ChatGPT", or before any caption, script, comment, reply or DM in this kit is shown to the user.
 ---
 
 # human

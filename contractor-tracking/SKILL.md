@@ -1,7 +1,6 @@
 ---
 name: contractor-tracking
-description: >
-  Monitor 1099 contractor payments and flag $600 threshold.
+description: Monitor 1099 contractor payments and flag $600 threshold.
 ---
 
 # 1099 Contractor Payment Tracking

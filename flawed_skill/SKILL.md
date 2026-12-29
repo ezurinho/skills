@@ -1,5 +1,5 @@
 ---
-name: flawed-skill
+name: flawed_skill
 description: Counts words in a text file and reports the total. Use when you need a quick word count for a draft.
 license: MIT
 metadata:

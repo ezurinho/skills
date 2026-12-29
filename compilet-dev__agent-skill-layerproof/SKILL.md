@@ -1,7 +1,7 @@
 ---
 
 type: skill-pack
-name: layerproof-api
+name: compilet-dev__agent-skill-layerproof
 description: Skill pack for interacting with the Layerproof API including workspaces, projects, slide decks, files, themes, exports, and jobs.
 author: compilet-dev
 version: 1.1.0

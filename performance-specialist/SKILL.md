@@ -1,10 +1,6 @@
 ---
 name: performance-specialist
-description: Performance analysis, profiling, and optimization for backend services,
-  databases, and frontend applications. Use when an application is slow, a database
-  query is taking too long, CPU or memory usage is unexpectedly high, you need to
-  implement caching, optimize bundle size, improve Core Web Vitals, or benchmark code
-  changes.
+description: Performance analysis, profiling, and optimization for backend services, databases, and frontend applications. Use when an application is slow, a database query is taking too long, CPU or memory usage is unexpectedly high, you need to implement caching, optimize bundle size, improve Core Web Vitals, or benchmark code changes.
 allowed-tools:
 - Read
 - Write

@@ -1,7 +1,6 @@
 ---
 name: debt-payoff
-description: >
-  Build avalanche or snowball debt payoff plans with payment schedules.
+description: Build avalanche or snowball debt payoff plans with payment schedules.
 ---
 
 # Debt Payoff Plan

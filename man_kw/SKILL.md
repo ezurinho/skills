@@ -1,5 +1,5 @@
 ---
-name: golden-man-kw
+name: man_kw
 description: Use when testing the man golden build
 ---
 

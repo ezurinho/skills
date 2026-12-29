@@ -1,10 +1,6 @@
 ---
 name: generative-media-skills
-description: |
-  Skills for AI media generation through the muapi.ai platform: cinematic video direction, image
-  generation with Nano Banana, Seedance 2.0 video, UGC and product video ads, logos, UI mockups,
-  YouTube thumbnails and shorts, social posts and AI clipping. Routes to models such as Midjourney
-  v7, Flux Kontext, Kling 3.0 and Veo3. Requires a muapi account and the muapi CLI.
+description: "Skills for AI media generation through the muapi.ai platform: cinematic video direction, image generation with Nano Banana, Seedance 2.0 video, UGC and product video ads, logos, UI mockups, YouTube thumbnails and shorts, social posts and AI clipping. Routes to models such as Midjourney v7, Flux Kontext, Kling 3.0 and Veo3. Requires a muapi account and the muapi CLI."
 triggers:
   - "generative media"
   - "Flux Kontext"

@@ -1,5 +1,5 @@
 ---
-name: game-ui-mobile-friendly-design
+name: dungnotnull_game-ui-mobile-friendly-design-agent-skill
 description: Mobile-Friendly Game UI Design & Touch-Friendly Interaction — Bulletproof production-grade harness for Mobile Game UI/UX & Touch Interaction Design analysis with zero placeholder code. Use this skill whenever the user asks for mobile game UI evaluation, touch interaction design, gesture discoverability analysis, accessibility assessment for games, one-handed mobile usability, thumb zone layout optimization, Fitts's Law application to touch targets, colorblind accessibility in games, or any mobile game interface design question. This skill provides evidence-backed analysis with academic citations, risk disclosures, and actionable recommendations through a flexible agent architecture with chain-of-thought routing and specialized domain agents.
 ---
 

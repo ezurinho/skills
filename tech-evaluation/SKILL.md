@@ -3,14 +3,7 @@ name: tech-evaluation
 version: 1.0.0
 last_updated: 2026-04-08
 repository: https://github.com/312362115/claude
-description: >
-  技术选型技能：在多个候选方案中做出有依据的决策。
-  和 deep-research 的区别：deep-research 是广度调研（搞清楚一件事），
-  tech-evaluation 是聚焦决策（A 还是 B，选哪个，给结论）。
-  包含权重矩阵、PoC 验证流程、决策报告模板。
-  触发词：选型、选哪个、A 还是 B、对比、评估方案、用什么框架、用什么库。
-  触发场景：task-start 方案阶段遇到选型问题、引入新依赖前、架构决策。
-  即使用户没有说"选型"，只要意图是"在几个方案中做选择"，都应触发此技能。
+description: 技术选型技能：在多个候选方案中做出有依据的决策。 和 deep-research 的区别：deep-research 是广度调研（搞清楚一件事）， tech-evaluation 是聚焦决策（A 还是 B，选哪个，给结论）。 包含权重矩阵、PoC 验证流程、决策报告模板。 触发词：选型、选哪个、A 还是 B、对比、评估方案、用什么框架、用什么库。 触发场景：task-start 方案阶段遇到选型问题、引入新依赖前、架构决策。 即使用户没有说"选型"，只要意图是"在几个方案中做选择"，都应触发此技能。
 ---
 
 # 技术选型（Tech Evaluation）

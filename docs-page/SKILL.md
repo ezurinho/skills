@@ -1,9 +1,6 @@
 ---
 name: docs-page
-description: |
-  A documentation page — inline-start nav, scrollable article body,
-  inline-end table of contents. Use when the brief mentions "docs",
-  "documentation", "guide", "API reference", or "tutorial".
+description: A documentation page — inline-start nav, scrollable article body, inline-end table of contents. Use when the brief mentions "docs", "documentation", "guide", "API reference", or "tutorial".
 triggers:
   - "docs"
   - "documentation"

@@ -1,13 +1,6 @@
 ---
 name: meme-rush
-description: |
-  Live launchpad feed + AI hot topics for meme tokens.
-  (1) meme-rush: real-time lifecycle feed on launchpads across Solana, BSC and Base (Pump.fun, Four.meme, Flap, ...) — brand-new launches,
-  currently-finalizing / bonding-curve tokens, and just-migrated-to-DEX tokens; filter by dev behavior, age, market cap,
-  and launchpad sub-type (e.g. Open Four Agent ID exclusive launches — anyone can launch; on the bonding curve only Agent ID holders can buy).
-  (2) topic-rush: AI-detected hot market narratives with the associated tokens ranked by inflow.
-  Use for: "new pump.fun launches", "what just migrated", "currently bonding", "hot narratives", "what topic is pumping right now",
-  "live launchpad feed", "AI hot topics", "Agent ID exclusive launches", "Agent ID exclusive bonding curve", "Open Four".
+description: "Live launchpad feed + AI hot topics for meme tokens. (1) meme-rush: real-time lifecycle feed on launchpads across Solana, BSC and Base (Pump.fun, Four.meme, Flap, ...) — brand-new launches, currently-finalizing / bonding-curve tokens, and just-migrated-to-DEX tokens; filter by dev behavior, age, market cap, and launchpad sub-type (e.g. Open Four Agent ID exclusive launches — anyone can launch; on the bonding curve only Agent ID holders can buy). (2) topic-rush: AI-detected hot market narratives with the associated tokens ranked by inflow. Use for: \"new pump.fun launches\", \"what just migrated\", \"currently bonding\", \"hot narratives\", \"what topic is pumping right now\", \"live launchpad feed\", \"AI hot topics\", \"Agent ID exclusive launches\", \"Agent ID exclusive bonding curve\", \"Open Four\"."
 metadata:
   author: binance-web3-team
   version: "2.1"

@@ -1,15 +1,6 @@
 ---
 name: local-service
-description: >-
-  Register, revoke, restore, rotate and list the dashboard's local services (programs that are not
-  Claude Code sessions and message their own project's session through POST /api/session/notify),
-  and wire a service's client to the route.
-  TRIGGER when: a program (bot, daemon, script) should deliver messages to its project's Claude
-  session; another session asks for a local-service token or registration; a service's
-  /api/session/notify call is refused with unknown_token; or the user wants to see, revoke or
-  rotate a service's access.
-  DO NOT TRIGGER when: one Claude session messages another (SendMessage, or the `peer` skill),
-  or a message must cross to the other machine (POST /api/message).
+description: "Register, revoke, restore, rotate and list the dashboard's local services (programs that are not Claude Code sessions and message their own project's session through POST /api/session/notify), and wire a service's client to the route. TRIGGER when: a program (bot, daemon, script) should deliver messages to its project's Claude session; another session asks for a local-service token or registration; a service's /api/session/notify call is refused with unknown_token; or the user wants to see, revoke or rotate a service's access. DO NOT TRIGGER when: one Claude session messages another (SendMessage, or the `peer` skill), or a message must cross to the other machine (POST /api/message)."
 allowed-tools: Read, Bash(python ~/.claude/skills/local-service/scripts/local_services.py:*), Bash(python3 ~/.claude/skills/local-service/scripts/local_services.py:*)
 ---
 

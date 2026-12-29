@@ -4,10 +4,7 @@ metadata:
   version: "1.0.4"
   publisher: google
   category: BigDataAndAnalytics
-description: >-
-  Manages datasets, tables, and jobs in BigQuery. Use when you need to interact
-  with BigQuery, run SQL queries, manage BigQuery resources (datasets, tables,
-  views), or perform basic data ingestion and analysis.
+description: Manages datasets, tables, and jobs in BigQuery. Use when you need to interact with BigQuery, run SQL queries, manage BigQuery resources (datasets, tables, views), or perform basic data ingestion and analysis.
 ---
 
 # BigQuery Basics

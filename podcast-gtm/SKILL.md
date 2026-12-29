@@ -1,11 +1,6 @@
 ---
 name: podcast-gtm
-description: >-
-  Turns podcast guesting into a GTM channel: show targeting, booking pitches,
-  interview prep, content repurposing, and pipeline attribution. Use when a
-  founder or executive wants to get booked on podcasts or turn appearances into
-  pipeline. Triggers on: "podcast GTM", "podcast appearances", "be a podcast
-  guest", "podcast marketing", "book podcast appearances".
+description: "Turns podcast guesting into a GTM channel: show targeting, booking pitches, interview prep, content repurposing, and pipeline attribution. Use when a founder or executive wants to get booked on podcasts or turn appearances into pipeline. Triggers on: \"podcast GTM\", \"podcast appearances\", \"be a podcast guest\", \"podcast marketing\", \"book podcast appearances\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

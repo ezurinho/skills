@@ -1,7 +1,6 @@
 ---
 name: circleci
-description: Configure CircleCI workflows and orbs for continuous integration and
-  deployment.
+description: Configure CircleCI workflows and orbs for continuous integration and deployment.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

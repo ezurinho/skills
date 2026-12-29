@@ -1,10 +1,6 @@
 ---
 name: unreal-niagara
-description: >
-  Unreal Engine 5 Niagara VFX: systems, emitters, User parameters, spawning from C++ or
-  Blueprints, bounds and GPU vs CPU sim. Use for any Unreal particle effect, NS_ assets, muzzle
-  flashes or impacts, or effects that do not show, vanish at the screen edge or never stop. Not
-  for Unity VFX Graph, shader authoring (`shader-programming`) or hit-stop (`game-feel`).
+description: "Unreal Engine 5 Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds and GPU vs CPU sim. Use for any Unreal particle effect, NS_ assets, muzzle flashes or impacts, or effects that do not show, vanish at the screen edge or never stop. Not for Unity VFX Graph, shader authoring (`shader-programming`) or hit-stop (`game-feel`)."
 ---
 
 # Unreal Niagara VFX

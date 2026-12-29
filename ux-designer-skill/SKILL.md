@@ -1,10 +1,6 @@
 ---
 name: ux-designer-skill
-description: |
-  UX/UI design guidance for building, reviewing and critiquing interfaces, grounded in
-  Nielsen heuristics, the Laws of UX and WCAG 2.2, with modern 2026 best practices. Covers
-  interaction patterns, forms, navigation, accessibility, UX writing, onboarding, AI and
-  chat interfaces, i18n/RTL, and more, with reference files loaded on demand.
+description: UX/UI design guidance for building, reviewing and critiquing interfaces, grounded in Nielsen heuristics, the Laws of UX and WCAG 2.2, with modern 2026 best practices. Covers interaction patterns, forms, navigation, accessibility, UX writing, onboarding, AI and chat interfaces, i18n/RTL, and more, with reference files loaded on demand.
 triggers:
   - "UX designer"
   - "UX principles"

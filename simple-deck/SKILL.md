@@ -1,11 +1,6 @@
 ---
 name: simple-deck
-description: |
-  Single-file horizontal-swipe HTML deck. Built by copying the seed
-  `assets/template.html` (which carries the proven 5-rule iframe nav script)
-  and pasting slide layouts from `references/layouts.md`. Pitch decks,
-  product overviews, study material — when you don't need the magazine
-  aesthetic of `magazine-web-ppt`.
+description: Single-file horizontal-swipe HTML deck. Built by copying the seed `assets/template.html` (which carries the proven 5-rule iframe nav script) and pasting slide layouts from `references/layouts.md`. Pitch decks, product overviews, study material — when you don't need the magazine aesthetic of `magazine-web-ppt`.
 triggers:
   - "deck"
   - "slides"

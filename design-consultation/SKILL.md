@@ -1,9 +1,6 @@
 ---
 name: design-consultation
-description: |
-  Build a complete design system from scratch. Garry Tan's design consultation
-  skill: systematic approach to establishing visual language, component library,
-  spacing scale, and design tokens from first principles.
+description: "Build a complete design system from scratch. Garry Tan's design consultation skill: systematic approach to establishing visual language, component library, spacing scale, and design tokens from first principles."
 triggers:
   - "design consultation"
   - "design system from scratch"

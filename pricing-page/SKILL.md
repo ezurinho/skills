@@ -1,9 +1,6 @@
 ---
 name: pricing-page
-description: |
-  A standalone pricing page — header, plan tiers, feature comparison table,
-  and an FAQ. Use when the brief asks for "pricing", "plans",
-  "subscription tiers", or a "compare plans" page.
+description: A standalone pricing page — header, plan tiers, feature comparison table, and an FAQ. Use when the brief asks for "pricing", "plans", "subscription tiers", or a "compare plans" page.
 triggers:
   - "pricing"
   - "pricing page"

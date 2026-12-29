@@ -1,10 +1,6 @@
 ---
 name: distinctive-frontend
-description: |
-  Generates distinctive interfaces that avoid generic AI aesthetics, using extreme
-  typography, cohesive themes (Cyberpunk, Brutalist, Vaporwave, Nordic Minimalism),
-  orchestrated staggered animations, and layered backgrounds. Originally published
-  as Koomook/claude-frontend-skills; installed from a verbatim mirror.
+description: Generates distinctive interfaces that avoid generic AI aesthetics, using extreme typography, cohesive themes (Cyberpunk, Brutalist, Vaporwave, Nordic Minimalism), orchestrated staggered animations, and layered backgrounds. Originally published as Koomook/claude-frontend-skills; installed from a verbatim mirror.
 triggers:
   - "distinctive frontend"
   - "cyberpunk UI"

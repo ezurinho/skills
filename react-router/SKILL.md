@@ -1,16 +1,8 @@
 ---
 name: react-router
-description: |
-  React Router v6+ for client-side routing. Covers BrowserRouter, Routes,
-  navigation, data loading, nested routes, protected routes, and code splitting.
+description: "React Router v6+ for client-side routing. Covers BrowserRouter, Routes, navigation, data loading, nested routes, protected routes, and code splitting. USE WHEN: user mentions \"React Router\", \"routing\", \"navigation\", \"BrowserRouter\", \"Routes\", \"useNavigate\", \"Link\", \"nested routes\", asks about \"client-side routing\", \"protected routes\", \"route parameters\", \"loaders\" DO NOT USE FOR: Next.js routing - use Next.js skill instead, Server-side routing - use framework-specific skills, basic React navigation - use `react` skill for simple conditional rendering"
 
-  USE WHEN: user mentions "React Router", "routing", "navigation", "BrowserRouter",
-  "Routes", "useNavigate", "Link", "nested routes", asks about "client-side routing",
-  "protected routes", "route parameters", "loaders"
 
-  DO NOT USE FOR: Next.js routing - use Next.js skill instead,
-  Server-side routing - use framework-specific skills,
-  basic React navigation - use `react` skill for simple conditional rendering
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # React Router

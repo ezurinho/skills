@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-pentagram-stat
+name: frame-pentagram-stat
 description: Use this plugin when the user wants a "Pentagram Stat Frame" HyperFrames motion video — Swiss-grid statistic anchor — giant number, red accent, growing bars, black data bar. Rational and editorial.
 license: Apache-2.0
 metadata:

@@ -1,7 +1,6 @@
 ---
 name: html-ppt-zhangzara-pin-and-paper
-description: |
-  Pin & Paper — Yellow paper with safety-pin illustrations, ink-blue handwritten Caveat, paper-grain texture. Anything that should feel hand-crafted, warm, and literary: qualitative research findings, founder reflections, longform brand stories, workshop debriefs.
+description: "Pin & Paper — Yellow paper with safety-pin illustrations, ink-blue handwritten Caveat, paper-grain texture. Anything that should feel hand-crafted, warm, and literary: qualitative research findings, founder reflections, longform brand stories, workshop debriefs."
 triggers:
   - "pin-and-paper"
   - "zhangzara-pin-and-paper"

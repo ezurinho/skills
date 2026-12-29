@@ -4,13 +4,7 @@ metadata:
   version: "1.2.1"
   publisher: google
   category: Serverless
-description: >-
-  Deploys and manages Cloud Run services, jobs, worker pools, and instances.
-  Use when deploying HTTP apps or functions (services), running batch or
-  scheduled tasks (jobs), running continuous pull-based workers (worker pools),
-  or launching standalone containers (instances). Don't use for Cloud Run
-  alerting policies (use cloud-run-alert-configuration), Google Kubernetes
-  Engine (GKE) clusters (use gke-basics), or Compute Engine VMs.
+description: Deploys and manages Cloud Run services, jobs, worker pools, and instances. Use when deploying HTTP apps or functions (services), running batch or scheduled tasks (jobs), running continuous pull-based workers (worker pools), or launching standalone containers (instances). Don't use for Cloud Run alerting policies (use cloud-run-alert-configuration), Google Kubernetes Engine (GKE) clusters (use gke-basics), or Compute Engine VMs.
 ---
 
 # Cloud Run Basics

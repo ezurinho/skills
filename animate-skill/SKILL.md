@@ -1,10 +1,6 @@
 ---
 name: animate-skill
-description: |
-  Emil Kowalski-inspired animation patterns for Next.js/React: easing and timing rules,
-  CSS transitions and Framer Motion recipes, with working examples for hover effects,
-  toast notifications, text reveals, and modals. Emphasises motion that feels inevitable
-  and purposeful.
+description: "Emil Kowalski-inspired animation patterns for Next.js/React: easing and timing rules, CSS transitions and Framer Motion recipes, with working examples for hover effects, toast notifications, text reveals, and modals. Emphasises motion that feels inevitable and purposeful."
 triggers:
   - "animate"
   - "hover animation"

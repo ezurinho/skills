@@ -1,15 +1,8 @@
 ---
 name: webhooks
-description: |
-  Webhook patterns for sending and receiving. Signature verification, retry
-  logic, idempotency, payload design, and webhook infrastructure. Covers
-  Stripe, GitHub, Slack webhook consumption and custom webhook dispatch.
+description: "Webhook patterns for sending and receiving. Signature verification, retry logic, idempotency, payload design, and webhook infrastructure. Covers Stripe, GitHub, Slack webhook consumption and custom webhook dispatch. USE WHEN: user mentions \"webhook\", \"webhook endpoint\", \"webhook signature\", \"event callback\", \"HTTP callback\", \"webhook retry\", \"webhook dispatch\" DO NOT USE FOR: WebSocket real-time - use `socket-io` or `sse`; message queues - use messaging skills"
 
-  USE WHEN: user mentions "webhook", "webhook endpoint", "webhook signature",
-  "event callback", "HTTP callback", "webhook retry", "webhook dispatch"
 
-  DO NOT USE FOR: WebSocket real-time - use `socket-io` or `sse`;
-  message queues - use messaging skills
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Webhooks

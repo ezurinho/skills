@@ -1,12 +1,6 @@
 ---
 name: cs-analytics-dashboards
-description: >-
-  Build customer success analytics dashboards — NPS, CSAT, CES, customer
-  health scores, churn prediction models, expansion propensity, support
-  volume trends, and CS team performance. Use when designing CS metrics,
-  building health score models, setting up CS dashboards, analyzing churn
-  patterns, or measuring CS team effectiveness. Triggers on: "CS analytics",
-  "health score", "churn prediction", "NPS dashboard", "CS metrics".
+description: "Build customer success analytics dashboards — NPS, CSAT, CES, customer health scores, churn prediction models, expansion propensity, support volume trends, and CS team performance. Use when designing CS metrics, building health score models, setting up CS dashboards, analyzing churn patterns, or measuring CS team effectiveness. Triggers on: \"CS analytics\", \"health score\", \"churn prediction\", \"NPS dashboard\", \"CS metrics\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

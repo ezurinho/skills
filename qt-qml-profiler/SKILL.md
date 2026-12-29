@@ -1,13 +1,6 @@
 ---
 name: qt-qml-profiler
-description: >-
-  Use when the user is investigating QML / Qt Quick performance — both
-  vague complaints ("the UI feels laggy", "this is slow", "frames are
-  dropping", "the app stutters") and explicit asks to profile, find
-  hotspots, or optimize bindings, signals, or rendering. Runs
-  qmlprofiler on a 2D QML application, parses the .qtd trace, and
-  analyzes hotspots against the source with frame-time, memory, and
-  pixmap-cache summaries. Does NOT cover Qt Quick 3D.
+description: Use when the user is investigating QML / Qt Quick performance — both vague complaints ("the UI feels laggy", "this is slow", "frames are dropping", "the app stutters") and explicit asks to profile, find hotspots, or optimize bindings, signals, or rendering. Runs qmlprofiler on a 2D QML application, parses the .qtd trace, and analyzes hotspots against the source with frame-time, memory, and pixmap-cache summaries. Does NOT cover Qt Quick 3D.
 license: LicenseRef-Qt-Commercial OR BSD-3-Clause
 compatibility: >-
   Designed for Claude Code, GitHub Copilot, and similar agents.

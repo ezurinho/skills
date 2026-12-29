@@ -1,7 +1,6 @@
 ---
 name: cash-flow-forecast
-description: >
-  Project future cash flow using historical trends and recurring patterns.
+description: Project future cash flow using historical trends and recurring patterns.
 ---
 
 # Cash Flow Forecast

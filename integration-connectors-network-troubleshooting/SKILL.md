@@ -4,15 +4,7 @@ metadata:
   publisher: google
   version: "1.0.1"
   category: ApplicationDevelopment
-description: >-
-  Diagnoses network connectivity, Private Service Connect, load balancer, firewall,
-  and Cloud DNS failures for Google Cloud Integration Connectors across public and private
-  backends. Use when a connection fails with CData socket error codes 10001-10005
-  (Connection refused, No route to host, Proxy authentication failed, Connection timed out,
-  or Connection reset), URL scheme errors, UnknownHostException,
-  UnresolvedAddressException, PENDING Private Service Connect Endpoint Attachments, or
-  static IP allowlist drops. Do not use for OAuth, Secret Manager, caller IAM, schema
-  refresh, or HTTP 429 node throttling (use integration-connectors-troubleshooting).
+description: Diagnoses network connectivity, Private Service Connect, load balancer, firewall, and Cloud DNS failures for Google Cloud Integration Connectors across public and private backends. Use when a connection fails with CData socket error codes 10001-10005 (Connection refused, No route to host, Proxy authentication failed, Connection timed out, or Connection reset), URL scheme errors, UnknownHostException, UnresolvedAddressException, PENDING Private Service Connect Endpoint Attachments, or static IP allowlist drops. Do not use for OAuth, Secret Manager, caller IAM, schema refresh, or HTTP 429 node throttling (use integration-connectors-troubleshooting).
 ---
 
 # Integration Connectors Network Troubleshooting

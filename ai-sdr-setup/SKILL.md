@@ -1,10 +1,6 @@
 ---
 name: ai-sdr-setup
-description: >-
-  Deploy AI SDR agents safely and effectively — vendor selection, pilot scope,
-  guardrails, signal routing, human handoff design, QA review, and performance
-  metrics. Use when setting up 11x, Artisan, AiSDR, Jason AI, or any automated
-  SDR workflow for outbound prospecting.
+description: Deploy AI SDR agents safely and effectively — vendor selection, pilot scope, guardrails, signal routing, human handoff design, QA review, and performance metrics. Use when setting up 11x, Artisan, AiSDR, Jason AI, or any automated SDR workflow for outbound prospecting.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

@@ -1,7 +1,6 @@
 ---
 name: mcp-server-security
-description: Secure Model Context Protocol (MCP) servers with transport encryption,
-  tool authorization, input validation, and audit logging for safe AI agent integrations.
+description: Secure Model Context Protocol (MCP) servers with transport encryption, tool authorization, input validation, and audit logging for safe AI agent integrations.
 category: security
 risk: safe
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

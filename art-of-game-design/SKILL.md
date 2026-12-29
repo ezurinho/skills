@@ -1,8 +1,6 @@
 ---
 name: art-of-game-design
-description: >-
-  基于 Jesse Schell 经典著作《游戏设计的艺术：透镜之书》（The Art of Game Design: A Book of Lenses）的全景游戏设计导师与思考系统。
-  提供“元素四元组（机制、故事、美学、技术）”平衡架构、统一主题全息设计、113+ 全景透镜多维靶向问诊与灵感突破、12 维游戏平衡调校（技能/偶然、脑力/体力、竞争/合作、经济循环）及间接控制艺术。
+description: "基于 Jesse Schell 经典著作《游戏设计的艺术：透镜之书》（The Art of Game Design: A Book of Lenses）的全景游戏设计导师与思考系统。 提供“元素四元组（机制、故事、美学、技术）”平衡架构、统一主题全息设计、113+ 全景透镜多维靶向问诊与灵感突破、12 维游戏平衡调校（技能/偶然、脑力/体力、竞争/合作、经济循环）及间接控制艺术。"
 ---
 
 # 《游戏设计的艺术：透镜之书》全景设计导师 (Art of Game Design Skill)

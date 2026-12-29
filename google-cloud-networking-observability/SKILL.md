@@ -4,20 +4,7 @@ metadata:
   version: "1.1.2"
   publisher: google
   category: Compute
-description: >-
-  Investigates Google Cloud networking issues using Google Cloud logs, metrics,
-  and control-plane diagnostics. Use when troubleshooting Cloud Load Balancing,
-  Cloud CDN (caching, Signed URLs, backend buckets), Certificate Manager and SSL
-  certificates, Cloud DNS (zones, policies, routing, DNSSEC, query logs), Google
-  Cloud Armor, Cloud NGFW policies, Secure Web Proxy and TLS inspection, VPC
-  Flow Logs, Private Service Connect (PSC endpoints, service attachments, NAT
-  subnets, global access), VPC routing, Policy-Based Routes, Private Google
-  Access, VPC Network Peering, Shared VPC, Cloud NAT, Network Connectivity
-  Center (NCC), VPC firewall rules and logging, Cloud IDS and threat logs, Cloud
-  VPN, Cloud Router BGP, Path MTU blackholes, guest OS connectivity bisection,
-  latency/RTT, or Connectivity Tests. Don't use for standalone VM or guest OS
-  administration unrelated to Google Cloud connectivity, or non-networking
-  tasks.
+description: Investigates Google Cloud networking issues using Google Cloud logs, metrics, and control-plane diagnostics. Use when troubleshooting Cloud Load Balancing, Cloud CDN (caching, Signed URLs, backend buckets), Certificate Manager and SSL certificates, Cloud DNS (zones, policies, routing, DNSSEC, query logs), Google Cloud Armor, Cloud NGFW policies, Secure Web Proxy and TLS inspection, VPC Flow Logs, Private Service Connect (PSC endpoints, service attachments, NAT subnets, global access), VPC routing, Policy-Based Routes, Private Google Access, VPC Network Peering, Shared VPC, Cloud NAT, Network Connectivity Center (NCC), VPC firewall rules and logging, Cloud IDS and threat logs, Cloud VPN, Cloud Router BGP, Path MTU blackholes, guest OS connectivity bisection, latency/RTT, or Connectivity Tests. Don't use for standalone VM or guest OS administration unrelated to Google Cloud connectivity, or non-networking tasks.
 ---
 
 # Google Cloud Networking Observability Expert

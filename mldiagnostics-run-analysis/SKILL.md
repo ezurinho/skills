@@ -1,20 +1,6 @@
 ---
 name: mldiagnostics-run-analysis
-description: >-
-  Summarizes failures, hangs, performance regressions, and automated XProf
-  analysis reports for Google Cloud ML Diagnostics MachineLearningRuns across
-  GKE, Slurm (Cluster Director), and Compute Engine / Custom workloads. Inspects
-  monitored events and analyzerReports, runs user-triggered ON_DEMAND_ANALYSIS
-  checks using gcloud alpha mldiagnostics, retrieves automated profile /analysis
-  JSON reports, and routes deep trace or cluster triage to specialized tools.
-  Use when diagnosing why an ML run failed, stalled, or slowed down, triggering
-  an on-demand performance or slice-health check, or fetching an automated
-  profile analysis summary. Don't use for discovering unknown run IDs or workload
-  inventory (use mldiagnostics-mlrun-discovery), capturing live XProf traces
-  (use mldiagnostics-profile-capture), importing standalone GCS traces (use
-  mldiagnostics-byo-profile), cluster or daemon setup (use
-  mldiagnostics-infra-setup), or raw trace timeline and HLO analysis in XProf
-  UI.
+description: Summarizes failures, hangs, performance regressions, and automated XProf analysis reports for Google Cloud ML Diagnostics MachineLearningRuns across GKE, Slurm (Cluster Director), and Compute Engine / Custom workloads. Inspects monitored events and analyzerReports, runs user-triggered ON_DEMAND_ANALYSIS checks using gcloud alpha mldiagnostics, retrieves automated profile /analysis JSON reports, and routes deep trace or cluster triage to specialized tools. Use when diagnosing why an ML run failed, stalled, or slowed down, triggering an on-demand performance or slice-health check, or fetching an automated profile analysis summary. Don't use for discovering unknown run IDs or workload inventory (use mldiagnostics-mlrun-discovery), capturing live XProf traces (use mldiagnostics-profile-capture), importing standalone GCS traces (use mldiagnostics-byo-profile), cluster or daemon setup (use mldiagnostics-infra-setup), or raw trace timeline and HLO analysis in XProf UI.
 metadata:
   version: "0.1.0"
   publisher: google

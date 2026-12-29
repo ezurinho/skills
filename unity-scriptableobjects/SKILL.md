@@ -1,10 +1,6 @@
 ---
 name: unity-scriptableobjects
-description: >
-  Unity 6.7 and 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config
-  assets, shared runtime variables, event channels and .asset files made from code. Use for
-  replacing singletons, data-driven items or cards, or values that persist after leaving Play
-  mode. Not for saving progress (`save-systems`) or Godot Resources (`godot-resources`).
+description: "Unity 6.7 and 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared runtime variables, event channels and .asset files made from code. Use for replacing singletons, data-driven items or cards, or values that persist after leaving Play mode. Not for saving progress (`save-systems`) or Godot Resources (`godot-resources`)."
 ---
 
 # Unity ScriptableObject Architecture

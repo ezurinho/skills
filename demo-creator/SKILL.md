@@ -1,12 +1,6 @@
 ---
 name: demo-creator
-description: >
-  Create a demo of a project from its codebase using Remotion. Supports narrated MP4 (ElevenLabs TTS),
-  silent MP4, and animated GIF outputs — picked early so the rest of the flow adapts. Optionally renders
-  inside a Docker container with all dependencies pre-installed. Use when the user says "create a demo",
-  "make a demo video", "make a demo GIF", "generate a project demo", "showcase this project", "make a
-  video walkthrough", "demo this codebase", "record a demo", or describes wanting a video, GIF, or
-  visual walkthrough of their project.
+description: Create a demo of a project from its codebase using Remotion. Supports narrated MP4 (ElevenLabs TTS), silent MP4, and animated GIF outputs — picked early so the rest of the flow adapts. Optionally renders inside a Docker container with all dependencies pre-installed. Use when the user says "create a demo", "make a demo video", "make a demo GIF", "generate a project demo", "showcase this project", "make a video walkthrough", "demo this codebase", "record a demo", or describes wanting a video, GIF, or visual walkthrough of their project.
 ---
 
 # Demo Creator

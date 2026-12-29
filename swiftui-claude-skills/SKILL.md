@@ -1,11 +1,6 @@
 ---
 name: swiftui-claude-skills
-description: |
-  SwiftUI skills for iOS 26: Liquid Glass, a UI/UX review engine, component
-  patterns, on-device AI (Foundation Models), and vendored Pro skills for
-  SwiftUI review, Swift Testing, Swift concurrency, and SwiftData. The author
-  states they were verified against WWDC 2025 docs and Xcode 26.3. Different
-  from swiftui-patterns, which focuses on general SwiftUI best practices.
+description: "SwiftUI skills for iOS 26: Liquid Glass, a UI/UX review engine, component patterns, on-device AI (Foundation Models), and vendored Pro skills for SwiftUI review, Swift Testing, Swift concurrency, and SwiftData. The author states they were verified against WWDC 2025 docs and Xcode 26.3. Different from swiftui-patterns, which focuses on general SwiftUI best practices."
 triggers:
   - "SwiftUI iOS 26"
   - "swiftui-claude-skills"

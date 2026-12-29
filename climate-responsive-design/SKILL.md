@@ -1,14 +1,6 @@
 ---
 name: climate-responsive-design
-description: >-
-  Apply climate-specific urban design strategies for hot-arid, tropical,
-  temperate, and cold climates. Covers building orientation, street alignment,
-  shading strategies, wind management, vegetation selection, urban heat island
-  mitigation, stormwater management, and thermal comfort in outdoor spaces. Use
-  when the user specifies a climate zone, asks about climate-responsive design,
-  needs orientation advice, asks about heat island mitigation, discusses thermal
-  comfort, or designs for extreme weather conditions. Also use for
-  microclimate analysis, wind corridor design, or solar access optimization.
+description: Apply climate-specific urban design strategies for hot-arid, tropical, temperate, and cold climates. Covers building orientation, street alignment, shading strategies, wind management, vegetation selection, urban heat island mitigation, stormwater management, and thermal comfort in outdoor spaces. Use when the user specifies a climate zone, asks about climate-responsive design, needs orientation advice, asks about heat island mitigation, discusses thermal comfort, or designs for extreme weather conditions. Also use for microclimate analysis, wind corridor design, or solar access optimization.
 ---
 
 # Climate-Responsive Urban Design Skill

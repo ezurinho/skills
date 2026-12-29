@@ -1,5 +1,5 @@
 ---
-name: stock-screener
+name: chengzuopeng__stock-sdk-mcp
 description: 股票筛选器 - 按条件筛选全市场股票，找出符合策略的标的
 version: "1.0"
 author: chengzuopeng

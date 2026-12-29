@@ -1,10 +1,6 @@
 ---
 name: outreach-sequences
-description: >-
-  Designs and manages Outreach sequences: multi-channel cadences, triggers,
-  analytics, and team workflows. Use when the user is building or optimizing
-  sequences in Outreach. Triggers on: "Outreach sequences", "Outreach cadence",
-  "Outreach setup", "Outreach automation".
+description: "Designs and manages Outreach sequences: multi-channel cadences, triggers, analytics, and team workflows. Use when the user is building or optimizing sequences in Outreach. Triggers on: \"Outreach sequences\", \"Outreach cadence\", \"Outreach setup\", \"Outreach automation\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

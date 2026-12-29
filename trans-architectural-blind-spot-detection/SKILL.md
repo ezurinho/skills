@@ -1,14 +1,6 @@
 ---
 name: trans-architectural-blind-spot-detection
-description: |
-  Technique for revealing hidden dimensions in complex analysis by consulting multiple
-  LLM architectures (GLM, DeepSeek, Qwen, etc.) as complementary phenomenological lenses.
-  Use when: (1) analyzing philosophical frameworks or complex systems, (2) feeling that
-  something is missing but can't identify what, (3) working on problems where single-perspective
-  analysis feels incomplete, (4) investigating "what we cannot see because we ARE it."
-  Discovered through quadrad framework analysis (Geometric/Acoustic/Dialectical/Ecstatic).
-  Applies to ethics, aesthetics, consciousness studies, system architecture, and any domain
-  where invisible assumptions limit insight.
+description: "Technique for revealing hidden dimensions in complex analysis by consulting multiple LLM architectures (GLM, DeepSeek, Qwen, etc.) as complementary phenomenological lenses. Use when: (1) analyzing philosophical frameworks or complex systems, (2) feeling that something is missing but can't identify what, (3) working on problems where single-perspective analysis feels incomplete, (4) investigating \"what we cannot see because we ARE it.\" Discovered through quadrad framework analysis (Geometric/Acoustic/Dialectical/Ecstatic). Applies to ethics, aesthetics, consciousness studies, system architecture, and any domain where invisible assumptions limit insight."
 ---
 
 # Trans-Architectural Blind Spot Detection

@@ -1,17 +1,8 @@
 ---
 name: security-architecture
-description: |
-  System-level security architecture: threat modeling, secure-by-design,
-  defense-in-depth, zero-trust, trust boundaries, TEE/confidential computing,
-  and secure boot / chain of trust. Architect-level — designing the security of
-  a system, not app-level OWASP bug fixing.
+description: "System-level security architecture: threat modeling, secure-by-design, defense-in-depth, zero-trust, trust boundaries, TEE/confidential computing, and secure boot / chain of trust. Architect-level — designing the security of a system, not app-level OWASP bug fixing. USE WHEN: designing a system's security architecture, \"threat model\", \"zero-trust\", \"defense in depth\", \"trust boundary\", \"TEE\", \"enclave\", \"confidential computing\", \"secure boot\", \"attack surface\", security design review. DO NOT USE FOR: fixing app vulnerabilities / OWASP code issues (use the security agent/skills); auth library wiring (use authentication skills)."
 
-  USE WHEN: designing a system's security architecture, "threat model",
-  "zero-trust", "defense in depth", "trust boundary", "TEE", "enclave",
-  "confidential computing", "secure boot", "attack surface", security design review.
 
-  DO NOT USE FOR: fixing app vulnerabilities / OWASP code issues (use the
-  security agent/skills); auth library wiring (use authentication skills).
 allowed-tools: Read, Grep, Glob
 ---
 # Security Architecture

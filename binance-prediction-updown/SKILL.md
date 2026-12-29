@@ -1,15 +1,6 @@
 ---
 name: binance-prediction-updown
-description: |
-  Scaffold for assembling prediction-market strategies on Binance Agentic Wallet, for recurring
-  BTC Up/Down rounds. Wires round enumeration, market screening, two-step ordering, fill and
-  settlement confirmation and redemption into one runnable pipeline, and exposes every probability
-  judgement as a hook. Ships no strategy of its own.
-  Trigger on: up down prediction, BTC up or down, prediction market bot, hourly prediction rounds,
-  trade up/down automatically, prediction market strategy, prediction calibration, redeem winnings
-  automatically.
-  NOT for: single manual predictions (use binance-agentic-wallet), on-chain token copy trading
-  (binance-onchain-copy-trader), signal queries (binance-trading-signal).
+description: "Scaffold for assembling prediction-market strategies on Binance Agentic Wallet, for recurring BTC Up/Down rounds. Wires round enumeration, market screening, two-step ordering, fill and settlement confirmation and redemption into one runnable pipeline, and exposes every probability judgement as a hook. Ships no strategy of its own. Trigger on: up down prediction, BTC up or down, prediction market bot, hourly prediction rounds, trade up/down automatically, prediction market strategy, prediction calibration, redeem winnings automatically. NOT for: single manual predictions (use binance-agentic-wallet), on-chain token copy trading (binance-onchain-copy-trader), signal queries (binance-trading-signal)."
 metadata:
   version: '0.1.0'
   requiredCliVersion: '1.9.1'

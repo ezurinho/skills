@@ -1,10 +1,6 @@
 ---
 name: mcp-setup
-description: >-
-  Configure Model Context Protocol servers for GTM workflows — server selection,
-  tool scope, permissions, guardrails, observability, and multi-tool orchestration.
-  Use when connecting CRM, enrichment, sequencing, analytics, or support tools to
-  AI agents through MCP.
+description: Configure Model Context Protocol servers for GTM workflows — server selection, tool scope, permissions, guardrails, observability, and multi-tool orchestration. Use when connecting CRM, enrichment, sequencing, analytics, or support tools to AI agents through MCP.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

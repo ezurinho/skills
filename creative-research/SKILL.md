@@ -1,7 +1,6 @@
 ---
 name: creative-research
-description: |
-  Load when starting a story, arc, or character, outlining a chapter or major scene, or replacing a guessed or generic detail: finds the real history, legends, trades, and behavior behind it, and how other stories handled it and readers took it.
+description: "Load when starting a story, arc, or character, outlining a chapter or major scene, or replacing a guessed or generic detail: finds the real history, legends, trades, and behavior behind it, and how other stories handled it and readers took it."
 metadata:
   type: mode-shift
 ---

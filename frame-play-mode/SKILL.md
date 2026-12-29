@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-play-mode
+name: frame-play-mode
 description: Use this plugin when the user wants a "Play Mode" HyperFrames motion video — Playful elastic animations
 license: Apache-2.0
 metadata:

@@ -1,9 +1,6 @@
 ---
 name: database-specialist
-description: Database schema design, query optimization, indexing strategy, and migration
-  writing for SQL and NoSQL databases. Use when asked to design a database schema,
-  write or optimize a SQL query, add indexes, write a database migration, choose between
-  PostgreSQL and MySQL or MongoDB, debug slow queries, or set up database replication.
+description: Database schema design, query optimization, indexing strategy, and migration writing for SQL and NoSQL databases. Use when asked to design a database schema, write or optimize a SQL query, add indexes, write a database migration, choose between PostgreSQL and MySQL or MongoDB, debug slow queries, or set up database replication.
 allowed-tools:
 - Read
 - Write

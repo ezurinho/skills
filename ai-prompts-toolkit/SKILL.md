@@ -1,13 +1,6 @@
 ---
 name: ai-prompts-toolkit
-description: >-
-  GTM AI prompt library and prompt-loop patterns — Claygent research, LLM
-  scoring, cold email drafts, reply classification, account briefs, and
-  iterate-until-quality workflows for sales and marketing. Use when writing
-  Clay AI prompts, designing prompt chains, or building research→draft→score
-  loops in Clay, n8n, or Cursor. Triggers on: "GTM prompts", "Claygent prompt",
-  "AI prompt loop", "cold email prompt", "reply classification prompt", "LLM
-  column Clay", "prompt chain GTM", "research prompt sales".
+description: "GTM AI prompt library and prompt-loop patterns — Claygent research, LLM scoring, cold email drafts, reply classification, account briefs, and iterate-until-quality workflows for sales and marketing. Use when writing Clay AI prompts, designing prompt chains, or building research→draft→score loops in Clay, n8n, or Cursor. Triggers on: \"GTM prompts\", \"Claygent prompt\", \"AI prompt loop\", \"cold email prompt\", \"reply classification prompt\", \"LLM column Clay\", \"prompt chain GTM\", \"research prompt sales\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

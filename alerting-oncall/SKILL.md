@@ -1,7 +1,6 @@
 ---
 name: alerting-oncall
-description: Set up alerting rules, configure on-call rotations, and manage incident
-  response workflows.
+description: Set up alerting rules, configure on-call rotations, and manage incident response workflows.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

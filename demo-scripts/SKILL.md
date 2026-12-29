@@ -1,11 +1,6 @@
 ---
 name: demo-scripts
-description: >-
-  Write compelling demo scripts — first demo, technical deep-dive, and executive
-  overview. Scene-by-scene with timing, talk tracks, and interaction points.
-  Use when building demo scripts, preparing for a demo, or structuring product
-  demonstrations. Triggers on: "demo script", "product demo", "demo flow",
-  "how to demo", "demo structure", "demo talk track", or any demo-related request.
+description: "Write compelling demo scripts — first demo, technical deep-dive, and executive overview. Scene-by-scene with timing, talk tracks, and interaction points. Use when building demo scripts, preparing for a demo, or structuring product demonstrations. Triggers on: \"demo script\", \"product demo\", \"demo flow\", \"how to demo\", \"demo structure\", \"demo talk track\", or any demo-related request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

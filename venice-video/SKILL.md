@@ -1,7 +1,6 @@
 ---
 name: venice-video
-description: |
-  Video generation and transcription workflows via the Venice.ai API.
+description: Video generation and transcription workflows via the Venice.ai API.
 triggers:
   - "venice video"
   - "venice video gen"

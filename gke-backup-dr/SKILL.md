@@ -1,10 +1,6 @@
 ---
 name: gke-backup-dr
-description: >-
-  Configures Backup for GKE: the BackupRestore cluster addon, BackupPlan and
-  RestorePlan resources, restore workflows, and CMEK-encrypted backups. Use
-  for backup policies, disaster recovery, or GKE cluster restores. Don't use
-  for database backups.
+description: "Configures Backup for GKE: the BackupRestore cluster addon, BackupPlan and RestorePlan resources, restore workflows, and CMEK-encrypted backups. Use for backup policies, disaster recovery, or GKE cluster restores. Don't use for database backups."
 metadata:
   version: "1.0.2"
   publisher: google

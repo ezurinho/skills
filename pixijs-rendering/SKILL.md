@@ -1,10 +1,6 @@
 ---
 name: pixijs-rendering
-description: >
-  Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the
-  Container and Sprite scene graph, pointer dragging and v7-to-v8 migration. Use when a game or
-  playable ad uses pixi.js, or on a blank canvas, clicks not firing, or drag stopping at the
-  sprite edge. Not for dashboards or charts, Phaser (`phaser-core`) or 3D (`threejs-scene-setup`).
+description: "Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and Sprite scene graph, pointer dragging and v7-to-v8 migration. Use when a game or playable ad uses pixi.js, or on a blank canvas, clicks not firing, or drag stopping at the sprite edge. Not for dashboards or charts, Phaser (`phaser-core`) or 3D (`threejs-scene-setup`)."
 ---
 
 # PixiJS 8 rendering for games

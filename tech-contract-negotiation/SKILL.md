@@ -1,10 +1,6 @@
 ---
 name: tech-contract-negotiation
-description: >
-  Classifies a technology contract draft clause by clause as provider-favorable, balanced or
-  client-favorable (quoting each term with an opening ask) and scores deal complexity into a tier.
-  Use when you receive a vendor or client draft for a SaaS, services or B2B technology deal and
-  need to know what to push back on, or when sizing the effort and approvals for a deal.
+description: Classifies a technology contract draft clause by clause as provider-favorable, balanced or client-favorable (quoting each term with an opening ask) and scores deal complexity into a tier. Use when you receive a vendor or client draft for a SaaS, services or B2B technology deal and need to know what to push back on, or when sizing the effort and approvals for a deal.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

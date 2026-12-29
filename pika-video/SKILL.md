@@ -1,15 +1,6 @@
 ---
 name: pika-video
-description: >-
-  Produce short-form video with Pika (pika.art) — its effect-driven tools
-  (Pikaffects, Pikadditions, Pikaswaps, Pikaframes, Pikascenes, Pikatwists) and
-  audio-driven lip sync (Pikaformance), plus text-to-video and image-to-video.
-  Use when a task calls for playful, stylized, meme-able social clips, or for
-  applying generative effects and object swaps to real uploaded footage, and
-  when deciding whether Pika is the right engine versus a higher-fidelity model.
-  Covers model versions, credit/plan economics, the fal.ai API route, prompt
-  construction, iteration/repair, capability limits, and consent/rights rules
-  for uploaded real-person media. Not a general "best video model" chooser.
+description: Produce short-form video with Pika (pika.art) — its effect-driven tools (Pikaffects, Pikadditions, Pikaswaps, Pikaframes, Pikascenes, Pikatwists) and audio-driven lip sync (Pikaformance), plus text-to-video and image-to-video. Use when a task calls for playful, stylized, meme-able social clips, or for applying generative effects and object swaps to real uploaded footage, and when deciding whether Pika is the right engine versus a higher-fidelity model. Covers model versions, credit/plan economics, the fal.ai API route, prompt construction, iteration/repair, capability limits, and consent/rights rules for uploaded real-person media. Not a general "best video model" chooser.
 ---
 
 # Pika video generation

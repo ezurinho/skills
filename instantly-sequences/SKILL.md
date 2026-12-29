@@ -1,10 +1,6 @@
 ---
 name: instantly-sequences
-description: >-
-  Sets up and optimizes Instantly: sending accounts, warmup pool, campaign
-  settings, and the unified inbox. Use when the user is configuring Instantly
-  for cold email or diagnosing Instantly campaign performance. Triggers on:
-  "Instantly", "Instantly setup", "Instantly campaigns", "Instantly warmup".
+description: "Sets up and optimizes Instantly: sending accounts, warmup pool, campaign settings, and the unified inbox. Use when the user is configuring Instantly for cold email or diagnosing Instantly campaign performance. Triggers on: \"Instantly\", \"Instantly setup\", \"Instantly campaigns\", \"Instantly warmup\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

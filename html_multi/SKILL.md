@@ -1,5 +1,5 @@
 ---
-name: golden-html-multi
+name: html_multi
 description: Use when testing the multi-file html build
 ---
 

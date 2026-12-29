@@ -1,11 +1,6 @@
 ---
 name: salesforce-setup
-description: >-
-  Set up Salesforce for B2B SaaS GTM — object model, opportunity pipelines,
-  lead management, reports and dashboards, automation (Flows), and enrichment
-  integration. Use when configuring Salesforce for sales or revops. Triggers on:
-  "Salesforce setup", "configure Salesforce", "Salesforce CRM", "Salesforce
-  pipeline", "Salesforce automation", or any Salesforce configuration request.
+description: "Set up Salesforce for B2B SaaS GTM — object model, opportunity pipelines, lead management, reports and dashboards, automation (Flows), and enrichment integration. Use when configuring Salesforce for sales or revops. Triggers on: \"Salesforce setup\", \"configure Salesforce\", \"Salesforce CRM\", \"Salesforce pipeline\", \"Salesforce automation\", or any Salesforce configuration request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

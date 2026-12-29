@@ -1,5 +1,5 @@
 ---
-name: guwen-cinema-studio
+name: 10291124jcjc-dotcom__guwen-cinema-studio
 description: 电影感 4:3 AI 古文微电影全流程制作 Skill（深度拆解对标抖音爆款号「陪宝贝磨耳朵」39 作品 134 万粉、合集破 9,000 万播放打法，并经《陋室铭》《记承天寺夜游》3 分钟完整版实测跑通）：采用「历史序幕 + 单镜慢呼吸连贯长镜头 + Google Flow 原生尾帧保存快照接力 + 角色声线锁（支持真实童声/文人原生宋音对白）+ 一条不中断古琴箫声连续配乐 + 零成本复用画面双语全文速记 + 渐显金框中考考点尾卡 + 统一杂志风封面」。原生支持「双后端」：1）内置浏览器操控 Google Flow（Nano Banana 2.1 + Omni 1.2 Flash，含零上传原生快照尾帧接力）；2）直连 Gemini Image + Omni 1.2 Flash API（scripts/omni_api_runner.py，含自动末帧提取接力）。内置免费本地旁白与古风电影配乐合成器、层次化极速 xfade 剪辑母带工具、6 套初中必背古文完整分镜蓝图与 10 条实测防跳切/避坑铁律。用户说「做一条古文微电影」「把文言文拍成 AI 短片」「陪宝贝磨耳朵同款」「中小学课本文言文视频」「古诗文动画速记」时使用，哪怕没提 Skill 名字。End-to-end 4:3 Cinematic Classical Chinese AI Short Film Studio (single-take anti-jump pacing, native Flow snapshot last-frame chaining, locked character voice profiles, uninterrupted guqin/xiao score with fast sidechain ducking, zero-cost dual-subtitle recitation, progressive exam study card, and editorial magazine cover).
 ---
 

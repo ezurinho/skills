@@ -1,10 +1,6 @@
 ---
 name: devops-workflow-engineer
-description: >
-  Generate GitHub Actions workflows, audit existing workflow files, and plan blue-green, canary or
-  rolling rollouts. Use when you must write a CI/CD workflow, check a .github/workflows file for
-  missing timeouts, caching, permissions or hard-coded secrets, or produce a multi-environment
-  deployment plan with health checks and rollback steps.
+description: Generate GitHub Actions workflows, audit existing workflow files, and plan blue-green, canary or rolling rollouts. Use when you must write a CI/CD workflow, check a .github/workflows file for missing timeouts, caching, permissions or hard-coded secrets, or produce a multi-environment deployment plan with health checks and rollback steps.
 license: MIT + Commons Clause
 metadata:
   version: 1.2.0

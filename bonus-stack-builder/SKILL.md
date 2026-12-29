@@ -1,11 +1,6 @@
 ---
 name: bonus-stack-builder
-description: >
-  Design exclusive bonus packages that make YOUR affiliate link the obvious choice.
-  Triggers on: "create bonuses for", "bonus stack", "what bonuses should I offer",
-  "bonus ideas for", "exclusive bonuses", "differentiate my affiliate link",
-  "why buy through my link", "affiliate bonuses", "bonus package",
-  "what can I offer as a bonus", "design bonuses", "build a bonus stack".
+description: "Design exclusive bonus packages that make YOUR affiliate link the obvious choice. Triggers on: \"create bonuses for\", \"bonus stack\", \"what bonuses should I offer\", \"bonus ideas for\", \"exclusive bonuses\", \"differentiate my affiliate link\", \"why buy through my link\", \"affiliate bonuses\", \"bonus package\", \"what can I offer as a bonus\", \"design bonuses\", \"build a bonus stack\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "landing-pages", "conversion", "offers", "bonuses", "hormozi"]

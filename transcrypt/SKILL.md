@@ -1,12 +1,6 @@
 ---
 name: transcrypt
-description: >-
-  Encrypt committed files with transcrypt using the shared Doppler-stored passphrase, unlock a repo
-  after cloning, or rotate the passphrase.
-  TRIGGER when: committing a file or sensitive doc encrypted, setting up transcrypt,
-  decrypting/unlocking after a clone, or rotating/rekeying the shared key.
-  DO NOT TRIGGER when: an env-style credential (API key, token, password) that belongs in
-  Doppler/`.env`.
+description: "Encrypt committed files with transcrypt using the shared Doppler-stored passphrase, unlock a repo after cloning, or rotate the passphrase. TRIGGER when: committing a file or sensitive doc encrypted, setting up transcrypt, decrypting/unlocking after a clone, or rotating/rekeying the shared key. DO NOT TRIGGER when: an env-style credential (API key, token, password) that belongs in Doppler/`.env`."
 allowed-tools: Bash(command -v transcrypt:*), Bash(transcrypt:*), Bash(curl:*), Bash(chmod:*), Bash(hash:*), Bash(git:*), Bash(doppler secrets get:*), Bash(mv:*), Bash(test:*), Bash(grep:*), Bash(printf:*), Bash(head:*), Read, Write, Edit
 ---
 

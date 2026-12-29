@@ -1,4 +1,5 @@
 ---
+name: mesh-processing
 title: Mesh Processing
 description: Mesh data structures, mesh operations, mesh analysis, mesh repair, UV mapping and unfolding, quad meshing, mesh-to-NURBS conversion, and mesh quality assessment for AEC computational design
 version: 1.0.0

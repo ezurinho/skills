@@ -1,13 +1,6 @@
 ---
 name: linkedin-live-strategy
-description: >-
-  Launch and scale B2B LinkedIn Live using Jessie Lizak's Reveting playbook —
-  weekly livestream shows, conversation-first content engines, pre-live promotion,
-  live engagement, and repurposing into podcasts, clips, and feed posts. Use when
-  planning LinkedIn Live, building a WinsDay-style show, or replacing manufactured
-  content with recorded conversations. Triggers on: "LinkedIn Live", "livestream
-  B2B", "Jessie Lizak", "Reveting", "WinsDay", "go live on LinkedIn", "live video
-  strategy", "repurpose livestream", "weekly live show", "podcast from LinkedIn Live".
+description: "Launch and scale B2B LinkedIn Live using Jessie Lizak's Reveting playbook — weekly livestream shows, conversation-first content engines, pre-live promotion, live engagement, and repurposing into podcasts, clips, and feed posts. Use when planning LinkedIn Live, building a WinsDay-style show, or replacing manufactured content with recorded conversations. Triggers on: \"LinkedIn Live\", \"livestream B2B\", \"Jessie Lizak\", \"Reveting\", \"WinsDay\", \"go live on LinkedIn\", \"live video strategy\", \"repurpose livestream\", \"weekly live show\", \"podcast from LinkedIn Live\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

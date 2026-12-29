@@ -1,11 +1,6 @@
 ---
 name: reel-builder
-description: >
-  Turn a teardown (or a rough idea) into a finished, ready-to-shoot reel. Claude writes the
-  beat-by-beat script in your voice and lays out the on-screen text, the scene for each beat, the
-  pacing cues, and the caption — your words on a proven structure. Use when the user says "build the
-  reel", "make the reel", "write the full reel", "turn this into a reel", "script and storyboard
-  this", or hands over a breakdown/idea and wants the whole thing assembled.
+description: Turn a teardown (or a rough idea) into a finished, ready-to-shoot reel. Claude writes the beat-by-beat script in your voice and lays out the on-screen text, the scene for each beat, the pacing cues, and the caption — your words on a proven structure. Use when the user says "build the reel", "make the reel", "write the full reel", "turn this into a reel", "script and storyboard this", or hands over a breakdown/idea and wants the whole thing assembled.
 user-invokable: true
 argument-hint: "[a reel-analyzer teardown, or a topic + the structure to follow]"
 license: MIT

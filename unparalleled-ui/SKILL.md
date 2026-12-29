@@ -1,13 +1,6 @@
 ---
 name: unparalleled-ui
-description: >-
-  Designs, builds, redesigns and audits application interfaces people work in:
-  dashboards, data tables, editors, forms, settings, inboxes, admin views and complex
-  workflows. Triggers on app screens that look generic, templated, card-heavy or
-  AI-made, on density, selection and edit continuity, empty/error/stale states, keyboard
-  operation and data visualization inside a product. Do NOT trigger for public websites,
-  landing pages or marketing stories (use unparalleled-website), backend-only work or
-  copy-only edits.
+description: "Designs, builds, redesigns and audits application interfaces people work in: dashboards, data tables, editors, forms, settings, inboxes, admin views and complex workflows. Triggers on app screens that look generic, templated, card-heavy or AI-made, on density, selection and edit continuity, empty/error/stale states, keyboard operation and data visualization inside a product. Do NOT trigger for public websites, landing pages or marketing stories (use unparalleled-website), backend-only work or copy-only edits."
 user-invocable: true
 version: 1.4.0
 ---

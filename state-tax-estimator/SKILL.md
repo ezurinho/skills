@@ -1,7 +1,6 @@
 ---
 name: state-tax-estimator
-description: >
-  Estimate state income tax liability based on income and state of residence.
+description: Estimate state income tax liability based on income and state of residence.
 ---
 
 # State Income Tax Estimator

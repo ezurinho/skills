@@ -1,12 +1,6 @@
 ---
 name: sales-operations
-description: >
-  Sales operations toolkit: check forecast accuracy and bias from quarterly history,
-  track quota attainment and pacing per rep, and assign accounts to balanced
-  territories, plus frameworks for CRM hygiene, quota models and comp plans.
-  Use when you have a forecast history, rep bookings or an account list as CSV/JSON
-  and need flagged problems with concrete fixes, or when designing quotas,
-  territories or comp plans.
+description: "Sales operations toolkit: check forecast accuracy and bias from quarterly history, track quota attainment and pacing per rep, and assign accounts to balanced territories, plus frameworks for CRM hygiene, quota models and comp plans. Use when you have a forecast history, rep bookings or an account list as CSV/JSON and need flagged problems with concrete fixes, or when designing quotas, territories or comp plans."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

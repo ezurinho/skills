@@ -1,9 +1,6 @@
 ---
 name: youtube-seo-optimizer
-description: >
-  Generate complete YouTube & podcast SEO packages with live-researched keywords —
-  titles, descriptions, tags, hashtags, chapters, and audit fixes. Use for new or
-  underperforming content.
+description: Generate complete YouTube & podcast SEO packages with live-researched keywords — titles, descriptions, tags, hashtags, chapters, and audit fixes. Use for new or underperforming content.
 risk: safe
 source: community
 source_type: community

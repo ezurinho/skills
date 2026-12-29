@@ -1,11 +1,6 @@
 ---
 name: local-deploy-troubleshooting
-description: >
-  本机（Windows 10 + RTX 3060 12GB + 16GB 内存 + Python 3.11/3.12 + 沙箱代理环境）部署/安装
-  本地 AI 模型与各类软件时的共性故障速查与预检清单。MUST USE 当用户要求：部署/安装/运行
-  本地模型（TTS/LLM/数字人/Whisper/ComfyUI 等）、pip/npm/conda 安装、下载模型权重、
-  环境配置，或遇到报错需要排障（ModuleNotFoundError / CUDA OOM / 下载超时 / 沙箱限制 /
-  端口占用 / DLL 加载失败 / PowerShell 禁止脚本等）。内容源自 462 个历史会话的踩坑复盘。
+description: 本机（Windows 10 + RTX 3060 12GB + 16GB 内存 + Python 3.11/3.12 + 沙箱代理环境）部署/安装 本地 AI 模型与各类软件时的共性故障速查与预检清单。MUST USE 当用户要求：部署/安装/运行 本地模型（TTS/LLM/数字人/Whisper/ComfyUI 等）、pip/npm/conda 安装、下载模型权重、 环境配置，或遇到报错需要排障（ModuleNotFoundError / CUDA OOM / 下载超时 / 沙箱限制 / 端口占用 / DLL 加载失败 / PowerShell 禁止脚本等）。内容源自 462 个历史会话的踩坑复盘。
 triggers:
   - deploy: 部署/安装/环境配置/装一下/跑起来
   - download: 下载模型/权重/checkpoint/huggingface

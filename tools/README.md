@@ -7,6 +7,7 @@ the front matter.
 
 | Tool | What it does |
 | --- | --- |
+| `agent.py` | Run one repo agent cycle and show its memory. |
 | `find_skill.py` | Search skills, and count skills by risk and tag. |
 | `list_by_tag.py` | List tags with counts, or list skills with a tag. |
 | `check_skills.py` | Check every `SKILL.md`, fix safe issues and print a report. |
@@ -144,6 +145,34 @@ With no file name, the CSV goes to stdout and nothing else is printed. With a
 file name, the normal summary prints too and the CSV goes to that file. In
 fix mode the CSV also has `fix` rows.
 
+## Repo agent
+
+`agent.py` runs one small agent cycle with no LLM. It reads the real
+checks, picks one safe action, applies it and saves the result:
+
+- OBSERVE: version, tests, `check_skills.py`, README count and version,
+  tools README, stdlib imports, deps and CI.
+- DECIDE: rank actions with rules and the learned success rate.
+- ACT: safe skill fixes (`--fix`), README skill count, README version or
+  the tools README table.
+- LEARN: update `.agent/memory.json`. After two failures of the same
+  action and scope, the agent leaves it alone. A success clears the block.
+
+```bash
+python tools/agent.py run
+python tools/agent.py run --dry-run
+python tools/agent.py run --json
+python tools/agent.py status
+python tools/agent.py reset-memory
+```
+
+The memory file is `.agent/memory.json` in the repo root. `--root DIR`
+runs against another folder. The one-line report looks like:
+
+```text
+agent: Fix safe skill issues · hit rate 100% (1/1) · 0 blocked
+```
+
 ## Tests
 
 ```bash
@@ -151,7 +180,7 @@ python tools/test_tools.py
 ```
 
 The tests build small temp folders with good and broken skills. They do not
-touch the real library.
+touch the real library. They also test the repo agent on small temp folders.
 
 ## Speed
 

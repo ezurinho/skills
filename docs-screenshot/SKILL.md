@@ -1,11 +1,6 @@
 ---
 name: docs-screenshot
-description: >-
-  Take, frame and file a documentation screenshot, and show it on a contact sheet for a verdict.
-  TRIGGER when: taking, re-shooting, replacing or bordering a docs screenshot; a script under
-  docs/screenshots/capture/ runs or is written; a user-supplied image is filed into docs; a turn changes
-  an image file; or screenshot-relevance permits a capture.
-  DO NOT TRIGGER when: only checking whether screenshots are stale or missing (`screenshot-relevance`).
+description: "Take, frame and file a documentation screenshot, and show it on a contact sheet for a verdict. TRIGGER when: taking, re-shooting, replacing or bordering a docs screenshot; a script under docs/screenshots/capture/ runs or is written; a user-supplied image is filed into docs; a turn changes an image file; or screenshot-relevance permits a capture. DO NOT TRIGGER when: only checking whether screenshots are stale or missing (`screenshot-relevance`)."
 ---
 
 # Documentation screenshot

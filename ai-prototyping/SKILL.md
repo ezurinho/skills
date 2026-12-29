@@ -1,11 +1,6 @@
 ---
 name: ai-prototyping
-description: >
-  Idea to AI-generated prototype to customer validation to engineering
-  handoff, with a planner that checks each hypothesis is testable and a
-  checker that gates the handoff. Use when deciding prototype vs spec,
-  choosing fidelity, briefing AI prototyping tools, testing with users, or
-  handing a prototype to engineering.
+description: Idea to AI-generated prototype to customer validation to engineering handoff, with a planner that checks each hypothesis is testable and a checker that gates the handoff. Use when deciding prototype vs spec, choosing fidelity, briefing AI prototyping tools, testing with users, or handing a prototype to engineering.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

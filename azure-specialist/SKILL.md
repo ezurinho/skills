@@ -1,10 +1,6 @@
 ---
 name: azure-specialist
-description: Azure cloud services, infrastructure, ARM templates, Bicep, and Azure
-  best practices. Use when asked to deploy to Azure, set up Azure VMs or App Service
-  or AKS, configure Azure AD or RBAC, write ARM templates or Bicep files, set up Azure
-  Functions, work with Azure Key Vault, configure Azure Monitor, or design Azure network
-  topology.
+description: Azure cloud services, infrastructure, ARM templates, Bicep, and Azure best practices. Use when asked to deploy to Azure, set up Azure VMs or App Service or AKS, configure Azure AD or RBAC, write ARM templates or Bicep files, set up Azure Functions, work with Azure Key Vault, configure Azure Monitor, or design Azure network topology.
 allowed-tools:
 - Read
 - Write

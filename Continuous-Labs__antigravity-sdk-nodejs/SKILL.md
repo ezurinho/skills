@@ -1,5 +1,5 @@
 ---
-name: google-antigravity-sdk
+name: Continuous-Labs__antigravity-sdk-nodejs
 description: "Design, implement, and debug autonomous AI agents and multi-agent systems using the Google Antigravity (AGY) SDK. ACTIVATE this skill when the user wants to create, configure, or orchestrate Google Antigravity agents."
 ---
 

@@ -1,7 +1,6 @@
 ---
 name: terraform-gcp
-description: Provision GCP infrastructure with Terraform. Configure providers and
-  deploy Google Cloud resources. Use when implementing IaC for GCP.
+description: Provision GCP infrastructure with Terraform. Configure providers and deploy Google Cloud resources. Use when implementing IaC for GCP.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

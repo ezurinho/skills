@@ -1,5 +1,5 @@
 ---
-name: faf-skills
+name: Wolfe-Jam__faf-skills
 description: 17 Claude Code skills for AI-context, testing, and MCP development. IANA-registered format (application/vnd.faf+yaml). Create .faf project DNA, score AI-readiness (0-100%), sync with CLAUDE.md, build MCP servers, generate test suites. 36,000+ downloads across npm, PyPI, crates.io.
 license: MIT
 ---

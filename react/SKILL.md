@@ -1,15 +1,8 @@
 ---
 name: react
-description: |
-  React 18+ library for building user interfaces. Covers components,
-  hooks, state management, and rendering patterns.
+description: "React 18+ library for building user interfaces. Covers components, hooks, state management, and rendering patterns. USE WHEN: user mentions \"React component\", \"useState\", \"useEffect\", \"hooks\", asks about \"building UI\", \"component lifecycle\", \"React rendering\", \"JSX\" DO NOT USE FOR: React 19 features - use `react-19` instead, React Router - use `react-router` instead, performance optimization - use `react-performance` instead"
 
-  USE WHEN: user mentions "React component", "useState", "useEffect", "hooks",
-  asks about "building UI", "component lifecycle", "React rendering", "JSX"
 
-  DO NOT USE FOR: React 19 features - use `react-19` instead,
-  React Router - use `react-router` instead,
-  performance optimization - use `react-performance` instead
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # React Core Knowledge

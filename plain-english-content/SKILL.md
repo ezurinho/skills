@@ -1,11 +1,6 @@
 ---
 name: plain-english-content
-description: >
-  This skill should be used when the user asks to "write in plain English",
-  "make this easier to read", "rewrite guidance", "improve report clarity",
-  or produce accessible public-facing prose. It applies plain English content
-  design principles: active voice, front-loaded content, sentence case, and no
-  bold or italics for emphasis.
+description: "This skill should be used when the user asks to \"write in plain English\", \"make this easier to read\", \"rewrite guidance\", \"improve report clarity\", or produce accessible public-facing prose. It applies plain English content design principles: active voice, front-loaded content, sentence case, and no bold or italics for emphasis."
 license: MIT
 triggers:
   - plain English

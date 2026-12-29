@@ -1,17 +1,6 @@
 ---
 name: podcast-production
-description: >-
-  Produce audio-first podcast episodes with generative tools — design the show and episode
-  format (interview, narrative, news brief, two-host conversational), write scripts for the
-  ear, decide between fully-synthetic and hybrid (recorded human + synthetic) production and
-  meet the disclosure duty each triggers, cast and direct multi-voice TTS for consistency and
-  chemistry, build episode structure (cold open, intro/outro, segments, ad slots), assemble
-  and edit, clear music and SFX rights, hit podcast loudness and delivery standards, ship
-  metadata/chapters/transcripts through RSS, and pass platform AI-content policy and QA before
-  publishing. Use this skill whenever the deliverable is a podcast episode or a podcast show
-  bible, or when an agent must make production, rights, disclosure, or delivery decisions for
-  spoken-word audio. Not for music tracks, single-voice notification prompts, or video where
-  picture leads (route audio-for-video to a video skill).
+description: Produce audio-first podcast episodes with generative tools — design the show and episode format (interview, narrative, news brief, two-host conversational), write scripts for the ear, decide between fully-synthetic and hybrid (recorded human + synthetic) production and meet the disclosure duty each triggers, cast and direct multi-voice TTS for consistency and chemistry, build episode structure (cold open, intro/outro, segments, ad slots), assemble and edit, clear music and SFX rights, hit podcast loudness and delivery standards, ship metadata/chapters/transcripts through RSS, and pass platform AI-content policy and QA before publishing. Use this skill whenever the deliverable is a podcast episode or a podcast show bible, or when an agent must make production, rights, disclosure, or delivery decisions for spoken-word audio. Not for music tracks, single-voice notification prompts, or video where picture leads (route audio-for-video to a video skill).
 ---
 
 # Podcast production with generative tools

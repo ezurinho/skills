@@ -1,7 +1,6 @@
 ---
 name: multi-entity
-description: >
-  Manage finances across multiple businesses or legal entities.
+description: Manage finances across multiple businesses or legal entities.
 ---
 
 # Multi-Entity Financial Management

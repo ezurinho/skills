@@ -1,7 +1,6 @@
 ---
 name: nonfiction-writing
-description: |
-  Load when planning, researching, drafting, or revising nonfiction: articles, essays, profiles, speeches, explainers, tutorials, reviews, and research pieces. Covers reader jobs, craft levers, sourced research notes, form failure modes, and structure-first revision.
+description: "Load when planning, researching, drafting, or revising nonfiction: articles, essays, profiles, speeches, explainers, tutorials, reviews, and research pieces. Covers reader jobs, craft levers, sourced research notes, form failure modes, and structure-first revision."
 metadata:
   type: reference
 ---

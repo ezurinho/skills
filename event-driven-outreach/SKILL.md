@@ -1,11 +1,6 @@
 ---
 name: event-driven-outreach
-description: >-
-  Builds outbound sequences around conference and event attendance: pre-event
-  research and meeting booking, on-site plays, and post-event follow-up. Use
-  when the user is prospecting around a specific conference or trade show, or
-  needs an event follow-up sequence. Triggers on: "event outreach", "conference
-  prospecting", "trade show follow-up", "event outbound".
+description: "Builds outbound sequences around conference and event attendance: pre-event research and meeting booking, on-site plays, and post-event follow-up. Use when the user is prospecting around a specific conference or trade show, or needs an event follow-up sequence. Triggers on: \"event outreach\", \"conference prospecting\", \"trade show follow-up\", \"event outbound\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

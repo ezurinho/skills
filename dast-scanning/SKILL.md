@@ -1,7 +1,6 @@
 ---
 name: dast-scanning
-description: Perform dynamic application security testing with OWASP ZAP, Burp Suite,
-  and Nikto.
+description: Perform dynamic application security testing with OWASP ZAP, Burp Suite, and Nikto.
 category: security
 risk: offensive
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

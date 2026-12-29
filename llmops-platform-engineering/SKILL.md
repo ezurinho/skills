@@ -1,7 +1,6 @@
 ---
 name: llmops-platform-engineering
-description: Build production LLMOps platforms with CI/CD, model promotion workflows,
-  evaluation gates, rollback, and governance across cloud and self-hosted inference.
+description: Build production LLMOps platforms with CI/CD, model promotion workflows, evaluation gates, rollback, and governance across cloud and self-hosted inference.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

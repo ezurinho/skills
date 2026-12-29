@@ -1,12 +1,8 @@
 ---
 name: sonarqube
-description: |
-  SonarQube/SonarCloud integration for continuous code quality.
-  Setup, configuration, quality gates, and CI/CD integration.
+description: "SonarQube/SonarCloud integration for continuous code quality. Setup, configuration, quality gates, and CI/CD integration. USE WHEN: user mentions \"SonarQube\", \"SonarCloud\", \"quality gates\", asks about \"code coverage\", \"technical debt\", \"code smells\", \"sonar-project.properties\", \"SonarScanner\" DO NOT USE FOR: ESLint/Biome - use linting skills, OWASP security - use security skills, testing tools - use Vitest/Playwright skills"
 
-  USE WHEN: user mentions "SonarQube", "SonarCloud", "quality gates", asks about "code coverage", "technical debt", "code smells", "sonar-project.properties", "SonarScanner"
 
-  DO NOT USE FOR: ESLint/Biome - use linting skills, OWASP security - use security skills, testing tools - use Vitest/Playwright skills
 allowed-tools: Read, Grep, Glob
 ---
 

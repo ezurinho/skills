@@ -1,12 +1,6 @@
 ---
 name: inbound-triage
-description: >-
-  Design inbound lead triage workflows — demo form qualification, MQL to SQL
-  routing, automated enrichment on form fill, speed-to-lead SLAs. Use when the
-  user wants to handle inbound leads, route demo requests, qualify form fills,
-  or build an inbound pipeline. Triggers on: "inbound triage", "demo request",
-  "lead routing", "MQL", "SQL", "speed to lead", "form qualification", "inbound
-  process", "qualify inbound leads", or any request about handling incoming leads.
+description: "Design inbound lead triage workflows — demo form qualification, MQL to SQL routing, automated enrichment on form fill, speed-to-lead SLAs. Use when the user wants to handle inbound leads, route demo requests, qualify form fills, or build an inbound pipeline. Triggers on: \"inbound triage\", \"demo request\", \"lead routing\", \"MQL\", \"SQL\", \"speed to lead\", \"form qualification\", \"inbound process\", \"qualify inbound leads\", or any request about handling incoming leads."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

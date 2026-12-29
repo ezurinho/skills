@@ -1,9 +1,6 @@
 ---
 name: wireframe-skill
-description: |
-  Generates wireframes from natural language descriptions, outputting machine-readable
-  JSON (.wireframe.json) and a self-contained interactive HTML preview with drag-and-drop
-  reordering and undo/redo. Needs Python 3 and a browser, no design tool accounts.
+description: Generates wireframes from natural language descriptions, outputting machine-readable JSON (.wireframe.json) and a self-contained interactive HTML preview with drag-and-drop reordering and undo/redo. Needs Python 3 and a browser, no design tool accounts.
 triggers:
   - "wireframe-skill"
   - "yhassy wireframe"

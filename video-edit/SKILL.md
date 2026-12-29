@@ -1,16 +1,6 @@
 ---
 name: video-edit
-description: >
-  AI video editor for vertical Reels, TikTok and YouTube Shorts, on ffmpeg. Takes the take from seedance-video
-  and the scenario with its song from creative-director, assembles the reel from a JSON spec, then checks the
-  finished file: opening, song entry and cuts against the scenario, captions in the safe zone and off faces, even
-  loudness, 1080x1920. Writes the post captions and first comment by the project's profile and hands over a final
-  folder. Also: a cartoon on a TV screen, singer lip-sync to your recording, style cards from a sample, trims,
-  cut counting, beat grid; local and free. Use when the user says "edit my reel", "put the song
-  under the take", "check the video before I post it", "make it 1080", "the line is too quiet", "the caption covers
-  a face", "put the cartoon on the TV", "sync the singer to our track", "edit it like this sample", "trim it",
-  "insert a clip", "how many cuts are in this video". Not for: shooting takes (seedance-video), ideas, scenarios and
-  songs (creative-director), publishing.
+description: "AI video editor for vertical Reels, TikTok and YouTube Shorts, on ffmpeg. Takes the take from seedance-video and the scenario with its song from creative-director, assembles the reel from a JSON spec, then checks the finished file: opening, song entry and cuts against the scenario, captions in the safe zone and off faces, even loudness, 1080x1920. Writes the post captions and first comment by the project's profile and hands over a final folder. Also: a cartoon on a TV screen, singer lip-sync to your recording, style cards from a sample, trims, cut counting, beat grid; local and free. Use when the user says \"edit my reel\", \"put the song under the take\", \"check the video before I post it\", \"make it 1080\", \"the line is too quiet\", \"the caption covers a face\", \"put the cartoon on the TV\", \"sync the singer to our track\", \"edit it like this sample\", \"trim it\", \"insert a clip\", \"how many cuts are in this video\". Not for: shooting takes (seedance-video), ideas, scenarios and songs (creative-director), publishing."
 license: MIT
 compatibility: Python 3.12 via uv, ffmpeg. Face detection uses Apple Vision (macOS); on Linux and Windows render, view, cuts and beats work, but intake and the caption rows of the check need a Mac.
 ---

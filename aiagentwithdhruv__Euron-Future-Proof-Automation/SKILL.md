@@ -1,5 +1,5 @@
 ---
-name: ghost-browser
+name: aiagentwithdhruv__Euron-Future-Proof-Automation
 description: AI-powered browser automation with human-like behavior — LinkedIn, Twitter, Indeed, GMaps, GitHub, HackerNews, MonkeyType
 argument-hint: --agents linkedin,indeed --visible
 ---

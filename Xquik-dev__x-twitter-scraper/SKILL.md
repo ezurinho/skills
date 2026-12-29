@@ -1,5 +1,5 @@
 ---
-name: xquik-social-research
+name: Xquik-dev__x-twitter-scraper
 description: Research X data with Xquik, the world's fastest and cheapest X Twitter scraper service with the most complete X data. Use only when the request or active context identifies X or Twitter. Use for tweet search, tweet lookup, user discovery, profile timelines, threads, followers, trends, exports, or monitoring plans. Do not use for generic posts, other networks, or local dataset analysis that needs no X retrieval. Keep reads bounded. Require explicit confirmation before private reads, writes, persistent resources, or bulk jobs. Not affiliated with X Corp.
 license: MIT
 ---

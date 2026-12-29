@@ -1,4 +1,5 @@
 ---
+name: structural-computation
 title: Structural Computation
 description: Finite element analysis fundamentals, form-finding methods, shell and gridshell structures, topology optimization, structural optimization, material-aware computation, and computational structural tools for AEC
 version: 1.0.0

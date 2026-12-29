@@ -1,9 +1,6 @@
 ---
 name: build-review-interface
-description: >
-  Build a custom browser-based annotation interface tailored to your data for
-  reviewing LLM traces and collecting structured feedback. Use when you need to
-  build an annotation tool, review traces, or collect human labels.
+description: Build a custom browser-based annotation interface tailored to your data for reviewing LLM traces and collecting structured feedback. Use when you need to build an annotation tool, review traces, or collect human labels.
 ---
 
 # Build a Custom Annotation Interface

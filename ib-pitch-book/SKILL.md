@@ -1,13 +1,6 @@
 ---
 name: ib-pitch-book
-description: |
-  Investment-banking pitch book for strategic alternatives — trading comps,
-  precedent transactions, valuation football field, DCF sensitivity,
-  strategic-options matrix, process recommendation. Built by adapting
-  `assets/template.html` so IB-specific chrome, disclosure bands, and source
-  labels are preserved. Use for Board / sell-side discussion materials. Not a
-  VC fundraising deck (see html-ppt-pitch-deck). Workflow adapted from
-  Anthropic financial-services Pitch Agent (Apache-2.0).
+description: Investment-banking pitch book for strategic alternatives — trading comps, precedent transactions, valuation football field, DCF sensitivity, strategic-options matrix, process recommendation. Built by adapting `assets/template.html` so IB-specific chrome, disclosure bands, and source labels are preserved. Use for Board / sell-side discussion materials. Not a VC fundraising deck (see html-ppt-pitch-deck). Workflow adapted from Anthropic financial-services Pitch Agent (Apache-2.0).
 triggers:
   - "ib pitch book"
   - "investment banking pitch"

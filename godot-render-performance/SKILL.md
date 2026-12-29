@@ -1,13 +1,6 @@
 ---
 name: godot-render-performance
-description: >-
-  Find and fix what makes a good-looking Godot 4 3D scene slow, without throwing away the look: measure each
-  visual feature's GPU cost at a fixed view (alone and "everything except this one"), then lower the cost of
-  the expensive feature's sub-settings (shadow map size, soft-shadow filter, shadow distance, MSAA samples,
-  SDFGI, grass draw distance) instead of deleting the feature. Ships a reusable GDScript bench and sun-shadow
-  quality presets. Use this whenever a Godot scene's FPS dropped after adding lighting, shadows, SDFGI, SSAO,
-  SSIL, fog, anti-aliasing, grass or post effects, when someone asks which Godot graphics settings are
-  expensive, how to profile GPU time, or how to make a beautiful scene run on weaker hardware.
+description: "Find and fix what makes a good-looking Godot 4 3D scene slow, without throwing away the look: measure each visual feature's GPU cost at a fixed view (alone and \"everything except this one\"), then lower the cost of the expensive feature's sub-settings (shadow map size, soft-shadow filter, shadow distance, MSAA samples, SDFGI, grass draw distance) instead of deleting the feature. Ships a reusable GDScript bench and sun-shadow quality presets. Use this whenever a Godot scene's FPS dropped after adding lighting, shadows, SDFGI, SSAO, SSIL, fog, anti-aliasing, grass or post effects, when someone asks which Godot graphics settings are expensive, how to profile GPU time, or how to make a beautiful scene run on weaker hardware."
 license: MIT (see LICENSE)
 ---
 

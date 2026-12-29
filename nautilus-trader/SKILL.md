@@ -1,8 +1,6 @@
 ---
 name: nautilus-trader
-description: >
-  NautilusTrader algorithmic trading platform for strategy development and live trading.
-  Use when building trading strategies, backtesting, or deploying to Hyperliquid.
+description: NautilusTrader algorithmic trading platform for strategy development and live trading. Use when building trading strategies, backtesting, or deploying to Hyperliquid.
 version: "2.0.0"
 allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 ---

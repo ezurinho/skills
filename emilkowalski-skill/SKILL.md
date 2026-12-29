@@ -1,10 +1,6 @@
 ---
 name: emilkowalski-skill
-description: |
-  Emil Kowalski's design engineering skills. Creator of Sonner, Vaul, and
-  animations.dev. Covers the animation decision framework, custom
-  easing curves, component interaction principles, and typography rules, plus skills to
-  review, audit, and improve motion, performance, and native-feeling mobile web UI.
+description: Emil Kowalski's design engineering skills. Creator of Sonner, Vaul, and animations.dev. Covers the animation decision framework, custom easing curves, component interaction principles, and typography rules, plus skills to review, audit, and improve motion, performance, and native-feeling mobile web UI.
 triggers:
   - "Emil Kowalski"
   - "design engineering"

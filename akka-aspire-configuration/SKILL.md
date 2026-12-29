@@ -1,5 +1,5 @@
 ---
-name: akka-net-aspire-configuration
+name: akka-aspire-configuration
 description: Configure Akka.NET with .NET Aspire for local development and production deployments. Covers actor system setup, clustering, persistence, Akka.Management integration, and Aspire orchestration patterns.
 user-invocable: false
 ---

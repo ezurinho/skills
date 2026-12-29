@@ -1,16 +1,6 @@
 ---
-name: roblox-dev-skill
-description: >
-  Verified, current Roblox and Luau knowledge for writing, reviewing, debugging and testing Roblox
-  experiences. Use for ANY Roblox, Luau or Roblox Studio task, even a quick snippet: scripts,
-  RemoteEvents, DataStores/ProfileStore, ProcessReceipt, UI, Input Action System, Parallel Luau,
-  performance, security, deprecated APIs, Rojo, and Studio's 50 MCP tools & 21 rbx-* skills
-  (list_roblox_skills, get_roblox_skill, get_best_practices, rbx-ugc-validation, execute_luau, multi_edit, script_read,
-  open_cloud_invoke, list_plugin_actions, open_plugin, generate_mesh, generate_procedural_model,
-  generate_animation, store_image, start_stop_play, screen_capture, video_capture, save_place).
-  Holds facts general knowledge gets wrong (Script capability gates, unenabled features, Studio
-  betas, engine 0.751 / Luau 0.751) and Studio-tested workflows; consult before answering from
-  memory. Not for non-Roblox Lua (Redis, OpenResty, WoW, LOVE) or other engines.
+name: MSayib_roblox-dev-skill
+description: "Verified, current Roblox and Luau knowledge for writing, reviewing, debugging and testing Roblox experiences. Use for ANY Roblox, Luau or Roblox Studio task, even a quick snippet: scripts, RemoteEvents, DataStores/ProfileStore, ProcessReceipt, UI, Input Action System, Parallel Luau, performance, security, deprecated APIs, Rojo, and Studio's 50 MCP tools & 21 rbx-* skills (list_roblox_skills, get_roblox_skill, get_best_practices, rbx-ugc-validation, execute_luau, multi_edit, script_read, open_cloud_invoke, list_plugin_actions, open_plugin, generate_mesh, generate_procedural_model, generate_animation, store_image, start_stop_play, screen_capture, video_capture, save_place). Holds facts general knowledge gets wrong (Script capability gates, unenabled features, Studio betas, engine 0.751 / Luau 0.751) and Studio-tested workflows; consult before answering from memory. Not for non-Roblox Lua (Redis, OpenResty, WoW, LOVE) or other engines."
 ---
 
 # Roblox Game Development Skill

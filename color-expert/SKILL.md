@@ -1,9 +1,6 @@
 ---
 name: color-expert
-description: |
-  A large color-science knowledge base applied to UI/UX design. Covers OKLCH/OKLAB color spaces,
-  palette generation, accessibility contrast ratios, color naming, pigment mixing,
-  and historical color theory. By meodai, creator of color-names.
+description: A large color-science knowledge base applied to UI/UX design. Covers OKLCH/OKLAB color spaces, palette generation, accessibility contrast ratios, color naming, pigment mixing, and historical color theory. By meodai, creator of color-names.
 triggers:
   - "color expert"
   - "colour expert"

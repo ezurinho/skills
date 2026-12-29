@@ -3,13 +3,7 @@ name: perf-profiling
 version: 1.0.0
 last_updated: 2026-04-08
 repository: https://github.com/312362115/claude
-description: >
-  前后端性能分析技能：定位瓶颈、跑 benchmark、对比优化前后效果。
-  前端覆盖 Core Web Vitals（LCP/FID/CLS）、Lighthouse 审计、Bundle 分析。
-  后端覆盖 API 响应时间、数据库查询性能、内存/CPU profiling。
-  核心原则：基于数据定位瓶颈，不做无依据的"优化"。
-  触发词：性能优化、太慢了、性能分析、LCP、首屏、响应时间慢、profiling、benchmark。
-  触发场景：性能相关需求验收、用户反馈慢、性能指标超标、重构后性能回归验证。
+description: 前后端性能分析技能：定位瓶颈、跑 benchmark、对比优化前后效果。 前端覆盖 Core Web Vitals（LCP/FID/CLS）、Lighthouse 审计、Bundle 分析。 后端覆盖 API 响应时间、数据库查询性能、内存/CPU profiling。 核心原则：基于数据定位瓶颈，不做无依据的"优化"。 触发词：性能优化、太慢了、性能分析、LCP、首屏、响应时间慢、profiling、benchmark。 触发场景：性能相关需求验收、用户反馈慢、性能指标超标、重构后性能回归验证。
 ---
 
 # 性能分析（Perf Profiling）

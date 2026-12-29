@@ -1,8 +1,6 @@
 ---
 name: strategy-workflow
-description: >
-  Comprehensive strategy development workflow from ideation to validation.
-  Use when creating trading strategies, running backtests, parameter optimization, or walk-forward validation.
+description: Comprehensive strategy development workflow from ideation to validation. Use when creating trading strategies, running backtests, parameter optimization, or walk-forward validation.
 version: "2.0.0"
 allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 ---

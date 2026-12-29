@@ -1,14 +1,6 @@
 ---
-name: rich-elicitation
-description: >
-  Use this skill whenever Claude is about to help with any task that has multiple
-  reasonable approaches, unclear requirements, personal preferences, or ambiguous
-  scope. This includes (but is not limited to): writing tasks, project planning,
-  recommendations, design decisions, technical choices, content creation, business
-  strategy, and creative work. Always trigger this skill BEFORE starting the actual
-  task — the goal is to ask enough questions upfront so Claude delivers exactly
-  what the user wants on the first try. Do NOT trigger for simple factual lookups,
-  math, or tasks where intent is completely unambiguous. When in doubt, trigger.
+name: CyberZenithX__Rich-Elicitation-Skill
+description: "Use this skill whenever Claude is about to help with any task that has multiple reasonable approaches, unclear requirements, personal preferences, or ambiguous scope. This includes (but is not limited to): writing tasks, project planning, recommendations, design decisions, technical choices, content creation, business strategy, and creative work. Always trigger this skill BEFORE starting the actual task — the goal is to ask enough questions upfront so Claude delivers exactly what the user wants on the first try. Do NOT trigger for simple factual lookups, math, or tasks where intent is completely unambiguous. When in doubt, trigger."
 ---
  
 # Rich Elicitation Skill

@@ -1,8 +1,6 @@
 ---
 name: design-impact-reporting
-description: |
-  Communicate design’s contribution to user and business outcomes in stakeholder terms.
-  Metrics framework, scorecard / before-after / A-B / portfolio report formats.
+description: Communicate design’s contribution to user and business outcomes in stakeholder terms. Metrics framework, scorecard / before-after / A-B / portfolio report formats.
 triggers:
   - "design impact reporting"
   - "design ROI"

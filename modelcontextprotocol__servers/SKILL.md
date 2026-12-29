@@ -1,5 +1,5 @@
 ---
-name: pr-flow
+name: modelcontextprotocol__servers
 description: "Take an issue through to a PR in this repo and close it out after merge. Use when asked to open, create or submit a PR; when naming a branch; when signing off commits or repairing a missing Signed-off-by; when recording client evidence for a PR; when requesting a Copilot review, answering its comments or deciding whether to run another round; or when closing out after a merge."
 disable-model-invocation: false
 ---

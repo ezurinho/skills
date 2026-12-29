@@ -4,20 +4,7 @@ metadata:
   version: "1.0.2"
   publisher: google
   category: MultiProductSolutions
-description: >-
-  Decouples tightly coupled services or monoliths with Google Cloud Pub/Sub so
-  services scale and fail independently, using Go reference implementations
-  adaptable to Java, Python, Node.js, and other stacks. Use when breaking apart
-  synchronous chains, defining transaction boundaries, bulkheads, and
-  Transactional Outbox or post-commit publishing; sizing Pub/Sub topics,
-  subscription filters, dead-letter policies, backoff, 10 MB Cloud Storage
-  claim-check, or database-bounded flow control; building idempotent consumers
-  with ack/nack/quarantine handling, SIGTERM draining, GKE HPA, Cloud Run push,
-  Eventarc, or Cloud Run functions (--retry); or instrumenting OpenTelemetry W3C
-  Trace Context across HTTP, gRPC, and Pub/Sub with Cloud Trace OTLP export and
-  Cloud Logging correlation. Don't use for querying existing traces (use
-  cloud-trace-querying), Kafka or non-Google brokers, or orchestration engines
-  such as Workflows or Managed Service for Apache Airflow.
+description: Decouples tightly coupled services or monoliths with Google Cloud Pub/Sub so services scale and fail independently, using Go reference implementations adaptable to Java, Python, Node.js, and other stacks. Use when breaking apart synchronous chains, defining transaction boundaries, bulkheads, and Transactional Outbox or post-commit publishing; sizing Pub/Sub topics, subscription filters, dead-letter policies, backoff, 10 MB Cloud Storage claim-check, or database-bounded flow control; building idempotent consumers with ack/nack/quarantine handling, SIGTERM draining, GKE HPA, Cloud Run push, Eventarc, or Cloud Run functions (--retry); or instrumenting OpenTelemetry W3C Trace Context across HTTP, gRPC, and Pub/Sub with Cloud Trace OTLP export and Cloud Logging correlation. Don't use for querying existing traces (use cloud-trace-querying), Kafka or non-Google brokers, or orchestration engines such as Workflows or Managed Service for Apache Airflow.
 ---
 
 # Event-driven decoupling with Pub/Sub

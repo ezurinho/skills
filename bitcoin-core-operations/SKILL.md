@@ -1,11 +1,6 @@
 ---
 name: bitcoin-core-operations
-description: |
-  Running Bitcoin Core in production: bitcoin.conf reference, sections,
-  pruning, signet, dbcache, mempool tuning, network bind, Tor, IBD
-  considerations, debug.log analysis.
-  USE WHEN: deploying a node, tuning performance, debugging IBD issues,
-  configuring multi-network nodes.
+description: "Running Bitcoin Core in production: bitcoin.conf reference, sections, pruning, signet, dbcache, mempool tuning, network bind, Tor, IBD considerations, debug.log analysis. USE WHEN: deploying a node, tuning performance, debugging IBD issues, configuring multi-network nodes."
 allowed-tools: Read, Grep, Glob
 ---
 

@@ -1,11 +1,7 @@
 ---
 name: lead-triage
 version: 0.1.1
-description: >
-  Scores inbound HubSpot leads by engagement signals, company fit, and urgency
-  markers to produce a "call these 5 today" list with talking points, drafts
-  the follow-ups, and blocks Calendar time. Use when the user asks to
-  prioritize leads, who to call first, or about their pipeline.
+description: Scores inbound HubSpot leads by engagement signals, company fit, and urgency markers to produce a "call these 5 today" list with talking points, drafts the follow-ups, and blocks Calendar time. Use when the user asks to prioritize leads, who to call first, or about their pipeline.
 ---
 
 # Lead Triage

@@ -1,11 +1,6 @@
 ---
 name: bitcoin-core-indexes
-description: |
-  Bitcoin Core indexes: txindex, blockfilterindex (BIP157/158),
-  coinstatsindex, txospenderindex. Disk costs, rebuild times, when
-  each is needed.
-  USE WHEN: choosing which indexes to enable, troubleshooting
-  "txid not found", integrating with electrs / fulcrum / LN nodes.
+description: "Bitcoin Core indexes: txindex, blockfilterindex (BIP157/158), coinstatsindex, txospenderindex. Disk costs, rebuild times, when each is needed. USE WHEN: choosing which indexes to enable, troubleshooting \"txid not found\", integrating with electrs / fulcrum / LN nodes."
 allowed-tools: Read, Grep, Glob
 ---
 

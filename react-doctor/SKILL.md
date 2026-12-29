@@ -1,10 +1,6 @@
 ---
 name: react-doctor
-description: |
-  Scans React codebases for security, performance, correctness, accessibility and
-  architecture issues and reports a 0-100 health score, with severity-ranked findings and
-  a regression check to run after changes. Can also run a focused UI design audit and a
-  runtime performance trace.
+description: Scans React codebases for security, performance, correctness, accessibility and architecture issues and reports a 0-100 health score, with severity-ranked findings and a regression check to run after changes. Can also run a focused UI design audit and a runtime performance trace.
 triggers:
   - "react doctor"
   - "React audit"

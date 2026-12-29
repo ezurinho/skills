@@ -1,7 +1,6 @@
 ---
 name: bank-sync
-description: >
-  Connect bank accounts for automatic transaction import via Plaid.
+description: Connect bank accounts for automatic transaction import via Plaid.
 ---
 
 # Bank Sync

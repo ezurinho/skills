@@ -1,12 +1,6 @@
 ---
 name: strategic-gifting
-description: >-
-  Strategic B2B gifting — John Ruhlin Giftology, Sendoso/Alyce/Reachdesk platforms,
-  buyer gifting compliance, ABM tier budgets, gifting sequences, and CRM tracking.
-  Use when sending executive gifts, direct mail, Sendoso campaigns, or designing
-  gift plays for target accounts. Triggers on: "Sendoso", "Giftology", "strategic
-  gifting", "corporate gifts sales", "ABM gifts", "direct mail gift", "buyer gifting",
-  "physical touchpoint", "gift play", "Alyce", "Reachdesk".
+description: "Strategic B2B gifting — John Ruhlin Giftology, Sendoso/Alyce/Reachdesk platforms, buyer gifting compliance, ABM tier budgets, gifting sequences, and CRM tracking. Use when sending executive gifts, direct mail, Sendoso campaigns, or designing gift plays for target accounts. Triggers on: \"Sendoso\", \"Giftology\", \"strategic gifting\", \"corporate gifts sales\", \"ABM gifts\", \"direct mail gift\", \"buyer gifting\", \"physical touchpoint\", \"gift play\", \"Alyce\", \"Reachdesk\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

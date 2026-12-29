@@ -1,9 +1,6 @@
 ---
 name: plan-grilling
-description: >
-  Interrogate a plan, design or idea one round of questions at a time until
-  every decision is settled. Use when stress-testing a plan before building,
-  when a design feels underspecified, or turning a fuzzy workflow into a spec.
+description: Interrogate a plan, design or idea one round of questions at a time until every decision is settled. Use when stress-testing a plan before building, when a design feels underspecified, or turning a fuzzy workflow into a spec.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

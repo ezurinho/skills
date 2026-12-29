@@ -1,19 +1,6 @@
 ---
 name: mldiagnostics-infra-setup
-description: >-
-  Sets up and audits Google Cloud ML Diagnostics infrastructure for TPU and GPU
-  training workloads on GKE Standard, Slurm (Cluster Director), and Compute
-  Engine VMs, covering Cluster Director APIs, least-privilege IAM, Cloud Logging
-  Log Analytics, managed add-ons, node daemons, and optional OpenTelemetry
-  routing. Use when enabling ML Diagnostics on a Google Cloud project or
-  cluster, onboarding GKE/Slurm/VM fleets, or fixing missing ML Diagnostics
-  charts, mldiagnostics-daemon or diagon-daemon 403 pull errors, or daemon
-  heartbeat failures. Don't use for editing Python training code or SDK parameters, enriching Kubernetes
-  workload manifests (JobSet, LeaderWorkerSet, RayJob), discovering runs (use
-  mldiagnostics-mlrun-discovery), capturing live profiles (use
-  mldiagnostics-profile-capture), importing .xplane.pb traces (use
-  mldiagnostics-byo-profile), or diagnosing run failures and monitored events
-  (use mldiagnostics-run-analysis).
+description: Sets up and audits Google Cloud ML Diagnostics infrastructure for TPU and GPU training workloads on GKE Standard, Slurm (Cluster Director), and Compute Engine VMs, covering Cluster Director APIs, least-privilege IAM, Cloud Logging Log Analytics, managed add-ons, node daemons, and optional OpenTelemetry routing. Use when enabling ML Diagnostics on a Google Cloud project or cluster, onboarding GKE/Slurm/VM fleets, or fixing missing ML Diagnostics charts, mldiagnostics-daemon or diagon-daemon 403 pull errors, or daemon heartbeat failures. Don't use for editing Python training code or SDK parameters, enriching Kubernetes workload manifests (JobSet, LeaderWorkerSet, RayJob), discovering runs (use mldiagnostics-mlrun-discovery), capturing live profiles (use mldiagnostics-profile-capture), importing .xplane.pb traces (use mldiagnostics-byo-profile), or diagnosing run failures and monitored events (use mldiagnostics-run-analysis).
 metadata:
   version: "0.1.2"
   publisher: google

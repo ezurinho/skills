@@ -1,9 +1,6 @@
 ---
 name: design-motion
-description: >
-  Build one new animation (micro-interaction, page transition, scroll, hover)
-  with Motion, CSS, or GSAP. Use when adding one animation to a new surface. A
-  pass across an existing app → enhance-motion.
+description: Build one new animation (micro-interaction, page transition, scroll, hover) with Motion, CSS, or GSAP. Use when adding one animation to a new surface. A pass across an existing app → enhance-motion.
 license: MIT
 ---
 

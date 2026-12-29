@@ -1,15 +1,6 @@
 ---
 name: trending-content-scout
-description: >
-  Scan social platforms for top-performing content by engagement before you create anything.
-  Use this skill when the user wants to see what content is winning in a niche, find viral
-  content patterns, research what's working on YouTube/TikTok/X/Reddit, benchmark engagement,
-  discover content gaps, or says "what content is working for [topic]", "show me top performing
-  content about [keyword]", "what's trending in [niche]", "find viral content about [product]",
-  "content research for [keyword]", "what gets views in [niche]", "engagement analysis for
-  [topic]", "scout the competition", "what videos are getting the most views about [keyword]",
-  "social listening for [topic]", "trending content in [niche]", "top content analysis",
-  "what hooks work for [keyword]", "content intelligence", "find winning formats".
+description: Scan social platforms for top-performing content by engagement before you create anything. Use this skill when the user wants to see what content is winning in a niche, find viral content patterns, research what's working on YouTube/TikTok/X/Reddit, benchmark engagement, discover content gaps, or says "what content is working for [topic]", "show me top performing content about [keyword]", "what's trending in [niche]", "find viral content about [product]", "content research for [keyword]", "what gets views in [niche]", "engagement analysis for [topic]", "scout the competition", "what videos are getting the most views about [keyword]", "social listening for [topic]", "trending content in [niche]", "top content analysis", "what hooks work for [keyword]", "content intelligence", "find winning formats".
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "research", "social-data", "engagement", "trending", "content-intelligence"]

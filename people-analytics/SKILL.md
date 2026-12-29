@@ -1,11 +1,6 @@
 ---
 name: people-analytics
-description: >
-  People analytics for HR data: rank flight-risk employees with a rule-based
-  heuristic, analyze engagement surveys (category scores, drivers, segments,
-  prior-period change) and project quarterly headcount from growth and attrition
-  rates. Use when you have an employee, survey or workforce CSV and need
-  findings with fixes, or when framing pay-equity and turnover analyses.
+description: "People analytics for HR data: rank flight-risk employees with a rule-based heuristic, analyze engagement surveys (category scores, drivers, segments, prior-period change) and project quarterly headcount from growth and attrition rates. Use when you have an employee, survey or workforce CSV and need findings with fixes, or when framing pay-equity and turnover analyses."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

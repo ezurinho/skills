@@ -1,12 +1,7 @@
 ---
 name: customer-pulse
 version: 0.2.0
-description: >
-  Aggregates PayPal disputes, HubSpot feedback and tickets, and email
-  sentiment (plus pasted or exported Google/Yelp reviews) into a themes
-  report with verbatim evidence and a "do these three things this week"
-  list. Use when the user asks how customers are feeling, for review
-  analysis, what people are saying, or about disputes.
+description: Aggregates PayPal disputes, HubSpot feedback and tickets, and email sentiment (plus pasted or exported Google/Yelp reviews) into a themes report with verbatim evidence and a "do these three things this week" list. Use when the user asks how customers are feeling, for review analysis, what people are saying, or about disputes.
 ---
 
 # Customer Pulse

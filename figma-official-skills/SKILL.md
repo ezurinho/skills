@@ -1,10 +1,6 @@
 ---
 name: figma-official-skills
-description: |
-  Official Figma agent skills for design-to-code and code-to-design workflows with the
-  Figma MCP server. Covers Figma Plugin API scripting (use_figma), implementing designs
-  in code, generating designs and design system libraries, Code Connect component
-  mapping, FigJam, Slides, motion, shaders, and SwiftUI.
+description: Official Figma agent skills for design-to-code and code-to-design workflows with the Figma MCP server. Covers Figma Plugin API scripting (use_figma), implementing designs in code, generating designs and design system libraries, Code Connect component mapping, FigJam, Slides, motion, shaders, and SwiftUI.
 triggers:
   - "Figma skill"
   - "figma-implement-design"

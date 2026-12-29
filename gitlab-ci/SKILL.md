@@ -1,7 +1,6 @@
 ---
 name: gitlab-ci
-description: Configure GitLab CI/CD pipelines and runners for automated building,
-  testing, and deployment.
+description: Configure GitLab CI/CD pipelines and runners for automated building, testing, and deployment.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

@@ -1,5 +1,5 @@
 ---
-name: golden-jupyter-dir
+name: jupyter_dir
 description: Use when testing the golden_jupyter_dir golden build
 ---
 

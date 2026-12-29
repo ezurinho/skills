@@ -1,9 +1,6 @@
 ---
 name: copy-trading-monitor
-description: >
-  Discover trending on-chain tokens, surface top traders for each token via
-  GeckoTerminal, evaluate them with AI reasoning, and present a ranked
-  recommendation for the user to confirm before any copy-trading begins.
+description: Discover trending on-chain tokens, surface top traders for each token via GeckoTerminal, evaluate them with AI reasoning, and present a ranked recommendation for the user to confirm before any copy-trading begins.
 ---
 
 # Copy Trading Monitor

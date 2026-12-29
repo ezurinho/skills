@@ -1,18 +1,6 @@
 ---
 name: 21st
-description: >-
-  Use for anything with 21st: find real UI with its code, show options to pick
-  from, draw screens and flows on a canvas the user can open and comment on,
-  check UI code, keep a project's Taste, and set a project up with `21st init`.
-  Use before designing, building or changing any screen, section or component
-  in a web or app project. `find` searches 12k+ React/shadcn components,
-  themes, templates, real landing-page sections and logos and fetches code;
-  `show` puts a few options in front of the user; `check` reviews UI code
-  against one shared design rule set. Trigger for "find a pricing section",
-  "how do others do this", "show me options", "draw this on a canvas", "show
-  me variants", "review this UI", "add a logo", "найди компонент на 21st",
-  "покажи варианты", "нарисуй на канвасе", "проверь UI", or when a project has
-  a `components.json` and nobody has looked for a reference yet.
+description: "Use for anything with 21st: find real UI with its code, show options to pick from, draw screens and flows on a canvas the user can open and comment on, check UI code, keep a project's Taste, and set a project up with `21st init`. Use before designing, building or changing any screen, section or component in a web or app project. `find` searches 12k+ React/shadcn components, themes, templates, real landing-page sections and logos and fetches code; `show` puts a few options in front of the user; `check` reviews UI code against one shared design rule set. Trigger for \"find a pricing section\", \"how do others do this\", \"show me options\", \"draw this on a canvas\", \"show me variants\", \"review this UI\", \"add a logo\", \"найди компонент на 21st\", \"покажи варианты\", \"нарисуй на канвасе\", \"проверь UI\", or when a project has a `components.json` and nobody has looked for a reference yet."
 ---
 
 # 21st: find, show, draw, check

@@ -1,5 +1,5 @@
 ---
-name: postgresql
+name: AI-Safeter__antigravity-cli-plugin
 description: Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features
 ---
 

@@ -1,12 +1,6 @@
 ---
 name: multi-program-manager
-description: >
-  Manage and compare multiple affiliate programs as a portfolio. Triggers on:
-  "manage my affiliate programs", "compare my programs", "portfolio overview",
-  "which program should I focus on", "diversify my affiliate income",
-  "program switching", "affiliate portfolio", "program comparison",
-  "revenue allocation", "which programs to drop", "add new programs",
-  "affiliate program strategy".
+description: "Manage and compare multiple affiliate programs as a portfolio. Triggers on: \"manage my affiliate programs\", \"compare my programs\", \"portfolio overview\", \"which program should I focus on\", \"diversify my affiliate income\", \"program switching\", \"affiliate portfolio\", \"program comparison\", \"revenue allocation\", \"which programs to drop\", \"add new programs\", \"affiliate program strategy\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "automation", "scaling", "workflow", "portfolio", "multi-program"]

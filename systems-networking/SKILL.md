@@ -1,16 +1,8 @@
 ---
 name: systems-networking
-description: |
-  Systems-level networking architecture: kernel-bypass (DPDK, io_uring, eBPF/XDP),
-  zero-copy, the network stack data path, NIC offloads, congestion control, and
-  high-connection-count (C10M) server design. Architect-level, not app HTTP.
+description: "Systems-level networking architecture: kernel-bypass (DPDK, io_uring, eBPF/XDP), zero-copy, the network stack data path, NIC offloads, congestion control, and high-connection-count (C10M) server design. Architect-level, not app HTTP. USE WHEN: designing high-throughput/low-latency networking, packet processing, \"kernel bypass\", \"DPDK\", \"io_uring\", \"eBPF\", \"XDP\", \"zero-copy\", \"C10M\", \"line rate\", NIC offload, congestion control, software data plane. DO NOT USE FOR: REST/GraphQL API design (use api-design skills); app websockets (use real-time skills); cloud LB config (use infrastructure skills)."
 
-  USE WHEN: designing high-throughput/low-latency networking, packet processing,
-  "kernel bypass", "DPDK", "io_uring", "eBPF", "XDP", "zero-copy", "C10M",
-  "line rate", NIC offload, congestion control, software data plane.
 
-  DO NOT USE FOR: REST/GraphQL API design (use api-design skills); app websockets
-  (use real-time skills); cloud LB config (use infrastructure skills).
 allowed-tools: Read, Grep, Glob
 ---
 # Systems Networking Architecture

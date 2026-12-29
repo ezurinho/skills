@@ -1,7 +1,6 @@
 ---
 name: home-office-deduction
-description: >
-  Calculate home office deduction using simplified or actual expense method.
+description: Calculate home office deduction using simplified or actual expense method.
 ---
 
 # Home Office Deduction

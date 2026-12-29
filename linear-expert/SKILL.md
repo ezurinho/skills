@@ -1,9 +1,6 @@
 ---
 name: linear-expert
-description: >
-  Administers Linear teams, cycles, projects and triage, and writes GraphQL
-  API calls. Use when setting up or fixing a Linear workspace, scripting bulk
-  changes, or migrating from Jira to Linear.
+description: Administers Linear teams, cycles, projects and triage, and writes GraphQL API calls. Use when setting up or fixing a Linear workspace, scripting bulk changes, or migrating from Jira to Linear.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.1

@@ -1,7 +1,6 @@
 ---
 name: yt-today
-description: >-
-  CREATE TODAY'S VIDEO end to end: pick a topic, write the script, create scenes, generate visuals and voices, edit the MP4, make the thumbnail and SEO, then stop for the user's review and approval before any upload. Use for "create today's video", "make a video for today", "run the whole pipeline", /yt-today.
+description: "CREATE TODAY'S VIDEO end to end: pick a topic, write the script, create scenes, generate visuals and voices, edit the MP4, make the thumbnail and SEO, then stop for the user's review and approval before any upload. Use for \"create today's video\", \"make a video for today\", \"run the whole pipeline\", /yt-today."
 ---
 
 # yt-today

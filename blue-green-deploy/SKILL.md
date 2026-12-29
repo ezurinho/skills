@@ -1,7 +1,6 @@
 ---
 name: blue-green-deploy
-description: Configure zero-downtime deployment strategies including blue-green, canary,
-  and rolling deployments.
+description: Configure zero-downtime deployment strategies including blue-green, canary, and rolling deployments.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

@@ -1,11 +1,6 @@
 ---
 name: affiliate-blog-builder
-description: >
-  Write SEO-optimized affiliate blog articles, product reviews, comparison posts, listicles,
-  and how-to guides. Triggers on: "write a blog post about", "review of [product]",
-  "best [category] article", "comparison blog", "affiliate blog", "SEO article",
-  "write a review", "product roundup", "blog content for affiliate", "how to use [product] blog post",
-  "listicle about [category]", "[product] vs [product] blog", "content for my affiliate site".
+description: "Write SEO-optimized affiliate blog articles, product reviews, comparison posts, listicles, and how-to guides. Triggers on: \"write a blog post about\", \"review of [product]\", \"best [category] article\", \"comparison blog\", \"affiliate blog\", \"SEO article\", \"write a review\", \"product roundup\", \"blog content for affiliate\", \"how to use [product] blog post\", \"listicle about [category]\", \"[product] vs [product] blog\", \"content for my affiliate site\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "blogging", "seo", "content-writing", "blog", "wordpress"]

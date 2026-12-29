@@ -3,13 +3,7 @@ name: db-review
 version: 1.0.0
 last_updated: 2026-04-09
 repository: https://github.com/312362115/claude
-description: >
-  数据库代码审查 + Migration 安全检查。
-  代码审查：锁表风险、索引缺失、慢 SQL 模式、N+1 查询。
-  Migration 审查：破坏性操作、Schema 漂移检测、回滚方案。
-  适用于 SQL（MySQL/PostgreSQL/SQLite）和 ORM（Prisma/TypeORM/Sequelize/SQLAlchemy/Drizzle）。
-  触发词：数据库检查、migration 检查、慢 SQL、索引、锁表、schema 漂移、db review。
-  触发场景：新增/修改 migration 文件后、数据库相关代码 review、上线前检查、性能排查中发现 DB 瓶颈。
+description: 数据库代码审查 + Migration 安全检查。 代码审查：锁表风险、索引缺失、慢 SQL 模式、N+1 查询。 Migration 审查：破坏性操作、Schema 漂移检测、回滚方案。 适用于 SQL（MySQL/PostgreSQL/SQLite）和 ORM（Prisma/TypeORM/Sequelize/SQLAlchemy/Drizzle）。 触发词：数据库检查、migration 检查、慢 SQL、索引、锁表、schema 漂移、db review。 触发场景：新增/修改 migration 文件后、数据库相关代码 review、上线前检查、性能排查中发现 DB 瓶颈。
 ---
 
 # 数据库审查（DB Review）

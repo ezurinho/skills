@@ -1,10 +1,6 @@
 ---
 name: cloudai-threejs
-description: |
-  Three.js skills for creating interactive 3D elements and experiences on the web.
-  Covers scene setup, geometries, materials, lighting, textures, animation, loaders,
-  custom shaders, post-processing, interaction, performance, and React Three Fiber,
-  with WebGL and WebGPU/TSL guidance for a current three.js release.
+description: Three.js skills for creating interactive 3D elements and experiences on the web. Covers scene setup, geometries, materials, lighting, textures, animation, loaders, custom shaders, post-processing, interaction, performance, and React Three Fiber, with WebGL and WebGPU/TSL guidance for a current three.js release.
 triggers:
   - "Three.js"
   - "threejs"

@@ -1,7 +1,6 @@
 ---
 name: yt-voice
-description: >-
-  Create character voiceovers for a video project - one consistent voice per character, emotion-aware delivery - with ElevenLabs, OpenAI TTS, free Edge voices or offline system voices. Use for "voice it", "generate voiceover", "TTS", /yt-voice.
+description: Create character voiceovers for a video project - one consistent voice per character, emotion-aware delivery - with ElevenLabs, OpenAI TTS, free Edge voices or offline system voices. Use for "voice it", "generate voiceover", "TTS", /yt-voice.
 ---
 
 # yt-voice

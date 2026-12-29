@@ -1,9 +1,6 @@
 ---
 name: excalidraw-agents365
-description: |
-  Excalidraw diagram generation for coding agents. Turns natural-language descriptions
-  of system architecture, flows, and technical documentation into .excalidraw files,
-  exported to SVG through the Kroki API or to PNG/SVG with a local CLI.
+description: Excalidraw diagram generation for coding agents. Turns natural-language descriptions of system architecture, flows, and technical documentation into .excalidraw files, exported to SVG through the Kroki API or to PNG/SVG with a local CLI.
 triggers:
   - "excalidraw for agents"
   - "architecture diagram excalidraw"

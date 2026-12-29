@@ -1,15 +1,8 @@
 ---
 name: react-suspense
-description: |
-  React Suspense for data fetching, code splitting, and async operations.
-  Covers Suspense boundaries, lazy loading, streaming SSR, Error Boundaries,
-  suspense-enabled data libraries, and progressive loading patterns.
+description: "React Suspense for data fetching, code splitting, and async operations. Covers Suspense boundaries, lazy loading, streaming SSR, Error Boundaries, suspense-enabled data libraries, and progressive loading patterns. USE WHEN: user mentions \"Suspense\", \"lazy loading\", \"React.lazy\", \"code splitting\", \"streaming SSR\", \"loading states\", asks about \"async components\", \"fallback UI\" DO NOT USE FOR: React 17 and earlier (limited Suspense support), Class components, Non-React frameworks"
 
-  USE WHEN: user mentions "Suspense", "lazy loading", "React.lazy", "code splitting",
-  "streaming SSR", "loading states", asks about "async components", "fallback UI"
 
-  DO NOT USE FOR: React 17 and earlier (limited Suspense support),
-  Class components, Non-React frameworks
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # React Suspense

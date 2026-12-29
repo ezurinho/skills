@@ -1,13 +1,6 @@
 ---
 name: content-pillar-atomizer
-description: >
-  Take 1 blog post or article and generate 15-30 platform-native micro-content pieces.
-  Not reformatting — re-contextualizing for each platform's culture.
-  Triggers on: "atomize this content", "repurpose my blog post", "turn this into social posts",
-  "content atomizer", "pillar content", "one to many content", "repurpose content",
-  "multiply my content", "content explosion", "turn article into posts",
-  "break down this article", "micro content from blog", "content pillar strategy",
-  "10x my content", "platform-native content", "atomize", "content multiplication".
+description: "Take 1 blog post or article and generate 15-30 platform-native micro-content pieces. Not reformatting — re-contextualizing for each platform's culture. Triggers on: \"atomize this content\", \"repurpose my blog post\", \"turn this into social posts\", \"content atomizer\", \"pillar content\", \"one to many content\", \"repurpose content\", \"multiply my content\", \"content explosion\", \"turn article into posts\", \"break down this article\", \"micro content from blog\", \"content pillar strategy\", \"10x my content\", \"platform-native content\", \"atomize\", \"content multiplication\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "content-creation", "social-media", "copywriting", "content-strategy", "repurposing"]

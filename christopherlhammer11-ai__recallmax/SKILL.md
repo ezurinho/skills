@@ -1,5 +1,5 @@
 ---
-name: "RecallMax"
+name: christopherlhammer11-ai__recallmax
 description: "Enhances AI memory capabilities with long-context support."
 tags: [memory, AI, context, summarization]
 ---

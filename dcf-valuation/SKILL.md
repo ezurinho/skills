@@ -1,10 +1,6 @@
 ---
 name: dcf-valuation
-description: |
-  Discounted cash flow valuation and intrinsic value analysis for public
-  companies. Use when the brief asks for DCF, fair value, intrinsic value,
-  price target, undervalued or overvalued analysis, or "what is this company
-  worth?"
+description: Discounted cash flow valuation and intrinsic value analysis for public companies. Use when the brief asks for DCF, fair value, intrinsic value, price target, undervalued or overvalued analysis, or "what is this company worth?"
 triggers:
   - "dcf"
   - "discounted cash flow"

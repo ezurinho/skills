@@ -1,11 +1,6 @@
 ---
 name: lifecycle-drips
-description: >-
-  Designs trigger-based lifecycle email programs for customers: post-purchase,
-  milestone, renewal, and expansion drips, with entry and exit rules. Use when
-  the user needs automated customer emails beyond onboarding, or is building
-  lifecycle marketing automation. Triggers on: "lifecycle drips", "automated
-  campaigns", "lifecycle emails", "drip sequences", "triggered emails".
+description: "Designs trigger-based lifecycle email programs for customers: post-purchase, milestone, renewal, and expansion drips, with entry and exit rules. Use when the user needs automated customer emails beyond onboarding, or is building lifecycle marketing automation. Triggers on: \"lifecycle drips\", \"automated campaigns\", \"lifecycle emails\", \"drip sequences\", \"triggered emails\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

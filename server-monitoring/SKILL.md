@@ -1,23 +1,8 @@
 ---
 name: server-monitoring
-description: |
-  Production server monitoring stack covering Prometheus, Node Exporter, Grafana,
-  Alertmanager, Loki, and Promtail on bare-metal or VM Linux hosts.
+description: "Production server monitoring stack covering Prometheus, Node Exporter, Grafana, Alertmanager, Loki, and Promtail on bare-metal or VM Linux hosts. USE WHEN: - Setting up monitoring for a new production server or VPS - Configuring Prometheus scrape targets for application or system metrics - Creating Grafana dashboards and datasource provisioning - Writing Alertmanager routing rules with email/Slack notifications - Implementing the PLG stack (Promtail + Loki + Grafana) for log aggregation - Performing live system diagnostics with htop, iotop, nethogs, ss, vmstat, iostat - Setting up uptime monitoring with UptimeRobot or healthchecks.io DO NOT USE FOR: - Kubernetes-native observability (use the kubernetes skill instead) - Application-level APM (distributed tracing with Jaeger/Tempo — use observability skill) - Cloud-managed monitoring (CloudWatch, GCP Monitoring, Azure Monitor) - Windows Server monitoring"
 
-  USE WHEN:
-  - Setting up monitoring for a new production server or VPS
-  - Configuring Prometheus scrape targets for application or system metrics
-  - Creating Grafana dashboards and datasource provisioning
-  - Writing Alertmanager routing rules with email/Slack notifications
-  - Implementing the PLG stack (Promtail + Loki + Grafana) for log aggregation
-  - Performing live system diagnostics with htop, iotop, nethogs, ss, vmstat, iostat
-  - Setting up uptime monitoring with UptimeRobot or healthchecks.io
 
-  DO NOT USE FOR:
-  - Kubernetes-native observability (use the kubernetes skill instead)
-  - Application-level APM (distributed tracing with Jaeger/Tempo — use observability skill)
-  - Cloud-managed monitoring (CloudWatch, GCP Monitoring, Azure Monitor)
-  - Windows Server monitoring
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash
 ---
 

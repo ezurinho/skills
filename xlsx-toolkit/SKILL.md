@@ -1,12 +1,6 @@
 ---
 name: xlsx-toolkit
-description: >
-  Audit Microsoft Excel (.xlsx) workbooks for formula density, external
-  references, named ranges, hidden sheets, and data validation. Use when
-  reviewing a financial model, sharing a workbook externally, or checking for
-  data leakage. Reports hidden sheets, #REF! and error cells, external links
-  and broken named ranges with a fix each; exit 1 on findings. Use before
-  sending a workbook outside the team.
+description: "Audit Microsoft Excel (.xlsx) workbooks for formula density, external references, named ranges, hidden sheets, and data validation. Use when reviewing a financial model, sharing a workbook externally, or checking for data leakage. Reports hidden sheets, #REF! and error cells, external links and broken named ranges with a fix each; exit 1 on findings. Use before sending a workbook outside the team."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

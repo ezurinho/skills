@@ -1,12 +1,6 @@
 ---
 name: clay-toolkit
-description: >-
-  Clay platform GTM toolkit — table architecture, LeadMagic-first
-  waterfall enrichment, Claygent, credit optimization, CRM push, and formulas.
-  Use when building Clay tables or designing enrichment chains. Not for recurring
-  loops (clay-loops-toolkit) or rollout process (clay-automation). Triggers on:
-  "Clay toolkit", "Clay setup", "Clay waterfall", "Claygent", "Clay enrichment",
-  "Clay table", "LeadMagic Clay column".
+description: "Clay platform GTM toolkit — table architecture, LeadMagic-first waterfall enrichment, Claygent, credit optimization, CRM push, and formulas. Use when building Clay tables or designing enrichment chains. Not for recurring loops (clay-loops-toolkit) or rollout process (clay-automation). Triggers on: \"Clay toolkit\", \"Clay setup\", \"Clay waterfall\", \"Claygent\", \"Clay enrichment\", \"Clay table\", \"LeadMagic Clay column\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

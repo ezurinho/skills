@@ -1,10 +1,6 @@
 ---
 name: after-hours-editorial-template
-description: |
-  Luxury dark-editorial HyperFrames template for three-page cinematic storyboards,
-  inspired by haute couture title cards and magazine chapter spreads. Use when the
-  user asks for premium fashion-style motion pages, moody serif-led storytelling,
-  or a high-end dark presentation aesthetic with rich transitions.
+description: Luxury dark-editorial HyperFrames template for three-page cinematic storyboards, inspired by haute couture title cards and magazine chapter spreads. Use when the user asks for premium fashion-style motion pages, moody serif-led storytelling, or a high-end dark presentation aesthetic with rich transitions.
 triggers:
   - "after hours editorial template"
   - "dark fashion hyperframes template"

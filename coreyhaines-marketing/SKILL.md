@@ -1,10 +1,6 @@
 ---
 name: coreyhaines-marketing
-description: |
-  CRO (conversion rate optimization) skills by Corey Haines: optimize post-signup
-  onboarding and activation, improve conversion rates on marketing pages and forms, and
-  optimize signup and trial activation flows. Part of a larger marketing skills library
-  of which only these three are installed.
+description: "CRO (conversion rate optimization) skills by Corey Haines: optimize post-signup onboarding and activation, improve conversion rates on marketing pages and forms, and optimize signup and trial activation flows. Part of a larger marketing skills library of which only these three are installed."
 triggers:
   - "CRO"
   - "conversion optimization"

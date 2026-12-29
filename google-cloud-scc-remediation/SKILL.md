@@ -4,13 +4,7 @@ metadata:
   category: Security
   version: "1.0.3"
   publisher: google
-description: >-
-  Remediates Google Cloud Security Command Center findings, including IAM
-  permission fixes, cloud resource misconfigurations, vulnerabilities, and Toxic
-  Combinations. Use when asked to fix, remediate, or mitigate a Security Command Center
-  finding or address attack paths. Don't use for general IAM policy querying without a
-  Security Command Center finding. For runtime threat detections, this skill provides
-  containment and investigation guidance rather than automated configuration fixes.
+description: Remediates Google Cloud Security Command Center findings, including IAM permission fixes, cloud resource misconfigurations, vulnerabilities, and Toxic Combinations. Use when asked to fix, remediate, or mitigate a Security Command Center finding or address attack paths. Don't use for general IAM policy querying without a Security Command Center finding. For runtime threat detections, this skill provides containment and investigation guidance rather than automated configuration fixes.
 ---
 
 # Google Cloud Security Command Center Remediation

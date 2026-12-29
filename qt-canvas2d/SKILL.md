@@ -1,17 +1,6 @@
 ---
 name: qt-canvas2d
-description: >-
-  Applies Qt Canvas2D (QtCanvas2D / Qt Canvas Painter, Qt 6.12+) best practices
-  when producing or working with Canvas2D QML source code. Use whenever
-  Canvas2D, Canvas2DContext, path2d, boxshadow2d, boxgradient2d,
-  gridpattern2d, conicalgradient2d or transform2d is the subject: writing,
-  reviewing, fixing, optimizing, or porting Qt Quick Canvas / HTML5 canvas
-  drawing code to Canvas2D. Also use for GPU-accelerated imperative 2D drawing
-  in QML — gauges, dials, charts, waveforms, oscilloscopes, clocks, freehand
-  drawing — including choosing between Canvas2D and Shape/ShapePath when the
-  renderer has not been decided yet. Do NOT trigger for plain Qt Quick Canvas
-  work that must stay on the old CPU element, or for reviewing existing
-  Shape/ShapePath code where the renderer is already settled.
+description: "Applies Qt Canvas2D (QtCanvas2D / Qt Canvas Painter, Qt 6.12+) best practices when producing or working with Canvas2D QML source code. Use whenever Canvas2D, Canvas2DContext, path2d, boxshadow2d, boxgradient2d, gridpattern2d, conicalgradient2d or transform2d is the subject: writing, reviewing, fixing, optimizing, or porting Qt Quick Canvas / HTML5 canvas drawing code to Canvas2D. Also use for GPU-accelerated imperative 2D drawing in QML — gauges, dials, charts, waveforms, oscilloscopes, clocks, freehand drawing — including choosing between Canvas2D and Shape/ShapePath when the renderer has not been decided yet. Do NOT trigger for plain Qt Quick Canvas work that must stay on the old CPU element, or for reviewing existing Shape/ShapePath code where the renderer is already settled."
 license: LicenseRef-Qt-Commercial OR BSD-3-Clause
 compatibility: >-
   Designed for Claude Code, GitHub Copilot, Qwen Code, and similar agents.

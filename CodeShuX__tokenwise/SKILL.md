@@ -1,4 +1,5 @@
 ---
+name: CodeShuX__tokenwise
 description: Aggregate TokenWise routing data over a time window (default: last 7 days). Shows trend, top task classes, and cumulative savings. Use when the user asks "show me my weekly/monthly savings", "how am I doing on tokenwise", or runs /tokenwise:summary.
 ---
 

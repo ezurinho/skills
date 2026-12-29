@@ -1,11 +1,6 @@
 ---
 name: web-game-playtest
-description: >
-  Playtests a browser game through real inputs and verifies the result with screenshots,
-  game state and browser errors. Use for a playable web build, a canvas smoke test, an
-  automated game replay or checking a mobile tap, score or restart in Playwright. Not for
-  building a whole game (game-loop), ordinary website QA or fixing Phaser physics
-  (phaser-arcade-physics).
+description: Playtests a browser game through real inputs and verifies the result with screenshots, game state and browser errors. Use for a playable web build, a canvas smoke test, an automated game replay or checking a mobile tap, score or restart in Playwright. Not for building a whole game (game-loop), ordinary website QA or fixing Phaser physics (phaser-arcade-physics).
 ---
 
 # Browser game playtesting

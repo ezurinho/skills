@@ -1,18 +1,6 @@
 ---
 name: moonvalley-marey
-description: >-
-  Produce video with Moonvalley's Marey model family (Marey Realism v1.5) — a
-  filmmaker-oriented, 1080p/24fps generative video model marketed as trained
-  exclusively on licensed data. Use this skill when a task asks for Marey or
-  Moonvalley specifically, when a brief demands brand-safe / legally reviewed AI
-  video for commercial or studio work, or when the request needs Marey's
-  director-style controls (camera trajectory, motion transfer, pose transfer,
-  keyframing, reference conditioning). It covers what "commercially safe" really
-  means versus the actual terms of service, access routes (Moonvalley web /
-  Voyager, the fal API, ComfyUI), pricing, capability limits, prompt and
-  reference strategy, where Marey fits production versus where other models win,
-  iteration, and quality review. Do not use it for audio generation, for
-  photoreal talking-head dialogue, or as a generic "best video model" default.
+description: Produce video with Moonvalley's Marey model family (Marey Realism v1.5) — a filmmaker-oriented, 1080p/24fps generative video model marketed as trained exclusively on licensed data. Use this skill when a task asks for Marey or Moonvalley specifically, when a brief demands brand-safe / legally reviewed AI video for commercial or studio work, or when the request needs Marey's director-style controls (camera trajectory, motion transfer, pose transfer, keyframing, reference conditioning). It covers what "commercially safe" really means versus the actual terms of service, access routes (Moonvalley web / Voyager, the fal API, ComfyUI), pricing, capability limits, prompt and reference strategy, where Marey fits production versus where other models win, iteration, and quality review. Do not use it for audio generation, for photoreal talking-head dialogue, or as a generic "best video model" default.
 ---
 
 # Moonvalley Marey

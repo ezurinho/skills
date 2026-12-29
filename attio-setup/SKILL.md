@@ -1,11 +1,6 @@
 ---
 name: attio-setup
-description: >-
-  Set up Attio for B2B SaaS GTM — programmable CRM, custom objects, workflow
-  automation, enrichment integration, and real-time collaboration. Use when
-  configuring Attio for sales, building a programmable CRM, or migrating from
-  HubSpot/Salesforce. Triggers on: "Attio setup", "configure Attio", "Attio CRM",
-  "Attio pipeline", or any Attio configuration request.
+description: "Set up Attio for B2B SaaS GTM — programmable CRM, custom objects, workflow automation, enrichment integration, and real-time collaboration. Use when configuring Attio for sales, building a programmable CRM, or migrating from HubSpot/Salesforce. Triggers on: \"Attio setup\", \"configure Attio\", \"Attio CRM\", \"Attio pipeline\", or any Attio configuration request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

@@ -1,9 +1,6 @@
 ---
-name: "r00-ComposioHQ-awesome-claude-skills--security"
-description: >
-  🔒 Security & Compliance skill suite derived from ComposioHQ/awesome-claude-skills.
-  Security audits, vulnerability management, GDPR/SOC2/ISO27001 compliance and incident response.
-  Provides 10 specialised commands for security, compliance, gdpr workflows.
+name: CraftsmanTuck__r08-composiohq-awesome-claude-skills-security
+description: 🔒 Security & Compliance skill suite derived from ComposioHQ/awesome-claude-skills. Security audits, vulnerability management, GDPR/SOC2/ISO27001 compliance and incident response. Provides 10 specialised commands for security, compliance, gdpr workflows.
 version: "1.0.0"
 domain: security
 tags: ["security", "compliance", "gdpr", "soc2", "owasp", "pentest"]

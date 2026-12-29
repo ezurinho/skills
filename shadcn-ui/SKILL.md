@@ -1,9 +1,6 @@
 ---
 name: shadcn-ui
-description: |
-  Project-aware shadcn/ui workflow for searching, adding, composing, and fixing
-  components with correct patterns. Reads the local project's shadcn config and
-  installed components and avoids common shadcn anti-patterns during implementation.
+description: Project-aware shadcn/ui workflow for searching, adding, composing, and fixing components with correct patterns. Reads the local project's shadcn config and installed components and avoids common shadcn anti-patterns during implementation.
 triggers:
   - "shadcn"
   - "shadcn/ui"

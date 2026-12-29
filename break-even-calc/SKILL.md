@@ -1,7 +1,6 @@
 ---
 name: break-even-calc
-description: >
-  Calculate break-even revenue by separating fixed and variable costs.
+description: Calculate break-even revenue by separating fixed and variable costs.
 ---
 
 # Break-Even Analysis

@@ -1,7 +1,6 @@
 ---
 name: database-backups
-description: Implement database backup strategies. Configure automated backups, retention,
-  and recovery testing. Use when designing backup and recovery procedures.
+description: Implement database backup strategies. Configure automated backups, retention, and recovery testing. Use when designing backup and recovery procedures.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

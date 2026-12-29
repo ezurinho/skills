@@ -1,12 +1,6 @@
 ---
 name: shorts-audit
-description: >-
-  Post-mortem on what the user has already posted on Instagram, TikTok,
-  Facebook or YouTube Shorts - which videos actually
-  worked, why, and what to stop making. Use when the user pastes their
-  analytics or past posts and asks "what's working", "why did this
-  flop", "read my analytics", "audit my content", or wants to know what to do
-  more of.
+description: Post-mortem on what the user has already posted on Instagram, TikTok, Facebook or YouTube Shorts - which videos actually worked, why, and what to stop making. Use when the user pastes their analytics or past posts and asks "what's working", "why did this flop", "read my analytics", "audit my content", or wants to know what to do more of.
 ---
 
 # audit

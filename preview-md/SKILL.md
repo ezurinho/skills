@@ -4,12 +4,7 @@ version: 1.1.0
 last_updated: 2026-03-30
 repository: https://github.com/312362115/claude
 changelog: skills/preview-md/CHANGELOG.md
-description: >
-  MD 文件浏览器预览：GitHub 风格渲染 + 左侧自动目录。
-  在完成方案设计（specs）或开发计划（plans）的 MD 文件后触发。
-  询问用户是否要在浏览器中打开预览，确认后执行。
-  触发词：方案写完、计划写完、review MD、预览文档。
-  工作流位置：task-start 方案产出后 / 任意 MD 文档完成后
+description: MD 文件浏览器预览：GitHub 风格渲染 + 左侧自动目录。 在完成方案设计（specs）或开发计划（plans）的 MD 文件后触发。 询问用户是否要在浏览器中打开预览，确认后执行。 触发词：方案写完、计划写完、review MD、预览文档。 工作流位置：task-start 方案产出后 / 任意 MD 文档完成后
 ---
 
 # MD 文件浏览器预览

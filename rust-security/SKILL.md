@@ -1,12 +1,8 @@
 ---
 name: rust-security
-description: |
-  Rust security patterns for web applications. Covers memory safety guarantees,
-  dependency auditing, secure coding practices, and OWASP for Rust ecosystem.
+description: "Rust security patterns for web applications. Covers memory safety guarantees, dependency auditing, secure coding practices, and OWASP for Rust ecosystem. USE WHEN: user works with \"Rust\", \"Actix\", \"Axum\", \"Rocket\", \"Warp\", asks about \"Rust vulnerabilities\", \"cargo audit\", \"Rust injection\", \"Rust authentication\" DO NOT USE FOR: general OWASP concepts - use `owasp` or `owasp-top-10` instead, other language security - use language-specific skills"
 
-  USE WHEN: user works with "Rust", "Actix", "Axum", "Rocket", "Warp", asks about "Rust vulnerabilities", "cargo audit", "Rust injection", "Rust authentication"
 
-  DO NOT USE FOR: general OWASP concepts - use `owasp` or `owasp-top-10` instead, other language security - use language-specific skills
 allowed-tools: Read, Grep, Glob, Bash
 ---
 # Rust Security - Quick Reference

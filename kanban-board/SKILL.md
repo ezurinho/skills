@@ -1,10 +1,6 @@
 ---
 name: kanban-board
-description: |
-  Kanban / task board with columns (To do / In progress / In review / Done),
-  draggable-looking cards, assignee avatars, swimlanes, and a top filter
-  bar. Use when the brief mentions "kanban", "task board", "sprint board",
-  "trello", "看板".
+description: Kanban / task board with columns (To do / In progress / In review / Done), draggable-looking cards, assignee avatars, swimlanes, and a top filter bar. Use when the brief mentions "kanban", "task board", "sprint board", "trello", "看板".
 triggers:
   - "kanban"
   - "task board"

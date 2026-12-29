@@ -1,5 +1,5 @@
 ---
-name: memorize
+name: NeoLabHQ__context-engineering-kit
 description: Curates insights from reflections and critiques into CLAUDE.md using Agentic Context Engineering
 ---
 

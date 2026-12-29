@@ -1,9 +1,6 @@
 ---
 name: callstack-agent-skills
-description: |
-  Official Callstack React Native skills covering best practices (profiling,
-  FPS, re-renders, native modules), React Navigation, TV apps, library creation,
-  GitHub Actions build artifacts, React Native upgrades, and brownfield migration.
+description: Official Callstack React Native skills covering best practices (profiling, FPS, re-renders, native modules), React Navigation, TV apps, library creation, GitHub Actions build artifacts, React Native upgrades, and brownfield migration.
 triggers:
   - "Callstack"
   - "callstack-agent-skills"

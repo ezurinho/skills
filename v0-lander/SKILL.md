@@ -1,13 +1,6 @@
 ---
 name: v0-lander
-description: >-
-  Step-by-step guide to building GTM landing pages with v0 by Vercel — the AI
-  generative UI platform. Covers prompt engineering for v0, iterating on
-  generated UI, exporting to Next.js, deploying on Vercel, and connecting
-  forms/analytics. Use when building a landing page, pricing page, waitlist
-  page, event page, or marketing microsite with v0. Triggers on: "v0",
-  "v0 by Vercel", "v0 landing page", "build landing page with AI", "v0
-  pricing page", "v0 tutorial".
+description: "Step-by-step guide to building GTM landing pages with v0 by Vercel — the AI generative UI platform. Covers prompt engineering for v0, iterating on generated UI, exporting to Next.js, deploying on Vercel, and connecting forms/analytics. Use when building a landing page, pricing page, waitlist page, event page, or marketing microsite with v0. Triggers on: \"v0\", \"v0 by Vercel\", \"v0 landing page\", \"build landing page with AI\", \"v0 pricing page\", \"v0 tutorial\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

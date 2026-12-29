@@ -4,13 +4,7 @@ metadata:
   version: "1.0.3"
   publisher: google
   category: Compute
-description: >-
-  Evaluates Google Compute Engine (GCE) Spot VM capacity obtainability, placement
-  likelihood, and machine family or regional flexibility. Use when planning batch
-  workloads, finding available Spot CPU or GPU capacity, assessing stockout risks,
-  or optimizing instance distribution across zones. Don't use for TPU availability,
-  on-demand reservation capacity (use compute-on-demand-reservations), or future
-  GPU/TPU calendar bookings (use compute-future-reservations).
+description: Evaluates Google Compute Engine (GCE) Spot VM capacity obtainability, placement likelihood, and machine family or regional flexibility. Use when planning batch workloads, finding available Spot CPU or GPU capacity, assessing stockout risks, or optimizing instance distribution across zones. Don't use for TPU availability, on-demand reservation capacity (use compute-on-demand-reservations), or future GPU/TPU calendar bookings (use compute-future-reservations).
 ---
 
 

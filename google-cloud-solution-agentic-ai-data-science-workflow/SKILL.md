@@ -4,8 +4,7 @@ metadata:
   version: "1.0.5"
   publisher: google
   category: Hidden
-description: >-
-  DEPRECATED. Use the google-cloud-solution-agentic-analytics-spark-knowledge-catalog skill instead.
+description: DEPRECATED. Use the google-cloud-solution-agentic-analytics-spark-knowledge-catalog skill instead.
 ---
 
 # Deprecated. Use `google-cloud-solution-agentic-analytics-spark-knowledge-catalog`

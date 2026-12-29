@@ -1,7 +1,6 @@
 ---
 name: subscription-audit
-description: >
-  Find recurring subscriptions, calculate total cost, and flag unused ones.
+description: Find recurring subscriptions, calculate total cost, and flag unused ones.
 ---
 
 # Subscription Audit

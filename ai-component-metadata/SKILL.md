@@ -1,7 +1,6 @@
 ---
 name: ai-component-metadata
-description: |
-  Generate AI-ready metadata for design-system components so agents know when and how to use them.
+description: Generate AI-ready metadata for design-system components so agents know when and how to use them.
 triggers:
   - "AI component metadata"
   - "AI-ready components"

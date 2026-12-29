@@ -1,16 +1,8 @@
 ---
 name: sqlalchemy
-description: |
-  SQLAlchemy Python ORM. Covers models, sessions, and queries.
-  Use for Python database applications.
+description: "SQLAlchemy Python ORM. Covers models, sessions, and queries. Use for Python database applications. USE WHEN: user mentions \"sqlalchemy\", \"declarative_base\", \"DeclarativeBase\", \"Session\", \"Query\", \"relationship()\", \"alembic\", asks about \"python orm\", \"sqlalchemy models\", \"sqlalchemy async\", \"sqlalchemy relationships\", \"python database\" DO NOT USE FOR: Node.js/TypeScript ORMs - use `prisma`, `drizzle`, or `typeorm` skills; Django ORM - use Django-specific resources; raw SQL - use `database-query` MCP; NoSQL - use `mongodb` skill; other Python ORMs (Peewee, Pony) - not supported"
 
-  USE WHEN: user mentions "sqlalchemy", "declarative_base", "DeclarativeBase", "Session",
-  "Query", "relationship()", "alembic", asks about "python orm", "sqlalchemy models",
-  "sqlalchemy async", "sqlalchemy relationships", "python database"
 
-  DO NOT USE FOR: Node.js/TypeScript ORMs - use `prisma`, `drizzle`, or `typeorm` skills;
-  Django ORM - use Django-specific resources; raw SQL - use `database-query` MCP;
-  NoSQL - use `mongodb` skill; other Python ORMs (Peewee, Pony) - not supported
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # SQLAlchemy Core Knowledge

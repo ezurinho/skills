@@ -1,13 +1,6 @@
 ---
 name: tweaks
-description: |
-  Wrap any HTML artifact with a side panel of live, parameterized
-  controls — accent color, type scale, density, motion, theme — that
-  rewrite CSS custom properties in real time and persist to
-  localStorage. Lets the user explore variants of a design without
-  re-prompting the agent. Use when the brief asks for "variants",
-  "side-by-side options", "tweak this", "let me adjust", "live
-  knobs", or "实时调参".
+description: Wrap any HTML artifact with a side panel of live, parameterized controls — accent color, type scale, density, motion, theme — that rewrite CSS custom properties in real time and persist to localStorage. Lets the user explore variants of a design without re-prompting the agent. Use when the brief asks for "variants", "side-by-side options", "tweak this", "let me adjust", "live knobs", or "实时调参".
 triggers:
   - "tweaks"
   - "variants"

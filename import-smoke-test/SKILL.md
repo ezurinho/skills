@@ -1,5 +1,5 @@
 ---
-name: community-import-smoke-test
+name: import-smoke-test
 description: A portable community plugin for validating Open Design plugin import flows.
 ---
 

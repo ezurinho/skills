@@ -1,7 +1,6 @@
 ---
 name: ai-red-teaming
-description: Run structured AI red team exercises for jailbreak resistance, data exfiltration
-  risk, harmful output controls, and agent tool abuse resilience.
+description: Run structured AI red team exercises for jailbreak resistance, data exfiltration risk, harmful output controls, and agent tool abuse resilience.
 category: security
 risk: offensive
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

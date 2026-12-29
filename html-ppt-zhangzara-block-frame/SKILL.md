@@ -1,7 +1,6 @@
 ---
 name: html-ppt-zhangzara-block-frame
-description: |
-  BlockFrame — Neobrutalist deck with pastel-neon color blocks and chunky black borders. Anything that should feel pop-graphic and design-led: indie SaaS launches, agency credentials, creative reviews, brand redesigns.
+description: "BlockFrame — Neobrutalist deck with pastel-neon color blocks and chunky black borders. Anything that should feel pop-graphic and design-led: indie SaaS launches, agency credentials, creative reviews, brand redesigns."
 triggers:
   - "block-frame"
   - "zhangzara-block-frame"

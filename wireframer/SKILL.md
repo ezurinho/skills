@@ -1,10 +1,6 @@
 ---
 name: wireframer
-description: |
-  Generate clickable low-fidelity, hand-drawn wireframes (Balsamiq style) for web UI
-  from a text description: a self-contained single-page prototype with sketchy
-  wired-elements components, doodle icons and a graph-paper background. Focuses on
-  layout, content and flow before visual design.
+description: "Generate clickable low-fidelity, hand-drawn wireframes (Balsamiq style) for web UI from a text description: a self-contained single-page prototype with sketchy wired-elements components, doodle icons and a graph-paper background. Focuses on layout, content and flow before visual design."
 triggers:
   - "wireframe"
   - "wireframer"

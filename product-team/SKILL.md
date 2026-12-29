@@ -1,5 +1,5 @@
 ---
-name: "product-skills"
+name: product-team
 description: "8 production-ready product skills: product manager toolkit with RICE prioritization, agile product owner, product strategist with OKR cascades, UX researcher, UI design system, competitive teardown, landing page generator, and SaaS scaffolder. Python tools included (all stdlib-only). Works with Claude Code, Codex CLI, and OpenClaw."
 version: 1.1.0
 author: Alireza Rezvani

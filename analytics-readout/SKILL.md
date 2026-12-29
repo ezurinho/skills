@@ -1,9 +1,6 @@
 ---
 name: analytics-readout
-description: >
-  Reads your reel insights and explains in plain English what to make more of and what to stop —
-  no jargon.
-  Use when the user says "explain my analytics", "what do my numbers mean", "read my insights", "how did this reel do".
+description: Reads your reel insights and explains in plain English what to make more of and what to stop — no jargon. Use when the user says "explain my analytics", "what do my numbers mean", "read my insights", "how did this reel do".
 user-invokable: true
 argument-hint: "[paste your insights, or connect the MCP]"
 license: MIT

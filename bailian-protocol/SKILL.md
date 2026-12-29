@@ -4,11 +4,7 @@ metadata:
   version: "2.12.1"
   requires:
     bins: ["bl"]
-description: >-
-  阿里云百炼 `bl` 家族共享执行协议（consent 确认、版本预检、鉴权/安装、错误上报、本地文件与输出约定）。
-  不是面向用户意图的业务入口；当任一 bailian-* 业务 skill（bailian-cli / bailian-gen /
-  bailian-finetune / bailian-opd / bailian-managed-agent / bailian-sandbox / bailian-memory / bailian-knowledge / bailian-web-search）执行前需要公共上下文，或用户首次安装/鉴权/`bl` 报错需上报时读取本 skill。
-  官方安装为整包：`bl skill init`（与业务 skill 同装）。
+description: 阿里云百炼 `bl` 家族共享执行协议（consent 确认、版本预检、鉴权/安装、错误上报、本地文件与输出约定）。 不是面向用户意图的业务入口；当任一 bailian-* 业务 skill（bailian-cli / bailian-gen / bailian-finetune / bailian-opd / bailian-managed-agent / bailian-sandbox / bailian-memory / bailian-knowledge / bailian-web-search）执行前需要公共上下文，或用户首次安装/鉴权/`bl` 报错需上报时读取本 skill。 官方安装为整包：`bl skill init`（与业务 skill 同装）。
 ---
 
 # Bailian shared protocol (`bailian-protocol`)

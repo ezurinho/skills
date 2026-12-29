@@ -1,9 +1,6 @@
 ---
 name: pricing-prd
-description: >
-  Write the PRD for a pricing change: model and packaging, experiment design,
-  grandfathering, communication and rollback thresholds. Use when turning a
-  pricing decision into an experiment, a pricing-page launch or a tier change.
+description: "Write the PRD for a pricing change: model and packaging, experiment design, grandfathering, communication and rollback thresholds. Use when turning a pricing decision into an experiment, a pricing-page launch or a tier change."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.2

@@ -1,11 +1,6 @@
 ---
 name: talent-acquisition
-description: >
-  Audits job descriptions for exclusionary wording, jargon and inflated
-  requirements, computes hiring-funnel conversion from an ATS CSV export, and
-  generates weighted interview scorecards. Use when writing or reviewing a job
-  description, preparing interviewers for a role and level, diagnosing where a
-  hiring funnel loses candidates, or improving offer acceptance.
+description: Audits job descriptions for exclusionary wording, jargon and inflated requirements, computes hiring-funnel conversion from an ATS CSV export, and generates weighted interview scorecards. Use when writing or reviewing a job description, preparing interviewers for a role and level, diagnosing where a hiring funnel loses candidates, or improving offer acceptance.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

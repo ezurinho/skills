@@ -1,12 +1,6 @@
 ---
 name: content-decay-detector
-description: >
-  Monitor existing content for ranking drops and trigger refresh workflows.
-  Triggers on: "check for content decay", "which content needs updating", "content refresh",
-  "ranking drops", "traffic decline", "stale content", "content audit", "what to refresh",
-  "outdated content", "content performance check", "update old articles",
-  "declining rankings", "content maintenance", "refresh priority list",
-  "which articles are losing traffic", "SEO content audit".
+description: "Monitor existing content for ranking drops and trigger refresh workflows. Triggers on: \"check for content decay\", \"which content needs updating\", \"content refresh\", \"ranking drops\", \"traffic decline\", \"stale content\", \"content audit\", \"what to refresh\", \"outdated content\", \"content performance check\", \"update old articles\", \"declining rankings\", \"content maintenance\", \"refresh priority list\", \"which articles are losing traffic\", \"SEO content audit\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "blogging", "seo", "content-writing", "content-audit", "decay"]

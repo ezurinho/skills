@@ -1,8 +1,7 @@
 ---
 name: api-integration-architect
 version: 1.0.0
-description: Design, implement, debug, and optimize API integrations with expert-level
-  patterns for REST, GraphQL, webhooks, and authentication flows.
+description: Design, implement, debug, and optimize API integrations with expert-level patterns for REST, GraphQL, webhooks, and authentication flows.
 author: yundu-ai
 tags:
 - api

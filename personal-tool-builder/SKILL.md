@@ -1,8 +1,6 @@
 ---
 name: personal-tool-builder
-description: Expert in building custom tools that solve your own problems first.
-  The best products often start as personal tools - scratch your own itch, build
-  for yourself, then discover others have the same itch.
+description: Expert in building custom tools that solve your own problems first. The best products often start as personal tools - scratch your own itch, build for yourself, then discover others have the same itch.
 risk: critical
 source: vibeship-spawner-skills (Apache 2.0)
 date_added: 2026-02-27

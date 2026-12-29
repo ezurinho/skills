@@ -1,7 +1,6 @@
 ---
 name: mastepanoski-skills
-description: |
-  UX/UI audit skills, each a structured methodology: ux-audit-rethink (IxDF UX factors), nielsen-heuristics-audit, wcag-accessibility-audit (POUR framework), don-norman-principles-audit, cognitive-walkthrough, ui-design-review, and information-architecture-audit. The package also holds AI-governance and security-audit skills that this catalogue does not install.
+description: "UX/UI audit skills, each a structured methodology: ux-audit-rethink (IxDF UX factors), nielsen-heuristics-audit, wcag-accessibility-audit (POUR framework), don-norman-principles-audit, cognitive-walkthrough, ui-design-review, and information-architecture-audit. The package also holds AI-governance and security-audit skills that this catalogue does not install."
 triggers:
   - "mastepanoski"
   - "Don Norman audit"

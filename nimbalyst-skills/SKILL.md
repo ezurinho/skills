@@ -1,9 +1,6 @@
 ---
 name: nimbalyst-skills
-description: |
-  Visual-output skills built into the Nimbalyst workspace: Excalidraw diagrams with
-  MCP tool support, UI wireframe mockups, and database ERD design. These are slash
-  commands inside the Nimbalyst app, not standalone installable skills.
+description: "Visual-output skills built into the Nimbalyst workspace: Excalidraw diagrams with MCP tool support, UI wireframe mockups, and database ERD design. These are slash commands inside the Nimbalyst app, not standalone installable skills."
 triggers:
   - "Nimbalyst"
   - "nimbalyst excalidraw"

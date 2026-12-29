@@ -1,10 +1,6 @@
 ---
 name: mobile-app-design
-description: |
-  Comprehensive mobile app UI/UX design skill covering iOS HIG, Android
-  Material 3, accessibility standards, React Native best practices, touch
-  targets, thumb zones, and adaptive patterns, with detailed reference
-  documents, examples and audit scripts.
+description: Comprehensive mobile app UI/UX design skill covering iOS HIG, Android Material 3, accessibility standards, React Native best practices, touch targets, thumb zones, and adaptive patterns, with detailed reference documents, examples and audit scripts.
 triggers:
   - "mobile app design"
   - "Android design"

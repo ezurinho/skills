@@ -1,7 +1,6 @@
 ---
 name: container-scanning
-description: Scan container images for vulnerabilities using Trivy, Grype, and cloud-native
-  tools.
+description: Scan container images for vulnerabilities using Trivy, Grype, and cloud-native tools.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

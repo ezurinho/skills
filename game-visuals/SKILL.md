@@ -1,12 +1,6 @@
 ---
 name: game-visuals
-description: >
-  Turns everyday requests for a game's look into lighting, materials, particles
-  and rendering choices. Use for "make it feel rainy", "sparkles in the air",
-  "wet streets that reflect the signs", light bouncing off walls, cinematic
-  atmosphere, global illumination or ray-traced reflections on a target device.
-  Not for drawing new assets (create-game-assets), shader math (shader-programming),
-  or a known engine API fix such as a broken Niagara emitter (unreal-niagara).
+description: Turns everyday requests for a game's look into lighting, materials, particles and rendering choices. Use for "make it feel rainy", "sparkles in the air", "wet streets that reflect the signs", light bouncing off walls, cinematic atmosphere, global illumination or ray-traced reflections on a target device. Not for drawing new assets (create-game-assets), shader math (shader-programming), or a known engine API fix such as a broken Niagara emitter (unreal-niagara).
 ---
 
 # Game Visuals

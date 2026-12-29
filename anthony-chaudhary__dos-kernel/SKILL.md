@@ -1,5 +1,5 @@
 ---
-name: dos-enforce-tune
+name: anthony-chaudhary__dos-kernel
 description: "Tune DOS enforcement policy knobs (`[intervention_policy]`, `[intervention]`, `[improve]`) from false-deny versus held-catch evidence. Use when running `dos enforce-tune` to keep only measured net_task_delta gains and escalate repeated non-keeps."
 ---
 

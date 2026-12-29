@@ -1,10 +1,6 @@
 ---
 name: data-viz-agent
-description: |
-  Data visualization engineer agent using D3.js, Chart.js, Matplotlib, and Plotly.
-  Chooses visual encodings by perceptual accuracy, enforces WCAG AA contrast, colorblind-safe
-  palettes, and keyboard and screen-reader support, and selects the right chart type for the
-  data relationship. Upstream is a Claude Code subagent definition installed here as a skill.
+description: Data visualization engineer agent using D3.js, Chart.js, Matplotlib, and Plotly. Chooses visual encodings by perceptual accuracy, enforces WCAG AA contrast, colorblind-safe palettes, and keyboard and screen-reader support, and selects the right chart type for the data relationship. Upstream is a Claude Code subagent definition installed here as a skill.
 triggers:
   - "data visualization agent"
   - "chart agent"

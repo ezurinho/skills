@@ -1,7 +1,6 @@
 ---
 name: openclaw-local-mac-mini
-description: Set up OpenClaw locally and run it reliably on a Mac mini for private,
-  always-on local agent workflows.
+description: Set up OpenClaw locally and run it reliably on a Mac mini for private, always-on local agent workflows.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

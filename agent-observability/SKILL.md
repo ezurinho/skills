@@ -1,7 +1,6 @@
 ---
 name: agent-observability
-description: Instrument AI agents with tracing, token metrics, latency, and cost visibility.
-  Use for reliability and debugging.
+description: Instrument AI agents with tracing, token metrics, latency, and cost visibility. Use for reliability and debugging.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

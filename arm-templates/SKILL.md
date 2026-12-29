@@ -1,7 +1,6 @@
 ---
 name: arm-templates
-description: Deploy Azure resources with ARM templates and Bicep. Create modular deployments
-  and manage dependencies. Use when deploying Azure-native IaC.
+description: Deploy Azure resources with ARM templates and Bicep. Create modular deployments and manage dependencies. Use when deploying Azure-native IaC.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

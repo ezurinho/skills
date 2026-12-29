@@ -1,15 +1,6 @@
 ---
 name: content-angle-ranker
-description: >
-  Rank content angles by engagement data, competition level, and platform fit.
-  Data-driven angle selection instead of guesswork.
-  Use this skill when the user has a keyword or product and needs to decide WHAT to create,
-  which angle to take, which format to use, or which platform to target. Triggers on:
-  "what angle should I use", "rank content ideas for [keyword]", "best angle for [product]",
-  "which content idea will perform best", "help me pick an angle", "what should I write about",
-  "content angle for [topic]", "rank my content ideas", "which approach will get the most views",
-  "data-driven content planning", "angle ranker", "content scoring", "which hook should I use",
-  "compare these content ideas", "prioritize my content angles", "what video should I make".
+description: "Rank content angles by engagement data, competition level, and platform fit. Data-driven angle selection instead of guesswork. Use this skill when the user has a keyword or product and needs to decide WHAT to create, which angle to take, which format to use, or which platform to target. Triggers on: \"what angle should I use\", \"rank content ideas for [keyword]\", \"best angle for [product]\", \"which content idea will perform best\", \"help me pick an angle\", \"what should I write about\", \"content angle for [topic]\", \"rank my content ideas\", \"which approach will get the most views\", \"data-driven content planning\", \"angle ranker\", \"content scoring\", \"which hook should I use\", \"compare these content ideas\", \"prioritize my content angles\", \"what video should I make\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "research", "content-creation", "data-driven", "ranking", "angle-selection"]

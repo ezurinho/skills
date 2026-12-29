@@ -1,10 +1,6 @@
 ---
 name: hr-onboarding
-description: |
-  A new-hire onboarding plan as a single page — first week schedule,
-  buddy + manager intro, learning track, equipment checklist, and "you're
-  set when…" outcomes. Use when the brief mentions "onboarding",
-  "new hire", "first week plan", or "入职".
+description: A new-hire onboarding plan as a single page — first week schedule, buddy + manager intro, learning track, equipment checklist, and "you're set when…" outcomes. Use when the brief mentions "onboarding", "new hire", "first week plan", or "入职".
 triggers:
   - "onboarding"
   - "new hire"

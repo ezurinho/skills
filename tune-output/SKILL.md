@@ -1,12 +1,6 @@
 ---
 name: tune-output
-description: >-
-  Change how Claude's replies are shaped: adopt, revise or reject a response-style rule after a blind
-  A/B test, logged in a ledger.
-  TRIGGER when: replies should be formatted or worded differently, a style idea from another project
-  needs evaluating, or a style rule is missing, questioned or not working.
-  DO NOT TRIGGER when: prose in a document or README (`docs-style`), commit message wording, a one-off
-  reply rewrite, or a subagent's prompt.
+description: "Change how Claude's replies are shaped: adopt, revise or reject a response-style rule after a blind A/B test, logged in a ledger. TRIGGER when: replies should be formatted or worded differently, a style idea from another project needs evaluating, or a style rule is missing, questioned or not working. DO NOT TRIGGER when: prose in a document or README (`docs-style`), commit message wording, a one-off reply rewrite, or a subagent's prompt."
 allowed-tools: Read, Write, Edit, Glob, Grep, AskUserQuestion, Bash(bash ~/.claude/skills/tune-output/scripts/preflight.sh:*), Bash(bash ~/.claude/skills/tune-output/scripts/ab-run.sh:*), Bash(python ~/.claude/skills/tune-output/scripts/ab-sheet.py:*), Bash(git check-ignore:*), Bash(git status:*), Bash(gh repo view:*)
 ---
 

@@ -1,11 +1,6 @@
 ---
 name: events-planning
-description: >-
-  Plan and execute B2B events — conferences, webinars, dinners, happy hours,
-  trade shows, and owned events. Use when planning any business event to
-  generate pipeline or build community. Triggers on: "event planning", "plan
-  event", "host webinar", "conference strategy", "trade show", "customer dinner",
-  "happy hour", "launch event", or any event-related request.
+description: "Plan and execute B2B events — conferences, webinars, dinners, happy hours, trade shows, and owned events. Use when planning any business event to generate pipeline or build community. Triggers on: \"event planning\", \"plan event\", \"host webinar\", \"conference strategy\", \"trade show\", \"customer dinner\", \"happy hour\", \"launch event\", or any event-related request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

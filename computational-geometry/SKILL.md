@@ -1,4 +1,5 @@
 ---
+name: computational-geometry
 title: Computational Geometry
 description: NURBS curves and surfaces, mesh geometry, boolean operations, subdivision surfaces, tessellation methods, surface analysis, and point cloud processing for AEC computational design
 version: 1.0.0

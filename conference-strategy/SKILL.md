@@ -1,11 +1,6 @@
 ---
 name: conference-strategy
-description: >-
-  Plans a conference program: event selection, sponsorship ROI, speaking (CFP)
-  submissions, booth strategy, and team preparation. Use when the user is
-  choosing which events to attend or sponsor, submitting a CFP, or analyzing
-  conference ROI. Triggers on: "conference strategy", "event planning", "trade
-  show strategy", "sponsorship ROI", "CFP submissions".
+description: "Plans a conference program: event selection, sponsorship ROI, speaking (CFP) submissions, booth strategy, and team preparation. Use when the user is choosing which events to attend or sponsor, submitting a CFP, or analyzing conference ROI. Triggers on: \"conference strategy\", \"event planning\", \"trade show strategy\", \"sponsorship ROI\", \"CFP submissions\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

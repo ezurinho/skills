@@ -1,10 +1,6 @@
 ---
 name: design-system-lead
-description: >
-  Design systems leadership across component libraries, design tokens, and
-  design-dev collaboration. Use when you need to generate design tokens from a
-  brand color (with a WCAG contrast check), scaffold a component spec, or audit
-  design system adoption from a per-product CSV.
+description: Design systems leadership across component libraries, design tokens, and design-dev collaboration. Use when you need to generate design tokens from a brand color (with a WCAG contrast check), scaffold a component spec, or audit design system adoption from a per-product CSV.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

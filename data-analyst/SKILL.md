@@ -1,11 +1,6 @@
 ---
 name: data-analyst
-description: >
-  Profiles CSV/JSON exports for data-quality problems (with the fix per column),
-  checks SQL for correctness traps and slow patterns, and builds a paste-ready
-  summary report. Use when someone shares a data export or a query and asks what
-  it says, whether it can be trusted, or how to fix it; also for cohort, funnel
-  and dashboard work.
+description: Profiles CSV/JSON exports for data-quality problems (with the fix per column), checks SQL for correctness traps and slow patterns, and builds a paste-ready summary report. Use when someone shares a data export or a query and asks what it says, whether it can be trusted, or how to fix it; also for cohort, funnel and dashboard work.
 license: MIT + Commons Clause
 metadata:
   version: 2.0.0

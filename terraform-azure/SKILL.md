@@ -1,7 +1,6 @@
 ---
 name: terraform-azure
-description: Provision Azure infrastructure with Terraform. Configure providers, manage
-  state, and deploy resources. Use when implementing IaC for Azure.
+description: Provision Azure infrastructure with Terraform. Configure providers, manage state, and deploy resources. Use when implementing IaC for Azure.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

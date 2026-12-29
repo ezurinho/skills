@@ -1,10 +1,6 @@
 ---
 name: positioning-audit
-description: >
-  Audit a brand's social positioning from its profile, offer, customer proof, and competitor material.
-  Use when the user says "audit our positioning", "review our profile", "why do we sound like everyone else",
-  or "what should our social message be". NOT for inventing a new identity from intuition or writing a post;
-  use audience-personas and social-proof-mining first, then hand approved positioning to the content skills.
+description: Audit a brand's social positioning from its profile, offer, customer proof, and competitor material. Use when the user says "audit our positioning", "review our profile", "why do we sound like everyone else", or "what should our social message be". NOT for inventing a new identity from intuition or writing a post; use audience-personas and social-proof-mining first, then hand approved positioning to the content skills.
 user-invokable: true
 argument-hint: "[profile, offer, proof, and competitor material]"
 license: MIT

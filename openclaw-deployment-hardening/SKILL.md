@@ -1,7 +1,6 @@
 ---
 name: openclaw-deployment-hardening
-description: Secure OpenClaw deployments with preflight hardening checks, CI/CD guardrails,
-  container runtime restrictions, and post-deploy verification.
+description: Secure OpenClaw deployments with preflight hardening checks, CI/CD guardrails, container runtime restrictions, and post-deploy verification.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

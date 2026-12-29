@@ -1,11 +1,6 @@
 ---
 name: conversion-tracker
-description: >
-  Set up affiliate conversion tracking with UTM parameters and link tagging. Triggers on:
-  "set up tracking", "create UTM links", "track my affiliate links", "tracking pixels",
-  "click attribution", "organize my links", "UTM parameters", "tag my links",
-  "campaign tracking", "link tracking setup", "prepare for launch",
-  "debug attribution", "tracking spreadsheet".
+description: "Set up affiliate conversion tracking with UTM parameters and link tagging. Triggers on: \"set up tracking\", \"create UTM links\", \"track my affiliate links\", \"tracking pixels\", \"click attribution\", \"organize my links\", \"UTM parameters\", \"tag my links\", \"campaign tracking\", \"link tracking setup\", \"prepare for launch\", \"debug attribution\", \"tracking spreadsheet\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "analytics", "optimization", "tracking", "conversion"]

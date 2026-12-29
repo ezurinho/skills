@@ -1,17 +1,8 @@
 ---
 name: react-forms
-description: |
-  React form handling patterns and best practices. Covers controlled vs
-  uncontrolled forms, React Hook Form, form validation, complex form patterns,
-  and Server Actions forms.
+description: "React form handling patterns and best practices. Covers controlled vs uncontrolled forms, React Hook Form, form validation, complex form patterns, and Server Actions forms. USE WHEN: user mentions \"React forms\", \"controlled inputs\", \"uncontrolled inputs\", \"form validation\", \"multi-step form\", asks about \"form handling\", \"form state\", \"React Hook Form basics\" DO NOT USE FOR: React Hook Form with Zod - use `react-hook-form` skill instead, React 19 Server Actions - use `react-19` skill instead, basic input handling - use `react` skill instead"
 
-  USE WHEN: user mentions "React forms", "controlled inputs", "uncontrolled inputs",
-  "form validation", "multi-step form", asks about "form handling", "form state",
-  "React Hook Form basics"
 
-  DO NOT USE FOR: React Hook Form with Zod - use `react-hook-form` skill instead,
-  React 19 Server Actions - use `react-19` skill instead,
-  basic input handling - use `react` skill instead
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # React Forms

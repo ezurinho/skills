@@ -1,12 +1,6 @@
 ---
 name: source-first-research
-description: >-
-  Research technical questions from primary sources and report evidence with
-  version and date: official docs, changelogs, source code, and live pages.
-  Use when looking up a library API, checking version compatibility, verifying
-  a claim, comparing tools, reading release notes, answering "is this still
-  true", or when the user asks to search the web, check the docs, or fact-check
-  something. Also use before asserting behavior that may have changed.
+description: "Research technical questions from primary sources and report evidence with version and date: official docs, changelogs, source code, and live pages. Use when looking up a library API, checking version compatibility, verifying a claim, comparing tools, reading release notes, answering \"is this still true\", or when the user asks to search the web, check the docs, or fact-check something. Also use before asserting behavior that may have changed."
 ---
 
 # Source-first research

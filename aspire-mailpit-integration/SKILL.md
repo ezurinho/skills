@@ -1,5 +1,5 @@
 ---
-name: mailpit-integration
+name: aspire-mailpit-integration
 description: Test email sending locally using Mailpit with .NET Aspire. Captures all outgoing emails without sending them. View rendered HTML, inspect headers, and verify delivery in integration tests.
 user-invocable: false
 ---

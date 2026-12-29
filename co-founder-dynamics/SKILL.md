@@ -1,12 +1,6 @@
 ---
 name: co-founder-dynamics
-description: >-
-  Complete co-founder playbook for technical founders — finding co-founders,
-  equity splits (dynamic and static), co-founder agreements, vesting schedules,
-  working relationships, conflict resolution, co-founder breakups, and the
-  "dating before marrying" framework. Use when looking for a co-founder,
-  structuring a founding team, negotiating equity, or navigating co-founder
-  relationship challenges. Covers YC advice, First Round, and a16z resources.
+description: Complete co-founder playbook for technical founders — finding co-founders, equity splits (dynamic and static), co-founder agreements, vesting schedules, working relationships, conflict resolution, co-founder breakups, and the "dating before marrying" framework. Use when looking for a co-founder, structuring a founding team, negotiating equity, or navigating co-founder relationship challenges. Covers YC advice, First Round, and a16z resources.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

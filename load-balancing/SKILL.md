@@ -1,7 +1,6 @@
 ---
 name: load-balancing
-description: Configure load balancers and traffic distribution. Implement health checks
-  and SSL termination. Use when distributing traffic across servers.
+description: Configure load balancers and traffic distribution. Implement health checks and SSL termination. Use when distributing traffic across servers.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

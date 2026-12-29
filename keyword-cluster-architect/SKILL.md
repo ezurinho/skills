@@ -1,12 +1,6 @@
 ---
 name: keyword-cluster-architect
-description: >
-  Map 50-200+ keywords into topical clusters for SEO domination. Build content roadmaps
-  for topical authority.
-  Triggers on: "keyword research", "keyword clustering", "topical authority", "keyword map",
-  "keyword strategy", "content roadmap for SEO", "keyword grouping", "topic clusters",
-  "SEO keyword plan", "map my keywords", "keyword cluster", "hub and spoke content",
-  "build topical authority", "SEO content plan", "keyword universe".
+description: "Map 50-200+ keywords into topical clusters for SEO domination. Build content roadmaps for topical authority. Triggers on: \"keyword research\", \"keyword clustering\", \"topical authority\", \"keyword map\", \"keyword strategy\", \"content roadmap for SEO\", \"keyword grouping\", \"topic clusters\", \"SEO keyword plan\", \"map my keywords\", \"keyword cluster\", \"hub and spoke content\", \"build topical authority\", \"SEO content plan\", \"keyword universe\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "blogging", "seo", "content-writing", "keywords", "clustering"]

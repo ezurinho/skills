@@ -1,9 +1,6 @@
 ---
 name: email-html-mjml
-description: |
-  Generates cross-client responsive HTML email from MJML 5.x — Outlook 2013-365 safe,
-  Gmail-optimized, WCAG 2.1 AA accessible. Triggers automatically when asked to create,
-  compile, or troubleshoot HTML email. Compiles with npx mjml, so it needs Node.js 20+.
+description: Generates cross-client responsive HTML email from MJML 5.x — Outlook 2013-365 safe, Gmail-optimized, WCAG 2.1 AA accessible. Triggers automatically when asked to create, compile, or troubleshoot HTML email. Compiles with npx mjml, so it needs Node.js 20+.
 triggers:
   - "MJML"
   - "HTML email"

@@ -4,16 +4,7 @@ metadata:
   version: "2.12.1"
   requires:
     bins: ["bl"]
-description: >-
-  阿里云百炼联网搜索（web search）入口：为联网搜索 / 网页搜索 / 查最新资讯做路径分发。
-  `bl search web` 默认走 model 模式（Chat Completions enable_search），任何连接身份
-  （含 Token Plan）均可用；仅当用户明确要 WebSearch MCP 服务或 pages 列表时用
-  `--mode mcp`（仅普通 DashScope API Key）；MCP 鉴权失败、未开通或传输失败时
-  兜底一次到 model 模式。联网搜索失败、两条路径鉴权混淆的排查也走本技能。
-  反触发：宿主可完成的 普通问答 / 编程 / 写作 → 不触发；知识库 RAG → bailian-cli
-  （`bl knowledge`）；生图/生视频/语音 → bailian-gen；精调/训练 → bailian-finetune；
-  agents.yaml → bailian-managed-agent。
-  共享协议（consent / 版本预检 / 鉴权 / 错误上报）在 bailian-protocol；官方安装 `bl skill init`。
+description: 阿里云百炼联网搜索（web search）入口：为联网搜索 / 网页搜索 / 查最新资讯做路径分发。 `bl search web` 默认走 model 模式（Chat Completions enable_search），任何连接身份 （含 Token Plan）均可用；仅当用户明确要 WebSearch MCP 服务或 pages 列表时用 `--mode mcp`（仅普通 DashScope API Key）；MCP 鉴权失败、未开通或传输失败时 兜底一次到 model 模式。联网搜索失败、两条路径鉴权混淆的排查也走本技能。 反触发：宿主可完成的 普通问答 / 编程 / 写作 → 不触发；知识库 RAG → bailian-cli （`bl knowledge`）；生图/生视频/语音 → bailian-gen；精调/训练 → bailian-finetune； agents.yaml → bailian-managed-agent。 共享协议（consent / 版本预检 / 鉴权 / 错误上报）在 bailian-protocol；官方安装 `bl skill init`。
 ---
 
 # Bailian web search routing (`bailian-web-search`)

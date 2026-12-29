@@ -1,11 +1,6 @@
 ---
 name: how-to-tutorial-writer
-description: >
-  Write how-to guides and tutorials that naturally integrate affiliate product recommendations.
-  Triggers on: "write a how-to guide", "tutorial for [task]", "step by step guide to [goal]",
-  "how to [verb] with [product]", "write a tutorial blog post", "guide on how to [task]",
-  "beginner guide to [topic]", "walkthrough for [product]", "write an educational article",
-  "how do I [task] blog post", "write a tutorial that promotes [product]".
+description: "Write how-to guides and tutorials that naturally integrate affiliate product recommendations. Triggers on: \"write a how-to guide\", \"tutorial for [task]\", \"step by step guide to [goal]\", \"how to [verb] with [product]\", \"write a tutorial blog post\", \"guide on how to [task]\", \"beginner guide to [topic]\", \"walkthrough for [product]\", \"write an educational article\", \"how do I [task] blog post\", \"write a tutorial that promotes [product]\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "blogging", "seo", "content-writing", "tutorial", "how-to"]

@@ -1,5 +1,5 @@
 ---
-name: community-registry-starter
+name: registry-starter
 description: A small community registry starter plugin used to verify Open Design marketplace install flows.
 ---
 

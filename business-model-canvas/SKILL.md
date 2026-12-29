@@ -1,9 +1,6 @@
 ---
 name: business-model-canvas
-description: >
-  Builds and audits a nine-block Business Model Canvas, tracing each segment
-  through value, channel and revenue and naming the riskiest assumptions. Use
-  when designing, refreshing or stress-testing a business model.
+description: Builds and audits a nine-block Business Model Canvas, tracing each segment through value, channel and revenue and naming the riskiest assumptions. Use when designing, refreshing or stress-testing a business model.
 license: MIT + Commons Clause
 metadata:
   version: 1.1.0

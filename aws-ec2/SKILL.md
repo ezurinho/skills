@@ -1,7 +1,6 @@
 ---
 name: aws-ec2
-description: Manage EC2 instances, AMIs, and auto-scaling groups. Configure security
-  groups, key pairs, and instance types. Use when deploying compute resources on AWS.
+description: Manage EC2 instances, AMIs, and auto-scaling groups. Configure security groups, key pairs, and instance types. Use when deploying compute resources on AWS.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

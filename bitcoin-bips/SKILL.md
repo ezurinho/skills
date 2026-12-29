@@ -1,11 +1,6 @@
 ---
 name: bitcoin-bips
-description: |
-  Bitcoin Improvement Proposals index, organized by topic. Active soft
-  forks, wallet standards, network protocol, format standards. Pointers
-  to canonical text and historical context.
-  USE WHEN: looking up a BIP number, citing a standard, or understanding
-  the relationship between related BIPs.
+description: "Bitcoin Improvement Proposals index, organized by topic. Active soft forks, wallet standards, network protocol, format standards. Pointers to canonical text and historical context. USE WHEN: looking up a BIP number, citing a standard, or understanding the relationship between related BIPs."
 allowed-tools: Read, Grep, Glob
 ---
 

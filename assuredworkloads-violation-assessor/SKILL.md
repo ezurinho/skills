@@ -4,16 +4,7 @@ metadata:
   version: "1.0.0"
   category: SecurityAndCompliance
   publisher: google
-description: >-
-  Read-only triage of Google Cloud Assured Workloads and Data Boundary
-  compliance violations. Summarizes organization or workload violations across
-  both monitoring views, narrows results with structured filters, and explains
-  individual violations with their related findings. Use when asked to list,
-  summarize, or filter compliance violations or inspect a violation ID. Do NOT
-  use to fix or acknowledge violations (use
-  assuredworkloads-violation-remediation), assess pre-onboarding readiness (use
-  assuredworkloads-environment-assessor), or author frameworks (use
-  assuredworkloads-frameworks-author).
+description: Read-only triage of Google Cloud Assured Workloads and Data Boundary compliance violations. Summarizes organization or workload violations across both monitoring views, narrows results with structured filters, and explains individual violations with their related findings. Use when asked to list, summarize, or filter compliance violations or inspect a violation ID. Do NOT use to fix or acknowledge violations (use assuredworkloads-violation-remediation), assess pre-onboarding readiness (use assuredworkloads-environment-assessor), or author frameworks (use assuredworkloads-frameworks-author).
 ---
 
 # Assured Workloads Violation Assessor

@@ -1,14 +1,6 @@
 ---
 name: wireframe-mobile-flow
-description: |
-  A lo-fi multi-screen MOBILE flow wireframe — three or four phone frames
-  laid out in a row on a board, showing a connected user flow (Onboarding →
-  Home feed → Item detail → Confirm). Grey-box content inside each device,
-  dashed connector arrows + numbered step labels between screens, and a
-  couple of annotation callouts. Reads like an app flow pinned to a
-  whiteboard before any pixels are committed. Use when the brief asks for
-  "mobile wireframe", "app flow", "user flow wireframe", "lo-fi mobile",
-  "low fidelity", "线框图", "移动端线框", or "App 流程".
+description: A lo-fi multi-screen MOBILE flow wireframe — three or four phone frames laid out in a row on a board, showing a connected user flow (Onboarding → Home feed → Item detail → Confirm). Grey-box content inside each device, dashed connector arrows + numbered step labels between screens, and a couple of annotation callouts. Reads like an app flow pinned to a whiteboard before any pixels are committed. Use when the brief asks for "mobile wireframe", "app flow", "user flow wireframe", "lo-fi mobile", "low fidelity", "线框图", "移动端线框", or "App 流程".
 triggers:
   - "mobile wireframe"
   - "app flow"

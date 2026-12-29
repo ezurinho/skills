@@ -1,11 +1,6 @@
 ---
 name: bitcoin-core-descriptors-wallet
-description: |
-  Bitcoin Core descriptors wallet: createwallet, importdescriptors,
-  multipath, ranges, watch-only, signing wallets, multisig coordination.
-  Replaces legacy BDB wallet.
-  USE WHEN: setting up Bitcoin Core wallet, watching xpubs, building
-  signing pipelines via Core.
+description: "Bitcoin Core descriptors wallet: createwallet, importdescriptors, multipath, ranges, watch-only, signing wallets, multisig coordination. Replaces legacy BDB wallet. USE WHEN: setting up Bitcoin Core wallet, watching xpubs, building signing pipelines via Core."
 allowed-tools: Read, Grep, Glob
 ---
 

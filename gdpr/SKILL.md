@@ -1,16 +1,8 @@
 ---
 name: gdpr
-description: |
-  GDPR compliance implementation. Data subject rights (access, deletion,
-  portability), consent management, data processing records, PII handling,
-  and privacy by design patterns.
+description: "GDPR compliance implementation. Data subject rights (access, deletion, portability), consent management, data processing records, PII handling, and privacy by design patterns. USE WHEN: user mentions \"GDPR\", \"data privacy\", \"right to be forgotten\", \"data deletion\", \"consent management\", \"PII\", \"data subject request\", \"privacy policy\", \"cookie consent\" DO NOT USE FOR: authentication - use auth skills; encryption - use `cryptography`; audit logging - use `audit-logging`"
 
-  USE WHEN: user mentions "GDPR", "data privacy", "right to be forgotten",
-  "data deletion", "consent management", "PII", "data subject request",
-  "privacy policy", "cookie consent"
 
-  DO NOT USE FOR: authentication - use auth skills;
-  encryption - use `cryptography`; audit logging - use `audit-logging`
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # GDPR Compliance

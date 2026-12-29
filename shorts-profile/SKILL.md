@@ -1,11 +1,6 @@
 ---
 name: shorts-profile
-description: >-
-  Score a creator profile (Instagram, TikTok, Facebook page or YouTube
-  channel) out of 100 against a 12-part rubric and rewrite the parts that lose
-  points - name field, bio, link, highlights, pinned three, grid. Use when the user says "optimize my profile", "fix my bio", "score my
-  TikTok/Instagram/channel", "why don't people follow me", or pastes their profile and asks how
-  it reads.
+description: Score a creator profile (Instagram, TikTok, Facebook page or YouTube channel) out of 100 against a 12-part rubric and rewrite the parts that lose points - name field, bio, link, highlights, pinned three, grid. Use when the user says "optimize my profile", "fix my bio", "score my TikTok/Instagram/channel", "why don't people follow me", or pastes their profile and asks how it reads.
 ---
 
 # profile

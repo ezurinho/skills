@@ -1,7 +1,6 @@
 ---
 name: client-profitability
-description: >
-  Analyze revenue and costs per client to find your most profitable accounts.
+description: Analyze revenue and costs per client to find your most profitable accounts.
 ---
 
 # Client Profitability Analysis

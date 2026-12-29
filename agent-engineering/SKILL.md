@@ -1,10 +1,6 @@
 ---
 name: agent-engineering
-description: >-
-  Battle-tested engineering principles for AI coding agents. Covers plan-first workflow,
-  subagent delegation, self-improvement loops, verification gates, elegant solutions,
-  autonomous bug fixing, and structured task management. Use when configuring agent
-  behavior, writing AGENTS.md files, or improving agent reliability and code quality.
+description: Battle-tested engineering principles for AI coding agents. Covers plan-first workflow, subagent delegation, self-improvement loops, verification gates, elegant solutions, autonomous bug fixing, and structured task management. Use when configuring agent behavior, writing AGENTS.md files, or improving agent reliability and code quality.
 metadata:
   openclaw:
     emoji: "🏗️"

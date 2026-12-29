@@ -1,5 +1,5 @@
 ---
-name: golden-man
+name: man
 description: Use when testing the man golden build
 ---
 

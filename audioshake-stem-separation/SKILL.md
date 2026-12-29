@@ -1,20 +1,6 @@
 ---
 name: audioshake-stem-separation
-description: >-
-  Operate AudioShake's cloud source-separation service (developer.audioshake.ai)
-  to split a recording into stems. Use when a task involves isolating vocals,
-  drums, bass, guitar, piano, keys, strings, or winds from music; separating
-  dialogue / music / effects (DME) for film-TV post-production, localization, and
-  dubbing; splitting a mixed recording into one stem per speaker; lyric
-  transcription or word-level alignment; music detection/identification; or
-  speech denoise/dereverb. Covers the Tasks API job lifecycle (assets, targets,
-  formats, polling vs webhooks, credits, limits), choosing which stem targets a
-  production actually needs, reviewing separated stems for bleed / artifacts /
-  transient smearing / phase problems and repairing them, the rights and consent
-  questions raised by separating copyrighted or third-party recordings, and the
-  decision boundary for when a local open model such as Demucs is the better
-  route than the API. Not for generating or synthesizing new audio, mixing, or
-  mastering.
+description: Operate AudioShake's cloud source-separation service (developer.audioshake.ai) to split a recording into stems. Use when a task involves isolating vocals, drums, bass, guitar, piano, keys, strings, or winds from music; separating dialogue / music / effects (DME) for film-TV post-production, localization, and dubbing; splitting a mixed recording into one stem per speaker; lyric transcription or word-level alignment; music detection/identification; or speech denoise/dereverb. Covers the Tasks API job lifecycle (assets, targets, formats, polling vs webhooks, credits, limits), choosing which stem targets a production actually needs, reviewing separated stems for bleed / artifacts / transient smearing / phase problems and repairing them, the rights and consent questions raised by separating copyrighted or third-party recordings, and the decision boundary for when a local open model such as Demucs is the better route than the API. Not for generating or synthesizing new audio, mixing, or mastering.
 ---
 
 # AudioShake stem separation

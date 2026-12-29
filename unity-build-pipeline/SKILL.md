@@ -1,10 +1,6 @@
 ---
 name: unity-build-pipeline
-description: >
-  Builds and ships Unity 6.7 and 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed
-  stripping with link.xml, scripted BuildPlayer, Addressables and CI or headless builds. Use when automating a
-  Unity build or MissingMethodException appears only in the player. Not for a build that is too
-  big (`unity-build-size`) or store uploads (`steam-publish`, `itch-publish`).
+description: "Builds and ships Unity 6.7 and 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link.xml, scripted BuildPlayer, Addressables and CI or headless builds. Use when automating a Unity build or MissingMethodException appears only in the player. Not for a build that is too big (`unity-build-size`) or store uploads (`steam-publish`, `itch-publish`)."
 ---
 
 # Unity Build Pipeline

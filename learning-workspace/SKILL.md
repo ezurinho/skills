@@ -1,9 +1,6 @@
 ---
 name: learning-workspace
-description: >
-  Set up and run a multi-session study workspace with mission, curriculum,
-  lessons and spaced review. Use when learning a topic over weeks, resuming
-  study after a gap, checking real understanding, or planning reviews.
+description: Set up and run a multi-session study workspace with mission, curriculum, lessons and spaced review. Use when learning a topic over weeks, resuming study after a gap, checking real understanding, or planning reviews.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

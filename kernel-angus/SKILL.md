@@ -1,14 +1,6 @@
 ---
 name: kernel-angus
-description: >
-  Prompt engineering skill that scores prompts against the KERNEL framework
-  (Keep simple, Easy to verify, Reproducible, Narrow scope, Explicit
-  constraints, Logical structure) using PASS/WEAK/FAIL ratings and rewrites
-  them into the TICO-V output format (Task, Input, Constraints, Output,
-  Verify). Classifies the input first (raw idea, draft prompt, system prompt,
-  one-liner), explains every non-PASS rating, and chains complex requests
-  into sequenced sub-prompts. Use when the user invokes `/kernel-angus`,
-  `/ka`, or asks to improve, refine, or structure a prompt.
+description: Prompt engineering skill that scores prompts against the KERNEL framework (Keep simple, Easy to verify, Reproducible, Narrow scope, Explicit constraints, Logical structure) using PASS/WEAK/FAIL ratings and rewrites them into the TICO-V output format (Task, Input, Constraints, Output, Verify). Classifies the input first (raw idea, draft prompt, system prompt, one-liner), explains every non-PASS rating, and chains complex requests into sequenced sub-prompts. Use when the user invokes `/kernel-angus`, `/ka`, or asks to improve, refine, or structure a prompt.
 ---
 
 # KERNEL-Angus: Prompt Engineering Framework

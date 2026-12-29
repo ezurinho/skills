@@ -1,7 +1,6 @@
 ---
 name: llm-inference-scaling
-description: Auto-scale LLM inference clusters on Kubernetes using KEDA, custom GPU
-  metrics, and horizontal pod autoscaling.
+description: Auto-scale LLM inference clusters on Kubernetes using KEDA, custom GPU metrics, and horizontal pod autoscaling.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

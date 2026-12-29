@@ -1,5 +1,5 @@
 ---
-name: memorix-memory
+name: AVIDS2__memorix
 description: Use when prior workspace context, past decisions, solved bugs, handoff state, or durable project knowledge would help a coding task.
 ---
 

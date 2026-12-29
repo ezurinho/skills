@@ -1,7 +1,6 @@
 ---
 name: godot-vegetation-shaders
-description: >-
-  Make trees, grass and ground look alive and believable in Godot 4: leaf-card canopy normals, wind sway that bends grass instead of sliding it (vertex colours), a blended ground with worn dirt paths and shade under trees, and dense grass fields with MultiMesh. Ships ready-to-use .gdshader files, a MultiMesh scatter script, a ground-mask builder and Blender scripts to prepare assets. Use this whenever foliage, trees, bushes, grass, meadows or terrain look flat, fake, patchy, static, "pasted on" or too expensive in a Godot 3D scene, when someone wants wind/swaying vegetation, leaf shaders, grass shaders or to scatter thousands of plants, even if they don't say "shader".
+description: "Make trees, grass and ground look alive and believable in Godot 4: leaf-card canopy normals, wind sway that bends grass instead of sliding it (vertex colours), a blended ground with worn dirt paths and shade under trees, and dense grass fields with MultiMesh. Ships ready-to-use .gdshader files, a MultiMesh scatter script, a ground-mask builder and Blender scripts to prepare assets. Use this whenever foliage, trees, bushes, grass, meadows or terrain look flat, fake, patchy, static, \"pasted on\" or too expensive in a Godot 3D scene, when someone wants wind/swaying vegetation, leaf shaders, grass shaders or to scatter thousands of plants, even if they don't say \"shader\"."
 license: MIT (see LICENSE)
 ---
 

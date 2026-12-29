@@ -1,11 +1,6 @@
 ---
 name: account-executive
-description: >
-  Sales execution across pipeline, discovery, demos, negotiation, and closing, plus
-  three offline scripts that score deals (MEDDPICC/BANT), check pipeline coverage and
-  forecast gap, and find win-rate gaps in closed deals. Use when qualifying
-  opportunities, running MEDDIC discovery, auditing a CRM export, building account
-  plans, handling objections, structuring proposals, or forecasting pipeline.
+description: Sales execution across pipeline, discovery, demos, negotiation, and closing, plus three offline scripts that score deals (MEDDPICC/BANT), check pipeline coverage and forecast gap, and find win-rate gaps in closed deals. Use when qualifying opportunities, running MEDDIC discovery, auditing a CRM export, building account plans, handling objections, structuring proposals, or forecasting pipeline.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

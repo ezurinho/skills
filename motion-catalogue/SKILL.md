@@ -1,9 +1,6 @@
 ---
 name: motion-catalogue
-description: |
-  Domain navigator for motion, animation, 3D, and generative media skills.
-  Routes to the right skill for GSAP, Framer Motion, Three.js, Lottie,
-  shaders, generative art, video, and AI media generation.
+description: Domain navigator for motion, animation, 3D, and generative media skills. Routes to the right skill for GSAP, Framer Motion, Three.js, Lottie, shaders, generative art, video, and AI media generation.
 triggers:
   - "motion skills"
   - "animation skill"

@@ -1,11 +1,6 @@
 ---
 name: reel-analyzer
-description: >
-  Feed Claude any viral reel (a link or a file) and it studies the whole thing — frame by frame
-  plus the transcript — then breaks down exactly why it works: the hook, the beat structure, the
-  pacing, and the on-screen visuals. Use when the user says "study this reel", "break down this
-  video", "analyze this reel", "why did this go viral", "what's the structure of this", or pastes a
-  reel/TikTok/Short link and wants to model it.
+description: "Feed Claude any viral reel (a link or a file) and it studies the whole thing — frame by frame plus the transcript — then breaks down exactly why it works: the hook, the beat structure, the pacing, and the on-screen visuals. Use when the user says \"study this reel\", \"break down this video\", \"analyze this reel\", \"why did this go viral\", \"what's the structure of this\", or pastes a reel/TikTok/Short link and wants to model it."
 user-invokable: true
 argument-hint: "[reel/TikTok/Short URL or video file]"
 license: MIT

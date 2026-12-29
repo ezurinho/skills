@@ -1,10 +1,6 @@
 ---
 name: bencium-ux-designer
-description: |
-  Develops an original visual language and turns the human-chosen direction into
-  production artifacts. Starts with ten independent, typography-led HTML directions,
-  asks the human to judge them visually and commit to one, then builds the brand, web,
-  or product system from it. Aimed at escaping generic AI and Big Tech aesthetics.
+description: Develops an original visual language and turns the human-chosen direction into production artifacts. Starts with ten independent, typography-led HTML directions, asks the human to judge them visually and commit to one, then builds the brand, web, or product system from it. Aimed at escaping generic AI and Big Tech aesthetics.
 triggers:
   - "innovative UX"
   - "bencium"

@@ -1,7 +1,6 @@
 ---
 name: custom-report
-description: >
-  Build custom financial reports with user-defined date ranges and categories.
+description: Build custom financial reports with user-defined date ranges and categories.
 ---
 
 # Custom Report

@@ -1,7 +1,6 @@
 ---
 name: azure-aks
-description: Deploy and manage Azure Kubernetes Service clusters. Configure node pools,
-  networking, and integrations. Use when running Kubernetes workloads on Azure.
+description: Deploy and manage Azure Kubernetes Service clusters. Configure node pools, networking, and integrations. Use when running Kubernetes workloads on Azure.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

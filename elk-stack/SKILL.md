@@ -1,7 +1,6 @@
 ---
 name: elk-stack
-description: Deploy and manage the ELK Stack (Elasticsearch, Logstash, Kibana) for
-  log aggregation and analysis.
+description: Deploy and manage the ELK Stack (Elasticsearch, Logstash, Kibana) for log aggregation and analysis.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

@@ -4,22 +4,7 @@ metadata:
   version: "2.12.1"
   requires:
     bins: ["bl"]
-description: >-
-  阿里云百炼 / Aliyun Bailian / DashScope 资源管理与 `bl` CLI hub：
-  应用调用与管理（bl flow-agent：调用/创建/更新/发布/删除/复制/版本、工作流画布；旧 bl app call/list 已废弃）、决策模型推理（bl decision）、模型目录/模型列表、用量/额度/配额、免费额度、
-  工作空间、MCP 市场、pipeline、文件上传、ParseX 文档/音视频解析与字段抽取、Batch 批量推理与 CSV 转换、同步 Batch Chat、console API、登录鉴权与配置、
-  Agent skill 安装/列表/更新/卸载（bl skill add|list|update|remove，百炼 skill registry）。
-  用户点名百炼 / DashScope / `bl`，或继续既有 `bl` 工作流时直接使用。
-  共享协议（consent / 版本预检 / 鉴权 / 错误上报）在 bailian-protocol；官方安装 `bl skill init`。
-  家族路由：生图/生视频/配音/语音合成/转写/图片翻译/文档翻译/PDF 翻译 → bailian-gen；精调/微调/训练/训练数据集 → bailian-finetune；
-  百炼模型智能路由（智能选模、smart routing / model routing）、吞吐预留（PTU）、ModelCode 容量购买与扩缩容 → bailian-finetune；
-  agents.yaml 托管 Agent → bailian-managed-agent；Sandbox 实例与模版 → bailian-sandbox；
-  个人长期记忆与应用记忆资源 → bailian-memory；个人历史资料辅助任务、资料接入与知识库管理 → bailian-knowledge；
-  联网搜索路由（默认模型搜索 vs 显式 `--mode mcp` + 兜底）→ bailian-web-search。
-  点名百炼 / Qwen-MT / `bl text translate` 的专用文本翻译走本技能。
-  不要用于普通问答、编程、写作、宿主能直接完成的纯文本翻译、摘要、泛搜索，或图片理解等宿主自己能做的任务
-  （普通问答、编程、写作、宿主可完成的纯文本翻译、摘要、泛搜索不触发）。
-  未命名用量/额度问题：先问用户使用哪个产品，再运行 `bl usage` / `bl quota` 查询。
+description: 阿里云百炼 / Aliyun Bailian / DashScope 资源管理与 `bl` CLI hub： 应用调用与管理（bl flow-agent：调用/创建/更新/发布/删除/复制/版本、工作流画布；旧 bl app call/list 已废弃）、决策模型推理（bl decision）、模型目录/模型列表、用量/额度/配额、免费额度、 工作空间、MCP 市场、pipeline、文件上传、ParseX 文档/音视频解析与字段抽取、Batch 批量推理与 CSV 转换、同步 Batch Chat、console API、登录鉴权与配置、 Agent skill 安装/列表/更新/卸载（bl skill add|list|update|remove，百炼 skill registry）。 用户点名百炼 / DashScope / `bl`，或继续既有 `bl` 工作流时直接使用。 共享协议（consent / 版本预检 / 鉴权 / 错误上报）在 bailian-protocol；官方安装 `bl skill init`。 家族路由：生图/生视频/配音/语音合成/转写/图片翻译/文档翻译/PDF 翻译 → bailian-gen；精调/微调/训练/训练数据集 → bailian-finetune； 百炼模型智能路由（智能选模、smart routing / model routing）、吞吐预留（PTU）、ModelCode 容量购买与扩缩容 → bailian-finetune； agents.yaml 托管 Agent → bailian-managed-agent；Sandbox 实例与模版 → bailian-sandbox； 个人长期记忆与应用记忆资源 → bailian-memory；个人历史资料辅助任务、资料接入与知识库管理 → bailian-knowledge； 联网搜索路由（默认模型搜索 vs 显式 `--mode mcp` + 兜底）→ bailian-web-search。 点名百炼 / Qwen-MT / `bl text translate` 的专用文本翻译走本技能。 不要用于普通问答、编程、写作、宿主能直接完成的纯文本翻译、摘要、泛搜索，或图片理解等宿主自己能做的任务 （普通问答、编程、写作、宿主可完成的纯文本翻译、摘要、泛搜索不触发）。 未命名用量/额度问题：先问用户使用哪个产品，再运行 `bl usage` / `bl quota` 查询。
 ---
 
 # Aliyun Model Studio CLI (`bl`)

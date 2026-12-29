@@ -1,7 +1,6 @@
 ---
 name: linux-administration
-description: System administration for Linux servers. Manage packages, services, and
-  system configuration. Use when administering Linux systems.
+description: System administration for Linux servers. Manage packages, services, and system configuration. Use when administering Linux systems.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

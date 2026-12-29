@@ -1,9 +1,6 @@
 ---
-name: zoom-mcp/whiteboard
-description: |
-  Guidance for the bundled Zoom Whiteboard MCP connector. Use for Whiteboard MCP auth,
-  endpoints, ID mapping, and tool workflows such as list_whiteboards and get_a_whiteboard.
-  Prefer this skill when the request is specifically about Whiteboard MCP rather than general Zoom MCP.
+name: whiteboard
+description: Guidance for the bundled Zoom Whiteboard MCP connector. Use for Whiteboard MCP auth, endpoints, ID mapping, and tool workflows such as list_whiteboards and get_a_whiteboard. Prefer this skill when the request is specifically about Whiteboard MCP rather than general Zoom MCP.
 user-invocable: false
 triggers:
   - "whiteboard mcp"

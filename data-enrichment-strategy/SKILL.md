@@ -1,13 +1,6 @@
 ---
 name: data-enrichment-strategy
-description: >-
-  Design an end-to-end B2B data enrichment architecture — provider selection,
-  waterfall design, cost modeling, and CRM hygiene. Use when the user wants to
-  evaluate enrichment providers, build an enrichment stack, compare data vendors,
-  or design their data architecture. Triggers on: "enrichment strategy", "which
-  data provider", "compare Apollo vs ZoomInfo", "build enrichment architecture",
-  "data stack", "enrichment vendors", or any request about choosing or combining
-  B2B data sources.
+description: "Design an end-to-end B2B data enrichment architecture — provider selection, waterfall design, cost modeling, and CRM hygiene. Use when the user wants to evaluate enrichment providers, build an enrichment stack, compare data vendors, or design their data architecture. Triggers on: \"enrichment strategy\", \"which data provider\", \"compare Apollo vs ZoomInfo\", \"build enrichment architecture\", \"data stack\", \"enrichment vendors\", or any request about choosing or combining B2B data sources."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

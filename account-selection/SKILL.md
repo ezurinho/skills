@@ -1,11 +1,6 @@
 ---
 name: account-selection
-description: >-
-  Builds and tiers a target account list: fit and intent scoring models, tier
-  assignment, and TAM segmentation. Use when the user needs to decide which
-  accounts to target, score or tier an account list, or prioritize a TAM for ABM
-  or outbound. Triggers on: "account selection", "target account list", "tier
-  accounts", "prioritize accounts", "TAM segmentation".
+description: "Builds and tiers a target account list: fit and intent scoring models, tier assignment, and TAM segmentation. Use when the user needs to decide which accounts to target, score or tier an account list, or prioritize a TAM for ABM or outbound. Triggers on: \"account selection\", \"target account list\", \"tier accounts\", \"prioritize accounts\", \"TAM segmentation\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

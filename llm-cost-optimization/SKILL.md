@@ -1,7 +1,6 @@
 ---
 name: llm-cost-optimization
-description: Reduce LLM API and infrastructure costs through model selection, prompt
-  caching, batching, caching, quantization, and self-hosting strategies.
+description: Reduce LLM API and infrastructure costs through model selection, prompt caching, batching, caching, quantization, and self-hosting strategies.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

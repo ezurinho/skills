@@ -1,13 +1,6 @@
 ---
 name: roi-calculator
-description: >-
-  Build ROI calculators and business cases — 3-scenario projections (conservative,
-  moderate, aggressive), payback period analysis, TCO comparison, assumption
-  documentation, MEDDICC integration, value driver identification. Use when
-  building ROI models, creating business cases, quantifying value for prospects,
-  or supporting economic buyer conversations. Triggers on: "ROI calculator",
-  "business case", "ROI model", "value calculator", "TCO comparison", "payback
-  period", "build the business case".
+description: "Build ROI calculators and business cases — 3-scenario projections (conservative, moderate, aggressive), payback period analysis, TCO comparison, assumption documentation, MEDDICC integration, value driver identification. Use when building ROI models, creating business cases, quantifying value for prospects, or supporting economic buyer conversations. Triggers on: \"ROI calculator\", \"business case\", \"ROI model\", \"value calculator\", \"TCO comparison\", \"payback period\", \"build the business case\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

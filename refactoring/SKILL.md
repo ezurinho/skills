@@ -3,14 +3,7 @@ name: refactoring
 version: 1.0.0
 last_updated: 2026-04-08
 repository: https://github.com/312362115/claude
-description: >
-  大规模重构的结构化流程：影响分析→安全网搭建→分步重构→回归验证。
-  适用于涉及多文件、架构调整、模块解耦、接口重新设计等非平凡重构。
-  本 skill 是流程 skill（调度型），复用 task-execute 管理进度、task-finish 做收尾、
-  dependency-map 做影响分析、writing 写方案。
-  触发词：重构、解耦、架构调整、模块拆分、接口重新设计、refactor。
-  触发场景：用户明确说要重构、task-start 判定为重构类任务、代码审查后决定重构。
-  小范围重命名或局部调整不需要本 skill，直接动手即可。
+description: 大规模重构的结构化流程：影响分析→安全网搭建→分步重构→回归验证。 适用于涉及多文件、架构调整、模块解耦、接口重新设计等非平凡重构。 本 skill 是流程 skill（调度型），复用 task-execute 管理进度、task-finish 做收尾、 dependency-map 做影响分析、writing 写方案。 触发词：重构、解耦、架构调整、模块拆分、接口重新设计、refactor。 触发场景：用户明确说要重构、task-start 判定为重构类任务、代码审查后决定重构。 小范围重命名或局部调整不需要本 skill，直接动手即可。
 ---
 
 # 大规模重构（Refactoring）

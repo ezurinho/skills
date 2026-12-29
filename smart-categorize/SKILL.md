@@ -1,7 +1,6 @@
 ---
 name: smart-categorize
-description: >
-  Auto-categorize uncategorized transactions using vendor pattern matching.
+description: Auto-categorize uncategorized transactions using vendor pattern matching.
 ---
 
 # Smart Categorize

@@ -4,14 +4,7 @@ metadata:
   version: "1.0.2"
   publisher: google
   category: Containers
-description: >-
-  Discovers golden base images for creating GKE custom node images based on
-  technical specifications or context clues. Use when finding the golden base
-  image for custom GKE node creation, mapping cluster configuration parameters
-  (GKE version, OS, architecture, accelerators, gVisor, cgroups) to image
-  names, or querying GKE base image maps. Don't use for general GKE cluster
-  creation (use gke-cluster-creation) or standard node pool management (use
-  gke-basics).
+description: Discovers golden base images for creating GKE custom node images based on technical specifications or context clues. Use when finding the golden base image for custom GKE node creation, mapping cluster configuration parameters (GKE version, OS, architecture, accelerators, gVisor, cgroups) to image names, or querying GKE base image maps. Don't use for general GKE cluster creation (use gke-cluster-creation) or standard node pool management (use gke-basics).
 ---
 
 # GKE Golden Base Image Discovery Expert

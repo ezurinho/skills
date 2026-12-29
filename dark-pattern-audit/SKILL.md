@@ -1,12 +1,6 @@
 ---
 name: dark-pattern-audit
-description: |
-  Audits codebases and product copy for deceptive dark patterns inferable from
-  local source code and text — no runtime inspection or screenshots needed.
-  Produces a structured narrative report with confidence grading, source
-  locations, concise reasoning, and official pattern reference links for each
-  detected pattern. Covers pricing, subscriptions, consent, modals, preselected
-  controls, misleading CTAs, and more.
+description: Audits codebases and product copy for deceptive dark patterns inferable from local source code and text — no runtime inspection or screenshots needed. Produces a structured narrative report with confidence grading, source locations, concise reasoning, and official pattern reference links for each detected pattern. Covers pricing, subscriptions, consent, modals, preselected controls, misleading CTAs, and more.
 triggers:
   - "dark pattern audit"
   - "dark pattern detection"

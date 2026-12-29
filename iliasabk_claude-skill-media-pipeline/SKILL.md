@@ -1,12 +1,6 @@
 ---
-name: media-pipeline
-description: >
-  Produce faceless videos, shorts, and podcasts with AI-generated images, TTS voiceover,
-  and ffmpeg assembly. Use when the user wants to create YouTube videos, automate video
-  production, generate voiceover, add music beds, make vertical shorts, generate thumbnails,
-  or build a content pipeline. Covers image generation (fal/flux, Pollinations), voice synthesis
-  (ElevenLabs, edge-tts, Kokoro), audio mastering (LUFS/compression/limiting), video assembly
-  (Ken Burns, concat demuxer, burned captions), 9:16 shorts, and YouTube upload automation.
+name: iliasabk_claude-skill-media-pipeline
+description: Produce faceless videos, shorts, and podcasts with AI-generated images, TTS voiceover, and ffmpeg assembly. Use when the user wants to create YouTube videos, automate video production, generate voiceover, add music beds, make vertical shorts, generate thumbnails, or build a content pipeline. Covers image generation (fal/flux, Pollinations), voice synthesis (ElevenLabs, edge-tts, Kokoro), audio mastering (LUFS/compression/limiting), video assembly (Ken Burns, concat demuxer, burned captions), 9:16 shorts, and YouTube upload automation.
 when_to_use: >
   video, TTS, voiceover, ffmpeg, shorts, thumbnail, YouTube, faceless channel, content pipeline,
   image generation, audio mastering, Ken Burns, captions, render, media production, podcast

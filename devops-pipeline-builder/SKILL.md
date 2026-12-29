@@ -1,8 +1,7 @@
 ---
 name: devops-pipeline-builder
 version: 1.0.0
-description: Design and implement CI/CD pipelines, Docker configurations, deployment
-  strategies, and infrastructure automation with production-ready patterns.
+description: Design and implement CI/CD pipelines, Docker configurations, deployment strategies, and infrastructure automation with production-ready patterns.
 author: yundu-ai
 tags:
 - devops

@@ -1,10 +1,6 @@
 ---
 name: software-mansion-skills
-description: |
-  Official Software Mansion skills for React Native and Expo: production patterns for animations
-  (Reanimated), gestures, SVG, on-device AI, rich text, multithreading, audio and JSI, plus skills
-  for RNRepo prebuilt libraries, Radon IDE debugging, TypeGPU, Meta Quest, Pulsar haptics, Fishjam
-  streaming, Media over QUIC and Detour deep linking. From the team behind Reanimated and Gesture Handler.
+description: "Official Software Mansion skills for React Native and Expo: production patterns for animations (Reanimated), gestures, SVG, on-device AI, rich text, multithreading, audio and JSI, plus skills for RNRepo prebuilt libraries, Radon IDE debugging, TypeGPU, Meta Quest, Pulsar haptics, Fishjam streaming, Media over QUIC and Detour deep linking. From the team behind Reanimated and Gesture Handler."
 triggers:
   - "Software Mansion"
   - "Reanimated"

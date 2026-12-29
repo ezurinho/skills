@@ -1,11 +1,6 @@
 ---
 name: sprint-retrospective
-description: >
-  Data-driven sprint retrospectives from git history: velocity, cycle/lead
-  time, contributor insights, churn hotspots and a markdown retro report with
-  action-item carry-over. Use when running a sprint retrospective, analyzing
-  team throughput or cycle time from commits, finding churn hotspots or
-  bus-factor risks, or checking follow-through on a previous retro's action items.
+description: "Data-driven sprint retrospectives from git history: velocity, cycle/lead time, contributor insights, churn hotspots and a markdown retro report with action-item carry-over. Use when running a sprint retrospective, analyzing team throughput or cycle time from commits, finding churn hotspots or bus-factor risks, or checking follow-through on a previous retro's action items."
 license: MIT + Commons Clause
 metadata:
   version: 2.0.2

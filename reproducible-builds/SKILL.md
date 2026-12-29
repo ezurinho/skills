@@ -1,21 +1,8 @@
 ---
 name: reproducible-builds
-description: |
-  Reproducible builds — bit-for-bit identical artifacts from the same source,
-  independently verifiable. Covers the reproducible-builds.org methodology, Bitcoin
-  Core's Guix-based reproducible builds (the gold standard for cryptocurrency
-  software), Nix Flakes for deterministic environments, source-date-epoch (SOURCE_DATE_EPOCH),
-  build flag normalization (file ordering, locale, paths), .reproducible-builds.org
-  diff tooling (diffoscope), and how to apply this to Rust + Gradle + mobile builds.
+description: "Reproducible builds — bit-for-bit identical artifacts from the same source, independently verifiable. Covers the reproducible-builds.org methodology, Bitcoin Core's Guix-based reproducible builds (the gold standard for cryptocurrency software), Nix Flakes for deterministic environments, source-date-epoch (SOURCE_DATE_EPOCH), build flag normalization (file ordering, locale, paths), .reproducible-builds.org diff tooling (diffoscope), and how to apply this to Rust + Gradle + mobile builds. USE WHEN: user mentions \"reproducible builds\", \"deterministic builds\", \"bit-for-bit\", \"Guix builds\", \"diffoscope\", \"SOURCE_DATE_EPOCH\", \"Bitcoin Core build\", \"Nix flake build\", \"verify binary identical\", \"supply-chain attestation\" DO NOT USE FOR: Artifact signing - use `security/sigstore-cosign` DO NOT USE FOR: Cross-compile mechanics - use `build-tools/rust-cross-compile` DO NOT USE FOR: General Gradle - use `build-tools/gradle-kmp`"
 
-  USE WHEN: user mentions "reproducible builds", "deterministic builds",
-  "bit-for-bit", "Guix builds", "diffoscope", "SOURCE_DATE_EPOCH",
-  "Bitcoin Core build", "Nix flake build", "verify binary identical",
-  "supply-chain attestation"
 
-  DO NOT USE FOR: Artifact signing - use `security/sigstore-cosign`
-  DO NOT USE FOR: Cross-compile mechanics - use `build-tools/rust-cross-compile`
-  DO NOT USE FOR: General Gradle - use `build-tools/gradle-kmp`
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Reproducible Builds

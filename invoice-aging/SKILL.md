@@ -1,7 +1,6 @@
 ---
 name: invoice-aging
-description: >
-  Track unpaid invoices by age bucket and flag overdue payments.
+description: Track unpaid invoices by age bucket and flag overdue payments.
 ---
 
 # Invoice Aging Report

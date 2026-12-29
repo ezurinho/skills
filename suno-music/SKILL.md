@@ -1,16 +1,6 @@
 ---
 name: suno-music
-description: >-
-  Generate music with Suno (v5 / v5.5 era, 2026) and advise a production team on
-  what they may legally do with the output. Use this skill when a user wants to
-  create, extend, remaster, or stem-separate a track in Suno; craft Suno prompts
-  (style field, lyrics/metatags, exclude-styles, personas, custom voices); choose
-  a subscription tier for a given use; or get accurate answers about ownership,
-  commercial rights, distribution/monetization on DSPs, the Warner Music Group
-  settlement, the ongoing label/publisher litigation, and Suno's API situation.
-  Do not use it for other music generators (Udio, ElevenLabs Music, Google Lyria)
-  except by explicit contrast, and do not use it as a substitute for a lawyer on a
-  specific commercial deal.
+description: Generate music with Suno (v5 / v5.5 era, 2026) and advise a production team on what they may legally do with the output. Use this skill when a user wants to create, extend, remaster, or stem-separate a track in Suno; craft Suno prompts (style field, lyrics/metatags, exclude-styles, personas, custom voices); choose a subscription tier for a given use; or get accurate answers about ownership, commercial rights, distribution/monetization on DSPs, the Warner Music Group settlement, the ongoing label/publisher litigation, and Suno's API situation. Do not use it for other music generators (Udio, ElevenLabs Music, Google Lyria) except by explicit contrast, and do not use it as a substitute for a lawyer on a specific commercial deal.
 ---
 
 # Suno music generation and rights advisory

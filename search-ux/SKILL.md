@@ -1,8 +1,6 @@
 ---
 name: search-ux
-description: |
-  Design search experiences that help users find, recover from failure, and refine.
-  Query input, autocomplete, results, ranking, filtering, zero-results, and analytics.
+description: Design search experiences that help users find, recover from failure, and refine. Query input, autocomplete, results, ranking, filtering, zero-results, and analytics.
 triggers:
   - "search UX"
   - "search experience design"

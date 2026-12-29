@@ -1,8 +1,6 @@
 ---
 name: create-skill
-description: >-
-  Create Codex Agent Skills. Use when authoring a new skill or asking about
-  SKILL.md structure.
+description: Create Codex Agent Skills. Use when authoring a new skill or asking about SKILL.md structure.
 ---
 # Creating Skills in Codex
 

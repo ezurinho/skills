@@ -1,11 +1,6 @@
 ---
 name: shorts-plan
-description: >-
-  Build the week on Instagram, TikTok, Facebook and YouTube Shorts - what to
-  post where, which format, when, and who to
-  engage with. Use when the user says "plan my week", "what should I post",
-  "content calendar", "I have nothing to post about", or wants a posting
-  schedule and an engagement list.
+description: Build the week on Instagram, TikTok, Facebook and YouTube Shorts - what to post where, which format, when, and who to engage with. Use when the user says "plan my week", "what should I post", "content calendar", "I have nothing to post about", or wants a posting schedule and an engagement list.
 ---
 
 # plan

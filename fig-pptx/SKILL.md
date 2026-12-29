@@ -1,7 +1,6 @@
 ---
 name: fig-pptx
-description: >
-  Convert an accepted academic diagram (or Nano Banana 3 multi-layer RGBA bundle / SVG_LAYERING output) into an editable multi-layer PowerPoint (.pptx) or layered vector-text SVG/PDF with native editable text boxes and preserved RGBA alpha transparency, without slicing icons into tiles or modifying the source PNG. Skip for quantitative plots whose data points must stay pixel-exact. 把学术示意图转为真文本框可编辑 PPTX 与混合矢量 SVG。
+description: Convert an accepted academic diagram (or Nano Banana 3 multi-layer RGBA bundle / SVG_LAYERING output) into an editable multi-layer PowerPoint (.pptx) or layered vector-text SVG/PDF with native editable text boxes and preserved RGBA alpha transparency, without slicing icons into tiles or modifying the source PNG. Skip for quantitative plots whose data points must stay pixel-exact. 把学术示意图转为真文本框可编辑 PPTX 与混合矢量 SVG。
 metadata:
   version: "2.3.0"
 ---

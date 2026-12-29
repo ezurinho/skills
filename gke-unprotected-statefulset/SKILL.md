@@ -4,20 +4,7 @@ metadata:
   version: "1.0.2"
   publisher: google
   category: Containers
-description: >-
-  Audits, detects, and proposes fixes for GKE StatefulSets that lack a matching
-  PodDisruptionBudget (PDB) to prevent simultaneous Pod evictions during
-  voluntary node drains (GKE insight subtype PDB_UNPROTECTED_STATEFULSET). Use
-  when investigating the PDB_UNPROTECTED_STATEFULSET insight, checking whether
-  GKE StatefulSets have a matching PDB, or proposing fixes for selector
-  mismatches where an existing PDB does not match the StatefulSet's
-  .spec.selector. Don't use for existing PDBs that allow zero disruptions or
-  block node drains (PDB_UNPERMISSIVE), general probe and PDB setup unrelated
-  to this insight (use gke-reliability), upgrade planning (use gke-upgrades),
-  Pods stuck in Pending (use gke-workload-troubleshooting), node autoscaling or
-  capacity stockouts (use gke-cluster-autoscaler), ComputeClass configuration
-  (use gke-compute-classes), or general Kubernetes manifest generation (use
-  gke-manifest-generation).
+description: Audits, detects, and proposes fixes for GKE StatefulSets that lack a matching PodDisruptionBudget (PDB) to prevent simultaneous Pod evictions during voluntary node drains (GKE insight subtype PDB_UNPROTECTED_STATEFULSET). Use when investigating the PDB_UNPROTECTED_STATEFULSET insight, checking whether GKE StatefulSets have a matching PDB, or proposing fixes for selector mismatches where an existing PDB does not match the StatefulSet's .spec.selector. Don't use for existing PDBs that allow zero disruptions or block node drains (PDB_UNPERMISSIVE), general probe and PDB setup unrelated to this insight (use gke-reliability), upgrade planning (use gke-upgrades), Pods stuck in Pending (use gke-workload-troubleshooting), node autoscaling or capacity stockouts (use gke-cluster-autoscaler), ComputeClass configuration (use gke-compute-classes), or general Kubernetes manifest generation (use gke-manifest-generation).
 ---
 
 # GKE unprotected StatefulSet skill

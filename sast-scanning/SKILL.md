@@ -1,7 +1,6 @@
 ---
 name: sast-scanning
-description: Perform static application security testing with tools like Semgrep,
-  CodeQL, and SonarQube.
+description: Perform static application security testing with tools like Semgrep, CodeQL, and SonarQube.
 category: security
 risk: safe
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

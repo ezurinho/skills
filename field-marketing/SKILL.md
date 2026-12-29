@@ -1,11 +1,6 @@
 ---
 name: field-marketing
-description: >-
-  Plans field marketing: regional events, executive dinners, roadshows, and
-  customer advisory boards, with invite lists, run-of-show, and pipeline
-  follow-up. Use when the user is planning an in-person event for target
-  accounts or customers. Triggers on: "field marketing", "executive dinner",
-  "roadshow", "regional event", "customer event", "customer advisory board".
+description: "Plans field marketing: regional events, executive dinners, roadshows, and customer advisory boards, with invite lists, run-of-show, and pipeline follow-up. Use when the user is planning an in-person event for target accounts or customers. Triggers on: \"field marketing\", \"executive dinner\", \"roadshow\", \"regional event\", \"customer event\", \"customer advisory board\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

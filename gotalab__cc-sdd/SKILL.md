@@ -1,5 +1,5 @@
 ---
-name: kiro-validate-design
+name: gotalab__cc-sdd
 description: Interactive technical design quality review and validation
 metadata:
   shared-rules: "design-review.md"

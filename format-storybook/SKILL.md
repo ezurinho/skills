@@ -1,11 +1,6 @@
 ---
 name: format-storybook
-description: |
-  Structures and organizes Storybook files for scalability using battle-tested
-  patterns from Cassondra Roberts' "A Storybook format that scales with you".
-  Covers story definitions, template composition, controls/args, visual regression
-  with Chromatic, component documentation, and CSF conventions. Activates on any
-  Storybook question — file structure, controls, args, or component documentation.
+description: Structures and organizes Storybook files for scalability using battle-tested patterns from Cassondra Roberts' "A Storybook format that scales with you". Covers story definitions, template composition, controls/args, visual regression with Chromatic, component documentation, and CSF conventions. Activates on any Storybook question — file structure, controls, args, or component documentation.
 triggers:
   - "Storybook"
   - "Storybook story"

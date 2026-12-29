@@ -1,7 +1,6 @@
 ---
 name: gpu-kubernetes-operations
-description: Operate GPU-backed Kubernetes clusters for AI inference and training
-  with scheduling, autoscaling, node health, MIG partitioning, and cost controls.
+description: Operate GPU-backed Kubernetes clusters for AI inference and training with scheduling, autoscaling, node health, MIG partitioning, and cost controls.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

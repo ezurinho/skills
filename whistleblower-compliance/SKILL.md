@@ -1,7 +1,6 @@
 ---
 name: whistleblower-compliance
-description: >
-  Checks the facts you declare about a whistleblower reporting system against EU Directive 2019/1937, US SOX s.806/s.301 and UK PIDA, with a fix per gap, and scaffolds a jurisdiction-specific policy. Use when auditing an existing whistleblower channel, preparing for the EU 50-worker deadline, or drafting a whistleblower policy.
+description: Checks the facts you declare about a whistleblower reporting system against EU Directive 2019/1937, US SOX s.806/s.301 and UK PIDA, with a fix per gap, and scaffolds a jurisdiction-specific policy. Use when auditing an existing whistleblower channel, preparing for the EU 50-worker deadline, or drafting a whistleblower policy.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

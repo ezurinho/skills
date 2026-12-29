@@ -1,15 +1,6 @@
 ---
 name: developer-gtm
-description: >-
-  Build a developer go-to-market motion the way Vercel, Stripe, and Twilio do —
-  open-source/framework flywheel, docs and quickstarts as the funnel, transparent
-  self-serve pricing, PQL signals, DevRel/community as distribution, and a
-  sales motion that enables developer champions instead of cold-pitching them.
-  Use when designing GTM for a developer tool, API, or infrastructure product,
-  or when sales feels like it is fighting the buyer. Triggers on: "developer
-  selling", "sell to developers", "developer GTM", "DevRel", "developer
-  marketing", "open source GTM", "Vercel GTM", "bottom-up developer adoption",
-  "API product GTM", "PLG for dev tools".
+description: "Build a developer go-to-market motion the way Vercel, Stripe, and Twilio do — open-source/framework flywheel, docs and quickstarts as the funnel, transparent self-serve pricing, PQL signals, DevRel/community as distribution, and a sales motion that enables developer champions instead of cold-pitching them. Use when designing GTM for a developer tool, API, or infrastructure product, or when sales feels like it is fighting the buyer. Triggers on: \"developer selling\", \"sell to developers\", \"developer GTM\", \"DevRel\", \"developer marketing\", \"open source GTM\", \"Vercel GTM\", \"bottom-up developer adoption\", \"API product GTM\", \"PLG for dev tools\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

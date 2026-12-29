@@ -1,7 +1,6 @@
 ---
 name: screenshots-marketing
-description: |
-  Generate marketing screenshots with Playwright. Useful for landing-page hero shots, App Store screenshots, and changelog visuals.
+description: Generate marketing screenshots with Playwright. Useful for landing-page hero shots, App Store screenshots, and changelog visuals.
 triggers:
   - "marketing screenshot"
   - "playwright screenshot"

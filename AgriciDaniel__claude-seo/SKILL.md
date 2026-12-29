@@ -1,5 +1,5 @@
 ---
-name: seo-flow
+name: AgriciDaniel__claude-seo
 description: FLOW framework prompt analyst. Reads the target URL, selects relevant FLOW stage prompts, applies them, and returns structured output with stage label and evidence requirements.
 model: sonnet
 maxTurns: 15

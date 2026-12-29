@@ -1,16 +1,8 @@
 ---
 name: react-19
-description: |
-  React 19 new features and APIs. Covers Actions, useActionState, useFormStatus,
-  useOptimistic, use() hook, Server Components, Server Actions, improved ref handling,
-  document metadata, and new compiler.
+description: "React 19 new features and APIs. Covers Actions, useActionState, useFormStatus, useOptimistic, use() hook, Server Components, Server Actions, improved ref handling, document metadata, and new compiler. USE WHEN: user mentions \"React 19\", \"useActionState\", \"useFormStatus\", \"useOptimistic\", \"use() hook\", \"Server Components\", \"Server Actions\", \"React Compiler\", asks about \"React 19 features\", \"Actions in React\", \"ref as prop\" DO NOT USE FOR: React 18 and earlier - use `react` skill instead, forms in general - use `react-forms` or `react-hook-form` skills instead"
 
-  USE WHEN: user mentions "React 19", "useActionState", "useFormStatus", "useOptimistic",
-  "use() hook", "Server Components", "Server Actions", "React Compiler", asks about
-  "React 19 features", "Actions in React", "ref as prop"
 
-  DO NOT USE FOR: React 18 and earlier - use `react` skill instead,
-  forms in general - use `react-forms` or `react-hook-form` skills instead
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # React 19

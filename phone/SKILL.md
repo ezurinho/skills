@@ -1,5 +1,5 @@
 ---
-name: build-zoom-phone-integration
+name: phone
 description: "Reference skill for Zoom Phone. Use after routing to a phone workflow when implementing OAuth, Phone APIs, webhooks, Smart Embed events, URI schemes, CRM or CTI dialers, or call handling automation."
 triggers:
   - "zoom phone"

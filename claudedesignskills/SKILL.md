@@ -1,10 +1,6 @@
 ---
 name: claudedesignskills
-description: |
-  Motion and creative-coding skill package covering Three.js, GSAP ScrollTrigger, React Three
-  Fiber, Framer Motion, Babylon.js, A-Frame, PixiJS, Locomotive Scroll, Barba.js, React
-  Spring, Magic UI, AOS, Anime.js, Lottie, Rive, Spline, and a Blender-to-web pipeline.
-  One of the broadest motion/creative suites available.
+description: Motion and creative-coding skill package covering Three.js, GSAP ScrollTrigger, React Three Fiber, Framer Motion, Babylon.js, A-Frame, PixiJS, Locomotive Scroll, Barba.js, React Spring, Magic UI, AOS, Anime.js, Lottie, Rive, Spline, and a Blender-to-web pipeline. One of the broadest motion/creative suites available.
 triggers:
   - "claudedesignskills"
   - "Babylon.js"

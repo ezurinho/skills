@@ -1,11 +1,6 @@
 ---
 name: performance-report
-description: >
-  Generate affiliate performance reports with KPIs and recommendations. Triggers on:
-  "show my affiliate report", "how are my programs doing", "performance review",
-  "earnings report", "monthly affiliate report", "weekly report",
-  "analyze my affiliate earnings", "which program is best", "EPC report",
-  "conversion rate analysis", "revenue breakdown", "campaign performance".
+description: "Generate affiliate performance reports with KPIs and recommendations. Triggers on: \"show my affiliate report\", \"how are my programs doing\", \"performance review\", \"earnings report\", \"monthly affiliate report\", \"weekly report\", \"analyze my affiliate earnings\", \"which program is best\", \"EPC report\", \"conversion rate analysis\", \"revenue breakdown\", \"campaign performance\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "analytics", "optimization", "tracking", "reporting", "kpi"]

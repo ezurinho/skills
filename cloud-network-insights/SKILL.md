@@ -4,17 +4,7 @@ metadata:
   category: Networking
   version: "2.0.5"
   publisher: google
-description: >-
-  Guides and automates setup, onboarding, synthetic monitoring operations, and
-  cleanup for Cloud Network Insights in Google Cloud and Broadcom AppNeta. Use
-  when enabling Cloud Network Insights, deploying or troubleshooting Monitoring
-  Points across cloud and on-premises environments, configuring Network or Web
-  monitoring policies and AppNeta alarm rules, configuring alert policies,
-  querying path alarms and performance metrics, verifying synthetic path
-  reachability, removing specific or all Monitoring Points, monitoring
-  policies, and their hosts, or turning Cloud Network Insights off (only after
-  warning the user and getting an explicit yes). Don't use for generic network
-  observability, VPC Flow Logs, Cloud NAT, or VPC firewall debugging.
+description: Guides and automates setup, onboarding, synthetic monitoring operations, and cleanup for Cloud Network Insights in Google Cloud and Broadcom AppNeta. Use when enabling Cloud Network Insights, deploying or troubleshooting Monitoring Points across cloud and on-premises environments, configuring Network or Web monitoring policies and AppNeta alarm rules, configuring alert policies, querying path alarms and performance metrics, verifying synthetic path reachability, removing specific or all Monitoring Points, monitoring policies, and their hosts, or turning Cloud Network Insights off (only after warning the user and getting an explicit yes). Don't use for generic network observability, VPC Flow Logs, Cloud NAT, or VPC firewall debugging.
 ---
 
 # Cloud Network Insights

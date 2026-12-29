@@ -1,7 +1,6 @@
 ---
 name: html-ppt-zhangzara-peoples-platform
-description: |
-  People's Platform (Block & Bold) — Activist poster energy: blue, orange, red on cream, with Alfa Slab + Caveat Brush. Anything that should feel honest, loud, and graphic: cultural commentary, manifestos, civic and community decks, design talks, campaign pitches.
+description: "People's Platform (Block & Bold) — Activist poster energy: blue, orange, red on cream, with Alfa Slab + Caveat Brush. Anything that should feel honest, loud, and graphic: cultural commentary, manifestos, civic and community decks, design talks, campaign pitches."
 triggers:
   - "peoples-platform"
   - "zhangzara-peoples-platform"

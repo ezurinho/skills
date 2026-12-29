@@ -1,15 +1,8 @@
 ---
 name: pagination
-description: |
-  API pagination patterns. Offset-based, cursor-based, keyset pagination.
-  Filtering, sorting, and page metadata. REST and GraphQL pagination
-  implementations.
+description: "API pagination patterns. Offset-based, cursor-based, keyset pagination. Filtering, sorting, and page metadata. REST and GraphQL pagination implementations. USE WHEN: user mentions \"pagination\", \"paginate\", \"cursor\", \"offset\", \"page size\", \"next page\", \"infinite scroll API\", \"list endpoint\" DO NOT USE FOR: frontend infinite scroll UI - use frontend framework skills; database query optimization - use database skills"
 
-  USE WHEN: user mentions "pagination", "paginate", "cursor", "offset",
-  "page size", "next page", "infinite scroll API", "list endpoint"
 
-  DO NOT USE FOR: frontend infinite scroll UI - use frontend framework skills;
-  database query optimization - use database skills
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Pagination

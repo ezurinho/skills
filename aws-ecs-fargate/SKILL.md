@@ -1,7 +1,6 @@
 ---
 name: aws-ecs-fargate
-description: Deploy containers on ECS and Fargate. Configure task definitions, services,
-  and load balancing. Use when running containerized workloads on AWS.
+description: Deploy containers on ECS and Fargate. Configure task definitions, services, and load balancing. Use when running containerized workloads on AWS.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

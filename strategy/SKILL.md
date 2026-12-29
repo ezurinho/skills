@@ -1,11 +1,6 @@
 ---
 name: strategy
-description: >-
-  One command for product and business strategy. Testing an idea, customer interviews, product
-  discovery, design sprints, MVPs, finding what job customers hire a product for, strategy and
-  competition, metrics, adoption, network effects, retention and habit design, team structure,
-  management and company operating rhythm. Use whenever the user is deciding what to build, whether
-  an idea is good, how to grow or keep users, or how to run a team or company.
+description: One command for product and business strategy. Testing an idea, customer interviews, product discovery, design sprints, MVPs, finding what job customers hire a product for, strategy and competition, metrics, adoption, network effects, retention and habit design, team structure, management and company operating rhythm. Use whenever the user is deciding what to build, whether an idea is good, how to grow or keep users, or how to run a team or company.
 ---
 
 # Product and business strategy

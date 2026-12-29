@@ -1,12 +1,6 @@
 ---
 name: assimovt-productskills
-description: |
-  Focused product-management skills spanning the full lifecycle: discovery
-  (user interviews, problem validation, JTBD, research synthesis), strategy
-  (competitor analysis, positioning, strategy docs), prioritization (RICE,
-  Shape Up scope-cutting and bet-sizing), evidence-first PRDs, plus launch
-  plans, North Star metrics frameworks, A/B experiment design, and
-  Now/Next/Later roadmaps.
+description: "Focused product-management skills spanning the full lifecycle: discovery (user interviews, problem validation, JTBD, research synthesis), strategy (competitor analysis, positioning, strategy docs), prioritization (RICE, Shape Up scope-cutting and bet-sizing), evidence-first PRDs, plus launch plans, North Star metrics frameworks, A/B experiment design, and Now/Next/Later roadmaps."
 triggers:
   - "productskills"
   - "assimovt"

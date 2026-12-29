@@ -1,11 +1,6 @@
 ---
 name: partnership-strategy
-description: >-
-  Designs a partner program: partner types, recruitment, enablement,
-  co-marketing, and revenue-share models. Use when the user is starting or
-  restructuring a partner, reseller, or channel program. Triggers on:
-  "partnership strategy", "partner program", "channel partnerships", "build
-  partnerships", "partner-led growth".
+description: "Designs a partner program: partner types, recruitment, enablement, co-marketing, and revenue-share models. Use when the user is starting or restructuring a partner, reseller, or channel program. Triggers on: \"partnership strategy\", \"partner program\", \"channel partnerships\", \"build partnerships\", \"partner-led growth\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

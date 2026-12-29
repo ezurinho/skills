@@ -1,4 +1,5 @@
 ---
+name: interoperability
 title: Interoperability
 description: File format encyclopedia, data exchange strategies, API integration patterns, Grasshopper-to-Revit pipelines, Rhino.Inside workflows, Speckle data streams, and schema mapping for AEC computational design
 version: 1.0.0

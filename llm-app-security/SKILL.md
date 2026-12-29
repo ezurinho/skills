@@ -1,7 +1,6 @@
 ---
 name: llm-app-security
-description: Secure LLM-powered applications with input validation, output controls,
-  tenant isolation, and abuse prevention.
+description: Secure LLM-powered applications with input validation, output controls, tenant isolation, and abuse prevention.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

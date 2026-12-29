@@ -1,12 +1,6 @@
 ---
 name: leadmagic-toolkit
-description: >-
-  Complete LeadMagic platform toolkit — API reference, CLI workflows, MCP
-  server setup, enrichment waterfalls, bulk processing, job change detection,
-  and integration patterns. Use when building LeadMagic-powered GTM
-  infrastructure, integrating LeadMagic into Clay/n8n/HubSpot/Salesforce,
-  or automating email finding and verification at scale. Triggers on:
-  "LeadMagic toolkit", "LeadMagic API", "LeadMagic setup", "LeadMagic CLI".
+description: "Complete LeadMagic platform toolkit — API reference, CLI workflows, MCP server setup, enrichment waterfalls, bulk processing, job change detection, and integration patterns. Use when building LeadMagic-powered GTM infrastructure, integrating LeadMagic into Clay/n8n/HubSpot/Salesforce, or automating email finding and verification at scale. Triggers on: \"LeadMagic toolkit\", \"LeadMagic API\", \"LeadMagic setup\", \"LeadMagic CLI\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

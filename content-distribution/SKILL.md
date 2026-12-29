@@ -1,12 +1,6 @@
 ---
 name: content-distribution
-description: >-
-  Distribute content across channels for maximum reach — multi-platform repurposing,
-  syndication, paid amplification, email distribution, and partner promotion.
-  Use when getting content in front of an audience, repurposing content, or
-  building a distribution engine. Triggers on: "content distribution", "promote
-  content", "repurpose content", "syndication", "amplify content", "get more
-  eyes on", or any content amplification request.
+description: "Distribute content across channels for maximum reach — multi-platform repurposing, syndication, paid amplification, email distribution, and partner promotion. Use when getting content in front of an audience, repurposing content, or building a distribution engine. Triggers on: \"content distribution\", \"promote content\", \"repurpose content\", \"syndication\", \"amplify content\", \"get more eyes on\", or any content amplification request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

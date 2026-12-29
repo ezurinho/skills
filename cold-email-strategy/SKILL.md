@@ -1,11 +1,6 @@
 ---
 name: cold-email-strategy
-description: >-
-  Design or audit a cold-email sequence architecture: audience and trigger,
-  offer, touch cadence, branch logic, channel roles, sending constraints,
-  measurement, and governance. Use when planning outbound strategy, a multi-touch cadence,
-  a sequence blueprint, or diagnosis of low reply and meeting rates. Use a
-  copywriting skill for final messages and deliverability skills for infrastructure.
+description: "Design or audit a cold-email sequence architecture: audience and trigger, offer, touch cadence, branch logic, channel roles, sending constraints, measurement, and governance. Use when planning outbound strategy, a multi-touch cadence, a sequence blueprint, or diagnosis of low reply and meeting rates. Use a copywriting skill for final messages and deliverability skills for infrastructure."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

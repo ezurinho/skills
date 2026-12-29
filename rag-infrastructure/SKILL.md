@@ -1,7 +1,6 @@
 ---
 name: rag-infrastructure
-description: Build and operate Retrieval-Augmented Generation (RAG) infrastructure
-  with vector stores, embedding pipelines, and hybrid search.
+description: Build and operate Retrieval-Augmented Generation (RAG) infrastructure with vector stores, embedding pipelines, and hybrid search.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

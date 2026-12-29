@@ -1,11 +1,6 @@
 ---
 name: bitcoin-hardware-psbt-flows
-description: |
-  PSBT signing flow patterns across HW vendors: USB direct, microSD
-  airgap, QR airgap, NFC, multi-device coordination, silent-payment
-  PSBT fields (BIP375/BIP376).
-  USE WHEN: designing HW signing UX, debugging cross-device PSBT
-  flow, supporting multi-vendor multisig or silent payments.
+description: "PSBT signing flow patterns across HW vendors: USB direct, microSD airgap, QR airgap, NFC, multi-device coordination, silent-payment PSBT fields (BIP375/BIP376). USE WHEN: designing HW signing UX, debugging cross-device PSBT flow, supporting multi-vendor multisig or silent payments."
 allowed-tools: Read, Grep, Glob
 ---
 

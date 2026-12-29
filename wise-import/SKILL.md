@@ -1,7 +1,6 @@
 ---
 name: wise-import
-description: >
-  Import Wise (TransferWise) CSV exports with multi-currency handling.
+description: Import Wise (TransferWise) CSV exports with multi-currency handling.
 ---
 
 # Wise Import

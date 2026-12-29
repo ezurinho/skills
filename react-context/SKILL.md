@@ -1,17 +1,8 @@
 ---
 name: react-context
-description: |
-  React Context API for state sharing across component trees. Covers createContext,
-  useContext, Provider patterns, performance optimization, context composition,
-  and when to use vs other state solutions.
+description: "React Context API for state sharing across component trees. Covers createContext, useContext, Provider patterns, performance optimization, context composition, and when to use vs other state solutions. USE WHEN: user mentions \"React Context\", \"createContext\", \"useContext\", \"Provider\", \"Context API\", \"dependency injection\", asks about \"avoiding prop drilling\", \"global state in React\", \"context composition\" DO NOT USE FOR: React 19 use() hook with Context - use `react-19` skill instead, state management libraries - use specific library skills (Zustand, Redux, etc.), server state - use TanStack Query skill instead"
 
-  USE WHEN: user mentions "React Context", "createContext", "useContext", "Provider",
-  "Context API", "dependency injection", asks about "avoiding prop drilling",
-  "global state in React", "context composition"
 
-  DO NOT USE FOR: React 19 use() hook with Context - use `react-19` skill instead,
-  state management libraries - use specific library skills (Zustand, Redux, etc.),
-  server state - use TanStack Query skill instead
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # React Context

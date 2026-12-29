@@ -1,12 +1,6 @@
 ---
 name: month-end-prep
-description: >
-  Walks an SMB owner through month-end close: reconciles QuickBooks against
-  PayPal (and Square/Stripe) settlements, flags uncategorized transactions,
-  suspicious duplicates, and missing receipts, then writes a plain-English
-  P&L narrative and exports a close packet (xlsx + one-page PDF). Use when
-  the user says "close the month," "month-end," "reconcile," "what's missing,"
-  "P&L," or asks why revenue or margin changed this month.
+description: "Walks an SMB owner through month-end close: reconciles QuickBooks against PayPal (and Square/Stripe) settlements, flags uncategorized transactions, suspicious duplicates, and missing receipts, then writes a plain-English P&L narrative and exports a close packet (xlsx + one-page PDF). Use when the user says \"close the month,\" \"month-end,\" \"reconcile,\" \"what's missing,\" \"P&L,\" or asks why revenue or margin changed this month."
 ---
 
 # Month End Prep

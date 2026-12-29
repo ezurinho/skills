@@ -6,15 +6,7 @@ metadata:
   version: "1.1.4"
   publisher: google
   status: published
-description: >-
-  Expert guidance for deep security incident and entity investigations in Google
-  SecOps. Use when investigating cases, analyzing entities (hosts, IPs, domains,
-  hashes, users), extracting and searching UDM events, performing asset and user
-  timeline analysis, and detecting lateral movement across enterprise networks.
-  Don't use for detection rule authoring or YARA-L tuning (use
-  secops-detection-engineering), proactive hypothesis-driven hunting (use
-  secops-hunt), initial alert triage (use secops-triage), or basic case status
-  updates (use secops-cases).
+description: Expert guidance for deep security incident and entity investigations in Google SecOps. Use when investigating cases, analyzing entities (hosts, IPs, domains, hashes, users), extracting and searching UDM events, performing asset and user timeline analysis, and detecting lateral movement across enterprise networks. Don't use for detection rule authoring or YARA-L tuning (use secops-detection-engineering), proactive hypothesis-driven hunting (use secops-hunt), initial alert triage (use secops-triage), or basic case status updates (use secops-cases).
 ---
 
 # Google SecOps Incident & Entity Investigation Skill

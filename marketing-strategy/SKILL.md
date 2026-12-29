@@ -1,12 +1,6 @@
 ---
 name: marketing-strategy
-description: >-
-  Build complete B2B marketing strategies — channel mix, budget allocation,
-  content strategy, demand generation, brand building, and measurement framework.
-  Use when building a marketing plan, allocating marketing budget, designing
-  multi-channel campaigns, or creating a marketing operating system. Triggers on:
-  "marketing strategy", "marketing plan", "demand generation", "brand strategy",
-  "marketing budget", "channel strategy", or any marketing planning request.
+description: "Build complete B2B marketing strategies — channel mix, budget allocation, content strategy, demand generation, brand building, and measurement framework. Use when building a marketing plan, allocating marketing budget, designing multi-channel campaigns, or creating a marketing operating system. Triggers on: \"marketing strategy\", \"marketing plan\", \"demand generation\", \"brand strategy\", \"marketing budget\", \"channel strategy\", or any marketing planning request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

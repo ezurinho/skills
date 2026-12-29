@@ -1,7 +1,6 @@
 ---
 name: draft-separately
-description: |
-  Load before writing or revising an author's pages, fiction or nonfiction: which changes go in a separate draft and which go straight in, and how to start, share, and accept a draft in Meridian Flow, in files, and in chat.
+description: "Load before writing or revising an author's pages, fiction or nonfiction: which changes go in a separate draft and which go straight in, and how to start, share, and accept a draft in Meridian Flow, in files, and in chat."
 metadata:
   type: reference
 ---

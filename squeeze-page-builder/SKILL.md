@@ -1,12 +1,6 @@
 ---
 name: squeeze-page-builder
-description: >
-  Build email capture landing pages (squeeze pages) as single self-contained HTML files.
-  Triggers on: "build a squeeze page", "email capture page", "lead magnet page",
-  "create an opt-in page", "build an email list page", "lead capture landing page",
-  "create a freebie page", "build a page to collect emails", "opt-in landing page",
-  "email signup page for [product/niche]", "create a lead magnet landing page",
-  "build a page that captures emails before sending to affiliate offer".
+description: "Build email capture landing pages (squeeze pages) as single self-contained HTML files. Triggers on: \"build a squeeze page\", \"email capture page\", \"lead magnet page\", \"create an opt-in page\", \"build an email list page\", \"lead capture landing page\", \"create a freebie page\", \"build a page to collect emails\", \"opt-in landing page\", \"email signup page for [product/niche]\", \"create a lead magnet landing page\", \"build a page that captures emails before sending to affiliate offer\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "landing-pages", "conversion", "offers", "lead-generation", "squeeze-page"]

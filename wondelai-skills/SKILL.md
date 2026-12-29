@@ -1,10 +1,6 @@
 ---
 name: wondelai-skills
-description: |
-  Design and product-design skills derived from seminal books, selected from the
-  larger Wondel.ai collection: Refactoring UI, The Design of Everyday Things,
-  Microinteractions, Lean UX, Inspired (Marty Cagan), Jobs To Be Done, the Hook
-  Model, and the Design Sprint. Installed as individual skills.
+description: "Design and product-design skills derived from seminal books, selected from the larger Wondel.ai collection: Refactoring UI, The Design of Everyday Things, Microinteractions, Lean UX, Inspired (Marty Cagan), Jobs To Be Done, the Hook Model, and the Design Sprint. Installed as individual skills."
 triggers:
   - "wondelai"
   - "Refactoring UI skill"

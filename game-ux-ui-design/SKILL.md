@@ -1,13 +1,6 @@
 ---
 name: game-ux-ui-design
-description: >-
-  Design and build game UI that reaches the quality of shipped games: HUDs, menus, inventory,
-  shop, results, settings, and any other game screen, in HTML or in an engine. Anchors each
-  screen on one shipped game's screen, builds at full fidelity, and iterates by comparing
-  screenshots against that anchor. Use whenever the user asks to design, mock up, build,
-  restyle, or critique a game screen or HUD, or hands over a game screenshot as a reference.
-  Also covers game UI specifications, wireframes, and engine handoff documents on request.
-  Not for non-game product UI.
+description: "Design and build game UI that reaches the quality of shipped games: HUDs, menus, inventory, shop, results, settings, and any other game screen, in HTML or in an engine. Anchors each screen on one shipped game's screen, builds at full fidelity, and iterates by comparing screenshots against that anchor. Use whenever the user asks to design, mock up, build, restyle, or critique a game screen or HUD, or hands over a game screenshot as a reference. Also covers game UI specifications, wireframes, and engine handoff documents on request. Not for non-game product UI."
 ---
 
 # game-ux-ui-design

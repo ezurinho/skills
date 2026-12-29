@@ -1,15 +1,6 @@
 ---
-name: supply-chain-sentinel
-description: >
-  Security scanner for supply chain attacks, malicious dependencies, prompt injection,
-  and suspicious code patterns. Use this skill whenever the user asks to audit a project,
-  scan for malicious packages, check dependencies for threats, look for prompt injection,
-  detect typosquatting, review supply chain security, or investigate suspicious code.
-  Also trigger for: "check if this is safe", "scan my deps", "audit my project",
-  "is there anything malicious", "security review", "check for backdoors",
-  "supply chain attack", "dependency confusion", "malicious npm/pip/cargo package".
-  Works with Python, Node.js, Go, Rust, Java/Maven/Gradle, and mixed projects.
-  ALWAYS use this skill when security scanning of any kind is requested.
+name: aajj68__supply-chain-sentinel
+description: "Security scanner for supply chain attacks, malicious dependencies, prompt injection, and suspicious code patterns. Use this skill whenever the user asks to audit a project, scan for malicious packages, check dependencies for threats, look for prompt injection, detect typosquatting, review supply chain security, or investigate suspicious code. Also trigger for: \"check if this is safe\", \"scan my deps\", \"audit my project\", \"is there anything malicious\", \"security review\", \"check for backdoors\", \"supply chain attack\", \"dependency confusion\", \"malicious npm/pip/cargo package\". Works with Python, Node.js, Go, Rust, Java/Maven/Gradle, and mixed projects. ALWAYS use this skill when security scanning of any kind is requested."
 ---
 
 # Supply Chain Sentinel

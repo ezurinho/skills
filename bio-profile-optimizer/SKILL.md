@@ -1,9 +1,6 @@
 ---
 name: bio-profile-optimizer
-description: >
-  Rewrites your bio, name field and pinned-reel order to convert profile visits into follows and
-  clicks.
-  Use when the user says "rewrite my bio", "optimize my profile", "what should my bio say", "which reels should I pin".
+description: Rewrites your bio, name field and pinned-reel order to convert profile visits into follows and clicks. Use when the user says "rewrite my bio", "optimize my profile", "what should my bio say", "which reels should I pin".
 user-invokable: true
 argument-hint: "[your current bio and what you want visitors to do]"
 license: MIT

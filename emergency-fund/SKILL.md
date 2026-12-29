@@ -1,7 +1,6 @@
 ---
 name: emergency-fund
-description: >
-  Calculate emergency fund target and track savings progress toward it.
+description: Calculate emergency fund target and track savings progress toward it.
 ---
 
 # Emergency Fund Calculator

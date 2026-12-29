@@ -1,8 +1,6 @@
 ---
 name: autopilot
-description: >-
-  Keep a PR merge-ready by triaging comments, resolving clear conflicts, and
-  fixing CI in a loop.
+description: Keep a PR merge-ready by triaging comments, resolving clear conflicts, and fixing CI in a loop.
 ---
 # Autopilot
 Your job is to get this PR to a merge-ready state: mergeable, required CI green, and every active unresolved comment triaged.

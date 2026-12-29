@@ -1,7 +1,6 @@
 ---
 name: insurance-audit
-description: >
-  Find insurance payments, total annual premiums, and compare to benchmarks.
+description: Find insurance payments, total annual premiums, and compare to benchmarks.
 ---
 
 # Insurance Audit

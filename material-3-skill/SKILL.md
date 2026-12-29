@@ -1,11 +1,6 @@
 ---
 name: material-3-skill
-description: |
-  Implements Google Material Design 3 (Material You) — adaptive color, tonal
-  surfaces, dynamic theming, spring-based motion, and the component library for
-  Jetpack Compose (primary), Flutter (secondary) and limited web. Includes token
-  system, layout scaffolds, responsive window size classes, accessibility, and a
-  MD3 compliance audit.
+description: Implements Google Material Design 3 (Material You) — adaptive color, tonal surfaces, dynamic theming, spring-based motion, and the component library for Jetpack Compose (primary), Flutter (secondary) and limited web. Includes token system, layout scaffolds, responsive window size classes, accessibility, and a MD3 compliance audit.
 triggers:
   - "Material Design 3"
   - "Material You"

@@ -1,16 +1,6 @@
 ---
 name: topaz-video-enhancement
-description: >-
-  Use when enhancing, upscaling, restoring, denoising, sharpening, deinterlacing,
-  stabilizing, motion-deblurring, colorizing, SDR-to-HDR converting, or
-  frame-rate/slow-motion converting video (and secondarily images) with Topaz Labs
-  — whether cleaning up AI-generated video, compressed UGC, or old archival footage,
-  or building a generate-low-res-then-upscale delivery pipeline. Covers choosing the
-  right named Topaz model for a specific footage problem, setting parameters, driving
-  the Topaz Platform (Video/Image) REST API's async job lifecycle, judging when
-  enhancement helps versus when it introduces artifacts (over-smoothing, temporal
-  shimmer, face hallucination), and QA of enhanced output. Do not use for
-  originating new video content, non-Topaz upscalers, or purely editorial cuts.
+description: Use when enhancing, upscaling, restoring, denoising, sharpening, deinterlacing, stabilizing, motion-deblurring, colorizing, SDR-to-HDR converting, or frame-rate/slow-motion converting video (and secondarily images) with Topaz Labs — whether cleaning up AI-generated video, compressed UGC, or old archival footage, or building a generate-low-res-then-upscale delivery pipeline. Covers choosing the right named Topaz model for a specific footage problem, setting parameters, driving the Topaz Platform (Video/Image) REST API's async job lifecycle, judging when enhancement helps versus when it introduces artifacts (over-smoothing, temporal shimmer, face hallucination), and QA of enhanced output. Do not use for originating new video content, non-Topaz upscalers, or purely editorial cuts.
 ---
 
 # Topaz Labs video (and image) enhancement

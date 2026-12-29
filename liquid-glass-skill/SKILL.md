@@ -1,9 +1,6 @@
 ---
 name: liquid-glass-skill
-description: |
-  Deep knowledge of Apple's Liquid Glass design system (iOS 26+/macOS 26+): .glassEffect()
-  modifier, .buttonStyle(.glass), GlassEffectContainer, platform-specific implementations,
-  migration from existing apps, and common pitfalls with tested solutions.
+description: "Deep knowledge of Apple's Liquid Glass design system (iOS 26+/macOS 26+): .glassEffect() modifier, .buttonStyle(.glass), GlassEffectContainer, platform-specific implementations, migration from existing apps, and common pitfalls with tested solutions."
 triggers:
   - "Liquid Glass"
   - "iOS 26 design"

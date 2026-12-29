@@ -1,12 +1,6 @@
 ---
 name: hiring-contractors
-description: >-
-  Hire and manage contractors for SaaS startups — where to find them, how to
-  structure engagements, IP assignment, rates by role, and management practices
-  that produce quality work without full-time overhead. Use when hiring freelance
-  developers, designers, writers, or any contract talent. Triggers on: "hire
-  contractor", "freelance developer", "contract work", "outsource development",
-  "find a designer", "contract vs employee", or any contractor hiring request.
+description: "Hire and manage contractors for SaaS startups — where to find them, how to structure engagements, IP assignment, rates by role, and management practices that produce quality work without full-time overhead. Use when hiring freelance developers, designers, writers, or any contract talent. Triggers on: \"hire contractor\", \"freelance developer\", \"contract work\", \"outsource development\", \"find a designer\", \"contract vs employee\", or any contractor hiring request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

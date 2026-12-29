@@ -1,11 +1,6 @@
 ---
 name: chadboyda-gtm
-description: |
-  Go-to-market agent skills that turn a coding agent into a GTM operator:
-  positioning + ICP, AI pricing, sales-motion design, cold outreach, AI SDR,
-  lead enrichment, multi-platform and Product Hunt launches, programmatic SEO,
-  paid creative, retention/expansion, partner programs, and GTM
-  metrics/attribution.
+description: "Go-to-market agent skills that turn a coding agent into a GTM operator: positioning + ICP, AI pricing, sales-motion design, cold outreach, AI SDR, lead enrichment, multi-platform and Product Hunt launches, programmatic SEO, paid creative, retention/expansion, partner programs, and GTM metrics/attribution."
 triggers:
   - "agent-gtm-skills"
   - "chadboyda"

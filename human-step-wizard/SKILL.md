@@ -1,10 +1,6 @@
 ---
 name: human-step-wizard
-description: >
-  Generate an interactive, resumable bash wizard that walks a person through
-  steps only a human can do, and validate the JSON spec first. Use when a task
-  needs dashboard credentials, DNS or change approval, key rotation, or a manual
-  traffic cutover, or when a wizard spec must be checked before hand-off.
+description: Generate an interactive, resumable bash wizard that walks a person through steps only a human can do, and validate the JSON spec first. Use when a task needs dashboard credentials, DNS or change approval, key rotation, or a manual traffic cutover, or when a wizard spec must be checked before hand-off.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

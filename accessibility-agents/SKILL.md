@@ -1,9 +1,6 @@
 ---
 name: accessibility-agents
-description: |
-  WCAG 2.2 AA enforcement as a package of Agent Skills: router skills for web UI, full-site audits,
-  Office/PDF/ePub documents, markdown, desktop and Python tooling, and GitHub workflows dispatch
-  specialist, helper and reference skills by name.
+description: "WCAG 2.2 AA enforcement as a package of Agent Skills: router skills for web UI, full-site audits, Office/PDF/ePub documents, markdown, desktop and Python tooling, and GitHub workflows dispatch specialist, helper and reference skills by name."
 triggers:
   - "accessibility agents"
   - "Community Access"

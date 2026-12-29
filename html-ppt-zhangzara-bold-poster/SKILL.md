@@ -1,7 +1,6 @@
 ---
 name: html-ppt-zhangzara-bold-poster
-description: |
-  Bold Poster — Editorial poster aesthetic with massive Shrikhand display and a single fire-engine red accent. Anything that should land like a magazine cover: brand manifestos, founder vision decks, editorial / cultural pitches, creative reviews.
+description: "Bold Poster — Editorial poster aesthetic with massive Shrikhand display and a single fire-engine red accent. Anything that should land like a magazine cover: brand manifestos, founder vision decks, editorial / cultural pitches, creative reviews."
 triggers:
   - "bold-poster"
   - "zhangzara-bold-poster"

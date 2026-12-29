@@ -1,7 +1,6 @@
 ---
 name: pptx-generator
-description: |
-  Create and edit PowerPoint presentations from scratch with PptxGenJS — MiniMax's production-tested deck pipeline.
+description: Create and edit PowerPoint presentations from scratch with PptxGenJS — MiniMax's production-tested deck pipeline.
 triggers:
   - "pptx generator"
   - "minimax ppt"

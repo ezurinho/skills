@@ -1,9 +1,6 @@
 ---
 name: llm-arena
-description: Orchestrate conversations between two LLMs via OpenRouter and
-  compare their conversational personalities, behavioral patterns, and quirks.
-  Use when the user wants to pit models against each other, compare LLM
-  personalities, or run automated LLM-vs-LLM dialogues.
+description: Orchestrate conversations between two LLMs via OpenRouter and compare their conversational personalities, behavioral patterns, and quirks. Use when the user wants to pit models against each other, compare LLM personalities, or run automated LLM-vs-LLM dialogues.
 allowed-tools:
   - Bash
   - Read

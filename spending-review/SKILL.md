@@ -1,7 +1,6 @@
 ---
 name: spending-review
-description: >
-  Generate a categorized spending breakdown with month-over-month trends.
+description: Generate a categorized spending breakdown with month-over-month trends.
 ---
 
 # Spending Review

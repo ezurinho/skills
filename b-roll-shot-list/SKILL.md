@@ -1,9 +1,6 @@
 ---
 name: b-roll-shot-list
-description: >
-  Turns a script into a shoot-ready shot list — every clip, angle and visual you need to film, in
-  order.
-  Use when the user says "what do I need to film", "shot list for this", "b-roll list", "how do I shoot this reel".
+description: Turns a script into a shoot-ready shot list — every clip, angle and visual you need to film, in order. Use when the user says "what do I need to film", "shot list for this", "b-roll list", "how do I shoot this reel".
 user-invokable: true
 argument-hint: "[your script]"
 license: MIT

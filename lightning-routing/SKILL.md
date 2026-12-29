@@ -1,10 +1,6 @@
 ---
 name: lightning-routing
-description: |
-  Lightning pathfinding and routing: cost models, MPP / AMP / trampoline,
-  blinded paths (BOLT 4 update), apriori probability, pickhardt-payments.
-  USE WHEN: implementing/tuning a routing algorithm, debugging "no route"
-  errors, evaluating pathfinding strategies.
+description: "Lightning pathfinding and routing: cost models, MPP / AMP / trampoline, blinded paths (BOLT 4 update), apriori probability, pickhardt-payments. USE WHEN: implementing/tuning a routing algorithm, debugging \"no route\" errors, evaluating pathfinding strategies."
 allowed-tools: Read, Grep, Glob
 ---
 

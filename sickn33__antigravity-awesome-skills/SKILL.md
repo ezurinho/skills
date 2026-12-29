@@ -1,5 +1,5 @@
 ---
-name: code-refactoring-context-restore
+name: sickn33__antigravity-awesome-skills
 description: "Compatibility alias of context-management-context-restore. Resume interrupted project work from handoff notes and current checkout evidence."
 risk: critical
 source: community

@@ -1,7 +1,6 @@
 ---
 name: waf-setup
-description: Deploy and tune Web Application Firewalls. Configure rules for OWASP
-  Top 10 protection. Use when protecting web applications from common attacks.
+description: Deploy and tune Web Application Firewalls. Configure rules for OWASP Top 10 protection. Use when protecting web applications from common attacks.
 category: security
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

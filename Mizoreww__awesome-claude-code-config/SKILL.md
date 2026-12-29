@@ -1,5 +1,5 @@
 ---
-name: update-config
+name: Mizoreww__awesome-claude-code-config
 description: Update awesome-claude-code-config to the latest version. Checks remote for new releases, then re-runs the installer with the interactive selector. Use when user types /update-config or asks to update their Claude Code configuration.
 ---
 

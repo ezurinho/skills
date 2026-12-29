@@ -1,7 +1,6 @@
 ---
 name: feature-flags
-description: Implement feature flags for progressive feature rollout using LaunchDarkly,
-  Unleash, or custom solutions.
+description: Implement feature flags for progressive feature rollout using LaunchDarkly, Unleash, or custom solutions.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

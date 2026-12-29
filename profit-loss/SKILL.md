@@ -1,7 +1,6 @@
 ---
 name: profit-loss
-description: >
-  Generate a profit and loss statement for any date range.
+description: Generate a profit and loss statement for any date range.
 ---
 
 # Profit & Loss Statement

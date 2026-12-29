@@ -1,12 +1,6 @@
 ---
 name: purple-cow-audit
-description: >
-  Score product remarkability 1-10 to decide if it's worth promoting. Seth Godin's Purple Cow test.
-  Triggers on: "is this product worth promoting", "should I promote", "product audit",
-  "purple cow", "remarkable product", "is it remarkable", "rate this product",
-  "product quality check", "worth my reputation", "product evaluation",
-  "would I recommend without commission", "product remarkability score",
-  "evaluate this affiliate product", "quality gate for promotion".
+description: "Score product remarkability 1-10 to decide if it's worth promoting. Seth Godin's Purple Cow test. Triggers on: \"is this product worth promoting\", \"should I promote\", \"product audit\", \"purple cow\", \"remarkable product\", \"is it remarkable\", \"rate this product\", \"product quality check\", \"worth my reputation\", \"product evaluation\", \"would I recommend without commission\", \"product remarkability score\", \"evaluate this affiliate product\", \"quality gate for promotion\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "research", "niche-analysis", "program-discovery", "differentiation", "positioning"]

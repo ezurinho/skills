@@ -1,9 +1,6 @@
 ---
 name: gsap-skills
-description: |
-  Official GSAP skills from GreenSock: core GSAP, Timeline, ScrollTrigger,
-  plugins (Flip/Draggable/SplitText), utils, React (useGSAP hook), performance (60fps),
-  and frameworks (Vue/Svelte/Nuxt). Works across Cursor, Claude Code, Copilot.
+description: "Official GSAP skills from GreenSock: core GSAP, Timeline, ScrollTrigger, plugins (Flip/Draggable/SplitText), utils, React (useGSAP hook), performance (60fps), and frameworks (Vue/Svelte/Nuxt). Works across Cursor, Claude Code, Copilot."
 triggers:
   - "GSAP"
   - "GreenSock"

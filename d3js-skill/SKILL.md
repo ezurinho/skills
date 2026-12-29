@@ -1,9 +1,6 @@
 ---
 name: d3js-skill
-description: |
-  Create custom data visualizations with D3.js: bar, line and scatter charts, chord diagrams,
-  heatmaps, force-directed networks and geographic maps, with proper data binding, scales, axes,
-  transitions and interactivity. Works in React, Vue, Svelte or vanilla JavaScript.
+description: "Create custom data visualizations with D3.js: bar, line and scatter charts, chord diagrams, heatmaps, force-directed networks and geographic maps, with proper data binding, scales, axes, transitions and interactivity. Works in React, Vue, Svelte or vanilla JavaScript."
 triggers:
   - "D3.js"
   - "D3 chart"

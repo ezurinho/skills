@@ -1,10 +1,6 @@
 ---
 name: video-studio
-description: >-
-  Master router and consolidated studio workflow for vertical 9:16 Instagram Reels,
-  YouTube Shorts, TikTok, motion graphics, face-tracked effects, captions, and video QA.
-  Automatically routes any video editing request to the best specialist skill in the
-  video-reels-shorts-skills suite and enforces a final Video QA check before delivery.
+description: Master router and consolidated studio workflow for vertical 9:16 Instagram Reels, YouTube Shorts, TikTok, motion graphics, face-tracked effects, captions, and video QA. Automatically routes any video editing request to the best specialist skill in the video-reels-shorts-skills suite and enforces a final Video QA check before delivery.
 license: MIT
 metadata:
   author: mayurrathi

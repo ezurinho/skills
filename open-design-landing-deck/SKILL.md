@@ -1,14 +1,6 @@
 ---
 name: open-design-landing-deck
-description: >
-  Produce a single-file slide deck in the Atelier Zero visual language
-  (warm-paper background, italic-serif emphasis spans, coral terminating
-  dots, surreal collage plates) — Open Design's brand deck recipe.
-  The deck uses **horizontal magazine-style swipe pagination** (←/→,
-  wheel, swipe), a per-slide chrome strip with brand mark and slide
-  counter, an ESC overview grid, a coral progress bar, and inherits
-  the canonical stylesheet + 16-slot image library from the sister
-  `open-design-landing` skill.
+description: Produce a single-file slide deck in the Atelier Zero visual language (warm-paper background, italic-serif emphasis spans, coral terminating dots, surreal collage plates) — Open Design's brand deck recipe. The deck uses **horizontal magazine-style swipe pagination** (←/→, wheel, swipe), a per-slide chrome strip with brand mark and slide counter, an ESC overview grid, a coral progress bar, and inherits the canonical stylesheet + 16-slot image library from the sister `open-design-landing` skill.
 triggers:
   - slide deck
   - 演示文稿

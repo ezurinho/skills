@@ -1,14 +1,6 @@
 ---
 name: competitor-spy
-description: >
-  Reverse-engineer successful affiliate strategies from competitors.
-  Use this skill when the user asks about spying on competitors, researching what
-  other affiliates promote, analyzing competitor affiliate sites, understanding
-  how top affiliates in a niche make money, or says "what programs does X promote",
-  "how does [site] make money", "what affiliate strategy does this site use",
-  "spy on competitor affiliates", "reverse engineer affiliate site", "copy what
-  works in my niche", "who are the top affiliates in X niche", "what content
-  gets traffic in my niche", "competitor affiliate analysis".
+description: Reverse-engineer successful affiliate strategies from competitors. Use this skill when the user asks about spying on competitors, researching what other affiliates promote, analyzing competitor affiliate sites, understanding how top affiliates in a niche make money, or says "what programs does X promote", "how does [site] make money", "what affiliate strategy does this site use", "spy on competitor affiliates", "reverse engineer affiliate site", "copy what works in my niche", "who are the top affiliates in X niche", "what content gets traffic in my niche", "competitor affiliate analysis".
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "research", "niche-analysis", "program-discovery", "competitive-analysis"]

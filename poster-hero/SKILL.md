@@ -1,9 +1,6 @@
 ---
 name: poster-hero
-description: |
-  Compose a vertical poster or Moments-style share image with strong visual impact,
-  sized 1080×1920. A single template from the open-design catalogue, installable
-  without the OpenDesign daemon.
+description: Compose a vertical poster or Moments-style share image with strong visual impact, sized 1080×1920. A single template from the open-design catalogue, installable without the OpenDesign daemon.
 triggers:
   - "poster hero"
   - "vertical poster"

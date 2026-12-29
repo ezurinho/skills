@@ -1,9 +1,6 @@
 ---
 name: slidev-skill
-description: |
-  Official Slidev skill from the Slidev team — helps agents understand and generate
-  developer-focused technical presentations using Slidev's Markdown format with Vue
-  components, code highlighting, and animations.
+description: Official Slidev skill from the Slidev team — helps agents understand and generate developer-focused technical presentations using Slidev's Markdown format with Vue components, code highlighting, and animations.
 triggers:
   - "Slidev"
   - "slidev-skill"

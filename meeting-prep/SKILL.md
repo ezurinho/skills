@@ -1,12 +1,6 @@
 ---
 name: meeting-prep
-description: >-
-  Prepare meeting briefs with SPICED discovery (WbD) and MEDDICC qualification
-  (Andy Whyte) — account research, attendee profiles, question banks, scorecard
-  gaps, and competitive context. Use before discovery calls, demos, executive
-  meetings, or deal reviews. Triggers on: "meeting prep", "call prep",
-  "discovery prep", "MEDDICC", "MEDDIC", "qualify this deal", "pre-call research",
-  "discovery questions", "champion test", "economic buyer".
+description: "Prepare meeting briefs with SPICED discovery (WbD) and MEDDICC qualification (Andy Whyte) — account research, attendee profiles, question banks, scorecard gaps, and competitive context. Use before discovery calls, demos, executive meetings, or deal reviews. Triggers on: \"meeting prep\", \"call prep\", \"discovery prep\", \"MEDDICC\", \"MEDDIC\", \"qualify this deal\", \"pre-call research\", \"discovery questions\", \"champion test\", \"economic buyer\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

@@ -1,10 +1,6 @@
 ---
 name: nist-csf-specialist
-description: >
-  NIST Cybersecurity Framework 2.0 maturity scoring against a target tier, gap
-  analysis, and control mapping between CSF 2.0 and ISO 27001:2022, SOC 2, HIPAA and
-  PCI-DSS v4.0. Use when you have a per-category assessment JSON to score, or a list of
-  ISO/SOC 2/HIPAA/PCI controls to translate into CSF categories (or the reverse).
+description: NIST Cybersecurity Framework 2.0 maturity scoring against a target tier, gap analysis, and control mapping between CSF 2.0 and ISO 27001:2022, SOC 2, HIPAA and PCI-DSS v4.0. Use when you have a per-category assessment JSON to score, or a list of ISO/SOC 2/HIPAA/PCI controls to translate into CSF categories (or the reverse).
 license: MIT + Commons Clause
 metadata:
   version: 1.1.0

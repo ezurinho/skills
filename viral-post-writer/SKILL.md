@@ -1,16 +1,6 @@
 ---
 name: viral-post-writer
-description: >
-  Write viral social media posts that promote affiliate products naturally.
-  Use this skill when the user asks anything about writing social media content
-  for affiliate marketing, creating posts for LinkedIn/X/Reddit/Facebook,
-  promoting a product on social media, writing affiliate content, or mentions
-  "viral post", "social media post", "content for affiliate".
-  Also trigger for: "write a post about X", "help me promote X on LinkedIn",
-  "create a thread about X", "make a Reddit post for X", "draft tweets for X",
-  "social media content for affiliate program", "how to promote X on social",
-  "write something that goes viral", "LinkedIn post for affiliate", "X thread
-  about this tool", "help me sell X naturally on social media".
+description: "Write viral social media posts that promote affiliate products naturally. Use this skill when the user asks anything about writing social media content for affiliate marketing, creating posts for LinkedIn/X/Reddit/Facebook, promoting a product on social media, writing affiliate content, or mentions \"viral post\", \"social media post\", \"content for affiliate\". Also trigger for: \"write a post about X\", \"help me promote X on LinkedIn\", \"create a thread about X\", \"make a Reddit post for X\", \"draft tweets for X\", \"social media content for affiliate program\", \"how to promote X on social\", \"write something that goes viral\", \"LinkedIn post for affiliate\", \"X thread about this tool\", \"help me sell X naturally on social media\"."
 license: MIT
 version: "1.0.0"
 tags: ["affiliate-marketing", "content-creation", "social-media", "copywriting", "viral"]

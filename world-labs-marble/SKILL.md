@@ -1,18 +1,6 @@
 ---
 name: world-labs-marble
-description: >-
-  Generate persistent, explorable 3D worlds/environments with Marble by World
-  Labs — from text, a single image, multiple images, video, or a 360 panorama,
-  plus coarse-structure blocking with Chisel. Use this skill when a task needs a
-  navigable 3D scene, VR/immersive backdrop, virtual-production environment,
-  previz set, game-blockout, or web/engine-ready Gaussian splat or mesh, and you
-  must choose an input mode, a Marble model, an export format, and a plan/API
-  route, then review world quality. Covers the Marble web app and the World API,
-  editing/expansion, output formats and what each supports downstream, import
-  into Unity/Unreal/Blender/Houdini/web, pricing/credits, capability limits, and
-  rights/licensing. Not for flat text-to-image, text-to-video clips, or
-  real-time on-the-fly world models (Marble outputs are downloadable, static 3D
-  environments).
+description: Generate persistent, explorable 3D worlds/environments with Marble by World Labs — from text, a single image, multiple images, video, or a 360 panorama, plus coarse-structure blocking with Chisel. Use this skill when a task needs a navigable 3D scene, VR/immersive backdrop, virtual-production environment, previz set, game-blockout, or web/engine-ready Gaussian splat or mesh, and you must choose an input mode, a Marble model, an export format, and a plan/API route, then review world quality. Covers the Marble web app and the World API, editing/expansion, output formats and what each supports downstream, import into Unity/Unreal/Blender/Houdini/web, pricing/credits, capability limits, and rights/licensing. Not for flat text-to-image, text-to-video clips, or real-time on-the-fly world models (Marble outputs are downloadable, static 3D environments).
 ---
 
 # World Labs Marble

@@ -1,5 +1,5 @@
 ---
-name: video-template-frame-decision-tree
+name: frame-decision-tree
 description: Use this plugin when the user wants a "Decision Tree" HyperFrames motion video — Animated flowchart with branching paths
 license: Apache-2.0
 metadata:

@@ -1,13 +1,7 @@
 ---
-name: tycoon-game-economy-design
+name: dungnotnull_tycoon-game-economy-design-agent-skill
 version: 3.0.0
-description: |
-  Economy System Design & Optimization for Tycoon/Management Games — a
-  production-grade, modular skill harness for Game Economy Design &
-  Virtual Market Balancing with a skill registry, chain-of-thought
-  router, lifecycle hooks, schema-validated tools, specialized
-  sub-agents, context-window budgeting, structured logging, and a
-  deterministic Monte Carlo economy simulation engine.
+description: Economy System Design & Optimization for Tycoon/Management Games — a production-grade, modular skill harness for Game Economy Design & Virtual Market Balancing with a skill registry, chain-of-thought router, lifecycle hooks, schema-validated tools, specialized sub-agents, context-window budgeting, structured logging, and a deterministic Monte Carlo economy simulation engine.
 ---
 
 # SKILL.md - tycoon-game-economy-design v3.0.0

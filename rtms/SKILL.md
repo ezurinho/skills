@@ -1,5 +1,5 @@
 ---
-name: zoom-rtms
+name: rtms
 description: Reference skill for Zoom RTMS. Use after routing to a live-media workflow when processing real-time audio, video, chat, transcripts, screen share, or contact-center voice streams.
 user-invocable: false
 triggers:

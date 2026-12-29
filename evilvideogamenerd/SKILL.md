@@ -1,7 +1,6 @@
 ---
 name: evilvideogamenerd
-description: >-
-  Launches the evil-video-game-nerd subagent: an aggressive external reviewer who plays and stress-tests the Godot game as an outsider without access to the GDD, roadmap or project rules, hunts bugs, crashes, soft-locks, bad UI, bad controls and weak game decisions, keeps its own memory and a findings ledger across rounds, and rechecks earlier findings. Modes: player (black box, default), qa (also reads code and logs, runs the chaos runner), critic (compares the game with what the store text promises). Also: recheck, status, setup.
+description: "Launches the evil-video-game-nerd subagent: an aggressive external reviewer who plays and stress-tests the Godot game as an outsider without access to the GDD, roadmap or project rules, hunts bugs, crashes, soft-locks, bad UI, bad controls and weak game decisions, keeps its own memory and a findings ledger across rounds, and rechecks earlier findings. Modes: player (black box, default), qa (also reads code and logs, runs the chaos runner), critic (compares the game with what the store text promises). Also: recheck, status, setup."
 when_to_use: >-
   "review/playtest the game like an outsider", "find bugs", "be brutal", before a milestone gate, after a batch of fixes (recheck), when the user asks how a player would react.
 argument-hint: "[player | qa | critic | recheck | status | setup] [focus…]"

@@ -1,7 +1,6 @@
 ---
 name: assetpipe
-description: >-
-  Asset pipeline for Godot projects: bringing art, audio, models and fonts into the project with recorded provenance and license, naming and placement, import settings per asset type, scale and style consistency, replacing placeholders, the asset register, generated credits, and audits for unregistered, mislicensed, unused, duplicate or oversized assets. Modes: add, replace, audit, credits, import.
+description: "Asset pipeline for Godot projects: bringing art, audio, models and fonts into the project with recorded provenance and license, naming and placement, import settings per asset type, scale and style consistency, replacing placeholders, the asset register, generated credits, and audits for unregistered, mislicensed, unused, duplicate or oversized assets. Modes: add, replace, audit, credits, import."
 when_to_use: >-
   "add these assets/sprites/sounds/fonts", "where do I put this", "can we use this asset/license", "replace the placeholder", "generate credits", "check our assets", import settings questions.
 argument-hint: "[add <file|folder> | replace <placeholder> | audit | credits | import <type>]"

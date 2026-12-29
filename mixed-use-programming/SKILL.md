@@ -1,13 +1,6 @@
 ---
 name: mixed-use-programming
-description: >-
-  Develop land use programs and optimize the mix of uses for urban districts,
-  neighborhoods, and individual buildings. Use when the user asks about land use
-  programming, use mix ratios, program distribution, retail sizing, office space
-  requirements, residential-commercial balance, anchor tenant strategy,
-  community facility planning, or when developing a development program for a
-  site. Also use when the user needs to determine what uses go where, how much
-  of each use is needed, or how to create vibrant mixed-use environments.
+description: Develop land use programs and optimize the mix of uses for urban districts, neighborhoods, and individual buildings. Use when the user asks about land use programming, use mix ratios, program distribution, retail sizing, office space requirements, residential-commercial balance, anchor tenant strategy, community facility planning, or when developing a development program for a site. Also use when the user needs to determine what uses go where, how much of each use is needed, or how to create vibrant mixed-use environments.
 ---
 
 # Mixed-Use Programming Skill

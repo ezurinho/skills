@@ -1,15 +1,6 @@
 ---
 name: huashu-takram-soft-tech
-description: |
-  Takram Soft Tech (东方柔光科技) — soft, Eastern-philosophy tech decks
-  adapted from the ppt-takram showcase of 花叔 (alchaincyf)'s huashu-design.
-  Warm rice-paper canvas (#F5F0EB), sage green + warm gray + one gold,
-  Noto Serif SC display headings mixed with Inter labels, rounded translucent
-  data cards, and the signature device: SVG data visualization treated as an
-  art piece — multi-series overlaid radar charts on hand-drawn dashed grids
-  with "Fig. NN" plate annotations. Use when the user wants a gentle,
-  nature-toned tech deck, product briefing, benchmark report, 柔和科技感,
-  自然色系 PPT, or "数据可视化当艺术品" presentations.
+description: "Takram Soft Tech (东方柔光科技) — soft, Eastern-philosophy tech decks adapted from the ppt-takram showcase of 花叔 (alchaincyf)'s huashu-design. Warm rice-paper canvas (#F5F0EB), sage green + warm gray + one gold, Noto Serif SC display headings mixed with Inter labels, rounded translucent data cards, and the signature device: SVG data visualization treated as an art piece — multi-series overlaid radar charts on hand-drawn dashed grids with \"Fig. NN\" plate annotations. Use when the user wants a gentle, nature-toned tech deck, product briefing, benchmark report, 柔和科技感, 自然色系 PPT, or \"数据可视化当艺术品\" presentations."
 triggers:
   - "takram"
   - "soft tech deck"

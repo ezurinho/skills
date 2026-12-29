@@ -1,8 +1,6 @@
 ---
 name: qt-cmake-project
-description: >-
-  Use to generate or update Qt 6 CMake projects or edit CMakeLists.txt, add
-  sources/resources or define targets (executable, QML module, library).
+description: Use to generate or update Qt 6 CMake projects or edit CMakeLists.txt, add sources/resources or define targets (executable, QML module, library).
 license: LicenseRef-Qt-Commercial OR BSD-3-Clause
 compatibility: >-
   Designed for Claude Code, GitHub Copilot, and similar agents.

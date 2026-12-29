@@ -1,5 +1,5 @@
 ---
-name: docs-research
+name: amtiYo__agents
 description: Gather official, up-to-date documentation and convert it into a concise implementation checklist for the current coding task.
 ---
 

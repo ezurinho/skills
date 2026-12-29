@@ -1,11 +1,6 @@
 ---
 name: abm-1-to-many
-description: >-
-  Runs programmatic 1-to-many ABM for 50-200+ accounts: automated
-  personalization, scaled outbound, intent-based targeting, and lookalike
-  expansion. Use when ABM coverage must grow without adding headcount or when
-  the user wants automated account-based outreach. Triggers on: "1-to-many ABM",
-  "programmatic ABM", "scaled ABM", "automated ABM".
+description: "Runs programmatic 1-to-many ABM for 50-200+ accounts: automated personalization, scaled outbound, intent-based targeting, and lookalike expansion. Use when ABM coverage must grow without adding headcount or when the user wants automated account-based outreach. Triggers on: \"1-to-many ABM\", \"programmatic ABM\", \"scaled ABM\", \"automated ABM\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

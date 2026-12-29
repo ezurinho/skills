@@ -1,10 +1,6 @@
 ---
 name: designer-skills
-description: |
-  A comprehensive designer toolkit by Marie Claire Dean, organised into nine plugins:
-  design-research, design-systems, ux-strategy, ui-design, interaction-design,
-  prototyping-testing, design-ops, designer-toolkit, and visual-critique. Covers the
-  design practice from research to systems, UI, interaction, testing, and handoff.
+description: "A comprehensive designer toolkit by Marie Claire Dean, organised into nine plugins: design-research, design-systems, ux-strategy, ui-design, interaction-design, prototyping-testing, design-ops, designer-toolkit, and visual-critique. Covers the design practice from research to systems, UI, interaction, testing, and handoff."
 triggers:
   - "designer skills"
   - "Owl-Listener"

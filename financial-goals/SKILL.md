@@ -1,7 +1,6 @@
 ---
 name: financial-goals
-description: >
-  Set savings goals with timelines and track monthly progress toward them.
+description: Set savings goals with timelines and track monthly progress toward them.
 ---
 
 # Financial Goals Tracker

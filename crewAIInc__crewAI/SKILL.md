@@ -1,5 +1,5 @@
 ---
-name: valid-skill
+name: crewAIInc__crewAI
 description: A complete test skill with all optional directories.
 license: Apache-2.0
 compatibility: crewai>=0.1.0

@@ -1,14 +1,6 @@
 ---
 name: binance-leaderboard
-description: |
-  On-chain wallet leaderboard and Gem Hunter analysis on Binance Web3. Query top trader
-  rankings by PnL, win rate, volume, trade count, or token count across BSC/Solana/Base/ETH.
-  Analyze individual wallet addresses with a 6-dimension scoring model (winrate/stability/drawdown/
-  tags/pnl/follow_friendly) plus AI archetype overlay. Query Gem Hunter to find wallets holding
-  specific tokens. Save and load preset filter conditions and Gem Hunter configs.
-  Trigger whenever the user mentions leaderboard, top traders, wallet analysis,
-  Address Analysis, AddressScore, Gem Hunter, or wants to evaluate a wallet's trading quality — even if they
-  don't say "leaderboard" explicitly.
+description: On-chain wallet leaderboard and Gem Hunter analysis on Binance Web3. Query top trader rankings by PnL, win rate, volume, trade count, or token count across BSC/Solana/Base/ETH. Analyze individual wallet addresses with a 6-dimension scoring model (winrate/stability/drawdown/ tags/pnl/follow_friendly) plus AI archetype overlay. Query Gem Hunter to find wallets holding specific tokens. Save and load preset filter conditions and Gem Hunter configs. Trigger whenever the user mentions leaderboard, top traders, wallet analysis, Address Analysis, AddressScore, Gem Hunter, or wants to evaluate a wallet's trading quality — even if they don't say "leaderboard" explicitly.
 metadata:
   author: binance-web3-team
   version: "1.1"

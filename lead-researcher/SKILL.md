@@ -1,10 +1,6 @@
 ---
 name: lead-researcher
-description: >
-  Scores a leads CSV against an ICP JSON file, tiers each lead (A/B/C,
-  unscored, disqualified), reports missing data and drafts an opener from the
-  strongest matched signal. Use when building a target account list,
-  qualifying inbound leads, prepping for outreach, or scoring prospects.
+description: Scores a leads CSV against an ICP JSON file, tiers each lead (A/B/C, unscored, disqualified), reports missing data and drafts an opener from the strongest matched signal. Use when building a target account list, qualifying inbound leads, prepping for outreach, or scoring prospects.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

@@ -1,13 +1,6 @@
 ---
 name: git-squash
-description: >
-  Squashes a git branch into fewer, more meaningful commits with well-structured messages.
-  Analyzes diffs, groups changes into logical units, detects commit message conventions from
-  the repo (commitlint, .gitmessage, CONTRIBUTING.md, git history), and falls back to
-  Conventional Commits. Use this skill whenever the user wants to squash commits, clean up
-  branch history, rewrite commit messages, tidy up a branch before merging, or prepare a
-  branch for PR review. Also trigger when users say things like "clean up my commits",
-  "make my history nicer", "rewrite my branch", "organize my commits", or "squash before merge".
+description: Squashes a git branch into fewer, more meaningful commits with well-structured messages. Analyzes diffs, groups changes into logical units, detects commit message conventions from the repo (commitlint, .gitmessage, CONTRIBUTING.md, git history), and falls back to Conventional Commits. Use this skill whenever the user wants to squash commits, clean up branch history, rewrite commit messages, tidy up a branch before merging, or prepare a branch for PR review. Also trigger when users say things like "clean up my commits", "make my history nicer", "rewrite my branch", "organize my commits", or "squash before merge".
 ---
 
 # Git Squash

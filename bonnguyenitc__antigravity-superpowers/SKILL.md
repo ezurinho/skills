@@ -1,5 +1,5 @@
 ---
-name: frontend-design
+name: bonnguyenitc__antigravity-superpowers
 description: Use when building web components, pages, artifacts, or applications — especially when high design quality is needed. Generates creative, polished code that avoids generic AI aesthetics (purple gradients, Inter font, card-in-card layouts).
 ---
 

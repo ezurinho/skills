@@ -1,13 +1,6 @@
 ---
 name: managed-airflow-recommendations
-description: >-
-  Provides recommendations and best practices for creating, configuring, tuning
-  and optimizing Managed Service for Apache Airflow (MSAA; formerly Cloud
-  Composer) environments. Use when the user asks for guidance, recommendations,
-  or best practices on configuring Managed Airflow environments, scaling
-  Airflow environments, preventing workload restarts, or analyzing system
-  health. Don't use for troubleshooting individual DAG or task run failures,
-  authoring DAGs, or migrating DAGs to newer Airflow versions.
+description: Provides recommendations and best practices for creating, configuring, tuning and optimizing Managed Service for Apache Airflow (MSAA; formerly Cloud Composer) environments. Use when the user asks for guidance, recommendations, or best practices on configuring Managed Airflow environments, scaling Airflow environments, preventing workload restarts, or analyzing system health. Don't use for troubleshooting individual DAG or task run failures, authoring DAGs, or migrating DAGs to newer Airflow versions.
 metadata:
   version: "1.0.3"
   publisher: google

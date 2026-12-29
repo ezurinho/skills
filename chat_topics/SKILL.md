@@ -1,5 +1,5 @@
 ---
-name: golden-chat-topics
+name: chat_topics
 description: Use when testing the golden_chat_topics golden build
 ---
 

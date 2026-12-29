@@ -1,16 +1,6 @@
 ---
 name: check-network
-description: >-
-  Diagnose home-network speed, DNS and drop-out failures and fix them (with the owner's OK) or
-  recommend the fix. Use when Wi-Fi is slow, the internet is down, latency spikes or pings lose packets, the connection
-  keeps dropping, the router seems to reboot itself, a 4G/LTE modem keeps disconnecting or only
-  recovers after a power-cycle, a domain returns NXDOMAIN only at home, and BEFORE advising on
-  buying an extender, mesh or new router or on whether the router is the bottleneck (measure first:
-  the usual answer is a cable) — “speeds are below my plan”, “DNS is broken”, “site works on mobile
-  data”, “Wi-Fi drops every few hours”, “bufferbloat”, «інтернет повільний», «вай-фай відвалюється»,
-  «інтернет не працює». Not for public or office networks you don't administer (a slow work
-  VPN included) — that's their admin's job — nor for server-side app latency (the service's own
-  monitoring).
+description: "Diagnose home-network speed, DNS and drop-out failures and fix them (with the owner's OK) or recommend the fix. Use when Wi-Fi is slow, the internet is down, latency spikes or pings lose packets, the connection keeps dropping, the router seems to reboot itself, a 4G/LTE modem keeps disconnecting or only recovers after a power-cycle, a domain returns NXDOMAIN only at home, and BEFORE advising on buying an extender, mesh or new router or on whether the router is the bottleneck (measure first: the usual answer is a cable) — “speeds are below my plan”, “DNS is broken”, “site works on mobile data”, “Wi-Fi drops every few hours”, “bufferbloat”, «інтернет повільний», «вай-фай відвалюється», «інтернет не працює». Not for public or office networks you don't administer (a slow work VPN included) — that's their admin's job — nor for server-side app latency (the service's own monitoring)."
 ---
 
 # check-network — diagnose and fix a home network

@@ -1,8 +1,6 @@
 ---
 name: ebpf-observability
-description: Use eBPF for deep kernel-level observability — trace syscalls, network
-  flows, and application behavior without code changes using Cilium, Tetragon, and
-  bpftrace.
+description: Use eBPF for deep kernel-level observability — trace syscalls, network flows, and application behavior without code changes using Cilium, Tetragon, and bpftrace.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

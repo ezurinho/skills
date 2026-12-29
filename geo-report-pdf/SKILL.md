@@ -1,7 +1,6 @@
 ---
 name: geo-report-pdf
-description: Generate a professional PDF report from a GEO audit using pandoc + Chrome
-  headless.
+description: Generate a professional PDF report from a GEO audit using pandoc + Chrome headless.
 category: seo
 risk: critical
 source: https://github.com/zubair-trabzada/geo-seo-claude

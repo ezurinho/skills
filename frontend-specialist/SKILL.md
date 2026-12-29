@@ -1,10 +1,6 @@
 ---
 name: frontend-specialist
-description: Frontend development in React, Vue, Angular, and vanilla JavaScript/TypeScript
-  including UI components, state management, and responsive design. Use when asked
-  to build a UI component, implement a React hook, set up state management (Redux,
-  Zustand, Pinia), fix a CSS layout issue, implement responsive design, add accessibility
-  (WCAG), or optimize frontend performance (bundle size, Core Web Vitals).
+description: Frontend development in React, Vue, Angular, and vanilla JavaScript/TypeScript including UI components, state management, and responsive design. Use when asked to build a UI component, implement a React hook, set up state management (Redux, Zustand, Pinia), fix a CSS layout issue, implement responsive design, add accessibility (WCAG), or optimize frontend performance (bundle size, Core Web Vitals).
 allowed-tools:
 - Read
 - Write

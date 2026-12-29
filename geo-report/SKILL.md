@@ -1,7 +1,6 @@
 ---
 name: geo-report
-description: Generate a professional, client-facing GEO report combining all audit
-  results into a single deliverable with scores, findings, and prioritized actions
+description: Generate a professional, client-facing GEO report combining all audit results into a single deliverable with scores, findings, and prioritized actions
 category: seo
 risk: safe
 source: https://github.com/zubair-trabzada/geo-seo-claude

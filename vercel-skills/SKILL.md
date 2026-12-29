@@ -1,9 +1,6 @@
 ---
 name: vercel-skills
-description: |
-  Official Vercel agent skills for UI review and React work: Web Interface Guidelines
-  compliance review, writing guidelines review, React/Next.js performance, component
-  composition patterns, and React View Transitions. Lives in the vercel-labs/agent-skills collection.
+description: "Official Vercel agent skills for UI review and React work: Web Interface Guidelines compliance review, writing guidelines review, React/Next.js performance, component composition patterns, and React View Transitions. Lives in the vercel-labs/agent-skills collection."
 triggers:
   - "Vercel skill"
   - "web design guidelines"

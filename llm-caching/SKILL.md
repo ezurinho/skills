@@ -1,7 +1,6 @@
 ---
 name: llm-caching
-description: Implement multi-layer LLM caching with exact match, semantic similarity,
-  and provider-side prompt caching.
+description: Implement multi-layer LLM caching with exact match, semantic similarity, and provider-side prompt caching.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

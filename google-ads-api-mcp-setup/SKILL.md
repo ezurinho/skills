@@ -1,14 +1,6 @@
 ---
 name: google-ads-api-mcp-setup
-description: >-
-  Guides developers through installing and configuring the official open-source
-  Google Ads MCP Server (local stdio or Cloud Run HTTP). Use when a user wants
-  to connect an AI assistant (such as Antigravity, Gemini CLI, Claude, or
-  Cursor) to Google Ads for reporting, metadata discovery, and guarded asset,
-  video upload, and label mutations. Don't use for writing Google Ads API
-  client-library or raw REST code (use google-ads-api-quickstart instead) or
-  for diagnosing account performance issues once MCP is configured (use
-  google-ads-api-account-diagnostics instead).
+description: Guides developers through installing and configuring the official open-source Google Ads MCP Server (local stdio or Cloud Run HTTP). Use when a user wants to connect an AI assistant (such as Antigravity, Gemini CLI, Claude, or Cursor) to Google Ads for reporting, metadata discovery, and guarded asset, video upload, and label mutations. Don't use for writing Google Ads API client-library or raw REST code (use google-ads-api-quickstart instead) or for diagnosing account performance issues once MCP is configured (use google-ads-api-account-diagnostics instead).
 compatibility: Python 3.10+, pipx
 metadata:
   author: google-ads-api-team

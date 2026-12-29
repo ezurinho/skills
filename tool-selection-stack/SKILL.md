@@ -1,12 +1,6 @@
 ---
 name: tool-selection-stack
-description: >-
-  Build the right GTM tool stack for any stage — solo founder ($100/mo), small
-  team ($500/mo), growth team ($2K/mo), and enterprise ($10K+/mo). With cost
-  breakdowns, tool comparisons, and stack architecture. Use when choosing GTM
-  tools, building a tech stack, comparing platforms, or optimizing tool spend.
-  Triggers on: "tool stack", "tech stack", "GTM tools", "which tool", "compare
-  tools", "tool budget", "stack for my stage", or any tool selection request.
+description: "Build the right GTM tool stack for any stage — solo founder ($100/mo), small team ($500/mo), growth team ($2K/mo), and enterprise ($10K+/mo). With cost breakdowns, tool comparisons, and stack architecture. Use when choosing GTM tools, building a tech stack, comparing platforms, or optimizing tool spend. Triggers on: \"tool stack\", \"tech stack\", \"GTM tools\", \"which tool\", \"compare tools\", \"tool budget\", \"stack for my stage\", or any tool selection request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

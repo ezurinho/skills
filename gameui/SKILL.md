@@ -1,7 +1,6 @@
 ---
 name: gameui
-description: >-
-  Game UI rules for Godot 4: menus, HUD, settings, pause, dialogs, inventories, prompts. Use for any UI work in a Godot game. Game UI is not web UI: it must work with gamepad and keyboard focus (not hover), fixed design resolution with stretch modes and safe areas (not responsive breakpoints), one project Theme with type variations, CanvasLayer structure, readable HUD, pause handling, localization and accessibility. Prevents web-style "AI slop" UI. Modes: (default) apply to the current UI task, setup, screen, audit.
+description: "Game UI rules for Godot 4: menus, HUD, settings, pause, dialogs, inventories, prompts. Use for any UI work in a Godot game. Game UI is not web UI: it must work with gamepad and keyboard focus (not hover), fixed design resolution with stretch modes and safe areas (not responsive breakpoints), one project Theme with type variations, CanvasLayer structure, readable HUD, pause handling, localization and accessibility. Prevents web-style \"AI slop\" UI. Modes: (default) apply to the current UI task, setup, screen, audit."
 when_to_use: >-
   "make a menu/HUD/settings/pause/inventory/dialog", theming or styling UI, controller support in menus, UI scaling or resolution issues, text overflow, UI accessibility, a review of existing UI.
 argument-hint: "[setup | screen <name> | audit]"

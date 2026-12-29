@@ -1,8 +1,6 @@
 ---
 name: firebase-app-platform
-description: Build and operate apps on Firebase using Auth, Firestore, Cloud Functions,
-  and Hosting. Use when building mobile/web backends with managed services, real-time
-  data sync, or serverless APIs.
+description: Build and operate apps on Firebase using Auth, Firestore, Cloud Functions, and Hosting. Use when building mobile/web backends with managed services, real-time data sync, or serverless APIs.
 category: devops
 risk: critical
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills

@@ -1,7 +1,6 @@
 ---
 name: developer-device-platform-basics
-description: >-
-  DEPRECATED. Use the developer-device-platform-device-streaming skill instead.
+description: DEPRECATED. Use the developer-device-platform-device-streaming skill instead.
 metadata:
   version: "0.5.4"
   publisher: google

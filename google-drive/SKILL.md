@@ -1,11 +1,6 @@
 ---
 name: google-drive
-description: |
-  Interact with Google Drive - search files, find folders, list contents, download files, upload files,
-  create folders, move, copy, rename, and trash files. Use when user asks to: search Google Drive,
-  find a file/folder, list Drive contents, download or upload files, create folders, move files,
-  or organize Drive content. Lightweight integration with standalone OAuth authentication supporting
-  full read/write access.
+description: "Interact with Google Drive - search files, find folders, list contents, download files, upload files, create folders, move, copy, rename, and trash files. Use when user asks to: search Google Drive, find a file/folder, list Drive contents, download or upload files, create folders, move files, or organize Drive content. Lightweight integration with standalone OAuth authentication supporting full read/write access."
 license: Apache-2.0
 metadata:
   author: sanjay3290

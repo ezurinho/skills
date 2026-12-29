@@ -1,5 +1,5 @@
 ---
-name: gas-ops
+name: Larry-kang__antigravity-agent-config
 description: Use when developing, operating, or deploying Google Apps Script projects with CI/CD automation.
 metadata:
   version: "1.1.0"

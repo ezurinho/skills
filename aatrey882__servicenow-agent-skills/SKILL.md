@@ -1,10 +1,6 @@
 ---
-name: sn-scripting
-description: >
-  Generates GlideRecord queries, Script Include classes, and client scripts
-  for ServiceNow legacy scripting. Use for Business Rules, Scheduled Jobs,
-  server-side Script Includes, and client-side g_form/g_user scripts.
-  Redirects to sn-sdk-fluent when Fluent SDK is detected in the workspace.
+name: aatrey882__servicenow-agent-skills
+description: Generates GlideRecord queries, Script Include classes, and client scripts for ServiceNow legacy scripting. Use for Business Rules, Scheduled Jobs, server-side Script Includes, and client-side g_form/g_user scripts. Redirects to sn-sdk-fluent when Fluent SDK is detected in the workspace.
 compatibility: Designed for Claude Code, Cursor, VS Code Copilot, Antigravity, Codex, and similar AI coding tools.
 license: Apache-2.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: speed
+name: SeanZoR__claude-speed-reader
 description: Launch RSVP speed reader for text
 trigger: command
 tools: Write, Bash, Read

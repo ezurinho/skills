@@ -1,5 +1,5 @@
 ---
-name: macos-screen-recorder
+name: connerkward__macos-screen-recorder-system-audio
 description: Headless macOS screen recorder that captures the main display PLUS system audio via ScreenCaptureKit — no BlackHole/loopback driver, no sudo, just the standard Screen Recording permission. Use when you need to script a screen recording WITH system sound on macOS from the CLI (demos, captures, voice-demo recording) — the case QuickTime and `screencapture -v` can't cover without a virtual audio device.
 author: Conner K Ward
 ---

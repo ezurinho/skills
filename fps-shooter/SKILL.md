@@ -1,11 +1,6 @@
 ---
 name: fps-shooter
-description: >
-  Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage
-  falloff, recoil patterns, ADS sensitivity and lag-compensated hits. Use for a Doom- or
-  Counter-Strike-like, or guns that feel weak or shots that do not register. Not for the camera
-  rig (`camera-systems`), shake and hit-stop (`game-feel`) or raycast APIs (`godot-physics`,
-  `unity-physics`).
+description: "Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, recoil patterns, ADS sensitivity and lag-compensated hits. Use for a Doom- or Counter-Strike-like, or guns that feel weak or shots that do not register. Not for the camera rig (`camera-systems`), shake and hit-stop (`game-feel`) or raycast APIs (`godot-physics`, `unity-physics`)."
 ---
 
 # FPS shooter

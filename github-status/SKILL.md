@@ -1,12 +1,6 @@
 ---
 name: github-status
-description: >-
-  Cross-machine overview of all GitHub-owned clones with pending work, open issues or unadopted
-  conventions; prints a table and publishes an HTML report.
-  TRIGGER when: /github-status, an overview across repos, "which repos have unpushed commits", "what's
-  new on remotes", "what have I been working on", "which repos are behind on conventions", or "what is
-  uncommitted on the other machine".
-  DO NOT TRIGGER when: the question is about one repo (`/repo-status`).
+description: "Cross-machine overview of all GitHub-owned clones with pending work, open issues or unadopted conventions; prints a table and publishes an HTML report. TRIGGER when: /github-status, an overview across repos, \"which repos have unpushed commits\", \"what's new on remotes\", \"what have I been working on\", \"which repos are behind on conventions\", or \"what is uncommitted on the other machine\". DO NOT TRIGGER when: the question is about one repo (`/repo-status`)."
 allowed-tools: Bash(python ~/.claude/skills/github-status/scripts/repos-status.py:*), Bash(python3 ~/.claude/skills/github-status/scripts/repos-status.py:*), Bash(test -f ~/.claude/skills/github-status/config/config.env:*), Bash(grep -q PEER_SSH ~/.claude/skills/github-status/config/config.env:*), PowerShell, AskUserQuestion, Read(~/.claude/skills/github-status/config/config.env), Write(~/.claude/skills/github-status/config/config.env)
 ---
 

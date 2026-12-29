@@ -1,12 +1,6 @@
 ---
 name: dating-web
-description: |
-  A consumer-feeling dating / matchmaking dashboard — left rail navigation,
-  ticker bar of community signals, headline KPIs, a 30-day mutual-matches
-  bar chart, and a match-rate trend block. Editorial typography, restrained
-  accent. Use when the brief asks for a "dating site", "matchmaking",
-  "community dashboard", "social network dashboard", or any consumer
-  product where the data is the story.
+description: A consumer-feeling dating / matchmaking dashboard — left rail navigation, ticker bar of community signals, headline KPIs, a 30-day mutual-matches bar chart, and a match-rate trend block. Editorial typography, restrained accent. Use when the brief asks for a "dating site", "matchmaking", "community dashboard", "social network dashboard", or any consumer product where the data is the story.
 triggers:
   - "dating app"
   - "dating site"

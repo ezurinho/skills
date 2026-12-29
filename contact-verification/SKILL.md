@@ -1,13 +1,6 @@
 ---
 name: contact-verification
-description: >-
-  Verify email addresses before they enter outbound sequences to prevent bounces
-  and protect sender reputation. Use when the user wants to validate emails,
-  check deliverability, verify contact data, prevent bounces, clean a list, or
-  ensure their outreach list is safe to send. Triggers on: \"verify emails\",
-  \"validate this list\", \"check if these emails are real\", \"email verification\",
-  \"bounce prevention\", \"clean my list\", \"are these safe to send\", or any request
-  to confirm email deliverability before outreach.
+description: "Verify email addresses before they enter outbound sequences to prevent bounces and protect sender reputation. Use when the user wants to validate emails, check deliverability, verify contact data, prevent bounces, clean a list, or ensure their outreach list is safe to send. Triggers on: \\\"verify emails\\\", \\\"validate this list\\\", \\\"check if these emails are real\\\", \\\"email verification\\\", \\\"bounce prevention\\\", \\\"clean my list\\\", \\\"are these safe to send\\\", or any request to confirm email deliverability before outreach."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

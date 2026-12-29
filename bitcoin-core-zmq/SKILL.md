@@ -1,11 +1,6 @@
 ---
 name: bitcoin-core-zmq
-description: |
-  ZeroMQ notifications from Bitcoin Core: rawblock, rawtx, hashblock,
-  hashtx, sequence. Subscribe over TCP/IPC, integration patterns for
-  Electrs, BTCPay, Lightning nodes.
-  USE WHEN: building real-time integrations with bitcoind, monitoring
-  mempool sequence, integrating LN nodes.
+description: "ZeroMQ notifications from Bitcoin Core: rawblock, rawtx, hashblock, hashtx, sequence. Subscribe over TCP/IPC, integration patterns for Electrs, BTCPay, Lightning nodes. USE WHEN: building real-time integrations with bitcoind, monitoring mempool sequence, integrating LN nodes."
 allowed-tools: Read, Grep, Glob
 ---
 

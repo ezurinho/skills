@@ -1,17 +1,6 @@
 ---
 name: meshy-3d
-description: >-
-  Produce 3D assets with Meshy (meshy.ai) through its REST API and web
-  platform — text-to-3D, image-to-3D, multi-image-to-3D, AI texturing/PBR,
-  remesh/topology control, UV, and auto-rigging/animation. Use this skill when
-  an agent must generate a mesh from a prompt or reference image, control
-  polygon count and topology, apply or restyle textures, rig a humanoid for
-  animation, export to GLB/FBX/OBJ/USDZ/STL for Unity/Unreal/Blender, drive
-  Meshy's asynchronous job API (auth, polling, streaming, webhooks, credits,
-  rate limits), review generated meshes for game/film/print readiness, or
-  decide whether Meshy is the right tool at all. Not for editing an existing
-  hand-modeled asset's geometry, hard-surface CAD with exact dimensions, or
-  guaranteed-watertight manufacturing parts.
+description: Produce 3D assets with Meshy (meshy.ai) through its REST API and web platform — text-to-3D, image-to-3D, multi-image-to-3D, AI texturing/PBR, remesh/topology control, UV, and auto-rigging/animation. Use this skill when an agent must generate a mesh from a prompt or reference image, control polygon count and topology, apply or restyle textures, rig a humanoid for animation, export to GLB/FBX/OBJ/USDZ/STL for Unity/Unreal/Blender, drive Meshy's asynchronous job API (auth, polling, streaming, webhooks, credits, rate limits), review generated meshes for game/film/print readiness, or decide whether Meshy is the right tool at all. Not for editing an existing hand-modeled asset's geometry, hard-surface CAD with exact dimensions, or guaranteed-watertight manufacturing parts.
 ---
 
 # Meshy 3D generation

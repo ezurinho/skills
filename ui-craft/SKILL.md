@@ -1,11 +1,6 @@
 ---
 name: ui-craft
-description: |
-  Design engineering skill for AI coding agents: opinionated rules for how interfaces should look,
-  move, and feel, a required discovery phase before coding, domain references, three style variants
-  (minimal, editorial, dense-dashboard), and an anti-slop approach that flags generic patterns such
-  as centered hero sections, Inter-only typography, and three-column card grids. Covers premium UI
-  taste, component patterns, and design-engineering workflows.
+description: "Design engineering skill for AI coding agents: opinionated rules for how interfaces should look, move, and feel, a required discovery phase before coding, domain references, three style variants (minimal, editorial, dense-dashboard), and an anti-slop approach that flags generic patterns such as centered hero sections, Inter-only typography, and three-column card grids. Covers premium UI taste, component patterns, and design-engineering workflows."
 triggers:
   - "ui-craft"
   - "anti-slop"

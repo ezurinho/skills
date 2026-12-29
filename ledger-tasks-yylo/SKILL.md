@@ -1,7 +1,6 @@
 ---
 name: ledger-tasks-yylo
-description: 'Use YYLO Ledger task management: create, list, search, get, mark, update,
-  archive, deps, ready, order and merge with dependencies.'
+description: "'Use YYLO Ledger task management: create, list, search, get, mark, update, archive, deps, ready, order and merge with dependencies.'"
 category: project-management
 risk: critical
 source: https://github.com/yylo-dev/yylo-skills

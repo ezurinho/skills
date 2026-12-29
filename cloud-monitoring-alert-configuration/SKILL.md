@@ -11,15 +11,7 @@ metadata:
     Cloud Run, Google Kubernetes Engine, Compute Engine, and Vertex AI Agent
     Engine.
   canonical_source: https://docs.cloud.google.com/monitoring/alerts.md
-description: >-
-  Configures Cloud Monitoring alerting policies using Terraform and
-  PromQL across Cloud Run, Google Kubernetes Engine (GKE), Compute Engine, AI
-  Hypercomputer reservations, Vertex AI Agent Engine, and generic Google Cloud
-  resources. Use when creating, reviewing, migrating, or deduplicating Terraform
-  alerting policies for latency, traffic, error rates, saturation, host or
-  reservation maintenance, GPU XID insights, or AI agent telemetry. Don't use
-  for standalone PromQL query authoring without alerting, log querying, or
-  billing cost audits.
+description: Configures Cloud Monitoring alerting policies using Terraform and PromQL across Cloud Run, Google Kubernetes Engine (GKE), Compute Engine, AI Hypercomputer reservations, Vertex AI Agent Engine, and generic Google Cloud resources. Use when creating, reviewing, migrating, or deduplicating Terraform alerting policies for latency, traffic, error rates, saturation, host or reservation maintenance, GPU XID insights, or AI agent telemetry. Don't use for standalone PromQL query authoring without alerting, log querying, or billing cost audits.
 ---
 
 # Configure Cloud Monitoring Alerts

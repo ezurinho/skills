@@ -1,9 +1,6 @@
 ---
-name: hcom-agent-messaging
-description: >
-  Multi-agent communication for AI coding tools. Agents message, watch,
-  and spawn each other across terminals. Use when setting up hcom or
-  troubleshooting.
+name: aannoo__hcom
+description: Multi-agent communication for AI coding tools. Agents message, watch, and spawn each other across terminals. Use when setting up hcom or troubleshooting.
 ---
 
 # hcom — multi-agent communication for AI coding tools

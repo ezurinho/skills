@@ -1,13 +1,6 @@
 ---
 name: cold-email-copywriting
-description: >-
-  Writes high-converting cold email copy using the 3-line framework,
-  proven subject line patterns, and persona-specific variants. Use when the
-  user asks to write, improve, or critique cold email copy, craft subject
-  lines, personalize outreach at any tier, or apply copywriting frameworks
-  like PAS, BAB, AIDA, or SPARK. Activates on phrases like "write a cold
-  email," "draft outreach," "improve my cold email copy," "subject line
-  help," or "personalize this email."
+description: Writes high-converting cold email copy using the 3-line framework, proven subject line patterns, and persona-specific variants. Use when the user asks to write, improve, or critique cold email copy, craft subject lines, personalize outreach at any tier, or apply copywriting frameworks like PAS, BAB, AIDA, or SPARK. Activates on phrases like "write a cold email," "draft outreach," "improve my cold email copy," "subject line help," or "personalize this email."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

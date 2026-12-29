@@ -1,9 +1,6 @@
 ---
 name: devops-orchestrator
-description: Multi-domain DevOps coordination for phased infrastructure delivery across
-  cloud, IaC, containers, CI/CD, security, and monitoring. Use when a task spans
-  multiple domains, when you're unsure which infrastructure specialist should lead,
-  or when a project needs an explicit phase plan with specialist handoffs.
+description: Multi-domain DevOps coordination for phased infrastructure delivery across cloud, IaC, containers, CI/CD, security, and monitoring. Use when a task spans multiple domains, when you're unsure which infrastructure specialist should lead, or when a project needs an explicit phase plan with specialist handoffs.
 allowed-tools:
 - Read
 - Write

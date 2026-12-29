@@ -1,13 +1,6 @@
 ---
 name: multi-channel-outreach
-description: >-
-  Design and execute multi-channel outbound sequences across email, LinkedIn,
-  cold calls, and SMS. Use when the user wants to coordinate outreach across
-  channels, build multi-touch sequences, add LinkedIn to their outbound, or
-  create a channel mix strategy. Triggers on: "multi-channel", "LinkedIn outreach",
-  "cold calling", "SMS outreach", "channel mix", "add LinkedIn to sequence",
-  "cross-channel", "multi-touch", or any request to coordinate multiple outreach
-  channels.
+description: "Design and execute multi-channel outbound sequences across email, LinkedIn, cold calls, and SMS. Use when the user wants to coordinate outreach across channels, build multi-touch sequences, add LinkedIn to their outbound, or create a channel mix strategy. Triggers on: \"multi-channel\", \"LinkedIn outreach\", \"cold calling\", \"SMS outreach\", \"channel mix\", \"add LinkedIn to sequence\", \"cross-channel\", \"multi-touch\", or any request to coordinate multiple outreach channels."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

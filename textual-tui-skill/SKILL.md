@@ -1,10 +1,6 @@
 ---
 name: textual-tui-skill
-description: |
-  Deep-dive Textual (Python) TUI skill: built-in widgets, layout systems, TCSS styling,
-  reactive programming, background workers, multi-screen navigation, modal dialogs, and
-  testing via the Pilot API. Covers common pitfalls and thread-safety rules for
-  async/worker patterns, with working example apps.
+description: "Deep-dive Textual (Python) TUI skill: built-in widgets, layout systems, TCSS styling, reactive programming, background workers, multi-screen navigation, modal dialogs, and testing via the Pilot API. Covers common pitfalls and thread-safety rules for async/worker patterns, with working example apps."
 triggers:
   - "Textual TUI"
   - "textual-tui-skill"

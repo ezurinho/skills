@@ -1,12 +1,6 @@
 ---
 name: brand-kit
-description: >-
-  Build a complete brand kit for B2B SaaS — logo design and usage, color palette,
-  typography, voice and tone, visual identity, brand guidelines, and asset
-  templates. Use when creating a brand from scratch, rebranding, or building
-  consistent visual identity. Triggers on: "brand kit", "brand identity", "logo
-  design", "brand guidelines", "visual identity", "brand book", "rebrand",
-  "brand colors", or any brand-building request.
+description: "Build a complete brand kit for B2B SaaS — logo design and usage, color palette, typography, voice and tone, visual identity, brand guidelines, and asset templates. Use when creating a brand from scratch, rebranding, or building consistent visual identity. Triggers on: \"brand kit\", \"brand identity\", \"logo design\", \"brand guidelines\", \"visual identity\", \"brand book\", \"rebrand\", \"brand colors\", or any brand-building request."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

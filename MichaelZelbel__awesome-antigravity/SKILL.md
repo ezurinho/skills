@@ -1,5 +1,5 @@
 ---
-name: strip-ai-tells
+name: MichaelZelbel__awesome-antigravity
 description: Use when prose a human reads as writing sounds machine-written and needs an edit that fixes it rather than a report about it. Trigger on "make this sound human", "de-AI this", "humanize this chapter", "does this read as AI", or an editing pass over a manuscript, chapter, draft, post or sales page. Handles a whole book one chapter at a time.
 ---
 

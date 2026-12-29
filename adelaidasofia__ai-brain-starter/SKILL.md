@@ -1,5 +1,5 @@
 ---
-name: rise
+name: adelaidasofia__ai-brain-starter
 description: "Use in the morning: wake-up check-in, the day's priorities and intention. Pairs with /journal at night. /rise"
 ---
 

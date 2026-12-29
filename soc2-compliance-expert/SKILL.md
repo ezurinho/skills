@@ -1,11 +1,6 @@
 ---
 name: soc2-compliance-expert
-description: >
-  SOC 2 Type I and Type II readiness against the Trust Services Criteria. Scores
-  a controls file for gaps, audits an infrastructure config (DNS, TLS, cloud,
-  endpoints, CI/CD, secrets, access) and tracks audit evidence. Use when preparing
-  for a SOC 2 audit, checking which controls or evidence are missing, or validating
-  infrastructure settings before a CPA firm engagement.
+description: SOC 2 Type I and Type II readiness against the Trust Services Criteria. Scores a controls file for gaps, audits an infrastructure config (DNS, TLS, cloud, endpoints, CI/CD, secrets, access) and tracks audit evidence. Use when preparing for a SOC 2 audit, checking which controls or evidence are missing, or validating infrastructure settings before a CPA firm engagement.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

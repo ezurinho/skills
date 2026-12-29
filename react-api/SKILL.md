@@ -1,14 +1,8 @@
 ---
 name: react-api
-description: |
-  React patterns for API consumption. Covers custom hooks, Suspense, SWR,
-  error boundaries, and real-time updates.
+description: "React patterns for API consumption. Covers custom hooks, Suspense, SWR, error boundaries, and real-time updates. USE WHEN: user mentions \"data fetching in React\", \"useFetch\", \"SWR\", \"fetch hook\", \"API integration\", \"REST API\", asks about \"React data loading\", \"custom fetch hooks\" DO NOT USE FOR: TanStack Query specific features - use `state-tanstack-query`, GraphQL - use GraphQL-specific libraries, Non-React frameworks"
 
-  USE WHEN: user mentions "data fetching in React", "useFetch", "SWR", "fetch hook",
-  "API integration", "REST API", asks about "React data loading", "custom fetch hooks"
 
-  DO NOT USE FOR: TanStack Query specific features - use `state-tanstack-query`,
-  GraphQL - use GraphQL-specific libraries, Non-React frameworks
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 

@@ -1,11 +1,6 @@
 ---
 name: campaign-governance
-description: >-
-  Sets campaign governance: naming conventions, UTM standards, campaign
-  hierarchy, launch RACI, and ROI and budget tracking. Use when campaign data is
-  inconsistent across tools, the team needs UTM rules, or ownership of a launch
-  is unclear. Triggers on: "campaign governance", "UTM strategy", "campaign
-  naming", "marketing ops governance", "UTM governance".
+description: "Sets campaign governance: naming conventions, UTM standards, campaign hierarchy, launch RACI, and ROI and budget tracking. Use when campaign data is inconsistent across tools, the team needs UTM rules, or ownership of a launch is unclear. Triggers on: \"campaign governance\", \"UTM strategy\", \"campaign naming\", \"marketing ops governance\", \"UTM governance\"."
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

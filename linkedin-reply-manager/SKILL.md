@@ -1,10 +1,6 @@
 ---
 name: linkedin-reply-manager
-description: >
-  Triages a pasted LinkedIn comment section and drafts replies: which comments
-  to answer, in what order, which to ignore. Use when answering comments on
-  your own post, replying inside a thread, or clearing a backlog. Use when
-  you have comments to sort and answer, or draft replies to check before pasting.
+description: "Triages a pasted LinkedIn comment section and drafts replies: which comments to answer, in what order, which to ignore. Use when answering comments on your own post, replying inside a thread, or clearing a backlog. Use when you have comments to sort and answer, or draft replies to check before pasting."
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

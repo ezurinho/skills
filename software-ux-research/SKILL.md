@@ -1,9 +1,6 @@
 ---
 name: software-ux-research
-description: |
-  De-risk product decisions with UX research: method choice, study design, findings synthesis
-  and research operations (interviews, usability tests, surveys, research repository and consent
-  practice), backed by a library of reference guides and templates.
+description: "De-risk product decisions with UX research: method choice, study design, findings synthesis and research operations (interviews, usability tests, surveys, research repository and consent practice), backed by a library of reference guides and templates."
 triggers:
   - "software UX research"
   - "UX research ops"

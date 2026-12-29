@@ -1,13 +1,8 @@
 ---
 name: tauri
-description: |
-  Tauri framework for building cross-platform desktop applications
-  with Rust backend and web frontend. Covers architecture, IPC commands,
-  plugins, bundling, code signing, and security best practices.
+description: "Tauri framework for building cross-platform desktop applications with Rust backend and web frontend. Covers architecture, IPC commands, plugins, bundling, code signing, and security best practices. USE WHEN: user mentions \"Tauri\", \"Rust desktop app\", asks about \"Tauri commands\", \"Tauri plugins\", \"Tauri IPC\", \"Rust + Svelte/React\", \"lightweight desktop app\", \"Tauri bundling\", \"Tauri security\" DO NOT USE FOR: Electron applications - use `electron` skill instead"
 
-  USE WHEN: user mentions "Tauri", "Rust desktop app", asks about "Tauri commands", "Tauri plugins", "Tauri IPC", "Rust + Svelte/React", "lightweight desktop app", "Tauri bundling", "Tauri security"
 
-  DO NOT USE FOR: Electron applications - use `electron` skill instead
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 # Tauri Core Knowledge

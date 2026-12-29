@@ -1,11 +1,6 @@
 ---
 name: customer-marketing
-description: >-
-  Customer marketing and advocacy programs — case studies, testimonials,
-  customer reference programs, NPS-driven advocacy, customer communities,
-  user conferences, champion programs, logo usage, and review generation
-  (G2, Capterra). Use when building customer marketing, generating case
-  studies, launching a reference program, or mobilizing customer advocates.
+description: Customer marketing and advocacy programs — case studies, testimonials, customer reference programs, NPS-driven advocacy, customer communities, user conferences, champion programs, logo usage, and review generation (G2, Capterra). Use when building customer marketing, generating case studies, launching a reference program, or mobilizing customer advocates.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:

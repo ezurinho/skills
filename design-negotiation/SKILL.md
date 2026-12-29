@@ -1,8 +1,6 @@
 ---
 name: design-negotiation
-description: |
-  Advocate for design quality, scope, and time with cross-functional partners using
-  evidence and shared goals — not taste or authority.
+description: Advocate for design quality, scope, and time with cross-functional partners using evidence and shared goals — not taste or authority.
 triggers:
   - "design negotiation"
   - "design advocacy"

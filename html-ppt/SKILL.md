@@ -1,7 +1,6 @@
 ---
 name: html-ppt
-description: |
-  HTML PPT Studio: author static HTML presentations from templates. One theme file is one look, one layout file is one page type, one animation class is one entry effect. Includes full-deck templates, canvas FX, and a presenter mode with speaker script and timer. No build step.
+description: "HTML PPT Studio: author static HTML presentations from templates. One theme file is one look, one layout file is one page type, one animation class is one entry effect. Includes full-deck templates, canvas FX, and a presenter mode with speaker script and timer. No build step."
 triggers:
   - "HTML PPT Studio"
   - "html-ppt"

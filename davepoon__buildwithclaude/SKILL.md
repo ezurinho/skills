@@ -1,5 +1,5 @@
 ---
-name: freshdesk-automation
+name: davepoon__buildwithclaude
 description: Automate Freshdesk helpdesk operations including tickets, contacts, companies, notes, and replies via Rube MCP (Composio). Always search tools first for current schemas.
 requires:
   mcp: [rube]

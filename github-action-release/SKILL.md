@@ -1,24 +1,9 @@
 ---
 name: github-action-release
-description: >-
-    **WORKFLOW SKILL** — End-to-end release process for a GitHub Action repository
-    (e.g., Azure/setup-azd). Covers pre-release smoke testing with `@main`, version
-    bumping across CHANGELOG/README/package.json/package-lock.json, tagging,
-    drafting a GitHub Release, Marketplace publishing, and post-release validation
-    against a consumer repo.
+description: "**WORKFLOW SKILL** — End-to-end release process for a GitHub Action repository (e.g., Azure/setup-azd). Covers pre-release smoke testing with `@main`, version bumping across CHANGELOG/README/package.json/package-lock.json, tagging, drafting a GitHub Release, Marketplace publishing, and post-release validation against a consumer repo. INVOKES: git CLI, gh CLI, npm, ask_user, azd CLI. USE FOR: release a GitHub Action, cut a new GHA release, publish to GitHub Marketplace, tag new version of setup-azd, draft GitHub release, bump action version, release setup-azd v2.x, post-release verification, run release workflow for an action repo, validate new action version in a consumer repo, fix azd pipeline credentials after release. DO NOT USE FOR: general code PRs (use pull-request), code review (use code-review), building the action source (use implementation), releasing non-Action Node/npm packages (this skill is specific to GHA Marketplace releases)."
 
-    INVOKES: git CLI, gh CLI, npm, ask_user, azd CLI.
 
-    USE FOR: release a GitHub Action, cut a new GHA release, publish to GitHub
-    Marketplace, tag new version of setup-azd, draft GitHub release, bump action
-    version, release setup-azd v2.x, post-release verification, run release workflow
-    for an action repo, validate new action version in a consumer repo, fix azd
-    pipeline credentials after release.
 
-    DO NOT USE FOR: general code PRs (use pull-request), code review (use
-    code-review), building the action source (use implementation), releasing
-    non-Action Node/npm packages (this skill is specific to GHA Marketplace
-    releases).
 ---
 
 # github-action-release

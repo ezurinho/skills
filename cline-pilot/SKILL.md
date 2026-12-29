@@ -1,9 +1,6 @@
 ---
 name: cline-pilot
-description: >-
-  Proxy Cline CLI coding tasks: dispatch, monitor background runs via hard evidence,
-  relay decision points in a fixed format, verify against a checklist, and learn
-  per-tag preferences over time.
+description: "Proxy Cline CLI coding tasks: dispatch, monitor background runs via hard evidence, relay decision points in a fixed format, verify against a checklist, and learn per-tag preferences over time."
 risk: critical
 category: agent-orchestration
 source: https://github.com/gongdear/cline-pilot

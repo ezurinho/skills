@@ -1,9 +1,6 @@
 ---
 name: agent-tool-builder
-description: Tools are how AI agents interact with the world. A well-designed
-  tool is the difference between an agent that works and one that hallucinates,
-  fails silently, or wastes tokens. This skill covers
-  tool design from schema to error handling.
+description: Tools are how AI agents interact with the world. A well-designed tool is the difference between an agent that works and one that hallucinates, fails silently, or wastes tokens. This skill covers tool design from schema to error handling.
 risk: critical
 source: vibeship-spawner-skills (Apache 2.0)
 date_added: 2026-02-27

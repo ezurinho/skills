@@ -1,16 +1,6 @@
 ---
 name: uv-python
-description: >
-  Deep uv (Astral Python packaging/runtime) operational intuition —
-  project model, lockfile semantics, workspaces, PEP 735 dependency
-  groups, `[tool.uv.sources]`, build-isolation, managed Python,
-  migration from pip/poetry/pipx. Load for uv workflow choices,
-  lockfile behaviour, workspace layout, dependency-source quirks,
-  build-isolation, or migration. Skip for ordinary Python coding,
-  library APIs, or generic packaging primers. Triggers on: "uv lock",
-  "uv sync --frozen", "uv.lock universal resolution",
-  "tool.uv.sources", "dependency-groups PEP 735", "uvx",
-  "no-build-isolation", "UV_LINK_MODE", "PEP 723 inline script".
+description: "Deep uv (Astral Python packaging/runtime) operational intuition — project model, lockfile semantics, workspaces, PEP 735 dependency groups, `[tool.uv.sources]`, build-isolation, managed Python, migration from pip/poetry/pipx. Load for uv workflow choices, lockfile behaviour, workspace layout, dependency-source quirks, build-isolation, or migration. Skip for ordinary Python coding, library APIs, or generic packaging primers. Triggers on: \"uv lock\", \"uv sync --frozen\", \"uv.lock universal resolution\", \"tool.uv.sources\", \"dependency-groups PEP 735\", \"uvx\", \"no-build-isolation\", \"UV_LINK_MODE\", \"PEP 723 inline script\"."
 ---
 
 # uv (Astral) Operational Guide

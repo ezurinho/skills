@@ -1,4 +1,5 @@
 ---
+name: data-driven-design
 title: Data-Driven Design
 description: GIS integration, sensor data, occupancy analytics, space syntax analysis, urban data analytics, climate data processing, and API data sources for evidence-based AEC computational design
 version: 1.0.0
