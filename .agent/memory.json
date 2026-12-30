@@ -28,6 +28,13 @@
       "tries": 1,
       "last": "2026-12-30T10:31:08Z",
       "streak": 0
+    },
+    "write_warning_report": {
+      "wins": 1,
+      "losses": 0,
+      "tries": 1,
+      "last": "2026-12-30T13:14:29Z",
+      "streak": 0
     }
   },
   "contexts": {
@@ -64,6 +71,15 @@
         "losses": 0,
         "tries": 1,
         "last": "2026-12-30T10:31:08Z",
+        "streak": 0
+      }
+    },
+    "write_warning_report": {
+      ".agent/skill-warnings.md": {
+        "wins": 1,
+        "losses": 0,
+        "tries": 1,
+        "last": "2026-12-30T13:14:29Z",
         "streak": 0
       }
     }
@@ -110,12 +126,23 @@
       "ok": true,
       "explored": false,
       "detail": "wrote 321 error skills (321 errors) to .agent/skill-errors.md"
+    },
+    {
+      "ts": "2026-12-30T13:14:29Z",
+      "kind": "write_warning_report",
+      "title": "Write warning report",
+      "context": ".agent/skill-warnings.md",
+      "score": 0.25,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 55,480 warnings (15,219 skills) to .agent/skill-warnings.md"
     }
   ],
   "last_observation": {
-    "timestamp": "2026-12-30T10:31:21Z",
-    "version": "1.7.0",
-    "checks_ok": 12,
+    "timestamp": "2026-12-30T13:14:34Z",
+    "version": "1.8.0",
+    "checks_ok": 13,
     "checks_failed": [
       "skills_check",
       "duplicate_skills"
@@ -131,8 +158,8 @@
       "risk_words": 0
     },
     "tests": {
-      "total": 83,
-      "passed": 83,
+      "total": 85,
+      "passed": 85,
       "failed": 0
     },
     "duplicates": {
@@ -141,6 +168,10 @@
     },
     "skill_errors": {
       "skills": 321,
+      "report_current": true
+    },
+    "warning_report": {
+      "skills": 15219,
       "report_current": true
     },
     "errors": [

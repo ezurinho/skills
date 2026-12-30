@@ -1793,13 +1793,21 @@ class AgentTests(TempRootCase):
         self.assertEqual(skills["warning_kinds"], {"risk is not lowercase": 1})
         self.assertIn("docs_flags", [check["name"] for check in observation["checks"]])
         check_map = {check["name"]: check for check in observation["checks"]}
-        for name in ("changelog_history", "readme_agent", "duplicate_skills", "skill_errors_report"):
+        for name in (
+            "changelog_history",
+            "readme_agent",
+            "duplicate_skills",
+            "skill_errors_report",
+            "skill_warnings_report",
+        ):
             self.assertIn(name, check_map)
         self.assertTrue(check_map["changelog_history"]["ok"])
         self.assertTrue(check_map["duplicate_skills"]["ok"])
         self.assertFalse(check_map["readme_agent"]["ok"])
         self.assertFalse(check_map["skill_errors_report"]["ok"])
+        self.assertFalse(check_map["skill_warnings_report"]["ok"])
         self.assertEqual(observation["metrics"]["skill_errors"]["skills"], 1)
+        self.assertEqual(observation["metrics"]["warning_report"]["warnings"], 1)
         self.assertIn("tests", observation["metrics"])
         self.assertIn("scan_cache_check", observation["metrics"]["timings"])
 
@@ -2254,6 +2262,116 @@ class AgentTests(TempRootCase):
         fourth = agent.observe({"root": self.root})
         self.assertFalse(fourth["metrics"]["tests"]["cached"])
         self.assertTrue(fourth["metrics"]["tests"]["ran"])
+
+    def test_warning_report_action(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=[], tools=[]))
+        write_skill(self.root, "beta", skill_text("wrong", tags=["web"], tools=["claude-code"]))
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n2 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skill_warnings_report"]["ok"])
+        self.assertIn("missing or old", checks["skill_warnings_report"]["detail"])
+        self.assertEqual(observation["metrics"]["warning_report"]["warnings"], 2)
+        self.assertEqual(observation["metrics"]["warning_report"]["skills"], 1)
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        kinds = [item["kind"] for item in candidates]
+        self.assertIn("fix_skills_safe", kinds)
+        self.assertNotIn("write_warning_report", kinds)
+        report = agent.run_cycle({"root": self.root, "run_tests": False})
+        self.assertEqual(report["chosen"]["kind"], "fix_skills_safe")
+        self.assertTrue(report["result"]["changed"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        self.assertEqual(observation["metrics"]["skills"]["errors"], 0)
+        self.assertEqual(observation["metrics"]["warning_report"]["warnings"], 2)
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        self.assertEqual([item["kind"] for item in candidates], ["write_warning_report"])
+        candidate = candidates[0]
+        self.assertEqual(candidate["title"], "Write warning report")
+        self.assertEqual(candidate["context"], ".agent/skill-warnings.md")
+        dry = agent.act(candidate, {"root": self.root, "dryRun": True})
+        self.assertTrue(dry["ok"])
+        self.assertTrue(dry["changed"])
+        self.assertIn("would write 2 warnings (1 skills)", dry["detail"])
+        report_path = os.path.join(self.root, ".agent", "skill-warnings.md")
+        self.assertFalse(os.path.exists(report_path))
+        result = agent.act(candidate, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        self.assertIn("wrote 2 warnings (1 skills)", result["detail"])
+        with open(report_path, encoding="utf-8") as handle:
+            text = handle.read()
+        self.assertIn("# Skill warnings", text)
+        self.assertIn("2 skills checked, 1 with warnings, 2 warnings.", text)
+        self.assertIn("| `tags list is empty` | 1 |", text)
+        self.assertIn("| `tools list is empty` | 1 |", text)
+        again = agent.act(candidate, {"root": self.root})
+        self.assertTrue(again["ok"])
+        self.assertFalse(again["changed"])
+        self.assertIn("up to date", again["detail"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertTrue(checks["skill_warnings_report"]["ok"])
+        self.assertIn("listed in .agent/skill-warnings.md", checks["skill_warnings_report"]["detail"])
+        self.assertEqual(agent.decide(observation, memory=agent.new_memory()), [])
+
+    def test_history_records_title_changed_and_recent_trend(self):
+        candidate = {
+            "kind": "fix_readme_count",
+            "title": "Fix README skill count",
+            "context": "README.md",
+            "score": 0.5,
+        }
+        agent.learn(candidate, {"ok": True, "changed": True, "detail": "fixed"}, {"root": self.root})
+        memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
+        self.assertEqual(memory["history"][-1]["title"], "Fix README skill count")
+        self.assertTrue(memory["history"][-1]["changed"])
+        agent.learn(
+            candidate,
+            {"ok": True, "changed": False, "detail": "nothing to do"},
+            {"root": self.root},
+        )
+        agent.learn(candidate, {"ok": False, "changed": False, "detail": "fail"}, {"root": self.root})
+        memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
+        self.assertFalse(memory["history"][-1]["changed"])
+        self.assertFalse(memory["history"][-2]["changed"])
+        summary = agent.status({"root": self.root})
+        self.assertEqual(summary["recent"], {"wins": 2, "tries": 3, "rate": round(3 / 5, 4)})
+        self.assertFalse(summary["last"]["changed"])
+        proc = run_tool("agent.py", ["status", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("recent: 2/3 wins", proc.stdout)
+        self.assertIn("rate 60%", proc.stdout)
+        self.assertIn("last: fix_readme_count · failed", proc.stdout)
+        self.assertIn("agent: Fix README skill count", proc.stdout)
+        raw = {
+            "version": 1,
+            "stats": {
+                "fix_readme_count": {
+                    "wins": 1,
+                    "losses": 0,
+                    "tries": 1,
+                    "last": "2026-12-29T00:00:00Z",
+                    "streak": 0,
+                }
+            },
+            "blocked": [],
+            "history": [
+                {
+                    "ts": "2026-12-29T00:00:00Z",
+                    "kind": "fix_readme_count",
+                    "context": "README.md",
+                    "score": 0.5,
+                    "ok": True,
+                    "detail": "fixed",
+                }
+            ],
+        }
+        write_file(self.root, ".agent/memory.json", json.dumps(raw))
+        proc = run_tool("agent.py", ["status", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("last: fix_readme_count · ok · fixed", proc.stdout)
+        self.assertIn("agent: fix_readme_count · hit rate 100% (1/1) · 0 blocked", proc.stdout)
 
     def test_old_memory_loads_and_health_flags_missing_streak(self):
         raw = {

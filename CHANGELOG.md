@@ -2,6 +2,28 @@
 
 All notable changes to this repo.
 
+## 1.8.0 - 2026-12-30
+
+- Add a new check `skill_warnings_report`: when skills have warnings, the
+  report `.agent/skill-warnings.md` must list the counts by warning type and
+  be up to date.
+- Add a new action `write_warning_report`: writes the warning counts by type
+  to `.agent/skill-warnings.md`. Like the errors report, it waits until safe
+  skill fixes and risk word fixes are done, so the counts match the state
+  after fixes.
+- Improve the learning: history now keeps the action title and whether the
+  action changed anything. `status` shows `no-op` for a success that changed
+  nothing, uses the action title in its first line, and shows the overall
+  recent wins and rate over the last 10 outcomes.
+- Observation reports the warnings report state and keeps it in the memory
+  snapshot.
+- Add 2 tests to `tools/test_tools.py` (85 in total).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md` and
+  `.agent/memory.json` for 1.8.0.
+- Real agent run: wrote `.agent/skill-warnings.md` with 55,480 warnings in
+  15,219 skills. Report line:
+  `agent: Write warning report · hit rate 100% (6/6) · 0 blocked`.
+
 ## 1.7.0 - 2026-12-30
 
 - Add a new check `skill_errors_report`: when skills have errors, the report
