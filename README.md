@@ -3,7 +3,7 @@
 Agent skills collected by the Capy crew. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
-Current version: 1.9.0
+Current version: 1.10.0
 
 ## Layout
 
@@ -130,18 +130,19 @@ runs one loop:
   by the tool code), one skill scan (with a scan cache), README counts,
   README agent section, tools docs, docs commands and flags, CHANGELOG
   history, duplicate skill names, skill errors report, skill warnings
-  report, skill folder names report, memory health, stdlib imports, deps
-  and CI. The scan reports counts by error and warning type plus the risk
-  words that can be fixed. The folder list is read once for the duplicate
-  and names reports.
+  report, skill folder names report, agent files index, memory health,
+  stdlib imports, deps and CI. The scan reports counts by error and warning
+  type plus the risk words that can be fixed. The folder list is read once
+  for the duplicate and names reports.
 - DECIDE: rank actions with simple rules and the learned success rate. The
   rate is recency weighted, and a scope rate blends with the kind rate by
   how many tries the scope has, so a scope with few tries leans on the kind
   rate. The skill errors report and the skill warnings report wait until
   safe skill fixes and risk word fixes are done, so they show the state
   after fixes. The folder names report skips folders already in the
-  duplicate report. When two open actions score within 0.02, the agent
-  tries the scope with fewer tries.
+  duplicate report. The agent files index waits until no report is waiting
+  to be written, so it lists the current files. When two open actions score
+  within 0.02, the agent tries the scope with fewer tries.
 - ACT: apply one safe action: safe skill fixes (`check_skills.py --fix`),
   risk words (`safe` and `none` become `low`), README skill count, README
   version, tools README table, docs flags (a flag typo becomes the closest
@@ -151,8 +152,9 @@ runs one loop:
   review list of skills with errors; it never edits skills), write
   `.agent/skill-warnings.md` (warning counts by type), write
   `.agent/skill-names.md` (a review list of folders whose name is not
-  lowercase kebab-case; it never renames or deletes skills) or compact the
-  agent memory.
+  lowercase kebab-case; it never renames or deletes skills), write
+  `.agent/README.md` (an index of the agent files once two or more reports
+  exist) or compact the agent memory.
 - LEARN: save the outcome in `.agent/memory.json`. A failure streak counts
   failures in a row and resets on success. After two failures of the same
   action and scope, the action is blocked for a cooldown (24 hours, longer
@@ -160,15 +162,16 @@ runs one loop:
   next best one. After the cooldown it retries once. A success clears the
   block. Outcomes older than 30 days fade with a 30-day half-life, so an
   idle action drifts back to the neutral rate. History keeps the action
-  title and whether it changed anything, and marks actions picked while a
-  higher one was blocked or on a near tie with fewer tries. `status` shows
-  the explored wins and tries, the overall recent wins and rate over the
-  last 10 outcomes, and `no-op` for a success that changed nothing. Recent
-  outcomes use `W` for a win, `N` for a no-op win and `L` for a loss. A
-  block whose cooldown ended more than 7 days ago is flagged by the memory
-  health check and dropped by `compact_memory`. The report line counts only
-  active blocks. Every real run keeps a small observation snapshot in
-  memory.
+  title, whether it changed anything and how many seconds it took, and
+  marks actions picked while a higher one was blocked or on a near tie with
+  fewer tries. `status` shows the explored wins and tries, the overall
+  recent wins and rate over the last 10 outcomes, the no-op win count, the
+  average action time for each kind, and `no-op` for a success that changed
+  nothing. Recent outcomes use `W` for a win, `N` for a no-op win and `L`
+  for a loss. A block whose cooldown ended more than 7 days ago is flagged
+  by the memory health check and dropped by `compact_memory`. The report
+  line counts only active blocks. Every real run keeps a small observation
+  snapshot in memory.
 
 Run one cycle or check the memory:
 
@@ -184,14 +187,14 @@ python tools/agent.py reset-memory
 Memory file: `.agent/memory.json` (committed). Dry run writes nothing and
 does not change memory. `status` shows the last action title, the overall
 confidence, the explored wins and tries, the overall recent wins and rate,
-and the learned rate, confidence, failure streak and last five outcomes
-(`W` for a win, `N` for a no-op win, `L` for a loss) for each action kind
-and scope.
+the no-op win count, and the learned rate, confidence, failure streak, last
+five outcomes (`W` for a win, `N` for a no-op win, `L` for a loss) and
+average action time for each action kind and scope.
 
 Example report line:
 
 ```text
-agent: Write skill names report · hit rate 100% (7/7) · 0 blocked
+agent: Write agent index · hit rate 100% (8/8) · 0 blocked
 ```
 
 The agent module is `tools/agent.py`. It exposes `observe`, `decide`,

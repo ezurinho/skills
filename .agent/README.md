@@ -1,0 +1,12 @@
+# Agent files
+
+Files the repo agent (tools/agent.py) keeps in this folder. The agent runs with no LLM.
+
+- `memory.json`: Learned outcomes, blocks and the last observation snapshot.
+- `duplicate-skills.md`: Review list of skill folders that share a cleaned name.
+- `skill-errors.md`: Review list of skills with errors.
+- `skill-warnings.md`: Warning counts by type.
+- `skill-names.md`: Review list of folder names that are not lowercase kebab-case.
+
+Commands: `python tools/agent.py run`, `python tools/agent.py status` and
+`python tools/agent.py reset-memory`.

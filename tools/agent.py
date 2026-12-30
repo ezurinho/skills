@@ -50,6 +50,15 @@ DUPLICATE_REPORT_PATH = ".agent/duplicate-skills.md"
 SKILL_ERRORS_REPORT_PATH = ".agent/skill-errors.md"
 WARNING_REPORT_PATH = ".agent/skill-warnings.md"
 SKILL_NAMES_REPORT_PATH = ".agent/skill-names.md"
+AGENT_INDEX_PATH = ".agent/README.md"
+AGENT_INDEX_MIN_REPORTS = 2
+AGENT_INDEX_FILES = (
+    ("memory.json", "Learned outcomes, blocks and the last observation snapshot."),
+    ("duplicate-skills.md", "Review list of skill folders that share a cleaned name."),
+    ("skill-errors.md", "Review list of skills with errors."),
+    ("skill-warnings.md", "Warning counts by type."),
+    ("skill-names.md", "Review list of folder names that are not lowercase kebab-case."),
+)
 NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
 EXPLORE_MARGIN = 0.02
 TOOL_DESCRIPTIONS = {
@@ -350,6 +359,15 @@ def _explored_stats(history):
     }
 
 
+def _noop_wins(history):
+    """Return how many wins changed nothing."""
+    count = 0
+    for entry in history or []:
+        if isinstance(entry, dict) and entry.get("ok") and entry.get("changed") is False:
+            count += 1
+    return count
+
+
 def _overall_recent(history, limit=RECENT_TREND_LIMIT):
     """Return wins and tries for the last outcomes across every action kind."""
     entries = [
@@ -380,6 +398,13 @@ def summarize(memory, now=None):
         if not isinstance(stats, dict):
             continue
         k_tries = max(_int(stats.get("tries")), 0)
+        durations = [
+            float(entry.get("seconds"))
+            for entry in history
+            if isinstance(entry, dict)
+            and entry.get("kind") == kind
+            and isinstance(entry.get("seconds"), (int, float))
+        ]
         per_kind[kind] = {
             "wins": max(_int(stats.get("wins")), 0),
             "losses": max(_int(stats.get("losses")), 0),
@@ -389,6 +414,7 @@ def summarize(memory, now=None):
             "rate": round(rate(kind, memory, now=now_dt), 4),
             "confidence": round(confidence(k_tries), 4),
             "recent": _recent_outcomes(history, kind),
+            "avg_seconds": round(sum(durations) / len(durations), 3) if durations else None,
         }
     contexts = {}
     ctx_map = memory.get("contexts") or {}
@@ -435,6 +461,7 @@ def summarize(memory, now=None):
         "contexts": contexts,
         "explored": _explored_stats(history),
         "recent": _overall_recent(history),
+        "noop_wins": _noop_wins(history),
         "blocked": blocked,
         "last": history[-1] if history else None,
         "last_observation": memory.get("last_observation"),
@@ -881,6 +908,74 @@ def skill_names_info(root, skills=None, skip_folders=None):
         "problems": problems,
         "report_current": report_current,
         "error": None,
+    }
+
+
+def _agent_index_files(root):
+    """Return the (name, description) pairs for the agent files that exist."""
+    folder = os.path.join(root, ".agent")
+    existing = []
+    if os.path.isdir(folder):
+        for name, description in AGENT_INDEX_FILES:
+            if os.path.isfile(os.path.join(folder, name)):
+                existing.append((name, description))
+    return existing
+
+
+def agent_readme_text(files):
+    """Return the markdown text of the .agent/README.md index."""
+    lines = [
+        "# Agent files",
+        "",
+        "Files the repo agent (tools/agent.py) keeps in this folder. The agent runs with no LLM.",
+        "",
+    ]
+    for name, description in files:
+        lines.append(f"- `{name}`: {description}")
+    lines.extend(
+        [
+            "",
+            "Commands: `python tools/agent.py run`, `python tools/agent.py status` and",
+            "`python tools/agent.py reset-memory`.",
+        ]
+    )
+    return "\n".join(lines) + "\n"
+
+
+def agent_readme_info(root):
+    """Check that .agent/README.md lists the agent files once two reports exist."""
+    files = _agent_index_files(root)
+    reports = [name for name, _ in files if name != "memory.json"]
+    if len(reports) < AGENT_INDEX_MIN_REPORTS:
+        return {
+            "ok": True,
+            "current": False,
+            "reports": len(reports),
+            "files": [name for name, _ in files],
+            "detail": "no agent index needed yet",
+        }
+    path = os.path.join(root, AGENT_INDEX_PATH)
+    expected = agent_readme_text(files)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == expected
+        except (OSError, UnicodeDecodeError):
+            current = False
+    if current:
+        return {
+            "ok": True,
+            "current": True,
+            "reports": len(reports),
+            "files": [name for name, _ in files],
+            "detail": f"agent index lists {len(files)} files",
+        }
+    return {
+        "ok": False,
+        "current": False,
+        "reports": len(reports),
+        "files": [name for name, _ in files],
+        "detail": f"{len(files)} agent files; {AGENT_INDEX_PATH} is missing or old",
     }
 
 
@@ -1856,6 +1951,8 @@ def observe(options=None):
                 f"{SKILL_NAMES_REPORT_PATH} is missing or old",
             }
         )
+    index_info = agent_readme_info(root)
+    checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     health = memory_health(memory_path(opts), now=now_dt)
     checks.append({"name": "memory_health", "ok": health["ok"], "detail": health["detail"]})
     ci = ci_info(root)
@@ -1923,6 +2020,7 @@ def observe(options=None):
         "report_current": names_info["report_current"],
         "problems": names_info["problems"],
     }
+    metrics["agent_readme"] = {"ok": index_info["ok"], "reports": index_info["reports"]}
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
         "cached": bool(test_state.get("cached")),
@@ -2189,6 +2287,33 @@ def decide(observation, memory=None, options=None):
                 f"{SKILL_NAMES_REPORT_PATH} is missing or old",
                 f"{SKILL_NAMES_REPORT_PATH} lists {names_count:,} folder names",
                 0.38,
+                memory,
+                now=now_dt,
+            )
+        )
+
+    index_metrics = metrics.get("agent_readme") or {}
+    report_kinds = (
+        "write_duplicate_report",
+        "write_skill_errors_report",
+        "write_warning_report",
+        "write_skill_names_report",
+    )
+    pending_reports = any(item.get("kind") in report_kinds for item in candidates)
+    if (
+        not index_metrics.get("ok", True)
+        and _int(index_metrics.get("reports")) >= AGENT_INDEX_MIN_REPORTS
+        and not pending_reports
+    ):
+        candidates.append(
+            make_candidate(
+                "write_agent_readme",
+                AGENT_INDEX_PATH,
+                "Write agent index",
+                f"{_int(index_metrics.get('reports'))} agent reports exist; "
+                f"{AGENT_INDEX_PATH} is missing or old",
+                f"{AGENT_INDEX_PATH} lists every agent file",
+                0.35,
                 memory,
                 now=now_dt,
             )
@@ -2762,6 +2887,39 @@ def _act_write_skill_names_report(root, dry_run):
     }
 
 
+def _act_write_agent_readme(root, dry_run):
+    files = _agent_index_files(root)
+    reports = [name for name, _ in files if name != "memory.json"]
+    if len(reports) < AGENT_INDEX_MIN_REPORTS:
+        return {"ok": True, "changed": False, "detail": "no agent index needed yet"}
+    path = os.path.join(root, AGENT_INDEX_PATH)
+    expected = agent_readme_text(files)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    if existing == expected:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"agent index is up to date ({len(files)} files)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {AGENT_INDEX_PATH} with {len(files)} files",
+        }
+    write_text(path, expected)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {AGENT_INDEX_PATH} with {len(files)} files",
+    }
+
+
 def _risk_word_item(item):
     folder, path = item
     parsed = skill_meta.read_front_matter(path)
@@ -2935,6 +3093,8 @@ def act(candidate, options=None):
             return _act_write_warning_report(root, opts, dry_run)
         if kind == "write_skill_names_report":
             return _act_write_skill_names_report(root, dry_run)
+        if kind == "write_agent_readme":
+            return _act_write_agent_readme(root, dry_run)
     except (OSError, UnicodeDecodeError, ValueError) as exc:
         return {"ok": False, "changed": False, "detail": f"{kind} failed: {exc}"}
     return {"ok": False, "changed": False, "detail": f"unknown action kind: {kind}"}
@@ -2998,19 +3158,24 @@ def learn(candidate, result, options=None):
     _update_scope(ctx_stats, ok, stamp)
 
     history = list(memory["history"])
-    history.append(
-        {
-            "ts": stamp,
-            "kind": kind,
-            "title": str(candidate.get("title", "") or ""),
-            "context": context,
-            "score": candidate.get("score", 0),
-            "ok": ok,
-            "changed": changed,
-            "explored": bool(opts.get("explored")),
-            "detail": detail,
-        }
-    )
+    entry = {
+        "ts": stamp,
+        "kind": kind,
+        "title": str(candidate.get("title", "") or ""),
+        "context": context,
+        "score": candidate.get("score", 0),
+        "ok": ok,
+        "changed": changed,
+        "explored": bool(opts.get("explored")),
+        "detail": detail,
+    }
+    seconds = opts.get("seconds")
+    if seconds is not None:
+        try:
+            entry["seconds"] = round(max(float(seconds), 0.0), 3)
+        except (TypeError, ValueError):
+            pass
+    history.append(entry)
     if len(history) > HISTORY_LIMIT:
         history = history[-HISTORY_LIMIT:]
     memory["history"] = history
@@ -3107,6 +3272,7 @@ def observation_snapshot(observation):
     skill_errors = metrics.get("skill_errors") or {}
     warning_report = metrics.get("warning_report") or {}
     skill_names = metrics.get("skill_names") or {}
+    agent_readme = metrics.get("agent_readme") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -3144,6 +3310,10 @@ def observation_snapshot(observation):
             "folders": _int(skill_names.get("folders")),
             "report_current": bool(skill_names.get("report_current")),
         },
+        "agent_readme": {
+            "ok": bool(agent_readme.get("ok", True)),
+            "reports": _int(agent_readme.get("reports")),
+        },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
     }
@@ -3176,10 +3346,13 @@ def run_cycle(options=None):
         act_options = dict(opts)
         if dry_run:
             act_options["dryRun"] = True
+        act_started = time.perf_counter()
         result = act(chosen, act_options)
+        act_seconds = time.perf_counter() - act_started
         if not dry_run:
             learn_options = dict(opts)
             learn_options["explored"] = explored
+            learn_options["seconds"] = act_seconds
             learn(chosen, result, learn_options)
     if not dry_run:
         memory = load_memory(path)
@@ -3339,17 +3512,23 @@ def main(argv=None):
                     f"  recent: {recent.get('wins', 0)}/{recent.get('tries', 0)} wins · "
                     f"rate {int(round(recent.get('rate', 0.0) * 100))}% (last {recent.get('tries', 0)})"
                 )
+            if summary.get("noop_wins"):
+                print(f"  no-op wins: {summary.get('noop_wins', 0)}")
             if summary["per_kind"]:
                 print("  kinds:")
                 for kind in sorted(summary["per_kind"]):
                     stats = summary["per_kind"][kind]
+                    avg_seconds = stats.get("avg_seconds")
+                    avg_text = (
+                        f" · avg {avg_seconds:.2f}s" if isinstance(avg_seconds, (int, float)) else ""
+                    )
                     print(
                         f"    {kind}: {stats.get('wins', 0)} wins, "
                         f"{stats.get('losses', 0)} losses, {stats.get('tries', 0)} tries · "
                         f"rate {int(round(stats.get('rate', 0.0) * 100))}% · "
                         f"confidence {int(round(stats.get('confidence', 0.0) * 100))}% · "
                         f"streak {stats.get('streak', 0)} · "
-                        f"recent {stats.get('recent') or '-'}"
+                        f"recent {stats.get('recent') or '-'}{avg_text}"
                     )
                     for context in sorted((summary.get("contexts") or {}).get(kind, {})):
                         ctx = summary["contexts"][kind][context]

@@ -2,6 +2,25 @@
 
 All notable changes to this repo.
 
+## 1.10.0 - 2026-12-30
+
+- Add a new check `agent_readme`: once two or more report files exist in
+  `.agent/`, `.agent/README.md` must list the agent files and be up to
+  date.
+- Add a new action `write_agent_readme`: writes the index of the agent
+  files that exist (`memory.json` and each report) with a short
+  description and the agent commands. It waits until no report is waiting
+  to be written, so the index lists the current files.
+- Improve the learning and observation: history keeps how many seconds
+  each action took, `status` shows the average action time for each kind
+  and the count of no-op wins, and the memory snapshot keeps the agent
+  index state.
+- Add 2 tests to `tools/test_tools.py` (90 in total).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md` and
+  `.agent/memory.json` for 1.10.0.
+- Real agent run: wrote `.agent/README.md` with 5 files. Report line:
+  `agent: Write agent index · hit rate 100% (8/8) · 0 blocked`.
+
 ## 1.9.0 - 2026-12-30
 
 - Add a new check `skill_names_report`: skill folders whose name is not
