@@ -2,6 +2,27 @@
 
 All notable changes to this repo.
 
+## 1.11.0 - 2026-12-30
+
+- Make the duplicate skill report more useful: `.agent/duplicate-skills.md`
+  now lists one row per folder with the cleaned name, the folder, its risk
+  and a short description, so the reviewer can compare the copies.
+- Add a new check `docs_reports`: README.md and tools/README.md must
+  mention every report file that exists in `.agent/`.
+- Improve the learning: the exploration gap is now adaptive. It starts at
+  0.04 when the agent has no outcomes and narrows toward 0.02 as the
+  overall confidence grows, so a new agent explores more and a sure agent
+  sticks to the top action.
+- Sharpen memory health: `memory_health` checks the history fields (ok,
+  ts, score, changed, explored, seconds, title) and `compact_memory` drops
+  entries with bad fields.
+- Add 3 tests to `tools/test_tools.py` (93 in total).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md` and
+  `.agent/memory.json` for 1.11.0.
+- Real agent run: wrote `.agent/duplicate-skills.md` with 31 groups
+  (62 folders) and the new columns. Report line:
+  `agent: Write duplicate skill report · hit rate 100% (9/9) · 0 blocked`.
+
 ## 1.10.0 - 2026-12-30
 
 - Add a new check `agent_readme`: once two or more report files exist in

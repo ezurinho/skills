@@ -59,8 +59,10 @@ AGENT_INDEX_FILES = (
     ("skill-warnings.md", "Warning counts by type."),
     ("skill-names.md", "Review list of folder names that are not lowercase kebab-case."),
 )
+REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
 NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
 EXPLORE_MARGIN = 0.02
+EXPLORE_UNCERTAIN_BONUS = 0.02
 TOOL_DESCRIPTIONS = {
     "agent.py": "Run one repo agent cycle and show its memory.",
     "check_skills.py": "Check every `SKILL.md`, fix safe issues and print a report.",
@@ -632,8 +634,34 @@ def readme_agent_info(root):
     }
 
 
-def duplicate_report_text(groups):
+def _md_cell(value):
+    """Return text that is safe inside one markdown table cell."""
+    return str(value).replace("|", "\\|")
+
+
+def _duplicate_detail(path):
+    """Return (risk, short description) for one duplicate skill folder."""
+    parsed = skill_meta.read_front_matter(path)
+    if parsed is None:
+        return "none", "(cannot read SKILL.md)"
+    fields, _, fm_error = parsed
+    if fm_error:
+        return "none", "(" + fm_error + ")"
+    risk = str(fields.get("risk") or "none").strip() or "none"
+    description = fields.get("description")
+    if not isinstance(description, str):
+        description = ""
+    description = " ".join(description.split())
+    if len(description) > 60:
+        description = description[:57] + "..."
+    if not description:
+        description = "(no description)"
+    return risk, description
+
+
+def duplicate_report_text(groups, details=None):
     """Return the markdown text of the duplicate skill name report."""
+    details = details or {}
     folders = sum(len(item.get("folders") or []) for item in groups)
     lines = [
         "# Duplicate skill names",
@@ -643,12 +671,16 @@ def duplicate_report_text(groups):
         "",
         f"{len(groups)} groups, {folders} folders.",
         "",
-        "| Name | Folders |",
-        "| --- | --- |",
+        "| Name | Folder | Risk | Description |",
+        "| --- | --- | --- | --- |",
     ]
     for item in groups:
-        names = ", ".join(f"`{name}`" for name in item.get("folders") or [])
-        lines.append(f"| `{item.get('key', '')}` | {names} |")
+        key = item.get("key", "")
+        for name in item.get("folders") or []:
+            detail = details.get(name) or {}
+            risk = detail.get("risk", "none")
+            description = detail.get("description", "")
+            lines.append(f"| `{key}` | `{name}` | {_md_cell(risk)} | {_md_cell(description)} |")
     return "\n".join(lines) + "\n"
 
 
@@ -658,9 +690,11 @@ def duplicates_info(root, skills=None):
         if skills is None:
             skills = skill_meta.list_skills(root)
     except OSError as exc:
-        return {"groups": [], "folders": 0, "report_current": False, "error": str(exc)}
+        return {"groups": [], "folders": 0, "details": {}, "report_current": False, "error": str(exc)}
     by_name = {}
-    for folder, _ in skills:
+    paths = {}
+    for folder, path in skills:
+        paths[folder] = path
         key = re.sub(r"[^a-z0-9]+", "-", folder.lower()).strip("-")
         if not key:
             continue
@@ -672,14 +706,25 @@ def duplicates_info(root, skills=None):
         if len(names) > 1:
             groups.append({"key": key, "folders": names})
             folders += len(names)
+    details = {}
+    for group in groups:
+        for name in group["folders"]:
+            risk, description = _duplicate_detail(paths.get(name, ""))
+            details[name] = {"risk": risk, "description": description}
     report_current = False
     path = os.path.join(root, DUPLICATE_REPORT_PATH)
     if groups and os.path.isfile(path):
         try:
-            report_current = read_text(path) == duplicate_report_text(groups)
+            report_current = read_text(path) == duplicate_report_text(groups, details)
         except (OSError, UnicodeDecodeError):
             report_current = False
-    return {"groups": groups, "folders": folders, "report_current": report_current, "error": None}
+    return {
+        "groups": groups,
+        "folders": folders,
+        "details": details,
+        "report_current": report_current,
+        "error": None,
+    }
 
 
 def _error_items_from_samples(samples):
@@ -976,6 +1021,47 @@ def agent_readme_info(root):
         "reports": len(reports),
         "files": [name for name, _ in files],
         "detail": f"{len(files)} agent files; {AGENT_INDEX_PATH} is missing or old",
+    }
+
+
+def docs_reports_info(root):
+    """Check that README.md and tools/README.md mention every report that exists."""
+    folder = os.path.join(root, ".agent")
+    existing = []
+    if os.path.isdir(folder):
+        for name in REPORT_FILES:
+            if os.path.isfile(os.path.join(folder, name)):
+                existing.append(name)
+    if not existing:
+        return {"ok": True, "reports": [], "missing": {}, "detail": "no agent reports to mention"}
+    missing = {}
+    for rel in ("README.md", os.path.join("tools", "README.md")):
+        label = rel.replace(os.sep, "/")
+        path = os.path.join(root, rel)
+        if not os.path.isfile(path):
+            missing[label] = list(existing)
+            continue
+        try:
+            text = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            missing[label] = list(existing)
+            continue
+        absent = [name for name in existing if name not in text]
+        if absent:
+            missing[label] = absent
+    if missing:
+        parts = [f"{label}: " + ", ".join(names) for label, names in missing.items()]
+        return {
+            "ok": False,
+            "reports": existing,
+            "missing": missing,
+            "detail": "docs do not mention agent reports: " + "; ".join(parts),
+        }
+    return {
+        "ok": True,
+        "reports": existing,
+        "missing": {},
+        "detail": f"{len(existing)} agent reports are mentioned in README.md and tools/README.md",
     }
 
 
@@ -1500,6 +1586,29 @@ def _scan_skills(root, opts):
     return scan
 
 
+def _history_entry_ok(entry):
+    """Return True when a history entry has valid fields."""
+    if not isinstance(entry, dict) or not entry.get("kind") or "ok" not in entry:
+        return False
+    if not isinstance(entry.get("ok"), bool):
+        return False
+    if "ts" in entry and parse_ts(entry.get("ts")) is None:
+        return False
+    for key in ("score", "seconds"):
+        if key in entry:
+            value = entry.get(key)
+            if isinstance(value, bool) or not isinstance(value, (int, float)):
+                return False
+            if key == "seconds" and value < 0:
+                return False
+    for key in ("changed", "explored"):
+        if key in entry and not isinstance(entry.get(key), bool):
+            return False
+    if "title" in entry and not isinstance(entry.get("title"), str):
+        return False
+    return True
+
+
 def _memory_issues(raw, now_dt=None):
     """Return a list of problems found in a raw memory object."""
     issues = []
@@ -1581,7 +1690,7 @@ def _memory_issues(raw, now_dt=None):
             issues.append(f"history has {len(history)} entries (limit {HISTORY_LIMIT})")
         bad = 0
         for entry in history:
-            if not isinstance(entry, dict) or not entry.get("kind") or "ok" not in entry:
+            if not _history_entry_ok(entry):
                 bad += 1
         if bad:
             issues.append(f"history has {bad} bad entries")
@@ -1802,7 +1911,13 @@ def observe(options=None):
     except OSError as exc:
         skill_folders_error = str(exc)
     if skill_folders_error:
-        dups = {"groups": [], "folders": 0, "report_current": False, "error": skill_folders_error}
+        dups = {
+            "groups": [],
+            "folders": 0,
+            "details": {},
+            "report_current": False,
+            "error": skill_folders_error,
+        }
         names_info = {
             "items": [],
             "total": 0,
@@ -1953,6 +2068,8 @@ def observe(options=None):
         )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
+    docs_reports = docs_reports_info(root)
+    checks.append({"name": "docs_reports", "ok": docs_reports["ok"], "detail": docs_reports["detail"]})
     health = memory_health(memory_path(opts), now=now_dt)
     checks.append({"name": "memory_health", "ok": health["ok"], "detail": health["detail"]})
     ci = ci_info(root)
@@ -2021,6 +2138,11 @@ def observe(options=None):
         "problems": names_info["problems"],
     }
     metrics["agent_readme"] = {"ok": index_info["ok"], "reports": index_info["reports"]}
+    metrics["docs_reports"] = {
+        "ok": docs_reports["ok"],
+        "reports": docs_reports["reports"],
+        "missing": docs_reports["missing"],
+    }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
         "cached": bool(test_state.get("cached")),
@@ -2622,7 +2744,7 @@ def _compact_memory(raw, now_dt):
         clean_history = []
         dropped = 0
         for entry in history:
-            if not isinstance(entry, dict) or not entry.get("kind") or "ok" not in entry:
+            if not _history_entry_ok(entry):
                 dropped += 1
                 continue
             clean_history.append(entry)
@@ -2745,7 +2867,7 @@ def _act_write_duplicate_report(root, dry_run):
     if not groups:
         return {"ok": True, "changed": False, "detail": "no duplicate skill names"}
     path = os.path.join(root, DUPLICATE_REPORT_PATH)
-    new_text = duplicate_report_text(groups)
+    new_text = duplicate_report_text(groups, info.get("details") or {})
     existing = ""
     if os.path.isfile(path):
         try:
@@ -3244,15 +3366,26 @@ def _context_tries(memory, kind, context):
     return 0
 
 
+def _explore_margin(memory):
+    """Return the score gap that still counts as a near tie.
+
+    The agent explores wider when it has few outcomes and narrows the gap
+    as its overall confidence grows.
+    """
+    _, tries = totals(memory or {})
+    return EXPLORE_MARGIN + EXPLORE_UNCERTAIN_BONUS * (1.0 - confidence(tries))
+
+
 def _pick_candidate(candidates, memory):
     """Pick the best open candidate, exploring an untried scope on a near tie."""
     if not candidates:
         return None
+    margin = _explore_margin(memory)
     top_score = candidates[0]["score"]
     best = candidates[0]
     best_tries = _context_tries(memory, best.get("kind"), best.get("context"))
     for candidate in candidates[1:]:
-        if top_score - candidate["score"] > EXPLORE_MARGIN:
+        if top_score - candidate["score"] > margin:
             break
         tries = _context_tries(memory, candidate.get("kind"), candidate.get("context"))
         if tries < best_tries:
