@@ -1,7 +1,7 @@
 ---
 name: requirements-writing
 description: "Write and review verifiable requirements using EARS patterns, quality checks, defect review, and traceability."
-risk: none
+risk: low
 source: community
 source_type: community
 source_repo: jgsystemsconsulting/jgs-se-knowledge-packs

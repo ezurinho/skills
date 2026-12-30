@@ -1,7 +1,7 @@
 ---
 name: yann-lecun-tecnico
 description: "Sub-skill técnica de Yann LeCun. Cobre CNNs, LeNet, backpropagation, JEPA (I-JEPA, V-JEPA, MC-JEPA), AMI (Advanced Machinery of Intelligence), Self-Supervised Learning (SimCLR, MAE, BYOL), Energy-Based Models (EBMs) e exemplos didáticos PyTorch."
-risk: safe
+risk: low
 source: community
 date_added: '2026-03-06'
 author: renat

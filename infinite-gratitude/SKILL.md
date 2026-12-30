@@ -1,7 +1,7 @@
 ---
 name: infinite-gratitude
 description: "Coordinate bounded research across distinct lines of inquiry, then reconcile evidence into a single report."
-risk: safe
+risk: low
 source: "https://github.com/sstklen/infinite-gratitude"
 date_added: "2026-02-27"
 license: CC-BY-4.0

@@ -2,7 +2,7 @@
 name: design-it
 description: "Routes frontend design tasks to 48 specific UI styles. Triggers for websites, app screens, or UI components requesting a specific aesthetic."
 category: frontend
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-06-17"

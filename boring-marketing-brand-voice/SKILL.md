@@ -11,7 +11,7 @@ metadata:
     writes: [voice-profile]
     optional-keys: [FIRECRAWL_API_KEY, EXA_API_KEY]
 category: marketing
-risk: safe
+risk: low
 source: https://github.com/boringmarketer/boring-marketing-skills/tree/7c6678c857fe514f79396ea607aa2a56ea82e676/skills/brand-voice
 source_repo: boringmarketer/boring-marketing-skills
 source_type: community

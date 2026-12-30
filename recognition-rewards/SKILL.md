@@ -2,7 +2,7 @@
 name: recognition-rewards
 description: 'Recognition register: employee, reward type, category, visibility, message and points awarded. Use for employee recognition programs.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

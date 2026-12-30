@@ -2,7 +2,7 @@
 name: telegram-channel-ads
 description: "Vet and price ad posts in Telegram channels: reach benchmarks by size, topic and language, ad-network and channel-age checks, CPM and deletion-window math."
 category: marketing
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-07"

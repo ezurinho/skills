@@ -3,7 +3,7 @@ name: to-prd
 description: Turn the current conversation into a PRD and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed.
 disable-model-invocation: true
 category: "project-management"
-risk: "safe"
+risk: low
 source: "community"
 source_repo: "mattpocock/skills"
 source_type: "community"

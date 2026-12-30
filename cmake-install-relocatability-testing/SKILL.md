@@ -2,7 +2,7 @@
 name: cmake-install-relocatability-testing
 description: "Verify that a fresh CMake consumer resolves an installed target under a moved prefix, builds independently and produces the expected output."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

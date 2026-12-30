@@ -2,7 +2,7 @@
 name: product-description-generator
 description: "Product Description Generator. Use when working with verified product features and intended buyer."
 category: Content SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

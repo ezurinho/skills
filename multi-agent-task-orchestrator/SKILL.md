@@ -2,7 +2,7 @@
 name: multi-agent-task-orchestrator
 description: "Route tasks to specialized AI agents with anti-duplication, quality gates, and 30-minute heartbeat monitoring"
 category: agent-orchestration
-risk: safe
+risk: low
 source: community
 source_repo: milkomida77/guardian-agent-prompts
 source_type: community

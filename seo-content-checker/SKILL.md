@@ -2,7 +2,7 @@
 name: seo-content-checker
 description: "SEO Content Checker. Use when working with content and target query or reader task."
 category: On-Page Optimization
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

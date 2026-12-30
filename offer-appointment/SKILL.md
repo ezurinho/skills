@@ -2,7 +2,7 @@
 name: offer-appointment
 description: 'Offer register: candidate, position, department, employment type, offered salary and currency, offer date and expiry, joining date, probation, approver and sign-off. Use for offer tracking.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

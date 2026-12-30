@@ -2,7 +2,7 @@
 name: tastegate
 description: "Build or fix a frontend so it looks designed, not AI-generated, then prove it in a real browser: renders at phone and desktop width and fails on overlap, low contrast and AI-slop defaults."
 category: frontend
-risk: safe
+risk: low
 source: community
 source_repo: stas4000/tastegate
 source_type: community

@@ -2,7 +2,7 @@
 name: ai-text-check
 description: "Estimate how much of an English text reads as AI-written with the AssetFeed AI Detector API. Use when asked whether a draft or file was written by AI. English only, 50+ words."
 category: document-verification
-risk: safe
+risk: low
 source: self
 source_repo: assetfeed/claude-plugins
 source_type: self

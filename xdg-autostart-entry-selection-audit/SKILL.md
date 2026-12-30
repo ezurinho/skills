@@ -2,7 +2,7 @@
 name: xdg-autostart-entry-selection-audit
 description: "Compare captured session autostart selection against precedence, Hidden, desktop allow or deny lists and TryExec evidence."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

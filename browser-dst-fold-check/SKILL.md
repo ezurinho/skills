@@ -2,7 +2,7 @@
 name: browser-dst-fold-check
 description: "Check whether a browser agenda distinguishes two bookings in the repeated hour when daylight saving time ends. Use when the same local time appears twice or a slot seems missing."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-16"

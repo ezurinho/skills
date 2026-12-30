@@ -2,7 +2,7 @@
 name: dependency-scanning
 description: Scan package dependencies for known vulnerabilities using Snyk, Dependabot, and OWASP Dependency-Check.
 category: security
-risk: safe
+risk: low
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills
 source_repo: BagelHole/DevOps-Security-Agent-Skills
 source_type: community

@@ -2,7 +2,7 @@
 name: audit-preparation
 description: 'Audit preparation register: required document, period covered, request and receipt dates, preparer and reviewer, auditor queries and adjustments. Use for assembling an audit file.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

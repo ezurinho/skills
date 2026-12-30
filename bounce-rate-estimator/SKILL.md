@@ -2,7 +2,7 @@
 name: bounce-rate-estimator
 description: "Bounce Rate Estimator. Use when working with sessions and bounced sessions, or sessions and engaged sessions with metric definition."
 category: SEO Performance
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

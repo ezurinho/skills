@@ -1,7 +1,7 @@
 ---
 name: engine-selection
 description: Selects game engines and frameworks by platform, genre, and architecture (full canvas shell vs hybrid DOM shell + guest viewport). Covers Phaser, PixiJS, Kaplay, Canvas/WebGL, Three.js, Babylon.js, Godot, Unity, Ink, Twine. Use when choosing a stack or comparing runtimes before implementation.
-risk: safe
+risk: low
 source: self
 date_added: "2026-07-17"
 license: CC-BY-4.0

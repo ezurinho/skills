@@ -2,7 +2,7 @@
 name: dopamine-talk
 description: "Cut file-path recaps, trailing hedging disclaimers, boilerplate padding, and unasked critic-gates from coding agent replies. Use for direct explanations or architecture ideas."
 category: communication
-risk: none
+risk: low
 source: community
 source_type: community
 source_repo: AnnenkovLabs/dopamine-talk

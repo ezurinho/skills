@@ -2,7 +2,7 @@
 name: unpolish-ai-writing
 description: "Strip AI writing tells from a draft, then optionally add sparse seeded typos at researched human error rates. Use for deslop, imperfections, or both."
 category: writing
-risk: safe
+risk: low
 source: community
 source_repo: wilu222/unpolish-ai-writing
 source_type: community

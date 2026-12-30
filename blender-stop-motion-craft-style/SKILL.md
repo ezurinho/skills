@@ -1,7 +1,7 @@
 ---
 name: "blender-stop-motion-craft-style"
 description: "Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physical-material cues."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/stop-motion-craft-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

@@ -2,7 +2,7 @@
 name: crossframe-essay
 description: "Use when explicit CrossFrame work needs a Chinese critical insight essay, commentary, concept essay, public piece, or structure-to-article draft after diagnosis."
 category: content
-risk: safe
+risk: low
 source: community
 source_repo: xi-kari/crossframe-skill
 source_type: community

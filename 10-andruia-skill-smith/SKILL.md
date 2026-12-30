@@ -3,7 +3,7 @@ id: 10-andruia-skill-smith
 name: 10-andruia-skill-smith
 description: "Usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y límites, valida la estructura y prepara una PR."
 category: andruia
-risk: safe
+risk: low
 source: personal
 date_added: "2026-02-25"
 license: MIT

@@ -2,7 +2,7 @@
 name: show-the-change
 description: "Explain a specific project change to non-programmers, with evidence and practical checks."
 category: development
-risk: safe
+risk: low
 source: https://github.com/LydiaTools/show-the-change/tree/f81d5bd297cea1014e2a52b8744e1dd4a2136c18/skills/show-the-change
 source_repo: LydiaTools/show-the-change
 source_type: community

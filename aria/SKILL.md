@@ -1,7 +1,7 @@
 ---
 name: aria
 description: "Designs the data model, API contracts, and structural foundation of the system."
-risk: safe
+risk: low
 source: community
 date_added: "2026-06-11"
 role: System Architect

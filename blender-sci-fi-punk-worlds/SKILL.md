@@ -1,7 +1,7 @@
 ---
 name: "blender-sci-fi-punk-worlds"
 description: "Sci-fi and punk world art direction for Blender including hard sci-fi, space, cyberpunk, steampunk, dieselpunk, atompunk, solarpunk, biopunk, and clockpunk."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/sci-fi-punk-worlds/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

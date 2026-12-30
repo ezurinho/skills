@@ -2,7 +2,7 @@
 name: json-schema-manual
 description: 'JSON Schema Manual: draft 2020-12 validation schema from a confirmed field list, with required and enum values only where confirmed. Use for an API or import contract.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-28"

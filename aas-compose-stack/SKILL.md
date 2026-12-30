@@ -2,7 +2,7 @@
 name: aas-compose-stack
 description: "Preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence."
 category: agent-tooling
-risk: safe
+risk: low
 source: self
 source_type: self
 author: Agentic Awesome Skills (AAS)

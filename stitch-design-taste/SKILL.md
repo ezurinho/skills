@@ -2,7 +2,7 @@
 name: stitch-design-taste
 description: "Use when generating Google Stitch DESIGN.md systems for premium typography, color, layout, motion intent, and anti-generic UI rules."
 category: frontend
-risk: safe
+risk: low
 source: community
 source_repo: Leonxlnx/taste-skill
 source_type: community

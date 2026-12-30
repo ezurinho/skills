@@ -2,7 +2,7 @@
 name: gltf-extension-consumer-compatibility-review
 description: "Compare glTF extension declarations and a target consumer's captured supported extensions before delivering an asset."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

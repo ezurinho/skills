@@ -1,7 +1,7 @@
 ---
 name: test-harness
 description: 'Writing or running tests, proving a fix, a red or flaky run, a fix that didn''t land, ''is it verified'', ''run the gate'': tests where green means something.'
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

@@ -1,7 +1,7 @@
 ---
 name: "blender-sculpting"
 description: "Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha workflow, wrinkles, and damage. Use when high-frequency surface detail is needed before retopology in Blender via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/sculpting/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

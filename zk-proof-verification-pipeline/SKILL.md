@@ -2,7 +2,7 @@
 name: zk-proof-verification-pipeline
 description: 'Zero-knowledge cryptographic verification pipeline register: proving system, circuit verification keys, public inputs, and gas costs.'
 category: engineering
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-01"

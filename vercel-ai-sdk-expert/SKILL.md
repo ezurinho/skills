@@ -1,7 +1,7 @@
 ---
 name: vercel-ai-sdk-expert
 description: "Expert in the Vercel AI SDK. Covers Core API (generateText, streamText), UI hooks (useChat, useCompletion), tool calling, and streaming UI components with React and Next.js."
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-06"
 license: MIT

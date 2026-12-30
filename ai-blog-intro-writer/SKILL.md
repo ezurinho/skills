@@ -2,7 +2,7 @@
 name: ai-blog-intro-writer
 description: "AI Blog Intro Writer. Use when working with topic and article angle, or article draft."
 category: AI-Powered SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

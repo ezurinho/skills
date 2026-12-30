@@ -2,7 +2,7 @@
 name: gltf-animation-sampler-timing-audit
 description: "Check decoded glTF transform key times and sampler output cardinality for STEP, LINEAR and CUBICSPLINE."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

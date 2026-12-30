@@ -2,7 +2,7 @@
 name: industrial-brutalist-ui
 description: "Use when creating raw industrial or tactical telemetry UIs with rigid grids, stark typography, CRT effects, and high-density data."
 category: frontend
-risk: safe
+risk: low
 source: community
 source_repo: Leonxlnx/taste-skill
 source_type: community

@@ -2,7 +2,7 @@
 name: gmb-optimization-helper
 description: "GMB Optimization Helper. Use when working with Google Business Profile details or business facts."
 category: Local SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

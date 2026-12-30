@@ -2,7 +2,7 @@
 name: flatpak-sandbox-permission-delta-review
 description: "Compare redacted effective Flatpak permission snapshots and surface new grants for review before a desktop release."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

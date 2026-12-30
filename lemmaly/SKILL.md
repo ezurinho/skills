@@ -1,7 +1,7 @@
 ---
 name: lemmaly
 description: "Algorithm-first discipline: state Big-O, data structure, and algorithm family BEFORE writing loops, queries, or recursion. Catches O(n^2), N+1, and brute-force defaults."
-risk: safe
+risk: low
 source: community
 source_repo: morsechimwai/lemmaly
 source_type: community

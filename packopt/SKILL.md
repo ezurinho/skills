@@ -2,7 +2,7 @@
 name: packopt
 description: "Optimize parcel cartonization, estimate carrier DIM weight and pallet Ti-Hi loads, and screen packaging geometry against the EU PPWR Article 24(1) benchmark."
 category: backend
-risk: safe
+risk: low
 source: "https://github.com/bittee/packopt-mcp/tree/ef9688b2132d0cb249b6b46d173d24d6c0afbe33/skills/packopt"
 source_repo: "bittee/packopt-mcp"
 source_type: community

@@ -1,7 +1,7 @@
 ---
 name: market-segments
 description: 'Exploring customer segments, audiences or new markets: 3-5 segments with their jobs, pains and product fit.'
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

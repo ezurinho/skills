@@ -2,7 +2,7 @@
 name: stac-catalog-validation
 description: "Validate STAC Items, Catalogs, and Collections offline across 1.0.0 and 1.1.0 schemas, temporal rules, geometry/bbox bounds, collection links, local assets, and extensions."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

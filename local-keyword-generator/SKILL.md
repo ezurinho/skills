@@ -2,7 +2,7 @@
 name: local-keyword-generator
 description: "Local Keyword Generator. Use when working with service or product and actual target location."
 category: Local SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -2,7 +2,7 @@
 name: ai-meta-tag-writer
 description: "AI Meta Tag Writer. Use when working with page copy or factual page summary."
 category: AI-Powered SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

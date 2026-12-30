@@ -2,7 +2,7 @@
 name: animated-github-profile
 description: Build high-impact, animated GitHub profile READMEs that play like mini-movies using pure SVG, CSS, and SMIL animations. Covers dark/light theme switching, swinging lanyard ID badges, tech orbits, local stat cards, and automated contribution graphs.
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-22"

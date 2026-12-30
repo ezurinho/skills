@@ -1,7 +1,7 @@
 ---
 name: architect-review
 description: "Master software architect specializing in modern architecture"
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

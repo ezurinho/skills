@@ -2,7 +2,7 @@
 name: expense-accounting
 description: 'Expense accounting register: expense number and date, payee with PAN and VAT, bill reference, document type, amount with VAT, ledger account, approver and status. Use for expense bookkeeping.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

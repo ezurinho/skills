@@ -3,7 +3,7 @@ name: product-engineering-start-here
 description: 'Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an agreed change, a bug or a release to the next step and the skill that does it. Started by name only: /product:start-here in Claude Code, $product:start-here in Codex.'
 argument-hint: '<what you have: an idea, a change, a bug, a release; or nothing, to find out where you are>'
 disable-model-invocation: true
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

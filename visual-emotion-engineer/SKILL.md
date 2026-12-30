@@ -1,7 +1,7 @@
 ---
 name: visual-emotion-engineer
 description: "Create a visual direction brief for color, typography, imagery, and hierarchy when design must support a defined emotion, culture, and accessibility needs."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-04"
 license: CC-BY-4.0

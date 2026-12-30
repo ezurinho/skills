@@ -2,7 +2,7 @@
 name: compose-migration-preflight
 description: "Compare two secret-stripped normalized Docker Compose JSON snapshots before moving a service, renaming a project, or splitting a stack."
 category: devops
-risk: safe
+risk: low
 source: https://github.com/motsell/compose-check/tree/1105c094a9c107dcfdcc55bf6dd0729330001221/skills/compose-migration-preflight
 source_repo: motsell/compose-check
 source_type: community

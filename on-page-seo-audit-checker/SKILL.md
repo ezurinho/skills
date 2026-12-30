@@ -2,7 +2,7 @@
 name: on-page-seo-audit-checker
 description: "On-Page SEO Audit Checker. Use when working with page URL or HTML and target reader task."
 category: On-Page Optimization
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

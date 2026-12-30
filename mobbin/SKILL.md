@@ -2,7 +2,7 @@
 name: mobbin
 description: "Find real app screens, user flows and website sections on Mobbin through the Mobbin MCP server, to ground UI design and code in shipped products."
 category: frontend
-risk: safe
+risk: low
 source: official
 source_repo: mobbin/skills
 source_type: official

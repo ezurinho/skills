@@ -2,7 +2,7 @@
 name: short
 description: "Rewrite the previous response more briefly while preserving the substance."
 category: writing
-risk: safe
+risk: low
 source: community
 source_repo: davidondrej/skills
 source_type: community

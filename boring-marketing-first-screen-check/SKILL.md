@@ -14,7 +14,7 @@ metadata:
       - toolset: web-scrape
         gains: "reads pages that build themselves with JavaScript and can return a phone-size screenshot when no local browser is installed"
 category: marketing
-risk: safe
+risk: low
 source: https://github.com/boringmarketer/boring-marketing-skills/tree/7c6678c857fe514f79396ea607aa2a56ea82e676/skills/first-screen-check
 source_repo: boringmarketer/boring-marketing-skills
 source_type: community

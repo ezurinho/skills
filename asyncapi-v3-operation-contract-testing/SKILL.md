@@ -2,7 +2,7 @@
 name: asyncapi-v3-operation-contract-testing
 description: "Verify one AsyncAPI 3.0.0 operation's declared channel message references and check that each supplied JSON payload matches exactly one message."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

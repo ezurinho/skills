@@ -2,7 +2,7 @@
 name: fxmacrodata
 description: "Query FXMacroData for official-source macro indicators, release calendars, central-bank policy rates, FX rates and CFTC positioning across 22 currencies."
 category: finance
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-04"

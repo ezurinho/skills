@@ -2,7 +2,7 @@
 name: npm-supply-chain-check
 description: "Check one npm package before installing it: malware, version vulns, publisher changes, provenance gaps, install scripts, typosquats."
 category: security
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-27"

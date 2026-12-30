@@ -1,7 +1,7 @@
 ---
 name: nerdzao-elite
 description: "Software engineering and product design workflow and Senior Product Designer. Full workflow with planning, architecture, TDD, clean code, and pixel-perfect UX validation."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

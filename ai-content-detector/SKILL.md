@@ -2,7 +2,7 @@
 name: ai-content-detector
 description: "AI Content Detector. Use when working with text to review."
 category: AI-Powered SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

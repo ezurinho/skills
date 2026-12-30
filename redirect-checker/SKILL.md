@@ -2,7 +2,7 @@
 name: redirect-checker
 description: "Redirect Checker. Use when working with URL or recorded response chain."
 category: Technical SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

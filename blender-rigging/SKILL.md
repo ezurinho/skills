@@ -1,7 +1,7 @@
 ---
 name: "blender-rigging"
 description: "Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical rigs, facial rigs, and drivers. Use before animation on deforming assets via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/rigging/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

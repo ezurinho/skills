@@ -2,7 +2,7 @@
 name: nextjs-seo-indexing
 description: "Fix SEO indexing issues, crawl budget problems, and Search Console coverage errors for Next.js apps. Covers canonical tags, noindex audits, sitemap health, static rendering, and internal linking."
 category: seo
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-05-31"

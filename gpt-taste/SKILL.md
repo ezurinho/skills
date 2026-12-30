@@ -2,7 +2,7 @@
 name: gpt-taste
 description: "Use when generating elite GSAP-heavy frontend pages with strict AIDA structure, wide hero typography, and gapless bento grids."
 category: frontend
-risk: safe
+risk: low
 source: community
 source_repo: Leonxlnx/taste-skill
 source_type: community

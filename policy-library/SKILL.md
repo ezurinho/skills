@@ -2,7 +2,7 @@
 name: policy-library
 description: 'Policy register: name, version, category, owner and approver, applies to, compliance framework, acknowledgement requirement, effective date and next review. Use for policy management.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

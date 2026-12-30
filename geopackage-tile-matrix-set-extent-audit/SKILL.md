@@ -2,7 +2,7 @@
 name: geopackage-tile-matrix-set-extent-audit
 description: "Recompute GeoPackage tile matrix extents from matrix dimensions, tile dimensions and projected pixel sizes."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

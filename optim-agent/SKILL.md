@@ -2,7 +2,7 @@
 name: optim-agent
 description: "Guide agent-driven parameter optimization for configurable systems with measurable objectives. Use for HPO, inference tuning, simulations, or RL/control experiments."
 category: data
-risk: safe
+risk: low
 source: community
 source_repo: Optim-Agent/optim-agent
 source_type: community

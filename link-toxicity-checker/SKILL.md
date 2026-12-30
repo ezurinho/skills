@@ -2,7 +2,7 @@
 name: link-toxicity-checker
 description: "Link Toxicity Checker. Use when working with backlink examples and available evidence."
 category: Backlink & Link-Building
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

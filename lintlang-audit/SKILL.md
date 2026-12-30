@@ -2,7 +2,7 @@
 name: lintlang-audit
 description: Lint SKILL.md, AGENTS.md, CLAUDE.md, Cursor rules and Python prompts. Audit agent instructions for direct conflicts and check tool descriptions and schemas in named local files.
 category: development
-risk: safe
+risk: low
 source: https://github.com/hermes-labs-ai/lintlang/tree/c0cab00048220286858f227aaf4b13cc043f718b/integrations/claude-code/skills/lintlang-audit
 source_repo: hermes-labs-ai/lintlang
 source_type: official

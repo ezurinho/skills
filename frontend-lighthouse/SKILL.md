@@ -2,7 +2,7 @@
 name: frontend-lighthouse
 description: "Add a portable Lighthouse CI gate for production frontend builds with Core Web Vitals budgets, category floors, median runs, and CI artifacts."
 category: frontend
-risk: safe
+risk: low
 source: community
 source_repo: stareezy-1/frontend-architecture-skill
 source_type: community

@@ -2,7 +2,7 @@
 name: fable-safe-prompt
 description: "Rewrite allowed prompts to reduce false-positive safety triggers without bypassing policy or changing intent."
 category: agent-behavior
-risk: safe
+risk: low
 source: community
 source_repo: davidondrej/skills
 source_type: community

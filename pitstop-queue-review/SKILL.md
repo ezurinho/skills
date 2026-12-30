@@ -2,7 +2,7 @@
 name: pitstop-queue-review
 description: "Check progress on a local Pitstop task queue, distinguish failed work from a waiting handoff, and report what needs attention without advancing the queue."
 category: productivity
-risk: safe
+risk: low
 source: community
 source_repo: "jackpas23/pitstop"
 source_type: community

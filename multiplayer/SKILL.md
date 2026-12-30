@@ -1,7 +1,7 @@
 ---
 name: multiplayer
 description: "Multiplayer game development principles. Architecture, networking, synchronization."
-risk: none
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

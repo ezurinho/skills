@@ -2,7 +2,7 @@
 name: hls-subtitle-rendition-group-audit
 description: "Inspect a bounded HLS master playlist for missing subtitle rendition attributes, default conflicts and dangling SUBTITLES groups."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

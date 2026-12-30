@@ -1,7 +1,7 @@
 ---
 name: "blender-frutiger-aero-style"
 description: "Frutiger Aero art direction for Blender with glossy skeuomorphism, aqua UI cues, nature-tech optimism, and mid-2000s futurism."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/frutiger-aero-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

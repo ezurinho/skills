@@ -2,7 +2,7 @@
 name: defend-and-log
 description: "Audit IaC and backend code read-only for off-by-default cloud audit logs, defense gaps, and log spend across GCP, AWS, Azure, Cloudflare, and K8s."
 category: security
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-20"

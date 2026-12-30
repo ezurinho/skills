@@ -2,7 +2,7 @@
 name: mcd-secret-menu-lab
 description: "Plan McDonald's China recipe combinations using an authorized MCP connection for current store menus, prices and nutrition. Use for recreating food hacks or exploring combinations within a budget."
 category: productivity
-risk: safe
+risk: low
 source: community
 source_repo: Reak-Z/mcd-secret-menu-lab
 source_type: community

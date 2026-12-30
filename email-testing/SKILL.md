@@ -2,7 +2,7 @@
 name: email-testing
 description: "Check HTML email and emulate Outlook, Gmail, Apple Mail, Yahoo Mail, and AOL Mail locally with the Hyper Elements CLI before sending. Emulations, not renders by the real clients."
 category: testing
-risk: safe
+risk: low
 source: official
 source_repo: hyper-elements/hyper-elements
 source_type: official

@@ -1,7 +1,7 @@
 ---
 name: "blender-genre-open-world-sandbox"
 description: "Art direction for open world and sandbox games in Blender with biome landmarks, traversable scale, and discovery props."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/genre-open-world-sandbox/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

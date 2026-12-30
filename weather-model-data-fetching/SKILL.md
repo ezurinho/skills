@@ -2,7 +2,7 @@
 name: weather-model-data-fetching
 description: "Retrieve numerical weather prediction data from public AWS S3 and HTTP archives using GRIB2 inventories, byte ranges, Herbie, provider fallbacks, and verified caching."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-18"

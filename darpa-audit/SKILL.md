@@ -2,7 +2,7 @@
 name: darpa-audit
 description: "Stress-test a startup or product idea against the Heilmeier Catechism before you build: 5 forcing prompts, assumption labels, and a SURVIVES or DOES NOT SURVIVE verdict."
 category: business
-risk: none
+risk: low
 source: self
 source_type: self
 license: MIT

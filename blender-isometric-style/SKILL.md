@@ -1,7 +1,7 @@
 ---
 name: "blender-isometric-style"
 description: "Isometric and strategy-game art direction for Blender including diorama framing, true-iso camera setup, readable silhouettes, and tile asset rules."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/isometric-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

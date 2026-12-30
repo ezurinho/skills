@@ -2,7 +2,7 @@
 name: smart-contract-upgrade-governance
 description: 'Soroban WASM upgrade governance register: executable bytecode hash, timelocked migration delays, and multi-sig authorization quorum.'
 category: engineering
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-01"

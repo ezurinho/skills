@@ -2,7 +2,7 @@
 name: canonical-url-builder
 description: "Canonical URL Builder. Use when working with preferred page URL and duplicate URL variants."
 category: SEO Utility
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

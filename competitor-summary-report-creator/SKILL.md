@@ -2,7 +2,7 @@
 name: competitor-summary-report-creator
 description: "Competitor Summary Report Creator. Use when working with competitor names or URLs and evidence to summarize."
 category: Competitor Analysis
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

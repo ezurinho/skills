@@ -2,7 +2,7 @@
 name: ai-security-hardening
 description: Harden AI/LLM deployments against prompt injection, data exfiltration, model theft, and supply chain attacks.
 category: security
-risk: safe
+risk: low
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills
 source_repo: BagelHole/DevOps-Security-Agent-Skills
 source_type: community

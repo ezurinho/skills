@@ -2,7 +2,7 @@
 name: geopackage-extension-registration-audit
 description: "Compare selected expected extension registrations with the staged GeoPackage catalogue and detect ambiguous scopes."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

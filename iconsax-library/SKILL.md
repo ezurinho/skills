@@ -1,7 +1,7 @@
 ---
 name: iconsax-library
 description: Extensive icon library and AI-driven icon generation skill for premium UI/UX design.
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-07"
 license: MIT

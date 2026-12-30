@@ -2,7 +2,7 @@
 name: code-of-conduct
 description: 'Build a human-reviewed conduct register after context-first intake. Use when an SME needs policy acknowledgements, complaint handling, and breach follow-up.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-27"

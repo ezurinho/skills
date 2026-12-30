@@ -1,7 +1,7 @@
 ---
 name: "blender-creature-artist"
 description: "AAA creature modeling for fantasy, aliens, monsters, and organic creature design with believable anatomy and movement. Use for creature blockouts, muscle flow, bone structure, and animation-ready creature assets in Blender via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/creature-artist/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

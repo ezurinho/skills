@@ -2,7 +2,7 @@
 name: cross-chain-relayer-audit
 description: 'Cross-chain relayer bridge audit register: message hash verifications, replay protection nonces, validator quorum, and withdrawal proofs.'
 category: engineering
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-01"

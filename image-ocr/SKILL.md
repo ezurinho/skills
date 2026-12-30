@@ -2,7 +2,7 @@
 name: image-ocr
 description: "Read the text in images (screenshots, scans, document photos) with the AssetFeed OCR model. Use when given an image file or URL and asked for its text. Up to 8 images per request."
 category: media
-risk: safe
+risk: low
 source: self
 source_repo: assetfeed/claude-plugins
 source_type: self

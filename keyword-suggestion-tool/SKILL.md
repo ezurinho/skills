@@ -2,7 +2,7 @@
 name: keyword-suggestion-tool
 description: "Keyword Suggestion Tool. Use when working with seed topic."
 category: Keyword Research
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -2,7 +2,7 @@
 name: wikivectors
 description: "Search current English Wikipedia, get cited answers, pages, infobox facts, tables, and edits via WikiVectors REST API or MCP. Use when you need fresh, cited Wikipedia facts."
 category: research
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

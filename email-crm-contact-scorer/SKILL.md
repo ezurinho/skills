@@ -2,7 +2,7 @@
 name: email-crm-contact-scorer
 description: "Deduplicate Gmail sender exports, strip automated bots and internal teammates, score Tier 1-4 relationships, and prepare CRM data for controlled import."
 category: productivity
-risk: safe
+risk: low
 source: https://github.com/neutral-Stage/gmail-mcp-server/tree/2b695cd107fc61ea967035ca5f8542c7df1ff063/skills/email-crm-contact-scorer
 source_repo: neutral-Stage/gmail-mcp-server
 source_type: community

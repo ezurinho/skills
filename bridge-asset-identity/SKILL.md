@@ -2,7 +2,7 @@
 name: bridge-asset-identity
 description: "Check an EVM token contract on each side of a proposed bridge. Use when two assets share a ticker or a destination address may have been copied from the source."
 category: engineering
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-20"

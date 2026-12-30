@@ -2,7 +2,7 @@
 name: stellar-multisig-threshold-coordinator
 description: 'Multi-signature signer and threshold coordination register: weight configurations, master key locks, and cosigner quorum thresholds for Stellar.'
 category: engineering
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-01"

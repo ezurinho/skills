@@ -2,7 +2,7 @@
 name: dialectic-citation-guard
 description: "Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hallucinated line numbers and sycophancy."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 license: MIT

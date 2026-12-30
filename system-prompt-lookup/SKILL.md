@@ -2,7 +2,7 @@
 name: system-prompt-lookup
 description: Checks what a shipped AI product's system prompt and tool schema actually say, by reading a dated archive of captured prompts instead of recalling them. Use before asserting or accepting any claim about an agent's instructions.
 category: research
-risk: safe
+risk: low
 source: community
 source_repo: Continuum-AI-Corp/OrcaPromptVault
 source_type: community

@@ -2,7 +2,7 @@
 name: wgm
 description: "Turns a rough request into working software via a governed build loop: align first, plan, then iterate one task at a time with deterministic backpressure and holdout-scenario judging."
 category: meta
-risk: safe
+risk: low
 source: community
 source_repo: agent-frontier/wgm
 source_type: official

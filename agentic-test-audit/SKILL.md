@@ -2,7 +2,7 @@
 name: agentic-test-audit
 description: "Audit a pytest suite: surviving mutants and untested code, flaky, order-dependent and slow tests, and removal candidates checked on held-out mutants. Report-only."
 category: testing
-risk: safe
+risk: low
 source: community
 source_repo: timini/agentic-verification
 source_type: community

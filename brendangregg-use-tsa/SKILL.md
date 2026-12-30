@@ -2,7 +2,7 @@
 name: brendangregg-use-tsa
 description: "Methodical performance troubleshooting and root-cause analysis with Brendan Gregg's USE and TSA methods, plus evidence-backed RCA and postmortem reports."
 category: devops
-risk: safe
+risk: low
 source: community
 source_repo: thecsdoctor/brendangregg-use-tsa-skill
 source_type: community

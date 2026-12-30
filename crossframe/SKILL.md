@@ -2,7 +2,7 @@
 name: crossframe
 description: "Use when the user explicitly invokes CrossFrame or 跨尺度结构诊断 for Chinese-canonical structural diagnosis of complex relationships, organizations, institutions, public disputes, or long-term evolution."
 category: workflow
-risk: safe
+risk: low
 source: community
 source_repo: xi-kari/crossframe-skill
 source_type: community

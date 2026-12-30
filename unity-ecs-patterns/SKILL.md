@@ -1,7 +1,7 @@
 ---
 name: unity-ecs-patterns
 description: "Production patterns for Unity's Data-Oriented Technology Stack (DOTS) including Entity Component System, Job System, and Burst Compiler."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

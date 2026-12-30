@@ -3,7 +3,7 @@ name: git-evidence-cv
 description: "Turn a developer's own git commits into CV bullets backed by code evidence. Use when asked to add repository work to a CV or resume without overclaiming."
 category: career-jobs
 technologies: [git]
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-23"

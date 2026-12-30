@@ -1,7 +1,7 @@
 ---
 name: "blender-lowpoly-style"
 description: "Low-poly art direction for Blender inspired by PS1/PS2, Lethal Company, Mouthwashing, and Fear to Fathom. Use for readable silhouettes, minimal polygons, simple materials, and strong atmosphere."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/lowpoly-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

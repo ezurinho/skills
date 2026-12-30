@@ -2,7 +2,7 @@
 name: research-dataset-discovery
 description: "Discover and evaluate primary datasets for scientific research, weather, climate, Earth observation, and public data using metadata APIs, coverage contracts, and license checks."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

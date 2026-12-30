@@ -2,7 +2,7 @@
 name: veille-mcp
 description: "Check emails, domains, phone numbers and IPs for fraud signals, and validate EU VAT numbers and IBANs, through Veille's MCP server. Use when the user chooses Veille."
 category: mcp
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-16"

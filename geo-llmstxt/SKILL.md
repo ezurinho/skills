@@ -2,7 +2,7 @@
 name: geo-llmstxt
 description: Analyzes and generates llms.txt files -- a proposed convention for helping AI systems understand website structure and content.
 category: seo
-risk: safe
+risk: low
 source: https://github.com/zubair-trabzada/geo-seo-claude
 source_repo: zubair-trabzada/geo-seo-claude
 source_type: community

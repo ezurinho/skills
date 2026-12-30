@@ -2,7 +2,7 @@
 name: ctr-predictor
 description: "CTR Predictor. Use when working with impressions and an explicitly supplied CTR assumption or historical benchmark."
 category: SEO Performance
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

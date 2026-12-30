@@ -2,7 +2,7 @@
 name: piloterr-mcp
 description: "Get structured JSON from 391 Piloterr scraping endpoints (Amazon, LinkedIn, Zillow, Crunchbase, Google...) through Piloterr's MCP server. Use when the user chooses Piloterr."
 category: mcp
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-16"

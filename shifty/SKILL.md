@@ -2,7 +2,7 @@
 name: shifty
 description: "Design Shifty object tweens that remain continuous when an interaction changes target midway."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

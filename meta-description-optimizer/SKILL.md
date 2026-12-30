@@ -2,7 +2,7 @@
 name: meta-description-optimizer
 description: "Meta Description Optimizer. Use when working with existing description and page content or summary."
 category: On-Page Optimization
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

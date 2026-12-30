@@ -1,7 +1,7 @@
 ---
 name: emotional-arc-designer
 description: "Map the emotional progression of a narrative, page, or campaign when content needs a coherent path from attention to action."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-04"
 license: CC-BY-4.0

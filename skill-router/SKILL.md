@@ -1,7 +1,7 @@
 ---
 name: skill-router
 description: "Help someone choose between available skills or find a starting point for an unclear goal. Compare actual requirements, access and limitations before recommending a workflow."
-risk: safe
+risk: low
 source: self
 date_added: "2026-03-04"
 license: CC-BY-4.0

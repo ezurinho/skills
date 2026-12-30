@@ -2,7 +2,7 @@
 name: crossframe-org
 description: "Use when CrossFrame Suite routes explicit Chinese analysis of teams, projects, organizations, responsibility chains, feedback write-back, repair, or retrospectives."
 category: business
-risk: safe
+risk: low
 source: community
 source_repo: xi-kari/crossframe-skill
 source_type: community

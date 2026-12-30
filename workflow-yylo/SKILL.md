@@ -2,7 +2,7 @@
 name: workflow-yylo
 description: Create and maintain validated YYLO Ledger workflow Records while keeping storage, execution, and run evidence as separate explicit boundaries.
 category: project-management
-risk: safe
+risk: low
 source: https://github.com/yylo-dev/yylo-skills
 source_repo: yylo-dev/yylo-skills
 source_type: community

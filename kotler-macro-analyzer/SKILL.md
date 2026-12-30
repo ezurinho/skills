@@ -2,7 +2,7 @@
 name: kotler-macro-analyzer
 description: "Professional PESTEL/SWOT analysis agent based on Kotler's methodology for strategic market audits."
 category: business-strategy
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-04-17"

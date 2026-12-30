@@ -2,7 +2,7 @@
 name: feraterra-arena-trading
 description: "Audit Polymarket (py-clob-client) and Hyperliquid (hyperliquid-python-sdk) trading bots against a local C++23 Price-Time FIFO Shadow-CLOB (`pip install feraterra`), quantifying queue-ahead non-fills, cancel-latency snipes, and 1s/5s markout toxicity."
 category: finance
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-26"

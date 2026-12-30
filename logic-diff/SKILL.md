@@ -1,7 +1,7 @@
 ---
 name: logic-diff
 description: "Compare two code versions for semantic equivalence via semi-formal tracing of both versions side-by-side."
-risk: safe
+risk: low
 source: https://github.com/hyhmrright/logic-lens/tree/main/skills/logic-diff
 source_repo: hyhmrright/logic-lens
 source_type: community

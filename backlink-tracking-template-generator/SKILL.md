@@ -2,7 +2,7 @@
 name: backlink-tracking-template-generator
 description: "Backlink Tracking Template Generator. Use when working with tracking goal; existing rows optional."
 category: Backlink & Link-Building
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -1,7 +1,7 @@
 ---
 name: ui-design
 description: 'Mandatory for any product''s screens, a builder''s too, and any mock, prototype or artifact that shows them: its design system, colour, type, components; judging the look.'
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

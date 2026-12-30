@@ -2,7 +2,7 @@
 name: routerbase-model-gateway
 description: "Integrate RouterBase as an OpenAI-compatible model gateway for routing GPT, Claude, Gemini, media, audio, and embedding requests."
 category: ai-ml
-risk: safe
+risk: low
 source: community
 source_repo: zenlee123/routerbase-agent-skills
 source_type: community

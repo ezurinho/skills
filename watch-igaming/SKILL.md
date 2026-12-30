@@ -2,7 +2,7 @@
 name: watch-igaming
 description: "Reviews a video link or local screen recording from transcript and scene-change frames matched by timecode, then returns a review, QA table, UX audit, comparison or minutes."
 category: media
-risk: safe
+risk: low
 source: community
 source_repo: igamingsychov/watch-igaming
 source_type: community

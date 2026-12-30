@@ -2,7 +2,7 @@
 name: footval-scout-and-rank-players
 description: "Scout and rank footballers with FootVal: shortlists by league, position, age, foot and value; undervalued, overvalued, rising and young players; club, league and national squads."
 category: data
-risk: safe
+risk: low
 source: "https://github.com/target1m/footval-mcp/tree/e852de8dd9b714a8b159e8d349d8f397f8f35870/skills/scout-and-rank-players"
 source_repo: target1m/footval-mcp
 source_type: official

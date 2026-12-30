@@ -2,7 +2,7 @@
 name: givagent
 description: "Query live official error dictionaries, package supply-chain safety (OSV CVEs and OpenSSF Scorecard), LLM pricing, cloud infra status, clean Markdown docs, and verified developer gotchas via GivAgent keyless MCP."
 category: development
-risk: safe
+risk: low
 source: https://github.com/seankwon816/givagent-mcp
 source_repo: seankwon816/givagent-mcp
 source_type: community

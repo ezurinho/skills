@@ -2,7 +2,7 @@
 name: people-data
 description: "Research LinkedIn professional profiles and public business-contact data, including email/phone lookup, people search, and YouTube channel business-email discovery."
 category: research
-risk: safe
+risk: low
 source: https://github.com/agentbody/skills/blob/main/skills/people-data/SKILL.md
 source_repo: agentbody/skills
 source_type: community

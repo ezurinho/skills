@@ -2,7 +2,7 @@
 name: gxp-validation-csa
 description: Plan risk-based FDA Computer Software Assurance (CSA), GAMP 5 (2nd Ed.), 21 CFR Part 11, and EU GMP Annex 11 validation strategies with traceable testing requirements and audit-ready checklists.
 category: general
-risk: safe
+risk: low
 source: https://github.com/opvia/gxp-agent-skills
 source_repo: opvia/gxp-agent-skills
 source_type: official

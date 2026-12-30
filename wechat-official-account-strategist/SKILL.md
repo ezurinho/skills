@@ -2,7 +2,7 @@
 name: wechat-official-account-strategist
 description: "Grow WeChat Official Accounts (微信公众号) with high-conversion content strategy, title formulas, article architecture, and Mini-Program integration."
 category: marketing
-risk: safe
+risk: low
 source: community
 source_repo: demo112/yunqu-ai-skills
 source_type: community

@@ -2,7 +2,7 @@
 name: getyoutubetranscript
 description: "Fetch YouTube transcripts in any caption language a video has, search YouTube, and list channel videos, Shorts, live streams, posts and playlists via the GetYouTubeTranscript API."
 category: api-integration
-risk: safe
+risk: low
 source: community
 source_repo: tubeagentkit/youtube-transcript-skills
 source_type: community

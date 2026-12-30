@@ -1,7 +1,7 @@
 ---
 name: matematico-tao
 description: "Analyze code complexity, dependency graphs, concurrency and invariants using explicit mathematical assumptions. Use for algorithm or architecture reviews; bundled Kotlin scanners produce advisory estimates, not formal proofs."
-risk: safe
+risk: low
 source: community
 date_added: '2026-03-06'
 author: renat

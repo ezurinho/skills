@@ -1,7 +1,7 @@
 ---
 name: "blender-export-pipeline"
 description: "Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, normals, materials, animation, and collision verification via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/export-pipeline/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

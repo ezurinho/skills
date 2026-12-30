@@ -1,7 +1,7 @@
 ---
 name: "blender-genre-action-combat"
 description: "Art direction for action, hack-and-slash, beat 'em up, and fighting-game readable combat spaces and prop language in Blender."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/genre-action-combat/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

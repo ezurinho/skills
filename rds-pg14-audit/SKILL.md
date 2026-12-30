@@ -2,7 +2,7 @@
 name: rds-pg14-audit
 description: "Estimate AWS RDS PostgreSQL 11-14 Extended Support surcharges from Terraform, CDK, CloudFormation or instance JSON. Use when asked what staying on RDS PostgreSQL 14 will cost."
 category: devops
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-16"

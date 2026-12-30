@@ -5,7 +5,7 @@ source_repo: zhanghandong/makepad-skills
 source_type: community
 source: community
 date_added: '2026-09-21'
-risk: safe
+risk: low
 license: MIT
 license_source: "https://github.com/zhanghandong/makepad-skills/blob/6e16c8d5beefcb410d57e83a799014beb2957977/README.md"
 license_attribution: "Adapted from zhanghandong/makepad-skills (skills/makepad-2.0-animation/SKILL.md). License declared in the upstream README."

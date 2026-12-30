@@ -2,7 +2,7 @@
 name: stellar-asset-clawback-compliance
 description: 'Regulated Stellar asset clawback architecture register: issuer authorization flags, claimable balance revocations, and regulatory audit trail.'
 category: engineering
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-01"

@@ -3,7 +3,7 @@ id: 00-andruia-consultant
 name: 00-andruia-consultant
 description: "Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español."
 category: andruia
-risk: safe
+risk: low
 source: personal
 date_added: "2026-02-27"
 license: MIT

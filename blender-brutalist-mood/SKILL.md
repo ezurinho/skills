@@ -1,7 +1,7 @@
 ---
 name: "blender-brutalist-mood"
 description: "Brutalist and concrete-monument mood direction for Blender architecture and scenes with raw concrete, monumental scale, and austere composition."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/brutalist-mood/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

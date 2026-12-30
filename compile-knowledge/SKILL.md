@@ -2,7 +2,7 @@
 name: compile-knowledge
 description: "Compile durable, non-obvious findings into an interlinked markdown knowledge store — atomic files, [[wiki-links]], a maintained index — so an agent gets smarter across sessions instead of relearning the same facts."
 category: productivity
-risk: safe
+risk: low
 source: https://github.com/5dive-ai/skills/tree/main/compile-knowledge
 source_repo: 5dive-ai/skills
 source_type: community

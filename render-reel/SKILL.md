@@ -1,7 +1,7 @@
 ---
 name: "render-reel"
 description: "Render a product turntable or short showcase reel with controlled lighting, floor reflections and timed callouts."
-risk: "safe"
+risk: low
 source: "https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/render-reel/SKILL.md"
 source_repo: "Moh4696/open-3d-skills"
 source_type: "community"

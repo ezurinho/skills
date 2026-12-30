@@ -2,7 +2,7 @@
 name: business-website-setup
 description: 'Website page register: URL, title, meta description, search intent, NAP block, schema type, canonical, indexability and Core Web Vitals target. Use for site builds and SEO reviews.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-27"

@@ -1,7 +1,7 @@
 ---
 name: "after-effects"
 description: "Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”."
-risk: "safe"
+risk: low
 source: "https://github.com/iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/skills/after-effects/SKILL.md"
 source_repo: "iart-ai/motion-design-skills"
 source_type: "community"

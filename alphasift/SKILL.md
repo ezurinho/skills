@@ -2,7 +2,7 @@
 name: alphasift
 description: "Screen equities across 7 markets (CN/US/HK/JP/KR/TW/IN), run walk-forward pattern audits, and generate T+N research digests via AlphaSift CLI or STDIO MCP. Research only."
 category: finance
-risk: safe
+risk: low
 source: community
 source_type: community
 source_repo: ZhuLinsen/alphasift

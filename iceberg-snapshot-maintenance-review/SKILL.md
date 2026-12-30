@@ -2,7 +2,7 @@
 name: iceberg-snapshot-maintenance-review
 description: "Run read-only Apache Iceberg snapshot-retention and rollback-window reviews from table metadata across branches, tags, parent lineage, and ref expiry rules."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

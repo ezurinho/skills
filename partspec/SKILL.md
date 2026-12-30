@@ -2,7 +2,7 @@
 name: partspec
 description: "Find, generate, verify, and place mechanical and electronic CAD STEP models via the PartSpec MCP server or REST API for build123d, CadQuery, FreeCAD, and SolidCraft."
 category: development
-risk: safe
+risk: low
 source: https://github.com/rrrrrremy/partspec-mcp/tree/4503ce68102fe214cdcc267b4d4e42e1fa4032a9
 source_repo: rrrrrremy/partspec-mcp
 source_type: community

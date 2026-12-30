@@ -2,7 +2,7 @@
 name: faf-wizard
 description: "Done-for-you .faf generator. One-click AI context for any project - new, legacy, or famous. Auto-detects stack, scores readiness, works everywhere."
 category: productivity
-risk: safe
+risk: low
 source: community
 source_repo: Wolfe-Jam/faf-skills
 source_type: community

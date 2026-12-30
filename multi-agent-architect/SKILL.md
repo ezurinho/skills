@@ -1,7 +1,7 @@
 ---
 name: multi-agent-architect
 description: "Design and optimize production-grade multi-agent systems with LangGraph, LangChain, and DeepAgents for complex AI workflows."
-risk: safe
+risk: low
 source: community
 date_added: "2026-05-08"
 metadata:

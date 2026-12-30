@@ -1,7 +1,7 @@
 ---
 name: odoo-automated-tests
 description: "Write and run Odoo automated tests using TransactionCase, HttpCase, and browser tour tests. Covers test data setup, mocking, and CI integration."
-risk: safe
+risk: low
 source: "self"
 date_added: "2026-03-04"
 license: MIT

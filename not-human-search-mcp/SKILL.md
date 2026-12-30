@@ -2,7 +2,7 @@
 name: not-human-search-mcp
 description: "Search AI-ready websites, inspect indexed site details, verify MCP endpoints, and discover tools and APIs using the Not Human Search MCP server"
 category: mcp
-risk: safe
+risk: low
 source: "https://nothumansearch.ai"
 source_type: community
 date_added: "2026-04-16"

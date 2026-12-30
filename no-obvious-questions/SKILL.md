@@ -2,7 +2,7 @@
 name: no-obvious-questions
 description: "Filter every question before asking the user: skip ones answerable from context, tools, common sense or prior authorization; send the rest once, with a recommendation."
 category: productivity
-risk: none
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-15"

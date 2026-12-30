@@ -2,7 +2,7 @@
 name: email-deliverability-gate
 description: "Audit draft emails for unfilled placeholders, invalid recipient signals, deceptive Re:/Fwd: prefixes, spam triggers, and binding commitments before draft staging."
 category: security
-risk: safe
+risk: low
 source: https://github.com/neutral-Stage/gmail-mcp-server/tree/90ea90311da2d5c4ca68ee511f65bfe6e1de60e0/skills/email-deliverability-gate
 source_repo: neutral-Stage/gmail-mcp-server
 source_type: community

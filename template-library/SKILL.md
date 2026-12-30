@@ -2,7 +2,7 @@
 name: template-library
 description: 'Template register: name, type, owning module and department, owner, last updated and content link. Use for document template governance.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

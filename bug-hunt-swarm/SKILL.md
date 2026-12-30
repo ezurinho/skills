@@ -1,7 +1,7 @@
 ---
 name: bug-hunt-swarm
 description: "Parallel read-only multi-agent root-cause investigation for bugs, regressions, crashes, flaky behavior, or unexplained failures."
-risk: safe
+risk: low
 source: https://github.com/Dimillian/Skills/tree/main/bug-hunt-swarm
 source_repo: Dimillian/Skills
 source_type: community

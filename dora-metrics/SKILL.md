@@ -2,7 +2,7 @@
 name: dora-metrics
 description: "Compute a repo's five DORA metrics from git history and real deploy records, rate them against DORA 2024 levels, and explain each change failure. Use for delivery metrics questions."
 category: devops
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-16"

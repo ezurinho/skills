@@ -1,7 +1,7 @@
 ---
 name: csharp
 description: "Language-specific super-code guidelines for csharp."
-risk: safe
+risk: low
 source: community
 date_added: "2026-06-16"
 license: CC-BY-4.0

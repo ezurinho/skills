@@ -2,7 +2,7 @@
 name: gltf-morph-target-order-compatibility
 description: "Compare primitive target counts and mesh or node weights, then detect reordered product-defined morph target labels."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

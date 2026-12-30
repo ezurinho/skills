@@ -2,7 +2,7 @@
 name: flatpak-exported-desktop-artifact-audit
 description: "Compare staged Flatpak desktop and MetaInfo basenames with the selected application ID and export conventions."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

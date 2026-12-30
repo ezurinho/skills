@@ -2,7 +2,7 @@
 name: resumable-implementation-contracts
 description: "Create repository-based execution contracts for multi-session implementation work, with stable task IDs, evidence, checkpoints, and exact resume state."
 category: project-management
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-19"

@@ -1,7 +1,7 @@
 ---
 name: "blender-dark-gritty-mood"
 description: "Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction for Blender."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/dark-gritty-mood/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

@@ -2,7 +2,7 @@
 name: cloro-mcp
 description: "Get Google and Bing results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode, Gemini and Meta AI answers with their cited sources, through cloro's hosted MCP server. Use when the user chooses cloro."
 category: mcp
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-06"

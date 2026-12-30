@@ -1,7 +1,7 @@
 ---
 name: skill-scanner
 description: "Scan agent skills for security issues before adoption. Detects prompt injection, malicious code, excessive permissions, secret exposure, and supply chain risks."
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-06"
 license: Apache-2.0

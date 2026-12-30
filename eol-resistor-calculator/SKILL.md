@@ -2,7 +2,7 @@
 name: eol-resistor-calculator
 description: "Calculates and validates end-of-line (EOL, SEOL, DEOL, TEOL) resistor loops for intrusion alarm panels (Honeywell, DSC, Paradox, Bosch) with wire gauge drop and state tables. Trigger phrases: eol resistor, deol wiring, alarm zone resistor, calculate end of line, double eol tamper."
 category: architecture
-risk: safe
+risk: low
 source: community
 source_repo: wwewtech/eol-resistor-calculator
 source_type: community

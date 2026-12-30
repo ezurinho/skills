@@ -2,7 +2,7 @@
 name: understand-project-yylo
 description: Inspect the current product architecture, dependencies, and validation loops before planning or implementing a requested change.
 category: project-management
-risk: safe
+risk: low
 source: https://github.com/yylo-dev/yylo-skills
 source_repo: yylo-dev/yylo-skills
 source_type: community

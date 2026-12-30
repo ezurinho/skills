@@ -2,7 +2,7 @@
 name: notion-manual-import
 description: 'Notion Manual Import: the Notion step for any module - CSV, property mapping, import steps and verification for the field list the active module confirmed. Use whenever the user picks Notion.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-28"

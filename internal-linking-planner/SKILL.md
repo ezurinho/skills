@@ -2,7 +2,7 @@
 name: internal-linking-planner
 description: "Internal Linking Planner. Use when working with site page inventory and priority user journeys."
 category: On-Page Optimization
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

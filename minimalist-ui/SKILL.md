@@ -2,7 +2,7 @@
 name: minimalist-ui
 description: "Use when creating clean editorial interfaces with warm monochrome palettes, crisp borders, restrained motion, and flat bento layouts."
 category: frontend
-risk: safe
+risk: low
 source: community
 source_repo: Leonxlnx/taste-skill
 source_type: community

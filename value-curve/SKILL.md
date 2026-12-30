@@ -1,7 +1,7 @@
 ---
 name: value-curve
 description: 'Comparing a product with competitors or choosing what to be best at: a value curve on one segment''s top needs, plus price.'
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

@@ -2,7 +2,7 @@
 name: project-brief
 description: "Project Detail Optimizer. Use when working with one sentence, rough notes or an existing project brief."
 category: Project Management
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

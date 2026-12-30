@@ -2,7 +2,7 @@
 name: nullclear-firewall
 description: "Audit EVM and Solana tokens, inspect proxies and bytecode, decode calldata or EIP-712 permits, and simulate transactions pre-sign via NullClear."
 category: security
-risk: safe
+risk: low
 source: self
 source_type: self
 license: MIT

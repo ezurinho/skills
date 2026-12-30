@@ -2,7 +2,7 @@
 name: geoparquet-metadata-validation
 description: "Audit local GeoParquet 1.1.0 files offline with PyArrow for valid geo JSON metadata, primary_column, physical Arrow column types, geometry types, CRS semantics, and bbox."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

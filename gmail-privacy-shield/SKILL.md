@@ -2,7 +2,7 @@
 name: gmail-privacy-shield
 description: Classify minimal Gmail metadata for sensitive messages and suspicious instructions before approving any message body read.
 category: security
-risk: safe
+risk: low
 source: https://github.com/neutral-Stage/gmail-mcp-server/tree/ddfd48be3dbc98fec615ec4aa5101c6c3ae9b281/skills/gmail-privacy-shield
 source_repo: neutral-Stage/gmail-mcp-server
 source_type: community

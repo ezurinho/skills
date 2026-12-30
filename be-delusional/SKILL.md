@@ -2,7 +2,7 @@
 name: be-delusional
 description: "Rewrite a prompt around a measurable stretch goal, a hard constraint and a verification plan when the user asks to push a target 10x or 100x."
 category: productivity
-risk: safe
+risk: low
 source: https://github.com/DannyMac180/skills/tree/d31bdc9679ff2e51677981c2d6781cf53669a4f0/be-delusional
 source_repo: DannyMac180/skills
 source_type: community

@@ -2,7 +2,7 @@
 name: geo-proposal
 description: Auto-generate a professional, client-ready GEO service proposal from audit data.
 category: seo
-risk: safe
+risk: low
 source: https://github.com/zubair-trabzada/geo-seo-claude
 source_repo: zubair-trabzada/geo-seo-claude
 source_type: community

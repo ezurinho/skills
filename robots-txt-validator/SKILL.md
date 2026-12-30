@@ -2,7 +2,7 @@
 name: robots-txt-validator
 description: "Robots.txt Validator. Use when working with robots.txt text, crawler and URLs to test."
 category: Technical SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -2,7 +2,7 @@
 name: bagit-payload-fixity-verification
 description: "Recompute SHA-256 or SHA-512 against the exact authorized bytes of one BagIt payload member."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

@@ -1,7 +1,7 @@
 ---
 name: "blender-pixel-art-style"
 description: "Pixel-art and texel-constrained art direction for Blender assets destined for pixel rendering, low-res textures, or HD-2D-adjacent pixel reads."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/pixel-art-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

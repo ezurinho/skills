@@ -3,7 +3,7 @@ id: skill-issue
 name: skill-issue
 description: "Find out why a coding-agent skill won't fire — grade each SKILL.md A–F on activation, simulate which skill a prompt triggers, and flag collisions where one silently shadows another."
 category: meta
-risk: safe
+risk: low
 source: community
 source_repo: mishanefedov/skill-issue
 source_type: community

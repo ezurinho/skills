@@ -2,7 +2,7 @@
 name: ai-content-improver
 description: "AI Content Improver. Use when working with draft text."
 category: AI-Powered SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

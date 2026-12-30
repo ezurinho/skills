@@ -2,7 +2,7 @@
 name: party-planning
 description: "Estimate party food and drink quantities, select games, and draft hosting timelines using HostPartyPlay's published planning heuristics."
 category: lifestyle
-risk: safe
+risk: low
 source: self
 source_type: self
 author: tarunbatta

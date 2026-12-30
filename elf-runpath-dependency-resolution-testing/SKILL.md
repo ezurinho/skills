@@ -2,7 +2,7 @@
 name: elf-runpath-dependency-resolution-testing
 description: "Check saved ELF DT_NEEDED and DT_RUNPATH evidence for a glibc fixture whose direct shared dependency cannot locate its own helper."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

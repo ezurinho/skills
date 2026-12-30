@@ -2,7 +2,7 @@
 name: project-based-performance
 description: 'Project performance review: role, project and manager, delivery, quality and collaboration scores, overall score and feedback. Use for project appraisals.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

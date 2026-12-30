@@ -2,7 +2,7 @@
 name: idea-to-blueprint
 description: "Turn a raw product, app, bot or feature idea into one evidence-backed build blueprint (researched stack, epics, Given/When/Then criteria, tests) that coding agents build one epic per session."
 category: planning
-risk: safe
+risk: low
 source: self
 source_type: self
 source_repo: iniesohidham/idea-to-blueprint

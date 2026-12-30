@@ -2,7 +2,7 @@
 name: geo-content
 description: Content quality and E-E-A-T assessment for AI citability — evaluate experience, expertise, authoritativeness, trustworthiness, and content structure
 category: seo
-risk: safe
+risk: low
 source: https://github.com/zubair-trabzada/geo-seo-claude
 source_repo: zubair-trabzada/geo-seo-claude
 source_type: community

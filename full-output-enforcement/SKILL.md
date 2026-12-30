@@ -2,7 +2,7 @@
 name: full-output-enforcement
 description: "Use when a task requires exhaustive unabridged output, complete files, or strict prevention of placeholders and skipped code."
 category: frontend
-risk: safe
+risk: low
 source: community
 source_repo: Leonxlnx/taste-skill
 source_type: community

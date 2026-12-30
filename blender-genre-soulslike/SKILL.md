@@ -1,7 +1,7 @@
 ---
 name: "blender-genre-soulslike"
 description: "Art direction for soulslike games in Blender with monumental melancholy spaces, fog gates, bonfire landmarks, and lethal readability."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/genre-soulslike/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

@@ -2,7 +2,7 @@
 name: story-bible-continuity
 description: 'Deterministic continuity check for long manuscripts against a story bible: name drift, age arithmetic, era anachronisms, unpaid foreshadowing, POV leaks. Use for continuity checks on novels or serials.'
 category: content
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: '2026-10-19'

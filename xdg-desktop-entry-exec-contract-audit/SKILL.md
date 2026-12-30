@@ -2,7 +2,7 @@
 name: xdg-desktop-entry-exec-contract-audit
 description: "Audit field-code placement and multiplicity in decoded Desktop Entry 1.5 Exec tokens before a launcher is released."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

@@ -2,7 +2,7 @@
 name: onboarding-playbook
 description: 'Onboarding checklist: step, phase and order, department, owner, linked SOP and required flag. Use for joiner onboarding.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

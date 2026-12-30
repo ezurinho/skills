@@ -2,7 +2,7 @@
 name: redirect-301-generator
 description: "301 Redirect Generator. Use when working with source-to-destination mapping and deployment platform."
 category: SEO Utility
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

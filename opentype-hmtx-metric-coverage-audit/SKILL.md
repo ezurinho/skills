@@ -2,7 +2,7 @@
 name: opentype-hmtx-metric-coverage-audit
 description: "Verify actual horizontal metric encoding and reused advance widths against selected glyph expectations."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

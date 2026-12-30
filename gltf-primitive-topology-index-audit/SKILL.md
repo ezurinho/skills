@@ -2,7 +2,7 @@
 name: gltf-primitive-topology-index-audit
 description: "Check an indexed TRIANGLES primitive for invalid index values, incomplete groups and reserved primitive restart sentinels."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

@@ -2,7 +2,7 @@
 name: evaluation
 description: "Build evaluation frameworks for agent systems"
 source: "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/evaluation"
-risk: safe
+risk: low
 ---
 
 ## When to Use This Skill

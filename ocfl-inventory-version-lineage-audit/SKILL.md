@@ -2,7 +2,7 @@
 name: ocfl-inventory-version-lineage-audit
 description: "Compare OCFL 1.1 inventory version keys, actual directory names and head while preserving padding semantics."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

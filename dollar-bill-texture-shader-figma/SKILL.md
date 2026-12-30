@@ -2,7 +2,7 @@
 name: dollar-bill-texture-shader-figma
 description: "Apply banknote-style engraving to photos with a Figma effect or WGSL. Use for fine intaglio hatching, looping guilloche and selective or full-color prints."
 category: content
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-16"

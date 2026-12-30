@@ -2,7 +2,7 @@
 name: isometric-technical-svg
 description: "Draw dimension-driven isometric SVG diagrams of hardware, stacked modules and exploded assemblies with aligned details, readable outlines and a fitted viewBox."
 category: design
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-16"

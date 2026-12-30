@@ -2,7 +2,7 @@
 name: text-translator
 description: "Text Translator. Use when working with source text and target language or locale."
 category: SEO Utility
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

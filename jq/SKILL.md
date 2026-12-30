@@ -2,7 +2,7 @@
 name: jq
 description: "Expert jq usage for JSON querying, filtering, transformation, and pipeline integration. Practical patterns for real shell workflows."
 category: development
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-28"
 author: kostakost2

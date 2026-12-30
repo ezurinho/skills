@@ -14,7 +14,7 @@ metadata:
       - toolset: social-data
         gains: "mines documented Reddit and community material with deeper live evidence"
 category: marketing
-risk: safe
+risk: low
 source: https://github.com/boringmarketer/boring-marketing-skills/tree/7c6678c857fe514f79396ea607aa2a56ea82e676/skills/audience-research
 source_repo: boringmarketer/boring-marketing-skills
 source_type: community

@@ -2,7 +2,7 @@
 name: trending-keyword-visualizer
 description: "Trending Keyword Visualizer. Use when working with dated keyword interest or volume series with source."
 category: Keyword Research
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

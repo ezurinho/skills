@@ -2,7 +2,7 @@
 name: keenable-search-mcp
 description: "Search the public web with site and date filters, and read pages with an extraction prompt, through Keenable's keyless MCP server. Use when the user chooses Keenable or its connected tools."
 category: mcp
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-19"

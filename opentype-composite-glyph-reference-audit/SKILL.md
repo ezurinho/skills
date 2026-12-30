@@ -2,7 +2,7 @@
 name: opentype-composite-glyph-reference-audit
 description: "Verify exported composite glyph references are acyclic and compare measured nesting depth with maxp."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

@@ -2,7 +2,7 @@
 name: instructree
 description: "Map, explain, and lint repository-scoped coding-agent instructions before changing code."
 category: development
-risk: safe
+risk: low
 source: community
 source_repo: kotobuki09/instructree
 source_type: community

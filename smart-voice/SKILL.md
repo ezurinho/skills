@@ -2,7 +2,7 @@
 name: smart-voice
 description: "Use for replies the user will hear through text-to-speech: brief, no filler, one-word confirmations, words spelled so they're pronounced right, and silence while the user thinks aloud."
 category: productivity
-risk: none
+risk: low
 source: "https://github.com/andrew-hanzhou-li/claude-smart-voice/blob/3eac1111adf6d7269e0133898b811e4bd99c660f/skills/smart-voice/SKILL.md"
 source_repo: andrew-hanzhou-li/claude-smart-voice
 source_type: community

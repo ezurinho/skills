@@ -2,7 +2,7 @@
 name: duplicate-content-checker
 description: "Duplicate Content Checker. Use when working with two or more texts or accessible pages."
 category: On-Page Optimization
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

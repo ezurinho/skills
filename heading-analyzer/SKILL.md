@@ -2,7 +2,7 @@
 name: heading-analyzer
 description: "Heading Analyzer. Use when working with HTML, Markdown or extracted headings."
 category: On-Page Optimization
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

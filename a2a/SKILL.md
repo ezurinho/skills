@@ -2,7 +2,7 @@
 name: a2a
 description: "Turn articles and research notes into distinct mixed-media editorial illustrations. Use when the user wants visual metaphors, conceptual article art, or research covers."
 category: creative
-risk: safe
+risk: low
 source: community
 source_repo: stlin256/article-to-art
 source_type: community

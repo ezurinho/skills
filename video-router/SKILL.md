@@ -2,7 +2,7 @@
 name: video-router
 description: "Route a video-production brief to generation, deterministic composition, supplied-footage editing, or an automatic cross-modal plan before production begins."
 category: media
-risk: none
+risk: low
 source: "https://github.com/Orkas-AI/Orkas-VideoStudio/tree/dd4a0f40b2bc6c6b0fe6f2e732c9540ffffefe08/packages/skills/video-router"
 source_repo: Orkas-AI/Orkas-VideoStudio
 source_type: official

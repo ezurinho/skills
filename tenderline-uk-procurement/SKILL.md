@@ -3,7 +3,7 @@ name: tenderline-uk-procurement
 description: "Search UK public procurement tenders, profile contracting authorities and winning suppliers, and produce bid or no-bid analyses via the read-only Tenderline.uk MCP server."
 category: market-research
 technologies: [mcp]
-risk: safe
+risk: low
 source: https://github.com/vividanalyticsuk/tenderline-ai-integrations/tree/86a6608e11fe465a9d21a0ff2dd25339db588bd4/tenderline/skills
 source_repo: vividanalyticsuk/tenderline-ai-integrations
 upstream_commit: 86a6608e11fe465a9d21a0ff2dd25339db588bd4

@@ -2,7 +2,7 @@
 name: competitor-gap-analyzer
 description: "Competitor Gap Analyzer. Use when working with your offering and at least one competitor profile."
 category: Competitor Analysis
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

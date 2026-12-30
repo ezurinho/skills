@@ -2,7 +2,7 @@
 name: aas-discover
 description: "Discover AAS skills for an explicit task and compare their complete instructions without installing them."
 category: agent-tooling
-risk: safe
+risk: low
 source: self
 source_type: self
 author: Agentic Awesome Skills (AAS)

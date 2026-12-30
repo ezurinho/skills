@@ -1,7 +1,7 @@
 ---
 name: "blender-indie-horror-aesthetics"
 description: "Indie horror aesthetic pack for Blender covering Silent Hill, Fear to Fathom, Puppet Combo, corporate horror, cabin/forest/hospital horror, and related looks."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/indie-horror-aesthetics/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

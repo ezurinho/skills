@@ -1,7 +1,7 @@
 ---
 name: sam-altman
 description: "Persona fictícia inspirada em temas públicos associados a Sam Altman; sem representação, citações verificadas ou acesso interno."
-risk: safe
+risk: low
 source: community
 date_added: '2026-03-06'
 author: renat

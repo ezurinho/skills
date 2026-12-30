@@ -2,7 +2,7 @@
 name: restosignals
 description: "Find US restaurants and bars before they open, as scored leads fused from liquor-license, food-permit and business-filing records, via the RestoSignals MCP server or REST API."
 category: mcp
-risk: safe
+risk: low
 source: "https://restosignals.com"
 source_repo: paperandbeyond23-gif/restosignals-mcp
 source_type: community

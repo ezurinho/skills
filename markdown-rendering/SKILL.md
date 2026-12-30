@@ -2,7 +2,7 @@
 name: markdown-rendering
 description: "Open Markdown reliably in cmux panes and recover from blank rendered surfaces."
 category: productivity
-risk: safe
+risk: low
 source: community
 source_repo: davidondrej/skills
 source_type: community

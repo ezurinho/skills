@@ -2,7 +2,7 @@
 name: team-calendar
 description: 'Team calendar: event, type, date and time with time zone, attendees, organizer, location and source module. Use for shared scheduling.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

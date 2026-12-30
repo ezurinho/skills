@@ -1,7 +1,7 @@
 ---
 name: "blender-analog-found-footage-horror"
 description: "Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfections and documentary framing."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/analog-found-footage-horror/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

@@ -2,7 +2,7 @@
 name: social-post-writer-seo
 description: "Social Media Strategist and Content Writer. Creates clear, engaging social media posts for Instagram, LinkedIn, and Facebook."
 category: growth
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-04-17"

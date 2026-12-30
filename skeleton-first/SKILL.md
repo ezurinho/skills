@@ -2,7 +2,7 @@
 name: skeleton-first
 description: "Prove a data/AI/agent workflow end to end on a tiny sample, find cheap wins, then scale in cost-gated steps within budget."
 category: workflow
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-11"

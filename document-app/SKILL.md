@@ -2,7 +2,7 @@
 name: document-app
 description: '''Document the app'': write or refresh an app''s system docs from its code. ''Are the docs right?'': check mode, which only reports where docs and code disagree.'
 argument-hint: '[check] <repo path or area; defaults to the whole repository>'
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

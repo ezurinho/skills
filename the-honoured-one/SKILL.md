@@ -1,7 +1,7 @@
 ---
 name: the-honoured-one
 description: "Forces the AI to fully load context and read relevant files before performing complex, multi-file tasks, architectural changes, or debugging. Prevents acting on assumptions."
-risk: safe
+risk: low
 source: community
 date_added: "2026-06-25"
 license: CC-BY-4.0

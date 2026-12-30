@@ -2,7 +2,7 @@
 name: renhua
 description: "Write Chinese social posts and product copy in a real person's voice, removing AI tells. Use for 小红书, X 帖子, 日记, 朋友圈, 产品介绍, 去 AI 味, 说人话."
 category: content
-risk: safe
+risk: low
 source: self
 source_repo: jack-reson8/renhua
 source_type: self

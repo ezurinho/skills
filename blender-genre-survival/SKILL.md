@@ -1,7 +1,7 @@
 ---
 name: "blender-genre-survival"
 description: "Art direction for survival and survival-horror gameplay spaces in Blender emphasizing resource props, crafting readability, and tension routes."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/genre-survival/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

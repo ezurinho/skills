@@ -2,7 +2,7 @@
 name: npm-package-exports-audit
 description: "Audit packed npm tarballs and package.json exports across ESM, CommonJS, and TypeScript consumers to catch missing entrypoints, condition ordering bugs, and declaration mismatches."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

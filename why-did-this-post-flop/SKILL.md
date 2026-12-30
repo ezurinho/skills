@@ -2,7 +2,7 @@
 name: why-did-this-post-flop
 description: "Diagnose why one Twitter or LinkedIn post underperformed: not seen, seen and skipped, or read and ignored. Use when someone asks why a post did badly or got no engagement."
 category: marketing
-risk: safe
+risk: low
 source: "https://github.com/prateeks367/voicemoat-skills/tree/7623a3effbee426554e8c5df55e77f3479fd0ec0/skills/why-did-this-post-flop"
 source_repo: prateeks367/voicemoat-skills
 source_type: official

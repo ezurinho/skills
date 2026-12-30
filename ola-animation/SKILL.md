@@ -2,7 +2,7 @@
 name: ola-animation
 description: "Smooth rapidly changing numeric targets with Ola while preserving the authoritative input state."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

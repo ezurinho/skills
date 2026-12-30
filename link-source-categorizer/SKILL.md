@@ -2,7 +2,7 @@
 name: link-source-categorizer
 description: "Link Source Categorizer. Use when working with backlink rows with source URLs and optional page context."
 category: Backlink & Link-Building
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -2,7 +2,7 @@
 name: mqtt5-session-recovery-testing
 description: "Compare one saved MQTT 5 CONNACK with known pre-reconnect session state and expected project fixture delivery IDs."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

@@ -1,7 +1,7 @@
 ---
 name: "client-revisions"
 description: "Use for client revisions requests such as “stop scope creep”, “limit revision rounds”."
-risk: "safe"
+risk: low
 source: "https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/client-revisions/SKILL.md"
 source_repo: "iart-ai/freelance-motion-skills"
 source_type: "community"

@@ -2,7 +2,7 @@
 name: build-ui
 description: "Step-by-step workflow for UI work: read the project, follow the plan for the job (new screen, dashboard, polish, simplify, review), then render, fix and check again."
 category: frontend
-risk: safe
+risk: low
 source: https://github.com/uxkin/agent/tree/main/.agents/skills/build-ui
 source_repo: uxkin/agent
 source_type: official

@@ -2,7 +2,7 @@
 name: oci-image-platform-audit
 description: "Audit local OCI Image Layout v1.1.1 directories offline for index/manifest media types, blob digests and sizes, platform vs. config OS/arch/variant alignment, and non-image artifacts."
 category: devops
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

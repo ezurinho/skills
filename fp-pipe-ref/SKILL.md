@@ -1,7 +1,7 @@
 ---
 name: fp-pipe-ref
 description: Quick reference for pipe and flow. Use when user needs to chain functions, compose operations, or build data pipelines in fp-ts.
-risk: none
+risk: low
 source: community
 date_added: "2026-03-06"
 version: 1.0.0

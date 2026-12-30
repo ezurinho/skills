@@ -2,7 +2,7 @@
 name: codebase-aware-ui-prompts
 description: Transform product requirements into precise, architecture-preserving UI implementation prompts for Cursor, Claude Code, v0, Lovable, and Stitch without duplicating packages or breaking design tokens.
 category: design
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: '2026-11-19'

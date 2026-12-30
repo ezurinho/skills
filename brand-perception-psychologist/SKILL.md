@@ -1,7 +1,7 @@
 ---
 name: brand-perception-psychologist
 description: "Audit visual, verbal, and behavioral brand signals and propose alignment changes when market perception differs from the intended position."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-04"
 license: CC-BY-4.0

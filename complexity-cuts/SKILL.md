@@ -1,7 +1,7 @@
 ---
 name: complexity-cuts
 description: "Lower Big-O on existing code via a one-transformation-at-a-time playbook with verify-revert-stop. For new code use lemmaly; for math-level wins escalate to mathguard."
-risk: safe
+risk: low
 source: community
 source_repo: morsechimwai/lemmaly
 source_type: community

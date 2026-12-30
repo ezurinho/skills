@@ -2,7 +2,7 @@
 name: git-lfs-pointer-payload-audit
 description: "Check the declared size and SHA-256 of a Git LFS v1 pointer against an explicitly supplied local payload without fetching it."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

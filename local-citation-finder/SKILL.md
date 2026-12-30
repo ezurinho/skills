@@ -2,7 +2,7 @@
 name: local-citation-finder
 description: "Local Citation Finder. Use when working with business category and service location."
 category: Local SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

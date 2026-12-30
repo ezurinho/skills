@@ -2,7 +2,7 @@
 name: azure-monitor-audit
 description: "Route Azure Activity Logs and resource diagnostics to Log Analytics. Use for Azure Monitor diagnostic settings, Azure Policy coverage, KQL investigations and alerts."
 category: security
-risk: safe
+risk: low
 source: https://github.com/BagelHole/DevOps-Security-Agent-Skills
 source_repo: BagelHole/DevOps-Security-Agent-Skills
 source_type: community

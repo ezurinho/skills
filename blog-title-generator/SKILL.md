@@ -2,7 +2,7 @@
 name: blog-title-generator
 description: "Blog Title Generator. Use when working with topic or page summary."
 category: Content SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -2,7 +2,7 @@
 name: ii-commons
 description: "Deterministic search across arXiv, PubMed/PMC, and US policy corpora with daily freshness cutoffs."
 category: research
-risk: safe
+risk: low
 source: community
 source_repo: Intelligent-Internet/II-Commons-Skills
 source_type: community

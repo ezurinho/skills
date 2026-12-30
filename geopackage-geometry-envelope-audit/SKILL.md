@@ -2,7 +2,7 @@
 name: geopackage-geometry-envelope-audit
 description: "Check the bounded GeoPackageBinary standard geometry header, SRS and envelope bounds from captured bytes."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

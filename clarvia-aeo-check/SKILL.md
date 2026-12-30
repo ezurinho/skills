@@ -2,7 +2,7 @@
 name: clarvia-aeo-check
 description: "Score any MCP server, API, or CLI for agent-readiness using Clarvia AEO (Agent Experience Optimization). Use current provider evidence as advisory input when evaluating a tool."
 category: tool-quality
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-27"
 author: digitamaz

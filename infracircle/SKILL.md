@@ -2,7 +2,7 @@
 name: infracircle
 description: "Find the best bare metal server for a need: dedicated servers of thousands of providers, with price, specs, location and provider rating, from infracircle's open API or MCP server."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

@@ -2,7 +2,7 @@
 name: traffic-potential-calculator
 description: "Traffic Potential Calculator. Use when working with search volume and explicit CTR assumptions for matching period and market."
 category: SEO Performance
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

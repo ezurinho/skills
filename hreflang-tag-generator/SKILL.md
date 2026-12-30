@@ -2,7 +2,7 @@
 name: hreflang-tag-generator
 description: "Hreflang Tag Generator. Use when working with equivalent page URLs mapped to language and optional region."
 category: Technical SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

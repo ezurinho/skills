@@ -2,7 +2,7 @@
 name: url-slug-generator
 description: "URL Slug Generator. Use when working with page title and optional language or URL policy."
 category: SEO Utility
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

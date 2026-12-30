@@ -2,7 +2,7 @@
 name: paragraph-keyword-optimizer
 description: "Paragraph Keyword Optimizer. Use when working with paragraph and target keyword."
 category: Content SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

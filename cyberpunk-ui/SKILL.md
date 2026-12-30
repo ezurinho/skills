@@ -2,7 +2,7 @@
 name: cyberpunk-ui
 description: Web and App implementation guide for Cyberpunk UI. Trigger when user wants neon colors, dark backgrounds, high-tech dystopian aesthetics, and hacking interfaces.
 date_added: "2026-06-17"
-risk: safe
+risk: low
 source: self
 source_type: self
 license: CC-BY-4.0

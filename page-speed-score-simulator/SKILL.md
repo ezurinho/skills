@@ -2,7 +2,7 @@
 name: page-speed-score-simulator
 description: "Page Speed Score Simulator. Use when working with performance report or explicit hypothetical performance inputs."
 category: Technical SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

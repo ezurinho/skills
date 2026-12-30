@@ -2,7 +2,7 @@
 name: indexing-issue-auditor
 description: "High-level technical SEO and site architecture auditor. Invoke to scan local or live environments for indexing, crawl budget, and structural errors."
 category: growth
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-04-13"

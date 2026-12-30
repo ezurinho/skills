@@ -2,7 +2,7 @@
 name: salary-benchmarking
 description: 'Salary benchmark register: role, department and grade against market and internal minimum, median and maximum. Use for compensation review.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

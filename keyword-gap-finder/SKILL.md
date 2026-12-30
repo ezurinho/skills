@@ -2,7 +2,7 @@
 name: keyword-gap-finder
 description: "Keyword Gap Finder. Use when working with your keyword set and competitor keyword sets."
 category: Keyword Research
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

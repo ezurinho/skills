@@ -1,7 +1,7 @@
 ---
 name: internal-comms-community
 description: "Compatibility alias for internal-comms: draft status updates, newsletters and FAQs from approved sources."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: Apache-2.0

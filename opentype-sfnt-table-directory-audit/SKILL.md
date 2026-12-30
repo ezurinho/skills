@@ -2,7 +2,7 @@
 name: opentype-sfnt-table-directory-audit
 description: "Verify table span ordering, alignment and plausible bounds from one exported single-font SFNT directory."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

@@ -2,7 +2,7 @@
 name: appstream-desktop-launchable-audit
 description: "Compare declared AppStream desktop-id launchables with the desktop files staged for the same release."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

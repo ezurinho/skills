@@ -2,7 +2,7 @@
 name: inspect-ai-regression-check
 description: "Compare two saved Inspect AI evaluation logs against a planned roster. Find regressions hidden by unchanged accuracy, account for missing scores and optionally make a replay for review."
 category: development
-risk: safe
+risk: low
 source: https://github.com/hermes-labs-ai/eval-coverage-check
 source_repo: hermes-labs-ai/eval-coverage-check
 source_type: community

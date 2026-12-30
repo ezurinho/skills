@@ -2,7 +2,7 @@
 name: faf-expert
 description: "Advanced .faf (Foundational AI-context Format) specialist. IANA-registered format, MCP server config, championship scoring, bi-directional sync."
 category: coding
-risk: safe
+risk: low
 source: community
 source_repo: Wolfe-Jam/faf-skills
 source_type: community

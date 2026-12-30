@@ -1,7 +1,7 @@
 ---
 name: trust-calibrator
 description: "Diagnose audience trust barriers and calibrate proof, certainty, and credibility signals when messaging overclaims or fails to reassure."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-04"
 license: CC-BY-4.0

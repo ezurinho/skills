@@ -2,7 +2,7 @@
 name: mt5-backtest-ecn-auditor
 description: "Audit local MetaTrader 5 Strategy Tester HTML reports for zero-commission bias, ECN fee drag, martingale lot ratios, and Ex-Top-5 dependency."
 category: development
-risk: safe
+risk: low
 source: "https://github.com/AIPID72/mt5-backtest-ecn-auditor"
 source_repo: "AIPID72/mt5-backtest-ecn-auditor"
 source_type: community

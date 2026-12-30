@@ -2,7 +2,7 @@
 name: weather-model-run-discovery
 description: "Resolve the newest complete numerical weather prediction cycle and forecast objects across provider mirrors without downloading full payloads."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-24"

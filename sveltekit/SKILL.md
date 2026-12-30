@@ -2,7 +2,7 @@
 name: sveltekit
 description: "Build full-stack web applications with SvelteKit — file-based routing, SSR, SSG, API routes, and form actions in one framework."
 category: frontend
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-18"
 author: suhaibjanjua

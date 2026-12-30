@@ -2,7 +2,7 @@
 name: ai-content-outline-generator
 description: "AI Content Outline Generator. Use when working with topic or reader question."
 category: AI-Powered SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

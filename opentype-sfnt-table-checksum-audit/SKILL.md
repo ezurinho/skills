@@ -2,7 +2,7 @@
 name: opentype-sfnt-table-checksum-audit
 description: "Recompute one stored OpenType table checksum from its exact captured bytes and the selected directory record."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

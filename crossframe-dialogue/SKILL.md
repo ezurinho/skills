@@ -2,7 +2,7 @@
 name: crossframe-dialogue
 description: "Use when CrossFrame Suite routes explicit Chinese reader replies, editor responses, consultation-style short answers, or boundary-aware structural advice."
 category: content
-risk: safe
+risk: low
 source: community
 source_repo: xi-kari/crossframe-skill
 source_type: community

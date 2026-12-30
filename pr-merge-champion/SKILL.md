@@ -2,7 +2,7 @@
 name: pr-merge-champion
 description: "Optimize pull requests for quick approval and merging by ensuring clean diffs, comprehensive self-reviews, and structured documentation."
 category: workflow
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-06-16"

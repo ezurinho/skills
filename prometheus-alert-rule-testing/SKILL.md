@@ -2,7 +2,7 @@
 name: prometheus-alert-rule-testing
 description: "Unit-test Prometheus alerting rules offline with pinned promtool test rules across pending/firing states, for-duration clearing, labels, annotations, and missing series."
 category: devops
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

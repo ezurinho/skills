@@ -2,7 +2,7 @@
 name: opentype-fvar-axis-instance-validation
 description: "Check variable font axis ranges and named-instance coordinates before shipping an editable font."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

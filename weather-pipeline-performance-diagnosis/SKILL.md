@@ -2,7 +2,7 @@
 name: weather-pipeline-performance-diagnosis
 description: "Diagnose slow weather-data workflows by measuring discovery, transfer, parsing, scientific processing, and rendering separately before changing code."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-24"

@@ -2,7 +2,7 @@
 name: humanless-wait-contract
 description: "Diagnose intermittent Humanless email test timeouts by checking wait ordering, millisecond timestamps and message reuse against an offline fixture."
 category: testing
-risk: none
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-22"

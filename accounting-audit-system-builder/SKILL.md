@@ -2,7 +2,7 @@
 name: accounting-audit-system-builder
 description: 'Routes an accounting or audit request to the right module skill, from software selection through monthly closing, asking only what is missing. Use for books of accounts or audit files.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: '2026-09-26'

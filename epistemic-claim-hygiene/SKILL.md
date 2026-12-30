@@ -2,7 +2,7 @@
 name: epistemic-claim-hygiene
 description: "Use when drafting or reviewing docs, READMEs, reports, or PRs with numbers, metrics, or dates; classifies claims as structural, floor, volatile, superseded, or retired to prevent stale figures and false precision."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

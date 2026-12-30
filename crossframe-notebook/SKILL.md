@@ -2,7 +2,7 @@
 name: crossframe-notebook
 description: "Use when CrossFrame Suite routes explicit Chinese notes for books, theories, articles, excerpts, bidirectional reading, absorption, or conflict mapping."
 category: content
-risk: safe
+risk: low
 source: community
 source_repo: xi-kari/crossframe-skill
 source_type: community

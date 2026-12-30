@@ -2,7 +2,7 @@
 name: featured-tool-schema-generator
 description: "Featured Tool Schema Generator. Use when working with tool page URL and visible tool capabilities."
 category: Schema & Structured Data
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -2,7 +2,7 @@
 name: spreadsheet-manual-build
 description: 'Spreadsheet Manual Build: an empty Excel workbook or CSV from a confirmed field list, formatted and validated. Use for an xlsx template or a manual register.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-28"

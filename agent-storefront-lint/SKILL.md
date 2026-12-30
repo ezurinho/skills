@@ -2,7 +2,7 @@
 name: agent-storefront-lint
 description: Lint storefront discovery documents and advertised free routes before release.
 category: development
-risk: safe
+risk: low
 source: https://github.com/epistemedeus/x402-data-gateway-skills/blob/1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a/skills/agent-storefront-lint/SKILL.md
 source_repo: epistemedeus/x402-data-gateway-skills
 source_type: community

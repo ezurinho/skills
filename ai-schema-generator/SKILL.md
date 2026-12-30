@@ -2,7 +2,7 @@
 name: ai-schema-generator
 description: "AI Schema Generator. Use when working with visible page content and page URL."
 category: AI-Powered SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

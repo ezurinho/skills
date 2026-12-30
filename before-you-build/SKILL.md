@@ -2,7 +2,7 @@
 name: before-you-build
 description: "Review product risk before coding by checking demand, alternatives, channels, switching costs, and failure signals."
 category: product
-risk: safe
+risk: low
 source: community
 source_repo: bin1874/before-you-build-skill
 source_type: community

@@ -2,7 +2,7 @@
 name: geopackage-rtree-id-envelope-audit
 description: "Compare saved RTree rows with independently captured feature IDs and outward-compatible XY bounds."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

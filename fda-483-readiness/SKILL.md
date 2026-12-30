@@ -2,7 +2,7 @@
 name: fda-483-readiness
 description: Plan a voluntary FDA Form 483 response, estimate the 15-business-day FDA review window, and organize an evidence-based corrective action response.
 category: general
-risk: safe
+risk: low
 source: https://github.com/opvia/gxp-agent-skills
 source_repo: opvia/gxp-agent-skills
 source_type: official

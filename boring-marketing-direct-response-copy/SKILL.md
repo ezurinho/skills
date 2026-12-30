@@ -14,7 +14,7 @@ metadata:
       - toolset: web-scrape
         gains: "reads the product, competitor and review pages in full for customer language"
 category: marketing
-risk: safe
+risk: low
 source: https://github.com/boringmarketer/boring-marketing-skills/tree/7c6678c857fe514f79396ea607aa2a56ea82e676/skills/direct-response-copy
 source_repo: boringmarketer/boring-marketing-skills
 source_type: community

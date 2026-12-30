@@ -1,7 +1,7 @@
 ---
 name: "blender-hd-2d-style"
 description: "HD-2D art direction combining pixel characters/sprites with 3D environments, depth of field, and theatrical lighting."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hd-2d-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

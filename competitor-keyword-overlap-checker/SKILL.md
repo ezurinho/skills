@@ -2,7 +2,7 @@
 name: competitor-keyword-overlap-checker
 description: "Competitor Keyword Overlap Checker. Use when working with two labeled keyword sets."
 category: Competitor Analysis
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

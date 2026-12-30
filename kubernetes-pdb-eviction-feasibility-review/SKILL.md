@@ -2,7 +2,7 @@
 name: kubernetes-pdb-eviction-feasibility-review
 description: "Review a saved Kubernetes PodDisruptionBudget snapshot for percentage rounding, stale observedGeneration and inconsistent disruption allowance."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

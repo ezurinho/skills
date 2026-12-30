@@ -2,7 +2,7 @@
 name: cinematic-ui-ux
 description: Build high-performance cinematic web experiences with GSAP 3.12+, Lenis smooth scroll, canvas frame scrubbing, kinetic typography, and WCAG 2.2 motion accessibility.
 category: frontend
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: '2026-11-19'

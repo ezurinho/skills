@@ -2,7 +2,7 @@
 name: terraform-provider-lock-platform-audit
 description: "Audit .terraform.lock.hcl files and multi-platform CI matrices offline with pinned Terraform providers lock and synthetic filesystem mirrors across checksums and trust limits."
 category: devops
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

@@ -2,7 +2,7 @@
 name: skill-gap-analysis
 description: 'Skill gap register: employee, skill area, current against required level, gap severity and recommended training. Use for capability planning.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

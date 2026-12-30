@@ -2,7 +2,7 @@
 name: sfxmint
 description: "Find and add free CC0 sound effects to an app, game or video by event, set or description over a keyless API or MCP; generate a missing sound with an API key."
 category: media
-risk: safe
+risk: low
 source: "https://github.com/sfxmint/sfxmint-mcp/blob/edce59b646cea067846206a927707dc79aa3c5f2/skills/sfxmint/SKILL.md"
 source_repo: "sfxmint/sfxmint-mcp"
 source_type: official

@@ -1,7 +1,7 @@
 ---
 name: "blender-materials"
 description: "Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and procedural shaders. Use for look development, material reuse, and production shading in Blender via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/materials/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

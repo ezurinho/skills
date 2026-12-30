@@ -2,7 +2,7 @@
 name: kernel-prompt
 description: "Use when composing or improving an LLM prompt or agent instruction. Asks one round of questions, then returns only the prompt; never performs the task."
 category: productivity
-risk: safe
+risk: low
 source: community
 source_repo: codegiveness/kernel-prompt
 source_type: community

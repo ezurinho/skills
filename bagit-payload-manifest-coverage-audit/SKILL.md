@@ -2,7 +2,7 @@
 name: bagit-payload-manifest-coverage-audit
 description: "Compare each parsed BagIt payload manifest with a bounded inventory of the payload files actually staged."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

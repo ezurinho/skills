@@ -2,7 +2,7 @@
 name: edgrapi
 description: "Query US government and SEC data through the Edgrapi MCP server or REST API: SAM.gov contracts, USAspending, Grants.gov, Congress trades, lobbying and EDGAR filings."
 category: finance
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-30"

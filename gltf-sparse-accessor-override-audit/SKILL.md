@@ -2,7 +2,7 @@
 name: gltf-sparse-accessor-override-audit
 description: "Replay decoded SCALAR sparse overrides and compare the observed elements after the loader applies them."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

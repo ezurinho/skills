@@ -1,7 +1,7 @@
 ---
 name: deterministic-design
 description: "Measure rendered UI layout with reproducible spatial metrics and a separately assessed usability review; distinguish measurements from subjective judgments and user tests."
-risk: safe
+risk: low
 source: community
 source_type: community
 source_repo: connerkward/deterministic-design-skill

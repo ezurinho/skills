@@ -1,7 +1,7 @@
 ---
 name: error-debugging-error-analysis
 description: "Compatibility alias of error-diagnostics-error-analysis. Investigate distributed failures and trace incident causes from available telemetry."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

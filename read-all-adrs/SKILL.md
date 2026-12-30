@@ -2,7 +2,7 @@
 name: read-all-adrs
 description: "Read every ADR in a project before summarizing architectural context or decisions."
 category: productivity
-risk: safe
+risk: low
 source: community
 source_repo: davidondrej/skills
 source_type: community

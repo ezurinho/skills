@@ -2,7 +2,7 @@
 name: business-email-template
 description: 'Business email template register: trigger, sender and recipient type, subject pattern, body structure, personalisation tokens and send checks. Use for repeatable outbound email.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-27"

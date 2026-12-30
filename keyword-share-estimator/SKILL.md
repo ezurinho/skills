@@ -2,7 +2,7 @@
 name: keyword-share-estimator
 description: "Keyword Share Estimator. Use when working with comparable visibility values for your domain and selected competitors."
 category: Competitor Analysis
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

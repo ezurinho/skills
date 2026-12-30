@@ -2,7 +2,7 @@
 name: setup-help
 description: "Walk a user through setup or installation one step at a time with the remaining steps visible."
 category: productivity
-risk: safe
+risk: low
 source: community
 source_repo: davidondrej/skills
 source_type: community

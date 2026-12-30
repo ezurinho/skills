@@ -2,7 +2,7 @@
 name: design-taste-frontend
 description: "Use when building high-agency frontend interfaces with strict design taste, calibrated color, responsive layout, and motion rules."
 category: frontend
-risk: safe
+risk: low
 source: community
 source_repo: Leonxlnx/taste-skill
 source_type: community

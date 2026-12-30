@@ -2,7 +2,7 @@
 name: geopackage-tile-coordinate-range-audit
 description: "Check tile row and column ranges and coordinate uniqueness for a staged offline raster pyramid."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

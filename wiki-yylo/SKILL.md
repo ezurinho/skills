@@ -2,7 +2,7 @@
 name: wiki-yylo
 description: Use YYLO Ledger wiki Records as durable project knowledge. Search before creating, classify information correctly, and make revision-safe Markdown updates without editing Ledger storage directly.
 category: project-management
-risk: safe
+risk: low
 source: https://github.com/yylo-dev/yylo-skills
 source_repo: yylo-dev/yylo-skills
 source_type: community

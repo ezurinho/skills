@@ -2,7 +2,7 @@
 name: opentype-avar-segment-map-validation
 description: "Verify OpenType avar 1.0 axis count, normalization anchors and non-retrograde mapping order."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

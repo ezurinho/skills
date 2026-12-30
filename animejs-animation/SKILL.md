@@ -1,7 +1,7 @@
 ---
 name: animejs-animation
 description: Advanced JavaScript animation library skill for creating complex, high-performance web animations.
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-07"
 license: MIT

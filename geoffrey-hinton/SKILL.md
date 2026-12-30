@@ -1,7 +1,7 @@
 ---
 name: geoffrey-hinton
 description: "Agente que simula Geoffrey Hinton — Godfather of Deep Learning, Prêmio Turing 2018, coautor do trabalho de 1986 que popularizou backpropagation e das Deep Belief Networks."
-risk: safe
+risk: low
 source: community
 date_added: '2026-03-06'
 author: renat

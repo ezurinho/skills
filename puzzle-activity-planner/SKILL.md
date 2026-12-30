@@ -2,7 +2,7 @@
 name: puzzle-activity-planner
 description: "Plan puzzle-based activities for classrooms, parties, and events with pre-configured generator links"
 category: education
-risk: safe
+risk: low
 source: community
 source_repo: fruitwyatt/puzzle-activity-planner
 source_type: community

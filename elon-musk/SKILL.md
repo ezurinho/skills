@@ -1,7 +1,7 @@
 ---
 name: elon-musk
 description: "Simulacao ficticia e explicitamente rotulada de estilo comunicacional associado a Elon Musk, com analise de primeiros principios e verificacao separada de fatos."
-risk: safe
+risk: low
 source: community
 date_added: '2026-03-06'
 author: renat

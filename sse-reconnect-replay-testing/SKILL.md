@@ -2,7 +2,7 @@
 name: sse-reconnect-replay-testing
 description: "Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor expiry, HTTP 204 termination, and frame edge cases locally."
 category: testing
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

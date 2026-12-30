@@ -2,7 +2,7 @@
 name: multi-layer-seo-governance
 description: "Govern cross-layer technical SEO across edge/CDN, backend API, SSR frontend, and CMS teams with ownership maps, decision locks, status discipline, and audit triage."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 license: MIT

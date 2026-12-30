@@ -2,7 +2,7 @@
 name: bluebook-writing
 description: "Write design-reading books and articles in plain language with a two-layer skeleton: a zero-terminology everyday story first, then the professional layer with formal names, mechanisms, boundaries, and costs. Use when explaining unfamiliar systems to non-programmers."
 category: writing
-risk: safe
+risk: low
 source: community
 source_repo: TobeMagic/deepseek-harness-bluebook
 source_type: community

@@ -2,7 +2,7 @@
 name: skeuomorphism
 description: Web and App implementation guide for Skeuomorphism. Trigger when user wants UI to mimic real-world objects, realistic textures, or physical metaphors.
 date_added: "2026-06-17"
-risk: safe
+risk: low
 source: self
 source_type: self
 license: CC-BY-4.0

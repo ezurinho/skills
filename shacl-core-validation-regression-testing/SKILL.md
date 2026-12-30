@@ -2,7 +2,7 @@
 name: shacl-core-validation-regression-testing
 description: "Run pinned offline SHACL Core fixtures and assert exact focus nodes, paths and constraint components for selected RDF contract failures."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

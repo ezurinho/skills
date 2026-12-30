@@ -1,7 +1,7 @@
 ---
 name: spline-3d-integration
 description: "Use when adding interactive 3D scenes from Spline.design to web projects, including React embedding and runtime control API."
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-07"
 license: MIT

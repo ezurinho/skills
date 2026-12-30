@@ -2,7 +2,7 @@
 name: socialmediascraper-request-planning
 description: "Plan a public social-data request with an existing SocialMediaScraper local MCP adapter: discover operations, check required inputs and preview a request without spending API credits."
 category: mcp
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

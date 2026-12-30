@@ -2,7 +2,7 @@
 name: ocfl-object-root-declaration-audit
 description: "Verify the OCFL 1.1 object root marker name and NAMASTE bytes before selecting inventory rules."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

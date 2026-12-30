@@ -1,7 +1,7 @@
 ---
 name: "blender-lod-pipeline"
 description: "Dedicated LOD generation, naming, screen-size targets, and validation for game meshes in Blender via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/lod-pipeline/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

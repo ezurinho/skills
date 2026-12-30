@@ -2,7 +2,7 @@
 name: antislop-prose-supreme
 description: "Polish Italian or English non-fiction prose without losing meaning: audit AI-slop patterns, build a falsifiable voice profile, run layered edits, and verify changes with a bundled bilingual audit script."
 category: writing
-risk: none
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-09"

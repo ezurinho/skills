@@ -2,7 +2,7 @@
 name: free-design-resources
 description: 'Design resource register: resource and provider, licence type, commercial-use and attribution rules, export format, lock-in risk, free tier limit and accessibility notes. Use for tool vetting.'
 category: design
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-27"

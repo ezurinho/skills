@@ -2,7 +2,7 @@
 name: viboscope
 description: "Psychological compatibility matching — find cofounders, collaborators, and friends with explicit consent and unverified provider scoring"
 category: collaboration
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-29"
 author: ivanschmidt

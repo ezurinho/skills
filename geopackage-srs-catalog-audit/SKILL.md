@@ -2,7 +2,7 @@
 name: geopackage-srs-catalog-audit
 description: "Check required spatial reference rows, authority IDs and all SRS references in the selected GeoPackage capture."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

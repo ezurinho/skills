@@ -1,7 +1,7 @@
 ---
 name: error-debugging-multi-agent-review
 description: "Review a defined code diff from relevant correctness, authorization and performance perspectives; delegate only when authorized and reproduce findings centrally."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

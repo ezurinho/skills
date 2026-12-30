@@ -2,7 +2,7 @@
 name: visual-diff-gate-lite
 description: "Verify a visual claim (screen, page, render, image) against a real reference capture across eight defect classes before reporting it matching, correct, or fixed. MATCH, DEFECT, or UNVERIFIED."
 category: testing
-risk: none
+risk: low
 source: https://github.com/hangry-software/visual-diff-gate-lite/tree/e0265f3f27aaad937319cdd2c903d4f56c448754/visual-diff-gate-lite
 source_repo: hangry-software/visual-diff-gate-lite
 source_type: community

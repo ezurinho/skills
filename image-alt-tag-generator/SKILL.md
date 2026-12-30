@@ -2,7 +2,7 @@
 name: image-alt-tag-generator
 description: "Image Alt Tag Generator. Use when working with image or accurate image description and page context."
 category: On-Page Optimization
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

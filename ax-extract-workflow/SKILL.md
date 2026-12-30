@@ -2,7 +2,7 @@
 name: ax-extract-workflow
 description: "Reconstruct workflow behind a past coding-agent artifact using local ax sessions/commits/skills/tool traces. Use when asked how X was built."
 category: development
-risk: safe
+risk: low
 source: community
 source_repo: Necmttn/ax
 source_type: community

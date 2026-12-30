@@ -2,7 +2,7 @@
 name: text-to-html-converter
 description: "Text to HTML Converter. Use when working with plain text and optional structure preferences."
 category: SEO Utility
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

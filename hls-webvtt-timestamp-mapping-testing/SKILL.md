@@ -2,7 +2,7 @@
 name: hls-webvtt-timestamp-mapping-testing
 description: "Map saved WebVTT cue starts and ends to expected 90 kHz MPEG-TS ticks with the RFC 8216 default and 33-bit wrap."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

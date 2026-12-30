@@ -2,7 +2,7 @@
 name: footval-stats-and-transfer-news
 description: "Football season leaderboards and transfer news from FootVal: top scorers, assists, minutes and appearances per competition, plus confirmed transfers and rumours with reliability."
 category: data
-risk: safe
+risk: low
 source: "https://github.com/target1m/footval-mcp/tree/e852de8dd9b714a8b159e8d349d8f397f8f35870/skills/stats-and-transfer-news"
 source_repo: target1m/footval-mcp
 source_type: official

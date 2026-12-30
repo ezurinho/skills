@@ -1,7 +1,7 @@
 ---
 name: klaviyo-automation
 description: "Automate Klaviyo tasks via Rube MCP (Composio): manage email/SMS campaigns, inspect campaign messages, track tags, and monitor send jobs. Always search tools first for current schemas."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: Apache-2.0

@@ -2,7 +2,7 @@
 name: osterwalder-canvas-architect
 description: "Iterative consultant agent for building and validating logically consistent 9-block Business Model Canvases."
 category: business-strategy
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-04-17"

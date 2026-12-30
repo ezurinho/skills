@@ -2,7 +2,7 @@
 name: sql-running-totals-tied-order
 description: "Fix SQL running totals that jump or vary when events share a timestamp. Specify the window frame, stable row order, partition, and report cutoff."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

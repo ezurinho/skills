@@ -1,7 +1,7 @@
 ---
 name: "blender-genre-stealth"
 description: "Art direction for stealth-game spaces in Blender with shadow volumes, patrol-friendly layouts, and concealment materials."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/genre-stealth/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

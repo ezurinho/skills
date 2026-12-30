@@ -2,7 +2,7 @@
 name: ikea-style-manual
 description: "Create a printable IKEA-style visual booklet from an approved how-to using offline HTML, inline SVG, large step numbers and paired correct and incorrect examples."
 category: design
-risk: safe
+risk: low
 source: https://github.com/Vic-Chen-160/ikea-style-manual/blob/975c91e8048922bd18248663080a806722f44d23/skills/ikea-style-manual/SKILL.md
 source_repo: Vic-Chen-160/ikea-style-manual
 source_type: community

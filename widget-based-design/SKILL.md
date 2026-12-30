@@ -2,7 +2,7 @@
 name: widget-based-design
 description: Web and App implementation guide for Widget-Based Design. Trigger when user wants modular blocks, iOS Home Screen aesthetics, and customizable mini-apps.
 date_added: "2026-06-17"
-risk: safe
+risk: low
 source: self
 source_type: self
 license: CC-BY-4.0

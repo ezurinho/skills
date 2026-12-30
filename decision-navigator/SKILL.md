@@ -2,7 +2,7 @@
 name: decision-navigator
 description: "Guide stuck or overwhelmed users through targeted branching questions until they reach concrete next steps."
 category: planning
-risk: safe
+risk: low
 source: community
 source_type: community
 date_added: "2026-05-27"

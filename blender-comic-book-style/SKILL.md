@@ -1,7 +1,7 @@
 ---
 name: "blender-comic-book-style"
 description: "Comic book and graphic-novel art direction for Blender with ink-line emphasis, halftone cues, and high-contrast framing."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/comic-book-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

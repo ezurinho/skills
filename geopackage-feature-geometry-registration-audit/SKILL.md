@@ -2,7 +2,7 @@
 name: geopackage-feature-geometry-registration-audit
 description: "Check that feature table geometry columns, declared SQL types, dimension flags and metadata SRS agree."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

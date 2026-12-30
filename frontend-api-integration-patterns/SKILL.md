@@ -2,7 +2,7 @@
 name: frontend-api-integration-patterns
 description: "Production-ready patterns for integrating frontend applications with backend APIs, including race condition handling, request cancellation, retry strategies, error normalization, and UI state management."
 category: frontend
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-23"
 author: avij1109

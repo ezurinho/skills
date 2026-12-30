@@ -1,7 +1,7 @@
 ---
 name: "blender-voxel-style"
 description: "Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, and chunk-friendly assets."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/voxel-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

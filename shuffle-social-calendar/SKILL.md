@@ -2,7 +2,7 @@
 name: shuffle-social-calendar
 description: "Find gaps in a business's Shuffle posting calendar across connected social profiles. Use when an owner asks what is scheduled, which days are empty, or which channels need attention next week. Read-only."
 category: marketing
-risk: safe
+risk: low
 source: community
 source_repo: cherry-nft/shuffle-social-calendar
 source_type: community

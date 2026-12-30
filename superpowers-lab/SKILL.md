@@ -1,7 +1,7 @@
 ---
 name: superpowers-lab
 description: "Evaluate experimental Claude workflow skills in an isolated lab with reproducible tasks, observed results, and explicit adoption criteria."
-risk: safe
+risk: low
 source: "https://github.com/obra/superpowers-lab"
 date_added: "2026-02-27"
 license: CC-BY-4.0

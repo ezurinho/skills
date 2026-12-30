@@ -2,7 +2,7 @@
 name: opentype-name-platform-record-audit
 description: "Verify exported UTF-16BE name records for a declared Windows language and naming contract."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

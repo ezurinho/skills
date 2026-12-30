@@ -2,7 +2,7 @@
 name: og-tag-generator
 description: "OG Tag Generator. Use when working with page URL, title, description and optional public image URL."
 category: SEO Utility
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

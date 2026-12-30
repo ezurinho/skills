@@ -2,7 +2,7 @@
 name: brand-kit-print-collateral
 description: 'Print collateral spec: item, finished/trim size and artwork size including bleed, bleed, colour mode, stock and GSM, finish, safe margin, print method, quantity and unit cost. Use for cards and letterhead.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-27"

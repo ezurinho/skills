@@ -2,7 +2,7 @@
 name: meeting-notes
 description: "Turn rough notes into minutes with conclusions, decisions, action items and open questions. Flag unknown owners and deadlines without inventing commitments."
 category: productivity
-risk: safe
+risk: low
 source: https://github.com/alapha888/agent-skills-en
 source_repo: alapha888/agent-skills-en
 source_type: community

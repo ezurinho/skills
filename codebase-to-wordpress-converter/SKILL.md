@@ -1,7 +1,7 @@
 ---
 name: codebase-to-wordpress-converter
 description: "Expert skill for converting any codebase (React/HTML/Next.js) into a pixel-perfect, SEO-optimized, and dynamic WordPress theme."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-12"
 author: WHOISABHISHEKADHIKARI

@@ -2,7 +2,7 @@
 name: guest-posting-opportunity-finder
 description: "Guest Posting Opportunity Finder. Use when working with topic, audience and optional prospect list."
 category: Backlink & Link-Building
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

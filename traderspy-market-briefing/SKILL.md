@@ -2,7 +2,7 @@
 name: traderspy-market-briefing
 description: "Crypto market briefing from live TraderSpy data: majors, funding, open interest, top-trader lean, fresh AI signals and screener movers. Use for \"what's happening in crypto\" or a recap."
 category: finance
-risk: safe
+risk: low
 source: "https://github.com/target1m/traderspy-mcp/tree/069aae5a84640d671f92705a2e3bc0b62efca1e0/skills/market-briefing"
 source_repo: target1m/traderspy-mcp
 source_type: official

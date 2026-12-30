@@ -2,7 +2,7 @@
 name: local-schema-builder
 description: "Local Schema Builder. Use when working with business facts, page URL and actual address or service area."
 category: Schema & Structured Data
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

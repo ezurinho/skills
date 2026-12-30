@@ -2,7 +2,7 @@
 name: android-split-install-coverage-audit
 description: "Compare a saved device-targeted APK selection with the expected base, required module and single-ABI coverage for a release fixture."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

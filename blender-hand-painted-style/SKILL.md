@@ -1,7 +1,7 @@
 ---
 name: "blender-hand-painted-style"
 description: "Hand-painted texture art direction for Blender with brushwork albedo, soft value transitions, and stylized PBR restraint."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hand-painted-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

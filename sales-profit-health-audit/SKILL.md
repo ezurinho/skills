@@ -2,7 +2,7 @@
 name: sales-profit-health-audit
 description: "Audit two adjacent 7-day e-commerce order windows for net sales, gross margin, AOV, refunds, channel comparison, and SKU exception flags."
 category: business
-risk: safe
+risk: low
 source: https://github.com/gmvdotdev/skills/tree/7fd55d7c2dc03301c85861f8b53422bdb12772e8/sales-profit-health-audit
 source_repo: gmvdotdev/skills
 source_type: community

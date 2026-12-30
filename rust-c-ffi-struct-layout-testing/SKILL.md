@@ -2,7 +2,7 @@
 name: rust-c-ffi-struct-layout-testing
 description: "Compare independently measured C and repr(C) Rust struct size, alignment and named member offsets for one exact target."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

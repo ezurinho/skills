@@ -2,7 +2,7 @@
 name: meta-tag-generator
 description: "Meta Tag Generator. Use when working with page summary, URL and optional brand or social image."
 category: On-Page Optimization
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

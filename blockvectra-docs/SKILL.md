@@ -2,7 +2,7 @@
 name: blockvectra-docs
 description: "Answer BlockVectra RPC, indexed-data, and Robinhood Chain integration questions from cited documentation. Use for source guidance, not blockchain execution."
 category: development
-risk: safe
+risk: low
 source: https://github.com/blockvectra/agent-quickstart/tree/9103506405cdabf2f98aefca88363085781873d1/skills/blockvectra-docs
 source_repo: blockvectra/agent-quickstart
 source_type: community

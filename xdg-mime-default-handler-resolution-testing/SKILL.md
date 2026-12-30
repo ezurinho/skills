@@ -2,7 +2,7 @@
 name: xdg-mime-default-handler-resolution-testing
 description: "Reproduce a saved MIME default from ordered mimeapps lists and independently established installed and associated desktop IDs."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

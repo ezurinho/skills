@@ -1,7 +1,7 @@
 ---
 name: ai-md
 description: "Convert human-written CLAUDE.md into AI-native structured-label format. Propose and evaluate structured-label rewrites while preserving rule meaning; benefits require measured evidence."
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-11"
 license: MIT

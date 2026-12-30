@@ -2,7 +2,7 @@
 name: data-export-engine
 description: 'Data export log: source module, purpose, format, requester and approver, delivery dates, personal-data flag and status. Use for export audit trails.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

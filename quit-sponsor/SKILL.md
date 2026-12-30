@@ -2,7 +2,7 @@
 name: quit-sponsor
 description: "Helps an AI agent provide non-judgmental, evidence-informed quit-smoking support with user-consented tracking, craving check-ins, and escalation to human or clinical help. Not medical care."
 category: personal-development
-risk: safe
+risk: low
 source: community
 source_repo: metrox-eth/quit-sponsor
 source_type: community

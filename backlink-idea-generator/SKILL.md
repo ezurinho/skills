@@ -2,7 +2,7 @@
 name: backlink-idea-generator
 description: "Backlink Idea Generator. Use when working with site topic and target audience."
 category: Backlink & Link-Building
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

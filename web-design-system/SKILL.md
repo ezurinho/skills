@@ -2,7 +2,7 @@
 name: web-design-system
 description: "Choose a design direction for a website from real sites and write it down as a DESIGN.md: colors with roles, type, spacing, radius, shadows and components, in light and dark."
 category: frontend
-risk: safe
+risk: low
 source: https://github.com/uxkin/agent/tree/ee24e34dd0d2361417a48b96e4a0ad4e27d251ca/.agents/skills/design-md
 source_repo: uxkin/agent
 source_type: official

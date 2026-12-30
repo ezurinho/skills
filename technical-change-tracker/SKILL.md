@@ -2,7 +2,7 @@
 name: technical-change-tracker
 description: "Track versioned technical changes using primary release notes and repository diffs."
 category: development
-risk: safe
+risk: low
 source: community
 source_repo: Elkidogz/technical-change-skill
 source_type: community

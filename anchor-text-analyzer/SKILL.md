@@ -2,7 +2,7 @@
 name: anchor-text-analyzer
 description: "Anchor Text Analyzer. Use when working with links with anchor text and destinations."
 category: Backlink & Link-Building
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

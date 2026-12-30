@@ -2,7 +2,7 @@
 name: vibe-shield
 description: "Audit Next.js, React, Express, Hono, Supabase SQL, Stripe webhooks, and SKILL.md or MCP configs across 92 static security and prompt-injection rules."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 license: MIT

@@ -2,7 +2,7 @@
 name: invokely-statistics
 description: "Use Invokely MCP to find official statistics, retrieve values and series, compare or rank places, and report each figure with its period, unit, and source citation."
 category: data
-risk: safe
+risk: low
 source: https://github.com/estevecastells/awesome-copilot/blob/9d96d33228f753cf26d7da5115598da2c19ad900/skills/invokely-statistics/SKILL.md
 source_repo: estevecastells/awesome-copilot
 source_type: community

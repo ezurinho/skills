@@ -4,7 +4,7 @@ description: Use when a product direction, feature, workflow, experiment, launch
 license: MIT
 license_source: https://github.com/cis2042/ux3-product-design-harness/blob/7f9f724c5e31813d1c35767f9f454fe9a1e96891/skills/product-design-harness/LICENSE
 category: product
-risk: safe
+risk: low
 source: https://github.com/cis2042/ux3-product-design-harness/tree/7f9f724c5e31813d1c35767f9f454fe9a1e96891/skills/product-design-harness
 source_repo: cis2042/ux3-product-design-harness
 source_type: community

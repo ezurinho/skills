@@ -2,7 +2,7 @@
 name: ai-snippet-generator
 description: "AI Snippet Generator. Use when working with question and supporting source text."
 category: AI-Powered SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

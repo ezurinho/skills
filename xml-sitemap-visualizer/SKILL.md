@@ -2,7 +2,7 @@
 name: xml-sitemap-visualizer
 description: "XML Sitemap Visualizer. Use when working with XML sitemap or sitemap index."
 category: Technical SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

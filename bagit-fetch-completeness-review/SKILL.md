@@ -2,7 +2,7 @@
 name: bagit-fetch-completeness-review
 description: "Review which saved fetch.txt destinations remain unmaterialized and check the observed size against any declared length."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

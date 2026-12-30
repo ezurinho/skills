@@ -2,7 +2,7 @@
 name: affectui
 description: "Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

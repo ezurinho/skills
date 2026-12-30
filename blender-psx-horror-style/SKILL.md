@@ -1,7 +1,7 @@
 ---
 name: "blender-psx-horror-style"
 description: "PS1/PSX-era horror art direction combining low-poly affine textures, limited color depth, fog, and psychological horror staging for Blender assets."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/psx-horror-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

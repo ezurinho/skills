@@ -2,7 +2,7 @@
 name: pronounce-word
 description: "Speak an English word or developer term aloud via the say-it CLI, using a community pronunciation dictionary so names like kubectl, GIF or Pydantic come out the way engineers actually say them."
 category: development
-risk: safe
+risk: low
 source: https://github.com/anzy-renlab-ai/pronounce/blob/83381775b52d8e66d39afcfb43c502d2e55cc14c/skills/pronounce-word/SKILL.md
 source_repo: anzy-renlab-ai/pronounce
 source_type: community

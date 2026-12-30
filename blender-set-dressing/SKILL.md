@@ -1,7 +1,7 @@
 ---
 name: "blender-set-dressing"
 description: "Set dressing and environmental storytelling placement for interiors and exteriors using prop density, narrative clusters, and readability rules via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/set-dressing/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

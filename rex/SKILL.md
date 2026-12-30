@@ -1,7 +1,7 @@
 ---
 name: rex
 description: "Translates user intent into a precise, unambiguous specification and requirements."
-risk: safe
+risk: low
 source: community
 date_added: "2026-06-11"
 role: Requirements Analyst

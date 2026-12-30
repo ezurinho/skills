@@ -1,7 +1,7 @@
 ---
 name: "blender-environment-artist"
 description: "AAA environment art for modular kits, buildings, terrain, vegetation, architecture, and scene composition. Use for game-optimized environments, storytelling through space, and modular asset pipelines in Blender via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/environment-artist/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

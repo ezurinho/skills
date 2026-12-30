@@ -2,7 +2,7 @@
 name: footval-value-and-compare-players
 description: "Explain what a footballer is worth with FootVal: its own transfer value next to the market value, the factors behind the gap, and comparisons of two to four players."
 category: data
-risk: safe
+risk: low
 source: "https://github.com/target1m/footval-mcp/tree/e852de8dd9b714a8b159e8d349d8f397f8f35870/skills/value-and-compare-players"
 source_repo: target1m/footval-mcp
 source_type: official

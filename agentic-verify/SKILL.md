@@ -2,7 +2,7 @@
 name: agentic-verify
 description: "Check that a Python change is caught by tests: run every mutant of the changed lines and write tests until they catch them. Reports evidence instead of a diff to read."
 category: testing
-risk: safe
+risk: low
 source: community
 source_repo: timini/agentic-verification
 source_type: community

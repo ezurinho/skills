@@ -2,7 +2,7 @@
 name: artifact-yylo
 description: Capture and retrieve durable YYLO Ledger artifact Records with intentional profiles, payload modes, provenance, retention, and secret-safe immutable evidence.
 category: project-management
-risk: safe
+risk: low
 source: https://github.com/yylo-dev/yylo-skills
 source_repo: yylo-dev/yylo-skills
 source_type: community

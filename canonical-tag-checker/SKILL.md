@@ -2,7 +2,7 @@
 name: canonical-tag-checker
 description: "Canonical Tag Checker. Use when working with HTML and page URL, or accessible page URL."
 category: Technical SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

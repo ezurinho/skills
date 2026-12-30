@@ -2,7 +2,7 @@
 name: keyword-density-checker
 description: "Keyword Density Checker. Use when working with text and target word or phrase."
 category: Keyword Research
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

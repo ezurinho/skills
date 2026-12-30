@@ -2,7 +2,7 @@
 name: netapi
 description: "Check domains and IPs against a free compromised feed, find newly registered lookalike domains, and get TLD stats and Top 1M ranks from NetAPI, with no API key."
 category: security
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-27"

@@ -2,7 +2,7 @@
 name: cross-border-landed-cost-2026
 description: "Estimate parcel landed cost and DDP price from dated duty, handling and tax inputs. Compare thresholds and flag infeasible margins."
 category: business
-risk: safe
+risk: low
 source: "https://github.com/folkkey/agent-commerce-compliance-skills/tree/27069217450e256be36df1dc2b824ee4cd8bdde6/skills/cross-border-landed-cost-2026"
 source_repo: folkkey/agent-commerce-compliance-skills
 source_type: community

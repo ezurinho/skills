@@ -2,7 +2,7 @@
 name: spec-driven-loop
 description: Freeze PRD, technical design, and acceptance criteria before medium-to-large Codex work; coordinate agents with explicit ownership, then judge delivery from diffs, tests, and evidence.
 category: development
-risk: safe
+risk: low
 source: self
 source_repo: Linji-x/spec-driven-loop
 source_type: self

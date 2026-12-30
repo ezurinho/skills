@@ -2,7 +2,7 @@
 name: geo-prospect
 description: CRM-lite for managing GEO agency prospects and clients.
 category: seo
-risk: safe
+risk: low
 source: https://github.com/zubair-trabzada/geo-seo-claude
 source_repo: zubair-trabzada/geo-seo-claude
 source_type: community

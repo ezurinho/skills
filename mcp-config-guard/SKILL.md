@@ -2,7 +2,7 @@
 name: mcp-config-guard
 description: "Statically audit MCP client configs and AI agent rule files for hardcoded secrets, unpinned packages, insecure HTTP endpoints, missing timeouts, and prompt injection."
 category: security
-risk: safe
+risk: low
 source: "https://github.com/CraftCamp1/mcp-config-guard"
 source_repo: CraftCamp1/mcp-config-guard
 source_type: community

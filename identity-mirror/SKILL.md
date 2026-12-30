@@ -1,7 +1,7 @@
 ---
 name: identity-mirror
 description: "Map an audience's current and aspirational identity into credible messaging when copy needs stronger personal relevance."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-04"
 license: CC-BY-4.0

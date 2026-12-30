@@ -1,7 +1,7 @@
 ---
 name: solidity-security
 description: "Master smart contract security best practices, vulnerability prevention, and secure Solidity development patterns."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

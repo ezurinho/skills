@@ -2,7 +2,7 @@
 name: papers-skill
 description: "Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF text. Bundles a self-contained Python CLI."
 category: research
-risk: safe
+risk: low
 source: community
 source_repo: xwmxcz/papers-skill
 source_type: community

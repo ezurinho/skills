@@ -2,7 +2,7 @@
 name: article-illustrations
 description: "Generate hand-drawn 16:9 article illustrations with the Grav character IP, sparse annotations, and absurd but clear visual metaphors."
 category: creative
-risk: safe
+risk: low
 source: community
 source_repo: vipin-si/article-illustrations
 source_type: community

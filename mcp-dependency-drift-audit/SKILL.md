@@ -2,7 +2,7 @@
 name: mcp-dependency-drift-audit
 description: "Statically audit MCP configs for mutable npm/npx package references before approval or CI, without executing discovered MCP servers."
 category: security
-risk: safe
+risk: low
 source: "https://github.com/tomelias10/mcp-drift-check"
 source_repo: tomelias10/mcp-drift-check
 source_type: community

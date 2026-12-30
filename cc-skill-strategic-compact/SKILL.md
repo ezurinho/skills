@@ -1,7 +1,7 @@
 ---
 name: cc-skill-strategic-compact
 description: "Prepare a verified checkpoint before condensing an agent conversation at a phase boundary. Use during long tasks when context is repetitive; preserves constraints, evidence, decisions and the next action."
-risk: none
+risk: low
 source: community
 date_added: "2026-02-27"
 license: CC-BY-4.0

@@ -1,7 +1,7 @@
 ---
 name: "blender-apocalypse-worlds"
 description: "Apocalyptic and dystopian world art direction for Blender including post-apocalyptic, zombie, alien invasion, post-human, dystopian, and utopian contrast sets."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/apocalypse-worlds/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

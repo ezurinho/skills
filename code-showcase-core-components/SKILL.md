@@ -1,7 +1,7 @@
 ---
 name: code-showcase-core-components
 description: "Apply the ChrisWiles code-showcase component and token conventions when the target project actually uses that API; examples require local adaptation."
-risk: none
+risk: low
 source: https://github.com/ChrisWiles/claude-code-showcase/tree/main/.claude/skills/core-components
 source_repo: ChrisWiles/claude-code-showcase
 source_type: community

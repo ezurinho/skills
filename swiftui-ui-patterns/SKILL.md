@@ -1,7 +1,7 @@
 ---
 name: swiftui-ui-patterns
 description: Apply proven SwiftUI UI patterns for navigation, sheets, async state, and reusable screens.
-risk: safe
+risk: low
 source: "Dimillian/Skills (MIT)"
 date_added: "2026-03-25"
 license: MIT

@@ -1,7 +1,7 @@
 ---
 name: invariant-guard
 description: "Correctness-first: forces writing the function contract, loop invariant, termination argument, and edge cases BEFORE code. Catches Boyer-Moore, leftmost binary search, QuickSelect traps."
-risk: safe
+risk: low
 source: community
 source_repo: morsechimwai/lemmaly
 source_type: community

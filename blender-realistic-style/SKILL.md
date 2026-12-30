@@ -1,7 +1,7 @@
 ---
 name: "blender-realistic-style"
 description: "Photorealistic AAA art direction for Blender including photogrammetry cleanup, real-world scale, high-poly workflows, PBR accuracy, and scan optimization. Use for cinematic and AAA game realism."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/realistic-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

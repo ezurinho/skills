@@ -2,7 +2,7 @@
 name: goal-loop
 description: "Draft and explain persistent goal-loop prompts for long-running agent work with clear stop conditions."
 category: agent-orchestration
-risk: safe
+risk: low
 source: community
 source_repo: davidondrej/skills
 source_type: community

@@ -4,7 +4,7 @@ name: zipai-optimizer
 version: "14.0"
 description: "Ultra-dense token optimizer skill for prompt caching, log pruning, AST-based inspection, and minified JSON payloads."
 category: agent-behavior
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-13"
 license: CC-BY-4.0

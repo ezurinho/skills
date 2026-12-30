@@ -2,7 +2,7 @@
 name: gemlatch-delegate
 description: "Delegate read-only repo recon, code review, or second opinions to Gemini Web via GemLatch to preserve scarce host quota."
 category: development
-risk: safe
+risk: low
 source: https://github.com/Zoybzo/gemlatch-delegate-skill/tree/7b7cf08e2dbdcdfb4fabc95f266cef17fc4b74e8/skills/gemlatch-delegate
 source_type: community
 source_repo: Zoybzo/gemlatch-delegate-skill

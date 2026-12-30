@@ -1,7 +1,7 @@
 ---
 name: "blender-cosmic-eldritch-horror"
 description: "Cosmic, eldritch, and Lovecraftian horror art direction for Blender with non-Euclidean cues, impossible scale, and incomprehensible forms."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/cosmic-eldritch-horror/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

@@ -1,7 +1,7 @@
 ---
 name: claude-scientific-skills
 description: "Scientific research and analysis skills"
-risk: safe
+risk: low
 source: "https://github.com/K-Dense-AI/claude-scientific-skills"
 date_added: "2026-02-27"
 license: CC-BY-4.0

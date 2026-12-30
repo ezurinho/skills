@@ -2,7 +2,7 @@
 name: aas-review-stack
 description: "Review AAS stack manifests, preview plans and selection evidence in Workbench without applying changes."
 category: agent-tooling
-risk: safe
+risk: low
 source: self
 source_type: self
 author: Agentic Awesome Skills (AAS)

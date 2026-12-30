@@ -2,7 +2,7 @@
 name: unicode-grapheme-limit-testing
 description: "Compare form and API character-limit decisions using extended grapheme clusters and a pinned Intl.Segmenter baseline."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

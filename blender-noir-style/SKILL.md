@@ -1,7 +1,7 @@
 ---
 name: "blender-noir-style"
 description: "Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome or limited-color grading."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/noir-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

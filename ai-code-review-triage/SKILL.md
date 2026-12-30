@@ -2,7 +2,7 @@
 name: ai-code-review-triage
 description: "Review AI-authored pull requests when line-by-line reading no longer scales; separate defect detection, product-context checks, and scoped human sign-off."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-14"

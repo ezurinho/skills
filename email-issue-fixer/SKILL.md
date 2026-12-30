@@ -2,7 +2,7 @@
 name: email-issue-fixer
 description: "Fix small email mistakes without touching the writer's voice, and strip tracking parameters from links on request. Always returns the corrected draft plus a change list."
 category: writing
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-01"

@@ -2,7 +2,7 @@
 name: outreachgenie-list-audit
 description: "Audit saved OutreachGenie prospect lists against an outreach flow for missing template values, text limits and incomplete collection, using read-only MCP snapshots and local reports."
 category: business
-risk: safe
+risk: low
 source: "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp/tree/0d0447f599fd161eed4385b72c475f0f887c1bd9/skills/outreachgenie-list-audit"
 source_repo: Outreachgenie/outreachgenie-linkedin-mcp
 source_type: official

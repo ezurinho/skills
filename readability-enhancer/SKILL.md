@@ -2,7 +2,7 @@
 name: readability-enhancer
 description: "Readability Enhancer. Use when working with text and optional reader level."
 category: Content SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

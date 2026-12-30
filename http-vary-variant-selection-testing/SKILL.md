@@ -2,7 +2,7 @@
 name: http-vary-variant-selection-testing
 description: "Check saved requests and a stored response's Vary fields for incorrect variant matching, including absent fields and the wildcard rule."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

@@ -2,7 +2,7 @@
 name: bagit-tagmanifest-coverage-audit
 description: "Check that a BagIt tag manifest covers each payload manifest and avoids forbidden payload or tag-manifest targets."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

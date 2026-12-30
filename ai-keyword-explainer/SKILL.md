@@ -2,7 +2,7 @@
 name: ai-keyword-explainer
 description: "AI Keyword Explainer. Use when working with keyword or phrase."
 category: AI-Powered SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -2,7 +2,7 @@
 name: cross-source-metric-reconciliation
 description: "Use when two systems report different values for the same business metric and you must decide which number to trust, explain the gap, and present one figure with its source and as-of time."
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-25"

@@ -2,7 +2,7 @@
 name: ai-faq-creator
 description: "AI FAQ Creator. Use when working with source content or topic."
 category: AI-Powered SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

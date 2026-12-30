@@ -2,7 +2,7 @@
 name: autorekt
 description: "Read live market data with the autorekt CLI before answering questions about prices, market moves, liquidity, positioning, options or prediction-market odds"
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-05"

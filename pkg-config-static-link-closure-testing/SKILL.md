@@ -2,7 +2,7 @@
 name: pkg-config-static-link-closure-testing
 description: "Check emitted public and static library flags and verify a separate consumer links against a package's declared private dependency closure."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

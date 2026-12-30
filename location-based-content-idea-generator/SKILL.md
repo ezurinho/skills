@@ -2,7 +2,7 @@
 name: location-based-content-idea-generator
 description: "Local Content Idea Generator. Use when working with location, audience and business topic."
 category: Local SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

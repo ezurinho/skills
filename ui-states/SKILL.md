@@ -2,7 +2,7 @@
 name: ui-states
 description: "Design and build the UI states agents forget: first use, empty, loading, error, offline, no results, long content, permission denied and success."
 category: frontend
-risk: safe
+risk: low
 source: https://github.com/uxkin/agent/tree/main/.agents/skills/ui-states
 source_repo: uxkin/agent
 source_type: official

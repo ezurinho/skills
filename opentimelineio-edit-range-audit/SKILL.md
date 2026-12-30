@@ -2,7 +2,7 @@
 name: opentimelineio-edit-range-audit
 description: "Compare an OpenTimelineIO clip's requested source range with the available media using bounded exact rational-time evidence."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

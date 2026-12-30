@@ -2,7 +2,7 @@
 name: headline-analyzer
 description: "Headline Analyzer. Use when working with headline and intended article summary."
 category: Content SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

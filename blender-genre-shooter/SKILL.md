@@ -1,7 +1,7 @@
 ---
 name: "blender-genre-shooter"
 description: "Art direction for FPS, TPS, shooter, battle royale, and extraction-shooter maps and props in Blender with sightline and cover language."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/genre-shooter/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

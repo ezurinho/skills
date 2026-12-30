@@ -2,7 +2,7 @@
 name: web-review
 description: "Review a website or landing page and list what to fix, most important first: message, generic AI look, consistency, copy, mobile, accessibility, speed and missing states."
 category: frontend
-risk: safe
+risk: low
 source: https://github.com/uxkin/agent/tree/ee24e34dd0d2361417a48b96e4a0ad4e27d251ca/.agents/skills/design-md
 source_repo: uxkin/agent
 source_type: official

@@ -1,7 +1,7 @@
 ---
 name: logic-locate
 description: "Locate the root cause of a CONFIRMED failure via backward-then-forward semi-formal tracing."
-risk: safe
+risk: low
 source: https://github.com/hyhmrright/logic-lens/tree/main/skills/logic-locate
 source_repo: hyhmrright/logic-lens
 source_type: community

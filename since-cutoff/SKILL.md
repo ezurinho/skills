@@ -2,7 +2,7 @@
 name: since-cutoff
 description: "Find which APIs of a project's pinned Python dependencies changed after the model's training cutoff, where the code uses them, and write short AGENTS.md or CLAUDE.md notes."
 category: development
-risk: safe
+risk: low
 source: https://github.com/MohammadHijjawi97/since-cutoff/tree/f2108c13c112dce0ca3597b5a2b79ca01afa7b80/skills/since-cutoff
 source_repo: MohammadHijjawi97/since-cutoff
 source_type: official

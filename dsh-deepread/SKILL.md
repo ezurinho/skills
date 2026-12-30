@@ -2,7 +2,7 @@
 name: dsh-deepread
 description: "Use for evidence-first reading of articles, books, PDFs, web pages, or document sets, with knowledge maps and Feynman checks."
 category: research
-risk: safe
+risk: low
 source: community
 source_repo: xiehuan123/dsh-deepread
 source_type: community

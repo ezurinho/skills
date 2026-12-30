@@ -2,7 +2,7 @@
 name: five-axis-code-review
 description: "Five-axis code review checklist (correctness, security, readability, performance, test coverage) producing actionable comments instead of style nitpicks. Use when the user asks to review code, a diff, or a pull request."
 category: development
-risk: safe
+risk: low
 source: https://github.com/alapha888/agent-skills-en
 source_repo: alapha888/agent-skills-en
 source_type: community

@@ -2,7 +2,7 @@
 name: safari-extension-expert
 description: "Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS and iOS. Scope host permissions, handle non-persistent backgrounds, and test native messaging."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-30"

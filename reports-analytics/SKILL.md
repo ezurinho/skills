@@ -2,7 +2,7 @@
 name: reports-analytics
 description: 'Report register: type, source modules, owner, audience, frequency, last and next run and report link. Use for reporting governance.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

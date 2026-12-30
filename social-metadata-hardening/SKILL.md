@@ -2,7 +2,7 @@
 name: social-metadata-hardening
 description: "Fix social sharing previews so URLs render as rich cards on Facebook, LinkedIn, X/Twitter, WhatsApp, Telegram, and more. Covers OG tags, Twitter cards, absolute image URLs, and debugging."
 category: seo
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-05-31"

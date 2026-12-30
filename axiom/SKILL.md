@@ -1,7 +1,7 @@
 ---
 name: axiom
 description: "First-principles assumption auditor. Classifies each hidden assumption (fact / convention / belief / interest-driven), ranks by fragility × impact, and rebuilds conclusions from verified premises. Bilingual: auto-detects Chinese or English."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-13"
 license: CC-BY-4.0

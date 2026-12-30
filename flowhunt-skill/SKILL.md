@@ -2,7 +2,7 @@
 name: flowhunt-skill
 description: "Automation discovery audit skill. Walks through a 5-question workflow intake, then audits Gmail/Calendar/Slack/task trackers to identify automation opportunities. Use when a user wants to discover what processes in their business can be automated."
 category: automation
-risk: safe
+risk: low
 source: community
 source_repo: heyneuron/flowhunt-skill
 source_type: community

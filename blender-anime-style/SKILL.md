@@ -1,7 +1,7 @@
 ---
 name: "blender-anime-style"
 description: "Anime and cel-shaded art direction for Blender with hard color breaks, toon shaders, clean silhouettes, and anime proportion language."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/anime-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

@@ -3,7 +3,7 @@ name: vibe-game-publishing
 description: "Plan a game launch across web, mobile and PC stores. Check regional requirements, publishing order and review feedback against current platform rules."
 category: game-development
 technologies: [app-store, google-play, html5, itch-io, steamworks]
-risk: safe
+risk: low
 source: https://github.com/LumioGames/vibe-game-publishing/tree/8a3dea94a8007d88f37b58c34f22748ce9046649/skills/vibe-game-publishing
 source_repo: LumioGames/vibe-game-publishing
 upstream_commit: 8a3dea94a8007d88f37b58c34f22748ce9046649

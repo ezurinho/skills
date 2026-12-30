@@ -1,7 +1,7 @@
 ---
 name: social-proof-architect
 description: "Select and place genuine testimonials, case studies, and other proof when an audience needs evidence at specific trust barriers."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-04"
 license: CC-BY-4.0

@@ -2,7 +2,7 @@
 name: git-submodule-release-archive-coverage
 description: "Compare delivered source-release member hashes with a required inventory captured from each exact pinned Git submodule commit."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

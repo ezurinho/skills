@@ -2,7 +2,7 @@
 name: meta-tag-comparison-tool
 description: "Meta Tag Comparison Tool. Use when working with HTML or extracted metadata from two or more labeled pages."
 category: Competitor Analysis
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

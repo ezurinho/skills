@@ -4,6 +4,7 @@
 import argparse
 import ast
 import datetime
+import difflib
 import hashlib
 import json
 import os
@@ -27,14 +28,17 @@ BLOCK_LIMIT = 2
 BLOCK_COOLDOWN_SECONDS = 24 * 3600
 MAX_COOLDOWN_SECONDS = 7 * 24 * 3600
 CONFIDENCE_PRIOR = 4
-SCAN_CACHE_VERSION = 1
+CONTEXT_PRIOR = 4
+SCAN_CACHE_VERSION = 2
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 3600
-TEST_TIMEOUT = 120
+TEST_TIMEOUT = 300
 VERSION_RE = re.compile(r"^##\s+(\d+\.\d+\.\d+)(?:\s+-\s+(\d{4}-\d{2}-\d{2}))?\s*$", re.M)
 README_COUNT_RE = re.compile(r"([\d,]+)\s+skills in total")
 README_VERSION_RE = re.compile(r"(Current version:\s*)(\d+\.\d+\.\d+)")
 DOC_COMMAND_RE = re.compile(r"python\s+tools/([A-Za-z0-9_.\-]+\.py)")
+DOC_COMMAND_LINE_RE = re.compile(r"python\s+tools/([A-Za-z0-9_.\-]+\.py)([^\n`]*)")
+FLAG_RE = re.compile(r"--[A-Za-z][A-Za-z0-9-]*")
 TOOL_DESCRIPTIONS = {
     "agent.py": "Run one repo agent cycle and show its memory.",
     "check_skills.py": "Check every `SKILL.md`, fix safe issues and print a report.",
@@ -209,25 +213,9 @@ def _laplace(wins, losses):
     return (wins + 1) / (wins + losses + 2)
 
 
-def rate(kind, memory, context=None):
-    """Return the learned success rate for one action kind or scope.
-
-    Newer outcomes count more (recency weighted). A scope with its own
-    history uses that history, so the same action can score differently
-    in different contexts. With no history it uses the Laplace rate.
-    """
-    memory = memory or {}
+def _kind_rate(kind, memory):
+    """Return the learned success rate for one action kind."""
     history = memory.get("history") or []
-    if context is not None:
-        ctx_entries = _scope_entries(history, kind, context)
-        if ctx_entries:
-            return _recency_rate(ctx_entries)
-        ctx_stats = ((memory.get("contexts") or {}).get(kind) or {}).get(context)
-        if isinstance(ctx_stats, dict):
-            cw = _int(ctx_stats.get("wins"))
-            cl = _int(ctx_stats.get("losses"))
-            if cw + cl > 0:
-                return _laplace(cw, cl)
     entries = _scope_entries(history, kind)
     if entries:
         return _recency_rate(entries)
@@ -235,6 +223,40 @@ def rate(kind, memory, context=None):
     if not isinstance(stats, dict):
         stats = {}
     return _laplace(stats.get("wins"), stats.get("losses"))
+
+
+def rate(kind, memory, context=None):
+    """Return the learned success rate for one action kind or scope.
+
+    Newer outcomes count more (recency weighted). A scope with its own
+    history blends that history with the kind rate by how many tries the
+    scope has, so a scope with few tries leans on the kind rate and a scope
+    with many tries follows its own results. With no history it uses the
+    Laplace rate.
+    """
+    memory = memory or {}
+    kind_rate = _kind_rate(kind, memory)
+    if context is None:
+        return kind_rate
+    history = memory.get("history") or []
+    ctx_entries = _scope_entries(history, kind, context)
+    ctx_rate = None
+    ctx_tries = 0
+    if ctx_entries:
+        ctx_rate = _recency_rate(ctx_entries)
+        ctx_tries = len(ctx_entries)
+    else:
+        ctx_stats = ((memory.get("contexts") or {}).get(kind) or {}).get(context)
+        if isinstance(ctx_stats, dict):
+            cw = max(_int(ctx_stats.get("wins")), 0)
+            cl = max(_int(ctx_stats.get("losses")), 0)
+            if cw + cl > 0:
+                ctx_rate = _laplace(cw, cl)
+                ctx_tries = cw + cl
+    if ctx_rate is None:
+        return kind_rate
+    weight = ctx_tries / (ctx_tries + CONTEXT_PRIOR)
+    return weight * ctx_rate + (1.0 - weight) * kind_rate
 
 
 def confidence(tries):
@@ -320,6 +342,7 @@ def summarize(memory, now=None):
     history = memory.get("history") or []
     return {
         "hit_rate": hit_rate(memory),
+        "confidence": round(confidence(tries), 4),
         "wins": wins,
         "tries": tries,
         "per_kind": per_kind,
@@ -330,11 +353,19 @@ def summarize(memory, now=None):
     }
 
 
-def report_line(title, memory):
-    """Return the shared one-line agent report."""
+def report_line(title, memory, now=None):
+    """Return the shared one-line agent report with active blocked count."""
     wins, tries = totals(memory)
     percent = int(round(hit_rate(memory) * 100))
-    blocked = len(memory.get("blocked", []))
+    now_dt = parse_ts(now) if now else datetime.datetime.now(datetime.timezone.utc)
+    blocked = 0
+    for item in (memory or {}).get("blocked", []):
+        if not isinstance(item, dict):
+            continue
+        until = parse_ts(item.get("until"))
+        if until is not None and now_dt >= until:
+            continue
+        blocked += 1
     return f"agent: {title} · hit rate {percent}% ({wins}/{tries}) · {blocked} blocked"
 
 
@@ -497,6 +528,78 @@ def docs_commands_info(root):
         "referenced": sorted(referenced),
         "missing": [],
         "detail": f"{len(referenced)} documented tools all exist",
+    }
+
+
+def _tool_flags(root, name, cache):
+    """Return the flags a tool script defines, with --help included."""
+    if name in cache:
+        return cache[name]
+    path = os.path.join(root, "tools", name)
+    flags = {"--help"}
+    try:
+        text = read_text(path)
+    except (OSError, UnicodeDecodeError):
+        text = ""
+    flags.update(FLAG_RE.findall(text))
+    cache[name] = flags
+    return flags
+
+
+def docs_flags_info(root):
+    """Check that every flag in docs commands exists in its tool."""
+    _, names = tool_files(root)
+    known_tools = set(names)
+    cache = {}
+    scanned = 0
+    checked = 0
+    missing = {}
+    for rel in ("README.md", os.path.join("tools", "README.md")):
+        path = os.path.join(root, rel)
+        if not os.path.isfile(path):
+            continue
+        try:
+            text = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            continue
+        scanned += 1
+        for match in DOC_COMMAND_LINE_RE.finditer(text):
+            tool = match.group(1)
+            if tool not in known_tools:
+                continue
+            flags = FLAG_RE.findall(match.group(2))
+            if not flags:
+                continue
+            known = _tool_flags(root, tool, cache)
+            for flag in flags:
+                checked += 1
+                if flag in known:
+                    continue
+                close = difflib.get_close_matches(flag, sorted(known), n=1, cutoff=0.75)
+                replacement = close[0] if close else None
+                key = (tool, flag)
+                if key not in missing:
+                    missing[key] = {"tool": tool, "flag": flag, "replacement": replacement}
+    missing_list = [missing[key] for key in sorted(missing)]
+    fixable = [item for item in missing_list if item["replacement"]]
+    if missing_list:
+        names_text = ", ".join(f"{item['tool']} {item['flag']}" for item in missing_list[:4])
+        if len(missing_list) > 4:
+            names_text += f" (+{len(missing_list) - 4} more)"
+        detail = "docs use flags tools do not have: " + names_text
+        if fixable:
+            detail += f"; {len(fixable)} can be fixed"
+    elif checked:
+        detail = f"{checked} flags in {scanned} doc files all exist"
+    else:
+        detail = f"no tool flags in {scanned} doc files"
+    return {
+        "ok": not missing_list,
+        "checked": checked,
+        "scanned": scanned,
+        "missing_flags": missing_list,
+        "fixable_flags": fixable,
+        "detail": detail,
     }
 
 
@@ -713,10 +816,13 @@ def _load_scan_cache(path, fingerprint):
         "fixed",
         "fixes",
         "errors_after",
+        "risk_word_skills",
     ):
         clean[key] = _int(scan.get(key))
     clean["error_kinds"] = {str(k): _int(v) for k, v in (scan.get("error_kinds") or {}).items()}
+    clean["warning_kinds"] = {str(k): _int(v) for k, v in (scan.get("warning_kinds") or {}).items()}
     clean["fix_kinds"] = {str(k): _int(v) for k, v in (scan.get("fix_kinds") or {}).items()}
+    clean["risk_word_kinds"] = {str(k): _int(v) for k, v in (scan.get("risk_word_kinds") or {}).items()}
     try:
         clean["seconds"] = float(scan.get("seconds", 0.0))
     except (TypeError, ValueError):
@@ -741,11 +847,16 @@ def _save_scan_cache(path, fingerprint, scan):
 def _scan_skills(root, opts):
     """Scan every skill once and return both the current state and fix plan."""
     dry_run = is_dry_run(opts)
-    fingerprint = None if opts.get("refresh_scan") else _skill_fingerprint(root)
     cache_path = _scan_cache_path(root)
-    if fingerprint:
+    fingerprint = None
+    fingerprint_seconds = 0.0
+    if not opts.get("refresh_scan") and os.path.isfile(cache_path):
+        started = time.perf_counter()
+        fingerprint = _skill_fingerprint(root)
+        fingerprint_seconds = round(time.perf_counter() - started, 3)
         cached = _load_scan_cache(cache_path, fingerprint)
         if cached is not None:
+            cached["fingerprint_seconds"] = fingerprint_seconds
             return cached
     result = check_skills.check_root(root, fix=True, dry_run=True)
     scan = {
@@ -759,14 +870,25 @@ def _scan_skills(root, opts):
             str(k): _int(v)
             for k, v in (result.get("error_kinds_before") or result.get("error_kinds") or {}).items()
         },
+        "warning_kinds": {
+            str(k): _int(v) for k, v in (result.get("warning_kinds_before") or result.get("warning_kinds") or {}).items()
+        },
         "fixed": _int(result.get("fixed")),
         "fixes": _int(result.get("fixes")),
         "fix_kinds": {str(k): _int(v) for k, v in (result.get("fix_kinds") or {}).items()},
         "errors_after": _int(result.get("errors")),
+        "risk_word_skills": _int(result.get("risk_word_skills")),
+        "risk_word_kinds": {str(k): _int(v) for k, v in (result.get("risk_word_kinds") or {}).items()},
         "seconds": round(float(result.get("seconds", 0.0)), 3),
+        "fingerprint_seconds": fingerprint_seconds,
         "cached": False,
     }
-    if not dry_run and fingerprint:
+    if not dry_run:
+        if fingerprint is None:
+            started = time.perf_counter()
+            fingerprint = _skill_fingerprint(root)
+            fingerprint_seconds = round(time.perf_counter() - started, 3)
+            scan["fingerprint_seconds"] = fingerprint_seconds
         _save_scan_cache(cache_path, fingerprint, scan)
     return scan
 
@@ -918,7 +1040,7 @@ def observe(options=None):
     except Exception as exc:  # noqa: BLE001
         skills_failure = str(exc)
 
-    fixable = {"skills": 0, "changes": 0, "kinds": {}, "errors_after": 0}
+    fixable = {"skills": 0, "changes": 0, "kinds": {}, "errors_after": 0, "risk_words": {"skills": 0, "kinds": {}}}
     if scan is None:
         checks.append({"name": "skills_check", "ok": False, "detail": "check failed: " + (skills_failure or "unknown")})
         skills_metrics = {
@@ -928,6 +1050,8 @@ def observe(options=None):
             "with_warnings": 0,
             "errors": 0,
             "warnings": 0,
+            "error_kinds": {},
+            "warning_kinds": {},
         }
         error_kinds = {}
     else:
@@ -936,11 +1060,17 @@ def observe(options=None):
             for key in ("total", "clean", "with_errors", "with_warnings", "errors", "warnings")
         }
         error_kinds = dict(scan.get("error_kinds") or {})
+        skills_metrics["error_kinds"] = dict(error_kinds)
+        skills_metrics["warning_kinds"] = dict(scan.get("warning_kinds") or {})
         fixable = {
             "skills": _int(scan.get("fixed")),
             "changes": _int(scan.get("fixes")),
             "kinds": dict(scan.get("fix_kinds") or {}),
             "errors_after": _int(scan.get("errors_after")),
+            "risk_words": {
+                "skills": _int(scan.get("risk_word_skills")),
+                "kinds": dict(scan.get("risk_word_kinds") or {}),
+            },
         }
         detail = (
             f"{skills_metrics['total']:,} skills: {skills_metrics['with_errors']:,} with errors, "
@@ -1022,6 +1152,8 @@ def observe(options=None):
     checks.append({"name": "stdlib_only", "ok": imports["ok"], "detail": imports["detail"]})
     docs = docs_commands_info(root)
     checks.append({"name": "docs_commands", "ok": docs["ok"], "detail": docs["detail"]})
+    flags = docs_flags_info(root)
+    checks.append({"name": "docs_flags", "ok": flags["ok"], "detail": flags["detail"]})
     health = memory_health(memory_path(opts))
     checks.append({"name": "memory_health", "ok": health["ok"], "detail": health["detail"]})
     ci = ci_info(root)
@@ -1054,7 +1186,17 @@ def observe(options=None):
     }
     metrics["changelog"] = {"version": version, "date": changelog_date, "error": changelog_error}
     metrics["tools"] = {"files": tools["files"], "missing": tools["missing"]}
-    metrics["docs"] = {"referenced": docs["referenced"], "missing": docs["missing"]}
+    metrics["docs"] = {
+        "referenced": docs["referenced"],
+        "missing": docs["missing"],
+        "missing_flags": flags["missing_flags"],
+        "fixable_flags": flags["fixable_flags"],
+    }
+    metrics["tests"] = {
+        "ok": bool(test_state["ok"]),
+        "cached": bool(test_state.get("cached")),
+        "ran": bool(test_state.get("ran")),
+    }
     metrics["memory"] = {
         "exists": health["exists"],
         "clean": health["ok"],
@@ -1066,6 +1208,7 @@ def observe(options=None):
         "observe": round(time.perf_counter() - started, 3),
         "skills_scan": round(float(scan.get("seconds", 0.0)) if scan else 0.0, 3),
         "scan_cached": bool(scan and scan.get("cached")),
+        "scan_cache_check": round(float(scan.get("fingerprint_seconds", 0.0)) if scan else 0.0, 3),
     }
 
     return {
@@ -1115,14 +1258,66 @@ def decide(observation, memory=None, options=None):
         errors_after = fixable.get("errors_after")
         if errors_after is None:
             errors_after = max(errors - error_fixes, 0)
+        kind_summary = ", ".join(
+            f"{name}: {_int(count):,}"
+            for name, count in sorted(kinds.items(), key=lambda item: (-_int(item[1]), item[0]))
+        )
+        reason = f"{errors:,} errors in {total:,} skills; {fix_skills:,} skills have safe fixes"
+        if kind_summary:
+            reason += f" ({kind_summary})"
         candidates.append(
             make_candidate(
                 "fix_skills_safe",
                 "skills",
                 "Fix safe skill issues",
-                f"{errors:,} errors in {total:,} skills; {fix_skills:,} skills have safe fixes",
+                reason,
                 f"about {int(errors_after):,} errors left; {fix_skills:,} skills fixed ({changes:,} changes)",
                 0.95,
+                memory,
+            )
+        )
+
+    risk_words = fixable.get("risk_words") or {}
+    risk_count = _int(risk_words.get("skills"))
+    if risk_count > 0:
+        rkinds = risk_words.get("kinds") or {}
+        rsummary = ", ".join(
+            f"{name}: {_int(count):,}"
+            for name, count in sorted(rkinds.items(), key=lambda item: (-_int(item[1]), item[0]))
+        )
+        reason = f"{risk_count:,} skills use a risk word that is not valid"
+        if rsummary:
+            reason += f" ({rsummary})"
+        reason += "; safe and none mean low"
+        candidates.append(
+            make_candidate(
+                "fix_risk_words",
+                "skills",
+                "Fix risk words",
+                reason,
+                f"{risk_count:,} skills use risk low; errors drop by {risk_count:,}",
+                0.9,
+                memory,
+            )
+        )
+
+    docs = metrics.get("docs") or {}
+    fixable_flags = docs.get("fixable_flags") or []
+    if fixable_flags:
+        pairs = ", ".join(
+            f"{item.get('tool')} {item.get('flag')} -> {item.get('replacement')}"
+            for item in fixable_flags[:3]
+        )
+        if len(fixable_flags) > 3:
+            pairs += f" (+{len(fixable_flags) - 3} more)"
+        candidates.append(
+            make_candidate(
+                "fix_docs_flags",
+                "docs",
+                "Fix docs flags",
+                "docs use flags that tools do not have: " + pairs,
+                "every documented flag exists in its tool",
+                0.55,
                 memory,
             )
         )
@@ -1543,6 +1738,145 @@ def _act_compact_memory(root, opts, dry_run, now_dt):
     return {"ok": True, "changed": True, "detail": detail}
 
 
+def _risk_word_item(item):
+    folder, path = item
+    parsed = skill_meta.read_front_matter(path)
+    if parsed is None:
+        return None
+    fields, multiline, fm_error = parsed
+    if fm_error:
+        return None
+    fix = check_skills.risk_word_fix(fields)
+    if not fix:
+        return None
+    return folder, path, fields, multiline, fix
+
+
+def _act_fix_risk_words(root, dry_run):
+    started = time.perf_counter()
+    matches = skill_meta.map_skills(root, _risk_word_item)
+    fixed = 0
+    changes = 0
+    kinds = {}
+    for item in matches:
+        if item is None:
+            continue
+        folder, path, fields, multiline, fix = item
+        text = check_skills.read_skill_text(path)
+        if text is None:
+            continue
+        new_text, applied = check_skills.plan_risk_word(text, folder, fields)
+        if new_text is None or not applied:
+            continue
+        old_errors, old_warnings = check_skills.check_skill(folder, fields, multiline, None)
+        new_fields, new_multiline, new_error = skill_meta.parse_front_matter(new_text)
+        if new_error:
+            continue
+        new_errors, new_warnings = check_skills.check_skill(folder, new_fields, new_multiline, new_error)
+        if not set(new_errors).issubset(set(old_errors)):
+            continue
+        if not set(new_warnings).issubset(set(old_warnings)):
+            continue
+        if len(new_errors) >= len(old_errors) or new_fields.get("risk") != applied[1]:
+            continue
+        if not dry_run:
+            try:
+                check_skills.write_fix(path, new_text)
+            except OSError:
+                continue
+        fixed += 1
+        changes += 1
+        kinds[applied[0]] = kinds.get(applied[0], 0) + 1
+    seconds = time.perf_counter() - started
+    if not fixed:
+        return {"ok": True, "changed": False, "detail": "no risk words to fix"}
+    summary = ", ".join(
+        f"{name}: {count:,}" for name, count in sorted(kinds.items(), key=lambda item: (-item[1], item[0]))
+    )
+    verb = "would fix" if dry_run else "fixed"
+    detail = f"{verb} {fixed:,} skills ({changes:,} changes) in {seconds:.1f}s"
+    if summary:
+        detail += f" [{summary}]"
+    return {"ok": True, "changed": True, "detail": detail}
+
+
+def _replace_doc_flags(text, fixable):
+    out = []
+    pos = 0
+    changes = 0
+    for match in DOC_COMMAND_LINE_RE.finditer(text):
+        tool = match.group(1)
+        rest = match.group(2)
+        repls = {item["flag"]: item["replacement"] for item in fixable if item["tool"] == tool}
+        if not repls:
+            continue
+        new_rest = rest
+        for flag, replacement in repls.items():
+            pattern = re.compile(re.escape(flag) + r"(?![A-Za-z0-9-])")
+            new_rest, count = pattern.subn(replacement, new_rest)
+            changes += count
+        if new_rest != rest:
+            out.append(text[pos : match.start(2)])
+            out.append(new_rest)
+            pos = match.end(2)
+    if not changes:
+        return text, 0
+    out.append(text[pos:])
+    return "".join(out), changes
+
+
+def _act_fix_docs_flags(root, dry_run):
+    info = docs_flags_info(root)
+    if not info["missing_flags"]:
+        return {"ok": True, "changed": False, "detail": "docs flags already match the tools"}
+    fixable = info["fixable_flags"]
+    if not fixable:
+        return {
+            "ok": False,
+            "changed": False,
+            "detail": "docs use flags with no close match: "
+            + ", ".join(f"{item['tool']} {item['flag']}" for item in info["missing_flags"][:4]),
+        }
+    before = len(info["missing_flags"])
+    updated = []
+    originals = {}
+    changes = 0
+    for rel in ("README.md", os.path.join("tools", "README.md")):
+        path = os.path.join(root, rel)
+        if not os.path.isfile(path):
+            continue
+        try:
+            text = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            continue
+        new_text, count = _replace_doc_flags(text, fixable)
+        if count:
+            originals[path] = text
+            updated.append((path, new_text))
+            changes += count
+    if not changes:
+        return {"ok": False, "changed": False, "detail": "no documented flag could be replaced"}
+    pairs = ", ".join(f"{item['flag']} -> {item['replacement']}" for item in fixable[:4])
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would fix {changes} documented flag(s): {pairs}",
+        }
+    for path, new_text in updated:
+        write_text(path, new_text)
+    after = docs_flags_info(root)
+    if len(after["missing_flags"]) >= before:
+        for path, text in originals.items():
+            write_text(path, text)
+        return {"ok": False, "changed": False, "detail": "docs flag fix did not remove a missing flag"}
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"fixed {changes} documented flag(s): {pairs}; {len(after['missing_flags'])} missing left",
+    }
+
+
 def act(candidate, options=None):
     """Apply one safe action, or compute what would change in dry-run mode."""
     opts = _options(options)
@@ -1553,12 +1887,16 @@ def act(candidate, options=None):
     try:
         if kind == "fix_skills_safe":
             return _act_fix_skills(root, dry_run)
+        if kind == "fix_risk_words":
+            return _act_fix_risk_words(root, dry_run)
         if kind == "fix_readme_count":
             return _act_readme_count(root, dry_run)
         if kind == "bump_version_consistency":
             return _act_readme_version(root, dry_run)
         if kind == "fix_tools_readme":
             return _act_tools_readme(root, dry_run)
+        if kind == "fix_docs_flags":
+            return _act_fix_docs_flags(root, dry_run)
         if kind == "compact_memory":
             return _act_compact_memory(root, opts, dry_run, now_dt)
         if kind == "fix_changelog_date":
@@ -1699,6 +2037,8 @@ def observation_snapshot(observation):
     skills = metrics.get("skills") or {}
     tests = observation.get("tests") or {}
     fixable = metrics.get("fixable") or {}
+    risk_words = fixable.get("risk_words") or {}
+    errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
         "version": observation.get("version"),
@@ -1712,13 +2052,15 @@ def observation_snapshot(observation):
         "fixable": {
             "skills": _int(fixable.get("skills")),
             "changes": _int(fixable.get("changes")),
+            "risk_words": _int(risk_words.get("skills")),
         },
         "tests": {
             "total": _int(tests.get("total")),
             "passed": _int(tests.get("passed")),
             "failed": _int(tests.get("failed")),
         },
-        "errors": list(observation.get("errors") or [])[:3],
+        "errors": errors[:3],
+        "top_error": errors[0] if errors else None,
     }
 
 
@@ -1766,10 +2108,11 @@ def run_cycle(options=None):
         "skipped_blocked": skipped,
         "memory": {
             "hit_rate": summary["hit_rate"],
+            "confidence": summary["confidence"],
             "per_kind": summary["per_kind"],
             "blocked": summary["blocked"],
         },
-        "report_line": report_line(title, memory),
+        "report_line": report_line(title, memory, now_dt),
     }
 
 
@@ -1818,6 +2161,7 @@ def main(argv=None):
     p_run.add_argument("--refresh-tests", action="store_true", help="run the full test suite again")
     p_run.add_argument("--skip-tests", action="store_true", help="use the saved test result only")
     p_run.add_argument("--refresh-scan", action="store_true", help="scan every skill again and ignore the scan cache")
+    p_run.add_argument("--tests-timeout", type=int, default=None, help="seconds before the test run times out")
     add_common(p_run)
 
     p_status = sub.add_parser("status", help="show the memory summary")
@@ -1840,6 +2184,8 @@ def main(argv=None):
             options["run_tests"] = False
         if args.refresh_scan:
             options["refresh_scan"] = True
+        if args.tests_timeout is not None:
+            options["tests_timeout"] = args.tests_timeout
         report = run_cycle(options)
         if args.json:
             print(json.dumps(report, indent=2, ensure_ascii=False))
@@ -1878,6 +2224,10 @@ def main(argv=None):
                 print(f"  last: {last.get('kind')} · {state} · {last.get('detail', '')}")
             else:
                 print("  last: none")
+            print(
+                f"  confidence: {int(round(summary.get('confidence', 0.0) * 100))}% "
+                f"({summary.get('tries', 0)} tries)"
+            )
             if summary["per_kind"]:
                 print("  kinds:")
                 for kind in sorted(summary["per_kind"]):

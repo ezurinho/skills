@@ -2,7 +2,7 @@
 name: x402-wire-watch
 description: Check x402, MCP or A2A header budgets and status drift against a baseline.
 category: development
-risk: safe
+risk: low
 source: https://github.com/epistemedeus/x402-data-gateway-skills/blob/1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a/skills/x402-wire-watch/SKILL.md
 source_repo: epistemedeus/x402-data-gateway-skills
 source_type: community

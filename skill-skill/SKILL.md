@@ -2,7 +2,7 @@
 name: skill-skill
 description: "Write, upgrade or audit a Claude skill so it changes what gets generated: forcing functions, triggerable descriptions, and a static audit script with a 0-100 health score. Use for 写 skill, 改 skill."
 category: meta
-risk: safe
+risk: low
 source: self
 source_repo: jack-reson8/skill-skill
 source_type: self

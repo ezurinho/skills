@@ -2,7 +2,7 @@
 name: geo-citability
 description: AI citability scoring and optimization.
 category: seo
-risk: safe
+risk: low
 source: https://github.com/zubair-trabzada/geo-seo-claude
 source_repo: zubair-trabzada/geo-seo-claude
 source_type: community

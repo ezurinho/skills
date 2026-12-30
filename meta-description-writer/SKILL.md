@@ -2,7 +2,7 @@
 name: meta-description-writer
 description: "Meta Description Writer. Use when working with page content or factual summary."
 category: Content SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

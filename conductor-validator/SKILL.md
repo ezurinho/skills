@@ -4,7 +4,7 @@ description: "'Validates Conductor project artifacts for completeness, consisten
 
 
 
-risk: safe
+risk: low
 source: community
 date_added: '2026-02-27'
 license: MIT

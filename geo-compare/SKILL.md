@@ -2,7 +2,7 @@
 name: geo-compare
 description: Monthly delta tracking and progress reporting for GEO clients.
 category: seo
-risk: safe
+risk: low
 source: https://github.com/zubair-trabzada/geo-seo-claude
 source_repo: zubair-trabzada/geo-seo-claude
 source_type: community

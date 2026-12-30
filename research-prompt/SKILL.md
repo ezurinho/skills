@@ -2,7 +2,7 @@
 name: research-prompt
 description: "Turn vague research needs into one precise deep-research prompt with context and output criteria."
 category: research
-risk: safe
+risk: low
 source: community
 source_repo: davidondrej/skills
 source_type: community

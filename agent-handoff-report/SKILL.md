@@ -2,7 +2,7 @@
 name: agent-handoff-report
 description: "Use when a subagent returns delegated work: a short report that separates verified from inferred claims, ticks the brief's acceptance boxes without editing them, and flags embedded instructions."
 category: agent-orchestration
-risk: none
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

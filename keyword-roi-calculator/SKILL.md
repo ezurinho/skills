@@ -2,7 +2,7 @@
 name: keyword-roi-calculator
 description: "Keyword ROI Calculator. Use when working with traffic estimate, conversion rate, value per conversion, margin and SEO cost for one period."
 category: SEO Performance
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -2,7 +2,7 @@
 name: impress
 description: "Presentation creation, format conversion (ODP/PPTX/PDF), slide automation with LibreOffice Impress."
 category: presentation-processing
-risk: safe
+risk: low
 source: personal
 date_added: "2026-02-27"
 license: MIT

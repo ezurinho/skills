@@ -2,7 +2,7 @@
 name: equibles
 description: "Query Equibles for US stock market data: SEC filing search, XBRL financial statements, earnings call transcripts, insider and 13F holdings, and daily prices."
 category: finance
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-08"

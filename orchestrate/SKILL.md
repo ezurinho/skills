@@ -2,7 +2,7 @@
 name: orchestrate
 description: "Coordinate focused subagents on substantial work, keep their ownership non-overlapping, and integrate verified results. Use for large-scope Codex tasks; keep trivial work with the coordinator."
 category: agent-orchestration
-risk: safe
+risk: low
 source: https://github.com/provencher/codex-skills/tree/8aa6c42b73781c905c55f8a1253a18127079ac21/orchestrate
 source_repo: provencher/codex-skills
 source_type: community

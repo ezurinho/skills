@@ -2,7 +2,7 @@
 name: icalendar-recurrence-audit
 description: "Audit RFC 5545 .ics recurrence expansion read-only across RRULE, RDATE, EXDATE, RECURRENCE-ID overrides, cancellations, TZID DST transitions, floating times, and all-day events."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

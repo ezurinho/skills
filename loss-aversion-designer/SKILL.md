@@ -1,7 +1,7 @@
 ---
 name: loss-aversion-designer
 description: "Compare gain and loss framing and describe credible costs of inaction when an offer needs urgency without fearmongering."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-04"
 license: CC-BY-4.0

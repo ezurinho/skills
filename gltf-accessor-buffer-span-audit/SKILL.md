@@ -2,7 +2,7 @@
 name: gltf-accessor-buffer-span-audit
 description: "Check a non-sparse glTF accessor's byte range and alignment before decoding packed or interleaved SCALAR and VEC elements."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

@@ -2,7 +2,7 @@
 name: wiki-builder
 description: "Create and maintain reusable research wikis with source provenance, configurable structure, and local markdown outputs."
 category: "knowledge-management"
-risk: "safe"
+risk: low
 source: "official"
 source_repo: "dair-ai/dair-academy-plugins"
 source_type: "official"

@@ -3,7 +3,7 @@ name: tech-matrix
 description: Reference document for monopoly tech-matrix.
 source: community
 date_added: "2026-06-14"
-risk: safe
+risk: low
 reports-to: monopoly
 license: CC-BY-4.0
 license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/976e95fbb9db8fac59fb4e8801e8c2cb5b4d479b/LICENSE-CONTENT"

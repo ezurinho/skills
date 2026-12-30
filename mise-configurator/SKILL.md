@@ -2,7 +2,7 @@
 name: mise-configurator
 description: "Generate production-ready mise.toml setups for local development, CI/CD pipelines, and toolchain standardization."
 category: devops
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-04-16"

@@ -2,7 +2,7 @@
 name: design-theme-guide
 description: 'Design-token register: colour, typography, spacing and radius tokens with light and dark values, contrast ratio and WCAG level. Use for design system documentation.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-27"

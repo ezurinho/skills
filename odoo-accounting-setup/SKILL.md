@@ -1,7 +1,7 @@
 ---
 name: odoo-accounting-setup
 description: "Expert guide for configuring Odoo Accounting: chart of accounts, journals, fiscal positions, taxes, payment terms, and bank reconciliation."
-risk: safe
+risk: low
 source: "self"
 date_added: "2026-03-04"
 license: MIT

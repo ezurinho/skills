@@ -2,7 +2,7 @@
 name: b2b-hiring-intent-radar
 description: "Query public read-only ATS feeds across 9 platforms to extract company tech-stack signals, disclosed salary bands, and B2B hiring intent."
 category: marketing
-risk: safe
+risk: low
 source: https://github.com/yan0lovesha/hiring-intent-mcp
 source_repo: yan0lovesha/hiring-intent-mcp
 source_type: official

@@ -2,7 +2,7 @@
 name: flash-compare
 description: "Compare products before buying: check OEM specs against owner reports, load tests and verified reviews, then keep at most two and reject the rest with one-line causes."
 category: research
-risk: safe
+risk: low
 source: self
 source_type: self
 license: MIT

@@ -1,7 +1,7 @@
 ---
 name: fp-option-ref
 description: Quick reference for Option type. Use when user needs to handle nullable values, optional data, or wants to avoid null checks.
-risk: none
+risk: low
 source: community
 date_added: "2026-03-06"
 version: 1.0.0

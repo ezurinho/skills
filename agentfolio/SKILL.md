@@ -1,7 +1,7 @@
 ---
 name: agentfolio
 description: "Skill for discovering and researching autonomous AI agents, tools, and ecosystems using the AgentFolio directory."
-risk: safe
+risk: low
 source: agentfolio.io
 date_added: "2026-02-27"
 license: NOASSERTION

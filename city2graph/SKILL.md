@@ -2,7 +2,7 @@
 name: city2graph
 description: "Build, combine, and analyse urban and spatial networks in Python with City2Graph: streets, morphology, GTFS/OSM transit, OD flows, proximity, and PyG."
 category: data
-risk: safe
+risk: low
 source: community
 source_type: community
 source_repo: c2g-dev/city2graph

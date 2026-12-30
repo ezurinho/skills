@@ -2,7 +2,7 @@
 name: cyber-audit
 description: "Run read-only exposure checks for security advisories and write a structured local audit report."
 category: security
-risk: safe
+risk: low
 source: community
 source_repo: davidondrej/skills
 source_type: community

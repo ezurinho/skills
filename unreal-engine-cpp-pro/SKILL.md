@@ -1,7 +1,7 @@
 ---
 name: unreal-engine-cpp-pro
 description: "Expert guide for Unreal Engine 5.x C++ development, covering UObject hygiene, performance patterns, and best practices."
-risk: safe
+risk: low
 source: self
 date_added: "2026-02-27"
 license: MIT

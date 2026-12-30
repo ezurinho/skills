@@ -2,7 +2,7 @@
 name: 360-feedback-system
 description: '360 feedback register: reviewer, subject, review cycle, visibility, due date and score, as CSV, SQL, JSON Schema or Notion on request. Use for 360 reviews or peer feedback cycles.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: '2026-09-26'

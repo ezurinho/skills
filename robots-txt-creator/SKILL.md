@@ -2,7 +2,7 @@
 name: robots-txt-creator
 description: "Robots.txt Creator. Use when working with site origin and desired crawl rules."
 category: SEO Utility
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

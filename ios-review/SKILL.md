@@ -2,7 +2,7 @@
 name: ios-review
 description: "Review an iPhone app screen or flow and list what to fix, most important first: navigation, layout, touch targets, accessibility, states and App Store issues."
 category: frontend
-risk: safe
+risk: low
 source: https://github.com/uxkin/agent/tree/0c44dd6e44f565643fcf45339fce19d0696f9b8c/plugins/mobile-app-design/skills/ios-review
 source_repo: uxkin/agent
 source_type: official

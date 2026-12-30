@@ -1,7 +1,7 @@
 ---
 name: "blender-lighting"
 description: "Cinematic and game lighting in Blender including three-point lighting, HDRI, horror lighting, volumetrics, rim lighting, and mood-driven illumination. Use for look development and scene atmosphere via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/lighting/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

@@ -2,7 +2,7 @@
 name: access-matrix
 description: 'Access matrix of role-by-module permissions, with per-role scope, confidentiality level and SME tier, as CSV, SQL, JSON Schema or Notion on request. Use for access reviews.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: '2026-09-26'

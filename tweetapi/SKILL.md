@@ -2,7 +2,7 @@
 name: tweetapi
 description: "Look up public Twitter/X profiles, tweets, search results, lists, communities and Spaces with TweetAPI's REST API or hosted MCP server. Read-only: no posting or account access."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-31"

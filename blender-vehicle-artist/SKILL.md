@@ -1,7 +1,7 @@
 ---
 name: "blender-vehicle-artist"
 description: "Dedicated vehicle modeling for cars, trucks, aircraft, ships, boats, mechs, and transit assets with proportion, panel flow, and game LOD awareness in Blender via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/vehicle-artist/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

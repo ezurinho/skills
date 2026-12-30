@@ -1,7 +1,7 @@
 ---
 name: api-analyzer
 description: "Validates whether an API request is correct based on provided inputs (method, URL, headers, body, auth, query params)."
-risk: none
+risk: low
 source: https://github.com/LambdaTest/agent-skills/tree/main/api-skill/api-analyzer
 source_repo: LambdaTest/agent-skills
 source_type: community

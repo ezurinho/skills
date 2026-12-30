@@ -1,7 +1,7 @@
 ---
 name: monorepo-architect
 description: "Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turborepo, Bazel, and Lerna for efficient multi-project development. Use for scoped monorepo setup, build or dependency review."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

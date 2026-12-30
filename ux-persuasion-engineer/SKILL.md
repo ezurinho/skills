@@ -1,7 +1,7 @@
 ---
 name: ux-persuasion-engineer
 description: "Audit decision friction and propose clear, accessible UX flows when layout, defaults, or sequencing obstruct informed action."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-04"
 license: CC-BY-4.0

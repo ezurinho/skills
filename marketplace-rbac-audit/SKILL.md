@@ -2,7 +2,7 @@
 name: marketplace-rbac-audit
 description: "Audit multi-role marketplace authorization across roles, resource ownership, tenant boundaries, and order-state transitions; use when access rules need evidence, not UI assumptions."
 category: security
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-12"

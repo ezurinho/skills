@@ -2,7 +2,7 @@
 name: epub-accessibility-audit
 description: "Audit local EPUB 3 publications offline with EPUBCheck and bounded XML inspection across container/OPF manifest/spine, navigation fragment targets, a11y metadata, lang, and alt text."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

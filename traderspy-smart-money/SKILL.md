@@ -2,7 +2,7 @@
 name: traderspy-smart-money
 description: "Track what top crypto futures traders hold on Binance, Hyperliquid, Bybit and OKX with TraderSpy: elite leaderboard, positions, trader profiles and history. Use for \"what are whales doing\"."
 category: finance
-risk: safe
+risk: low
 source: "https://github.com/target1m/traderspy-mcp/tree/069aae5a84640d671f92705a2e3bc0b62efca1e0/skills/smart-money"
 source_repo: target1m/traderspy-mcp
 source_type: official

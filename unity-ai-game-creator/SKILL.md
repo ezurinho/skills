@@ -2,7 +2,7 @@
 name: unity-ai-game-creator
 description: "Transform raw game ideas into complete Unity projects with AI-powered asset generation, scene blueprints, music/SFX prompts, and step-by-step development procedures using Unity 6+ and modern AI tools."
 category: game-development
-risk: safe
+risk: low
 source: community
 source_type: community
 date_added: "2026-05-08"

@@ -2,7 +2,7 @@
 name: nap-consistency-checker
 description: "NAP Consistency Checker. Use when working with canonical business name, address and phone plus listing records."
 category: Local SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

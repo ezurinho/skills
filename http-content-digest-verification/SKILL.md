@@ -2,7 +2,7 @@
 name: http-content-digest-verification
 description: "Check Content-Digest and Repr-Digest independently against the correct saved HTTP byte sequences, including partial responses."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

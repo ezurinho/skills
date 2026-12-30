@@ -2,7 +2,7 @@
 name: organic-growth-forecast-tool
 description: "Organic Growth Forecast Tool. Use when working with dated traffic history or baseline with explicit growth assumptions."
 category: SEO Performance
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

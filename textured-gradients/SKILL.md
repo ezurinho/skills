@@ -1,7 +1,7 @@
 ---
 name: textured-gradients
 description: "Choose one of Damir's 20 textured gradients for a product brand identity and translate it into color tokens, texture settings, placement and legibility checks."
-risk: none
+risk: low
 author: sickn33
 source: self
 source_type: self

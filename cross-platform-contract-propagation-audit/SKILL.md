@@ -2,7 +2,7 @@
 name: cross-platform-contract-propagation-audit
 description: "Use when auditing whether a field, enum, flag, or API contract propagates consistently across storage, services, clients, analytics, and tests."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-08-18"

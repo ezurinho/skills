@@ -1,7 +1,7 @@
 ---
 name: seo-aeo-meta-description-generator
 description: "Writes title tags, meta descriptions, Open Graph tags, and Twitter Card tags aligned to page intent and conversion goals."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-01"
 license: CC-BY-4.0

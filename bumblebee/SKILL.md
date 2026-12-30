@@ -2,7 +2,7 @@
 name: bumblebee
 description: "Run Bumblebee supply-chain inventory and exposure scans on macOS/Linux to detect compromised packages, extensions, and MCP host configs."
 category: security
-risk: safe
+risk: low
 source: community
 source_repo: mycelos-ai/bumblebee-skill
 source_type: community

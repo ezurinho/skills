@@ -2,7 +2,7 @@
 name: gltf-glb-chunk-layout-audit
 description: "Verify a captured GLB 2 header and chunk boundaries before an asset is passed to a loader."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

@@ -3,7 +3,7 @@ name: product-engineering-retro
 description: 'Build a session''s learnings into the setup: its friction, what went wrong and why, then an improved instruction, route, hook or script, verified, or ''no setup change warranted''. Started by name only: /agent-harness:retro in Claude Code, $agent-harness:retro in Codex.'
 argument-hint: '<optional: the friction you noticed>'
 disable-model-invocation: true
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

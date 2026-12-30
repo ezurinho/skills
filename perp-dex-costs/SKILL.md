@@ -2,7 +2,7 @@
 name: perp-dex-costs
 description: "Before a perpetual futures trade, find which perp DEX is cheapest now for the size (fees plus slippage on the live book) and compare funding across 25+ venues."
 category: finance
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-16"

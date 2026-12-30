@@ -2,7 +2,7 @@
 name: og-social-card-audit
 description: "Audit a web repository's OpenGraph/Twitter social preview cards, favicon/PWA icon matrix (180x180, 192x192, 512x512), relative og:image bugs, and oversized (>500 KB) LCP images offline before launch."
 category: development
-risk: safe
+risk: low
 source: https://github.com/RaphaelAI-OpenLab/raphael-agent-skills
 source_repo: RaphaelAI-OpenLab/raphael-agent-skills
 source_type: official

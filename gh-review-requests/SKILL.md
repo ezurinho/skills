@@ -1,7 +1,7 @@
 ---
 name: gh-review-requests
 description: Fetch unread GitHub notifications for open PRs where review is requested from a specified team or opened by a team member. Use when asked to "find PRs I need to review", "show my review requests", "what needs my review", "fetch GitHub review requests", or "check team review queue".
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-06"
 license: Apache-2.0

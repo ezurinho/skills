@@ -2,7 +2,7 @@
 name: geospatial-python
 description: "Process vector and raster geospatial data with GeoPandas, Shapely, PyProj, and Rasterio. Prevent CRS/unit errors, lon-lat flips, invalid geometries, and misaligned raster-vector clips."
 category: science
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-30"

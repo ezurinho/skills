@@ -2,7 +2,7 @@
 name: link-relevance-evaluator
 description: "Link Relevance Evaluator. Use when working with source page context and destination page context."
 category: Backlink & Link-Building
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

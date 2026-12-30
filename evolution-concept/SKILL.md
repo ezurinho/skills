@@ -2,7 +2,7 @@
 name: evolution-concept
 description: "Expert knowledge of Vladlen V.K.'s concept of development: content/form, self-development principle, vector of development, criterion of truth as contentfulness. Use for dialectics, evolution, philosophy and forecasting questions."
 category: knowledge
-risk: none
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-24"

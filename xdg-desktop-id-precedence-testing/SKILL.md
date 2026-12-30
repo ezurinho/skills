@@ -2,7 +2,7 @@
 name: xdg-desktop-id-precedence-testing
 description: "Resolve one desktop file ID across saved application-directory inventories and report same-layer aliases."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

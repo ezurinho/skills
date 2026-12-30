@@ -2,7 +2,7 @@
 name: hermes-rubric-assessment-gate
 description: Gate saved Hermes Rubric 1.2.3 assessments offline on evidence coverage and a caller-defined score threshold, with JUnit output for CI.
 category: development
-risk: safe
+risk: low
 source: https://github.com/hermes-labs-ai/hermes-rubric
 source_repo: hermes-labs-ai/hermes-rubric
 source_type: community

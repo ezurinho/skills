@@ -2,7 +2,7 @@
 name: mcp-security-evidence-audit
 description: "Audit an MCP server or agent skill before trusting it: inventory tools, map capabilities, check pins and egress, verify signed evidence."
 category: security
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-19"

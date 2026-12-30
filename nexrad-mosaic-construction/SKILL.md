@@ -2,7 +2,7 @@
 name: nexrad-mosaic-construction
 description: "Construct a quality-aware NEXRAD multi-radar mosaic from aligned single-site products with explicit coverage, beam geometry, quality weighting, overlap resolution, and provenance."
 category: analysis
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-25"

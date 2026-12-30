@@ -2,7 +2,7 @@
 name: geminiignore-finops
 description: "Configure and optimize .geminiignore files for AI context window efficiency and token cost reduction (FinOps)."
 category: context-optimization
-risk: safe
+risk: low
 source: community
 source_repo: iradoweck/antigravity-awesome-skills
 source_type: community

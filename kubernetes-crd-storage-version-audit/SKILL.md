@@ -2,7 +2,7 @@
 name: kubernetes-crd-storage-version-audit
 description: "Audit Kubernetes CustomResourceDefinition storage version changes read-only against saved status.storedVersions, served flags, conversion webhooks, and safe migration steps."
 category: devops
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

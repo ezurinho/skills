@@ -2,7 +2,7 @@
 name: ios-flows
 description: "Plan an iPhone app flow from how real apps handle it: onboarding, sign-up, paywalls, permissions, cancellation, account deletion and settings."
 category: frontend
-risk: safe
+risk: low
 source: https://github.com/uxkin/agent/tree/0c44dd6e44f565643fcf45339fce19d0696f9b8c/plugins/mobile-app-design/skills/ios-flows
 source_repo: uxkin/agent
 source_type: official

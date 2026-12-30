@@ -1,7 +1,7 @@
 ---
 name: seo-aeo-content-cluster
 description: "Builds a topical authority map from business goals, search intent, existing content, and gaps, then prioritises foundational and supporting pages."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-01"
 license: CC-BY-4.0

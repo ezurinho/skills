@@ -2,7 +2,7 @@
 name: radar-satellite-analysis
 description: "Interpret weather radar and satellite observations by validating product metadata and geometry, deriving storm and cloud structures, tracking evolution, and quantifying uncertainty."
 category: analysis
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-25"

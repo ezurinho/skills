@@ -2,7 +2,7 @@
 name: options-flow-analyzer
 description: Compare raw and explicitly filtered options put/call ratios with documented premium, delta and expiry assumptions
 category: finance
-risk: safe
+risk: low
 source: community
 source_type: community
 date_added: "2026-05-13"

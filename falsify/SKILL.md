@@ -1,7 +1,7 @@
 ---
 name: falsify
 description: "The scientific thinking protocol for AI agents. Use when facing complex, ambiguous, or high-stakes questions where guessing is costly: hypothesis → attempt to break it → evidence → calibrated conclusion."
-risk: safe
+risk: low
 source: community
 source_repo: 263311487-ux/falsify
 source_type: community

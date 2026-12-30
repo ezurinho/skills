@@ -1,7 +1,7 @@
 ---
 name: antigravity-workflows
 description: "Use when asked to ship a SaaS MVP, audit application security, build an AI agent, run browser QA, or design a domain model with multiple skills and verified checkpoints."
-risk: none
+risk: low
 source: self
 date_added: "2026-02-27"
 license: MIT

@@ -1,7 +1,7 @@
 ---
 name: "blender-liminal-space-style"
 description: "Liminal space and Backrooms art direction for Blender with empty transitional architecture, wrong familiarity, and endless repetition."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/liminal-space-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

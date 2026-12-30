@@ -2,7 +2,7 @@
 name: goal-instruction-writer
 description: "Preview, draft, refine, or audit durable agent Goals with acceptance evidence, drift controls, proportional verification, and bounded waiting. Use for multi-stage work, not one-shot prompts."
 category: agent-orchestration
-risk: safe
+risk: low
 source: "https://github.com/wu736139669/goal-instruction-writer"
 source_repo: wu736139669/goal-instruction-writer
 source_type: community

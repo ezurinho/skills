@@ -2,7 +2,7 @@
 name: schema-markup-generator
 description: "Generate and implement JSON-LD structured data for web apps, blogs, FAQs, and SaaS sites. Supports WebSite, SoftwareApplication, BlogPosting, FAQPage, HowTo, and more."
 category: seo
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-05-31"

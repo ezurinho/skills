@@ -2,7 +2,7 @@
 name: "atelier-ui"
 description: "Route frontend builds across brand sites, app dashboards, and 3D scenes using 1-turn intake, WCAG AA palettes, anti-slop rules, and visual QA."
 category: "frontend"
-risk: "safe"
+risk: low
 source: "https://github.com/yashh1323/atelier-ui"
 source_repo: "yashh1323/atelier-ui"
 source_type: "community"

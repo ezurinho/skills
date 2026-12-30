@@ -1,7 +1,7 @@
 ---
 name: "blender-geometry-nodes"
 description: "Blender Geometry Nodes for procedural modeling, scatter systems, vegetation, buildings, pipes, cables, and reusable node groups. Use for procedural asset generation and instancing pipelines via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/geometry-nodes/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

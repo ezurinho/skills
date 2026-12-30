@@ -2,7 +2,7 @@
 name: outreach-email-template-generator
 description: "Outreach Email Template Generator. Use when working with recipient context, outreach purpose and genuine offer."
 category: Backlink & Link-Building
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

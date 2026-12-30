@@ -1,7 +1,7 @@
 ---
 name: tivrin-job-search
 description: Search live direct-employer roles and stated-pay benchmarks through Tivrin's public MCP server, then review a local resume against a selected job description.
-risk: safe
+risk: low
 source: "https://github.com/Tivrin/tivrin-claude-cursor-skills"
 source_repo: Tivrin/tivrin-claude-cursor-skills
 source_type: community

@@ -2,7 +2,7 @@
 name: sku-claim-review
 description: "Check product listing claims against the exact SKU, offer and market. Use before publishing variant copy, bundle counts or captions that suggest what ships in the box."
 category: ecommerce
-risk: none
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-19"

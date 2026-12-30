@@ -2,7 +2,7 @@
 name: motion-canvas
 description: "Plan generator-based Motion Canvas scenes and diagnose unexpected overlap or pauses."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

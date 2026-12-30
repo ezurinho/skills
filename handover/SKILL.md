@@ -3,7 +3,7 @@ name: handover
 description: Write a concise agent handover with task state, exact workspace, evidence, open decisions and the next safe step.
 argument-hint: '<optional: what the next session will do>'
 disable-model-invocation: true
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

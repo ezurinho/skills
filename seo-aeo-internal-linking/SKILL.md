@@ -1,7 +1,7 @@
 ---
 name: seo-aeo-internal-linking
 description: "Maps internal link opportunities between pages with relevant anchor text, placement instructions, orphan-page detection, and cannibalisation checks."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-01"
 license: CC-BY-4.0

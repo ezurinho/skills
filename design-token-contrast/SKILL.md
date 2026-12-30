@@ -2,7 +2,7 @@
 name: design-token-contrast
 description: "Checks WCAG 2.2 contrast between color tokens across light and dark themes and evaluates candidate replacements for explicit pairs."
 category: frontend
-risk: safe
+risk: low
 source: community
 source_repo: Clagoss/claude-code-para-disenadores
 source_type: community

@@ -2,7 +2,7 @@
 name: nexrad-radar-visualization
 description: "Plot NEXRAD Level II/III site scans and decoded radar mosaics with correct radar geometry, map grids, units, quality masks, timestamps, and provenance."
 category: analysis
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-25"

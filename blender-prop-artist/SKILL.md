@@ -1,7 +1,7 @@
 ---
 name: "blender-prop-artist"
 description: "Everyday and hero prop modeling for furniture, tools, household objects, kitbash parts, and readable game props. Use when hard-surface is too sci-fi/mechanical and the asset is a grounded prop."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/prop-artist/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

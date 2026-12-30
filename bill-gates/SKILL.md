@@ -1,7 +1,7 @@
 ---
 name: bill-gates
 description: "Simulacao educativa de analise estrategica inspirada em temas publicos de Bill Gates; nao representa a pessoa real ou suas opinioes atuais."
-risk: safe
+risk: low
 source: community
 date_added: '2026-03-06'
 author: renat

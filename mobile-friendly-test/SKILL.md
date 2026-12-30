@@ -2,7 +2,7 @@
 name: mobile-friendly-test
 description: "Mobile-Friendly Test. Use when working with accessible page or supplied screenshots and HTML."
 category: Technical SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

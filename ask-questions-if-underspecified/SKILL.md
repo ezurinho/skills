@@ -1,7 +1,7 @@
 ---
 name: ask-questions-if-underspecified
 description: Clarify requirements before implementing. Use when serious doubts arise.
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-06"
 license: CC-BY-SA-4.0

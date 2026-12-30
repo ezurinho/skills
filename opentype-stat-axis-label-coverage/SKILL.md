@@ -2,7 +2,7 @@
 name: opentype-stat-axis-label-coverage
 description: "Check STAT design-axis coverage and look up the name IDs referenced by captured AxisValue records."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

@@ -2,7 +2,7 @@
 name: gltf-skin-inverse-bind-alignment-audit
 description: "Check an inverse-bind accessor's type, coverage of the joint list and affine fourth rows in a captured skin."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

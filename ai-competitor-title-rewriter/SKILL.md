@@ -2,7 +2,7 @@
 name: ai-competitor-title-rewriter
 description: "AI Competitor Title Rewriter. Use when working with competitor title and your page topic."
 category: AI-Powered SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

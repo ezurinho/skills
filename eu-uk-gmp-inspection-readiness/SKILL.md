@@ -2,7 +2,7 @@
 name: eu-uk-gmp-inspection-readiness
 description: Prepare for EU EudraGMDP and UK MHRA GMP inspections, screen supplier sites against active EEA/UK Statements of Non-Compliance, and organize QP Annex 16 and Annex 1/11/15 CAPA readiness.
 category: general
-risk: safe
+risk: low
 source: https://github.com/opvia/gxp-agent-skills
 source_repo: opvia/gxp-agent-skills
 source_type: official

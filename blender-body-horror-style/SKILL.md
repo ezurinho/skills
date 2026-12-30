@@ -1,7 +1,7 @@
 ---
 name: "blender-body-horror-style"
 description: "Body horror art direction for Blender focusing on flesh wrongness, mutation, fusion, and visceral material storytelling."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/body-horror-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

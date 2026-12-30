@@ -1,7 +1,7 @@
 ---
 name: "soundtrack"
 description: "Use for soundtrack requests such as “add music to the animation”, “make the music in code”."
-risk: "safe"
+risk: low
 source: "https://github.com/iart-ai/javascript-animation-skills/blob/096fc18e7db291ea4e00f124df5da370113156b6/skills/soundtrack/SKILL.md"
 source_repo: "iart-ai/javascript-animation-skills"
 source_type: "community"

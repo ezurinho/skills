@@ -2,7 +2,7 @@
 name: weather-data-reproducibility
 description: "Record and verify provenance manifests for weather-data inputs and derived artifacts, including object identity, selections, software versions, transformations, and hashes."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-24"

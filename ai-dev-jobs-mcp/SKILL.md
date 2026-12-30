@@ -2,7 +2,7 @@
 name: ai-dev-jobs-mcp
 description: "Search indexed AI and ML jobs, inspect listings and employers, match roles, and view salary and market stats via AI Dev Jobs MCP"
 category: mcp
-risk: safe
+risk: low
 source: "https://aidevboard.com"
 source_type: community
 date_added: "2026-04-16"

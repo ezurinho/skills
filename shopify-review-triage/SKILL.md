@@ -2,7 +2,7 @@
 name: shopify-review-triage
 description: "Turn public 1-3-star Shopify App Store review rows into a P0-P3 triage brief: incident risk, repeated friction, pricing confusion, feature requests, and an explicit needs-human-read bucket."
 category: product
-risk: none
+risk: low
 source: community
 source_repo: alfredtech2026/shopify-app-review-brief
 source_type: community

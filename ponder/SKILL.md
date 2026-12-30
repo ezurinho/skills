@@ -2,7 +2,7 @@
 name: ponder
 description: "Run coverage-gated multi-pass code, architecture, security, UI, or product reviews where every file must be graded and 4 perspectives deliberate to convergence."
 category: development
-risk: safe
+risk: low
 source: "https://github.com/Quinnod345/ponder/blob/5f81a6db4586a42bd554d9a3d5279d4b587ff018/skills/ponder/SKILL.md"
 source_repo: "Quinnod345/ponder"
 source_type: official

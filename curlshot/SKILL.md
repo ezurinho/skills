@@ -2,7 +2,7 @@
 name: curlshot
 description: "Capture web page screenshots, PDFs and scrolling videos, or render HTML/Markdown to images, with the hosted CurlShot API."
 category: api-integration
-risk: safe
+risk: low
 source: "https://github.com/SergiuPogor/curlshot-mcp/tree/main/skills/curlshot"
 source_repo: SergiuPogor/curlshot-mcp
 source_type: official

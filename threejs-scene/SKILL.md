@@ -1,7 +1,7 @@
 ---
 name: "threejs-scene"
 description: "Builds real-time 3D websites in three.js from code alone, with no model files."
-risk: "safe"
+risk: low
 source: "https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/threejs-scene/SKILL.md"
 source_repo: "Moh4696/open-3d-skills"
 source_type: "community"

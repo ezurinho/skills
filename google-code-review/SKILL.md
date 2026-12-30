@@ -2,7 +2,7 @@
 name: google-code-review
 description: "Review code or prepare a change for review using Google's engineering practices: reviewer and author modes, severity labels, CL descriptions, review speed and pushback."
 category: development
-risk: none
+risk: low
 source: self
 source_type: self
 license: CC-BY-3.0

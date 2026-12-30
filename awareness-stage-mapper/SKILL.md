@@ -1,7 +1,7 @@
 ---
 name: awareness-stage-mapper
 description: "Map audience awareness stages to messaging strategy when planning a campaign, offer, or persuasion sequence."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-04"
 license: CC-BY-4.0

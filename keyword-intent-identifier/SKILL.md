@@ -2,7 +2,7 @@
 name: keyword-intent-identifier
 description: "Keyword Intent Identifier. Use when working with keyword or query list."
 category: Keyword Research
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

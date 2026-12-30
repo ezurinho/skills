@@ -2,7 +2,7 @@
 name: xdg-desktop-entry-localized-key-resolution-testing
 description: "Reproduce the localized key chosen for a captured LC_MESSAGES value using Desktop Entry 1.5 locale fallback order."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

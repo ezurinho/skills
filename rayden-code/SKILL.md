@@ -2,7 +2,7 @@
 name: rayden-code
 description: Generate React code with Rayden UI components using correct props, tokens, and premium layout patterns
 category: development
-risk: safe
+risk: low
 source: https://github.com/playbookTV/rayden-ui-design-skill
 source_type: community
 date_added: 2026-04-10

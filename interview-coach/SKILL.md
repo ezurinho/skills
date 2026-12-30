@@ -2,7 +2,7 @@
 name: interview-coach
 description: "Full job search coaching system — JD decoding, resume, storybank, mock interviews, transcript analysis, comp negotiation. Coaching guide with an optional separately installed command package and scoped state."
 category: productivity
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-11"
 author: dbhat93

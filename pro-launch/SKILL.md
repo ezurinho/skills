@@ -2,7 +2,7 @@
 name: pro-launch
 description: "Build an app or product from 0 to 1, taste-first, with phase gates: references, naming, style frames, UI loop, launch video, GTM and shipping. Use for 做产品, 起名, 找参考, UI 太丑, launch plans."
 category: business
-risk: safe
+risk: low
 source: self
 source_repo: jack-reson8/pro-launch
 source_type: self

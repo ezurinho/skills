@@ -1,7 +1,7 @@
 ---
 name: yield-intelligence
 description: Passive income portfolio analysis — activate when user asks about dividend yields, Treasury rates, REIT income, monthly passive income goals, or portfolio yield optimization. Scans 4 asset classes, ranks by risk-adjusted return, and builds allocations targeting a specific monthly income.
-risk: safe
+risk: low
 source: community
 date_added: "2026-05-31"
 license: MIT

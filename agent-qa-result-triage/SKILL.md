@@ -2,7 +2,7 @@
 name: agent-qa-result-triage
 description: "Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure categories, confidence, and actionable next steps."
 category: testing
-risk: safe
+risk: low
 source: https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-result-triage
 source_repo: vostride/agent-qa
 source_type: official

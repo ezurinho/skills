@@ -2,7 +2,7 @@
 name: autom-mcp
 description: "Get Google, Bing, Brave, DuckDuckGo and Yahoo results as JSON (web, news, maps, shopping, jobs, images, AI Mode) through Autom's MCP server. Use when the user chooses Autom."
 category: mcp
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-16"

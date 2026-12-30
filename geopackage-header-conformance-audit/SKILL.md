@@ -2,7 +2,7 @@
 name: geopackage-header-conformance-audit
 description: "Identify a staged GeoPackage 1.4.0 transfer by the exact SQLite signature and recorded application and user versions."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

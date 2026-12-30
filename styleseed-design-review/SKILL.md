@@ -1,7 +1,7 @@
 ---
 name: styleseed-design-review
 description: "Reviews UI/frontend code and tells you exactly why it \"looks AI-generated\" — then how to fix it."
-risk: safe
+risk: low
 source: https://github.com/bitjaru/styleseed/tree/main/skills/styleseed-design-review
 source_repo: bitjaru/styleseed
 source_type: community

@@ -2,7 +2,7 @@
 name: git-name-status-path-parsing
 description: "Read Git changed paths without losing quoted names or rename endpoints. Use for CI routing, change reports, and tools that consume git diff output."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

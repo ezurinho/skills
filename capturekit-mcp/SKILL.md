@@ -2,7 +2,7 @@
 name: capturekit-mcp
 description: "Take page screenshots or PDFs, extract page content, metadata and links, or get a page summary through CaptureKit's MCP server. Use when the user chooses CaptureKit."
 category: mcp
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-16"

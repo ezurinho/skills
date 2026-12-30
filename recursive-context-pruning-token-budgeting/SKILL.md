@@ -2,7 +2,7 @@
 name: recursive-context-pruning-token-budgeting
 description: "Optimizes AI agent performance by pruning redundant context, managing token usage, and enforcing ultra-concise, direct-to-value responses."
 category: prompt-engineering
-risk: safe
+risk: low
 source: self
 source_repo: Kench001/antigravity-awesome-skills
 source_type: self

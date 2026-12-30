@@ -2,7 +2,7 @@
 name: s3-multipart-completion-manifest-audit
 description: "Compare one saved S3 multipart completion manifest against acknowledged part numbers, latest ETags and minimum nonfinal part sizes."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

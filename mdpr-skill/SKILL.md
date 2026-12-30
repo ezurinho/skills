@@ -2,7 +2,7 @@
 name: mdpr-skill
 description: "Review MDPR Markdown presentation workflows with semantic hints, visual checks, and deterministic renderer boundaries."
 category: productivity
-risk: safe
+risk: low
 source: community
 source_repo: ch040602/mdpr-skill
 source_type: community

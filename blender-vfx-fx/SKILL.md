@@ -1,7 +1,7 @@
 ---
 name: "blender-vfx-fx"
 description: "Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX setups via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/vfx-fx/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

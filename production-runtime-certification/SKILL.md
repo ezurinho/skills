@@ -2,7 +2,7 @@
 name: production-runtime-certification
 description: "Certify a deployed service with fresh evidence across source, CI, migrations, runtime health, readiness, and critical routes; use before declaring a release production-ready."
 category: devops
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-12"

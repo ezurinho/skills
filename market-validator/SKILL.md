@@ -2,7 +2,7 @@
 name: market-validator
 description: "Validate a product idea against real user complaints from Reddit, X, G2, Quora, Hacker News, Product Hunt and YouTube, then score demand, competition gap and reachability."
 category: research
-risk: safe
+risk: low
 source: self
 source_type: self
 license: MIT

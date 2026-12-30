@@ -1,7 +1,7 @@
 ---
 name: code-documentation-doc-generate
 description: "Compatibility alias of documentation-generation-doc-generate. Generate scoped documentation from verified source while preserving existing callers of this ID."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

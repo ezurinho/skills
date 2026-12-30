@@ -2,7 +2,7 @@
 name: idea-evaluator-con
 description: "The Con Agent persona for idea evaluation. Critiques an idea by identifying potential flaws, risks, and market challenges."
 category: agent-persona
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-18"

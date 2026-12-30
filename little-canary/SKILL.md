@@ -2,7 +2,7 @@
 name: little-canary
 description: Screen inbound untrusted text with Little Canary and interpret routing decisions separately from behavioral coverage.
 category: security
-risk: safe
+risk: low
 source: https://github.com/hermes-labs-ai/little-canary
 source_repo: hermes-labs-ai/little-canary
 source_type: community

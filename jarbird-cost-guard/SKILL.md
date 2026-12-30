@@ -3,7 +3,7 @@ name: jarbird-cost-guard
 description: "Compare live OpenRouter and JarBird model prices, flag top-up fee drag and long-context cost cliffs, and check data-retention requirements using read-only public calls."
 category: llm-development
 technologies: [csv, jarbird, openrouter]
-risk: safe
+risk: low
 source: https://github.com/elevenyellow/openrouter-vs-jarbird-live/tree/597932cfff8a1a2e54f84f145035ee60ef3bd6e1/skills/jarbird-cost-guard
 source_repo: elevenyellow/openrouter-vs-jarbird-live
 source_type: community

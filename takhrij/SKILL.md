@@ -2,7 +2,7 @@
 name: takhrij
 description: "Verify Quranic verses, classical Arabic hadith citations, and known fabrications offline before emitting or merging text using the takhrij CLI or MCP."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-16"

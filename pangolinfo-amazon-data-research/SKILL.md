@@ -2,7 +2,7 @@
 name: pangolinfo-amazon-data-research
 description: "Plan and run read-only Amazon product, review, category, seller, and market research through Pangolinfo's documented MCP bridge."
 category: data
-risk: safe
+risk: low
 source: self
 source_repo: Pangolin-spg/openclaw-skills
 source_type: official

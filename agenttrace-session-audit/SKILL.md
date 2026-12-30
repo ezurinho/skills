@@ -2,7 +2,7 @@
 name: agenttrace-session-audit
 description: "Audit local AI coding-agent sessions with agenttrace for cost, tool failures, latency, anomalies, health, diffs, and CI gates."
 category: development
-risk: safe
+risk: low
 source: community
 source_repo: luoyuctl/agenttrace
 source_type: community

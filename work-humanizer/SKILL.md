@@ -1,7 +1,7 @@
 ---
 name: work-humanizer
 description: '''Make this sound human'', ''less AI'': edit AI-sounding work writing so a careful person could have written it, without changing what it says.'
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

@@ -2,7 +2,7 @@
 name: tone-of-voice-analyzer
 description: "Tone of Voice Analyzer. Use when working with text and optional brand voice sample."
 category: Content SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

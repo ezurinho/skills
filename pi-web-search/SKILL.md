@@ -2,7 +2,7 @@
 name: pi-web-search
 description: "Give Pi Agents a safe web-search and fetch workflow using the installed pi-web-access package."
 category: research
-risk: safe
+risk: low
 source: community
 source_repo: davidondrej/skills
 source_type: community

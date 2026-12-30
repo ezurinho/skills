@@ -2,7 +2,7 @@
 name: weather-observation-fetching
 description: "Retrieve surface and upper-air weather observations from authoritative APIs and archives with station identity, time, units, and quality flags preserved."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-19"

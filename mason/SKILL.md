@@ -1,7 +1,7 @@
 ---
 name: mason
 description: "Produces clean, functional code that matches the architecture and checklists."
-risk: safe
+risk: low
 source: community
 date_added: "2026-06-11"
 role: Builder / Implementer

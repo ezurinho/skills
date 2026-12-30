@@ -1,7 +1,7 @@
 ---
 name: illyism-intro
 description: Write short, Semrush-style blog post intros with journey teasers, practical relevance, and reader intent matching. Use when the user asks for /intro, a blog intro, opening paragraph, article lead, listicle intro, or hook copy for a post.
-risk: safe
+risk: low
 source: https://github.com/Illyism/seo-skills
 source_repo: Illyism/seo-skills
 source_type: community

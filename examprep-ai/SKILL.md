@@ -1,7 +1,7 @@
 ---
 name: examprep-ai
 description: "Exam preparation assistant that converts syllabi, past papers, or notes into a ranked High Score Roadmap. Covers theory, numericals, MCQs, coding, and lab prep, ordered Easy → Medium → Hard. Use for last-minute revision, important topics, and question prediction."
-risk: safe
+risk: low
 source: community
 date_added: "2026-06-05"
 allowed-tools: Read, Glob, Grep

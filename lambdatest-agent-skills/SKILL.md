@@ -2,7 +2,7 @@
 name: lambdatest-agent-skills
 description: "Production-grade test automation skills for 46 frameworks across E2E, unit, mobile, BDD, visual, and cloud testing in 15+ languages."
 category: testing
-risk: safe
+risk: low
 source: community
 source_repo: LambdaTest/agent-skills
 source_type: community

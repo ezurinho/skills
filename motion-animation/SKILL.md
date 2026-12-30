@@ -2,7 +2,7 @@
 name: motion-animation
 description: "Design interruptible React enter and exit transitions with Motion and diagnose missing exits."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

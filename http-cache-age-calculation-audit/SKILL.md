@@ -2,7 +2,7 @@
 name: http-cache-age-calculation-audit
 description: "Recompute a cache's current age from bounded Date, Age, transit, and residency evidence for the RFC 9111 conservative profile."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

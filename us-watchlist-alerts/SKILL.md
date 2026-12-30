@@ -2,7 +2,7 @@
 name: us-watchlist-alerts
 description: "Evaluate a US equity watchlist against user-defined price thresholds and report timestamped observations."
 category: data
-risk: safe
+risk: low
 source: community
 source_repo: eli-alvarado/us-watchlist-alerts
 source_type: community

@@ -2,7 +2,7 @@
 name: ios-appstore-preflight
 description: "Run a 12-rule pre-submission App Store Review audit on Swift/SwiftUI and Info.plist files to catch common Guideline 2.1, 3.1.1, and 5.1.1 rejections."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 license: MIT

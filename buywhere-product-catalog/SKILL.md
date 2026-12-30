@@ -2,7 +2,7 @@
 name: buywhere-product-catalog
 description: "Use BuyWhere's MCP and API surfaces to add product search, price comparison, and deal discovery to AI shopping agents."
 category: ecommerce
-risk: safe
+risk: low
 source: official
 source_repo: BuyWhere/buywhere-mcp
 source_type: official

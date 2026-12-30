@@ -14,6 +14,7 @@ from skill_meta import map_skills, parse_front_matter, read_front_matter  # noqa
 
 DEFAULT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RISKS = ("low", "medium", "high", "critical")
+RISK_WORDS = {"safe": "low", "none": "low"}
 QUOTES = ("'", '"')
 FIX_NAME = "name from folder"
 FIX_DESCRIPTION = "description one line"
@@ -108,6 +109,18 @@ def needs_risk_fix(fields):
     if not isinstance(risk, str) or not risk.strip():
         return False
     return risk.strip().lower() in RISKS and risk != risk.strip().lower()
+
+
+def risk_word_fix(fields):
+    """Return (old word, new word) for a risk word that means low, or None."""
+    risk = fields.get("risk")
+    if not isinstance(risk, str):
+        return None
+    word = risk.strip().lower()
+    target = RISK_WORDS.get(word)
+    if not target:
+        return None
+    return word, target
 
 
 def split_list_text(value):
@@ -344,6 +357,41 @@ def plan_fixes(text, folder, fields, kinds):
     return bom + "".join(out), applied
 
 
+def plan_risk_word(text, folder, fields):
+    """Build the fixed text for a risk word that means low.
+
+    Returns (new_text, (old word, new word)) or (None, None) when there is
+    nothing to change. The rest of the file stays the same.
+    """
+    fix = risk_word_fix(fields)
+    if not fix:
+        return None, None
+    bom = "\ufeff" if text.startswith("\ufeff") else ""
+    body = text[len(bom):]
+    lines = body.splitlines(keepends=True)
+    end = front_matter_end(lines)
+    if end is None:
+        return None, None
+    opening_eol = split_eol(lines[0])[1] or "\n"
+    keys = find_key_lines(lines, end, "risk")
+    if not keys:
+        return None, None
+    first_index, _, eol = keys[0]
+    replace = {first_index: "risk: " + fix[1] + (eol or opening_eol)}
+    drop = set()
+    drop.update(span_drops(lines, first_index, end))
+    for extra_index, _, _ in keys[1:]:
+        drop.add(extra_index)
+        drop.update(span_drops(lines, extra_index, end))
+    out = []
+    for index, line in enumerate(lines):
+        if index in replace:
+            out.append(replace[index])
+        elif index not in drop:
+            out.append(line)
+    return bom + "".join(out), fix
+
+
 def verify_fix(new_text, folder, old_errors, old_warnings, kinds, old_fields=None):
     """Check that a fix removes issues and does not add new ones."""
     fields, multiline, fm_error = parse_front_matter(new_text)
@@ -405,10 +453,11 @@ def write_fix(path, new_text):
 
 
 def check_one(item, fix=False, dry_run=False):
-    """Check one skill folder and return (folder, errors, warnings, fixes, before).
+    """Check one skill folder and return (folder, errors, warnings, fixes, before, risk_word).
 
     errors and warnings are the state after a fix. before is the pair of
-    (errors, warnings) before the fix, so one pass reports both.
+    (errors, warnings) before the fix, so one pass reports both. risk_word
+    is (old word, new word) when the risk word means low, else None.
     """
     folder, path = item
     parsed = read_front_matter(path)
@@ -417,7 +466,7 @@ def check_one(item, fix=False, dry_run=False):
             errors = ["cannot read SKILL.md"]
         else:
             errors = ["missing SKILL.md"]
-        return folder, errors, [], [], (list(errors), [])
+        return folder, errors, [], [], (list(errors), []), None
     fields, multiline, fm_error = parsed
     errors, warnings = check_skill(folder, fields, multiline, fm_error)
     before_errors = list(errors)
@@ -441,7 +490,9 @@ def check_one(item, fix=False, dry_run=False):
                         fixes = applied
                         new_fields, new_multiline, new_error = parse_front_matter(new_text)
                         errors, warnings = check_skill(folder, new_fields, new_multiline, new_error)
-    return folder, errors, warnings, fixes, (before_errors, before_warnings)
+                        fields = new_fields
+    risk_word = None if fm_error else risk_word_fix(fields)
+    return folder, errors, warnings, fixes, (before_errors, before_warnings), risk_word
 
 
 def check_root(root, fix=False, dry_run=False):
@@ -468,13 +519,18 @@ def check_root(root, fix=False, dry_run=False):
     warnings_before_total = 0
     error_kinds_before = collections.Counter()
     warning_kinds_before = collections.Counter()
+    risk_word_skills = 0
+    risk_word_kinds = collections.Counter()
 
     def worker(item):
         return check_one(item, fix, dry_run)
 
-    for folder, errors, warnings, fixes, before in map_skills(root, worker):
+    for folder, errors, warnings, fixes, before, risk_word in map_skills(root, worker):
         before_errors, before_warnings = before
         total += 1
+        if risk_word:
+            risk_word_skills += 1
+            risk_word_kinds[risk_word[0]] += 1
         if fixes:
             fixed += 1
             fix_total += len(fixes)
@@ -530,6 +586,8 @@ def check_root(root, fix=False, dry_run=False):
         "fixes": fix_total,
         "fix_kinds": fix_kinds,
         "fix_samples": fix_samples,
+        "risk_word_skills": risk_word_skills,
+        "risk_word_kinds": risk_word_kinds,
         "fix_mode": fix,
         "dry_run": dry_run,
         "seconds": time.perf_counter() - started,

@@ -2,7 +2,7 @@
 name: logo-to-stickers
 description: "Turn a brand mark or existing IP into consistent, playful paper stickers with small visual stories and separate transparent images. Use for brand characters and website sticker sets."
 category: design
-risk: safe
+risk: low
 source: community
 source_repo: huyanxius/logo-to-stickers
 source_type: community

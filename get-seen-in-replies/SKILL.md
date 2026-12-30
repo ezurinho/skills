@@ -2,7 +2,7 @@
 name: get-seen-in-replies
 description: "Write a reply to someone else's tweet that is worth reading on its own. Use when someone asks what to reply, wants to grow by replying on Twitter, or says their replies go nowhere."
 category: marketing
-risk: safe
+risk: low
 source: "https://github.com/prateeks367/voicemoat-skills/tree/7623a3effbee426554e8c5df55e77f3479fd0ec0/skills/get-seen-in-replies"
 source_repo: prateeks367/voicemoat-skills
 source_type: official

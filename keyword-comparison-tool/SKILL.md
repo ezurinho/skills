@@ -2,7 +2,7 @@
 name: keyword-comparison-tool
 description: "Keyword Comparison Tool. Use when working with two or more keywords and optional metrics."
 category: Keyword Research
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

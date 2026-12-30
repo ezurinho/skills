@@ -2,7 +2,7 @@
 name: broken-link-finder
 description: "Broken Link Finder. Use when working with page URL, HTML or a list of links."
 category: Technical SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -2,7 +2,7 @@
 name: bulletmind
 description: "Convert input into clean, structured, hierarchical bullet points for summarization, note-taking, and structured thinking."
 category: writing
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-21"
 author: tejasashinde

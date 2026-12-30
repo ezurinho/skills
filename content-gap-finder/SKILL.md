@@ -2,7 +2,7 @@
 name: content-gap-finder
 description: "Content Gap Finder. Use when working with existing content inventory and audience goal."
 category: Content SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

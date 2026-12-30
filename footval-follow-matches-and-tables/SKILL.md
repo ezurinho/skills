@@ -2,7 +2,7 @@
 name: footval-follow-matches-and-tables
 description: "Football scores, fixtures, match centres and league tables through FootVal: live and past results, a team's next or last matches, events, statistics, line-ups and standings."
 category: data
-risk: safe
+risk: low
 source: "https://github.com/target1m/footval-mcp/tree/e852de8dd9b714a8b159e8d349d8f397f8f35870/skills/follow-matches-and-tables"
 source_repo: target1m/footval-mcp
 source_type: official

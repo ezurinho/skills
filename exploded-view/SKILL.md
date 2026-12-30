@@ -1,7 +1,7 @@
 ---
 name: "exploded-view"
 description: "Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged exploded view driven by a slider or scroll, x-ray shells, a section cut through the casing."
-risk: "safe"
+risk: low
 source: "https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/exploded-view/SKILL.md"
 source_repo: "Moh4696/open-3d-skills"
 source_type: "community"

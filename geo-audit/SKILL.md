@@ -2,7 +2,7 @@
 name: geo-audit
 description: Full website GEO+SEO audit with parallel subagent delegation.
 category: seo
-risk: safe
+risk: low
 source: https://github.com/zubair-trabzada/geo-seo-claude
 source_repo: zubair-trabzada/geo-seo-claude
 source_type: community

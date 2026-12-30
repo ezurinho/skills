@@ -2,7 +2,7 @@
 name: http-304-cache-freshening-testing
 description: "Verify which eligible stored responses receive a 304 Cache-Control update while retaining their captured body bytes."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

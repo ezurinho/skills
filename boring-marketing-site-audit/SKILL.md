@@ -16,7 +16,7 @@ metadata:
       - toolset: search-console
         gains: "confirms which pages Google actually indexed and why it skipped the rest"
 category: marketing
-risk: safe
+risk: low
 source: https://github.com/boringmarketer/boring-marketing-skills/tree/7c6678c857fe514f79396ea607aa2a56ea82e676/skills/site-audit
 source_repo: boringmarketer/boring-marketing-skills
 source_type: community

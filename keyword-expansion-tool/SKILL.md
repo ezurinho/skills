@@ -2,7 +2,7 @@
 name: keyword-expansion-tool
 description: "Keyword Expansion Tool. Use when working with seed terms and optional industry."
 category: Keyword Research
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

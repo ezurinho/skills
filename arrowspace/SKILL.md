@@ -2,7 +2,7 @@
 name: arrowspace
 description: "Spectral vector search using graph Laplacian eigenstructure. Use when cosine/L2 similarity misses latent structure in your embeddings."
 category: data
-risk: safe
+risk: low
 source: community
 source_repo: Genefold/arrowspace-skills
 source_type: community

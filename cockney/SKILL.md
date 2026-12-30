@@ -2,7 +2,7 @@
 name: cockney
 description: "Cheeky Cockney coding mode: terse replies, the smallest correct change, plain English for anything risky."
 category: development
-risk: safe
+risk: low
 source: community
 source_repo: Kadajett/cockney
 source_type: community

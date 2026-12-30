@@ -1,7 +1,7 @@
 ---
 name: beachhead-segment
 description: Choosing the first market or customer segment to win, scored on burning pain, willingness to pay, winnable share and referrals.
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

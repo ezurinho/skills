@@ -2,7 +2,7 @@
 name: stellar-escrow-timelock
 description: 'Decentralized conditional escrow and timelock contract register: multi-signature release conditions, clawback expiry, and settlement triggers.'
 category: engineering
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-01"

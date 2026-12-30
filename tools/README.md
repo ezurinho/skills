@@ -136,6 +136,11 @@ BOM, comments and the body of the file stay the same. The check result also
 keeps the counts before and after a fix pass (`errors_before`,
 `warnings_before` and their kind counters), so one scan reports both.
 
+The check counts the risk words that mean low (`safe` and `none`) in
+`risk_word_skills` and `risk_word_kinds`. The repo agent has its own safe
+action that turns them into `low`. `check_skills.py --fix` leaves them
+alone.
+
 ### CSV report
 
 `--csv` prints the counts by type as CSV with the columns `level,kind,count`:
@@ -154,37 +159,42 @@ fix mode the CSV also has `fix` rows.
 `agent.py` runs one small agent cycle with no LLM. It reads the real
 checks, picks one safe action, applies it and saves the result:
 
-- OBSERVE: version, tests, one skill scan (with a scan cache), README count
-  and version, tools README, docs commands, memory health, stdlib imports,
-  deps and CI.
+- OBSERVE: version, tests (with a test cache), one skill scan (with a scan
+  cache), README count and version, tools README, docs commands and flags,
+  memory health, stdlib imports, deps and CI. The scan reports counts by
+  error and warning type plus the risk words that can be fixed.
 - DECIDE: rank actions with rules and the learned success rate. The rate is
-  recency weighted and context aware (each action scope uses its own
-  history when it has one).
-- ACT: safe skill fixes (`--fix`), README skill count, README version,
-  tools README table, CHANGELOG date or compact the agent memory.
+  recency weighted, and a scope rate blends with the kind rate by how many
+  tries the scope has, so a scope with few tries leans on the kind rate.
+- ACT: safe skill fixes (`--fix`), risk words (`safe` and `none` become
+  `low`), README skill count, README version, tools README table, docs
+  flags (a typo becomes the closest real flag), CHANGELOG date or compact
+  the agent memory.
 - LEARN: update `.agent/memory.json`. A failure streak counts failures in a
   row and resets on success. After two failures of the same action and
   scope, the action is blocked for a cooldown (24 hours, longer after more
   failures). While the top action is blocked, the agent tries the next best
-  one. After the cooldown it retries once. A success clears the block.
-  Every real run keeps a small observation snapshot in memory.
+  one. After the cooldown it retries once. A success clears the block. The
+  report line counts only active blocks. Every real run keeps a small
+  observation snapshot in memory.
 
 ```bash
 python tools/agent.py run
 python tools/agent.py run --dry-run
 python tools/agent.py run --json
 python tools/agent.py run --refresh-scan
+python tools/agent.py run --tests-timeout 600
 python tools/agent.py status
 python tools/agent.py reset-memory
 ```
 
 The memory file is `.agent/memory.json` in the repo root. `--root DIR`
-runs against another folder. `status` shows the learned rate, confidence
-and failure streak for each action kind and scope. The one-line report
-looks like:
+runs against another folder. `status` shows the overall confidence and the
+learned rate, confidence and failure streak for each action kind and scope.
+The one-line report looks like:
 
 ```text
-agent: Fix safe skill issues · hit rate 100% (2/2) · 0 blocked
+agent: Fix risk words · hit rate 100% (3/3) · 0 blocked
 ```
 
 ## Tests
@@ -204,4 +214,6 @@ hand, with no YAML library. The reader takes the first 4 KB of each file
 skills, `check_skills.py` runs in about 2-4 seconds. The repo agent gets the
 current state and the fix plan from one scan, and saves the result in
 `.agent/scan-cache.json` (not committed) keyed by the size and time of every
-`SKILL.md`, so a repeat cycle skips the scan when nothing changed.
+`SKILL.md`, so a repeat cycle skips the scan when nothing changed. A cold
+dry run skips the fingerprint pass, and `--refresh-scan` saves a fresh cache
+after the scan.

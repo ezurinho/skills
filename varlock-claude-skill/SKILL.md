@@ -1,7 +1,7 @@
 ---
 name: varlock-claude-skill
 description: "Secure environment variable management with explicit checks to reduce secret exposure in Claude sessions, terminals, logs, or git commits"
-risk: safe
+risk: low
 source: "https://github.com/wrsmith108/varlock-claude-skill"
 date_added: "2026-02-27"
 license: CC-BY-4.0

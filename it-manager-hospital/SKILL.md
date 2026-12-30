@@ -1,7 +1,7 @@
 ---
 name: it-manager-hospital
 description: World-class Hospital IT Management Advisor specializing in clinical safety, digital maturity (HIMSS/ONA/JCI), and HIS/PEP ecosystems.
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-18"
 triggers:

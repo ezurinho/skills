@@ -2,7 +2,7 @@
 name: sop-company-wiki
 description: 'SOP and company wiki register: title, category, department, owner, version, priority and review dates. Use for process documentation.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

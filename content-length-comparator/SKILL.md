@@ -2,7 +2,7 @@
 name: content-length-comparator
 description: "Content Length Comparator. Use when working with two or more labeled text samples."
 category: Competitor Analysis
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

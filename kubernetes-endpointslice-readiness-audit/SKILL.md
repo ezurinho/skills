@@ -2,7 +2,7 @@
 name: kubernetes-endpointslice-readiness-audit
 description: "Compare saved EndpointSlice ready, serving and terminating values for one Service and interpret publishNotReadyAddresses explicitly."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

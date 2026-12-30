@@ -2,7 +2,7 @@
 name: agent-skill-guard
 description: "Deterministic pre-install security audit for SKILL.md, CLAUDE.md, .cursorrules, and mcp.json: catches hidden Unicode smuggling, exfiltration, and wallet poisoning."
 category: security
-risk: safe
+risk: low
 source: self
 source_repo: bgdnkor/agent-skill-guard
 source_type: self

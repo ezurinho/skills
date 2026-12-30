@@ -2,7 +2,7 @@
 name: bagit-declaration-encoding-audit
 description: "Check the two-line BagIt 1.0 declaration against a defined ASCII-compatible UTF-8 tag-file profile."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

@@ -2,7 +2,7 @@
 name: ocfl-inventory-sidecar-fixity-verification
 description: "Verify a SHA-512 OCFL inventory sidecar against the exact staged inventory bytes, including line endings."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

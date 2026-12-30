@@ -2,7 +2,7 @@
 name: youtube-sponsor-discovery
 description: "Find brands that likely sponsored a YouTube video, channel's recent uploads, or niche, using the paid-promotion flag and description text via the Fetchproof API."
 category: marketing
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-12"

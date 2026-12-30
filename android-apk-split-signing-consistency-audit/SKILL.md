@@ -2,7 +2,7 @@
 name: android-apk-split-signing-consistency-audit
 description: "Check captured APK package names, version codes and verified signer SHA-256 sets for one split install session and selected API level."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

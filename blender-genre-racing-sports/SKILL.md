@@ -1,7 +1,7 @@
 ---
 name: "blender-genre-racing-sports"
 description: "Art direction for racing and sports games in Blender with track landmarks, stadium kits, and high-speed readability."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/genre-racing-sports/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

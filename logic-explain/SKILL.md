@@ -1,7 +1,7 @@
 ---
 name: logic-explain
 description: "Explain what a specific piece of code actually does for a given input by producing a step-by-step execution trace (interprocedural, with name resolution and type transitions)."
-risk: safe
+risk: low
 source: https://github.com/hyhmrright/logic-lens/tree/main/skills/logic-explain
 source_repo: hyhmrright/logic-lens
 source_type: community

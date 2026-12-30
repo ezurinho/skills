@@ -1,7 +1,7 @@
 ---
 name: web-media-getter
 description: "One query across free image / video / GIF APIs (stock + historical/archival + GIF engines), returning normalized, license-tagged results with optional top-K download + attribution sidecar. The retrieval peer to local semantic search and generative media."
-risk: safe
+risk: low
 source: community
 source_type: community
 source_repo: connerkward/web-media-getter-skill

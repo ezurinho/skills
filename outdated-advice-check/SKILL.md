@@ -2,7 +2,7 @@
 name: outdated-advice-check
 description: "Check a marketing, design, product or engineering plan for advice that has gone out of date, using dated specialist sources. Use before acting on a plan or publishing a draft."
 category: research
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-21"

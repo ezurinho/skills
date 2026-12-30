@@ -2,7 +2,7 @@
 name: internal-link-suggestion-tool
 description: "Internal Link Suggestion Tool. Use when working with source text and available destination pages."
 category: On-Page Optimization
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

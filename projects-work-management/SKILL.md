@@ -2,7 +2,7 @@
 name: projects-work-management
 description: 'Project register: owner, team, priority, progress percentage, milestones, deliverables and budget against actual cost. Use for project tracking.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

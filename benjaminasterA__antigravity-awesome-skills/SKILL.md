@@ -2,7 +2,7 @@
 name: benjaminasterA__antigravity-awesome-skills
 description: "Index and search culture documentation"
 source: "https://github.com/trailofbits/skills/tree/main/plugins/culture-index"
-risk: safe
+risk: low
 ---
 
 # Culture Index

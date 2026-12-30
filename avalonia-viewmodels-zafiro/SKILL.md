@@ -1,7 +1,7 @@
 ---
 name: avalonia-viewmodels-zafiro
 description: "Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI."
-risk: none
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

@@ -2,7 +2,7 @@
 name: difftorule
 description: "Infer deterministic business rules and restricted SQL from before/after CSV/XLSX diffs, resolve ambiguity with Q(x), and gate 3-lane updates."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-16"

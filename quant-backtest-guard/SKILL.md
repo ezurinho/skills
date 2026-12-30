@@ -2,7 +2,7 @@
 name: quant-backtest-guard
 description: "Audit Python quantitative trading backtests statically for look-ahead bias, full-sample leakage, zero friction, and crypto perp funding omissions."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 license: MIT

@@ -1,7 +1,7 @@
 ---
 name: idea-darwin
 description: "Darwinian idea evolution engine — toss rough ideas onto an evolution island, let them compete, crossbreed, and mutate through structured rounds to surface your strongest concepts."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-07"
 license: MIT

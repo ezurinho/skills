@@ -2,7 +2,7 @@
 name: stir-check
 description: "Review a built web page for what makes it look AI-made: ranked findings, each with its place, its evidence (measured, seen or to check) and the exact fix."
 category: frontend
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-18"

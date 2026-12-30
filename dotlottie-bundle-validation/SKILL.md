@@ -2,7 +2,7 @@
 name: dotlottie-bundle-validation
 description: "Audit local dotLottie 2.0 (.lottie) ZIP archives offline for manifest schema, declared animations, image assets, themes, state machines, duplicate entries, and path safety."
 category: design
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

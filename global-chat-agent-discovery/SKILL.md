@@ -2,7 +2,7 @@
 name: global-chat-agent-discovery
 description: "Discover and compare MCP servers and AI agents using Global Chat's cross-protocol directory and MCP server."
 category: development
-risk: safe
+risk: low
 source: community
 source_repo: pumanitro/global-chat
 source_type: community

@@ -2,7 +2,7 @@
 name: design-token-alias-validation
 description: "Audit DTCG 2025.10 design-token alias chains offline across curly-brace references, JSON Pointer $ref, $extends, group $type inheritance, cycles, missing targets, and type mismatches."
 category: design
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

@@ -2,7 +2,7 @@
 name: xbox-codemode
 description: "Query Xbox GDK headers/docs, xbox CLI, MicrosoftGame.config, and 763 PlayFab APIs via the xbox-codemode MCP server (search + execute). Use when working on Xbox or PlayFab."
 category: mcp
-risk: safe
+risk: low
 source: self
 source_type: self
 license: MIT

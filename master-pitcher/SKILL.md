@@ -2,7 +2,7 @@
 name: master-pitcher
 description: "Audit, draft or roast a pitch deck against a VC's 3-minute scan: 18 checks across 6 dimensions, a score out of 18, ranked fixes and placement violations."
 category: business
-risk: none
+risk: low
 source: self
 source_type: self
 license: MIT

@@ -2,7 +2,7 @@
 name: duckdb-analytics
 description: "Query, aggregate, and transform Parquet, Arrow, and Polars datasets with DuckDB. Verify Hive partition pruning, tune memory spill limits, and isolate worker cursors."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-30"

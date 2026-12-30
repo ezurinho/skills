@@ -2,7 +2,7 @@
 name: stripe-supabase-billing-guard
 description: "Review and harden Stripe webhooks, Postgres/Supabase billing migrations, RLS, SECURITY DEFINER RPCs, and streaming LLM credit holds against leaks and replay drift."
 category: security
-risk: safe
+risk: low
 source: https://github.com/mariostosic0806/billing-watchdog/tree/12532d04aebe916523cdc450c6eb4548520680b6/skills/stripe-supabase-billing-guard
 source_repo: mariostosic0806/billing-watchdog
 source_type: community

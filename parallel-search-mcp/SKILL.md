@@ -2,7 +2,7 @@
 name: parallel-search-mcp
 description: "Search the public web and verify sources with Parallel's free Search MCP. Use when the user chooses Parallel or its connected tools for current information and URL extraction."
 category: mcp
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-04"

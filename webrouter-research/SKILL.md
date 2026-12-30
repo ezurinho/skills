@@ -2,7 +2,7 @@
 name: webrouter-research
 description: "Search for public sources and read selected pages with WebRouter, using keyless backends or explicitly configured providers through one Python interface."
 category: research
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-29"

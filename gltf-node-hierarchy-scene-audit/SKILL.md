@@ -2,7 +2,7 @@
 name: gltf-node-hierarchy-scene-audit
 description: "Detect node cycles, multiple parents and scene roots that have parents in a captured glTF hierarchy."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

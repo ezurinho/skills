@@ -2,7 +2,7 @@
 name: cron-doctor
 description: "Diagnose and validate cron expressions before they ship. Catches the five silent death-traps: impossible dates that never fire, OR-semantics that fire too often, midnight spikes, uneven step drift, and leap-year February 29."
 category: devops
-risk: safe
+risk: low
 source: community
 source_repo: takeaseatventure/devops-skills
 source_type: community

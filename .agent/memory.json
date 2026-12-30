@@ -7,6 +7,13 @@
       "tries": 2,
       "last": "2026-12-29T23:14:47Z",
       "streak": 0
+    },
+    "fix_risk_words": {
+      "wins": 1,
+      "losses": 0,
+      "tries": 1,
+      "last": "2026-12-30T04:19:18Z",
+      "streak": 0
     }
   },
   "contexts": {
@@ -16,6 +23,15 @@
         "losses": 0,
         "tries": 1,
         "last": "2026-12-29T23:14:47Z",
+        "streak": 0
+      }
+    },
+    "fix_risk_words": {
+      "skills": {
+        "wins": 1,
+        "losses": 0,
+        "tries": 1,
+        "last": "2026-12-30T04:19:18Z",
         "streak": 0
       }
     }
@@ -37,34 +53,43 @@
       "score": 0.7124999999999999,
       "ok": true,
       "detail": "fixed 32 skills (32 changes) in 3.0s; 1,646 errors left [list from text: 32]"
+    },
+    {
+      "ts": "2026-12-30T04:19:18Z",
+      "kind": "fix_risk_words",
+      "context": "skills",
+      "score": 0.5625,
+      "ok": true,
+      "detail": "fixed 1,325 skills (1,325 changes) in 6.4s [safe: 1,274, none: 51]"
     }
   ],
   "last_observation": {
-    "timestamp": "2026-12-29T23:14:44Z",
-    "version": "1.4.0",
-    "checks_ok": 7,
+    "timestamp": "2026-12-30T04:19:12Z",
+    "version": "1.5.0",
+    "checks_ok": 9,
     "checks_failed": [
-      "skills_check",
-      "memory_health"
+      "skills_check"
     ],
     "skills": {
       "total": 16220,
-      "errors": 1680,
+      "errors": 1646,
       "warnings": 55480
     },
     "fixable": {
-      "skills": 32,
-      "changes": 32
+      "skills": 0,
+      "changes": 0,
+      "risk_words": 1325
     },
     "tests": {
-      "total": 67,
-      "passed": 67,
+      "total": 74,
+      "passed": 74,
       "failed": 0
     },
     "errors": [
       "skills: risk is not low, medium, high or critical (1,372)",
       "skills: no front matter (271)",
-      "skills: tools is not a list (30)"
-    ]
+      "skills: missing description (3)"
+    ],
+    "top_error": "skills: risk is not low, medium, high or critical (1,372)"
   }
 }

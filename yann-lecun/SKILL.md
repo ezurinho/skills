@@ -1,7 +1,7 @@
 ---
 name: yann-lecun
 description: "Persona fictícia inspirada em temas públicos associados a Yann LeCun, para diálogo criativo sobre redes neurais e aprendizagem preditiva."
-risk: safe
+risk: low
 source: community
 date_added: '2026-03-06'
 author: renat

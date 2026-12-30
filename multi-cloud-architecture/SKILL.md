@@ -1,7 +1,7 @@
 ---
 name: multi-cloud-architecture
 description: "Decision framework and patterns for architecting applications across AWS, Azure, and GCP."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

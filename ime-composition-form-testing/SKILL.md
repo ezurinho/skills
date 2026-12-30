@@ -2,7 +2,7 @@
 name: ime-composition-form-testing
 description: "Replay scoped browser composition and Enter events to catch early submission, duplicate submission, or loss of committed text."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

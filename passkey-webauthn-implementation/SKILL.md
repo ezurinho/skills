@@ -3,7 +3,7 @@ name: passkey-webauthn-implementation
 description: "Implement and review Passkey (WebAuthn/FIDO2) registration, authentication, and account-recovery flows with secure RP ID, origin, challenge, and counter validation."
 category: identity-access
 technologies: [fido2, passkeys, webauthn]
-risk: none
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-23"

@@ -2,7 +2,7 @@
 name: seo-health-score-calculator
 description: "SEO Health Score Calculator. Use when working with audit findings and a disclosed scoring rubric."
 category: SEO Performance
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

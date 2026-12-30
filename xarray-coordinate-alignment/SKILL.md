@@ -2,7 +2,7 @@
 name: xarray-coordinate-alignment
 description: "Diagnose xarray coordinate mismatches and choose explicit alignment before comparing or merging labeled scientific datasets, including weather and climate grids."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-30"

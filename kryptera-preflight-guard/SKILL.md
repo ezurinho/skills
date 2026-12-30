@@ -3,7 +3,7 @@ name: kryptera-preflight-guard
 description: "Screen untrusted inputs for prompt injection, stop retry loops after 3 attempts, protect secrets, and gate high-impact actions before execution."
 category: security
 technologies: []
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-23"

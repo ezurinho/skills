@@ -2,7 +2,7 @@
 name: sitemap-generator
 description: "XML Sitemap Generator. Use when working with canonical public page URLs and optional real modification dates."
 category: SEO Utility
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

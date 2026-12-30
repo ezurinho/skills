@@ -1,7 +1,7 @@
 ---
 name: plc-program-design
 description: "Use when designing a PLC program or verifying AI-written PLC code: five gated stages — action matrix, IO list, module split, SCL state machines, four-gate acceptance."
-risk: none
+risk: low
 source: self
 date_added: 2026-11-26
 license: CC-BY-4.0

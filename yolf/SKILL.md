@@ -2,7 +2,7 @@
 name: yolf
 description: "Set up, verify, and use YOLF for training-free adaptive small-object detection on high-resolution, aerial, satellite, and surveillance imagery."
 category: development
-risk: safe
+risk: low
 source: https://github.com/auraflaa/yolf/tree/51845de4e2fb6db3e7b150405853e7fe9761f719
 source_repo: auraflaa/yolf
 source_type: community

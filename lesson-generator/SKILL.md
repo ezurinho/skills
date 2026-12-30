@@ -2,7 +2,7 @@
 name: lesson-generator
 description: Build compact, standalone multi-lesson course artifacts with lesson navigation, objectives, flashcards, quizzes, and source links.
 category: "education"
-risk: "safe"
+risk: low
 source: "official"
 source_repo: "dair-ai/dair-academy-plugins"
 source_type: "official"

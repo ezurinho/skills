@@ -2,7 +2,7 @@
 name: source-document-filing
 description: 'Source document register: document type and number, party, amount, index key, storage location, retention period and verification. Use for document filing.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-26"

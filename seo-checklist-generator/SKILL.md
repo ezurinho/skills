@@ -2,7 +2,7 @@
 name: seo-checklist-generator
 description: "SEO Checklist Generator. Use when working with site type and current goal."
 category: SEO Utility
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

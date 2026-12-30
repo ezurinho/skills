@@ -1,7 +1,7 @@
 ---
 name: "blender-historical-worlds"
 description: "Historical and period world art direction for Blender including Western, pirate, samurai/ninja, Viking, ancient Egypt/Greece/Rome, Victorian, modern, and military eras."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/historical-worlds/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

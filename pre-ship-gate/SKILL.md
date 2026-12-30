@@ -2,7 +2,7 @@
 name: pre-ship-gate
 description: "A ship gate that runs before any production deploy: checks the silent failure modes that make a deploy 'succeed' while prod stays broken, then verifies the live revision instead of trusting deploy output."
 category: quality
-risk: safe
+risk: low
 source: community
 source_repo: Sharrmavishal/operating-kit
 source_type: community

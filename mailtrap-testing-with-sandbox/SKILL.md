@@ -1,7 +1,7 @@
 ---
 name: mailtrap-testing-with-sandbox
 description: Capture outbound email in Mailtrap Email Sandbox for development, staging, CI, HTML inspection, spam checks, and fake inbox tests.
-risk: safe
+risk: low
 source: community
 date_added: "2026-06-19"
 license: MIT

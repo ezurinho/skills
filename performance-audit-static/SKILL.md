@@ -2,7 +2,7 @@
 name: performance-audit-static
 description: 'Only when a performance audit is asked for (ship-check asks by name; a release proposes, never runs it): static audit of N+1 queries, over-fetching, indexes, caching.'
 argument-hint: <path or area> | <base>..<head> | changes; defaults to the whole repository
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

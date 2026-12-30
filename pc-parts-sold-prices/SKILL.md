@@ -2,7 +2,7 @@
 name: pc-parts-sold-prices
 description: "Look up what used PC parts (GPU, CPU, RAM, motherboard, PSU) actually sell for from real eBay sold prices in 7 markets via the read-only pcprice.watch MCP server."
 category: data
-risk: safe
+risk: low
 source: https://github.com/MariosTheof/pc-parts-sold-prices/tree/f80c5ef656b93256d136f9063a75c16027c28136/skills/pc-parts-sold-prices
 source_repo: MariosTheof/pc-parts-sold-prices
 source_type: community

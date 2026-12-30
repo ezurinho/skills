@@ -2,7 +2,7 @@
 name: readanydoc-document-parsing
 description: "Use when the user needs a PDF, scan, photo or Office file read into Markdown, or exact fields extracted as JSON with the page each value came from, via the open-source ReadAnyDoc MCP server."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

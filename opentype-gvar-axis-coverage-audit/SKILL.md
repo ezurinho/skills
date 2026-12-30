@@ -2,7 +2,7 @@
 name: opentype-gvar-axis-coverage-audit
 description: "Check that gvar agrees with fvar and maxp and its scaled glyph data offsets fit within the captured table."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

@@ -1,7 +1,7 @@
 ---
 name: "brand-motion-guidelines"
 description: "Use for brand motion guidelines requests such as “write motion guidelines”, “create a brand motion system”."
-risk: "safe"
+risk: low
 source: "https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/brand-motion-guidelines/SKILL.md"
 source_repo: "iart-ai/freelance-motion-skills"
 source_type: "community"

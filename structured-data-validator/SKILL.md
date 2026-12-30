@@ -2,7 +2,7 @@
 name: structured-data-validator
 description: "Structured Data Validator. Use when working with JSON-LD, Microdata or RDFa source."
 category: Schema & Structured Data
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

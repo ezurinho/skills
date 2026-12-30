@@ -1,7 +1,7 @@
 ---
 name: doc2math
 description: Convert narrative technical documents into grounded Mathematical Problem Specifications with variables, constraints, objectives, and uncertainty.
-risk: safe
+risk: low
 source: community
 date_added: "2026-05-31"
 license: MIT

@@ -2,7 +2,7 @@
 name: redesign-existing-projects
 description: "Use when upgrading existing websites or apps by auditing generic UI patterns and applying premium design fixes without rewrites."
 category: frontend
-risk: safe
+risk: low
 source: community
 source_repo: Leonxlnx/taste-skill
 source_type: community

@@ -2,7 +2,7 @@
 name: shopify-jan1-audit
 description: "Audit a Shopify app repo for the January 2027 network access and token deadlines, webhook version and GDPR topics. Use when asked if an app is ready or could be delisted."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-16"

@@ -1,7 +1,7 @@
 ---
 name: odoo-purchase-workflow
 description: "Expert guide for Odoo Purchase: RFQ → PO → Receipt → Vendor Bill workflow, purchase agreements, vendor price lists, and 3-way matching."
-risk: safe
+risk: low
 source: "self"
 date_added: "2026-03-04"
 license: MIT

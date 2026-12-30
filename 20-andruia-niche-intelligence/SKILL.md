@@ -3,7 +3,7 @@ id: 20-andruia-niche-intelligence
 name: 20-andruia-niche-intelligence
 description: "Usar tras definir el sector de un proyecto: prepara un dossier en español con contexto, normas aplicables, patrones UX y riesgos, distinguiendo fuentes verificadas de hipótesis."
 category: andruia
-risk: safe
+risk: low
 source: personal
 date_added: "2026-02-27"
 license: MIT

@@ -2,7 +2,7 @@
 name: graceful-shutdown
 description: "Implement graceful shutdown for servers and workers: drain connections, finish in-flight work, release resources, and exit cleanly on SIGTERM/SIGINT."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-08-27"

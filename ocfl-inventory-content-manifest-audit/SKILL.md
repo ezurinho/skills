@@ -2,7 +2,7 @@
 name: ocfl-inventory-content-manifest-audit
 description: "Resolve a selected OCFL version state by digest and detect contradictory logical or manifest path assignments."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

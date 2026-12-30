@@ -2,7 +2,7 @@
 name: derive-tests
 description: '''What should we test'' or a coverage map: derive the coverage map and missing tests from docs and code; check mode reports staleness.'
 argument-hint: '[check] <repo path or area; defaults to the whole repository>'
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

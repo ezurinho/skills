@@ -2,7 +2,7 @@
 name: ai-schema-markup-generator
 description: "Schema Markup Generator. Use when working with entity type or page facts and canonical page URL."
 category: Schema & Structured Data
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

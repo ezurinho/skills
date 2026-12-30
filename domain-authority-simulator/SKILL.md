@@ -2,7 +2,7 @@
 name: domain-authority-simulator
 description: "Domain Authority Simulator. Use when working with domain signals and an explicit scoring rubric."
 category: Backlink & Link-Building
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -1,7 +1,7 @@
 ---
 name: swift-concurrency-expert
 description: Review and fix Swift concurrency issues such as actor isolation and Sendable violations.
-risk: safe
+risk: low
 source: "Dimillian/Skills (MIT)"
 date_added: "2026-03-25"
 license: MIT

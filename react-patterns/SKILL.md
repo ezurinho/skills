@@ -1,7 +1,7 @@
 ---
 name: react-patterns
 description: "Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

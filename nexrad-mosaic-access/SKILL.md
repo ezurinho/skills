@@ -2,7 +2,7 @@
 name: nexrad-mosaic-access
 description: "Access official NOAA/NCEP MRMS radar and multisensor composites for a region and time; validate product, grid, domain, quality, timestamp, and provenance."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-25"

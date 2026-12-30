@@ -3,7 +3,7 @@ name: pdf-redaction-audit
 description: "Audit PDFs offline for fake black-box redactions leaking live text, residual DocInfo/XMP metadata, hidden annotations, and incremental-save history before sharing or RAG ingestion"
 category: document-processing
 technologies: [PDF, pdftotext, qpdf, exiftool, mat2, SARIF, MCP]
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-24"

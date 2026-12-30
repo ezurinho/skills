@@ -2,7 +2,7 @@
 name: faq-generator
 description: "FAQ Generator. Use when working with actual questions plus answer facts."
 category: Content SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

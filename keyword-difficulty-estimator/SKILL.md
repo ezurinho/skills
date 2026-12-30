@@ -2,7 +2,7 @@
 name: keyword-difficulty-estimator
 description: "Keyword Difficulty Estimator. Use when working with keyword plus supplied SERP or competitor evidence."
 category: Keyword Research
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

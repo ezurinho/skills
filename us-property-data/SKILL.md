@@ -2,7 +2,7 @@
 name: us-property-data
 description: "Use when a task needs real U.S. residential property data: valuation, listings, price or tax history, schools, or a zillow.com URL."
 category: api-integration
-risk: safe
+risk: low
 source: community
 source_repo: ZeroPointRepo/zillow-skills
 source_type: community

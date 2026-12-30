@@ -2,7 +2,7 @@
 name: konva
 description: "Diagnose Konva canvas editor drift during zoom, dragging and nested group transforms."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

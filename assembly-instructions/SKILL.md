@@ -2,7 +2,7 @@
 name: assembly-instructions
 description: "Plan and verify illustrated furniture assembly instructions from a parts list and model. Turn connections into a numbered sequence with inventory checks and explicit stops for missing hardware."
 category: design
-risk: none
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-20"

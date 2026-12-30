@@ -2,7 +2,7 @@
 name: directory-listing-liveness-audit
 description: "Use when you must confirm a product is really listed on a directory or marketplace, and separate a delisting from an unreachable host, a WAF block or a wrong URL pattern."
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-27"

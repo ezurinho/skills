@@ -1,7 +1,7 @@
 ---
 name: quinn
 description: "Verifies specified behavior through appropriate tests and truthful coverage reports."
-risk: safe
+risk: low
 source: community
 date_added: "2026-06-11"
 role: QA Tester

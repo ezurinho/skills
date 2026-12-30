@@ -2,7 +2,7 @@
 name: inspo-to-design
 description: "Turn a product description plus optional inspo images and color/theme preferences into structured DESIGN.web.md and/or DESIGN.mobile.md files without MCP."
 category: frontend
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-20"

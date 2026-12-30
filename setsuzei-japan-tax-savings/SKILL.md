@@ -2,7 +2,7 @@
 name: setsuzei-japan-tax-savings
 description: "Estimate Japanese income and resident tax a freelancer can still save by year-end (furusato nozei, iDeCo, mutual aid, blue return), plus medical and life-insurance deductions and tax-return fields."
 category: finance
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-26"

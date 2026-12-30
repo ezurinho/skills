@@ -1,7 +1,7 @@
 ---
 name: "blender-minimalist-style"
 description: "Minimalist and abstract-leaning art direction for Blender with reduced forms, limited palettes, and negative space."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/minimalist-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

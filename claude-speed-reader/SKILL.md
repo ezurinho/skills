@@ -1,7 +1,7 @@
 ---
 name: claude-speed-reader
 description: "-Speed read Claude's responses at 600+ WPM using RSVP with Spritz-style ORP highlighting"
-risk: safe
+risk: low
 source: "https://github.com/SeanZoR/claude-speed-reader"
 date_added: "2026-02-27"
 license: CC-BY-4.0

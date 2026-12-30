@@ -2,7 +2,7 @@
 name: uxui-principles
 description: "Audit a concrete user flow for usability and accessibility with reproducible findings and targeted remediation."
 category: design
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-03"
 author: uxuiprinciples

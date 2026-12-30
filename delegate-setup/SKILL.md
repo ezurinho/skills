@@ -1,7 +1,7 @@
 ---
 name: delegate-setup
 description: Configure approved delegation lanes across installed implementer CLIs, including optional model and effort choices, then write global or project config only after explicit user approval.
-risk: safe
+risk: low
 category: agent-orchestration
 source: https://github.com/amElnagdy/delegate-skills
 source_repo: amElnagdy/delegate-skills

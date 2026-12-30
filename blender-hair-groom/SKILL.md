@@ -1,7 +1,7 @@
 ---
 name: "blender-hair-groom"
 description: "Hair and fur grooming in Blender using curves, particle hair, geometry nodes, and game hair-card workflows. Use for characters, creatures, and real-time hair cards via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hair-groom/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

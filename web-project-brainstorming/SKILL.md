@@ -2,7 +2,7 @@
 name: web-project-brainstorming
 description: Masterclass framework for brainstorming web development projects and page designs. Outlines structural phases for concept, UX flow, styling aesthetics, technical architecture, and SEO.
 category: consulting
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-06-26"

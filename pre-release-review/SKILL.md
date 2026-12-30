@@ -2,7 +2,7 @@
 name: pre-release-review
 description: "Run a read-only pre-release review for deploy readiness, migrations, config, secrets, rollout order, rollback risk, and launch blockers."
 category: operations
-risk: safe
+risk: low
 source: community
 source_repo: chaunsin/agent-skills
 source_type: community

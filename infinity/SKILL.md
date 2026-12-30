@@ -1,7 +1,7 @@
 ---
 name: infinity
 description: "Enforces a strict input boundary protocol (detect, classify, filter, verify) to ensure untrusted data never reaches business logic raw."
-risk: safe
+risk: low
 source: community
 date_added: "2026-06-23"
 license: CC-BY-4.0

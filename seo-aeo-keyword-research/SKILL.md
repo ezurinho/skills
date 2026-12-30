@@ -1,7 +1,7 @@
 ---
 name: seo-aeo-keyword-research
 description: "Researches and prioritises keywords from the site context and live search intent, including problem queries, question queries, difficulty tiers, and a content map."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-01"
 license: CC-BY-4.0

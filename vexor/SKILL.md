@@ -1,7 +1,7 @@
 ---
 name: vexor
 description: "Locate code or documentation by intent with an existing Vexor CLI and verify candidate files against the repository."
-risk: safe
+risk: low
 source: "https://github.com/scarletkc/vexor"
 date_added: "2026-02-27"
 license: CC-BY-4.0

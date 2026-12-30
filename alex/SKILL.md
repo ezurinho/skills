@@ -1,7 +1,7 @@
 ---
 name: alex
 description: "Turns requirements into a precise, dependency-aware implementation plan."
-risk: safe
+risk: low
 source: community
 date_added: "2026-06-11"
 role: Strategist & Planner

@@ -16,7 +16,7 @@ metadata:
       - toolset: web-scrape
         gains: "full reads of competitor service and town pages"
 category: marketing
-risk: safe
+risk: low
 source: https://github.com/boringmarketer/boring-marketing-skills/tree/7c6678c857fe514f79396ea607aa2a56ea82e676/skills/local-seo-plan
 source_repo: boringmarketer/boring-marketing-skills
 source_type: community

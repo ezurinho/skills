@@ -1,7 +1,7 @@
 ---
 name: "shot-composition"
 description: "Use for shot composition requests such as “compose a frame”, “set up a grid”."
-risk: "safe"
+risk: low
 source: "https://github.com/iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/skills/shot-composition/SKILL.md"
 source_repo: "iart-ai/motion-design-skills"
 source_type: "community"

@@ -2,7 +2,7 @@
 name: harvey-specter
 description: "Prepare negotiations, difficult conversations, and leadership replies with evidence, clear boundaries, relationship-aware tone, and Harvey Specter-inspired composure."
 category: business
-risk: none
+risk: low
 source: https://github.com/YannisKiefer/harvey-specter/tree/372bac9104d7511d8cf64a9bd10d9e7de461af0e/skills/harvey-specter
 source_repo: YannisKiefer/harvey-specter
 source_type: community

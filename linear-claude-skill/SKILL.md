@@ -1,7 +1,7 @@
 ---
 name: linear-claude-skill
 description: "Manage Linear issues, projects, and teams"
-risk: safe
+risk: low
 source: "https://github.com/wrsmith108/linear-claude-skill"
 date_added: "2026-02-27"
 license: MIT

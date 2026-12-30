@@ -2,7 +2,7 @@
 name: axum-development
 description: "Build, structure, and test Rust HTTP services with Axum and Tower. Handle extractor ordering, typed AppState sub-states, IntoResponse errors, middleware layer order, and portless oneshot tests."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-30"

@@ -2,7 +2,7 @@
 name: no-free-work
 description: "Classify a client request against the agreed scope, then draft the reply and a priced change order. Use for scope creep, extra requests, or 'should I charge for this'."
 category: business
-risk: none
+risk: low
 source: community
 source_repo: merabtinenadirb-png/no-free-work
 source_type: community

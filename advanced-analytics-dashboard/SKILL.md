@@ -2,7 +2,7 @@
 name: advanced-analytics-dashboard
 description: 'Dashboard metric register: metric, source module, formula, period, value, target, trend, owner and last-updated, as CSV, SQL, JSON Schema or Notion on request. Use for KPI dashboards.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: '2026-09-26'

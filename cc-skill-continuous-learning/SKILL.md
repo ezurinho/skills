@@ -1,7 +1,7 @@
 ---
 name: cc-skill-continuous-learning
 description: "Turn a completed debugging session or repeated user correction into a small, evidence-backed procedure. Use for explicit requests to capture reusable lessons; does not automatically extract or save memories."
-risk: none
+risk: low
 source: community
 date_added: "2026-02-27"
 license: CC-BY-4.0

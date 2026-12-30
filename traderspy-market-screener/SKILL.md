@@ -2,7 +2,7 @@
 name: traderspy-market-screener
 description: "Scan the most-traded crypto futures pairs for up to 3 technical conditions in one TraderSpy call, compare coins, and backtest what followed a condition. Use for \"which coins are oversold\"."
 category: finance
-risk: safe
+risk: low
 source: "https://github.com/target1m/traderspy-mcp/tree/069aae5a84640d671f92705a2e3bc0b62efca1e0/skills/market-screener"
 source_repo: target1m/traderspy-mcp
 source_type: official

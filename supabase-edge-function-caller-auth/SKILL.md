@@ -2,7 +2,7 @@
 name: supabase-edge-function-caller-auth
 description: "Audit and fix who can call each Supabase Edge Function: verify_jwt settings, withSupabase auth modes, role checks, webhook signatures and CORS, especially in Lovable/Bolt SPAs."
 category: security
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-18"

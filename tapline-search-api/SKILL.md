@@ -2,7 +2,7 @@
 name: tapline-search-api
 description: "Get Brave web search results, Google Maps places and YouTube search results or subtitles as JSON through the Tapline REST API. Use when the user chooses Tapline and TAPLINE_API_KEY is set."
 category: api-integration
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-30"

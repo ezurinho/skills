@@ -2,7 +2,7 @@
 name: geopackage-contents-table-link-audit
 description: "Compare registered feature, tile and attribute tables with an independent inventory of locally staged SQL relations."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

@@ -2,7 +2,7 @@
 name: anti-ui-slop
 description: "Stop coding agents from shipping generic UI. Extend the product's design system, use UIZZE evidence only when useful, cover required states, and inspect the rendered result."
 category: frontend
-risk: safe
+risk: low
 source: https://github.com/uizze/uizze/tree/main/skills/anti-ui-slop
 source_repo: uizze/uizze
 source_type: official

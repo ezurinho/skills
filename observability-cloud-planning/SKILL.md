@@ -2,7 +2,7 @@
 name: observability-cloud-planning
 description: 'Build a cloud, SLO, and incident-readiness register after intake. Use when an SME needs monitoring scope, alert ownership, cost limits, or service planning.'
 category: engineering
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-27"

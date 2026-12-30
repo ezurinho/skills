@@ -2,7 +2,7 @@
 name: xdg-dbus-activation-identity-audit
 description: "Compare a captured D-Bus activatable desktop application's expected bus name, object path and interface."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

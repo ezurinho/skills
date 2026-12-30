@@ -2,7 +2,7 @@
 name: long-tail-keyword-generator
 description: "Long-Tail Keyword Generator. Use when working with seed topic and optional audience or use case."
 category: Keyword Research
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

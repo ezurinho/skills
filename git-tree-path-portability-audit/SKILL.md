@@ -2,7 +2,7 @@
 name: git-tree-path-portability-audit
 description: "Find case and naming conflicts in a committed Git tree before a Windows, Linux, or macOS checkout changes what is visible."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

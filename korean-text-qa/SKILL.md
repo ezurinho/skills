@@ -2,7 +2,7 @@
 name: korean-text-qa
 description: "Self-check Korean UI strings, errors, emails or docs written or translated by AI for politeness, spacing, particles, loanwords and formats."
 category: writing
-risk: none
+risk: low
 source: self
 source_type: self
 license: MIT

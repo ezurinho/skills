@@ -1,7 +1,7 @@
 ---
 name: "blender-genre-strategy-sim"
 description: "Art direction for strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim, and simulation games in Blender."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/genre-strategy-sim/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

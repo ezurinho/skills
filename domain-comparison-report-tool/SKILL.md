@@ -2,7 +2,7 @@
 name: domain-comparison-report-tool
 description: "Domain Comparison Report Tool. Use when working with two or more domains with dated comparable metrics."
 category: Competitor Analysis
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

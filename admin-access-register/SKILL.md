@@ -2,7 +2,7 @@
 name: admin-access-register
 description: 'Admin account register: system, main and backup admin, seats, plan, 2FA, shared logins and access-review dates, as CSV, SQL, JSON Schema or Notion on request. Use for access reviews.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: '2026-09-26'

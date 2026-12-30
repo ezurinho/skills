@@ -2,7 +2,7 @@
 name: parlayapi-archive-coverage
 description: "Check historical sports odds coverage for an exact sport and source in ParlayAPI. Use before a backtest to catch empty source filters, date gaps and rows without verified prices."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

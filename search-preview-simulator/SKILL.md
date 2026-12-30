@@ -2,7 +2,7 @@
 name: search-preview-simulator
 description: "Search Preview Simulator. Use when working with title, description and page URL."
 category: SEO Utility
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

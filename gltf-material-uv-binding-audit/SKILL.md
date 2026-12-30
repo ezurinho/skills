@@ -2,7 +2,7 @@
 name: gltf-material-uv-binding-audit
 description: "Check whether the primitive supplies the effective TEXCOORD attribute for each staged texture binding."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

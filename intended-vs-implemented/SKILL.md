@@ -1,7 +1,7 @@
 ---
 name: intended-vs-implemented
 description: 'Auditing AI-built code against its docs: where it does what the docs or permissions don''t say, access control against documented roles, cited both sides.'
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

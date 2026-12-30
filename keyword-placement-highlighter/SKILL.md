@@ -2,7 +2,7 @@
 name: keyword-placement-highlighter
 description: "Keyword Placement Highlighter. Use when working with text and target keywords."
 category: Content SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

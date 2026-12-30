@@ -2,7 +2,7 @@
 name: geo-keyword-expansion-tool
 description: "Geo Keyword Expansion Tool. Use when working with seed keyword and target locations."
 category: Local SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

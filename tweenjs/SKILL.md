@@ -2,7 +2,7 @@
 name: tweenjs
 description: "Trace CreateJS TweenJS timelines and resolve conflicting target updates or duplicate ticks."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

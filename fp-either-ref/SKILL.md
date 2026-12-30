@@ -1,7 +1,7 @@
 ---
 name: fp-either-ref
 description: Quick reference for Either type. Use when user needs error handling, validation, or operations that can fail with typed errors.
-risk: none
+risk: low
 source: community
 date_added: "2026-03-06"
 version: 1.0.0

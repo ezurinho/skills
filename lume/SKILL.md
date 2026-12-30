@@ -2,7 +2,7 @@
 name: lume
 description: "Diagnose invisible LUME custom elements, camera placement and sizing in a web component scene."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

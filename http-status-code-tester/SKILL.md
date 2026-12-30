@@ -2,7 +2,7 @@
 name: http-status-code-tester
 description: "HTTP Status Code Tester. Use when working with one or more HTTP(S) URLs."
 category: Technical SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -2,7 +2,7 @@
 name: post
 description: "Make share-post image sets that look native: Xiaohongshu carousels, X images, covers, App Store poster layouts, real screenshots and faithful app-UI mocks. Use for 图文, 配图, 组图, 封面, 分享帖."
 category: marketing
-risk: safe
+risk: low
 source: self
 source_repo: jack-reson8/post-skill
 source_type: self

@@ -2,7 +2,7 @@
 name: ui-from-screenshot
 description: "Turn a screenshot or mockup into matching UI with the project's own components, then compare the result side by side with the image and fix the differences."
 category: frontend
-risk: safe
+risk: low
 source: https://github.com/uxkin/agent/tree/main/.agents/skills/ui-from-screenshot
 source_repo: uxkin/agent
 source_type: official

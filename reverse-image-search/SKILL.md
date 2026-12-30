@@ -2,7 +2,7 @@
 name: reverse-image-search
 description: "Reverse Image Search. Use when working with image or public image URL."
 category: SEO Utility
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

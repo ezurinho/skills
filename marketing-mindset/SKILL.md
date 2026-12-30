@@ -2,7 +2,7 @@
 name: marketing-mindset
 description: "Use when a user asks how to win first customers, whether doing X will produce Y, how to write an ad or judge a marketing test — a marketer's decision framework, not a tactic library."
 category: marketing
-risk: safe
+risk: low
 source: https://github.com/axelfreeman/marketing-mindset
 source_repo: axelfreeman/marketing-mindset
 source_type: community

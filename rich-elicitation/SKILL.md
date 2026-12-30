@@ -2,7 +2,7 @@
 name: rich-elicitation
 description: "Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dimensions each have 3+ viable answers."
 category: productivity
-risk: none
+risk: low
 source: self
 source_type: self
 date_added: "2026-05-07"

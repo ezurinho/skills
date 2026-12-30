@@ -1,7 +1,7 @@
 ---
 name: hf-cloud-aws-context-discovery
 description: "Discover the effective local AWS profile, region, account, and caller identity before any AWS task without exposing credentials."
-risk: safe
+risk: low
 source: https://github.com/huggingface/skills/tree/main/skills/hf-cloud-aws-context-discovery
 source_repo: huggingface/skills
 source_type: official

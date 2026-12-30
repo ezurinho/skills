@@ -2,7 +2,7 @@
 name: altorank
 description: "Run AltoRank through its hosted MCP server: readiness audits, Search Console, keyword research, and SEO drafts into a review queue."
 category: seo
-risk: safe
+risk: low
 source: "https://github.com/AltoRank/altorank/tree/main/plugins/altorank/skills/altorank"
 source_repo: AltoRank/altorank
 source_type: official

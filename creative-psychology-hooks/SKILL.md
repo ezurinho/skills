@@ -2,7 +2,7 @@
 name: creative-psychology-hooks
 description: "Generate and grade ad hooks, angles and video openers with a creative psychology framework when paid social ideas need a clear mechanism instead of generic brainstorming."
 category: marketing
-risk: safe
+risk: low
 source: https://github.com/gomarble-ai/marketing-agent/tree/3e58349a6d29076c474a3c3b32b5afe2a3b8cdcd/skills/creative-psychology-hooks
 source_repo: gomarble-ai/marketing-agent
 source_type: community

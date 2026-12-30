@@ -1,7 +1,7 @@
 ---
 name: "blender-unreal-export"
 description: "Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and skeletal mesh workflows via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/unreal-export/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

@@ -1,7 +1,7 @@
 ---
 name: phase-gated-debugging
 description: "Use when debugging any bug. Enforces a 5-phase protocol where code edits are blocked until root cause is confirmed. Prevents premature fix attempts."
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-28"
 license: CC-BY-4.0

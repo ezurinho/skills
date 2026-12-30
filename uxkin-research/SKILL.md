@@ -2,7 +2,7 @@
 name: uxkin-research
 description: "Research how real products handle a screen, flow or visual style before designing it: search UXKIN's real iOS screens, user journeys and website design systems, compare several and report what they share."
 category: frontend
-risk: safe
+risk: low
 source: https://github.com/uxkin/agent/tree/main/skills/uxkin-research
 source_repo: uxkin/agent
 source_type: official

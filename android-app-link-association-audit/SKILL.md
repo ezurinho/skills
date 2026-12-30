@@ -2,7 +2,7 @@
 name: android-app-link-association-audit
 description: "Compare saved Android App Link filters and local Digital Asset Links statements with the final release application ID and signing fingerprint."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

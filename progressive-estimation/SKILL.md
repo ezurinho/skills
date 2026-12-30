@@ -2,7 +2,7 @@
 name: progressive-estimation
 description: "Estimate AI-assisted and hybrid human+agent development work with explicit PERT assumptions and calibration feedback loops"
 category: project-management
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-10"
 author: Enreign

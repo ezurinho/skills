@@ -2,7 +2,7 @@
 name: traderspy-trading-signals
 description: "Fetch and explain TraderSpy's AI crypto futures signals: entry, take-profit ladder, stop, triggers, status against the live price, and how recent signals resolved. Use for \"latest signals\"."
 category: finance
-risk: safe
+risk: low
 source: "https://github.com/target1m/traderspy-mcp/tree/069aae5a84640d671f92705a2e3bc0b62efca1e0/skills/trading-signals"
 source_repo: target1m/traderspy-mcp
 source_type: official

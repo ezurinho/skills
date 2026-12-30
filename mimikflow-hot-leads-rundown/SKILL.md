@@ -2,7 +2,7 @@
 name: mimikflow-hot-leads-rundown
 description: "Morning sales brief from a MimikFlow account over its MCP server: hot leads and their dated signals, who to call, drafts to approve, replies waiting, meetings. Read-only."
 category: business
-risk: safe
+risk: low
 source: https://github.com/mohamedalani/mimikflow-mcp/tree/584bbbd7ca2ddf79cd0917f0af5f2f83f9ce5a10/skills/hot-leads-daily-rundown
 source_repo: mohamedalani/mimikflow-mcp
 source_type: official

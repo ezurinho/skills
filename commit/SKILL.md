@@ -2,7 +2,7 @@
 name: commit
 description: "Create commit messages following Sentry conventions. Use when committing code changes, writing commit messages, or formatting git history. Follows conventional commits with Sentry-specific issue references."
 source: "https://github.com/getsentry/skills/tree/main/plugins/sentry-skills/skills/commit"
-risk: safe
+risk: low
 ---
 
 # Sentry Commit Messages

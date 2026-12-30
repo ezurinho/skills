@@ -1,7 +1,7 @@
 ---
 name: haskell-pro
 description: "Design and review Haskell types, pure domain logic, parsing, exception-safe concurrency, Cabal/Stack builds and measured performance."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

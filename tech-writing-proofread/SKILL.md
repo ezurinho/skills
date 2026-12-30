@@ -2,7 +2,7 @@
 name: tech-writing-proofread
 description: "Proofreads English technical writing for typos, grammar, punctuation, terminology consistency, jargon, and structure; returns an itemized Original → Suggestion → Reason list without rewriting the document. Use when asked to proofread or polish a technical doc, README, or blog draft."
 category: writing
-risk: safe
+risk: low
 source: https://github.com/alapha888/agent-skills-en
 source_repo: alapha888/agent-skills-en
 source_type: community

@@ -14,7 +14,7 @@ metadata:
       - toolset: web-scrape
         gains: "reads competitor sites, pricing pages and review pages in full instead of from search snippets"
 category: marketing
-risk: safe
+risk: low
 source: https://github.com/boringmarketer/boring-marketing-skills/tree/7c6678c857fe514f79396ea607aa2a56ea82e676/skills/positioning-angles
 source_repo: boringmarketer/boring-marketing-skills
 source_type: community

@@ -2,7 +2,7 @@
 name: ranking-opportunity-finder
 description: "Ranking Opportunity Finder. Use when working with query/page performance export or dated ranking evidence."
 category: Competitor Analysis
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -2,7 +2,7 @@
 name: wasm-component-wit-compatibility
 description: "Audit WebAssembly Component Model WIT world evolution offline with pinned wasm-tools AST/semver-check across imports, exports, signatures, types, resources, and binary components."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

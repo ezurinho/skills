@@ -2,7 +2,7 @@
 name: brooks-lint
 description: "AI code reviewer grounded in classic software engineering books for catching design smells, coupling issues, and architectural risks."
 category: development
-risk: safe
+risk: low
 source: community
 source_repo: hyhmrright/brooks-lint
 source_type: community

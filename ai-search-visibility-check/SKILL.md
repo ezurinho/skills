@@ -2,7 +2,7 @@
 name: ai-search-visibility-check
 description: "Free MIT GEO audit & AI search visibility checker for ChatGPT & Google AI Overviews. Tracks brand mentions, #1 picks & citations with no API key, audits sites/GitHub repos, and verifies fixes."
 category: seo
-risk: safe
+risk: low
 version: 0.6.0
 source: https://github.com/cooleryu/opengeo/tree/4510302178747b471e314a4ce6d61908f248f16b/plugin/skills/ai-search-visibility-check
 source_repo: cooleryu/opengeo

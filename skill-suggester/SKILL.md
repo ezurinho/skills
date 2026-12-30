@@ -2,7 +2,7 @@
 name: skill-suggester
 version: 1.0.0
 description: "Scan prompt history for recurring patterns and unmet needs, then propose new skills or command templates"
-risk: safe
+risk: low
 source: community
 source_type: community
 source_repo: mskadu/opencode-agent-skills

@@ -1,7 +1,7 @@
 ---
 name: "blender-stylized-style"
 description: "Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, and hand-painted asset workflows. Use for non-photorealistic game and animation projects."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/stylized-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

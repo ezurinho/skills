@@ -1,7 +1,7 @@
 ---
 name: "blender-vegetation-artist"
 description: "Vegetation and foliage authoring for Blender including trees, plants, grass cards, canopy LODs, and game-friendly leaf atlases via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/vegetation-artist/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

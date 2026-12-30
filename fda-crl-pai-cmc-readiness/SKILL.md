@@ -2,7 +2,7 @@
 name: fda-crl-pai-cmc-readiness
 description: Benchmark FDA Pre-Approval Inspection (PAI) and CMC rejection risks against 467 official openFDA NDA and BLA Complete Response Letters to prepare QA, CMC, and MSAT teams before filing.
 category: general
-risk: safe
+risk: low
 source: https://github.com/opvia/gxp-agent-skills
 source_repo: opvia/gxp-agent-skills
 source_type: official

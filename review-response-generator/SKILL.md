@@ -2,7 +2,7 @@
 name: review-response-generator
 description: "Review Response Generator. Use when working with review text and verified business context."
 category: Local SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -1,7 +1,7 @@
 ---
 name: headline-psychologist
 description: "Draft and compare audience-aware headlines when copy needs clearer relevance and curiosity without clickbait or unsupported promises."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-04"
 license: CC-BY-4.0

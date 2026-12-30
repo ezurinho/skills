@@ -2,7 +2,7 @@
 name: bagit-payload-oxum-audit
 description: "Recompute the payload's octet and stream counts and compare them with the supplied BagIt Payload-Oxum value."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

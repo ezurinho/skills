@@ -2,7 +2,7 @@
 name: competitor-backlink-idea-generator
 description: "Competitor Backlink Idea Generator. Use when working with your niche and competitor backlink examples or export."
 category: Competitor Analysis
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

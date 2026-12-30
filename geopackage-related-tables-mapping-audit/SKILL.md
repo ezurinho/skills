@@ -2,7 +2,7 @@
 name: geopackage-related-tables-mapping-audit
 description: "Detect mapping rows whose base or related IDs no longer exist in a captured GeoPackage relation."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

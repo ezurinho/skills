@@ -2,7 +2,7 @@
 name: de-ai-writer
 description: "Chinese AI-smell removal engine: 35 Chinese AI-tell patterns (赋能/闭环), AI-smell scoring, de-AI rewriting, style clone. Use when a Chinese draft reads machine-written or the user asks 去AI味."
 category: content-writing
-risk: safe
+risk: low
 source: community
 source_repo: jiawood2006/hermes-skills
 source_type: community

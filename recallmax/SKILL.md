@@ -2,7 +2,7 @@
 name: recallmax
 description: "Prepare source-linked conversation handoffs and bounded document summaries, preserving decisions, uncertainty and task state within the host context limit."
 category: memory
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-13"
 author: christopherlhammer11-ai

@@ -2,7 +2,7 @@
 name: http-range-response-testing
 description: "Verify HTTP byte-range server behavior on deterministic loopback routes across 206 Partial Content, Content-Range, 416, If-Range validators, suffix/open ranges, and multi-range."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-01"

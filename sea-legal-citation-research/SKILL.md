@@ -2,7 +2,7 @@
 name: sea-legal-citation-research
 description: "Verify statutes, exact article citations, amendment status, and court decisions across Indonesia, Singapore, Malaysia, Brunei, and Sri Lanka using primary-source legal MCP readers."
 category: legal
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-20"

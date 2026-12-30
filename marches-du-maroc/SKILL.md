@@ -2,7 +2,7 @@
 name: marches-du-maroc
 description: "Search Moroccan public procurement over MCP: open tenders, purchase orders, buyers, winning companies and price benchmarks. Use when asked about tenders, public buyers or public bid pricing in Morocco."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-13"

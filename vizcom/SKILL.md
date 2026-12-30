@@ -1,7 +1,7 @@
 ---
 name: vizcom
 description: AI-powered product design tool for transforming sketches into full-fidelity 3D renders.
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-07"
 license: MIT

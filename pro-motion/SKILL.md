@@ -2,7 +2,7 @@
 name: pro-motion
 description: "Make a motion-graphics launch, brand or promo film audio first: plan the music, then render the film in code (canvas to MP4) cut to the track. Use for 发布视频, 宣传片, TVC, BGM, Suno prompts."
 category: media
-risk: safe
+risk: low
 source: self
 source_repo: jack-reson8/pro-motion
 source_type: self

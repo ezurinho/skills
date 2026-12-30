@@ -1,7 +1,7 @@
 ---
 name: product-engineering-competitor-analysis
 description: 'Competitive research or a competitive brief: competitors and substitutes, their strengths and weaknesses, where to differentiate.'
-risk: safe
+risk: low
 source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official

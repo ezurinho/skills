@@ -2,7 +2,7 @@
 name: au-privacy-adm-compliance
 description: "Audit Australian software, AI workflows, and privacy policies against Privacy Act APP 1.7-1.9 ADM, APP 8 cross-border, ATO ABN/GST, and call-recording rules."
 category: security
-risk: safe
+risk: low
 license: MIT
 license_source: "https://github.com/jeremy665/au-compliance-mcp/blob/08db5cadf27fcb89bb0e199c4bfb9278863f48e8/LICENSE"
 source: "https://github.com/jeremy665/au-compliance-mcp/tree/08db5cadf27fcb89bb0e199c4bfb9278863f48e8/skills/au-privacy-adm-compliance"

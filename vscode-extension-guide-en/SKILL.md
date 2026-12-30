@@ -2,7 +2,7 @@
 name: vscode-extension-guide-en
 description: "Guide for VS Code extension development from scaffolding to Marketplace publication"
 category: core-dev
-risk: safe
+risk: low
 source: community
 source_repo: lewiswigmore/agent-skills
 source_type: community

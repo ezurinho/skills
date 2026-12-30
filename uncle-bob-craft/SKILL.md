@@ -2,7 +2,7 @@
 name: uncle-bob-craft
 description: "Use when performing code review, writing or refactoring code, or discussing architecture; complements clean-code and does not replace project linter/formatter."
 category: code-quality
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-06"
 author: antigravity-contributors

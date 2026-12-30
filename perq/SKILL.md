@@ -2,7 +2,7 @@
 name: perq
 description: "Find verified free AI credits, free tiers, startup programs and student perks for AI APIs, GPUs and dev tools, each with the vendor's source link and a last-verified date."
 category: research
-risk: safe
+risk: low
 source: "https://github.com/f-o-x11/perq-skill"
 source_repo: "f-o-x11/perq-skill"
 source_type: official

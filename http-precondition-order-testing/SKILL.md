@@ -2,7 +2,7 @@
 name: http-precondition-order-testing
 description: "Check RFC 9110 precondition order for controlled GET, HEAD, and PATCH cases, including stale writes and competing validators."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-02"

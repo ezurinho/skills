@@ -1,7 +1,7 @@
 ---
 name: risk-manager
 description: Monitor portfolio risk, R-multiples, and position limits. Creates hedging strategies, calculates expectancy, and analyzes proposed stop-loss levels.
-risk: safe
+risk: low
 source: community
 date_added: '2026-02-27'
 license: MIT

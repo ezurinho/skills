@@ -2,7 +2,7 @@
 name: weather-data-lifecycle-management
 description: "Manage ownership, retention, and cleanup of downloaded weather data across one-shot jobs, interactive viewers, caches, failures, and cancellation."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-24"

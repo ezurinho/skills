@@ -2,7 +2,7 @@
 name: otc-fund-holding-period-check
 description: "Read-only holding-period and prospectus-based redemption-fee audit for China OTC mutual fund exports (no order execution or wallet access)."
 category: data-science
-risk: safe
+risk: low
 source: https://github.com/Hithink-Tech-Org/ThsFund-Skill/tree/1492d0c6405b0d9f2ff5a0137e6eef9fc9ea507b
 source_type: official
 source_repo: Hithink-Tech-Org/ThsFund-Skill

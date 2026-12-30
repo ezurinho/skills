@@ -1,7 +1,7 @@
 ---
 name: "blender-character-artist"
 description: "AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animation-ready meshes. Use for game characters, facial expressions, and production character assets in Blender via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/character-artist/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

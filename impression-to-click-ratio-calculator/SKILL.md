@@ -2,7 +2,7 @@
 name: impression-to-click-ratio-calculator
 description: "Impression-to-Click Ratio Calculator. Use when working with clicks and impressions for the same scope."
 category: SEO Performance
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

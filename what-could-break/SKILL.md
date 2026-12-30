@@ -2,7 +2,7 @@
 name: what-could-break
 description: "Find what a change breaks outside its own diff, then prove the one fact that makes it safe by running real code. Use before any multi-file edit or an edit to a shared path."
 category: development
-risk: safe
+risk: low
 source: community
 source_repo: stas4000/what-could-break
 source_type: community

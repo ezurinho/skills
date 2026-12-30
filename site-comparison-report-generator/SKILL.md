@@ -2,7 +2,7 @@
 name: site-comparison-report-generator
 description: "Site Comparison Report Generator. Use when working with two or more sites and the user's comparison goal."
 category: SEO Performance
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

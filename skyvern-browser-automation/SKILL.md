@@ -2,7 +2,7 @@
 name: skyvern-browser-automation
 description: "AI-powered browser automation — navigate sites, fill forms, extract structured data, log in with stored credentials, and build reusable workflows."
 category: browser-automation
-risk: safe
+risk: low
 source: community
 source_repo: Skyvern-AI/skyvern
 source_type: official

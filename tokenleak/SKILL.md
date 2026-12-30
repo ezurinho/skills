@@ -2,7 +2,7 @@
 name: tokenleak
 description: "Token-lean rules for coding agents: cut the context re-sent on every later call (big reads, noisy logs, re-reads, serial calls) without losing correctness."
 category: development
-risk: safe
+risk: low
 source: community
 source_repo: Pazificateur69/tokenleak
 source_type: official

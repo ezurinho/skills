@@ -2,7 +2,7 @@
 name: anti-sycophancy
 version: 2.0.0
 description: "Eliminate sycophantic agreement patterns in AI responses. Load via /skill anti-sycophancy."
-risk: safe
+risk: low
 source: community
 source_type: community
 source_repo: mskadu/opencode-agent-skills

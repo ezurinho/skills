@@ -2,7 +2,7 @@
 name: csv-manual-export
 description: 'CSV Manual Export: a UTF-8 CSV template from a confirmed field list, empty by default, with no invented columns or values. Use for an import, staging or handoff file.'
 category: business
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-28"

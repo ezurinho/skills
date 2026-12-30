@@ -1,7 +1,7 @@
 ---
 name: c4-container
 description: Expert C4 Container-level documentation specialist.
-risk: none
+risk: low
 source: community
 date_added: '2026-02-27'
 license: MIT

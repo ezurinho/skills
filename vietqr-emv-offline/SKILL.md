@@ -2,7 +2,7 @@
 name: vietqr-emv-offline
 description: "Generate, decode, verify, and render offline EMVCo / Napas 247 VietQR payment payloads and SVG QR codes for 57 Vietnamese banks using zero-dependency pure Python."
 category: development
-risk: safe
+risk: low
 source: https://github.com/vutantai95/vietqr-emv-python/blob/42bf9aa781af43c9db24f35e654fbc5de9ee06f7/SKILL.md
 source_repo: vutantai95/vietqr-emv-python
 source_type: community

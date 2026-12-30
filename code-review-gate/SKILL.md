@@ -2,7 +2,7 @@
 name: code-review-gate
 description: "Run an evidence-based pull request review gate with a P0-P3 severity rubric, DB migration and flaky-test checks, and an APPROVE or REQUEST_CHANGES verdict."
 category: development
-risk: safe
+risk: low
 source: https://github.com/zorizavod/agent-team-skills/tree/804a5f56a07062083a7c5881da30100aee04ee06/skills/code-review-gate
 source_repo: zorizavod/agent-team-skills
 source_type: community

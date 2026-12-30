@@ -1,7 +1,7 @@
 ---
 name: "blender-rendering"
 description: "Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, color management, and render optimization. Use for final output and look validation via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/rendering/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

@@ -1,7 +1,7 @@
 ---
 name: code-refactoring-tech-debt
 description: "Identify technical debt from actual code and change history, estimate its impact, and prioritize bounded improvements with explicit assumptions."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

@@ -2,7 +2,7 @@
 name: two-js
 description: "Design a Two.js vector scene with predictable group pivots and frame-rate-independent playback."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-14"

@@ -2,7 +2,7 @@
 name: content-freshness-checker
 description: "Content Freshness Checker. Use when working with content and known publication or update date if available."
 category: Content SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

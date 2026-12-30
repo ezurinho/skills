@@ -2,6 +2,33 @@
 
 All notable changes to this repo.
 
+## 1.5.0 - 2026-12-30
+
+- Improve the repo agent learning: a scope success rate now blends with
+  the kind rate by how many tries the scope has, so a scope with few tries
+  leans on the kind rate. `status` shows the overall confidence too.
+- The report line counts only active blocks, so an expired cooldown is not
+  counted as blocked.
+- Add a new action `fix_risk_words`: the risk words `safe` and `none` mean
+  low, so the agent changes them to `low` with the same checks as the other
+  safe fixes. `check_skills.py --fix` still leaves them alone and now counts
+  them in `risk_word_skills` and `risk_word_kinds`.
+- Add a new check `docs_flags`: every flag in a `python tools/<tool>.py`
+  command in the docs must exist in that tool.
+- Add a new action `fix_docs_flags`: a documented flag typo becomes the
+  closest real flag when the match is clear.
+- Make observation more useful: the scan reports counts by error and warning
+  type and the fixable risk words; tests show cached or fresh state.
+- Make observation faster: a cold dry run skips the scan fingerprint pass,
+  and `--refresh-scan` saves a fresh scan cache after the scan.
+- Raise the default test timeout to 300 seconds and add `--tests-timeout`
+  to `run` for slow PCs.
+- Add 7 tests to `tools/test_tools.py` (74 in total).
+- Update `README.md`, `tools/README.md` and `CHANGELOG.md` for 1.5.0.
+- Real agent run: fixed 1,325 skills with the risk word action (`safe`:
+  1,274, `none`: 51). Errors in `tools/check_skills.py` drop from 1,646 to
+  321.
+
 ## 1.4.0 - 2026-12-29
 
 - Improve the repo agent learning: recency-weighted success rates,

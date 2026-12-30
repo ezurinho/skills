@@ -1,7 +1,7 @@
 ---
 name: seo-aeo-schema-generator
 description: "Generates and validates implementation-ready JSON-LD structured data for relevant page types and rich-result eligibility."
-risk: safe
+risk: low
 source: community
 date_added: "2026-04-01"
 license: CC-BY-4.0

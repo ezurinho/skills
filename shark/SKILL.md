@@ -2,7 +2,7 @@
 name: shark
 description: "Pitch a business idea to a Shark Tank-style panel of Claude sub-agent investors who grill it, hear a founder agent answer, and each go IN or OUT with a practice offer."
 category: business
-risk: safe
+risk: low
 source: community
 source_repo: alexyc9381/shark-skill
 source_type: community

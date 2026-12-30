@@ -2,7 +2,7 @@
 name: cv-generator
 description: "Generate professional, ATS-optimized CVs for FlowCV, Canva, Google Docs, or Word. Handles multi-source merging, JD targeting, seniority adaptation, and humanized rewriting. Outputs paste-ready text with an ATS flaw report and improvement suggestions."
 category: content
-risk: safe
+risk: low
 source: community
 date_added: "2026-06-06"
 author: "WHOISABHISHEKADHIKARI"

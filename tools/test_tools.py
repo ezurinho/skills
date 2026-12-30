@@ -9,6 +9,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 TOOLS_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, TOOLS_DIR)
@@ -552,6 +553,40 @@ class FixTests(TempRootCase):
         self.assertEqual(self.parsed("spaced")[0]["risk"], "low")
         self.assertIn("risk: safe", self.read_text("bad"))
         self.assertNotIn("risk:", self.read_text("missing"))
+
+    def test_risk_word_helper_and_counts(self):
+        write_skill(self.root, "safe-one", skill_text("safe-one", risk="safe", tags=["a"], tools=["b"]))
+        write_skill(self.root, "none-one", skill_text("none-one", risk="none", tags=["a"], tools=["b"]))
+        write_skill(self.root, "unknown-one", skill_text("unknown-one", risk="unknown", tags=["a"], tools=["b"]))
+        write_skill(self.root, "good-one", skill_text("good-one", risk="low", tags=["a"], tools=["b"]))
+        dry = check_skills.check_root(self.root, fix=True, dry_run=True)
+        self.assertEqual(dry["fixed"], 0)
+        self.assertEqual(dry["risk_word_skills"], 2)
+        self.assertEqual(dry["risk_word_kinds"], {"safe": 1, "none": 1})
+        result = check_skills.check_root(self.root, fix=True)
+        self.assertEqual(result["fixed"], 0)
+        self.assertEqual(result["risk_word_skills"], 2)
+        self.assertEqual(result["risk_word_kinds"], {"safe": 1, "none": 1})
+        self.assertEqual(result["errors"], 3)
+        self.assertIn("risk: safe", self.read_text("safe-one"))
+        fields, _, _ = self.parsed("safe-one")
+        self.assertEqual(check_skills.risk_word_fix(fields), ("safe", "low"))
+        self.assertIsNone(check_skills.risk_word_fix(self.parsed("unknown-one")[0]))
+        new_text, applied = check_skills.plan_risk_word(self.read_text("safe-one"), "safe-one", fields)
+        self.assertEqual(applied, ("safe", "low"))
+        self.assertIn("risk: low", new_text)
+        self.assertNotIn("risk: safe", new_text)
+        crlf = (
+            "---\r\nname: crlf-one\r\ndescription: Fine.\r\nrisk: none\r\n"
+            "date_added: '2026-03-06'\r\ntags: [a]\r\ntools: [b]\r\n---\r\nBody\r\n"
+        )
+        write_skill(self.root, "crlf-one", crlf)
+        fields, _, _ = self.parsed("crlf-one")
+        new_text, applied = check_skills.plan_risk_word(crlf, "crlf-one", fields)
+        self.assertEqual(applied, ("none", "low"))
+        self.assertEqual(new_text.count("\n"), new_text.count("\r\n"))
+        self.assertIn("risk: low\r\n", new_text)
+        self.assertIn("Body\r\n", new_text)
 
     def test_fix_preserves_bom_crlf_body_and_extra_keys(self):
         raw = (
@@ -1568,6 +1603,197 @@ class AgentTests(TempRootCase):
         dry = agent.run_cycle({"root": other.name, "run_tests": False, "dryRun": True})
         self.assertIsNone(dry["chosen"])
         self.assertFalse(os.path.exists(os.path.join(other.name, ".agent")))
+
+    def test_fix_risk_words_action(self):
+        write_skill(self.root, "safe-one", skill_text("safe-one", risk="safe", tags=["web"], tools=["claude-code"]))
+        write_skill(self.root, "none-one", skill_text("none-one", risk="none", tags=["web"], tools=["claude-code"]))
+        write_skill(self.root, "unknown-one", skill_text("unknown-one", risk="unknown", tags=["web"], tools=["claude-code"]))
+        write_skill(self.root, "good-one", skill_text("good-one", risk="low", tags=["web"], tools=["claude-code"]))
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n4 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skills_check"]["ok"])
+        self.assertEqual(
+            observation["metrics"]["skills"]["error_kinds"]["risk is not low, medium, high or critical"], 3
+        )
+        self.assertEqual(observation["metrics"]["fixable"]["risk_words"]["skills"], 2)
+        self.assertEqual(observation["metrics"]["fixable"]["risk_words"]["kinds"], {"safe": 1, "none": 1})
+        self.assertEqual(observation["metrics"]["fixable"]["skills"], 0)
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        self.assertEqual([item["kind"] for item in candidates], ["fix_risk_words"])
+        candidate = candidates[0]
+        self.assertEqual(candidate["context"], "skills")
+        self.assertEqual(candidate["title"], "Fix risk words")
+        dry = agent.act(candidate, {"root": self.root, "dryRun": True})
+        self.assertTrue(dry["ok"])
+        self.assertTrue(dry["changed"])
+        self.assertIn("would fix 2 skills", dry["detail"])
+        self.assertIn("safe: 1", dry["detail"])
+        with open(os.path.join(self.root, "safe-one", "SKILL.md"), encoding="utf-8") as handle:
+            self.assertIn("risk: safe", handle.read())
+        report = agent.run_cycle({"root": self.root, "run_tests": False})
+        self.assertEqual(report["chosen"]["kind"], "fix_risk_words")
+        self.assertTrue(report["result"]["changed"])
+        self.assertIn("fixed 2 skills", report["result"]["detail"])
+        self.assertEqual(report["report_line"], "agent: Fix risk words · hit rate 100% (1/1) · 0 blocked")
+        for folder, expected in (("safe-one", "low"), ("none-one", "low"), ("unknown-one", "unknown")):
+            with open(os.path.join(self.root, folder, "SKILL.md"), encoding="utf-8") as handle:
+                self.assertIn("risk: " + expected, handle.read())
+        memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
+        self.assertEqual(memory["stats"]["fix_risk_words"]["wins"], 1)
+        self.assertEqual(memory["stats"]["fix_risk_words"]["tries"], 1)
+        self.assertEqual(memory["last_observation"]["fixable"]["risk_words"], 2)
+        again = agent.act(candidate, {"root": self.root})
+        self.assertTrue(again["ok"])
+        self.assertFalse(again["changed"])
+        self.assertIn("no risk words to fix", again["detail"])
+        after = agent.observe({"root": self.root, "run_tests": False})
+        self.assertEqual(after["metrics"]["skills"]["errors"], 1)
+        self.assertEqual(after["metrics"]["fixable"]["risk_words"]["skills"], 0)
+
+    def test_docs_flags_check_and_fix(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_file(
+            self.root,
+            "README.md",
+            "# Skills\n\nCurrent version: 1.2.0\n\n1 skills in total.\n\n"
+            "Run `python tools/agent.py run --dryrun --json`.\n",
+        )
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        write_file(
+            self.root,
+            "tools/README.md",
+            "# Tools\n\n| Tool | What it does |\n| --- | --- |\n| `agent.py` | Run one repo agent cycle. |\n",
+        )
+        write_file(
+            self.root,
+            "tools/agent.py",
+            "import argparse\nparser = argparse.ArgumentParser()\n"
+            "parser.add_argument('--dry-run')\nparser.add_argument('--json')\n",
+        )
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["docs_flags"]["ok"])
+        self.assertIn("--dryrun", checks["docs_flags"]["detail"])
+        self.assertEqual(len(observation["metrics"]["docs"]["missing_flags"]), 1)
+        self.assertEqual(observation["metrics"]["docs"]["fixable_flags"][0]["replacement"], "--dry-run")
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        self.assertEqual([item["kind"] for item in candidates], ["fix_docs_flags"])
+        candidate = candidates[0]
+        self.assertEqual(candidate["context"], "docs")
+        dry = agent.act(candidate, {"root": self.root, "dryRun": True})
+        self.assertTrue(dry["changed"])
+        self.assertIn("--dryrun -> --dry-run", dry["detail"])
+        with open(os.path.join(self.root, "README.md"), encoding="utf-8") as handle:
+            self.assertIn("--dryrun", handle.read())
+        result = agent.act(candidate, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        self.assertIn("0 missing left", result["detail"])
+        with open(os.path.join(self.root, "README.md"), encoding="utf-8") as handle:
+            text = handle.read()
+        self.assertIn("run --dry-run --json", text)
+        again = agent.act(candidate, {"root": self.root})
+        self.assertTrue(again["ok"])
+        self.assertFalse(again["changed"])
+        self.assertIn("already match", again["detail"])
+        self.assertTrue(agent.docs_flags_info(self.root)["ok"])
+        write_file(
+            self.root,
+            "README.md",
+            "# Skills\n\nCurrent version: 1.2.0\n\n1 skills in total.\n\n"
+            "Run `python tools/agent.py run --ghostflag`.\n",
+        )
+        info = agent.docs_flags_info(self.root)
+        self.assertFalse(info["ok"])
+        self.assertEqual(info["fixable_flags"], [])
+        obs = agent.observe({"root": self.root, "run_tests": False})
+        self.assertEqual(agent.decide(obs, memory=agent.new_memory()), [])
+        bad = agent.act({"kind": "fix_docs_flags", "context": "docs"}, {"root": self.root})
+        self.assertFalse(bad["ok"])
+        self.assertIn("no close match", bad["detail"])
+
+    def test_context_rate_blends_with_kind_history(self):
+        good = {"kind": "fix_tools_readme", "context": "tools/a.md", "score": 0.5}
+        bad = {"kind": "fix_tools_readme", "context": "tools/b.md", "score": 0.5}
+        for _ in range(4):
+            agent.learn(good, {"ok": True, "detail": "done"}, {"root": self.root})
+        agent.learn(bad, {"ok": False, "detail": "fail"}, {"root": self.root})
+        memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
+        kind_rate = agent.rate("fix_tools_readme", memory)
+        ctx_rate = agent.rate("fix_tools_readme", memory, "tools/b.md")
+        self.assertGreater(ctx_rate, 1 / 3)
+        self.assertLess(ctx_rate, kind_rate)
+        self.assertGreater(ctx_rate, 0.5)
+        for _ in range(4):
+            agent.learn(bad, {"ok": False, "detail": "fail"}, {"root": self.root})
+        memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
+        later = agent.rate("fix_tools_readme", memory, "tools/b.md")
+        self.assertLess(later, ctx_rate)
+        self.assertLess(later, 0.5)
+        self.assertGreater(later, 0.15)
+
+    def test_report_line_counts_active_blocks(self):
+        memory = {
+            "stats": {"fix_readme_count": {"wins": 0, "losses": 2, "tries": 2, "last": "", "streak": 2}},
+            "blocked": [
+                {
+                    "kind": "fix_readme_count",
+                    "context": "README.md",
+                    "failures": 2,
+                    "since": "2026-12-29T00:00:00Z",
+                    "until": "2026-12-30T00:00:00Z",
+                }
+            ],
+            "history": [],
+        }
+        active = agent.report_line("Fix README skill count", memory, "2026-12-29T12:00:00Z")
+        self.assertIn("1 blocked", active)
+        expired = agent.report_line("Fix README skill count", memory, "2026-12-30T01:00:00Z")
+        self.assertIn("0 blocked", expired)
+        self.assertIn("hit rate 0% (0/2)", expired)
+
+    def test_scan_skips_fingerprint_on_cold_dry_run(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n1 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        calls = []
+        real = agent._skill_fingerprint
+
+        def counted(root):
+            calls.append(root)
+            return real(root)
+
+        cache_file = os.path.join(self.root, ".agent", "scan-cache.json")
+        with mock.patch.object(agent, "_skill_fingerprint", side_effect=counted):
+            dry = agent.observe({"root": self.root, "run_tests": False, "dryRun": True})
+            self.assertEqual(calls, [])
+            self.assertFalse(dry["metrics"]["timings"]["scan_cached"])
+            self.assertFalse(os.path.exists(cache_file))
+            cold = agent.observe({"root": self.root, "run_tests": False})
+            self.assertEqual(len(calls), 1)
+            self.assertFalse(cold["metrics"]["timings"]["scan_cached"])
+            self.assertTrue(os.path.isfile(cache_file))
+            warm = agent.observe({"root": self.root, "run_tests": False})
+            self.assertEqual(len(calls), 2)
+            self.assertTrue(warm["metrics"]["timings"]["scan_cached"])
+            refreshed = agent.observe({"root": self.root, "run_tests": False, "refresh_scan": True})
+            self.assertEqual(len(calls), 3)
+            self.assertFalse(refreshed["metrics"]["timings"]["scan_cached"])
+            again = agent.observe({"root": self.root, "run_tests": False})
+            self.assertEqual(len(calls), 4)
+            self.assertTrue(again["metrics"]["timings"]["scan_cached"])
+
+    def test_observe_metrics_include_kinds(self):
+        self.make_repo()
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        skills = observation["metrics"]["skills"]
+        self.assertEqual(skills["error_kinds"], {"name does not match folder": 1})
+        self.assertEqual(skills["warning_kinds"], {"risk is not lowercase": 1})
+        self.assertIn("docs_flags", [check["name"] for check in observation["checks"]])
+        self.assertIn("tests", observation["metrics"])
+        self.assertIn("scan_cache_check", observation["metrics"]["timings"])
 
     def test_old_memory_loads_and_health_flags_missing_streak(self):
         raw = {

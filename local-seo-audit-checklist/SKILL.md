@@ -2,7 +2,7 @@
 name: local-seo-audit-checklist
 description: "Local SEO Audit Checklist. Use when working with business type, location and profile or site details."
 category: Local SEO
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

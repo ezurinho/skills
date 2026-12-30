@@ -1,7 +1,7 @@
 ---
 name: audit-agent-run-evidence
 description: "Use when an agent, harness, gateway, MCP workflow, or multi-step automation claims completion and the available traces, checkpoints, approvals, tool calls, or deployment records must be judged without trusting self-reported success."
-risk: safe
+risk: low
 source: self
 date_added: "2026-08-19"
 license: CC-BY-4.0

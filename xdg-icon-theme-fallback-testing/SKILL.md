@@ -2,7 +2,7 @@
 name: xdg-icon-theme-fallback-testing
 description: "Check icon choice across captured theme inheritance, size candidates and hicolor fallback for one requested icon."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-05"

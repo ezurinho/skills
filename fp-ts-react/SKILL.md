@@ -1,7 +1,7 @@
 ---
 name: fp-ts-react
 description: "Practical patterns for using fp-ts with React - hooks, state, forms, data fetching. Use when building React apps with functional programming patterns. Includes version-specific React patterns requiring project verification."
-risk: safe
+risk: low
 source: "https://github.com/whatiskadudoing/fp-ts-skills"
 date_added: "2026-02-27"
 license: MIT

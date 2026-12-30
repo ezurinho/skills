@@ -2,7 +2,7 @@
 name: ranking-progress-tracker
 description: "Ranking Progress Tracker. Use when working with dated keyword positions with engine, market and device."
 category: SEO Performance
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

@@ -1,7 +1,7 @@
 ---
 name: "blender-qa-review"
 description: "Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audits, and ship/no-ship verdicts via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/qa-review/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

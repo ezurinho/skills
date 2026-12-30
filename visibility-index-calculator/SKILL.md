@@ -2,7 +2,7 @@
 name: visibility-index-calculator
 description: "Visibility Index Calculator. Use when working with keyword weights and rank-to-CTR mapping with rankings."
 category: SEO Performance
-risk: safe
+risk: low
 source: self
 source_repo: WHOISABHISHEKADHIKARI/100seotools
 source_type: self

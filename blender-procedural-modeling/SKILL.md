@@ -1,7 +1,7 @@
 ---
 name: "blender-procedural-modeling"
 description: "Procedural asset creation for rocks, buildings, vegetation, roads, terrain, pipes, cables, and sci-fi panels using Geometry Nodes and modifier-based workflows in Blender via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/procedural-modeling/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

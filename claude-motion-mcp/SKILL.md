@@ -2,7 +2,7 @@
 name: claude-motion-mcp
 description: "Plan 60fps code-rendered motion graphics storyboards and HTML/CSS/JS snippets via the zero-auth NENE Video Remote MCP server before exporting 4K/1080p MP4 or VP9 Alpha WebM."
 category: development
-risk: safe
+risk: low
 source: "tengbot/claude-motion-mcp (MIT)"
 source_repo: "tengbot/claude-motion-mcp"
 source_type: official

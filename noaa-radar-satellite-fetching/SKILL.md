@@ -2,7 +2,7 @@
 name: noaa-radar-satellite-fetching
 description: "Retrieve NOAA NEXRAD and GOES products from public cloud archives using verified site, product, channel, sector, and scan-time selection."
 category: data
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-24"

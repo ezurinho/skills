@@ -2,7 +2,7 @@
 name: tiktok-slideshows
 description: "Plan TikTok and Instagram photo slideshows that bring users to an app: hooks, slide-by-slide recipes, picture briefs, captions and a read-the-numbers loop."
 category: marketing
-risk: safe
+risk: low
 source: https://github.com/tomoyaf/tiktok-slideshow-skill
 source_repo: tomoyaf/tiktok-slideshow-skill
 source_type: official

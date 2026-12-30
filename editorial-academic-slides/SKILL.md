@@ -2,7 +2,7 @@
 name: editorial-academic-slides
 description: "Design editorial-style academic decks: gradient-scrim photo covers, serif/sans hierarchy, and 10 reusable layouts for papers, lab meetings, and course talks."
 category: design
-risk: none
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-19"

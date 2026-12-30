@@ -2,7 +2,7 @@
 name: idea-evaluator
 description: "Evaluates an idea by hosting a multi-turn debate between a Pro and Con agent, delivering a final verdict on whether it's worth pursuing."
 category: agent-orchestration
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-09-18"

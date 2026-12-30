@@ -1,7 +1,7 @@
 ---
 name: wp-acf-to-blocks
 description: "Inventory WordPress ACF fields, repeaters and Flexible Content before migrating to Gutenberg blocks and Block Bindings while preserving existing post metadata."
-risk: safe
+risk: low
 source: https://github.com/Guerrier-florian/wp-acf-to-blocks
 source_repo: Guerrier-florian/wp-acf-to-blocks
 source_type: community

@@ -1,7 +1,7 @@
 ---
 name: service-mesh-expert
 description: "Review Istio or Linkerd topology, traffic policies, mTLS, observability and multi-cluster operations within an authorized environment."
-risk: safe
+risk: low
 source: community
 date_added: "2026-02-27"
 license: MIT

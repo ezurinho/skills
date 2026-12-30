@@ -2,7 +2,7 @@
 name: "suzhe-ui"
 description: "Build restrained commerce and editorial web UIs with CJK/Latin tokens, one signature visual per page, device-tiered motion, and 16 rejected anti-patterns."
 category: "frontend"
-risk: "none"
+risk: low
 source: "https://github.com/suzhe-ai/suzhe-ui"
 source_repo: "suzhe-ai/suzhe-ui"
 source_type: "community"

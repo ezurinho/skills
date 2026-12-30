@@ -2,7 +2,7 @@
 name: vibe-security-guard
 description: "Run a 16-rule pre-launch static security checklist for AI-generated Next.js, Supabase, Stripe, and Node/Python web apps before deployment."
 category: security
-risk: safe
+risk: low
 source: self
 source_type: self
 license: MIT

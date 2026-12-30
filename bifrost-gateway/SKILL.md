@@ -2,7 +2,7 @@
 name: bifrost-gateway
 description: "Run and configure Bifrost, the open-source AI gateway: one OpenAI-compatible API for 20+ LLM providers with fallbacks, virtual keys and budgets, semantic caching, observability and an MCP gateway."
 category: ai-ml
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-10-27"

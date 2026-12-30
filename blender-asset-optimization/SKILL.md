@@ -1,7 +1,7 @@
 ---
 name: "blender-asset-optimization"
 description: "Validates and optimizes Blender assets for polycount, topology, UV efficiency, material count, naming, collections, and game-ready performance. Use before export on all production assets via MCP."
-risk: "safe"
+risk: low
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/asset-optimization/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"

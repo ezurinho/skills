@@ -2,7 +2,7 @@
 name: mac-api-connection-diagnostics
 description: "Diagnose an API or website connection failure from a Mac with Kilobat's read-only JSON probes before changing application code or network settings."
 category: development
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-11-01"
