@@ -2,6 +2,30 @@
 
 All notable changes to this repo.
 
+## 1.6.0 - 2026-12-30
+
+- Add a new check `changelog_history`: every CHANGELOG version heading must
+  have a valid date, versions must be unique and newest first.
+- Add a new action `fix_changelog_order`: when the CHANGELOG entries are out
+  of order and the versions are unique, the agent sorts them newest first.
+- Add a new check `readme_agent`: README.md must keep the Repo agent section
+  from the shared spec: the loop, the CLI commands, the memory path and the
+  report line example.
+- Add a new check `duplicate_skills` and action `write_duplicate_report`:
+  folders that share one cleaned name are listed in
+  `.agent/duplicate-skills.md` for review. The agent never deletes skills.
+- Learning and memory: blocks whose cooldown ended more than 7 days ago are
+  flagged by `memory_health` and dropped by `compact_memory`. `status` shows
+  the last five outcomes (`W`/`L`) for each action kind and scope.
+- Observation reports active, expired and stale blocks and the duplicate
+  groups; the memory snapshot keeps the duplicate count.
+- Add 5 tests to `tools/test_tools.py` (79 in total).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md` and
+  `.agent/memory.json` for 1.6.0.
+- Real agent run: wrote `.agent/duplicate-skills.md` with 31 name groups
+  (62 folders). Report line:
+  `agent: Write duplicate skill report · hit rate 100% (4/4) · 0 blocked`.
+
 ## 1.5.0 - 2026-12-30
 
 - Improve the repo agent learning: a scope success rate now blends with

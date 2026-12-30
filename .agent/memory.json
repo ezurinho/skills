@@ -14,6 +14,13 @@
       "tries": 1,
       "last": "2026-12-30T04:19:18Z",
       "streak": 0
+    },
+    "write_duplicate_report": {
+      "wins": 1,
+      "losses": 0,
+      "tries": 1,
+      "last": "2026-12-30T08:10:54Z",
+      "streak": 0
     }
   },
   "contexts": {
@@ -32,6 +39,15 @@
         "losses": 0,
         "tries": 1,
         "last": "2026-12-30T04:19:18Z",
+        "streak": 0
+      }
+    },
+    "write_duplicate_report": {
+      ".agent/duplicate-skills.md": {
+        "wins": 1,
+        "losses": 0,
+        "tries": 1,
+        "last": "2026-12-30T08:10:54Z",
         "streak": 0
       }
     }
@@ -61,35 +77,48 @@
       "score": 0.5625,
       "ok": true,
       "detail": "fixed 1,325 skills (1,325 changes) in 6.4s [safe: 1,274, none: 51]"
+    },
+    {
+      "ts": "2026-12-30T08:10:54Z",
+      "kind": "write_duplicate_report",
+      "context": ".agent/duplicate-skills.md",
+      "score": 0.28125,
+      "ok": true,
+      "detail": "wrote 31 duplicate groups (62 folders) to .agent/duplicate-skills.md"
     }
   ],
   "last_observation": {
-    "timestamp": "2026-12-30T04:19:12Z",
-    "version": "1.5.0",
-    "checks_ok": 9,
+    "timestamp": "2026-12-30T08:11:30Z",
+    "version": "1.6.0",
+    "checks_ok": 11,
     "checks_failed": [
-      "skills_check"
+      "skills_check",
+      "duplicate_skills"
     ],
     "skills": {
       "total": 16220,
-      "errors": 1646,
+      "errors": 321,
       "warnings": 55480
     },
     "fixable": {
       "skills": 0,
       "changes": 0,
-      "risk_words": 1325
+      "risk_words": 0
     },
     "tests": {
-      "total": 74,
-      "passed": 74,
+      "total": 79,
+      "passed": 79,
       "failed": 0
     },
+    "duplicates": {
+      "groups": 31,
+      "report_current": true
+    },
     "errors": [
-      "skills: risk is not low, medium, high or critical (1,372)",
       "skills: no front matter (271)",
+      "skills: risk is not low, medium, high or critical (47)",
       "skills: missing description (3)"
     ],
-    "top_error": "skills: risk is not low, medium, high or critical (1,372)"
+    "top_error": "skills: no front matter (271)"
   }
 }

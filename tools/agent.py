@@ -29,16 +29,21 @@ BLOCK_COOLDOWN_SECONDS = 24 * 3600
 MAX_COOLDOWN_SECONDS = 7 * 24 * 3600
 CONFIDENCE_PRIOR = 4
 CONTEXT_PRIOR = 4
+STALE_BLOCK_SECONDS = 7 * 24 * 3600
+RECENT_LIMIT = 5
 SCAN_CACHE_VERSION = 2
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 3600
 TEST_TIMEOUT = 300
 VERSION_RE = re.compile(r"^##\s+(\d+\.\d+\.\d+)(?:\s+-\s+(\d{4}-\d{2}-\d{2}))?\s*$", re.M)
+CHANGELOG_HEADING_RE = re.compile(r"^##\s+(\d+\.\d+\.\d+)(?:\s+-\s+(\S+))?\s*$", re.M)
 README_COUNT_RE = re.compile(r"([\d,]+)\s+skills in total")
 README_VERSION_RE = re.compile(r"(Current version:\s*)(\d+\.\d+\.\d+)")
+REPORT_LINE_RE = re.compile(r"^agent: .+ · hit rate \d+% \(\d+/\d+\) · \d+ blocked\r?$", re.M)
 DOC_COMMAND_RE = re.compile(r"python\s+tools/([A-Za-z0-9_.\-]+\.py)")
 DOC_COMMAND_LINE_RE = re.compile(r"python\s+tools/([A-Za-z0-9_.\-]+\.py)([^\n`]*)")
 FLAG_RE = re.compile(r"--[A-Za-z][A-Za-z0-9-]*")
+DUPLICATE_REPORT_PATH = ".agent/duplicate-skills.md"
 TOOL_DESCRIPTIONS = {
     "agent.py": "Run one repo agent cycle and show its memory.",
     "check_skills.py": "Check every `SKILL.md`, fix safe issues and print a report.",
@@ -283,11 +288,19 @@ def hit_rate(memory):
     return wins / tries if tries else 0.0
 
 
+def _recent_outcomes(history, kind, context=None, limit=RECENT_LIMIT):
+    """Return the last outcomes for one scope as a short W/L string."""
+    entries = _scope_entries(history, kind, context)
+    window = entries[-limit:]
+    return "".join("W" if entry.get("ok") else "L" for entry in window)
+
+
 def summarize(memory, now=None):
     """Return the memory summary used by status and reports."""
     memory = memory or {}
     wins, tries = totals(memory)
     now_dt = parse_ts(now) if now else datetime.datetime.now(datetime.timezone.utc)
+    history = memory.get("history") or []
     per_kind = {}
     stats_map = memory.get("stats") or {}
     for kind in sorted(stats_map):
@@ -303,6 +316,7 @@ def summarize(memory, now=None):
             "streak": max(_int(stats.get("streak")), 0),
             "rate": round(rate(kind, memory), 4),
             "confidence": round(confidence(k_tries), 4),
+            "recent": _recent_outcomes(history, kind),
         }
     contexts = {}
     ctx_map = memory.get("contexts") or {}
@@ -324,6 +338,7 @@ def summarize(memory, now=None):
                     "streak": max(_int(stats.get("streak")), 0),
                     "rate": round(rate(kind, memory, context), 4),
                     "confidence": round(confidence(c_tries), 4),
+                    "recent": _recent_outcomes(history, kind, context),
                 }
     blocked = []
     for item in memory.get("blocked", []):
@@ -339,7 +354,6 @@ def summarize(memory, now=None):
             entry["active"] = active
             entry["cooldown_left"] = int((until - now_dt).total_seconds()) if active else 0
         blocked.append(entry)
-    history = memory.get("history") or []
     return {
         "hit_rate": hit_rate(memory),
         "confidence": round(confidence(tries), 4),
@@ -404,6 +418,166 @@ def readme_info(root):
     version_match = README_VERSION_RE.search(text)
     version = version_match.group(2) if version_match else None
     return {"exists": True, "count": count, "version": version, "error": None}
+
+
+def _version_key(version):
+    return tuple(int(part) for part in version.split("."))
+
+
+def changelog_history_info(root):
+    """Check every CHANGELOG version heading: dates, duplicates and order."""
+    path = os.path.join(root, "CHANGELOG.md")
+    if not os.path.isfile(path):
+        return {
+            "ok": False,
+            "entries": 0,
+            "problems": ["CHANGELOG.md not found"],
+            "out_of_order": [],
+            "duplicates": [],
+            "detail": "CHANGELOG.md not found",
+        }
+    try:
+        text = read_text(path)
+    except (OSError, UnicodeDecodeError) as exc:
+        detail = "cannot read CHANGELOG.md: " + str(exc)
+        return {
+            "ok": False,
+            "entries": 0,
+            "problems": [detail],
+            "out_of_order": [],
+            "duplicates": [],
+            "detail": detail,
+        }
+    headings = list(CHANGELOG_HEADING_RE.finditer(text))
+    if not headings:
+        detail = "no version heading in CHANGELOG.md"
+        return {
+            "ok": False,
+            "entries": 0,
+            "problems": [detail],
+            "out_of_order": [],
+            "duplicates": [],
+            "detail": detail,
+        }
+    problems = []
+    seen = set()
+    duplicates = []
+    versions = []
+    for match in headings:
+        version, date = match.group(1), match.group(2)
+        versions.append(version)
+        if version in seen:
+            duplicates.append(version)
+            problems.append(f"duplicate version {version}")
+        seen.add(version)
+        if not date:
+            problems.append(f"{version} has no date")
+        elif not check_skills.is_date(date):
+            problems.append(f"{version} date is not valid: {date}")
+    out_of_order = []
+    for previous, current in zip(versions, versions[1:]):
+        if _version_key(previous) <= _version_key(current):
+            out_of_order.append(f"{previous} before {current}")
+    if out_of_order:
+        problems.append("versions are not newest first: " + ", ".join(out_of_order[:3]))
+    if problems:
+        detail = "; ".join(problems[:3])
+        if len(problems) > 3:
+            detail += f" (+{len(problems) - 3} more)"
+    else:
+        detail = f"{len(headings)} CHANGELOG entries have valid dates, are unique and newest first"
+    return {
+        "ok": not problems,
+        "entries": len(headings),
+        "problems": problems,
+        "out_of_order": out_of_order,
+        "duplicates": sorted(set(duplicates)),
+        "detail": detail,
+    }
+
+
+def readme_agent_info(root):
+    """Check that README.md has the Repo agent section from the spec."""
+    path = os.path.join(root, "README.md")
+    if not os.path.isfile(path):
+        return {"ok": False, "missing": ["README.md"], "detail": "README.md not found"}
+    try:
+        text = read_text(path)
+    except (OSError, UnicodeDecodeError) as exc:
+        return {"ok": False, "missing": ["README.md"], "detail": "cannot read README.md: " + str(exc)}
+    missing = []
+    if "## Repo agent" not in text:
+        missing.append("Repo agent section")
+    for word in ("OBSERVE", "DECIDE", "ACT", "LEARN"):
+        if word not in text:
+            missing.append(word + " step")
+    if ".agent/memory.json" not in text:
+        missing.append("memory file path")
+    for command in ("run", "status", "reset-memory"):
+        if not re.search(r"python\s+tools/agent\.py\s+" + re.escape(command) + r"\b", text):
+            missing.append("agent.py " + command + " command")
+    if not REPORT_LINE_RE.search(text):
+        missing.append("report line example")
+    if missing:
+        return {
+            "ok": False,
+            "missing": missing,
+            "detail": "README Repo agent section is missing: " + ", ".join(missing),
+        }
+    return {
+        "ok": True,
+        "missing": [],
+        "detail": "README Repo agent section has the loop, CLI, memory path and report line",
+    }
+
+
+def duplicate_report_text(groups):
+    """Return the markdown text of the duplicate skill name report."""
+    folders = sum(len(item.get("folders") or []) for item in groups)
+    lines = [
+        "# Duplicate skill names",
+        "",
+        "Folders that share the same name after lowercase and punctuation cleanup.",
+        "Review them by hand. The repo agent only lists them and never deletes skills.",
+        "",
+        f"{len(groups)} groups, {folders} folders.",
+        "",
+        "| Name | Folders |",
+        "| --- | --- |",
+    ]
+    for item in groups:
+        names = ", ".join(f"`{name}`" for name in item.get("folders") or [])
+        lines.append(f"| `{item.get('key', '')}` | {names} |")
+    return "\n".join(lines) + "\n"
+
+
+def duplicates_info(root):
+    """Return groups of skill folders whose cleaned name matches."""
+    try:
+        skills = skill_meta.list_skills(root)
+    except OSError as exc:
+        return {"groups": [], "folders": 0, "report_current": False, "error": str(exc)}
+    by_name = {}
+    for folder, _ in skills:
+        key = re.sub(r"[^a-z0-9]+", "-", folder.lower()).strip("-")
+        if not key:
+            continue
+        by_name.setdefault(key, []).append(folder)
+    groups = []
+    folders = 0
+    for key in sorted(by_name):
+        names = sorted(by_name[key])
+        if len(names) > 1:
+            groups.append({"key": key, "folders": names})
+            folders += len(names)
+    report_current = False
+    path = os.path.join(root, DUPLICATE_REPORT_PATH)
+    if groups and os.path.isfile(path):
+        try:
+            report_current = read_text(path) == duplicate_report_text(groups)
+        except (OSError, UnicodeDecodeError):
+            report_current = False
+    return {"groups": groups, "folders": folders, "report_current": report_current, "error": None}
 
 
 def tool_files(root):
@@ -893,7 +1067,7 @@ def _scan_skills(root, opts):
     return scan
 
 
-def _memory_issues(raw):
+def _memory_issues(raw, now_dt=None):
     """Return a list of problems found in a raw memory object."""
     issues = []
     if not isinstance(raw, dict):
@@ -958,10 +1132,14 @@ def _memory_issues(raw):
             failures = _int(item.get("failures"), 0)
             if failures < BLOCK_LIMIT:
                 issues.append(f"blocked {label} has fewer than {BLOCK_LIMIT} failures")
-            if item.get("until") is None:
+            until_value = item.get("until")
+            until_dt = parse_ts(until_value)
+            if until_value is None:
                 issues.append(f"blocked {label} has no cooldown")
-            elif parse_ts(item.get("until")) is None:
+            elif until_dt is None:
                 issues.append(f"blocked {label} has a bad cooldown date")
+            elif now_dt is not None and (now_dt - until_dt).total_seconds() > STALE_BLOCK_SECONDS:
+                issues.append(f"blocked {label} cooldown ended long ago")
     history = raw.get("history")
     if not isinstance(history, list):
         issues.append("history is not a list")
@@ -979,17 +1157,22 @@ def _memory_issues(raw):
     return issues
 
 
-def memory_health(path):
-    """Check the memory file for shape, counts and cooldown problems."""
+def memory_health(path, now=None):
+    """Check the memory file for shape, counts, cooldowns and stale blocks."""
+    now_dt = parse_ts(now) if now else datetime.datetime.now(datetime.timezone.utc)
+    empty = {
+        "ok": True,
+        "exists": False,
+        "issues": [],
+        "detail": "no memory file yet",
+        "history": 0,
+        "blocked": 0,
+        "active_blocks": 0,
+        "expired_blocks": 0,
+        "stale_blocks": 0,
+    }
     if not path or not os.path.isfile(path):
-        return {
-            "ok": True,
-            "exists": False,
-            "issues": [],
-            "detail": "no memory file yet",
-            "history": 0,
-            "blocked": 0,
-        }
+        return empty
     try:
         with open(path, "r", encoding="utf-8") as handle:
             raw = json.load(handle)
@@ -1001,10 +1184,27 @@ def memory_health(path):
             "detail": "memory file is not valid JSON: " + str(exc),
             "history": 0,
             "blocked": 0,
+            "active_blocks": 0,
+            "expired_blocks": 0,
+            "stale_blocks": 0,
         }
-    issues = _memory_issues(raw)
+    issues = _memory_issues(raw, now_dt)
     history = len(raw.get("history", [])) if isinstance(raw, dict) and isinstance(raw.get("history"), list) else 0
-    blocked = len(raw.get("blocked", [])) if isinstance(raw, dict) and isinstance(raw.get("blocked"), list) else 0
+    blocked_list = raw.get("blocked", []) if isinstance(raw, dict) and isinstance(raw.get("blocked"), list) else []
+    blocked = len(blocked_list)
+    active_blocks = 0
+    expired_blocks = 0
+    stale_blocks = 0
+    for item in blocked_list:
+        if not isinstance(item, dict):
+            continue
+        until_dt = parse_ts(item.get("until"))
+        if until_dt is None or now_dt < until_dt:
+            active_blocks += 1
+        else:
+            expired_blocks += 1
+            if (now_dt - until_dt).total_seconds() > STALE_BLOCK_SECONDS:
+                stale_blocks += 1
     if issues:
         detail = "; ".join(issues[:3])
         if len(issues) > 3:
@@ -1018,6 +1218,9 @@ def memory_health(path):
         "detail": detail,
         "history": history,
         "blocked": blocked,
+        "active_blocks": active_blocks,
+        "expired_blocks": expired_blocks,
+        "stale_blocks": stale_blocks,
     }
 
 
@@ -1026,6 +1229,7 @@ def observe(options=None):
     opts = _options(options)
     root = repo_root(opts)
     dry_run = is_dry_run(opts)
+    now_dt = _now_dt(opts)
     started = time.perf_counter()
     checks = []
     metrics = {}
@@ -1145,6 +1349,10 @@ def observe(options=None):
         checks.append(
             {"name": "changelog", "ok": True, "detail": f"latest version {version} ({changelog_date})"}
         )
+    history_info = changelog_history_info(root)
+    checks.append({"name": "changelog_history", "ok": history_info["ok"], "detail": history_info["detail"]})
+    agent_docs = readme_agent_info(root)
+    checks.append({"name": "readme_agent", "ok": agent_docs["ok"], "detail": agent_docs["detail"]})
 
     tools = tools_readme_info(root)
     checks.append({"name": "tools_readme", "ok": tools["ok"], "detail": tools["detail"]})
@@ -1154,7 +1362,25 @@ def observe(options=None):
     checks.append({"name": "docs_commands", "ok": docs["ok"], "detail": docs["detail"]})
     flags = docs_flags_info(root)
     checks.append({"name": "docs_flags", "ok": flags["ok"], "detail": flags["detail"]})
-    health = memory_health(memory_path(opts))
+    dups = duplicates_info(root)
+    if dups["error"]:
+        checks.append(
+            {"name": "duplicate_skills", "ok": False, "detail": "cannot list skills: " + dups["error"]}
+        )
+    elif dups["groups"]:
+        detail = (
+            f"{len(dups['groups'])} name groups share one cleaned name ({dups['folders']} folders)"
+        )
+        if dups["report_current"]:
+            detail += f"; {DUPLICATE_REPORT_PATH} is up to date"
+        else:
+            detail += f"; {DUPLICATE_REPORT_PATH} is missing or old"
+        checks.append({"name": "duplicate_skills", "ok": False, "detail": detail})
+    else:
+        checks.append(
+            {"name": "duplicate_skills", "ok": True, "detail": "every skill folder has a unique cleaned name"}
+        )
+    health = memory_health(memory_path(opts), now=now_dt)
     checks.append({"name": "memory_health", "ok": health["ok"], "detail": health["detail"]})
     ci = ci_info(root)
 
@@ -1184,13 +1410,26 @@ def observe(options=None):
         "changelog": version,
         "readme": readme["version"] if readme["exists"] else None,
     }
-    metrics["changelog"] = {"version": version, "date": changelog_date, "error": changelog_error}
+    metrics["changelog"] = {
+        "version": version,
+        "date": changelog_date,
+        "error": changelog_error,
+        "entries": history_info["entries"],
+        "out_of_order": history_info["out_of_order"],
+        "duplicates": history_info["duplicates"],
+    }
+    metrics["readme_agent"] = {"ok": agent_docs["ok"], "missing": agent_docs["missing"]}
     metrics["tools"] = {"files": tools["files"], "missing": tools["missing"]}
     metrics["docs"] = {
         "referenced": docs["referenced"],
         "missing": docs["missing"],
         "missing_flags": flags["missing_flags"],
         "fixable_flags": flags["fixable_flags"],
+    }
+    metrics["duplicates"] = {
+        "groups": dups["groups"],
+        "folders": dups["folders"],
+        "report_current": dups["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -1203,6 +1442,9 @@ def observe(options=None):
         "issues": health["issues"],
         "history": health["history"],
         "blocked": health["blocked"],
+        "active_blocks": health.get("active_blocks", 0),
+        "expired_blocks": health.get("expired_blocks", 0),
+        "stale_blocks": health.get("stale_blocks", 0),
     }
     metrics["timings"] = {
         "observe": round(time.perf_counter() - started, 3),
@@ -1365,6 +1607,36 @@ def decide(observation, memory=None, options=None):
                 f"CHANGELOG {changelog.get('version') or 'latest'}: {changelog_error}",
                 "latest CHANGELOG version has a valid date",
                 0.6,
+                memory,
+            )
+        )
+    out_of_order = changelog.get("out_of_order") or []
+    changelog_duplicates = changelog.get("duplicates") or []
+    if out_of_order and not changelog_duplicates:
+        candidates.append(
+            make_candidate(
+                "fix_changelog_order",
+                "CHANGELOG.md",
+                "Sort CHANGELOG versions",
+                "CHANGELOG versions are not newest first: " + ", ".join(out_of_order[:3]),
+                "CHANGELOG entries are newest first",
+                0.5,
+                memory,
+            )
+        )
+
+    dups = metrics.get("duplicates") or {}
+    dup_groups = dups.get("groups") or []
+    if dup_groups and not dups.get("report_current"):
+        candidates.append(
+            make_candidate(
+                "write_duplicate_report",
+                DUPLICATE_REPORT_PATH,
+                "Write duplicate skill report",
+                f"{len(dup_groups)} name groups have more than one folder ({_int(dups.get('folders'))} folders); "
+                f"{DUPLICATE_REPORT_PATH} is missing or old",
+                f"{DUPLICATE_REPORT_PATH} lists {len(dup_groups)} groups",
+                0.45,
                 memory,
             )
         )
@@ -1640,6 +1912,9 @@ def _compact_memory(raw, now_dt):
                 base = since or now_dt
                 until = base + datetime.timedelta(seconds=BLOCK_COOLDOWN_SECONDS * max(1, failures - 1))
                 notes.append(f"added cooldown to {kind} [{context}]")
+            if (now_dt - until).total_seconds() > STALE_BLOCK_SECONDS:
+                notes.append(f"dropped stale block {kind} [{context}]")
+                continue
             key = (kind, context)
             existing = merged.get(key)
             if existing is None:
@@ -1723,7 +1998,7 @@ def _act_compact_memory(root, opts, dry_run, now_dt):
             "changed": True,
             "detail": "archived broken memory to " + os.path.basename(archived) + " and started fresh",
         }
-    issues = _memory_issues(raw)
+    issues = _memory_issues(raw, now_dt)
     if not issues:
         return {"ok": True, "changed": False, "detail": "memory is already clean"}
     memory, notes = _compact_memory(raw, now_dt)
@@ -1736,6 +2011,86 @@ def _act_compact_memory(root, opts, dry_run, now_dt):
         return {"ok": True, "changed": True, "detail": detail}
     save_memory(path, memory)
     return {"ok": True, "changed": True, "detail": detail}
+
+
+def _split_changelog_sections(text):
+    """Return (preamble, [(version, section text)]) for CHANGELOG.md."""
+    headings = list(CHANGELOG_HEADING_RE.finditer(text))
+    if not headings:
+        return text, []
+    preamble = text[: headings[0].start()]
+    sections = []
+    for index, match in enumerate(headings):
+        end = headings[index + 1].start() if index + 1 < len(headings) else len(text)
+        sections.append((match.group(1), text[match.start() : end]))
+    return preamble, sections
+
+
+def _act_changelog_order(root, dry_run):
+    path = os.path.join(root, "CHANGELOG.md")
+    if not os.path.isfile(path):
+        return {"ok": False, "changed": False, "detail": "CHANGELOG.md not found"}
+    text = read_text(path)
+    preamble, sections = _split_changelog_sections(text)
+    if not sections:
+        return {"ok": False, "changed": False, "detail": "no version heading in CHANGELOG.md"}
+    versions = [version for version, _ in sections]
+    if len(set(versions)) != len(versions):
+        return {"ok": False, "changed": False, "detail": "CHANGELOG has duplicate versions; fix them by hand"}
+    ordered = sorted(sections, key=lambda item: _version_key(item[0]), reverse=True)
+    if [version for version, _ in ordered] == versions:
+        return {"ok": True, "changed": False, "detail": "CHANGELOG versions are already newest first"}
+    new_text = preamble + "".join(section for _, section in ordered)
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would sort {len(sections)} CHANGELOG entries newest first",
+        }
+    write_text(path, new_text)
+    after = changelog_history_info(root)
+    if after["out_of_order"]:
+        write_text(path, text)
+        return {"ok": False, "changed": False, "detail": "CHANGELOG order is still wrong after sorting"}
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"sorted {len(sections)} CHANGELOG entries newest first",
+    }
+
+
+def _act_write_duplicate_report(root, dry_run):
+    info = duplicates_info(root)
+    groups = info["groups"]
+    if not groups:
+        return {"ok": True, "changed": False, "detail": "no duplicate skill names"}
+    path = os.path.join(root, DUPLICATE_REPORT_PATH)
+    new_text = duplicate_report_text(groups)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"duplicate report is up to date ({len(groups)} groups)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {len(groups)} duplicate groups ({info['folders']} folders) "
+            f"to {DUPLICATE_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {len(groups)} duplicate groups ({info['folders']} folders) to {DUPLICATE_REPORT_PATH}",
+    }
 
 
 def _risk_word_item(item):
@@ -1901,6 +2256,10 @@ def act(candidate, options=None):
             return _act_compact_memory(root, opts, dry_run, now_dt)
         if kind == "fix_changelog_date":
             return _act_changelog_date(root, dry_run, now_dt)
+        if kind == "fix_changelog_order":
+            return _act_changelog_order(root, dry_run)
+        if kind == "write_duplicate_report":
+            return _act_write_duplicate_report(root, dry_run)
     except (OSError, UnicodeDecodeError, ValueError) as exc:
         return {"ok": False, "changed": False, "detail": f"{kind} failed: {exc}"}
     return {"ok": False, "changed": False, "detail": f"unknown action kind: {kind}"}
@@ -2038,6 +2397,7 @@ def observation_snapshot(observation):
     tests = observation.get("tests") or {}
     fixable = metrics.get("fixable") or {}
     risk_words = fixable.get("risk_words") or {}
+    duplicates = metrics.get("duplicates") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -2058,6 +2418,10 @@ def observation_snapshot(observation):
             "total": _int(tests.get("total")),
             "passed": _int(tests.get("passed")),
             "failed": _int(tests.get("failed")),
+        },
+        "duplicates": {
+            "groups": len(duplicates.get("groups") or []),
+            "report_current": bool(duplicates.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
@@ -2237,7 +2601,8 @@ def main(argv=None):
                         f"{stats.get('losses', 0)} losses, {stats.get('tries', 0)} tries · "
                         f"rate {int(round(stats.get('rate', 0.0) * 100))}% · "
                         f"confidence {int(round(stats.get('confidence', 0.0) * 100))}% · "
-                        f"streak {stats.get('streak', 0)}"
+                        f"streak {stats.get('streak', 0)} · "
+                        f"recent {stats.get('recent') or '-'}"
                     )
                     for context in sorted((summary.get("contexts") or {}).get(kind, {})):
                         ctx = summary["contexts"][kind][context]
@@ -2246,7 +2611,8 @@ def main(argv=None):
                             f"{ctx.get('losses', 0)} losses, {ctx.get('tries', 0)} tries · "
                             f"rate {int(round(ctx.get('rate', 0.0) * 100))}% · "
                             f"confidence {int(round(ctx.get('confidence', 0.0) * 100))}% · "
-                            f"streak {ctx.get('streak', 0)}"
+                            f"streak {ctx.get('streak', 0)} · "
+                            f"recent {ctx.get('recent') or '-'}"
                         )
             if summary["blocked"]:
                 print("  blocked:")
