@@ -452,12 +452,34 @@ def write_fix(path, new_text):
         raise
 
 
+def risk_bucket(fields, fm_error):
+    """Return the risk bucket for one skill: a risk value, missing, invalid or no front matter."""
+    if fm_error:
+        return "no front matter"
+    risk = fields.get("risk")
+    if not isinstance(risk, str) or not risk.strip():
+        return "missing"
+    value = risk.strip().lower()
+    if value in RISKS:
+        return value
+    return "invalid"
+
+
+def short_description(fields):
+    """Return the description of one skill on one line."""
+    description = fields.get("description")
+    if not isinstance(description, str):
+        return ""
+    return " ".join(description.split())
+
+
 def check_one(item, fix=False, dry_run=False):
-    """Check one skill folder and return (folder, errors, warnings, fixes, before, risk_word).
+    """Check one skill folder and return (folder, errors, warnings, fixes, before, risk_word, risk, description).
 
     errors and warnings are the state after a fix. before is the pair of
     (errors, warnings) before the fix, so one pass reports both. risk_word
-    is (old word, new word) when the risk word means low, else None.
+    is (old word, new word) when the risk word means low, else None. risk
+    is the risk bucket after the fix and description is its one-line text.
     """
     folder, path = item
     parsed = read_front_matter(path)
@@ -466,7 +488,7 @@ def check_one(item, fix=False, dry_run=False):
             errors = ["cannot read SKILL.md"]
         else:
             errors = ["missing SKILL.md"]
-        return folder, errors, [], [], (list(errors), []), None
+        return folder, errors, [], [], (list(errors), []), None, "no front matter", ""
     fields, multiline, fm_error = parsed
     errors, warnings = check_skill(folder, fields, multiline, fm_error)
     before_errors = list(errors)
@@ -492,7 +514,9 @@ def check_one(item, fix=False, dry_run=False):
                         errors, warnings = check_skill(folder, new_fields, new_multiline, new_error)
                         fields = new_fields
     risk_word = None if fm_error else risk_word_fix(fields)
-    return folder, errors, warnings, fixes, (before_errors, before_warnings), risk_word
+    risk_value = risk_bucket(fields, fm_error)
+    description = short_description(fields) if not fm_error else ""
+    return folder, errors, warnings, fixes, (before_errors, before_warnings), risk_word, risk_value, description
 
 
 def check_root(root, fix=False, dry_run=False):
@@ -522,13 +546,18 @@ def check_root(root, fix=False, dry_run=False):
     before_error_samples = []
     risk_word_skills = 0
     risk_word_kinds = collections.Counter()
+    risk_counts = collections.Counter()
+    risk_items = []
 
     def worker(item):
         return check_one(item, fix, dry_run)
 
-    for folder, errors, warnings, fixes, before, risk_word in map_skills(root, worker):
+    for folder, errors, warnings, fixes, before, risk_word, risk_value, description in map_skills(root, worker):
         before_errors, before_warnings = before
         total += 1
+        risk_counts[risk_value] += 1
+        if risk_value in ("high", "critical"):
+            risk_items.append((folder, risk_value, description[:120]))
         if risk_word:
             risk_word_skills += 1
             risk_word_kinds[risk_word[0]] += 1
@@ -591,6 +620,8 @@ def check_root(root, fix=False, dry_run=False):
         "fix_samples": fix_samples,
         "risk_word_skills": risk_word_skills,
         "risk_word_kinds": risk_word_kinds,
+        "risk_counts": risk_counts,
+        "risk_items": risk_items,
         "fix_mode": fix,
         "dry_run": dry_run,
         "seconds": time.perf_counter() - started,

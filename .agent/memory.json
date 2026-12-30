@@ -44,10 +44,17 @@
       "streak": 0
     },
     "write_agent_readme": {
+      "wins": 2,
+      "losses": 0,
+      "tries": 2,
+      "last": "2026-12-30T23:26:17Z",
+      "streak": 0
+    },
+    "write_risk_report": {
       "wins": 1,
       "losses": 0,
       "tries": 1,
-      "last": "2026-12-30T16:33:41Z",
+      "last": "2026-12-30T21:07:46Z",
       "streak": 0
     }
   },
@@ -108,10 +115,19 @@
     },
     "write_agent_readme": {
       ".agent/README.md": {
+        "wins": 2,
+        "losses": 0,
+        "tries": 2,
+        "last": "2026-12-30T23:26:17Z",
+        "streak": 0
+      }
+    },
+    "write_risk_report": {
+      ".agent/skill-risks.md": {
         "wins": 1,
         "losses": 0,
         "tries": 1,
-        "last": "2026-12-30T16:33:41Z",
+        "last": "2026-12-30T21:07:46Z",
         "streak": 0
       }
     }
@@ -204,12 +220,36 @@
       "explored": false,
       "detail": "wrote 31 duplicate groups (62 folders) to .agent/duplicate-skills.md",
       "seconds": 0.919
+    },
+    {
+      "ts": "2026-12-30T21:07:46Z",
+      "kind": "write_risk_report",
+      "title": "Write risk report",
+      "context": ".agent/skill-risks.md",
+      "score": 0.22499999999999998,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 1,568 high or critical skills and 13,280 missing risk to .agent/skill-risks.md",
+      "seconds": 0.456
+    },
+    {
+      "ts": "2026-12-30T23:26:17Z",
+      "kind": "write_agent_readme",
+      "title": "Write agent index",
+      "context": ".agent/README.md",
+      "score": 0.26249999999999996,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote .agent/README.md with 6 files",
+      "seconds": 0.002
     }
   ],
   "last_observation": {
-    "timestamp": "2026-12-30T18:06:16Z",
-    "version": "1.11.0",
-    "checks_ok": 16,
+    "timestamp": "2026-12-30T23:26:23Z",
+    "version": "1.12.0",
+    "checks_ok": 17,
     "checks_failed": [
       "skills_check",
       "duplicate_skills"
@@ -225,8 +265,8 @@
       "risk_words": 0
     },
     "tests": {
-      "total": 93,
-      "passed": 93,
+      "total": 98,
+      "passed": 98,
       "failed": 0
     },
     "duplicates": {
@@ -247,7 +287,16 @@
     },
     "agent_readme": {
       "ok": true,
-      "reports": 4
+      "reports": 5
+    },
+    "docs_reports": {
+      "ok": true,
+      "reports": 5
+    },
+    "risk_report": {
+      "high_critical": 1568,
+      "missing": 13280,
+      "report_current": true
     },
     "errors": [
       "skills: no front matter (271)",

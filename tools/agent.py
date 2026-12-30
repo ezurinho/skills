@@ -34,7 +34,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 3
+SCAN_CACHE_VERSION = 4
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -50,6 +50,7 @@ DUPLICATE_REPORT_PATH = ".agent/duplicate-skills.md"
 SKILL_ERRORS_REPORT_PATH = ".agent/skill-errors.md"
 WARNING_REPORT_PATH = ".agent/skill-warnings.md"
 SKILL_NAMES_REPORT_PATH = ".agent/skill-names.md"
+RISK_REPORT_PATH = ".agent/skill-risks.md"
 AGENT_INDEX_PATH = ".agent/README.md"
 AGENT_INDEX_MIN_REPORTS = 2
 AGENT_INDEX_FILES = (
@@ -58,11 +59,14 @@ AGENT_INDEX_FILES = (
     ("skill-errors.md", "Review list of skills with errors."),
     ("skill-warnings.md", "Warning counts by type."),
     ("skill-names.md", "Review list of folder names that are not lowercase kebab-case."),
+    ("skill-risks.md", "Risk counts and review list of high and critical risk skills."),
 )
 REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
 NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
 EXPLORE_MARGIN = 0.02
 EXPLORE_UNCERTAIN_BONUS = 0.02
+PROBATION_MARGIN = 0.05
+RISK_ORDER = ("critical", "high", "medium", "low", "missing", "invalid", "no front matter")
 TOOL_DESCRIPTIONS = {
     "agent.py": "Run one repo agent cycle and show its memory.",
     "check_skills.py": "Check every `SKILL.md`, fix safe issues and print a report.",
@@ -639,6 +643,16 @@ def _md_cell(value):
     return str(value).replace("|", "\\|")
 
 
+def _short_text(value, limit=60):
+    """Return one-line text cut to a short markdown table cell."""
+    text = " ".join(str(value or "").split())
+    if len(text) > limit:
+        text = text[: limit - 3] + "..."
+    if not text:
+        text = "(no description)"
+    return text
+
+
 def _duplicate_detail(path):
     """Return (risk, short description) for one duplicate skill folder."""
     parsed = skill_meta.read_front_matter(path)
@@ -648,15 +662,7 @@ def _duplicate_detail(path):
     if fm_error:
         return "none", "(" + fm_error + ")"
     risk = str(fields.get("risk") or "none").strip() or "none"
-    description = fields.get("description")
-    if not isinstance(description, str):
-        description = ""
-    description = " ".join(description.split())
-    if len(description) > 60:
-        description = description[:57] + "..."
-    if not description:
-        description = "(no description)"
-    return risk, description
+    return risk, _short_text(fields.get("description"))
 
 
 def duplicate_report_text(groups, details=None):
@@ -1063,6 +1069,106 @@ def docs_reports_info(root):
         "missing": {},
         "detail": f"{len(existing)} agent reports are mentioned in README.md and tools/README.md",
     }
+
+
+def _risk_totals(counts):
+    """Return (total, high_or_critical, missing) from a risk counts map."""
+    counts = counts or {}
+    total = sum(_int(counts.get(key)) for key in RISK_ORDER)
+    risky = _int(counts.get("high")) + _int(counts.get("critical"))
+    missing = _int(counts.get("missing")) + _int(counts.get("no front matter"))
+    return total, risky, missing
+
+
+def risk_report_text(counts, items):
+    """Return the markdown text of the skill risk report."""
+    counts = counts or {}
+    total, risky, missing = _risk_totals(counts)
+    lines = [
+        "# Skill risks",
+        "",
+        "Risk values from SKILL.md front matter.",
+        "Review high and critical skills by hand. The repo agent only lists them and never edits skills.",
+        "",
+        f"{total:,} skills checked: {risky:,} high or critical, {missing:,} missing risk.",
+        "",
+        "| Risk | Skills |",
+        "| --- | --- |",
+    ]
+    for key in RISK_ORDER:
+        count = _int(counts.get(key))
+        if count:
+            lines.append(f"| `{key}` | {count:,} |")
+    lines.append("")
+    if items:
+        lines.extend(
+            [
+                "## High and critical skills",
+                "",
+                "| Skill | Risk | Description |",
+                "| --- | --- | --- |",
+            ]
+        )
+        for folder, risk, description in items:
+            lines.append(
+                f"| `{folder}` | `{risk}` | {_md_cell(_short_text(description))} |"
+            )
+    else:
+        lines.append("No high or critical skills.")
+    return "\n".join(lines) + "\n"
+
+
+def risk_report_info(root, scan):
+    """Check the skill risk report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "counts": {},
+            "high_critical": 0,
+            "missing": 0,
+            "invalid": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    counts = scan.get("risk_counts") or {}
+    items = scan.get("risk_items") or []
+    _, risky, missing = _risk_totals(counts)
+    invalid = _int(counts.get("invalid"))
+    base = {
+        "counts": {key: _int(counts.get(key)) for key in RISK_ORDER},
+        "high_critical": risky,
+        "missing": missing,
+        "invalid": invalid,
+        "error": None,
+    }
+    if risky == 0 and missing == 0:
+        return dict(
+            base,
+            ok=True,
+            report_current=False,
+            detail="no risky or missing risk skills to report",
+        )
+    path = os.path.join(root, RISK_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == risk_report_text(counts, items)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{risky:,} high or critical skills, {missing:,} missing risk listed in {RISK_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        report_current=False,
+        detail=f"{risky:,} high or critical skills, {missing:,} missing risk; {RISK_REPORT_PATH} is missing or old",
+    )
 
 
 def tool_files(root):
@@ -1510,6 +1616,12 @@ def _load_scan_cache(path, fingerprint):
     clean["warning_kinds"] = {str(k): _int(v) for k, v in (scan.get("warning_kinds") or {}).items()}
     clean["fix_kinds"] = {str(k): _int(v) for k, v in (scan.get("fix_kinds") or {}).items()}
     clean["risk_word_kinds"] = {str(k): _int(v) for k, v in (scan.get("risk_word_kinds") or {}).items()}
+    clean["risk_counts"] = {str(k): _int(v) for k, v in (scan.get("risk_counts") or {}).items()}
+    risk_items = []
+    for entry in scan.get("risk_items") or []:
+        if isinstance(entry, (list, tuple)) and len(entry) == 3:
+            risk_items.append([str(entry[0]), str(entry[1]), str(entry[2])])
+    clean["risk_items"] = risk_items
     error_items = []
     for entry in scan.get("error_items") or []:
         if isinstance(entry, (list, tuple)) and len(entry) == 2 and isinstance(entry[1], (list, tuple)):
@@ -1571,6 +1683,11 @@ def _scan_skills(root, opts):
         "errors_after": _int(result.get("errors")),
         "risk_word_skills": _int(result.get("risk_word_skills")),
         "risk_word_kinds": {str(k): _int(v) for k, v in (result.get("risk_word_kinds") or {}).items()},
+        "risk_counts": {str(k): _int(v) for k, v in (result.get("risk_counts") or {}).items()},
+        "risk_items": [
+            [str(folder), str(risk), str(description)[:120]]
+            for folder, risk, description in (result.get("risk_items") or [])
+        ],
         "error_items": _error_items_from_samples(result.get("before_error_samples") or []),
         "seconds": round(float(result.get("seconds", 0.0)), 3),
         "fingerprint_seconds": fingerprint_seconds,
@@ -2066,6 +2183,8 @@ def observe(options=None):
                 f"{SKILL_NAMES_REPORT_PATH} is missing or old",
             }
         )
+    risk_report = risk_report_info(root, scan)
+    checks.append({"name": "risk_report", "ok": risk_report["ok"], "detail": risk_report["detail"]})
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -2142,6 +2261,13 @@ def observe(options=None):
         "ok": docs_reports["ok"],
         "reports": docs_reports["reports"],
         "missing": docs_reports["missing"],
+    }
+    metrics["risk_report"] = {
+        "high_critical": risk_report["high_critical"],
+        "missing": risk_report["missing"],
+        "invalid": risk_report["invalid"],
+        "report_current": risk_report["report_current"],
+        "counts": risk_report["counts"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -2414,12 +2540,36 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    risk_report = metrics.get("risk_report") or {}
+    risky = _int(risk_report.get("high_critical"))
+    missing_risk = _int(risk_report.get("missing"))
+    if (
+        (risky > 0 or missing_risk > 0)
+        and not risk_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_risk_report",
+                RISK_REPORT_PATH,
+                "Write risk report",
+                f"{risky:,} high or critical skills, {missing_risk:,} missing risk; "
+                f"{RISK_REPORT_PATH} is missing or old",
+                f"{RISK_REPORT_PATH} lists risk counts and high or critical skills",
+                0.36,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
         "write_skill_errors_report",
         "write_warning_report",
         "write_skill_names_report",
+        "write_risk_report",
     )
     pending_reports = any(item.get("kind") in report_kinds for item in candidates)
     if (
@@ -3009,6 +3159,42 @@ def _act_write_skill_names_report(root, dry_run):
     }
 
 
+def _act_write_risk_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    counts = scan.get("risk_counts") or {}
+    items = scan.get("risk_items") or []
+    _, risky, missing = _risk_totals(counts)
+    if risky == 0 and missing == 0:
+        return {"ok": True, "changed": False, "detail": "no risky or missing risk skills to report"}
+    path = os.path.join(root, RISK_REPORT_PATH)
+    new_text = risk_report_text(counts, items)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"risk report is up to date ({risky:,} high or critical, {missing:,} missing risk)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {risky:,} high or critical skills and {missing:,} missing risk "
+            f"to {RISK_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {risky:,} high or critical skills and {missing:,} missing risk to {RISK_REPORT_PATH}",
+    }
+
+
 def _act_write_agent_readme(root, dry_run):
     files = _agent_index_files(root)
     reports = [name for name, _ in files if name != "memory.json"]
@@ -3215,6 +3401,8 @@ def act(candidate, options=None):
             return _act_write_warning_report(root, opts, dry_run)
         if kind == "write_skill_names_report":
             return _act_write_skill_names_report(root, dry_run)
+        if kind == "write_risk_report":
+            return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_agent_readme":
             return _act_write_agent_readme(root, dry_run)
     except (OSError, UnicodeDecodeError, ValueError) as exc:
@@ -3376,20 +3564,41 @@ def _explore_margin(memory):
     return EXPLORE_MARGIN + EXPLORE_UNCERTAIN_BONUS * (1.0 - confidence(tries))
 
 
+def _scope_streak(memory, kind, context):
+    """Return the current failure streak for one action scope."""
+    scopes = ((memory or {}).get("contexts") or {}).get(kind)
+    if isinstance(scopes, dict):
+        stats = scopes.get(context)
+        if isinstance(stats, dict) and "streak" in stats:
+            return max(_int(stats.get("streak")), 0)
+    history = (memory or {}).get("history") or []
+    count, _ = _failure_streak(history, kind, context)
+    return count
+
+
 def _pick_candidate(candidates, memory):
-    """Pick the best open candidate, exploring an untried scope on a near tie."""
+    """Pick the best open candidate, exploring on a near tie or after a failure."""
     if not candidates:
         return None
     margin = _explore_margin(memory)
-    top_score = candidates[0]["score"]
-    best = candidates[0]
-    best_tries = _context_tries(memory, best.get("kind"), best.get("context"))
+    top = candidates[0]
+    top_score = top["score"]
+    if _scope_streak(memory, top.get("kind"), top.get("context")) > 0:
+        margin += PROBATION_MARGIN
+
+    def rank(candidate):
+        streak = _scope_streak(memory, candidate.get("kind"), candidate.get("context"))
+        tries = _context_tries(memory, candidate.get("kind"), candidate.get("context"))
+        return (streak > 0, tries)
+
+    best = top
+    best_rank = rank(top)
     for candidate in candidates[1:]:
         if top_score - candidate["score"] > margin:
             break
-        tries = _context_tries(memory, candidate.get("kind"), candidate.get("context"))
-        if tries < best_tries:
-            best, best_tries = candidate, tries
+        candidate_rank = rank(candidate)
+        if candidate_rank < best_rank:
+            best, best_rank = candidate, candidate_rank
     return best
 
 
@@ -3406,6 +3615,8 @@ def observation_snapshot(observation):
     warning_report = metrics.get("warning_report") or {}
     skill_names = metrics.get("skill_names") or {}
     agent_readme = metrics.get("agent_readme") or {}
+    docs_reports = metrics.get("docs_reports") or {}
+    risk_report = metrics.get("risk_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -3446,6 +3657,15 @@ def observation_snapshot(observation):
         "agent_readme": {
             "ok": bool(agent_readme.get("ok", True)),
             "reports": _int(agent_readme.get("reports")),
+        },
+        "docs_reports": {
+            "ok": bool(docs_reports.get("ok", True)),
+            "reports": len(docs_reports.get("reports") or []),
+        },
+        "risk_report": {
+            "high_critical": _int(risk_report.get("high_critical")),
+            "missing": _int(risk_report.get("missing")),
+            "report_current": bool(risk_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,

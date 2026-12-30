@@ -163,21 +163,25 @@ checks, picks one safe action, applies it and saves the result:
   skill scan (with a scan cache), README count, version and agent section,
   tools README, docs commands and flags, CHANGELOG history, duplicate skill
   names, skill errors report, skill warnings report, skill folder names
-  report, agent files index, docs reports, memory health, stdlib imports,
-  deps and CI. The scan reports counts by error and warning type plus the
-  risk words that can be fixed. The folder list is read once for the
-  duplicate and names reports, and the duplicate report reads the risk and
-  description of each duplicate folder.
+  report, risk report, agent files index, docs reports, memory health,
+  stdlib imports, deps and CI. The scan reports counts by error and warning
+  type, risk counts, the high and critical risk skills, plus the risk words
+  that can be fixed. The folder list is read once for the duplicate and
+  names reports, and the duplicate report reads the risk and description
+  of each duplicate folder.
 - DECIDE: rank actions with rules and the learned success rate. The rate is
   recency weighted, and a scope rate blends with the kind rate by how many
   tries the scope has, so a scope with few tries leans on the kind rate. The
-  skill errors report and the skill warnings report wait until safe skill
-  fixes and risk word fixes are done, so they show the state after fixes.
-  The folder names report skips folders already in the duplicate report.
-  The agent files index waits until no report is waiting to be written, so
-  it lists the current files. When two open actions score within a near tie,
-  the agent tries the scope with fewer tries. The gap starts at 0.04 when
-  the agent has no outcomes and narrows toward 0.02 as its confidence grows.
+  skill errors report, the skill warnings report and the risk report wait
+  until safe skill fixes and risk word fixes are done, so they show the
+  state after fixes. The folder names report skips folders already in the
+  duplicate report. The agent files index waits until no report is waiting
+  to be written, so it lists the current files. When two open actions score
+  within a near tie, the agent tries the scope with fewer tries. The gap
+  starts at 0.04 when the agent has no outcomes and narrows toward 0.02 as
+  its confidence grows. After one failure in a scope, the gap widens by
+  0.05 and a scope with no recent failure is preferred, so the agent tries
+  another action before repeating a failing one.
 - ACT: safe skill fixes (`--fix`), risk words (`safe` and `none` become
   `low`), README skill count, README version, tools README table, docs
   flags (a typo becomes the closest real flag), CHANGELOG date, CHANGELOG
@@ -188,8 +192,10 @@ checks, picks one safe action, applies it and saves the result:
   `.agent/skill-warnings.md` (warning counts by type), write
   `.agent/skill-names.md` (a review list of folders whose name is not
   lowercase kebab-case; it never renames or deletes skills), write
-  `.agent/README.md` (an index of the agent files once two or more reports
-  exist) or compact the agent memory.
+  `.agent/skill-risks.md` (risk counts and a review list of high or
+  critical risk skills; it never edits skills), write `.agent/README.md`
+  (an index of the agent files once two or more reports exist) or compact
+  the agent memory.
 - LEARN: update `.agent/memory.json`. A failure streak counts failures in a
   row and resets on success. After two failures of the same action and
   scope, the action is blocked for a cooldown (24 hours, longer after more
@@ -207,7 +213,8 @@ checks, picks one safe action, applies it and saves the result:
   for a win, `N` for a no-op win and `L` for a loss. A block whose cooldown
   ended more than 7 days ago is flagged by `memory_health` and dropped by
   `compact_memory`. The report line counts only active blocks. Every real
-  run keeps a small observation snapshot in memory.
+  run keeps a small observation snapshot in memory, with the docs report
+  and risk report state too.
 
 ```bash
 python tools/agent.py run
@@ -233,7 +240,7 @@ the agent files once two or more reports exist. The one-line report looks
 like:
 
 ```text
-agent: Write duplicate skill report · hit rate 100% (9/9) · 0 blocked
+agent: Write agent index · hit rate 100% (11/11) · 0 blocked
 ```
 
 ## Tests

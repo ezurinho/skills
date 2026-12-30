@@ -2,6 +2,30 @@
 
 All notable changes to this repo.
 
+## 1.12.0 - 2026-12-30
+
+- Add a new report `.agent/skill-risks.md` with risk counts and a review
+  list of high and critical risk skills (folder, risk and a short
+  description). The skill scan now counts risk values and keeps the high
+  and critical items in the scan cache.
+- Add the `risk_report` check and the `write_risk_report` action. The
+  report waits until safe skill fixes and risk word fixes are done, so it
+  shows the final risk values.
+- Sharpen the rules after a failure: one failure (before the block) widens
+  the near-tie window by 0.05 and a scope with no recent failure is
+  preferred, so the agent tries another action before repeating a failing
+  one.
+- Keep the docs report and risk report state in the memory observation
+  snapshot.
+- Add 5 tests to `tools/test_tools.py` (98 in total).
+- Real agent run: wrote `.agent/skill-risks.md` (1,568 high or critical
+  skills, 13,280 missing risk) and `.agent/README.md` with 6 files.
+  Report lines: `agent: Write risk report · hit rate 100% (10/10) · 0 blocked`
+  and `agent: Write agent index · hit rate 100% (11/11) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (11/11) · 0 blocked`.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md` and `.agent/skill-risks.md` for 1.12.0.
+
 ## 1.11.0 - 2026-12-30
 
 - Make the duplicate skill report more useful: `.agent/duplicate-skills.md`
