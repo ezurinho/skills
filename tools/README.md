@@ -162,14 +162,18 @@ checks, picks one safe action, applies it and saves the result:
 - OBSERVE: version, tests (with a test cache keyed by the tool code), one
   skill scan (with a scan cache), README count, version and agent section,
   tools README, docs commands and flags, CHANGELOG history, duplicate skill
-  names, skill errors report, skill warnings report, memory health, stdlib
-  imports, deps and CI. The scan reports counts by error and warning type
-  plus the risk words that can be fixed.
+  names, skill errors report, skill warnings report, skill folder names
+  report, memory health, stdlib imports, deps and CI. The scan reports
+  counts by error and warning type plus the risk words that can be fixed.
+  The folder list is read once for the duplicate and names reports.
 - DECIDE: rank actions with rules and the learned success rate. The rate is
   recency weighted, and a scope rate blends with the kind rate by how many
   tries the scope has, so a scope with few tries leans on the kind rate. The
   skill errors report and the skill warnings report wait until safe skill
   fixes and risk word fixes are done, so they show the state after fixes.
+  The folder names report skips folders already in the duplicate report.
+  When two open actions score within 0.02, the agent tries the scope with
+  fewer tries.
 - ACT: safe skill fixes (`--fix`), risk words (`safe` and `none` become
   `low`), README skill count, README version, tools README table, docs
   flags (a typo becomes the closest real flag), CHANGELOG date, CHANGELOG
@@ -177,7 +181,9 @@ checks, picks one safe action, applies it and saves the result:
   review list of folders with the same cleaned name; it never deletes
   skills), write `.agent/skill-errors.md` (a review list of skills with
   errors; it never edits skills), write `.agent/skill-warnings.md` (warning
-  counts by type) or compact the agent memory.
+  counts by type), write `.agent/skill-names.md` (a review list of folders
+  whose name is not lowercase kebab-case; it never renames or deletes
+  skills) or compact the agent memory.
 - LEARN: update `.agent/memory.json`. A failure streak counts failures in a
   row and resets on success. After two failures of the same action and
   scope, the action is blocked for a cooldown (24 hours, longer after more
@@ -186,12 +192,14 @@ checks, picks one safe action, applies it and saves the result:
   Outcomes older than 30 days fade with a 30-day half-life, so an idle
   action drifts back to the neutral rate. History keeps the action title
   and whether it changed anything, and marks actions picked while a higher
-  one was blocked. `status` shows the explored wins and tries, the overall
-  recent wins and rate over the last 10 outcomes, and `no-op` for a success
-  that changed nothing. A block whose cooldown ended more than 7 days ago
-  is flagged by `memory_health` and dropped by `compact_memory`. The report
-  line counts only active blocks. Every real run keeps a small observation
-  snapshot in memory.
+  one was blocked or on a near tie with fewer tries. `status` shows the
+  explored wins and tries, the overall recent wins and rate over the last
+  10 outcomes, and `no-op` for a success that changed nothing. Recent
+  outcomes use `W` for a win, `N` for a no-op win and `L` for a loss. A
+  block whose cooldown ended more than 7 days ago is flagged by
+  `memory_health` and dropped by `compact_memory`. The report line counts
+  only active blocks. Every real run keeps a small observation snapshot in
+  memory.
 
 ```bash
 python tools/agent.py run
@@ -207,13 +215,14 @@ The memory file is `.agent/memory.json` in the repo root. `--root DIR`
 runs against another folder. `status` shows the last action title, the
 overall confidence, the explored wins and tries, the overall recent wins
 and rate, and the learned rate, confidence, failure streak and last five
-outcomes (`W`/`L`) for each action kind and scope. The duplicate report is
-`.agent/duplicate-skills.md`, the skill errors report is
-`.agent/skill-errors.md` and the skill warnings report is
-`.agent/skill-warnings.md` (all committed). The one-line report looks like:
+outcomes (`W` win, `N` no-op win, `L` loss) for each action kind and scope.
+The duplicate report is `.agent/duplicate-skills.md`, the skill errors
+report is `.agent/skill-errors.md`, the skill warnings report is
+`.agent/skill-warnings.md` and the skill names report is
+`.agent/skill-names.md` (all committed). The one-line report looks like:
 
 ```text
-agent: Write warning report · hit rate 100% (6/6) · 0 blocked
+agent: Write skill names report · hit rate 100% (7/7) · 0 blocked
 ```
 
 ## Tests

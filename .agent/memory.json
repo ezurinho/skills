@@ -35,6 +35,13 @@
       "tries": 1,
       "last": "2026-12-30T13:14:29Z",
       "streak": 0
+    },
+    "write_skill_names_report": {
+      "wins": 1,
+      "losses": 0,
+      "tries": 1,
+      "last": "2026-12-30T16:12:26Z",
+      "streak": 0
     }
   },
   "contexts": {
@@ -80,6 +87,15 @@
         "losses": 0,
         "tries": 1,
         "last": "2026-12-30T13:14:29Z",
+        "streak": 0
+      }
+    },
+    "write_skill_names_report": {
+      ".agent/skill-names.md": {
+        "wins": 1,
+        "losses": 0,
+        "tries": 1,
+        "last": "2026-12-30T16:12:26Z",
         "streak": 0
       }
     }
@@ -137,12 +153,23 @@
       "changed": true,
       "explored": false,
       "detail": "wrote 55,480 warnings (15,219 skills) to .agent/skill-warnings.md"
+    },
+    {
+      "ts": "2026-12-30T16:12:26Z",
+      "kind": "write_skill_names_report",
+      "title": "Write skill names report",
+      "context": ".agent/skill-names.md",
+      "score": 0.2375,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 261 folder names (of 16,220 skills) to .agent/skill-names.md"
     }
   ],
   "last_observation": {
-    "timestamp": "2026-12-30T13:14:34Z",
-    "version": "1.8.0",
-    "checks_ok": 13,
+    "timestamp": "2026-12-30T16:12:33Z",
+    "version": "1.9.0",
+    "checks_ok": 14,
     "checks_failed": [
       "skills_check",
       "duplicate_skills"
@@ -158,8 +185,8 @@
       "risk_words": 0
     },
     "tests": {
-      "total": 85,
-      "passed": 85,
+      "total": 88,
+      "passed": 88,
       "failed": 0
     },
     "duplicates": {
@@ -172,6 +199,10 @@
     },
     "warning_report": {
       "skills": 15219,
+      "report_current": true
+    },
+    "skill_names": {
+      "folders": 261,
       "report_current": true
     },
     "errors": [

@@ -49,6 +49,9 @@ FLAG_RE = re.compile(r"--[A-Za-z][A-Za-z0-9-]*")
 DUPLICATE_REPORT_PATH = ".agent/duplicate-skills.md"
 SKILL_ERRORS_REPORT_PATH = ".agent/skill-errors.md"
 WARNING_REPORT_PATH = ".agent/skill-warnings.md"
+SKILL_NAMES_REPORT_PATH = ".agent/skill-names.md"
+NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
+EXPLORE_MARGIN = 0.02
 TOOL_DESCRIPTIONS = {
     "agent.py": "Run one repo agent cycle and show its memory.",
     "check_skills.py": "Check every `SKILL.md`, fix safe issues and print a report.",
@@ -311,10 +314,23 @@ def hit_rate(memory):
 
 
 def _recent_outcomes(history, kind, context=None, limit=RECENT_LIMIT):
-    """Return the last outcomes for one scope as a short W/L string."""
+    """Return the last outcomes for one scope as a short W/N/L string.
+
+    W is a win that changed something, N is a win that changed nothing and
+    L is a loss. Old entries without a changed flag count as wins that
+    changed something.
+    """
     entries = _scope_entries(history, kind, context)
     window = entries[-limit:]
-    return "".join("W" if entry.get("ok") else "L" for entry in window)
+    marks = []
+    for entry in window:
+        if not entry.get("ok"):
+            marks.append("L")
+        elif entry.get("changed", True):
+            marks.append("W")
+        else:
+            marks.append("N")
+    return "".join(marks)
 
 
 def _explored_stats(history):
@@ -609,10 +625,11 @@ def duplicate_report_text(groups):
     return "\n".join(lines) + "\n"
 
 
-def duplicates_info(root):
+def duplicates_info(root, skills=None):
     """Return groups of skill folders whose cleaned name matches."""
     try:
-        skills = skill_meta.list_skills(root)
+        if skills is None:
+            skills = skill_meta.list_skills(root)
     except OSError as exc:
         return {"groups": [], "folders": 0, "report_current": False, "error": str(exc)}
     by_name = {}
@@ -776,6 +793,92 @@ def warning_report_info(root, total, with_warnings, warnings, warning_kinds):
     return {
         "warnings": warnings,
         "skills": with_warnings,
+        "report_current": report_current,
+        "error": None,
+    }
+
+
+def skill_name_problems(folder):
+    """Return the name style problems for one skill folder name."""
+    problems = []
+    if folder != folder.lower():
+        problems.append("uppercase")
+    if "_" in folder:
+        problems.append("underscore")
+    if " " in folder:
+        problems.append("space")
+    if "." in folder:
+        problems.append("dot")
+    if not problems and not NAME_STYLE_RE.match(folder):
+        problems.append("other")
+    return problems
+
+
+def skill_names_report_text(items, total):
+    """Return the markdown text of the skill folder names report."""
+    problems = {}
+    for _, labels in items:
+        for label in labels:
+            problems[label] = problems.get(label, 0) + 1
+    lines = [
+        "# Skill folder names",
+        "",
+        "Folders whose name is not lowercase kebab-case (a leading dash is allowed)",
+        "and not already listed in the duplicate report.",
+        "Review them by hand. The repo agent only lists them and never renames or deletes skills.",
+        "",
+        f"{len(items):,} folders need review, out of {_int(total):,} skills.",
+        "",
+        "| Problem | Folders |",
+        "| --- | --- |",
+    ]
+    for label in sorted(problems, key=lambda name: (-problems[name], name)):
+        lines.append(f"| `{label}` | {problems[label]:,} |")
+    lines.extend(["", "## Folders", "", "| Folder | Problems |", "| --- | --- |"])
+    for folder, labels in items:
+        text = ", ".join(f"`{label}`" for label in labels)
+        lines.append(f"| `{folder}` | {text} |")
+    return "\n".join(lines) + "\n"
+
+
+def skill_names_info(root, skills=None, skip_folders=None):
+    """Return skill folders whose name is not lowercase kebab-case.
+
+    Folders in skip_folders (the duplicate report groups) are left out so
+    the same folder is not listed in two reports.
+    """
+    try:
+        if skills is None:
+            skills = skill_meta.list_skills(root)
+    except OSError as exc:
+        return {"items": [], "total": 0, "problems": {}, "report_current": False, "error": str(exc)}
+    skip = set(skip_folders or [])
+    total = len(skills)
+    items = []
+    problems = {}
+    for folder, _ in skills:
+        if folder in skip:
+            continue
+        labels = skill_name_problems(folder)
+        if not labels:
+            continue
+        items.append([folder, labels])
+        for label in labels:
+            problems[label] = problems.get(label, 0) + 1
+    items.sort(key=lambda item: item[0].lower())
+    if not items:
+        return {"items": [], "total": total, "problems": {}, "report_current": True, "error": None}
+    path = os.path.join(root, SKILL_NAMES_REPORT_PATH)
+    report_current = False
+    if os.path.isfile(path):
+        try:
+            report_current = read_text(path) == skill_names_report_text(items, total)
+        except (OSError, UnicodeDecodeError):
+            report_current = False
+    return {
+        "items": items,
+        "total": total,
+        "problems": problems,
         "report_current": report_current,
         "error": None,
     }
@@ -1597,7 +1700,27 @@ def observe(options=None):
     checks.append({"name": "docs_commands", "ok": docs["ok"], "detail": docs["detail"]})
     flags = docs_flags_info(root)
     checks.append({"name": "docs_flags", "ok": flags["ok"], "detail": flags["detail"]})
-    dups = duplicates_info(root)
+    skill_folders = None
+    skill_folders_error = None
+    try:
+        skill_folders = skill_meta.list_skills(root)
+    except OSError as exc:
+        skill_folders_error = str(exc)
+    if skill_folders_error:
+        dups = {"groups": [], "folders": 0, "report_current": False, "error": skill_folders_error}
+        names_info = {
+            "items": [],
+            "total": 0,
+            "problems": {},
+            "report_current": False,
+            "error": skill_folders_error,
+        }
+    else:
+        dups = duplicates_info(root, skills=skill_folders)
+        duplicate_folders = {
+            folder for group in dups["groups"] for folder in group.get("folders") or []
+        }
+        names_info = skill_names_info(root, skills=skill_folders, skip_folders=duplicate_folders)
     if dups["error"]:
         checks.append(
             {"name": "duplicate_skills", "ok": False, "detail": "cannot list skills: " + dups["error"]}
@@ -1699,6 +1822,40 @@ def observe(options=None):
                 f"{WARNING_REPORT_PATH} is missing or old",
             }
         )
+    if names_info.get("error"):
+        checks.append(
+            {
+                "name": "skill_names_report",
+                "ok": False,
+                "detail": "cannot list skill folders: " + names_info["error"],
+            }
+        )
+    elif not names_info["items"]:
+        checks.append(
+            {
+                "name": "skill_names_report",
+                "ok": True,
+                "detail": "every skill folder name is lowercase kebab-case",
+            }
+        )
+    elif names_info["report_current"]:
+        checks.append(
+            {
+                "name": "skill_names_report",
+                "ok": True,
+                "detail": f"{len(names_info['items']):,} folder names need review; "
+                f"listed in {SKILL_NAMES_REPORT_PATH}",
+            }
+        )
+    else:
+        checks.append(
+            {
+                "name": "skill_names_report",
+                "ok": False,
+                "detail": f"{len(names_info['items']):,} folder names are not lowercase kebab-case; "
+                f"{SKILL_NAMES_REPORT_PATH} is missing or old",
+            }
+        )
     health = memory_health(memory_path(opts), now=now_dt)
     checks.append({"name": "memory_health", "ok": health["ok"], "detail": health["detail"]})
     ci = ci_info(root)
@@ -1759,6 +1916,12 @@ def observe(options=None):
         "warnings": warnings_report["warnings"],
         "skills": warnings_report["skills"],
         "report_current": warnings_report["report_current"],
+    }
+    metrics["skill_names"] = {
+        "folders": len(names_info["items"]),
+        "total": names_info["total"],
+        "report_current": names_info["report_current"],
+        "problems": names_info["problems"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -2009,6 +2172,23 @@ def decide(observation, memory=None, options=None):
                 f"{WARNING_REPORT_PATH} is missing or old",
                 f"{WARNING_REPORT_PATH} lists warning counts by type",
                 0.4,
+                memory,
+                now=now_dt,
+            )
+        )
+
+    skill_names = metrics.get("skill_names") or {}
+    names_count = _int(skill_names.get("folders"))
+    if names_count > 0 and not skill_names.get("report_current"):
+        candidates.append(
+            make_candidate(
+                "write_skill_names_report",
+                SKILL_NAMES_REPORT_PATH,
+                "Write skill names report",
+                f"{names_count:,} folder names are not lowercase kebab-case; "
+                f"{SKILL_NAMES_REPORT_PATH} is missing or old",
+                f"{SKILL_NAMES_REPORT_PATH} lists {names_count:,} folder names",
+                0.38,
                 memory,
                 now=now_dt,
             )
@@ -2538,6 +2718,50 @@ def _act_write_warning_report(root, opts, dry_run):
     }
 
 
+def _act_write_skill_names_report(root, dry_run):
+    try:
+        skills = skill_meta.list_skills(root)
+    except OSError as exc:
+        return {"ok": False, "changed": False, "detail": "cannot list skill folders: " + str(exc)}
+    dups = duplicates_info(root, skills=skills)
+    if dups.get("error"):
+        return {"ok": False, "changed": False, "detail": "cannot list skill folders: " + dups["error"]}
+    skip = {folder for group in dups["groups"] for folder in group.get("folders") or []}
+    info = skill_names_info(root, skills=skills, skip_folders=skip)
+    if info.get("error"):
+        return {"ok": False, "changed": False, "detail": "cannot list skill folders: " + info["error"]}
+    if not info["items"]:
+        return {"ok": True, "changed": False, "detail": "every skill folder name is lowercase kebab-case"}
+    path = os.path.join(root, SKILL_NAMES_REPORT_PATH)
+    new_text = skill_names_report_text(info["items"], info["total"])
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"skill names report is up to date ({len(info['items']):,} folders)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {len(info['items']):,} folder names (of {info['total']:,} skills) "
+            f"to {SKILL_NAMES_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {len(info['items']):,} folder names (of {info['total']:,} skills) "
+        f"to {SKILL_NAMES_REPORT_PATH}",
+    }
+
+
 def _risk_word_item(item):
     folder, path = item
     parsed = skill_meta.read_front_matter(path)
@@ -2709,6 +2933,8 @@ def act(candidate, options=None):
             return _act_write_skill_errors_report(root, dry_run)
         if kind == "write_warning_report":
             return _act_write_warning_report(root, opts, dry_run)
+        if kind == "write_skill_names_report":
+            return _act_write_skill_names_report(root, dry_run)
     except (OSError, UnicodeDecodeError, ValueError) as exc:
         return {"ok": False, "changed": False, "detail": f"{kind} failed: {exc}"}
     return {"ok": False, "changed": False, "detail": f"unknown action kind: {kind}"}
@@ -2842,6 +3068,33 @@ def blocked_keys(memory, now_dt=None):
     return keys
 
 
+def _context_tries(memory, kind, context):
+    """Return how many times one action scope has run."""
+    entries = _scope_entries((memory or {}).get("history") or [], kind, context)
+    if entries:
+        return len(entries)
+    stats = (((memory or {}).get("contexts") or {}).get(kind) or {}).get(context)
+    if isinstance(stats, dict):
+        return max(_int(stats.get("tries")), 0)
+    return 0
+
+
+def _pick_candidate(candidates, memory):
+    """Pick the best open candidate, exploring an untried scope on a near tie."""
+    if not candidates:
+        return None
+    top_score = candidates[0]["score"]
+    best = candidates[0]
+    best_tries = _context_tries(memory, best.get("kind"), best.get("context"))
+    for candidate in candidates[1:]:
+        if top_score - candidate["score"] > EXPLORE_MARGIN:
+            break
+        tries = _context_tries(memory, candidate.get("kind"), candidate.get("context"))
+        if tries < best_tries:
+            best, best_tries = candidate, tries
+    return best
+
+
 def observation_snapshot(observation):
     """Return a small copy of an observation to keep in memory."""
     metrics = observation.get("metrics") or {}
@@ -2853,6 +3106,7 @@ def observation_snapshot(observation):
     duplicates = metrics.get("duplicates") or {}
     skill_errors = metrics.get("skill_errors") or {}
     warning_report = metrics.get("warning_report") or {}
+    skill_names = metrics.get("skill_names") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -2886,6 +3140,10 @@ def observation_snapshot(observation):
             "skills": _int(warning_report.get("skills")),
             "report_current": bool(warning_report.get("report_current")),
         },
+        "skill_names": {
+            "folders": _int(skill_names.get("folders")),
+            "report_current": bool(skill_names.get("report_current")),
+        },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
     }
@@ -2911,8 +3169,8 @@ def run_cycle(options=None):
         for candidate in candidates
         if (candidate.get("kind"), candidate.get("context")) not in active
     ]
-    chosen = open_candidates[0] if open_candidates else None
-    explored = bool(skipped and chosen is not None)
+    chosen = _pick_candidate(open_candidates, memory)
+    explored = bool(chosen is not None and candidates and chosen.get("id") != candidates[0].get("id"))
     result = None
     if chosen is not None:
         act_options = dict(opts)
@@ -3028,7 +3286,10 @@ def main(argv=None):
                     print("  nothing to do")
             else:
                 if report.get("explored"):
-                    print("  explored a lower action; blocked: " + ", ".join(report.get("skipped_blocked", [])))
+                    if report.get("skipped_blocked"):
+                        print("  explored a lower action; blocked: " + ", ".join(report.get("skipped_blocked", [])))
+                    else:
+                        print("  explored a lower action with fewer tries")
                 result = report["result"] or {}
                 print(f"  {report['chosen']['kind']}: {result.get('detail', '')}")
                 if args.dry_run:

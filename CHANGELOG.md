@@ -2,6 +2,30 @@
 
 All notable changes to this repo.
 
+## 1.9.0 - 2026-12-30
+
+- Add a new check `skill_names_report`: skill folders whose name is not
+  lowercase kebab-case (a leading dash is allowed) and are not already in
+  the duplicate report must be listed in `.agent/skill-names.md`.
+- Add a new action `write_skill_names_report`: writes the review list with
+  counts by problem (uppercase, underscore, space, dot, other). It never
+  renames or deletes skills, and it skips folders already in the duplicate
+  report.
+- Improve the learning: when two open actions score within 0.02, the agent
+  tries the scope with fewer tries, so it learns about untried actions.
+  Recent outcomes in `status` now use `W` for a win, `N` for a no-op win
+  and `L` for a loss.
+- Make observation faster: the folder list is read once for the duplicate
+  and names reports; the names report state is kept in metrics and in the
+  memory snapshot.
+- Add 3 tests to `tools/test_tools.py` (88 in total).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md` and
+  `.agent/memory.json` for 1.9.0.
+- Real agent run: wrote `.agent/skill-names.md` with 261 folder names
+  (underscore 238, uppercase 139, dot 2, other 2) out of 16,220 skills.
+  Report line:
+  `agent: Write skill names report · hit rate 100% (7/7) · 0 blocked`.
+
 ## 1.8.0 - 2026-12-30
 
 - Add a new check `skill_warnings_report`: when skills have warnings, the

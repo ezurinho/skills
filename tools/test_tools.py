@@ -1799,6 +1799,7 @@ class AgentTests(TempRootCase):
             "duplicate_skills",
             "skill_errors_report",
             "skill_warnings_report",
+            "skill_names_report",
         ):
             self.assertIn(name, check_map)
         self.assertTrue(check_map["changelog_history"]["ok"])
@@ -1806,8 +1807,10 @@ class AgentTests(TempRootCase):
         self.assertFalse(check_map["readme_agent"]["ok"])
         self.assertFalse(check_map["skill_errors_report"]["ok"])
         self.assertFalse(check_map["skill_warnings_report"]["ok"])
+        self.assertTrue(check_map["skill_names_report"]["ok"])
         self.assertEqual(observation["metrics"]["skill_errors"]["skills"], 1)
         self.assertEqual(observation["metrics"]["warning_report"]["warnings"], 1)
+        self.assertEqual(observation["metrics"]["skill_names"]["folders"], 0)
         self.assertIn("tests", observation["metrics"])
         self.assertIn("scan_cache_check", observation["metrics"]["timings"])
 
@@ -2372,6 +2375,155 @@ class AgentTests(TempRootCase):
         self.assertEqual(proc.returncode, 0, proc.stderr)
         self.assertIn("last: fix_readme_count · ok · fixed", proc.stdout)
         self.assertIn("agent: fix_readme_count · hit rate 100% (1/1) · 0 blocked", proc.stdout)
+
+    def test_skill_names_report_action(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_skill(self.root, "-dash-skill", skill_text("-dash-skill", tags=["web"], tools=["claude-code"]))
+        write_skill(self.root, "Bad_Name", skill_text("Bad_Name", tags=["web"], tools=["claude-code"]))
+        write_skill(self.root, "ok_name", skill_text("ok_name", tags=["web"], tools=["claude-code"]))
+        write_skill(
+            self.root, "unity-skills~", skill_text("unity-skills~", tags=["web"], tools=["claude-code"])
+        )
+        write_skill(self.root, "bad", skill_text("wrong", tags=["web"], tools=["claude-code"]))
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n6 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        info = agent.skill_names_info(self.root)
+        self.assertEqual([item[0] for item in info["items"]], ["Bad_Name", "ok_name", "unity-skills~"])
+        self.assertEqual(info["total"], 6)
+        self.assertEqual(info["problems"], {"uppercase": 1, "underscore": 2, "other": 1})
+        self.assertFalse(info["report_current"])
+        skipped = agent.skill_names_info(self.root, skip_folders={"ok_name"})
+        self.assertEqual([item[0] for item in skipped["items"]], ["Bad_Name", "unity-skills~"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skill_names_report"]["ok"])
+        self.assertIn("3 folder names are not lowercase kebab-case", checks["skill_names_report"]["detail"])
+        self.assertIn("missing or old", checks["skill_names_report"]["detail"])
+        self.assertEqual(observation["metrics"]["skill_names"]["folders"], 3)
+        self.assertEqual(observation["metrics"]["skill_names"]["problems"]["underscore"], 2)
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        kinds = [item["kind"] for item in candidates]
+        self.assertEqual(kinds[0], "fix_skills_safe")
+        self.assertIn("write_skill_names_report", kinds)
+        report = agent.run_cycle({"root": self.root, "run_tests": False})
+        self.assertEqual(report["chosen"]["kind"], "fix_skills_safe")
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        self.assertEqual(observation["metrics"]["skills"]["errors"], 0)
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        self.assertEqual([item["kind"] for item in candidates], ["write_skill_names_report"])
+        candidate = candidates[0]
+        self.assertEqual(candidate["title"], "Write skill names report")
+        self.assertEqual(candidate["context"], ".agent/skill-names.md")
+        dry = agent.act(candidate, {"root": self.root, "dryRun": True})
+        self.assertTrue(dry["ok"])
+        self.assertTrue(dry["changed"])
+        self.assertIn("would write 3 folder names (of 6 skills)", dry["detail"])
+        report_path = os.path.join(self.root, ".agent", "skill-names.md")
+        self.assertFalse(os.path.exists(report_path))
+        result = agent.act(candidate, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        self.assertIn("wrote 3 folder names (of 6 skills)", result["detail"])
+        with open(report_path, encoding="utf-8") as handle:
+            text = handle.read()
+        self.assertIn("# Skill folder names", text)
+        self.assertIn("3 folders need review, out of 6 skills.", text)
+        self.assertIn("| `underscore` | 2 |", text)
+        self.assertIn("| `uppercase` | 1 |", text)
+        self.assertIn("| `other` | 1 |", text)
+        self.assertIn("| `Bad_Name` | `uppercase`, `underscore` |", text)
+        self.assertIn("| `ok_name` | `underscore` |", text)
+        self.assertIn("| `unity-skills~` | `other` |", text)
+        self.assertNotIn("`-dash-skill`", text)
+        self.assertIn("never renames or deletes", text)
+        again = agent.act(candidate, {"root": self.root})
+        self.assertTrue(again["ok"])
+        self.assertFalse(again["changed"])
+        self.assertIn("up to date", again["detail"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertTrue(checks["skill_names_report"]["ok"])
+        self.assertIn("listed in .agent/skill-names.md", checks["skill_names_report"]["detail"])
+        self.assertEqual(agent.decide(observation, memory=agent.new_memory()), [])
+
+    def test_explore_untried_scope_on_near_tie(self):
+        candidates = [
+            {
+                "id": "fix_readme_count:README.md",
+                "kind": "fix_readme_count",
+                "context": "README.md",
+                "score": 0.5,
+            },
+            {
+                "id": "fix_tools_readme:tools/README.md",
+                "kind": "fix_tools_readme",
+                "context": "tools/README.md",
+                "score": 0.49,
+            },
+            {
+                "id": "fix_changelog_order:CHANGELOG.md",
+                "kind": "fix_changelog_order",
+                "context": "CHANGELOG.md",
+                "score": 0.4,
+            },
+        ]
+        memory = {
+            "contexts": {"fix_readme_count": {"README.md": {"wins": 2, "losses": 0, "tries": 2}}},
+            "history": [],
+        }
+        picked = agent._pick_candidate(candidates, memory)
+        self.assertEqual(picked["id"], "fix_tools_readme:tools/README.md")
+        self.assertEqual(agent._context_tries(memory, "fix_readme_count", "README.md"), 2)
+        self.assertEqual(agent._context_tries(memory, "fix_tools_readme", "tools/README.md"), 0)
+        candidates[1]["score"] = 0.45
+        picked = agent._pick_candidate(candidates, memory)
+        self.assertEqual(picked["id"], "fix_readme_count:README.md")
+        candidates[1]["score"] = 0.49
+        memory["contexts"]["fix_tools_readme"] = {
+            "tools/README.md": {"wins": 1, "losses": 2, "tries": 3}
+        }
+        picked = agent._pick_candidate(candidates, memory)
+        self.assertEqual(picked["id"], "fix_readme_count:README.md")
+        memory["history"] = [
+            {
+                "ts": "2026-12-29T00:00:00Z",
+                "kind": "fix_readme_count",
+                "context": "README.md",
+                "ok": True,
+            },
+            {
+                "ts": "2026-12-29T00:00:00Z",
+                "kind": "fix_tools_readme",
+                "context": "tools/README.md",
+                "ok": True,
+            },
+        ]
+        memory["contexts"] = {}
+        self.assertEqual(agent._context_tries(memory, "fix_readme_count", "README.md"), 1)
+        self.assertEqual(agent._pick_candidate(candidates, memory), candidates[0])
+        self.assertIsNone(agent._pick_candidate([], memory))
+
+    def test_recent_shows_noop_marker(self):
+        candidate = {
+            "kind": "fix_skills_safe",
+            "title": "Fix safe skill issues",
+            "context": "skills",
+            "score": 0.5,
+        }
+        agent.learn(
+            candidate,
+            {"ok": True, "changed": False, "detail": "nothing to do"},
+            {"root": self.root},
+        )
+        summary = agent.status({"root": self.root})
+        self.assertEqual(summary["per_kind"]["fix_skills_safe"]["recent"], "N")
+        self.assertEqual(summary["contexts"]["fix_skills_safe"]["skills"]["recent"], "N")
+        agent.learn(candidate, {"ok": True, "changed": True, "detail": "fixed"}, {"root": self.root})
+        summary = agent.status({"root": self.root})
+        self.assertEqual(summary["per_kind"]["fix_skills_safe"]["recent"], "NW")
+        proc = run_tool("agent.py", ["status", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("recent NW", proc.stdout)
 
     def test_old_memory_loads_and_health_flags_missing_streak(self):
         raw = {
