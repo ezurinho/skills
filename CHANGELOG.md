@@ -2,6 +2,29 @@
 
 All notable changes to this repo.
 
+## 1.7.0 - 2026-12-30
+
+- Add a new check `skill_errors_report`: when skills have errors, the report
+  `.agent/skill-errors.md` must list them and be up to date.
+- Add a new action `write_skill_errors_report`: writes a review list of the
+  skills with errors, with counts by error type. It never edits skills. The
+  action waits until safe skill fixes are done, so the report lists the
+  errors that are left.
+- Improve the learning: outcomes older than 30 days fade with a 30-day
+  half-life, so an idle action drifts back to the neutral rate. History
+  marks actions picked while a higher one was blocked, and `status` shows
+  the explored wins and tries.
+- Make observation faster and safer: the test cache is keyed by the size
+  and time of every `tools/*.py` file and lasts 24 hours, so a code change
+  runs the tests again. The scan cache now keeps the error list for the
+  skill errors report.
+- Add 4 tests to `tools/test_tools.py` (83 in total).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md` and
+  `.agent/memory.json` for 1.7.0.
+- Real agent run: wrote `.agent/skill-errors.md` with 321 error skills
+  (321 errors). Report line:
+  `agent: Write skill errors report · hit rate 100% (5/5) · 0 blocked`.
+
 ## 1.6.0 - 2026-12-30
 
 - Add a new check `changelog_history`: every CHANGELOG version heading must

@@ -519,6 +519,7 @@ def check_root(root, fix=False, dry_run=False):
     warnings_before_total = 0
     error_kinds_before = collections.Counter()
     warning_kinds_before = collections.Counter()
+    before_error_samples = []
     risk_word_skills = 0
     risk_word_kinds = collections.Counter()
 
@@ -556,6 +557,7 @@ def check_root(root, fix=False, dry_run=False):
             errors_before_total += len(before_errors)
             for message in before_errors:
                 error_kinds_before[message] += 1
+                before_error_samples.append((folder, message))
         if before_warnings:
             with_warnings_before += 1
             warnings_before_total += len(before_warnings)
@@ -582,6 +584,7 @@ def check_root(root, fix=False, dry_run=False):
         "warnings_before": warnings_before_total,
         "error_kinds_before": error_kinds_before,
         "warning_kinds_before": warning_kinds_before,
+        "before_error_samples": before_error_samples,
         "fixed": fixed,
         "fixes": fix_total,
         "fix_kinds": fix_kinds,

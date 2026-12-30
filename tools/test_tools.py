@@ -1793,11 +1793,13 @@ class AgentTests(TempRootCase):
         self.assertEqual(skills["warning_kinds"], {"risk is not lowercase": 1})
         self.assertIn("docs_flags", [check["name"] for check in observation["checks"]])
         check_map = {check["name"]: check for check in observation["checks"]}
-        for name in ("changelog_history", "readme_agent", "duplicate_skills"):
+        for name in ("changelog_history", "readme_agent", "duplicate_skills", "skill_errors_report"):
             self.assertIn(name, check_map)
         self.assertTrue(check_map["changelog_history"]["ok"])
         self.assertTrue(check_map["duplicate_skills"]["ok"])
         self.assertFalse(check_map["readme_agent"]["ok"])
+        self.assertFalse(check_map["skill_errors_report"]["ok"])
+        self.assertEqual(observation["metrics"]["skill_errors"]["skills"], 1)
         self.assertIn("tests", observation["metrics"])
         self.assertIn("scan_cache_check", observation["metrics"]["timings"])
 
@@ -2041,6 +2043,217 @@ class AgentTests(TempRootCase):
         proc = run_tool("agent.py", ["status", "--root", self.root])
         self.assertEqual(proc.returncode, 0, proc.stderr)
         self.assertIn("recent WLW", proc.stdout)
+
+    def test_skill_errors_report_action(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_skill(self.root, "bad", skill_text("wrong", risk="HIGH", tags=["web"], tools=["claude-code"]))
+        write_skill(self.root, "odd", skill_text("odd", risk="unknown", tags=["web"], tools=["claude-code"]))
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n3 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skill_errors_report"]["ok"])
+        self.assertIn("missing or old", checks["skill_errors_report"]["detail"])
+        self.assertEqual(observation["metrics"]["skill_errors"]["skills"], 2)
+        self.assertEqual(observation["metrics"]["skill_errors"]["errors"], 2)
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        kinds = [item["kind"] for item in candidates]
+        self.assertIn("fix_skills_safe", kinds)
+        self.assertNotIn("write_skill_errors_report", kinds)
+        report = agent.run_cycle({"root": self.root, "run_tests": False})
+        self.assertEqual(report["chosen"]["kind"], "fix_skills_safe")
+        self.assertTrue(report["result"]["changed"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        self.assertEqual(observation["metrics"]["skill_errors"]["skills"], 1)
+        self.assertEqual(observation["metrics"]["skill_errors"]["errors"], 1)
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        self.assertEqual([item["kind"] for item in candidates], ["write_skill_errors_report"])
+        candidate = candidates[0]
+        self.assertEqual(candidate["context"], ".agent/skill-errors.md")
+        dry = agent.act(candidate, {"root": self.root, "dryRun": True})
+        self.assertTrue(dry["ok"])
+        self.assertTrue(dry["changed"])
+        self.assertIn("would write 1 error skills (1 errors)", dry["detail"])
+        report_path = os.path.join(self.root, ".agent", "skill-errors.md")
+        self.assertFalse(os.path.exists(report_path))
+        result = agent.act(candidate, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        self.assertIn("wrote 1 error skills (1 errors)", result["detail"])
+        with open(report_path, encoding="utf-8") as handle:
+            text = handle.read()
+        self.assertIn("# Skill errors", text)
+        self.assertIn("1 skills with errors, 1 errors.", text)
+        self.assertIn("| `risk is not low, medium, high or critical` | 1 |", text)
+        self.assertIn("| `odd` | `risk is not low, medium, high or critical` |", text)
+        self.assertIn("never edits skills", text)
+        again = agent.act(candidate, {"root": self.root})
+        self.assertTrue(again["ok"])
+        self.assertFalse(again["changed"])
+        self.assertIn("up to date", again["detail"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertTrue(checks["skill_errors_report"]["ok"])
+        self.assertIn("listed in .agent/skill-errors.md", checks["skill_errors_report"]["detail"])
+        self.assertEqual(agent.decide(observation, memory=agent.new_memory()), [])
+
+    def test_explored_outcomes_learned(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n99 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        write_file(self.root, "tools/agent.py", "import json\n")
+        blocked_memory = {
+            "version": 1,
+            "stats": {},
+            "blocked": [
+                {
+                    "kind": "fix_readme_count",
+                    "context": "README.md",
+                    "failures": 2,
+                    "since": "2026-12-29T00:00:00Z",
+                    "until": "2099-01-01T00:00:00Z",
+                }
+            ],
+            "history": [],
+        }
+        write_file(self.root, ".agent/memory.json", json.dumps(blocked_memory))
+        report = agent.run_cycle({"root": self.root, "run_tests": False, "now": "2026-12-30T10:00:00Z"})
+        self.assertTrue(report["explored"])
+        self.assertEqual(report["chosen"]["kind"], "fix_tools_readme")
+        self.assertTrue(report["result"]["ok"])
+        memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
+        self.assertTrue(memory["history"][-1]["explored"])
+        status = agent.status({"root": self.root, "now": "2026-12-30T10:05:00Z"})
+        self.assertEqual(status["explored"], {"wins": 1, "tries": 1, "rate": round(2 / 3, 4)})
+        proc = run_tool("agent.py", ["status", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("explored: 1 wins, 1 tries", proc.stdout)
+        self.assertIn("rate 67%", proc.stdout)
+        agent.learn(
+            {"kind": "fix_readme_count", "context": "README.md", "score": 0.5},
+            {"ok": True, "detail": "done"},
+            {"root": self.root},
+        )
+        memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
+        self.assertFalse(memory["history"][-1]["explored"])
+        status = agent.status({"root": self.root})
+        self.assertEqual(status["explored"]["tries"], 1)
+
+    def test_time_decay_fades_old_outcomes(self):
+        history = []
+        for _ in range(6):
+            history.append(
+                {
+                    "ts": "2026-01-01T00:00:00Z",
+                    "kind": "fix_readme_count",
+                    "context": "README.md",
+                    "score": 0.5,
+                    "ok": False,
+                    "detail": "fail",
+                }
+            )
+        for _ in range(2):
+            history.append(
+                {
+                    "ts": "2026-12-29T00:00:00Z",
+                    "kind": "fix_readme_count",
+                    "context": "README.md",
+                    "score": 0.5,
+                    "ok": True,
+                    "detail": "done",
+                }
+            )
+        memory = {
+            "stats": {
+                "fix_readme_count": {
+                    "wins": 2,
+                    "losses": 6,
+                    "tries": 8,
+                    "last": "2026-12-29T00:00:00Z",
+                    "streak": 0,
+                }
+            },
+            "blocked": [],
+            "history": history,
+        }
+        early = agent.rate("fix_readme_count", memory, now="2026-01-10T00:00:00Z")
+        later = agent.rate("fix_readme_count", memory, now="2026-12-30T00:00:00Z")
+        self.assertLess(early, 0.5)
+        self.assertGreater(later, 0.65)
+        fresh = [
+            {
+                "ts": "2026-12-20T00:00:00Z",
+                "kind": "fix_tools_readme",
+                "context": "tools/README.md",
+                "score": 0.5,
+                "ok": True,
+                "detail": "done",
+            },
+            {
+                "ts": "2026-12-28T00:00:00Z",
+                "kind": "fix_tools_readme",
+                "context": "tools/README.md",
+                "score": 0.5,
+                "ok": True,
+                "detail": "done",
+            },
+            {
+                "ts": "2026-12-29T00:00:00Z",
+                "kind": "fix_tools_readme",
+                "context": "tools/README.md",
+                "score": 0.5,
+                "ok": False,
+                "detail": "fail",
+            },
+        ]
+        memory["history"] = fresh
+        memory["stats"]["fix_tools_readme"] = {
+            "wins": 2,
+            "losses": 1,
+            "tries": 3,
+            "last": "2026-12-29T00:00:00Z",
+            "streak": 1,
+        }
+        first = agent.rate("fix_tools_readme", memory, now="2026-12-30T00:00:00Z")
+        second = agent.rate("fix_tools_readme", memory, now="2027-01-05T00:00:00Z")
+        self.assertAlmostEqual(first, second)
+        summary = agent.summarize(memory, now="2027-06-01T00:00:00Z")
+        self.assertLess(summary["per_kind"]["fix_tools_readme"]["rate"], first)
+
+    def test_test_cache_uses_code_fingerprint(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n1 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        test_script = (
+            "import unittest\n\n"
+            "class T(unittest.TestCase):\n"
+            "    def test_ok(self):\n"
+            "        self.assertTrue(True)\n\n"
+            "if __name__ == '__main__':\n"
+            "    unittest.main()\n"
+        )
+        write_file(self.root, "tools/test_tools.py", test_script)
+        first = agent.observe({"root": self.root})
+        self.assertFalse(first["metrics"]["tests"]["cached"])
+        self.assertTrue(first["metrics"]["tests"]["ran"])
+        self.assertEqual(first["tests"]["total"], 1)
+        self.assertEqual(first["tests"]["passed"], 1)
+        second = agent.observe({"root": self.root})
+        self.assertTrue(second["metrics"]["tests"]["cached"])
+        self.assertFalse(second["metrics"]["tests"]["ran"])
+        self.assertEqual(second["tests"]["total"], 1)
+        write_file(self.root, "tools/test_tools.py", test_script + "# changed\n")
+        third = agent.observe({"root": self.root})
+        self.assertFalse(third["metrics"]["tests"]["cached"])
+        self.assertTrue(third["metrics"]["tests"]["ran"])
+        cache_file = os.path.join(self.root, ".agent", "test-results.json")
+        with open(cache_file, encoding="utf-8") as handle:
+            data = json.load(handle)
+        data["timestamp"] = "2020-01-01T00:00:00Z"
+        write_file(self.root, ".agent/test-results.json", json.dumps(data))
+        fourth = agent.observe({"root": self.root})
+        self.assertFalse(fourth["metrics"]["tests"]["cached"])
+        self.assertTrue(fourth["metrics"]["tests"]["ran"])
 
     def test_old_memory_loads_and_health_flags_missing_streak(self):
         raw = {

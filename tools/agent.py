@@ -31,9 +31,11 @@ CONFIDENCE_PRIOR = 4
 CONTEXT_PRIOR = 4
 STALE_BLOCK_SECONDS = 7 * 24 * 3600
 RECENT_LIMIT = 5
-SCAN_CACHE_VERSION = 2
+OUTCOME_GRACE_DAYS = 30
+OUTCOME_HALF_LIFE_DAYS = 30
+SCAN_CACHE_VERSION = 3
 TEST_COMMAND = "python tools/test_tools.py"
-TEST_CACHE_SECONDS = 3600
+TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
 VERSION_RE = re.compile(r"^##\s+(\d+\.\d+\.\d+)(?:\s+-\s+(\d{4}-\d{2}-\d{2}))?\s*$", re.M)
 CHANGELOG_HEADING_RE = re.compile(r"^##\s+(\d+\.\d+\.\d+)(?:\s+-\s+(\S+))?\s*$", re.M)
@@ -44,6 +46,7 @@ DOC_COMMAND_RE = re.compile(r"python\s+tools/([A-Za-z0-9_.\-]+\.py)")
 DOC_COMMAND_LINE_RE = re.compile(r"python\s+tools/([A-Za-z0-9_.\-]+\.py)([^\n`]*)")
 FLAG_RE = re.compile(r"--[A-Za-z][A-Za-z0-9-]*")
 DUPLICATE_REPORT_PATH = ".agent/duplicate-skills.md"
+SKILL_ERRORS_REPORT_PATH = ".agent/skill-errors.md"
 TOOL_DESCRIPTIONS = {
     "agent.py": "Run one repo agent cycle and show its memory.",
     "check_skills.py": "Check every `SKILL.md`, fix safe issues and print a report.",
@@ -199,15 +202,29 @@ def _scope_entries(history, kind, context=None):
     return entries
 
 
-def _recency_rate(entries):
+def _outcome_weight(entry, now_dt):
+    """Return the time weight for one outcome: 1 inside the grace window."""
+    if now_dt is None:
+        return 1.0
+    when = parse_ts(entry.get("ts"))
+    if when is None:
+        return 1.0
+    age_days = (now_dt - when).total_seconds() / 86400.0
+    if age_days <= OUTCOME_GRACE_DAYS:
+        return 1.0
+    return 0.5 ** ((age_days - OUTCOME_GRACE_DAYS) / OUTCOME_HALF_LIFE_DAYS)
+
+
+def _recency_rate(entries, now_dt=None):
     window = entries[-RECENCY_WINDOW:]
     weight = 1.0
     wins = 0.0
     total = 0.0
     for entry in reversed(window):
-        total += weight
+        effective = weight * _outcome_weight(entry, now_dt)
+        total += effective
         if entry.get("ok"):
-            wins += weight
+            wins += effective
         weight *= RECENCY_DECAY
     return (wins + 1.0) / (total + 2.0)
 
@@ -218,29 +235,32 @@ def _laplace(wins, losses):
     return (wins + 1) / (wins + losses + 2)
 
 
-def _kind_rate(kind, memory):
+def _kind_rate(kind, memory, now_dt=None):
     """Return the learned success rate for one action kind."""
     history = memory.get("history") or []
     entries = _scope_entries(history, kind)
     if entries:
-        return _recency_rate(entries)
+        return _recency_rate(entries, now_dt)
     stats = (memory.get("stats") or {}).get(kind, {})
     if not isinstance(stats, dict):
         stats = {}
     return _laplace(stats.get("wins"), stats.get("losses"))
 
 
-def rate(kind, memory, context=None):
+def rate(kind, memory, context=None, now=None):
     """Return the learned success rate for one action kind or scope.
 
-    Newer outcomes count more (recency weighted). A scope with its own
+    Newer outcomes count more (recency weighted). Outcomes older than
+    OUTCOME_GRACE_DAYS fade with a half-life of OUTCOME_HALF_LIFE_DAYS, so
+    an idle action drifts back to the neutral 0.5 rate. A scope with its own
     history blends that history with the kind rate by how many tries the
     scope has, so a scope with few tries leans on the kind rate and a scope
     with many tries follows its own results. With no history it uses the
     Laplace rate.
     """
     memory = memory or {}
-    kind_rate = _kind_rate(kind, memory)
+    now_dt = parse_ts(now) if now else datetime.datetime.now(datetime.timezone.utc)
+    kind_rate = _kind_rate(kind, memory, now_dt)
     if context is None:
         return kind_rate
     history = memory.get("history") or []
@@ -248,7 +268,7 @@ def rate(kind, memory, context=None):
     ctx_rate = None
     ctx_tries = 0
     if ctx_entries:
-        ctx_rate = _recency_rate(ctx_entries)
+        ctx_rate = _recency_rate(ctx_entries, now_dt)
         ctx_tries = len(ctx_entries)
     else:
         ctx_stats = ((memory.get("contexts") or {}).get(kind) or {}).get(context)
@@ -295,6 +315,23 @@ def _recent_outcomes(history, kind, context=None, limit=RECENT_LIMIT):
     return "".join("W" if entry.get("ok") else "L" for entry in window)
 
 
+def _explored_stats(history):
+    """Return wins and tries for actions picked while a higher one was blocked."""
+    wins = 0
+    tries = 0
+    for entry in history or []:
+        if not isinstance(entry, dict) or not entry.get("explored"):
+            continue
+        tries += 1
+        if entry.get("ok"):
+            wins += 1
+    return {
+        "wins": wins,
+        "tries": tries,
+        "rate": round(_laplace(wins, tries - wins), 4),
+    }
+
+
 def summarize(memory, now=None):
     """Return the memory summary used by status and reports."""
     memory = memory or {}
@@ -314,7 +351,7 @@ def summarize(memory, now=None):
             "tries": k_tries,
             "last": stats.get("last", ""),
             "streak": max(_int(stats.get("streak")), 0),
-            "rate": round(rate(kind, memory), 4),
+            "rate": round(rate(kind, memory, now=now_dt), 4),
             "confidence": round(confidence(k_tries), 4),
             "recent": _recent_outcomes(history, kind),
         }
@@ -336,7 +373,7 @@ def summarize(memory, now=None):
                     "tries": c_tries,
                     "last": stats.get("last", ""),
                     "streak": max(_int(stats.get("streak")), 0),
-                    "rate": round(rate(kind, memory, context), 4),
+                    "rate": round(rate(kind, memory, context, now=now_dt), 4),
                     "confidence": round(confidence(c_tries), 4),
                     "recent": _recent_outcomes(history, kind, context),
                 }
@@ -361,6 +398,7 @@ def summarize(memory, now=None):
         "tries": tries,
         "per_kind": per_kind,
         "contexts": contexts,
+        "explored": _explored_stats(history),
         "blocked": blocked,
         "last": history[-1] if history else None,
         "last_observation": memory.get("last_observation"),
@@ -578,6 +616,108 @@ def duplicates_info(root):
         except (OSError, UnicodeDecodeError):
             report_current = False
     return {"groups": groups, "folders": folders, "report_current": report_current, "error": None}
+
+
+def _error_items_from_samples(samples):
+    """Group (folder, message) error samples into sorted [folder, messages]."""
+    grouped = {}
+    for sample in samples or []:
+        if not isinstance(sample, (list, tuple)) or len(sample) != 2:
+            continue
+        folder, message = sample
+        grouped.setdefault(str(folder), []).append(str(message))
+    return [[folder, grouped[folder]] for folder in sorted(grouped, key=lambda name: name.lower())]
+
+
+def _collect_skill_errors(root):
+    """Return [folder, messages] for every skill with errors right now."""
+
+    def worker(item):
+        folder, path = item
+        parsed = skill_meta.read_front_matter(path)
+        if parsed is None:
+            errors = ["cannot read SKILL.md"] if os.path.isfile(path) else ["missing SKILL.md"]
+        else:
+            fields, multiline, fm_error = parsed
+            errors, _ = check_skills.check_skill(folder, fields, multiline, fm_error)
+        if not errors:
+            return None
+        return [folder, list(errors)]
+
+    matches = skill_meta.map_skills(root, worker)
+    items = [item for item in matches if item]
+    items.sort(key=lambda item: item[0].lower())
+    return items
+
+
+def skill_errors_report_text(items):
+    """Return the markdown text of the skill errors report."""
+    skills = len(items)
+    errors = sum(len(messages) for _, messages in items)
+    counts = {}
+    for _, messages in items:
+        for message in messages:
+            counts[message] = counts.get(message, 0) + 1
+    lines = [
+        "# Skill errors",
+        "",
+        "Skills with errors from tools/check_skills.py.",
+        "Review them by hand. The repo agent only lists them and never edits skills here.",
+        "",
+        f"{skills:,} skills with errors, {errors:,} errors.",
+        "",
+        "## Counts by error",
+        "",
+        "| Error | Skills |",
+        "| --- | --- |",
+    ]
+    for message in sorted(counts, key=lambda name: (-counts[name], name)):
+        lines.append(f"| `{message}` | {counts[message]:,} |")
+    lines.extend(["", "## Skills", "", "| Skill | Errors |", "| --- | --- |"])
+    for folder, messages in items:
+        names = ", ".join(f"`{message}`" for message in messages)
+        lines.append(f"| `{folder}` | {names} |")
+    return "\n".join(lines) + "\n"
+
+
+def skill_errors_info(root, items=None):
+    """Return the current skill error list and whether the report is up to date."""
+    if items is None:
+        try:
+            items = _collect_skill_errors(root)
+        except OSError as exc:
+            return {
+                "skills": 0,
+                "errors": 0,
+                "items": [],
+                "report_current": False,
+                "error": str(exc),
+            }
+    clean = []
+    for item in items or []:
+        if not isinstance(item, (list, tuple)) or len(item) != 2:
+            continue
+        messages = [str(message) for message in item[1] or []]
+        if messages:
+            clean.append([str(item[0]), messages])
+    skills = len(clean)
+    errors = sum(len(messages) for _, messages in clean)
+    if not skills:
+        return {"skills": 0, "errors": 0, "items": [], "report_current": True, "error": None}
+    path = os.path.join(root, SKILL_ERRORS_REPORT_PATH)
+    report_current = False
+    if os.path.isfile(path):
+        try:
+            report_current = read_text(path) == skill_errors_report_text(clean)
+        except (OSError, UnicodeDecodeError):
+            report_current = False
+    return {
+        "skills": skills,
+        "errors": errors,
+        "items": clean,
+        "report_current": report_current,
+        "error": None,
+    }
 
 
 def tool_files(root):
@@ -824,6 +964,26 @@ def _test_cache_path(root):
     return os.path.join(root, ".agent", "test-results.json")
 
 
+def _test_fingerprint(root):
+    """Hash tool script names, sizes and times so a code change reruns tests."""
+    tools_dir = os.path.join(root, "tools")
+    rows = []
+    if os.path.isdir(tools_dir):
+        try:
+            names = sorted(os.listdir(tools_dir))
+        except OSError:
+            names = []
+        for name in names:
+            if not name.endswith(".py"):
+                continue
+            try:
+                info = os.stat(os.path.join(tools_dir, name))
+            except OSError:
+                continue
+            rows.append(f"{name}|{info.st_size}|{info.st_mtime_ns}")
+    return hashlib.sha1("\n".join(rows).encode("utf-8")).hexdigest()
+
+
 def _load_test_cache(root):
     path = _test_cache_path(root)
     if not os.path.isfile(path):
@@ -834,6 +994,8 @@ def _load_test_cache(root):
     except (OSError, ValueError):
         return None
     if not isinstance(data, dict):
+        return None
+    if data.get("fingerprint") != _test_fingerprint(root):
         return None
     tests = data.get("tests")
     stamp = data.get("timestamp")
@@ -864,7 +1026,13 @@ def _load_test_cache(root):
 
 def _save_test_cache(root, tests, ok, detail):
     path = _test_cache_path(root)
-    payload = {"timestamp": utc_now(), "tests": tests, "ok": bool(ok), "detail": detail}
+    payload = {
+        "timestamp": utc_now(),
+        "fingerprint": _test_fingerprint(root),
+        "tests": tests,
+        "ok": bool(ok),
+        "detail": detail,
+    }
     try:
         write_text(path, json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
     except OSError:
@@ -997,6 +1165,11 @@ def _load_scan_cache(path, fingerprint):
     clean["warning_kinds"] = {str(k): _int(v) for k, v in (scan.get("warning_kinds") or {}).items()}
     clean["fix_kinds"] = {str(k): _int(v) for k, v in (scan.get("fix_kinds") or {}).items()}
     clean["risk_word_kinds"] = {str(k): _int(v) for k, v in (scan.get("risk_word_kinds") or {}).items()}
+    error_items = []
+    for entry in scan.get("error_items") or []:
+        if isinstance(entry, (list, tuple)) and len(entry) == 2 and isinstance(entry[1], (list, tuple)):
+            error_items.append([str(entry[0]), [str(message) for message in entry[1]]])
+    clean["error_items"] = error_items
     try:
         clean["seconds"] = float(scan.get("seconds", 0.0))
     except (TypeError, ValueError):
@@ -1053,6 +1226,7 @@ def _scan_skills(root, opts):
         "errors_after": _int(result.get("errors")),
         "risk_word_skills": _int(result.get("risk_word_skills")),
         "risk_word_kinds": {str(k): _int(v) for k, v in (result.get("risk_word_kinds") or {}).items()},
+        "error_items": _error_items_from_samples(result.get("before_error_samples") or []),
         "seconds": round(float(result.get("seconds", 0.0)), 3),
         "fingerprint_seconds": fingerprint_seconds,
         "cached": False,
@@ -1380,6 +1554,45 @@ def observe(options=None):
         checks.append(
             {"name": "duplicate_skills", "ok": True, "detail": "every skill folder has a unique cleaned name"}
         )
+    if scan is None:
+        error_report = {
+            "skills": 0,
+            "errors": 0,
+            "items": [],
+            "report_current": False,
+            "error": "skills scan failed",
+        }
+    else:
+        error_report = skill_errors_info(root, items=scan.get("error_items") or [])
+    if error_report.get("error"):
+        checks.append(
+            {
+                "name": "skill_errors_report",
+                "ok": False,
+                "detail": "cannot list skill errors: " + error_report["error"],
+            }
+        )
+    elif not error_report["skills"]:
+        checks.append(
+            {"name": "skill_errors_report", "ok": True, "detail": "no skill errors to report"}
+        )
+    elif error_report["report_current"]:
+        checks.append(
+            {
+                "name": "skill_errors_report",
+                "ok": True,
+                "detail": f"{error_report['skills']:,} error skills listed in {SKILL_ERRORS_REPORT_PATH}",
+            }
+        )
+    else:
+        checks.append(
+            {
+                "name": "skill_errors_report",
+                "ok": False,
+                "detail": f"{error_report['skills']:,} error skills ({error_report['errors']:,} errors); "
+                f"{SKILL_ERRORS_REPORT_PATH} is missing or old",
+            }
+        )
     health = memory_health(memory_path(opts), now=now_dt)
     checks.append({"name": "memory_health", "ok": health["ok"], "detail": health["detail"]})
     ci = ci_info(root)
@@ -1431,6 +1644,11 @@ def observe(options=None):
         "folders": dups["folders"],
         "report_current": dups["report_current"],
     }
+    metrics["skill_errors"] = {
+        "skills": error_report["skills"],
+        "errors": error_report["errors"],
+        "report_current": error_report["report_current"],
+    }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
         "cached": bool(test_state.get("cached")),
@@ -1465,9 +1683,9 @@ def observe(options=None):
     }
 
 
-def make_candidate(kind, context, title, reason, expected, base, memory):
+def make_candidate(kind, context, title, reason, expected, base, memory, now=None):
     """Build one ranked candidate with the learned success rate."""
-    learned = rate(kind, memory, context)
+    learned = rate(kind, memory, context, now=now)
     score = base * (0.25 + 0.75 * learned)
     return {
         "id": f"{kind}:{context}" if context else kind,
@@ -1485,6 +1703,7 @@ def decide(observation, memory=None, options=None):
     """Return ranked action candidates from the observation and memory."""
     if memory is None:
         memory = load_memory(memory_path(options))
+    now_dt = _now_dt(options)
     candidates = []
     metrics = observation.get("metrics") or {}
     skills = metrics.get("skills") or {}
@@ -1516,6 +1735,7 @@ def decide(observation, memory=None, options=None):
                 f"about {int(errors_after):,} errors left; {fix_skills:,} skills fixed ({changes:,} changes)",
                 0.95,
                 memory,
+                now=now_dt,
             )
         )
 
@@ -1540,6 +1760,7 @@ def decide(observation, memory=None, options=None):
                 f"{risk_count:,} skills use risk low; errors drop by {risk_count:,}",
                 0.9,
                 memory,
+                now=now_dt,
             )
         )
 
@@ -1561,6 +1782,7 @@ def decide(observation, memory=None, options=None):
                 "every documented flag exists in its tool",
                 0.55,
                 memory,
+                now=now_dt,
             )
         )
 
@@ -1577,6 +1799,7 @@ def decide(observation, memory=None, options=None):
                 f"README says {int(actual):,} skills",
                 0.8,
                 memory,
+                now=now_dt,
             )
         )
 
@@ -1593,6 +1816,7 @@ def decide(observation, memory=None, options=None):
                 f"README shows {changelog_version}",
                 0.75,
                 memory,
+                now=now_dt,
             )
         )
 
@@ -1608,6 +1832,7 @@ def decide(observation, memory=None, options=None):
                 "latest CHANGELOG version has a valid date",
                 0.6,
                 memory,
+                now=now_dt,
             )
         )
     out_of_order = changelog.get("out_of_order") or []
@@ -1622,6 +1847,7 @@ def decide(observation, memory=None, options=None):
                 "CHANGELOG entries are newest first",
                 0.5,
                 memory,
+                now=now_dt,
             )
         )
 
@@ -1638,6 +1864,25 @@ def decide(observation, memory=None, options=None):
                 f"{DUPLICATE_REPORT_PATH} lists {len(dup_groups)} groups",
                 0.45,
                 memory,
+                now=now_dt,
+            )
+        )
+
+    skill_errors = metrics.get("skill_errors") or {}
+    error_skills = _int(skill_errors.get("skills"))
+    error_count = _int(skill_errors.get("errors"))
+    if error_skills > 0 and not skill_errors.get("report_current") and fix_skills == 0 and risk_count == 0:
+        candidates.append(
+            make_candidate(
+                "write_skill_errors_report",
+                SKILL_ERRORS_REPORT_PATH,
+                "Write skill errors report",
+                f"{error_skills:,} skills have errors ({error_count:,} errors); "
+                f"{SKILL_ERRORS_REPORT_PATH} is missing or old",
+                f"{SKILL_ERRORS_REPORT_PATH} lists {error_skills:,} error skills",
+                0.42,
+                memory,
+                now=now_dt,
             )
         )
 
@@ -1653,6 +1898,7 @@ def decide(observation, memory=None, options=None):
                 "tools/README.md lists every tool",
                 0.65,
                 memory,
+                now=now_dt,
             )
         )
 
@@ -1668,6 +1914,7 @@ def decide(observation, memory=None, options=None):
                 "memory passes the health check",
                 0.4,
                 memory,
+                now=now_dt,
             )
         )
 
@@ -2093,6 +2340,41 @@ def _act_write_duplicate_report(root, dry_run):
     }
 
 
+def _act_write_skill_errors_report(root, dry_run):
+    info = skill_errors_info(root)
+    if info.get("error"):
+        return {"ok": False, "changed": False, "detail": "cannot list skill errors: " + info["error"]}
+    if not info["skills"]:
+        return {"ok": True, "changed": False, "detail": "no skill errors to report"}
+    path = os.path.join(root, SKILL_ERRORS_REPORT_PATH)
+    new_text = skill_errors_report_text(info["items"])
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"skill errors report is up to date ({info['skills']:,} skills)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {info['skills']:,} error skills ({info['errors']:,} errors) "
+            f"to {SKILL_ERRORS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {info['skills']:,} error skills ({info['errors']:,} errors) to {SKILL_ERRORS_REPORT_PATH}",
+    }
+
+
 def _risk_word_item(item):
     folder, path = item
     parsed = skill_meta.read_front_matter(path)
@@ -2260,6 +2542,8 @@ def act(candidate, options=None):
             return _act_changelog_order(root, dry_run)
         if kind == "write_duplicate_report":
             return _act_write_duplicate_report(root, dry_run)
+        if kind == "write_skill_errors_report":
+            return _act_write_skill_errors_report(root, dry_run)
     except (OSError, UnicodeDecodeError, ValueError) as exc:
         return {"ok": False, "changed": False, "detail": f"{kind} failed: {exc}"}
     return {"ok": False, "changed": False, "detail": f"unknown action kind: {kind}"}
@@ -2329,6 +2613,7 @@ def learn(candidate, result, options=None):
             "context": context,
             "score": candidate.get("score", 0),
             "ok": ok,
+            "explored": bool(opts.get("explored")),
             "detail": detail,
         }
     )
@@ -2398,6 +2683,7 @@ def observation_snapshot(observation):
     fixable = metrics.get("fixable") or {}
     risk_words = fixable.get("risk_words") or {}
     duplicates = metrics.get("duplicates") or {}
+    skill_errors = metrics.get("skill_errors") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -2423,6 +2709,10 @@ def observation_snapshot(observation):
             "groups": len(duplicates.get("groups") or []),
             "report_current": bool(duplicates.get("report_current")),
         },
+        "skill_errors": {
+            "skills": _int(skill_errors.get("skills")),
+            "report_current": bool(skill_errors.get("report_current")),
+        },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
     }
@@ -2436,7 +2726,7 @@ def run_cycle(options=None):
     now_dt = _now_dt(opts)
     observation = observe(opts)
     memory = load_memory(path)
-    candidates = decide(observation, memory)
+    candidates = decide(observation, memory, opts)
     active = blocked_keys(memory, now_dt)
     skipped = [
         candidate["id"]
@@ -2449,6 +2739,7 @@ def run_cycle(options=None):
         if (candidate.get("kind"), candidate.get("context")) not in active
     ]
     chosen = open_candidates[0] if open_candidates else None
+    explored = bool(skipped and chosen is not None)
     result = None
     if chosen is not None:
         act_options = dict(opts)
@@ -2456,7 +2747,9 @@ def run_cycle(options=None):
             act_options["dryRun"] = True
         result = act(chosen, act_options)
         if not dry_run:
-            learn(chosen, result, opts)
+            learn_options = dict(opts)
+            learn_options["explored"] = explored
+            learn(chosen, result, learn_options)
     if not dry_run:
         memory = load_memory(path)
         memory["last_observation"] = observation_snapshot(observation)
@@ -2468,7 +2761,7 @@ def run_cycle(options=None):
         "candidates": candidates,
         "chosen": chosen,
         "result": result,
-        "explored": bool(skipped and chosen is not None),
+        "explored": explored,
         "skipped_blocked": skipped,
         "memory": {
             "hit_rate": summary["hit_rate"],
@@ -2592,6 +2885,12 @@ def main(argv=None):
                 f"  confidence: {int(round(summary.get('confidence', 0.0) * 100))}% "
                 f"({summary.get('tries', 0)} tries)"
             )
+            explored = summary.get("explored") or {}
+            if explored.get("tries"):
+                print(
+                    f"  explored: {explored.get('wins', 0)} wins, {explored.get('tries', 0)} tries · "
+                    f"rate {int(round(explored.get('rate', 0.0) * 100))}%"
+                )
             if summary["per_kind"]:
                 print("  kinds:")
                 for kind in sorted(summary["per_kind"]):
