@@ -44,10 +44,10 @@
       "streak": 0
     },
     "write_agent_readme": {
-      "wins": 10,
+      "wins": 11,
       "losses": 0,
-      "tries": 10,
-      "last": "2026-12-31T20:17:08Z",
+      "tries": 11,
+      "last": "2026-12-31T21:04:49Z",
       "streak": 0
     },
     "write_risk_report": {
@@ -65,10 +65,10 @@
       "streak": 0
     },
     "write_overview_report": {
-      "wins": 7,
+      "wins": 8,
       "losses": 0,
-      "tries": 7,
-      "last": "2026-12-31T20:15:46Z",
+      "tries": 8,
+      "last": "2026-12-31T21:04:38Z",
       "streak": 0
     },
     "write_tag_report": {
@@ -111,6 +111,13 @@
       "losses": 0,
       "tries": 1,
       "last": "2026-12-31T20:15:33Z",
+      "streak": 0
+    },
+    "write_description_length_report": {
+      "wins": 1,
+      "losses": 0,
+      "tries": 1,
+      "last": "2026-12-31T21:04:12Z",
       "streak": 0
     }
   },
@@ -171,10 +178,10 @@
     },
     "write_agent_readme": {
       ".agent/README.md": {
-        "wins": 10,
+        "wins": 11,
         "losses": 0,
-        "tries": 10,
-        "last": "2026-12-31T20:17:08Z",
+        "tries": 11,
+        "last": "2026-12-31T21:04:49Z",
         "streak": 0
       }
     },
@@ -198,10 +205,10 @@
     },
     "write_overview_report": {
       ".agent/overview.md": {
-        "wins": 7,
+        "wins": 8,
         "losses": 0,
-        "tries": 7,
-        "last": "2026-12-31T20:15:46Z",
+        "tries": 8,
+        "last": "2026-12-31T21:04:38Z",
         "streak": 0
       }
     },
@@ -256,6 +263,15 @@
         "losses": 0,
         "tries": 1,
         "last": "2026-12-31T20:15:33Z",
+        "streak": 0
+      }
+    },
+    "write_description_length_report": {
+      ".agent/skill-description-lengths.md": {
+        "wins": 1,
+        "losses": 0,
+        "tries": 1,
+        "last": "2026-12-31T21:04:12Z",
         "streak": 0
       }
     }
@@ -636,13 +652,49 @@
       "explored": false,
       "detail": "wrote .agent/README.md with 14 files",
       "seconds": 0.003
+    },
+    {
+      "ts": "2026-12-31T21:04:12Z",
+      "kind": "write_description_length_report",
+      "title": "Write description length report",
+      "context": ".agent/skill-description-lengths.md",
+      "score": 0.16875,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 16,220 skills, 15,946 with a description to .agent/skill-description-lengths.md",
+      "seconds": 0.945
+    },
+    {
+      "ts": "2026-12-31T21:04:38Z",
+      "kind": "write_overview_report",
+      "title": "Write overview report",
+      "context": ".agent/overview.md",
+      "score": 0.2933485193621868,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote overview of 16,220 skills to .agent/overview.md",
+      "seconds": 19.295
+    },
+    {
+      "ts": "2026-12-31T21:04:49Z",
+      "kind": "write_agent_readme",
+      "title": "Write agent index",
+      "context": ".agent/README.md",
+      "score": 0.3045434547814627,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote .agent/README.md with 15 files",
+      "seconds": 0.013
     }
   ],
   "last_observation": {
-    "timestamp": "2026-12-31T20:18:45Z",
-    "version": "1.20.0",
-    "checks_ok": 27,
-    "checks_total": 29,
+    "timestamp": "2026-12-31T21:05:23Z",
+    "version": "1.21.0",
+    "checks_ok": 28,
+    "checks_total": 30,
     "checks_failed": [
       "skills_check",
       "duplicate_skills"
@@ -660,8 +712,8 @@
       "risk_words": 0
     },
     "tests": {
-      "total": 130,
-      "passed": 130,
+      "total": 134,
+      "passed": 134,
       "failed": 0
     },
     "duplicates": {
@@ -682,11 +734,11 @@
     },
     "agent_readme": {
       "ok": true,
-      "reports": 13
+      "reports": 14
     },
     "docs_reports": {
       "ok": true,
-      "reports": 13
+      "reports": 14
     },
     "risk_report": {
       "high_critical": 1568,
@@ -699,7 +751,7 @@
       "report_current": true
     },
     "overview_report": {
-      "reports": 12,
+      "reports": 13,
       "report_current": true
     },
     "tag_report": {
@@ -731,6 +783,11 @@
     "coverage_report": {
       "total": 16220,
       "fields": 8,
+      "report_current": true
+    },
+    "description_length_report": {
+      "total": 16220,
+      "described": 15946,
       "report_current": true
     },
     "errors": [

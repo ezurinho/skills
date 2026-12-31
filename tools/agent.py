@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 11
+SCAN_CACHE_VERSION = 12
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -79,6 +79,15 @@ COVERAGE_FIELDS = (
     ("tags", "Tags"),
     ("tools", "Tools"),
 )
+DESCRIPTION_LENGTH_REPORT_PATH = ".agent/skill-description-lengths.md"
+DESCRIPTION_LENGTH_REPORT_MIN_SKILLS = 200
+DESCRIPTION_LENGTH_BUCKETS = (
+    ("missing", "Missing"),
+    ("under_30", "Under 30 chars"),
+    ("30_79", "30-79 chars"),
+    ("80_159", "80-159 chars"),
+    ("160_plus", "160+ chars"),
+)
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -101,12 +110,14 @@ AGENT_INDEX_FILES = (
     ("skill-coverage.md", "Front matter field coverage and missing counts for every skill."),
     ("skill-risks.md", "Risk counts and review list of high and critical risk skills."),
     ("skill-descriptions.md", "Review list of skills that share the same description."),
+    ("skill-description-lengths.md", "Description length groups and the shortest skill descriptions."),
 )
 REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
 NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
 EXPLORE_MARGIN = 0.02
 EXPLORE_UNCERTAIN_BONUS = 0.02
 KIND_EXPLORE_BONUS = 0.005
+SCOPE_EXPLORE_BONUS = 0.005
 PROBATION_MARGIN = 0.05
 RISK_ORDER = ("critical", "high", "medium", "low", "missing", "invalid", "no front matter")
 TOOL_DESCRIPTIONS = {
@@ -1879,6 +1890,111 @@ def coverage_report_info(root, scan):
     )
 
 
+def description_length_report_data(scan):
+    """Return the data shown in the skill description length report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    described = _int(scan.get("described_skills"))
+    missing = max(total - described, 0)
+    counts = scan.get("description_length_counts") or {}
+    rows = []
+    for key, label in DESCRIPTION_LENGTH_BUCKETS:
+        value = missing if key == "missing" else _int(counts.get(key))
+        rows.append([label, max(value, 0)])
+    shortest = []
+    for entry in scan.get("shortest_descriptions") or []:
+        if isinstance(entry, (list, tuple)) and len(entry) == 3:
+            shortest.append([str(entry[0]), _int(entry[1]), str(entry[2])])
+    return {
+        "total": total,
+        "described": described,
+        "missing": missing,
+        "rows": rows,
+        "shortest": shortest,
+    }
+
+
+def _description_length_report_needed(data):
+    return data["total"] >= DESCRIPTION_LENGTH_REPORT_MIN_SKILLS
+
+
+def description_length_report_text(data):
+    """Return the markdown text of the skill description length report."""
+    data = data or {}
+    lines = [
+        "# Skill description lengths",
+        "",
+        "Description length groups for every skill.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('described')):,} with a description, "
+        f"{_int(data.get('missing')):,} missing.",
+        "",
+        "| Length | Skills |",
+        "| --- | --- |",
+    ]
+    for label, count in data.get("rows") or []:
+        lines.append(f"| {label} | {_int(count):,} |")
+    lines.extend(
+        [
+            "",
+            "## Shortest descriptions",
+            "",
+            "| Skill | Chars | Description |",
+            "| --- | --- | --- |",
+        ]
+    )
+    shortest = data.get("shortest") or []
+    if shortest:
+        for folder, length, text in shortest:
+            lines.append(f"| `{folder}` | {_int(length):,} | {_md_cell(text)} |")
+    else:
+        lines.append("| none | 0 | - |")
+    return "\n".join(lines) + "\n"
+
+
+def description_length_report_info(root, scan):
+    """Check the skill description length report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "described": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = description_length_report_data(scan)
+    base = {
+        "total": data["total"],
+        "described": data["described"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _description_length_report_needed(data):
+        return dict(base, ok=True, detail="no description length report needed yet")
+    path = os.path.join(root, DESCRIPTION_LENGTH_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == description_length_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['total']:,} skills, {data['described']:,} with a description"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {DESCRIPTION_LENGTH_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {DESCRIPTION_LENGTH_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -2501,6 +2617,14 @@ def _load_scan_cache(path, fingerprint):
     clean["total_bytes"] = _int(scan.get("total_bytes"))
     clean["named_skills"] = _int(scan.get("named_skills"))
     clean["described_skills"] = _int(scan.get("described_skills"))
+    clean["description_length_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("description_length_counts") or {}).items()
+    }
+    shortest_descriptions = []
+    for entry in scan.get("shortest_descriptions") or []:
+        if isinstance(entry, (list, tuple)) and len(entry) == 3:
+            shortest_descriptions.append([str(entry[0]), _int(entry[1]), str(entry[2])])
+    clean["shortest_descriptions"] = shortest_descriptions
     largest_skills = []
     for entry in scan.get("largest_skills") or []:
         if isinstance(entry, (list, tuple)) and len(entry) == 2:
@@ -2608,6 +2732,13 @@ def _scan_skills(root, opts):
         "total_bytes": _int(result.get("total_bytes")),
         "named_skills": _int(result.get("named_skills")),
         "described_skills": _int(result.get("described_skills")),
+        "description_length_counts": {
+            str(k): _int(v) for k, v in (result.get("description_length_counts") or {}).items()
+        },
+        "shortest_descriptions": [
+            [str(folder), _int(length), str(text)]
+            for folder, length, text in (result.get("shortest_descriptions") or [])
+        ],
         "largest_skills": [
             [str(folder), _int(size)]
             for folder, size in (result.get("largest_skills") or [])
@@ -3274,6 +3405,14 @@ def observe(options=None):
             "detail": coverage_report["detail"],
         }
     )
+    description_length_report = description_length_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_description_lengths_report",
+            "ok": description_length_report["ok"],
+            "detail": description_length_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -3397,6 +3536,11 @@ def observe(options=None):
         "total": coverage_report["total"],
         "fields": coverage_report["fields"],
         "report_current": coverage_report["report_current"],
+    }
+    metrics["description_length_report"] = {
+        "total": description_length_report["total"],
+        "described": description_length_report["described"],
+        "report_current": description_length_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -3875,6 +4019,29 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    description_length_report = metrics.get("description_length_report") or {}
+    desc_length_total = _int(description_length_report.get("total"))
+    desc_length_described = _int(description_length_report.get("described"))
+    if (
+        desc_length_total >= DESCRIPTION_LENGTH_REPORT_MIN_SKILLS
+        and not description_length_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_description_length_report",
+                DESCRIPTION_LENGTH_REPORT_PATH,
+                "Write description length report",
+                f"{desc_length_total:,} skills, {desc_length_described:,} with a description; "
+                f"{DESCRIPTION_LENGTH_REPORT_PATH} is missing or old",
+                f"{DESCRIPTION_LENGTH_REPORT_PATH} lists description length groups and the shortest descriptions",
+                0.27,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -3887,6 +4054,7 @@ def decide(observation, memory=None, options=None):
         "write_date_report",
         "write_size_report",
         "write_coverage_report",
+        "write_description_length_report",
         "write_risk_report",
         "write_description_report",
         "write_overview_report",
@@ -4704,6 +4872,40 @@ def _act_write_coverage_report(root, opts, dry_run):
     }
 
 
+def _act_write_description_length_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = description_length_report_data(scan)
+    if not _description_length_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no description length report needed yet"}
+    path = os.path.join(root, DESCRIPTION_LENGTH_REPORT_PATH)
+    new_text = description_length_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['total']:,} skills, {data['described']:,} with a description"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"description length report is up to date ({data['total']:,} skills)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {DESCRIPTION_LENGTH_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {DESCRIPTION_LENGTH_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -5035,6 +5237,8 @@ def act(candidate, options=None):
             return _act_write_size_report(root, opts, dry_run)
         if kind == "write_coverage_report":
             return _act_write_coverage_report(root, opts, dry_run)
+        if kind == "write_description_length_report":
+            return _act_write_description_length_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -5308,17 +5512,22 @@ def _pick_candidate(candidates, memory):
     """Pick the best open candidate, exploring on a near tie or after a failure.
 
     The near-tie gap also widens by up to KIND_EXPLORE_BONUS when the top
-    action kind has few recent outcomes, so a new or idle kind gets
-    compared with close alternatives. On an equal try count, a scope with
-    a higher learned rate wins before the faster average action time.
+    action kind has few recent outcomes and by up to SCOPE_EXPLORE_BONUS
+    when the top scope has few recent tries, so new or idle scopes get
+    compared with close alternatives. A scope with fewer active failures
+    wins over a scope with more. On an equal try count, a scope with a
+    higher learned rate wins before the faster average action time.
     """
     if not candidates:
         return None
     top = candidates[0]
     top_score = top["score"]
     now_dt = datetime.datetime.now(datetime.timezone.utc)
-    margin = _explore_margin(memory) + KIND_EXPLORE_BONUS * (
-        1.0 - confidence(_effective_kind_tries(memory, top.get("kind"), now_dt))
+    margin = (
+        _explore_margin(memory)
+        + KIND_EXPLORE_BONUS * (1.0 - confidence(_effective_kind_tries(memory, top.get("kind"), now_dt)))
+        + SCOPE_EXPLORE_BONUS
+        * (1.0 - confidence(_explore_tries(memory, top.get("kind"), top.get("context"), now_dt)))
     )
     if _scope_streak(memory, top.get("kind"), top.get("context"), now_dt) > 0:
         margin += PROBATION_MARGIN
@@ -5328,7 +5537,7 @@ def _pick_candidate(candidates, memory):
         tries = _explore_tries(memory, candidate.get("kind"), candidate.get("context"))
         scope_rate = rate(candidate.get("kind"), memory, candidate.get("context"), now=now_dt)
         avg_seconds = _scope_avg_seconds(memory, candidate.get("kind"), candidate.get("context"))
-        return (streak > 0, tries, -scope_rate, avg_seconds is None, avg_seconds or 0.0)
+        return (streak, tries, -scope_rate, avg_seconds is None, avg_seconds or 0.0)
 
     best = top
     best_rank = rank(top)
@@ -5364,6 +5573,7 @@ def observation_snapshot(observation):
     date_report = metrics.get("date_report") or {}
     size_report = metrics.get("size_report") or {}
     coverage_report = metrics.get("coverage_report") or {}
+    description_length_report = metrics.get("description_length_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -5456,6 +5666,11 @@ def observation_snapshot(observation):
             "total": _int(coverage_report.get("total")),
             "fields": _int(coverage_report.get("fields")),
             "report_current": bool(coverage_report.get("report_current")),
+        },
+        "description_length_report": {
+            "total": _int(description_length_report.get("total")),
+            "described": _int(description_length_report.get("described")),
+            "report_current": bool(description_length_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,

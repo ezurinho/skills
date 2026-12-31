@@ -29,6 +29,10 @@ SIZE_BUCKETS = (
     ("64 KB and up", None),
 )
 LARGEST_SKILL_LIMIT = 20
+DESCRIPTION_SHORT_CHARS = 30
+DESCRIPTION_MEDIUM_CHARS = 80
+DESCRIPTION_LONG_CHARS = 160
+DESCRIPTION_SHORTEST_LIMIT = 20
 CSV_HEADER = ["level", "kind", "count"]
 
 
@@ -659,6 +663,8 @@ def check_root(root, fix=False, dry_run=False):
     largest = []
     named_skills = 0
     described_skills = 0
+    description_length_counts = collections.Counter()
+    shortest_descriptions = []
 
     def worker(item):
         return check_one(item, fix, dry_run)
@@ -717,6 +723,18 @@ def check_root(root, fix=False, dry_run=False):
             named_skills += 1
         if description:
             described_skills += 1
+            length = len(description)
+            if length < DESCRIPTION_SHORT_CHARS:
+                description_length_counts["under_30"] += 1
+            elif length < DESCRIPTION_MEDIUM_CHARS:
+                description_length_counts["30_79"] += 1
+            elif length < DESCRIPTION_LONG_CHARS:
+                description_length_counts["80_159"] += 1
+            else:
+                description_length_counts["160_plus"] += 1
+            shortest_descriptions.append((length, folder, description[:120]))
+        else:
+            description_length_counts["missing"] += 1
         if risk_word:
             risk_word_skills += 1
             risk_word_kinds[risk_word[0]] += 1
@@ -757,6 +775,12 @@ def check_root(root, fix=False, dry_run=False):
     largest_skills = [
         [folder, size]
         for size, folder in sorted(largest, key=lambda item: (-item[0], item[1].lower()))[:LARGEST_SKILL_LIMIT]
+    ]
+    shortest_skills = [
+        [folder, length, text]
+        for length, folder, text in sorted(
+            shortest_descriptions, key=lambda item: (item[0], item[1].lower())
+        )[:DESCRIPTION_SHORTEST_LIMIT]
     ]
 
     duplicate_descriptions = []
@@ -829,6 +853,8 @@ def check_root(root, fix=False, dry_run=False):
         "largest_skills": largest_skills,
         "named_skills": named_skills,
         "described_skills": described_skills,
+        "description_length_counts": description_length_counts,
+        "shortest_descriptions": shortest_skills,
         "fix_mode": fix,
         "dry_run": dry_run,
         "seconds": time.perf_counter() - started,

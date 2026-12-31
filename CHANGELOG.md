@@ -2,6 +2,34 @@
 
 All notable changes to this repo.
 
+## 1.21.0 - 2026-12-31
+
+- Add a new report `.agent/skill-description-lengths.md` with description
+  length groups (missing, under 30 chars, 30-79 chars, 80-159 chars and
+  160+ chars) and the 20 shortest skill descriptions. It is written once
+  200 or more skills exist.
+- Add the `skill_description_lengths_report` check and the
+  `write_description_length_report` action. The skill scan now counts
+  description length groups and keeps the shortest descriptions in scan
+  cache v12.
+- Sharpen near-tie choices: a scope with fewer active failures wins before
+  fewer tries, and the gap widens by up to 0.005 when the top scope has few
+  recent tries.
+- The observation snapshot keeps the description length report state.
+- Add 4 tests to `tools/test_tools.py` (134 in total).
+- Real agent run: wrote `.agent/skill-description-lengths.md` (16,220
+  skills: 15,946 with a description, 274 missing; length groups: Missing
+  274, Under 30 chars 22, 30-79 chars 768, 80-159 chars 4,100, 160+ chars
+  11,056; 20 shortest descriptions listed), `.agent/overview.md` (16,220
+  skills and 13 reports) and `.agent/README.md` with 15 files. Report lines:
+  `agent: Write description length report · hit rate 100% (34/34) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (35/35) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (36/36) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (36/36) · 0 blocked`.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-description-lengths.md` for 1.21.0.
+
 ## 1.20.0 - 2026-12-31
 
 - Add a new report `.agent/skill-coverage.md` with front matter field

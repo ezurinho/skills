@@ -42,3 +42,4 @@ Short summary of the skills library from the repo agent.
 - `skill-coverage.md`: Front matter field coverage and missing counts for every skill.
 - `skill-risks.md`: Risk counts and review list of high and critical risk skills.
 - `skill-descriptions.md`: Review list of skills that share the same description.
+- `skill-description-lengths.md`: Description length groups and the shortest skill descriptions.
