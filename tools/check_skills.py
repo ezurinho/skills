@@ -652,7 +652,9 @@ def check_root(root, fix=False, dry_run=False):
     sourced_skills = 0
     unsourced_skills = 0
     author_counts = collections.Counter()
+    author_risky_counts = collections.Counter()
     authored_skills = 0
+    risky_authored_skills = 0
     unauthored_skills = 0
     date_counts = collections.Counter()
     year_counts = collections.Counter()
@@ -712,6 +714,9 @@ def check_root(root, fix=False, dry_run=False):
         if author:
             authored_skills += 1
             author_counts[author] += 1
+            if risk_value in ("high", "critical"):
+                risky_authored_skills += 1
+                author_risky_counts[author] += 1
         else:
             unauthored_skills += 1
         if date_state == "valid":
@@ -865,7 +870,9 @@ def check_root(root, fix=False, dry_run=False):
         "sourced_skills": sourced_skills,
         "unsourced_skills": unsourced_skills,
         "author_counts": author_counts,
+        "author_risky_counts": author_risky_counts,
         "authored_skills": authored_skills,
+        "risky_authored_skills": risky_authored_skills,
         "unauthored_skills": unauthored_skills,
         "date_counts": date_counts,
         "year_counts": year_counts,

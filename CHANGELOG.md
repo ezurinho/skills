@@ -2,6 +2,39 @@
 
 All notable changes to this repo.
 
+## 1.25.0 - 2026-12-31
+
+- Add a new report `.agent/skill-author-risks.md` with high and critical
+  risk skills by author: the top 20 authors by high or critical count with
+  total skills and risk share. It is written once ten or more authors have a
+  high or critical skill.
+- Add the `skill_author_risks_report` check and the
+  `write_author_risk_report` action. The skill scan now counts high and
+  critical risk skills by author in `author_risky_counts` and
+  `risky_authored_skills` and keeps them in scan cache v16.
+- Improve status: `status` now shows the explore margin next to the
+  explore confidence, so the current near-tie gap is easy to see.
+- The observation snapshot keeps the author risk report state.
+- Add 3 tests to `tools/test_tools.py` (146 in total).
+- Real agent run: wrote `.agent/skill-author-risks.md` (16,220 skills:
+  1,742 with an author, 1,568 high or critical skills, 660 with an
+  author, 339 authors with high or critical skills; top authors:
+  `ShianMike` 75 of 97, `renat` 32 of 47, `beatra-ai` 23 of 23; top 20
+  authors listed), `.agent/overview.md` (16,220 skills and 17 reports) and
+  `.agent/README.md` with 19 files. Report lines:
+  `agent: Write author risk report · hit rate 100% (46/46) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (47/47) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (48/48) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (48/48) · 0 blocked`.
+  `status` shows `confidence: 92% (48 tries)`,
+  `explore confidence: 75% (12.0 weighted tries)` and
+  `explore margin: 0.0250` with memory clean (48 history entries,
+  0 blocked) and 32/34 checks ok (failed: `skills_check`,
+  `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-author-risks.md` for 1.25.0.
+
 ## 1.24.0 - 2026-12-31
 
 - Add a new report `.agent/skill-tag-risks.md` with high and critical risk

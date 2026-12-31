@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 15
+SCAN_CACHE_VERSION = 16
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -104,6 +104,9 @@ WARNING_SKILLS_BUCKETS = (
 TAG_RISKS_REPORT_PATH = ".agent/skill-tag-risks.md"
 TAG_RISKS_REPORT_MIN_TAGS = 10
 TAG_RISKS_REPORT_LIMIT = 20
+AUTHOR_RISKS_REPORT_PATH = ".agent/skill-author-risks.md"
+AUTHOR_RISKS_REPORT_MIN_AUTHORS = 10
+AUTHOR_RISKS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -130,6 +133,7 @@ AGENT_INDEX_FILES = (
     ("skill-source-risks.md", "High and critical risk counts by skill source."),
     ("skill-warning-skills.md", "Warning counts per skill and the skills with the most warnings."),
     ("skill-tag-risks.md", "High and critical risk counts by skill tag."),
+    ("skill-author-risks.md", "High and critical risk counts by skill author."),
 )
 REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
 NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -563,6 +567,7 @@ def summarize(memory, now=None):
         "hit_rate": hit_rate(memory),
         "confidence": round(confidence(tries), 4),
         "explore_confidence": round(confidence(effective_tries), 4),
+        "explore_margin": round(_explore_margin(memory, now_dt), 4),
         "effective_tries": round(effective_tries, 3),
         "wins": wins,
         "tries": tries,
@@ -2338,6 +2343,115 @@ def tag_risks_report_info(root, scan):
     )
 
 
+def author_risks_report_data(scan):
+    """Return the data shown in the skill author risk report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    authored = _int(scan.get("authored_skills"))
+    risk_counts = scan.get("risk_counts") or {}
+    risky = _int(risk_counts.get("high")) + _int(risk_counts.get("critical"))
+    risky_authored = _int(scan.get("risky_authored_skills"))
+    risky_counts = scan.get("author_risky_counts") or {}
+    author_counts = scan.get("author_counts") or {}
+    rows = []
+    for author, count in risky_counts.items():
+        risky_count = max(_int(count), 0)
+        if risky_count <= 0:
+            continue
+        total_count = max(_int(author_counts.get(author)), 0)
+        share = round(risky_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(author), risky_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0].lower()))
+    author_total = len(rows)
+    rows = rows[:AUTHOR_RISKS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "authored": authored,
+        "risky": risky,
+        "risky_authored": risky_authored,
+        "authors": author_total,
+        "rows": rows,
+    }
+
+
+def _author_risks_report_needed(data):
+    return data["authors"] >= AUTHOR_RISKS_REPORT_MIN_AUTHORS
+
+
+def author_risks_report_text(data):
+    """Return the markdown text of the skill author risk report."""
+    data = data or {}
+    lines = [
+        "# Skill author risks",
+        "",
+        "High and critical risk skills by author.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('authored')):,} with an author, "
+        f"{_int(data.get('risky')):,} high or critical skills, "
+        f"{_int(data.get('risky_authored')):,} with an author, "
+        f"{_int(data.get('authors')):,} authors with high or critical skills.",
+        "",
+        f"Top {AUTHOR_RISKS_REPORT_LIMIT} authors by high or critical count.",
+        "",
+        "| Author | High or critical | Total skills | Risk share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for author, risky, total, share in rows:
+            lines.append(
+                f"| `{_md_cell(author)}` | {_int(risky):,} | {_int(total):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def author_risks_report_info(root, scan):
+    """Check the skill author risk report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "risky": 0,
+            "risky_authored": 0,
+            "authors": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = author_risks_report_data(scan)
+    base = {
+        "risky": data["risky"],
+        "risky_authored": data["risky_authored"],
+        "authors": data["authors"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _author_risks_report_needed(data):
+        return dict(base, ok=True, detail="no author risk report needed yet")
+    path = os.path.join(root, AUTHOR_RISKS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == author_risks_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['risky_authored']:,} high or critical skills with authors in {data['authors']:,} authors"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {AUTHOR_RISKS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {AUTHOR_RISKS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -2953,7 +3067,11 @@ def _load_scan_cache(path, fingerprint):
     clean["sourced_skills"] = _int(scan.get("sourced_skills"))
     clean["unsourced_skills"] = _int(scan.get("unsourced_skills"))
     clean["author_counts"] = {str(k): _int(v) for k, v in (scan.get("author_counts") or {}).items()}
+    clean["author_risky_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("author_risky_counts") or {}).items()
+    }
     clean["authored_skills"] = _int(scan.get("authored_skills"))
+    clean["risky_authored_skills"] = _int(scan.get("risky_authored_skills"))
     clean["unauthored_skills"] = _int(scan.get("unauthored_skills"))
     clean["date_counts"] = {str(k): _int(v) for k, v in (scan.get("date_counts") or {}).items()}
     clean["year_counts"] = {str(k): _int(v) for k, v in (scan.get("year_counts") or {}).items()}
@@ -3083,7 +3201,11 @@ def _scan_skills(root, opts):
         "sourced_skills": _int(result.get("sourced_skills")),
         "unsourced_skills": _int(result.get("unsourced_skills")),
         "author_counts": {str(k): _int(v) for k, v in (result.get("author_counts") or {}).items()},
+        "author_risky_counts": {
+            str(k): _int(v) for k, v in (result.get("author_risky_counts") or {}).items()
+        },
         "authored_skills": _int(result.get("authored_skills")),
+        "risky_authored_skills": _int(result.get("risky_authored_skills")),
         "unauthored_skills": _int(result.get("unauthored_skills")),
         "date_counts": {str(k): _int(v) for k, v in (result.get("date_counts") or {}).items()},
         "year_counts": {str(k): _int(v) for k, v in (result.get("year_counts") or {}).items()},
@@ -3809,6 +3931,14 @@ def observe(options=None):
             "detail": tag_risks_report["detail"],
         }
     )
+    author_risks_report = author_risks_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_author_risks_report",
+            "ok": author_risks_report["ok"],
+            "detail": author_risks_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -3953,6 +4083,12 @@ def observe(options=None):
         "tagged": tag_risks_report["tagged"],
         "tags": tag_risks_report["tags"],
         "report_current": tag_risks_report["report_current"],
+    }
+    metrics["author_risks_report"] = {
+        "risky": author_risks_report["risky"],
+        "risky_authored": author_risks_report["risky_authored"],
+        "authors": author_risks_report["authors"],
+        "report_current": author_risks_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -4525,6 +4661,29 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    author_risks_report = metrics.get("author_risks_report") or {}
+    author_risky_authored = _int(author_risks_report.get("risky_authored"))
+    author_risky_authors = _int(author_risks_report.get("authors"))
+    if (
+        author_risky_authors >= AUTHOR_RISKS_REPORT_MIN_AUTHORS
+        and not author_risks_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_author_risk_report",
+                AUTHOR_RISKS_REPORT_PATH,
+                "Write author risk report",
+                f"{author_risky_authored:,} high or critical skills with authors in "
+                f"{author_risky_authors:,} authors; {AUTHOR_RISKS_REPORT_PATH} is missing or old",
+                f"{AUTHOR_RISKS_REPORT_PATH} lists high and critical risk skills by author",
+                0.23,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -4541,6 +4700,7 @@ def decide(observation, memory=None, options=None):
         "write_source_risk_report",
         "write_warning_skills_report",
         "write_tag_risk_report",
+        "write_author_risk_report",
         "write_risk_report",
         "write_description_report",
         "write_overview_report",
@@ -5494,6 +5654,42 @@ def _act_write_tag_risk_report(root, opts, dry_run):
     }
 
 
+def _act_write_author_risk_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = author_risks_report_data(scan)
+    if not _author_risks_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no author risk report needed yet"}
+    path = os.path.join(root, AUTHOR_RISKS_REPORT_PATH)
+    new_text = author_risks_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = (
+        f"{data['risky_authored']:,} high or critical skills with authors in {data['authors']:,} authors"
+    )
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"author risk report is up to date ({data['risky_authored']:,} high or critical skills with authors)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {AUTHOR_RISKS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {AUTHOR_RISKS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -5833,6 +6029,8 @@ def act(candidate, options=None):
             return _act_write_warning_skills_report(root, opts, dry_run)
         if kind == "write_tag_risk_report":
             return _act_write_tag_risk_report(root, opts, dry_run)
+        if kind == "write_author_risk_report":
+            return _act_write_author_risk_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -6008,14 +6206,16 @@ def _effective_tries(memory, now_dt=None):
     return sum(_outcome_weight(entry, now_dt) for entry in entries[-RECENCY_WINDOW:])
 
 
-def _explore_margin(memory):
+def _explore_margin(memory, now_dt=None):
     """Return the score gap that still counts as a near tie.
 
     The agent explores wider when it has few recent outcomes and narrows
     the gap as its confidence grows. Old outcomes fade, so confidence drops
     when the agent has not acted in a while.
     """
-    return EXPLORE_MARGIN + EXPLORE_UNCERTAIN_BONUS * (1.0 - confidence(_effective_tries(memory)))
+    return EXPLORE_MARGIN + EXPLORE_UNCERTAIN_BONUS * (
+        1.0 - confidence(_effective_tries(memory, now_dt))
+    )
 
 
 def _scope_streak(memory, kind, context, now_dt=None):
@@ -6188,6 +6388,7 @@ def observation_snapshot(observation):
     source_risks_report = metrics.get("source_risks_report") or {}
     warning_skills_report = metrics.get("warning_skills_report") or {}
     tag_risks_report = metrics.get("tag_risks_report") or {}
+    author_risks_report = metrics.get("author_risks_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -6301,6 +6502,12 @@ def observation_snapshot(observation):
             "tagged": _int(tag_risks_report.get("tagged")),
             "tags": _int(tag_risks_report.get("tags")),
             "report_current": bool(tag_risks_report.get("report_current")),
+        },
+        "author_risks_report": {
+            "risky": _int(author_risks_report.get("risky")),
+            "risky_authored": _int(author_risks_report.get("risky_authored")),
+            "authors": _int(author_risks_report.get("authors")),
+            "report_current": bool(author_risks_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
@@ -6495,6 +6702,7 @@ def main(argv=None):
                 f"  explore confidence: {int(round(summary.get('explore_confidence', 0.0) * 100))}% "
                 f"({summary.get('effective_tries', 0.0):.1f} weighted tries)"
             )
+            print(f"  explore margin: {summary.get('explore_margin', 0.0):.4f}")
             health = summary.get("health") or {}
             if health.get("detail"):
                 print(f"  memory: {health.get('detail')}")
