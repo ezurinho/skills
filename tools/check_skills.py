@@ -548,6 +548,7 @@ def check_root(root, fix=False, dry_run=False):
     risk_word_kinds = collections.Counter()
     risk_counts = collections.Counter()
     risk_items = []
+    description_groups = {}
 
     def worker(item):
         return check_one(item, fix, dry_run)
@@ -558,6 +559,8 @@ def check_root(root, fix=False, dry_run=False):
         risk_counts[risk_value] += 1
         if risk_value in ("high", "critical"):
             risk_items.append((folder, risk_value, description[:120]))
+        if description:
+            description_groups.setdefault(description, []).append((folder, risk_value))
         if risk_word:
             risk_word_skills += 1
             risk_word_kinds[risk_word[0]] += 1
@@ -595,6 +598,22 @@ def check_root(root, fix=False, dry_run=False):
         if not before_errors and not before_warnings:
             clean_before += 1
 
+    duplicate_descriptions = []
+    for description in sorted(
+        description_groups, key=lambda text: (-len(description_groups[text]), text.lower())
+    ):
+        entries = description_groups[description]
+        if len(entries) > 1:
+            duplicate_descriptions.append(
+                {
+                    "description": description,
+                    "items": [
+                        [folder, risk]
+                        for folder, risk in sorted(entries, key=lambda item: item[0].lower())
+                    ],
+                }
+            )
+
     return {
         "total": total,
         "clean": clean,
@@ -622,6 +641,7 @@ def check_root(root, fix=False, dry_run=False):
         "risk_word_kinds": risk_word_kinds,
         "risk_counts": risk_counts,
         "risk_items": risk_items,
+        "duplicate_descriptions": duplicate_descriptions,
         "fix_mode": fix,
         "dry_run": dry_run,
         "seconds": time.perf_counter() - started,

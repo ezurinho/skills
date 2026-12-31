@@ -8,6 +8,7 @@ Files the repo agent (tools/agent.py) keeps in this folder. The agent runs with 
 - `skill-warnings.md`: Warning counts by type.
 - `skill-names.md`: Review list of folder names that are not lowercase kebab-case.
 - `skill-risks.md`: Risk counts and review list of high and critical risk skills.
+- `skill-descriptions.md`: Review list of skills that share the same description.
 
 Commands: `python tools/agent.py run`, `python tools/agent.py status` and
 `python tools/agent.py reset-memory`.

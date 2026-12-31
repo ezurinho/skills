@@ -44,10 +44,10 @@
       "streak": 0
     },
     "write_agent_readme": {
-      "wins": 2,
+      "wins": 3,
       "losses": 0,
-      "tries": 2,
-      "last": "2026-12-30T23:26:17Z",
+      "tries": 3,
+      "last": "2026-12-31T00:08:50Z",
       "streak": 0
     },
     "write_risk_report": {
@@ -55,6 +55,13 @@
       "losses": 0,
       "tries": 1,
       "last": "2026-12-30T21:07:46Z",
+      "streak": 0
+    },
+    "write_description_report": {
+      "wins": 1,
+      "losses": 0,
+      "tries": 1,
+      "last": "2026-12-31T00:00:21Z",
       "streak": 0
     }
   },
@@ -115,10 +122,10 @@
     },
     "write_agent_readme": {
       ".agent/README.md": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "tries": 2,
-        "last": "2026-12-30T23:26:17Z",
+        "tries": 3,
+        "last": "2026-12-31T00:08:50Z",
         "streak": 0
       }
     },
@@ -128,6 +135,15 @@
         "losses": 0,
         "tries": 1,
         "last": "2026-12-30T21:07:46Z",
+        "streak": 0
+      }
+    },
+    "write_description_report": {
+      ".agent/skill-descriptions.md": {
+        "wins": 1,
+        "losses": 0,
+        "tries": 1,
+        "last": "2026-12-31T00:00:21Z",
         "streak": 0
       }
     }
@@ -244,12 +260,36 @@
       "explored": false,
       "detail": "wrote .agent/README.md with 6 files",
       "seconds": 0.002
+    },
+    {
+      "ts": "2026-12-31T00:00:21Z",
+      "kind": "write_description_report",
+      "title": "Write duplicate description report",
+      "context": ".agent/skill-descriptions.md",
+      "score": 0.23125,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 168 description groups (346 skills) to .agent/skill-descriptions.md",
+      "seconds": 0.371
+    },
+    {
+      "ts": "2026-12-31T00:08:50Z",
+      "kind": "write_agent_readme",
+      "title": "Write agent index",
+      "context": ".agent/README.md",
+      "score": 0.27999999999999997,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote .agent/README.md with 7 files",
+      "seconds": 0.004
     }
   ],
   "last_observation": {
-    "timestamp": "2026-12-30T23:26:23Z",
-    "version": "1.12.0",
-    "checks_ok": 17,
+    "timestamp": "2026-12-31T00:08:58Z",
+    "version": "1.13.0",
+    "checks_ok": 18,
     "checks_failed": [
       "skills_check",
       "duplicate_skills"
@@ -265,8 +305,8 @@
       "risk_words": 0
     },
     "tests": {
-      "total": 98,
-      "passed": 98,
+      "total": 103,
+      "passed": 103,
       "failed": 0
     },
     "duplicates": {
@@ -287,15 +327,20 @@
     },
     "agent_readme": {
       "ok": true,
-      "reports": 5
+      "reports": 6
     },
     "docs_reports": {
       "ok": true,
-      "reports": 5
+      "reports": 6
     },
     "risk_report": {
       "high_critical": 1568,
       "missing": 13280,
+      "report_current": true
+    },
+    "description_report": {
+      "groups": 168,
+      "skills": 346,
       "report_current": true
     },
     "errors": [

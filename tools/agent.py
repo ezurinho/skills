@@ -34,7 +34,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 4
+SCAN_CACHE_VERSION = 5
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -51,6 +51,8 @@ SKILL_ERRORS_REPORT_PATH = ".agent/skill-errors.md"
 WARNING_REPORT_PATH = ".agent/skill-warnings.md"
 SKILL_NAMES_REPORT_PATH = ".agent/skill-names.md"
 RISK_REPORT_PATH = ".agent/skill-risks.md"
+DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
+DESCRIPTION_MIN_CHARS = 30
 AGENT_INDEX_PATH = ".agent/README.md"
 AGENT_INDEX_MIN_REPORTS = 2
 AGENT_INDEX_FILES = (
@@ -60,6 +62,7 @@ AGENT_INDEX_FILES = (
     ("skill-warnings.md", "Warning counts by type."),
     ("skill-names.md", "Review list of folder names that are not lowercase kebab-case."),
     ("skill-risks.md", "Risk counts and review list of high and critical risk skills."),
+    ("skill-descriptions.md", "Review list of skills that share the same description."),
 )
 REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
 NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -235,6 +238,15 @@ def _outcome_weight(entry, now_dt):
     return 0.5 ** ((age_days - OUTCOME_GRACE_DAYS) / OUTCOME_HALF_LIFE_DAYS)
 
 
+def _outcome_value(entry):
+    """Return the win credit for one outcome: 1 for a real win, 0.5 for a no-op win, 0 for a loss."""
+    if not entry.get("ok"):
+        return 0.0
+    if entry.get("changed") is False:
+        return 0.5
+    return 1.0
+
+
 def _recency_rate(entries, now_dt=None):
     window = entries[-RECENCY_WINDOW:]
     weight = 1.0
@@ -243,8 +255,7 @@ def _recency_rate(entries, now_dt=None):
     for entry in reversed(window):
         effective = weight * _outcome_weight(entry, now_dt)
         total += effective
-        if entry.get("ok"):
-            wins += effective
+        wins += effective * _outcome_value(entry)
         weight *= RECENCY_DECAY
     return (wins + 1.0) / (total + 2.0)
 
@@ -1171,6 +1182,82 @@ def risk_report_info(root, scan):
     )
 
 
+def _description_groups(scan):
+    """Return the duplicate description groups worth reporting."""
+    groups = []
+    for group in (scan or {}).get("duplicate_descriptions") or []:
+        if not isinstance(group, dict):
+            continue
+        description = group.get("description")
+        if not isinstance(description, str) or len(description) < DESCRIPTION_MIN_CHARS:
+            continue
+        items = []
+        for item in group.get("items") or []:
+            if isinstance(item, (list, tuple)) and len(item) == 2:
+                items.append((str(item[0]), str(item[1])))
+        if len(items) > 1:
+            groups.append({"description": description, "items": items})
+    return groups
+
+
+def description_report_text(groups):
+    """Return the markdown text of the duplicate skill description report."""
+    skills = sum(len(group.get("items") or []) for group in groups)
+    lines = [
+        "# Duplicate skill descriptions",
+        "",
+        f"Skills that share the same description text (at least {DESCRIPTION_MIN_CHARS} characters).",
+        "Review them by hand. The repo agent only lists them and never deletes skills.",
+        "",
+        f"{len(groups)} groups, {skills} skills.",
+        "",
+        "| Description | Skill | Risk |",
+        "| --- | --- | --- |",
+    ]
+    for group in groups:
+        description = _md_cell(_short_text(group.get("description"), 60))
+        for folder, risk in group.get("items") or []:
+            lines.append(f"| {description} | `{folder}` | {_md_cell(risk)} |")
+    return "\n".join(lines) + "\n"
+
+
+def description_report_info(root, scan):
+    """Check the duplicate skill description report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "groups": 0,
+            "skills": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    groups = _description_groups(scan)
+    skills = sum(len(group["items"]) for group in groups)
+    base = {"groups": len(groups), "skills": skills, "report_current": False, "error": None}
+    if not groups:
+        return dict(base, ok=True, detail="no duplicate skill descriptions to report")
+    path = os.path.join(root, DESCRIPTION_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == description_report_text(groups)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{len(groups):,} description groups ({skills:,} skills) listed in {DESCRIPTION_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{len(groups):,} description groups ({skills:,} skills); {DESCRIPTION_REPORT_PATH} is missing or old",
+    )
+
+
 def tool_files(root):
     """Return (tools folder or None, list of tool script names)."""
     tools_dir = os.path.join(root, "tools")
@@ -1622,6 +1709,17 @@ def _load_scan_cache(path, fingerprint):
         if isinstance(entry, (list, tuple)) and len(entry) == 3:
             risk_items.append([str(entry[0]), str(entry[1]), str(entry[2])])
     clean["risk_items"] = risk_items
+    descriptions = []
+    for group in scan.get("duplicate_descriptions") or []:
+        if not isinstance(group, dict) or not isinstance(group.get("description"), str):
+            continue
+        items = []
+        for item in group.get("items") or []:
+            if isinstance(item, (list, tuple)) and len(item) == 2:
+                items.append([str(item[0]), str(item[1])])
+        if items:
+            descriptions.append({"description": group["description"], "items": items})
+    clean["duplicate_descriptions"] = descriptions
     error_items = []
     for entry in scan.get("error_items") or []:
         if isinstance(entry, (list, tuple)) and len(entry) == 2 and isinstance(entry[1], (list, tuple)):
@@ -1687,6 +1785,17 @@ def _scan_skills(root, opts):
         "risk_items": [
             [str(folder), str(risk), str(description)[:120]]
             for folder, risk, description in (result.get("risk_items") or [])
+        ],
+        "duplicate_descriptions": [
+            {
+                "description": str(group.get("description") or ""),
+                "items": [
+                    [str(folder), str(risk)]
+                    for folder, risk in (group.get("items") or [])
+                ],
+            }
+            for group in (result.get("duplicate_descriptions") or [])
+            if isinstance(group, dict) and group.get("description")
         ],
         "error_items": _error_items_from_samples(result.get("before_error_samples") or []),
         "seconds": round(float(result.get("seconds", 0.0)), 3),
@@ -2185,6 +2294,14 @@ def observe(options=None):
         )
     risk_report = risk_report_info(root, scan)
     checks.append({"name": "risk_report", "ok": risk_report["ok"], "detail": risk_report["detail"]})
+    description_report = description_report_info(root, scan)
+    checks.append(
+        {
+            "name": "description_report",
+            "ok": description_report["ok"],
+            "detail": description_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -2268,6 +2385,11 @@ def observe(options=None):
         "invalid": risk_report["invalid"],
         "report_current": risk_report["report_current"],
         "counts": risk_report["counts"],
+    }
+    metrics["description_report"] = {
+        "groups": description_report["groups"],
+        "skills": description_report["skills"],
+        "report_current": description_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -2563,6 +2685,29 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    description_report = metrics.get("description_report") or {}
+    desc_groups = _int(description_report.get("groups"))
+    desc_skills = _int(description_report.get("skills"))
+    if (
+        desc_groups > 0
+        and not description_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_description_report",
+                DESCRIPTION_REPORT_PATH,
+                "Write duplicate description report",
+                f"{desc_groups:,} description groups ({desc_skills:,} skills); "
+                f"{DESCRIPTION_REPORT_PATH} is missing or old",
+                f"{DESCRIPTION_REPORT_PATH} lists {desc_groups:,} description groups",
+                0.37,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -2570,6 +2715,7 @@ def decide(observation, memory=None, options=None):
         "write_warning_report",
         "write_skill_names_report",
         "write_risk_report",
+        "write_description_report",
     )
     pending_reports = any(item.get("kind") in report_kinds for item in candidates)
     if (
@@ -3195,6 +3341,41 @@ def _act_write_risk_report(root, opts, dry_run):
     }
 
 
+def _act_write_description_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    groups = _description_groups(scan)
+    if not groups:
+        return {"ok": True, "changed": False, "detail": "no duplicate skill descriptions to report"}
+    skills = sum(len(group["items"]) for group in groups)
+    path = os.path.join(root, DESCRIPTION_REPORT_PATH)
+    new_text = description_report_text(groups)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"description report is up to date ({len(groups):,} groups)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {len(groups):,} description groups ({skills:,} skills) "
+            f"to {DESCRIPTION_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {len(groups):,} description groups ({skills:,} skills) to {DESCRIPTION_REPORT_PATH}",
+    }
+
+
 def _act_write_agent_readme(root, dry_run):
     files = _agent_index_files(root)
     reports = [name for name, _ in files if name != "memory.json"]
@@ -3403,6 +3584,8 @@ def act(candidate, options=None):
             return _act_write_skill_names_report(root, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
+        if kind == "write_description_report":
+            return _act_write_description_report(root, opts, dry_run)
         if kind == "write_agent_readme":
             return _act_write_agent_readme(root, dry_run)
     except (OSError, UnicodeDecodeError, ValueError) as exc:
@@ -3554,14 +3737,32 @@ def _context_tries(memory, kind, context):
     return 0
 
 
+def _effective_tries(memory, now_dt=None):
+    """Return time-weighted tries for confidence and exploration.
+
+    Old outcomes fade with the same time weight as the recency rate, so an
+    agent with only old outcomes gets its exploration margin back. With no
+    history it falls back to the saved stats tries.
+    """
+    memory = memory or {}
+    history = memory.get("history") or []
+    entries = [entry for entry in history if isinstance(entry, dict) and "ok" in entry]
+    if not entries:
+        _, tries = totals(memory)
+        return tries
+    if now_dt is None:
+        now_dt = datetime.datetime.now(datetime.timezone.utc)
+    return sum(_outcome_weight(entry, now_dt) for entry in entries[-RECENCY_WINDOW:])
+
+
 def _explore_margin(memory):
     """Return the score gap that still counts as a near tie.
 
-    The agent explores wider when it has few outcomes and narrows the gap
-    as its overall confidence grows.
+    The agent explores wider when it has few recent outcomes and narrows
+    the gap as its confidence grows. Old outcomes fade, so confidence drops
+    when the agent has not acted in a while.
     """
-    _, tries = totals(memory or {})
-    return EXPLORE_MARGIN + EXPLORE_UNCERTAIN_BONUS * (1.0 - confidence(tries))
+    return EXPLORE_MARGIN + EXPLORE_UNCERTAIN_BONUS * (1.0 - confidence(_effective_tries(memory)))
 
 
 def _scope_streak(memory, kind, context):
@@ -3617,6 +3818,7 @@ def observation_snapshot(observation):
     agent_readme = metrics.get("agent_readme") or {}
     docs_reports = metrics.get("docs_reports") or {}
     risk_report = metrics.get("risk_report") or {}
+    description_report = metrics.get("description_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -3666,6 +3868,11 @@ def observation_snapshot(observation):
             "high_critical": _int(risk_report.get("high_critical")),
             "missing": _int(risk_report.get("missing")),
             "report_current": bool(risk_report.get("report_current")),
+        },
+        "description_report": {
+            "groups": _int(description_report.get("groups")),
+            "skills": _int(description_report.get("skills")),
+            "report_current": bool(description_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,

@@ -2,6 +2,27 @@
 
 All notable changes to this repo.
 
+## 1.13.0 - 2026-12-30
+
+- Add a new report `.agent/skill-descriptions.md` that lists skills that
+  share the same description text (at least 30 characters). The skill scan
+  groups the descriptions and keeps the duplicate groups in the scan cache.
+- Add the `description_report` check and the `write_description_report`
+  action. It waits until safe skill fixes and risk word fixes are done.
+- Make the learning sharper: a no-op win counts half in the recency rate,
+  and confidence for exploration fades with old outcomes, so an idle agent
+  explores more and real fixes weigh more than no-op wins.
+- Keep the duplicate description report state in the memory observation
+  snapshot.
+- Add 5 tests to `tools/test_tools.py` (103 in total).
+- Real agent run: wrote `.agent/skill-descriptions.md` (168 description
+  groups, 346 skills) and `.agent/README.md` with 7 files. Report lines:
+  `agent: Write duplicate description report · hit rate 100% (12/12) · 0 blocked`
+  and `agent: Write agent index · hit rate 100% (13/13) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (13/13) · 0 blocked`.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md` and `.agent/skill-descriptions.md` for 1.13.0.
+
 ## 1.12.0 - 2026-12-30
 
 - Add a new report `.agent/skill-risks.md` with risk counts and a review

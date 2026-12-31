@@ -3,7 +3,7 @@
 Agent skills collected by the Capy crew. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
-Current version: 1.12.0
+Current version: 1.13.0
 
 ## Layout
 
@@ -130,25 +130,28 @@ runs one loop:
   by the tool code), one skill scan (with a scan cache), README counts,
   README agent section, tools docs, docs commands and flags, CHANGELOG
   history, duplicate skill names, skill errors report, skill warnings
-  report, skill folder names report, risk report, agent files index, docs
-  reports, memory health, stdlib imports, deps and CI. The scan reports
-  counts by error and warning type, risk counts, the high and critical risk
-  skills, plus the risk words that can be fixed. The folder list is read
-  once for the duplicate and names reports, and the duplicate report reads
-  the risk and description of each duplicate folder.
+  report, skill folder names report, risk report, duplicate description
+  report, agent files index, docs reports, memory health, stdlib imports,
+  deps and CI. The scan reports counts by error and warning type, risk
+  counts, the high and critical risk skills, the duplicate descriptions
+  (at least 30 characters), plus the risk words that can be fixed. The
+  folder list is read once for the duplicate and names reports, and the
+  duplicate report reads the risk and description of each duplicate folder.
 - DECIDE: rank actions with simple rules and the learned success rate. The
   rate is recency weighted, and a scope rate blends with the kind rate by
   how many tries the scope has, so a scope with few tries leans on the kind
-  rate. The skill errors report, the skill warnings report and the risk
-  report wait until safe skill fixes and risk word fixes are done, so they
-  show the state after fixes. The folder names report skips folders already
-  in the duplicate report. The agent files index waits until no report is
-  waiting to be written, so it lists the current files. When two open
-  actions score within a near tie, the agent tries the scope with fewer
-  tries. The gap starts at 0.04 when the agent has no outcomes and narrows
-  toward 0.02 as its confidence grows. After one failure in a scope, the
-  gap widens by 0.05 and a scope with no recent failure is preferred, so
-  the agent tries another action before repeating a failing one.
+  rate. The skill errors report, the skill warnings report, the risk report
+  and the duplicate description report wait until safe skill fixes and
+  risk word fixes are done, so they show the state after fixes. The folder
+  names report skips folders already in the duplicate report. The agent
+  files index waits until no report is waiting to be written, so it lists
+  the current files. When two open actions score within a near tie, the
+  agent tries the scope with fewer tries. The gap starts at 0.04 when the
+  agent has no recent outcomes and narrows toward 0.02 as its confidence
+  grows; old outcomes fade, so confidence drops when the agent has not
+  acted in a while. After one failure in a scope, the gap widens by 0.05
+  and a scope with no recent failure is preferred, so the agent tries
+  another action before repeating a failing one.
 - ACT: apply one safe action: safe skill fixes (`check_skills.py --fix`),
   risk words (`safe` and `none` become `low`), README skill count, README
   version, tools README table, docs flags (a flag typo becomes the closest
@@ -160,19 +163,23 @@ runs one loop:
   write `.agent/skill-names.md` (a review list of folders whose name is not
   lowercase kebab-case; it never renames or deletes skills), write
   `.agent/skill-risks.md` (risk counts and a review list of high or
-  critical risk skills; it never edits skills), write `.agent/README.md`
-  (an index of the agent files once two or more reports exist) or compact
-  the agent memory.
+  critical risk skills; it never edits skills), write
+  `.agent/skill-descriptions.md` (a review list of skills that share the
+  same description text, at least 30 characters; it never deletes skills),
+  write `.agent/README.md` (an index of the agent files once two or more
+  reports exist) or compact the agent memory.
 - LEARN: save the outcome in `.agent/memory.json`. A failure streak counts
   failures in a row and resets on success. After two failures of the same
   action and scope, the action is blocked for a cooldown (24 hours, longer
   after more failures). While the top action is blocked, the agent tries the
   next best one. After the cooldown it retries once. A success clears the
   block. Outcomes older than 30 days fade with a 30-day half-life, so an
-  idle action drifts back to the neutral rate. History keeps the action
-  title, whether it changed anything and how many seconds it took, and
-  marks actions picked while a higher one was blocked or on a near tie with
-  fewer tries. The memory health check checks the history fields too, and
+  idle action drifts back to the neutral rate. A win that changed nothing
+  counts half in the recency rate, so real fixes weigh more than no-op
+  wins. History keeps the action title, whether it changed anything and
+  how many seconds it took, and marks actions picked while a higher one was
+  blocked or on a near tie with fewer tries. The memory health check checks
+  the history fields too, and
   `compact_memory` drops entries with bad fields. `status` shows the
   explored wins and tries, the overall recent wins and rate over the last
   10 outcomes, the no-op win count, the average action time for each kind,
@@ -181,7 +188,7 @@ runs one loop:
   ended more than 7 days ago is flagged by the memory health check and
   dropped by `compact_memory`. The report line counts only active blocks.
   Every real run keeps a small observation snapshot in memory, with the
-  docs report and risk report state too.
+  docs report, risk report and duplicate description report state too.
 
 Run one cycle or check the memory:
 
@@ -204,7 +211,7 @@ average action time for each action kind and scope.
 Example report line:
 
 ```text
-agent: Write agent index · hit rate 100% (11/11) · 0 blocked
+agent: Write agent index · hit rate 100% (13/13) · 0 blocked
 ```
 
 The agent module is `tools/agent.py`. It exposes `observe`, `decide`,
