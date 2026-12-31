@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 10
+SCAN_CACHE_VERSION = 11
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -67,6 +67,18 @@ DATE_REPORT_MIN_YEARS = 2
 SIZE_REPORT_PATH = ".agent/skill-sizes.md"
 SIZE_REPORT_LIMIT = 20
 SIZE_REPORT_MIN_BUCKETS = 2
+COVERAGE_REPORT_PATH = ".agent/skill-coverage.md"
+COVERAGE_REPORT_MIN_SKILLS = 100
+COVERAGE_FIELDS = (
+    ("name", "Name"),
+    ("description", "Description"),
+    ("risk", "Risk"),
+    ("date", "Date added"),
+    ("source", "Source"),
+    ("author", "Author"),
+    ("tags", "Tags"),
+    ("tools", "Tools"),
+)
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -86,6 +98,7 @@ AGENT_INDEX_FILES = (
     ("skill-sources.md", "Top skill sources and authors and how many skills use them."),
     ("skill-dates.md", "Skill dates by year and month and how many skills have no date."),
     ("skill-sizes.md", "SKILL.md file size groups and the largest skill files."),
+    ("skill-coverage.md", "Front matter field coverage and missing counts for every skill."),
     ("skill-risks.md", "Risk counts and review list of high and critical risk skills."),
     ("skill-descriptions.md", "Review list of skills that share the same description."),
 )
@@ -1776,6 +1789,96 @@ def size_report_info(root, scan):
     )
 
 
+def coverage_report_data(scan):
+    """Return the data shown in the skill coverage report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    risk_counts = scan.get("risk_counts") or {}
+    risk_valid = sum(_int(risk_counts.get(key)) for key in check_skills.RISKS)
+    values = {
+        "name": _int(scan.get("named_skills")),
+        "description": _int(scan.get("described_skills")),
+        "risk": risk_valid,
+        "date": _int(scan.get("dated_skills")),
+        "source": _int(scan.get("sourced_skills")),
+        "author": _int(scan.get("authored_skills")),
+        "tags": _int(scan.get("tagged_skills")),
+        "tools": _int(scan.get("tooled_skills")),
+    }
+    rows = []
+    for key, label in COVERAGE_FIELDS:
+        with_field = max(values[key], 0)
+        missing = max(total - with_field, 0)
+        percent = round(with_field * 100.0 / total, 1) if total else 0.0
+        rows.append([label, with_field, missing, percent])
+    return {"total": total, "field_count": len(rows), "rows": rows}
+
+
+def _coverage_report_needed(data):
+    return data["total"] >= COVERAGE_REPORT_MIN_SKILLS
+
+
+def coverage_report_text(data):
+    """Return the markdown text of the skill coverage report."""
+    data = data or {}
+    lines = [
+        "# Skill coverage",
+        "",
+        "Front matter field coverage for every skill.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('field_count'))} fields checked.",
+        "",
+        "| Field | With field | Missing | Coverage |",
+        "| --- | --- | --- | --- |",
+    ]
+    for label, with_field, missing, percent in data.get("rows") or []:
+        lines.append(f"| {label} | {_int(with_field):,} | {_int(missing):,} | {percent:.1f}% |")
+    return "\n".join(lines) + "\n"
+
+
+def coverage_report_info(root, scan):
+    """Check the skill coverage report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "fields": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = coverage_report_data(scan)
+    base = {
+        "total": data["total"],
+        "fields": data["field_count"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _coverage_report_needed(data):
+        return dict(base, ok=True, detail="no coverage report needed yet")
+    path = os.path.join(root, COVERAGE_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == coverage_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['total']:,} skills and {data['field_count']} fields"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {COVERAGE_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {COVERAGE_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -2396,6 +2499,8 @@ def _load_scan_cache(path, fingerprint):
     clean["size_counts"] = {str(k): _int(v) for k, v in (scan.get("size_counts") or {}).items()}
     clean["sized_skills"] = _int(scan.get("sized_skills"))
     clean["total_bytes"] = _int(scan.get("total_bytes"))
+    clean["named_skills"] = _int(scan.get("named_skills"))
+    clean["described_skills"] = _int(scan.get("described_skills"))
     largest_skills = []
     for entry in scan.get("largest_skills") or []:
         if isinstance(entry, (list, tuple)) and len(entry) == 2:
@@ -2501,6 +2606,8 @@ def _scan_skills(root, opts):
         "size_counts": {str(k): _int(v) for k, v in (result.get("size_counts") or {}).items()},
         "sized_skills": _int(result.get("sized_skills")),
         "total_bytes": _int(result.get("total_bytes")),
+        "named_skills": _int(result.get("named_skills")),
+        "described_skills": _int(result.get("described_skills")),
         "largest_skills": [
             [str(folder), _int(size)]
             for folder, size in (result.get("largest_skills") or [])
@@ -3159,6 +3266,14 @@ def observe(options=None):
             "detail": size_report["detail"],
         }
     )
+    coverage_report = coverage_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_coverage_report",
+            "ok": coverage_report["ok"],
+            "detail": coverage_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -3277,6 +3392,11 @@ def observe(options=None):
         "sized": size_report["sized"],
         "buckets": size_report["buckets"],
         "report_current": size_report["report_current"],
+    }
+    metrics["coverage_report"] = {
+        "total": coverage_report["total"],
+        "fields": coverage_report["fields"],
+        "report_current": coverage_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -3732,6 +3852,29 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    coverage_report = metrics.get("coverage_report") or {}
+    coverage_total = _int(coverage_report.get("total"))
+    coverage_fields = _int(coverage_report.get("fields"))
+    if (
+        coverage_total >= COVERAGE_REPORT_MIN_SKILLS
+        and not coverage_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_coverage_report",
+                COVERAGE_REPORT_PATH,
+                "Write coverage report",
+                f"{coverage_total:,} skills and {coverage_fields:,} fields; "
+                f"{COVERAGE_REPORT_PATH} is missing or old",
+                f"{COVERAGE_REPORT_PATH} lists front matter field coverage",
+                0.28,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -3743,6 +3886,7 @@ def decide(observation, memory=None, options=None):
         "write_source_report",
         "write_date_report",
         "write_size_report",
+        "write_coverage_report",
         "write_risk_report",
         "write_description_report",
         "write_overview_report",
@@ -4526,6 +4670,40 @@ def _act_write_size_report(root, opts, dry_run):
     }
 
 
+def _act_write_coverage_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = coverage_report_data(scan)
+    if not _coverage_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no coverage report needed yet"}
+    path = os.path.join(root, COVERAGE_REPORT_PATH)
+    new_text = coverage_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['total']:,} skills and {data['field_count']} fields"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"coverage report is up to date ({data['total']:,} skills)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {COVERAGE_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {COVERAGE_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -4855,6 +5033,8 @@ def act(candidate, options=None):
             return _act_write_date_report(root, opts, dry_run)
         if kind == "write_size_report":
             return _act_write_size_report(root, opts, dry_run)
+        if kind == "write_coverage_report":
+            return _act_write_coverage_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -5129,7 +5309,8 @@ def _pick_candidate(candidates, memory):
 
     The near-tie gap also widens by up to KIND_EXPLORE_BONUS when the top
     action kind has few recent outcomes, so a new or idle kind gets
-    compared with close alternatives.
+    compared with close alternatives. On an equal try count, a scope with
+    a higher learned rate wins before the faster average action time.
     """
     if not candidates:
         return None
@@ -5145,8 +5326,9 @@ def _pick_candidate(candidates, memory):
     def rank(candidate):
         streak = _scope_streak(memory, candidate.get("kind"), candidate.get("context"), now_dt)
         tries = _explore_tries(memory, candidate.get("kind"), candidate.get("context"))
+        scope_rate = rate(candidate.get("kind"), memory, candidate.get("context"), now=now_dt)
         avg_seconds = _scope_avg_seconds(memory, candidate.get("kind"), candidate.get("context"))
-        return (streak > 0, tries, avg_seconds is None, avg_seconds or 0.0)
+        return (streak > 0, tries, -scope_rate, avg_seconds is None, avg_seconds or 0.0)
 
     best = top
     best_rank = rank(top)
@@ -5181,6 +5363,7 @@ def observation_snapshot(observation):
     source_report = metrics.get("source_report") or {}
     date_report = metrics.get("date_report") or {}
     size_report = metrics.get("size_report") or {}
+    coverage_report = metrics.get("coverage_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -5268,6 +5451,11 @@ def observation_snapshot(observation):
             "sized": _int(size_report.get("sized")),
             "buckets": _int(size_report.get("buckets")),
             "report_current": bool(size_report.get("report_current")),
+        },
+        "coverage_report": {
+            "total": _int(coverage_report.get("total")),
+            "fields": _int(coverage_report.get("fields")),
+            "report_current": bool(coverage_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,

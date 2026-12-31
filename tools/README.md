@@ -146,10 +146,11 @@ skill count), `tagged_skills` and `untagged_skills`, skill tools in
 `author_counts`, `authored_skills` and `unauthored_skills`, and dates in
 `date_counts` (month to skill count), `year_counts`, `dated_skills`,
 `undated_skills`, `date_missing_skills`, `date_invalid_skills` and
-`date_no_front_matter`, and file sizes in `size_counts` (size group to
-skill count), `sized_skills`, `total_bytes` and `largest_skills` (the 20
-largest SKILL.md files). It also lists folders whose SKILL.md has front
-matter but no body text in `empty_body_skills`.
+`date_no_front_matter`, file sizes in `size_counts` (size group to skill
+count), `sized_skills`, `total_bytes` and `largest_skills` (the 20 largest
+SKILL.md files), and coverage counts in `named_skills` and
+`described_skills`. It also lists folders whose SKILL.md has front matter
+but no body text in `empty_body_skills`.
 
 ### CSV report
 
@@ -174,13 +175,14 @@ checks, picks one safe action, applies it and saves the result:
   tools README, docs commands and flags, CHANGELOG history, duplicate skill
   names, skill errors report, skill warnings report, skill folder names
   report, skill tag report, skill tool report, skill source report, skill
-  date report, skill size report, risk report, duplicate description
-  report, overview report, agent files index, docs reports, memory health,
-  stdlib imports, deps and CI. The scan reports counts by error and warning
-  type, risk counts, the high and critical risk skills, the duplicate
-  descriptions (at least 30 characters), the tag, tool, source, author,
-  date and size counts, the empty body skill folders and the risk words
-  that can be fixed. The skill files check confirms that
+  date report, skill size report, skill coverage report, risk report,
+  duplicate description report, overview report, agent files index, docs
+  reports, memory health, stdlib imports, deps and CI. The scan reports
+  counts by error and warning type, risk counts, the high and critical risk
+  skills, the duplicate descriptions (at least 30 characters), the tag,
+  tool, source, author, date, size and coverage counts, the empty body
+  skill folders and the risk words that can be fixed. The skill files check
+  confirms that
   every skill folder has a readable SKILL.md and the skill bodies check
   confirms that every SKILL.md with front matter has body text. The folder
   list is read once for the duplicate and names reports, and the duplicate
@@ -191,24 +193,27 @@ checks, picks one safe action, applies it and saves the result:
   time-weighted tries, so a scope with few or old tries leans on the kind
   rate. The skill errors report, the skill warnings report, the risk report,
   the duplicate description report, the tag report, the tool report, the
-  source report, the date report, the size report and the overview report
-  wait until safe skill fixes and risk word fixes are done, so they show
-  the state after fixes. The folder names report skips folders already in
-  the duplicate report. The tag report is written once ten or more
-  different tags exist and shows the top 50 tags. The tool report is
-  written once ten or more different tools exist and shows the top 20
-  tools. The source report is written once ten or more different sources or
-  authors exist and shows the top 20 sources and top 20 authors. The date
-  report is written once skills span three or more months or two or more
-  years and shows the dates by year and month plus the missing date counts.
-  The size report is written once skills fall into two or more size groups
-  and shows the size groups and the largest 20 skill files. The agent files
-  index waits until no report is waiting to be written, so it lists the
-  current files. When two open actions score
+  source report, the date report, the size report, the coverage report and
+  the overview report wait until safe skill fixes and risk word fixes are
+  done, so they show the state after fixes. The folder names report skips
+  folders already in the duplicate report. The tag report is written once
+  ten or more different tags exist and shows the top 50 tags. The tool
+  report is written once ten or more different tools exist and shows the
+  top 20 tools. The source report is written once ten or more different
+  sources or authors exist and shows the top 20 sources and top 20 authors.
+  The date report is written once skills span three or more months or two
+  or more years and shows the dates by year and month plus the missing date
+  counts. The size report is written once skills fall into two or more size
+  groups and shows the size groups and the largest 20 skill files. The
+  coverage report is written once 100 or more skills exist and shows how
+  many skills have each front matter field. The agent files index waits
+  until no report is waiting to be written, so it lists the current files.
+  When two open actions score
   within a near tie, the agent tries the scope with fewer recent tries; old
   tries fade too. If the failure state and tries are equal, the agent
-  prefers the scope with the lower average action time from history. The
-  gap starts at 0.04 when the agent has no recent outcomes and narrows
+  prefers the scope with the higher learned rate, then the lower average
+  action time from history. The gap starts at 0.04 when the agent has no
+  recent outcomes and narrows
   toward 0.02 as its confidence grows; old outcomes fade, so confidence
   drops when the agent has not acted in a while. The gap also widens by up
   to 0.005 when the top action kind has few recent outcomes, so a new or
@@ -238,6 +243,8 @@ checks, picks one safe action, applies it and saves the result:
   span three or more months or two or more years), write
   `.agent/skill-sizes.md` (SKILL.md file size groups and the largest 20
   skill files, once skills fall into two or more size groups), write
+  `.agent/skill-coverage.md` (front matter field coverage and missing
+  counts, once 100 or more skills exist), write
   `.agent/skill-risks.md` (risk
   counts and a review list of high or critical risk skills; it never edits
   skills), write `.agent/skill-descriptions.md` (a review list of skills
@@ -272,7 +279,7 @@ checks, picks one safe action, applies it and saves the result:
   only active blocks. Every real run keeps a small observation snapshot in
   memory, with the checks total and the docs report, risk report, duplicate
   description report, overview report, tag report, tool report, source
-  report, date report and size report state too.
+  report, date report, size report and coverage report state too.
 
 ```bash
 python tools/agent.py run
@@ -297,13 +304,14 @@ is `.agent/skill-warnings.md`, the skill names report is
 `.agent/skill-names.md`, the skill tag report is `.agent/skill-tags.md`, the
 skill tool report is `.agent/skill-tools.md`, the skill source report is
 `.agent/skill-sources.md`, the skill date report is
-`.agent/skill-dates.md` and the skill size report is
-`.agent/skill-sizes.md` (all committed). `.agent/README.md` is the index
+`.agent/skill-dates.md`, the skill size report is `.agent/skill-sizes.md`
+and the skill coverage report is `.agent/skill-coverage.md` (all
+committed). `.agent/README.md` is the index
 of the agent files once two or more reports exist. The one-line report
 looks like:
 
 ```text
-agent: Write agent index · hit rate 100% (30/30) · 0 blocked
+agent: Write agent index · hit rate 100% (33/33) · 0 blocked
 ```
 
 ## Tests

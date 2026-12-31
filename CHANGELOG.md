@@ -2,6 +2,34 @@
 
 All notable changes to this repo.
 
+## 1.20.0 - 2026-12-31
+
+- Add a new report `.agent/skill-coverage.md` with front matter field
+  coverage: how many skills have a name, description, valid risk, valid
+  date, source, author, tags and tools, with missing counts and coverage
+  percent. It is written once 100 or more skills exist.
+- Add the `skill_coverage_report` check and the `write_coverage_report`
+  action. The skill scan now counts matching names and descriptions and
+  keeps the counts in the scan cache.
+- Sharpen near-tie choices: on an equal try count, a scope with a higher
+  learned rate now wins before the faster average action time.
+- The observation snapshot keeps the coverage report state.
+- Add 3 tests to `tools/test_tools.py` (130 in total).
+- Real agent run: wrote `.agent/skill-coverage.md` (16,220 skills and
+  8 fields: Name 15,949 with 271 missing, Description 15,946 with 274
+  missing, Risk 2,893 with 13,327 missing, Date added 2,915 with 13,305
+  missing, Source 2,972 with 13,248 missing, Author 1,742 with 14,478
+  missing, Tags 1,702 with 14,518 missing and Tools 759 with 15,461
+  missing), `.agent/overview.md` (16,220 skills and 12 reports) and
+  `.agent/README.md` with 14 files. Report lines:
+  `agent: Write coverage report · hit rate 100% (31/31) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (32/32) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (33/33) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (33/33) · 0 blocked`.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and `.agent/skill-coverage.md`
+  for 1.20.0.
+
 ## 1.19.0 - 2026-12-30
 
 - Add a new report `.agent/skill-sizes.md` with `SKILL.md` file sizes:

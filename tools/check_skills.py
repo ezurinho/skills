@@ -523,7 +523,7 @@ def skill_field_text(fields, key):
 
 
 def check_one(item, fix=False, dry_run=False):
-    """Check one skill folder and return (folder, errors, warnings, fixes, before, risk_word, risk, description, tags, tools, body_ok, source, author, date, date_state, size).
+    """Check one skill folder and return (folder, errors, warnings, fixes, before, risk_word, risk, description, tags, tools, body_ok, source, author, date, date_state, size, name_ok).
 
     errors and warnings are the state after a fix. before is the pair of
     (errors, warnings) before the fix, so one pass reports both. risk_word
@@ -533,8 +533,9 @@ def check_one(item, fix=False, dry_run=False):
     lowercase tools, body_ok says whether the file has body text after the
     front matter, source and author are its cleaned text fields, date is
     the valid date_added value or an empty string, date_state is valid,
-    missing, invalid or no front matter, and size is the SKILL.md file
-    size in bytes, or None when the file is missing.
+    missing, invalid or no front matter, size is the SKILL.md file size
+    in bytes or None when the file is missing, and name_ok says whether
+    the name field matches the folder.
     """
     folder, path = item
     try:
@@ -547,7 +548,7 @@ def check_one(item, fix=False, dry_run=False):
             errors = ["cannot read SKILL.md"]
         else:
             errors = ["missing SKILL.md"]
-        return folder, errors, [], [], (list(errors), []), None, "no front matter", "", [], [], None, "", "", "", "no front matter", size
+        return folder, errors, [], [], (list(errors), []), None, "no front matter", "", [], [], None, "", "", "", "no front matter", size, False
     fields, multiline, fm_error, body_ok = parsed
     errors, warnings = check_skill(folder, fields, multiline, fm_error)
     before_errors = list(errors)
@@ -583,6 +584,7 @@ def check_one(item, fix=False, dry_run=False):
         author = ""
         date_value = ""
         date_state = "no front matter"
+        name_ok = False
     else:
         source = skill_field_text(fields, "source")
         author = skill_field_text(fields, "author")
@@ -596,7 +598,9 @@ def check_one(item, fix=False, dry_run=False):
         else:
             date_value = ""
             date_state = "invalid"
-    return folder, errors, warnings, fixes, (before_errors, before_warnings), risk_word, risk_value, description, tags, tools, body_ok, source, author, date_value, date_state, size
+        name_value = fields.get("name")
+        name_ok = isinstance(name_value, str) and bool(name_value.strip()) and name_value == folder
+    return folder, errors, warnings, fixes, (before_errors, before_warnings), risk_word, risk_value, description, tags, tools, body_ok, source, author, date_value, date_state, size, name_ok
 
 
 def check_root(root, fix=False, dry_run=False):
@@ -653,11 +657,13 @@ def check_root(root, fix=False, dry_run=False):
     sized_skills = 0
     total_bytes = 0
     largest = []
+    named_skills = 0
+    described_skills = 0
 
     def worker(item):
         return check_one(item, fix, dry_run)
 
-    for folder, errors, warnings, fixes, before, risk_word, risk_value, description, tags, tools, body_ok, source, author, date_value, date_state, size in map_skills(root, worker):
+    for folder, errors, warnings, fixes, before, risk_word, risk_value, description, tags, tools, body_ok, source, author, date_value, date_state, size, name_ok in map_skills(root, worker):
         before_errors, before_warnings = before
         total += 1
         risk_counts[risk_value] += 1
@@ -707,6 +713,10 @@ def check_root(root, fix=False, dry_run=False):
             total_bytes += safe_size
             size_counts[size_bucket(safe_size)] += 1
             largest.append((safe_size, folder))
+        if name_ok:
+            named_skills += 1
+        if description:
+            described_skills += 1
         if risk_word:
             risk_word_skills += 1
             risk_word_kinds[risk_word[0]] += 1
@@ -817,6 +827,8 @@ def check_root(root, fix=False, dry_run=False):
         "sized_skills": sized_skills,
         "total_bytes": total_bytes,
         "largest_skills": largest_skills,
+        "named_skills": named_skills,
+        "described_skills": described_skills,
         "fix_mode": fix,
         "dry_run": dry_run,
         "seconds": time.perf_counter() - started,
