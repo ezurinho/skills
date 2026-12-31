@@ -2,6 +2,45 @@
 
 All notable changes to this repo.
 
+## 1.32.0 - 2026-12-31
+
+- Add a new report `.agent/skill-warning-dates.md` with warning counts by
+  skill date month: the top 20 months by warning skill count with total
+  skills and warning share. It is written once three or more months have a
+  skill with warnings.
+- Add the `skill_warning_dates_report` check and the
+  `write_warning_dates_report` action. The skill scan now counts warning
+  skills by date month in `date_warning_counts` and `warning_dated_skills`
+  and keeps them in scan cache v23.
+- Improve status: `status` now shows the last run time and the overall
+  average action time (for example `last run: 2026-12-31T22:45:55Z` and
+  `avg action time: 0.33s`). The status summary also reports `last_ts` and
+  `avg_seconds`.
+- Add `--missing FIELD` to `list_by_tag.py`, so tag counts and tag skill
+  lists can filter by a missing field. It works with `--json` and `--top`.
+- The observation snapshot keeps the warning dates report state.
+- Add 4 tests to `tools/test_tools.py` (173 in total).
+- Real agent run: wrote `.agent/skill-warning-dates.md` (16,220 skills:
+  2,915 with dates, 15,219 with warnings, 2,185 with dates, 12 months
+  with warning skills; top months: `2026-12` 581 of 637 (91.2%), `2026-02`
+  493 of 493 (100.0%), `2026-09` 311 of 386 (80.6%), `2026-11` 186 of 208
+  (89.4%), `2026-07` 174 of 253 (68.8%); top 20 months listed),
+  `.agent/overview.md` (16,220 skills and 24 reports) and `.agent/README.md`
+  with 26 files. Report lines:
+  `agent: Write warning dates report · hit rate 100% (67/67) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (68/68) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (69/69) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (69/69) · 0 blocked`.
+  `status` shows `last run: 2026-12-31T22:53:22Z`, `avg action time: 0.34s`,
+  `confidence: 95% (69 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`, recent
+  confidence with weighted tries for each kind and scope with memory clean
+  (69 history entries, 0 blocked) and 39/41 checks ok (failed:
+  `skills_check`, `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-warning-dates.md` for 1.32.0.
+
 ## 1.31.0 - 2026-12-31
 
 - Add a new report `.agent/skill-date-risks.md` with high and critical risk

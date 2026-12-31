@@ -27,6 +27,7 @@ Files the repo agent (tools/agent.py) keeps in this folder. The agent runs with 
 - `skill-author-risks.md`: High and critical risk counts by skill author.
 - `skill-tool-risks.md`: High and critical risk counts by skill tool.
 - `skill-date-risks.md`: High and critical risk counts by skill date month.
+- `skill-warning-dates.md`: Warning counts by skill date month.
 
 Commands: `python tools/agent.py run`, `python tools/agent.py status` and
 `python tools/agent.py reset-memory`.

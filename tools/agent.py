@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 22
+SCAN_CACHE_VERSION = 23
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -125,6 +125,9 @@ TOOL_RISKS_REPORT_LIMIT = 20
 DATE_RISKS_REPORT_PATH = ".agent/skill-date-risks.md"
 DATE_RISKS_REPORT_MIN_MONTHS = 3
 DATE_RISKS_REPORT_LIMIT = 20
+WARNING_DATES_REPORT_PATH = ".agent/skill-warning-dates.md"
+WARNING_DATES_REPORT_MIN_MONTHS = 3
+WARNING_DATES_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -158,6 +161,7 @@ AGENT_INDEX_FILES = (
     ("skill-author-risks.md", "High and critical risk counts by skill author."),
     ("skill-tool-risks.md", "High and critical risk counts by skill tool."),
     ("skill-date-risks.md", "High and critical risk counts by skill date month."),
+    ("skill-warning-dates.md", "Warning counts by skill date month."),
 )
 REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
 NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -171,7 +175,7 @@ TOOL_DESCRIPTIONS = {
     "agent.py": "Run one repo agent cycle and show its memory.",
     "check_skills.py": "Check every `SKILL.md`, fix safe issues and print a report.",
     "find_skill.py": "Search skills with filters and missing fields, and count skills by risk and tag.",
-    "list_by_tag.py": "List tags with counts, or list skills with a tag.",
+    "list_by_tag.py": "List tags with counts, or list skills with a tag, with filters, missing field and sort.",
     "skill_meta.py": "Read front matter. Used by the other tools.",
     "test_tools.py": "Tests for all tools.",
 }
@@ -549,6 +553,9 @@ def summarize(memory, now=None):
     effective_tries = _effective_tries(memory, now_dt)
     explore_margin = _explore_margin(memory, now_dt)
     history = memory.get("history") or []
+    avg_seconds = _overall_avg_seconds(memory, now_dt)
+    last_entry = history[-1] if history else None
+    last_ts = last_entry.get("ts") if isinstance(last_entry, dict) else None
     per_kind = {}
     stats_map = memory.get("stats") or {}
     for kind in sorted(stats_map):
@@ -632,13 +639,15 @@ def summarize(memory, now=None):
         "effective_tries": round(effective_tries, 3),
         "wins": wins,
         "tries": tries,
+        "last_ts": last_ts,
+        "avg_seconds": round(avg_seconds, 3) if avg_seconds is not None else None,
         "per_kind": per_kind,
         "contexts": contexts,
         "explored": _explored_stats(history),
         "recent": _overall_recent(history),
         "noop_wins": _noop_wins(history),
         "blocked": blocked,
-        "last": history[-1] if history else None,
+        "last": last_entry,
         "last_observation": memory.get("last_observation"),
     }
 
@@ -3163,6 +3172,114 @@ def date_risks_report_info(root, scan):
     )
 
 
+def warning_dates_report_data(scan):
+    """Return the data shown in the skill warning date report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    dated = _int(scan.get("dated_skills"))
+    with_warnings = _int(scan.get("with_warnings"))
+    warning_dated = _int(scan.get("warning_dated_skills"))
+    warning_counts = scan.get("date_warning_counts") or {}
+    date_counts = scan.get("date_counts") or {}
+    rows = []
+    for month, count in warning_counts.items():
+        warning_count = max(_int(count), 0)
+        if warning_count <= 0:
+            continue
+        total_count = max(_int(date_counts.get(month)), 0)
+        share = round(warning_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(month), warning_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0]))
+    month_total = len(rows)
+    rows = rows[:WARNING_DATES_REPORT_LIMIT]
+    return {
+        "total": total,
+        "dated": dated,
+        "with_warnings": with_warnings,
+        "warning_dated": warning_dated,
+        "months": month_total,
+        "rows": rows,
+    }
+
+
+def _warning_dates_report_needed(data):
+    return data["months"] >= WARNING_DATES_REPORT_MIN_MONTHS
+
+
+def warning_dates_report_text(data):
+    """Return the markdown text of the skill warning date report."""
+    data = data or {}
+    lines = [
+        "# Skill warning dates",
+        "",
+        "Warning counts by skill date month.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('dated')):,} with dates, "
+        f"{_int(data.get('with_warnings')):,} with warnings, "
+        f"{_int(data.get('warning_dated')):,} with dates, "
+        f"{_int(data.get('months')):,} months with warning skills.",
+        "",
+        f"Top {WARNING_DATES_REPORT_LIMIT} months by warning skill count.",
+        "",
+        "| Month | Skills with warnings | Total skills | Warning share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for month, warning_count, total, share in rows:
+            lines.append(
+                f"| `{_md_cell(month)}` | {_int(warning_count):,} | {_int(total):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def warning_dates_report_info(root, scan):
+    """Check the skill warning date report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "with_warnings": 0,
+            "dated": 0,
+            "months": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = warning_dates_report_data(scan)
+    base = {
+        "with_warnings": data["with_warnings"],
+        "dated": data["warning_dated"],
+        "months": data["months"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _warning_dates_report_needed(data):
+        return dict(base, ok=True, detail="no warning dates report needed yet")
+    path = os.path.join(root, WARNING_DATES_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == warning_dates_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['warning_dated']:,} skills with warnings and dates in {data['months']:,} months"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {WARNING_DATES_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {WARNING_DATES_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -3808,9 +3925,13 @@ def _load_scan_cache(path, fingerprint):
     clean["date_risky_counts"] = {
         str(k): _int(v) for k, v in (scan.get("date_risky_counts") or {}).items()
     }
+    clean["date_warning_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("date_warning_counts") or {}).items()
+    }
     clean["year_counts"] = {str(k): _int(v) for k, v in (scan.get("year_counts") or {}).items()}
     clean["dated_skills"] = _int(scan.get("dated_skills"))
     clean["risky_dated_skills"] = _int(scan.get("risky_dated_skills"))
+    clean["warning_dated_skills"] = _int(scan.get("warning_dated_skills"))
     clean["undated_skills"] = _int(scan.get("undated_skills"))
     clean["date_missing_skills"] = _int(scan.get("date_missing_skills"))
     clean["date_invalid_skills"] = _int(scan.get("date_invalid_skills"))
@@ -3966,9 +4087,13 @@ def _scan_skills(root, opts):
         "date_risky_counts": {
             str(k): _int(v) for k, v in (result.get("date_risky_counts") or {}).items()
         },
+        "date_warning_counts": {
+            str(k): _int(v) for k, v in (result.get("date_warning_counts") or {}).items()
+        },
         "year_counts": {str(k): _int(v) for k, v in (result.get("year_counts") or {}).items()},
         "dated_skills": _int(result.get("dated_skills")),
         "risky_dated_skills": _int(result.get("risky_dated_skills")),
+        "warning_dated_skills": _int(result.get("warning_dated_skills")),
         "undated_skills": _int(result.get("undated_skills")),
         "date_missing_skills": _int(result.get("date_missing_skills")),
         "date_invalid_skills": _int(result.get("date_invalid_skills")),
@@ -4746,6 +4871,14 @@ def observe(options=None):
             "detail": date_risks_report["detail"],
         }
     )
+    warning_dates_report = warning_dates_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_warning_dates_report",
+            "ok": warning_dates_report["ok"],
+            "detail": warning_dates_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -4932,6 +5065,12 @@ def observe(options=None):
         "risky_dated": date_risks_report["risky_dated"],
         "months": date_risks_report["months"],
         "report_current": date_risks_report["report_current"],
+    }
+    metrics["warning_dates_report"] = {
+        "with_warnings": warning_dates_report["with_warnings"],
+        "dated": warning_dates_report["dated"],
+        "months": warning_dates_report["months"],
+        "report_current": warning_dates_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -5665,6 +5804,29 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    warning_dates_report = metrics.get("warning_dates_report") or {}
+    warning_dated = _int(warning_dates_report.get("dated"))
+    warning_dated_months = _int(warning_dates_report.get("months"))
+    if (
+        warning_dated_months >= WARNING_DATES_REPORT_MIN_MONTHS
+        and not warning_dates_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_warning_dates_report",
+                WARNING_DATES_REPORT_PATH,
+                "Write warning dates report",
+                f"{warning_dated:,} skills with warnings and dates in "
+                f"{warning_dated_months:,} months; {WARNING_DATES_REPORT_PATH} is missing or old",
+                f"{WARNING_DATES_REPORT_PATH} lists warning counts by skill date month",
+                0.16,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -5688,6 +5850,7 @@ def decide(observation, memory=None, options=None):
         "write_author_risk_report",
         "write_tool_risk_report",
         "write_date_risk_report",
+        "write_warning_dates_report",
         "write_risk_report",
         "write_description_report",
         "write_overview_report",
@@ -6889,6 +7052,40 @@ def _act_write_date_risk_report(root, opts, dry_run):
     }
 
 
+def _act_write_warning_dates_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = warning_dates_report_data(scan)
+    if not _warning_dates_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no warning dates report needed yet"}
+    path = os.path.join(root, WARNING_DATES_REPORT_PATH)
+    new_text = warning_dates_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['warning_dated']:,} skills with warnings and dates in {data['months']:,} months"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"warning dates report is up to date ({data['warning_dated']:,} skills with warnings and dates)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {WARNING_DATES_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {WARNING_DATES_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -7242,6 +7439,8 @@ def act(candidate, options=None):
             return _act_write_tool_risk_report(root, opts, dry_run)
         if kind == "write_date_risk_report":
             return _act_write_date_risk_report(root, opts, dry_run)
+        if kind == "write_warning_dates_report":
+            return _act_write_warning_dates_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -7498,20 +7697,8 @@ def _effective_kind_tries(memory, kind, now_dt=None):
     return 0
 
 
-def _scope_avg_seconds(memory, kind, context, now_dt=None):
-    """Return the recent average action time for one scope from history, or None.
-
-    Newer runs count more and old runs fade with the same time weight as the
-    learned rate, so one slow run from long ago no longer slows a scope forever.
-    """
-    entries = []
-    for entry in _scope_entries((memory or {}).get("history") or [], kind, context):
-        if not isinstance(entry, dict):
-            continue
-        seconds = entry.get("seconds")
-        if isinstance(seconds, bool) or not isinstance(seconds, (int, float)) or seconds < 0:
-            continue
-        entries.append(entry)
+def _weighted_avg_seconds(entries, now_dt=None):
+    """Return the recency and time weighted average seconds for history entries."""
     if not entries:
         return None
     if now_dt is None:
@@ -7528,6 +7715,36 @@ def _scope_avg_seconds(memory, kind, context, now_dt=None):
     if total_weight <= 0:
         return None
     return weighted / total_weight
+
+
+def _scope_avg_seconds(memory, kind, context, now_dt=None):
+    """Return the recent average action time for one scope from history, or None.
+
+    Newer runs count more and old runs fade with the same time weight as the
+    learned rate, so one slow run from long ago no longer slows a scope forever.
+    """
+    entries = []
+    for entry in _scope_entries((memory or {}).get("history") or [], kind, context):
+        if not isinstance(entry, dict):
+            continue
+        seconds = entry.get("seconds")
+        if isinstance(seconds, bool) or not isinstance(seconds, (int, float)) or seconds < 0:
+            continue
+        entries.append(entry)
+    return _weighted_avg_seconds(entries, now_dt)
+
+
+def _overall_avg_seconds(memory, now_dt=None):
+    """Return the recent average action time across every kind from history, or None."""
+    entries = []
+    for entry in (memory or {}).get("history") or []:
+        if not isinstance(entry, dict):
+            continue
+        seconds = entry.get("seconds")
+        if isinstance(seconds, bool) or not isinstance(seconds, (int, float)) or seconds < 0:
+            continue
+        entries.append(entry)
+    return _weighted_avg_seconds(entries, now_dt)
 
 
 def _pick_candidate(candidates, memory):
@@ -7606,6 +7823,7 @@ def observation_snapshot(observation):
     author_risks_report = metrics.get("author_risks_report") or {}
     tool_risks_report = metrics.get("tool_risks_report") or {}
     date_risks_report = metrics.get("date_risks_report") or {}
+    warning_dates_report = metrics.get("warning_dates_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -7761,6 +7979,12 @@ def observation_snapshot(observation):
             "risky_dated": _int(date_risks_report.get("risky_dated")),
             "months": _int(date_risks_report.get("months")),
             "report_current": bool(date_risks_report.get("report_current")),
+        },
+        "warning_dates_report": {
+            "with_warnings": _int(warning_dates_report.get("with_warnings")),
+            "dated": _int(warning_dates_report.get("dated")),
+            "months": _int(warning_dates_report.get("months")),
+            "report_current": bool(warning_dates_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
@@ -7947,6 +8171,12 @@ def main(argv=None):
                 print(f"  last: {last.get('kind')} · {state} · {last.get('detail', '')}")
             else:
                 print("  last: none")
+            last_ts = summary.get("last_ts")
+            if last_ts:
+                print(f"  last run: {last_ts}")
+            avg_seconds = summary.get("avg_seconds")
+            if isinstance(avg_seconds, (int, float)):
+                print(f"  avg action time: {avg_seconds:.2f}s")
             print(
                 f"  confidence: {int(round(summary.get('confidence', 0.0) * 100))}% "
                 f"({summary.get('tries', 0)} tries)"

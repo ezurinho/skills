@@ -668,9 +668,11 @@ def check_root(root, fix=False, dry_run=False):
     unauthored_skills = 0
     date_counts = collections.Counter()
     date_risky_counts = collections.Counter()
+    date_warning_counts = collections.Counter()
     year_counts = collections.Counter()
     dated_skills = 0
     risky_dated_skills = 0
+    warning_dated_skills = 0
     undated_skills = 0
     date_missing_skills = 0
     date_invalid_skills = 0
@@ -760,6 +762,9 @@ def check_root(root, fix=False, dry_run=False):
             if risk_value in ("high", "critical"):
                 risky_dated_skills += 1
                 date_risky_counts[date_value[:7]] += 1
+            if before_warnings:
+                warning_dated_skills += 1
+                date_warning_counts[date_value[:7]] += 1
         else:
             undated_skills += 1
             if date_state == "missing":
@@ -923,9 +928,11 @@ def check_root(root, fix=False, dry_run=False):
         "unauthored_skills": unauthored_skills,
         "date_counts": date_counts,
         "date_risky_counts": date_risky_counts,
+        "date_warning_counts": date_warning_counts,
         "year_counts": year_counts,
         "dated_skills": dated_skills,
         "risky_dated_skills": risky_dated_skills,
+        "warning_dated_skills": warning_dated_skills,
         "undated_skills": undated_skills,
         "date_missing_skills": date_missing_skills,
         "date_invalid_skills": date_invalid_skills,
