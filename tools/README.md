@@ -142,10 +142,12 @@ action that turns them into `low`. `check_skills.py --fix` leaves them
 alone. The check also counts skill tags in `tag_counts` (lowercase tag to
 skill count), `tagged_skills` and `untagged_skills`, skill tools in
 `tool_counts`, `tooled_skills` and `untooled_skills`, sources in
-`source_counts`, `sourced_skills` and `unsourced_skills`, and authors in
-`author_counts`, `authored_skills` and `unauthored_skills`. It also lists
-folders whose SKILL.md has front matter but no body text in
-`empty_body_skills`.
+`source_counts`, `sourced_skills` and `unsourced_skills`, authors in
+`author_counts`, `authored_skills` and `unauthored_skills`, and dates in
+`date_counts` (month to skill count), `year_counts`, `dated_skills`,
+`undated_skills`, `date_missing_skills`, `date_invalid_skills` and
+`date_no_front_matter`. It also lists folders whose SKILL.md has front
+matter but no body text in `empty_body_skills`.
 
 ### CSV report
 
@@ -169,13 +171,13 @@ checks, picks one safe action, applies it and saves the result:
   skill scan (with a scan cache), README count, version and agent section,
   tools README, docs commands and flags, CHANGELOG history, duplicate skill
   names, skill errors report, skill warnings report, skill folder names
-  report, skill tag report, skill tool report, skill source report, risk
-  report, duplicate description report, overview report, agent files
-  index, docs reports, memory health, stdlib imports, deps and CI. The scan
-  reports counts by error and warning type, risk counts, the high and
-  critical risk skills, the duplicate descriptions (at least 30 characters),
-  the tag, tool, source and author counts, the empty body skill folders and
-  the risk words that can be fixed. The skill files check confirms that
+  report, skill tag report, skill tool report, skill source report, skill
+  date report, risk report, duplicate description report, overview report,
+  agent files index, docs reports, memory health, stdlib imports, deps and
+  CI. The scan reports counts by error and warning type, risk counts, the
+  high and critical risk skills, the duplicate descriptions (at least 30
+  characters), the tag, tool, source, author and date counts, the empty
+  body skill folders and the risk words that can be fixed. The skill files check confirms that
   every skill folder has a readable SKILL.md and the skill bodies check
   confirms that every SKILL.md with front matter has body text. The folder
   list is read once for the duplicate and names reports, and the duplicate
@@ -186,15 +188,18 @@ checks, picks one safe action, applies it and saves the result:
   time-weighted tries, so a scope with few or old tries leans on the kind
   rate. The skill errors report, the skill warnings report, the risk report,
   the duplicate description report, the tag report, the tool report, the
-  source report and the overview report wait until safe skill fixes and risk
-  word fixes are done, so they show the state after fixes. The folder names
-  report skips folders already in the duplicate report. The tag report is
-  written once ten or more different tags exist and shows the top 50 tags.
-  The tool report is written once ten or more different tools exist and
-  shows the top 20 tools. The source report is written once ten or more
-  different sources or authors exist and shows the top 20 sources and top
-  20 authors. The agent files index waits until no report is waiting to be
-  written, so it lists the current files. When two open actions score
+  source report, the date report and the overview report wait until safe
+  skill fixes and risk word fixes are done, so they show the state after
+  fixes. The folder names report skips folders already in the duplicate
+  report. The tag report is written once ten or more different tags exist
+  and shows the top 50 tags. The tool report is written once ten or more
+  different tools exist and shows the top 20 tools. The source report is
+  written once ten or more different sources or authors exist and shows the
+  top 20 sources and top 20 authors. The date report is written once skills
+  span three or more months or two or more years and shows the dates by
+  year and month plus the missing date counts. The agent files index waits
+  until no report is waiting to be written, so it lists the current files.
+  When two open actions score
   within a near tie, the agent tries the scope with fewer recent tries; old
   tries fade too. If the failure state and tries are equal, the agent
   prefers the scope with the lower average action time from history. The
@@ -203,7 +208,9 @@ checks, picks one safe action, applies it and saves the result:
   drops when the agent has not acted in a while. After one failure in a
   scope or in the same action kind, the gap widens by 0.05 and a scope with
   no recent failure is preferred, so the agent tries another action before
-  repeating a failing one.
+  repeating a failing one. A failure streak older than 7 days without a new
+  failure expires, so it no longer widens the gap or ranks the scope below
+  a fresh one.
 - ACT: safe skill fixes (`--fix`), risk words (`safe` and `none` become
   `low`), README skill count, README version, tools README table, docs
   flags (a typo becomes the closest real flag), CHANGELOG date, CHANGELOG
@@ -219,7 +226,9 @@ checks, picks one safe action, applies it and saves the result:
   (top 20 skill tools and how many skills use them, once ten or more
   different tools exist), write `.agent/skill-sources.md` (top 20 skill
   sources and authors and how many skills use them, once ten or more
-  different sources or authors exist), write `.agent/skill-risks.md` (risk
+  different sources or authors exist), write `.agent/skill-dates.md` (skill
+  dates by year and month and how many skills have no date, once skills
+  span three or more months or two or more years), write `.agent/skill-risks.md` (risk
   counts and a review list of high or critical risk skills; it never edits
   skills), write `.agent/skill-descriptions.md` (a review list of skills
   that share the same description text, at least 30 characters; it never
@@ -228,7 +237,8 @@ checks, picks one safe action, applies it and saves the result:
   reports exist), write `.agent/README.md` (an index of the agent files
   once two or more reports exist) or compact the agent memory.
 - LEARN: update `.agent/memory.json`. A failure streak counts failures in a
-  row and resets on success. After two failures of the same action and
+  row, resets on success and expires after 7 days without a new failure.
+  After two failures of the same action and
   scope, the action is blocked for a cooldown (24 hours, longer after more
   failures). While the top action is blocked, the agent tries the next best
   one. After the cooldown it retries once. A success clears the block.
@@ -251,8 +261,8 @@ checks, picks one safe action, applies it and saves the result:
   `memory_health` and dropped by `compact_memory`. The report line counts
   only active blocks. Every real run keeps a small observation snapshot in
   memory, with the checks total and the docs report, risk report, duplicate
-  description report, overview report, tag report, tool report and source
-  report state too.
+  description report, overview report, tag report, tool report, source
+  report and date report state too.
 
 ```bash
 python tools/agent.py run
@@ -275,13 +285,14 @@ from the last observation. The duplicate report is `.agent/duplicate-skills.md`,
 skill errors report is `.agent/skill-errors.md`, the skill warnings report
 is `.agent/skill-warnings.md`, the skill names report is
 `.agent/skill-names.md`, the skill tag report is `.agent/skill-tags.md`, the
-skill tool report is `.agent/skill-tools.md` and the skill source report is
-`.agent/skill-sources.md` (all committed). `.agent/README.md` is the index
+skill tool report is `.agent/skill-tools.md`, the skill source report is
+`.agent/skill-sources.md` and the skill date report is
+`.agent/skill-dates.md` (all committed). `.agent/README.md` is the index
 of the agent files once two or more reports exist. The one-line report
 looks like:
 
 ```text
-agent: Write agent index · hit rate 100% (24/24) · 0 blocked
+agent: Write agent index · hit rate 100% (27/27) · 0 blocked
 ```
 
 ## Tests

@@ -2,6 +2,32 @@
 
 All notable changes to this repo.
 
+## 1.18.0 - 2026-12-30
+
+- Add a new report `.agent/skill-dates.md` with `date_added` usage: how
+  many skills have a valid date, missing date, invalid date or no front
+  matter, and the counts by year and month. It is written once skills span
+  three or more months or two or more years.
+- Add the `skill_dates_report` check and the `write_date_report` action.
+  The skill scan now counts dates by year and month, keeps the date state
+  counts and saves them in the scan cache.
+- Sharpen the rules: a failure streak older than 7 days without a new
+  failure now expires, so it no longer widens probation or ranks a scope
+  below a fresh one. `status` shows the active streak.
+- The observation snapshot keeps the date report state.
+- Add 3 tests to `tools/test_tools.py` (124 in total).
+- Real agent run: wrote `.agent/skill-dates.md` (2,915 dated skills in
+  2 years and 13 months, 13,034 missing dates and 271 skills with no front
+  matter), `.agent/overview.md` (16,220 skills and 10 reports) and
+  `.agent/README.md` with 12 files. Report lines:
+  `agent: Write date report · hit rate 100% (25/25) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (26/26) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (27/27) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (27/27) · 0 blocked`.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and `.agent/skill-dates.md` for
+  1.18.0.
+
 ## 1.17.0 - 2026-12-30
 
 - Add a new report `.agent/skill-sources.md` with source and author usage:

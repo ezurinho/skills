@@ -507,7 +507,7 @@ def skill_field_text(fields, key):
 
 
 def check_one(item, fix=False, dry_run=False):
-    """Check one skill folder and return (folder, errors, warnings, fixes, before, risk_word, risk, description, tags, tools, body_ok, source, author).
+    """Check one skill folder and return (folder, errors, warnings, fixes, before, risk_word, risk, description, tags, tools, body_ok, source, author, date, date_state).
 
     errors and warnings are the state after a fix. before is the pair of
     (errors, warnings) before the fix, so one pass reports both. risk_word
@@ -515,7 +515,9 @@ def check_one(item, fix=False, dry_run=False):
     is the risk bucket after the fix, description is its one-line text,
     tags is its list of unique lowercase tags, tools is its list of unique
     lowercase tools, body_ok says whether the file has body text after the
-    front matter, and source and author are its cleaned text fields.
+    front matter, source and author are its cleaned text fields, date is
+    the valid date_added value or an empty string, and date_state is
+    valid, missing, invalid or no front matter.
     """
     folder, path = item
     parsed = read_front_matter_with_body(path)
@@ -524,7 +526,7 @@ def check_one(item, fix=False, dry_run=False):
             errors = ["cannot read SKILL.md"]
         else:
             errors = ["missing SKILL.md"]
-        return folder, errors, [], [], (list(errors), []), None, "no front matter", "", [], [], None, "", ""
+        return folder, errors, [], [], (list(errors), []), None, "no front matter", "", [], [], None, "", "", "", "no front matter"
     fields, multiline, fm_error, body_ok = parsed
     errors, warnings = check_skill(folder, fields, multiline, fm_error)
     before_errors = list(errors)
@@ -558,10 +560,22 @@ def check_one(item, fix=False, dry_run=False):
         body_ok = None
         source = ""
         author = ""
+        date_value = ""
+        date_state = "no front matter"
     else:
         source = skill_field_text(fields, "source")
         author = skill_field_text(fields, "author")
-    return folder, errors, warnings, fixes, (before_errors, before_warnings), risk_word, risk_value, description, tags, tools, body_ok, source, author
+        raw_date = fields.get("date_added")
+        if not isinstance(raw_date, str) or not raw_date.strip():
+            date_value = ""
+            date_state = "missing"
+        elif is_date(raw_date.strip()):
+            date_value = raw_date.strip()
+            date_state = "valid"
+        else:
+            date_value = ""
+            date_state = "invalid"
+    return folder, errors, warnings, fixes, (before_errors, before_warnings), risk_word, risk_value, description, tags, tools, body_ok, source, author, date_value, date_state
 
 
 def check_root(root, fix=False, dry_run=False):
@@ -607,11 +621,18 @@ def check_root(root, fix=False, dry_run=False):
     author_counts = collections.Counter()
     authored_skills = 0
     unauthored_skills = 0
+    date_counts = collections.Counter()
+    year_counts = collections.Counter()
+    dated_skills = 0
+    undated_skills = 0
+    date_missing_skills = 0
+    date_invalid_skills = 0
+    date_no_front_matter = 0
 
     def worker(item):
         return check_one(item, fix, dry_run)
 
-    for folder, errors, warnings, fixes, before, risk_word, risk_value, description, tags, tools, body_ok, source, author in map_skills(root, worker):
+    for folder, errors, warnings, fixes, before, risk_word, risk_value, description, tags, tools, body_ok, source, author, date_value, date_state in map_skills(root, worker):
         before_errors, before_warnings = before
         total += 1
         risk_counts[risk_value] += 1
@@ -643,6 +664,18 @@ def check_root(root, fix=False, dry_run=False):
             author_counts[author] += 1
         else:
             unauthored_skills += 1
+        if date_state == "valid":
+            dated_skills += 1
+            date_counts[date_value[:7]] += 1
+            year_counts[date_value[:4]] += 1
+        else:
+            undated_skills += 1
+            if date_state == "missing":
+                date_missing_skills += 1
+            elif date_state == "invalid":
+                date_invalid_skills += 1
+            else:
+                date_no_front_matter += 1
         if risk_word:
             risk_word_skills += 1
             risk_word_kinds[risk_word[0]] += 1
@@ -737,6 +770,13 @@ def check_root(root, fix=False, dry_run=False):
         "author_counts": author_counts,
         "authored_skills": authored_skills,
         "unauthored_skills": unauthored_skills,
+        "date_counts": date_counts,
+        "year_counts": year_counts,
+        "dated_skills": dated_skills,
+        "undated_skills": undated_skills,
+        "date_missing_skills": date_missing_skills,
+        "date_invalid_skills": date_invalid_skills,
+        "date_no_front_matter": date_no_front_matter,
         "fix_mode": fix,
         "dry_run": dry_run,
         "seconds": time.perf_counter() - started,

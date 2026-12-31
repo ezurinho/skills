@@ -369,6 +369,45 @@ class CheckTests(TempRootCase):
         self.assertEqual(result["author_counts"]["alice"], 1)
         self.assertEqual(result["author_counts"]["bob"], 1)
 
+    def test_date_counts(self):
+        write_skill(
+            self.root,
+            "old-one",
+            skill_text("old-one", date="2025-12-01", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "new-one",
+            skill_text("new-one", date="2026-01-15", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "new-two",
+            skill_text("new-two", date="2026-03-06", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "no-date",
+            skill_text("no-date", date=None, tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "bad-date",
+            skill_text("bad-date", date="2026-13-40", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(self.root, "no-front", "# No front matter\n")
+        result = check_skills.check_root(self.root)
+        self.assertEqual(result["dated_skills"], 3)
+        self.assertEqual(result["undated_skills"], 3)
+        self.assertEqual(result["date_missing_skills"], 1)
+        self.assertEqual(result["date_invalid_skills"], 1)
+        self.assertEqual(result["date_no_front_matter"], 1)
+        self.assertEqual(result["date_counts"]["2025-12"], 1)
+        self.assertEqual(result["date_counts"]["2026-01"], 1)
+        self.assertEqual(result["date_counts"]["2026-03"], 1)
+        self.assertEqual(result["year_counts"]["2025"], 1)
+        self.assertEqual(result["year_counts"]["2026"], 2)
+
     def test_cli_exit_codes_and_summary(self):
         write_skill(self.root, "alpha", skill_text("alpha", tags=["a"], tools=["b"]))
         proc = run_tool("check_skills.py", ["--root", self.root])
@@ -1896,6 +1935,7 @@ class AgentTests(TempRootCase):
             "skill_tags_report",
             "skill_tools_report",
             "skill_sources_report",
+            "skill_dates_report",
             "skill_files",
             "skill_bodies",
             "agent_readme",
@@ -1920,6 +1960,8 @@ class AgentTests(TempRootCase):
         self.assertIn("no tool report needed yet", check_map["skill_tools_report"]["detail"])
         self.assertTrue(check_map["skill_sources_report"]["ok"])
         self.assertIn("no source report needed yet", check_map["skill_sources_report"]["detail"])
+        self.assertTrue(check_map["skill_dates_report"]["ok"])
+        self.assertIn("no date report needed yet", check_map["skill_dates_report"]["detail"])
         self.assertTrue(check_map["skill_files"]["ok"])
         self.assertIn("every skill folder has a readable SKILL.md", check_map["skill_files"]["detail"])
         self.assertTrue(check_map["skill_bodies"]["ok"])
@@ -1951,6 +1993,10 @@ class AgentTests(TempRootCase):
         self.assertEqual(
             observation["metrics"]["source_report"],
             {"sources": 1, "authors": 1, "report_current": False},
+        )
+        self.assertEqual(
+            observation["metrics"]["date_report"],
+            {"dated": 2, "months": 1, "years": 1, "report_current": False},
         )
         self.assertEqual(observation["metrics"]["skills"]["missing_files"], 0)
         self.assertEqual(observation["metrics"]["skills"]["empty_bodies"], 0)
@@ -3091,6 +3137,10 @@ class AgentTests(TempRootCase):
             snapshot["source_report"],
             {"sources": 1, "authors": 1, "report_current": False},
         )
+        self.assertEqual(
+            snapshot["date_report"],
+            {"dated": 1, "months": 1, "years": 1, "report_current": False},
+        )
         self.assertEqual(snapshot["skills"]["missing_files"], 0)
         self.assertEqual(snapshot["skills"]["empty_bodies"], 0)
         self.assertGreaterEqual(snapshot["checks_total"], snapshot["checks_ok"])
@@ -3613,6 +3663,72 @@ class AgentTests(TempRootCase):
         )
         self.assertEqual(agent.decide(observation, memory=agent.new_memory()), [])
 
+    def test_date_report_action(self):
+        dates = ["2025-12-01", "2026-01-15", "2026-02-20", "2026-03-06"]
+        for index, date in enumerate(dates):
+            name = f"date-skill-{index:02d}"
+            write_skill(
+                self.root,
+                name,
+                skill_text(name, date=date, tags=["web"], tools=["claude-code"]),
+            )
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n4 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skill_dates_report"]["ok"])
+        self.assertIn("4 dated skills (2 years, 4 months)", checks["skill_dates_report"]["detail"])
+        self.assertIn("missing or old", checks["skill_dates_report"]["detail"])
+        self.assertEqual(
+            observation["metrics"]["date_report"],
+            {"dated": 4, "months": 4, "years": 2, "report_current": False},
+        )
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        self.assertEqual([item["kind"] for item in candidates], ["write_date_report"])
+        candidate = candidates[0]
+        self.assertEqual(candidate["context"], ".agent/skill-dates.md")
+        self.assertEqual(candidate["title"], "Write date report")
+        dry = agent.act(candidate, {"root": self.root, "dryRun": True})
+        self.assertTrue(dry["ok"])
+        self.assertTrue(dry["changed"])
+        self.assertIn("would write 4 dated skills (2 years, 4 months)", dry["detail"])
+        report_path = os.path.join(self.root, ".agent", "skill-dates.md")
+        self.assertFalse(os.path.exists(report_path))
+        result = agent.act(candidate, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        self.assertIn("wrote 4 dated skills (2 years, 4 months)", result["detail"])
+        with open(report_path, encoding="utf-8") as handle:
+            text = handle.read()
+        self.assertIn("# Skill dates", text)
+        self.assertIn("date_added from SKILL.md front matter.", text)
+        self.assertIn("4 skills: 4 with a valid date, 0 without a valid date.", text)
+        self.assertIn("2 different years and 4 different months.", text)
+        self.assertIn("| `valid` | 4 |", text)
+        self.assertIn("| `missing` | 0 |", text)
+        self.assertIn("| `invalid` | 0 |", text)
+        self.assertIn("| `no front matter` | 0 |", text)
+        self.assertIn("| `2026` | 3 |", text)
+        self.assertIn("| `2025` | 1 |", text)
+        self.assertIn("| `2026-03` | 1 |", text)
+        self.assertIn("| `2025-12` | 1 |", text)
+        again = agent.act(candidate, {"root": self.root})
+        self.assertTrue(again["ok"])
+        self.assertFalse(again["changed"])
+        self.assertIn("date report is up to date (4 dated skills)", again["detail"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertTrue(checks["skill_dates_report"]["ok"])
+        self.assertIn(
+            "4 dated skills (2 years, 4 months) listed in .agent/skill-dates.md",
+            checks["skill_dates_report"]["detail"],
+        )
+        self.assertEqual(
+            observation["metrics"]["date_report"],
+            {"dated": 4, "months": 4, "years": 2, "report_current": True},
+        )
+        self.assertEqual(agent.decide(observation, memory=agent.new_memory()), [])
+
     def test_kind_failure_streak_widens_probation(self):
         candidates = [
             {
@@ -3650,6 +3766,66 @@ class AgentTests(TempRootCase):
             agent._pick_candidate(candidates, memory)["id"],
             "fix_tools_readme:tools/README.md",
         )
+
+    def test_old_failure_streak_expires(self):
+        candidates = [
+            {
+                "id": "fix_readme_count:README.md",
+                "kind": "fix_readme_count",
+                "context": "README.md",
+                "score": 0.5,
+            },
+            {
+                "id": "fix_tools_readme:tools/README.md",
+                "kind": "fix_tools_readme",
+                "context": "tools/README.md",
+                "score": 0.45,
+            },
+        ]
+        stale = {
+            "stats": {
+                "fix_readme_count": {
+                    "wins": 0, "losses": 2, "tries": 2, "last": "2020-01-01T00:00:00Z", "streak": 2
+                },
+            },
+            "contexts": {
+                "fix_readme_count": {
+                    "README.md": {
+                        "wins": 0, "losses": 2, "tries": 2, "last": "2020-01-01T00:00:00Z", "streak": 2
+                    }
+                },
+                "fix_tools_readme": {
+                    "tools/README.md": {"wins": 3, "losses": 0, "tries": 3, "last": "", "streak": 0}
+                },
+            },
+            "history": [],
+        }
+        self.assertEqual(agent._scope_streak(stale, "fix_readme_count", "README.md"), 0)
+        self.assertEqual(agent._pick_candidate(candidates, stale)["id"], "fix_readme_count:README.md")
+        fresh = {
+            "stats": {},
+            "contexts": {
+                "fix_readme_count": {
+                    "README.md": {
+                        "wins": 0, "losses": 2, "tries": 2, "last": agent.utc_now(), "streak": 2
+                    }
+                },
+                "fix_tools_readme": {
+                    "tools/README.md": {"wins": 3, "losses": 0, "tries": 3, "last": "", "streak": 0}
+                },
+            },
+            "history": [],
+        }
+        self.assertEqual(agent._scope_streak(fresh, "fix_readme_count", "README.md"), 2)
+        self.assertEqual(agent._pick_candidate(candidates, fresh)["id"], "fix_tools_readme:tools/README.md")
+        old_history = {
+            "contexts": {},
+            "history": [
+                {"ts": "2020-01-01T00:00:00Z", "kind": "fix_readme_count", "context": "README.md", "ok": False},
+                {"ts": "2020-01-01T01:00:00Z", "kind": "fix_readme_count", "context": "README.md", "ok": False},
+            ],
+        }
+        self.assertEqual(agent._scope_streak(old_history, "fix_readme_count", "README.md"), 0)
 
     def test_status_shows_memory_health(self):
         candidate = {"kind": "fix_readme_count", "context": "README.md", "score": 0.5}
@@ -3857,14 +4033,14 @@ class AgentTests(TempRootCase):
         self.assertIsNone(report["chosen"])
         memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
         snapshot = memory["last_observation"]
-        self.assertEqual(snapshot["checks_total"], 26)
+        self.assertEqual(snapshot["checks_total"], 27)
         self.assertEqual(
             snapshot["checks_ok"],
             sum(1 for check in report["observation"]["checks"] if check["ok"]),
         )
         proc = run_tool("agent.py", ["status", "--root", self.root])
         self.assertEqual(proc.returncode, 0, proc.stderr)
-        self.assertRegex(proc.stdout, r"\d+/26 checks ok")
+        self.assertRegex(proc.stdout, r"\d+/27 checks ok")
         self.assertIn("failed: ", proc.stdout)
         self.assertIn("tests_runner", proc.stdout)
         self.assertIn("retry in ", proc.stdout)

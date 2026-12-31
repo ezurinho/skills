@@ -30,11 +30,12 @@ MAX_COOLDOWN_SECONDS = 7 * 24 * 3600
 CONFIDENCE_PRIOR = 4
 CONTEXT_PRIOR = 4
 STALE_BLOCK_SECONDS = 7 * 24 * 3600
+STREAK_STALE_SECONDS = 7 * 24 * 3600
 RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 8
+SCAN_CACHE_VERSION = 9
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -59,6 +60,10 @@ TOOL_REPORT_MIN_TOOLS = 10
 SOURCE_REPORT_PATH = ".agent/skill-sources.md"
 SOURCE_REPORT_LIMIT = 20
 SOURCE_REPORT_MIN_VALUES = 10
+DATE_REPORT_PATH = ".agent/skill-dates.md"
+DATE_REPORT_LIMIT = 24
+DATE_REPORT_MIN_MONTHS = 3
+DATE_REPORT_MIN_YEARS = 2
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -76,6 +81,7 @@ AGENT_INDEX_FILES = (
     ("skill-tags.md", "Top skill tags and how many skills use them."),
     ("skill-tools.md", "Top skill tools and how many skills use them."),
     ("skill-sources.md", "Top skill sources and authors and how many skills use them."),
+    ("skill-dates.md", "Skill dates by year and month and how many skills have no date."),
     ("skill-risks.md", "Risk counts and review list of high and critical risk skills."),
     ("skill-descriptions.md", "Review list of skills that share the same description."),
 )
@@ -262,6 +268,24 @@ def _outcome_value(entry):
     return 1.0
 
 
+def _streak_stale(last, now_dt):
+    """Return True when a failure streak has been idle longer than the streak window."""
+    when = parse_ts(last)
+    if when is None or now_dt is None:
+        return False
+    return (now_dt - when).total_seconds() > STREAK_STALE_SECONDS
+
+
+def _active_streak(stats, now_dt):
+    """Return the failure streak for one stats entry, or 0 when it expired."""
+    if not isinstance(stats, dict):
+        return 0
+    streak = max(_int(stats.get("streak")), 0)
+    if streak and _streak_stale(stats.get("last"), now_dt):
+        return 0
+    return streak
+
+
 def _recency_rate(entries, now_dt=None):
     window = entries[-RECENCY_WINDOW:]
     weight = 1.0
@@ -444,7 +468,7 @@ def summarize(memory, now=None):
             "losses": max(_int(stats.get("losses")), 0),
             "tries": k_tries,
             "last": stats.get("last", ""),
-            "streak": max(_int(stats.get("streak")), 0),
+            "streak": _active_streak(stats, now_dt),
             "rate": round(rate(kind, memory, now=now_dt), 4),
             "confidence": round(confidence(k_tries), 4),
             "recent": _recent_outcomes(history, kind),
@@ -467,7 +491,7 @@ def summarize(memory, now=None):
                     "losses": max(_int(stats.get("losses")), 0),
                     "tries": c_tries,
                     "last": stats.get("last", ""),
-                    "streak": max(_int(stats.get("streak")), 0),
+                    "streak": _active_streak(stats, now_dt),
                     "rate": round(rate(kind, memory, context, now=now_dt), 4),
                     "confidence": round(confidence(c_tries), 4),
                     "recent": _recent_outcomes(history, kind, context),
@@ -1527,6 +1551,124 @@ def source_report_info(root, scan):
     )
 
 
+def _date_counts(raw):
+    counts = {}
+    for key, value in (raw or {}).items():
+        count = _int(value)
+        if count > 0:
+            counts[str(key)] = count
+    return counts
+
+
+def date_report_data(scan):
+    """Return the data shown in the skill date report."""
+    scan = scan or {}
+    months = _date_counts(scan.get("date_counts"))
+    years = _date_counts(scan.get("year_counts"))
+    total = _int(scan.get("total"))
+    dated = _int(scan.get("dated_skills"))
+    return {
+        "total": total,
+        "dated": dated,
+        "undated": max(total - dated, 0),
+        "missing": _int(scan.get("date_missing_skills")),
+        "invalid": _int(scan.get("date_invalid_skills")),
+        "no_front_matter": _int(scan.get("date_no_front_matter")),
+        "month_count": len(months),
+        "year_count": len(years),
+        "months": [[key, months[key]] for key in sorted(months, reverse=True)[:DATE_REPORT_LIMIT]],
+        "years": [[key, years[key]] for key in sorted(years, reverse=True)[:DATE_REPORT_LIMIT]],
+    }
+
+
+def _date_report_needed(data):
+    return (
+        data["month_count"] >= DATE_REPORT_MIN_MONTHS
+        or data["year_count"] >= DATE_REPORT_MIN_YEARS
+    )
+
+
+def date_report_text(data):
+    """Return the markdown text of the skill date report."""
+    data = data or {}
+    lines = [
+        "# Skill dates",
+        "",
+        "date_added from SKILL.md front matter.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('dated')):,} with a valid date, "
+        f"{_int(data.get('undated')):,} without a valid date.",
+        f"{_int(data.get('year_count')):,} different years and "
+        f"{_int(data.get('month_count')):,} different months.",
+        "",
+        "| Date state | Skills |",
+        "| --- | --- |",
+        f"| `valid` | {_int(data.get('dated')):,} |",
+        f"| `missing` | {_int(data.get('missing')):,} |",
+        f"| `invalid` | {_int(data.get('invalid')):,} |",
+        f"| `no front matter` | {_int(data.get('no_front_matter')):,} |",
+        "",
+        "## By year",
+        "",
+        "| Year | Skills |",
+        "| --- | --- |",
+    ]
+    for year, count in data.get("years") or []:
+        lines.append(f"| `{year}` | {_int(count):,} |")
+    lines.extend(["", "## By month", "", "| Month | Skills |", "| --- | --- |"])
+    for month, count in data.get("months") or []:
+        lines.append(f"| `{month}` | {_int(count):,} |")
+    return "\n".join(lines) + "\n"
+
+
+def date_report_info(root, scan):
+    """Check the skill date report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "dated": 0,
+            "months": 0,
+            "years": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = date_report_data(scan)
+    base = {
+        "dated": data["dated"],
+        "months": data["month_count"],
+        "years": data["year_count"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _date_report_needed(data):
+        return dict(base, ok=True, detail="no date report needed yet")
+    path = os.path.join(root, DATE_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == date_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = (
+        f"{data['dated']:,} dated skills ({data['year_count']} years, "
+        f"{data['month_count']} months)"
+    )
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {DATE_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {DATE_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -2137,6 +2279,13 @@ def _load_scan_cache(path, fingerprint):
     clean["author_counts"] = {str(k): _int(v) for k, v in (scan.get("author_counts") or {}).items()}
     clean["authored_skills"] = _int(scan.get("authored_skills"))
     clean["unauthored_skills"] = _int(scan.get("unauthored_skills"))
+    clean["date_counts"] = {str(k): _int(v) for k, v in (scan.get("date_counts") or {}).items()}
+    clean["year_counts"] = {str(k): _int(v) for k, v in (scan.get("year_counts") or {}).items()}
+    clean["dated_skills"] = _int(scan.get("dated_skills"))
+    clean["undated_skills"] = _int(scan.get("undated_skills"))
+    clean["date_missing_skills"] = _int(scan.get("date_missing_skills"))
+    clean["date_invalid_skills"] = _int(scan.get("date_invalid_skills"))
+    clean["date_no_front_matter"] = _int(scan.get("date_no_front_matter"))
     error_items = []
     for entry in scan.get("error_items") or []:
         if isinstance(entry, (list, tuple)) and len(entry) == 2 and isinstance(entry[1], (list, tuple)):
@@ -2227,6 +2376,13 @@ def _scan_skills(root, opts):
         "author_counts": {str(k): _int(v) for k, v in (result.get("author_counts") or {}).items()},
         "authored_skills": _int(result.get("authored_skills")),
         "unauthored_skills": _int(result.get("unauthored_skills")),
+        "date_counts": {str(k): _int(v) for k, v in (result.get("date_counts") or {}).items()},
+        "year_counts": {str(k): _int(v) for k, v in (result.get("year_counts") or {}).items()},
+        "dated_skills": _int(result.get("dated_skills")),
+        "undated_skills": _int(result.get("undated_skills")),
+        "date_missing_skills": _int(result.get("date_missing_skills")),
+        "date_invalid_skills": _int(result.get("date_invalid_skills")),
+        "date_no_front_matter": _int(result.get("date_no_front_matter")),
         "error_items": _error_items_from_samples(result.get("before_error_samples") or []),
         "seconds": round(float(result.get("seconds", 0.0)), 3),
         "fingerprint_seconds": fingerprint_seconds,
@@ -2865,6 +3021,14 @@ def observe(options=None):
             "detail": source_report["detail"],
         }
     )
+    date_report = date_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_dates_report",
+            "ok": date_report["ok"],
+            "detail": date_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -2972,6 +3136,12 @@ def observe(options=None):
         "sources": source_report["sources"],
         "authors": source_report["authors"],
         "report_current": source_report["report_current"],
+    }
+    metrics["date_report"] = {
+        "dated": date_report["dated"],
+        "months": date_report["months"],
+        "years": date_report["years"],
+        "report_current": date_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -3380,6 +3550,30 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    date_report = metrics.get("date_report") or {}
+    dated_skills = _int(date_report.get("dated"))
+    month_count = _int(date_report.get("months"))
+    year_count = _int(date_report.get("years"))
+    if (
+        (month_count >= DATE_REPORT_MIN_MONTHS or year_count >= DATE_REPORT_MIN_YEARS)
+        and not date_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_date_report",
+                DATE_REPORT_PATH,
+                "Write date report",
+                f"{dated_skills:,} dated skills in {year_count:,} years and {month_count:,} months; "
+                f"{DATE_REPORT_PATH} is missing or old",
+                f"{DATE_REPORT_PATH} lists skill dates by year and month",
+                0.3,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -3389,6 +3583,7 @@ def decide(observation, memory=None, options=None):
         "write_tag_report",
         "write_tool_report",
         "write_source_report",
+        "write_date_report",
         "write_risk_report",
         "write_description_report",
         "write_overview_report",
@@ -4101,6 +4296,43 @@ def _act_write_source_report(root, opts, dry_run):
     }
 
 
+def _act_write_date_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = date_report_data(scan)
+    if not _date_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no date report needed yet"}
+    path = os.path.join(root, DATE_REPORT_PATH)
+    new_text = date_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = (
+        f"{data['dated']:,} dated skills ({data['year_count']} years, "
+        f"{data['month_count']} months)"
+    )
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"date report is up to date ({data['dated']:,} dated skills)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {DATE_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {DATE_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -4426,6 +4658,8 @@ def act(candidate, options=None):
             return _act_write_tool_report(root, opts, dry_run)
         if kind == "write_source_report":
             return _act_write_source_report(root, opts, dry_run)
+        if kind == "write_date_report":
+            return _act_write_date_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -4611,22 +4845,38 @@ def _explore_margin(memory):
     return EXPLORE_MARGIN + EXPLORE_UNCERTAIN_BONUS * (1.0 - confidence(_effective_tries(memory)))
 
 
-def _scope_streak(memory, kind, context):
-    """Return the current failure streak for one action scope or kind."""
+def _scope_streak(memory, kind, context, now_dt=None):
+    """Return the current failure streak for one action scope or kind.
+
+    A failure streak older than STREAK_STALE_SECONDS expires, so an old
+    failure no longer widens probation or ranks the scope below a fresh one.
+    """
     memory = memory or {}
-    streak = 0
-    kind_stats = (memory.get("stats") or {}).get(kind)
-    if isinstance(kind_stats, dict):
-        streak = max(_int(kind_stats.get("streak")), 0)
+    if now_dt is None:
+        now_dt = datetime.datetime.now(datetime.timezone.utc)
+    streak = _active_streak((memory.get("stats") or {}).get(kind), now_dt)
     scopes = (memory.get("contexts") or {}).get(kind)
     context_streak = None
     if isinstance(scopes, dict):
         stats = scopes.get(context)
         if isinstance(stats, dict) and "streak" in stats:
-            context_streak = max(_int(stats.get("streak")), 0)
+            context_streak = _active_streak(stats, now_dt)
     if context_streak is None:
         history = memory.get("history") or []
         context_streak, _ = _failure_streak(history, kind, context)
+        if context_streak:
+            latest = None
+            for entry in reversed(history):
+                if not isinstance(entry, dict):
+                    continue
+                if entry.get("kind") != kind or entry.get("context") != context:
+                    continue
+                if entry.get("ok"):
+                    break
+                latest = entry.get("ts")
+                break
+            if _streak_stale(latest, now_dt):
+                context_streak = 0
     return max(streak, context_streak)
 
 
@@ -4666,11 +4916,12 @@ def _pick_candidate(candidates, memory):
     margin = _explore_margin(memory)
     top = candidates[0]
     top_score = top["score"]
-    if _scope_streak(memory, top.get("kind"), top.get("context")) > 0:
+    now_dt = datetime.datetime.now(datetime.timezone.utc)
+    if _scope_streak(memory, top.get("kind"), top.get("context"), now_dt) > 0:
         margin += PROBATION_MARGIN
 
     def rank(candidate):
-        streak = _scope_streak(memory, candidate.get("kind"), candidate.get("context"))
+        streak = _scope_streak(memory, candidate.get("kind"), candidate.get("context"), now_dt)
         tries = _explore_tries(memory, candidate.get("kind"), candidate.get("context"))
         avg_seconds = _scope_avg_seconds(memory, candidate.get("kind"), candidate.get("context"))
         return (streak > 0, tries, avg_seconds is None, avg_seconds or 0.0)
@@ -4706,6 +4957,7 @@ def observation_snapshot(observation):
     tag_report = metrics.get("tag_report") or {}
     tool_report = metrics.get("tool_report") or {}
     source_report = metrics.get("source_report") or {}
+    date_report = metrics.get("date_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -4782,6 +5034,12 @@ def observation_snapshot(observation):
             "sources": _int(source_report.get("sources")),
             "authors": _int(source_report.get("authors")),
             "report_current": bool(source_report.get("report_current")),
+        },
+        "date_report": {
+            "dated": _int(date_report.get("dated")),
+            "months": _int(date_report.get("months")),
+            "years": _int(date_report.get("years")),
+            "report_current": bool(date_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,

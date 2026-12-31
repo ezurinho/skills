@@ -37,5 +37,6 @@ Short summary of the skills library from the repo agent.
 - `skill-tags.md`: Top skill tags and how many skills use them.
 - `skill-tools.md`: Top skill tools and how many skills use them.
 - `skill-sources.md`: Top skill sources and authors and how many skills use them.
+- `skill-dates.md`: Skill dates by year and month and how many skills have no date.
 - `skill-risks.md`: Risk counts and review list of high and critical risk skills.
 - `skill-descriptions.md`: Review list of skills that share the same description.
