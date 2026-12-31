@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""List tags with counts, or list the skills that have a tag."""
+"""List tags with counts, or list the skills that have a tag, with risk, source and tool filters."""
 
 import argparse
 import json
@@ -23,18 +23,20 @@ def clean_tags(tags):
     return result
 
 
-def tag_counts(root, risk=None):
+def tag_counts(root, risk=None, source=None, tool=None):
     """Return (total_skills, {tag: count}) sorted by count then tag."""
-    counts = find_skill.count_skills(root, risk=risk)
+    counts = find_skill.count_skills(root, risk=risk, source=source, tool=tool)
     return counts["total"], counts["tags"]
 
 
-def list_by_tags(root, tags, risk=None, limit=0):
+def list_by_tags(root, tags, risk=None, source=None, tool=None, limit=0):
     """Return (items, total) for skills that have every tag in tags."""
     wanted = clean_tags(tags)
     if not wanted:
         return [], 0
-    items, _ = find_skill.search_skills(root, tag=wanted[0], risk=risk, limit=0)
+    items, _ = find_skill.search_skills(
+        root, tag=wanted[0], risk=risk, source=source, tool=tool, limit=0
+    )
     if len(wanted) > 1:
         rest = wanted[1:]
         items = [
@@ -47,10 +49,17 @@ def list_by_tags(root, tags, risk=None, limit=0):
     return items, total
 
 
-def print_tag_index(total, counts, top=50, risk=None):
+def print_tag_index(total, counts, top=50, risk=None, source=None, tool=None):
     """Print the tag index as short text."""
+    filters = []
     if risk:
-        print("Skills with risk %s: %s" % (risk.strip().lower(), f"{total:,}"))
+        filters.append("risk " + risk.strip().lower())
+    if source:
+        filters.append("source " + source.strip().lower())
+    if tool:
+        filters.append("tool " + tool.strip().lower())
+    if filters:
+        print("Skills with " + " and ".join(filters) + ": %s" % f"{total:,}")
     else:
         print("Skills: %s" % f"{total:,}")
     items = list(counts.items())
@@ -95,7 +104,7 @@ def main(argv=None):
         sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
     parser = argparse.ArgumentParser(
-        description="List tags with counts, or list the skills that have a tag."
+        description="List tags with counts, or list the skills that have a tag, with risk, source and tool filters."
     )
     parser.add_argument(
         "tags",
@@ -103,6 +112,8 @@ def main(argv=None):
         help="tags to list skills for (all must match; no tags shows the tag index)",
     )
     parser.add_argument("--risk", help="only skills with this risk value")
+    parser.add_argument("--source", help="only skills with this source")
+    parser.add_argument("--tool", help="only skills with this tool")
     parser.add_argument(
         "--top",
         type=int,
@@ -132,7 +143,9 @@ def main(argv=None):
         return 2
 
     if not args.tags:
-        total, counts = tag_counts(args.root, risk=args.risk)
+        total, counts = tag_counts(
+            args.root, risk=args.risk, source=args.source, tool=args.tool
+        )
         shown = list(counts.items())
         if args.top > 0:
             shown = shown[:args.top]
@@ -140,11 +153,18 @@ def main(argv=None):
             data = {"total": total, "tags": dict(shown)}
             print(json.dumps(data, indent=2, ensure_ascii=False))
         else:
-            print_tag_index(total, counts, args.top, args.risk)
+            print_tag_index(total, counts, args.top, args.risk, args.source, args.tool)
         return 0
 
     wanted = clean_tags(args.tags)
-    items, total = list_by_tags(args.root, args.tags, risk=args.risk, limit=args.limit)
+    items, total = list_by_tags(
+        args.root,
+        args.tags,
+        risk=args.risk,
+        source=args.source,
+        tool=args.tool,
+        limit=args.limit,
+    )
     if args.json:
         print(json.dumps(items, indent=2, ensure_ascii=False))
     else:

@@ -2,6 +2,43 @@
 
 All notable changes to this repo.
 
+## 1.27.0 - 2026-12-31
+
+- Add a new report `.agent/skill-tool-risks.md` with high and critical risk
+  skills by tool: the top 20 tools by high or critical count with total
+  skills and risk share. It is written once ten or more tools have a high or
+  critical skill.
+- Add the `skill_tool_risks_report` check and the `write_tool_risk_report`
+  action. The skill scan now counts high and critical risk skills by tool in
+  `tool_risky_counts` and `risky_tooled_skills` and keeps them in scan
+  cache v18.
+- Improve status: `status` now shows the recent win rate for each kind and
+  scope next to the recent outcomes, so the current rate of each action is
+  easy to see.
+- Add `--source` and `--tool` filters to `list_by_tag.py`, so tag counts
+  and tag skill lists can filter by source and tool.
+- The observation snapshot keeps the tool risk report state.
+- Add 4 tests to `tools/test_tools.py` (154 in total).
+- Real agent run: wrote `.agent/skill-tool-risks.md` (16,220 skills:
+  759 with tools, 1,568 high or critical skills, 347 with tools, 27 tools
+  with high or critical skills; top tools: `cursor` 287 of 514, `claude`
+  261 of 489, `codex` 216 of 475, `gemini` 214 of 380, `claude-code` 71
+  of 112; top 20 tools listed), `.agent/overview.md` (16,220 skills and 19
+  reports) and `.agent/README.md` with 21 files. Report lines:
+  `agent: Write tool risk report · hit rate 100% (52/52) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (53/53) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (54/54) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (54/54) · 0 blocked`.
+  `status` shows `confidence: 93% (54 tries)`,
+  `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250`, recent win rates for each kind and scope (for
+  example `recent WWWWW · recent rate 86%`) with memory clean (54 history
+  entries, 0 blocked) and 34/36 checks ok (failed: `skills_check`,
+  `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-tool-risks.md` for 1.27.0.
+
 ## 1.26.0 - 2026-12-31
 
 - Add a new report `.agent/skill-warning-tags.md` with warning counts by

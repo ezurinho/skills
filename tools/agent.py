@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 17
+SCAN_CACHE_VERSION = 18
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -110,6 +110,9 @@ AUTHOR_RISKS_REPORT_LIMIT = 20
 WARNING_TAGS_REPORT_PATH = ".agent/skill-warning-tags.md"
 WARNING_TAGS_REPORT_MIN_TAGS = 10
 WARNING_TAGS_REPORT_LIMIT = 20
+TOOL_RISKS_REPORT_PATH = ".agent/skill-tool-risks.md"
+TOOL_RISKS_REPORT_MIN_TOOLS = 10
+TOOL_RISKS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -138,6 +141,7 @@ AGENT_INDEX_FILES = (
     ("skill-warning-tags.md", "Warning counts by skill tag and the tags with the most warning skills."),
     ("skill-tag-risks.md", "High and critical risk counts by skill tag."),
     ("skill-author-risks.md", "High and critical risk counts by skill author."),
+    ("skill-tool-risks.md", "High and critical risk counts by skill tool."),
 )
 REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
 NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -456,6 +460,23 @@ def _recent_outcomes(history, kind, context=None, limit=RECENT_LIMIT):
     return "".join(marks)
 
 
+def _scope_recent(history, kind, context=None, limit=RECENT_LIMIT):
+    """Return wins, tries and rate for the last outcomes of one scope."""
+    entries = [
+        entry
+        for entry in _scope_entries(history, kind, context)
+        if isinstance(entry, dict) and "ok" in entry
+    ]
+    window = entries[-limit:]
+    wins = sum(1 for entry in window if entry.get("ok"))
+    tries = len(window)
+    return {
+        "wins": wins,
+        "tries": tries,
+        "rate": round(_laplace(wins, tries - wins), 4),
+    }
+
+
 def _explored_stats(history):
     """Return wins and tries for actions picked while a higher one was blocked."""
     wins = 0
@@ -520,6 +541,7 @@ def summarize(memory, now=None):
         k_tries = max(_int(stats.get("tries")), 0)
         k_effective_tries = _effective_kind_tries(memory, kind, now_dt)
         avg_seconds = _scope_avg_seconds(memory, kind, None, now_dt)
+        recent_kind = _scope_recent(history, kind)
         per_kind[kind] = {
             "wins": max(_int(stats.get("wins")), 0),
             "losses": max(_int(stats.get("losses")), 0),
@@ -532,6 +554,9 @@ def summarize(memory, now=None):
             "effective_tries": round(k_effective_tries, 3),
             "noop_wins": _noop_wins(history, kind),
             "recent": _recent_outcomes(history, kind),
+            "recent_rate": recent_kind["rate"] if recent_kind["tries"] else None,
+            "recent_wins": recent_kind["wins"],
+            "recent_tries": recent_kind["tries"],
             "avg_seconds": round(avg_seconds, 3) if avg_seconds is not None else None,
         }
     contexts = {}
@@ -547,6 +572,7 @@ def summarize(memory, now=None):
                     continue
                 c_tries = max(_int(stats.get("tries")), 0)
                 c_effective_tries = _explore_tries(memory, kind, context, now_dt)
+                recent_ctx = _scope_recent(history, kind, context)
                 contexts.setdefault(kind, {})[context] = {
                     "wins": max(_int(stats.get("wins")), 0),
                     "losses": max(_int(stats.get("losses")), 0),
@@ -559,6 +585,9 @@ def summarize(memory, now=None):
                     "effective_tries": round(c_effective_tries, 3),
                     "noop_wins": _noop_wins(history, kind, context),
                     "recent": _recent_outcomes(history, kind, context),
+                    "recent_rate": recent_ctx["rate"] if recent_ctx["tries"] else None,
+                    "recent_wins": recent_ctx["wins"],
+                    "recent_tries": recent_ctx["tries"],
                 }
     blocked = []
     for item in memory.get("blocked", []):
@@ -2571,6 +2600,115 @@ def author_risks_report_info(root, scan):
     )
 
 
+def tool_risks_report_data(scan):
+    """Return the data shown in the skill tool risk report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    tooled = _int(scan.get("tooled_skills"))
+    risk_counts = scan.get("risk_counts") or {}
+    risky = _int(risk_counts.get("high")) + _int(risk_counts.get("critical"))
+    risky_tooled = _int(scan.get("risky_tooled_skills"))
+    risky_counts = scan.get("tool_risky_counts") or {}
+    tool_counts = scan.get("tool_counts") or {}
+    rows = []
+    for tool, count in risky_counts.items():
+        risky_count = max(_int(count), 0)
+        if risky_count <= 0:
+            continue
+        total_count = max(_int(tool_counts.get(tool)), 0)
+        share = round(risky_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(tool), risky_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0].lower()))
+    tool_total = len(rows)
+    rows = rows[:TOOL_RISKS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "tooled": tooled,
+        "risky": risky,
+        "risky_tooled": risky_tooled,
+        "tools": tool_total,
+        "rows": rows,
+    }
+
+
+def _tool_risks_report_needed(data):
+    return data["tools"] >= TOOL_RISKS_REPORT_MIN_TOOLS
+
+
+def tool_risks_report_text(data):
+    """Return the markdown text of the skill tool risk report."""
+    data = data or {}
+    lines = [
+        "# Skill tool risks",
+        "",
+        "High and critical risk skills by tool.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('tooled')):,} with tools, "
+        f"{_int(data.get('risky')):,} high or critical skills, "
+        f"{_int(data.get('risky_tooled')):,} with tools, "
+        f"{_int(data.get('tools')):,} tools with high or critical skills.",
+        "",
+        f"Top {TOOL_RISKS_REPORT_LIMIT} tools by high or critical count.",
+        "",
+        "| Tool | High or critical | Total skills | Risk share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for tool, risky, total, share in rows:
+            lines.append(
+                f"| `{_md_cell(tool)}` | {_int(risky):,} | {_int(total):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def tool_risks_report_info(root, scan):
+    """Check the skill tool risk report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "risky": 0,
+            "risky_tooled": 0,
+            "tools": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = tool_risks_report_data(scan)
+    base = {
+        "risky": data["risky"],
+        "risky_tooled": data["risky_tooled"],
+        "tools": data["tools"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _tool_risks_report_needed(data):
+        return dict(base, ok=True, detail="no tool risk report needed yet")
+    path = os.path.join(root, TOOL_RISKS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == tool_risks_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['risky_tooled']:,} high or critical skills with tools in {data['tools']:,} tools"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {TOOL_RISKS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {TOOL_RISKS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -3178,7 +3316,11 @@ def _load_scan_cache(path, fingerprint):
     clean["warning_tagged_skills"] = _int(scan.get("warning_tagged_skills"))
     clean["untagged_skills"] = _int(scan.get("untagged_skills"))
     clean["tool_counts"] = {str(k): _int(v) for k, v in (scan.get("tool_counts") or {}).items()}
+    clean["tool_risky_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("tool_risky_counts") or {}).items()
+    }
     clean["tooled_skills"] = _int(scan.get("tooled_skills"))
+    clean["risky_tooled_skills"] = _int(scan.get("risky_tooled_skills"))
     clean["untooled_skills"] = _int(scan.get("untooled_skills"))
     clean["empty_body_skills"] = [
         str(folder) for folder in (scan.get("empty_body_skills") or []) if isinstance(folder, str)
@@ -3318,7 +3460,11 @@ def _scan_skills(root, opts):
         "warning_tagged_skills": _int(result.get("warning_tagged_skills")),
         "untagged_skills": _int(result.get("untagged_skills")),
         "tool_counts": {str(k): _int(v) for k, v in (result.get("tool_counts") or {}).items()},
+        "tool_risky_counts": {
+            str(k): _int(v) for k, v in (result.get("tool_risky_counts") or {}).items()
+        },
         "tooled_skills": _int(result.get("tooled_skills")),
+        "risky_tooled_skills": _int(result.get("risky_tooled_skills")),
         "untooled_skills": _int(result.get("untooled_skills")),
         "empty_body_skills": [str(folder) for folder in (result.get("empty_body_skills") or [])],
         "source_counts": {str(k): _int(v) for k, v in (result.get("source_counts") or {}).items()},
@@ -4074,6 +4220,14 @@ def observe(options=None):
             "detail": author_risks_report["detail"],
         }
     )
+    tool_risks_report = tool_risks_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_tool_risks_report",
+            "ok": tool_risks_report["ok"],
+            "detail": tool_risks_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -4230,6 +4384,12 @@ def observe(options=None):
         "risky_authored": author_risks_report["risky_authored"],
         "authors": author_risks_report["authors"],
         "report_current": author_risks_report["report_current"],
+    }
+    metrics["tool_risks_report"] = {
+        "risky": tool_risks_report["risky"],
+        "risky_tooled": tool_risks_report["risky_tooled"],
+        "tools": tool_risks_report["tools"],
+        "report_current": tool_risks_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -4848,6 +5008,29 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    tool_risks_report = metrics.get("tool_risks_report") or {}
+    tool_risky_tooled = _int(tool_risks_report.get("risky_tooled"))
+    tool_risky_tools = _int(tool_risks_report.get("tools"))
+    if (
+        tool_risky_tools >= TOOL_RISKS_REPORT_MIN_TOOLS
+        and not tool_risks_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_tool_risk_report",
+                TOOL_RISKS_REPORT_PATH,
+                "Write tool risk report",
+                f"{tool_risky_tooled:,} high or critical skills with tools in "
+                f"{tool_risky_tools:,} tools; {TOOL_RISKS_REPORT_PATH} is missing or old",
+                f"{TOOL_RISKS_REPORT_PATH} lists high and critical risk skills by tool",
+                0.21,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -4866,6 +5049,7 @@ def decide(observation, memory=None, options=None):
         "write_warning_tags_report",
         "write_tag_risk_report",
         "write_author_risk_report",
+        "write_tool_risk_report",
         "write_risk_report",
         "write_description_report",
         "write_overview_report",
@@ -5889,6 +6073,42 @@ def _act_write_author_risk_report(root, opts, dry_run):
     }
 
 
+def _act_write_tool_risk_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = tool_risks_report_data(scan)
+    if not _tool_risks_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no tool risk report needed yet"}
+    path = os.path.join(root, TOOL_RISKS_REPORT_PATH)
+    new_text = tool_risks_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = (
+        f"{data['risky_tooled']:,} high or critical skills with tools in {data['tools']:,} tools"
+    )
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"tool risk report is up to date ({data['risky_tooled']:,} high or critical skills with tools)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {TOOL_RISKS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {TOOL_RISKS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -6232,6 +6452,8 @@ def act(candidate, options=None):
             return _act_write_tag_risk_report(root, opts, dry_run)
         if kind == "write_author_risk_report":
             return _act_write_author_risk_report(root, opts, dry_run)
+        if kind == "write_tool_risk_report":
+            return _act_write_tool_risk_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -6591,6 +6813,7 @@ def observation_snapshot(observation):
     warning_tags_report = metrics.get("warning_tags_report") or {}
     tag_risks_report = metrics.get("tag_risks_report") or {}
     author_risks_report = metrics.get("author_risks_report") or {}
+    tool_risks_report = metrics.get("tool_risks_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -6716,6 +6939,12 @@ def observation_snapshot(observation):
             "risky_authored": _int(author_risks_report.get("risky_authored")),
             "authors": _int(author_risks_report.get("authors")),
             "report_current": bool(author_risks_report.get("report_current")),
+        },
+        "tool_risks_report": {
+            "risky": _int(tool_risks_report.get("risky")),
+            "risky_tooled": _int(tool_risks_report.get("risky_tooled")),
+            "tools": _int(tool_risks_report.get("tools")),
+            "report_current": bool(tool_risks_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
@@ -6938,6 +7167,12 @@ def main(argv=None):
                     )
                     noop = stats.get("noop_wins") or 0
                     noop_text = f" · no-op wins {noop}" if noop else ""
+                    recent_rate = stats.get("recent_rate")
+                    recent_rate_text = (
+                        f" · recent rate {int(round(recent_rate * 100))}%"
+                        if isinstance(recent_rate, (int, float))
+                        else ""
+                    )
                     print(
                         f"    {kind}: {stats.get('wins', 0)} wins, "
                         f"{stats.get('losses', 0)} losses, {stats.get('tries', 0)} tries · "
@@ -6945,12 +7180,18 @@ def main(argv=None):
                         f"confidence {int(round(stats.get('confidence', 0.0) * 100))}% · "
                         f"recent confidence {int(round(stats.get('recent_confidence', 0.0) * 100))}% · "
                         f"streak {stats.get('streak', 0)} · "
-                        f"recent {stats.get('recent') or '-'}{noop_text}{avg_text}"
+                        f"recent {stats.get('recent') or '-'}{recent_rate_text}{noop_text}{avg_text}"
                     )
                     for context in sorted((summary.get("contexts") or {}).get(kind, {})):
                         ctx = summary["contexts"][kind][context]
                         noop = ctx.get("noop_wins") or 0
                         noop_text = f" · no-op wins {noop}" if noop else ""
+                        recent_rate = ctx.get("recent_rate")
+                        recent_rate_text = (
+                            f" · recent rate {int(round(recent_rate * 100))}%"
+                            if isinstance(recent_rate, (int, float))
+                            else ""
+                        )
                         print(
                             f"      [{context}] {ctx.get('wins', 0)} wins, "
                             f"{ctx.get('losses', 0)} losses, {ctx.get('tries', 0)} tries · "
@@ -6958,7 +7199,7 @@ def main(argv=None):
                             f"confidence {int(round(ctx.get('confidence', 0.0) * 100))}% · "
                             f"recent confidence {int(round(ctx.get('recent_confidence', 0.0) * 100))}% · "
                             f"streak {ctx.get('streak', 0)} · "
-                            f"recent {ctx.get('recent') or '-'}{noop_text}"
+                            f"recent {ctx.get('recent') or '-'}{recent_rate_text}{noop_text}"
                         )
             if summary["blocked"]:
                 print("  blocked:")

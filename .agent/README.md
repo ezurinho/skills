@@ -22,6 +22,7 @@ Files the repo agent (tools/agent.py) keeps in this folder. The agent runs with 
 - `skill-warning-tags.md`: Warning counts by skill tag and the tags with the most warning skills.
 - `skill-tag-risks.md`: High and critical risk counts by skill tag.
 - `skill-author-risks.md`: High and critical risk counts by skill author.
+- `skill-tool-risks.md`: High and critical risk counts by skill tool.
 
 Commands: `python tools/agent.py run`, `python tools/agent.py status` and
 `python tools/agent.py reset-memory`.
