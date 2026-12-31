@@ -473,13 +473,29 @@ def short_description(fields):
     return " ".join(description.split())
 
 
+def skill_tags(fields):
+    """Return the unique lowercase tags of one skill as a sorted list."""
+    tags = fields.get("tags")
+    if not isinstance(tags, list):
+        return []
+    seen = set()
+    for tag in tags:
+        if not isinstance(tag, str):
+            continue
+        value = " ".join(tag.strip().lower().split())
+        if value:
+            seen.add(value)
+    return sorted(seen)
+
+
 def check_one(item, fix=False, dry_run=False):
-    """Check one skill folder and return (folder, errors, warnings, fixes, before, risk_word, risk, description).
+    """Check one skill folder and return (folder, errors, warnings, fixes, before, risk_word, risk, description, tags).
 
     errors and warnings are the state after a fix. before is the pair of
     (errors, warnings) before the fix, so one pass reports both. risk_word
     is (old word, new word) when the risk word means low, else None. risk
-    is the risk bucket after the fix and description is its one-line text.
+    is the risk bucket after the fix, description is its one-line text and
+    tags is its list of unique lowercase tags.
     """
     folder, path = item
     parsed = read_front_matter(path)
@@ -488,7 +504,7 @@ def check_one(item, fix=False, dry_run=False):
             errors = ["cannot read SKILL.md"]
         else:
             errors = ["missing SKILL.md"]
-        return folder, errors, [], [], (list(errors), []), None, "no front matter", ""
+        return folder, errors, [], [], (list(errors), []), None, "no front matter", "", []
     fields, multiline, fm_error = parsed
     errors, warnings = check_skill(folder, fields, multiline, fm_error)
     before_errors = list(errors)
@@ -516,7 +532,8 @@ def check_one(item, fix=False, dry_run=False):
     risk_word = None if fm_error else risk_word_fix(fields)
     risk_value = risk_bucket(fields, fm_error)
     description = short_description(fields) if not fm_error else ""
-    return folder, errors, warnings, fixes, (before_errors, before_warnings), risk_word, risk_value, description
+    tags = skill_tags(fields)
+    return folder, errors, warnings, fixes, (before_errors, before_warnings), risk_word, risk_value, description, tags
 
 
 def check_root(root, fix=False, dry_run=False):
@@ -549,11 +566,14 @@ def check_root(root, fix=False, dry_run=False):
     risk_counts = collections.Counter()
     risk_items = []
     description_groups = {}
+    tag_counts = collections.Counter()
+    tagged_skills = 0
+    untagged_skills = 0
 
     def worker(item):
         return check_one(item, fix, dry_run)
 
-    for folder, errors, warnings, fixes, before, risk_word, risk_value, description in map_skills(root, worker):
+    for folder, errors, warnings, fixes, before, risk_word, risk_value, description, tags in map_skills(root, worker):
         before_errors, before_warnings = before
         total += 1
         risk_counts[risk_value] += 1
@@ -561,6 +581,12 @@ def check_root(root, fix=False, dry_run=False):
             risk_items.append((folder, risk_value, description[:120]))
         if description:
             description_groups.setdefault(description, []).append((folder, risk_value))
+        if tags:
+            tagged_skills += 1
+            for tag in tags:
+                tag_counts[tag] += 1
+        else:
+            untagged_skills += 1
         if risk_word:
             risk_word_skills += 1
             risk_word_kinds[risk_word[0]] += 1
@@ -642,6 +668,9 @@ def check_root(root, fix=False, dry_run=False):
         "risk_counts": risk_counts,
         "risk_items": risk_items,
         "duplicate_descriptions": duplicate_descriptions,
+        "tag_counts": tag_counts,
+        "tagged_skills": tagged_skills,
+        "untagged_skills": untagged_skills,
         "fix_mode": fix,
         "dry_run": dry_run,
         "seconds": time.perf_counter() - started,

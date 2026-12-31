@@ -321,6 +321,16 @@ class CheckTests(TempRootCase):
             [{"description": shared, "items": [["alpha-one", "low"], ["alpha-two", "high"]]}],
         )
 
+    def test_tag_counts(self):
+        write_skill(self.root, "one", skill_text("one", tags=["Web", "web", "API"], tools=["b"]))
+        write_skill(self.root, "two", skill_text("two", tags=[], tools=["b"]))
+        write_skill(self.root, "broken", "# No front matter\n")
+        result = check_skills.check_root(self.root)
+        self.assertEqual(result["tagged_skills"], 1)
+        self.assertEqual(result["untagged_skills"], 2)
+        self.assertEqual(result["tag_counts"]["web"], 1)
+        self.assertEqual(result["tag_counts"]["api"], 1)
+
     def test_cli_exit_codes_and_summary(self):
         write_skill(self.root, "alpha", skill_text("alpha", tags=["a"], tools=["b"]))
         proc = run_tool("check_skills.py", ["--root", self.root])
@@ -1845,6 +1855,8 @@ class AgentTests(TempRootCase):
             "risk_report",
             "description_report",
             "overview_report",
+            "skill_tags_report",
+            "skill_files",
             "agent_readme",
             "docs_reports",
         ):
@@ -1861,6 +1873,10 @@ class AgentTests(TempRootCase):
         self.assertIn("no duplicate skill descriptions", check_map["description_report"]["detail"])
         self.assertTrue(check_map["overview_report"]["ok"])
         self.assertIn("no overview needed yet", check_map["overview_report"]["detail"])
+        self.assertTrue(check_map["skill_tags_report"]["ok"])
+        self.assertIn("no tag report needed yet", check_map["skill_tags_report"]["detail"])
+        self.assertTrue(check_map["skill_files"]["ok"])
+        self.assertIn("every skill folder has a readable SKILL.md", check_map["skill_files"]["detail"])
         self.assertTrue(check_map["agent_readme"]["ok"])
         self.assertTrue(check_map["docs_reports"]["ok"])
         self.assertEqual(observation["metrics"]["skill_errors"]["skills"], 1)
@@ -1877,6 +1893,11 @@ class AgentTests(TempRootCase):
             observation["metrics"]["overview_report"],
             {"reports": 0, "report_current": False},
         )
+        self.assertEqual(
+            observation["metrics"]["tag_report"],
+            {"tags": 1, "skills": 2, "report_current": False},
+        )
+        self.assertEqual(observation["metrics"]["skills"]["missing_files"], 0)
         self.assertEqual(observation["metrics"]["agent_readme"], {"ok": True, "reports": 0})
         self.assertEqual(observation["metrics"]["docs_reports"]["reports"], [])
         self.assertIn("tests", observation["metrics"])
@@ -3002,6 +3023,13 @@ class AgentTests(TempRootCase):
             snapshot["overview_report"],
             {"reports": 0, "report_current": False},
         )
+        self.assertEqual(
+            snapshot["tag_report"],
+            {"tags": 1, "skills": 1, "report_current": False},
+        )
+        self.assertEqual(snapshot["skills"]["missing_files"], 0)
+        self.assertGreaterEqual(snapshot["checks_total"], snapshot["checks_ok"])
+        self.assertGreater(snapshot["checks_total"], 0)
 
     def test_description_report_action(self):
         shared = "This is a long shared description for tests."
@@ -3305,6 +3333,164 @@ class AgentTests(TempRootCase):
             agent._pick_candidate(candidates, memory)["id"],
             "fix_tools_readme:tools/README.md",
         )
+
+    def test_tag_report_action(self):
+        for index in range(12):
+            name = f"tag-skill-{index:02d}"
+            write_skill(
+                self.root,
+                name,
+                skill_text(name, tags=[f"tag-{index:02d}"], tools=["claude-code"]),
+            )
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n12 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skill_tags_report"]["ok"])
+        self.assertIn("12 tags in 12 skills", checks["skill_tags_report"]["detail"])
+        self.assertIn("missing or old", checks["skill_tags_report"]["detail"])
+        self.assertEqual(
+            observation["metrics"]["tag_report"],
+            {"tags": 12, "skills": 12, "report_current": False},
+        )
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        self.assertEqual([item["kind"] for item in candidates], ["write_tag_report"])
+        candidate = candidates[0]
+        self.assertEqual(candidate["context"], ".agent/skill-tags.md")
+        self.assertEqual(candidate["title"], "Write tag report")
+        dry = agent.act(candidate, {"root": self.root, "dryRun": True})
+        self.assertTrue(dry["ok"])
+        self.assertTrue(dry["changed"])
+        self.assertIn("would write top 50 tags (12 tags, 12 skills)", dry["detail"])
+        report_path = os.path.join(self.root, ".agent", "skill-tags.md")
+        self.assertFalse(os.path.exists(report_path))
+        result = agent.act(candidate, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        self.assertIn("wrote top 50 tags (12 tags, 12 skills)", result["detail"])
+        with open(report_path, encoding="utf-8") as handle:
+            text = handle.read()
+        self.assertIn("# Skill tags", text)
+        self.assertIn("12 skills: 12 with tags, 0 without tags. 12 different tags in 12 uses.", text)
+        self.assertIn("Top 50 tags by skill count.", text)
+        self.assertIn("| `tag-00` | 1 |", text)
+        self.assertIn("| `tag-11` | 1 |", text)
+        again = agent.act(candidate, {"root": self.root})
+        self.assertTrue(again["ok"])
+        self.assertFalse(again["changed"])
+        self.assertIn("tag report is up to date (12 tags)", again["detail"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertTrue(checks["skill_tags_report"]["ok"])
+        self.assertIn(
+            "12 tags in 12 skills listed in .agent/skill-tags.md",
+            checks["skill_tags_report"]["detail"],
+        )
+        self.assertEqual(
+            observation["metrics"]["tag_report"],
+            {"tags": 12, "skills": 12, "report_current": True},
+        )
+        self.assertEqual(agent.decide(observation, memory=agent.new_memory()), [])
+
+    def test_skill_files_check(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n1 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        os.makedirs(os.path.join(self.root, "empty-folder"))
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skill_files"]["ok"])
+        self.assertIn("1 skill folders have a missing or unreadable SKILL.md", checks["skill_files"]["detail"])
+        self.assertEqual(observation["metrics"]["skills"]["missing_files"], 1)
+        self.assertEqual(observation["metrics"]["skills"]["error_kinds"]["missing SKILL.md"], 1)
+
+    def test_old_context_outcomes_fade_in_blend(self):
+        recent_ts = agent.utc_now()
+        history = [
+            {
+                "ts": "2020-01-01T00:00:00Z",
+                "kind": "fix_tools_readme",
+                "context": "tools/a.md",
+                "ok": True,
+            }
+            for _ in range(4)
+        ] + [
+            {
+                "ts": recent_ts,
+                "kind": "fix_tools_readme",
+                "context": "tools/b.md",
+                "ok": False,
+            }
+            for _ in range(4)
+        ]
+        memory = {"stats": {}, "contexts": {}, "history": history}
+        kind_rate = agent.rate("fix_tools_readme", memory)
+        old_scope = agent.rate("fix_tools_readme", memory, "tools/a.md")
+        self.assertLess(kind_rate, 0.25)
+        self.assertAlmostEqual(old_scope, kind_rate, places=3)
+
+    def test_memory_health_flags_bad_observation(self):
+        raw = agent.new_memory()
+        raw["last_observation"] = {"timestamp": "not-a-date", "version": 1, "checks_ok": "many"}
+        memory_file = os.path.join(self.root, ".agent", "memory.json")
+        write_file(self.root, ".agent/memory.json", json.dumps(raw))
+        health = agent.memory_health(memory_file)
+        self.assertFalse(health["ok"])
+        self.assertIn("last_observation has bad fields", health["issues"])
+        candidate = {"kind": "compact_memory", "context": "memory", "score": 0.4}
+        result = agent.act(candidate, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        self.assertIn("dropped bad last_observation", result["detail"])
+        with open(memory_file, encoding="utf-8") as handle:
+            cleaned = json.load(handle)
+        self.assertNotIn("last_observation", cleaned)
+        self.assertTrue(agent.memory_health(memory_file)["ok"])
+        good = {
+            "timestamp": agent.utc_now(),
+            "version": "1.2.0",
+            "checks_ok": 20,
+            "checks_total": 23,
+            "checks_failed": ["skills_check"],
+        }
+        cleaned["last_observation"] = good
+        write_file(self.root, ".agent/memory.json", json.dumps(cleaned))
+        self.assertTrue(agent.memory_health(memory_file)["ok"])
+        cleaned["last_observation"] = dict(good, checks_ok=24, checks_total=23)
+        write_file(self.root, ".agent/memory.json", json.dumps(cleaned))
+        health = agent.memory_health(memory_file)
+        self.assertFalse(health["ok"])
+        self.assertIn("last_observation has bad fields", health["issues"])
+
+    def test_status_shows_checks_total_and_retry(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n1 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        candidate = {"kind": "fix_readme_count", "context": "README.md", "score": 0.5}
+        now = agent.utc_now()
+        for _ in range(2):
+            agent.learn(
+                candidate,
+                {"ok": False, "detail": "cannot write"},
+                {"root": self.root, "now": now, "cooldown_seconds": 48 * 3600},
+            )
+        self.assertEqual(agent._cooldown_text(22 * 3600), "22h")
+        self.assertEqual(agent._cooldown_text(2 * 3600 + 30 * 60), "2h 30m")
+        self.assertEqual(agent._cooldown_text(90), "2m")
+        report = agent.run_cycle({"root": self.root, "run_tests": False})
+        self.assertIsNone(report["chosen"])
+        memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
+        snapshot = memory["last_observation"]
+        self.assertEqual(snapshot["checks_total"], 23)
+        self.assertEqual(
+            snapshot["checks_ok"],
+            sum(1 for check in report["observation"]["checks"] if check["ok"]),
+        )
+        proc = run_tool("agent.py", ["status", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertRegex(proc.stdout, r"\d+/23 checks ok")
+        self.assertIn("retry in ", proc.stdout)
+        self.assertIn("cooldown until ", proc.stdout)
 
     def test_old_memory_loads_and_health_flags_missing_streak(self):
         raw = {

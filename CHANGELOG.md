@@ -2,6 +2,37 @@
 
 All notable changes to this repo.
 
+## 1.15.0 - 2026-12-30
+
+- Add a new report `.agent/skill-tags.md` with tag usage: how many skills
+  have tags, how many different tags exist and the top 50 tags by skill
+  count. It is written once ten or more different tags exist.
+- Add the `skill_tags_report` check and the `write_tag_report` action. The
+  skill scan now counts lowercase tags and keeps the tag counts in the scan
+  cache.
+- Add a new check `skill_files`: every skill folder must have a readable
+  `SKILL.md`. It uses the missing and unreadable file errors from the scan.
+- Make the learning sharper: a scope rate now blends with the kind rate by
+  its time-weighted tries, so old scope outcomes fade and the scope leans
+  on the kind rate again.
+- Sharpen memory health: `memory_health` checks the last observation fields
+  (timestamp, version, checks ok, checks failed and checks total) and
+  `compact_memory` drops a bad observation snapshot.
+- Show `checks ok / checks total` and the retry time for active blocks in
+  `status`, and keep the tag report state and checks total in the memory
+  observation snapshot.
+- Add 6 tests to `tools/test_tools.py` (112 in total).
+- Real agent run: wrote `.agent/skill-tags.md` (3,687 tags in 1,702
+  skills), `.agent/overview.md` (16,220 skills and 7 reports) and
+  `.agent/README.md` with 9 files. Report lines:
+  `agent: Write tag report · hit rate 100% (16/16) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (17/17) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (18/18) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (18/18) · 0 blocked`.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and `.agent/skill-tags.md` for
+  1.15.0.
+
 ## 1.14.0 - 2026-12-30
 
 - Add a new report `.agent/overview.md` with a short summary of the

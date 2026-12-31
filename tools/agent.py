@@ -34,7 +34,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 5
+SCAN_CACHE_VERSION = 6
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -50,6 +50,9 @@ DUPLICATE_REPORT_PATH = ".agent/duplicate-skills.md"
 SKILL_ERRORS_REPORT_PATH = ".agent/skill-errors.md"
 WARNING_REPORT_PATH = ".agent/skill-warnings.md"
 SKILL_NAMES_REPORT_PATH = ".agent/skill-names.md"
+TAG_REPORT_PATH = ".agent/skill-tags.md"
+TAG_REPORT_LIMIT = 50
+TAG_REPORT_MIN_TAGS = 10
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -64,6 +67,7 @@ AGENT_INDEX_FILES = (
     ("skill-errors.md", "Review list of skills with errors."),
     ("skill-warnings.md", "Warning counts by type."),
     ("skill-names.md", "Review list of folder names that are not lowercase kebab-case."),
+    ("skill-tags.md", "Top skill tags and how many skills use them."),
     ("skill-risks.md", "Risk counts and review list of high and critical risk skills."),
     ("skill-descriptions.md", "Review list of skills that share the same description."),
 )
@@ -287,10 +291,10 @@ def rate(kind, memory, context=None, now=None):
     Newer outcomes count more (recency weighted). Outcomes older than
     OUTCOME_GRACE_DAYS fade with a half-life of OUTCOME_HALF_LIFE_DAYS, so
     an idle action drifts back to the neutral 0.5 rate. A scope with its own
-    history blends that history with the kind rate by how many tries the
-    scope has, so a scope with few tries leans on the kind rate and a scope
-    with many tries follows its own results. With no history it uses the
-    Laplace rate.
+    history blends that history with the kind rate by its time-weighted
+    tries, so a scope with few or old tries leans on the kind rate and a
+    scope with many recent tries follows its own results. With no history it
+    uses the Laplace rate.
     """
     memory = memory or {}
     now_dt = parse_ts(now) if now else datetime.datetime.now(datetime.timezone.utc)
@@ -300,10 +304,12 @@ def rate(kind, memory, context=None, now=None):
     history = memory.get("history") or []
     ctx_entries = _scope_entries(history, kind, context)
     ctx_rate = None
-    ctx_tries = 0
+    ctx_tries = 0.0
     if ctx_entries:
         ctx_rate = _recency_rate(ctx_entries, now_dt)
-        ctx_tries = len(ctx_entries)
+        ctx_tries = sum(
+            _outcome_weight(entry, now_dt) for entry in ctx_entries[-RECENCY_WINDOW:]
+        )
     else:
         ctx_stats = ((memory.get("contexts") or {}).get(kind) or {}).get(context)
         if isinstance(ctx_stats, dict):
@@ -486,6 +492,17 @@ def summarize(memory, now=None):
         "last": history[-1] if history else None,
         "last_observation": memory.get("last_observation"),
     }
+
+
+def _cooldown_text(seconds):
+    """Return a short text like 22h or 2h 30m for a cooldown."""
+    seconds = max(_int(seconds), 0)
+    if seconds >= 3600:
+        hours = seconds // 3600
+        minutes = (seconds % 3600) // 60
+        return f"{hours}h" + (f" {minutes}m" if minutes else "")
+    minutes = max(1, (seconds + 59) // 60) if seconds else 0
+    return f"{minutes}m"
 
 
 def report_line(title, memory, now=None):
@@ -1261,6 +1278,90 @@ def description_report_info(root, scan):
     )
 
 
+def tag_report_data(scan):
+    """Return the data shown in the skill tag report."""
+    counts = {}
+    for tag, count in ((scan or {}).get("tag_counts") or {}).items():
+        value = _int(count)
+        if value > 0:
+            counts[str(tag)] = value
+    ranked = sorted(counts.items(), key=lambda item: (-item[1], item[0]))
+    return {
+        "total": _int((scan or {}).get("total")),
+        "tagged": _int((scan or {}).get("tagged_skills")),
+        "untagged": _int((scan or {}).get("untagged_skills")),
+        "distinct": len(counts),
+        "uses": sum(counts.values()),
+        "limit": TAG_REPORT_LIMIT,
+        "tags": [[tag, count] for tag, count in ranked[:TAG_REPORT_LIMIT]],
+    }
+
+
+def tag_report_text(data):
+    """Return the markdown text of the skill tag report."""
+    data = data or {}
+    lines = [
+        "# Skill tags",
+        "",
+        "Tags from SKILL.md front matter.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('tagged')):,} with tags, "
+        f"{_int(data.get('untagged')):,} without tags. "
+        f"{_int(data.get('distinct')):,} different tags in {_int(data.get('uses')):,} uses.",
+        "",
+        f"Top {_int(data.get('limit'))} tags by skill count.",
+        "",
+        "| Tag | Skills |",
+        "| --- | --- |",
+    ]
+    for tag, count in data.get("tags") or []:
+        safe = _md_cell(tag).replace("`", "'")
+        lines.append(f"| `{safe}` | {_int(count):,} |")
+    return "\n".join(lines) + "\n"
+
+
+def tag_report_info(root, scan):
+    """Check the skill tag report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "tags": 0,
+            "skills": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = tag_report_data(scan)
+    base = {
+        "tags": data["distinct"],
+        "skills": data["tagged"],
+        "report_current": False,
+        "error": None,
+    }
+    if data["distinct"] < TAG_REPORT_MIN_TAGS:
+        return dict(base, ok=True, detail="no tag report needed yet")
+    path = os.path.join(root, TAG_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == tag_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{data['distinct']:,} tags in {data['tagged']:,} skills listed in {TAG_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{data['distinct']:,} tags in {data['tagged']:,} skills; {TAG_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -1856,6 +1957,9 @@ def _load_scan_cache(path, fingerprint):
         if items:
             descriptions.append({"description": group["description"], "items": items})
     clean["duplicate_descriptions"] = descriptions
+    clean["tag_counts"] = {str(k): _int(v) for k, v in (scan.get("tag_counts") or {}).items()}
+    clean["tagged_skills"] = _int(scan.get("tagged_skills"))
+    clean["untagged_skills"] = _int(scan.get("untagged_skills"))
     error_items = []
     for entry in scan.get("error_items") or []:
         if isinstance(entry, (list, tuple)) and len(entry) == 2 and isinstance(entry[1], (list, tuple)):
@@ -1933,6 +2037,9 @@ def _scan_skills(root, opts):
             for group in (result.get("duplicate_descriptions") or [])
             if isinstance(group, dict) and group.get("description")
         ],
+        "tag_counts": {str(k): _int(v) for k, v in (result.get("tag_counts") or {}).items()},
+        "tagged_skills": _int(result.get("tagged_skills")),
+        "untagged_skills": _int(result.get("untagged_skills")),
         "error_items": _error_items_from_samples(result.get("before_error_samples") or []),
         "seconds": round(float(result.get("seconds", 0.0)), 3),
         "fingerprint_seconds": fingerprint_seconds,
@@ -1968,6 +2075,31 @@ def _history_entry_ok(entry):
             return False
     if "title" in entry and not isinstance(entry.get("title"), str):
         return False
+    return True
+
+
+def _last_observation_ok(value):
+    """Return True when a last observation snapshot has valid core fields."""
+    if not isinstance(value, dict):
+        return False
+    if parse_ts(value.get("timestamp")) is None:
+        return False
+    version = value.get("version")
+    if not isinstance(version, str) or not version.strip():
+        return False
+    checks_ok = value.get("checks_ok")
+    if isinstance(checks_ok, bool) or not isinstance(checks_ok, int) or checks_ok < 0:
+        return False
+    if "checks_failed" in value:
+        failed = value.get("checks_failed")
+        if not isinstance(failed, list) or any(not isinstance(name, str) for name in failed):
+            return False
+    if "checks_total" in value:
+        total = value.get("checks_total")
+        if isinstance(total, bool) or not isinstance(total, int) or total < 0:
+            return False
+        if checks_ok > total:
+            return False
     return True
 
 
@@ -2056,8 +2188,12 @@ def _memory_issues(raw, now_dt=None):
                 bad += 1
         if bad:
             issues.append(f"history has {bad} bad entries")
-    if "last_observation" in raw and not isinstance(raw.get("last_observation"), dict):
-        issues.append("last_observation is not an object")
+    if "last_observation" in raw:
+        observation = raw.get("last_observation")
+        if not isinstance(observation, dict):
+            issues.append("last_observation is not an object")
+        elif not _last_observation_ok(observation):
+            issues.append("last_observation has bad fields")
     return issues
 
 
@@ -2160,6 +2296,7 @@ def observe(options=None):
             "warnings": 0,
             "error_kinds": {},
             "warning_kinds": {},
+            "missing_files": 0,
         }
         error_kinds = {}
     else:
@@ -2170,6 +2307,9 @@ def observe(options=None):
         error_kinds = dict(scan.get("error_kinds") or {})
         skills_metrics["error_kinds"] = dict(error_kinds)
         skills_metrics["warning_kinds"] = dict(scan.get("warning_kinds") or {})
+        skills_metrics["missing_files"] = _int(error_kinds.get("missing SKILL.md")) + _int(
+            error_kinds.get("cannot read SKILL.md")
+        )
         fixable = {
             "skills": _int(scan.get("fixed")),
             "changes": _int(scan.get("fixes")),
@@ -2193,6 +2333,28 @@ def observe(options=None):
         if scan.get("cached"):
             detail += " (cached scan)"
         checks.append({"name": "skills_check", "ok": skills_metrics["errors"] == 0, "detail": detail})
+
+    missing_files = _int(skills_metrics.get("missing_files"))
+    if scan is None:
+        checks.append(
+            {
+                "name": "skill_files",
+                "ok": False,
+                "detail": "skills scan failed: " + (skills_failure or "unknown"),
+            }
+        )
+    elif missing_files:
+        checks.append(
+            {
+                "name": "skill_files",
+                "ok": False,
+                "detail": f"{missing_files:,} skill folders have a missing or unreadable SKILL.md",
+            }
+        )
+    else:
+        checks.append(
+            {"name": "skill_files", "ok": True, "detail": "every skill folder has a readable SKILL.md"}
+        )
 
     run_tests_option = opts.get("run_tests")
     refresh_tests = bool(opts.get("refresh_tests"))
@@ -2446,6 +2608,14 @@ def observe(options=None):
             "detail": overview_report["detail"],
         }
     )
+    tag_report = tag_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_tags_report",
+            "ok": tag_report["ok"],
+            "detail": tag_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -2538,6 +2708,11 @@ def observe(options=None):
     metrics["overview_report"] = {
         "reports": overview_report["reports"],
         "report_current": overview_report["report_current"],
+    }
+    metrics["tag_report"] = {
+        "tags": tag_report["tags"],
+        "skills": tag_report["skills"],
+        "report_current": tag_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -2877,12 +3052,36 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    tag_report = metrics.get("tag_report") or {}
+    tag_count = _int(tag_report.get("tags"))
+    tagged_skills = _int(tag_report.get("skills"))
+    if (
+        tag_count >= TAG_REPORT_MIN_TAGS
+        and not tag_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_tag_report",
+                TAG_REPORT_PATH,
+                "Write tag report",
+                f"{tag_count:,} tags in {tagged_skills:,} skills; "
+                f"{TAG_REPORT_PATH} is missing or old",
+                f"{TAG_REPORT_PATH} lists the top {TAG_REPORT_LIMIT} tags",
+                0.33,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
         "write_skill_errors_report",
         "write_warning_report",
         "write_skill_names_report",
+        "write_tag_report",
         "write_risk_report",
         "write_description_report",
         "write_overview_report",
@@ -3222,10 +3421,11 @@ def _compact_memory(raw, now_dt):
         memory["history"] = clean_history
     elif history is not None:
         notes.append("reset history")
-    if isinstance(raw, dict) and isinstance(raw.get("last_observation"), dict):
-        memory["last_observation"] = raw["last_observation"]
-    elif isinstance(raw, dict) and "last_observation" in raw:
-        notes.append("dropped bad last_observation")
+    if isinstance(raw, dict) and "last_observation" in raw:
+        if _last_observation_ok(raw.get("last_observation")):
+            memory["last_observation"] = raw["last_observation"]
+        else:
+            notes.append("dropped bad last_observation")
     return memory, notes
 
 
@@ -3472,6 +3672,40 @@ def _act_write_skill_names_report(root, dry_run):
         "changed": True,
         "detail": f"wrote {len(info['items']):,} folder names (of {info['total']:,} skills) "
         f"to {SKILL_NAMES_REPORT_PATH}",
+    }
+
+
+def _act_write_tag_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = tag_report_data(scan)
+    if data["distinct"] < TAG_REPORT_MIN_TAGS:
+        return {"ok": True, "changed": False, "detail": "no tag report needed yet"}
+    path = os.path.join(root, TAG_REPORT_PATH)
+    new_text = tag_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"tag report is up to date ({data['distinct']:,} tags)",
+        }
+    summary = f"top {TAG_REPORT_LIMIT} tags ({data['distinct']:,} tags, {data['tagged']:,} skills)"
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {TAG_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {TAG_REPORT_PATH}",
     }
 
 
@@ -3794,6 +4028,8 @@ def act(candidate, options=None):
             return _act_write_warning_report(root, opts, dry_run)
         if kind == "write_skill_names_report":
             return _act_write_skill_names_report(root, dry_run)
+        if kind == "write_tag_report":
+            return _act_write_tag_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -4048,16 +4284,19 @@ def observation_snapshot(observation):
     risk_report = metrics.get("risk_report") or {}
     description_report = metrics.get("description_report") or {}
     overview_report = metrics.get("overview_report") or {}
+    tag_report = metrics.get("tag_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
         "version": observation.get("version"),
         "checks_ok": sum(1 for check in checks if check.get("ok")),
+        "checks_total": len(checks),
         "checks_failed": [check.get("name") for check in checks if not check.get("ok")],
         "skills": {
             "total": _int(skills.get("total")),
             "errors": _int(skills.get("errors")),
             "warnings": _int(skills.get("warnings")),
+            "missing_files": _int(skills.get("missing_files")),
         },
         "fixable": {
             "skills": _int(fixable.get("skills")),
@@ -4106,6 +4345,11 @@ def observation_snapshot(observation):
         "overview_report": {
             "reports": _int(overview_report.get("reports")),
             "report_current": bool(overview_report.get("report_current")),
+        },
+        "tag_report": {
+            "tags": _int(tag_report.get("tags")),
+            "skills": _int(tag_report.get("skills")),
+            "report_current": bool(tag_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
@@ -4343,13 +4587,20 @@ def main(argv=None):
                     )
                     if item.get("until"):
                         line += f" · cooldown until {item.get('until')} ({state})"
+                    if item.get("active") and item.get("cooldown_left"):
+                        line += f" · retry in {_cooldown_text(item.get('cooldown_left'))}"
                     print(line)
             observation = summary.get("last_observation")
             if isinstance(observation, dict):
+                if isinstance(observation.get("checks_total"), int) and not isinstance(
+                    observation.get("checks_total"), bool
+                ):
+                    checks_text = f"{observation.get('checks_ok')}/{observation.get('checks_total')} checks ok"
+                else:
+                    checks_text = f"{observation.get('checks_ok')} checks ok"
                 print(
                     f"  last observation: {observation.get('timestamp')} · "
-                    f"version {observation.get('version')} · "
-                    f"{observation.get('checks_ok')} checks ok"
+                    f"version {observation.get('version')} · {checks_text}"
                 )
         return 0
 

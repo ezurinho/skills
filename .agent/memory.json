@@ -44,10 +44,10 @@
       "streak": 0
     },
     "write_agent_readme": {
-      "wins": 4,
+      "wins": 5,
       "losses": 0,
-      "tries": 4,
-      "last": "2026-12-31T01:21:44Z",
+      "tries": 5,
+      "last": "2026-12-31T01:47:46Z",
       "streak": 0
     },
     "write_risk_report": {
@@ -65,10 +65,17 @@
       "streak": 0
     },
     "write_overview_report": {
+      "wins": 2,
+      "losses": 0,
+      "tries": 2,
+      "last": "2026-12-31T01:47:39Z",
+      "streak": 0
+    },
+    "write_tag_report": {
       "wins": 1,
       "losses": 0,
       "tries": 1,
-      "last": "2026-12-31T01:06:57Z",
+      "last": "2026-12-31T01:47:30Z",
       "streak": 0
     }
   },
@@ -129,10 +136,10 @@
     },
     "write_agent_readme": {
       ".agent/README.md": {
-        "wins": 4,
+        "wins": 5,
         "losses": 0,
-        "tries": 4,
-        "last": "2026-12-31T01:21:44Z",
+        "tries": 5,
+        "last": "2026-12-31T01:47:46Z",
         "streak": 0
       }
     },
@@ -156,10 +163,19 @@
     },
     "write_overview_report": {
       ".agent/overview.md": {
+        "wins": 2,
+        "losses": 0,
+        "tries": 2,
+        "last": "2026-12-31T01:47:39Z",
+        "streak": 0
+      }
+    },
+    "write_tag_report": {
+      ".agent/skill-tags.md": {
         "wins": 1,
         "losses": 0,
         "tries": 1,
-        "last": "2026-12-31T01:06:57Z",
+        "last": "2026-12-31T01:47:30Z",
         "streak": 0
       }
     }
@@ -324,12 +340,49 @@
       "explored": false,
       "detail": "wrote .agent/README.md with 8 files",
       "seconds": 0.003
+    },
+    {
+      "ts": "2026-12-31T01:47:30Z",
+      "kind": "write_tag_report",
+      "title": "Write tag report",
+      "context": ".agent/skill-tags.md",
+      "score": 0.20625000000000002,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote top 50 tags (3,687 tags, 1,702 skills) to .agent/skill-tags.md",
+      "seconds": 0.359
+    },
+    {
+      "ts": "2026-12-31T01:47:39Z",
+      "kind": "write_overview_report",
+      "title": "Write overview report",
+      "context": ".agent/overview.md",
+      "score": 0.255,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote overview of 16,220 skills to .agent/overview.md",
+      "seconds": 0.529
+    },
+    {
+      "ts": "2026-12-31T01:47:46Z",
+      "kind": "write_agent_readme",
+      "title": "Write agent index",
+      "context": ".agent/README.md",
+      "score": 0.29455445544554454,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote .agent/README.md with 9 files",
+      "seconds": 0.018
     }
   ],
   "last_observation": {
-    "timestamp": "2026-12-31T01:21:54Z",
-    "version": "1.14.0",
-    "checks_ok": 19,
+    "timestamp": "2026-12-31T01:47:54Z",
+    "version": "1.15.0",
+    "checks_ok": 21,
+    "checks_total": 23,
     "checks_failed": [
       "skills_check",
       "duplicate_skills"
@@ -337,7 +390,8 @@
     "skills": {
       "total": 16220,
       "errors": 321,
-      "warnings": 55480
+      "warnings": 55480,
+      "missing_files": 0
     },
     "fixable": {
       "skills": 0,
@@ -345,8 +399,8 @@
       "risk_words": 0
     },
     "tests": {
-      "total": 106,
-      "passed": 106,
+      "total": 112,
+      "passed": 112,
       "failed": 0
     },
     "duplicates": {
@@ -367,11 +421,11 @@
     },
     "agent_readme": {
       "ok": true,
-      "reports": 7
+      "reports": 8
     },
     "docs_reports": {
       "ok": true,
-      "reports": 7
+      "reports": 8
     },
     "risk_report": {
       "high_critical": 1568,
@@ -384,7 +438,12 @@
       "report_current": true
     },
     "overview_report": {
-      "reports": 6,
+      "reports": 7,
+      "report_current": true
+    },
+    "tag_report": {
+      "tags": 3687,
+      "skills": 1702,
       "report_current": true
     },
     "errors": [

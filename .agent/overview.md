@@ -34,5 +34,6 @@ Short summary of the skills library from the repo agent.
 - `skill-errors.md`: Review list of skills with errors.
 - `skill-warnings.md`: Warning counts by type.
 - `skill-names.md`: Review list of folder names that are not lowercase kebab-case.
+- `skill-tags.md`: Top skill tags and how many skills use them.
 - `skill-risks.md`: Risk counts and review list of high and critical risk skills.
 - `skill-descriptions.md`: Review list of skills that share the same description.
