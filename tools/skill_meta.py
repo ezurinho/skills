@@ -117,10 +117,28 @@ def parse_front_matter(text):
     return fields, multiline, None
 
 
-def read_front_matter(path):
-    """Read and parse one SKILL.md file.
+def has_body(text):
+    """Return True when a SKILL.md text has non-empty lines after the front matter."""
+    if text.startswith("\ufeff"):
+        text = text[1:]
+    lines = text.splitlines()
+    if not lines or lines[0].strip() != "---":
+        return False
+    end = None
+    for index in range(1, len(lines)):
+        if lines[index].strip() == "---":
+            end = index
+            break
+    if end is None:
+        return False
+    return any(line.strip() for line in lines[end + 1:])
 
-    Returns (fields, multiline, error), or None if the file cannot be read.
+
+def read_front_matter_with_body(path):
+    """Read and parse one SKILL.md file and say if it has body text.
+
+    Returns (fields, multiline, error, has_body), or None if the file cannot
+    be read.
     """
     try:
         with open(path, "rb") as handle:
@@ -137,7 +155,32 @@ def read_front_matter(path):
             return None
         text = raw.decode("utf-8", errors="replace")
         fields, multiline, error = parse_front_matter(text)
-    return fields, multiline, error
+    body = error is None and has_body(text)
+    if error is None and not body:
+        try:
+            size = os.path.getsize(path)
+        except OSError:
+            size = len(raw)
+        if size > len(raw):
+            try:
+                with open(path, "rb") as handle:
+                    full = handle.read()
+            except OSError:
+                full = None
+            if full is not None:
+                body = has_body(full.decode("utf-8", errors="replace"))
+    return fields, multiline, error, body
+
+
+def read_front_matter(path):
+    """Read and parse one SKILL.md file.
+
+    Returns (fields, multiline, error), or None if the file cannot be read.
+    """
+    parsed = read_front_matter_with_body(path)
+    if parsed is None:
+        return None
+    return parsed[0], parsed[1], parsed[2]
 
 
 def list_skills(root):

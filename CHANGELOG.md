@@ -2,6 +2,36 @@
 
 All notable changes to this repo.
 
+## 1.17.0 - 2026-12-30
+
+- Add a new report `.agent/skill-sources.md` with source and author usage:
+  how many skills have a source or author, how many different sources and
+  authors exist and the top 20 of each. It is written once ten or more
+  different sources or authors exist.
+- Add the `skill_sources_report` check and the `write_source_report` action.
+  The skill scan now counts cleaned sources and authors and keeps the counts
+  in the scan cache.
+- Add a new check `skill_bodies`: every SKILL.md with front matter must have
+  body text after the front matter. The skill reader now reports whether a
+  skill file has body text without a second read for normal files.
+- Sharpen the rules: a failure streak in the same action kind in any scope
+  now also widens the near-tie gap and counts for probation, so the agent
+  tries another action before repeating a failing kind.
+- `status` now shows the memory health line and its JSON has the health
+  block. The observation snapshot keeps the source report state and the
+  empty body count.
+- Add 5 tests to `tools/test_tools.py` (121 in total).
+- Real agent run: wrote `.agent/skill-sources.md` (773 sources, 600
+  authors in 2,972 and 1,742 skills), `.agent/overview.md` (16,220 skills
+  and 9 reports) and `.agent/README.md` with 11 files. Report lines:
+  `agent: Write source report · hit rate 100% (22/22) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (23/23) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (24/24) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (24/24) · 0 blocked`.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and `.agent/skill-sources.md` for
+  1.17.0.
+
 ## 1.16.0 - 2026-12-30
 
 - Add a new report `.agent/skill-tools.md` with tool usage: how many skills

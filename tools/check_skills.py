@@ -10,7 +10,7 @@ import sys
 import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from skill_meta import map_skills, parse_front_matter, read_front_matter  # noqa: E402
+from skill_meta import map_skills, parse_front_matter, read_front_matter_with_body  # noqa: E402
 
 DEFAULT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RISKS = ("low", "medium", "high", "critical")
@@ -498,25 +498,34 @@ def skill_tools(fields):
     return skill_list(fields, "tools")
 
 
+def skill_field_text(fields, key):
+    """Return one text field with spaces cleaned, or an empty string."""
+    value = fields.get(key)
+    if not isinstance(value, str):
+        return ""
+    return " ".join(value.strip().split())
+
+
 def check_one(item, fix=False, dry_run=False):
-    """Check one skill folder and return (folder, errors, warnings, fixes, before, risk_word, risk, description, tags, tools).
+    """Check one skill folder and return (folder, errors, warnings, fixes, before, risk_word, risk, description, tags, tools, body_ok, source, author).
 
     errors and warnings are the state after a fix. before is the pair of
     (errors, warnings) before the fix, so one pass reports both. risk_word
     is (old word, new word) when the risk word means low, else None. risk
     is the risk bucket after the fix, description is its one-line text,
-    tags is its list of unique lowercase tags and tools is its list of
-    unique lowercase tools.
+    tags is its list of unique lowercase tags, tools is its list of unique
+    lowercase tools, body_ok says whether the file has body text after the
+    front matter, and source and author are its cleaned text fields.
     """
     folder, path = item
-    parsed = read_front_matter(path)
+    parsed = read_front_matter_with_body(path)
     if parsed is None:
         if os.path.isfile(path):
             errors = ["cannot read SKILL.md"]
         else:
             errors = ["missing SKILL.md"]
-        return folder, errors, [], [], (list(errors), []), None, "no front matter", "", [], []
-    fields, multiline, fm_error = parsed
+        return folder, errors, [], [], (list(errors), []), None, "no front matter", "", [], [], None, "", ""
+    fields, multiline, fm_error, body_ok = parsed
     errors, warnings = check_skill(folder, fields, multiline, fm_error)
     before_errors = list(errors)
     before_warnings = list(warnings)
@@ -545,7 +554,14 @@ def check_one(item, fix=False, dry_run=False):
     description = short_description(fields) if not fm_error else ""
     tags = skill_tags(fields)
     tools = skill_tools(fields)
-    return folder, errors, warnings, fixes, (before_errors, before_warnings), risk_word, risk_value, description, tags, tools
+    if fm_error:
+        body_ok = None
+        source = ""
+        author = ""
+    else:
+        source = skill_field_text(fields, "source")
+        author = skill_field_text(fields, "author")
+    return folder, errors, warnings, fixes, (before_errors, before_warnings), risk_word, risk_value, description, tags, tools, body_ok, source, author
 
 
 def check_root(root, fix=False, dry_run=False):
@@ -584,11 +600,18 @@ def check_root(root, fix=False, dry_run=False):
     tool_counts = collections.Counter()
     tooled_skills = 0
     untooled_skills = 0
+    empty_body_skills = []
+    source_counts = collections.Counter()
+    sourced_skills = 0
+    unsourced_skills = 0
+    author_counts = collections.Counter()
+    authored_skills = 0
+    unauthored_skills = 0
 
     def worker(item):
         return check_one(item, fix, dry_run)
 
-    for folder, errors, warnings, fixes, before, risk_word, risk_value, description, tags, tools in map_skills(root, worker):
+    for folder, errors, warnings, fixes, before, risk_word, risk_value, description, tags, tools, body_ok, source, author in map_skills(root, worker):
         before_errors, before_warnings = before
         total += 1
         risk_counts[risk_value] += 1
@@ -608,6 +631,18 @@ def check_root(root, fix=False, dry_run=False):
                 tool_counts[tool] += 1
         else:
             untooled_skills += 1
+        if body_ok is False:
+            empty_body_skills.append(folder)
+        if source:
+            sourced_skills += 1
+            source_counts[source] += 1
+        else:
+            unsourced_skills += 1
+        if author:
+            authored_skills += 1
+            author_counts[author] += 1
+        else:
+            unauthored_skills += 1
         if risk_word:
             risk_word_skills += 1
             risk_word_kinds[risk_word[0]] += 1
@@ -695,6 +730,13 @@ def check_root(root, fix=False, dry_run=False):
         "tool_counts": tool_counts,
         "tooled_skills": tooled_skills,
         "untooled_skills": untooled_skills,
+        "empty_body_skills": empty_body_skills,
+        "source_counts": source_counts,
+        "sourced_skills": sourced_skills,
+        "unsourced_skills": unsourced_skills,
+        "author_counts": author_counts,
+        "authored_skills": authored_skills,
+        "unauthored_skills": unauthored_skills,
         "fix_mode": fix,
         "dry_run": dry_run,
         "seconds": time.perf_counter() - started,

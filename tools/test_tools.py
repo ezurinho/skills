@@ -345,6 +345,30 @@ class CheckTests(TempRootCase):
         self.assertEqual(result["tool_counts"]["claude-code"], 1)
         self.assertEqual(result["tool_counts"]["cursor"], 1)
 
+    def test_empty_body_and_source_counts(self):
+        write_skill(
+            self.root,
+            "with-body",
+            skill_text("with-body", author="alice", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "no-body",
+            (
+                "---\nname: no-body\ndescription: Has no body text.\nrisk: low\n"
+                "source: community\ndate_added: '2026-03-06'\nauthor: bob\n"
+                "tags: [web]\ntools: [claude-code]\n---\n\n   \n"
+            ),
+        )
+        result = check_skills.check_root(self.root)
+        self.assertEqual(result["empty_body_skills"], ["no-body"])
+        self.assertEqual(result["sourced_skills"], 2)
+        self.assertEqual(result["unsourced_skills"], 0)
+        self.assertEqual(result["source_counts"]["community"], 2)
+        self.assertEqual(result["authored_skills"], 2)
+        self.assertEqual(result["author_counts"]["alice"], 1)
+        self.assertEqual(result["author_counts"]["bob"], 1)
+
     def test_cli_exit_codes_and_summary(self):
         write_skill(self.root, "alpha", skill_text("alpha", tags=["a"], tools=["b"]))
         proc = run_tool("check_skills.py", ["--root", self.root])
@@ -1871,7 +1895,9 @@ class AgentTests(TempRootCase):
             "overview_report",
             "skill_tags_report",
             "skill_tools_report",
+            "skill_sources_report",
             "skill_files",
+            "skill_bodies",
             "agent_readme",
             "docs_reports",
         ):
@@ -1892,8 +1918,12 @@ class AgentTests(TempRootCase):
         self.assertIn("no tag report needed yet", check_map["skill_tags_report"]["detail"])
         self.assertTrue(check_map["skill_tools_report"]["ok"])
         self.assertIn("no tool report needed yet", check_map["skill_tools_report"]["detail"])
+        self.assertTrue(check_map["skill_sources_report"]["ok"])
+        self.assertIn("no source report needed yet", check_map["skill_sources_report"]["detail"])
         self.assertTrue(check_map["skill_files"]["ok"])
         self.assertIn("every skill folder has a readable SKILL.md", check_map["skill_files"]["detail"])
+        self.assertTrue(check_map["skill_bodies"]["ok"])
+        self.assertIn("every SKILL.md with front matter has body text", check_map["skill_bodies"]["detail"])
         self.assertTrue(check_map["agent_readme"]["ok"])
         self.assertTrue(check_map["docs_reports"]["ok"])
         self.assertEqual(observation["metrics"]["skill_errors"]["skills"], 1)
@@ -1918,7 +1948,12 @@ class AgentTests(TempRootCase):
             observation["metrics"]["tool_report"],
             {"tools": 2, "skills": 2, "report_current": False},
         )
+        self.assertEqual(
+            observation["metrics"]["source_report"],
+            {"sources": 1, "authors": 1, "report_current": False},
+        )
         self.assertEqual(observation["metrics"]["skills"]["missing_files"], 0)
+        self.assertEqual(observation["metrics"]["skills"]["empty_bodies"], 0)
         self.assertEqual(observation["metrics"]["agent_readme"], {"ok": True, "reports": 0})
         self.assertEqual(observation["metrics"]["docs_reports"]["reports"], [])
         self.assertIn("tests", observation["metrics"])
@@ -3052,7 +3087,12 @@ class AgentTests(TempRootCase):
             snapshot["tool_report"],
             {"tools": 1, "skills": 1, "report_current": False},
         )
+        self.assertEqual(
+            snapshot["source_report"],
+            {"sources": 1, "authors": 1, "report_current": False},
+        )
         self.assertEqual(snapshot["skills"]["missing_files"], 0)
+        self.assertEqual(snapshot["skills"]["empty_bodies"], 0)
         self.assertGreaterEqual(snapshot["checks_total"], snapshot["checks_ok"])
         self.assertGreater(snapshot["checks_total"], 0)
 
@@ -3478,6 +3518,156 @@ class AgentTests(TempRootCase):
         )
         self.assertEqual(agent.decide(observation, memory=agent.new_memory()), [])
 
+    def test_skill_bodies_check(self):
+        write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
+        write_skill(
+            self.root,
+            "empty-body",
+            (
+                "---\nname: empty-body\ndescription: No body text.\nrisk: low\n"
+                "source: community\ndate_added: '2026-03-06'\nauthor: alice\n"
+                "tags: [web]\ntools: [claude-code]\n---\n"
+            ),
+        )
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n2 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skill_bodies"]["ok"])
+        self.assertIn(
+            "1 skill folders have an empty SKILL.md body: empty-body",
+            checks["skill_bodies"]["detail"],
+        )
+        self.assertEqual(observation["metrics"]["skills"]["empty_bodies"], 1)
+
+    def test_source_report_action(self):
+        for index in range(10):
+            name = f"source-skill-{index:02d}"
+            write_skill(
+                self.root,
+                name,
+                skill_text(
+                    name,
+                    author=f"author-{index:02d}",
+                    tags=["web"],
+                    tools=["claude-code"],
+                ).replace("source: community", f"source: source-{index:02d}"),
+            )
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n10 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertTrue(checks["skill_tags_report"]["ok"])
+        self.assertIn("no tag report needed yet", checks["skill_tags_report"]["detail"])
+        self.assertTrue(checks["skill_tools_report"]["ok"])
+        self.assertIn("no tool report needed yet", checks["skill_tools_report"]["detail"])
+        self.assertFalse(checks["skill_sources_report"]["ok"])
+        self.assertIn("10 sources, 10 authors", checks["skill_sources_report"]["detail"])
+        self.assertIn("missing or old", checks["skill_sources_report"]["detail"])
+        self.assertEqual(
+            observation["metrics"]["source_report"],
+            {"sources": 10, "authors": 10, "report_current": False},
+        )
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        self.assertEqual([item["kind"] for item in candidates], ["write_source_report"])
+        candidate = candidates[0]
+        self.assertEqual(candidate["context"], ".agent/skill-sources.md")
+        self.assertEqual(candidate["title"], "Write source report")
+        dry = agent.act(candidate, {"root": self.root, "dryRun": True})
+        self.assertTrue(dry["ok"])
+        self.assertTrue(dry["changed"])
+        self.assertIn(
+            "would write top 20 sources and authors (10 sources, 10 authors)",
+            dry["detail"],
+        )
+        report_path = os.path.join(self.root, ".agent", "skill-sources.md")
+        self.assertFalse(os.path.exists(report_path))
+        result = agent.act(candidate, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        self.assertIn("wrote top 20 sources and authors (10 sources, 10 authors)", result["detail"])
+        with open(report_path, encoding="utf-8") as handle:
+            text = handle.read()
+        self.assertIn("# Skill sources", text)
+        self.assertIn("Source and author from SKILL.md front matter.", text)
+        self.assertIn("10 skills: 10 with a source, 0 without a source. 10 different sources.", text)
+        self.assertIn("10 skills: 10 with an author, 0 without an author. 10 different authors.", text)
+        self.assertIn("Top 20 sources by skill count.", text)
+        self.assertIn("| `source-00` | 1 |", text)
+        self.assertIn("Top 20 authors by skill count.", text)
+        self.assertIn("| `author-09` | 1 |", text)
+        again = agent.act(candidate, {"root": self.root})
+        self.assertTrue(again["ok"])
+        self.assertFalse(again["changed"])
+        self.assertIn("source report is up to date (10 sources, 10 authors)", again["detail"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertTrue(checks["skill_sources_report"]["ok"])
+        self.assertIn(
+            "10 sources, 10 authors listed in .agent/skill-sources.md",
+            checks["skill_sources_report"]["detail"],
+        )
+        self.assertEqual(
+            observation["metrics"]["source_report"],
+            {"sources": 10, "authors": 10, "report_current": True},
+        )
+        self.assertEqual(agent.decide(observation, memory=agent.new_memory()), [])
+
+    def test_kind_failure_streak_widens_probation(self):
+        candidates = [
+            {
+                "id": "fix_readme_count:README.md",
+                "kind": "fix_readme_count",
+                "context": "README.md",
+                "score": 0.5,
+            },
+            {
+                "id": "fix_tools_readme:tools/README.md",
+                "kind": "fix_tools_readme",
+                "context": "tools/README.md",
+                "score": 0.45,
+            },
+        ]
+        memory = {
+            "stats": {
+                "fix_readme_count": {"wins": 4, "losses": 2, "tries": 6, "last": "", "streak": 2},
+                "fix_tools_readme": {"wins": 3, "losses": 0, "tries": 3, "last": "", "streak": 0},
+            },
+            "contexts": {
+                "fix_readme_count": {
+                    "README.md": {"wins": 4, "losses": 0, "tries": 4, "last": "", "streak": 0},
+                    "other.md": {"wins": 0, "losses": 2, "tries": 2, "last": "", "streak": 2},
+                },
+                "fix_tools_readme": {
+                    "tools/README.md": {"wins": 3, "losses": 0, "tries": 3, "last": "", "streak": 0},
+                },
+            },
+            "history": [],
+        }
+        self.assertEqual(agent._scope_streak(memory, "fix_readme_count", "README.md"), 2)
+        self.assertEqual(agent._scope_streak(memory, "fix_tools_readme", "tools/README.md"), 0)
+        self.assertEqual(
+            agent._pick_candidate(candidates, memory)["id"],
+            "fix_tools_readme:tools/README.md",
+        )
+
+    def test_status_shows_memory_health(self):
+        candidate = {"kind": "fix_readme_count", "context": "README.md", "score": 0.5}
+        agent.learn(candidate, {"ok": True, "detail": "done"}, {"root": self.root})
+        summary = agent.status({"root": self.root})
+        self.assertTrue(summary["health"]["ok"])
+        self.assertIn("memory is clean", summary["health"]["detail"])
+        proc = run_tool("agent.py", ["status", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("memory: memory is clean", proc.stdout)
+        memory_file = os.path.join(self.root, ".agent", "memory.json")
+        raw = agent.load_memory(memory_file)
+        raw["stats"]["fix_readme_count"]["tries"] = 99
+        write_file(self.root, ".agent/memory.json", json.dumps(raw))
+        summary = agent.status({"root": self.root})
+        self.assertFalse(summary["health"]["ok"])
+        self.assertTrue(summary["health"]["issues"])
+
     def test_pick_prefers_faster_scope_on_near_tie(self):
         recent_ts = agent.utc_now()
         history = [
@@ -3667,14 +3857,14 @@ class AgentTests(TempRootCase):
         self.assertIsNone(report["chosen"])
         memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
         snapshot = memory["last_observation"]
-        self.assertEqual(snapshot["checks_total"], 24)
+        self.assertEqual(snapshot["checks_total"], 26)
         self.assertEqual(
             snapshot["checks_ok"],
             sum(1 for check in report["observation"]["checks"] if check["ok"]),
         )
         proc = run_tool("agent.py", ["status", "--root", self.root])
         self.assertEqual(proc.returncode, 0, proc.stderr)
-        self.assertRegex(proc.stdout, r"\d+/24 checks ok")
+        self.assertRegex(proc.stdout, r"\d+/26 checks ok")
         self.assertIn("failed: ", proc.stdout)
         self.assertIn("tests_runner", proc.stdout)
         self.assertIn("retry in ", proc.stdout)
