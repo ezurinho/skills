@@ -2,6 +2,40 @@
 
 All notable changes to this repo.
 
+## 1.26.0 - 2026-12-31
+
+- Add a new report `.agent/skill-warning-tags.md` with warning counts by
+  skill tag: the top 20 tags by warning skill count with total skills and
+  warning share. It is written once ten or more tags have a skill with
+  warnings.
+- Add the `skill_warning_tags_report` check and the
+  `write_warning_tags_report` action. The skill scan now counts warning
+  skills by tag in `tag_warning_counts` and `warning_tagged_skills` and
+  keeps them in scan cache v17.
+- Improve status: `status` now shows the no-op win count for each kind
+  and scope, so no-op wins that count half in the rate are easy to see.
+- Add `--source` and `--tool` filters to `find_skill.py`, so skill
+  search can filter by source and tool with text, JSON and counts output.
+- The observation snapshot keeps the warning tags report state.
+- Add 4 tests to `tools/test_tools.py` (150 in total).
+- Real agent run: wrote `.agent/skill-warning-tags.md` (16,220 skills:
+  1,702 with tags, 15,219 with warnings, 972 with tags, 2,608 tags with
+  warnings; top tags: `mcp` 112 of 250, `sql` 109 of 111, `csv` 107 of
+  108; top 20 tags listed), `.agent/overview.md` (16,220 skills and 18
+  reports) and `.agent/README.md` with 20 files. Report lines:
+  `agent: Write warning tags report · hit rate 100% (49/49) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (50/50) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (51/51) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (51/51) · 0 blocked`.
+  `status` shows `confidence: 93% (51 tries)`,
+  `explore confidence: 75% (12.0 weighted tries)` and
+  `explore margin: 0.0250` with memory clean (51 history entries,
+  0 blocked) and 33/35 checks ok (failed: `skills_check`,
+  `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-warning-tags.md` for 1.26.0.
+
 ## 1.25.0 - 2026-12-31
 
 - Add a new report `.agent/skill-author-risks.md` with high and critical

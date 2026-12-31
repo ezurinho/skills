@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Find skills by word, risk, tag or author, and count skills by risk and tag."""
+"""Find skills by word, risk, tag, author, source or tool, and count skills by risk and tag."""
 
 import argparse
 import collections
@@ -30,12 +30,14 @@ def snippet(text, limit=SNIPPET_CHARS):
     return text[:limit].rstrip() + "..."
 
 
-def load_matches(root, query="", risk=None, tag=None, author=None):
+def load_matches(root, query="", risk=None, tag=None, author=None, source=None, tool=None):
     """Return sorted (score, folder_lower, item) rows for the filters."""
     words = [word.lower() for word in query.split() if word]
     risk_filter = risk.strip().lower() if risk else None
     tag_filter = tag.strip().lower() if tag else None
     author_filter = author.strip().lower() if author else None
+    source_filter = source.strip().lower() if source else None
+    tool_filter = tool.strip().lower() if tool else None
 
     def check_one(item):
         folder, path = item
@@ -61,6 +63,11 @@ def load_matches(root, query="", risk=None, tag=None, author=None):
         if tag_filter is not None and tag_filter not in tags_lower:
             return None
         if author_filter is not None and author_value.strip().lower() != author_filter:
+            return None
+        if source_filter is not None and source_value.strip().lower() != source_filter:
+            return None
+        tools_lower = [value.lower() for value in tools]
+        if tool_filter is not None and tool_filter not in tools_lower:
             return None
 
         haystack = " ".join([
@@ -102,9 +109,9 @@ def load_matches(root, query="", risk=None, tag=None, author=None):
     return matches
 
 
-def search_skills(root, query="", risk=None, tag=None, author=None, limit=20):
+def search_skills(root, query="", risk=None, tag=None, author=None, source=None, tool=None, limit=20):
     """Return (results, total_matches) for the given search."""
-    matches = load_matches(root, query=query, risk=risk, tag=tag, author=author)
+    matches = load_matches(root, query=query, risk=risk, tag=tag, author=author, source=source, tool=tool)
     total = len(matches)
     results = [item[2] for item in matches]
     if limit > 0:
@@ -112,9 +119,9 @@ def search_skills(root, query="", risk=None, tag=None, author=None, limit=20):
     return results, total
 
 
-def count_skills(root, query="", risk=None, tag=None, author=None):
+def count_skills(root, query="", risk=None, tag=None, author=None, source=None, tool=None):
     """Return counts by risk and tag for all matching skills."""
-    matches = load_matches(root, query=query, risk=risk, tag=tag, author=author)
+    matches = load_matches(root, query=query, risk=risk, tag=tag, author=author, source=source, tool=tool)
     risk_counts = collections.Counter()
     tag_counts = collections.Counter()
     for _, _, item in matches:
@@ -176,12 +183,14 @@ def main(argv=None):
         sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
     parser = argparse.ArgumentParser(
-        description="Find skills by word in name, description, tags, author or risk."
+        description="Find skills by word in name, description, tags, author or risk, with source and tool filters."
     )
     parser.add_argument("words", nargs="*", help="words to find (all must match)")
     parser.add_argument("--risk", help="only skills with this risk value")
     parser.add_argument("--tag", help="only skills with this tag")
     parser.add_argument("--author", help="only skills with this author")
+    parser.add_argument("--source", help="only skills with this source")
+    parser.add_argument("--tool", help="only skills with this tool")
     parser.add_argument(
         "--limit",
         type=int,
@@ -223,6 +232,8 @@ def main(argv=None):
             risk=args.risk,
             tag=args.tag,
             author=args.author,
+            source=args.source,
+            tool=args.tool,
         )
         if args.json:
             tags = list(counts["tags"].items())
@@ -244,6 +255,8 @@ def main(argv=None):
         risk=args.risk,
         tag=args.tag,
         author=args.author,
+        source=args.source,
+        tool=args.tool,
         limit=args.limit,
     )
     if args.json:

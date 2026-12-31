@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 16
+SCAN_CACHE_VERSION = 17
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -107,6 +107,9 @@ TAG_RISKS_REPORT_LIMIT = 20
 AUTHOR_RISKS_REPORT_PATH = ".agent/skill-author-risks.md"
 AUTHOR_RISKS_REPORT_MIN_AUTHORS = 10
 AUTHOR_RISKS_REPORT_LIMIT = 20
+WARNING_TAGS_REPORT_PATH = ".agent/skill-warning-tags.md"
+WARNING_TAGS_REPORT_MIN_TAGS = 10
+WARNING_TAGS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -132,6 +135,7 @@ AGENT_INDEX_FILES = (
     ("skill-description-lengths.md", "Description length groups and the shortest skill descriptions."),
     ("skill-source-risks.md", "High and critical risk counts by skill source."),
     ("skill-warning-skills.md", "Warning counts per skill and the skills with the most warnings."),
+    ("skill-warning-tags.md", "Warning counts by skill tag and the tags with the most warning skills."),
     ("skill-tag-risks.md", "High and critical risk counts by skill tag."),
     ("skill-author-risks.md", "High and critical risk counts by skill author."),
 )
@@ -469,12 +473,17 @@ def _explored_stats(history):
     }
 
 
-def _noop_wins(history):
-    """Return how many wins changed nothing."""
+def _noop_wins(history, kind=None, context=None):
+    """Return how many wins changed nothing, optionally for one kind or scope."""
     count = 0
     for entry in history or []:
-        if isinstance(entry, dict) and entry.get("ok") and entry.get("changed") is False:
-            count += 1
+        if not isinstance(entry, dict) or not entry.get("ok") or entry.get("changed") is not False:
+            continue
+        if kind is not None and entry.get("kind") != kind:
+            continue
+        if context is not None and entry.get("context") != context:
+            continue
+        count += 1
     return count
 
 
@@ -521,6 +530,7 @@ def summarize(memory, now=None):
             "confidence": round(confidence(k_tries), 4),
             "recent_confidence": round(confidence(k_effective_tries), 4),
             "effective_tries": round(k_effective_tries, 3),
+            "noop_wins": _noop_wins(history, kind),
             "recent": _recent_outcomes(history, kind),
             "avg_seconds": round(avg_seconds, 3) if avg_seconds is not None else None,
         }
@@ -547,6 +557,7 @@ def summarize(memory, now=None):
                     "confidence": round(confidence(c_tries), 4),
                     "recent_confidence": round(confidence(c_effective_tries), 4),
                     "effective_tries": round(c_effective_tries, 3),
+                    "noop_wins": _noop_wins(history, kind, context),
                     "recent": _recent_outcomes(history, kind, context),
                 }
     blocked = []
@@ -2234,6 +2245,114 @@ def warning_skills_report_info(root, scan):
     )
 
 
+def warning_tags_report_data(scan):
+    """Return the data shown in the skill warning tag report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    tagged = _int(scan.get("tagged_skills"))
+    with_warnings = _int(scan.get("with_warnings"))
+    warning_tagged = _int(scan.get("warning_tagged_skills"))
+    warning_counts = scan.get("tag_warning_counts") or {}
+    tag_counts = scan.get("tag_counts") or {}
+    rows = []
+    for tag, count in warning_counts.items():
+        warning_count = max(_int(count), 0)
+        if warning_count <= 0:
+            continue
+        total_count = max(_int(tag_counts.get(tag)), 0)
+        share = round(warning_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(tag), warning_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0].lower()))
+    tag_total = len(rows)
+    rows = rows[:WARNING_TAGS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "tagged": tagged,
+        "with_warnings": with_warnings,
+        "warning_tagged": warning_tagged,
+        "tags": tag_total,
+        "rows": rows,
+    }
+
+
+def _warning_tags_report_needed(data):
+    return data["tags"] >= WARNING_TAGS_REPORT_MIN_TAGS
+
+
+def warning_tags_report_text(data):
+    """Return the markdown text of the skill warning tag report."""
+    data = data or {}
+    lines = [
+        "# Skill warning tags",
+        "",
+        "Warning counts by skill tag.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('tagged')):,} with tags, "
+        f"{_int(data.get('with_warnings')):,} with warnings, "
+        f"{_int(data.get('warning_tagged')):,} with tags, "
+        f"{_int(data.get('tags')):,} tags with warnings.",
+        "",
+        f"Top {WARNING_TAGS_REPORT_LIMIT} tags by warning skill count.",
+        "",
+        "| Tag | Skills with warnings | Total skills | Warning share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for tag, warning_count, total, share in rows:
+            lines.append(
+                f"| `{_md_cell(tag)}` | {_int(warning_count):,} | {_int(total):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def warning_tags_report_info(root, scan):
+    """Check the skill warning tag report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "with_warnings": 0,
+            "tagged": 0,
+            "tags": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = warning_tags_report_data(scan)
+    base = {
+        "with_warnings": data["with_warnings"],
+        "tagged": data["warning_tagged"],
+        "tags": data["tags"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _warning_tags_report_needed(data):
+        return dict(base, ok=True, detail="no warning tags report needed yet")
+    path = os.path.join(root, WARNING_TAGS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == warning_tags_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['warning_tagged']:,} skills with warnings and tags in {data['tags']:,} tags"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {WARNING_TAGS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {WARNING_TAGS_REPORT_PATH} is missing or old",
+    )
+
+
 def tag_risks_report_data(scan):
     """Return the data shown in the skill tag risk report."""
     scan = scan or {}
@@ -3051,8 +3170,12 @@ def _load_scan_cache(path, fingerprint):
     clean["tag_risky_counts"] = {
         str(k): _int(v) for k, v in (scan.get("tag_risky_counts") or {}).items()
     }
+    clean["tag_warning_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("tag_warning_counts") or {}).items()
+    }
     clean["tagged_skills"] = _int(scan.get("tagged_skills"))
     clean["risky_tagged_skills"] = _int(scan.get("risky_tagged_skills"))
+    clean["warning_tagged_skills"] = _int(scan.get("warning_tagged_skills"))
     clean["untagged_skills"] = _int(scan.get("untagged_skills"))
     clean["tool_counts"] = {str(k): _int(v) for k, v in (scan.get("tool_counts") or {}).items()}
     clean["tooled_skills"] = _int(scan.get("tooled_skills"))
@@ -3187,8 +3310,12 @@ def _scan_skills(root, opts):
         "tag_risky_counts": {
             str(k): _int(v) for k, v in (result.get("tag_risky_counts") or {}).items()
         },
+        "tag_warning_counts": {
+            str(k): _int(v) for k, v in (result.get("tag_warning_counts") or {}).items()
+        },
         "tagged_skills": _int(result.get("tagged_skills")),
         "risky_tagged_skills": _int(result.get("risky_tagged_skills")),
+        "warning_tagged_skills": _int(result.get("warning_tagged_skills")),
         "untagged_skills": _int(result.get("untagged_skills")),
         "tool_counts": {str(k): _int(v) for k, v in (result.get("tool_counts") or {}).items()},
         "tooled_skills": _int(result.get("tooled_skills")),
@@ -3923,6 +4050,14 @@ def observe(options=None):
             "detail": warning_skills_report["detail"],
         }
     )
+    warning_tags_report = warning_tags_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_warning_tags_report",
+            "ok": warning_tags_report["ok"],
+            "detail": warning_tags_report["detail"],
+        }
+    )
     tag_risks_report = tag_risks_report_info(root, scan)
     checks.append(
         {
@@ -4077,6 +4212,12 @@ def observe(options=None):
         "with_warnings": warning_skills_report["with_warnings"],
         "warnings": warning_skills_report["warnings"],
         "report_current": warning_skills_report["report_current"],
+    }
+    metrics["warning_tags_report"] = {
+        "with_warnings": warning_tags_report["with_warnings"],
+        "tagged": warning_tags_report["tagged"],
+        "tags": warning_tags_report["tags"],
+        "report_current": warning_tags_report["report_current"],
     }
     metrics["tag_risks_report"] = {
         "risky": tag_risks_report["risky"],
@@ -4684,6 +4825,29 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    warning_tags_report = metrics.get("warning_tags_report") or {}
+    warning_tagged = _int(warning_tags_report.get("tagged"))
+    warning_tag_tags = _int(warning_tags_report.get("tags"))
+    if (
+        warning_tag_tags >= WARNING_TAGS_REPORT_MIN_TAGS
+        and not warning_tags_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_warning_tags_report",
+                WARNING_TAGS_REPORT_PATH,
+                "Write warning tags report",
+                f"{warning_tagged:,} skills with warnings and tags in {warning_tag_tags:,} tags; "
+                f"{WARNING_TAGS_REPORT_PATH} is missing or old",
+                f"{WARNING_TAGS_REPORT_PATH} lists warning counts by skill tag",
+                0.22,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -4699,6 +4863,7 @@ def decide(observation, memory=None, options=None):
         "write_description_length_report",
         "write_source_risk_report",
         "write_warning_skills_report",
+        "write_warning_tags_report",
         "write_tag_risk_report",
         "write_author_risk_report",
         "write_risk_report",
@@ -5620,6 +5785,40 @@ def _act_write_warning_skills_report(root, opts, dry_run):
     }
 
 
+def _act_write_warning_tags_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = warning_tags_report_data(scan)
+    if not _warning_tags_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no warning tags report needed yet"}
+    path = os.path.join(root, WARNING_TAGS_REPORT_PATH)
+    new_text = warning_tags_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['warning_tagged']:,} skills with warnings and tags in {data['tags']:,} tags"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"warning tags report is up to date ({data['warning_tagged']:,} skills with warnings and tags)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {WARNING_TAGS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {WARNING_TAGS_REPORT_PATH}",
+    }
+
+
 def _act_write_tag_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     data = tag_risks_report_data(scan)
@@ -6027,6 +6226,8 @@ def act(candidate, options=None):
             return _act_write_source_risk_report(root, opts, dry_run)
         if kind == "write_warning_skills_report":
             return _act_write_warning_skills_report(root, opts, dry_run)
+        if kind == "write_warning_tags_report":
+            return _act_write_warning_tags_report(root, opts, dry_run)
         if kind == "write_tag_risk_report":
             return _act_write_tag_risk_report(root, opts, dry_run)
         if kind == "write_author_risk_report":
@@ -6387,6 +6588,7 @@ def observation_snapshot(observation):
     description_length_report = metrics.get("description_length_report") or {}
     source_risks_report = metrics.get("source_risks_report") or {}
     warning_skills_report = metrics.get("warning_skills_report") or {}
+    warning_tags_report = metrics.get("warning_tags_report") or {}
     tag_risks_report = metrics.get("tag_risks_report") or {}
     author_risks_report = metrics.get("author_risks_report") or {}
     errors = list(observation.get("errors") or [])
@@ -6496,6 +6698,12 @@ def observation_snapshot(observation):
             "with_warnings": _int(warning_skills_report.get("with_warnings")),
             "warnings": _int(warning_skills_report.get("warnings")),
             "report_current": bool(warning_skills_report.get("report_current")),
+        },
+        "warning_tags_report": {
+            "with_warnings": _int(warning_tags_report.get("with_warnings")),
+            "tagged": _int(warning_tags_report.get("tagged")),
+            "tags": _int(warning_tags_report.get("tags")),
+            "report_current": bool(warning_tags_report.get("report_current")),
         },
         "tag_risks_report": {
             "risky": _int(tag_risks_report.get("risky")),
@@ -6728,6 +6936,8 @@ def main(argv=None):
                     avg_text = (
                         f" · avg {avg_seconds:.2f}s" if isinstance(avg_seconds, (int, float)) else ""
                     )
+                    noop = stats.get("noop_wins") or 0
+                    noop_text = f" · no-op wins {noop}" if noop else ""
                     print(
                         f"    {kind}: {stats.get('wins', 0)} wins, "
                         f"{stats.get('losses', 0)} losses, {stats.get('tries', 0)} tries · "
@@ -6735,10 +6945,12 @@ def main(argv=None):
                         f"confidence {int(round(stats.get('confidence', 0.0) * 100))}% · "
                         f"recent confidence {int(round(stats.get('recent_confidence', 0.0) * 100))}% · "
                         f"streak {stats.get('streak', 0)} · "
-                        f"recent {stats.get('recent') or '-'}{avg_text}"
+                        f"recent {stats.get('recent') or '-'}{noop_text}{avg_text}"
                     )
                     for context in sorted((summary.get("contexts") or {}).get(kind, {})):
                         ctx = summary["contexts"][kind][context]
+                        noop = ctx.get("noop_wins") or 0
+                        noop_text = f" · no-op wins {noop}" if noop else ""
                         print(
                             f"      [{context}] {ctx.get('wins', 0)} wins, "
                             f"{ctx.get('losses', 0)} losses, {ctx.get('tries', 0)} tries · "
@@ -6746,7 +6958,7 @@ def main(argv=None):
                             f"confidence {int(round(ctx.get('confidence', 0.0) * 100))}% · "
                             f"recent confidence {int(round(ctx.get('recent_confidence', 0.0) * 100))}% · "
                             f"streak {ctx.get('streak', 0)} · "
-                            f"recent {ctx.get('recent') or '-'}"
+                            f"recent {ctx.get('recent') or '-'}{noop_text}"
                         )
             if summary["blocked"]:
                 print("  blocked:")
