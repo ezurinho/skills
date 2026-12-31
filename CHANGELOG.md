@@ -2,6 +2,46 @@
 
 All notable changes to this repo.
 
+## 1.29.0 - 2026-12-31
+
+- Add a new report `.agent/skill-warning-sources.md` with warning counts by
+  skill source: the top 20 sources by warning skill count with total skills
+  and warning share. It is written once ten or more sources have a skill
+  with warnings.
+- Add the `skill_warning_sources_report` check and the
+  `write_warning_sources_report` action. The skill scan now counts warning
+  skills by source in `source_warning_counts` and `warning_sourced_skills`
+  and keeps them in scan cache v20.
+- Improve status: `status` now shows the recent wins and tries next to the
+  recent win rate for each kind and scope (for example
+  `recent rate 60% (2/3)`), so the smoothed rate is easy to read.
+- Add `--sort` to `list_by_tag.py` with `relevance`, `name`, `risk` and
+  `date` modes, so tag skill lists can order results by name, risk or
+  newest date.
+- The observation snapshot keeps the warning sources report state.
+- Add 3 tests to `tools/test_tools.py` (161 in total).
+- Real agent run: wrote `.agent/skill-warning-sources.md` (16,220 skills:
+  2,972 with a source, 15,219 with warnings, 2,242 with a source, 625
+  sources with warnings; top sources: `community` 704 of 1,054, `self` 533
+  of 743, `https://github.com/BagelHole/DevOps-Security-Agent-Skills` 150 of
+  150, `vibeship-spawner-skills (Apache 2.0)` 45 of 45,
+  `https://github.com/zhaoxuya520/reverse-skill` 41 of 41; top 20 sources
+  listed), `.agent/overview.md` (16,220 skills and 21 reports) and
+  `.agent/README.md` with 23 files. Report lines:
+  `agent: Write warning sources report · hit rate 100% (58/58) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (59/59) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (60/60) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (60/60) · 0 blocked`.
+  `status` shows `confidence: 94% (60 tries)`,
+  `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250`, recent win rates with wins and tries for each
+  kind and scope (for example `recent rate 86% (5/5)`) with memory clean
+  (60 history entries, 0 blocked) and 36/38 checks ok (failed:
+  `skills_check`, `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-warning-sources.md` for 1.29.0.
+
 ## 1.28.0 - 2026-12-31
 
 - Add a new report `.agent/skill-warning-tools.md` with warning counts by

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""List tags with counts, or list the skills that have a tag, with risk, source and tool filters."""
+"""List tags with counts, or list the skills that have a tag, with risk, source, tool and sort options."""
 
 import argparse
 import json
@@ -29,13 +29,13 @@ def tag_counts(root, risk=None, source=None, tool=None):
     return counts["total"], counts["tags"]
 
 
-def list_by_tags(root, tags, risk=None, source=None, tool=None, limit=0):
+def list_by_tags(root, tags, risk=None, source=None, tool=None, limit=0, sort="relevance"):
     """Return (items, total) for skills that have every tag in tags."""
     wanted = clean_tags(tags)
     if not wanted:
         return [], 0
     items, _ = find_skill.search_skills(
-        root, tag=wanted[0], risk=risk, source=source, tool=tool, limit=0
+        root, tag=wanted[0], risk=risk, source=source, tool=tool, limit=0, sort=sort
     )
     if len(wanted) > 1:
         rest = wanted[1:]
@@ -104,7 +104,7 @@ def main(argv=None):
         sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
     parser = argparse.ArgumentParser(
-        description="List tags with counts, or list the skills that have a tag, with risk, source and tool filters."
+        description="List tags with counts, or list the skills that have a tag, with risk, source, tool and sort options."
     )
     parser.add_argument(
         "tags",
@@ -114,6 +114,12 @@ def main(argv=None):
     parser.add_argument("--risk", help="only skills with this risk value")
     parser.add_argument("--source", help="only skills with this source")
     parser.add_argument("--tool", help="only skills with this tool")
+    parser.add_argument(
+        "--sort",
+        choices=find_skill.SORT_MODES,
+        default="relevance",
+        help="order for the skill list: relevance, name, risk or date (default: relevance)",
+    )
     parser.add_argument(
         "--top",
         type=int,
@@ -164,6 +170,7 @@ def main(argv=None):
         source=args.source,
         tool=args.tool,
         limit=args.limit,
+        sort=args.sort,
     )
     if args.json:
         print(json.dumps(items, indent=2, ensure_ascii=False))
