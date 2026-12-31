@@ -3,6 +3,7 @@
 Files the repo agent (tools/agent.py) keeps in this folder. The agent runs with no LLM.
 
 - `memory.json`: Learned outcomes, blocks and the last observation snapshot.
+- `overview.md`: Short summary of the skills library and the agent reports.
 - `duplicate-skills.md`: Review list of skill folders that share a cleaned name.
 - `skill-errors.md`: Review list of skills with errors.
 - `skill-warnings.md`: Warning counts by type.

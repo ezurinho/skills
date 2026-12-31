@@ -53,10 +53,13 @@ SKILL_NAMES_REPORT_PATH = ".agent/skill-names.md"
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
+OVERVIEW_REPORT_PATH = ".agent/overview.md"
+OVERVIEW_MIN_REPORTS = 4
 AGENT_INDEX_PATH = ".agent/README.md"
 AGENT_INDEX_MIN_REPORTS = 2
 AGENT_INDEX_FILES = (
     ("memory.json", "Learned outcomes, blocks and the last observation snapshot."),
+    ("overview.md", "Short summary of the skills library and the agent reports."),
     ("duplicate-skills.md", "Review list of skill folders that share a cleaned name."),
     ("skill-errors.md", "Review list of skills with errors."),
     ("skill-warnings.md", "Warning counts by type."),
@@ -1258,6 +1261,139 @@ def description_report_info(root, scan):
     )
 
 
+def overview_data(root, scan, dups, names_info):
+    """Return the data shown in the overview report."""
+    scan = scan or {}
+    counts = scan.get("risk_counts") or {}
+    groups = _description_groups(scan)
+    folder = os.path.join(root, ".agent")
+    reports = [
+        name
+        for name in REPORT_FILES
+        if name != "overview.md" and os.path.isfile(os.path.join(folder, name))
+    ]
+    return {
+        "total": _int(scan.get("total")),
+        "clean": _int(scan.get("clean")),
+        "with_errors": _int(scan.get("with_errors")),
+        "with_warnings": _int(scan.get("with_warnings")),
+        "errors": _int(scan.get("errors")),
+        "warnings": _int(scan.get("warnings")),
+        "error_kinds": {str(k): _int(v) for k, v in (scan.get("error_kinds") or {}).items()},
+        "risk_counts": {key: _int(counts.get(key)) for key in RISK_ORDER},
+        "dup_groups": len((dups or {}).get("groups") or []),
+        "dup_folders": _int((dups or {}).get("folders")),
+        "desc_groups": len(groups),
+        "desc_skills": sum(len(group["items"]) for group in groups),
+        "name_folders": len((names_info or {}).get("items") or []),
+        "reports": reports,
+    }
+
+
+def overview_report_text(data):
+    """Return the markdown text of the skills overview report."""
+    data = data or {}
+    lines = [
+        "# Skills overview",
+        "",
+        "Short summary of the skills library from the repo agent.",
+        "",
+        f"- Skills: {_int(data.get('total')):,}",
+        f"- Clean: {_int(data.get('clean')):,}",
+        f"- With errors: {_int(data.get('with_errors')):,} ({_int(data.get('errors')):,} errors)",
+        f"- With warnings: {_int(data.get('with_warnings')):,} ({_int(data.get('warnings')):,} warnings)",
+        f"- Duplicate names: {_int(data.get('dup_groups')):,} groups ({_int(data.get('dup_folders')):,} folders)",
+        f"- Duplicate descriptions: {_int(data.get('desc_groups')):,} groups ({_int(data.get('desc_skills')):,} skills)",
+        f"- Folder names to review: {_int(data.get('name_folders')):,}",
+        "",
+        "## Risks",
+        "",
+        "| Risk | Skills |",
+        "| --- | --- |",
+    ]
+    counts = data.get("risk_counts") or {}
+    rows = 0
+    for key in RISK_ORDER:
+        count = _int(counts.get(key))
+        if count:
+            lines.append(f"| `{key}` | {count:,} |")
+            rows += 1
+    if not rows:
+        lines.append("| none | 0 |")
+    lines.extend(["", "## Errors by type", "", "| Error | Skills |", "| --- | --- |"])
+    error_kinds = data.get("error_kinds") or {}
+    if error_kinds:
+        for message, count in sorted(error_kinds.items(), key=lambda item: (-_int(item[1]), item[0])):
+            lines.append(f"| `{_md_cell(message)}` | {_int(count):,} |")
+    else:
+        lines.append("| none | 0 |")
+    lines.extend(["", "## Reports", ""])
+    reports = data.get("reports") or []
+    if reports:
+        descriptions = dict(AGENT_INDEX_FILES)
+        for name in reports:
+            description = descriptions.get(name)
+            if description:
+                lines.append(f"- `{name}`: {description}")
+            else:
+                lines.append(f"- `{name}`")
+    else:
+        lines.append("No agent reports yet.")
+    return "\n".join(lines) + "\n"
+
+
+def overview_report_info(root, scan, dups, names_info):
+    """Check the overview report against the current scan and reports."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "reports": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    if (dups or {}).get("error"):
+        return {
+            "ok": False,
+            "reports": 0,
+            "report_current": False,
+            "error": dups["error"],
+            "detail": "cannot list skill folders: " + str(dups["error"]),
+        }
+    if (names_info or {}).get("error"):
+        return {
+            "ok": False,
+            "reports": 0,
+            "report_current": False,
+            "error": names_info["error"],
+            "detail": "cannot list skill folders: " + str(names_info["error"]),
+        }
+    data = overview_data(root, scan, dups, names_info)
+    count = len(data["reports"])
+    base = {"reports": count, "report_current": False, "error": None}
+    if count < OVERVIEW_MIN_REPORTS:
+        return dict(base, ok=True, detail="no overview needed yet")
+    path = os.path.join(root, OVERVIEW_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == overview_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{data['total']:,} skills and {count} reports listed in {OVERVIEW_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{data['total']:,} skills and {count} reports; {OVERVIEW_REPORT_PATH} is missing or old",
+    )
+
+
 def tool_files(root):
     """Return (tools folder or None, list of tool script names)."""
     tools_dir = os.path.join(root, "tools")
@@ -2302,6 +2438,14 @@ def observe(options=None):
             "detail": description_report["detail"],
         }
     )
+    overview_report = overview_report_info(root, scan, dups, names_info)
+    checks.append(
+        {
+            "name": "overview_report",
+            "ok": overview_report["ok"],
+            "detail": overview_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -2390,6 +2534,10 @@ def observe(options=None):
         "groups": description_report["groups"],
         "skills": description_report["skills"],
         "report_current": description_report["report_current"],
+    }
+    metrics["overview_report"] = {
+        "reports": overview_report["reports"],
+        "report_current": overview_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -2708,6 +2856,27 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    overview_report = metrics.get("overview_report") or {}
+    overview_reports = _int(overview_report.get("reports"))
+    if (
+        overview_reports >= OVERVIEW_MIN_REPORTS
+        and not overview_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_overview_report",
+                OVERVIEW_REPORT_PATH,
+                "Write overview report",
+                f"{overview_reports} reports exist; {OVERVIEW_REPORT_PATH} is missing or old",
+                f"{OVERVIEW_REPORT_PATH} shows the current library summary",
+                0.34,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -2716,6 +2885,7 @@ def decide(observation, memory=None, options=None):
         "write_skill_names_report",
         "write_risk_report",
         "write_description_report",
+        "write_overview_report",
     )
     pending_reports = any(item.get("kind") in report_kinds for item in candidates)
     if (
@@ -3376,6 +3546,48 @@ def _act_write_description_report(root, opts, dry_run):
     }
 
 
+def _act_write_overview_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    if not isinstance(scan, dict):
+        return {"ok": False, "changed": False, "detail": "skills scan failed"}
+    try:
+        skills = skill_meta.list_skills(root)
+    except OSError as exc:
+        return {"ok": False, "changed": False, "detail": "cannot list skill folders: " + str(exc)}
+    dups = duplicates_info(root, skills=skills)
+    if dups.get("error"):
+        return {"ok": False, "changed": False, "detail": "cannot list skill folders: " + dups["error"]}
+    skip = {folder for group in dups["groups"] for folder in group.get("folders") or []}
+    names_info = skill_names_info(root, skills=skills, skip_folders=skip)
+    if names_info.get("error"):
+        return {"ok": False, "changed": False, "detail": "cannot list skill folders: " + names_info["error"]}
+    data = overview_data(root, scan, dups, names_info)
+    if len(data["reports"]) < OVERVIEW_MIN_REPORTS:
+        return {"ok": True, "changed": False, "detail": "no overview needed yet"}
+    path = os.path.join(root, OVERVIEW_REPORT_PATH)
+    new_text = overview_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    if existing == new_text:
+        return {"ok": True, "changed": False, "detail": "overview report is up to date"}
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write overview of {data['total']:,} skills to {OVERVIEW_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote overview of {data['total']:,} skills to {OVERVIEW_REPORT_PATH}",
+    }
+
+
 def _act_write_agent_readme(root, dry_run):
     files = _agent_index_files(root)
     reports = [name for name, _ in files if name != "memory.json"]
@@ -3586,6 +3798,8 @@ def act(candidate, options=None):
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
             return _act_write_description_report(root, opts, dry_run)
+        if kind == "write_overview_report":
+            return _act_write_overview_report(root, opts, dry_run)
         if kind == "write_agent_readme":
             return _act_write_agent_readme(root, dry_run)
     except (OSError, UnicodeDecodeError, ValueError) as exc:
@@ -3777,6 +3991,20 @@ def _scope_streak(memory, kind, context):
     return count
 
 
+def _explore_tries(memory, kind, context, now_dt=None):
+    """Return time-weighted tries for one scope, for near-tie exploration."""
+    entries = [
+        entry
+        for entry in _scope_entries((memory or {}).get("history") or [], kind, context)
+        if isinstance(entry, dict) and "ok" in entry
+    ]
+    if entries:
+        if now_dt is None:
+            now_dt = datetime.datetime.now(datetime.timezone.utc)
+        return sum(_outcome_weight(entry, now_dt) for entry in entries[-RECENCY_WINDOW:])
+    return _context_tries(memory, kind, context)
+
+
 def _pick_candidate(candidates, memory):
     """Pick the best open candidate, exploring on a near tie or after a failure."""
     if not candidates:
@@ -3789,7 +4017,7 @@ def _pick_candidate(candidates, memory):
 
     def rank(candidate):
         streak = _scope_streak(memory, candidate.get("kind"), candidate.get("context"))
-        tries = _context_tries(memory, candidate.get("kind"), candidate.get("context"))
+        tries = _explore_tries(memory, candidate.get("kind"), candidate.get("context"))
         return (streak > 0, tries)
 
     best = top
@@ -3819,6 +4047,7 @@ def observation_snapshot(observation):
     docs_reports = metrics.get("docs_reports") or {}
     risk_report = metrics.get("risk_report") or {}
     description_report = metrics.get("description_report") or {}
+    overview_report = metrics.get("overview_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -3873,6 +4102,10 @@ def observation_snapshot(observation):
             "groups": _int(description_report.get("groups")),
             "skills": _int(description_report.get("skills")),
             "report_current": bool(description_report.get("report_current")),
+        },
+        "overview_report": {
+            "reports": _int(overview_report.get("reports")),
+            "report_current": bool(overview_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,

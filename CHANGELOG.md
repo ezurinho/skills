@@ -2,6 +2,26 @@
 
 All notable changes to this repo.
 
+## 1.14.0 - 2026-12-30
+
+- Add a new report `.agent/overview.md` with a short summary of the
+  skills library: counts, risk counts, errors by type and the reports.
+  It is written once four or more reports exist.
+- Add the `overview_report` check and the `write_overview_report` action.
+  It waits until safe skill fixes and risk word fixes are done.
+- Make exploration time-aware: the near-tie tie-break uses time-weighted
+  scope tries, so old tries fade and the agent explores those scopes
+  again.
+- Keep the overview report state in the memory observation snapshot.
+- Add 3 tests to `tools/test_tools.py` (106 in total).
+- Real agent run: wrote `.agent/overview.md` (summary of 16,220 skills)
+  and `.agent/README.md` with 8 files. Report lines:
+  `agent: Write overview report · hit rate 100% (14/14) · 0 blocked`
+  and `agent: Write agent index · hit rate 100% (15/15) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (15/15) · 0 blocked`.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md` and `.agent/overview.md` for 1.14.0.
+
 ## 1.13.0 - 2026-12-30
 
 - Add a new report `.agent/skill-descriptions.md` that lists skills that

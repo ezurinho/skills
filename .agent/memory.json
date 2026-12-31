@@ -44,10 +44,10 @@
       "streak": 0
     },
     "write_agent_readme": {
-      "wins": 3,
+      "wins": 4,
       "losses": 0,
-      "tries": 3,
-      "last": "2026-12-31T00:08:50Z",
+      "tries": 4,
+      "last": "2026-12-31T01:21:44Z",
       "streak": 0
     },
     "write_risk_report": {
@@ -62,6 +62,13 @@
       "losses": 0,
       "tries": 1,
       "last": "2026-12-31T00:00:21Z",
+      "streak": 0
+    },
+    "write_overview_report": {
+      "wins": 1,
+      "losses": 0,
+      "tries": 1,
+      "last": "2026-12-31T01:06:57Z",
       "streak": 0
     }
   },
@@ -122,10 +129,10 @@
     },
     "write_agent_readme": {
       ".agent/README.md": {
-        "wins": 3,
+        "wins": 4,
         "losses": 0,
-        "tries": 3,
-        "last": "2026-12-31T00:08:50Z",
+        "tries": 4,
+        "last": "2026-12-31T01:21:44Z",
         "streak": 0
       }
     },
@@ -144,6 +151,15 @@
         "losses": 0,
         "tries": 1,
         "last": "2026-12-31T00:00:21Z",
+        "streak": 0
+      }
+    },
+    "write_overview_report": {
+      ".agent/overview.md": {
+        "wins": 1,
+        "losses": 0,
+        "tries": 1,
+        "last": "2026-12-31T01:06:57Z",
         "streak": 0
       }
     }
@@ -284,12 +300,36 @@
       "explored": false,
       "detail": "wrote .agent/README.md with 7 files",
       "seconds": 0.004
+    },
+    {
+      "ts": "2026-12-31T01:06:57Z",
+      "kind": "write_overview_report",
+      "title": "Write overview report",
+      "context": ".agent/overview.md",
+      "score": 0.21250000000000002,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote overview of 16,220 skills to .agent/overview.md",
+      "seconds": 3.834
+    },
+    {
+      "ts": "2026-12-31T01:21:44Z",
+      "kind": "write_agent_readme",
+      "title": "Write agent index",
+      "context": ".agent/README.md",
+      "score": 0.28913043478260864,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote .agent/README.md with 8 files",
+      "seconds": 0.003
     }
   ],
   "last_observation": {
-    "timestamp": "2026-12-31T00:08:58Z",
-    "version": "1.13.0",
-    "checks_ok": 18,
+    "timestamp": "2026-12-31T01:21:54Z",
+    "version": "1.14.0",
+    "checks_ok": 19,
     "checks_failed": [
       "skills_check",
       "duplicate_skills"
@@ -305,8 +345,8 @@
       "risk_words": 0
     },
     "tests": {
-      "total": 103,
-      "passed": 103,
+      "total": 106,
+      "passed": 106,
       "failed": 0
     },
     "duplicates": {
@@ -327,11 +367,11 @@
     },
     "agent_readme": {
       "ok": true,
-      "reports": 6
+      "reports": 7
     },
     "docs_reports": {
       "ok": true,
-      "reports": 6
+      "reports": 7
     },
     "risk_report": {
       "high_critical": 1568,
@@ -341,6 +381,10 @@
     "description_report": {
       "groups": 168,
       "skills": 346,
+      "report_current": true
+    },
+    "overview_report": {
+      "reports": 6,
       "report_current": true
     },
     "errors": [

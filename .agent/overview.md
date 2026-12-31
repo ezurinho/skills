@@ -1,0 +1,38 @@
+# Skills overview
+
+Short summary of the skills library from the repo agent.
+
+- Skills: 16,220
+- Clean: 728
+- With errors: 321 (321 errors)
+- With warnings: 15,219 (55,480 warnings)
+- Duplicate names: 31 groups (62 folders)
+- Duplicate descriptions: 168 groups (346 skills)
+- Folder names to review: 261
+
+## Risks
+
+| Risk | Skills |
+| --- | --- |
+| `critical` | 1,568 |
+| `low` | 1,325 |
+| `missing` | 13,009 |
+| `invalid` | 47 |
+| `no front matter` | 271 |
+
+## Errors by type
+
+| Error | Skills |
+| --- | --- |
+| `no front matter` | 271 |
+| `risk is not low, medium, high or critical` | 47 |
+| `missing description` | 3 |
+
+## Reports
+
+- `duplicate-skills.md`: Review list of skill folders that share a cleaned name.
+- `skill-errors.md`: Review list of skills with errors.
+- `skill-warnings.md`: Warning counts by type.
+- `skill-names.md`: Review list of folder names that are not lowercase kebab-case.
+- `skill-risks.md`: Risk counts and review list of high and critical risk skills.
+- `skill-descriptions.md`: Review list of skills that share the same description.
