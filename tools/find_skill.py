@@ -13,7 +13,7 @@ from skill_meta import map_skills, read_front_matter  # noqa: E402
 DEFAULT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SNIPPET_CHARS = 160
 NO_RISK = "no risk"
-SORT_MODES = ("relevance", "name", "risk", "date")
+SORT_MODES = ("relevance", "name", "risk", "date", "author", "source", "tool")
 MISSING_FIELDS = ("tags", "tools", "source", "author", "date", "risk")
 RISK_SORT_ORDER = {
     "critical": 0,
@@ -154,6 +154,30 @@ def load_matches(
     elif sort_mode == "date":
         matches.sort(key=lambda item: item[1])
         matches.sort(key=lambda item: item[2]["date_added"], reverse=True)
+    elif sort_mode == "author":
+        matches.sort(
+            key=lambda item: (
+                not item[2]["author"],
+                item[2]["author"].lower(),
+                item[1],
+            )
+        )
+    elif sort_mode == "source":
+        matches.sort(
+            key=lambda item: (
+                not item[2]["source"],
+                item[2]["source"].lower(),
+                item[1],
+            )
+        )
+    elif sort_mode == "tool":
+        matches.sort(
+            key=lambda item: (
+                not item[2]["tools"],
+                " ".join(item[2]["tools"]).lower(),
+                item[1],
+            )
+        )
     else:
         matches.sort(key=lambda item: (item[0], item[1]))
     return matches
@@ -299,7 +323,7 @@ def main(argv=None):
         "--sort",
         choices=SORT_MODES,
         default="relevance",
-        help="order for skill list: relevance, name, risk or date (default: relevance)",
+        help="order for skill list: relevance, name, risk, date, author, source or tool (default: relevance)",
     )
     parser.add_argument("--json", action="store_true", help="print JSON")
     parser.add_argument(

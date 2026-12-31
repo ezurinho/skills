@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 24
+SCAN_CACHE_VERSION = 25
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -130,6 +130,10 @@ WARNING_DATES_REPORT_MIN_MONTHS = 3
 WARNING_DATES_REPORT_LIMIT = 20
 RISK_WARNINGS_REPORT_PATH = ".agent/skill-risk-warnings.md"
 RISK_WARNINGS_REPORT_MIN_SKILLS = 100
+WARNING_PAIRS_REPORT_PATH = ".agent/skill-warning-pairs.md"
+WARNING_PAIRS_REPORT_MIN_SKILLS = 100
+WARNING_PAIRS_REPORT_MIN_PAIRS = 3
+WARNING_PAIRS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -164,6 +168,7 @@ AGENT_INDEX_FILES = (
     ("skill-tool-risks.md", "High and critical risk counts by skill tool."),
     ("skill-date-risks.md", "High and critical risk counts by skill date month."),
     ("skill-warning-dates.md", "Warning counts by skill date month."),
+    ("skill-warning-pairs.md", "Warning pairs that appear together in one skill."),
     ("skill-risk-warnings.md", "Warning counts by skill risk level."),
 )
 REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
@@ -3399,6 +3404,110 @@ def risk_warnings_report_info(root, scan):
     )
 
 
+def warning_pairs_report_data(scan):
+    """Return the data shown in the skill warning pair report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    with_warnings = _int(scan.get("with_warnings"))
+    pair_counts = scan.get("warning_pair_counts") or {}
+    rows = []
+    for pair, count in pair_counts.items():
+        pair_count = max(_int(count), 0)
+        if pair_count <= 0:
+            continue
+        share = round(pair_count * 100.0 / with_warnings, 1) if with_warnings else 0.0
+        rows.append([str(pair), pair_count, share])
+    rows.sort(key=lambda item: (-item[1], item[0]))
+    pair_total = len(rows)
+    rows = rows[:WARNING_PAIRS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "with_warnings": with_warnings,
+        "pairs": pair_total,
+        "rows": rows,
+    }
+
+
+def _warning_pairs_report_needed(data):
+    return (
+        data["total"] >= WARNING_PAIRS_REPORT_MIN_SKILLS
+        and data["with_warnings"] > 0
+        and data["pairs"] >= WARNING_PAIRS_REPORT_MIN_PAIRS
+    )
+
+
+def warning_pairs_report_text(data):
+    """Return the markdown text of the skill warning pair report."""
+    data = data or {}
+    lines = [
+        "# Skill warning pairs",
+        "",
+        "Warning pairs that appear together in one skill.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('with_warnings')):,} with warnings, "
+        f"{_int(data.get('pairs')):,} warning pairs.",
+        "",
+        f"Top {WARNING_PAIRS_REPORT_LIMIT} warning pairs by skill count.",
+        "",
+        "| Warning pair | Skills | Share of warning skills |",
+        "| --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for pair, pair_count, share in rows:
+            lines.append(
+                f"| `{_md_cell(pair)}` | {_int(pair_count):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def warning_pairs_report_info(root, scan):
+    """Check the skill warning pair report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "with_warnings": 0,
+            "pairs": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = warning_pairs_report_data(scan)
+    base = {
+        "total": data["total"],
+        "with_warnings": data["with_warnings"],
+        "pairs": data["pairs"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _warning_pairs_report_needed(data):
+        return dict(base, ok=True, detail="no warning pairs report needed yet")
+    path = os.path.join(root, WARNING_PAIRS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == warning_pairs_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['with_warnings']:,} skills with warnings, {data['pairs']:,} warning pairs"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {WARNING_PAIRS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {WARNING_PAIRS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -4074,6 +4183,9 @@ def _load_scan_cache(path, fingerprint):
     clean["warning_skill_buckets"] = {
         str(k): _int(v) for k, v in (scan.get("warning_skill_buckets") or {}).items()
     }
+    clean["warning_pair_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("warning_pair_counts") or {}).items()
+    }
     warning_skills = []
     for entry in scan.get("most_warning_skills") or []:
         if isinstance(entry, (list, tuple)) and len(entry) == 3:
@@ -4237,6 +4349,9 @@ def _scan_skills(root, opts):
         ],
         "warning_skill_buckets": {
             str(k): _int(v) for k, v in (result.get("warning_skill_buckets") or {}).items()
+        },
+        "warning_pair_counts": {
+            str(k): _int(v) for k, v in (result.get("warning_pair_counts") or {}).items()
         },
         "most_warning_skills": [
             [str(folder), _int(count), str(text)]
@@ -5012,6 +5127,14 @@ def observe(options=None):
             "detail": risk_warnings_report["detail"],
         }
     )
+    warning_pairs_report = warning_pairs_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_warning_pairs_report",
+            "ok": warning_pairs_report["ok"],
+            "detail": warning_pairs_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -5210,6 +5333,12 @@ def observe(options=None):
         "with_warnings": risk_warnings_report["with_warnings"],
         "risks": risk_warnings_report["risks"],
         "report_current": risk_warnings_report["report_current"],
+    }
+    metrics["warning_pairs_report"] = {
+        "total": warning_pairs_report["total"],
+        "with_warnings": warning_pairs_report["with_warnings"],
+        "pairs": warning_pairs_report["pairs"],
+        "report_current": warning_pairs_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -5991,6 +6120,32 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    warning_pairs_report = metrics.get("warning_pairs_report") or {}
+    warning_pair_total = _int(warning_pairs_report.get("total"))
+    warning_pair_skills = _int(warning_pairs_report.get("with_warnings"))
+    warning_pair_count = _int(warning_pairs_report.get("pairs"))
+    if (
+        warning_pair_total >= WARNING_PAIRS_REPORT_MIN_SKILLS
+        and warning_pair_skills > 0
+        and warning_pair_count >= WARNING_PAIRS_REPORT_MIN_PAIRS
+        and not warning_pairs_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_warning_pairs_report",
+                WARNING_PAIRS_REPORT_PATH,
+                "Write warning pairs report",
+                f"{warning_pair_skills:,} skills with warnings, "
+                f"{warning_pair_count:,} warning pairs; {WARNING_PAIRS_REPORT_PATH} is missing or old",
+                f"{WARNING_PAIRS_REPORT_PATH} lists warning pairs by skill count",
+                0.14,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -6016,6 +6171,7 @@ def decide(observation, memory=None, options=None):
         "write_date_risk_report",
         "write_warning_dates_report",
         "write_risk_warnings_report",
+        "write_warning_pairs_report",
         "write_risk_report",
         "write_description_report",
         "write_overview_report",
@@ -7285,6 +7441,40 @@ def _act_write_risk_warnings_report(root, opts, dry_run):
     }
 
 
+def _act_write_warning_pairs_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = warning_pairs_report_data(scan)
+    if not _warning_pairs_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no warning pairs report needed yet"}
+    path = os.path.join(root, WARNING_PAIRS_REPORT_PATH)
+    new_text = warning_pairs_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['with_warnings']:,} skills with warnings, {data['pairs']:,} warning pairs"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"warning pairs report is up to date ({data['pairs']:,} warning pairs)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {WARNING_PAIRS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {WARNING_PAIRS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -7642,6 +7832,8 @@ def act(candidate, options=None):
             return _act_write_warning_dates_report(root, opts, dry_run)
         if kind == "write_risk_warnings_report":
             return _act_write_risk_warnings_report(root, opts, dry_run)
+        if kind == "write_warning_pairs_report":
+            return _act_write_warning_pairs_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -7918,6 +8110,20 @@ def _weighted_avg_seconds(entries, now_dt=None):
     return weighted / total_weight
 
 
+def _scope_last_ts(memory, kind, context=None):
+    """Return the last outcome timestamp for one scope or kind, or an empty string."""
+    entries = _scope_entries((memory or {}).get("history") or [], kind, context)
+    if entries:
+        return str(entries[-1].get("ts") or "")
+    if context is None:
+        stats = ((memory or {}).get("stats") or {}).get(kind)
+    else:
+        stats = (((memory or {}).get("contexts") or {}).get(kind) or {}).get(context)
+    if isinstance(stats, dict):
+        return str(stats.get("last") or "")
+    return ""
+
+
 def _scope_avg_seconds(memory, kind, context, now_dt=None):
     """Return the recent average action time for one scope from history, or None.
 
@@ -7956,7 +8162,8 @@ def _pick_candidate(candidates, memory):
     when the top scope has few recent tries, so new or idle scopes get
     compared with close alternatives. A scope with fewer active failures
     wins over a scope with more. On an equal try count, a scope with a
-    higher learned rate wins before the faster average action time.
+    higher learned rate wins before the faster average action time, and an
+    older last attempt wins when those are equal too.
     """
     if not candidates:
         return None
@@ -7977,7 +8184,8 @@ def _pick_candidate(candidates, memory):
         tries = _explore_tries(memory, candidate.get("kind"), candidate.get("context"))
         scope_rate = rate(candidate.get("kind"), memory, candidate.get("context"), now=now_dt)
         avg_seconds = _scope_avg_seconds(memory, candidate.get("kind"), candidate.get("context"))
-        return (streak, tries, -scope_rate, avg_seconds is None, avg_seconds or 0.0)
+        last_ts = _scope_last_ts(memory, candidate.get("kind"), candidate.get("context"))
+        return (streak, tries, -scope_rate, avg_seconds is None, avg_seconds or 0.0, last_ts)
 
     best = top
     best_rank = rank(top)
@@ -8026,6 +8234,7 @@ def observation_snapshot(observation):
     date_risks_report = metrics.get("date_risks_report") or {}
     warning_dates_report = metrics.get("warning_dates_report") or {}
     risk_warnings_report = metrics.get("risk_warnings_report") or {}
+    warning_pairs_report = metrics.get("warning_pairs_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -8193,6 +8402,12 @@ def observation_snapshot(observation):
             "with_warnings": _int(risk_warnings_report.get("with_warnings")),
             "risks": _int(risk_warnings_report.get("risks")),
             "report_current": bool(risk_warnings_report.get("report_current")),
+        },
+        "warning_pairs_report": {
+            "total": _int(warning_pairs_report.get("total")),
+            "with_warnings": _int(warning_pairs_report.get("with_warnings")),
+            "pairs": _int(warning_pairs_report.get("pairs")),
+            "report_current": bool(warning_pairs_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,

@@ -688,6 +688,7 @@ def check_root(root, fix=False, dry_run=False):
     description_length_counts = collections.Counter()
     shortest_descriptions = []
     warning_skill_buckets = collections.Counter()
+    warning_pair_counts = collections.Counter()
     most_warning_skills = []
 
     def worker(item):
@@ -699,6 +700,11 @@ def check_root(root, fix=False, dry_run=False):
         risk_counts[risk_value] += 1
         if before_warnings:
             risk_warning_counts[risk_value] += 1
+        warning_names = sorted(set(before_warnings))
+        if len(warning_names) >= 2:
+            for i in range(len(warning_names)):
+                for j in range(i + 1, len(warning_names)):
+                    warning_pair_counts[warning_names[i] + " + " + warning_names[j]] += 1
         if risk_value in ("high", "critical"):
             risk_items.append((folder, risk_value, description[:120]))
         if description:
@@ -951,6 +957,7 @@ def check_root(root, fix=False, dry_run=False):
         "description_length_counts": description_length_counts,
         "shortest_descriptions": shortest_skills,
         "warning_skill_buckets": warning_skill_buckets,
+        "warning_pair_counts": warning_pair_counts,
         "most_warning_skills": most_warning_items,
         "fix_mode": fix,
         "dry_run": dry_run,

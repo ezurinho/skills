@@ -2,6 +2,47 @@
 
 All notable changes to this repo.
 
+## 1.34.0 - 2026-12-31
+
+- Add a new report `.agent/skill-warning-pairs.md` with warning pairs that
+  appear together in one skill: the top 20 pairs by skill count with share
+  of warning skills. It is written once 100 or more skills exist, a skill
+  has warnings and three or more warning pairs exist.
+- Add the `skill_warning_pairs_report` check and the
+  `write_warning_pairs_report` action. The skill scan now counts warning
+  pairs in `warning_pair_counts` and keeps them in scan cache v25.
+- Improve learning: on a near tie, after failures, tries, learned rate and
+  average action time, the agent now prefers the scope with the older last
+  attempt from history, so work rotates across scopes.
+- Add `--sort author`, `--sort source` and `--sort tool` to
+  `find_skill.py` and `list_by_tag.py`. Empty values go last.
+- The observation snapshot keeps the warning pairs report state.
+- Add 4 tests to `tools/test_tools.py` (181 in total).
+- Real agent run: wrote `.agent/skill-warning-pairs.md` (16,220 skills:
+  15,219 with warnings, 7 warning pairs; top pairs:
+  `missing tags + missing tools` 14,212 (93.4%),
+  `missing date_added + missing risk` 13,009 (85.5%),
+  `missing date_added + missing tools` 13,006 (85.5%),
+  `missing risk + missing tools` 12,981 (85.3%),
+  `missing date_added + missing tags` 12,696 (83.4%),
+  `missing risk + missing tags` 12,673 (83.3%),
+  `tags list is empty + tools list is empty` 6 (0.0%)),
+  `.agent/overview.md` (16,220 skills and 26 reports) and `.agent/README.md`
+  with 28 files. Report lines:
+  `agent: Write warning pairs report · hit rate 100% (73/73) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (74/74) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (75/75) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (75/75) · 0 blocked`.
+  `status` shows `last run: 2026-12-31T23:12:44Z`, `avg action time: 0.34s`,
+  `confidence: 95% (75 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW` with memory
+  clean (75 history entries, 0 blocked) and 41/43 checks ok (failed:
+  `skills_check`, `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-warning-pairs.md` for 1.34.0.
+
 ## 1.33.0 - 2026-12-31
 
 - Add a new report `.agent/skill-risk-warnings.md` with warning counts by
