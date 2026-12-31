@@ -639,7 +639,9 @@ def check_root(root, fix=False, dry_run=False):
     risk_items = []
     description_groups = {}
     tag_counts = collections.Counter()
+    tag_risky_counts = collections.Counter()
     tagged_skills = 0
+    risky_tagged_skills = 0
     untagged_skills = 0
     tool_counts = collections.Counter()
     tooled_skills = 0
@@ -683,8 +685,13 @@ def check_root(root, fix=False, dry_run=False):
             description_groups.setdefault(description, []).append((folder, risk_value))
         if tags:
             tagged_skills += 1
+            risky_skill = risk_value in ("high", "critical")
+            if risky_skill:
+                risky_tagged_skills += 1
             for tag in tags:
                 tag_counts[tag] += 1
+                if risky_skill:
+                    tag_risky_counts[tag] += 1
         else:
             untagged_skills += 1
         if tools:
@@ -845,7 +852,9 @@ def check_root(root, fix=False, dry_run=False):
         "risk_items": risk_items,
         "duplicate_descriptions": duplicate_descriptions,
         "tag_counts": tag_counts,
+        "tag_risky_counts": tag_risky_counts,
         "tagged_skills": tagged_skills,
+        "risky_tagged_skills": risky_tagged_skills,
         "untagged_skills": untagged_skills,
         "tool_counts": tool_counts,
         "tooled_skills": tooled_skills,

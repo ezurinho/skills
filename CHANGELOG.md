@@ -2,6 +2,41 @@
 
 All notable changes to this repo.
 
+## 1.24.0 - 2026-12-31
+
+- Add a new report `.agent/skill-tag-risks.md` with high and critical risk
+  skills by tag: the top 20 tags by high or critical count with total skills
+  and risk share. It is written once ten or more tags have a high or critical
+  skill.
+- Add the `skill_tag_risks_report` check and the `write_tag_risk_report`
+  action. The skill scan now counts high and critical risk skills by tag in
+  `tag_risky_counts` and `risky_tagged_skills` and keeps them in scan
+  cache v15.
+- Improve status: `status` now shows the recent confidence for each kind
+  and scope next to the raw confidence, using the same time-weighted tries
+  as exploration, so old outcomes that faded are easy to see.
+- The observation snapshot keeps the tag risk report state.
+- Add 3 tests to `tools/test_tools.py` (143 in total).
+- Real agent run: wrote `.agent/skill-tag-risks.md` (16,220 skills:
+  1,702 with tags, 1,568 high or critical skills, 592 with tags, 1,581
+  tags with high or critical skills; top tags: `mcp` 160 of 250, `rust`
+  45 of 53, `testing` 33 of 59; top 20 tags listed), `.agent/overview.md`
+  (16,220 skills and 16 reports) and `.agent/README.md` with 18 files.
+  Report lines:
+  `agent: Write tag risk report · hit rate 100% (43/43) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (44/44) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (45/45) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (45/45) · 0 blocked`.
+  `status` shows `confidence: 92% (45 tries)`,
+  `explore confidence: 75% (12.0 weighted tries)` and per-kind recent
+  confidence next to raw confidence (for example the `fix_skills_safe`
+  scope shows `confidence 20% · recent confidence 33%`) with memory clean
+  (45 history entries, 0 blocked) and 31/33 checks ok (failed:
+  `skills_check`, `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-tag-risks.md` for 1.24.0.
+
 ## 1.23.0 - 2026-12-31
 
 - Add a new report `.agent/skill-warning-skills.md` with warning counts per

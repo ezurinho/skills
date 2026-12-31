@@ -45,3 +45,4 @@ Short summary of the skills library from the repo agent.
 - `skill-description-lengths.md`: Description length groups and the shortest skill descriptions.
 - `skill-source-risks.md`: High and critical risk counts by skill source.
 - `skill-warning-skills.md`: Warning counts per skill and the skills with the most warnings.
+- `skill-tag-risks.md`: High and critical risk counts by skill tag.

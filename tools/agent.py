@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 14
+SCAN_CACHE_VERSION = 15
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -101,6 +101,9 @@ WARNING_SKILLS_BUCKETS = (
     ("3", "3 warnings"),
     ("4_plus", "4 or more warnings"),
 )
+TAG_RISKS_REPORT_PATH = ".agent/skill-tag-risks.md"
+TAG_RISKS_REPORT_MIN_TAGS = 10
+TAG_RISKS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -126,6 +129,7 @@ AGENT_INDEX_FILES = (
     ("skill-description-lengths.md", "Description length groups and the shortest skill descriptions."),
     ("skill-source-risks.md", "High and critical risk counts by skill source."),
     ("skill-warning-skills.md", "Warning counts per skill and the skills with the most warnings."),
+    ("skill-tag-risks.md", "High and critical risk counts by skill tag."),
 )
 REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
 NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -501,6 +505,7 @@ def summarize(memory, now=None):
         if not isinstance(stats, dict):
             continue
         k_tries = max(_int(stats.get("tries")), 0)
+        k_effective_tries = _effective_kind_tries(memory, kind, now_dt)
         avg_seconds = _scope_avg_seconds(memory, kind, None, now_dt)
         per_kind[kind] = {
             "wins": max(_int(stats.get("wins")), 0),
@@ -510,6 +515,8 @@ def summarize(memory, now=None):
             "streak": _active_streak(stats, now_dt),
             "rate": round(rate(kind, memory, now=now_dt), 4),
             "confidence": round(confidence(k_tries), 4),
+            "recent_confidence": round(confidence(k_effective_tries), 4),
+            "effective_tries": round(k_effective_tries, 3),
             "recent": _recent_outcomes(history, kind),
             "avg_seconds": round(avg_seconds, 3) if avg_seconds is not None else None,
         }
@@ -525,6 +532,7 @@ def summarize(memory, now=None):
                 if not isinstance(stats, dict):
                     continue
                 c_tries = max(_int(stats.get("tries")), 0)
+                c_effective_tries = _explore_tries(memory, kind, context, now_dt)
                 contexts.setdefault(kind, {})[context] = {
                     "wins": max(_int(stats.get("wins")), 0),
                     "losses": max(_int(stats.get("losses")), 0),
@@ -533,6 +541,8 @@ def summarize(memory, now=None):
                     "streak": _active_streak(stats, now_dt),
                     "rate": round(rate(kind, memory, context, now=now_dt), 4),
                     "confidence": round(confidence(c_tries), 4),
+                    "recent_confidence": round(confidence(c_effective_tries), 4),
+                    "effective_tries": round(c_effective_tries, 3),
                     "recent": _recent_outcomes(history, kind, context),
                 }
     blocked = []
@@ -2219,6 +2229,115 @@ def warning_skills_report_info(root, scan):
     )
 
 
+def tag_risks_report_data(scan):
+    """Return the data shown in the skill tag risk report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    tagged = _int(scan.get("tagged_skills"))
+    risk_counts = scan.get("risk_counts") or {}
+    risky = _int(risk_counts.get("high")) + _int(risk_counts.get("critical"))
+    risky_tagged = _int(scan.get("risky_tagged_skills"))
+    risky_counts = scan.get("tag_risky_counts") or {}
+    tag_counts = scan.get("tag_counts") or {}
+    rows = []
+    for tag, count in risky_counts.items():
+        risky_count = max(_int(count), 0)
+        if risky_count <= 0:
+            continue
+        total_count = max(_int(tag_counts.get(tag)), 0)
+        share = round(risky_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(tag), risky_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0].lower()))
+    tag_total = len(rows)
+    rows = rows[:TAG_RISKS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "tagged": tagged,
+        "risky": risky,
+        "risky_tagged": risky_tagged,
+        "tags": tag_total,
+        "rows": rows,
+    }
+
+
+def _tag_risks_report_needed(data):
+    return data["tags"] >= TAG_RISKS_REPORT_MIN_TAGS
+
+
+def tag_risks_report_text(data):
+    """Return the markdown text of the skill tag risk report."""
+    data = data or {}
+    lines = [
+        "# Skill tag risks",
+        "",
+        "High and critical risk skills by tag.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('tagged')):,} with tags, "
+        f"{_int(data.get('risky')):,} high or critical skills, "
+        f"{_int(data.get('risky_tagged')):,} with tags, "
+        f"{_int(data.get('tags')):,} tags with high or critical skills.",
+        "",
+        f"Top {TAG_RISKS_REPORT_LIMIT} tags by high or critical count.",
+        "",
+        "| Tag | High or critical | Total skills | Risk share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for tag, risky, total, share in rows:
+            lines.append(
+                f"| `{_md_cell(tag)}` | {_int(risky):,} | {_int(total):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def tag_risks_report_info(root, scan):
+    """Check the skill tag risk report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "risky": 0,
+            "tagged": 0,
+            "tags": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = tag_risks_report_data(scan)
+    base = {
+        "risky": data["risky"],
+        "tagged": data["risky_tagged"],
+        "tags": data["tags"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _tag_risks_report_needed(data):
+        return dict(base, ok=True, detail="no tag risk report needed yet")
+    path = os.path.join(root, TAG_RISKS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == tag_risks_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['risky_tagged']:,} high or critical skills with tags in {data['tags']:,} tags"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {TAG_RISKS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {TAG_RISKS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -2815,7 +2934,11 @@ def _load_scan_cache(path, fingerprint):
             descriptions.append({"description": group["description"], "items": items})
     clean["duplicate_descriptions"] = descriptions
     clean["tag_counts"] = {str(k): _int(v) for k, v in (scan.get("tag_counts") or {}).items()}
+    clean["tag_risky_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("tag_risky_counts") or {}).items()
+    }
     clean["tagged_skills"] = _int(scan.get("tagged_skills"))
+    clean["risky_tagged_skills"] = _int(scan.get("risky_tagged_skills"))
     clean["untagged_skills"] = _int(scan.get("untagged_skills"))
     clean["tool_counts"] = {str(k): _int(v) for k, v in (scan.get("tool_counts") or {}).items()}
     clean["tooled_skills"] = _int(scan.get("tooled_skills"))
@@ -2943,7 +3066,11 @@ def _scan_skills(root, opts):
             if isinstance(group, dict) and group.get("description")
         ],
         "tag_counts": {str(k): _int(v) for k, v in (result.get("tag_counts") or {}).items()},
+        "tag_risky_counts": {
+            str(k): _int(v) for k, v in (result.get("tag_risky_counts") or {}).items()
+        },
         "tagged_skills": _int(result.get("tagged_skills")),
+        "risky_tagged_skills": _int(result.get("risky_tagged_skills")),
         "untagged_skills": _int(result.get("untagged_skills")),
         "tool_counts": {str(k): _int(v) for k, v in (result.get("tool_counts") or {}).items()},
         "tooled_skills": _int(result.get("tooled_skills")),
@@ -3674,6 +3801,14 @@ def observe(options=None):
             "detail": warning_skills_report["detail"],
         }
     )
+    tag_risks_report = tag_risks_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_tag_risks_report",
+            "ok": tag_risks_report["ok"],
+            "detail": tag_risks_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -3812,6 +3947,12 @@ def observe(options=None):
         "with_warnings": warning_skills_report["with_warnings"],
         "warnings": warning_skills_report["warnings"],
         "report_current": warning_skills_report["report_current"],
+    }
+    metrics["tag_risks_report"] = {
+        "risky": tag_risks_report["risky"],
+        "tagged": tag_risks_report["tagged"],
+        "tags": tag_risks_report["tags"],
+        "report_current": tag_risks_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -4361,6 +4502,29 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    tag_risks_report = metrics.get("tag_risks_report") or {}
+    tag_risky_tagged = _int(tag_risks_report.get("tagged"))
+    tag_risky_tags = _int(tag_risks_report.get("tags"))
+    if (
+        tag_risky_tags >= TAG_RISKS_REPORT_MIN_TAGS
+        and not tag_risks_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_tag_risk_report",
+                TAG_RISKS_REPORT_PATH,
+                "Write tag risk report",
+                f"{tag_risky_tagged:,} high or critical skills with tags in {tag_risky_tags:,} tags; "
+                f"{TAG_RISKS_REPORT_PATH} is missing or old",
+                f"{TAG_RISKS_REPORT_PATH} lists high and critical risk skills by tag",
+                0.24,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -4376,6 +4540,7 @@ def decide(observation, memory=None, options=None):
         "write_description_length_report",
         "write_source_risk_report",
         "write_warning_skills_report",
+        "write_tag_risk_report",
         "write_risk_report",
         "write_description_report",
         "write_overview_report",
@@ -5295,6 +5460,40 @@ def _act_write_warning_skills_report(root, opts, dry_run):
     }
 
 
+def _act_write_tag_risk_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = tag_risks_report_data(scan)
+    if not _tag_risks_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no tag risk report needed yet"}
+    path = os.path.join(root, TAG_RISKS_REPORT_PATH)
+    new_text = tag_risks_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['risky_tagged']:,} high or critical skills with tags in {data['tags']:,} tags"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"tag risk report is up to date ({data['risky_tagged']:,} high or critical skills with tags)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {TAG_RISKS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {TAG_RISKS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -5632,6 +5831,8 @@ def act(candidate, options=None):
             return _act_write_source_risk_report(root, opts, dry_run)
         if kind == "write_warning_skills_report":
             return _act_write_warning_skills_report(root, opts, dry_run)
+        if kind == "write_tag_risk_report":
+            return _act_write_tag_risk_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -5986,6 +6187,7 @@ def observation_snapshot(observation):
     description_length_report = metrics.get("description_length_report") or {}
     source_risks_report = metrics.get("source_risks_report") or {}
     warning_skills_report = metrics.get("warning_skills_report") or {}
+    tag_risks_report = metrics.get("tag_risks_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -6093,6 +6295,12 @@ def observation_snapshot(observation):
             "with_warnings": _int(warning_skills_report.get("with_warnings")),
             "warnings": _int(warning_skills_report.get("warnings")),
             "report_current": bool(warning_skills_report.get("report_current")),
+        },
+        "tag_risks_report": {
+            "risky": _int(tag_risks_report.get("risky")),
+            "tagged": _int(tag_risks_report.get("tagged")),
+            "tags": _int(tag_risks_report.get("tags")),
+            "report_current": bool(tag_risks_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
@@ -6317,6 +6525,7 @@ def main(argv=None):
                         f"{stats.get('losses', 0)} losses, {stats.get('tries', 0)} tries · "
                         f"rate {int(round(stats.get('rate', 0.0) * 100))}% · "
                         f"confidence {int(round(stats.get('confidence', 0.0) * 100))}% · "
+                        f"recent confidence {int(round(stats.get('recent_confidence', 0.0) * 100))}% · "
                         f"streak {stats.get('streak', 0)} · "
                         f"recent {stats.get('recent') or '-'}{avg_text}"
                     )
@@ -6327,6 +6536,7 @@ def main(argv=None):
                             f"{ctx.get('losses', 0)} losses, {ctx.get('tries', 0)} tries · "
                             f"rate {int(round(ctx.get('rate', 0.0) * 100))}% · "
                             f"confidence {int(round(ctx.get('confidence', 0.0) * 100))}% · "
+                            f"recent confidence {int(round(ctx.get('recent_confidence', 0.0) * 100))}% · "
                             f"streak {ctx.get('streak', 0)} · "
                             f"recent {ctx.get('recent') or '-'}"
                         )

@@ -140,7 +140,8 @@ The check counts the risk words that mean low (`safe` and `none`) in
 `risk_word_skills` and `risk_word_kinds`. The repo agent has its own safe
 action that turns them into `low`. `check_skills.py --fix` leaves them
 alone. The check also counts skill tags in `tag_counts` (lowercase tag to
-skill count), `tagged_skills` and `untagged_skills`, skill tools in
+skill count), high and critical risk skills by tag in `tag_risky_counts`,
+`tagged_skills`, `risky_tagged_skills` and `untagged_skills`, skill tools in
 `tool_counts`, `tooled_skills` and `untooled_skills`, sources in
 `source_counts`, `sourced_skills` and `unsourced_skills`, authors in
 `author_counts`, `authored_skills` and `unauthored_skills`, and dates in
@@ -182,15 +183,16 @@ checks, picks one safe action, applies it and saves the result:
   report, skill tag report, skill tool report, skill source report, skill
   date report, skill size report, skill coverage report, skill description
   lengths report, skill source risks report, skill warning skills report,
-  risk report, duplicate description report, overview report, agent files
-  index, docs reports,
+  skill tag risks report, risk report, duplicate description report,
+  overview report, agent files index, docs reports,
   memory health, stdlib imports, deps and CI. The scan reports counts by
   error and warning type, risk counts, the high and critical risk skills,
   the duplicate descriptions (at least 30 characters), the tag, tool,
   source, author, date, size and coverage counts, the description length
   groups, the shortest descriptions, the high and critical counts by
-  source, the warning count groups, the skills with the most warnings, the
-  empty body skill folders and the risk words that can be fixed. The skill files check confirms that
+  source, the high and critical counts by tag, the warning count groups,
+  the skills with the most warnings, the empty body skill folders and the
+  risk words that can be fixed. The skill files check confirms that
   every skill folder has a readable SKILL.md and the skill bodies check
   confirms that every SKILL.md with front matter has body text. The folder
   list is read once for the duplicate and names reports, and the duplicate
@@ -203,8 +205,8 @@ checks, picks one safe action, applies it and saves the result:
   the duplicate description report, the tag report, the tool report, the
   source report, the date report, the size report, the coverage report, the
   description length report, the source risk report, the warning skills
-  report and the overview report wait until safe skill fixes and risk word
-  fixes are done, so they show the state after fixes.
+  report, the tag risk report and the overview report wait until safe skill
+  fixes and risk word fixes are done, so they show the state after fixes.
   The folder names report skips
   folders already in the duplicate report. The tag report is written once
   ten or more different tags exist and shows the top 50 tags. The tool
@@ -224,7 +226,9 @@ checks, picks one safe action, applies it and saves the result:
   with total skills and risk share. The warning skills report is written
   once 100 or more skills exist and at least one skill has warnings, and
   shows warning counts per skill and the top 20 skills with the most
-  warnings. The agent files index
+  warnings. The tag risk report is written once ten or more tags have a
+  high or critical skill and shows the top 20 tags by high or critical
+  count with total skills and risk share. The agent files index
   waits until no report is waiting to be written, so it lists the current
   files. When two open actions score
   within a near tie, the agent tries the scope with fewer active failures,
@@ -270,7 +274,8 @@ checks, picks one safe action, applies it and saves the result:
   once 100 or more skills exist and a high or critical skill exists), write
   `.agent/skill-warning-skills.md` (warning counts per skill and the top 20
   skills with the most warnings, once 100 or more skills exist and a skill
-  has warnings), write
+  has warnings), write `.agent/skill-tag-risks.md` (high and critical risk
+  counts by tag, once ten or more tags have a high or critical skill), write
   `.agent/skill-risks.md` (risk
   counts and a review list of high or critical risk skills; it never edits
   skills), write `.agent/skill-descriptions.md` (a review list of skills
@@ -297,10 +302,11 @@ checks, picks one safe action, applies it and saves the result:
   streak against losses and the block since date too, and `compact_memory`
   drops entries with bad fields, clears bad dates, caps streaks and drops a
   bad observation snapshot. `status` shows the memory health, the overall
-  confidence and the explore confidence with weighted tries, the explored
-  wins and tries, the overall recent wins and rate over the last 10
-  outcomes, the no-op win count, the average action time for each kind, the
-  retry time for active blocks, the number of checks ok out of all checks,
+  confidence and the explore confidence with weighted tries, the recent
+  confidence for each kind and scope, the explored wins and tries, the
+  overall recent wins and rate over the last 10 outcomes, the no-op win
+  count, the average action time for each kind, the retry time for active
+  blocks, the number of checks ok out of all checks,
   the failed check names, and `no-op` for a success that changed nothing.
   Recent outcomes use `W` for a win, `N` for a no-op win and `L` for a
   loss. A block whose cooldown ended more than 7 days ago is flagged by
@@ -309,7 +315,8 @@ checks, picks one safe action, applies it and saves the result:
   memory, with the checks total and the docs report, risk report, duplicate
   description report, overview report, tag report, tool report, source
   report, date report, size report, coverage report, description length
-  report, source risk report and warning skills report state too.
+  report, source risk report, warning skills report and tag risk report
+  state too.
 
 ```bash
 python tools/agent.py run
@@ -324,7 +331,8 @@ python tools/agent.py reset-memory
 The memory file is `.agent/memory.json` in the repo root. `--root DIR`
 runs against another folder. `status` shows the last action title, the
 overall confidence, the explore confidence with weighted tries, the
-explored wins and tries, the overall recent wins
+recent confidence for each kind and scope, the explored wins and tries,
+the overall recent wins
 and rate, the no-op win count, the learned rate, confidence, failure
 streak, last five outcomes (`W` win, `N` no-op win, `L` loss) and average
 action time for each action kind and scope, the retry time for active
@@ -338,14 +346,14 @@ skill tool report is `.agent/skill-tools.md`, the skill source report is
 `.agent/skill-dates.md`, the skill size report is `.agent/skill-sizes.md`,
 the skill coverage report is `.agent/skill-coverage.md`, the skill
 description length report is `.agent/skill-description-lengths.md`, the
-skill source risk report is `.agent/skill-source-risks.md` and the skill
-warning skills report is `.agent/skill-warning-skills.md` (all
-committed). `.agent/README.md` is the index
+skill source risk report is `.agent/skill-source-risks.md`, the skill
+warning skills report is `.agent/skill-warning-skills.md` and the skill
+tag risk report is `.agent/skill-tag-risks.md` (all committed). `.agent/README.md` is the index
 of the agent files once two or more reports exist. The one-line report
 looks like:
 
 ```text
-agent: Write agent index · hit rate 100% (42/42) · 0 blocked
+agent: Write agent index · hit rate 100% (45/45) · 0 blocked
 ```
 
 ## Tests
