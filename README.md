@@ -3,7 +3,7 @@
 Agent skills collected by the Capy crew. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
-Current version: 1.34.0
+Current version: 1.35.0
 
 ## Layout
 
@@ -78,8 +78,9 @@ python tools/find_skill.py security --sort risk --limit 5
 ```
 
 Add `--sort name`, `--sort risk`, `--sort date`, `--sort author`,
-`--sort source` or `--sort tool` to order the list. Skills with no value
-for that field go last. The default is relevance. Add `--json` for machine-readable output. Use
+`--sort source`, `--sort tool` or `--sort warnings` to order the list.
+Skills with no value for that field go last. `--sort warnings` puts skills
+with the most warnings first. The default is relevance. Add `--json` for machine-readable output. Use
 `--limit 0` to show every match. The default limit is 20. Use
 `--missing tags`, `--missing tools`, `--missing source`, `--missing author`,
 `--missing date` or `--missing risk` to find skills without that field.
@@ -106,8 +107,9 @@ python tools/list_by_tag.py web --sort risk
 ```
 
 Add `--sort name`, `--sort risk`, `--sort date`, `--sort author`,
-`--sort source` or `--sort tool` to order the skill list. Skills with no
-value for that field go last.
+`--sort source`, `--sort tool` or `--sort warnings` to order the skill
+list. Skills with no value for that field go last. `--sort warnings` puts
+skills with the most warnings first.
 Add `--missing tags`, `--missing tools`, `--missing source`, `--missing author`,
 `--missing date` or `--missing risk` to filter tag counts and tag lists too.
 
@@ -155,7 +157,7 @@ runs one loop:
   report, skill folder names report, skill tag report, skill tool report,
   skill source report, skill date report, skill size report, skill
   coverage report, skill description lengths report, skill source risks
-  report, skill warning skills report, skill warning tags report, skill
+  report, skill clean sources report, skill warning skills report, skill warning tags report, skill
   warning tools report, skill warning sources report, skill warning authors
   report, skill tag risks report, skill author risks report, skill tool
   risks report, skill date risks report, skill warning dates report, skill
@@ -167,7 +169,7 @@ runs one loop:
   the high and critical risk skills, the duplicate descriptions (at least
   30 characters), the tag, tool, source, author, date, size and coverage
   counts, the description length groups, the shortest descriptions, the
-  high and critical counts by source, the high and critical counts by
+  high and critical counts by source, the clean counts by source, the high and critical counts by
   tag, the high and critical counts by author, the high and critical
   counts by tool, the high and critical counts by date month, the warning
   count groups, the warning counts by tag, the
@@ -188,8 +190,8 @@ runs one loop:
   kind rate. The skill errors report, the skill warnings report, the risk
   report, the duplicate description report, the tag report, the tool report,
   the source report, the date report, the size report, the coverage report,
-  the description length report, the source risk report, the warning
-  skills report, the warning tags report, the warning tools report, the
+  the description length report, the source risk report, the clean
+  sources report, the warning skills report, the warning tags report, the warning tools report, the
   warning sources report, the warning authors report, the tag risk report,
   the author risk report, the tool risk report, the date risk report, the
   warning dates report, the risk warnings report, the warning pairs report
@@ -211,7 +213,10 @@ runs one loop:
   length groups and the 20 shortest descriptions. The source risk report
   is written once 100 or more skills exist and at least one skill is high
   or critical risk, and shows the top 20 sources by high or critical count
-  with total skills and risk share. The warning skills report is written
+  with total skills and risk share. The clean sources report is written
+  once 100 or more skills exist and at least one clean skill has a source,
+  and shows the top 20 sources by clean skill count with total skills and
+  clean share. The warning skills report is written
   once 100 or more skills exist and at least one skill has warnings, and
   shows warning counts per skill and the top 20 skills with the most
   warnings. The warning tags report is written once ten or more tags have
@@ -286,6 +291,8 @@ runs one loop:
   20 shortest descriptions, once 200 or more skills exist), write
   `.agent/skill-source-risks.md` (high and critical risk counts by source,
   once 100 or more skills exist and a high or critical skill exists), write
+  `.agent/skill-clean-sources.md` (clean skill counts by source, once 100 or
+  more skills exist and a clean skill has a source), write
   `.agent/skill-warning-skills.md` (warning counts per skill and the top 20
   skills with the most warnings, once 100 or more skills exist and a skill
   has warnings), write `.agent/skill-warning-tags.md` (warning counts by
@@ -344,8 +351,9 @@ runs one loop:
   and
   recent win rate with wins and tries for each kind and scope, the explored
   wins and tries, the overall recent wins
-  and rate and the recent outcome letters
-  over the last 10 outcomes, the no-op win count for each kind and scope,
+  and rate, the recent outcome letters
+  over the last 10 outcomes and the recent trend against the overall hit
+  rate, the no-op win count for each kind and scope,
   the average action time for each kind and scope, the retry time for active blocks,
   the number of checks ok
   out of all checks, the failed check names, and `no-op` for a success that
@@ -356,8 +364,8 @@ runs one loop:
   observation snapshot in memory, with the checks total and the docs
   report, risk report, duplicate description report, overview report, tag
   report, tool report, source report, date report, size report, coverage
-  report, description length report, source risk report, warning skills
-  report, warning tags report, warning tools report, warning sources report,
+  report, description length report, source risk report, clean sources
+  report, warning skills report, warning tags report, warning tools report, warning sources report,
   warning authors report, tag risk report, author risk report, tool risk
   report, date risk report, warning dates report, risk warnings report and
   warning pairs report state too.
@@ -381,7 +389,7 @@ time, the memory health, the recent confidence with weighted tries and
 recent win
 rate with wins and tries for each kind and scope, the explored wins and
 tries, the overall
-recent wins, rate and outcomes, the overall no-op win count and the no-op win count
+recent wins, rate, outcomes and trend, the overall no-op win count and the no-op win count
 for each kind and scope, the learned rate, confidence,
 failure streak, last five outcomes (`W` for a win, `N` for a no-op win, `L`
 for a loss) and average action time for each action kind and scope, the
@@ -391,7 +399,7 @@ the failed check names from the last observation.
 Example report line:
 
 ```text
-agent: Write agent index · hit rate 100% (75/75) · 0 blocked
+agent: Write agent index · hit rate 100% (78/78) · 0 blocked
 ```
 
 The agent module is `tools/agent.py`. It exposes `observe`, `decide`,

@@ -18,6 +18,7 @@ Files the repo agent (tools/agent.py) keeps in this folder. The agent runs with 
 - `skill-descriptions.md`: Review list of skills that share the same description.
 - `skill-description-lengths.md`: Description length groups and the shortest skill descriptions.
 - `skill-source-risks.md`: High and critical risk counts by skill source.
+- `skill-clean-sources.md`: Clean skill counts by skill source.
 - `skill-warning-skills.md`: Warning counts per skill and the skills with the most warnings.
 - `skill-warning-tags.md`: Warning counts by skill tag and the tags with the most warning skills.
 - `skill-warning-tools.md`: Warning counts by skill tool and the tools with the most warning skills.

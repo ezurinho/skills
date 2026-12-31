@@ -2,6 +2,44 @@
 
 All notable changes to this repo.
 
+## 1.35.0 - 2026-12-31
+
+- Add a new report `.agent/skill-clean-sources.md` with clean skills by
+  source: the top 20 sources by clean skill count with total skills and
+  clean share. It is written once 100 or more skills exist and at least
+  one clean skill has a source.
+- Add the `skill_clean_sources_report` check and the
+  `write_clean_sources_report` action. The skill scan now counts clean
+  skills by source in `source_clean_counts` and `clean_sourced_skills`,
+  and keeps them in scan cache v26.
+- Add a recent trend line to `status` and the memory summary: the recent
+  win rate minus the overall hit rate, for example `trend: -8% (recent 67%
+  vs overall 75%)`.
+- Add `--sort warnings` to `find_skill.py` and `list_by_tag.py` to list
+  skills with the most warnings first, then by risk and folder.
+- The observation snapshot keeps the clean sources report state.
+- Add 4 tests to `tools/test_tools.py` (185 in total).
+- Real agent run: wrote `.agent/skill-clean-sources.md` (16,220 skills:
+  728 clean, 728 clean with a source, 150 sources with clean skills; top
+  sources: `community` 349 of 1,054 (33.1%), `self` 210 of 743 (28.3%),
+  `official` 15 of 17 (88.2%), then sources with 5 of 5 and 2 of 2 clean
+  skills at 100.0%), `.agent/overview.md` (16,220 skills and 27 reports)
+  and `.agent/README.md` with 29 files. Report lines:
+  `agent: Write clean sources report · hit rate 100% (76/76) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (77/77) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (78/78) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (78/78) · 0 blocked`.
+  `status` shows `last run: 2026-12-31T23:42:26Z`, `avg action time: 0.34s`,
+  `confidence: 95% (78 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (78 history entries, 0 blocked) and 42/44 checks ok (failed:
+  `skills_check`, `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-clean-sources.md` for 1.35.0.
+
 ## 1.34.0 - 2026-12-31
 
 - Add a new report `.agent/skill-warning-pairs.md` with warning pairs that

@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 25
+SCAN_CACHE_VERSION = 26
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -134,6 +134,9 @@ WARNING_PAIRS_REPORT_PATH = ".agent/skill-warning-pairs.md"
 WARNING_PAIRS_REPORT_MIN_SKILLS = 100
 WARNING_PAIRS_REPORT_MIN_PAIRS = 3
 WARNING_PAIRS_REPORT_LIMIT = 20
+CLEAN_SOURCES_REPORT_PATH = ".agent/skill-clean-sources.md"
+CLEAN_SOURCES_REPORT_MIN_SKILLS = 100
+CLEAN_SOURCES_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -158,6 +161,7 @@ AGENT_INDEX_FILES = (
     ("skill-descriptions.md", "Review list of skills that share the same description."),
     ("skill-description-lengths.md", "Description length groups and the shortest skill descriptions."),
     ("skill-source-risks.md", "High and critical risk counts by skill source."),
+    ("skill-clean-sources.md", "Clean skill counts by skill source."),
     ("skill-warning-skills.md", "Warning counts per skill and the skills with the most warnings."),
     ("skill-warning-tags.md", "Warning counts by skill tag and the tags with the most warning skills."),
     ("skill-warning-tools.md", "Warning counts by skill tool and the tools with the most warning skills."),
@@ -580,6 +584,10 @@ def summarize(memory, now=None):
     explore_margin = _explore_margin(memory, now_dt)
     history = memory.get("history") or []
     avg_seconds = _overall_avg_seconds(memory, now_dt)
+    overall_hit = hit_rate(memory)
+    recent_summary = _overall_recent(history)
+    recent_rate = recent_summary["rate"] if recent_summary["tries"] else None
+    trend = round(recent_rate - overall_hit, 4) if recent_rate is not None else None
     last_entry = history[-1] if history else None
     last_ts = last_entry.get("ts") if isinstance(last_entry, dict) else None
     per_kind = {}
@@ -656,7 +664,7 @@ def summarize(memory, now=None):
             entry["cooldown_left"] = int((until - now_dt).total_seconds()) if active else 0
         blocked.append(entry)
     return {
-        "hit_rate": hit_rate(memory),
+        "hit_rate": overall_hit,
         "confidence": round(confidence(tries), 4),
         "explore_confidence": round(confidence(effective_tries), 4),
         "explore_margin": round(explore_margin, 4),
@@ -670,7 +678,8 @@ def summarize(memory, now=None):
         "per_kind": per_kind,
         "contexts": contexts,
         "explored": _explored_stats(history),
-        "recent": _overall_recent(history),
+        "recent": recent_summary,
+        "trend": trend,
         "recent_outcomes": _overall_recent_outcomes(history),
         "noop_wins": _noop_wins(history),
         "blocked": blocked,
@@ -3508,6 +3517,113 @@ def warning_pairs_report_info(root, scan):
     )
 
 
+def clean_sources_report_data(scan):
+    """Return the data shown in the skill clean source report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    clean = _int(scan.get("clean"))
+    clean_sourced = _int(scan.get("clean_sourced_skills"))
+    clean_counts = scan.get("source_clean_counts") or {}
+    source_counts = scan.get("source_counts") or {}
+    rows = []
+    for source, count in clean_counts.items():
+        clean_count = max(_int(count), 0)
+        if clean_count <= 0:
+            continue
+        total_count = max(_int(source_counts.get(source)), 0)
+        share = round(clean_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(source), clean_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0].lower()))
+    source_total = len(rows)
+    rows = rows[:CLEAN_SOURCES_REPORT_LIMIT]
+    return {
+        "total": total,
+        "clean": clean,
+        "clean_sourced": clean_sourced,
+        "sources": source_total,
+        "rows": rows,
+    }
+
+
+def _clean_sources_report_needed(data):
+    return data["total"] >= CLEAN_SOURCES_REPORT_MIN_SKILLS and data["clean_sourced"] > 0
+
+
+def clean_sources_report_text(data):
+    """Return the markdown text of the skill clean source report."""
+    data = data or {}
+    lines = [
+        "# Skill clean sources",
+        "",
+        "Clean skills by source.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('clean')):,} clean, "
+        f"{_int(data.get('clean_sourced')):,} clean with a source, "
+        f"{_int(data.get('sources')):,} sources with clean skills.",
+        "",
+        f"Top {CLEAN_SOURCES_REPORT_LIMIT} sources by clean skill count.",
+        "",
+        "| Source | Clean | Total skills | Clean share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for source, clean_count, total_count, share in rows:
+            lines.append(
+                f"| `{_md_cell(source)}` | {_int(clean_count):,} | {_int(total_count):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def clean_sources_report_info(root, scan):
+    """Check the skill clean source report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "clean": 0,
+            "clean_sourced": 0,
+            "sources": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = clean_sources_report_data(scan)
+    base = {
+        "total": data["total"],
+        "clean": data["clean"],
+        "clean_sourced": data["clean_sourced"],
+        "sources": data["sources"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _clean_sources_report_needed(data):
+        return dict(base, ok=True, detail="no clean sources report needed yet")
+    path = os.path.join(root, CLEAN_SOURCES_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == clean_sources_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['clean_sourced']:,} clean skills in {data['sources']:,} sources"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {CLEAN_SOURCES_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {CLEAN_SOURCES_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -4138,8 +4254,12 @@ def _load_scan_cache(path, fingerprint):
     clean["source_warning_counts"] = {
         str(k): _int(v) for k, v in (scan.get("source_warning_counts") or {}).items()
     }
+    clean["source_clean_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("source_clean_counts") or {}).items()
+    }
     clean["sourced_skills"] = _int(scan.get("sourced_skills"))
     clean["warning_sourced_skills"] = _int(scan.get("warning_sourced_skills"))
+    clean["clean_sourced_skills"] = _int(scan.get("clean_sourced_skills"))
     clean["unsourced_skills"] = _int(scan.get("unsourced_skills"))
     clean["author_counts"] = {str(k): _int(v) for k, v in (scan.get("author_counts") or {}).items()}
     clean["author_risky_counts"] = {
@@ -4306,8 +4426,12 @@ def _scan_skills(root, opts):
         "source_warning_counts": {
             str(k): _int(v) for k, v in (result.get("source_warning_counts") or {}).items()
         },
+        "source_clean_counts": {
+            str(k): _int(v) for k, v in (result.get("source_clean_counts") or {}).items()
+        },
         "sourced_skills": _int(result.get("sourced_skills")),
         "warning_sourced_skills": _int(result.get("warning_sourced_skills")),
+        "clean_sourced_skills": _int(result.get("clean_sourced_skills")),
         "unsourced_skills": _int(result.get("unsourced_skills")),
         "author_counts": {str(k): _int(v) for k, v in (result.get("author_counts") or {}).items()},
         "author_risky_counts": {
@@ -5135,6 +5259,14 @@ def observe(options=None):
             "detail": warning_pairs_report["detail"],
         }
     )
+    clean_sources_report = clean_sources_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_clean_sources_report",
+            "ok": clean_sources_report["ok"],
+            "detail": clean_sources_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -5339,6 +5471,13 @@ def observe(options=None):
         "with_warnings": warning_pairs_report["with_warnings"],
         "pairs": warning_pairs_report["pairs"],
         "report_current": warning_pairs_report["report_current"],
+    }
+    metrics["clean_sources_report"] = {
+        "total": clean_sources_report["total"],
+        "clean": clean_sources_report["clean"],
+        "clean_sourced": clean_sources_report["clean_sourced"],
+        "sources": clean_sources_report["sources"],
+        "report_current": clean_sources_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -6146,6 +6285,31 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    clean_sources_report = metrics.get("clean_sources_report") or {}
+    clean_source_total = _int(clean_sources_report.get("total"))
+    clean_source_clean = _int(clean_sources_report.get("clean_sourced"))
+    clean_source_count = _int(clean_sources_report.get("sources"))
+    if (
+        clean_source_total >= CLEAN_SOURCES_REPORT_MIN_SKILLS
+        and clean_source_clean > 0
+        and not clean_sources_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_clean_sources_report",
+                CLEAN_SOURCES_REPORT_PATH,
+                "Write clean sources report",
+                f"{clean_source_clean:,} clean skills in "
+                f"{clean_source_count:,} sources; {CLEAN_SOURCES_REPORT_PATH} is missing or old",
+                f"{CLEAN_SOURCES_REPORT_PATH} lists clean skills by source",
+                0.13,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -6160,6 +6324,7 @@ def decide(observation, memory=None, options=None):
         "write_coverage_report",
         "write_description_length_report",
         "write_source_risk_report",
+        "write_clean_sources_report",
         "write_warning_skills_report",
         "write_warning_tags_report",
         "write_warning_tools_report",
@@ -7475,6 +7640,40 @@ def _act_write_warning_pairs_report(root, opts, dry_run):
     }
 
 
+def _act_write_clean_sources_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = clean_sources_report_data(scan)
+    if not _clean_sources_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no clean sources report needed yet"}
+    path = os.path.join(root, CLEAN_SOURCES_REPORT_PATH)
+    new_text = clean_sources_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['clean_sourced']:,} clean skills in {data['sources']:,} sources"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"clean sources report is up to date ({data['sources']:,} sources)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {CLEAN_SOURCES_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {CLEAN_SOURCES_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -7834,6 +8033,8 @@ def act(candidate, options=None):
             return _act_write_risk_warnings_report(root, opts, dry_run)
         if kind == "write_warning_pairs_report":
             return _act_write_warning_pairs_report(root, opts, dry_run)
+        if kind == "write_clean_sources_report":
+            return _act_write_clean_sources_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -8235,6 +8436,7 @@ def observation_snapshot(observation):
     warning_dates_report = metrics.get("warning_dates_report") or {}
     risk_warnings_report = metrics.get("risk_warnings_report") or {}
     warning_pairs_report = metrics.get("warning_pairs_report") or {}
+    clean_sources_report = metrics.get("clean_sources_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -8408,6 +8610,13 @@ def observation_snapshot(observation):
             "with_warnings": _int(warning_pairs_report.get("with_warnings")),
             "pairs": _int(warning_pairs_report.get("pairs")),
             "report_current": bool(warning_pairs_report.get("report_current")),
+        },
+        "clean_sources_report": {
+            "total": _int(clean_sources_report.get("total")),
+            "clean": _int(clean_sources_report.get("clean")),
+            "clean_sourced": _int(clean_sources_report.get("clean_sourced")),
+            "sources": _int(clean_sources_report.get("sources")),
+            "report_current": bool(clean_sources_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
@@ -8630,6 +8839,15 @@ def main(argv=None):
                     f"  recent: {recent.get('wins', 0)}/{recent.get('tries', 0)} wins · "
                     f"rate {int(round(recent.get('rate', 0.0) * 100))}% (last {recent.get('tries', 0)})"
                     + outcome_text
+                )
+            trend = summary.get("trend")
+            if isinstance(trend, (int, float)):
+                trend_points = int(round(trend * 100))
+                trend_text = f"{trend_points:+d}%" if trend_points else "0%"
+                print(
+                    f"  trend: {trend_text} (recent "
+                    f"{int(round(recent.get('rate', 0.0) * 100))}% vs overall "
+                    f"{int(round(summary.get('hit_rate', 0.0) * 100))}%)"
                 )
             if summary.get("noop_wins"):
                 print(f"  no-op wins: {summary.get('noop_wins', 0)}")
