@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Find skills by word, risk, tag, author, source or tool, and count skills by risk and tag."""
+"""Find skills by word, risk, tag, author, source or tool, sort them, and count skills by risk and tag."""
 
 import argparse
 import collections
@@ -13,6 +13,16 @@ from skill_meta import map_skills, read_front_matter  # noqa: E402
 DEFAULT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SNIPPET_CHARS = 160
 NO_RISK = "no risk"
+SORT_MODES = ("relevance", "name", "risk", "date")
+RISK_SORT_ORDER = {
+    "critical": 0,
+    "high": 1,
+    "medium": 2,
+    "low": 3,
+    "missing": 4,
+    "invalid": 5,
+    NO_RISK: 6,
+}
 
 
 def clean_text(value):
@@ -30,7 +40,9 @@ def snippet(text, limit=SNIPPET_CHARS):
     return text[:limit].rstrip() + "..."
 
 
-def load_matches(root, query="", risk=None, tag=None, author=None, source=None, tool=None):
+def load_matches(
+    root, query="", risk=None, tag=None, author=None, source=None, tool=None, sort="relevance"
+):
     """Return sorted (score, folder_lower, item) rows for the filters."""
     words = [word.lower() for word in query.split() if word]
     risk_filter = risk.strip().lower() if risk else None
@@ -38,6 +50,9 @@ def load_matches(root, query="", risk=None, tag=None, author=None, source=None, 
     author_filter = author.strip().lower() if author else None
     source_filter = source.strip().lower() if source else None
     tool_filter = tool.strip().lower() if tool else None
+    sort_mode = (sort or "relevance").strip().lower()
+    if sort_mode not in SORT_MODES:
+        raise ValueError("unknown sort: " + str(sort))
 
     def check_one(item):
         folder, path = item
@@ -105,13 +120,37 @@ def load_matches(root, query="", risk=None, tag=None, author=None, source=None, 
         })
 
     matches = [row for row in map_skills(root, check_one) if row is not None]
-    matches.sort(key=lambda item: (item[0], item[1]))
+    if sort_mode == "name":
+        matches.sort(key=lambda item: item[1])
+    elif sort_mode == "risk":
+        matches.sort(
+            key=lambda item: (
+                RISK_SORT_ORDER.get(item[2]["risk"] or NO_RISK, 7),
+                item[1],
+            )
+        )
+    elif sort_mode == "date":
+        matches.sort(key=lambda item: item[1])
+        matches.sort(key=lambda item: item[2]["date_added"], reverse=True)
+    else:
+        matches.sort(key=lambda item: (item[0], item[1]))
     return matches
 
 
-def search_skills(root, query="", risk=None, tag=None, author=None, source=None, tool=None, limit=20):
+def search_skills(
+    root, query="", risk=None, tag=None, author=None, source=None, tool=None, limit=20, sort="relevance"
+):
     """Return (results, total_matches) for the given search."""
-    matches = load_matches(root, query=query, risk=risk, tag=tag, author=author, source=source, tool=tool)
+    matches = load_matches(
+        root,
+        query=query,
+        risk=risk,
+        tag=tag,
+        author=author,
+        source=source,
+        tool=tool,
+        sort=sort,
+    )
     total = len(matches)
     results = [item[2] for item in matches]
     if limit > 0:
@@ -183,7 +222,7 @@ def main(argv=None):
         sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
     parser = argparse.ArgumentParser(
-        description="Find skills by word in name, description, tags, author or risk, with source and tool filters."
+        description="Find skills by word in name, description, tags, author or risk, with source and tool filters and sorting."
     )
     parser.add_argument("words", nargs="*", help="words to find (all must match)")
     parser.add_argument("--risk", help="only skills with this risk value")
@@ -207,6 +246,12 @@ def main(argv=None):
         type=int,
         default=20,
         help="how many tags to show with --counts (default: 20, 0 shows all)",
+    )
+    parser.add_argument(
+        "--sort",
+        choices=SORT_MODES,
+        default="relevance",
+        help="order for skill list: relevance, name, risk or date (default: relevance)",
     )
     parser.add_argument("--json", action="store_true", help="print JSON")
     parser.add_argument(
@@ -258,6 +303,7 @@ def main(argv=None):
         source=args.source,
         tool=args.tool,
         limit=args.limit,
+        sort=args.sort,
     )
     if args.json:
         print(json.dumps(results, indent=2, ensure_ascii=False))

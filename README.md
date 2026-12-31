@@ -3,7 +3,7 @@
 Agent skills collected by the Capy crew. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
-Current version: 1.27.0
+Current version: 1.28.0
 
 ## Layout
 
@@ -73,10 +73,13 @@ python tools/find_skill.py "code review" --limit 5
 python tools/find_skill.py --risk critical --tag security
 python tools/find_skill.py --author renat
 python tools/find_skill.py --source community --tool claude-code
+python tools/find_skill.py security --sort risk --limit 5
 ```
 
-Add `--json` for machine-readable output. Use `--limit 0` to show every
-match. The default limit is 20. See `tools/README.md` for all flags.
+Add `--sort name`, `--sort risk` or `--sort date` to order the list. The
+default is relevance. Add `--json` for machine-readable output. Use
+`--limit 0` to show every match. The default limit is 20. See
+`tools/README.md` for all flags.
 
 Count skills by risk and tag with `--counts`:
 
@@ -137,9 +140,10 @@ runs one loop:
   report, skill folder names report, skill tag report, skill tool report,
   skill source report, skill date report, skill size report, skill
   coverage report, skill description lengths report, skill source risks
-  report, skill warning skills report, skill warning tags report, skill tag
-  risks report, skill author risks report, skill tool risks report, risk
-  report, duplicate description report, overview report,
+  report, skill warning skills report, skill warning tags report, skill
+  warning tools report, skill tag risks report, skill author risks report,
+  skill tool risks report, risk report, duplicate description report,
+  overview report,
   agent files index, docs reports, memory health, stdlib imports, deps
   and CI. The scan reports counts by error and warning type, risk counts,
   the high and critical risk skills, the duplicate descriptions (at least
@@ -148,7 +152,7 @@ runs one loop:
   high and critical counts by source, the high and critical counts by
   tag, the high and critical counts by author, the high and critical
   counts by tool, the warning count groups, the warning counts by tag, the
-  skills with the most warnings, the empty
+  warning counts by tool, the skills with the most warnings, the empty
   body skill folders and the risk words that can be fixed. The skill files
   check confirms that every skill folder has a readable SKILL.md and the
   skill bodies check confirms that every SKILL.md with front matter has
@@ -163,10 +167,10 @@ runs one loop:
   report, the duplicate description report, the tag report, the tool report,
   the source report, the date report, the size report, the coverage report,
   the description length report, the source risk report, the warning
-  skills report, the warning tags report, the tag risk report, the author
-  risk report, the tool risk report and the overview report wait until safe
-  skill fixes and risk word fixes are done, so they show the state after
-  fixes. The folder names report
+  skills report, the warning tags report, the warning tools report, the tag
+  risk report, the author risk report, the tool risk report and the overview
+  report wait until safe skill fixes and risk word fixes are done, so they
+  show the state after fixes. The folder names report
   skips folders already in the duplicate report. The tag report is written
   once ten or more different tags exist and shows the top 50 tags. The tool
   report is written once ten or more different tools exist and shows the
@@ -187,7 +191,9 @@ runs one loop:
   shows warning counts per skill and the top 20 skills with the most
   warnings. The warning tags report is written once ten or more tags have
   a skill with warnings and shows the top 20 tags by warning skill count
-  with total skills and warning share. The tag risk report is written once ten or more tags have a
+  with total skills and warning share. The warning tools report is written
+  once ten or more tools have a skill with warnings and shows the top 20
+  tools by warning skill count with total skills and warning share. The tag risk report is written once ten or more tags have a
   high or critical skill and shows the top 20 tags by high or critical
   count with total skills and risk share. The author risk report is
   written once ten or more authors have a high or critical skill and shows
@@ -242,7 +248,9 @@ runs one loop:
   skills with the most warnings, once 100 or more skills exist and a skill
   has warnings), write `.agent/skill-warning-tags.md` (warning counts by
   tag and the top 20 tags by warning skill count, once ten or more tags
-  have a skill with warnings), write `.agent/skill-tag-risks.md` (high and critical risk
+  have a skill with warnings), write `.agent/skill-warning-tools.md`
+  (warning counts by tool and the top 20 tools by warning skill count, once
+  ten or more tools have a skill with warnings), write `.agent/skill-tag-risks.md` (high and critical risk
   counts by tag, once ten or more tags have a high or critical skill), write
   `.agent/skill-author-risks.md` (high and critical risk counts by author,
   once ten or more authors have a high or critical skill), write
@@ -278,7 +286,7 @@ runs one loop:
   each kind and scope, the explored wins and tries, the overall recent wins
   and rate
   over the last 10 outcomes, the no-op win count for each kind and scope,
-  the average action time for each kind, the retry time for active blocks,
+  the average action time for each kind and scope, the retry time for active blocks,
   the number of checks ok
   out of all checks, the failed check names, and `no-op` for a success that
   changed nothing. Recent outcomes use `W` for a win, `N` for a no-op win
@@ -289,8 +297,8 @@ runs one loop:
   report, risk report, duplicate description report, overview report, tag
   report, tool report, source report, date report, size report, coverage
   report, description length report, source risk report, warning skills
-  report, warning tags report, tag risk report, author risk report and tool
-  risk report state too.
+  report, warning tags report, warning tools report, tag risk report, author
+  risk report and tool risk report state too.
 
 Run one cycle or check the memory:
 
@@ -318,7 +326,7 @@ the failed check names from the last observation.
 Example report line:
 
 ```text
-agent: Write agent index · hit rate 100% (54/54) · 0 blocked
+agent: Write agent index · hit rate 100% (57/57) · 0 blocked
 ```
 
 The agent module is `tools/agent.py`. It exposes `observe`, `decide`,

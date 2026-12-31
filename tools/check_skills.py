@@ -647,8 +647,10 @@ def check_root(root, fix=False, dry_run=False):
     untagged_skills = 0
     tool_counts = collections.Counter()
     tool_risky_counts = collections.Counter()
+    tool_warning_counts = collections.Counter()
     tooled_skills = 0
     risky_tooled_skills = 0
+    warning_tooled_skills = 0
     untooled_skills = 0
     empty_body_skills = []
     source_counts = collections.Counter()
@@ -707,12 +709,17 @@ def check_root(root, fix=False, dry_run=False):
             untagged_skills += 1
         if tools:
             tooled_skills += 1
+            warning_skill = bool(before_warnings)
             if risk_value in ("high", "critical"):
                 risky_tooled_skills += 1
+            if warning_skill:
+                warning_tooled_skills += 1
             for tool in tools:
                 tool_counts[tool] += 1
                 if risk_value in ("high", "critical"):
                     tool_risky_counts[tool] += 1
+                if warning_skill:
+                    tool_warning_counts[tool] += 1
         else:
             untooled_skills += 1
         if body_ok is False:
@@ -878,8 +885,10 @@ def check_root(root, fix=False, dry_run=False):
         "untagged_skills": untagged_skills,
         "tool_counts": tool_counts,
         "tool_risky_counts": tool_risky_counts,
+        "tool_warning_counts": tool_warning_counts,
         "tooled_skills": tooled_skills,
         "risky_tooled_skills": risky_tooled_skills,
+        "warning_tooled_skills": warning_tooled_skills,
         "untooled_skills": untooled_skills,
         "empty_body_skills": empty_body_skills,
         "source_counts": source_counts,

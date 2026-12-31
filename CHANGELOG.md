@@ -2,6 +2,44 @@
 
 All notable changes to this repo.
 
+## 1.28.0 - 2026-12-31
+
+- Add a new report `.agent/skill-warning-tools.md` with warning counts by
+  skill tool: the top 20 tools by warning skill count with total skills and
+  warning share. It is written once ten or more tools have a skill with
+  warnings.
+- Add the `skill_warning_tools_report` check and the
+  `write_warning_tools_report` action. The skill scan now counts warning
+  skills by tool in `tool_warning_counts` and `warning_tooled_skills` and
+  keeps them in scan cache v19.
+- Improve status: `status` now shows the average action time for each
+  scope too, next to the kind average, so the near-tie time tie-break is
+  easy to see.
+- Add `--sort` to `find_skill.py` with `relevance`, `name`, `risk` and
+  `date` modes, so skill search can order results by name, risk or newest
+  date.
+- The observation snapshot keeps the warning tools report state.
+- Add 4 tests to `tools/test_tools.py` (158 in total).
+- Real agent run: wrote `.agent/skill-warning-tools.md` (16,220 skills:
+  759 with tools, 15,219 with warnings, 29 with tools, 17 tools with
+  warnings; top tools: `read` 28 of 30, `bash` 25 of 26, `glob` 25 of 26,
+  `grep` 25 of 26, `write` 22 of 23; top 20 tools listed),
+  `.agent/overview.md` (16,220 skills and 20 reports) and
+  `.agent/README.md` with 22 files. Report lines:
+  `agent: Write warning tools report · hit rate 100% (55/55) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (56/56) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (57/57) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (57/57) · 0 blocked`.
+  `status` shows `confidence: 93% (57 tries)`,
+  `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250`, recent win rates and average action times for
+  each scope (for example `recent W · recent rate 67% · avg 0.34s`) with
+  memory clean (57 history entries, 0 blocked) and 35/37 checks ok (failed:
+  `skills_check`, `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-warning-tools.md` for 1.28.0.
+
 ## 1.27.0 - 2026-12-31
 
 - Add a new report `.agent/skill-tool-risks.md` with high and critical risk

@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 18
+SCAN_CACHE_VERSION = 19
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -110,6 +110,9 @@ AUTHOR_RISKS_REPORT_LIMIT = 20
 WARNING_TAGS_REPORT_PATH = ".agent/skill-warning-tags.md"
 WARNING_TAGS_REPORT_MIN_TAGS = 10
 WARNING_TAGS_REPORT_LIMIT = 20
+WARNING_TOOLS_REPORT_PATH = ".agent/skill-warning-tools.md"
+WARNING_TOOLS_REPORT_MIN_TOOLS = 10
+WARNING_TOOLS_REPORT_LIMIT = 20
 TOOL_RISKS_REPORT_PATH = ".agent/skill-tool-risks.md"
 TOOL_RISKS_REPORT_MIN_TOOLS = 10
 TOOL_RISKS_REPORT_LIMIT = 20
@@ -139,6 +142,7 @@ AGENT_INDEX_FILES = (
     ("skill-source-risks.md", "High and critical risk counts by skill source."),
     ("skill-warning-skills.md", "Warning counts per skill and the skills with the most warnings."),
     ("skill-warning-tags.md", "Warning counts by skill tag and the tags with the most warning skills."),
+    ("skill-warning-tools.md", "Warning counts by skill tool and the tools with the most warning skills."),
     ("skill-tag-risks.md", "High and critical risk counts by skill tag."),
     ("skill-author-risks.md", "High and critical risk counts by skill author."),
     ("skill-tool-risks.md", "High and critical risk counts by skill tool."),
@@ -572,6 +576,7 @@ def summarize(memory, now=None):
                     continue
                 c_tries = max(_int(stats.get("tries")), 0)
                 c_effective_tries = _explore_tries(memory, kind, context, now_dt)
+                c_avg_seconds = _scope_avg_seconds(memory, kind, context, now_dt)
                 recent_ctx = _scope_recent(history, kind, context)
                 contexts.setdefault(kind, {})[context] = {
                     "wins": max(_int(stats.get("wins")), 0),
@@ -588,6 +593,7 @@ def summarize(memory, now=None):
                     "recent_rate": recent_ctx["rate"] if recent_ctx["tries"] else None,
                     "recent_wins": recent_ctx["wins"],
                     "recent_tries": recent_ctx["tries"],
+                    "avg_seconds": round(c_avg_seconds, 3) if c_avg_seconds is not None else None,
                 }
     blocked = []
     for item in memory.get("blocked", []):
@@ -2382,6 +2388,114 @@ def warning_tags_report_info(root, scan):
     )
 
 
+def warning_tools_report_data(scan):
+    """Return the data shown in the skill warning tool report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    tooled = _int(scan.get("tooled_skills"))
+    with_warnings = _int(scan.get("with_warnings"))
+    warning_tooled = _int(scan.get("warning_tooled_skills"))
+    warning_counts = scan.get("tool_warning_counts") or {}
+    tool_counts = scan.get("tool_counts") or {}
+    rows = []
+    for tool, count in warning_counts.items():
+        warning_count = max(_int(count), 0)
+        if warning_count <= 0:
+            continue
+        total_count = max(_int(tool_counts.get(tool)), 0)
+        share = round(warning_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(tool), warning_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0].lower()))
+    tool_total = len(rows)
+    rows = rows[:WARNING_TOOLS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "tooled": tooled,
+        "with_warnings": with_warnings,
+        "warning_tooled": warning_tooled,
+        "tools": tool_total,
+        "rows": rows,
+    }
+
+
+def _warning_tools_report_needed(data):
+    return data["tools"] >= WARNING_TOOLS_REPORT_MIN_TOOLS
+
+
+def warning_tools_report_text(data):
+    """Return the markdown text of the skill warning tool report."""
+    data = data or {}
+    lines = [
+        "# Skill warning tools",
+        "",
+        "Warning counts by skill tool.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('tooled')):,} with tools, "
+        f"{_int(data.get('with_warnings')):,} with warnings, "
+        f"{_int(data.get('warning_tooled')):,} with tools, "
+        f"{_int(data.get('tools')):,} tools with warnings.",
+        "",
+        f"Top {WARNING_TOOLS_REPORT_LIMIT} tools by warning skill count.",
+        "",
+        "| Tool | Skills with warnings | Total skills | Warning share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for tool, warning_count, total, share in rows:
+            lines.append(
+                f"| `{_md_cell(tool)}` | {_int(warning_count):,} | {_int(total):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def warning_tools_report_info(root, scan):
+    """Check the skill warning tool report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "with_warnings": 0,
+            "tooled": 0,
+            "tools": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = warning_tools_report_data(scan)
+    base = {
+        "with_warnings": data["with_warnings"],
+        "tooled": data["warning_tooled"],
+        "tools": data["tools"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _warning_tools_report_needed(data):
+        return dict(base, ok=True, detail="no warning tools report needed yet")
+    path = os.path.join(root, WARNING_TOOLS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == warning_tools_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['warning_tooled']:,} skills with warnings and tools in {data['tools']:,} tools"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {WARNING_TOOLS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {WARNING_TOOLS_REPORT_PATH} is missing or old",
+    )
+
+
 def tag_risks_report_data(scan):
     """Return the data shown in the skill tag risk report."""
     scan = scan or {}
@@ -3319,8 +3433,12 @@ def _load_scan_cache(path, fingerprint):
     clean["tool_risky_counts"] = {
         str(k): _int(v) for k, v in (scan.get("tool_risky_counts") or {}).items()
     }
+    clean["tool_warning_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("tool_warning_counts") or {}).items()
+    }
     clean["tooled_skills"] = _int(scan.get("tooled_skills"))
     clean["risky_tooled_skills"] = _int(scan.get("risky_tooled_skills"))
+    clean["warning_tooled_skills"] = _int(scan.get("warning_tooled_skills"))
     clean["untooled_skills"] = _int(scan.get("untooled_skills"))
     clean["empty_body_skills"] = [
         str(folder) for folder in (scan.get("empty_body_skills") or []) if isinstance(folder, str)
@@ -3463,8 +3581,12 @@ def _scan_skills(root, opts):
         "tool_risky_counts": {
             str(k): _int(v) for k, v in (result.get("tool_risky_counts") or {}).items()
         },
+        "tool_warning_counts": {
+            str(k): _int(v) for k, v in (result.get("tool_warning_counts") or {}).items()
+        },
         "tooled_skills": _int(result.get("tooled_skills")),
         "risky_tooled_skills": _int(result.get("risky_tooled_skills")),
+        "warning_tooled_skills": _int(result.get("warning_tooled_skills")),
         "untooled_skills": _int(result.get("untooled_skills")),
         "empty_body_skills": [str(folder) for folder in (result.get("empty_body_skills") or [])],
         "source_counts": {str(k): _int(v) for k, v in (result.get("source_counts") or {}).items()},
@@ -4204,6 +4326,14 @@ def observe(options=None):
             "detail": warning_tags_report["detail"],
         }
     )
+    warning_tools_report = warning_tools_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_warning_tools_report",
+            "ok": warning_tools_report["ok"],
+            "detail": warning_tools_report["detail"],
+        }
+    )
     tag_risks_report = tag_risks_report_info(root, scan)
     checks.append(
         {
@@ -4372,6 +4502,12 @@ def observe(options=None):
         "tagged": warning_tags_report["tagged"],
         "tags": warning_tags_report["tags"],
         "report_current": warning_tags_report["report_current"],
+    }
+    metrics["warning_tools_report"] = {
+        "with_warnings": warning_tools_report["with_warnings"],
+        "tooled": warning_tools_report["tooled"],
+        "tools": warning_tools_report["tools"],
+        "report_current": warning_tools_report["report_current"],
     }
     metrics["tag_risks_report"] = {
         "risky": tag_risks_report["risky"],
@@ -5008,6 +5144,29 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    warning_tools_report = metrics.get("warning_tools_report") or {}
+    warning_tooled = _int(warning_tools_report.get("tooled"))
+    warning_tool_tools = _int(warning_tools_report.get("tools"))
+    if (
+        warning_tool_tools >= WARNING_TOOLS_REPORT_MIN_TOOLS
+        and not warning_tools_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_warning_tools_report",
+                WARNING_TOOLS_REPORT_PATH,
+                "Write warning tools report",
+                f"{warning_tooled:,} skills with warnings and tools in {warning_tool_tools:,} tools; "
+                f"{WARNING_TOOLS_REPORT_PATH} is missing or old",
+                f"{WARNING_TOOLS_REPORT_PATH} lists warning counts by skill tool",
+                0.20,
+                memory,
+                now=now_dt,
+            )
+        )
+
     tool_risks_report = metrics.get("tool_risks_report") or {}
     tool_risky_tooled = _int(tool_risks_report.get("risky_tooled"))
     tool_risky_tools = _int(tool_risks_report.get("tools"))
@@ -5047,6 +5206,7 @@ def decide(observation, memory=None, options=None):
         "write_source_risk_report",
         "write_warning_skills_report",
         "write_warning_tags_report",
+        "write_warning_tools_report",
         "write_tag_risk_report",
         "write_author_risk_report",
         "write_tool_risk_report",
@@ -6003,6 +6163,40 @@ def _act_write_warning_tags_report(root, opts, dry_run):
     }
 
 
+def _act_write_warning_tools_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = warning_tools_report_data(scan)
+    if not _warning_tools_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no warning tools report needed yet"}
+    path = os.path.join(root, WARNING_TOOLS_REPORT_PATH)
+    new_text = warning_tools_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['warning_tooled']:,} skills with warnings and tools in {data['tools']:,} tools"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"warning tools report is up to date ({data['warning_tooled']:,} skills with warnings and tools)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {WARNING_TOOLS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {WARNING_TOOLS_REPORT_PATH}",
+    }
+
+
 def _act_write_tag_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     data = tag_risks_report_data(scan)
@@ -6448,6 +6642,8 @@ def act(candidate, options=None):
             return _act_write_warning_skills_report(root, opts, dry_run)
         if kind == "write_warning_tags_report":
             return _act_write_warning_tags_report(root, opts, dry_run)
+        if kind == "write_warning_tools_report":
+            return _act_write_warning_tools_report(root, opts, dry_run)
         if kind == "write_tag_risk_report":
             return _act_write_tag_risk_report(root, opts, dry_run)
         if kind == "write_author_risk_report":
@@ -6811,6 +7007,7 @@ def observation_snapshot(observation):
     source_risks_report = metrics.get("source_risks_report") or {}
     warning_skills_report = metrics.get("warning_skills_report") or {}
     warning_tags_report = metrics.get("warning_tags_report") or {}
+    warning_tools_report = metrics.get("warning_tools_report") or {}
     tag_risks_report = metrics.get("tag_risks_report") or {}
     author_risks_report = metrics.get("author_risks_report") or {}
     tool_risks_report = metrics.get("tool_risks_report") or {}
@@ -6927,6 +7124,12 @@ def observation_snapshot(observation):
             "tagged": _int(warning_tags_report.get("tagged")),
             "tags": _int(warning_tags_report.get("tags")),
             "report_current": bool(warning_tags_report.get("report_current")),
+        },
+        "warning_tools_report": {
+            "with_warnings": _int(warning_tools_report.get("with_warnings")),
+            "tooled": _int(warning_tools_report.get("tooled")),
+            "tools": _int(warning_tools_report.get("tools")),
+            "report_current": bool(warning_tools_report.get("report_current")),
         },
         "tag_risks_report": {
             "risky": _int(tag_risks_report.get("risky")),
@@ -7184,6 +7387,12 @@ def main(argv=None):
                     )
                     for context in sorted((summary.get("contexts") or {}).get(kind, {})):
                         ctx = summary["contexts"][kind][context]
+                        avg_seconds = ctx.get("avg_seconds")
+                        avg_text = (
+                            f" · avg {avg_seconds:.2f}s"
+                            if isinstance(avg_seconds, (int, float))
+                            else ""
+                        )
                         noop = ctx.get("noop_wins") or 0
                         noop_text = f" · no-op wins {noop}" if noop else ""
                         recent_rate = ctx.get("recent_rate")
@@ -7199,7 +7408,7 @@ def main(argv=None):
                             f"confidence {int(round(ctx.get('confidence', 0.0) * 100))}% · "
                             f"recent confidence {int(round(ctx.get('recent_confidence', 0.0) * 100))}% · "
                             f"streak {ctx.get('streak', 0)} · "
-                            f"recent {ctx.get('recent') or '-'}{recent_rate_text}{noop_text}"
+                            f"recent {ctx.get('recent') or '-'}{recent_rate_text}{noop_text}{avg_text}"
                         )
             if summary["blocked"]:
                 print("  blocked:")
