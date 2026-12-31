@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 20
+SCAN_CACHE_VERSION = 21
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -116,6 +116,9 @@ WARNING_TOOLS_REPORT_LIMIT = 20
 WARNING_SOURCES_REPORT_PATH = ".agent/skill-warning-sources.md"
 WARNING_SOURCES_REPORT_MIN_SOURCES = 10
 WARNING_SOURCES_REPORT_LIMIT = 20
+WARNING_AUTHORS_REPORT_PATH = ".agent/skill-warning-authors.md"
+WARNING_AUTHORS_REPORT_MIN_AUTHORS = 10
+WARNING_AUTHORS_REPORT_LIMIT = 20
 TOOL_RISKS_REPORT_PATH = ".agent/skill-tool-risks.md"
 TOOL_RISKS_REPORT_MIN_TOOLS = 10
 TOOL_RISKS_REPORT_LIMIT = 20
@@ -147,6 +150,7 @@ AGENT_INDEX_FILES = (
     ("skill-warning-tags.md", "Warning counts by skill tag and the tags with the most warning skills."),
     ("skill-warning-tools.md", "Warning counts by skill tool and the tools with the most warning skills."),
     ("skill-warning-sources.md", "Warning counts by skill source and the sources with the most warning skills."),
+    ("skill-warning-authors.md", "Warning counts by skill author and the authors with the most warning skills."),
     ("skill-tag-risks.md", "High and critical risk counts by skill tag."),
     ("skill-author-risks.md", "High and critical risk counts by skill author."),
     ("skill-tool-risks.md", "High and critical risk counts by skill tool."),
@@ -2608,6 +2612,114 @@ def warning_sources_report_info(root, scan):
     )
 
 
+def warning_authors_report_data(scan):
+    """Return the data shown in the skill warning author report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    authored = _int(scan.get("authored_skills"))
+    with_warnings = _int(scan.get("with_warnings"))
+    warning_authored = _int(scan.get("warning_authored_skills"))
+    warning_counts = scan.get("author_warning_counts") or {}
+    author_counts = scan.get("author_counts") or {}
+    rows = []
+    for author, count in warning_counts.items():
+        warning_count = max(_int(count), 0)
+        if warning_count <= 0:
+            continue
+        total_count = max(_int(author_counts.get(author)), 0)
+        share = round(warning_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(author), warning_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0].lower()))
+    author_total = len(rows)
+    rows = rows[:WARNING_AUTHORS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "authored": authored,
+        "with_warnings": with_warnings,
+        "warning_authored": warning_authored,
+        "authors": author_total,
+        "rows": rows,
+    }
+
+
+def _warning_authors_report_needed(data):
+    return data["authors"] >= WARNING_AUTHORS_REPORT_MIN_AUTHORS
+
+
+def warning_authors_report_text(data):
+    """Return the markdown text of the skill warning author report."""
+    data = data or {}
+    lines = [
+        "# Skill warning authors",
+        "",
+        "Warning counts by skill author.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('authored')):,} with an author, "
+        f"{_int(data.get('with_warnings')):,} with warnings, "
+        f"{_int(data.get('warning_authored')):,} with an author, "
+        f"{_int(data.get('authors')):,} authors with warnings.",
+        "",
+        f"Top {WARNING_AUTHORS_REPORT_LIMIT} authors by warning skill count.",
+        "",
+        "| Author | Skills with warnings | Total skills | Warning share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for author, warning_count, total, share in rows:
+            lines.append(
+                f"| `{_md_cell(author)}` | {_int(warning_count):,} | {_int(total):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def warning_authors_report_info(root, scan):
+    """Check the skill warning author report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "with_warnings": 0,
+            "authored": 0,
+            "authors": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = warning_authors_report_data(scan)
+    base = {
+        "with_warnings": data["with_warnings"],
+        "authored": data["warning_authored"],
+        "authors": data["authors"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _warning_authors_report_needed(data):
+        return dict(base, ok=True, detail="no warning authors report needed yet")
+    path = os.path.join(root, WARNING_AUTHORS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == warning_authors_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['warning_authored']:,} skills with warnings and authors in {data['authors']:,} authors"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {WARNING_AUTHORS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {WARNING_AUTHORS_REPORT_PATH} is missing or old",
+    )
+
+
 def tag_risks_report_data(scan):
     """Return the data shown in the skill tag risk report."""
     scan = scan or {}
@@ -3569,8 +3681,12 @@ def _load_scan_cache(path, fingerprint):
     clean["author_risky_counts"] = {
         str(k): _int(v) for k, v in (scan.get("author_risky_counts") or {}).items()
     }
+    clean["author_warning_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("author_warning_counts") or {}).items()
+    }
     clean["authored_skills"] = _int(scan.get("authored_skills"))
     clean["risky_authored_skills"] = _int(scan.get("risky_authored_skills"))
+    clean["warning_authored_skills"] = _int(scan.get("warning_authored_skills"))
     clean["unauthored_skills"] = _int(scan.get("unauthored_skills"))
     clean["date_counts"] = {str(k): _int(v) for k, v in (scan.get("date_counts") or {}).items()}
     clean["year_counts"] = {str(k): _int(v) for k, v in (scan.get("year_counts") or {}).items()}
@@ -3719,8 +3835,12 @@ def _scan_skills(root, opts):
         "author_risky_counts": {
             str(k): _int(v) for k, v in (result.get("author_risky_counts") or {}).items()
         },
+        "author_warning_counts": {
+            str(k): _int(v) for k, v in (result.get("author_warning_counts") or {}).items()
+        },
         "authored_skills": _int(result.get("authored_skills")),
         "risky_authored_skills": _int(result.get("risky_authored_skills")),
+        "warning_authored_skills": _int(result.get("warning_authored_skills")),
         "unauthored_skills": _int(result.get("unauthored_skills")),
         "date_counts": {str(k): _int(v) for k, v in (result.get("date_counts") or {}).items()},
         "year_counts": {str(k): _int(v) for k, v in (result.get("year_counts") or {}).items()},
@@ -4462,6 +4582,14 @@ def observe(options=None):
             "detail": warning_sources_report["detail"],
         }
     )
+    warning_authors_report = warning_authors_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_warning_authors_report",
+            "ok": warning_authors_report["ok"],
+            "detail": warning_authors_report["detail"],
+        }
+    )
     tag_risks_report = tag_risks_report_info(root, scan)
     checks.append(
         {
@@ -4642,6 +4770,12 @@ def observe(options=None):
         "sourced": warning_sources_report["sourced"],
         "sources": warning_sources_report["sources"],
         "report_current": warning_sources_report["report_current"],
+    }
+    metrics["warning_authors_report"] = {
+        "with_warnings": warning_authors_report["with_warnings"],
+        "authored": warning_authors_report["authored"],
+        "authors": warning_authors_report["authors"],
+        "report_current": warning_authors_report["report_current"],
     }
     metrics["tag_risks_report"] = {
         "risky": tag_risks_report["risky"],
@@ -5324,6 +5458,29 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    warning_authors_report = metrics.get("warning_authors_report") or {}
+    warning_authored = _int(warning_authors_report.get("authored"))
+    warning_author_authors = _int(warning_authors_report.get("authors"))
+    if (
+        warning_author_authors >= WARNING_AUTHORS_REPORT_MIN_AUTHORS
+        and not warning_authors_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_warning_authors_report",
+                WARNING_AUTHORS_REPORT_PATH,
+                "Write warning authors report",
+                f"{warning_authored:,} skills with warnings and authors in "
+                f"{warning_author_authors:,} authors; {WARNING_AUTHORS_REPORT_PATH} is missing or old",
+                f"{WARNING_AUTHORS_REPORT_PATH} lists warning counts by skill author",
+                0.18,
+                memory,
+                now=now_dt,
+            )
+        )
+
     tool_risks_report = metrics.get("tool_risks_report") or {}
     tool_risky_tooled = _int(tool_risks_report.get("risky_tooled"))
     tool_risky_tools = _int(tool_risks_report.get("tools"))
@@ -5365,6 +5522,7 @@ def decide(observation, memory=None, options=None):
         "write_warning_tags_report",
         "write_warning_tools_report",
         "write_warning_sources_report",
+        "write_warning_authors_report",
         "write_tag_risk_report",
         "write_author_risk_report",
         "write_tool_risk_report",
@@ -6391,6 +6549,42 @@ def _act_write_warning_sources_report(root, opts, dry_run):
     }
 
 
+def _act_write_warning_authors_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = warning_authors_report_data(scan)
+    if not _warning_authors_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no warning authors report needed yet"}
+    path = os.path.join(root, WARNING_AUTHORS_REPORT_PATH)
+    new_text = warning_authors_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = (
+        f"{data['warning_authored']:,} skills with warnings and authors in {data['authors']:,} authors"
+    )
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"warning authors report is up to date ({data['warning_authored']:,} skills with warnings and authors)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {WARNING_AUTHORS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {WARNING_AUTHORS_REPORT_PATH}",
+    }
+
+
 def _act_write_tag_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     data = tag_risks_report_data(scan)
@@ -6840,6 +7034,8 @@ def act(candidate, options=None):
             return _act_write_warning_tools_report(root, opts, dry_run)
         if kind == "write_warning_sources_report":
             return _act_write_warning_sources_report(root, opts, dry_run)
+        if kind == "write_warning_authors_report":
+            return _act_write_warning_authors_report(root, opts, dry_run)
         if kind == "write_tag_risk_report":
             return _act_write_tag_risk_report(root, opts, dry_run)
         if kind == "write_author_risk_report":
@@ -7205,6 +7401,7 @@ def observation_snapshot(observation):
     warning_tags_report = metrics.get("warning_tags_report") or {}
     warning_tools_report = metrics.get("warning_tools_report") or {}
     warning_sources_report = metrics.get("warning_sources_report") or {}
+    warning_authors_report = metrics.get("warning_authors_report") or {}
     tag_risks_report = metrics.get("tag_risks_report") or {}
     author_risks_report = metrics.get("author_risks_report") or {}
     tool_risks_report = metrics.get("tool_risks_report") or {}
@@ -7333,6 +7530,12 @@ def observation_snapshot(observation):
             "sourced": _int(warning_sources_report.get("sourced")),
             "sources": _int(warning_sources_report.get("sources")),
             "report_current": bool(warning_sources_report.get("report_current")),
+        },
+        "warning_authors_report": {
+            "with_warnings": _int(warning_authors_report.get("with_warnings")),
+            "authored": _int(warning_authors_report.get("authored")),
+            "authors": _int(warning_authors_report.get("authors")),
+            "report_current": bool(warning_authors_report.get("report_current")),
         },
         "tag_risks_report": {
             "risky": _int(tag_risks_report.get("risky")),
@@ -7585,7 +7788,8 @@ def main(argv=None):
                         f"{stats.get('losses', 0)} losses, {stats.get('tries', 0)} tries · "
                         f"rate {int(round(stats.get('rate', 0.0) * 100))}% · "
                         f"confidence {int(round(stats.get('confidence', 0.0) * 100))}% · "
-                        f"recent confidence {int(round(stats.get('recent_confidence', 0.0) * 100))}% · "
+                        f"recent confidence {int(round(stats.get('recent_confidence', 0.0) * 100))}% "
+                        f"({stats.get('effective_tries', 0.0):.1f} weighted tries) · "
                         f"streak {stats.get('streak', 0)} · "
                         f"recent {stats.get('recent') or '-'}{recent_rate_text}{noop_text}{avg_text}"
                     )
@@ -7611,7 +7815,8 @@ def main(argv=None):
                             f"{ctx.get('losses', 0)} losses, {ctx.get('tries', 0)} tries · "
                             f"rate {int(round(ctx.get('rate', 0.0) * 100))}% · "
                             f"confidence {int(round(ctx.get('confidence', 0.0) * 100))}% · "
-                            f"recent confidence {int(round(ctx.get('recent_confidence', 0.0) * 100))}% · "
+                            f"recent confidence {int(round(ctx.get('recent_confidence', 0.0) * 100))}% "
+                            f"({ctx.get('effective_tries', 0.0):.1f} weighted tries) · "
                             f"streak {ctx.get('streak', 0)} · "
                             f"recent {ctx.get('recent') or '-'}{recent_rate_text}{noop_text}{avg_text}"
                         )

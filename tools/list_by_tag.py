@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""List tags with counts, or list the skills that have a tag, with risk, source, tool and sort options."""
+"""List tags with counts, or list the skills that have a tag, with risk, source, tool, author and sort options."""
 
 import argparse
 import json
@@ -23,19 +23,30 @@ def clean_tags(tags):
     return result
 
 
-def tag_counts(root, risk=None, source=None, tool=None):
+def tag_counts(root, risk=None, source=None, tool=None, author=None):
     """Return (total_skills, {tag: count}) sorted by count then tag."""
-    counts = find_skill.count_skills(root, risk=risk, source=source, tool=tool)
+    counts = find_skill.count_skills(
+        root, risk=risk, source=source, tool=tool, author=author
+    )
     return counts["total"], counts["tags"]
 
 
-def list_by_tags(root, tags, risk=None, source=None, tool=None, limit=0, sort="relevance"):
+def list_by_tags(
+    root, tags, risk=None, source=None, tool=None, author=None, limit=0, sort="relevance"
+):
     """Return (items, total) for skills that have every tag in tags."""
     wanted = clean_tags(tags)
     if not wanted:
         return [], 0
     items, _ = find_skill.search_skills(
-        root, tag=wanted[0], risk=risk, source=source, tool=tool, limit=0, sort=sort
+        root,
+        tag=wanted[0],
+        risk=risk,
+        source=source,
+        tool=tool,
+        author=author,
+        limit=0,
+        sort=sort,
     )
     if len(wanted) > 1:
         rest = wanted[1:]
@@ -49,7 +60,7 @@ def list_by_tags(root, tags, risk=None, source=None, tool=None, limit=0, sort="r
     return items, total
 
 
-def print_tag_index(total, counts, top=50, risk=None, source=None, tool=None):
+def print_tag_index(total, counts, top=50, risk=None, source=None, tool=None, author=None):
     """Print the tag index as short text."""
     filters = []
     if risk:
@@ -58,6 +69,8 @@ def print_tag_index(total, counts, top=50, risk=None, source=None, tool=None):
         filters.append("source " + source.strip().lower())
     if tool:
         filters.append("tool " + tool.strip().lower())
+    if author:
+        filters.append("author " + author.strip())
     if filters:
         print("Skills with " + " and ".join(filters) + ": %s" % f"{total:,}")
     else:
@@ -104,7 +117,7 @@ def main(argv=None):
         sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
     parser = argparse.ArgumentParser(
-        description="List tags with counts, or list the skills that have a tag, with risk, source, tool and sort options."
+        description="List tags with counts, or list the skills that have a tag, with risk, source, tool, author and sort options."
     )
     parser.add_argument(
         "tags",
@@ -114,6 +127,7 @@ def main(argv=None):
     parser.add_argument("--risk", help="only skills with this risk value")
     parser.add_argument("--source", help="only skills with this source")
     parser.add_argument("--tool", help="only skills with this tool")
+    parser.add_argument("--author", help="only skills with this author")
     parser.add_argument(
         "--sort",
         choices=find_skill.SORT_MODES,
@@ -150,7 +164,11 @@ def main(argv=None):
 
     if not args.tags:
         total, counts = tag_counts(
-            args.root, risk=args.risk, source=args.source, tool=args.tool
+            args.root,
+            risk=args.risk,
+            source=args.source,
+            tool=args.tool,
+            author=args.author,
         )
         shown = list(counts.items())
         if args.top > 0:
@@ -159,7 +177,9 @@ def main(argv=None):
             data = {"total": total, "tags": dict(shown)}
             print(json.dumps(data, indent=2, ensure_ascii=False))
         else:
-            print_tag_index(total, counts, args.top, args.risk, args.source, args.tool)
+            print_tag_index(
+                total, counts, args.top, args.risk, args.source, args.tool, args.author
+            )
         return 0
 
     wanted = clean_tags(args.tags)
@@ -169,6 +189,7 @@ def main(argv=None):
         risk=args.risk,
         source=args.source,
         tool=args.tool,
+        author=args.author,
         limit=args.limit,
         sort=args.sort,
     )

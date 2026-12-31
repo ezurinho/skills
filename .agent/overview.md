@@ -48,6 +48,7 @@ Short summary of the skills library from the repo agent.
 - `skill-warning-tags.md`: Warning counts by skill tag and the tags with the most warning skills.
 - `skill-warning-tools.md`: Warning counts by skill tool and the tools with the most warning skills.
 - `skill-warning-sources.md`: Warning counts by skill source and the sources with the most warning skills.
+- `skill-warning-authors.md`: Warning counts by skill author and the authors with the most warning skills.
 - `skill-tag-risks.md`: High and critical risk counts by skill tag.
 - `skill-author-risks.md`: High and critical risk counts by skill author.
 - `skill-tool-risks.md`: High and critical risk counts by skill tool.

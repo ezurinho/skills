@@ -2,6 +2,44 @@
 
 All notable changes to this repo.
 
+## 1.30.0 - 2026-12-31
+
+- Add a new report `.agent/skill-warning-authors.md` with warning counts by
+  skill author: the top 20 authors by warning skill count with total skills
+  and warning share. It is written once ten or more authors have a skill
+  with warnings.
+- Add the `skill_warning_authors_report` check and the
+  `write_warning_authors_report` action. The skill scan now counts warning
+  skills by author in `author_warning_counts` and `warning_authored_skills`
+  and keeps them in scan cache v21.
+- Improve status: `status` now shows the weighted tries next to the recent
+  confidence for each kind and scope (for example
+  `recent confidence 50% (4.0 weighted tries)`), so the recent confidence
+  is easy to read.
+- Add `--author` to `list_by_tag.py`, so tag counts and tag skill lists
+  can filter by author too.
+- The observation snapshot keeps the warning authors report state.
+- Add 4 tests to `tools/test_tools.py` (165 in total).
+- Real agent run: wrote `.agent/skill-warning-authors.md` (16,220 skills:
+  1,742 with an author, 15,219 with warnings, 1,016 with an author, 268
+  authors with warnings; top authors: `WHOISABHISHEKADHIKARI` 109 of 217,
+  `Koushik-Katkam` 100 of 100, `ShianMike` 84 of 97, `mahipal` 84 of 84,
+  `ssrjkk` 43 of 43; top 20 authors listed), `.agent/overview.md` (16,220
+  skills and 22 reports) and `.agent/README.md` with 24 files. Report
+  lines: `agent: Write warning authors report · hit rate 100% (61/61) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (62/62) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (63/63) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (63/63) · 0 blocked`.
+  `status` shows `confidence: 94% (63 tries)`,
+  `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250`, recent confidence with weighted tries for each
+  kind and scope (for example `recent confidence 75% (12.0 weighted tries)`)
+  with memory clean (63 history entries, 0 blocked) and 37/39 checks ok
+  (failed: `skills_check`, `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-warning-authors.md` for 1.30.0.
+
 ## 1.29.0 - 2026-12-31
 
 - Add a new report `.agent/skill-warning-sources.md` with warning counts by
