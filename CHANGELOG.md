@@ -2,6 +2,34 @@
 
 All notable changes to this repo.
 
+## 1.16.0 - 2026-12-30
+
+- Add a new report `.agent/skill-tools.md` with tool usage: how many skills
+  list tools, how many tools exist and the top 20 tools by skill count. It
+  is written once ten or more different tools exist.
+- Add the `skill_tools_report` check and the `write_tool_report` action. The
+  skill scan now counts lowercase tools and keeps the tool counts in the
+  scan cache. The tag and tool reports share one small list report helper.
+- Make the near-tie choice learn from action times: when the failure state
+  and recent tries are equal, the agent picks the scope with the lower
+  average action time from history.
+- Sharpen memory health: `memory_health` checks the scope last dates, the
+  failure streak against losses and the block since date. `compact_memory`
+  clears bad dates and caps streaks.
+- `status` now lists the failed check names from the last observation, and
+  the observation snapshot keeps the tool report state too.
+- Add 4 tests to `tools/test_tools.py` (116 in total).
+- Real agent run: wrote `.agent/skill-tools.md` (52 tools in 759 skills),
+  `.agent/overview.md` (16,220 skills and 8 reports) and `.agent/README.md`
+  with 10 files. Report lines:
+  `agent: Write tool report · hit rate 100% (19/19) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (20/20) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (21/21) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (21/21) · 0 blocked`.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and `.agent/skill-tools.md` for
+  1.16.0.
+
 ## 1.15.0 - 2026-12-30
 
 - Add a new report `.agent/skill-tags.md` with tag usage: how many skills
