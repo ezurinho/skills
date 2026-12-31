@@ -14,7 +14,7 @@ from skill_meta import map_skills, read_front_matter  # noqa: E402
 DEFAULT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SNIPPET_CHARS = 160
 NO_RISK = "no risk"
-SORT_MODES = ("relevance", "name", "risk", "date", "author", "source", "tool", "warnings")
+SORT_MODES = ("relevance", "name", "risk", "date", "author", "source", "tool", "warnings", "errors")
 MISSING_FIELDS = ("tags", "tools", "source", "author", "date", "risk")
 RISK_SORT_ORDER = {
     "critical": 0,
@@ -141,8 +141,12 @@ def load_matches(
             "date_added": date_value.strip(),
             "path": folder + "/SKILL.md",
         }
-        if sort_mode == "warnings":
-            item["warnings"] = len(check_skills.check_skill(folder, fields, multiline, fm_error)[1])
+        if sort_mode in ("warnings", "errors"):
+            errors, warnings = check_skills.check_skill(folder, fields, multiline, fm_error)
+            if sort_mode == "warnings":
+                item["warnings"] = len(warnings)
+            else:
+                item["errors"] = len(errors)
         return (score, folder.lower(), item)
 
     matches = [row for row in map_skills(root, check_one) if row is not None]
@@ -186,6 +190,14 @@ def load_matches(
         matches.sort(
             key=lambda item: (
                 -item[2].get("warnings", 0),
+                RISK_SORT_ORDER.get(item[2]["risk"] or NO_RISK, 7),
+                item[1],
+            )
+        )
+    elif sort_mode == "errors":
+        matches.sort(
+            key=lambda item: (
+                -item[2].get("errors", 0),
                 RISK_SORT_ORDER.get(item[2]["risk"] or NO_RISK, 7),
                 item[1],
             )
@@ -289,6 +301,9 @@ def print_results(results, total):
         if "warnings" in item:
             count = item["warnings"]
             head += "  %d warning%s" % (count, "" if count == 1 else "s")
+        if "errors" in item:
+            count = item["errors"]
+            head += "  %d error%s" % (count, "" if count == 1 else "s")
         print(head)
         text = snippet(item["description"])
         print("  " + (text if text else "(no description)"))
@@ -339,7 +354,7 @@ def main(argv=None):
         "--sort",
         choices=SORT_MODES,
         default="relevance",
-        help="order for skill list: relevance, name, risk, date, author, source, tool or warnings (default: relevance)",
+        help="order for skill list: relevance, name, risk, date, author, source, tool, warnings or errors (default: relevance)",
     )
     parser.add_argument("--json", action="store_true", help="print JSON")
     parser.add_argument(

@@ -2,6 +2,45 @@
 
 All notable changes to this repo.
 
+## 1.36.0 - 2026-12-31
+
+- Add a new report `.agent/skill-tag-pairs.md` with tag pairs that appear
+  together in one skill: the top 20 pairs by skill count with share of
+  tagged skills. It is written once 100 or more skills exist, a skill has
+  tags and three or more tag pairs exist.
+- Add the `skill_tag_pairs_report` check and the `write_tag_pairs_report`
+  action. The skill scan now counts tag pairs in `tag_pair_counts` and
+  `tag_pair_total`, keeps the top 50 pairs, and keeps them in scan cache
+  v27.
+- Improve learning: when the recent raw win rate drops below the overall
+  hit rate, the near-tie explore margin widens by up to 0.01. `status`
+  shows the trend part when it is active.
+- Add `--sort errors` to `find_skill.py` and `list_by_tag.py` to list
+  skills with the most errors first, then by risk and folder.
+- The observation snapshot keeps the tag pairs report state.
+- Add 4 tests to `tools/test_tools.py` (189 in total).
+- Real agent run: wrote `.agent/skill-tag-pairs.md` (16,220 skills:
+  1,702 with tags, 19,780 tag pairs; top pairs: `seo + tool` 103
+  (6.1%), `csv + notion` 100 (5.9%), `csv + sme` 100 (5.9%),
+  `csv + sql` 100 (5.9%), `sme + sql` 100 (5.9%), `notion + sme` 99
+  (5.8%), `notion + sql` 99 (5.8%), `database + sql` 91 (5.3%)),
+  `.agent/overview.md` (16,220 skills and 28 reports) and
+  `.agent/README.md` with 30 files. Report lines:
+  `agent: Write tag pairs report · hit rate 100% (79/79) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (80/80) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (81/81) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (81/81) · 0 blocked`.
+  `status` shows `last run: 2026-12-31T23:57:39Z`, `avg action time: 0.34s`,
+  `confidence: 95% (81 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (81 history entries, 0 blocked) and 43/45 checks ok (failed:
+  `skills_check`, `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-tag-pairs.md` for 1.36.0.
+
 ## 1.35.0 - 2026-12-31
 
 - Add a new report `.agent/skill-clean-sources.md` with clean skills by

@@ -9,6 +9,7 @@ Files the repo agent (tools/agent.py) keeps in this folder. The agent runs with 
 - `skill-warnings.md`: Warning counts by type.
 - `skill-names.md`: Review list of folder names that are not lowercase kebab-case.
 - `skill-tags.md`: Top skill tags and how many skills use them.
+- `skill-tag-pairs.md`: Tag pairs that appear together in one skill.
 - `skill-tools.md`: Top skill tools and how many skills use them.
 - `skill-sources.md`: Top skill sources and authors and how many skills use them.
 - `skill-dates.md`: Skill dates by year and month and how many skills have no date.

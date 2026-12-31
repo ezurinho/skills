@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 26
+SCAN_CACHE_VERSION = 27
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -137,6 +137,10 @@ WARNING_PAIRS_REPORT_LIMIT = 20
 CLEAN_SOURCES_REPORT_PATH = ".agent/skill-clean-sources.md"
 CLEAN_SOURCES_REPORT_MIN_SKILLS = 100
 CLEAN_SOURCES_REPORT_LIMIT = 20
+TAG_PAIRS_REPORT_PATH = ".agent/skill-tag-pairs.md"
+TAG_PAIRS_REPORT_MIN_SKILLS = 100
+TAG_PAIRS_REPORT_MIN_PAIRS = 3
+TAG_PAIRS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -152,6 +156,7 @@ AGENT_INDEX_FILES = (
     ("skill-warnings.md", "Warning counts by type."),
     ("skill-names.md", "Review list of folder names that are not lowercase kebab-case."),
     ("skill-tags.md", "Top skill tags and how many skills use them."),
+    ("skill-tag-pairs.md", "Tag pairs that appear together in one skill."),
     ("skill-tools.md", "Top skill tools and how many skills use them."),
     ("skill-sources.md", "Top skill sources and authors and how many skills use them."),
     ("skill-dates.md", "Skill dates by year and month and how many skills have no date."),
@@ -179,6 +184,8 @@ REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.js
 NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
 EXPLORE_MARGIN = 0.02
 EXPLORE_UNCERTAIN_BONUS = 0.02
+TREND_EXPLORE_BONUS = 0.01
+TREND_DROP_SPAN = 0.25
 KIND_EXPLORE_BONUS = 0.005
 SCOPE_EXPLORE_BONUS = 0.005
 PROBATION_MARGIN = 0.05
@@ -581,7 +588,10 @@ def summarize(memory, now=None):
     wins, tries = totals(memory)
     now_dt = parse_ts(now) if now else datetime.datetime.now(datetime.timezone.utc)
     effective_tries = _effective_tries(memory, now_dt)
-    explore_margin = _explore_margin(memory, now_dt)
+    explore_margin_base, explore_margin_uncertainty, explore_margin_trend = _explore_margin_parts(
+        memory, now_dt
+    )
+    explore_margin = explore_margin_base + explore_margin_uncertainty + explore_margin_trend
     history = memory.get("history") or []
     avg_seconds = _overall_avg_seconds(memory, now_dt)
     overall_hit = hit_rate(memory)
@@ -668,8 +678,9 @@ def summarize(memory, now=None):
         "confidence": round(confidence(tries), 4),
         "explore_confidence": round(confidence(effective_tries), 4),
         "explore_margin": round(explore_margin, 4),
-        "explore_margin_base": round(EXPLORE_MARGIN, 4),
-        "explore_margin_uncertainty": round(explore_margin - EXPLORE_MARGIN, 4),
+        "explore_margin_base": round(explore_margin_base, 4),
+        "explore_margin_uncertainty": round(explore_margin_uncertainty, 4),
+        "explore_margin_trend": round(explore_margin_trend, 4),
         "effective_tries": round(effective_tries, 3),
         "wins": wins,
         "tries": tries,
@@ -3624,6 +3635,110 @@ def clean_sources_report_info(root, scan):
     )
 
 
+def tag_pairs_report_data(scan):
+    """Return the data shown in the skill tag pair report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    tagged = _int(scan.get("tagged_skills"))
+    pairs_total = _int(scan.get("tag_pair_total"))
+    pair_counts = scan.get("tag_pair_counts") or {}
+    rows = []
+    for pair, count in pair_counts.items():
+        pair_count = max(_int(count), 0)
+        if pair_count <= 0:
+            continue
+        share = round(pair_count * 100.0 / tagged, 1) if tagged else 0.0
+        rows.append([str(pair), pair_count, share])
+    rows.sort(key=lambda item: (-item[1], item[0]))
+    rows = rows[:TAG_PAIRS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "tagged": tagged,
+        "pairs": pairs_total,
+        "rows": rows,
+    }
+
+
+def _tag_pairs_report_needed(data):
+    return (
+        data["total"] >= TAG_PAIRS_REPORT_MIN_SKILLS
+        and data["tagged"] > 0
+        and data["pairs"] >= TAG_PAIRS_REPORT_MIN_PAIRS
+    )
+
+
+def tag_pairs_report_text(data):
+    """Return the markdown text of the skill tag pair report."""
+    data = data or {}
+    lines = [
+        "# Skill tag pairs",
+        "",
+        "Tag pairs that appear together in one skill.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('tagged')):,} with tags, "
+        f"{_int(data.get('pairs')):,} tag pairs.",
+        "",
+        f"Top {TAG_PAIRS_REPORT_LIMIT} tag pairs by skill count.",
+        "",
+        "| Tag pair | Skills | Share of tagged skills |",
+        "| --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for pair, pair_count, share in rows:
+            lines.append(
+                f"| `{_md_cell(pair)}` | {_int(pair_count):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def tag_pairs_report_info(root, scan):
+    """Check the skill tag pair report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "tagged": 0,
+            "pairs": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = tag_pairs_report_data(scan)
+    base = {
+        "total": data["total"],
+        "tagged": data["tagged"],
+        "pairs": data["pairs"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _tag_pairs_report_needed(data):
+        return dict(base, ok=True, detail="no tag pairs report needed yet")
+    path = os.path.join(root, TAG_PAIRS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == tag_pairs_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['tagged']:,} skills with tags, {data['pairs']:,} tag pairs"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {TAG_PAIRS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {TAG_PAIRS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -4229,6 +4344,10 @@ def _load_scan_cache(path, fingerprint):
     clean["tag_warning_counts"] = {
         str(k): _int(v) for k, v in (scan.get("tag_warning_counts") or {}).items()
     }
+    clean["tag_pair_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("tag_pair_counts") or {}).items()
+    }
+    clean["tag_pair_total"] = _int(scan.get("tag_pair_total"))
     clean["tagged_skills"] = _int(scan.get("tagged_skills"))
     clean["risky_tagged_skills"] = _int(scan.get("risky_tagged_skills"))
     clean["warning_tagged_skills"] = _int(scan.get("warning_tagged_skills"))
@@ -4403,6 +4522,10 @@ def _scan_skills(root, opts):
         "tag_warning_counts": {
             str(k): _int(v) for k, v in (result.get("tag_warning_counts") or {}).items()
         },
+        "tag_pair_counts": {
+            str(k): _int(v) for k, v in (result.get("tag_pair_counts") or {}).items()
+        },
+        "tag_pair_total": _int(result.get("tag_pair_total")),
         "tagged_skills": _int(result.get("tagged_skills")),
         "risky_tagged_skills": _int(result.get("risky_tagged_skills")),
         "warning_tagged_skills": _int(result.get("warning_tagged_skills")),
@@ -5267,6 +5390,14 @@ def observe(options=None):
             "detail": clean_sources_report["detail"],
         }
     )
+    tag_pairs_report = tag_pairs_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_tag_pairs_report",
+            "ok": tag_pairs_report["ok"],
+            "detail": tag_pairs_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -5478,6 +5609,12 @@ def observe(options=None):
         "clean_sourced": clean_sources_report["clean_sourced"],
         "sources": clean_sources_report["sources"],
         "report_current": clean_sources_report["report_current"],
+    }
+    metrics["tag_pairs_report"] = {
+        "total": tag_pairs_report["total"],
+        "tagged": tag_pairs_report["tagged"],
+        "pairs": tag_pairs_report["pairs"],
+        "report_current": tag_pairs_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -6310,6 +6447,32 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    tag_pairs_report = metrics.get("tag_pairs_report") or {}
+    tag_pair_skill_total = _int(tag_pairs_report.get("total"))
+    tag_pair_tagged = _int(tag_pairs_report.get("tagged"))
+    tag_pair_count = _int(tag_pairs_report.get("pairs"))
+    if (
+        tag_pair_skill_total >= TAG_PAIRS_REPORT_MIN_SKILLS
+        and tag_pair_tagged > 0
+        and tag_pair_count >= TAG_PAIRS_REPORT_MIN_PAIRS
+        and not tag_pairs_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_tag_pairs_report",
+                TAG_PAIRS_REPORT_PATH,
+                "Write tag pairs report",
+                f"{tag_pair_tagged:,} skills with tags, "
+                f"{tag_pair_count:,} tag pairs; {TAG_PAIRS_REPORT_PATH} is missing or old",
+                f"{TAG_PAIRS_REPORT_PATH} lists tag pairs by skill count",
+                0.12,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -6325,6 +6488,7 @@ def decide(observation, memory=None, options=None):
         "write_description_length_report",
         "write_source_risk_report",
         "write_clean_sources_report",
+        "write_tag_pairs_report",
         "write_warning_skills_report",
         "write_warning_tags_report",
         "write_warning_tools_report",
@@ -7674,6 +7838,40 @@ def _act_write_clean_sources_report(root, opts, dry_run):
     }
 
 
+def _act_write_tag_pairs_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = tag_pairs_report_data(scan)
+    if not _tag_pairs_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no tag pairs report needed yet"}
+    path = os.path.join(root, TAG_PAIRS_REPORT_PATH)
+    new_text = tag_pairs_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['tagged']:,} skills with tags, {data['pairs']:,} tag pairs"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"tag pairs report is up to date ({data['pairs']:,} tag pairs)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {TAG_PAIRS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {TAG_PAIRS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -8035,6 +8233,8 @@ def act(candidate, options=None):
             return _act_write_warning_pairs_report(root, opts, dry_run)
         if kind == "write_clean_sources_report":
             return _act_write_clean_sources_report(root, opts, dry_run)
+        if kind == "write_tag_pairs_report":
+            return _act_write_tag_pairs_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -8210,16 +8410,40 @@ def _effective_tries(memory, now_dt=None):
     return sum(_outcome_weight(entry, now_dt) for entry in entries[-RECENCY_WINDOW:])
 
 
+def _trend_margin_bonus(memory, now_dt=None):
+    """Return extra explore margin when the recent raw win rate drops."""
+    memory = memory or {}
+    recent = _overall_recent(memory.get("history") or [])
+    if not recent["tries"]:
+        return 0.0
+    wins, tries = totals(memory)
+    overall = wins / tries if tries else 0.0
+    recent_raw = recent["wins"] / recent["tries"]
+    drop = overall - recent_raw
+    if drop <= 0:
+        return 0.0
+    return TREND_EXPLORE_BONUS * min(drop / TREND_DROP_SPAN, 1.0)
+
+
+def _explore_margin_parts(memory, now_dt=None):
+    """Return (base, uncertainty, trend) parts of the near-tie margin."""
+    uncertainty = EXPLORE_UNCERTAIN_BONUS * (
+        1.0 - confidence(_effective_tries(memory, now_dt))
+    )
+    return EXPLORE_MARGIN, uncertainty, _trend_margin_bonus(memory, now_dt)
+
+
 def _explore_margin(memory, now_dt=None):
     """Return the score gap that still counts as a near tie.
 
     The agent explores wider when it has few recent outcomes and narrows
     the gap as its confidence grows. Old outcomes fade, so confidence drops
-    when the agent has not acted in a while.
+    when the agent has not acted in a while. When the recent raw win rate
+    drops below the overall hit rate, the margin widens by up to
+    TREND_EXPLORE_BONUS.
     """
-    return EXPLORE_MARGIN + EXPLORE_UNCERTAIN_BONUS * (
-        1.0 - confidence(_effective_tries(memory, now_dt))
-    )
+    base, uncertainty, trend = _explore_margin_parts(memory, now_dt)
+    return base + uncertainty + trend
 
 
 def _scope_streak(memory, kind, context, now_dt=None):
@@ -8437,6 +8661,7 @@ def observation_snapshot(observation):
     risk_warnings_report = metrics.get("risk_warnings_report") or {}
     warning_pairs_report = metrics.get("warning_pairs_report") or {}
     clean_sources_report = metrics.get("clean_sources_report") or {}
+    tag_pairs_report = metrics.get("tag_pairs_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -8617,6 +8842,12 @@ def observation_snapshot(observation):
             "clean_sourced": _int(clean_sources_report.get("clean_sourced")),
             "sources": _int(clean_sources_report.get("sources")),
             "report_current": bool(clean_sources_report.get("report_current")),
+        },
+        "tag_pairs_report": {
+            "total": _int(tag_pairs_report.get("total")),
+            "tagged": _int(tag_pairs_report.get("tagged")),
+            "pairs": _int(tag_pairs_report.get("pairs")),
+            "report_current": bool(tag_pairs_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
@@ -8817,10 +9048,14 @@ def main(argv=None):
                 f"  explore confidence: {int(round(summary.get('explore_confidence', 0.0) * 100))}% "
                 f"({summary.get('effective_tries', 0.0):.1f} weighted tries)"
             )
+            trend_margin = summary.get("explore_margin_trend", 0.0)
+            trend_margin_text = (
+                f" + trend {trend_margin:.4f}" if isinstance(trend_margin, (int, float)) and trend_margin > 0 else ""
+            )
             print(
                 f"  explore margin: {summary.get('explore_margin', 0.0):.4f} "
                 f"(base {summary.get('explore_margin_base', 0.0):.4f} + "
-                f"uncertainty {summary.get('explore_margin_uncertainty', 0.0):.4f})"
+                f"uncertainty {summary.get('explore_margin_uncertainty', 0.0):.4f}{trend_margin_text})"
             )
             health = summary.get("health") or {}
             if health.get("detail"):

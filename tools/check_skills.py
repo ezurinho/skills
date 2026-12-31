@@ -35,6 +35,7 @@ DESCRIPTION_MEDIUM_CHARS = 80
 DESCRIPTION_LONG_CHARS = 160
 DESCRIPTION_SHORTEST_LIMIT = 20
 WARNING_SKILLS_LIMIT = 20
+TAG_PAIR_LIMIT = 50
 CSV_HEADER = ["level", "kind", "count"]
 
 
@@ -643,6 +644,7 @@ def check_root(root, fix=False, dry_run=False):
     tag_counts = collections.Counter()
     tag_risky_counts = collections.Counter()
     tag_warning_counts = collections.Counter()
+    tag_pair_counts = collections.Counter()
     tagged_skills = 0
     risky_tagged_skills = 0
     warning_tagged_skills = 0
@@ -725,6 +727,10 @@ def check_root(root, fix=False, dry_run=False):
                     tag_risky_counts[tag] += 1
                 if warning_skill:
                     tag_warning_counts[tag] += 1
+            if len(tags) >= 2:
+                for i in range(len(tags)):
+                    for j in range(i + 1, len(tags)):
+                        tag_pair_counts[tags[i] + " + " + tags[j]] += 1
         else:
             untagged_skills += 1
         if tools:
@@ -869,6 +875,11 @@ def check_root(root, fix=False, dry_run=False):
         )[:WARNING_SKILLS_LIMIT]
     ]
 
+    tag_pair_total = len(tag_pair_counts)
+    tag_pair_top = dict(
+        sorted(tag_pair_counts.items(), key=lambda item: (-item[1], item[0]))[:TAG_PAIR_LIMIT]
+    )
+
     duplicate_descriptions = []
     for description in sorted(
         description_groups, key=lambda text: (-len(description_groups[text]), text.lower())
@@ -917,6 +928,8 @@ def check_root(root, fix=False, dry_run=False):
         "tag_counts": tag_counts,
         "tag_risky_counts": tag_risky_counts,
         "tag_warning_counts": tag_warning_counts,
+        "tag_pair_counts": tag_pair_top,
+        "tag_pair_total": tag_pair_total,
         "tagged_skills": tagged_skills,
         "risky_tagged_skills": risky_tagged_skills,
         "warning_tagged_skills": warning_tagged_skills,

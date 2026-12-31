@@ -42,7 +42,7 @@ Every word in the search must match. Words are not case sensitive.
 | `--source SOURCE` | Only skills with this source. |
 | `--tool TOOL` | Only skills with this tool. |
 | `--missing FIELD` | Only skills without this field: tags, tools, source, author, date or risk. |
-| `--sort MODE` | Order for the skill list: relevance (default), name, risk, date, author, source, tool or warnings. Warnings go from most to fewest, then risk. Empty values go last. |
+| `--sort MODE` | Order for the skill list: relevance (default), name, risk, date, author, source, tool, warnings or errors. Warnings and errors go from most to fewest, then risk. Empty values go last. |
 | `--limit N` | How many skills to show. Default is 20. Use 0 for all. |
 | `--counts` | Show counts by risk and tag instead of a skill list. |
 | `--top N` | How many tags `--counts` shows. Default is 20. Use 0 for all. |
@@ -96,7 +96,7 @@ python tools/list_by_tag.py --top 0 --json   # all tags as JSON
 | `--tool TOOL` | Only count or list skills with this tool. |
 | `--author NAME` | Only count or list skills with this author. |
 | `--missing FIELD` | Only count or list skills without this field: tags, tools, source, author, date or risk. |
-| `--sort MODE` | Order for the skill list: relevance (default), name, risk, date, author, source, tool or warnings. Warnings go from most to fewest, then risk. Empty values go last. |
+| `--sort MODE` | Order for the skill list: relevance (default), name, risk, date, author, source, tool, warnings or errors. Warnings and errors go from most to fewest, then risk. Empty values go last. |
 | `--top N` | How many tags the index shows. Default is 50. Use 0 for all. |
 | `--limit N` | How many skills to show for a tag. Default is 0 (all). |
 | `--json` | Print JSON instead of text. |
@@ -168,7 +168,8 @@ alone. The check counts risk levels in `risk_counts` and warning skills by
 risk level in `risk_warning_counts`. The check also counts skill tags in
 `tag_counts` (lowercase tag to
 skill count), high and critical risk skills by tag in `tag_risky_counts`,
-warning skills by tag in `tag_warning_counts`, `tagged_skills`,
+warning skills by tag in `tag_warning_counts`, tag pairs in
+`tag_pair_counts` and `tag_pair_total`, `tagged_skills`,
 `risky_tagged_skills`, `warning_tagged_skills` and `untagged_skills`, skill tools in
 `tool_counts`, high and critical risk skills by tool in `tool_risky_counts`,
 warning skills by tool in `tool_warning_counts`, `tooled_skills`,
@@ -218,7 +219,7 @@ checks, picks one safe action, applies it and saves the result:
   skill scan (with a scan cache), README count, version and agent section,
   tools README, docs commands and flags, CHANGELOG history, duplicate skill
   names, skill errors report, skill warnings report, skill folder names
-  report, skill tag report, skill tool report, skill source report, skill
+  report, skill tag report, skill tag pairs report, skill tool report, skill source report, skill
   date report, skill size report, skill coverage report, skill description
   lengths report, skill source risks report, skill clean sources report,
   skill warning skills report,
@@ -232,7 +233,8 @@ checks, picks one safe action, applies it and saves the result:
   error and warning type, risk counts, the high and critical risk skills,
   the duplicate descriptions (at least 30 characters), the tag, tool,
   source, author, date, size and coverage counts, the description length
-  groups, the shortest descriptions, the high and critical counts by
+  groups, the shortest descriptions, the tag pairs that appear together,
+  the high and critical counts by
   source, the high and critical counts by tag, the high and critical
   counts by author, the high and critical counts by tool, the high and
   critical counts by date month, the warning count
@@ -251,7 +253,8 @@ checks, picks one safe action, applies it and saves the result:
   recency weighted, and a scope rate blends with the kind rate by its
   time-weighted tries, so a scope with few or old tries leans on the kind
   rate. The skill errors report, the skill warnings report, the risk report,
-  the duplicate description report, the tag report, the tool report, the
+  the duplicate description report, the tag report, the tag pairs report,
+  the tool report, the
   source report, the date report, the size report, the coverage report, the
   description length report, the source risk report, the clean sources
   report, the warning skills report, the warning tags report, the warning tools report, the warning
@@ -263,7 +266,10 @@ checks, picks one safe action, applies it and saves the result:
   state after fixes.
   The folder names report skips
   folders already in the duplicate report. The tag report is written once
-  ten or more different tags exist and shows the top 50 tags. The tool
+  ten or more different tags exist and shows the top 50 tags. The tag pairs
+  report is written once 100 or more skills exist, a skill has tags and
+  three or more tag pairs exist, and shows the top 20 tag pairs by skill
+  count with share of tagged skills. The tool
   report is written once ten or more different tools exist and shows the
   top 20 tools. The source report is written once ten or more different
   sources or authors exist and shows the top 20 sources and top 20 authors.
@@ -340,7 +346,10 @@ checks, picks one safe action, applies it and saves the result:
   `.agent/skill-names.md` (a review list of folders whose name is not
   lowercase kebab-case; it never renames or deletes skills), write
   `.agent/skill-tags.md` (top 50 skill tags and how many skills use them,
-  once ten or more different tags exist), write `.agent/skill-tools.md`
+  once ten or more different tags exist), write `.agent/skill-tag-pairs.md`
+  (tag pairs that appear together and the top 20 tag pairs by skill count,
+  once 100 or more skills exist, a skill has tags and three or more tag
+  pairs exist), write `.agent/skill-tools.md`
   (top 20 skill tools and how many skills use them, once ten or more
   different tools exist), write `.agent/skill-sources.md` (top 20 skill
   sources and authors and how many skills use them, once ten or more
@@ -410,7 +419,7 @@ checks, picks one safe action, applies it and saves the result:
   drops entries with bad fields, clears bad dates, caps streaks and drops a
   bad observation snapshot. `status` shows the memory health, the overall
   confidence and the explore confidence with weighted tries, the explore
-  margin with base and uncertainty, the last run time, the overall average
+  margin with base, uncertainty and trend when active, the last run time, the overall average
   action time, the recent confidence with weighted tries and recent win rate
   with wins and tries for each kind and scope, the explored wins and tries,
   the overall recent wins, rate and outcome letters over the last 10 outcomes,
@@ -426,7 +435,8 @@ checks, picks one safe action, applies it and saves the result:
   memory, with the checks total and the docs report, risk report, duplicate
   description report, overview report, tag report, tool report, source
   report, date report, size report, coverage report, description length
-  report, source risk report, clean sources report, warning skills report, warning tags report,
+  report, source risk report, clean sources report, tag pairs report,
+  warning skills report, warning tags report,
   warning tools report, warning sources report, warning authors report, tag
   risk report, author risk report, tool risk report, date risk report,
   warning dates report, risk warnings report and warning pairs report
@@ -445,7 +455,7 @@ python tools/agent.py reset-memory
 The memory file is `.agent/memory.json` in the repo root. `--root DIR`
 runs against another folder. `status` shows the last action title, the
 overall confidence, the explore confidence with weighted tries, the
-explore margin with base and uncertainty, the last run time, the overall
+explore margin with base, uncertainty and trend when active, the last run time, the overall
 average action time, the recent confidence with weighted tries and recent
 win
 rate with wins and tries for each kind and scope, the explored wins and
@@ -459,6 +469,7 @@ from the last observation. The duplicate report is `.agent/duplicate-skills.md`,
 skill errors report is `.agent/skill-errors.md`, the skill warnings report
 is `.agent/skill-warnings.md`, the skill names report is
 `.agent/skill-names.md`, the skill tag report is `.agent/skill-tags.md`, the
+skill tag pairs report is `.agent/skill-tag-pairs.md`, the
 skill tool report is `.agent/skill-tools.md`, the skill source report is
 `.agent/skill-sources.md`, the skill date report is
 `.agent/skill-dates.md`, the skill size report is `.agent/skill-sizes.md`,
@@ -482,7 +493,7 @@ of the agent files once two or more reports exist. The one-line report
 looks like:
 
 ```text
-agent: Write agent index · hit rate 100% (78/78) · 0 blocked
+agent: Write agent index · hit rate 100% (81/81) · 0 blocked
 ```
 
 ## Tests
