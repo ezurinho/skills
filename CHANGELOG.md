@@ -2,6 +2,34 @@
 
 All notable changes to this repo.
 
+## 1.22.0 - 2026-12-31
+
+- Add a new report `.agent/skill-source-risks.md` with high and critical
+  risk skills by source: the top 20 sources by high or critical count with
+  total skills and risk share. It is written once 100 or more skills exist
+  and at least one skill is high or critical risk.
+- Add the `skill_source_risks_report` check and the
+  `write_source_risk_report` action. The skill scan now counts high and
+  critical risk skills by source and keeps the counts in scan cache v13.
+- Sharpen learning: average action time now uses the same recency and time
+  weights as the learned rate, so one old slow run no longer slows a scope
+  forever.
+- The observation snapshot keeps the source risk report state.
+- Add 3 tests to `tools/test_tools.py` (137 in total).
+- Real agent run: wrote `.agent/skill-source-risks.md` (16,220 skills:
+  2,972 with a source, 1,568 high or critical skills, 492 sources with
+  high or critical skills; top sources: `community` 677 of 1,054, `self`
+  182 of 743 and `https://github.com/BagelHole/DevOps-Security-Agent-Skills`
+  134 of 150), `.agent/overview.md` (16,220 skills and 14 reports) and
+  `.agent/README.md` with 16 files. Report lines:
+  `agent: Write source risk report · hit rate 100% (37/37) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (38/38) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (39/39) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (39/39) · 0 blocked`.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-source-risks.md` for 1.22.0.
+
 ## 1.21.0 - 2026-12-31
 
 - Add a new report `.agent/skill-description-lengths.md` with description

@@ -3,7 +3,7 @@
 Agent skills collected by the Capy crew. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
-Current version: 1.21.0
+Current version: 1.22.0
 
 ## Layout
 
@@ -132,14 +132,15 @@ runs one loop:
   history, duplicate skill names, skill errors report, skill warnings
   report, skill folder names report, skill tag report, skill tool report,
   skill source report, skill date report, skill size report, skill
-  coverage report, skill description lengths report, risk report,
-  duplicate description report, overview report, agent files index, docs
-  reports, memory health, stdlib imports, deps and CI. The scan reports
-  counts by error and warning type, risk counts, the high and critical
-  risk skills, the duplicate descriptions (at least 30 characters), the
-  tag, tool, source, author, date, size and coverage counts, the
-  description length groups, the shortest descriptions, the empty body
-  skill folders and the risk words that can be fixed. The skill files
+  coverage report, skill description lengths report, skill source risks
+  report, risk report, duplicate description report, overview report,
+  agent files index, docs reports, memory health, stdlib imports, deps
+  and CI. The scan reports counts by error and warning type, risk counts,
+  the high and critical risk skills, the duplicate descriptions (at least
+  30 characters), the tag, tool, source, author, date, size and coverage
+  counts, the description length groups, the shortest descriptions, the
+  high and critical counts by source, the empty body skill folders and the
+  risk words that can be fixed. The skill files
   check confirms that every skill folder has a readable SKILL.md and the
   skill bodies check confirms that every SKILL.md with front matter has
   body text. The folder list is read once for the duplicate and names
@@ -152,9 +153,9 @@ runs one loop:
   kind rate. The skill errors report, the skill warnings report, the risk
   report, the duplicate description report, the tag report, the tool report,
   the source report, the date report, the size report, the coverage report,
-  the description length report and the overview report wait until safe
-  skill fixes and risk word fixes are done, so they show the state after
-  fixes. The folder names report
+  the description length report, the source risk report and the overview
+  report wait until safe skill fixes and risk word fixes are done, so they
+  show the state after fixes. The folder names report
   skips folders already in the duplicate report. The tag report is written
   once ten or more different tags exist and shows the top 50 tags. The tool
   report is written once ten or more different tools exist and shows the
@@ -167,13 +168,16 @@ runs one loop:
   coverage report is written once 100 or more skills exist and shows how
   many skills have each front matter field. The description length report
   is written once 200 or more skills exist and shows the description
-  length groups and the 20 shortest descriptions. The agent files index
+  length groups and the 20 shortest descriptions. The source risk report
+  is written once 100 or more skills exist and at least one skill is high
+  or critical risk, and shows the top 20 sources by high or critical count
+  with total skills and risk share. The agent files index
   waits until no report is waiting to be written, so it lists the current
   files. When two open actions score
   within a near tie, the agent tries the scope with fewer active failures,
   then fewer recent tries; old tries fade too. If the failure state and
   tries are equal, the agent prefers the scope with the higher learned
-  rate, then the lower average action time from history. The gap starts at
+  rate, then the lower recent average action time from history. The gap starts at
   0.04 when the agent has no recent outcomes and narrows
   toward 0.02 as its confidence grows; old outcomes fade, so confidence
   drops when the agent has not acted in a while. The gap also widens by up
@@ -209,6 +213,8 @@ runs one loop:
   counts, once 100 or more skills exist), write
   `.agent/skill-description-lengths.md` (description length groups and the
   20 shortest descriptions, once 200 or more skills exist), write
+  `.agent/skill-source-risks.md` (high and critical risk counts by source,
+  once 100 or more skills exist and a high or critical skill exists), write
   `.agent/skill-risks.md` (risk
   counts and a review list of high or critical risk skills; it never edits
   skills), write `.agent/skill-descriptions.md` (a review list of skills
@@ -226,7 +232,9 @@ runs one loop:
   block. Outcomes older than 30 days fade with a 30-day half-life, so an
   idle action drifts back to the neutral rate. A win that changed nothing
   counts half in the recency rate, so real fixes weigh more than no-op
-  wins. History keeps the action title, whether it changed anything and
+  wins. The average action time uses the same recency and time weights, so
+  one old slow run no longer slows a scope forever. History keeps the
+  action title, whether it changed anything and
   how many seconds it took, and marks actions picked while a higher one was
   blocked or on a near tie with fewer tries. The memory health check checks
   the history fields, the last observation fields, the scope last dates,
@@ -244,7 +252,7 @@ runs one loop:
   observation snapshot in memory, with the checks total and the docs
   report, risk report, duplicate description report, overview report, tag
   report, tool report, source report, date report, size report, coverage
-  report and description length report state too.
+  report, description length report and source risk report state too.
 
 Run one cycle or check the memory:
 
@@ -269,7 +277,7 @@ the failed check names from the last observation.
 Example report line:
 
 ```text
-agent: Write agent index · hit rate 100% (36/36) · 0 blocked
+agent: Write agent index · hit rate 100% (39/39) · 0 blocked
 ```
 
 The agent module is `tools/agent.py`. It exposes `observe`, `decide`,

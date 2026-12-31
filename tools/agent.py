@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 12
+SCAN_CACHE_VERSION = 13
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -88,6 +88,9 @@ DESCRIPTION_LENGTH_BUCKETS = (
     ("80_159", "80-159 chars"),
     ("160_plus", "160+ chars"),
 )
+SOURCE_RISKS_REPORT_PATH = ".agent/skill-source-risks.md"
+SOURCE_RISKS_REPORT_MIN_SKILLS = 100
+SOURCE_RISKS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -111,6 +114,7 @@ AGENT_INDEX_FILES = (
     ("skill-risks.md", "Risk counts and review list of high and critical risk skills."),
     ("skill-descriptions.md", "Review list of skills that share the same description."),
     ("skill-description-lengths.md", "Description length groups and the shortest skill descriptions."),
+    ("skill-source-risks.md", "High and critical risk counts by skill source."),
 )
 REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
 NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -485,13 +489,7 @@ def summarize(memory, now=None):
         if not isinstance(stats, dict):
             continue
         k_tries = max(_int(stats.get("tries")), 0)
-        durations = [
-            float(entry.get("seconds"))
-            for entry in history
-            if isinstance(entry, dict)
-            and entry.get("kind") == kind
-            and isinstance(entry.get("seconds"), (int, float))
-        ]
+        avg_seconds = _scope_avg_seconds(memory, kind, None, now_dt)
         per_kind[kind] = {
             "wins": max(_int(stats.get("wins")), 0),
             "losses": max(_int(stats.get("losses")), 0),
@@ -501,7 +499,7 @@ def summarize(memory, now=None):
             "rate": round(rate(kind, memory, now=now_dt), 4),
             "confidence": round(confidence(k_tries), 4),
             "recent": _recent_outcomes(history, kind),
-            "avg_seconds": round(sum(durations) / len(durations), 3) if durations else None,
+            "avg_seconds": round(avg_seconds, 3) if avg_seconds is not None else None,
         }
     contexts = {}
     ctx_map = memory.get("contexts") or {}
@@ -1995,6 +1993,110 @@ def description_length_report_info(root, scan):
     )
 
 
+def source_risks_report_data(scan):
+    """Return the data shown in the skill source risk report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    sourced = _int(scan.get("sourced_skills"))
+    risk_counts = scan.get("risk_counts") or {}
+    risky = _int(risk_counts.get("high")) + _int(risk_counts.get("critical"))
+    risky_counts = scan.get("source_risky_counts") or {}
+    source_counts = scan.get("source_counts") or {}
+    rows = []
+    for source, count in risky_counts.items():
+        risky_count = max(_int(count), 0)
+        if risky_count <= 0:
+            continue
+        total_count = max(_int(source_counts.get(source)), 0)
+        share = round(risky_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(source), risky_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0].lower()))
+    source_total = len(rows)
+    rows = rows[:SOURCE_RISKS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "sourced": sourced,
+        "risky": risky,
+        "sources": source_total,
+        "rows": rows,
+    }
+
+
+def _source_risks_report_needed(data):
+    return data["total"] >= SOURCE_RISKS_REPORT_MIN_SKILLS and data["risky"] > 0
+
+
+def source_risks_report_text(data):
+    """Return the markdown text of the skill source risk report."""
+    data = data or {}
+    lines = [
+        "# Skill source risks",
+        "",
+        "High and critical risk skills by source.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('sourced')):,} with a source, "
+        f"{_int(data.get('risky')):,} high or critical skills, "
+        f"{_int(data.get('sources')):,} sources with high or critical skills.",
+        "",
+        f"Top {SOURCE_RISKS_REPORT_LIMIT} sources by high or critical count.",
+        "",
+        "| Source | High or critical | Total skills | Risk share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for source, risky, total, share in rows:
+            lines.append(
+                f"| `{_md_cell(source)}` | {_int(risky):,} | {_int(total):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def source_risks_report_info(root, scan):
+    """Check the skill source risk report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "risky": 0,
+            "sources": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = source_risks_report_data(scan)
+    base = {
+        "risky": data["risky"],
+        "sources": data["sources"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _source_risks_report_needed(data):
+        return dict(base, ok=True, detail="no source risk report needed yet")
+    path = os.path.join(root, SOURCE_RISKS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == source_risks_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['risky']:,} high or critical skills in {data['sources']:,} sources"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {SOURCE_RISKS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {SOURCE_RISKS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -2600,6 +2702,9 @@ def _load_scan_cache(path, fingerprint):
         str(folder) for folder in (scan.get("empty_body_skills") or []) if isinstance(folder, str)
     ]
     clean["source_counts"] = {str(k): _int(v) for k, v in (scan.get("source_counts") or {}).items()}
+    clean["source_risky_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("source_risky_counts") or {}).items()
+    }
     clean["sourced_skills"] = _int(scan.get("sourced_skills"))
     clean["unsourced_skills"] = _int(scan.get("unsourced_skills"))
     clean["author_counts"] = {str(k): _int(v) for k, v in (scan.get("author_counts") or {}).items()}
@@ -2715,6 +2820,9 @@ def _scan_skills(root, opts):
         "untooled_skills": _int(result.get("untooled_skills")),
         "empty_body_skills": [str(folder) for folder in (result.get("empty_body_skills") or [])],
         "source_counts": {str(k): _int(v) for k, v in (result.get("source_counts") or {}).items()},
+        "source_risky_counts": {
+            str(k): _int(v) for k, v in (result.get("source_risky_counts") or {}).items()
+        },
         "sourced_skills": _int(result.get("sourced_skills")),
         "unsourced_skills": _int(result.get("unsourced_skills")),
         "author_counts": {str(k): _int(v) for k, v in (result.get("author_counts") or {}).items()},
@@ -3413,6 +3521,14 @@ def observe(options=None):
             "detail": description_length_report["detail"],
         }
     )
+    source_risks_report = source_risks_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_source_risks_report",
+            "ok": source_risks_report["ok"],
+            "detail": source_risks_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -3541,6 +3657,11 @@ def observe(options=None):
         "total": description_length_report["total"],
         "described": description_length_report["described"],
         "report_current": description_length_report["report_current"],
+    }
+    metrics["source_risks_report"] = {
+        "risky": source_risks_report["risky"],
+        "sources": source_risks_report["sources"],
+        "report_current": source_risks_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -4042,6 +4163,30 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    source_risks_report = metrics.get("source_risks_report") or {}
+    source_risky = _int(source_risks_report.get("risky"))
+    source_risky_sources = _int(source_risks_report.get("sources"))
+    if (
+        total >= SOURCE_RISKS_REPORT_MIN_SKILLS
+        and source_risky > 0
+        and not source_risks_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_source_risk_report",
+                SOURCE_RISKS_REPORT_PATH,
+                "Write source risk report",
+                f"{source_risky:,} high or critical skills in {source_risky_sources:,} sources; "
+                f"{SOURCE_RISKS_REPORT_PATH} is missing or old",
+                f"{SOURCE_RISKS_REPORT_PATH} lists high and critical risk skills by source",
+                0.26,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -4055,6 +4200,7 @@ def decide(observation, memory=None, options=None):
         "write_size_report",
         "write_coverage_report",
         "write_description_length_report",
+        "write_source_risk_report",
         "write_risk_report",
         "write_description_report",
         "write_overview_report",
@@ -4906,6 +5052,40 @@ def _act_write_description_length_report(root, opts, dry_run):
     }
 
 
+def _act_write_source_risk_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = source_risks_report_data(scan)
+    if not _source_risks_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no source risk report needed yet"}
+    path = os.path.join(root, SOURCE_RISKS_REPORT_PATH)
+    new_text = source_risks_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['risky']:,} high or critical skills in {data['sources']:,} sources"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"source risk report is up to date ({data['risky']:,} high or critical skills)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {SOURCE_RISKS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {SOURCE_RISKS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -5239,6 +5419,8 @@ def act(candidate, options=None):
             return _act_write_coverage_report(root, opts, dry_run)
         if kind == "write_description_length_report":
             return _act_write_description_length_report(root, opts, dry_run)
+        if kind == "write_source_risk_report":
+            return _act_write_source_risk_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -5493,19 +5675,36 @@ def _effective_kind_tries(memory, kind, now_dt=None):
     return 0
 
 
-def _scope_avg_seconds(memory, kind, context):
-    """Return the average action time for one scope from history, or None."""
-    durations = []
+def _scope_avg_seconds(memory, kind, context, now_dt=None):
+    """Return the recent average action time for one scope from history, or None.
+
+    Newer runs count more and old runs fade with the same time weight as the
+    learned rate, so one slow run from long ago no longer slows a scope forever.
+    """
+    entries = []
     for entry in _scope_entries((memory or {}).get("history") or [], kind, context):
         if not isinstance(entry, dict):
             continue
         seconds = entry.get("seconds")
         if isinstance(seconds, bool) or not isinstance(seconds, (int, float)) or seconds < 0:
             continue
-        durations.append(float(seconds))
-    if not durations:
+        entries.append(entry)
+    if not entries:
         return None
-    return sum(durations) / len(durations)
+    if now_dt is None:
+        now_dt = datetime.datetime.now(datetime.timezone.utc)
+    window = entries[-RECENCY_WINDOW:]
+    weight = 1.0
+    total_weight = 0.0
+    weighted = 0.0
+    for entry in reversed(window):
+        effective = weight * _outcome_weight(entry, now_dt)
+        weighted += float(entry["seconds"]) * effective
+        total_weight += effective
+        weight *= RECENCY_DECAY
+    if total_weight <= 0:
+        return None
+    return weighted / total_weight
 
 
 def _pick_candidate(candidates, memory):
@@ -5574,6 +5773,7 @@ def observation_snapshot(observation):
     size_report = metrics.get("size_report") or {}
     coverage_report = metrics.get("coverage_report") or {}
     description_length_report = metrics.get("description_length_report") or {}
+    source_risks_report = metrics.get("source_risks_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -5671,6 +5871,11 @@ def observation_snapshot(observation):
             "total": _int(description_length_report.get("total")),
             "described": _int(description_length_report.get("described")),
             "report_current": bool(description_length_report.get("report_current")),
+        },
+        "source_risks_report": {
+            "risky": _int(source_risks_report.get("risky")),
+            "sources": _int(source_risks_report.get("sources")),
+            "report_current": bool(source_risks_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
