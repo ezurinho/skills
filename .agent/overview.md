@@ -52,3 +52,4 @@ Short summary of the skills library from the repo agent.
 - `skill-tag-risks.md`: High and critical risk counts by skill tag.
 - `skill-author-risks.md`: High and critical risk counts by skill author.
 - `skill-tool-risks.md`: High and critical risk counts by skill tool.
+- `skill-date-risks.md`: High and critical risk counts by skill date month.

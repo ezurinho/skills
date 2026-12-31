@@ -3,7 +3,7 @@
 Agent skills collected by the Capy crew. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
-Current version: 1.30.0
+Current version: 1.31.0
 
 ## Layout
 
@@ -64,8 +64,8 @@ for that job.
 
 ## Find a skill
 
-Use `tools/find_skill.py` to search by word, risk, tag, author, source or
-tool:
+Use `tools/find_skill.py` to search by word, risk, tag, author, source,
+tool or missing field:
 
 ```bash
 python tools/find_skill.py security
@@ -73,13 +73,16 @@ python tools/find_skill.py "code review" --limit 5
 python tools/find_skill.py --risk critical --tag security
 python tools/find_skill.py --author renat
 python tools/find_skill.py --source community --tool claude-code
+python tools/find_skill.py --missing tags --counts
 python tools/find_skill.py security --sort risk --limit 5
 ```
 
 Add `--sort name`, `--sort risk` or `--sort date` to order the list. The
 default is relevance. Add `--json` for machine-readable output. Use
-`--limit 0` to show every match. The default limit is 20. See
-`tools/README.md` for all flags.
+`--limit 0` to show every match. The default limit is 20. Use
+`--missing tags`, `--missing tools`, `--missing source`, `--missing author`,
+`--missing date` or `--missing risk` to find skills without that field.
+See `tools/README.md` for all flags.
 
 Count skills by risk and tag with `--counts`:
 
@@ -147,7 +150,8 @@ runs one loop:
   report, skill warning skills report, skill warning tags report, skill
   warning tools report, skill warning sources report, skill warning authors
   report, skill tag risks report, skill author risks report, skill tool
-  risks report, risk report, duplicate description report, overview report,
+  risks report, skill date risks report, risk report, duplicate description
+  report, overview report,
   agent files index, docs reports, memory health, stdlib imports, deps
   and CI. The scan reports counts by error and warning type, risk counts,
   the high and critical risk skills, the duplicate descriptions (at least
@@ -155,7 +159,8 @@ runs one loop:
   counts, the description length groups, the shortest descriptions, the
   high and critical counts by source, the high and critical counts by
   tag, the high and critical counts by author, the high and critical
-  counts by tool, the warning count groups, the warning counts by tag, the
+  counts by tool, the high and critical counts by date month, the warning
+  count groups, the warning counts by tag, the
   warning counts by tool, the warning counts by source, the warning counts
   by author, the skills with the most warnings, the empty
   body skill folders and the risk words that can be fixed. The skill files
@@ -174,8 +179,9 @@ runs one loop:
   the description length report, the source risk report, the warning
   skills report, the warning tags report, the warning tools report, the
   warning sources report, the warning authors report, the tag risk report,
-  the author risk report, the tool risk report and the overview report wait
-  until safe skill fixes and risk word fixes are done, so they show the
+  the author risk report, the tool risk report, the date risk report and the
+  overview report wait until safe skill fixes and risk word fixes are done,
+  so they show the
   state after fixes. The folder names report
   skips folders already in the duplicate report. The tag report is written
   once ten or more different tags exist and shows the top 50 tags. The tool
@@ -211,7 +217,10 @@ runs one loop:
   the top 20 authors by high or critical count with total skills and risk
   share. The tool risk report is written once ten or more tools have a high
   or critical skill and shows the top 20 tools by high or critical count
-  with total skills and risk share. The agent files index
+  with total skills and risk share. The date risk report is written once
+  three or more months have a high or critical skill and shows the top 20
+  months by high or critical count with total skills and risk share. The
+  agent files index
   waits until no report is waiting to be written, so it lists the current
   files. When two open actions score
   within a near tie, the agent tries the scope with fewer active failures,
@@ -271,7 +280,10 @@ runs one loop:
   `.agent/skill-author-risks.md` (high and critical risk counts by author,
   once ten or more authors have a high or critical skill), write
   `.agent/skill-tool-risks.md` (high and critical risk counts by tool, once
-  ten or more tools have a high or critical skill), write `.agent/skill-risks.md` (risk
+  ten or more tools have a high or critical skill), write
+  `.agent/skill-date-risks.md` (high and critical risk counts by date month,
+  once three or more months have a high or critical skill), write
+  `.agent/skill-risks.md` (risk
   counts and a review list of high or critical risk skills; it never edits
   skills), write `.agent/skill-descriptions.md` (a review list of skills
   that share the same description text, at least 30 characters; it never
@@ -298,7 +310,8 @@ runs one loop:
   `compact_memory` drops entries with bad fields, clears bad dates, caps
   streaks and drops a bad observation snapshot. `status` shows the memory
   health, the overall confidence and the explore confidence with weighted
-  tries, the explore margin, the recent confidence with weighted tries and
+  tries, the explore margin with base and uncertainty, the recent
+  confidence with weighted tries and
   recent win rate with wins and tries for each kind and scope, the explored
   wins and tries, the overall recent wins
   and rate
@@ -315,8 +328,8 @@ runs one loop:
   report, tool report, source report, date report, size report, coverage
   report, description length report, source risk report, warning skills
   report, warning tags report, warning tools report, warning sources report,
-  warning authors report, tag risk report, author risk report and tool risk
-  report state too.
+  warning authors report, tag risk report, author risk report, tool risk
+  report and date risk report state too.
 
 Run one cycle or check the memory:
 
@@ -331,8 +344,9 @@ python tools/agent.py reset-memory
 
 Memory file: `.agent/memory.json` (committed). Dry run writes nothing and
 does not change memory. `status` shows the last action title, the overall
-confidence, the explore confidence with weighted tries, the explore margin,
-the memory health, the recent confidence with weighted tries and recent win
+confidence, the explore confidence with weighted tries, the explore margin
+with base and uncertainty, the memory health, the recent confidence with
+weighted tries and recent win
 rate with wins and tries for each kind and scope, the explored wins and
 tries, the overall
 recent wins and rate, the overall no-op win count and the no-op win count
@@ -345,7 +359,7 @@ the failed check names from the last observation.
 Example report line:
 
 ```text
-agent: Write agent index · hit rate 100% (63/63) · 0 blocked
+agent: Write agent index · hit rate 100% (66/66) · 0 blocked
 ```
 
 The agent module is `tools/agent.py`. It exposes `observe`, `decide`,

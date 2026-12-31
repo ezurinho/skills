@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Find skills by word, risk, tag, author, source or tool, sort them, and count skills by risk and tag."""
+"""Find skills by word, risk, tag, author, source, tool or missing field, sort them, and count skills by risk and tag."""
 
 import argparse
 import collections
@@ -14,6 +14,7 @@ DEFAULT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SNIPPET_CHARS = 160
 NO_RISK = "no risk"
 SORT_MODES = ("relevance", "name", "risk", "date")
+MISSING_FIELDS = ("tags", "tools", "source", "author", "date", "risk")
 RISK_SORT_ORDER = {
     "critical": 0,
     "high": 1,
@@ -41,7 +42,15 @@ def snippet(text, limit=SNIPPET_CHARS):
 
 
 def load_matches(
-    root, query="", risk=None, tag=None, author=None, source=None, tool=None, sort="relevance"
+    root,
+    query="",
+    risk=None,
+    tag=None,
+    author=None,
+    source=None,
+    tool=None,
+    sort="relevance",
+    missing=None,
 ):
     """Return sorted (score, folder_lower, item) rows for the filters."""
     words = [word.lower() for word in query.split() if word]
@@ -50,6 +59,9 @@ def load_matches(
     author_filter = author.strip().lower() if author else None
     source_filter = source.strip().lower() if source else None
     tool_filter = tool.strip().lower() if tool else None
+    missing_filter = missing.strip().lower() if missing else None
+    if missing_filter is not None and missing_filter not in MISSING_FIELDS:
+        raise ValueError("unknown missing field: " + str(missing))
     sort_mode = (sort or "relevance").strip().lower()
     if sort_mode not in SORT_MODES:
         raise ValueError("unknown sort: " + str(sort))
@@ -72,6 +84,16 @@ def load_matches(
         tools = fields.get("tools") if isinstance(fields.get("tools"), list) else []
 
         risk_text = risk_value.strip().lower()
+        missing_values = {
+            "tags": any(str(value).strip() for value in tags),
+            "tools": any(str(value).strip() for value in tools),
+            "source": bool(source_value.strip()),
+            "author": bool(author_value.strip()),
+            "date": bool(date_value.strip()),
+            "risk": bool(risk_value.strip()),
+        }
+        if missing_filter is not None and missing_values[missing_filter]:
+            return None
         if risk_filter is not None and risk_text != risk_filter:
             return None
         tags_lower = [value.lower() for value in tags]
@@ -138,7 +160,16 @@ def load_matches(
 
 
 def search_skills(
-    root, query="", risk=None, tag=None, author=None, source=None, tool=None, limit=20, sort="relevance"
+    root,
+    query="",
+    risk=None,
+    tag=None,
+    author=None,
+    source=None,
+    tool=None,
+    limit=20,
+    sort="relevance",
+    missing=None,
 ):
     """Return (results, total_matches) for the given search."""
     matches = load_matches(
@@ -150,6 +181,7 @@ def search_skills(
         source=source,
         tool=tool,
         sort=sort,
+        missing=missing,
     )
     total = len(matches)
     results = [item[2] for item in matches]
@@ -158,9 +190,20 @@ def search_skills(
     return results, total
 
 
-def count_skills(root, query="", risk=None, tag=None, author=None, source=None, tool=None):
+def count_skills(
+    root, query="", risk=None, tag=None, author=None, source=None, tool=None, missing=None
+):
     """Return counts by risk and tag for all matching skills."""
-    matches = load_matches(root, query=query, risk=risk, tag=tag, author=author, source=source, tool=tool)
+    matches = load_matches(
+        root,
+        query=query,
+        risk=risk,
+        tag=tag,
+        author=author,
+        source=source,
+        tool=tool,
+        missing=missing,
+    )
     risk_counts = collections.Counter()
     tag_counts = collections.Counter()
     for _, _, item in matches:
@@ -222,7 +265,7 @@ def main(argv=None):
         sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
     parser = argparse.ArgumentParser(
-        description="Find skills by word in name, description, tags, author or risk, with source and tool filters and sorting."
+        description="Find skills by word in name, description, tags, author or risk, with source, tool and missing field filters and sorting."
     )
     parser.add_argument("words", nargs="*", help="words to find (all must match)")
     parser.add_argument("--risk", help="only skills with this risk value")
@@ -230,6 +273,11 @@ def main(argv=None):
     parser.add_argument("--author", help="only skills with this author")
     parser.add_argument("--source", help="only skills with this source")
     parser.add_argument("--tool", help="only skills with this tool")
+    parser.add_argument(
+        "--missing",
+        choices=MISSING_FIELDS,
+        help="only skills without this field: tags, tools, source, author, date or risk",
+    )
     parser.add_argument(
         "--limit",
         type=int,
@@ -279,6 +327,7 @@ def main(argv=None):
             author=args.author,
             source=args.source,
             tool=args.tool,
+            missing=args.missing,
         )
         if args.json:
             tags = list(counts["tags"].items())
@@ -304,6 +353,7 @@ def main(argv=None):
         tool=args.tool,
         limit=args.limit,
         sort=args.sort,
+        missing=args.missing,
     )
     if args.json:
         print(json.dumps(results, indent=2, ensure_ascii=False))

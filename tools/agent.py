@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 21
+SCAN_CACHE_VERSION = 22
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -122,6 +122,9 @@ WARNING_AUTHORS_REPORT_LIMIT = 20
 TOOL_RISKS_REPORT_PATH = ".agent/skill-tool-risks.md"
 TOOL_RISKS_REPORT_MIN_TOOLS = 10
 TOOL_RISKS_REPORT_LIMIT = 20
+DATE_RISKS_REPORT_PATH = ".agent/skill-date-risks.md"
+DATE_RISKS_REPORT_MIN_MONTHS = 3
+DATE_RISKS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -154,6 +157,7 @@ AGENT_INDEX_FILES = (
     ("skill-tag-risks.md", "High and critical risk counts by skill tag."),
     ("skill-author-risks.md", "High and critical risk counts by skill author."),
     ("skill-tool-risks.md", "High and critical risk counts by skill tool."),
+    ("skill-date-risks.md", "High and critical risk counts by skill date month."),
 )
 REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
 NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -166,7 +170,7 @@ RISK_ORDER = ("critical", "high", "medium", "low", "missing", "invalid", "no fro
 TOOL_DESCRIPTIONS = {
     "agent.py": "Run one repo agent cycle and show its memory.",
     "check_skills.py": "Check every `SKILL.md`, fix safe issues and print a report.",
-    "find_skill.py": "Search skills, and count skills by risk and tag.",
+    "find_skill.py": "Search skills with filters and missing fields, and count skills by risk and tag.",
     "list_by_tag.py": "List tags with counts, or list skills with a tag.",
     "skill_meta.py": "Read front matter. Used by the other tools.",
     "test_tools.py": "Tests for all tools.",
@@ -543,6 +547,7 @@ def summarize(memory, now=None):
     wins, tries = totals(memory)
     now_dt = parse_ts(now) if now else datetime.datetime.now(datetime.timezone.utc)
     effective_tries = _effective_tries(memory, now_dt)
+    explore_margin = _explore_margin(memory, now_dt)
     history = memory.get("history") or []
     per_kind = {}
     stats_map = memory.get("stats") or {}
@@ -621,7 +626,9 @@ def summarize(memory, now=None):
         "hit_rate": hit_rate(memory),
         "confidence": round(confidence(tries), 4),
         "explore_confidence": round(confidence(effective_tries), 4),
-        "explore_margin": round(_explore_margin(memory, now_dt), 4),
+        "explore_margin": round(explore_margin, 4),
+        "explore_margin_base": round(EXPLORE_MARGIN, 4),
+        "explore_margin_uncertainty": round(explore_margin - EXPLORE_MARGIN, 4),
         "effective_tries": round(effective_tries, 3),
         "wins": wins,
         "tries": tries,
@@ -3047,6 +3054,115 @@ def tool_risks_report_info(root, scan):
     )
 
 
+def date_risks_report_data(scan):
+    """Return the data shown in the skill date risk report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    dated = _int(scan.get("dated_skills"))
+    risk_counts = scan.get("risk_counts") or {}
+    risky = _int(risk_counts.get("high")) + _int(risk_counts.get("critical"))
+    risky_dated = _int(scan.get("risky_dated_skills"))
+    risky_counts = scan.get("date_risky_counts") or {}
+    date_counts = scan.get("date_counts") or {}
+    rows = []
+    for month, count in risky_counts.items():
+        risky_count = max(_int(count), 0)
+        if risky_count <= 0:
+            continue
+        total_count = max(_int(date_counts.get(month)), 0)
+        share = round(risky_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(month), risky_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0]))
+    month_total = len(rows)
+    rows = rows[:DATE_RISKS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "dated": dated,
+        "risky": risky,
+        "risky_dated": risky_dated,
+        "months": month_total,
+        "rows": rows,
+    }
+
+
+def _date_risks_report_needed(data):
+    return data["months"] >= DATE_RISKS_REPORT_MIN_MONTHS
+
+
+def date_risks_report_text(data):
+    """Return the markdown text of the skill date risk report."""
+    data = data or {}
+    lines = [
+        "# Skill date risks",
+        "",
+        "High and critical risk skills by date month.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('dated')):,} with dates, "
+        f"{_int(data.get('risky')):,} high or critical skills, "
+        f"{_int(data.get('risky_dated')):,} with dates, "
+        f"{_int(data.get('months')):,} months with high or critical skills.",
+        "",
+        f"Top {DATE_RISKS_REPORT_LIMIT} months by high or critical count.",
+        "",
+        "| Month | High or critical | Total skills | Risk share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for month, risky, total, share in rows:
+            lines.append(
+                f"| `{_md_cell(month)}` | {_int(risky):,} | {_int(total):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def date_risks_report_info(root, scan):
+    """Check the skill date risk report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "risky": 0,
+            "risky_dated": 0,
+            "months": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = date_risks_report_data(scan)
+    base = {
+        "risky": data["risky"],
+        "risky_dated": data["risky_dated"],
+        "months": data["months"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _date_risks_report_needed(data):
+        return dict(base, ok=True, detail="no date risk report needed yet")
+    path = os.path.join(root, DATE_RISKS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == date_risks_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['risky_dated']:,} high or critical skills with dates in {data['months']:,} months"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {DATE_RISKS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {DATE_RISKS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -3689,8 +3805,12 @@ def _load_scan_cache(path, fingerprint):
     clean["warning_authored_skills"] = _int(scan.get("warning_authored_skills"))
     clean["unauthored_skills"] = _int(scan.get("unauthored_skills"))
     clean["date_counts"] = {str(k): _int(v) for k, v in (scan.get("date_counts") or {}).items()}
+    clean["date_risky_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("date_risky_counts") or {}).items()
+    }
     clean["year_counts"] = {str(k): _int(v) for k, v in (scan.get("year_counts") or {}).items()}
     clean["dated_skills"] = _int(scan.get("dated_skills"))
+    clean["risky_dated_skills"] = _int(scan.get("risky_dated_skills"))
     clean["undated_skills"] = _int(scan.get("undated_skills"))
     clean["date_missing_skills"] = _int(scan.get("date_missing_skills"))
     clean["date_invalid_skills"] = _int(scan.get("date_invalid_skills"))
@@ -3843,8 +3963,12 @@ def _scan_skills(root, opts):
         "warning_authored_skills": _int(result.get("warning_authored_skills")),
         "unauthored_skills": _int(result.get("unauthored_skills")),
         "date_counts": {str(k): _int(v) for k, v in (result.get("date_counts") or {}).items()},
+        "date_risky_counts": {
+            str(k): _int(v) for k, v in (result.get("date_risky_counts") or {}).items()
+        },
         "year_counts": {str(k): _int(v) for k, v in (result.get("year_counts") or {}).items()},
         "dated_skills": _int(result.get("dated_skills")),
+        "risky_dated_skills": _int(result.get("risky_dated_skills")),
         "undated_skills": _int(result.get("undated_skills")),
         "date_missing_skills": _int(result.get("date_missing_skills")),
         "date_invalid_skills": _int(result.get("date_invalid_skills")),
@@ -4614,6 +4738,14 @@ def observe(options=None):
             "detail": tool_risks_report["detail"],
         }
     )
+    date_risks_report = date_risks_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_date_risks_report",
+            "ok": date_risks_report["ok"],
+            "detail": date_risks_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -4794,6 +4926,12 @@ def observe(options=None):
         "risky_tooled": tool_risks_report["risky_tooled"],
         "tools": tool_risks_report["tools"],
         "report_current": tool_risks_report["report_current"],
+    }
+    metrics["date_risks_report"] = {
+        "risky": date_risks_report["risky"],
+        "risky_dated": date_risks_report["risky_dated"],
+        "months": date_risks_report["months"],
+        "report_current": date_risks_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -5504,6 +5642,29 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    date_risks_report = metrics.get("date_risks_report") or {}
+    date_risky_dated = _int(date_risks_report.get("risky_dated"))
+    date_risky_months = _int(date_risks_report.get("months"))
+    if (
+        date_risky_months >= DATE_RISKS_REPORT_MIN_MONTHS
+        and not date_risks_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_date_risk_report",
+                DATE_RISKS_REPORT_PATH,
+                "Write date risk report",
+                f"{date_risky_dated:,} high or critical skills with dates in "
+                f"{date_risky_months:,} months; {DATE_RISKS_REPORT_PATH} is missing or old",
+                f"{DATE_RISKS_REPORT_PATH} lists high and critical risk skills by date month",
+                0.17,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -5526,6 +5687,7 @@ def decide(observation, memory=None, options=None):
         "write_tag_risk_report",
         "write_author_risk_report",
         "write_tool_risk_report",
+        "write_date_risk_report",
         "write_risk_report",
         "write_description_report",
         "write_overview_report",
@@ -6691,6 +6853,42 @@ def _act_write_tool_risk_report(root, opts, dry_run):
     }
 
 
+def _act_write_date_risk_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = date_risks_report_data(scan)
+    if not _date_risks_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no date risk report needed yet"}
+    path = os.path.join(root, DATE_RISKS_REPORT_PATH)
+    new_text = date_risks_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = (
+        f"{data['risky_dated']:,} high or critical skills with dates in {data['months']:,} months"
+    )
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"date risk report is up to date ({data['risky_dated']:,} high or critical skills with dates)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {DATE_RISKS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {DATE_RISKS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -7042,6 +7240,8 @@ def act(candidate, options=None):
             return _act_write_author_risk_report(root, opts, dry_run)
         if kind == "write_tool_risk_report":
             return _act_write_tool_risk_report(root, opts, dry_run)
+        if kind == "write_date_risk_report":
+            return _act_write_date_risk_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -7405,6 +7605,7 @@ def observation_snapshot(observation):
     tag_risks_report = metrics.get("tag_risks_report") or {}
     author_risks_report = metrics.get("author_risks_report") or {}
     tool_risks_report = metrics.get("tool_risks_report") or {}
+    date_risks_report = metrics.get("date_risks_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -7554,6 +7755,12 @@ def observation_snapshot(observation):
             "risky_tooled": _int(tool_risks_report.get("risky_tooled")),
             "tools": _int(tool_risks_report.get("tools")),
             "report_current": bool(tool_risks_report.get("report_current")),
+        },
+        "date_risks_report": {
+            "risky": _int(date_risks_report.get("risky")),
+            "risky_dated": _int(date_risks_report.get("risky_dated")),
+            "months": _int(date_risks_report.get("months")),
+            "report_current": bool(date_risks_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
@@ -7748,7 +7955,11 @@ def main(argv=None):
                 f"  explore confidence: {int(round(summary.get('explore_confidence', 0.0) * 100))}% "
                 f"({summary.get('effective_tries', 0.0):.1f} weighted tries)"
             )
-            print(f"  explore margin: {summary.get('explore_margin', 0.0):.4f}")
+            print(
+                f"  explore margin: {summary.get('explore_margin', 0.0):.4f} "
+                f"(base {summary.get('explore_margin_base', 0.0):.4f} + "
+                f"uncertainty {summary.get('explore_margin_uncertainty', 0.0):.4f})"
+            )
             health = summary.get("health") or {}
             if health.get("detail"):
                 print(f"  memory: {health.get('detail')}")

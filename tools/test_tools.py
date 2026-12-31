@@ -408,6 +408,53 @@ class CheckTests(TempRootCase):
         self.assertEqual(result["year_counts"]["2025"], 1)
         self.assertEqual(result["year_counts"]["2026"], 2)
 
+    def test_date_risky_counts(self):
+        write_skill(
+            self.root,
+            "low-jan",
+            skill_text("low-jan", risk="low", date="2026-01-10", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "high-jan",
+            skill_text("high-jan", risk="high", date="2026-01-20", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "critical-feb",
+            skill_text("critical-feb", risk="critical", date="2026-02-05", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "low-feb",
+            skill_text("low-feb", risk="low", date="2026-02-15", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "high-mar",
+            skill_text("high-mar", risk="high", date="2026-03-01", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "high-nodate",
+            skill_text("high-nodate", risk="high", date=None, tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "high-baddate",
+            skill_text("high-baddate", risk="high", date="not-a-date", tags=["web"], tools=["claude-code"]),
+        )
+        result = check_skills.check_root(self.root)
+        self.assertEqual(result["dated_skills"], 5)
+        self.assertEqual(result["risky_dated_skills"], 3)
+        self.assertEqual(result["date_counts"]["2026-01"], 2)
+        self.assertEqual(result["date_counts"]["2026-02"], 2)
+        self.assertEqual(result["date_counts"]["2026-03"], 1)
+        self.assertEqual(result["date_risky_counts"]["2026-01"], 1)
+        self.assertEqual(result["date_risky_counts"]["2026-02"], 1)
+        self.assertEqual(result["date_risky_counts"]["2026-03"], 1)
+        self.assertEqual(result["date_risky_counts"].get("2026-04", 0), 0)
+
     def test_size_counts(self):
         write_skill(
             self.root,
@@ -979,6 +1026,74 @@ class FindTests(TempRootCase):
         )
         self.assertEqual(proc.returncode, 0, proc.stderr)
         self.assertEqual(json.loads(proc.stdout)["total"], 1)
+
+    def test_missing_filter(self):
+        write_skill(
+            self.root,
+            "omega-missing",
+            (
+                "---\nname: omega-missing\ndescription: Missing fields test.\n"
+                "risk: low\n---\nBody\n"
+            ),
+        )
+        write_skill(
+            self.root,
+            "omega-norisk",
+            (
+                "---\nname: omega-norisk\ndescription: Missing risk test.\n"
+                "source: community\nauthor: alice\ndate_added: '2026-03-06'\n"
+                "tags:\n- web\ntools:\n- claude-code\n---\nBody\n"
+            ),
+        )
+        for field in ("tags", "tools", "source", "author", "date"):
+            results, total = find_skill.search_skills(
+                self.root, query="omega-missing", missing=field, limit=0
+            )
+            self.assertEqual(self.names(results), ["omega-missing"], field)
+            self.assertEqual(total, 1)
+        results, total = find_skill.search_skills(
+            self.root, query="omega-norisk", missing="risk", limit=0
+        )
+        self.assertEqual(self.names(results), ["omega-norisk"])
+        self.assertEqual(total, 1)
+        results, _ = find_skill.search_skills(self.root, missing="tags", limit=0)
+        self.assertEqual(self.names(results), ["delta", "omega-missing"])
+        results, _ = find_skill.search_skills(
+            self.root, query="missing", missing="tags", limit=0
+        )
+        self.assertEqual(self.names(results), ["omega-missing"])
+        counts = find_skill.count_skills(self.root, query="omega-missing", missing="tags")
+        self.assertEqual(counts["total"], 1)
+        self.assertEqual(counts["risk"], {"low": 1})
+        self.assertEqual(counts["tags"], {})
+        with self.assertRaises(ValueError):
+            find_skill.load_matches(self.root, missing="bad")
+        proc = run_tool(
+            "find_skill.py", ["--root", self.root, "--missing", "tags", "--json"]
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertEqual(
+            [item["name"] for item in json.loads(proc.stdout)],
+            ["delta", "omega-missing"],
+        )
+        proc = run_tool(
+            "find_skill.py",
+            [
+                "omega-missing",
+                "--root",
+                self.root,
+                "--missing",
+                "author",
+                "--counts",
+                "--json",
+            ],
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        data = json.loads(proc.stdout)
+        self.assertEqual(data["total"], 1)
+        self.assertEqual(data["risk"], {"low": 1})
+        proc = run_tool("find_skill.py", ["--root", self.root, "--missing", "bad"])
+        self.assertEqual(proc.returncode, 2)
 
     def test_sort_modes(self):
         write_skill(self.root, "sort-z", skill_text("sort-z", risk="low", date="2026-01-01"))
@@ -2503,6 +2618,29 @@ class AgentTests(TempRootCase):
         self.assertGreater(faded["explore_margin"], 0.0399)
         self.assertLess(faded["explore_confidence"], 0.1)
 
+    def test_status_shows_explore_margin_breakdown(self):
+        candidate = {"kind": "fix_skills_safe", "context": "skills", "score": 0.5}
+        for _ in range(4):
+            agent.learn(candidate, {"ok": True, "detail": "fixed"}, {"root": self.root})
+        summary = agent.status({"root": self.root})
+        self.assertAlmostEqual(summary["explore_margin"], 0.03, places=4)
+        self.assertAlmostEqual(summary["explore_margin_base"], 0.02, places=4)
+        self.assertAlmostEqual(summary["explore_margin_uncertainty"], 0.01, places=4)
+        proc = run_tool("agent.py", ["status", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn(
+            "explore margin: 0.0300 (base 0.0200 + uncertainty 0.0100)",
+            proc.stdout,
+        )
+        fresh = agent.summarize({"version": 1, "stats": {}, "contexts": {}, "blocked": [], "history": []})
+        self.assertAlmostEqual(fresh["explore_margin_base"], 0.02, places=4)
+        self.assertAlmostEqual(fresh["explore_margin_uncertainty"], 0.02, places=4)
+        self.assertAlmostEqual(
+            fresh["explore_margin"],
+            fresh["explore_margin_base"] + fresh["explore_margin_uncertainty"],
+            places=4,
+        )
+
     def test_compact_memory_action(self):
         write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
         write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n1 skills in total.\n")
@@ -2914,6 +3052,7 @@ class AgentTests(TempRootCase):
             "skill_tag_risks_report",
             "skill_author_risks_report",
             "skill_tool_risks_report",
+            "skill_date_risks_report",
             "skill_files",
             "skill_bodies",
             "agent_readme",
@@ -2993,6 +3132,11 @@ class AgentTests(TempRootCase):
         self.assertIn(
             "no tool risk report needed yet",
             check_map["skill_tool_risks_report"]["detail"],
+        )
+        self.assertTrue(check_map["skill_date_risks_report"]["ok"])
+        self.assertIn(
+            "no date risk report needed yet",
+            check_map["skill_date_risks_report"]["detail"],
         )
         self.assertTrue(check_map["skill_files"]["ok"])
         self.assertIn("every skill folder has a readable SKILL.md", check_map["skill_files"]["detail"])
@@ -3077,6 +3221,10 @@ class AgentTests(TempRootCase):
         self.assertEqual(
             observation["metrics"]["tool_risks_report"],
             {"risky": 1, "risky_tooled": 1, "tools": 1, "report_current": False},
+        )
+        self.assertEqual(
+            observation["metrics"]["date_risks_report"],
+            {"risky": 1, "risky_dated": 1, "months": 1, "report_current": False},
         )
         self.assertEqual(observation["metrics"]["skills"]["missing_files"], 0)
         self.assertEqual(observation["metrics"]["skills"]["empty_bodies"], 0)
@@ -4268,6 +4416,10 @@ class AgentTests(TempRootCase):
         self.assertEqual(
             snapshot["tool_risks_report"],
             {"risky": 0, "risky_tooled": 0, "tools": 0, "report_current": False},
+        )
+        self.assertEqual(
+            snapshot["date_risks_report"],
+            {"risky": 0, "risky_dated": 0, "months": 0, "report_current": False},
         )
         self.assertEqual(snapshot["skills"]["missing_files"], 0)
         self.assertEqual(snapshot["skills"]["empty_bodies"], 0)
@@ -5545,6 +5697,114 @@ class AgentTests(TempRootCase):
             ["write_agent_readme"],
         )
 
+    def test_date_risks_report_action(self):
+        months = ["2026-01", "2026-02", "2026-03"]
+        for index, month in enumerate(months):
+            risky_name = f"date-risk-{index:02d}"
+            write_skill(
+                self.root,
+                risky_name,
+                skill_text(
+                    risky_name,
+                    description=f"Risky date skill {index}.",
+                    risk="high" if index != 1 else "critical",
+                    date=f"{month}-05",
+                    tags=["web"],
+                    tools=["claude-code"],
+                ),
+            )
+            low_name = f"date-low-{index:02d}"
+            write_skill(
+                self.root,
+                low_name,
+                skill_text(
+                    low_name,
+                    description=f"Low date skill {index}.",
+                    risk="low",
+                    date=f"{month}-15",
+                    tags=["web"],
+                    tools=["claude-code"],
+                ),
+            )
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n6 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        risk_written = agent.act(
+            {"kind": "write_risk_report", "context": ".agent/skill-risks.md"},
+            {"root": self.root},
+        )
+        self.assertTrue(risk_written["changed"])
+        date_written = agent.act(
+            {"kind": "write_date_report", "context": ".agent/skill-dates.md"},
+            {"root": self.root},
+        )
+        self.assertTrue(date_written["changed"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skill_date_risks_report"]["ok"])
+        self.assertIn(
+            "3 high or critical skills with dates in 3 months",
+            checks["skill_date_risks_report"]["detail"],
+        )
+        self.assertIn("missing or old", checks["skill_date_risks_report"]["detail"])
+        self.assertEqual(
+            observation["metrics"]["date_risks_report"],
+            {"risky": 3, "risky_dated": 3, "months": 3, "report_current": False},
+        )
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        self.assertEqual([item["kind"] for item in candidates], ["write_date_risk_report"])
+        candidate = candidates[0]
+        self.assertEqual(candidate["context"], ".agent/skill-date-risks.md")
+        self.assertEqual(candidate["title"], "Write date risk report")
+        dry = agent.act(candidate, {"root": self.root, "dryRun": True})
+        self.assertTrue(dry["ok"])
+        self.assertTrue(dry["changed"])
+        self.assertIn(
+            "would write 3 high or critical skills with dates in 3 months",
+            dry["detail"],
+        )
+        report_path = os.path.join(self.root, ".agent", "skill-date-risks.md")
+        self.assertFalse(os.path.exists(report_path))
+        result = agent.act(candidate, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        self.assertIn(
+            "wrote 3 high or critical skills with dates in 3 months", result["detail"]
+        )
+        with open(report_path, encoding="utf-8") as handle:
+            text = handle.read()
+        self.assertIn("# Skill date risks", text)
+        self.assertIn(
+            "6 skills: 6 with dates, 3 high or critical skills, 3 with dates, 3 months with high or critical skills.",
+            text,
+        )
+        self.assertIn("Top 20 months by high or critical count.", text)
+        self.assertIn("| Month | High or critical | Total skills | Risk share |", text)
+        self.assertIn("| `2026-01` | 1 | 2 | 50.0% |", text)
+        self.assertIn("| `2026-03` | 1 | 2 | 50.0% |", text)
+        self.assertIn("never edits skills", text)
+        again = agent.act(candidate, {"root": self.root})
+        self.assertTrue(again["ok"])
+        self.assertFalse(again["changed"])
+        self.assertIn(
+            "date risk report is up to date (3 high or critical skills with dates)",
+            again["detail"],
+        )
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertTrue(checks["skill_date_risks_report"]["ok"])
+        self.assertIn(
+            "3 high or critical skills with dates in 3 months listed in .agent/skill-date-risks.md",
+            checks["skill_date_risks_report"]["detail"],
+        )
+        self.assertEqual(
+            observation["metrics"]["date_risks_report"],
+            {"risky": 3, "risky_dated": 3, "months": 3, "report_current": True},
+        )
+        self.assertEqual(
+            [item["kind"] for item in agent.decide(observation, memory=agent.new_memory())],
+            ["write_agent_readme"],
+        )
+
     def test_warning_authors_report_action(self):
         for index in range(10):
             name = f"warning-author-skill-{index:02d}"
@@ -6457,14 +6717,14 @@ class AgentTests(TempRootCase):
         self.assertIsNone(report["chosen"])
         memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
         snapshot = memory["last_observation"]
-        self.assertEqual(snapshot["checks_total"], 39)
+        self.assertEqual(snapshot["checks_total"], 40)
         self.assertEqual(
             snapshot["checks_ok"],
             sum(1 for check in report["observation"]["checks"] if check["ok"]),
         )
         proc = run_tool("agent.py", ["status", "--root", self.root])
         self.assertEqual(proc.returncode, 0, proc.stderr)
-        self.assertRegex(proc.stdout, r"\d+/39 checks ok")
+        self.assertRegex(proc.stdout, r"\d+/40 checks ok")
         self.assertIn("failed: ", proc.stdout)
         self.assertIn("tests_runner", proc.stdout)
         self.assertIn("retry in ", proc.stdout)
