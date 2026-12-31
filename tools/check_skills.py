@@ -21,6 +21,14 @@ FIX_DESCRIPTION = "description one line"
 FIX_RISK = "risk case"
 FIX_LIST = "list from text"
 LIST_KEYS = ("tags", "tools")
+SIZE_BUCKETS = (
+    ("under 1 KB", 1024),
+    ("1-4 KB", 4096),
+    ("4-16 KB", 16384),
+    ("16-64 KB", 65536),
+    ("64 KB and up", None),
+)
+LARGEST_SKILL_LIMIT = 20
 CSV_HEADER = ["level", "kind", "count"]
 
 
@@ -33,6 +41,14 @@ def is_date(value):
     except ValueError:
         return False
     return True
+
+
+def size_bucket(size):
+    """Return the size group label for one SKILL.md file size."""
+    for label, limit in SIZE_BUCKETS:
+        if limit is None or size < limit:
+            return label
+    return SIZE_BUCKETS[-1][0]
 
 
 def check_skill(folder, fields, multiline, fm_error):
@@ -507,7 +523,7 @@ def skill_field_text(fields, key):
 
 
 def check_one(item, fix=False, dry_run=False):
-    """Check one skill folder and return (folder, errors, warnings, fixes, before, risk_word, risk, description, tags, tools, body_ok, source, author, date, date_state).
+    """Check one skill folder and return (folder, errors, warnings, fixes, before, risk_word, risk, description, tags, tools, body_ok, source, author, date, date_state, size).
 
     errors and warnings are the state after a fix. before is the pair of
     (errors, warnings) before the fix, so one pass reports both. risk_word
@@ -516,17 +532,22 @@ def check_one(item, fix=False, dry_run=False):
     tags is its list of unique lowercase tags, tools is its list of unique
     lowercase tools, body_ok says whether the file has body text after the
     front matter, source and author are its cleaned text fields, date is
-    the valid date_added value or an empty string, and date_state is
-    valid, missing, invalid or no front matter.
+    the valid date_added value or an empty string, date_state is valid,
+    missing, invalid or no front matter, and size is the SKILL.md file
+    size in bytes, or None when the file is missing.
     """
     folder, path = item
+    try:
+        size = os.path.getsize(path)
+    except OSError:
+        size = None
     parsed = read_front_matter_with_body(path)
     if parsed is None:
         if os.path.isfile(path):
             errors = ["cannot read SKILL.md"]
         else:
             errors = ["missing SKILL.md"]
-        return folder, errors, [], [], (list(errors), []), None, "no front matter", "", [], [], None, "", "", "", "no front matter"
+        return folder, errors, [], [], (list(errors), []), None, "no front matter", "", [], [], None, "", "", "", "no front matter", size
     fields, multiline, fm_error, body_ok = parsed
     errors, warnings = check_skill(folder, fields, multiline, fm_error)
     before_errors = list(errors)
@@ -575,7 +596,7 @@ def check_one(item, fix=False, dry_run=False):
         else:
             date_value = ""
             date_state = "invalid"
-    return folder, errors, warnings, fixes, (before_errors, before_warnings), risk_word, risk_value, description, tags, tools, body_ok, source, author, date_value, date_state
+    return folder, errors, warnings, fixes, (before_errors, before_warnings), risk_word, risk_value, description, tags, tools, body_ok, source, author, date_value, date_state, size
 
 
 def check_root(root, fix=False, dry_run=False):
@@ -628,11 +649,15 @@ def check_root(root, fix=False, dry_run=False):
     date_missing_skills = 0
     date_invalid_skills = 0
     date_no_front_matter = 0
+    size_counts = collections.Counter()
+    sized_skills = 0
+    total_bytes = 0
+    largest = []
 
     def worker(item):
         return check_one(item, fix, dry_run)
 
-    for folder, errors, warnings, fixes, before, risk_word, risk_value, description, tags, tools, body_ok, source, author, date_value, date_state in map_skills(root, worker):
+    for folder, errors, warnings, fixes, before, risk_word, risk_value, description, tags, tools, body_ok, source, author, date_value, date_state, size in map_skills(root, worker):
         before_errors, before_warnings = before
         total += 1
         risk_counts[risk_value] += 1
@@ -676,6 +701,12 @@ def check_root(root, fix=False, dry_run=False):
                 date_invalid_skills += 1
             else:
                 date_no_front_matter += 1
+        if size is not None:
+            safe_size = max(size, 0)
+            sized_skills += 1
+            total_bytes += safe_size
+            size_counts[size_bucket(safe_size)] += 1
+            largest.append((safe_size, folder))
         if risk_word:
             risk_word_skills += 1
             risk_word_kinds[risk_word[0]] += 1
@@ -712,6 +743,11 @@ def check_root(root, fix=False, dry_run=False):
                 warning_kinds_before[message] += 1
         if not before_errors and not before_warnings:
             clean_before += 1
+
+    largest_skills = [
+        [folder, size]
+        for size, folder in sorted(largest, key=lambda item: (-item[0], item[1].lower()))[:LARGEST_SKILL_LIMIT]
+    ]
 
     duplicate_descriptions = []
     for description in sorted(
@@ -777,6 +813,10 @@ def check_root(root, fix=False, dry_run=False):
         "date_missing_skills": date_missing_skills,
         "date_invalid_skills": date_invalid_skills,
         "date_no_front_matter": date_no_front_matter,
+        "size_counts": size_counts,
+        "sized_skills": sized_skills,
+        "total_bytes": total_bytes,
+        "largest_skills": largest_skills,
         "fix_mode": fix,
         "dry_run": dry_run,
         "seconds": time.perf_counter() - started,

@@ -2,6 +2,33 @@
 
 All notable changes to this repo.
 
+## 1.19.0 - 2026-12-30
+
+- Add a new report `.agent/skill-sizes.md` with `SKILL.md` file sizes:
+  skills by size group (under 1 KB, 1-4 KB, 4-16 KB, 16-64 KB and 64 KB
+  and up), the total size and the 20 largest skill files. It is written
+  once skills fall into two or more size groups.
+- Add the `skill_sizes_report` check and the `write_size_report` action.
+  The skill scan now counts file sizes and keeps the counts and largest
+  files in the scan cache.
+- Sharpen exploration: the near-tie gap widens by up to 0.005 when the top
+  action kind has few recent outcomes, so a new or idle kind is compared
+  with close alternatives.
+- The observation snapshot keeps the size report state.
+- Add 3 tests to `tools/test_tools.py` (127 in total).
+- Real agent run: wrote `.agent/skill-sizes.md` (16,220 readable files in
+  5 size groups, 137,456,672 bytes total; largest skill
+  `faceless-youtube-video-creator` at 186,743 bytes), `.agent/overview.md`
+  (16,220 skills and 11 reports) and `.agent/README.md` with 13 files.
+  Report lines:
+  `agent: Write size report · hit rate 100% (28/28) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (29/29) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (30/30) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (30/30) · 0 blocked`.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and `.agent/skill-sizes.md` for
+  1.19.0.
+
 ## 1.18.0 - 2026-12-30
 
 - Add a new report `.agent/skill-dates.md` with `date_added` usage: how

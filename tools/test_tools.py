@@ -408,6 +408,33 @@ class CheckTests(TempRootCase):
         self.assertEqual(result["year_counts"]["2025"], 1)
         self.assertEqual(result["year_counts"]["2026"], 2)
 
+    def test_size_counts(self):
+        write_skill(
+            self.root,
+            "tiny",
+            skill_text("tiny", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "medium",
+            skill_text("medium", tags=["web"], tools=["claude-code"], extra="# " + ("a" * 2000)),
+        )
+        write_skill(
+            self.root,
+            "large",
+            skill_text("large", tags=["web"], tools=["claude-code"], extra="# " + ("b" * 20000)),
+        )
+        result = check_skills.check_root(self.root)
+        self.assertEqual(result["sized_skills"], 3)
+        self.assertEqual(result["size_counts"]["under 1 KB"], 1)
+        self.assertEqual(result["size_counts"]["1-4 KB"], 1)
+        self.assertEqual(result["size_counts"]["16-64 KB"], 1)
+        self.assertEqual(result["largest_skills"][0][0], "large")
+        self.assertEqual(result["largest_skills"][1][0], "medium")
+        self.assertEqual(result["largest_skills"][2][0], "tiny")
+        self.assertGreater(result["largest_skills"][0][1], result["largest_skills"][1][1])
+        self.assertGreater(result["total_bytes"], 22000)
+
     def test_cli_exit_codes_and_summary(self):
         write_skill(self.root, "alpha", skill_text("alpha", tags=["a"], tools=["b"]))
         proc = run_tool("check_skills.py", ["--root", self.root])
@@ -1936,6 +1963,7 @@ class AgentTests(TempRootCase):
             "skill_tools_report",
             "skill_sources_report",
             "skill_dates_report",
+            "skill_sizes_report",
             "skill_files",
             "skill_bodies",
             "agent_readme",
@@ -1962,6 +1990,8 @@ class AgentTests(TempRootCase):
         self.assertIn("no source report needed yet", check_map["skill_sources_report"]["detail"])
         self.assertTrue(check_map["skill_dates_report"]["ok"])
         self.assertIn("no date report needed yet", check_map["skill_dates_report"]["detail"])
+        self.assertTrue(check_map["skill_sizes_report"]["ok"])
+        self.assertIn("no size report needed yet", check_map["skill_sizes_report"]["detail"])
         self.assertTrue(check_map["skill_files"]["ok"])
         self.assertIn("every skill folder has a readable SKILL.md", check_map["skill_files"]["detail"])
         self.assertTrue(check_map["skill_bodies"]["ok"])
@@ -1997,6 +2027,10 @@ class AgentTests(TempRootCase):
         self.assertEqual(
             observation["metrics"]["date_report"],
             {"dated": 2, "months": 1, "years": 1, "report_current": False},
+        )
+        self.assertEqual(
+            observation["metrics"]["size_report"],
+            {"sized": 2, "buckets": 1, "report_current": False},
         )
         self.assertEqual(observation["metrics"]["skills"]["missing_files"], 0)
         self.assertEqual(observation["metrics"]["skills"]["empty_bodies"], 0)
@@ -3141,6 +3175,10 @@ class AgentTests(TempRootCase):
             snapshot["date_report"],
             {"dated": 1, "months": 1, "years": 1, "report_current": False},
         )
+        self.assertEqual(
+            snapshot["size_report"],
+            {"sized": 1, "buckets": 1, "report_current": False},
+        )
         self.assertEqual(snapshot["skills"]["missing_files"], 0)
         self.assertEqual(snapshot["skills"]["empty_bodies"], 0)
         self.assertGreaterEqual(snapshot["checks_total"], snapshot["checks_ok"])
@@ -3729,6 +3767,130 @@ class AgentTests(TempRootCase):
         )
         self.assertEqual(agent.decide(observation, memory=agent.new_memory()), [])
 
+    def test_size_report_action(self):
+        write_skill(
+            self.root,
+            "size-small",
+            skill_text("size-small", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "size-medium",
+            skill_text(
+                "size-medium",
+                tags=["web"],
+                tools=["claude-code"],
+                extra="# " + ("a" * 2000),
+            ),
+        )
+        write_skill(
+            self.root,
+            "size-large",
+            skill_text(
+                "size-large",
+                tags=["web"],
+                tools=["claude-code"],
+                extra="# " + ("b" * 20000),
+            ),
+        )
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n3 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skill_sizes_report"]["ok"])
+        self.assertIn("3 skills in 3 size groups", checks["skill_sizes_report"]["detail"])
+        self.assertIn("missing or old", checks["skill_sizes_report"]["detail"])
+        self.assertEqual(
+            observation["metrics"]["size_report"],
+            {"sized": 3, "buckets": 3, "report_current": False},
+        )
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        self.assertEqual([item["kind"] for item in candidates], ["write_size_report"])
+        candidate = candidates[0]
+        self.assertEqual(candidate["context"], ".agent/skill-sizes.md")
+        self.assertEqual(candidate["title"], "Write size report")
+        dry = agent.act(candidate, {"root": self.root, "dryRun": True})
+        self.assertTrue(dry["ok"])
+        self.assertTrue(dry["changed"])
+        self.assertIn("would write 3 skills in 3 size groups", dry["detail"])
+        report_path = os.path.join(self.root, ".agent", "skill-sizes.md")
+        self.assertFalse(os.path.exists(report_path))
+        result = agent.act(candidate, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        self.assertIn("wrote 3 skills in 3 size groups", result["detail"])
+        with open(report_path, encoding="utf-8") as handle:
+            text = handle.read()
+        self.assertIn("# Skill sizes", text)
+        self.assertIn("SKILL.md file sizes.", text)
+        self.assertIn("3 skills: 3 readable files, 3 size groups", text)
+        self.assertIn("| `under 1 KB` | 1 |", text)
+        self.assertIn("| `1-4 KB` | 1 |", text)
+        self.assertIn("| `16-64 KB` | 1 |", text)
+        self.assertIn("## Largest skills", text)
+        self.assertLess(text.index("`size-large`"), text.index("`size-medium`"))
+        self.assertLess(text.index("`size-medium`"), text.index("`size-small`"))
+        again = agent.act(candidate, {"root": self.root})
+        self.assertTrue(again["ok"])
+        self.assertFalse(again["changed"])
+        self.assertIn("size report is up to date (3 skills)", again["detail"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertTrue(checks["skill_sizes_report"]["ok"])
+        self.assertIn(
+            "3 skills in 3 size groups listed in .agent/skill-sizes.md",
+            checks["skill_sizes_report"]["detail"],
+        )
+        self.assertEqual(
+            observation["metrics"]["size_report"],
+            {"sized": 3, "buckets": 3, "report_current": True},
+        )
+        self.assertEqual(agent.decide(observation, memory=agent.new_memory()), [])
+
+    def test_kind_uncertainty_widens_exploration(self):
+        candidates = [
+            {
+                "id": "fix_readme_count:README.md",
+                "kind": "fix_readme_count",
+                "context": "README.md",
+                "score": 0.5,
+            },
+            {
+                "id": "fix_tools_readme:tools/README.md",
+                "kind": "fix_tools_readme",
+                "context": "tools/README.md",
+                "score": 0.46,
+            },
+        ]
+        untried = {
+            "stats": {},
+            "contexts": {
+                "fix_readme_count": {
+                    "README.md": {"wins": 2, "losses": 0, "tries": 2, "last": "", "streak": 0}
+                }
+            },
+            "history": [],
+        }
+        self.assertEqual(agent._effective_kind_tries(untried, "fix_readme_count"), 0)
+        self.assertEqual(agent._pick_candidate(candidates, untried)["id"], "fix_tools_readme:tools/README.md")
+        tried = {
+            "stats": {
+                "fix_readme_count": {"wins": 12, "losses": 0, "tries": 12, "last": "", "streak": 0},
+                "fix_tools_readme": {"wins": 3, "losses": 0, "tries": 3, "last": "", "streak": 0},
+            },
+            "contexts": {
+                "fix_readme_count": {
+                    "README.md": {"wins": 12, "losses": 0, "tries": 12, "last": "", "streak": 0}
+                },
+                "fix_tools_readme": {
+                    "tools/README.md": {"wins": 3, "losses": 0, "tries": 3, "last": "", "streak": 0}
+                },
+            },
+            "history": [],
+        }
+        self.assertEqual(agent._effective_kind_tries(tried, "fix_readme_count"), 12)
+        self.assertEqual(agent._pick_candidate(candidates, tried)["id"], "fix_readme_count:README.md")
+
     def test_kind_failure_streak_widens_probation(self):
         candidates = [
             {
@@ -4033,14 +4195,14 @@ class AgentTests(TempRootCase):
         self.assertIsNone(report["chosen"])
         memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
         snapshot = memory["last_observation"]
-        self.assertEqual(snapshot["checks_total"], 27)
+        self.assertEqual(snapshot["checks_total"], 28)
         self.assertEqual(
             snapshot["checks_ok"],
             sum(1 for check in report["observation"]["checks"] if check["ok"]),
         )
         proc = run_tool("agent.py", ["status", "--root", self.root])
         self.assertEqual(proc.returncode, 0, proc.stderr)
-        self.assertRegex(proc.stdout, r"\d+/27 checks ok")
+        self.assertRegex(proc.stdout, r"\d+/28 checks ok")
         self.assertIn("failed: ", proc.stdout)
         self.assertIn("tests_runner", proc.stdout)
         self.assertIn("retry in ", proc.stdout)

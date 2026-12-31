@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 9
+SCAN_CACHE_VERSION = 10
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -64,6 +64,9 @@ DATE_REPORT_PATH = ".agent/skill-dates.md"
 DATE_REPORT_LIMIT = 24
 DATE_REPORT_MIN_MONTHS = 3
 DATE_REPORT_MIN_YEARS = 2
+SIZE_REPORT_PATH = ".agent/skill-sizes.md"
+SIZE_REPORT_LIMIT = 20
+SIZE_REPORT_MIN_BUCKETS = 2
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -82,6 +85,7 @@ AGENT_INDEX_FILES = (
     ("skill-tools.md", "Top skill tools and how many skills use them."),
     ("skill-sources.md", "Top skill sources and authors and how many skills use them."),
     ("skill-dates.md", "Skill dates by year and month and how many skills have no date."),
+    ("skill-sizes.md", "SKILL.md file size groups and the largest skill files."),
     ("skill-risks.md", "Risk counts and review list of high and critical risk skills."),
     ("skill-descriptions.md", "Review list of skills that share the same description."),
 )
@@ -89,6 +93,7 @@ REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.js
 NAME_STYLE_RE = re.compile(r"^-?[a-z0-9]+(?:-[a-z0-9]+)*$")
 EXPLORE_MARGIN = 0.02
 EXPLORE_UNCERTAIN_BONUS = 0.02
+KIND_EXPLORE_BONUS = 0.005
 PROBATION_MARGIN = 0.05
 RISK_ORDER = ("critical", "high", "medium", "low", "missing", "invalid", "no front matter")
 TOOL_DESCRIPTIONS = {
@@ -1669,6 +1674,108 @@ def date_report_info(root, scan):
     )
 
 
+def _size_report_counts(raw):
+    raw = raw or {}
+    counts = {}
+    for label, _ in check_skills.SIZE_BUCKETS:
+        value = _int(raw.get(label))
+        if value > 0:
+            counts[label] = value
+    return counts
+
+
+def size_report_data(scan):
+    """Return the data shown in the skill size report."""
+    scan = scan or {}
+    counts = _size_report_counts(scan.get("size_counts"))
+    largest = []
+    for item in scan.get("largest_skills") or []:
+        if isinstance(item, (list, tuple)) and len(item) == 2:
+            largest.append([str(item[0]), _int(item[1])])
+    total = _int(scan.get("total"))
+    sized = _int(scan.get("sized_skills"))
+    return {
+        "total": total,
+        "sized": sized,
+        "unsized": max(total - sized, 0),
+        "total_bytes": _int(scan.get("total_bytes")),
+        "bucket_count": len(counts),
+        "counts": [[label, counts[label]] for label, _ in check_skills.SIZE_BUCKETS if label in counts],
+        "largest": largest[:SIZE_REPORT_LIMIT],
+    }
+
+
+def _size_report_needed(data):
+    return data["bucket_count"] >= SIZE_REPORT_MIN_BUCKETS
+
+
+def size_report_text(data):
+    """Return the markdown text of the skill size report."""
+    data = data or {}
+    lines = [
+        "# Skill sizes",
+        "",
+        "SKILL.md file sizes.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('sized')):,} readable files, "
+        f"{_int(data.get('bucket_count')):,} size groups, "
+        f"{_int(data.get('total_bytes')):,} bytes total.",
+        "",
+        "| Size | Skills |",
+        "| --- | --- |",
+    ]
+    for label, count in data.get("counts") or []:
+        lines.append(f"| `{label}` | {_int(count):,} |")
+    lines.extend(["", "## Largest skills", "", "| Skill | Bytes |", "| --- | --- |"])
+    for folder, size in data.get("largest") or []:
+        safe = _md_cell(folder).replace("`", "'")
+        lines.append(f"| `{safe}` | {_int(size):,} |")
+    return "\n".join(lines) + "\n"
+
+
+def size_report_info(root, scan):
+    """Check the skill size report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "sized": 0,
+            "buckets": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = size_report_data(scan)
+    base = {
+        "sized": data["sized"],
+        "buckets": data["bucket_count"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _size_report_needed(data):
+        return dict(base, ok=True, detail="no size report needed yet")
+    path = os.path.join(root, SIZE_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == size_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['sized']:,} skills in {data['bucket_count']} size groups"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {SIZE_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {SIZE_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -2286,6 +2393,14 @@ def _load_scan_cache(path, fingerprint):
     clean["date_missing_skills"] = _int(scan.get("date_missing_skills"))
     clean["date_invalid_skills"] = _int(scan.get("date_invalid_skills"))
     clean["date_no_front_matter"] = _int(scan.get("date_no_front_matter"))
+    clean["size_counts"] = {str(k): _int(v) for k, v in (scan.get("size_counts") or {}).items()}
+    clean["sized_skills"] = _int(scan.get("sized_skills"))
+    clean["total_bytes"] = _int(scan.get("total_bytes"))
+    largest_skills = []
+    for entry in scan.get("largest_skills") or []:
+        if isinstance(entry, (list, tuple)) and len(entry) == 2:
+            largest_skills.append([str(entry[0]), _int(entry[1])])
+    clean["largest_skills"] = largest_skills
     error_items = []
     for entry in scan.get("error_items") or []:
         if isinstance(entry, (list, tuple)) and len(entry) == 2 and isinstance(entry[1], (list, tuple)):
@@ -2383,6 +2498,13 @@ def _scan_skills(root, opts):
         "date_missing_skills": _int(result.get("date_missing_skills")),
         "date_invalid_skills": _int(result.get("date_invalid_skills")),
         "date_no_front_matter": _int(result.get("date_no_front_matter")),
+        "size_counts": {str(k): _int(v) for k, v in (result.get("size_counts") or {}).items()},
+        "sized_skills": _int(result.get("sized_skills")),
+        "total_bytes": _int(result.get("total_bytes")),
+        "largest_skills": [
+            [str(folder), _int(size)]
+            for folder, size in (result.get("largest_skills") or [])
+        ],
         "error_items": _error_items_from_samples(result.get("before_error_samples") or []),
         "seconds": round(float(result.get("seconds", 0.0)), 3),
         "fingerprint_seconds": fingerprint_seconds,
@@ -3029,6 +3151,14 @@ def observe(options=None):
             "detail": date_report["detail"],
         }
     )
+    size_report = size_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_sizes_report",
+            "ok": size_report["ok"],
+            "detail": size_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -3142,6 +3272,11 @@ def observe(options=None):
         "months": date_report["months"],
         "years": date_report["years"],
         "report_current": date_report["report_current"],
+    }
+    metrics["size_report"] = {
+        "sized": size_report["sized"],
+        "buckets": size_report["buckets"],
+        "report_current": size_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -3574,6 +3709,29 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    size_report = metrics.get("size_report") or {}
+    sized_skills = _int(size_report.get("sized"))
+    size_buckets = _int(size_report.get("buckets"))
+    if (
+        size_buckets >= SIZE_REPORT_MIN_BUCKETS
+        and not size_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_size_report",
+                SIZE_REPORT_PATH,
+                "Write size report",
+                f"{sized_skills:,} skills in {size_buckets:,} size groups; "
+                f"{SIZE_REPORT_PATH} is missing or old",
+                f"{SIZE_REPORT_PATH} lists skill size groups and the largest skill files",
+                0.29,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -3584,6 +3742,7 @@ def decide(observation, memory=None, options=None):
         "write_tool_report",
         "write_source_report",
         "write_date_report",
+        "write_size_report",
         "write_risk_report",
         "write_description_report",
         "write_overview_report",
@@ -4333,6 +4492,40 @@ def _act_write_date_report(root, opts, dry_run):
     }
 
 
+def _act_write_size_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = size_report_data(scan)
+    if not _size_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no size report needed yet"}
+    path = os.path.join(root, SIZE_REPORT_PATH)
+    new_text = size_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['sized']:,} skills in {data['bucket_count']} size groups"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"size report is up to date ({data['sized']:,} skills)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {SIZE_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {SIZE_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -4660,6 +4853,8 @@ def act(candidate, options=None):
             return _act_write_source_report(root, opts, dry_run)
         if kind == "write_date_report":
             return _act_write_date_report(root, opts, dry_run)
+        if kind == "write_size_report":
+            return _act_write_size_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -4894,6 +5089,26 @@ def _explore_tries(memory, kind, context, now_dt=None):
     return _context_tries(memory, kind, context)
 
 
+def _effective_kind_tries(memory, kind, now_dt=None):
+    """Return time-weighted tries for one action kind, for exploration."""
+    memory = memory or {}
+    entries = [
+        entry
+        for entry in (memory.get("history") or [])
+        if isinstance(entry, dict)
+        and entry.get("kind") == kind
+        and "ok" in entry
+    ]
+    if entries:
+        if now_dt is None:
+            now_dt = datetime.datetime.now(datetime.timezone.utc)
+        return sum(_outcome_weight(entry, now_dt) for entry in entries[-RECENCY_WINDOW:])
+    stats = (memory.get("stats") or {}).get(kind)
+    if isinstance(stats, dict):
+        return max(_int(stats.get("tries")), 0)
+    return 0
+
+
 def _scope_avg_seconds(memory, kind, context):
     """Return the average action time for one scope from history, or None."""
     durations = []
@@ -4910,13 +5125,20 @@ def _scope_avg_seconds(memory, kind, context):
 
 
 def _pick_candidate(candidates, memory):
-    """Pick the best open candidate, exploring on a near tie or after a failure."""
+    """Pick the best open candidate, exploring on a near tie or after a failure.
+
+    The near-tie gap also widens by up to KIND_EXPLORE_BONUS when the top
+    action kind has few recent outcomes, so a new or idle kind gets
+    compared with close alternatives.
+    """
     if not candidates:
         return None
-    margin = _explore_margin(memory)
     top = candidates[0]
     top_score = top["score"]
     now_dt = datetime.datetime.now(datetime.timezone.utc)
+    margin = _explore_margin(memory) + KIND_EXPLORE_BONUS * (
+        1.0 - confidence(_effective_kind_tries(memory, top.get("kind"), now_dt))
+    )
     if _scope_streak(memory, top.get("kind"), top.get("context"), now_dt) > 0:
         margin += PROBATION_MARGIN
 
@@ -4958,6 +5180,7 @@ def observation_snapshot(observation):
     tool_report = metrics.get("tool_report") or {}
     source_report = metrics.get("source_report") or {}
     date_report = metrics.get("date_report") or {}
+    size_report = metrics.get("size_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -5040,6 +5263,11 @@ def observation_snapshot(observation):
             "months": _int(date_report.get("months")),
             "years": _int(date_report.get("years")),
             "report_current": bool(date_report.get("report_current")),
+        },
+        "size_report": {
+            "sized": _int(size_report.get("sized")),
+            "buckets": _int(size_report.get("buckets")),
+            "report_current": bool(size_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
