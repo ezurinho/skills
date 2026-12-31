@@ -507,6 +507,57 @@ class CheckTests(TempRootCase):
         self.assertEqual(result["date_warning_counts"]["2026-03"], 1)
         self.assertEqual(result["date_warning_counts"].get("2026-04", 0), 0)
 
+    def test_risk_warning_counts(self):
+        write_skill(
+            self.root,
+            "critical-clean",
+            skill_text("critical-clean", risk="critical", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "critical-warn",
+            skill_text("critical-warn", risk="critical", tags=["web"], tools=[]),
+        )
+        write_skill(
+            self.root,
+            "low-clean",
+            skill_text("low-clean", risk="low", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "low-warn",
+            skill_text("low-warn", risk="low", date=None, tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "missing-risk",
+            skill_text("missing-risk", risk=None, tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "invalid-risk",
+            skill_text("invalid-risk", risk="unknown", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "medium-clean",
+            skill_text("medium-clean", risk="medium", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(self.root, "broken", "# No front matter\n")
+        result = check_skills.check_root(self.root)
+        self.assertEqual(result["risk_counts"]["critical"], 2)
+        self.assertEqual(result["risk_counts"]["low"], 2)
+        self.assertEqual(result["risk_counts"]["medium"], 1)
+        self.assertEqual(result["risk_counts"]["missing"], 1)
+        self.assertEqual(result["risk_counts"]["invalid"], 1)
+        self.assertEqual(result["risk_counts"]["no front matter"], 1)
+        self.assertEqual(result["risk_warning_counts"]["critical"], 1)
+        self.assertEqual(result["risk_warning_counts"]["low"], 1)
+        self.assertEqual(result["risk_warning_counts"]["missing"], 1)
+        self.assertEqual(result["risk_warning_counts"].get("medium", 0), 0)
+        self.assertEqual(result["risk_warning_counts"].get("invalid", 0), 0)
+        self.assertEqual(result["risk_warning_counts"].get("no front matter", 0), 0)
+
     def test_size_counts(self):
         write_skill(
             self.root,
@@ -1610,6 +1661,33 @@ class ReportTests(TempRootCase):
         self.assertIn("risk is not lowercase: 1", proc.stdout)
         self.assertNotIn("First", proc.stdout)
         self.assertNotIn("broken: error", proc.stdout)
+
+    def test_json_cli(self):
+        proc = run_tool("check_skills.py", ["--root", self.root, "--json"])
+        self.assertEqual(proc.returncode, 1)
+        data = json.loads(proc.stdout)
+        self.assertEqual(data["total"], 3)
+        self.assertEqual(data["clean"], 1)
+        self.assertEqual(data["with_errors"], 2)
+        self.assertEqual(data["with_warnings"], 1)
+        self.assertEqual(data["errors"], 2)
+        self.assertEqual(data["warnings"], 1)
+        self.assertEqual(data["fixed"], 0)
+        self.assertEqual(data["fixes"], 0)
+        self.assertEqual(
+            data["error_kinds"],
+            {"name does not match folder": 1, "no front matter": 1},
+        )
+        self.assertEqual(data["warning_kinds"], {"risk is not lowercase": 1})
+        self.assertEqual(data["fix_kinds"], {})
+        proc = run_tool("check_skills.py", ["--root", self.root, "--fix", "--dry-run", "--json"])
+        self.assertEqual(proc.returncode, 1)
+        data = json.loads(proc.stdout)
+        self.assertEqual(data["fixed"], 1)
+        self.assertEqual(data["fixes"], 2)
+        self.assertEqual(
+            data["fix_kinds"], {"name from folder": 1, "risk case": 1}
+        )
 
     def test_csv_stdout(self):
         proc = run_tool("check_skills.py", ["--root", self.root, "--csv"])
@@ -2760,6 +2838,34 @@ class AgentTests(TempRootCase):
         self.assertIsNone(fresh["last_ts"])
         self.assertIsNone(fresh["avg_seconds"])
 
+    def test_status_shows_recent_outcomes(self):
+        candidate = {"kind": "fix_skills_safe", "context": "skills", "score": 0.5}
+        agent.learn(
+            candidate,
+            {"ok": True, "changed": True, "detail": "fixed"},
+            {"root": self.root},
+        )
+        agent.learn(
+            candidate,
+            {"ok": True, "changed": False, "detail": "no change"},
+            {"root": self.root},
+        )
+        agent.learn(
+            candidate,
+            {"ok": False, "changed": False, "detail": "failed"},
+            {"root": self.root},
+        )
+        summary = agent.status({"root": self.root})
+        self.assertEqual(summary["recent_outcomes"], "WNL")
+        proc = run_tool("agent.py", ["status", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("recent: 2/3 wins", proc.stdout)
+        self.assertIn("outcomes WNL", proc.stdout)
+        fresh = agent.summarize(
+            {"version": 1, "stats": {}, "contexts": {}, "blocked": [], "history": []}
+        )
+        self.assertEqual(fresh["recent_outcomes"], "")
+
     def test_compact_memory_action(self):
         write_skill(self.root, "alpha", skill_text("alpha", tags=["web"], tools=["claude-code"]))
         write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n1 skills in total.\n")
@@ -3173,6 +3279,7 @@ class AgentTests(TempRootCase):
             "skill_tool_risks_report",
             "skill_date_risks_report",
             "skill_warning_dates_report",
+            "skill_risk_warnings_report",
             "skill_files",
             "skill_bodies",
             "agent_readme",
@@ -3262,6 +3369,11 @@ class AgentTests(TempRootCase):
         self.assertIn(
             "no warning dates report needed yet",
             check_map["skill_warning_dates_report"]["detail"],
+        )
+        self.assertTrue(check_map["skill_risk_warnings_report"]["ok"])
+        self.assertIn(
+            "no risk warnings report needed yet",
+            check_map["skill_risk_warnings_report"]["detail"],
         )
         self.assertTrue(check_map["skill_files"]["ok"])
         self.assertIn("every skill folder has a readable SKILL.md", check_map["skill_files"]["detail"])
@@ -3354,6 +3466,10 @@ class AgentTests(TempRootCase):
         self.assertEqual(
             observation["metrics"]["warning_dates_report"],
             {"with_warnings": 1, "dated": 1, "months": 1, "report_current": False},
+        )
+        self.assertEqual(
+            observation["metrics"]["risk_warnings_report"],
+            {"total": 2, "with_warnings": 1, "risks": 2, "report_current": False},
         )
         self.assertEqual(observation["metrics"]["skills"]["missing_files"], 0)
         self.assertEqual(observation["metrics"]["skills"]["empty_bodies"], 0)
@@ -4554,6 +4670,10 @@ class AgentTests(TempRootCase):
             snapshot["warning_dates_report"],
             {"with_warnings": 0, "dated": 0, "months": 0, "report_current": False},
         )
+        self.assertEqual(
+            snapshot["risk_warnings_report"],
+            {"total": 1, "with_warnings": 0, "risks": 1, "report_current": False},
+        )
         self.assertEqual(snapshot["skills"]["missing_files"], 0)
         self.assertEqual(snapshot["skills"]["empty_bodies"], 0)
         self.assertGreaterEqual(snapshot["checks_total"], snapshot["checks_ok"])
@@ -5476,7 +5596,10 @@ class AgentTests(TempRootCase):
             {"with_warnings": 100, "warnings": 200, "report_current": False},
         )
         candidates = agent.decide(observation, memory=agent.new_memory())
-        self.assertEqual([item["kind"] for item in candidates], ["write_warning_skills_report"])
+        self.assertEqual(
+            [item["kind"] for item in candidates],
+            ["write_warning_skills_report", "write_risk_warnings_report"],
+        )
         candidate = candidates[0]
         self.assertEqual(candidate["context"], ".agent/skill-warning-skills.md")
         self.assertEqual(candidate["title"], "Write warning skills report")
@@ -5524,7 +5647,7 @@ class AgentTests(TempRootCase):
         )
         self.assertEqual(
             [item["kind"] for item in agent.decide(observation, memory=agent.new_memory())],
-            ["write_agent_readme"],
+            ["write_risk_warnings_report"],
         )
 
     def test_tag_risk_report_action(self):
@@ -6043,6 +6166,96 @@ class AgentTests(TempRootCase):
             [item["kind"] for item in agent.decide(observation, memory=agent.new_memory())],
             ["write_agent_readme"],
         )
+
+    def test_risk_warnings_report_action(self):
+        for index in range(100):
+            name = f"risk-warn-{index:02d}"
+            write_skill(
+                self.root,
+                name,
+                skill_text(
+                    name,
+                    description=f"Risk warning skill {index}.",
+                    risk="low",
+                    tags=["web"],
+                    tools=[] if index >= 60 else ["claude-code"],
+                ),
+            )
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n100 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        warning_written = agent.act(
+            {"kind": "write_warning_report", "context": ".agent/skill-warnings.md"},
+            {"root": self.root},
+        )
+        self.assertTrue(warning_written["changed"])
+        coverage_written = agent.act(
+            {"kind": "write_coverage_report", "context": ".agent/skill-coverage.md"},
+            {"root": self.root},
+        )
+        self.assertTrue(coverage_written["changed"])
+        warning_skills_written = agent.act(
+            {"kind": "write_warning_skills_report", "context": ".agent/skill-warning-skills.md"},
+            {"root": self.root},
+        )
+        self.assertTrue(warning_skills_written["changed"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skill_risk_warnings_report"]["ok"])
+        self.assertIn(
+            "40 skills with warnings in 1 risk levels",
+            checks["skill_risk_warnings_report"]["detail"],
+        )
+        self.assertIn("missing or old", checks["skill_risk_warnings_report"]["detail"])
+        self.assertEqual(
+            observation["metrics"]["risk_warnings_report"],
+            {"total": 100, "with_warnings": 40, "risks": 1, "report_current": False},
+        )
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        self.assertEqual([item["kind"] for item in candidates], ["write_risk_warnings_report"])
+        candidate = candidates[0]
+        self.assertEqual(candidate["context"], ".agent/skill-risk-warnings.md")
+        self.assertEqual(candidate["title"], "Write risk warnings report")
+        dry = agent.act(candidate, {"root": self.root, "dryRun": True})
+        self.assertTrue(dry["ok"])
+        self.assertTrue(dry["changed"])
+        self.assertIn(
+            "would write 40 skills with warnings in 1 risk levels",
+            dry["detail"],
+        )
+        report_path = os.path.join(self.root, ".agent", "skill-risk-warnings.md")
+        self.assertFalse(os.path.exists(report_path))
+        result = agent.act(candidate, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        self.assertIn("wrote 40 skills with warnings in 1 risk levels", result["detail"])
+        with open(report_path, encoding="utf-8") as handle:
+            text = handle.read()
+        self.assertIn("# Skill risk warnings", text)
+        self.assertIn("100 skills: 40 with warnings, 1 risk levels.", text)
+        self.assertIn("| Risk | Skills with warnings | Total skills | Warning share |", text)
+        self.assertIn("| `low` | 40 | 100 | 40.0% |", text)
+        self.assertIn("never edits skills", text)
+        again = agent.act(candidate, {"root": self.root})
+        self.assertTrue(again["ok"])
+        self.assertFalse(again["changed"])
+        self.assertIn(
+            "risk warnings report is up to date (40 skills with warnings)",
+            again["detail"],
+        )
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertTrue(checks["skill_risk_warnings_report"]["ok"])
+        self.assertIn(
+            "40 skills with warnings in 1 risk levels listed in .agent/skill-risk-warnings.md",
+            checks["skill_risk_warnings_report"]["detail"],
+        )
+        self.assertEqual(
+            observation["metrics"]["risk_warnings_report"],
+            {"total": 100, "with_warnings": 40, "risks": 1, "report_current": True},
+        )
+        kinds = [item["kind"] for item in agent.decide(observation, memory=agent.new_memory())]
+        self.assertEqual(kinds, ["write_overview_report"])
+        self.assertNotIn("write_risk_warnings_report", kinds)
 
     def test_warning_authors_report_action(self):
         for index in range(10):
@@ -6956,14 +7169,14 @@ class AgentTests(TempRootCase):
         self.assertIsNone(report["chosen"])
         memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
         snapshot = memory["last_observation"]
-        self.assertEqual(snapshot["checks_total"], 41)
+        self.assertEqual(snapshot["checks_total"], 42)
         self.assertEqual(
             snapshot["checks_ok"],
             sum(1 for check in report["observation"]["checks"] if check["ok"]),
         )
         proc = run_tool("agent.py", ["status", "--root", self.root])
         self.assertEqual(proc.returncode, 0, proc.stderr)
-        self.assertRegex(proc.stdout, r"\d+/41 checks ok")
+        self.assertRegex(proc.stdout, r"\d+/42 checks ok")
         self.assertIn("failed: ", proc.stdout)
         self.assertIn("tests_runner", proc.stdout)
         self.assertIn("retry in ", proc.stdout)

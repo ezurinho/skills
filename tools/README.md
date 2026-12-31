@@ -125,6 +125,7 @@ when there are no errors.
 python tools/check_skills.py
 python tools/check_skills.py --show 20
 python tools/check_skills.py --summary
+python tools/check_skills.py --json
 python tools/check_skills.py --csv
 python tools/check_skills.py --csv report.csv
 python tools/check_skills.py --root path/to/skills
@@ -133,7 +134,9 @@ python tools/check_skills.py --root path/to/skills
 The summary shows counts for clean skills, files with errors, files with
 warnings, and a count for each problem type. `--show N` prints the first N
 issues (default 5). Use `--show 0` to hide them. `--summary` prints the counts
-by type only, with no sample issues.
+by type only, with no sample issues. `--json` prints the summary as JSON with
+total, clean, with_errors, with_warnings, errors, warnings, fixed, fixes and
+the error, warning and fix kind maps.
 
 ### Fix safe issues
 
@@ -161,7 +164,9 @@ keeps the counts before and after a fix pass (`errors_before`,
 The check counts the risk words that mean low (`safe` and `none`) in
 `risk_word_skills` and `risk_word_kinds`. The repo agent has its own safe
 action that turns them into `low`. `check_skills.py --fix` leaves them
-alone. The check also counts skill tags in `tag_counts` (lowercase tag to
+alone. The check counts risk levels in `risk_counts` and warning skills by
+risk level in `risk_warning_counts`. The check also counts skill tags in
+`tag_counts` (lowercase tag to
 skill count), high and critical risk skills by tag in `tag_risky_counts`,
 warning skills by tag in `tag_warning_counts`, `tagged_skills`,
 `risky_tagged_skills`, `warning_tagged_skills` and `untagged_skills`, skill tools in
@@ -217,7 +222,8 @@ checks, picks one safe action, applies it and saves the result:
   skill warning tags report, skill warning tools report, skill warning
   sources report, skill warning authors report, skill tag risks report,
   skill author risks report, skill tool risks report, skill date risks
-  report, skill warning dates report, risk report, duplicate
+  report, skill warning dates report, skill risk warnings report, risk
+  report, duplicate
   description report, overview report, agent files index, docs reports,
   memory health, stdlib imports, deps and CI. The scan reports counts by
   error and warning type, risk counts, the high and critical risk skills,
@@ -229,7 +235,7 @@ checks, picks one safe action, applies it and saves the result:
   critical counts by date month, the warning count
   groups, the warning counts by tag, the warning counts by tool, the
   warning counts by source, the warning counts by author, the warning
-  counts by date month, the skills with
+  counts by date month, the warning counts by risk level, the skills with
   the most warnings, the empty body skill folders and the
   risk words that can be fixed. The skill files check confirms that
   every skill folder has a readable SKILL.md and the skill bodies check
@@ -247,8 +253,8 @@ checks, picks one safe action, applies it and saves the result:
   report, the warning tags report, the warning tools report, the warning
   sources report, the warning authors report, the tag risk report, the
   author risk report, the tool risk report, the date risk report, the
-  warning dates report and the overview report wait until safe skill fixes
-  and risk word fixes are done, so they show the
+  warning dates report, the risk warnings report and the overview report
+  wait until safe skill fixes and risk word fixes are done, so they show the
   state after fixes.
   The folder names report skips
   folders already in the duplicate report. The tag report is written once
@@ -290,7 +296,10 @@ checks, picks one safe action, applies it and saves the result:
   months by high or critical count with total skills and risk share. The
   warning dates report is written once three or more months have a skill
   with warnings and shows the top 20 months by warning skill count with
-  total skills and warning share. The agent files index
+  total skills and warning share. The risk warnings report is written once
+  100 or more skills exist and at least one skill has warnings, and shows
+  warning counts by risk level with total skills and warning share. The
+  agent files index
   waits until no report is waiting to be written, so it lists the current
   files. When two open actions score
   within a near tie, the agent tries the scope with fewer active failures,
@@ -355,7 +364,9 @@ checks, picks one safe action, applies it and saves the result:
   once three or more months have a high or critical skill), write
   `.agent/skill-warning-dates.md` (warning counts by date month and the top
   20 months by warning skill count, once three or more months have a skill
-  with warnings), write `.agent/skill-risks.md` (risk
+  with warnings), write `.agent/skill-risk-warnings.md` (warning counts by
+  risk level, once 100 or more skills exist and a skill has warnings), write
+  `.agent/skill-risks.md` (risk
   counts and a review list of high or critical risk skills; it never edits
   skills), write `.agent/skill-descriptions.md` (a review list of skills
   that share the same description text, at least 30 characters; it never
@@ -385,7 +396,7 @@ checks, picks one safe action, applies it and saves the result:
   margin with base and uncertainty, the last run time, the overall average
   action time, the recent confidence with weighted tries and recent win rate
   with wins and tries for each kind and scope, the explored wins and tries,
-  the overall recent wins and rate over the last 10 outcomes,
+  the overall recent wins, rate and outcome letters over the last 10 outcomes,
   the no-op win count for each kind and scope, the average action time
   for each kind and scope, the retry time for active
   blocks, the number of checks ok out of all checks,
@@ -399,8 +410,8 @@ checks, picks one safe action, applies it and saves the result:
   report, date report, size report, coverage report, description length
   report, source risk report, warning skills report, warning tags report,
   warning tools report, warning sources report, warning authors report, tag
-  risk report, author risk report, tool risk report, date risk report and
-  warning dates report state too.
+  risk report, author risk report, tool risk report, date risk report,
+  warning dates report and risk warnings report state too.
 
 ```bash
 python tools/agent.py run
@@ -419,8 +430,8 @@ explore margin with base and uncertainty, the last run time, the overall
 average action time, the recent confidence with weighted tries and recent
 win
 rate with wins and tries for each kind and scope, the explored wins and
-tries, the overall recent wins
-and rate, the overall no-op win count and the no-op win count for each
+tries, the overall recent wins,
+rate and outcomes, the overall no-op win count and the no-op win count for each
 kind and scope, the learned rate, confidence, failure
 streak, last five outcomes (`W` win, `N` no-op win, `L` loss) and average
 action time for each action kind and scope, the retry time for active
@@ -443,13 +454,14 @@ warning authors report is `.agent/skill-warning-authors.md`, the skill
 tag risk report is `.agent/skill-tag-risks.md`, the skill author risk
 report is `.agent/skill-author-risks.md`, the skill tool risk report is
 `.agent/skill-tool-risks.md`, the skill date risk report is
-`.agent/skill-date-risks.md` and the skill warning dates report is
-`.agent/skill-warning-dates.md` (all committed). `.agent/README.md` is the index
+`.agent/skill-date-risks.md`, the skill warning dates report is
+`.agent/skill-warning-dates.md` and the skill risk warnings report is
+`.agent/skill-risk-warnings.md` (all committed). `.agent/README.md` is the index
 of the agent files once two or more reports exist. The one-line report
 looks like:
 
 ```text
-agent: Write agent index · hit rate 100% (69/69) · 0 blocked
+agent: Write agent index · hit rate 100% (72/72) · 0 blocked
 ```
 
 ## Tests

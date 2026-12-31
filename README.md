@@ -3,7 +3,7 @@
 Agent skills collected by the Capy crew. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
-Current version: 1.32.0
+Current version: 1.33.0
 
 ## Layout
 
@@ -115,6 +115,7 @@ Use `tools/check_skills.py` to check every `SKILL.md`:
 ```bash
 python tools/check_skills.py
 python tools/check_skills.py --summary
+python tools/check_skills.py --json
 python tools/check_skills.py --fix --dry-run
 python tools/check_skills.py --fix
 ```
@@ -126,7 +127,8 @@ Add `--fix` to fix safe issues in place: name from folder, description on one
 line, risk in lowercase, and `tags` or `tools` written as one text line (it
 becomes a list). Use `--dry-run` first to see what would change.
 Add `--summary` for counts by type only. Add `--csv` for a CSV report of
-counts by type. See `tools/README.md` for details.
+counts by type. Add `--json` for the summary as JSON. See `tools/README.md`
+for details.
 
 The check also counts risk words that mean low (`safe` and `none`). The repo
 agent fixes them with its own safe action. `check_skills.py --fix` leaves
@@ -153,8 +155,9 @@ runs one loop:
   report, skill warning skills report, skill warning tags report, skill
   warning tools report, skill warning sources report, skill warning authors
   report, skill tag risks report, skill author risks report, skill tool
-  risks report, skill date risks report, skill warning dates report, risk
-  report, duplicate description report, overview report,
+  risks report, skill date risks report, skill warning dates report, skill
+  risk warnings report, risk report, duplicate description report, overview
+  report,
   agent files index, docs reports, memory health, stdlib imports, deps
   and CI. The scan reports counts by error and warning type, risk counts,
   the high and critical risk skills, the duplicate descriptions (at least
@@ -165,8 +168,8 @@ runs one loop:
   counts by tool, the high and critical counts by date month, the warning
   count groups, the warning counts by tag, the
   warning counts by tool, the warning counts by source, the warning counts
-  by author, the warning counts by date month, the skills with the most
-  warnings, the empty
+  by author, the warning counts by date month, the warning counts by risk
+  level, the skills with the most warnings, the empty
   body skill folders and the risk words that can be fixed. The skill files
   check confirms that every skill folder has a readable SKILL.md and the
   skill bodies check confirms that every SKILL.md with front matter has
@@ -184,8 +187,8 @@ runs one loop:
   skills report, the warning tags report, the warning tools report, the
   warning sources report, the warning authors report, the tag risk report,
   the author risk report, the tool risk report, the date risk report, the
-  warning dates report and the overview report wait until safe skill fixes
-  and risk word fixes are done, so they show the
+  warning dates report, the risk warnings report and the overview report
+  wait until safe skill fixes and risk word fixes are done, so they show the
   state after fixes. The folder names report
   skips folders already in the duplicate report. The tag report is written
   once ten or more different tags exist and shows the top 50 tags. The tool
@@ -226,7 +229,10 @@ runs one loop:
   months by high or critical count with total skills and risk share. The
   warning dates report is written once three or more months have a skill
   with warnings and shows the top 20 months by warning skill count with
-  total skills and warning share. The agent files index
+  total skills and warning share. The risk warnings report is written once
+  100 or more skills exist and at least one skill has warnings, and shows
+  warning counts by risk level with total skills and warning share. The
+  agent files index
   waits until no report is waiting to be written, so it lists the current
   files. When two open actions score
   within a near tie, the agent tries the scope with fewer active failures,
@@ -291,7 +297,9 @@ runs one loop:
   once three or more months have a high or critical skill), write
   `.agent/skill-warning-dates.md` (warning counts by date month and the top
   20 months by warning skill count, once three or more months have a skill
-  with warnings), write `.agent/skill-risks.md` (risk
+  with warnings), write `.agent/skill-risk-warnings.md` (warning counts by
+  risk level, once 100 or more skills exist and a skill has warnings), write
+  `.agent/skill-risks.md` (risk
   counts and a review list of high or critical risk skills; it never edits
   skills), write `.agent/skill-descriptions.md` (a review list of skills
   that share the same description text, at least 30 characters; it never
@@ -323,7 +331,7 @@ runs one loop:
   and
   recent win rate with wins and tries for each kind and scope, the explored
   wins and tries, the overall recent wins
-  and rate
+  and rate and the recent outcome letters
   over the last 10 outcomes, the no-op win count for each kind and scope,
   the average action time for each kind and scope, the retry time for active blocks,
   the number of checks ok
@@ -338,7 +346,8 @@ runs one loop:
   report, description length report, source risk report, warning skills
   report, warning tags report, warning tools report, warning sources report,
   warning authors report, tag risk report, author risk report, tool risk
-  report, date risk report and warning dates report state too.
+  report, date risk report, warning dates report and risk warnings report
+  state too.
 
 Run one cycle or check the memory:
 
@@ -359,7 +368,7 @@ time, the memory health, the recent confidence with weighted tries and
 recent win
 rate with wins and tries for each kind and scope, the explored wins and
 tries, the overall
-recent wins and rate, the overall no-op win count and the no-op win count
+recent wins, rate and outcomes, the overall no-op win count and the no-op win count
 for each kind and scope, the learned rate, confidence,
 failure streak, last five outcomes (`W` for a win, `N` for a no-op win, `L`
 for a loss) and average action time for each action kind and scope, the
@@ -369,7 +378,7 @@ the failed check names from the last observation.
 Example report line:
 
 ```text
-agent: Write agent index · hit rate 100% (69/69) · 0 blocked
+agent: Write agent index · hit rate 100% (72/72) · 0 blocked
 ```
 
 The agent module is `tools/agent.py`. It exposes `observe`, `decide`,

@@ -5,6 +5,7 @@ import argparse
 import collections
 import csv
 import datetime
+import json
 import os
 import sys
 import time
@@ -636,6 +637,7 @@ def check_root(root, fix=False, dry_run=False):
     risk_word_skills = 0
     risk_word_kinds = collections.Counter()
     risk_counts = collections.Counter()
+    risk_warning_counts = collections.Counter()
     risk_items = []
     description_groups = {}
     tag_counts = collections.Counter()
@@ -695,6 +697,8 @@ def check_root(root, fix=False, dry_run=False):
         before_errors, before_warnings = before
         total += 1
         risk_counts[risk_value] += 1
+        if before_warnings:
+            risk_warning_counts[risk_value] += 1
         if risk_value in ("high", "critical"):
             risk_items.append((folder, risk_value, description[:120]))
         if description:
@@ -896,6 +900,7 @@ def check_root(root, fix=False, dry_run=False):
         "risk_word_skills": risk_word_skills,
         "risk_word_kinds": risk_word_kinds,
         "risk_counts": risk_counts,
+        "risk_warning_counts": risk_warning_counts,
         "risk_items": risk_items,
         "duplicate_descriptions": duplicate_descriptions,
         "tag_counts": tag_counts,
@@ -1052,6 +1057,7 @@ def main(argv=None):
         metavar="FILE",
         help="print counts by type as CSV, or write them to FILE",
     )
+    parser.add_argument("--json", action="store_true", help="print the check summary as JSON")
     args = parser.parse_args(argv)
 
     if args.show < 0:
@@ -1065,6 +1071,22 @@ def main(argv=None):
         return 2
 
     result = check_root(args.root, fix=args.fix, dry_run=args.dry_run)
+    if args.json:
+        data = {
+            "total": result["total"],
+            "clean": result["clean"],
+            "with_errors": result["with_errors"],
+            "with_warnings": result["with_warnings"],
+            "errors": result["errors"],
+            "warnings": result["warnings"],
+            "fixed": result["fixed"],
+            "fixes": result["fixes"],
+            "error_kinds": dict(result.get("error_kinds") or {}),
+            "warning_kinds": dict(result.get("warning_kinds") or {}),
+            "fix_kinds": dict(result.get("fix_kinds") or {}),
+        }
+        print(json.dumps(data, indent=2, ensure_ascii=False, sort_keys=True))
+        return 1 if result["errors"] else 0
     if args.csv == "-":
         write_csv(result, "-")
     else:

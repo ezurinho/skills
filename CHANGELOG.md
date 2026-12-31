@@ -2,6 +2,43 @@
 
 All notable changes to this repo.
 
+## 1.33.0 - 2026-12-31
+
+- Add a new report `.agent/skill-risk-warnings.md` with warning counts by
+  skill risk level: each risk level with warning skills, total skills and
+  warning share. It is written once 100 or more skills exist and at least
+  one skill has warnings.
+- Add the `skill_risk_warnings_report` check and the
+  `write_risk_warnings_report` action. The skill scan now counts warning
+  skills by risk level in `risk_warning_counts` and keeps it in scan cache
+  v24.
+- Improve status: `status` now shows the recent outcome letters for the
+  overall last 10 outcomes (for example `outcomes WWWWWWWWWW`), next to the
+  recent wins and rate. The status summary also reports `recent_outcomes`.
+- Add `--json` to `check_skills.py`, so scripts can read the check summary
+  as JSON with counts, errors, warnings, fixes and kind maps.
+- The observation snapshot keeps the risk warnings report state.
+- Add 4 tests to `tools/test_tools.py` (177 in total).
+- Real agent run: wrote `.agent/skill-risk-warnings.md` (16,220 skills:
+  15,219 with warnings, 5 risk levels; `critical` 1,222 of 1,568 (77.9%),
+  `low` 943 of 1,325 (71.2%), `missing` 13,009 of 13,009 (100.0%),
+  `invalid` 45 of 47 (95.7%), `no front matter` 0 of 271 (0.0%)),
+  `.agent/overview.md` (16,220 skills and 25 reports) and `.agent/README.md`
+  with 27 files. Report lines:
+  `agent: Write risk warnings report · hit rate 100% (70/70) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (71/71) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (72/72) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (72/72) · 0 blocked`.
+  `status` shows `last run: 2026-12-31T23:02:22Z`, `avg action time: 0.34s`,
+  `confidence: 95% (72 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW` with memory
+  clean (72 history entries, 0 blocked) and 40/42 checks ok (failed:
+  `skills_check`, `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-risk-warnings.md` for 1.33.0.
+
 ## 1.32.0 - 2026-12-31
 
 - Add a new report `.agent/skill-warning-dates.md` with warning counts by
