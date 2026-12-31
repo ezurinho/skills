@@ -44,10 +44,10 @@
       "streak": 0
     },
     "write_agent_readme": {
-      "wins": 12,
+      "wins": 13,
       "losses": 0,
-      "tries": 12,
-      "last": "2026-12-31T21:19:37Z",
+      "tries": 13,
+      "last": "2026-12-31T21:40:22Z",
       "streak": 0
     },
     "write_risk_report": {
@@ -65,10 +65,10 @@
       "streak": 0
     },
     "write_overview_report": {
-      "wins": 9,
+      "wins": 10,
       "losses": 0,
-      "tries": 9,
-      "last": "2026-12-31T21:19:21Z",
+      "tries": 10,
+      "last": "2026-12-31T21:40:18Z",
       "streak": 0
     },
     "write_tag_report": {
@@ -125,6 +125,13 @@
       "losses": 0,
       "tries": 1,
       "last": "2026-12-31T21:19:14Z",
+      "streak": 0
+    },
+    "write_warning_skills_report": {
+      "wins": 1,
+      "losses": 0,
+      "tries": 1,
+      "last": "2026-12-31T21:40:07Z",
       "streak": 0
     }
   },
@@ -185,10 +192,10 @@
     },
     "write_agent_readme": {
       ".agent/README.md": {
-        "wins": 12,
+        "wins": 13,
         "losses": 0,
-        "tries": 12,
-        "last": "2026-12-31T21:19:37Z",
+        "tries": 13,
+        "last": "2026-12-31T21:40:22Z",
         "streak": 0
       }
     },
@@ -212,10 +219,10 @@
     },
     "write_overview_report": {
       ".agent/overview.md": {
-        "wins": 9,
+        "wins": 10,
         "losses": 0,
-        "tries": 9,
-        "last": "2026-12-31T21:19:21Z",
+        "tries": 10,
+        "last": "2026-12-31T21:40:18Z",
         "streak": 0
       }
     },
@@ -288,6 +295,15 @@
         "losses": 0,
         "tries": 1,
         "last": "2026-12-31T21:19:14Z",
+        "streak": 0
+      }
+    },
+    "write_warning_skills_report": {
+      ".agent/skill-warning-skills.md": {
+        "wins": 1,
+        "losses": 0,
+        "tries": 1,
+        "last": "2026-12-31T21:40:07Z",
         "streak": 0
       }
     }
@@ -740,13 +756,49 @@
       "explored": false,
       "detail": "wrote .agent/README.md with 16 files",
       "seconds": 0.008
+    },
+    {
+      "ts": "2026-12-31T21:40:07Z",
+      "kind": "write_warning_skills_report",
+      "title": "Write warning skills report",
+      "context": ".agent/skill-warning-skills.md",
+      "score": 0.15625,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 15,219 skills with warnings (55,480 warnings) to .agent/skill-warning-skills.md",
+      "seconds": 0.636
+    },
+    {
+      "ts": "2026-12-31T21:40:18Z",
+      "kind": "write_overview_report",
+      "title": "Write overview report",
+      "context": ".agent/overview.md",
+      "score": 0.2952604990723711,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote overview of 16,220 skills to .agent/overview.md",
+      "seconds": 0.763
+    },
+    {
+      "ts": "2026-12-31T21:40:22Z",
+      "kind": "write_agent_readme",
+      "title": "Write agent index",
+      "context": ".agent/README.md",
+      "score": 0.3053061751130523,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote .agent/README.md with 17 files",
+      "seconds": 0.003
     }
   ],
   "last_observation": {
-    "timestamp": "2026-12-31T21:20:05Z",
-    "version": "1.22.0",
-    "checks_ok": 29,
-    "checks_total": 31,
+    "timestamp": "2026-12-31T21:40:29Z",
+    "version": "1.23.0",
+    "checks_ok": 30,
+    "checks_total": 32,
     "checks_failed": [
       "skills_check",
       "duplicate_skills"
@@ -764,8 +816,8 @@
       "risk_words": 0
     },
     "tests": {
-      "total": 137,
-      "passed": 137,
+      "total": 140,
+      "passed": 140,
       "failed": 0
     },
     "duplicates": {
@@ -786,11 +838,11 @@
     },
     "agent_readme": {
       "ok": true,
-      "reports": 15
+      "reports": 16
     },
     "docs_reports": {
       "ok": true,
-      "reports": 15
+      "reports": 16
     },
     "risk_report": {
       "high_critical": 1568,
@@ -803,7 +855,7 @@
       "report_current": true
     },
     "overview_report": {
-      "reports": 14,
+      "reports": 15,
       "report_current": true
     },
     "tag_report": {
@@ -845,6 +897,11 @@
     "source_risks_report": {
       "risky": 1568,
       "sources": 492,
+      "report_current": true
+    },
+    "warning_skills_report": {
+      "with_warnings": 15219,
+      "warnings": 55480,
       "report_current": true
     },
     "errors": [

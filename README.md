@@ -3,7 +3,7 @@
 Agent skills collected by the Capy crew. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
-Current version: 1.22.0
+Current version: 1.23.0
 
 ## Layout
 
@@ -133,14 +133,16 @@ runs one loop:
   report, skill folder names report, skill tag report, skill tool report,
   skill source report, skill date report, skill size report, skill
   coverage report, skill description lengths report, skill source risks
-  report, risk report, duplicate description report, overview report,
+  report, skill warning skills report, risk report, duplicate description
+  report, overview report,
   agent files index, docs reports, memory health, stdlib imports, deps
   and CI. The scan reports counts by error and warning type, risk counts,
   the high and critical risk skills, the duplicate descriptions (at least
   30 characters), the tag, tool, source, author, date, size and coverage
   counts, the description length groups, the shortest descriptions, the
-  high and critical counts by source, the empty body skill folders and the
-  risk words that can be fixed. The skill files
+  high and critical counts by source, the warning count groups, the skills
+  with the most warnings, the empty body skill folders and the risk words
+  that can be fixed. The skill files
   check confirms that every skill folder has a readable SKILL.md and the
   skill bodies check confirms that every SKILL.md with front matter has
   body text. The folder list is read once for the duplicate and names
@@ -153,9 +155,9 @@ runs one loop:
   kind rate. The skill errors report, the skill warnings report, the risk
   report, the duplicate description report, the tag report, the tool report,
   the source report, the date report, the size report, the coverage report,
-  the description length report, the source risk report and the overview
-  report wait until safe skill fixes and risk word fixes are done, so they
-  show the state after fixes. The folder names report
+  the description length report, the source risk report, the warning
+  skills report and the overview report wait until safe skill fixes and
+  risk word fixes are done, so they show the state after fixes. The folder names report
   skips folders already in the duplicate report. The tag report is written
   once ten or more different tags exist and shows the top 50 tags. The tool
   report is written once ten or more different tools exist and shows the
@@ -171,7 +173,10 @@ runs one loop:
   length groups and the 20 shortest descriptions. The source risk report
   is written once 100 or more skills exist and at least one skill is high
   or critical risk, and shows the top 20 sources by high or critical count
-  with total skills and risk share. The agent files index
+  with total skills and risk share. The warning skills report is written
+  once 100 or more skills exist and at least one skill has warnings, and
+  shows warning counts per skill and the top 20 skills with the most
+  warnings. The agent files index
   waits until no report is waiting to be written, so it lists the current
   files. When two open actions score
   within a near tie, the agent tries the scope with fewer active failures,
@@ -215,6 +220,9 @@ runs one loop:
   20 shortest descriptions, once 200 or more skills exist), write
   `.agent/skill-source-risks.md` (high and critical risk counts by source,
   once 100 or more skills exist and a high or critical skill exists), write
+  `.agent/skill-warning-skills.md` (warning counts per skill and the top 20
+  skills with the most warnings, once 100 or more skills exist and a skill
+  has warnings), write
   `.agent/skill-risks.md` (risk
   counts and a review list of high or critical risk skills; it never edits
   skills), write `.agent/skill-descriptions.md` (a review list of skills
@@ -241,7 +249,8 @@ runs one loop:
   the streak against losses and the block since date too, and
   `compact_memory` drops entries with bad fields, clears bad dates, caps
   streaks and drops a bad observation snapshot. `status` shows the memory
-  health, the explored wins and tries, the overall recent wins and rate
+  health, the overall confidence and the explore confidence with weighted
+  tries, the explored wins and tries, the overall recent wins and rate
   over the last 10 outcomes, the no-op win count, the average action time
   for each kind, the retry time for active blocks, the number of checks ok
   out of all checks, the failed check names, and `no-op` for a success that
@@ -252,7 +261,8 @@ runs one loop:
   observation snapshot in memory, with the checks total and the docs
   report, risk report, duplicate description report, overview report, tag
   report, tool report, source report, date report, size report, coverage
-  report, description length report and source risk report state too.
+  report, description length report, source risk report and warning skills
+  report state too.
 
 Run one cycle or check the memory:
 
@@ -267,7 +277,8 @@ python tools/agent.py reset-memory
 
 Memory file: `.agent/memory.json` (committed). Dry run writes nothing and
 does not change memory. `status` shows the last action title, the overall
-confidence, the memory health, the explored wins and tries, the overall
+confidence, the explore confidence with weighted tries, the memory health,
+the explored wins and tries, the overall
 recent wins and rate, the no-op win count, the learned rate, confidence,
 failure streak, last five outcomes (`W` for a win, `N` for a no-op win, `L`
 for a loss) and average action time for each action kind and scope, the
@@ -277,7 +288,7 @@ the failed check names from the last observation.
 Example report line:
 
 ```text
-agent: Write agent index · hit rate 100% (39/39) · 0 blocked
+agent: Write agent index · hit rate 100% (42/42) · 0 blocked
 ```
 
 The agent module is `tools/agent.py`. It exposes `observe`, `decide`,

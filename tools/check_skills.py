@@ -33,6 +33,7 @@ DESCRIPTION_SHORT_CHARS = 30
 DESCRIPTION_MEDIUM_CHARS = 80
 DESCRIPTION_LONG_CHARS = 160
 DESCRIPTION_SHORTEST_LIMIT = 20
+WARNING_SKILLS_LIMIT = 20
 CSV_HEADER = ["level", "kind", "count"]
 
 
@@ -666,6 +667,8 @@ def check_root(root, fix=False, dry_run=False):
     described_skills = 0
     description_length_counts = collections.Counter()
     shortest_descriptions = []
+    warning_skill_buckets = collections.Counter()
+    most_warning_skills = []
 
     def worker(item):
         return check_one(item, fix, dry_run)
@@ -759,6 +762,11 @@ def check_root(root, fix=False, dry_run=False):
             for message in warnings:
                 warning_kinds[message] += 1
                 warning_samples.append((folder, "warning", message))
+        warning_count = len(before_warnings)
+        bucket = "0" if warning_count == 0 else str(warning_count) if warning_count <= 3 else "4_plus"
+        warning_skill_buckets[bucket] += 1
+        if warning_count:
+            most_warning_skills.append((warning_count, folder, ", ".join(before_warnings)))
         if not errors and not warnings:
             clean += 1
         if before_errors:
@@ -784,6 +792,12 @@ def check_root(root, fix=False, dry_run=False):
         for length, folder, text in sorted(
             shortest_descriptions, key=lambda item: (item[0], item[1].lower())
         )[:DESCRIPTION_SHORTEST_LIMIT]
+    ]
+    most_warning_items = [
+        [folder, count, text]
+        for count, folder, text in sorted(
+            most_warning_skills, key=lambda item: (-item[0], item[1].lower())
+        )[:WARNING_SKILLS_LIMIT]
     ]
 
     duplicate_descriptions = []
@@ -859,6 +873,8 @@ def check_root(root, fix=False, dry_run=False):
         "described_skills": described_skills,
         "description_length_counts": description_length_counts,
         "shortest_descriptions": shortest_skills,
+        "warning_skill_buckets": warning_skill_buckets,
+        "most_warning_skills": most_warning_items,
         "fix_mode": fix,
         "dry_run": dry_run,
         "seconds": time.perf_counter() - started,

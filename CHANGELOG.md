@@ -2,6 +2,39 @@
 
 All notable changes to this repo.
 
+## 1.23.0 - 2026-12-31
+
+- Add a new report `.agent/skill-warning-skills.md` with warning counts per
+  skill: how many skills have no warnings, 1, 2, 3 or 4 or more warnings,
+  and the top 20 skills with the most warnings with their warning types.
+  It is written once 100 or more skills exist and at least one skill has
+  warnings.
+- Add the `skill_warning_skills_report` check and the
+  `write_warning_skills_report` action. The skill scan now counts warning
+  count groups and keeps the top warning skills in scan cache v14.
+- Improve status: `status` now shows the explore confidence and the
+  time-weighted tries next to the overall confidence, so old outcomes that
+  fade from exploration are easy to see.
+- The observation snapshot keeps the warning skills report state.
+- Add 3 tests to `tools/test_tools.py` (140 in total).
+- Real agent run: wrote `.agent/skill-warning-skills.md` (16,220 skills:
+  15,219 with warnings, 55,480 warnings total; groups: No warnings 1,001,
+  1 warning 635, 2 warnings 1,552, 3 warnings 387, 4 or more warnings
+  12,645; top 20 skills with 4 warnings listed), `.agent/overview.md`
+  (16,220 skills and 15 reports) and `.agent/README.md` with 17 files.
+  Report lines:
+  `agent: Write warning skills report · hit rate 100% (40/40) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (41/41) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (42/42) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (42/42) · 0 blocked`.
+  `status` shows `confidence: 91% (42 tries)` and
+  `explore confidence: 75% (12.0 weighted tries)` with memory clean
+  (42 history entries, 0 blocked) and 30/32 checks ok (failed:
+  `skills_check`, `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`, `.agent/memory.json`,
+  `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-warning-skills.md` for 1.23.0.
+
 ## 1.22.0 - 2026-12-31
 
 - Add a new report `.agent/skill-source-risks.md` with high and critical
