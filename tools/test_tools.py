@@ -954,6 +954,43 @@ class CheckTests(TempRootCase):
         self.assertEqual(result["size_risky_counts"]["under 1 KB"], 1)
         self.assertEqual(result["size_risky_counts"]["1-4 KB"], 1)
 
+    def test_size_warning_counts(self):
+        write_skill(
+            self.root,
+            "tiny-clean",
+            skill_text("tiny-clean", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "tiny-warning",
+            skill_text("tiny-warning", tags=None, tools=None),
+        )
+        write_skill(
+            self.root,
+            "medium-warning",
+            skill_text(
+                "medium-warning",
+                tags=None,
+                tools=None,
+                extra="# " + ("a" * 2000),
+            ),
+        )
+        write_skill(
+            self.root,
+            "large-clean",
+            skill_text(
+                "large-clean",
+                tags=["web"],
+                tools=["claude-code"],
+                extra="# " + ("b" * 20000),
+            ),
+        )
+        result = check_skills.check_root(self.root)
+        self.assertEqual(result["sized_skills"], 4)
+        self.assertEqual(result["warning_sized_skills"], 2)
+        self.assertEqual(result["size_warning_counts"]["under 1 KB"], 1)
+        self.assertEqual(result["size_warning_counts"]["1-4 KB"], 1)
+
     def test_description_length_clean_counts(self):
         write_skill(
             self.root,
@@ -2257,6 +2294,36 @@ class FindTests(TempRootCase):
         self.assertEqual(proc.returncode, 0, proc.stderr)
         self.assertIn("Total: 2", proc.stdout)
 
+    def test_exclude_risk_filter(self):
+        results, total = find_skill.search_skills(
+            self.root, exclude_risk="critical", limit=0
+        )
+        self.assertEqual(
+            sorted(self.names(results)), ["alpha-search", "delta", "gamma-web"]
+        )
+        self.assertEqual(total, 3)
+        results, total = find_skill.search_skills(
+            self.root, exclude_risk=["critical", "medium"], limit=0
+        )
+        self.assertEqual(sorted(self.names(results)), ["alpha-search", "delta"])
+        self.assertEqual(total, 2)
+        proc = run_tool(
+            "find_skill.py",
+            [
+                "--root",
+                self.root,
+                "--counts",
+                "--exclude-risk",
+                "critical",
+                "--exclude-risk",
+                "medium",
+            ],
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("Total: 2", proc.stdout)
+        self.assertNotIn("critical", proc.stdout)
+        self.assertNotIn("medium", proc.stdout)
+
 
 class FixTests(TempRootCase):
     def read_bytes(self, folder):
@@ -2788,6 +2855,39 @@ class ListByTagTests(TempRootCase):
         proc = run_tool("list_by_tag.py", ["--root", self.root, "--missing", "tags"])
         self.assertEqual(proc.returncode, 0, proc.stderr)
         self.assertIn("Skills with missing tags: 2", proc.stdout)
+
+    def test_exclude_risk_filter(self):
+        total, counts = list_by_tag.tag_counts(self.root, exclude_risk="critical")
+        self.assertEqual(total, 3)
+        self.assertEqual(counts, {"search": 1, "tools": 1, "web": 1})
+        total, counts = list_by_tag.tag_counts(
+            self.root, exclude_risk=["critical", "medium"]
+        )
+        self.assertEqual(total, 2)
+        self.assertEqual(counts, {"search": 1, "tools": 1})
+        items, total = list_by_tag.list_by_tags(
+            self.root, ["web"], exclude_risk=["critical"]
+        )
+        self.assertEqual([item["name"] for item in items], ["gamma"])
+        self.assertEqual(total, 1)
+        items, total = list_by_tag.list_by_tags(
+            self.root, ["web"], exclude_risk=["critical", "medium"]
+        )
+        self.assertEqual(items, [])
+        self.assertEqual(total, 0)
+        proc = run_tool(
+            "list_by_tag.py",
+            [
+                "--root",
+                self.root,
+                "--exclude-risk",
+                "critical",
+                "--exclude-risk",
+                "medium",
+            ],
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("Skills without risk critical and without risk medium: 2", proc.stdout)
 
     def test_list_skills_by_tag(self):
         self.assertEqual(
@@ -3673,6 +3773,29 @@ class AgentTests(TempRootCase):
             "best recent scope: write_tool_report [.agent/skill-tools.md] · recent rate 67% (3/4)",
             proc.stdout,
         )
+
+    def test_status_shows_worst_recent_kind(self):
+        good = {"kind": "fix_readme_count", "context": "README.md", "score": 0.5}
+        bad = {"kind": "write_tool_report", "context": ".agent/skill-tools.md", "score": 0.5}
+        worse = {"kind": "write_tag_report", "context": ".agent/skill-tags.md", "score": 0.5}
+        for _ in range(2):
+            agent.learn(good, {"ok": True, "detail": "fixed"}, {"root": self.root})
+        agent.learn(bad, {"ok": False, "detail": "x"}, {"root": self.root})
+        for _ in range(2):
+            agent.learn(worse, {"ok": False, "detail": "x"}, {"root": self.root})
+        summary = agent.status({"root": self.root})
+        self.assertEqual(
+            summary["worst_recent_kind"],
+            {
+                "kind": "write_tag_report",
+                "recent_rate": 0.25,
+                "recent_wins": 0,
+                "recent_tries": 2,
+            },
+        )
+        proc = run_tool("agent.py", ["status", "--root", self.root])
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("worst recent kind: write_tag_report · recent rate 25% (0/2)", proc.stdout)
 
     def test_status_sorts_kinds_by_tries(self):
         quiet = {"kind": "quiet_action", "context": "quiet", "score": 0.5}
@@ -4790,6 +4913,7 @@ class AgentTests(TempRootCase):
             "skill_clean_sizes_report",
             "skill_clean_description_lengths_report",
             "skill_size_risks_report",
+            "skill_warning_sizes_report",
             "skill_warning_skills_report",
             "skill_warning_tags_report",
             "skill_warning_tools_report",
@@ -4901,6 +5025,11 @@ class AgentTests(TempRootCase):
         self.assertIn(
             "no size risk report needed yet",
             check_map["skill_size_risks_report"]["detail"],
+        )
+        self.assertTrue(check_map["skill_warning_sizes_report"]["ok"])
+        self.assertIn(
+            "no warning sizes report needed yet",
+            check_map["skill_warning_sizes_report"]["detail"],
         )
         self.assertTrue(check_map["skill_warning_skills_report"]["ok"])
         self.assertIn(
@@ -5061,6 +5190,10 @@ class AgentTests(TempRootCase):
         self.assertEqual(
             observation["metrics"]["size_risks_report"],
             {"total": 2, "sized": 2, "risky": 1, "groups": 1, "report_current": False},
+        )
+        self.assertEqual(
+            observation["metrics"]["warning_sizes_report"],
+            {"total": 2, "with_warnings": 1, "warning_sized": 1, "buckets": 1, "report_current": False},
         )
         self.assertEqual(
             observation["metrics"]["warning_skills_report"],
@@ -6316,6 +6449,10 @@ class AgentTests(TempRootCase):
         self.assertEqual(
             snapshot["size_risks_report"],
             {"total": 1, "sized": 1, "risky": 0, "groups": 0, "report_current": False},
+        )
+        self.assertEqual(
+            snapshot["warning_sizes_report"],
+            {"total": 1, "with_warnings": 0, "warning_sized": 0, "buckets": 1, "report_current": False},
         )
         self.assertEqual(
             snapshot["warning_skills_report"],
@@ -8975,6 +9112,81 @@ class AgentTests(TempRootCase):
         kinds = [item["kind"] for item in agent.decide(observation, memory=agent.new_memory())]
         self.assertNotIn("write_size_risk_report", kinds)
 
+    def test_warning_sizes_report_action(self):
+        for index in range(100):
+            name = f"warning-size-{index:03d}"
+            extra = "" if index < 60 else "# " + ("a" * 2000)
+            write_skill(
+                self.root,
+                name,
+                skill_text(name, tags=None, tools=None, extra=extra),
+            )
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n100 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skill_warning_sizes_report"]["ok"])
+        self.assertIn(
+            "100 warning readable files in 2 size groups",
+            checks["skill_warning_sizes_report"]["detail"],
+        )
+        self.assertIn("missing or old", checks["skill_warning_sizes_report"]["detail"])
+        self.assertEqual(
+            observation["metrics"]["warning_sizes_report"],
+            {"total": 100, "with_warnings": 100, "warning_sized": 100, "buckets": 2, "report_current": False},
+        )
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        kinds = [item["kind"] for item in candidates]
+        self.assertIn("write_warning_sizes_report", kinds)
+        candidate = next(item for item in candidates if item["kind"] == "write_warning_sizes_report")
+        self.assertEqual(candidate["context"], ".agent/skill-warning-sizes.md")
+        self.assertEqual(candidate["title"], "Write warning sizes report")
+        dry = agent.act(candidate, {"root": self.root, "dryRun": True})
+        self.assertTrue(dry["ok"])
+        self.assertTrue(dry["changed"])
+        self.assertIn(
+            "would write 100 warning readable files in 2 size groups",
+            dry["detail"],
+        )
+        report_path = os.path.join(self.root, ".agent", "skill-warning-sizes.md")
+        self.assertFalse(os.path.exists(report_path))
+        result = agent.act(candidate, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        self.assertIn(
+            "wrote 100 warning readable files in 2 size groups",
+            result["detail"],
+        )
+        with open(report_path, encoding="utf-8") as handle:
+            text = handle.read()
+        self.assertIn("# Skill warning sizes", text)
+        self.assertIn(
+            "100 skills: 100 with warnings, 100 warning readable files, 2 size groups.",
+            text,
+        )
+        self.assertIn("Top 20 size groups by warning skill count.", text)
+        self.assertIn("| Size | With warnings | Total skills | Warning share |", text)
+        self.assertIn("| `under 1 KB` | 60 | 60 | 100.0% |", text)
+        self.assertIn("| `1-4 KB` | 40 | 40 | 100.0% |", text)
+        self.assertIn("never edits skills", text)
+        again = agent.act(candidate, {"root": self.root})
+        self.assertTrue(again["ok"])
+        self.assertFalse(again["changed"])
+        self.assertIn("warning sizes report is up to date (2 groups)", again["detail"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertTrue(checks["skill_warning_sizes_report"]["ok"])
+        self.assertIn(
+            "100 warning readable files in 2 size groups listed in .agent/skill-warning-sizes.md",
+            checks["skill_warning_sizes_report"]["detail"],
+        )
+        self.assertEqual(
+            observation["metrics"]["warning_sizes_report"],
+            {"total": 100, "with_warnings": 100, "warning_sized": 100, "buckets": 2, "report_current": True},
+        )
+        kinds = [item["kind"] for item in agent.decide(observation, memory=agent.new_memory())]
+        self.assertNotIn("write_warning_sizes_report", kinds)
+
     def test_clean_tools_report_action(self):
         for index in range(100):
             name = f"clean-tool-{index:03d}"
@@ -9956,14 +10168,14 @@ class AgentTests(TempRootCase):
         self.assertIsNone(report["chosen"])
         memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
         snapshot = memory["last_observation"]
-        self.assertEqual(snapshot["checks_total"], 55)
+        self.assertEqual(snapshot["checks_total"], 56)
         self.assertEqual(
             snapshot["checks_ok"],
             sum(1 for check in report["observation"]["checks"] if check["ok"]),
         )
         proc = run_tool("agent.py", ["status", "--root", self.root])
         self.assertEqual(proc.returncode, 0, proc.stderr)
-        self.assertRegex(proc.stdout, r"\d+/55 checks ok")
+        self.assertRegex(proc.stdout, r"\d+/56 checks ok")
         self.assertIn("failed: ", proc.stdout)
         self.assertIn("tests_runner", proc.stdout)
         self.assertIn("retry in ", proc.stdout)

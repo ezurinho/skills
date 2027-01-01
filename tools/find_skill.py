@@ -52,6 +52,7 @@ def load_matches(
     tool=None,
     exclude_tag=None,
     exclude_tool=None,
+    exclude_risk=None,
     sort="relevance",
     missing=None,
     clean=False,
@@ -60,6 +61,12 @@ def load_matches(
     words = [word.lower() for word in query.split() if word]
     risk_values = risk if isinstance(risk, (list, tuple)) else [risk]
     risk_filters = [str(value).strip().lower() for value in risk_values if value and str(value).strip()]
+    exclude_risk_values = exclude_risk if isinstance(exclude_risk, (list, tuple)) else [exclude_risk]
+    exclude_risk_filters = [
+        str(value).strip().lower()
+        for value in exclude_risk_values
+        if value and str(value).strip()
+    ]
     tag_values = tag if isinstance(tag, (list, tuple)) else [tag]
     tag_filters = [str(value).strip().lower() for value in tag_values if value and str(value).strip()]
     author_values = author if isinstance(author, (list, tuple)) else [author]
@@ -118,6 +125,8 @@ def load_matches(
         if missing_filters and all(missing_values[field] for field in missing_filters):
             return None
         if risk_filters and risk_text not in risk_filters:
+            return None
+        if exclude_risk_filters and risk_text in exclude_risk_filters:
             return None
         tags_lower = [value.lower() for value in tags]
         if tag_filters and not all(value in tags_lower for value in tag_filters):
@@ -258,6 +267,7 @@ def search_skills(
     tool=None,
     exclude_tag=None,
     exclude_tool=None,
+    exclude_risk=None,
     limit=20,
     sort="relevance",
     missing=None,
@@ -274,6 +284,7 @@ def search_skills(
         tool=tool,
         exclude_tag=exclude_tag,
         exclude_tool=exclude_tool,
+        exclude_risk=exclude_risk,
         sort=sort,
         missing=missing,
         clean=clean,
@@ -295,6 +306,7 @@ def count_skills(
     tool=None,
     exclude_tag=None,
     exclude_tool=None,
+    exclude_risk=None,
     missing=None,
     clean=False,
 ):
@@ -309,6 +321,7 @@ def count_skills(
         tool=tool,
         exclude_tag=exclude_tag,
         exclude_tool=exclude_tool,
+        exclude_risk=exclude_risk,
         missing=missing,
         clean=clean,
     )
@@ -399,6 +412,11 @@ def main(argv=None):
         "--risk",
         action="append",
         help="only skills with this risk value (repeat for more values; any must match)",
+    )
+    parser.add_argument(
+        "--exclude-risk",
+        action="append",
+        help="skip skills with this risk value (repeat for more values; any must match)",
     )
     parser.add_argument(
         "--tag",
@@ -492,6 +510,7 @@ def main(argv=None):
             tool=args.tool,
             exclude_tag=args.exclude_tag,
             exclude_tool=args.exclude_tool,
+            exclude_risk=args.exclude_risk,
             missing=args.missing,
             clean=args.clean,
         )
@@ -519,6 +538,7 @@ def main(argv=None):
         tool=args.tool,
         exclude_tag=args.exclude_tag,
         exclude_tool=args.exclude_tool,
+        exclude_risk=args.exclude_risk,
         limit=args.limit,
         sort=args.sort,
         missing=args.missing,

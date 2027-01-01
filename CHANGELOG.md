@@ -2,6 +2,57 @@
 
 All notable changes to this repo.
 
+## 1.47.0 - 2026-12-31
+
+- Add a new report `.agent/skill-warning-sizes.md` with warning skills by
+  SKILL.md size group: the top 20 size groups by warning skill count with
+  total skills and warning share. It is written once 100 or more skills
+  exist, a skill with warnings has a readable file and skills fall into two
+  or more size groups.
+- Add the `skill_warning_sizes_report` check and the
+  `write_warning_sizes_report` action. The skill scan now counts warning
+  skills by size group in `size_warning_counts` and `warning_sized_skills`,
+  and keeps them in scan cache v38.
+- Improve status: `status` now shows the worst recent action kind by recent
+  rate and tries, and the summary exposes `worst_recent_kind`.
+- Add repeatable `--exclude-risk` to `find_skill.py` and `list_by_tag.py`;
+  skills with any given risk value are skipped.
+- The observation snapshot keeps the warning sizes report state.
+- Add 5 tests to `tools/test_tools.py` (238 in total).
+- Real agent run: wrote `.agent/skill-warning-sizes.md` (16,220 skills:
+  15,219 with warnings, 15,219 warning readable files, 5 size groups; top
+  groups: `4-16 KB` 8,805/9,533 (92.4%), `1-4 KB` 4,506/4,645 (97.0%),
+  `16-64 KB` 1,651/1,707 (96.7%), `under 1 KB` 229/306 (74.8%),
+  `64 KB and up` 28/29 (96.6%)), `.agent/overview.md` (16,220 skills and
+  39 reports) and `.agent/README.md` with 41 files. Report lines:
+  `agent: Write warning sizes report · hit rate 100% (112/112) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (113/113) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (114/114) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (114/114) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.34s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `best recent kind: write_agent_readme · recent rate 86% (5/5)`,
+  `worst recent kind: fix_risk_words · recent rate 67% (1/1)`,
+  `best recent scope: write_agent_readme [.agent/README.md] · recent rate 86% (5/5)`,
+  `slowest recent kind: write_source_report · recent avg 5.95s`,
+  `confidence: 97% (114 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (114 history entries, 0 blocked) and 54/56 checks ok (failed:
+  `skills_check`, `duplicate_skills`). The kinds list starts with
+  `write_agent_readme` (37 tries) and `write_overview_report` (34 tries);
+  `write_overview_report` shows avg 0.61s and recent avg 0.55s.
+- Real filter run: `find_skill.py --exclude-risk critical --exclude-risk high
+  --counts --top 3` reported 14,652 skills (no risk 13,280, low 1,325,
+  offensive 36, unknown 11; top tags seo 131, sql 106, tool 104), and
+  `list_by_tag.py --exclude-risk critical --exclude-risk high --top 3`
+  reported `Skills without risk critical and without risk high: 14,652`.
+- The full test suite ran 238 tests in 28.662s and all passed.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-warning-sizes.md` for 1.47.0.
+
 ## 1.46.0 - 2026-12-31
 
 - Add a new report `.agent/skill-size-risks.md` with high and critical

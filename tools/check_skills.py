@@ -698,9 +698,11 @@ def check_root(root, fix=False, dry_run=False):
     size_counts = collections.Counter()
     size_clean_counts = collections.Counter()
     size_risky_counts = collections.Counter()
+    size_warning_counts = collections.Counter()
     sized_skills = 0
     clean_sized_skills = 0
     risky_sized_skills = 0
+    warning_sized_skills = 0
     total_bytes = 0
     largest = []
     named_skills = 0
@@ -850,6 +852,9 @@ def check_root(root, fix=False, dry_run=False):
             if not before_errors and not before_warnings:
                 clean_sized_skills += 1
                 size_clean_counts[size_bucket(safe_size)] += 1
+            if before_warnings:
+                warning_sized_skills += 1
+                size_warning_counts[size_bucket(safe_size)] += 1
             largest.append((safe_size, folder))
         if name_ok:
             named_skills += 1
@@ -1053,9 +1058,11 @@ def check_root(root, fix=False, dry_run=False):
         "size_counts": size_counts,
         "size_clean_counts": size_clean_counts,
         "size_risky_counts": size_risky_counts,
+        "size_warning_counts": size_warning_counts,
         "sized_skills": sized_skills,
         "clean_sized_skills": clean_sized_skills,
         "risky_sized_skills": risky_sized_skills,
+        "warning_sized_skills": warning_sized_skills,
         "total_bytes": total_bytes,
         "largest_skills": largest_skills,
         "named_skills": named_skills,

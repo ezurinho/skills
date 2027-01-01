@@ -39,6 +39,7 @@ def tag_counts(
     clean=False,
     exclude_tag=None,
     exclude_tool=None,
+    exclude_risk=None,
 ):
     """Return (total_skills, {tag: count}) sorted by count then tag."""
     counts = find_skill.count_skills(
@@ -51,6 +52,7 @@ def tag_counts(
         clean=clean,
         exclude_tag=exclude_tag,
         exclude_tool=exclude_tool,
+        exclude_risk=exclude_risk,
     )
     return counts["total"], counts["tags"]
 
@@ -68,6 +70,7 @@ def list_by_tags(
     clean=False,
     exclude_tag=None,
     exclude_tool=None,
+    exclude_risk=None,
 ):
     """Return (items, total) for skills that have every tag in tags."""
     wanted = clean_tags(tags)
@@ -86,6 +89,7 @@ def list_by_tags(
         clean=clean,
         exclude_tag=exclude_tag,
         exclude_tool=exclude_tool,
+        exclude_risk=exclude_risk,
     )
     if len(wanted) > 1:
         rest = wanted[1:]
@@ -111,6 +115,7 @@ def print_tag_index(
     clean=False,
     exclude_tag=None,
     exclude_tool=None,
+    exclude_risk=None,
 ):
     """Print the tag index as short text."""
     filters = []
@@ -136,6 +141,8 @@ def print_tag_index(
         excludes.extend("without tag " + name for name in filter_values(exclude_tag))
     if exclude_tool:
         excludes.extend("without tool " + name for name in filter_values(exclude_tool))
+    if exclude_risk:
+        excludes.extend("without risk " + name for name in filter_values(exclude_risk))
     if filters or excludes:
         parts = []
         if filters:
@@ -199,6 +206,11 @@ def main(argv=None):
         "--risk",
         action="append",
         help="only skills with this risk value (repeat for more values; any must match)",
+    )
+    parser.add_argument(
+        "--exclude-risk",
+        action="append",
+        help="skip skills with this risk value (repeat for more values; any must match)",
     )
     parser.add_argument(
         "--source",
@@ -281,6 +293,7 @@ def main(argv=None):
             clean=args.clean,
             exclude_tag=args.exclude_tag,
             exclude_tool=args.exclude_tool,
+            exclude_risk=args.exclude_risk,
         )
         shown = list(counts.items())
         if args.top > 0:
@@ -301,6 +314,7 @@ def main(argv=None):
                 args.clean,
                 args.exclude_tag,
                 args.exclude_tool,
+                args.exclude_risk,
             )
         return 0
 
@@ -318,6 +332,7 @@ def main(argv=None):
         clean=args.clean,
         exclude_tag=args.exclude_tag,
         exclude_tool=args.exclude_tool,
+        exclude_risk=args.exclude_risk,
     )
     if args.json:
         print(json.dumps(items, indent=2, ensure_ascii=False))
