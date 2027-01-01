@@ -60,8 +60,12 @@ def load_matches(
     clean=False,
     has_warnings=False,
     has_errors=False,
+    min_warnings=0,
 ):
     """Return sorted (score, folder_lower, item) rows for the filters."""
+    min_warnings = int(min_warnings or 0)
+    if min_warnings < 0:
+        raise ValueError("min_warnings must be 0 or more")
     words = [word.lower() for word in query.split() if word]
     risk_values = risk if isinstance(risk, (list, tuple)) else [risk]
     risk_filters = [str(value).strip().lower() for value in risk_values if value and str(value).strip()]
@@ -175,13 +179,21 @@ def load_matches(
             return None
 
         errors = warnings = None
-        if clean or has_warnings or has_errors or sort_mode in ("warnings", "errors", "clean"):
+        if (
+            clean
+            or has_warnings
+            or has_errors
+            or min_warnings > 0
+            or sort_mode in ("warnings", "errors", "clean")
+        ):
             errors, warnings = check_skills.check_skill(folder, fields, multiline, fm_error)
             if clean and (errors or warnings):
                 return None
             if has_warnings and not warnings:
                 return None
             if has_errors and not errors:
+                return None
+            if min_warnings > 0 and len(warnings) < min_warnings:
                 return None
 
         score = 0
@@ -218,6 +230,8 @@ def load_matches(
             item["warnings"] = len(warnings)
         elif sort_mode == "errors":
             item["errors"] = len(errors)
+        elif min_warnings > 0:
+            item["warnings"] = len(warnings)
         return (score, folder.lower(), item)
 
     matches = [row for row in map_skills(root, check_one) if row is not None]
@@ -307,6 +321,7 @@ def search_skills(
     clean=False,
     has_warnings=False,
     has_errors=False,
+    min_warnings=0,
 ):
     """Return (results, total_matches) for the given search."""
     matches = load_matches(
@@ -327,6 +342,7 @@ def search_skills(
         clean=clean,
         has_warnings=has_warnings,
         has_errors=has_errors,
+        min_warnings=min_warnings,
     )
     total = len(matches)
     results = [item[2] for item in matches]
@@ -352,6 +368,7 @@ def count_skills(
     clean=False,
     has_warnings=False,
     has_errors=False,
+    min_warnings=0,
 ):
     """Return counts by risk and tag for all matching skills."""
     matches = load_matches(
@@ -371,6 +388,7 @@ def count_skills(
         clean=clean,
         has_warnings=has_warnings,
         has_errors=has_errors,
+        min_warnings=min_warnings,
     )
     risk_counts = collections.Counter()
     tag_counts = collections.Counter()
@@ -527,6 +545,12 @@ def main(argv=None):
         help="only skills with one or more errors",
     )
     parser.add_argument(
+        "--min-warnings",
+        type=int,
+        default=0,
+        help="only skills with at least this many warnings (default: 0)",
+    )
+    parser.add_argument(
         "--limit",
         type=int,
         default=20,
@@ -561,6 +585,8 @@ def main(argv=None):
         parser.error("--limit must be 0 or more")
     if args.top < 0:
         parser.error("--top must be 0 or more")
+    if args.min_warnings < 0:
+        parser.error("--min-warnings must be 0 or more")
     if not os.path.isdir(args.root):
         print("Not a folder: %s" % args.root, file=sys.stderr)
         return 2
@@ -584,6 +610,7 @@ def main(argv=None):
             clean=args.clean,
             has_warnings=args.has_warnings,
             has_errors=args.has_errors,
+            min_warnings=args.min_warnings,
         )
         if args.json:
             tags = list(counts["tags"].items())
@@ -618,6 +645,7 @@ def main(argv=None):
         clean=args.clean,
         has_warnings=args.has_warnings,
         has_errors=args.has_errors,
+        min_warnings=args.min_warnings,
     )
     if args.json:
         print(json.dumps(results, indent=2, ensure_ascii=False))

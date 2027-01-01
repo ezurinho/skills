@@ -44,6 +44,7 @@ def tag_counts(
     exclude_author=None,
     has_warnings=False,
     has_errors=False,
+    min_warnings=0,
 ):
     """Return (total_skills, {tag: count}) sorted by count then tag."""
     counts = find_skill.count_skills(
@@ -61,6 +62,7 @@ def tag_counts(
         exclude_author=exclude_author,
         has_warnings=has_warnings,
         has_errors=has_errors,
+        min_warnings=min_warnings,
     )
     return counts["total"], counts["tags"]
 
@@ -83,6 +85,7 @@ def list_by_tags(
     exclude_author=None,
     has_warnings=False,
     has_errors=False,
+    min_warnings=0,
 ):
     """Return (items, total) for skills that have every tag in tags."""
     wanted = clean_tags(tags)
@@ -106,6 +109,7 @@ def list_by_tags(
         exclude_author=exclude_author,
         has_warnings=has_warnings,
         has_errors=has_errors,
+        min_warnings=min_warnings,
     )
     if len(wanted) > 1:
         rest = wanted[1:]
@@ -136,6 +140,7 @@ def print_tag_index(
     exclude_author=None,
     has_warnings=False,
     has_errors=False,
+    min_warnings=0,
 ):
     """Print the tag index as short text."""
     filters = []
@@ -161,6 +166,8 @@ def print_tag_index(
         filters.append("warnings")
     if has_errors:
         filters.append("errors")
+    if min_warnings:
+        filters.append(f"at least {min_warnings} warnings")
     if exclude_tag:
         excludes.extend("without tag " + name for name in filter_values(exclude_tag))
     if exclude_tool:
@@ -194,7 +201,7 @@ def print_tag_index(
         print("  %-*s  %s" % (width, name, f"{count:,}"))
 
 
-def print_items(items, total, wanted, limit=0, clean=False):
+def print_items(items, total, wanted, limit=0, clean=False, min_warnings=0):
     """Print skills for a tag search as short lines."""
     if not items:
         print("No clean skills found." if clean else "No skills found.")
@@ -210,6 +217,8 @@ def print_items(items, total, wanted, limit=0, clean=False):
     label = "tag" if len(wanted) == 1 else "tags"
     names = ", ".join(wanted)
     suffix = " (clean)" if clean else ""
+    if min_warnings:
+        suffix += f" (at least {min_warnings} warnings)"
     if len(items) < total:
         print("Showing %d of %d %s with %s: %s%s." % (len(items), total, noun, label, names, suffix))
     else:
@@ -297,6 +306,12 @@ def main(argv=None):
         help="only skills with one or more errors",
     )
     parser.add_argument(
+        "--min-warnings",
+        type=int,
+        default=0,
+        help="only skills with at least this many warnings (default: 0)",
+    )
+    parser.add_argument(
         "--sort",
         choices=find_skill.SORT_MODES,
         default="relevance",
@@ -326,6 +341,8 @@ def main(argv=None):
         parser.error("--top must be 0 or more")
     if args.limit < 0:
         parser.error("--limit must be 0 or more")
+    if args.min_warnings < 0:
+        parser.error("--min-warnings must be 0 or more")
     if not os.path.isdir(args.root):
         print("Not a folder: %s" % args.root, file=sys.stderr)
         return 2
@@ -346,6 +363,7 @@ def main(argv=None):
             exclude_author=args.exclude_author,
             has_warnings=args.has_warnings,
             has_errors=args.has_errors,
+            min_warnings=args.min_warnings,
         )
         shown = list(counts.items())
         if args.top > 0:
@@ -371,6 +389,7 @@ def main(argv=None):
                 args.exclude_author,
                 args.has_warnings,
                 args.has_errors,
+                args.min_warnings,
             )
         return 0
 
@@ -393,11 +412,14 @@ def main(argv=None):
         exclude_author=args.exclude_author,
         has_warnings=args.has_warnings,
         has_errors=args.has_errors,
+        min_warnings=args.min_warnings,
     )
     if args.json:
         print(json.dumps(items, indent=2, ensure_ascii=False))
     else:
-        print_items(items, total, wanted, args.limit, args.clean)
+        print_items(
+            items, total, wanted, args.limit, args.clean, args.min_warnings
+        )
     return 0
 
 

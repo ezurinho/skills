@@ -71,4 +71,5 @@ Short summary of the skills library from the repo agent.
 - `skill-warning-pairs.md`: Warning pairs that appear together in one skill.
 - `skill-warning-tag-pairs.md`: Tag pairs that appear together in a warning skill.
 - `skill-warning-tool-pairs.md`: Tool pairs that appear together in a warning skill.
+- `skill-risky-warning-skills.md`: High and critical risk skills with warnings, by warning count.
 - `skill-risk-warnings.md`: Warning counts by skill risk level.

@@ -35,6 +35,7 @@ DESCRIPTION_MEDIUM_CHARS = 80
 DESCRIPTION_LONG_CHARS = 160
 DESCRIPTION_SHORTEST_LIMIT = 20
 WARNING_SKILLS_LIMIT = 20
+RISKY_WARNING_SKILLS_LIMIT = 20
 TAG_PAIR_LIMIT = 50
 TOOL_PAIR_LIMIT = 50
 CSV_HEADER = ["level", "kind", "count"]
@@ -718,6 +719,7 @@ def check_root(root, fix=False, dry_run=False):
     warning_skill_buckets = collections.Counter()
     warning_pair_counts = collections.Counter()
     most_warning_skills = []
+    risky_warning_skills = []
 
     def worker(item):
         return check_one(item, fix, dry_run)
@@ -913,6 +915,8 @@ def check_root(root, fix=False, dry_run=False):
         warning_skill_buckets[bucket] += 1
         if warning_count:
             most_warning_skills.append((warning_count, folder, ", ".join(before_warnings)))
+            if risk_value in ("high", "critical"):
+                risky_warning_skills.append((warning_count, folder, risk_value, description[:120]))
         if not errors and not warnings:
             clean += 1
         if before_errors:
@@ -944,6 +948,13 @@ def check_root(root, fix=False, dry_run=False):
         for count, folder, text in sorted(
             most_warning_skills, key=lambda item: (-item[0], item[1].lower())
         )[:WARNING_SKILLS_LIMIT]
+    ]
+    risky_warning_total = len(risky_warning_skills)
+    risky_warning_items = [
+        [folder, risk, count, text]
+        for count, folder, risk, text in sorted(
+            risky_warning_skills, key=lambda item: (-item[0], item[1].lower())
+        )[:RISKY_WARNING_SKILLS_LIMIT]
     ]
 
     tag_pair_total = len(tag_pair_counts)
@@ -1099,6 +1110,8 @@ def check_root(root, fix=False, dry_run=False):
         "warning_skill_buckets": warning_skill_buckets,
         "warning_pair_counts": warning_pair_counts,
         "most_warning_skills": most_warning_items,
+        "risky_warning_skills": risky_warning_items,
+        "risky_warning_total": risky_warning_total,
         "fix_mode": fix,
         "dry_run": dry_run,
         "seconds": time.perf_counter() - started,

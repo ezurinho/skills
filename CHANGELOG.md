@@ -2,6 +2,70 @@
 
 All notable changes to this repo.
 
+## 1.51.0 - 2026-12-31
+
+- Add a new report `.agent/skill-risky-warning-skills.md` with high and
+  critical risk skills that have warnings: the top 20 by warning count with
+  risk, warnings and description. It is written once 100 or more skills
+  exist and at least one high or critical skill has warnings.
+- Add the `skill_risky_warning_skills_report` check and the
+  `write_risky_warning_skills_report` action. The skill scan now counts
+  high and critical risk skills with warnings in `risky_warning_total` and
+  keeps the top 20 in `risky_warning_skills`, in scan cache v42.
+- Improve status: `status` now shows the slowest action scope and the
+  fastest action scope by average time, and the summary exposes
+  `slowest_scope` and `fastest_scope`.
+- Add `--min-warnings N` to `find_skill.py` and `list_by_tag.py` to match
+  only skills with at least N warnings, and include the `warnings` count in
+  JSON results when the filter is used.
+- The observation snapshot keeps the risk warning skills report state.
+- Add 5 tests to `tools/test_tools.py` (258 in total).
+- Real agent run: wrote `.agent/skill-risky-warning-skills.md`
+  (16,220 skills: 1,568 high or critical, 1,222 with warnings; the top 20
+  are critical risk skills with 2 warnings, starting with
+  `3d-science-shorts`, `60fps-animation` and `accept-session`),
+  `.agent/overview.md` (16,220 skills and 43 reports) and
+  `.agent/README.md` with 45 files. Report lines:
+  `agent: Write risk warning skills report · hit rate 100% (124/124) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (125/125) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (126/126) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (126/126) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.34s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `fastest kind: write_agent_readme · avg 0.00s`,
+  `slowest scope: write_source_report [.agent/skill-sources.md] · avg 5.95s`,
+  `fastest scope: write_agent_readme [.agent/README.md] · avg 0.00s`,
+  `best recent kind: write_agent_readme · recent rate 86% (5/5)`,
+  `worst recent kind: fix_risk_words · recent rate 67% (1/1)`,
+  `best recent scope: write_agent_readme [.agent/README.md] · recent rate 86% (5/5)`,
+  `worst recent scope: fix_risk_words [skills] · recent rate 67% (1/1)`,
+  `slowest recent kind: write_source_report · recent avg 5.95s`,
+  `fastest recent kind: write_agent_readme · recent avg 0.00s`,
+  `slowest recent scope: write_source_report [.agent/skill-sources.md] · recent avg 5.95s`,
+  `fastest recent scope: write_agent_readme [.agent/README.md] · recent avg 0.00s`,
+  `confidence: 97% (126 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (126 history entries, 0 blocked) and 58/60 checks ok (failed:
+  `skills_check`, `duplicate_skills`). The kinds list starts with
+  `write_agent_readme` (40 tries) and `write_overview_report` (37 tries);
+  `write_overview_report` shows avg 0.48s and recent avg 0.53s.
+- Real filter run: `find_skill.py --risk critical --min-warnings 2 --sort
+  warnings --limit 3` returned `3d-science-shorts`, `60fps-animation` and
+  `accept-session`, each with 2 warnings (`Showing 3 of 975 skills.`).
+  `list_by_tag.py --min-warnings 2 --top 5` printed
+  `Skills with at least 2 warnings: 14,584` and the top tags
+  `affiliate-marketing` 47, `frontend` 16, `malware` 14,
+  `malware-analysis` 12 and `reverse-engineering` 12
+  (`Tags (top 5 of 1307):`). `list_by_tag.py web --min-warnings 2 --limit 3`
+  printed `Found 1 skill with tag: web (at least 2 warnings).` and
+  `owasp-web-security`.
+- The full test suite ran 258 tests in 24.286s and all passed.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-risky-warning-skills.md` for 1.51.0.
+
 ## 1.50.0 - 2026-12-31
 
 - Add a new report `.agent/skill-warning-tool-pairs.md` with tool pairs
