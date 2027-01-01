@@ -44,10 +44,10 @@
       "streak": 0
     },
     "write_agent_readme": {
-      "wins": 43,
+      "wins": 44,
       "losses": 0,
-      "tries": 43,
-      "last": "2027-01-01T20:00:31Z",
+      "tries": 44,
+      "last": "2027-01-01T20:44:06Z",
       "streak": 0
     },
     "write_risk_report": {
@@ -65,10 +65,10 @@
       "streak": 0
     },
     "write_overview_report": {
-      "wins": 40,
+      "wins": 41,
       "losses": 0,
-      "tries": 40,
-      "last": "2027-01-01T20:00:30Z",
+      "tries": 41,
+      "last": "2027-01-01T20:44:02Z",
       "streak": 0
     },
     "write_tag_report": {
@@ -343,6 +343,13 @@
       "tries": 1,
       "last": "2027-01-01T20:00:28Z",
       "streak": 0
+    },
+    "write_risky_warning_dates_report": {
+      "wins": 1,
+      "losses": 0,
+      "tries": 1,
+      "last": "2027-01-01T20:33:54Z",
+      "streak": 0
     }
   },
   "contexts": {
@@ -402,10 +409,10 @@
     },
     "write_agent_readme": {
       ".agent/README.md": {
-        "wins": 43,
+        "wins": 44,
         "losses": 0,
-        "tries": 43,
-        "last": "2027-01-01T20:00:31Z",
+        "tries": 44,
+        "last": "2027-01-01T20:44:06Z",
         "streak": 0
       }
     },
@@ -429,10 +436,10 @@
     },
     "write_overview_report": {
       ".agent/overview.md": {
-        "wins": 40,
+        "wins": 41,
         "losses": 0,
-        "tries": 40,
-        "last": "2027-01-01T20:00:30Z",
+        "tries": 41,
+        "last": "2027-01-01T20:44:02Z",
         "streak": 0
       }
     },
@@ -784,6 +791,15 @@
         "losses": 0,
         "tries": 1,
         "last": "2027-01-01T20:00:28Z",
+        "streak": 0
+      }
+    },
+    "write_risky_warning_dates_report": {
+      ".agent/skill-risky-warning-dates.md": {
+        "wins": 1,
+        "losses": 0,
+        "tries": 1,
+        "last": "2027-01-01T20:33:54Z",
         "streak": 0
       }
     }
@@ -2352,13 +2368,49 @@
       "explored": false,
       "detail": "wrote .agent/README.md with 47 files",
       "seconds": 0.002
+    },
+    {
+      "ts": "2027-01-01T20:33:54Z",
+      "kind": "write_risky_warning_dates_report",
+      "title": "Write risky warning dates report",
+      "context": ".agent/skill-risky-warning-dates.md",
+      "score": 0.03125,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 1,222 high or critical skills with warnings and dates in 12 months to .agent/skill-risky-warning-dates.md",
+      "seconds": 0.354
+    },
+    {
+      "ts": "2027-01-01T20:44:02Z",
+      "kind": "write_overview_report",
+      "title": "Write overview report",
+      "context": ".agent/overview.md",
+      "score": 0.2965831415383937,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote overview of 16,220 skills to .agent/overview.md",
+      "seconds": 0.377
+    },
+    {
+      "ts": "2027-01-01T20:44:06Z",
+      "kind": "write_agent_readme",
+      "title": "Write agent index",
+      "context": ".agent/README.md",
+      "score": 0.3053061751130523,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote .agent/README.md with 48 files",
+      "seconds": 0.002
     }
   ],
   "last_observation": {
-    "timestamp": "2027-01-01T20:02:27Z",
-    "version": "1.53.0",
-    "checks_ok": 60,
-    "checks_total": 62,
+    "timestamp": "2027-01-01T20:45:49Z",
+    "version": "1.54.0",
+    "checks_ok": 61,
+    "checks_total": 63,
     "checks_failed": [
       "skills_check",
       "duplicate_skills"
@@ -2376,8 +2428,8 @@
       "risk_words": 0
     },
     "tests": {
-      "total": 268,
-      "passed": 268,
+      "total": 273,
+      "passed": 273,
       "failed": 0
     },
     "duplicates": {
@@ -2398,11 +2450,11 @@
     },
     "agent_readme": {
       "ok": true,
-      "reports": 46
+      "reports": 47
     },
     "docs_reports": {
       "ok": true,
-      "reports": 46
+      "reports": 47
     },
     "risk_report": {
       "high_critical": 1568,
@@ -2415,7 +2467,7 @@
       "report_current": true
     },
     "overview_report": {
-      "reports": 45,
+      "reports": 46,
       "report_current": true
     },
     "tag_report": {
@@ -2614,6 +2666,12 @@
       "risky_warning": 1222,
       "authored": 317,
       "authors": 137,
+      "report_current": true
+    },
+    "risky_warning_dates_report": {
+      "risky_warning": 1222,
+      "dated": 1222,
+      "months": 12,
       "report_current": true
     },
     "clean_dates_report": {

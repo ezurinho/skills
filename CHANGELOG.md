@@ -2,6 +2,85 @@
 
 All notable changes to this repo.
 
+## 1.54.0 - 2027-01-01
+
+- Add a new report `.agent/skill-risky-warning-dates.md` with high and
+  critical risk skills that have warnings, by skill date month: the top 20
+  months by count with total skills and risky warning share. It is written
+  once three or more months have a high or critical skill with warnings.
+- Add the `skill_risky_warning_dates_report` check and the
+  `write_risky_warning_dates_report` action. The skill scan now counts
+  high or critical risk skills with warnings by date month in
+  `date_risky_warning_counts` and their total in
+  `risky_warning_dated_skills`, in scan cache v45.
+- Improve status and learning: the memory summary now exposes a `trend`
+  field for each action kind and scope (recent rate minus overall rate)
+  and picks the best and worst trend kind and scope. `status` shows the
+  best and worst trend kind and scope lines.
+- Add `--min-tools N` and `--max-tools N` to `find_skill.py` and
+  `list_by_tag.py` to match only skills in a tool count range, and include
+  the `tool_count` in JSON results when either tool filter is used.
+- The observation snapshot keeps the risky warning dates report state.
+- Add 5 tests to `tools/test_tools.py` (273 in total).
+- Real agent run: wrote `.agent/skill-risky-warning-dates.md`
+  (16,220 skills: 2,915 with dates, 1,222 high or critical with warnings,
+  1,222 with dates, 12 months with high or critical warning skills; top
+  months: `2026-02` 355 of 493 (72.0%), `2026-12` 286 of 637 (44.9%),
+  `2026-07` 157 of 253 (62.1%), `2026-09` 156 of 386 (40.4%),
+  `2026-11` 105 of 208 (50.5%), `2026-03` 97 of 243 (39.9%),
+  `2026-08` 23 of 102 (22.5%), `2026-06` 20 of 172 (11.6%),
+  `2026-05` 9 of 47 (19.1%), `2026-04` 6 of 88 (6.8%),
+  `2026-01` 6 of 8 (75.0%) and `2026-10` 2 of 277 (0.7%)),
+  `.agent/overview.md` (16,220 skills and 46 reports) and
+  `.agent/README.md` with 48 files. Report lines:
+  `agent: Write risky warning dates report · hit rate 100% (133/133) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (134/134) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (135/135) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (135/135) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.34s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `fastest kind: write_agent_readme · avg 0.00s`,
+  `best kind: write_agent_readme · rate 83% (44/44)`,
+  `worst kind: fix_risk_words · rate 67% (1/1)`,
+  `best trend kind: write_agent_readme · +3% (recent 86% vs overall 83%)`,
+  `worst trend kind: fix_risk_words · 0% (recent 67% vs overall 67%)`,
+  `slowest scope: write_source_report [.agent/skill-sources.md] · avg 5.95s`,
+  `fastest scope: write_agent_readme [.agent/README.md] · avg 0.00s`,
+  `best scope: write_agent_readme [.agent/README.md] · rate 83% (44/44)`,
+  `worst scope: fix_risk_words [skills] · rate 67% (1/1)`,
+  `best trend scope: write_agent_readme [.agent/README.md] · +3% (recent 86% vs overall 83%)`,
+  `worst trend scope: fix_risk_words [skills] · 0% (recent 67% vs overall 67%)`,
+  `best recent kind: write_agent_readme · recent rate 86% (5/5)`,
+  `worst recent kind: fix_risk_words · recent rate 67% (1/1)`,
+  `best recent scope: write_agent_readme [.agent/README.md] · recent rate 86% (5/5)`,
+  `worst recent scope: fix_risk_words [skills] · recent rate 67% (1/1)`,
+  `slowest recent kind: write_source_report · recent avg 5.95s`,
+  `fastest recent kind: write_agent_readme · recent avg 0.00s`,
+  `slowest recent scope: write_source_report [.agent/skill-sources.md] · recent avg 5.95s`,
+  `fastest recent scope: write_agent_readme [.agent/README.md] · recent avg 0.00s`,
+  `confidence: 97% (135 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (135 history entries, 0 blocked) and 61/63 checks ok (failed:
+  `skills_check`, `duplicate_skills`). The kinds list starts with
+  `write_agent_readme` (44 tries) and `write_overview_report` (41 tries);
+  `write_overview_report` shows avg 0.37s and recent avg 0.44s, and
+  `write_risky_warning_dates_report` shows avg 0.35s.
+- Real filter run: `find_skill.py --min-tools 3 --max-tools 3 --limit 3`
+  returned `a4a`, `agent-memory-discipline` and `ai-dev-jobs-mcp`
+  (`Showing 3 of 143 skills.`), with `"tool_count": 3` in JSON.
+  `list_by_tag.py --min-tools 3 --max-tools 3 --top 3` printed
+  `Skills with exactly 3 tools: 143` and the top tags `mcp` 33,
+  `chinese` 14 and `crossframe` 12 (`Tags (top 3 of 499):`).
+  `list_by_tag.py mcp --min-tools 3 --max-tools 3 --limit 3` returned
+  `a4a`, `agent-memory-discipline` and `ai-dev-jobs-mcp`
+  (`Showing 3 of 33 skills with tag: mcp (3 tools).`).
+- The full test suite ran 273 tests in 45.387s and all passed.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-risky-warning-dates.md` for 1.54.0.
+
 ## 1.53.0 - 2026-12-31
 
 - Add a new report `.agent/skill-risky-warning-authors.md` with high and

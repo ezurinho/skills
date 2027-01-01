@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 44
+SCAN_CACHE_VERSION = 45
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -182,6 +182,9 @@ RISKY_WARNING_SOURCES_REPORT_LIMIT = 20
 RISKY_WARNING_AUTHORS_REPORT_PATH = ".agent/skill-risky-warning-authors.md"
 RISKY_WARNING_AUTHORS_REPORT_MIN_AUTHORS = 10
 RISKY_WARNING_AUTHORS_REPORT_LIMIT = 20
+RISKY_WARNING_DATES_REPORT_PATH = ".agent/skill-risky-warning-dates.md"
+RISKY_WARNING_DATES_REPORT_MIN_MONTHS = 3
+RISKY_WARNING_DATES_REPORT_LIMIT = 20
 CLEAN_DATES_REPORT_PATH = ".agent/skill-clean-dates.md"
 CLEAN_DATES_REPORT_MIN_SKILLS = 100
 CLEAN_DATES_REPORT_MIN_MONTHS = 3
@@ -260,6 +263,7 @@ AGENT_INDEX_FILES = (
     ("skill-risky-warning-skills.md", "High and critical risk skills with warnings, by warning count."),
     ("skill-risky-warning-sources.md", "High and critical risk skills with warnings, by skill source."),
     ("skill-risky-warning-authors.md", "High and critical risk skills with warnings, by skill author."),
+    ("skill-risky-warning-dates.md", "High and critical risk skills with warnings, by skill date month."),
     ("skill-risk-warnings.md", "Warning counts by skill risk level."),
 )
 REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
@@ -702,21 +706,29 @@ def summarize(memory, now=None):
         avg_seconds = _scope_avg_seconds(memory, kind, None, now_dt)
         recent_kind = _scope_recent(history, kind)
         recent_avg_seconds = _scope_recent_avg_seconds(memory, kind, None)
+        kind_rate = round(rate(kind, memory, now=now_dt), 4)
+        kind_recent_rate = recent_kind["rate"] if recent_kind["tries"] else None
+        kind_trend = (
+            round(kind_recent_rate - kind_rate, 4)
+            if isinstance(kind_recent_rate, (int, float))
+            else None
+        )
         per_kind[kind] = {
             "wins": max(_int(stats.get("wins")), 0),
             "losses": max(_int(stats.get("losses")), 0),
             "tries": k_tries,
             "last": stats.get("last", ""),
             "streak": _active_streak(stats, now_dt),
-            "rate": round(rate(kind, memory, now=now_dt), 4),
+            "rate": kind_rate,
             "confidence": round(confidence(k_tries), 4),
             "recent_confidence": round(confidence(k_effective_tries), 4),
             "effective_tries": round(k_effective_tries, 3),
             "noop_wins": _noop_wins(history, kind),
             "recent": _recent_outcomes(history, kind),
-            "recent_rate": recent_kind["rate"] if recent_kind["tries"] else None,
+            "recent_rate": kind_recent_rate,
             "recent_wins": recent_kind["wins"],
             "recent_tries": recent_kind["tries"],
+            "trend": kind_trend,
             "avg_seconds": round(avg_seconds, 3) if avg_seconds is not None else None,
             "recent_avg_seconds": round(recent_avg_seconds, 3)
             if recent_avg_seconds is not None
@@ -841,6 +853,51 @@ def summarize(memory, now=None):
                 )
             ):
                 fastest_recent_kind = {"kind": kind, "recent_avg_seconds": recent_avg}
+    best_trend_kind = None
+    worst_trend_kind = None
+    for kind, stats in per_kind.items():
+        kind_trend = stats.get("trend")
+        kind_tries = stats.get("tries") or 0
+        if not isinstance(kind_trend, (int, float)) or kind_tries <= 0:
+            continue
+        entry = {
+            "kind": kind,
+            "trend": kind_trend,
+            "rate": stats.get("rate"),
+            "recent_rate": stats.get("recent_rate"),
+            "wins": stats.get("wins", 0),
+            "tries": kind_tries,
+            "recent_wins": stats.get("recent_wins", 0),
+            "recent_tries": stats.get("recent_tries", 0),
+        }
+        if (
+            best_trend_kind is None
+            or entry["trend"] > best_trend_kind["trend"]
+            or (
+                entry["trend"] == best_trend_kind["trend"]
+                and entry["tries"] > best_trend_kind["tries"]
+            )
+            or (
+                entry["trend"] == best_trend_kind["trend"]
+                and entry["tries"] == best_trend_kind["tries"]
+                and kind < best_trend_kind["kind"]
+            )
+        ):
+            best_trend_kind = entry
+        if (
+            worst_trend_kind is None
+            or entry["trend"] < worst_trend_kind["trend"]
+            or (
+                entry["trend"] == worst_trend_kind["trend"]
+                and entry["tries"] > worst_trend_kind["tries"]
+            )
+            or (
+                entry["trend"] == worst_trend_kind["trend"]
+                and entry["tries"] == worst_trend_kind["tries"]
+                and kind < worst_trend_kind["kind"]
+            )
+        ):
+            worst_trend_kind = entry
     contexts = {}
     ctx_map = memory.get("contexts") or {}
     if isinstance(ctx_map, dict):
@@ -857,21 +914,29 @@ def summarize(memory, now=None):
                 c_avg_seconds = _scope_avg_seconds(memory, kind, context, now_dt)
                 recent_ctx = _scope_recent(history, kind, context)
                 c_recent_avg_seconds = _scope_recent_avg_seconds(memory, kind, context)
+                c_rate = round(rate(kind, memory, context, now=now_dt), 4)
+                c_recent_rate = recent_ctx["rate"] if recent_ctx["tries"] else None
+                c_trend = (
+                    round(c_recent_rate - c_rate, 4)
+                    if isinstance(c_recent_rate, (int, float))
+                    else None
+                )
                 contexts.setdefault(kind, {})[context] = {
                     "wins": max(_int(stats.get("wins")), 0),
                     "losses": max(_int(stats.get("losses")), 0),
                     "tries": c_tries,
                     "last": stats.get("last", ""),
                     "streak": _active_streak(stats, now_dt),
-                    "rate": round(rate(kind, memory, context, now=now_dt), 4),
+                    "rate": c_rate,
                     "confidence": round(confidence(c_tries), 4),
                     "recent_confidence": round(confidence(c_effective_tries), 4),
                     "effective_tries": round(c_effective_tries, 3),
                     "noop_wins": _noop_wins(history, kind, context),
                     "recent": _recent_outcomes(history, kind, context),
-                    "recent_rate": recent_ctx["rate"] if recent_ctx["tries"] else None,
+                    "recent_rate": c_recent_rate,
                     "recent_wins": recent_ctx["wins"],
                     "recent_tries": recent_ctx["tries"],
+                    "trend": c_trend,
                     "avg_seconds": round(c_avg_seconds, 3) if c_avg_seconds is not None else None,
                     "recent_avg_seconds": round(c_recent_avg_seconds, 3)
                     if c_recent_avg_seconds is not None
@@ -981,6 +1046,54 @@ def summarize(memory, now=None):
                     "recent_wins": stats.get("recent_wins", 0),
                     "recent_tries": recent_tries,
                 }
+    best_trend_scope = None
+    worst_trend_scope = None
+    for kind in sorted(contexts):
+        for context in sorted(contexts[kind]):
+            stats = contexts[kind][context]
+            scope_trend = stats.get("trend")
+            scope_tries = stats.get("tries") or 0
+            if not isinstance(scope_trend, (int, float)) or scope_tries <= 0:
+                continue
+            entry = {
+                "kind": kind,
+                "context": context,
+                "trend": scope_trend,
+                "rate": stats.get("rate"),
+                "recent_rate": stats.get("recent_rate"),
+                "wins": stats.get("wins", 0),
+                "tries": scope_tries,
+                "recent_wins": stats.get("recent_wins", 0),
+                "recent_tries": stats.get("recent_tries", 0),
+            }
+            if (
+                best_trend_scope is None
+                or entry["trend"] > best_trend_scope["trend"]
+                or (
+                    entry["trend"] == best_trend_scope["trend"]
+                    and entry["tries"] > best_trend_scope["tries"]
+                )
+                or (
+                    entry["trend"] == best_trend_scope["trend"]
+                    and entry["tries"] == best_trend_scope["tries"]
+                    and (kind, context) < (best_trend_scope["kind"], best_trend_scope["context"])
+                )
+            ):
+                best_trend_scope = entry
+            if (
+                worst_trend_scope is None
+                or entry["trend"] < worst_trend_scope["trend"]
+                or (
+                    entry["trend"] == worst_trend_scope["trend"]
+                    and entry["tries"] > worst_trend_scope["tries"]
+                )
+                or (
+                    entry["trend"] == worst_trend_scope["trend"]
+                    and entry["tries"] == worst_trend_scope["tries"]
+                    and (kind, context) < (worst_trend_scope["kind"], worst_trend_scope["context"])
+                )
+            ):
+                worst_trend_scope = entry
     slowest_scope = None
     fastest_scope = None
     for kind in sorted(contexts):
@@ -1090,6 +1203,10 @@ def summarize(memory, now=None):
         "fastest_scope": fastest_scope,
         "best_scope": best_scope,
         "worst_scope": worst_scope,
+        "best_trend_kind": best_trend_kind,
+        "worst_trend_kind": worst_trend_kind,
+        "best_trend_scope": best_trend_scope,
+        "worst_trend_scope": worst_trend_scope,
         "slowest_recent_scope": slowest_recent_scope,
         "fastest_recent_scope": fastest_recent_scope,
         "slowest_recent_kind": slowest_recent_kind,
@@ -1121,6 +1238,12 @@ def _cooldown_text(seconds):
         return f"{hours}h" + (f" {minutes}m" if minutes else "")
     minutes = max(1, (seconds + 59) // 60) if seconds else 0
     return f"{minutes}m"
+
+
+def _trend_text(trend):
+    """Return a trend as a signed percent like +3%, -8% or 0%."""
+    points = int(round(trend * 100))
+    return f"{points:+d}%" if points else "0%"
 
 
 def report_line(title, memory, now=None):
@@ -5348,6 +5471,117 @@ def risky_warning_authors_report_info(root, scan):
     )
 
 
+def risky_warning_dates_report_data(scan):
+    """Return the data shown in the skill risky warning date report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    dated = _int(scan.get("dated_skills"))
+    risky_warning = _int(scan.get("risky_warning_total"))
+    risky_warning_dated = _int(scan.get("risky_warning_dated_skills"))
+    risky_counts = scan.get("date_risky_warning_counts") or {}
+    date_counts = scan.get("date_counts") or {}
+    rows = []
+    for month, count in risky_counts.items():
+        risky_count = max(_int(count), 0)
+        if risky_count <= 0:
+            continue
+        total_count = max(_int(date_counts.get(month)), 0)
+        share = round(risky_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(month), risky_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0]))
+    month_total = len(rows)
+    rows = rows[:RISKY_WARNING_DATES_REPORT_LIMIT]
+    return {
+        "total": total,
+        "dated": dated,
+        "risky_warning": risky_warning,
+        "risky_warning_dated": risky_warning_dated,
+        "months": month_total,
+        "rows": rows,
+    }
+
+
+def _risky_warning_dates_report_needed(data):
+    return data["months"] >= RISKY_WARNING_DATES_REPORT_MIN_MONTHS
+
+
+def risky_warning_dates_report_text(data):
+    """Return the markdown text of the skill risky warning date report."""
+    data = data or {}
+    lines = [
+        "# Skill risky warning dates",
+        "",
+        "High and critical risk skills with warnings by skill date month.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('dated')):,} with dates, "
+        f"{_int(data.get('risky_warning')):,} high or critical with warnings, "
+        f"{_int(data.get('risky_warning_dated')):,} with dates, "
+        f"{_int(data.get('months')):,} months with high or critical warning skills.",
+        "",
+        f"Top {RISKY_WARNING_DATES_REPORT_LIMIT} months by high or critical warning skill count.",
+        "",
+        "| Month | High or critical with warnings | Total skills | Risky warning share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for month, risky_count, total, share in rows:
+            lines.append(
+                f"| `{_md_cell(month)}` | {_int(risky_count):,} | {_int(total):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def risky_warning_dates_report_info(root, scan):
+    """Check the skill risky warning date report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "risky_warning": 0,
+            "dated": 0,
+            "months": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = risky_warning_dates_report_data(scan)
+    base = {
+        "risky_warning": data["risky_warning"],
+        "dated": data["risky_warning_dated"],
+        "months": data["months"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _risky_warning_dates_report_needed(data):
+        return dict(base, ok=True, detail="no risky warning dates report needed yet")
+    path = os.path.join(root, RISKY_WARNING_DATES_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == risky_warning_dates_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = (
+        f"{data['risky_warning_dated']:,} high or critical skills with warnings and dates "
+        f"in {data['months']:,} months"
+    )
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {RISKY_WARNING_DATES_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {RISKY_WARNING_DATES_REPORT_PATH} is missing or old",
+    )
+
+
 def clean_dates_report_data(scan):
     """Return the data shown in the skill clean date report."""
     scan = scan or {}
@@ -6726,10 +6960,14 @@ def _load_scan_cache(path, fingerprint):
     clean["date_clean_counts"] = {
         str(k): _int(v) for k, v in (scan.get("date_clean_counts") or {}).items()
     }
+    clean["date_risky_warning_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("date_risky_warning_counts") or {}).items()
+    }
     clean["year_counts"] = {str(k): _int(v) for k, v in (scan.get("year_counts") or {}).items()}
     clean["dated_skills"] = _int(scan.get("dated_skills"))
     clean["risky_dated_skills"] = _int(scan.get("risky_dated_skills"))
     clean["warning_dated_skills"] = _int(scan.get("warning_dated_skills"))
+    clean["risky_warning_dated_skills"] = _int(scan.get("risky_warning_dated_skills"))
     clean["clean_dated_skills"] = _int(scan.get("clean_dated_skills"))
     clean["undated_skills"] = _int(scan.get("undated_skills"))
     clean["date_missing_skills"] = _int(scan.get("date_missing_skills"))
@@ -6974,10 +7212,14 @@ def _scan_skills(root, opts):
         "date_clean_counts": {
             str(k): _int(v) for k, v in (result.get("date_clean_counts") or {}).items()
         },
+        "date_risky_warning_counts": {
+            str(k): _int(v) for k, v in (result.get("date_risky_warning_counts") or {}).items()
+        },
         "year_counts": {str(k): _int(v) for k, v in (result.get("year_counts") or {}).items()},
         "dated_skills": _int(result.get("dated_skills")),
         "risky_dated_skills": _int(result.get("risky_dated_skills")),
         "warning_dated_skills": _int(result.get("warning_dated_skills")),
+        "risky_warning_dated_skills": _int(result.get("risky_warning_dated_skills")),
         "clean_dated_skills": _int(result.get("clean_dated_skills")),
         "undated_skills": _int(result.get("undated_skills")),
         "date_missing_skills": _int(result.get("date_missing_skills")),
@@ -7914,6 +8156,14 @@ def observe(options=None):
             "detail": risky_warning_authors_report["detail"],
         }
     )
+    risky_warning_dates_report = risky_warning_dates_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_risky_warning_dates_report",
+            "ok": risky_warning_dates_report["ok"],
+            "detail": risky_warning_dates_report["detail"],
+        }
+    )
     clean_dates_report = clean_dates_report_info(root, scan)
     checks.append(
         {
@@ -8252,6 +8502,12 @@ def observe(options=None):
         "authored": risky_warning_authors_report["authored"],
         "authors": risky_warning_authors_report["authors"],
         "report_current": risky_warning_authors_report["report_current"],
+    }
+    metrics["risky_warning_dates_report"] = {
+        "risky_warning": risky_warning_dates_report["risky_warning"],
+        "dated": risky_warning_dates_report["dated"],
+        "months": risky_warning_dates_report["months"],
+        "report_current": risky_warning_dates_report["report_current"],
     }
     metrics["clean_dates_report"] = {
         "total": clean_dates_report["total"],
@@ -9584,6 +9840,28 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    risky_warning_dates_report = metrics.get("risky_warning_dates_report") or {}
+    risky_warning_date_count = _int(risky_warning_dates_report.get("months"))
+    if (
+        risky_warning_date_count >= RISKY_WARNING_DATES_REPORT_MIN_MONTHS
+        and not risky_warning_dates_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_risky_warning_dates_report",
+                RISKY_WARNING_DATES_REPORT_PATH,
+                "Write risky warning dates report",
+                f"{risky_warning_date_count:,} months with high or critical skills with warnings; "
+                f"{RISKY_WARNING_DATES_REPORT_PATH} is missing or old",
+                f"{RISKY_WARNING_DATES_REPORT_PATH} lists high or critical skills with warnings by skill date month",
+                0.05,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -9617,6 +9895,7 @@ def decide(observation, memory=None, options=None):
         "write_risky_warning_skills_report",
         "write_risky_warning_sources_report",
         "write_risky_warning_authors_report",
+        "write_risky_warning_dates_report",
         "write_warning_skills_report",
         "write_warning_tags_report",
         "write_warning_tools_report",
@@ -11594,6 +11873,43 @@ def _act_write_risky_warning_authors_report(root, opts, dry_run):
     }
 
 
+def _act_write_risky_warning_dates_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = risky_warning_dates_report_data(scan)
+    if not _risky_warning_dates_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no risky warning dates report needed yet"}
+    path = os.path.join(root, RISKY_WARNING_DATES_REPORT_PATH)
+    new_text = risky_warning_dates_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = (
+        f"{data['risky_warning_dated']:,} high or critical skills with warnings and dates "
+        f"in {data['months']:,} months"
+    )
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"risky warning dates report is up to date ({data['months']:,} months)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {RISKY_WARNING_DATES_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {RISKY_WARNING_DATES_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -11991,6 +12307,8 @@ def act(candidate, options=None):
             return _act_write_risky_warning_sources_report(root, opts, dry_run)
         if kind == "write_risky_warning_authors_report":
             return _act_write_risky_warning_authors_report(root, opts, dry_run)
+        if kind == "write_risky_warning_dates_report":
+            return _act_write_risky_warning_dates_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -12475,6 +12793,7 @@ def observation_snapshot(observation):
     risky_warning_skills_report = metrics.get("risky_warning_skills_report") or {}
     risky_warning_sources_report = metrics.get("risky_warning_sources_report") or {}
     risky_warning_authors_report = metrics.get("risky_warning_authors_report") or {}
+    risky_warning_dates_report = metrics.get("risky_warning_dates_report") or {}
     clean_dates_report = metrics.get("clean_dates_report") or {}
     clean_sizes_report = metrics.get("clean_sizes_report") or {}
     clean_description_lengths_report = metrics.get("clean_description_lengths_report") or {}
@@ -12742,6 +13061,12 @@ def observation_snapshot(observation):
             "authors": _int(risky_warning_authors_report.get("authors")),
             "report_current": bool(risky_warning_authors_report.get("report_current")),
         },
+        "risky_warning_dates_report": {
+            "risky_warning": _int(risky_warning_dates_report.get("risky_warning")),
+            "dated": _int(risky_warning_dates_report.get("dated")),
+            "months": _int(risky_warning_dates_report.get("months")),
+            "report_current": bool(risky_warning_dates_report.get("report_current")),
+        },
         "clean_dates_report": {
             "total": _int(clean_dates_report.get("total")),
             "clean": _int(clean_dates_report.get("clean")),
@@ -13004,6 +13329,22 @@ def main(argv=None):
                     f"rate {int(round(worst_kind.get('rate', 0.0) * 100))}% "
                     f"({worst_kind.get('wins', 0)}/{worst_kind.get('tries', 0)})"
                 )
+            best_trend_kind = summary.get("best_trend_kind")
+            if isinstance(best_trend_kind, dict):
+                print(
+                    f"  best trend kind: {best_trend_kind.get('kind')} · "
+                    f"{_trend_text(best_trend_kind.get('trend', 0.0))} (recent "
+                    f"{int(round(best_trend_kind.get('recent_rate', 0.0) * 100))}% vs overall "
+                    f"{int(round(best_trend_kind.get('rate', 0.0) * 100))}%)"
+                )
+            worst_trend_kind = summary.get("worst_trend_kind")
+            if isinstance(worst_trend_kind, dict):
+                print(
+                    f"  worst trend kind: {worst_trend_kind.get('kind')} · "
+                    f"{_trend_text(worst_trend_kind.get('trend', 0.0))} (recent "
+                    f"{int(round(worst_trend_kind.get('recent_rate', 0.0) * 100))}% vs overall "
+                    f"{int(round(worst_trend_kind.get('rate', 0.0) * 100))}%)"
+                )
             slowest_scope = summary.get("slowest_scope")
             if isinstance(slowest_scope, dict):
                 print(
@@ -13031,6 +13372,24 @@ def main(argv=None):
                     f"  worst scope: {worst_scope.get('kind')} [{worst_scope.get('context')}] · "
                     f"rate {int(round(worst_scope.get('rate', 0.0) * 100))}% "
                     f"({worst_scope.get('wins', 0)}/{worst_scope.get('tries', 0)})"
+                )
+            best_trend_scope = summary.get("best_trend_scope")
+            if isinstance(best_trend_scope, dict):
+                print(
+                    f"  best trend scope: {best_trend_scope.get('kind')} "
+                    f"[{best_trend_scope.get('context')}] · "
+                    f"{_trend_text(best_trend_scope.get('trend', 0.0))} (recent "
+                    f"{int(round(best_trend_scope.get('recent_rate', 0.0) * 100))}% vs overall "
+                    f"{int(round(best_trend_scope.get('rate', 0.0) * 100))}%)"
+                )
+            worst_trend_scope = summary.get("worst_trend_scope")
+            if isinstance(worst_trend_scope, dict):
+                print(
+                    f"  worst trend scope: {worst_trend_scope.get('kind')} "
+                    f"[{worst_trend_scope.get('context')}] · "
+                    f"{_trend_text(worst_trend_scope.get('trend', 0.0))} (recent "
+                    f"{int(round(worst_trend_scope.get('recent_rate', 0.0) * 100))}% vs overall "
+                    f"{int(round(worst_trend_scope.get('rate', 0.0) * 100))}%)"
                 )
             best_recent = summary.get("best_recent_kind")
             if isinstance(best_recent, dict):
@@ -13123,10 +13482,8 @@ def main(argv=None):
                 )
             trend = summary.get("trend")
             if isinstance(trend, (int, float)):
-                trend_points = int(round(trend * 100))
-                trend_text = f"{trend_points:+d}%" if trend_points else "0%"
                 print(
-                    f"  trend: {trend_text} (recent "
+                    f"  trend: {_trend_text(trend)} (recent "
                     f"{int(round(recent.get('rate', 0.0) * 100))}% vs overall "
                     f"{int(round(summary.get('hit_rate', 0.0) * 100))}%)"
                 )

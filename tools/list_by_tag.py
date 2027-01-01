@@ -53,6 +53,8 @@ def tag_counts(
     max_warnings=None,
     min_tags=0,
     max_tags=None,
+    min_tools=0,
+    max_tools=None,
 ):
     """Return (total_skills, {tag: count}) sorted by count then tag."""
     counts = find_skill.count_skills(
@@ -74,6 +76,8 @@ def tag_counts(
         max_warnings=max_warnings,
         min_tags=min_tags,
         max_tags=max_tags,
+        min_tools=min_tools,
+        max_tools=max_tools,
     )
     return counts["total"], counts["tags"]
 
@@ -100,6 +104,8 @@ def list_by_tags(
     max_warnings=None,
     min_tags=0,
     max_tags=None,
+    min_tools=0,
+    max_tools=None,
 ):
     """Return (items, total) for skills that have every tag in tags."""
     wanted = clean_tags(tags)
@@ -127,6 +133,8 @@ def list_by_tags(
         max_warnings=max_warnings,
         min_tags=min_tags,
         max_tags=max_tags,
+        min_tools=min_tools,
+        max_tools=max_tools,
     )
     if len(wanted) > 1:
         rest = wanted[1:]
@@ -161,6 +169,8 @@ def print_tag_index(
     max_warnings=None,
     min_tags=0,
     max_tags=None,
+    min_tools=0,
+    max_tools=None,
 ):
     """Print the tag index as short text."""
     filters = []
@@ -206,6 +216,16 @@ def print_tag_index(
         filters.append("at least " + count_text(min_tags, "tag"))
     elif max_tags is not None:
         filters.append("at most " + count_text(max_tags, "tag"))
+    if min_tools and max_tools is not None:
+        if min_tools == max_tools:
+            filters.append("exactly " + count_text(min_tools, "tool"))
+        else:
+            filters.append("at least " + count_text(min_tools, "tool"))
+            filters.append("at most " + count_text(max_tools, "tool"))
+    elif min_tools:
+        filters.append("at least " + count_text(min_tools, "tool"))
+    elif max_tools is not None:
+        filters.append("at most " + count_text(max_tools, "tool"))
     if exclude_tag:
         excludes.extend("without tag " + name for name in filter_values(exclude_tag))
     if exclude_tool:
@@ -249,6 +269,8 @@ def print_items(
     max_warnings=None,
     min_tags=0,
     max_tags=None,
+    min_tools=0,
+    max_tools=None,
 ):
     """Print skills for a tag search as short lines."""
     if not items:
@@ -283,6 +305,15 @@ def print_items(
         suffix += f" (at least {count_text(min_tags, 'tag')})"
     elif max_tags is not None:
         suffix += f" (at most {count_text(max_tags, 'tag')})"
+    if min_tools and max_tools is not None:
+        if min_tools == max_tools:
+            suffix += f" ({count_text(min_tools, 'tool')})"
+        else:
+            suffix += f" ({min_tools} to {max_tools} tools)"
+    elif min_tools:
+        suffix += f" (at least {count_text(min_tools, 'tool')})"
+    elif max_tools is not None:
+        suffix += f" (at most {count_text(max_tools, 'tool')})"
     if len(items) < total:
         print("Showing %d of %d %s with %s: %s%s." % (len(items), total, noun, label, names, suffix))
     else:
@@ -394,6 +425,18 @@ def main(argv=None):
         help="only skills with at most this many tags (default: no limit)",
     )
     parser.add_argument(
+        "--min-tools",
+        type=int,
+        default=0,
+        help="only skills with at least this many tools (default: 0)",
+    )
+    parser.add_argument(
+        "--max-tools",
+        type=int,
+        default=None,
+        help="only skills with at most this many tools (default: no limit)",
+    )
+    parser.add_argument(
         "--sort",
         choices=find_skill.SORT_MODES,
         default="relevance",
@@ -431,6 +474,10 @@ def main(argv=None):
         parser.error("--min-tags must be 0 or more")
     if args.max_tags is not None and args.max_tags < 0:
         parser.error("--max-tags must be 0 or more")
+    if args.min_tools < 0:
+        parser.error("--min-tools must be 0 or more")
+    if args.max_tools is not None and args.max_tools < 0:
+        parser.error("--max-tools must be 0 or more")
     if not os.path.isdir(args.root):
         print("Not a folder: %s" % args.root, file=sys.stderr)
         return 2
@@ -455,6 +502,8 @@ def main(argv=None):
             max_warnings=args.max_warnings,
             min_tags=args.min_tags,
             max_tags=args.max_tags,
+            min_tools=args.min_tools,
+            max_tools=args.max_tools,
         )
         shown = list(counts.items())
         if args.top > 0:
@@ -484,6 +533,8 @@ def main(argv=None):
                 args.max_warnings,
                 args.min_tags,
                 args.max_tags,
+                args.min_tools,
+                args.max_tools,
             )
         return 0
 
@@ -510,6 +561,8 @@ def main(argv=None):
         max_warnings=args.max_warnings,
         min_tags=args.min_tags,
         max_tags=args.max_tags,
+        min_tools=args.min_tools,
+        max_tools=args.max_tools,
     )
     if args.json:
         print(json.dumps(items, indent=2, ensure_ascii=False))
@@ -524,6 +577,8 @@ def main(argv=None):
             args.max_warnings,
             args.min_tags,
             args.max_tags,
+            args.min_tools,
+            args.max_tools,
         )
     return 0
 
