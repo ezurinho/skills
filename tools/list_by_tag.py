@@ -116,7 +116,7 @@ def print_tag_index(
     filters = []
     excludes = []
     if risk:
-        filters.append("risk " + risk.strip().lower())
+        filters.extend("risk " + name for name in filter_values(risk))
     if source:
         filters.append("source " + source.strip().lower())
     if tool:
@@ -190,7 +190,11 @@ def main(argv=None):
         nargs="*",
         help="tags to list skills for (all must match; no tags shows the tag index)",
     )
-    parser.add_argument("--risk", help="only skills with this risk value")
+    parser.add_argument(
+        "--risk",
+        action="append",
+        help="only skills with this risk value (repeat for more values; any must match)",
+    )
     parser.add_argument("--source", help="only skills with this source")
     parser.add_argument(
         "--tool",

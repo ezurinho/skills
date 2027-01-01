@@ -2,6 +2,49 @@
 
 All notable changes to this repo.
 
+## 1.44.0 - 2026-12-31
+
+- Add a new report `.agent/skill-clean-sizes.md` with clean skills by
+  SKILL.md size group: the top 20 size groups by clean skill count with
+  total skills and clean share. It is written once 100 or more skills
+  exist, a clean skill has a readable file and skills fall into two or
+  more size groups.
+- Add the `skill_clean_sizes_report` check and the
+  `write_clean_sizes_report` action. The skill scan now counts clean
+  skills by size group in `size_clean_counts` and `clean_sized_skills`,
+  and keeps them in scan cache v35.
+- Improve status: `status` now shows the best recent action kind by
+  recent rate and tries, and the summary exposes `best_recent_kind`.
+- Add repeatable `--risk` to `find_skill.py` and `list_by_tag.py`;
+  skills with any given risk value match.
+- The observation snapshot keeps the clean sizes report state.
+- Add 5 tests to `tools/test_tools.py` (223 in total).
+- Real agent run: wrote `.agent/skill-clean-sizes.md` (16,220 skills:
+  728 clean, 728 clean readable files, 5 size groups; top groups:
+  `4-16 KB` 604/9,533 (6.3%), `1-4 KB` 68/4,645 (1.5%), `16-64 KB`
+  55/1,707 (3.2%), `64 KB and up` 1/29 (3.4%), `under 1 KB` 0/306
+  (0.0%)), `.agent/overview.md` (16,220 skills and 36 reports) and
+  `.agent/README.md` with 38 files. Report lines:
+  `agent: Write clean sizes report · hit rate 100% (103/103) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (104/104) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (105/105) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (105/105) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.34s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `best recent kind: write_agent_readme · recent rate 86% (5/5)`,
+  `confidence: 96% (105 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (105 history entries, 0 blocked) and 51/53 checks ok (failed:
+  `skills_check`, `duplicate_skills`). The kinds list starts with
+  `write_agent_readme` (34 tries) and `write_overview_report` (31 tries);
+  `write_overview_report` shows avg 0.58s and recent avg 0.66s.
+- The full test suite ran 223 tests in 37.155s and all passed.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-clean-sizes.md` for 1.44.0.
+
 ## 1.43.0 - 2026-12-31
 
 - Add a new report `.agent/skill-clean-dates.md` with clean skills by date

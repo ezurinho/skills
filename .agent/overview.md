@@ -46,6 +46,7 @@ Short summary of the skills library from the repo agent.
 - `skill-dates.md`: Skill dates by year and month and how many skills have no date.
 - `skill-clean-dates.md`: Clean skill counts by skill date month.
 - `skill-sizes.md`: SKILL.md file size groups and the largest skill files.
+- `skill-clean-sizes.md`: Clean skill counts by SKILL.md size group.
 - `skill-coverage.md`: Front matter field coverage and missing counts for every skill.
 - `skill-risks.md`: Risk counts and review list of high and critical risk skills.
 - `skill-descriptions.md`: Review list of skills that share the same description.
