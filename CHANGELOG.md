@@ -2,6 +2,45 @@
 
 All notable changes to this repo.
 
+## 1.39.0 - 2026-12-31
+
+- Add a new report `.agent/skill-tool-pairs.md` with tool pairs that appear
+  together in one skill: the top 20 tool pairs by skill count with share of
+  tooled skills. It is written once 100 or more skills exist, a skill has
+  tools and three or more tool pairs exist.
+- Add the `skill_tool_pairs_report` check and the
+  `write_tool_pairs_report` action. The skill scan now counts tool pairs in
+  `tool_pair_counts` (top 50 pairs) and `tool_pair_total`, and keeps them
+  in scan cache v30.
+- Improve learning and status: repeated failure blocks now double the
+  cooldown after each new failure up to 7 days, and `status` shows the
+  slowest action kind by average time.
+- Add repeatable `--tag` to `find_skill.py`; all given tags must match.
+- The observation snapshot keeps the tool pairs report state.
+- Add 5 tests to `tools/test_tools.py` (202 in total).
+- Real agent run: wrote `.agent/skill-tool-pairs.md` (16,220 skills: 759
+  with tools, 176 tool pairs; top pairs: `claude + cursor` 411 (54.2%),
+  `cursor + gemini` 374 (49.3%), `claude + gemini` 371 (48.9%),
+  `claude + codex` 346 (45.6%), `codex + cursor` 302 (39.8%),
+  `codex + gemini` 265 (34.9%), `claude-code + cursor` 110 (14.5%),
+  `antigravity + cursor` 99 (13.0%)), `.agent/overview.md` (16,220 skills
+  and 31 reports) and `.agent/README.md` with 33 files. Report lines:
+  `agent: Write tool pairs report · hit rate 100% (88/88) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (89/89) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (90/90) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (90/90) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.28s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `confidence: 96% (90 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (90 history entries, 0 blocked) and 46/48 checks ok (failed:
+  `skills_check`, `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-tool-pairs.md` for 1.39.0.
+
 ## 1.38.0 - 2026-12-31
 
 - Add a new report `.agent/skill-clean-tools.md` with clean skills by tool:

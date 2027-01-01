@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 29
+SCAN_CACHE_VERSION = 30
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -149,6 +149,10 @@ CLEAN_TOOLS_REPORT_PATH = ".agent/skill-clean-tools.md"
 CLEAN_TOOLS_REPORT_MIN_SKILLS = 100
 CLEAN_TOOLS_REPORT_MIN_TOOLS = 10
 CLEAN_TOOLS_REPORT_LIMIT = 20
+TOOL_PAIRS_REPORT_PATH = ".agent/skill-tool-pairs.md"
+TOOL_PAIRS_REPORT_MIN_SKILLS = 100
+TOOL_PAIRS_REPORT_MIN_PAIRS = 3
+TOOL_PAIRS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -168,6 +172,7 @@ AGENT_INDEX_FILES = (
     ("skill-tag-pairs.md", "Tag pairs that appear together in one skill."),
     ("skill-tools.md", "Top skill tools and how many skills use them."),
     ("skill-clean-tools.md", "Clean skill counts by skill tool."),
+    ("skill-tool-pairs.md", "Tool pairs that appear together in one skill."),
     ("skill-sources.md", "Top skill sources and authors and how many skills use them."),
     ("skill-dates.md", "Skill dates by year and month and how many skills have no date."),
     ("skill-sizes.md", "SKILL.md file size groups and the largest skill files."),
@@ -638,6 +643,17 @@ def summarize(memory, now=None):
             "recent_tries": recent_kind["tries"],
             "avg_seconds": round(avg_seconds, 3) if avg_seconds is not None else None,
         }
+    slowest_kind = None
+    for kind, stats in per_kind.items():
+        avg = stats.get("avg_seconds")
+        if not isinstance(avg, (int, float)):
+            continue
+        if (
+            slowest_kind is None
+            or avg > slowest_kind["avg_seconds"]
+            or (avg == slowest_kind["avg_seconds"] and kind < slowest_kind["kind"])
+        ):
+            slowest_kind = {"kind": kind, "avg_seconds": avg}
     contexts = {}
     ctx_map = memory.get("contexts") or {}
     if isinstance(ctx_map, dict):
@@ -699,6 +715,7 @@ def summarize(memory, now=None):
         "avg_seconds": round(avg_seconds, 3) if avg_seconds is not None else None,
         "recent_avg_seconds": round(recent_avg_seconds, 3) if recent_avg_seconds is not None else None,
         "per_kind": per_kind,
+        "slowest_kind": slowest_kind,
         "contexts": contexts,
         "explored": _explored_stats(history),
         "recent": recent_summary,
@@ -709,6 +726,12 @@ def summarize(memory, now=None):
         "last": last_entry,
         "last_observation": memory.get("last_observation"),
     }
+
+
+def _block_cooldown_seconds(failures, base=BLOCK_COOLDOWN_SECONDS):
+    """Return the block cooldown in seconds: base, then double per new failure."""
+    failures = max(_int(failures), BLOCK_LIMIT)
+    return min(base * (2 ** max(failures - BLOCK_LIMIT, 0)), MAX_COOLDOWN_SECONDS)
 
 
 def _cooldown_text(seconds):
@@ -3973,6 +3996,110 @@ def clean_tools_report_info(root, scan):
     )
 
 
+def tool_pairs_report_data(scan):
+    """Return the data shown in the skill tool pair report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    tooled = _int(scan.get("tooled_skills"))
+    pairs_total = _int(scan.get("tool_pair_total"))
+    pair_counts = scan.get("tool_pair_counts") or {}
+    rows = []
+    for pair, count in pair_counts.items():
+        pair_count = max(_int(count), 0)
+        if pair_count <= 0:
+            continue
+        share = round(pair_count * 100.0 / tooled, 1) if tooled else 0.0
+        rows.append([str(pair), pair_count, share])
+    rows.sort(key=lambda item: (-item[1], item[0]))
+    rows = rows[:TOOL_PAIRS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "tooled": tooled,
+        "pairs": pairs_total,
+        "rows": rows,
+    }
+
+
+def _tool_pairs_report_needed(data):
+    return (
+        data["total"] >= TOOL_PAIRS_REPORT_MIN_SKILLS
+        and data["tooled"] > 0
+        and data["pairs"] >= TOOL_PAIRS_REPORT_MIN_PAIRS
+    )
+
+
+def tool_pairs_report_text(data):
+    """Return the markdown text of the skill tool pair report."""
+    data = data or {}
+    lines = [
+        "# Skill tool pairs",
+        "",
+        "Tool pairs that appear together in one skill.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('tooled')):,} with tools, "
+        f"{_int(data.get('pairs')):,} tool pairs.",
+        "",
+        f"Top {TOOL_PAIRS_REPORT_LIMIT} tool pairs by skill count.",
+        "",
+        "| Tool pair | Skills | Share of tooled skills |",
+        "| --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for pair, pair_count, share in rows:
+            lines.append(
+                f"| `{_md_cell(pair)}` | {_int(pair_count):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def tool_pairs_report_info(root, scan):
+    """Check the skill tool pair report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "tooled": 0,
+            "pairs": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = tool_pairs_report_data(scan)
+    base = {
+        "total": data["total"],
+        "tooled": data["tooled"],
+        "pairs": data["pairs"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _tool_pairs_report_needed(data):
+        return dict(base, ok=True, detail="no tool pairs report needed yet")
+    path = os.path.join(root, TOOL_PAIRS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == tool_pairs_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['tooled']:,} skills with tools, {data['pairs']:,} tool pairs"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {TOOL_PAIRS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {TOOL_PAIRS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -4600,6 +4727,10 @@ def _load_scan_cache(path, fingerprint):
     clean["tool_clean_counts"] = {
         str(k): _int(v) for k, v in (scan.get("tool_clean_counts") or {}).items()
     }
+    clean["tool_pair_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("tool_pair_counts") or {}).items()
+    }
+    clean["tool_pair_total"] = _int(scan.get("tool_pair_total"))
     clean["tooled_skills"] = _int(scan.get("tooled_skills"))
     clean["risky_tooled_skills"] = _int(scan.get("risky_tooled_skills"))
     clean["warning_tooled_skills"] = _int(scan.get("warning_tooled_skills"))
@@ -4786,6 +4917,10 @@ def _scan_skills(root, opts):
         "tool_clean_counts": {
             str(k): _int(v) for k, v in (result.get("tool_clean_counts") or {}).items()
         },
+        "tool_pair_counts": {
+            str(k): _int(v) for k, v in (result.get("tool_pair_counts") or {}).items()
+        },
+        "tool_pair_total": _int(result.get("tool_pair_total")),
         "tooled_skills": _int(result.get("tooled_skills")),
         "risky_tooled_skills": _int(result.get("risky_tooled_skills")),
         "warning_tooled_skills": _int(result.get("warning_tooled_skills")),
@@ -5664,6 +5799,14 @@ def observe(options=None):
             "detail": clean_tools_report["detail"],
         }
     )
+    tool_pairs_report = tool_pairs_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_tool_pairs_report",
+            "ok": tool_pairs_report["ok"],
+            "detail": tool_pairs_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -5895,6 +6038,12 @@ def observe(options=None):
         "clean_tooled": clean_tools_report["clean_tooled"],
         "tools": clean_tools_report["tools"],
         "report_current": clean_tools_report["report_current"],
+    }
+    metrics["tool_pairs_report"] = {
+        "total": tool_pairs_report["total"],
+        "tooled": tool_pairs_report["tooled"],
+        "pairs": tool_pairs_report["pairs"],
+        "report_current": tool_pairs_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -6753,6 +6902,32 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    tool_pairs_report = metrics.get("tool_pairs_report") or {}
+    tool_pair_skill_total = _int(tool_pairs_report.get("total"))
+    tool_pair_tooled = _int(tool_pairs_report.get("tooled"))
+    tool_pair_count = _int(tool_pairs_report.get("pairs"))
+    if (
+        tool_pair_skill_total >= TOOL_PAIRS_REPORT_MIN_SKILLS
+        and tool_pair_tooled > 0
+        and tool_pair_count >= TOOL_PAIRS_REPORT_MIN_PAIRS
+        and not tool_pairs_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_tool_pairs_report",
+                TOOL_PAIRS_REPORT_PATH,
+                "Write tool pairs report",
+                f"{tool_pair_tooled:,} skills with tools, "
+                f"{tool_pair_count:,} tool pairs; {TOOL_PAIRS_REPORT_PATH} is missing or old",
+                f"{TOOL_PAIRS_REPORT_PATH} lists tool pairs by skill count",
+                0.12,
+                memory,
+                now=now_dt,
+            )
+        )
+
     clean_tags_report = metrics.get("clean_tags_report") or {}
     clean_tag_total = _int(clean_tags_report.get("total"))
     clean_tag_clean = _int(clean_tags_report.get("clean_tagged"))
@@ -6821,6 +6996,7 @@ def decide(observation, memory=None, options=None):
         "write_source_risk_report",
         "write_clean_sources_report",
         "write_tag_pairs_report",
+        "write_tool_pairs_report",
         "write_clean_tags_report",
         "write_clean_tools_report",
         "write_warning_skills_report",
@@ -7143,7 +7319,7 @@ def _compact_memory(raw, now_dt):
             until = parse_ts(item.get("until"))
             if until is None:
                 base = since or now_dt
-                until = base + datetime.timedelta(seconds=BLOCK_COOLDOWN_SECONDS * max(1, failures - 1))
+                until = base + datetime.timedelta(seconds=_block_cooldown_seconds(failures))
                 notes.append(f"added cooldown to {kind} [{context}]")
             if (now_dt - until).total_seconds() > STALE_BLOCK_SECONDS:
                 notes.append(f"dropped stale block {kind} [{context}]")
@@ -8206,6 +8382,40 @@ def _act_write_tag_pairs_report(root, opts, dry_run):
     }
 
 
+def _act_write_tool_pairs_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = tool_pairs_report_data(scan)
+    if not _tool_pairs_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no tool pairs report needed yet"}
+    path = os.path.join(root, TOOL_PAIRS_REPORT_PATH)
+    new_text = tool_pairs_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['tooled']:,} skills with tools, {data['pairs']:,} tool pairs"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"tool pairs report is up to date ({data['pairs']:,} tool pairs)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {TOOL_PAIRS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {TOOL_PAIRS_REPORT_PATH}",
+    }
+
+
 def _act_write_clean_tags_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     data = clean_tags_report_data(scan)
@@ -8637,6 +8847,8 @@ def act(candidate, options=None):
             return _act_write_clean_sources_report(root, opts, dry_run)
         if kind == "write_tag_pairs_report":
             return _act_write_tag_pairs_report(root, opts, dry_run)
+        if kind == "write_tool_pairs_report":
+            return _act_write_tool_pairs_report(root, opts, dry_run)
         if kind == "write_clean_tags_report":
             return _act_write_clean_tags_report(root, opts, dry_run)
         if kind == "write_clean_tools_report":
@@ -8749,7 +8961,7 @@ def learn(candidate, result, options=None):
             since = first_ts or stamp
             raw_cooldown = opts.get("cooldown_seconds")
             base = BLOCK_COOLDOWN_SECONDS if raw_cooldown is None else max(_int(raw_cooldown), 0)
-            cooldown = min(base * max(1, failures - 1), MAX_COOLDOWN_SECONDS)
+            cooldown = _block_cooldown_seconds(failures, base)
             until = format_ts(now_dt + datetime.timedelta(seconds=cooldown))
             found = False
             for item in blocked:
@@ -9104,6 +9316,7 @@ def observation_snapshot(observation):
     tag_pairs_report = metrics.get("tag_pairs_report") or {}
     clean_tags_report = metrics.get("clean_tags_report") or {}
     clean_tools_report = metrics.get("clean_tools_report") or {}
+    tool_pairs_report = metrics.get("tool_pairs_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -9305,6 +9518,12 @@ def observation_snapshot(observation):
             "tools": _int(clean_tools_report.get("tools")),
             "report_current": bool(clean_tools_report.get("report_current")),
         },
+        "tool_pairs_report": {
+            "total": _int(tool_pairs_report.get("total")),
+            "tooled": _int(tool_pairs_report.get("tooled")),
+            "pairs": _int(tool_pairs_report.get("pairs")),
+            "report_current": bool(tool_pairs_report.get("report_current")),
+        },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
     }
@@ -9499,6 +9718,12 @@ def main(argv=None):
             recent_avg_seconds = summary.get("recent_avg_seconds")
             if isinstance(recent_avg_seconds, (int, float)):
                 print(f"  recent avg action time: {recent_avg_seconds:.2f}s")
+            slowest = summary.get("slowest_kind")
+            if isinstance(slowest, dict):
+                print(
+                    f"  slowest kind: {slowest.get('kind')} · "
+                    f"avg {float(slowest.get('avg_seconds', 0.0)):.2f}s"
+                )
             print(
                 f"  confidence: {int(round(summary.get('confidence', 0.0) * 100))}% "
                 f"({summary.get('tries', 0)} tries)"

@@ -57,7 +57,8 @@ def load_matches(
     """Return sorted (score, folder_lower, item) rows for the filters."""
     words = [word.lower() for word in query.split() if word]
     risk_filter = risk.strip().lower() if risk else None
-    tag_filter = tag.strip().lower() if tag else None
+    tag_values = tag if isinstance(tag, (list, tuple)) else [tag]
+    tag_filters = [str(value).strip().lower() for value in tag_values if value and str(value).strip()]
     author_filter = author.strip().lower() if author else None
     source_filter = source.strip().lower() if source else None
     tool_filter = tool.strip().lower() if tool else None
@@ -99,7 +100,7 @@ def load_matches(
         if risk_filter is not None and risk_text != risk_filter:
             return None
         tags_lower = [value.lower() for value in tags]
-        if tag_filter is not None and tag_filter not in tags_lower:
+        if tag_filters and not all(value in tags_lower for value in tag_filters):
             return None
         if author_filter is not None and author_value.strip().lower() != author_filter:
             return None
@@ -355,7 +356,11 @@ def main(argv=None):
     )
     parser.add_argument("words", nargs="*", help="words to find (all must match)")
     parser.add_argument("--risk", help="only skills with this risk value")
-    parser.add_argument("--tag", help="only skills with this tag")
+    parser.add_argument(
+        "--tag",
+        action="append",
+        help="only skills with this tag (repeat for more tags; all must match)",
+    )
     parser.add_argument("--author", help="only skills with this author")
     parser.add_argument("--source", help="only skills with this source")
     parser.add_argument("--tool", help="only skills with this tool")

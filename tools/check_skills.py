@@ -36,6 +36,7 @@ DESCRIPTION_LONG_CHARS = 160
 DESCRIPTION_SHORTEST_LIMIT = 20
 WARNING_SKILLS_LIMIT = 20
 TAG_PAIR_LIMIT = 50
+TOOL_PAIR_LIMIT = 50
 CSV_HEADER = ["level", "kind", "count"]
 
 
@@ -655,6 +656,7 @@ def check_root(root, fix=False, dry_run=False):
     tool_risky_counts = collections.Counter()
     tool_warning_counts = collections.Counter()
     tool_clean_counts = collections.Counter()
+    tool_pair_counts = collections.Counter()
     tooled_skills = 0
     risky_tooled_skills = 0
     warning_tooled_skills = 0
@@ -760,6 +762,10 @@ def check_root(root, fix=False, dry_run=False):
                     tool_warning_counts[tool] += 1
                 if clean_skill:
                     tool_clean_counts[tool] += 1
+            if len(tools) >= 2:
+                for i in range(len(tools)):
+                    for j in range(i + 1, len(tools)):
+                        tool_pair_counts[tools[i] + " + " + tools[j]] += 1
         else:
             untooled_skills += 1
         if body_ok is False:
@@ -894,6 +900,11 @@ def check_root(root, fix=False, dry_run=False):
         sorted(tag_pair_counts.items(), key=lambda item: (-item[1], item[0]))[:TAG_PAIR_LIMIT]
     )
 
+    tool_pair_total = len(tool_pair_counts)
+    tool_pair_top = dict(
+        sorted(tool_pair_counts.items(), key=lambda item: (-item[1], item[0]))[:TOOL_PAIR_LIMIT]
+    )
+
     duplicate_descriptions = []
     for description in sorted(
         description_groups, key=lambda text: (-len(description_groups[text]), text.lower())
@@ -958,6 +969,8 @@ def check_root(root, fix=False, dry_run=False):
         "risky_tooled_skills": risky_tooled_skills,
         "warning_tooled_skills": warning_tooled_skills,
         "clean_tooled_skills": clean_tooled_skills,
+        "tool_pair_counts": tool_pair_top,
+        "tool_pair_total": tool_pair_total,
         "untooled_skills": untooled_skills,
         "empty_body_skills": empty_body_skills,
         "source_counts": source_counts,

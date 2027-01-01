@@ -44,10 +44,10 @@
       "streak": 0
     },
     "write_agent_readme": {
-      "wins": 28,
+      "wins": 29,
       "losses": 0,
-      "tries": 28,
-      "last": "2027-01-01T00:33:06Z",
+      "tries": 29,
+      "last": "2027-01-01T00:43:28Z",
       "streak": 0
     },
     "write_risk_report": {
@@ -65,10 +65,10 @@
       "streak": 0
     },
     "write_overview_report": {
-      "wins": 25,
+      "wins": 26,
       "losses": 0,
-      "tries": 25,
-      "last": "2027-01-01T00:32:59Z",
+      "tries": 26,
+      "last": "2027-01-01T00:43:22Z",
       "streak": 0
     },
     "write_tag_report": {
@@ -238,6 +238,13 @@
       "tries": 1,
       "last": "2027-01-01T00:32:53Z",
       "streak": 0
+    },
+    "write_tool_pairs_report": {
+      "wins": 1,
+      "losses": 0,
+      "tries": 1,
+      "last": "2027-01-01T00:43:17Z",
+      "streak": 0
     }
   },
   "contexts": {
@@ -297,10 +304,10 @@
     },
     "write_agent_readme": {
       ".agent/README.md": {
-        "wins": 28,
+        "wins": 29,
         "losses": 0,
-        "tries": 28,
-        "last": "2027-01-01T00:33:06Z",
+        "tries": 29,
+        "last": "2027-01-01T00:43:28Z",
         "streak": 0
       }
     },
@@ -324,10 +331,10 @@
     },
     "write_overview_report": {
       ".agent/overview.md": {
-        "wins": 25,
+        "wins": 26,
         "losses": 0,
-        "tries": 25,
-        "last": "2027-01-01T00:32:59Z",
+        "tries": 26,
+        "last": "2027-01-01T00:43:22Z",
         "streak": 0
       }
     },
@@ -544,6 +551,15 @@
         "losses": 0,
         "tries": 1,
         "last": "2027-01-01T00:32:53Z",
+        "streak": 0
+      }
+    },
+    "write_tool_pairs_report": {
+      ".agent/skill-tool-pairs.md": {
+        "wins": 1,
+        "losses": 0,
+        "tries": 1,
+        "last": "2027-01-01T00:43:17Z",
         "streak": 0
       }
     }
@@ -1572,13 +1588,49 @@
       "explored": false,
       "detail": "wrote .agent/README.md with 32 files",
       "seconds": 0.002
+    },
+    {
+      "ts": "2027-01-01T00:43:17Z",
+      "kind": "write_tool_pairs_report",
+      "title": "Write tool pairs report",
+      "context": ".agent/skill-tool-pairs.md",
+      "score": 0.075,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 759 skills with tools, 176 tool pairs to .agent/skill-tool-pairs.md",
+      "seconds": 0.314
+    },
+    {
+      "ts": "2027-01-01T00:43:22Z",
+      "kind": "write_overview_report",
+      "title": "Write overview report",
+      "context": ".agent/overview.md",
+      "score": 0.2965831415383937,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote overview of 16,220 skills to .agent/overview.md",
+      "seconds": 0.332
+    },
+    {
+      "ts": "2027-01-01T00:43:28Z",
+      "kind": "write_agent_readme",
+      "title": "Write agent index",
+      "context": ".agent/README.md",
+      "score": 0.3053061751130523,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote .agent/README.md with 33 files",
+      "seconds": 0.002
     }
   ],
   "last_observation": {
-    "timestamp": "2027-01-01T00:34:03Z",
-    "version": "1.38.0",
-    "checks_ok": 45,
-    "checks_total": 47,
+    "timestamp": "2027-01-01T00:43:54Z",
+    "version": "1.39.0",
+    "checks_ok": 46,
+    "checks_total": 48,
     "checks_failed": [
       "skills_check",
       "duplicate_skills"
@@ -1596,8 +1648,8 @@
       "risk_words": 0
     },
     "tests": {
-      "total": 197,
-      "passed": 197,
+      "total": 202,
+      "passed": 202,
       "failed": 0
     },
     "duplicates": {
@@ -1618,11 +1670,11 @@
     },
     "agent_readme": {
       "ok": true,
-      "reports": 31
+      "reports": 32
     },
     "docs_reports": {
       "ok": true,
-      "reports": 31
+      "reports": 32
     },
     "risk_report": {
       "high_critical": 1568,
@@ -1635,7 +1687,7 @@
       "report_current": true
     },
     "overview_report": {
-      "reports": 30,
+      "reports": 31,
       "report_current": true
     },
     "tag_report": {
@@ -1775,6 +1827,12 @@
       "clean": 728,
       "clean_tooled": 728,
       "tools": 42,
+      "report_current": true
+    },
+    "tool_pairs_report": {
+      "total": 16220,
+      "tooled": 759,
+      "pairs": 176,
       "report_current": true
     },
     "errors": [
