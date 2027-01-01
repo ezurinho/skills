@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 28
+SCAN_CACHE_VERSION = 29
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -145,6 +145,10 @@ CLEAN_TAGS_REPORT_PATH = ".agent/skill-clean-tags.md"
 CLEAN_TAGS_REPORT_MIN_SKILLS = 100
 CLEAN_TAGS_REPORT_MIN_TAGS = 10
 CLEAN_TAGS_REPORT_LIMIT = 20
+CLEAN_TOOLS_REPORT_PATH = ".agent/skill-clean-tools.md"
+CLEAN_TOOLS_REPORT_MIN_SKILLS = 100
+CLEAN_TOOLS_REPORT_MIN_TOOLS = 10
+CLEAN_TOOLS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -163,6 +167,7 @@ AGENT_INDEX_FILES = (
     ("skill-clean-tags.md", "Clean skill counts by skill tag."),
     ("skill-tag-pairs.md", "Tag pairs that appear together in one skill."),
     ("skill-tools.md", "Top skill tools and how many skills use them."),
+    ("skill-clean-tools.md", "Clean skill counts by skill tool."),
     ("skill-sources.md", "Top skill sources and authors and how many skills use them."),
     ("skill-dates.md", "Skill dates by year and month and how many skills have no date."),
     ("skill-sizes.md", "SKILL.md file size groups and the largest skill files."),
@@ -599,6 +604,7 @@ def summarize(memory, now=None):
     explore_margin = explore_margin_base + explore_margin_uncertainty + explore_margin_trend
     history = memory.get("history") or []
     avg_seconds = _overall_avg_seconds(memory, now_dt)
+    recent_avg_seconds = _recent_avg_seconds(memory)
     overall_hit = hit_rate(memory)
     recent_summary = _overall_recent(history)
     recent_rate = recent_summary["rate"] if recent_summary["tries"] else None
@@ -691,6 +697,7 @@ def summarize(memory, now=None):
         "tries": tries,
         "last_ts": last_ts,
         "avg_seconds": round(avg_seconds, 3) if avg_seconds is not None else None,
+        "recent_avg_seconds": round(recent_avg_seconds, 3) if recent_avg_seconds is not None else None,
         "per_kind": per_kind,
         "contexts": contexts,
         "explored": _explored_stats(history),
@@ -3855,6 +3862,117 @@ def clean_tags_report_info(root, scan):
     )
 
 
+def clean_tools_report_data(scan):
+    """Return the data shown in the skill clean tool report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    clean = _int(scan.get("clean"))
+    clean_tooled = _int(scan.get("clean_tooled_skills"))
+    clean_counts = scan.get("tool_clean_counts") or {}
+    tool_counts = scan.get("tool_counts") or {}
+    rows = []
+    for tool, count in clean_counts.items():
+        clean_count = max(_int(count), 0)
+        if clean_count <= 0:
+            continue
+        total_count = max(_int(tool_counts.get(tool)), 0)
+        share = round(clean_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(tool), clean_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0].lower()))
+    tool_total = len(rows)
+    rows = rows[:CLEAN_TOOLS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "clean": clean,
+        "clean_tooled": clean_tooled,
+        "tools": tool_total,
+        "rows": rows,
+    }
+
+
+def _clean_tools_report_needed(data):
+    return (
+        data["total"] >= CLEAN_TOOLS_REPORT_MIN_SKILLS
+        and data["clean_tooled"] > 0
+        and data["tools"] >= CLEAN_TOOLS_REPORT_MIN_TOOLS
+    )
+
+
+def clean_tools_report_text(data):
+    """Return the markdown text of the skill clean tool report."""
+    data = data or {}
+    lines = [
+        "# Skill clean tools",
+        "",
+        "Clean skills by tool.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('clean')):,} clean, "
+        f"{_int(data.get('clean_tooled')):,} clean with tools, "
+        f"{_int(data.get('tools')):,} tools with clean skills.",
+        "",
+        f"Top {CLEAN_TOOLS_REPORT_LIMIT} tools by clean skill count.",
+        "",
+        "| Tool | Clean | Total skills | Clean share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for tool, clean_count, total_count, share in rows:
+            lines.append(
+                f"| `{_md_cell(tool)}` | {_int(clean_count):,} | {_int(total_count):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def clean_tools_report_info(root, scan):
+    """Check the skill clean tool report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "clean": 0,
+            "clean_tooled": 0,
+            "tools": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = clean_tools_report_data(scan)
+    base = {
+        "total": data["total"],
+        "clean": data["clean"],
+        "clean_tooled": data["clean_tooled"],
+        "tools": data["tools"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _clean_tools_report_needed(data):
+        return dict(base, ok=True, detail="no clean tools report needed yet")
+    path = os.path.join(root, CLEAN_TOOLS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == clean_tools_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['clean_tooled']:,} clean skills in {data['tools']:,} tools"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {CLEAN_TOOLS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {CLEAN_TOOLS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -4479,9 +4597,13 @@ def _load_scan_cache(path, fingerprint):
     clean["tool_warning_counts"] = {
         str(k): _int(v) for k, v in (scan.get("tool_warning_counts") or {}).items()
     }
+    clean["tool_clean_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("tool_clean_counts") or {}).items()
+    }
     clean["tooled_skills"] = _int(scan.get("tooled_skills"))
     clean["risky_tooled_skills"] = _int(scan.get("risky_tooled_skills"))
     clean["warning_tooled_skills"] = _int(scan.get("warning_tooled_skills"))
+    clean["clean_tooled_skills"] = _int(scan.get("clean_tooled_skills"))
     clean["untooled_skills"] = _int(scan.get("untooled_skills"))
     clean["empty_body_skills"] = [
         str(folder) for folder in (scan.get("empty_body_skills") or []) if isinstance(folder, str)
@@ -4661,9 +4783,13 @@ def _scan_skills(root, opts):
         "tool_warning_counts": {
             str(k): _int(v) for k, v in (result.get("tool_warning_counts") or {}).items()
         },
+        "tool_clean_counts": {
+            str(k): _int(v) for k, v in (result.get("tool_clean_counts") or {}).items()
+        },
         "tooled_skills": _int(result.get("tooled_skills")),
         "risky_tooled_skills": _int(result.get("risky_tooled_skills")),
         "warning_tooled_skills": _int(result.get("warning_tooled_skills")),
+        "clean_tooled_skills": _int(result.get("clean_tooled_skills")),
         "untooled_skills": _int(result.get("untooled_skills")),
         "empty_body_skills": [str(folder) for folder in (result.get("empty_body_skills") or [])],
         "source_counts": {str(k): _int(v) for k, v in (result.get("source_counts") or {}).items()},
@@ -5530,6 +5656,14 @@ def observe(options=None):
             "detail": clean_tags_report["detail"],
         }
     )
+    clean_tools_report = clean_tools_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_clean_tools_report",
+            "ok": clean_tools_report["ok"],
+            "detail": clean_tools_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -5754,6 +5888,13 @@ def observe(options=None):
         "clean_tagged": clean_tags_report["clean_tagged"],
         "tags": clean_tags_report["tags"],
         "report_current": clean_tags_report["report_current"],
+    }
+    metrics["clean_tools_report"] = {
+        "total": clean_tools_report["total"],
+        "clean": clean_tools_report["clean"],
+        "clean_tooled": clean_tools_report["clean_tooled"],
+        "tools": clean_tools_report["tools"],
+        "report_current": clean_tools_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -6638,6 +6779,32 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    clean_tools_report = metrics.get("clean_tools_report") or {}
+    clean_tool_total = _int(clean_tools_report.get("total"))
+    clean_tool_clean = _int(clean_tools_report.get("clean_tooled"))
+    clean_tool_count = _int(clean_tools_report.get("tools"))
+    if (
+        clean_tool_total >= CLEAN_TOOLS_REPORT_MIN_SKILLS
+        and clean_tool_clean > 0
+        and clean_tool_count >= CLEAN_TOOLS_REPORT_MIN_TOOLS
+        and not clean_tools_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_clean_tools_report",
+                CLEAN_TOOLS_REPORT_PATH,
+                "Write clean tools report",
+                f"{clean_tool_clean:,} clean skills in "
+                f"{clean_tool_count:,} tools; {CLEAN_TOOLS_REPORT_PATH} is missing or old",
+                f"{CLEAN_TOOLS_REPORT_PATH} lists clean skills by tool",
+                0.11,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -6655,6 +6822,7 @@ def decide(observation, memory=None, options=None):
         "write_clean_sources_report",
         "write_tag_pairs_report",
         "write_clean_tags_report",
+        "write_clean_tools_report",
         "write_warning_skills_report",
         "write_warning_tags_report",
         "write_warning_tools_report",
@@ -8072,6 +8240,40 @@ def _act_write_clean_tags_report(root, opts, dry_run):
     }
 
 
+def _act_write_clean_tools_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = clean_tools_report_data(scan)
+    if not _clean_tools_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no clean tools report needed yet"}
+    path = os.path.join(root, CLEAN_TOOLS_REPORT_PATH)
+    new_text = clean_tools_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['clean_tooled']:,} clean skills in {data['tools']:,} tools"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"clean tools report is up to date ({data['tools']:,} tools)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {CLEAN_TOOLS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {CLEAN_TOOLS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -8437,6 +8639,8 @@ def act(candidate, options=None):
             return _act_write_tag_pairs_report(root, opts, dry_run)
         if kind == "write_clean_tags_report":
             return _act_write_clean_tags_report(root, opts, dry_run)
+        if kind == "write_clean_tools_report":
+            return _act_write_clean_tools_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -8756,11 +8960,16 @@ def _scope_avg_seconds(memory, kind, context, now_dt=None):
 
     Newer runs count more and old runs fade with the same time weight as the
     learned rate, so one slow run from long ago no longer slows a scope forever.
-    Failed runs are skipped, so one slow failure no longer slows a scope either.
+    Failed runs and no-op wins are skipped, so one slow failure or no-op win
+    no longer slows a scope either.
     """
     entries = []
     for entry in _scope_entries((memory or {}).get("history") or [], kind, context):
-        if not isinstance(entry, dict) or entry.get("ok") is False:
+        if (
+            not isinstance(entry, dict)
+            or entry.get("ok") is False
+            or entry.get("changed") is False
+        ):
             continue
         seconds = entry.get("seconds")
         if isinstance(seconds, bool) or not isinstance(seconds, (int, float)) or seconds < 0:
@@ -8772,17 +8981,42 @@ def _scope_avg_seconds(memory, kind, context, now_dt=None):
 def _overall_avg_seconds(memory, now_dt=None):
     """Return the recent average action time across every kind from history, or None.
 
-    Failed runs are skipped, so one slow failure does not skew the overall time.
+    Failed runs and no-op wins are skipped, so one slow failure or no-op win
+    does not skew the overall time.
     """
     entries = []
     for entry in (memory or {}).get("history") or []:
-        if not isinstance(entry, dict) or entry.get("ok") is False:
+        if (
+            not isinstance(entry, dict)
+            or entry.get("ok") is False
+            or entry.get("changed") is False
+        ):
             continue
         seconds = entry.get("seconds")
         if isinstance(seconds, bool) or not isinstance(seconds, (int, float)) or seconds < 0:
             continue
         entries.append(entry)
     return _weighted_avg_seconds(entries, now_dt)
+
+
+def _recent_avg_seconds(memory, limit=RECENT_TREND_LIMIT):
+    """Return the plain average action time for the last changed wins, or None."""
+    entries = []
+    for entry in (memory or {}).get("history") or []:
+        if (
+            not isinstance(entry, dict)
+            or entry.get("ok") is False
+            or entry.get("changed") is False
+        ):
+            continue
+        seconds = entry.get("seconds")
+        if isinstance(seconds, bool) or not isinstance(seconds, (int, float)) or seconds < 0:
+            continue
+        entries.append(seconds)
+    if not entries:
+        return None
+    window = entries[-limit:]
+    return sum(window) / len(window)
 
 
 def _pick_candidate(candidates, memory):
@@ -8869,6 +9103,7 @@ def observation_snapshot(observation):
     clean_sources_report = metrics.get("clean_sources_report") or {}
     tag_pairs_report = metrics.get("tag_pairs_report") or {}
     clean_tags_report = metrics.get("clean_tags_report") or {}
+    clean_tools_report = metrics.get("clean_tools_report") or {}
     errors = list(observation.get("errors") or [])
     return {
         "timestamp": observation.get("timestamp"),
@@ -9063,6 +9298,13 @@ def observation_snapshot(observation):
             "tags": _int(clean_tags_report.get("tags")),
             "report_current": bool(clean_tags_report.get("report_current")),
         },
+        "clean_tools_report": {
+            "total": _int(clean_tools_report.get("total")),
+            "clean": _int(clean_tools_report.get("clean")),
+            "clean_tooled": _int(clean_tools_report.get("clean_tooled")),
+            "tools": _int(clean_tools_report.get("tools")),
+            "report_current": bool(clean_tools_report.get("report_current")),
+        },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
     }
@@ -9254,6 +9496,9 @@ def main(argv=None):
             avg_seconds = summary.get("avg_seconds")
             if isinstance(avg_seconds, (int, float)):
                 print(f"  avg action time: {avg_seconds:.2f}s")
+            recent_avg_seconds = summary.get("recent_avg_seconds")
+            if isinstance(recent_avg_seconds, (int, float)):
+                print(f"  recent avg action time: {recent_avg_seconds:.2f}s")
             print(
                 f"  confidence: {int(round(summary.get('confidence', 0.0) * 100))}% "
                 f"({summary.get('tries', 0)} tries)"

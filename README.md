@@ -3,7 +3,7 @@
 Agent skills collected by the Capy crew. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
-Current version: 1.37.0
+Current version: 1.38.0
 
 ## Layout
 
@@ -86,6 +86,7 @@ skills with the fewest errors and warnings first. The default is relevance. Add 
 `--limit 0` to show every match. The default limit is 20. Use
 `--missing tags`, `--missing tools`, `--missing source`, `--missing author`,
 `--missing date` or `--missing risk` to find skills without that field.
+Add `--clean` to show only skills with no errors and no warnings.
 See `tools/README.md` for all flags.
 
 Count skills by risk and tag with `--counts`:
@@ -106,6 +107,7 @@ python tools/list_by_tag.py security --source community --tool claude-code
 python tools/list_by_tag.py security --author renat
 python tools/list_by_tag.py --missing source --top 5
 python tools/list_by_tag.py web --sort risk
+python tools/list_by_tag.py --clean --top 5
 ```
 
 Add `--sort name`, `--sort risk`, `--sort date`, `--sort author`,
@@ -116,6 +118,7 @@ field go last. `--sort warnings` puts skills with the most warnings first,
 puts skills with the fewest errors and warnings first.
 Add `--missing tags`, `--missing tools`, `--missing source`, `--missing author`,
 `--missing date` or `--missing risk` to filter tag counts and tag lists too.
+Add `--clean` to count or list only skills with no errors and no warnings.
 
 ## Check the library
 
@@ -159,8 +162,8 @@ runs one loop:
   README agent section, tools docs, docs commands and flags, CHANGELOG
   history, duplicate skill names, skill errors report, skill warnings
   report, skill folder names report, skill tag report, skill tag pairs
-  report, skill clean tags report, skill tool report,
-  skill source report, skill date report, skill size report, skill
+  report, skill clean tags report, skill tool report, skill clean tools
+  report, skill source report, skill date report, skill size report, skill
   coverage report, skill description lengths report, skill source risks
   report, skill clean sources report, skill warning skills report, skill warning tags report, skill
   warning tools report, skill warning sources report, skill warning authors
@@ -174,7 +177,7 @@ runs one loop:
   the high and critical risk skills, the duplicate descriptions (at least
   30 characters), the tag, tool, source, author, date, size and coverage
   counts, the tag pairs that appear together, the clean counts by tag,
-  the description length
+  the clean counts by tool, the description length
   groups, the shortest descriptions, the
   high and critical counts by source, the clean counts by source, the high and critical counts by
   tag, the high and critical counts by author, the high and critical
@@ -196,7 +199,7 @@ runs one loop:
   its time-weighted tries, so a scope with few or old tries leans on the
   kind rate. The skill errors report, the skill warnings report, the risk
   report, the duplicate description report, the tag report, the tag pairs
-  report, the clean tags report, the tool report,
+  report, the clean tags report, the tool report, the clean tools report,
   the source report, the date report, the size report, the coverage report,
   the description length report, the source risk report, the clean
   sources report, the warning skills report, the warning tags report, the warning tools report, the
@@ -215,7 +218,10 @@ runs one loop:
   skills, and shows the top 20 tags by clean skill count with total skills
   and clean share. The tool
   report is written once ten or more different tools exist and shows the
-  top 20 tools. The source report is written once ten or more different
+  top 20 tools. The clean tools report is written once 100 or more skills
+  exist and ten or more tools have clean skills, and shows the top 20
+  tools by clean skill count with total skills and clean share. The source
+  report is written once ten or more different
   sources or authors exist and shows the top 20 sources and top 20 authors.
   The date report is written once skills span three or more months or two
   or more years and shows the dates by year and month plus the missing date
@@ -266,7 +272,7 @@ runs one loop:
   within a near tie, the agent tries the scope with fewer active failures,
   then fewer recent tries; old tries fade too. If the failure state and
   tries are equal, the agent prefers the scope with the higher learned
-  rate, then the lower recent average action time from history, then the
+  rate, then the lower weighted average action time from history, then the
   older last attempt from history. The gap starts at
   0.04 when the agent has no recent outcomes and narrows
   toward 0.02 as its confidence grows; old outcomes fade, so confidence
@@ -312,7 +318,9 @@ runs one loop:
   more skills exist and a clean skill has a source), write
   `.agent/skill-clean-tags.md` (clean skill counts by tag and the top 20
   tags by clean skill count, once 100 or more skills exist and ten or more
-  tags have clean skills), write
+  tags have clean skills), write `.agent/skill-clean-tools.md` (clean
+  skill counts by tool and the top 20 tools by clean skill count, once 100
+  or more skills exist and ten or more tools have clean skills), write
   `.agent/skill-warning-skills.md` (warning counts per skill and the top 20
   skills with the most warnings, once 100 or more skills exist and a skill
   has warnings), write `.agent/skill-warning-tags.md` (warning counts by
@@ -357,9 +365,10 @@ runs one loop:
   idle action drifts back to the neutral rate. A win that changed nothing
   counts half in the recency rate, so real fixes weigh more than no-op
   wins. The average action time uses the same recency and time weights on
-  successful outcomes only, so one old slow or failed run no longer slows
-  a scope forever. The near-tie rank uses one time snapshot, so tiny clock
-  drift cannot break a tie. History keeps the
+  successful outcomes that changed something, so one old slow, failed or
+  no-op run no longer slows a scope forever. The recent average action
+  time uses the last 10 changed wins with no decay. The near-tie rank uses
+  one time snapshot, so tiny clock drift cannot break a tie. History keeps the
   action title, whether it changed anything and
   how many seconds it took, and marks actions picked while a higher one was
   blocked or on a near tie with fewer tries. The memory health check checks
@@ -370,7 +379,8 @@ runs one loop:
   health, the overall confidence and the explore confidence with weighted
   tries, the explore margin with base, uncertainty and trend when the
   recent raw win rate drops below the overall hit rate, the last run time,
-  the overall average action time, the recent confidence with weighted tries
+  the overall average action time, the recent average action time, the
+  recent confidence with weighted tries
   and
   recent win rate with wins and tries for each kind and scope, the explored
   wins and tries, the overall recent wins
@@ -388,7 +398,8 @@ runs one loop:
   report, risk report, duplicate description report, overview report, tag
   report, tool report, source report, date report, size report, coverage
   report, description length report, source risk report, clean sources
-  report, tag pairs report, clean tags report, warning skills report, warning tags report,
+  report, tag pairs report, clean tags report, clean tools report,
+  warning skills report, warning tags report,
   warning tools report, warning sources report,
   warning authors report, tag risk report, author risk report, tool risk
   report, date risk report, warning dates report, risk warnings report and
@@ -409,7 +420,7 @@ Memory file: `.agent/memory.json` (committed). Dry run writes nothing and
 does not change memory. `status` shows the last action title, the overall
 confidence, the explore confidence with weighted tries, the explore margin
 with base, uncertainty and trend when active, the last run time, the overall average action
-time, the memory health, the recent confidence with weighted tries and
+time, the recent average action time, the memory health, the recent confidence with weighted tries and
 recent win
 rate with wins and tries for each kind and scope, the explored wins and
 tries, the overall
@@ -423,7 +434,7 @@ the failed check names from the last observation.
 Example report line:
 
 ```text
-agent: Write agent index · hit rate 100% (84/84) · 0 blocked
+agent: Write agent index · hit rate 100% (87/87) · 0 blocked
 ```
 
 The agent module is `tools/agent.py`. It exposes `observe`, `decide`,

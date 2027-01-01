@@ -52,6 +52,7 @@ def load_matches(
     tool=None,
     sort="relevance",
     missing=None,
+    clean=False,
 ):
     """Return sorted (score, folder_lower, item) rows for the filters."""
     words = [word.lower() for word in query.split() if word]
@@ -119,6 +120,12 @@ def load_matches(
         if any(word not in haystack for word in words):
             return None
 
+        errors = warnings = None
+        if clean or sort_mode in ("warnings", "errors", "clean"):
+            errors, warnings = check_skills.check_skill(folder, fields, multiline, fm_error)
+            if clean and (errors or warnings):
+                return None
+
         score = 0
         if words:
             name_text = (folder + " " + front_name).lower()
@@ -141,15 +148,13 @@ def load_matches(
             "date_added": date_value.strip(),
             "path": folder + "/SKILL.md",
         }
-        if sort_mode in ("warnings", "errors", "clean"):
-            errors, warnings = check_skills.check_skill(folder, fields, multiline, fm_error)
-            if sort_mode == "warnings":
-                item["warnings"] = len(warnings)
-            elif sort_mode == "errors":
-                item["errors"] = len(errors)
-            else:
-                item["errors"] = len(errors)
-                item["warnings"] = len(warnings)
+        if clean or sort_mode == "clean":
+            item["errors"] = len(errors)
+            item["warnings"] = len(warnings)
+        elif sort_mode == "warnings":
+            item["warnings"] = len(warnings)
+        elif sort_mode == "errors":
+            item["errors"] = len(errors)
         return (score, folder.lower(), item)
 
     matches = [row for row in map_skills(root, check_one) if row is not None]
@@ -229,6 +234,7 @@ def search_skills(
     limit=20,
     sort="relevance",
     missing=None,
+    clean=False,
 ):
     """Return (results, total_matches) for the given search."""
     matches = load_matches(
@@ -241,6 +247,7 @@ def search_skills(
         tool=tool,
         sort=sort,
         missing=missing,
+        clean=clean,
     )
     total = len(matches)
     results = [item[2] for item in matches]
@@ -250,7 +257,7 @@ def search_skills(
 
 
 def count_skills(
-    root, query="", risk=None, tag=None, author=None, source=None, tool=None, missing=None
+    root, query="", risk=None, tag=None, author=None, source=None, tool=None, missing=None, clean=False
 ):
     """Return counts by risk and tag for all matching skills."""
     matches = load_matches(
@@ -262,6 +269,7 @@ def count_skills(
         source=source,
         tool=tool,
         missing=missing,
+        clean=clean,
     )
     risk_counts = collections.Counter()
     tag_counts = collections.Counter()
@@ -357,6 +365,11 @@ def main(argv=None):
         help="only skills without this field: tags, tools, source, author, date or risk",
     )
     parser.add_argument(
+        "--clean",
+        action="store_true",
+        help="only skills with no errors and no warnings",
+    )
+    parser.add_argument(
         "--limit",
         type=int,
         default=20,
@@ -406,6 +419,7 @@ def main(argv=None):
             source=args.source,
             tool=args.tool,
             missing=args.missing,
+            clean=args.clean,
         )
         if args.json:
             tags = list(counts["tags"].items())
@@ -432,6 +446,7 @@ def main(argv=None):
         limit=args.limit,
         sort=args.sort,
         missing=args.missing,
+        clean=args.clean,
     )
     if args.json:
         print(json.dumps(results, indent=2, ensure_ascii=False))

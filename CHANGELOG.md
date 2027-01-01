@@ -2,6 +2,45 @@
 
 All notable changes to this repo.
 
+## 1.38.0 - 2026-12-31
+
+- Add a new report `.agent/skill-clean-tools.md` with clean skills by tool:
+  the top 20 tools by clean skill count with total skills and clean share.
+  It is written once 100 or more skills exist and ten or more tools have
+  clean skills.
+- Add the `skill_clean_tools_report` check and the
+  `write_clean_tools_report` action. The skill scan now counts clean
+  skills by tool in `tool_clean_counts` and `clean_tooled_skills`, and
+  keeps them in scan cache v29.
+- Improve learning and status: the average action time now skips failed
+  runs and no-op wins, and `status` shows the recent average action time
+  for the last 10 changed wins.
+- Add `--clean` to `find_skill.py` and `list_by_tag.py` to show only
+  skills with no errors and no warnings.
+- The observation snapshot keeps the clean tools report state.
+- Add 4 tests to `tools/test_tools.py` (197 in total).
+- Real agent run: wrote `.agent/skill-clean-tools.md` (16,220 skills:
+  728 clean, 728 clean with tools, 42 tools with clean skills; top tools:
+  `cursor` 512 (99.6%), `claude` 487 (99.6%), `codex` 474 (99.8%),
+  `gemini` 378 (99.5%), `claude-code` 112 (100.0%), `antigravity` 106
+  (100.0%), `codex-cli` 99 (100.0%), `gemini-cli` 72 (100.0%)),
+  `.agent/overview.md` (16,220 skills and 30 reports) and
+  `.agent/README.md` with 32 files. Report lines:
+  `agent: Write clean tools report · hit rate 100% (85/85) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (86/86) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (87/87) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (87/87) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.44s`,
+  `confidence: 96% (87 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (87 history entries, 0 blocked) and 45/47 checks ok (failed:
+  `skills_check`, `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-clean-tools.md` for 1.38.0.
+
 ## 1.37.0 - 2026-12-31
 
 - Add a new report `.agent/skill-clean-tags.md` with clean skills by tag:

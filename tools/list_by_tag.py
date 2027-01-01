@@ -23,10 +23,10 @@ def clean_tags(tags):
     return result
 
 
-def tag_counts(root, risk=None, source=None, tool=None, author=None, missing=None):
+def tag_counts(root, risk=None, source=None, tool=None, author=None, missing=None, clean=False):
     """Return (total_skills, {tag: count}) sorted by count then tag."""
     counts = find_skill.count_skills(
-        root, risk=risk, source=source, tool=tool, author=author, missing=missing
+        root, risk=risk, source=source, tool=tool, author=author, missing=missing, clean=clean
     )
     return counts["total"], counts["tags"]
 
@@ -41,6 +41,7 @@ def list_by_tags(
     limit=0,
     sort="relevance",
     missing=None,
+    clean=False,
 ):
     """Return (items, total) for skills that have every tag in tags."""
     wanted = clean_tags(tags)
@@ -56,6 +57,7 @@ def list_by_tags(
         limit=0,
         sort=sort,
         missing=missing,
+        clean=clean,
     )
     if len(wanted) > 1:
         rest = wanted[1:]
@@ -70,7 +72,7 @@ def list_by_tags(
 
 
 def print_tag_index(
-    total, counts, top=50, risk=None, source=None, tool=None, author=None, missing=None
+    total, counts, top=50, risk=None, source=None, tool=None, author=None, missing=None, clean=False
 ):
     """Print the tag index as short text."""
     filters = []
@@ -84,6 +86,8 @@ def print_tag_index(
         filters.append("author " + author.strip())
     if missing:
         filters.append("missing " + missing.strip().lower())
+    if clean:
+        filters.append("clean")
     if filters:
         print("Skills with " + " and ".join(filters) + ": %s" % f"{total:,}")
     else:
@@ -102,10 +106,10 @@ def print_tag_index(
         print("  %-*s  %s" % (width, name, f"{count:,}"))
 
 
-def print_items(items, total, wanted, limit=0):
+def print_items(items, total, wanted, limit=0, clean=False):
     """Print skills for a tag search as short lines."""
     if not items:
-        print("No skills found.")
+        print("No clean skills found." if clean else "No skills found.")
         return
     for item in items:
         risk = item["risk"] or find_skill.NO_RISK
@@ -117,10 +121,11 @@ def print_items(items, total, wanted, limit=0):
     noun = "skill" if total == 1 else "skills"
     label = "tag" if len(wanted) == 1 else "tags"
     names = ", ".join(wanted)
+    suffix = " (clean)" if clean else ""
     if len(items) < total:
-        print("Showing %d of %d %s with %s: %s." % (len(items), total, noun, label, names))
+        print("Showing %d of %d %s with %s: %s%s." % (len(items), total, noun, label, names, suffix))
     else:
-        print("Found %d %s with %s: %s." % (total, noun, label, names))
+        print("Found %d %s with %s: %s%s." % (total, noun, label, names, suffix))
 
 
 def main(argv=None):
@@ -145,6 +150,11 @@ def main(argv=None):
         "--missing",
         choices=find_skill.MISSING_FIELDS,
         help="only skills without this field: tags, tools, source, author, date or risk",
+    )
+    parser.add_argument(
+        "--clean",
+        action="store_true",
+        help="only skills with no errors and no warnings",
     )
     parser.add_argument(
         "--sort",
@@ -188,6 +198,7 @@ def main(argv=None):
             tool=args.tool,
             author=args.author,
             missing=args.missing,
+            clean=args.clean,
         )
         shown = list(counts.items())
         if args.top > 0:
@@ -205,6 +216,7 @@ def main(argv=None):
                 args.tool,
                 args.author,
                 args.missing,
+                args.clean,
             )
         return 0
 
@@ -219,11 +231,12 @@ def main(argv=None):
         limit=args.limit,
         sort=args.sort,
         missing=args.missing,
+        clean=args.clean,
     )
     if args.json:
         print(json.dumps(items, indent=2, ensure_ascii=False))
     else:
-        print_items(items, total, wanted, args.limit)
+        print_items(items, total, wanted, args.limit, args.clean)
     return 0
 
 
