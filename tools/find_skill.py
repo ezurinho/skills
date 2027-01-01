@@ -14,7 +14,7 @@ from skill_meta import map_skills, read_front_matter  # noqa: E402
 DEFAULT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SNIPPET_CHARS = 160
 NO_RISK = "no risk"
-SORT_MODES = ("relevance", "name", "risk", "date", "author", "source", "tool", "warnings", "errors")
+SORT_MODES = ("relevance", "name", "risk", "date", "author", "source", "tool", "warnings", "errors", "clean")
 MISSING_FIELDS = ("tags", "tools", "source", "author", "date", "risk")
 RISK_SORT_ORDER = {
     "critical": 0,
@@ -141,12 +141,15 @@ def load_matches(
             "date_added": date_value.strip(),
             "path": folder + "/SKILL.md",
         }
-        if sort_mode in ("warnings", "errors"):
+        if sort_mode in ("warnings", "errors", "clean"):
             errors, warnings = check_skills.check_skill(folder, fields, multiline, fm_error)
             if sort_mode == "warnings":
                 item["warnings"] = len(warnings)
+            elif sort_mode == "errors":
+                item["errors"] = len(errors)
             else:
                 item["errors"] = len(errors)
+                item["warnings"] = len(warnings)
         return (score, folder.lower(), item)
 
     matches = [row for row in map_skills(root, check_one) if row is not None]
@@ -198,6 +201,14 @@ def load_matches(
         matches.sort(
             key=lambda item: (
                 -item[2].get("errors", 0),
+                RISK_SORT_ORDER.get(item[2]["risk"] or NO_RISK, 7),
+                item[1],
+            )
+        )
+    elif sort_mode == "clean":
+        matches.sort(
+            key=lambda item: (
+                item[2].get("errors", 0) + item[2].get("warnings", 0),
                 RISK_SORT_ORDER.get(item[2]["risk"] or NO_RISK, 7),
                 item[1],
             )
@@ -298,10 +309,22 @@ def print_results(results, total):
     for item in results:
         risk = item["risk"] or NO_RISK
         head = "%s  [%s]" % (item["name"], risk)
-        if "warnings" in item:
+        if "errors" in item and "warnings" in item:
+            errors = item["errors"]
+            warnings = item["warnings"]
+            if errors + warnings == 0:
+                head += "  clean"
+            else:
+                head += "  %d error%s, %d warning%s" % (
+                    errors,
+                    "" if errors == 1 else "s",
+                    warnings,
+                    "" if warnings == 1 else "s",
+                )
+        elif "warnings" in item:
             count = item["warnings"]
             head += "  %d warning%s" % (count, "" if count == 1 else "s")
-        if "errors" in item:
+        elif "errors" in item:
             count = item["errors"]
             head += "  %d error%s" % (count, "" if count == 1 else "s")
         print(head)
@@ -354,7 +377,7 @@ def main(argv=None):
         "--sort",
         choices=SORT_MODES,
         default="relevance",
-        help="order for skill list: relevance, name, risk, date, author, source, tool, warnings or errors (default: relevance)",
+        help="order for skill list: relevance, name, risk, date, author, source, tool, warnings, errors or clean (default: relevance)",
     )
     parser.add_argument("--json", action="store_true", help="print JSON")
     parser.add_argument(

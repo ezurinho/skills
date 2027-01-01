@@ -29,6 +29,7 @@ python tools/find_skill.py --source community --limit 10
 python tools/find_skill.py --tool claude-code
 python tools/find_skill.py --missing tags --counts
 python tools/find_skill.py security --sort risk --limit 5
+python tools/find_skill.py security --sort clean --limit 5
 python tools/find_skill.py web --json
 ```
 
@@ -42,7 +43,7 @@ Every word in the search must match. Words are not case sensitive.
 | `--source SOURCE` | Only skills with this source. |
 | `--tool TOOL` | Only skills with this tool. |
 | `--missing FIELD` | Only skills without this field: tags, tools, source, author, date or risk. |
-| `--sort MODE` | Order for the skill list: relevance (default), name, risk, date, author, source, tool, warnings or errors. Warnings and errors go from most to fewest, then risk. Empty values go last. |
+| `--sort MODE` | Order for the skill list: relevance (default), name, risk, date, author, source, tool, warnings, errors or clean. Warnings and errors go from most to fewest, clean goes from fewest errors and warnings, then risk. Empty values go last. |
 | `--limit N` | How many skills to show. Default is 20. Use 0 for all. |
 | `--counts` | Show counts by risk and tag instead of a skill list. |
 | `--top N` | How many tags `--counts` shows. Default is 20. Use 0 for all. |
@@ -86,6 +87,7 @@ python tools/list_by_tag.py security --source community --tool claude-code
 python tools/list_by_tag.py security --author renat
 python tools/list_by_tag.py --missing source --top 5
 python tools/list_by_tag.py web --sort risk
+python tools/list_by_tag.py web --sort clean
 python tools/list_by_tag.py --top 0 --json   # all tags as JSON
 ```
 
@@ -96,7 +98,7 @@ python tools/list_by_tag.py --top 0 --json   # all tags as JSON
 | `--tool TOOL` | Only count or list skills with this tool. |
 | `--author NAME` | Only count or list skills with this author. |
 | `--missing FIELD` | Only count or list skills without this field: tags, tools, source, author, date or risk. |
-| `--sort MODE` | Order for the skill list: relevance (default), name, risk, date, author, source, tool, warnings or errors. Warnings and errors go from most to fewest, then risk. Empty values go last. |
+| `--sort MODE` | Order for the skill list: relevance (default), name, risk, date, author, source, tool, warnings, errors or clean. Warnings and errors go from most to fewest, clean goes from fewest errors and warnings, then risk. Empty values go last. |
 | `--top N` | How many tags the index shows. Default is 50. Use 0 for all. |
 | `--limit N` | How many skills to show for a tag. Default is 0 (all). |
 | `--json` | Print JSON instead of text. |
@@ -169,8 +171,10 @@ risk level in `risk_warning_counts`. The check also counts skill tags in
 `tag_counts` (lowercase tag to
 skill count), high and critical risk skills by tag in `tag_risky_counts`,
 warning skills by tag in `tag_warning_counts`, tag pairs in
-`tag_pair_counts` and `tag_pair_total`, `tagged_skills`,
-`risky_tagged_skills`, `warning_tagged_skills` and `untagged_skills`, skill tools in
+`tag_pair_counts` and `tag_pair_total`, clean skills by tag in
+`tag_clean_counts`, `tagged_skills`,
+`risky_tagged_skills`, `warning_tagged_skills`, `clean_tagged_skills` and
+`untagged_skills`, skill tools in
 `tool_counts`, high and critical risk skills by tool in `tool_risky_counts`,
 warning skills by tool in `tool_warning_counts`, `tooled_skills`,
 `risky_tooled_skills`, `warning_tooled_skills` and `untooled_skills`, sources in
@@ -219,7 +223,7 @@ checks, picks one safe action, applies it and saves the result:
   skill scan (with a scan cache), README count, version and agent section,
   tools README, docs commands and flags, CHANGELOG history, duplicate skill
   names, skill errors report, skill warnings report, skill folder names
-  report, skill tag report, skill tag pairs report, skill tool report, skill source report, skill
+  report, skill tag report, skill tag pairs report, skill clean tags report, skill tool report, skill source report, skill
   date report, skill size report, skill coverage report, skill description
   lengths report, skill source risks report, skill clean sources report,
   skill warning skills report,
@@ -234,6 +238,7 @@ checks, picks one safe action, applies it and saves the result:
   the duplicate descriptions (at least 30 characters), the tag, tool,
   source, author, date, size and coverage counts, the description length
   groups, the shortest descriptions, the tag pairs that appear together,
+  the clean counts by tag,
   the high and critical counts by
   source, the high and critical counts by tag, the high and critical
   counts by author, the high and critical counts by tool, the high and
@@ -254,7 +259,7 @@ checks, picks one safe action, applies it and saves the result:
   time-weighted tries, so a scope with few or old tries leans on the kind
   rate. The skill errors report, the skill warnings report, the risk report,
   the duplicate description report, the tag report, the tag pairs report,
-  the tool report, the
+  the clean tags report, the tool report, the
   source report, the date report, the size report, the coverage report, the
   description length report, the source risk report, the clean sources
   report, the warning skills report, the warning tags report, the warning tools report, the warning
@@ -269,7 +274,10 @@ checks, picks one safe action, applies it and saves the result:
   ten or more different tags exist and shows the top 50 tags. The tag pairs
   report is written once 100 or more skills exist, a skill has tags and
   three or more tag pairs exist, and shows the top 20 tag pairs by skill
-  count with share of tagged skills. The tool
+  count with share of tagged skills. The clean tags report is written once
+  100 or more skills exist and ten or more tags have clean skills, and
+  shows the top 20 tags by clean skill count with total skills and clean
+  share. The tool
   report is written once ten or more different tools exist and shows the
   top 20 tools. The source report is written once ten or more different
   sources or authors exist and shows the top 20 sources and top 20 authors.
@@ -366,6 +374,9 @@ checks, picks one safe action, applies it and saves the result:
   once 100 or more skills exist and a high or critical skill exists), write
   `.agent/skill-clean-sources.md` (clean skill counts by source, once 100 or
   more skills exist and a clean skill has a source), write
+  `.agent/skill-clean-tags.md` (clean skill counts by tag and the top 20
+  tags by clean skill count, once 100 or more skills exist and ten or more
+  tags have clean skills), write
   `.agent/skill-warning-skills.md` (warning counts per skill and the top 20
   skills with the most warnings, once 100 or more skills exist and a skill
   has warnings), write `.agent/skill-warning-tags.md` (warning counts by
@@ -409,8 +420,10 @@ checks, picks one safe action, applies it and saves the result:
   Outcomes older than 30 days fade with a 30-day half-life, so an idle
   action drifts back to the neutral rate. A win that changed nothing counts
   half in the recency rate, so real fixes weigh more than no-op wins. The
-  average action time uses the same recency and time weights, so one old
-  slow run no longer slows a scope forever.
+  average action time uses the same recency and time weights on successful
+  outcomes only, so one old slow or failed run no longer slows a scope
+  forever. The near-tie rank uses one time snapshot, so tiny clock drift
+  cannot break a tie.
   History keeps the action title, whether it changed anything and how many
   seconds it took, and marks actions picked while a higher one was blocked
   or on a near tie with fewer tries. The memory health check checks the
@@ -435,8 +448,8 @@ checks, picks one safe action, applies it and saves the result:
   memory, with the checks total and the docs report, risk report, duplicate
   description report, overview report, tag report, tool report, source
   report, date report, size report, coverage report, description length
-  report, source risk report, clean sources report, tag pairs report,
-  warning skills report, warning tags report,
+  report, source risk report, clean sources report, tag pairs report, clean
+  tags report, warning skills report, warning tags report,
   warning tools report, warning sources report, warning authors report, tag
   risk report, author risk report, tool risk report, date risk report,
   warning dates report, risk warnings report and warning pairs report
@@ -470,6 +483,7 @@ skill errors report is `.agent/skill-errors.md`, the skill warnings report
 is `.agent/skill-warnings.md`, the skill names report is
 `.agent/skill-names.md`, the skill tag report is `.agent/skill-tags.md`, the
 skill tag pairs report is `.agent/skill-tag-pairs.md`, the
+skill clean tags report is `.agent/skill-clean-tags.md`, the
 skill tool report is `.agent/skill-tools.md`, the skill source report is
 `.agent/skill-sources.md`, the skill date report is
 `.agent/skill-dates.md`, the skill size report is `.agent/skill-sizes.md`,
@@ -493,7 +507,7 @@ of the agent files once two or more reports exist. The one-line report
 looks like:
 
 ```text
-agent: Write agent index · hit rate 100% (81/81) · 0 blocked
+agent: Write agent index · hit rate 100% (84/84) · 0 blocked
 ```
 
 ## Tests

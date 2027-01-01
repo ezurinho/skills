@@ -644,10 +644,12 @@ def check_root(root, fix=False, dry_run=False):
     tag_counts = collections.Counter()
     tag_risky_counts = collections.Counter()
     tag_warning_counts = collections.Counter()
+    tag_clean_counts = collections.Counter()
     tag_pair_counts = collections.Counter()
     tagged_skills = 0
     risky_tagged_skills = 0
     warning_tagged_skills = 0
+    clean_tagged_skills = 0
     untagged_skills = 0
     tool_counts = collections.Counter()
     tool_risky_counts = collections.Counter()
@@ -717,16 +719,21 @@ def check_root(root, fix=False, dry_run=False):
             tagged_skills += 1
             risky_skill = risk_value in ("high", "critical")
             warning_skill = bool(before_warnings)
+            clean_skill = not before_errors and not before_warnings
             if risky_skill:
                 risky_tagged_skills += 1
             if warning_skill:
                 warning_tagged_skills += 1
+            if clean_skill:
+                clean_tagged_skills += 1
             for tag in tags:
                 tag_counts[tag] += 1
                 if risky_skill:
                     tag_risky_counts[tag] += 1
                 if warning_skill:
                     tag_warning_counts[tag] += 1
+                if clean_skill:
+                    tag_clean_counts[tag] += 1
             if len(tags) >= 2:
                 for i in range(len(tags)):
                     for j in range(i + 1, len(tags)):
@@ -928,11 +935,13 @@ def check_root(root, fix=False, dry_run=False):
         "tag_counts": tag_counts,
         "tag_risky_counts": tag_risky_counts,
         "tag_warning_counts": tag_warning_counts,
+        "tag_clean_counts": tag_clean_counts,
         "tag_pair_counts": tag_pair_top,
         "tag_pair_total": tag_pair_total,
         "tagged_skills": tagged_skills,
         "risky_tagged_skills": risky_tagged_skills,
         "warning_tagged_skills": warning_tagged_skills,
+        "clean_tagged_skills": clean_tagged_skills,
         "untagged_skills": untagged_skills,
         "tool_counts": tool_counts,
         "tool_risky_counts": tool_risky_counts,

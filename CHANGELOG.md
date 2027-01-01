@@ -2,6 +2,43 @@
 
 All notable changes to this repo.
 
+## 1.37.0 - 2026-12-31
+
+- Add a new report `.agent/skill-clean-tags.md` with clean skills by tag:
+  the top 20 tags by clean skill count with total skills and clean share.
+  It is written once 100 or more skills exist and ten or more tags have
+  clean skills.
+- Add the `skill_clean_tags_report` check and the
+  `write_clean_tags_report` action. The skill scan now counts clean skills
+  by tag in `tag_clean_counts` and `clean_tagged_skills`, and keeps them
+  in scan cache v28.
+- Improve learning: the average action time now skips failed runs, and the
+  near-tie rank uses one time snapshot for all time checks.
+- Add `--sort clean` to `find_skill.py` and `list_by_tag.py` to list
+  skills with the fewest errors and warnings first, then by risk and folder.
+- The observation snapshot keeps the clean tags report state.
+- Add 4 tests to `tools/test_tools.py` (193 in total).
+- Real agent run: wrote `.agent/skill-clean-tags.md` (16,220 skills:
+  728 clean, 728 clean with tags, 1,638 tags with clean skills; top tags:
+  `mcp` 137 (54.8%), `seo` 119 (82.6%), `tool` 104 (100.0%),
+  `paid-api` 27 (100.0%), `frontend` 25 (43.1%), `api` 25 (55.6%),
+  `ui` 25 (75.8%), `image-generation` 25 (92.6%)),
+  `.agent/overview.md` (16,220 skills and 29 reports) and
+  `.agent/README.md` with 31 files. Report lines:
+  `agent: Write clean tags report · hit rate 100% (82/82) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (83/83) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (84/84) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (84/84) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `confidence: 95% (84 tries)`,
+  `explore confidence: 75% (12.0 weighted tries)`, `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (84 history entries, 0 blocked) and 44/46 checks ok (failed:
+  `skills_check`, `duplicate_skills`).
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-clean-tags.md` for 1.37.0.
+
 ## 1.36.0 - 2026-12-31
 
 - Add a new report `.agent/skill-tag-pairs.md` with tag pairs that appear
