@@ -44,10 +44,10 @@
       "streak": 0
     },
     "write_agent_readme": {
-      "wins": 32,
+      "wins": 33,
       "losses": 0,
-      "tries": 32,
-      "last": "2027-01-01T01:20:56Z",
+      "tries": 33,
+      "last": "2027-01-01T01:31:20Z",
       "streak": 0
     },
     "write_risk_report": {
@@ -65,10 +65,10 @@
       "streak": 0
     },
     "write_overview_report": {
-      "wins": 29,
+      "wins": 30,
       "losses": 0,
-      "tries": 29,
-      "last": "2027-01-01T01:20:49Z",
+      "tries": 30,
+      "last": "2027-01-01T01:31:13Z",
       "streak": 0
     },
     "write_tag_report": {
@@ -266,6 +266,13 @@
       "tries": 1,
       "last": "2027-01-01T01:20:33Z",
       "streak": 0
+    },
+    "write_clean_dates_report": {
+      "wins": 1,
+      "losses": 0,
+      "tries": 1,
+      "last": "2027-01-01T01:31:01Z",
+      "streak": 0
     }
   },
   "contexts": {
@@ -325,10 +332,10 @@
     },
     "write_agent_readme": {
       ".agent/README.md": {
-        "wins": 32,
+        "wins": 33,
         "losses": 0,
-        "tries": 32,
-        "last": "2027-01-01T01:20:56Z",
+        "tries": 33,
+        "last": "2027-01-01T01:31:20Z",
         "streak": 0
       }
     },
@@ -352,10 +359,10 @@
     },
     "write_overview_report": {
       ".agent/overview.md": {
-        "wins": 29,
+        "wins": 30,
         "losses": 0,
-        "tries": 29,
-        "last": "2027-01-01T01:20:49Z",
+        "tries": 30,
+        "last": "2027-01-01T01:31:13Z",
         "streak": 0
       }
     },
@@ -608,6 +615,15 @@
         "losses": 0,
         "tries": 1,
         "last": "2027-01-01T01:20:33Z",
+        "streak": 0
+      }
+    },
+    "write_clean_dates_report": {
+      ".agent/skill-clean-dates.md": {
+        "wins": 1,
+        "losses": 0,
+        "tries": 1,
+        "last": "2027-01-01T01:31:01Z",
         "streak": 0
       }
     }
@@ -1780,13 +1796,49 @@
       "explored": false,
       "detail": "wrote .agent/README.md with 36 files",
       "seconds": 0.003
+    },
+    {
+      "ts": "2027-01-01T01:31:01Z",
+      "kind": "write_clean_dates_report",
+      "title": "Write clean dates report",
+      "context": ".agent/skill-clean-dates.md",
+      "score": 0.06875,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 728 clean skills in 11 months to .agent/skill-clean-dates.md",
+      "seconds": 0.293
+    },
+    {
+      "ts": "2027-01-01T01:31:13Z",
+      "kind": "write_overview_report",
+      "title": "Write overview report",
+      "context": ".agent/overview.md",
+      "score": 0.2965831415383937,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote overview of 16,220 skills to .agent/overview.md",
+      "seconds": 0.564
+    },
+    {
+      "ts": "2027-01-01T01:31:20Z",
+      "kind": "write_agent_readme",
+      "title": "Write agent index",
+      "context": ".agent/README.md",
+      "score": 0.3053061751130523,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote .agent/README.md with 37 files",
+      "seconds": 0.006
     }
   ],
   "last_observation": {
-    "timestamp": "2027-01-01T01:22:16Z",
-    "version": "1.42.0",
-    "checks_ok": 49,
-    "checks_total": 51,
+    "timestamp": "2027-01-01T01:32:29Z",
+    "version": "1.43.0",
+    "checks_ok": 50,
+    "checks_total": 52,
     "checks_failed": [
       "skills_check",
       "duplicate_skills"
@@ -1804,8 +1856,8 @@
       "risk_words": 0
     },
     "tests": {
-      "total": 214,
-      "passed": 214,
+      "total": 218,
+      "passed": 218,
       "failed": 0
     },
     "duplicates": {
@@ -1826,11 +1878,11 @@
     },
     "agent_readme": {
       "ok": true,
-      "reports": 35
+      "reports": 36
     },
     "docs_reports": {
       "ok": true,
-      "reports": 35
+      "reports": 36
     },
     "risk_report": {
       "high_critical": 1568,
@@ -1843,7 +1895,7 @@
       "report_current": true
     },
     "overview_report": {
-      "reports": 34,
+      "reports": 35,
       "report_current": true
     },
     "tag_report": {
@@ -2010,6 +2062,13 @@
       "clean": 728,
       "clean_tagged": 728,
       "pairs": 7310,
+      "report_current": true
+    },
+    "clean_dates_report": {
+      "total": 16220,
+      "clean": 728,
+      "clean_dated": 728,
+      "months": 11,
       "report_current": true
     },
     "errors": [

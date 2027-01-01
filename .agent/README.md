@@ -18,6 +18,7 @@ Files the repo agent (tools/agent.py) keeps in this folder. The agent runs with 
 - `skill-clean-tool-pairs.md`: Tool pairs that appear together in a clean skill.
 - `skill-sources.md`: Top skill sources and authors and how many skills use them.
 - `skill-dates.md`: Skill dates by year and month and how many skills have no date.
+- `skill-clean-dates.md`: Clean skill counts by skill date month.
 - `skill-sizes.md`: SKILL.md file size groups and the largest skill files.
 - `skill-coverage.md`: Front matter field coverage and missing counts for every skill.
 - `skill-risks.md`: Risk counts and review list of high and critical risk skills.

@@ -2,6 +2,49 @@
 
 All notable changes to this repo.
 
+## 1.43.0 - 2026-12-31
+
+- Add a new report `.agent/skill-clean-dates.md` with clean skills by date
+  month: the top 20 months by clean skill count with total skills and
+  clean share. It is written once 100 or more skills exist, a clean skill
+  has a date and three or more months have clean skills.
+- Add the `skill_clean_dates_report` check and the
+  `write_clean_dates_report` action. The skill scan now counts clean
+  skills by date month in `date_clean_counts` and `clean_dated_skills`,
+  and keeps them in scan cache v34.
+- Improve learning: scope rate blending now uses evidence-weighted tries,
+  so no-op wins count half there too.
+- Add repeatable `--exclude-tag` and `--exclude-tool` to
+  `list_by_tag.py`; skills with any given tag or tool are skipped.
+- The observation snapshot keeps the clean dates report state.
+- Add 4 tests to `tools/test_tools.py` (218 in total).
+- Real agent run: wrote `.agent/skill-clean-dates.md` (16,220 skills:
+  728 clean, 728 clean with dates, 11 months with clean skills; top months:
+  `2026-10` 244/277 (88.1%), `2026-07` 79/253 (31.2%), `2026-09` 75/386
+  (19.4%), `2026-03` 72/243 (29.6%), `2026-06` 64/172 (37.2%),
+  `2026-12` 56/637 (8.8%), `2026-04` 45/88 (51.1%), `2026-08` 39/102
+  (38.2%), `2026-05` 31/47 (66.0%), `2026-11` 22/208 (10.6%),
+  `2025-03` 1/1 (100.0%)), `.agent/overview.md` (16,220 skills and 35
+  reports) and `.agent/README.md` with 37 files. Report lines:
+  `agent: Write clean dates report · hit rate 100% (100/100) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (101/101) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (102/102) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (102/102) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.34s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `confidence: 96% (102 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (102 history entries, 0 blocked) and 50/52 checks ok (failed:
+  `skills_check`, `duplicate_skills`). The kinds list starts with
+  `write_agent_readme` (33 tries) and `write_overview_report` (30 tries);
+  `write_overview_report` shows avg 0.60s and recent avg 0.70s.
+- The full test suite ran 218 tests in 24.654s and all passed.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-clean-dates.md` for 1.43.0.
+
 ## 1.42.0 - 2026-12-31
 
 - Add a new report `.agent/skill-clean-tag-pairs.md` with tag pairs that

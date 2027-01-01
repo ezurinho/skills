@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 33
+SCAN_CACHE_VERSION = 34
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -165,6 +165,10 @@ CLEAN_TAG_PAIRS_REPORT_PATH = ".agent/skill-clean-tag-pairs.md"
 CLEAN_TAG_PAIRS_REPORT_MIN_SKILLS = 100
 CLEAN_TAG_PAIRS_REPORT_MIN_PAIRS = 3
 CLEAN_TAG_PAIRS_REPORT_LIMIT = 20
+CLEAN_DATES_REPORT_PATH = ".agent/skill-clean-dates.md"
+CLEAN_DATES_REPORT_MIN_SKILLS = 100
+CLEAN_DATES_REPORT_MIN_MONTHS = 3
+CLEAN_DATES_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -189,6 +193,7 @@ AGENT_INDEX_FILES = (
     ("skill-clean-tool-pairs.md", "Tool pairs that appear together in a clean skill."),
     ("skill-sources.md", "Top skill sources and authors and how many skills use them."),
     ("skill-dates.md", "Skill dates by year and month and how many skills have no date."),
+    ("skill-clean-dates.md", "Clean skill counts by skill date month."),
     ("skill-sizes.md", "SKILL.md file size groups and the largest skill files."),
     ("skill-coverage.md", "Front matter field coverage and missing counts for every skill."),
     ("skill-risks.md", "Risk counts and review list of high and critical risk skills."),
@@ -477,7 +482,7 @@ def rate(kind, memory, context=None, now=None):
     if ctx_entries:
         ctx_rate = _recency_rate(ctx_entries, now_dt)
         ctx_tries = sum(
-            _outcome_weight(entry, now_dt) for entry in ctx_entries[-RECENCY_WINDOW:]
+            _outcome_evidence(entry, now_dt) for entry in ctx_entries[-RECENCY_WINDOW:]
         )
     else:
         ctx_stats = ((memory.get("contexts") or {}).get(kind) or {}).get(context)
@@ -4460,6 +4465,117 @@ def clean_tag_pairs_report_info(root, scan):
     )
 
 
+def clean_dates_report_data(scan):
+    """Return the data shown in the skill clean date report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    clean = _int(scan.get("clean"))
+    clean_dated = _int(scan.get("clean_dated_skills"))
+    clean_counts = scan.get("date_clean_counts") or {}
+    date_counts = scan.get("date_counts") or {}
+    rows = []
+    for month, count in clean_counts.items():
+        clean_count = max(_int(count), 0)
+        if clean_count <= 0:
+            continue
+        total_count = max(_int(date_counts.get(month)), 0)
+        share = round(clean_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(month), clean_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], item[0]))
+    month_total = len(rows)
+    rows = rows[:CLEAN_DATES_REPORT_LIMIT]
+    return {
+        "total": total,
+        "clean": clean,
+        "clean_dated": clean_dated,
+        "months": month_total,
+        "rows": rows,
+    }
+
+
+def _clean_dates_report_needed(data):
+    return (
+        data["total"] >= CLEAN_DATES_REPORT_MIN_SKILLS
+        and data["clean_dated"] > 0
+        and data["months"] >= CLEAN_DATES_REPORT_MIN_MONTHS
+    )
+
+
+def clean_dates_report_text(data):
+    """Return the markdown text of the skill clean date report."""
+    data = data or {}
+    lines = [
+        "# Skill clean dates",
+        "",
+        "Clean skills by date month.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('clean')):,} clean, "
+        f"{_int(data.get('clean_dated')):,} clean with dates, "
+        f"{_int(data.get('months')):,} months with clean skills.",
+        "",
+        f"Top {CLEAN_DATES_REPORT_LIMIT} months by clean skill count.",
+        "",
+        "| Month | Clean | Total skills | Clean share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for month, clean_count, total_count, share in rows:
+            lines.append(
+                f"| `{_md_cell(month)}` | {_int(clean_count):,} | {_int(total_count):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def clean_dates_report_info(root, scan):
+    """Check the skill clean date report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "clean": 0,
+            "clean_dated": 0,
+            "months": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = clean_dates_report_data(scan)
+    base = {
+        "total": data["total"],
+        "clean": data["clean"],
+        "clean_dated": data["clean_dated"],
+        "months": data["months"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _clean_dates_report_needed(data):
+        return dict(base, ok=True, detail="no clean dates report needed yet")
+    path = os.path.join(root, CLEAN_DATES_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == clean_dates_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['clean_dated']:,} clean skills in {data['months']:,} months"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {CLEAN_DATES_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {CLEAN_DATES_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -5143,10 +5259,14 @@ def _load_scan_cache(path, fingerprint):
     clean["date_warning_counts"] = {
         str(k): _int(v) for k, v in (scan.get("date_warning_counts") or {}).items()
     }
+    clean["date_clean_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("date_clean_counts") or {}).items()
+    }
     clean["year_counts"] = {str(k): _int(v) for k, v in (scan.get("year_counts") or {}).items()}
     clean["dated_skills"] = _int(scan.get("dated_skills"))
     clean["risky_dated_skills"] = _int(scan.get("risky_dated_skills"))
     clean["warning_dated_skills"] = _int(scan.get("warning_dated_skills"))
+    clean["clean_dated_skills"] = _int(scan.get("clean_dated_skills"))
     clean["undated_skills"] = _int(scan.get("undated_skills"))
     clean["date_missing_skills"] = _int(scan.get("date_missing_skills"))
     clean["date_invalid_skills"] = _int(scan.get("date_invalid_skills"))
@@ -5343,10 +5463,14 @@ def _scan_skills(root, opts):
         "date_warning_counts": {
             str(k): _int(v) for k, v in (result.get("date_warning_counts") or {}).items()
         },
+        "date_clean_counts": {
+            str(k): _int(v) for k, v in (result.get("date_clean_counts") or {}).items()
+        },
         "year_counts": {str(k): _int(v) for k, v in (result.get("year_counts") or {}).items()},
         "dated_skills": _int(result.get("dated_skills")),
         "risky_dated_skills": _int(result.get("risky_dated_skills")),
         "warning_dated_skills": _int(result.get("warning_dated_skills")),
+        "clean_dated_skills": _int(result.get("clean_dated_skills")),
         "undated_skills": _int(result.get("undated_skills")),
         "date_missing_skills": _int(result.get("date_missing_skills")),
         "date_invalid_skills": _int(result.get("date_invalid_skills")),
@@ -6215,6 +6339,14 @@ def observe(options=None):
             "detail": clean_tag_pairs_report["detail"],
         }
     )
+    clean_dates_report = clean_dates_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_clean_dates_report",
+            "ok": clean_dates_report["ok"],
+            "detail": clean_dates_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -6473,6 +6605,13 @@ def observe(options=None):
         "clean_tagged": clean_tag_pairs_report["clean_tagged"],
         "pairs": clean_tag_pairs_report["pairs"],
         "report_current": clean_tag_pairs_report["report_current"],
+    }
+    metrics["clean_dates_report"] = {
+        "total": clean_dates_report["total"],
+        "clean": clean_dates_report["clean"],
+        "clean_dated": clean_dates_report["clean_dated"],
+        "months": clean_dates_report["months"],
+        "report_current": clean_dates_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -7487,6 +7626,32 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    clean_dates_report = metrics.get("clean_dates_report") or {}
+    clean_date_total = _int(clean_dates_report.get("total"))
+    clean_date_clean = _int(clean_dates_report.get("clean_dated"))
+    clean_date_months = _int(clean_dates_report.get("months"))
+    if (
+        clean_date_total >= CLEAN_DATES_REPORT_MIN_SKILLS
+        and clean_date_clean > 0
+        and clean_date_months >= CLEAN_DATES_REPORT_MIN_MONTHS
+        and not clean_dates_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_clean_dates_report",
+                CLEAN_DATES_REPORT_PATH,
+                "Write clean dates report",
+                f"{clean_date_clean:,} clean skills in "
+                f"{clean_date_months:,} months; {CLEAN_DATES_REPORT_PATH} is missing or old",
+                f"{CLEAN_DATES_REPORT_PATH} lists clean skills by date month",
+                0.11,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -7509,6 +7674,7 @@ def decide(observation, memory=None, options=None):
         "write_clean_authors_report",
         "write_clean_tool_pairs_report",
         "write_clean_tag_pairs_report",
+        "write_clean_dates_report",
         "write_warning_skills_report",
         "write_warning_tags_report",
         "write_warning_tools_report",
@@ -9096,6 +9262,40 @@ def _act_write_clean_tag_pairs_report(root, opts, dry_run):
     }
 
 
+def _act_write_clean_dates_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = clean_dates_report_data(scan)
+    if not _clean_dates_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no clean dates report needed yet"}
+    path = os.path.join(root, CLEAN_DATES_REPORT_PATH)
+    new_text = clean_dates_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['clean_dated']:,} clean skills in {data['months']:,} months"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"clean dates report is up to date ({data['months']:,} months)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {CLEAN_DATES_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {CLEAN_DATES_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -9471,6 +9671,8 @@ def act(candidate, options=None):
             return _act_write_clean_tool_pairs_report(root, opts, dry_run)
         if kind == "write_clean_tag_pairs_report":
             return _act_write_clean_tag_pairs_report(root, opts, dry_run)
+        if kind == "write_clean_dates_report":
+            return _act_write_clean_dates_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -9950,6 +10152,7 @@ def observation_snapshot(observation):
     clean_authors_report = metrics.get("clean_authors_report") or {}
     clean_tool_pairs_report = metrics.get("clean_tool_pairs_report") or {}
     clean_tag_pairs_report = metrics.get("clean_tag_pairs_report") or {}
+    clean_dates_report = metrics.get("clean_dates_report") or {}
     tool_pairs_report = metrics.get("tool_pairs_report") or {}
     errors = list(observation.get("errors") or [])
     return {
@@ -10178,6 +10381,13 @@ def observation_snapshot(observation):
             "clean_tagged": _int(clean_tag_pairs_report.get("clean_tagged")),
             "pairs": _int(clean_tag_pairs_report.get("pairs")),
             "report_current": bool(clean_tag_pairs_report.get("report_current")),
+        },
+        "clean_dates_report": {
+            "total": _int(clean_dates_report.get("total")),
+            "clean": _int(clean_dates_report.get("clean")),
+            "clean_dated": _int(clean_dates_report.get("clean_dated")),
+            "months": _int(clean_dates_report.get("months")),
+            "report_current": bool(clean_dates_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,

@@ -23,10 +23,34 @@ def clean_tags(tags):
     return result
 
 
-def tag_counts(root, risk=None, source=None, tool=None, author=None, missing=None, clean=False):
+def filter_values(value):
+    """Return cleaned lowercase filter values from one value or a list."""
+    values = value if isinstance(value, (list, tuple)) else [value]
+    return [str(item).strip().lower() for item in values if item and str(item).strip()]
+
+
+def tag_counts(
+    root,
+    risk=None,
+    source=None,
+    tool=None,
+    author=None,
+    missing=None,
+    clean=False,
+    exclude_tag=None,
+    exclude_tool=None,
+):
     """Return (total_skills, {tag: count}) sorted by count then tag."""
     counts = find_skill.count_skills(
-        root, risk=risk, source=source, tool=tool, author=author, missing=missing, clean=clean
+        root,
+        risk=risk,
+        source=source,
+        tool=tool,
+        author=author,
+        missing=missing,
+        clean=clean,
+        exclude_tag=exclude_tag,
+        exclude_tool=exclude_tool,
     )
     return counts["total"], counts["tags"]
 
@@ -42,6 +66,8 @@ def list_by_tags(
     sort="relevance",
     missing=None,
     clean=False,
+    exclude_tag=None,
+    exclude_tool=None,
 ):
     """Return (items, total) for skills that have every tag in tags."""
     wanted = clean_tags(tags)
@@ -58,6 +84,8 @@ def list_by_tags(
         sort=sort,
         missing=missing,
         clean=clean,
+        exclude_tag=exclude_tag,
+        exclude_tool=exclude_tool,
     )
     if len(wanted) > 1:
         rest = wanted[1:]
@@ -72,30 +100,44 @@ def list_by_tags(
 
 
 def print_tag_index(
-    total, counts, top=50, risk=None, source=None, tool=None, author=None, missing=None, clean=False
+    total,
+    counts,
+    top=50,
+    risk=None,
+    source=None,
+    tool=None,
+    author=None,
+    missing=None,
+    clean=False,
+    exclude_tag=None,
+    exclude_tool=None,
 ):
     """Print the tag index as short text."""
     filters = []
+    excludes = []
     if risk:
         filters.append("risk " + risk.strip().lower())
     if source:
         filters.append("source " + source.strip().lower())
     if tool:
-        tool_values = tool if isinstance(tool, (list, tuple)) else [tool]
-        tool_names = [
-            str(value).strip().lower()
-            for value in tool_values
-            if value and str(value).strip()
-        ]
-        filters.extend("tool " + name for name in tool_names)
+        filters.extend("tool " + name for name in filter_values(tool))
     if author:
         filters.append("author " + author.strip())
     if missing:
         filters.append("missing " + missing.strip().lower())
     if clean:
         filters.append("clean")
-    if filters:
-        print("Skills with " + " and ".join(filters) + ": %s" % f"{total:,}")
+    if exclude_tag:
+        excludes.extend("without tag " + name for name in filter_values(exclude_tag))
+    if exclude_tool:
+        excludes.extend("without tool " + name for name in filter_values(exclude_tool))
+    if filters or excludes:
+        parts = []
+        if filters:
+            parts.append("with " + " and ".join(filters))
+        if excludes:
+            parts.append(" and ".join(excludes))
+        print("Skills " + " and ".join(parts) + ": %s" % f"{total:,}")
     else:
         print("Skills: %s" % f"{total:,}")
     items = list(counts.items())
@@ -155,6 +197,16 @@ def main(argv=None):
         action="append",
         help="only skills with this tool (repeat for more tools; all must match)",
     )
+    parser.add_argument(
+        "--exclude-tag",
+        action="append",
+        help="skip skills with this tag (repeat for more tags; any must match)",
+    )
+    parser.add_argument(
+        "--exclude-tool",
+        action="append",
+        help="skip skills with this tool (repeat for more tools; any must match)",
+    )
     parser.add_argument("--author", help="only skills with this author")
     parser.add_argument(
         "--missing",
@@ -209,6 +261,8 @@ def main(argv=None):
             author=args.author,
             missing=args.missing,
             clean=args.clean,
+            exclude_tag=args.exclude_tag,
+            exclude_tool=args.exclude_tool,
         )
         shown = list(counts.items())
         if args.top > 0:
@@ -227,6 +281,8 @@ def main(argv=None):
                 args.author,
                 args.missing,
                 args.clean,
+                args.exclude_tag,
+                args.exclude_tool,
             )
         return 0
 
@@ -242,6 +298,8 @@ def main(argv=None):
         sort=args.sort,
         missing=args.missing,
         clean=args.clean,
+        exclude_tag=args.exclude_tag,
+        exclude_tool=args.exclude_tool,
     )
     if args.json:
         print(json.dumps(items, indent=2, ensure_ascii=False))

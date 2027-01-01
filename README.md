@@ -3,7 +3,7 @@
 Agent skills collected by the Capy crew. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
-Current version: 1.42.0
+Current version: 1.43.0
 
 ## Layout
 
@@ -113,6 +113,7 @@ python tools/list_by_tag.py security
 python tools/list_by_tag.py web api --risk high
 python tools/list_by_tag.py security --source community --tool claude-code
 python tools/list_by_tag.py mcp --tool cursor --tool claude --limit 5
+python tools/list_by_tag.py mcp --exclude-tool cursor --limit 5
 python tools/list_by_tag.py security --author renat
 python tools/list_by_tag.py --missing source --top 5
 python tools/list_by_tag.py web --sort risk
@@ -120,7 +121,9 @@ python tools/list_by_tag.py --clean --top 5
 ```
 
 Repeat `--tool` in `list_by_tag.py` to match skills with every tool, for
-example `--tool cursor --tool claude`.
+example `--tool cursor --tool claude`. It also accepts repeatable
+`--exclude-tag` and `--exclude-tool` to skip skills with any of those tags
+or tools.
 
 Add `--sort name`, `--sort risk`, `--sort date`, `--sort author`,
 `--sort source`, `--sort tool`, `--sort warnings`, `--sort errors` or
@@ -177,7 +180,7 @@ runs one loop:
   report, skill clean tags report, skill tool report, skill clean tools
   report, skill tool pairs report, skill source report, skill date report, skill size report, skill
   coverage report, skill description lengths report, skill source risks
-  report, skill clean sources report, skill clean authors report, skill clean tool pairs report, skill clean tag pairs report, skill warning skills report, skill warning tags report, skill
+  report, skill clean sources report, skill clean authors report, skill clean tool pairs report, skill clean tag pairs report, skill clean dates report, skill warning skills report, skill warning tags report, skill
   warning tools report, skill warning sources report, skill warning authors
   report, skill tag risks report, skill author risks report, skill tool
   risks report, skill date risks report, skill warning dates report, skill
@@ -191,6 +194,7 @@ runs one loop:
   counts, the tag pairs that appear together, the clean counts by tag,
   the clean counts by tool, the clean counts by author, the tool pairs that appear together, the
   clean tool pairs that appear together, the clean tag pairs that appear together, the
+  clean counts by date month, the
   description length
   groups, the shortest descriptions, the
   high and critical counts by source, the clean counts by source, the high and critical counts by
@@ -215,7 +219,7 @@ runs one loop:
   report, the duplicate description report, the tag report, the tag pairs
   report, the clean tags report, the tool report, the clean tools report,
   the tool pairs report, the clean authors report, the clean tool pairs report,
-  the clean tag pairs report, the source report, the date report, the size report, the coverage report,
+  the clean tag pairs report, the clean dates report, the source report, the date report, the size report, the coverage report,
   the description length report, the source risk report, the clean
   sources report, the warning skills report, the warning tags report, the warning tools report, the
   warning sources report, the warning authors report, the tag risk report,
@@ -247,7 +251,10 @@ runs one loop:
   skill count with share of clean tooled skills. The clean tag pairs report
   is written once 100 or more skills exist, a clean skill has tags and
   three or more clean tag pairs exist, and shows the top 20 tag pairs by
-  clean skill count with share of clean tagged skills. The source
+  clean skill count with share of clean tagged skills. The clean dates
+  report is written once 100 or more skills exist, a clean skill has a
+  date and three or more months have clean skills, and shows the top 20
+  months by clean skill count with total skills and clean share. The source
   report is written once ten or more different
   sources or authors exist and shows the top 20 sources and top 20 authors.
   The date report is written once skills span three or more months or two
@@ -359,6 +366,9 @@ runs one loop:
   clean skills and the top 20 tag pairs by clean skill count, once 100 or
   more skills exist, a clean skill has tags and three or more clean tag
   pairs exist), write
+  `.agent/skill-clean-dates.md` (clean skill counts by date month and the
+  top 20 months by clean skill count, once 100 or more skills exist, a
+  clean skill has a date and three or more months have clean skills), write
   `.agent/skill-tool-pairs.md` (tool pairs that appear together and the top
   20 tool pairs by skill count, once 100 or more skills exist, a skill has
   tools and three or more tool pairs exist), write
@@ -406,7 +416,8 @@ runs one loop:
   idle action drifts back to the neutral rate. A win that changed nothing
   counts half in the recency rate, so real fixes weigh more than no-op
   wins. A no-op win also counts half toward time-weighted tries, so
-  confidence and exploration treat it as weaker evidence. The average
+  confidence, exploration and scope rate blending treat it as weaker
+  evidence. The average
   action time uses the same recency and time weights on
   successful outcomes that changed something, so one old slow, failed or
   no-op run no longer slows a scope forever. The recent average action
@@ -444,7 +455,7 @@ runs one loop:
   report, risk report, duplicate description report, overview report, tag
   report, tool report, source report, date report, size report, coverage
   report, description length report, source risk report, clean sources
-  report, clean authors report, clean tool pairs report, clean tag pairs report, tag pairs report, clean tags report, clean tools report, tool
+  report, clean authors report, clean tool pairs report, clean tag pairs report, clean dates report, tag pairs report, clean tags report, clean tools report, tool
   pairs report,
   warning skills report, warning tags report,
   warning tools report, warning sources report,
@@ -483,7 +494,7 @@ the failed check names from the last observation.
 Example report line:
 
 ```text
-agent: Write agent index · hit rate 100% (99/99) · 0 blocked
+agent: Write agent index · hit rate 100% (102/102) · 0 blocked
 ```
 
 The agent module is `tools/agent.py`. It exposes `observe`, `decide`,

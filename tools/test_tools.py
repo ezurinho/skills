@@ -455,6 +455,36 @@ class CheckTests(TempRootCase):
         self.assertEqual(result["date_risky_counts"]["2026-03"], 1)
         self.assertEqual(result["date_risky_counts"].get("2026-04", 0), 0)
 
+    def test_date_clean_counts(self):
+        write_skill(
+            self.root,
+            "clean-mar",
+            skill_text("clean-mar", date="2026-03-06", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "clean-apr",
+            skill_text("clean-apr", date="2026-04-01", tags=["web"], tools=["claude-code"]),
+        )
+        write_skill(
+            self.root,
+            "warn-mar",
+            skill_text("warn-mar", date="2026-03-10", tags=["web"], tools=[]),
+        )
+        write_skill(
+            self.root,
+            "error-may",
+            skill_text(
+                "error-may", risk="weird", date="2026-05-01", tags=["web"], tools=["claude-code"]
+            ),
+        )
+        result = check_skills.check_root(self.root)
+        self.assertEqual(result["clean"], 2)
+        self.assertEqual(result["clean_dated_skills"], 2)
+        self.assertEqual(result["date_clean_counts"]["2026-03"], 1)
+        self.assertEqual(result["date_clean_counts"]["2026-04"], 1)
+        self.assertEqual(result["date_clean_counts"].get("2026-05", 0), 0)
+
     def test_date_warning_counts(self):
         write_skill(
             self.root,
@@ -2509,6 +2539,44 @@ class ListByTagTests(TempRootCase):
         self.assertEqual(proc.returncode, 0, proc.stderr)
         self.assertEqual([row["name"] for row in json.loads(proc.stdout)], ["multi-tool-both"])
 
+    def test_exclude_filters(self):
+        total, counts = list_by_tag.tag_counts(self.root, exclude_tag=["web"])
+        self.assertEqual(total, 2)
+        self.assertEqual(counts, {"search": 1, "tools": 1})
+        total, counts = list_by_tag.tag_counts(self.root, exclude_tool=["cursor"])
+        self.assertEqual(total, 3)
+        self.assertEqual(counts, {"web": 1, "search": 1, "tools": 1})
+        items, total = list_by_tag.list_by_tags(self.root, ["web"], exclude_tool=["cursor"])
+        self.assertEqual(total, 1)
+        self.assertEqual([item["name"] for item in items], ["gamma"])
+        proc = run_tool(
+            "list_by_tag.py",
+            ["--root", self.root, "--exclude-tag", "web", "--top", "0"],
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("Skills without tag web: 2", proc.stdout)
+        self.assertNotIn("  web", proc.stdout)
+        proc = run_tool(
+            "list_by_tag.py",
+            ["--root", self.root, "--source", "community", "--exclude-tag", "web", "--top", "0"],
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("Skills with source community and without tag web: 1", proc.stdout)
+        proc = run_tool(
+            "list_by_tag.py",
+            ["--root", self.root, "web", "--exclude-tool", "cursor"],
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("Found 1 skill with tag: web.", proc.stdout)
+        self.assertIn("gamma", proc.stdout)
+        self.assertNotIn("beta", proc.stdout)
+        proc = run_tool(
+            "list_by_tag.py",
+            ["--root", self.root, "--exclude-tool", "cursor", "--json", "--top", "0"],
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertEqual(json.loads(proc.stdout)["total"], 3)
+
     def test_missing_filter(self):
         write_skill(
             self.root,
@@ -4292,6 +4360,7 @@ class AgentTests(TempRootCase):
             "skill_clean_authors_report",
             "skill_clean_tool_pairs_report",
             "skill_clean_tag_pairs_report",
+            "skill_clean_dates_report",
             "skill_warning_skills_report",
             "skill_warning_tags_report",
             "skill_warning_tools_report",
@@ -4383,6 +4452,11 @@ class AgentTests(TempRootCase):
         self.assertIn(
             "no clean tag pairs report needed yet",
             check_map["skill_clean_tag_pairs_report"]["detail"],
+        )
+        self.assertTrue(check_map["skill_clean_dates_report"]["ok"])
+        self.assertIn(
+            "no clean dates report needed yet",
+            check_map["skill_clean_dates_report"]["detail"],
         )
         self.assertTrue(check_map["skill_warning_skills_report"]["ok"])
         self.assertIn(
@@ -4527,6 +4601,10 @@ class AgentTests(TempRootCase):
         self.assertEqual(
             observation["metrics"]["clean_tag_pairs_report"],
             {"total": 2, "clean": 1, "clean_tagged": 1, "pairs": 0, "report_current": False},
+        )
+        self.assertEqual(
+            observation["metrics"]["clean_dates_report"],
+            {"total": 2, "clean": 1, "clean_dated": 1, "months": 1, "report_current": False},
         )
         self.assertEqual(
             observation["metrics"]["warning_skills_report"],
@@ -5768,6 +5846,10 @@ class AgentTests(TempRootCase):
             {"total": 1, "clean": 1, "clean_tagged": 1, "pairs": 0, "report_current": False},
         )
         self.assertEqual(
+            snapshot["clean_dates_report"],
+            {"total": 1, "clean": 1, "clean_dated": 1, "months": 1, "report_current": False},
+        )
+        self.assertEqual(
             snapshot["warning_skills_report"],
             {"with_warnings": 0, "warnings": 0, "report_current": False},
         )
@@ -5959,6 +6041,57 @@ class AgentTests(TempRootCase):
         self.assertAlmostEqual(ctx["effective_tries"], 1.5)
         self.assertAlmostEqual(summary["explore_confidence"], 0.2)
         self.assertLess(summary["explore_confidence"], summary["confidence"])
+
+    def test_noop_wins_count_half_in_scope_blend(self):
+        now = "2026-12-31T00:00:00Z"
+        history = [
+            {
+                "ts": now,
+                "kind": "fix_readme_count",
+                "context": "README.md",
+                "ok": True,
+                "changed": False,
+            },
+            {
+                "ts": now,
+                "kind": "fix_readme_count",
+                "context": "README.md",
+                "ok": True,
+                "changed": False,
+            },
+        ]
+        for _ in range(4):
+            history.append(
+                {
+                    "ts": now,
+                    "kind": "fix_readme_count",
+                    "context": "other",
+                    "ok": True,
+                    "changed": True,
+                }
+            )
+        raw = {
+            "version": 1,
+            "stats": {
+                "fix_readme_count": {
+                    "wins": 6,
+                    "losses": 0,
+                    "tries": 6,
+                    "last": now,
+                    "streak": 0,
+                }
+            },
+            "contexts": {},
+            "blocked": [],
+            "history": history,
+        }
+        kind_rate = agent.rate("fix_readme_count", raw, now=now)
+        ctx_rate = 0.5
+        blended = agent.rate("fix_readme_count", raw, "README.md", now=now)
+        expected = 0.2 * ctx_rate + 0.8 * kind_rate
+        full_weight = (2.0 / 6.0) * ctx_rate + (4.0 / 6.0) * kind_rate
+        self.assertAlmostEqual(blended, expected, places=4)
+        self.assertNotAlmostEqual(blended, full_weight, places=3)
 
     def test_confidence_fades_with_old_outcomes(self):
         old_history = [
@@ -8056,6 +8189,80 @@ class AgentTests(TempRootCase):
         kinds = [item["kind"] for item in agent.decide(observation, memory=agent.new_memory())]
         self.assertNotIn("write_clean_tag_pairs_report", kinds)
 
+    def test_clean_dates_report_action(self):
+        dates = ["2026-03-06", "2026-04-06", "2026-05-06"]
+        for index in range(100):
+            name = f"clean-date-{index:03d}"
+            date = dates[index % len(dates)]
+            text = skill_text(
+                name,
+                description=f"Clean date skill {index}.",
+                date=date,
+                tags=["web"],
+                tools=["claude-code"],
+            ).replace("source: community\n", "")
+            write_skill(self.root, name, text)
+        write_file(self.root, "README.md", "# Skills\n\nCurrent version: 1.2.0\n\n100 skills in total.\n")
+        write_file(self.root, "CHANGELOG.md", "# Changelog\n\n## 1.2.0 - 2026-12-29\n")
+        for kind, path in (
+            ("write_coverage_report", ".agent/skill-coverage.md"),
+            ("write_date_report", ".agent/skill-dates.md"),
+        ):
+            written = agent.act({"kind": kind, "context": path}, {"root": self.root})
+            self.assertTrue(written["changed"], kind)
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertFalse(checks["skill_clean_dates_report"]["ok"])
+        self.assertIn(
+            "100 clean skills in 3 months",
+            checks["skill_clean_dates_report"]["detail"],
+        )
+        self.assertIn("missing or old", checks["skill_clean_dates_report"]["detail"])
+        self.assertEqual(
+            observation["metrics"]["clean_dates_report"],
+            {"total": 100, "clean": 100, "clean_dated": 100, "months": 3, "report_current": False},
+        )
+        candidates = agent.decide(observation, memory=agent.new_memory())
+        self.assertEqual([item["kind"] for item in candidates], ["write_clean_dates_report"])
+        candidate = candidates[0]
+        self.assertEqual(candidate["context"], ".agent/skill-clean-dates.md")
+        self.assertEqual(candidate["title"], "Write clean dates report")
+        dry = agent.act(candidate, {"root": self.root, "dryRun": True})
+        self.assertTrue(dry["ok"])
+        self.assertTrue(dry["changed"])
+        self.assertIn("would write 100 clean skills in 3 months", dry["detail"])
+        report_path = os.path.join(self.root, ".agent", "skill-clean-dates.md")
+        self.assertFalse(os.path.exists(report_path))
+        result = agent.act(candidate, {"root": self.root})
+        self.assertTrue(result["ok"])
+        self.assertTrue(result["changed"])
+        self.assertIn("wrote 100 clean skills in 3 months", result["detail"])
+        with open(report_path, encoding="utf-8") as handle:
+            text = handle.read()
+        self.assertIn("# Skill clean dates", text)
+        self.assertIn("100 skills: 100 clean, 100 clean with dates, 3 months with clean skills.", text)
+        self.assertIn("Top 20 months by clean skill count.", text)
+        self.assertIn("| Month | Clean | Total skills | Clean share |", text)
+        self.assertIn("| `2026-03` | 34 | 34 | 100.0% |", text)
+        self.assertIn("never edits skills", text)
+        again = agent.act(candidate, {"root": self.root})
+        self.assertTrue(again["ok"])
+        self.assertFalse(again["changed"])
+        self.assertIn("clean dates report is up to date (3 months)", again["detail"])
+        observation = agent.observe({"root": self.root, "run_tests": False})
+        checks = {check["name"]: check for check in observation["checks"]}
+        self.assertTrue(checks["skill_clean_dates_report"]["ok"])
+        self.assertIn(
+            "100 clean skills in 3 months listed in .agent/skill-clean-dates.md",
+            checks["skill_clean_dates_report"]["detail"],
+        )
+        self.assertEqual(
+            observation["metrics"]["clean_dates_report"],
+            {"total": 100, "clean": 100, "clean_dated": 100, "months": 3, "report_current": True},
+        )
+        kinds = [item["kind"] for item in agent.decide(observation, memory=agent.new_memory())]
+        self.assertNotIn("write_clean_dates_report", kinds)
+
     def test_clean_tools_report_action(self):
         for index in range(100):
             name = f"clean-tool-{index:03d}"
@@ -9037,14 +9244,14 @@ class AgentTests(TempRootCase):
         self.assertIsNone(report["chosen"])
         memory = agent.load_memory(os.path.join(self.root, ".agent", "memory.json"))
         snapshot = memory["last_observation"]
-        self.assertEqual(snapshot["checks_total"], 51)
+        self.assertEqual(snapshot["checks_total"], 52)
         self.assertEqual(
             snapshot["checks_ok"],
             sum(1 for check in report["observation"]["checks"] if check["ok"]),
         )
         proc = run_tool("agent.py", ["status", "--root", self.root])
         self.assertEqual(proc.returncode, 0, proc.stderr)
-        self.assertRegex(proc.stdout, r"\d+/51 checks ok")
+        self.assertRegex(proc.stdout, r"\d+/52 checks ok")
         self.assertIn("failed: ", proc.stdout)
         self.assertIn("tests_runner", proc.stdout)
         self.assertIn("retry in ", proc.stdout)
