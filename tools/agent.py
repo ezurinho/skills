@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 35
+SCAN_CACHE_VERSION = 36
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -173,6 +173,10 @@ CLEAN_SIZES_REPORT_PATH = ".agent/skill-clean-sizes.md"
 CLEAN_SIZES_REPORT_MIN_SKILLS = 100
 CLEAN_SIZES_REPORT_MIN_BUCKETS = 2
 CLEAN_SIZES_REPORT_LIMIT = 20
+CLEAN_DESCRIPTION_LENGTHS_REPORT_PATH = ".agent/skill-clean-description-lengths.md"
+CLEAN_DESCRIPTION_LENGTHS_REPORT_MIN_SKILLS = 100
+CLEAN_DESCRIPTION_LENGTHS_REPORT_MIN_GROUPS = 2
+CLEAN_DESCRIPTION_LENGTHS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -204,6 +208,7 @@ AGENT_INDEX_FILES = (
     ("skill-risks.md", "Risk counts and review list of high and critical risk skills."),
     ("skill-descriptions.md", "Review list of skills that share the same description."),
     ("skill-description-lengths.md", "Description length groups and the shortest skill descriptions."),
+    ("skill-clean-description-lengths.md", "Clean skill counts by description length group."),
     ("skill-source-risks.md", "High and critical risk counts by skill source."),
     ("skill-clean-sources.md", "Clean skill counts by skill source."),
     ("skill-clean-authors.md", "Clean skill counts by skill author."),
@@ -682,6 +687,7 @@ def summarize(memory, now=None):
         }
     slowest_kind = None
     best_recent_kind = None
+    slowest_recent_kind = None
     for kind, stats in per_kind.items():
         avg = stats.get("avg_seconds")
         if isinstance(avg, (int, float)):
@@ -713,6 +719,17 @@ def summarize(memory, now=None):
                     "recent_wins": stats.get("recent_wins", 0),
                     "recent_tries": recent_tries,
                 }
+        recent_avg = stats.get("recent_avg_seconds")
+        if isinstance(recent_avg, (int, float)):
+            if (
+                slowest_recent_kind is None
+                or recent_avg > slowest_recent_kind["recent_avg_seconds"]
+                or (
+                    recent_avg == slowest_recent_kind["recent_avg_seconds"]
+                    and kind < slowest_recent_kind["kind"]
+                )
+            ):
+                slowest_recent_kind = {"kind": kind, "recent_avg_seconds": recent_avg}
     contexts = {}
     ctx_map = memory.get("contexts") or {}
     if isinstance(ctx_map, dict):
@@ -780,6 +797,7 @@ def summarize(memory, now=None):
         "per_kind": per_kind,
         "slowest_kind": slowest_kind,
         "best_recent_kind": best_recent_kind,
+        "slowest_recent_kind": slowest_recent_kind,
         "contexts": contexts,
         "explored": _explored_stats(history),
         "recent": recent_summary,
@@ -4715,6 +4733,122 @@ def clean_sizes_report_info(root, scan):
     )
 
 
+def clean_description_lengths_report_data(scan):
+    """Return the data shown in the skill clean description length report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    clean = _int(scan.get("clean"))
+    clean_described = _int(scan.get("clean_described_skills"))
+    total_counts = scan.get("description_length_counts") or {}
+    clean_counts = scan.get("description_length_clean_counts") or {}
+    rows = []
+    for key, label in DESCRIPTION_LENGTH_BUCKETS:
+        if key == "missing":
+            continue
+        total_count = _int(total_counts.get(key))
+        if total_count <= 0:
+            continue
+        clean_count = max(_int(clean_counts.get(key)), 0)
+        share = round(clean_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([label, clean_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], item[0]))
+    group_total = len(rows)
+    rows = rows[:CLEAN_DESCRIPTION_LENGTHS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "clean": clean,
+        "clean_described": clean_described,
+        "groups": group_total,
+        "rows": rows,
+    }
+
+
+def _clean_description_lengths_report_needed(data):
+    return (
+        data["total"] >= CLEAN_DESCRIPTION_LENGTHS_REPORT_MIN_SKILLS
+        and data["clean_described"] > 0
+        and data["groups"] >= CLEAN_DESCRIPTION_LENGTHS_REPORT_MIN_GROUPS
+    )
+
+
+def clean_description_lengths_report_text(data):
+    """Return the markdown text of the skill clean description length report."""
+    data = data or {}
+    lines = [
+        "# Skill clean description lengths",
+        "",
+        "Clean skills by description length group.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('clean')):,} clean, "
+        f"{_int(data.get('clean_described')):,} clean with descriptions, "
+        f"{_int(data.get('groups')):,} description length groups.",
+        "",
+        f"Top {CLEAN_DESCRIPTION_LENGTHS_REPORT_LIMIT} description length groups by clean skill count.",
+        "",
+        "| Length | Clean | Total skills | Clean share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for label, clean_count, total_count, share in rows:
+            lines.append(
+                f"| {label} | {_int(clean_count):,} | {_int(total_count):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def clean_description_lengths_report_info(root, scan):
+    """Check the skill clean description length report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "clean": 0,
+            "clean_described": 0,
+            "groups": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = clean_description_lengths_report_data(scan)
+    base = {
+        "total": data["total"],
+        "clean": data["clean"],
+        "clean_described": data["clean_described"],
+        "groups": data["groups"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _clean_description_lengths_report_needed(data):
+        return dict(base, ok=True, detail="no clean description lengths report needed yet")
+    path = os.path.join(root, CLEAN_DESCRIPTION_LENGTHS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == clean_description_lengths_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = (
+        f"{data['clean_described']:,} clean skills with descriptions "
+        f"in {data['groups']:,} length groups"
+    )
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {CLEAN_DESCRIPTION_LENGTHS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {CLEAN_DESCRIPTION_LENGTHS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -5422,6 +5556,11 @@ def _load_scan_cache(path, fingerprint):
     clean["description_length_counts"] = {
         str(k): _int(v) for k, v in (scan.get("description_length_counts") or {}).items()
     }
+    clean["description_length_clean_counts"] = {
+        str(k): _int(v)
+        for k, v in (scan.get("description_length_clean_counts") or {}).items()
+    }
+    clean["clean_described_skills"] = _int(scan.get("clean_described_skills"))
     shortest_descriptions = []
     for entry in scan.get("shortest_descriptions") or []:
         if isinstance(entry, (list, tuple)) and len(entry) == 3:
@@ -5630,6 +5769,11 @@ def _scan_skills(root, opts):
         "description_length_counts": {
             str(k): _int(v) for k, v in (result.get("description_length_counts") or {}).items()
         },
+        "description_length_clean_counts": {
+            str(k): _int(v)
+            for k, v in (result.get("description_length_clean_counts") or {}).items()
+        },
+        "clean_described_skills": _int(result.get("clean_described_skills")),
         "shortest_descriptions": [
             [str(folder), _int(length), str(text)]
             for folder, length, text in (result.get("shortest_descriptions") or [])
@@ -6502,6 +6646,14 @@ def observe(options=None):
             "detail": clean_sizes_report["detail"],
         }
     )
+    clean_description_lengths_report = clean_description_lengths_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_clean_description_lengths_report",
+            "ok": clean_description_lengths_report["ok"],
+            "detail": clean_description_lengths_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -6774,6 +6926,13 @@ def observe(options=None):
         "clean_sized": clean_sizes_report["clean_sized"],
         "buckets": clean_sizes_report["buckets"],
         "report_current": clean_sizes_report["report_current"],
+    }
+    metrics["clean_description_lengths_report"] = {
+        "total": clean_description_lengths_report["total"],
+        "clean": clean_description_lengths_report["clean"],
+        "clean_described": clean_description_lengths_report["clean_described"],
+        "groups": clean_description_lengths_report["groups"],
+        "report_current": clean_description_lengths_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -7840,6 +7999,32 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    clean_description_lengths_report = metrics.get("clean_description_lengths_report") or {}
+    clean_desc_total = _int(clean_description_lengths_report.get("total"))
+    clean_desc_clean = _int(clean_description_lengths_report.get("clean_described"))
+    clean_desc_groups = _int(clean_description_lengths_report.get("groups"))
+    if (
+        clean_desc_total >= CLEAN_DESCRIPTION_LENGTHS_REPORT_MIN_SKILLS
+        and clean_desc_clean > 0
+        and clean_desc_groups >= CLEAN_DESCRIPTION_LENGTHS_REPORT_MIN_GROUPS
+        and not clean_description_lengths_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_clean_description_lengths_report",
+                CLEAN_DESCRIPTION_LENGTHS_REPORT_PATH,
+                "Write clean description lengths report",
+                f"{clean_desc_clean:,} clean skills with descriptions in "
+                f"{clean_desc_groups:,} length groups; {CLEAN_DESCRIPTION_LENGTHS_REPORT_PATH} is missing or old",
+                f"{CLEAN_DESCRIPTION_LENGTHS_REPORT_PATH} lists clean skills by description length group",
+                0.11,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -7864,6 +8049,7 @@ def decide(observation, memory=None, options=None):
         "write_clean_tag_pairs_report",
         "write_clean_dates_report",
         "write_clean_sizes_report",
+        "write_clean_description_lengths_report",
         "write_warning_skills_report",
         "write_warning_tags_report",
         "write_warning_tools_report",
@@ -9519,6 +9705,47 @@ def _act_write_clean_sizes_report(root, opts, dry_run):
     }
 
 
+def _act_write_clean_description_lengths_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = clean_description_lengths_report_data(scan)
+    if not _clean_description_lengths_report_needed(data):
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": "no clean description lengths report needed yet",
+        }
+    path = os.path.join(root, CLEAN_DESCRIPTION_LENGTHS_REPORT_PATH)
+    new_text = clean_description_lengths_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = (
+        f"{data['clean_described']:,} clean skills with descriptions "
+        f"in {data['groups']:,} length groups"
+    )
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"clean description lengths report is up to date ({data['groups']:,} groups)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {CLEAN_DESCRIPTION_LENGTHS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {CLEAN_DESCRIPTION_LENGTHS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -9898,6 +10125,8 @@ def act(candidate, options=None):
             return _act_write_clean_dates_report(root, opts, dry_run)
         if kind == "write_clean_sizes_report":
             return _act_write_clean_sizes_report(root, opts, dry_run)
+        if kind == "write_clean_description_lengths_report":
+            return _act_write_clean_description_lengths_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -10379,6 +10608,7 @@ def observation_snapshot(observation):
     clean_tag_pairs_report = metrics.get("clean_tag_pairs_report") or {}
     clean_dates_report = metrics.get("clean_dates_report") or {}
     clean_sizes_report = metrics.get("clean_sizes_report") or {}
+    clean_description_lengths_report = metrics.get("clean_description_lengths_report") or {}
     tool_pairs_report = metrics.get("tool_pairs_report") or {}
     errors = list(observation.get("errors") or [])
     return {
@@ -10622,6 +10852,13 @@ def observation_snapshot(observation):
             "buckets": _int(clean_sizes_report.get("buckets")),
             "report_current": bool(clean_sizes_report.get("report_current")),
         },
+        "clean_description_lengths_report": {
+            "total": _int(clean_description_lengths_report.get("total")),
+            "clean": _int(clean_description_lengths_report.get("clean")),
+            "clean_described": _int(clean_description_lengths_report.get("clean_described")),
+            "groups": _int(clean_description_lengths_report.get("groups")),
+            "report_current": bool(clean_description_lengths_report.get("report_current")),
+        },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
     }
@@ -10828,6 +11065,12 @@ def main(argv=None):
                     f"  best recent kind: {best_recent.get('kind')} · "
                     f"recent rate {int(round(best_recent.get('recent_rate', 0.0) * 100))}% "
                     f"({best_recent.get('recent_wins', 0)}/{best_recent.get('recent_tries', 0)})"
+                )
+            slowest_recent = summary.get("slowest_recent_kind")
+            if isinstance(slowest_recent, dict):
+                print(
+                    f"  slowest recent kind: {slowest_recent.get('kind')} · "
+                    f"recent avg {float(slowest_recent.get('recent_avg_seconds', 0.0)):.2f}s"
                 )
             print(
                 f"  confidence: {int(round(summary.get('confidence', 0.0) * 100))}% "

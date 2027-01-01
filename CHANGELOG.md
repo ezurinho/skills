@@ -2,6 +2,51 @@
 
 All notable changes to this repo.
 
+## 1.45.0 - 2026-12-31
+
+- Add a new report `.agent/skill-clean-description-lengths.md` with clean
+  skills by description length group: the top 20 description length groups
+  by clean skill count with total skills and clean share. It is written once
+  100 or more skills exist, a clean skill has a description and skills fall
+  into two or more description length groups.
+- Add the `skill_clean_description_lengths_report` check and the
+  `write_clean_description_lengths_report` action. The skill scan now counts
+  clean skills by description length group in
+  `description_length_clean_counts` and `clean_described_skills`, and keeps
+  them in scan cache v36.
+- Improve status: `status` now shows the slowest recent action kind by
+  recent average time, and the summary exposes `slowest_recent_kind`.
+- Add repeatable `--source` and `--author` to `find_skill.py` and
+  `list_by_tag.py`; skills with any given source or author match.
+- The observation snapshot keeps the clean description lengths report state.
+- Add 5 tests to `tools/test_tools.py` (228 in total).
+- Real agent run: wrote `.agent/skill-clean-description-lengths.md`
+  (16,220 skills: 728 clean, 728 clean with descriptions, 4 description
+  length groups; top groups: `80-159 chars` 393/4,100 (9.6%), `160+ chars`
+  302/11,056 (2.7%), `30-79 chars` 33/768 (4.3%), `Under 30 chars` 0/22
+  (0.0%)), `.agent/overview.md` (16,220 skills and 37 reports) and
+  `.agent/README.md` with 39 files. Report lines:
+  `agent: Write clean description lengths report · hit rate 100% (106/106) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (107/107) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (108/108) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (108/108) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.34s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `best recent kind: write_agent_readme · recent rate 86% (5/5)`,
+  `slowest recent kind: write_source_report · recent avg 5.95s`,
+  `confidence: 96% (108 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (108 history entries, 0 blocked) and 52/54 checks ok (failed:
+  `skills_check`, `duplicate_skills`). The kinds list starts with
+  `write_agent_readme` (35 tries) and `write_overview_report` (32 tries);
+  `write_overview_report` shows avg 0.51s and recent avg 0.54s.
+- The full test suite ran 228 tests in 27.900s and all passed.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-clean-description-lengths.md` for 1.45.0.
+
 ## 1.44.0 - 2026-12-31
 
 - Add a new report `.agent/skill-clean-sizes.md` with clean skills by

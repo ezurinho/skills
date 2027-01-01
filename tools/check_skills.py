@@ -703,7 +703,9 @@ def check_root(root, fix=False, dry_run=False):
     largest = []
     named_skills = 0
     described_skills = 0
+    clean_described_skills = 0
     description_length_counts = collections.Counter()
+    description_length_clean_counts = collections.Counter()
     shortest_descriptions = []
     warning_skill_buckets = collections.Counter()
     warning_pair_counts = collections.Counter()
@@ -850,13 +852,17 @@ def check_root(root, fix=False, dry_run=False):
             described_skills += 1
             length = len(description)
             if length < DESCRIPTION_SHORT_CHARS:
-                description_length_counts["under_30"] += 1
+                length_group = "under_30"
             elif length < DESCRIPTION_MEDIUM_CHARS:
-                description_length_counts["30_79"] += 1
+                length_group = "30_79"
             elif length < DESCRIPTION_LONG_CHARS:
-                description_length_counts["80_159"] += 1
+                length_group = "80_159"
             else:
-                description_length_counts["160_plus"] += 1
+                length_group = "160_plus"
+            description_length_counts[length_group] += 1
+            if not before_errors and not before_warnings:
+                clean_described_skills += 1
+                description_length_clean_counts[length_group] += 1
             shortest_descriptions.append((length, folder, description[:120]))
         else:
             description_length_counts["missing"] += 1
@@ -1047,7 +1053,9 @@ def check_root(root, fix=False, dry_run=False):
         "largest_skills": largest_skills,
         "named_skills": named_skills,
         "described_skills": described_skills,
+        "clean_described_skills": clean_described_skills,
         "description_length_counts": description_length_counts,
+        "description_length_clean_counts": description_length_clean_counts,
         "shortest_descriptions": shortest_skills,
         "warning_skill_buckets": warning_skill_buckets,
         "warning_pair_counts": warning_pair_counts,

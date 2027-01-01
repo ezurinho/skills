@@ -62,8 +62,10 @@ def load_matches(
     risk_filters = [str(value).strip().lower() for value in risk_values if value and str(value).strip()]
     tag_values = tag if isinstance(tag, (list, tuple)) else [tag]
     tag_filters = [str(value).strip().lower() for value in tag_values if value and str(value).strip()]
-    author_filter = author.strip().lower() if author else None
-    source_filter = source.strip().lower() if source else None
+    author_values = author if isinstance(author, (list, tuple)) else [author]
+    author_filters = [str(value).strip().lower() for value in author_values if value and str(value).strip()]
+    source_values = source if isinstance(source, (list, tuple)) else [source]
+    source_filters = [str(value).strip().lower() for value in source_values if value and str(value).strip()]
     tool_values = tool if isinstance(tool, (list, tuple)) else [tool]
     tool_filters = [str(value).strip().lower() for value in tool_values if value and str(value).strip()]
     exclude_tag_values = exclude_tag if isinstance(exclude_tag, (list, tuple)) else [exclude_tag]
@@ -120,9 +122,9 @@ def load_matches(
             return None
         if exclude_tag_filters and any(value in tags_lower for value in exclude_tag_filters):
             return None
-        if author_filter is not None and author_value.strip().lower() != author_filter:
+        if author_filters and author_value.strip().lower() not in author_filters:
             return None
-        if source_filter is not None and source_value.strip().lower() != source_filter:
+        if source_filters and source_value.strip().lower() not in source_filters:
             return None
         tools_lower = [value.lower() for value in tools]
         if tool_filters and not all(value in tools_lower for value in tool_filters):
@@ -401,8 +403,16 @@ def main(argv=None):
         action="append",
         help="only skills with this tag (repeat for more tags; all must match)",
     )
-    parser.add_argument("--author", help="only skills with this author")
-    parser.add_argument("--source", help="only skills with this source")
+    parser.add_argument(
+        "--author",
+        action="append",
+        help="only skills with this author (repeat for more values; any must match)",
+    )
+    parser.add_argument(
+        "--source",
+        action="append",
+        help="only skills with this source (repeat for more values; any must match)",
+    )
     parser.add_argument(
         "--tool",
         action="append",

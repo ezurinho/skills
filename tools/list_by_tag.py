@@ -118,11 +118,16 @@ def print_tag_index(
     if risk:
         filters.extend("risk " + name for name in filter_values(risk))
     if source:
-        filters.append("source " + source.strip().lower())
+        filters.extend("source " + name for name in filter_values(source))
     if tool:
         filters.extend("tool " + name for name in filter_values(tool))
     if author:
-        filters.append("author " + author.strip())
+        author_values = author if isinstance(author, (list, tuple)) else [author]
+        filters.extend(
+            "author " + str(item).strip()
+            for item in author_values
+            if item and str(item).strip()
+        )
     if missing:
         filters.append("missing " + missing.strip().lower())
     if clean:
@@ -195,7 +200,11 @@ def main(argv=None):
         action="append",
         help="only skills with this risk value (repeat for more values; any must match)",
     )
-    parser.add_argument("--source", help="only skills with this source")
+    parser.add_argument(
+        "--source",
+        action="append",
+        help="only skills with this source (repeat for more values; any must match)",
+    )
     parser.add_argument(
         "--tool",
         action="append",
@@ -211,7 +220,11 @@ def main(argv=None):
         action="append",
         help="skip skills with this tool (repeat for more tools; any must match)",
     )
-    parser.add_argument("--author", help="only skills with this author")
+    parser.add_argument(
+        "--author",
+        action="append",
+        help="only skills with this author (repeat for more values; any must match)",
+    )
     parser.add_argument(
         "--missing",
         choices=find_skill.MISSING_FIELDS,
