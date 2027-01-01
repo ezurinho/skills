@@ -2,6 +2,51 @@
 
 All notable changes to this repo.
 
+## 1.46.0 - 2026-12-31
+
+- Add a new report `.agent/skill-size-risks.md` with high and critical
+  risk skills by SKILL.md size group: the top 20 size groups by high or
+  critical count with total skills and risk share. It is written once 100
+  or more skills exist, a high or critical skill has a readable file and
+  skills with high or critical risk fall into two or more size groups.
+- Add the `skill_size_risks_report` check and the `write_size_risk_report`
+  action. The skill scan now counts high and critical skills by size group
+  in `size_risky_counts` and `risky_sized_skills`, and keeps them in scan
+  cache v37.
+- Improve status: `status` now shows the best recent action scope by
+  recent rate and tries, and the summary exposes `best_recent_scope`.
+- Add repeatable `--missing` to `find_skill.py` and `list_by_tag.py`;
+  skills missing any given field match.
+- The observation snapshot keeps the size risks report state.
+- Add 5 tests to `tools/test_tools.py` (233 in total).
+- Real agent run: wrote `.agent/skill-size-risks.md` (16,220 skills:
+  16,220 readable files, 1,568 high or critical skills, 4 size groups with
+  high or critical skills; top groups: `4-16 KB` 1,188/9,533 (12.5%),
+  `1-4 KB` 253/4,645 (5.4%), `16-64 KB` 126/1,707 (7.4%), `64 KB and up`
+  1/29 (3.4%)), `.agent/overview.md` (16,220 skills and 38 reports) and
+  `.agent/README.md` with 40 files. Report lines:
+  `agent: Write size risk report · hit rate 100% (109/109) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (110/110) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (111/111) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (111/111) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.34s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `best recent kind: write_agent_readme · recent rate 86% (5/5)`,
+  `best recent scope: write_agent_readme [.agent/README.md] · recent rate 86% (5/5)`,
+  `slowest recent kind: write_source_report · recent avg 5.95s`,
+  `confidence: 97% (111 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (111 history entries, 0 blocked) and 53/55 checks ok (failed:
+  `skills_check`, `duplicate_skills`). The kinds list starts with
+  `write_agent_readme` (36 tries) and `write_overview_report` (33 tries);
+  `write_overview_report` shows avg 0.72s and recent avg 0.57s.
+- The full test suite ran 233 tests in 35.419s and all passed.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-size-risks.md` for 1.46.0.
+
 ## 1.45.0 - 2026-12-31
 
 - Add a new report `.agent/skill-clean-description-lengths.md` with clean

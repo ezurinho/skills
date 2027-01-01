@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 36
+SCAN_CACHE_VERSION = 37
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -177,6 +177,10 @@ CLEAN_DESCRIPTION_LENGTHS_REPORT_PATH = ".agent/skill-clean-description-lengths.
 CLEAN_DESCRIPTION_LENGTHS_REPORT_MIN_SKILLS = 100
 CLEAN_DESCRIPTION_LENGTHS_REPORT_MIN_GROUPS = 2
 CLEAN_DESCRIPTION_LENGTHS_REPORT_LIMIT = 20
+SIZE_RISKS_REPORT_PATH = ".agent/skill-size-risks.md"
+SIZE_RISKS_REPORT_MIN_SKILLS = 100
+SIZE_RISKS_REPORT_MIN_GROUPS = 2
+SIZE_RISKS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -221,6 +225,7 @@ AGENT_INDEX_FILES = (
     ("skill-author-risks.md", "High and critical risk counts by skill author."),
     ("skill-tool-risks.md", "High and critical risk counts by skill tool."),
     ("skill-date-risks.md", "High and critical risk counts by skill date month."),
+    ("skill-size-risks.md", "High and critical risk counts by SKILL.md size group."),
     ("skill-warning-dates.md", "Warning counts by skill date month."),
     ("skill-warning-pairs.md", "Warning pairs that appear together in one skill."),
     ("skill-risk-warnings.md", "Warning counts by skill risk level."),
@@ -766,6 +771,40 @@ def summarize(memory, now=None):
                     if c_recent_avg_seconds is not None
                     else None,
                 }
+    best_recent_scope = None
+    for kind in sorted(contexts):
+        for context in sorted(contexts[kind]):
+            stats = contexts[kind][context]
+            recent_rate = stats.get("recent_rate")
+            recent_tries = stats.get("recent_tries") or 0
+            if not isinstance(recent_rate, (int, float)) or recent_tries <= 0:
+                continue
+            if (
+                best_recent_scope is None
+                or recent_rate > best_recent_scope["recent_rate"]
+                or (
+                    recent_rate == best_recent_scope["recent_rate"]
+                    and recent_tries > best_recent_scope["recent_tries"]
+                )
+                or (
+                    recent_rate == best_recent_scope["recent_rate"]
+                    and recent_tries == best_recent_scope["recent_tries"]
+                    and (
+                        kind < best_recent_scope["kind"]
+                        or (
+                            kind == best_recent_scope["kind"]
+                            and context < best_recent_scope["context"]
+                        )
+                    )
+                )
+            ):
+                best_recent_scope = {
+                    "kind": kind,
+                    "context": context,
+                    "recent_rate": recent_rate,
+                    "recent_wins": stats.get("recent_wins", 0),
+                    "recent_tries": recent_tries,
+                }
     blocked = []
     for item in memory.get("blocked", []):
         if not isinstance(item, dict):
@@ -797,6 +836,7 @@ def summarize(memory, now=None):
         "per_kind": per_kind,
         "slowest_kind": slowest_kind,
         "best_recent_kind": best_recent_kind,
+        "best_recent_scope": best_recent_scope,
         "slowest_recent_kind": slowest_recent_kind,
         "contexts": contexts,
         "explored": _explored_stats(history),
@@ -4849,6 +4889,117 @@ def clean_description_lengths_report_info(root, scan):
     )
 
 
+def size_risks_report_data(scan):
+    """Return the data shown in the skill size risk report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    sized = _int(scan.get("sized_skills"))
+    risky = _int(scan.get("risky_sized_skills"))
+    risky_counts = scan.get("size_risky_counts") or {}
+    total_counts = _size_report_counts(scan.get("size_counts"))
+    rows = []
+    for label, _ in check_skills.SIZE_BUCKETS:
+        risky_count = max(_int(risky_counts.get(label)), 0)
+        if risky_count <= 0:
+            continue
+        total_count = max(_int(total_counts.get(label)), 0)
+        share = round(risky_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([label, risky_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0]))
+    group_total = len(rows)
+    rows = rows[:SIZE_RISKS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "sized": sized,
+        "risky": risky,
+        "groups": group_total,
+        "rows": rows,
+    }
+
+
+def _size_risks_report_needed(data):
+    return (
+        data["total"] >= SIZE_RISKS_REPORT_MIN_SKILLS
+        and data["risky"] > 0
+        and data["groups"] >= SIZE_RISKS_REPORT_MIN_GROUPS
+    )
+
+
+def size_risks_report_text(data):
+    """Return the markdown text of the skill size risk report."""
+    data = data or {}
+    lines = [
+        "# Skill size risks",
+        "",
+        "High and critical risk skills by SKILL.md size group.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('sized')):,} readable files, "
+        f"{_int(data.get('risky')):,} high or critical skills, "
+        f"{_int(data.get('groups')):,} size groups with high or critical skills.",
+        "",
+        f"Top {SIZE_RISKS_REPORT_LIMIT} size groups by high or critical count.",
+        "",
+        "| Size | High or critical | Total skills | Risk share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for label, risky_count, total_count, share in rows:
+            lines.append(
+                f"| `{_md_cell(label)}` | {_int(risky_count):,} | {_int(total_count):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def size_risks_report_info(root, scan):
+    """Check the skill size risk report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "sized": 0,
+            "risky": 0,
+            "groups": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = size_risks_report_data(scan)
+    base = {
+        "total": data["total"],
+        "sized": data["sized"],
+        "risky": data["risky"],
+        "groups": data["groups"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _size_risks_report_needed(data):
+        return dict(base, ok=True, detail="no size risk report needed yet")
+    path = os.path.join(root, SIZE_RISKS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == size_risks_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['risky']:,} high or critical readable files in {data['groups']:,} size groups"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {SIZE_RISKS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {SIZE_RISKS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -5548,8 +5699,12 @@ def _load_scan_cache(path, fingerprint):
     clean["size_clean_counts"] = {
         str(k): _int(v) for k, v in (scan.get("size_clean_counts") or {}).items()
     }
+    clean["size_risky_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("size_risky_counts") or {}).items()
+    }
     clean["sized_skills"] = _int(scan.get("sized_skills"))
     clean["clean_sized_skills"] = _int(scan.get("clean_sized_skills"))
+    clean["risky_sized_skills"] = _int(scan.get("risky_sized_skills"))
     clean["total_bytes"] = _int(scan.get("total_bytes"))
     clean["named_skills"] = _int(scan.get("named_skills"))
     clean["described_skills"] = _int(scan.get("described_skills"))
@@ -5761,8 +5916,12 @@ def _scan_skills(root, opts):
         "size_clean_counts": {
             str(k): _int(v) for k, v in (result.get("size_clean_counts") or {}).items()
         },
+        "size_risky_counts": {
+            str(k): _int(v) for k, v in (result.get("size_risky_counts") or {}).items()
+        },
         "sized_skills": _int(result.get("sized_skills")),
         "clean_sized_skills": _int(result.get("clean_sized_skills")),
+        "risky_sized_skills": _int(result.get("risky_sized_skills")),
         "total_bytes": _int(result.get("total_bytes")),
         "named_skills": _int(result.get("named_skills")),
         "described_skills": _int(result.get("described_skills")),
@@ -6654,6 +6813,14 @@ def observe(options=None):
             "detail": clean_description_lengths_report["detail"],
         }
     )
+    size_risks_report = size_risks_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_size_risks_report",
+            "ok": size_risks_report["ok"],
+            "detail": size_risks_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -6933,6 +7100,13 @@ def observe(options=None):
         "clean_described": clean_description_lengths_report["clean_described"],
         "groups": clean_description_lengths_report["groups"],
         "report_current": clean_description_lengths_report["report_current"],
+    }
+    metrics["size_risks_report"] = {
+        "total": size_risks_report["total"],
+        "sized": size_risks_report["sized"],
+        "risky": size_risks_report["risky"],
+        "groups": size_risks_report["groups"],
+        "report_current": size_risks_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -8025,6 +8199,32 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    size_risks_report = metrics.get("size_risks_report") or {}
+    size_risk_total = _int(size_risks_report.get("total"))
+    size_risk_risky = _int(size_risks_report.get("risky"))
+    size_risk_groups = _int(size_risks_report.get("groups"))
+    if (
+        size_risk_total >= SIZE_RISKS_REPORT_MIN_SKILLS
+        and size_risk_risky > 0
+        and size_risk_groups >= SIZE_RISKS_REPORT_MIN_GROUPS
+        and not size_risks_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_size_risk_report",
+                SIZE_RISKS_REPORT_PATH,
+                "Write size risk report",
+                f"{size_risk_risky:,} high or critical readable files in "
+                f"{size_risk_groups:,} size groups; {SIZE_RISKS_REPORT_PATH} is missing or old",
+                f"{SIZE_RISKS_REPORT_PATH} lists high and critical risk skills by size group",
+                0.10,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -8050,6 +8250,7 @@ def decide(observation, memory=None, options=None):
         "write_clean_dates_report",
         "write_clean_sizes_report",
         "write_clean_description_lengths_report",
+        "write_size_risk_report",
         "write_warning_skills_report",
         "write_warning_tags_report",
         "write_warning_tools_report",
@@ -9746,6 +9947,40 @@ def _act_write_clean_description_lengths_report(root, opts, dry_run):
     }
 
 
+def _act_write_size_risk_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = size_risks_report_data(scan)
+    if not _size_risks_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no size risk report needed yet"}
+    path = os.path.join(root, SIZE_RISKS_REPORT_PATH)
+    new_text = size_risks_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['risky']:,} high or critical readable files in {data['groups']:,} size groups"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"size risk report is up to date ({data['groups']:,} groups)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {SIZE_RISKS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {SIZE_RISKS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -10127,6 +10362,8 @@ def act(candidate, options=None):
             return _act_write_clean_sizes_report(root, opts, dry_run)
         if kind == "write_clean_description_lengths_report":
             return _act_write_clean_description_lengths_report(root, opts, dry_run)
+        if kind == "write_size_risk_report":
+            return _act_write_size_risk_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -10609,6 +10846,7 @@ def observation_snapshot(observation):
     clean_dates_report = metrics.get("clean_dates_report") or {}
     clean_sizes_report = metrics.get("clean_sizes_report") or {}
     clean_description_lengths_report = metrics.get("clean_description_lengths_report") or {}
+    size_risks_report = metrics.get("size_risks_report") or {}
     tool_pairs_report = metrics.get("tool_pairs_report") or {}
     errors = list(observation.get("errors") or [])
     return {
@@ -10859,6 +11097,13 @@ def observation_snapshot(observation):
             "groups": _int(clean_description_lengths_report.get("groups")),
             "report_current": bool(clean_description_lengths_report.get("report_current")),
         },
+        "size_risks_report": {
+            "total": _int(size_risks_report.get("total")),
+            "sized": _int(size_risks_report.get("sized")),
+            "risky": _int(size_risks_report.get("risky")),
+            "groups": _int(size_risks_report.get("groups")),
+            "report_current": bool(size_risks_report.get("report_current")),
+        },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
     }
@@ -11065,6 +11310,13 @@ def main(argv=None):
                     f"  best recent kind: {best_recent.get('kind')} · "
                     f"recent rate {int(round(best_recent.get('recent_rate', 0.0) * 100))}% "
                     f"({best_recent.get('recent_wins', 0)}/{best_recent.get('recent_tries', 0)})"
+                )
+            best_scope = summary.get("best_recent_scope")
+            if isinstance(best_scope, dict):
+                print(
+                    f"  best recent scope: {best_scope.get('kind')} [{best_scope.get('context')}] · "
+                    f"recent rate {int(round(best_scope.get('recent_rate', 0.0) * 100))}% "
+                    f"({best_scope.get('recent_wins', 0)}/{best_scope.get('recent_tries', 0)})"
                 )
             slowest_recent = summary.get("slowest_recent_kind")
             if isinstance(slowest_recent, dict):

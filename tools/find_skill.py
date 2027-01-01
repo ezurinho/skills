@@ -80,9 +80,11 @@ def load_matches(
         for value in exclude_tool_values
         if value and str(value).strip()
     ]
-    missing_filter = missing.strip().lower() if missing else None
-    if missing_filter is not None and missing_filter not in MISSING_FIELDS:
-        raise ValueError("unknown missing field: " + str(missing))
+    missing_values_raw = missing if isinstance(missing, (list, tuple)) else [missing]
+    missing_filters = [str(value).strip().lower() for value in missing_values_raw if value and str(value).strip()]
+    for field in missing_filters:
+        if field not in MISSING_FIELDS:
+            raise ValueError("unknown missing field: " + str(field))
     sort_mode = (sort or "relevance").strip().lower()
     if sort_mode not in SORT_MODES:
         raise ValueError("unknown sort: " + str(sort))
@@ -113,7 +115,7 @@ def load_matches(
             "date": bool(date_value.strip()),
             "risk": bool(risk_value.strip()),
         }
-        if missing_filter is not None and missing_values[missing_filter]:
+        if missing_filters and all(missing_values[field] for field in missing_filters):
             return None
         if risk_filters and risk_text not in risk_filters:
             return None
@@ -430,8 +432,9 @@ def main(argv=None):
     )
     parser.add_argument(
         "--missing",
+        action="append",
         choices=MISSING_FIELDS,
-        help="only skills without this field: tags, tools, source, author, date or risk",
+        help="only skills without this field (repeat for more fields; any must match): tags, tools, source, author, date or risk",
     )
     parser.add_argument(
         "--clean",

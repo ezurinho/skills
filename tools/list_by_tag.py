@@ -129,7 +129,7 @@ def print_tag_index(
             if item and str(item).strip()
         )
     if missing:
-        filters.append("missing " + missing.strip().lower())
+        filters.extend("missing " + name for name in filter_values(missing))
     if clean:
         filters.append("clean")
     if exclude_tag:
@@ -227,8 +227,9 @@ def main(argv=None):
     )
     parser.add_argument(
         "--missing",
+        action="append",
         choices=find_skill.MISSING_FIELDS,
-        help="only skills without this field: tags, tools, source, author, date or risk",
+        help="only skills without this field (repeat for more fields; any must match): tags, tools, source, author, date or risk",
     )
     parser.add_argument(
         "--clean",
