@@ -62,6 +62,8 @@ def load_matches(
     has_errors=False,
     min_warnings=0,
     max_warnings=None,
+    min_tags=0,
+    max_tags=None,
 ):
     """Return sorted (score, folder_lower, item) rows for the filters."""
     min_warnings = int(min_warnings or 0)
@@ -71,6 +73,13 @@ def load_matches(
         max_warnings = int(max_warnings)
         if max_warnings < 0:
             raise ValueError("max_warnings must be 0 or more")
+    min_tags = int(min_tags or 0)
+    if min_tags < 0:
+        raise ValueError("min_tags must be 0 or more")
+    if max_tags is not None:
+        max_tags = int(max_tags)
+        if max_tags < 0:
+            raise ValueError("max_tags must be 0 or more")
     words = [word.lower() for word in query.split() if word]
     risk_values = risk if isinstance(risk, (list, tuple)) else [risk]
     risk_filters = [str(value).strip().lower() for value in risk_values if value and str(value).strip()]
@@ -154,6 +163,11 @@ def load_matches(
         if exclude_risk_filters and risk_text in exclude_risk_filters:
             return None
         tags_lower = [value.lower() for value in tags]
+        tag_count = sum(1 for value in tags if str(value).strip())
+        if min_tags > 0 and tag_count < min_tags:
+            return None
+        if max_tags is not None and tag_count > max_tags:
+            return None
         if tag_filters and not all(value in tags_lower for value in tag_filters):
             return None
         if exclude_tag_filters and any(value in tags_lower for value in exclude_tag_filters):
@@ -231,6 +245,8 @@ def load_matches(
             "size_bytes": size_bytes,
             "path": folder + "/SKILL.md",
         }
+        if min_tags > 0 or max_tags is not None:
+            item["tag_count"] = tag_count
         if clean or sort_mode == "clean":
             item["errors"] = len(errors)
             item["warnings"] = len(warnings)
@@ -331,6 +347,8 @@ def search_skills(
     has_errors=False,
     min_warnings=0,
     max_warnings=None,
+    min_tags=0,
+    max_tags=None,
 ):
     """Return (results, total_matches) for the given search."""
     matches = load_matches(
@@ -353,6 +371,8 @@ def search_skills(
         has_errors=has_errors,
         min_warnings=min_warnings,
         max_warnings=max_warnings,
+        min_tags=min_tags,
+        max_tags=max_tags,
     )
     total = len(matches)
     results = [item[2] for item in matches]
@@ -380,6 +400,8 @@ def count_skills(
     has_errors=False,
     min_warnings=0,
     max_warnings=None,
+    min_tags=0,
+    max_tags=None,
 ):
     """Return counts by risk and tag for all matching skills."""
     matches = load_matches(
@@ -401,6 +423,8 @@ def count_skills(
         has_errors=has_errors,
         min_warnings=min_warnings,
         max_warnings=max_warnings,
+        min_tags=min_tags,
+        max_tags=max_tags,
     )
     risk_counts = collections.Counter()
     tag_counts = collections.Counter()
@@ -569,6 +593,18 @@ def main(argv=None):
         help="only skills with at most this many warnings (default: no limit)",
     )
     parser.add_argument(
+        "--min-tags",
+        type=int,
+        default=0,
+        help="only skills with at least this many tags (default: 0)",
+    )
+    parser.add_argument(
+        "--max-tags",
+        type=int,
+        default=None,
+        help="only skills with at most this many tags (default: no limit)",
+    )
+    parser.add_argument(
         "--limit",
         type=int,
         default=20,
@@ -607,6 +643,10 @@ def main(argv=None):
         parser.error("--min-warnings must be 0 or more")
     if args.max_warnings is not None and args.max_warnings < 0:
         parser.error("--max-warnings must be 0 or more")
+    if args.min_tags < 0:
+        parser.error("--min-tags must be 0 or more")
+    if args.max_tags is not None and args.max_tags < 0:
+        parser.error("--max-tags must be 0 or more")
     if not os.path.isdir(args.root):
         print("Not a folder: %s" % args.root, file=sys.stderr)
         return 2
@@ -632,6 +672,8 @@ def main(argv=None):
             has_errors=args.has_errors,
             min_warnings=args.min_warnings,
             max_warnings=args.max_warnings,
+            min_tags=args.min_tags,
+            max_tags=args.max_tags,
         )
         if args.json:
             tags = list(counts["tags"].items())
@@ -668,6 +710,8 @@ def main(argv=None):
         has_errors=args.has_errors,
         min_warnings=args.min_warnings,
         max_warnings=args.max_warnings,
+        min_tags=args.min_tags,
+        max_tags=args.max_tags,
     )
     if args.json:
         print(json.dumps(results, indent=2, ensure_ascii=False))

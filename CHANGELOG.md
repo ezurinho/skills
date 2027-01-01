@@ -2,6 +2,76 @@
 
 All notable changes to this repo.
 
+## 1.53.0 - 2026-12-31
+
+- Add a new report `.agent/skill-risky-warning-authors.md` with high and
+  critical risk skills that have warnings, by skill author: the top 20
+  authors by count with total skills and risky warning share. It is written
+  once ten or more authors have a high or critical skill with warnings.
+- Add the `skill_risky_warning_authors_report` check and the
+  `write_risky_warning_authors_report` action. The skill scan now counts
+  high or critical risk skills with warnings by author in
+  `author_risky_warning_counts` and their total in
+  `risky_warning_authored_skills`, in scan cache v44.
+- Improve status: `status` now shows the best action kind and the worst
+  action kind by rate and tries, and the summary exposes `best_kind` and
+  `worst_kind`.
+- Add `--min-tags N` and `--max-tags N` to `find_skill.py` and
+  `list_by_tag.py` to match only skills in a tag count range, and include
+  the `tag_count` in JSON results when either tag filter is used.
+- The observation snapshot keeps the risky warning authors report state.
+- Add 5 tests to `tools/test_tools.py` (268 in total).
+- Real agent run: wrote `.agent/skill-risky-warning-authors.md`
+  (16,220 skills: 1,742 with an author, 1,222 high or critical with
+  warnings, 317 with an author, 137 authors with high or critical warning
+  skills; top authors: `ShianMike` 75 of 97 (77.3%), `Boring Marketing,
+  LLC` 22 of 32 (68.8%), `Pawel Huryn` 17 of 39 (43.6%),
+  `rhinorescuejason-cpu` 15 of 15 (100.0%), `sickn33` 7 of 12 (58.3%),
+  `Romuald Czlonkowski` 7 of 7 (100.0%) and `superdesigndev` 7 of 7
+  (100.0%)), `.agent/overview.md` (16,220 skills and 45 reports) and
+  `.agent/README.md` with 47 files. Report lines:
+  `agent: Write risky warning authors report · hit rate 100% (130/130) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (131/131) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (132/132) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (132/132) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.34s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `fastest kind: write_agent_readme · avg 0.00s`,
+  `best kind: write_agent_readme · rate 83% (43/43)`,
+  `worst kind: fix_risk_words · rate 67% (1/1)`,
+  `slowest scope: write_source_report [.agent/skill-sources.md] · avg 5.95s`,
+  `fastest scope: write_agent_readme [.agent/README.md] · avg 0.00s`,
+  `best scope: write_agent_readme [.agent/README.md] · rate 83% (43/43)`,
+  `worst scope: fix_risk_words [skills] · rate 67% (1/1)`,
+  `best recent kind: write_agent_readme · recent rate 86% (5/5)`,
+  `worst recent kind: fix_risk_words · recent rate 67% (1/1)`,
+  `best recent scope: write_agent_readme [.agent/README.md] · recent rate 86% (5/5)`,
+  `worst recent scope: fix_risk_words [skills] · recent rate 67% (1/1)`,
+  `slowest recent kind: write_source_report · recent avg 5.95s`,
+  `fastest recent kind: write_agent_readme · recent avg 0.00s`,
+  `slowest recent scope: write_source_report [.agent/skill-sources.md] · recent avg 5.95s`,
+  `fastest recent scope: write_agent_readme [.agent/README.md] · recent avg 0.00s`,
+  `confidence: 97% (132 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (132 history entries, 0 blocked) and 60/62 checks ok (failed:
+  `skills_check`, `duplicate_skills`). The kinds list starts with
+  `write_agent_readme` (43 tries) and `write_overview_report` (40 tries);
+  `write_overview_report` shows avg 0.37s and recent avg 0.46s.
+- Real filter run: `find_skill.py --min-tags 4 --max-tags 4 --limit 3`
+  returned `a2a`, `aas-compose-stack` and `aas-discover`
+  (`Showing 3 of 207 skills.`). `list_by_tag.py --min-tags 4 --max-tags 4
+  --top 3` printed `Skills with exactly 4 tags: 207` and the top tags
+  `mcp` 19, `multi-platform` 14 and `real-time-communication` 14
+  (`Tags (top 3 of 499):`). `list_by_tag.py mcp --min-tags 4 --max-tags 4
+  --limit 3` returned `aas-compose-stack`, `aas-discover` and
+  `aas-review-stack` (`Showing 3 of 19 skills with tag: mcp (4 tags).`).
+- The full test suite ran 268 tests in 32.635s and all passed.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-risky-warning-authors.md` for 1.53.0.
+
 ## 1.52.0 - 2026-12-31
 
 - Add a new report `.agent/skill-risky-warning-sources.md` with high and
