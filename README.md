@@ -3,7 +3,7 @@
 Agent skills collected by the Capy crew. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
-Current version: 1.39.0
+Current version: 1.40.0
 
 ## Layout
 
@@ -73,6 +73,7 @@ python tools/find_skill.py "code review" --limit 5
 python tools/find_skill.py --risk critical --tag security
 python tools/find_skill.py --author renat
 python tools/find_skill.py --source community --tool claude-code
+python tools/find_skill.py --tool cursor --tool claude --limit 5
 python tools/find_skill.py --missing tags --counts
 python tools/find_skill.py security --sort risk --limit 5
 python tools/find_skill.py --tag seo --tag tool --limit 5
@@ -89,6 +90,8 @@ skills with the fewest errors and warnings first. The default is relevance. Add 
 `--missing date` or `--missing risk` to find skills without that field.
 Add `--clean` to show only skills with no errors and no warnings. Repeat
 `--tag` to match skills with every tag, for example `--tag seo --tag tool`.
+Repeat `--tool` to match skills with every tool, for example `--tool cursor
+--tool claude`.
 See `tools/README.md` for all flags.
 
 Count skills by risk and tag with `--counts`:
@@ -167,7 +170,7 @@ runs one loop:
   report, skill clean tags report, skill tool report, skill clean tools
   report, skill tool pairs report, skill source report, skill date report, skill size report, skill
   coverage report, skill description lengths report, skill source risks
-  report, skill clean sources report, skill warning skills report, skill warning tags report, skill
+  report, skill clean sources report, skill clean authors report, skill warning skills report, skill warning tags report, skill
   warning tools report, skill warning sources report, skill warning authors
   report, skill tag risks report, skill author risks report, skill tool
   risks report, skill date risks report, skill warning dates report, skill
@@ -179,7 +182,7 @@ runs one loop:
   the high and critical risk skills, the duplicate descriptions (at least
   30 characters), the tag, tool, source, author, date, size and coverage
   counts, the tag pairs that appear together, the clean counts by tag,
-  the clean counts by tool, the tool pairs that appear together, the
+  the clean counts by tool, the clean counts by author, the tool pairs that appear together, the
   description length
   groups, the shortest descriptions, the
   high and critical counts by source, the clean counts by source, the high and critical counts by
@@ -203,7 +206,7 @@ runs one loop:
   kind rate. The skill errors report, the skill warnings report, the risk
   report, the duplicate description report, the tag report, the tag pairs
   report, the clean tags report, the tool report, the clean tools report,
-  the tool pairs report,
+  the tool pairs report, the clean authors report,
   the source report, the date report, the size report, the coverage report,
   the description length report, the source risk report, the clean
   sources report, the warning skills report, the warning tags report, the warning tools report, the
@@ -224,7 +227,10 @@ runs one loop:
   report is written once ten or more different tools exist and shows the
   top 20 tools. The clean tools report is written once 100 or more skills
   exist and ten or more tools have clean skills, and shows the top 20
-  tools by clean skill count with total skills and clean share. The tool
+  tools by clean skill count with total skills and clean share. The clean
+  authors report is written once 100 or more skills exist, a skill has a
+  clean author and ten or more authors have clean skills, and shows the top
+  20 authors by clean skill count with total skills and clean share. The tool
   pairs report is written once 100 or more skills exist, a skill has tools
   and three or more tool pairs exist, and shows the top 20 tool pairs by
   skill count with share of tooled skills. The source
@@ -328,6 +334,9 @@ runs one loop:
   tags have clean skills), write `.agent/skill-clean-tools.md` (clean
   skill counts by tool and the top 20 tools by clean skill count, once 100
   or more skills exist and ten or more tools have clean skills), write
+  `.agent/skill-clean-authors.md` (clean skill counts by author and the top
+  20 authors by clean skill count, once 100 or more skills exist and ten or
+  more authors have clean skills), write
   `.agent/skill-tool-pairs.md` (tool pairs that appear together and the top
   20 tool pairs by skill count, once 100 or more skills exist, a skill has
   tools and three or more tool pairs exist), write
@@ -398,7 +407,8 @@ runs one loop:
   and rate, the recent outcome letters
   over the last 10 outcomes and the recent trend against the overall hit
   rate, the no-op win count for each kind and scope,
-  the average action time for each kind and scope, the retry time for active blocks,
+  the average action time for each kind and scope, with kinds and scopes
+  sorted by tries from most to fewest, the retry time for active blocks,
   the number of checks ok
   out of all checks, the failed check names, and `no-op` for a success that
   changed nothing. Recent outcomes use `W` for a win, `N` for a no-op win
@@ -409,7 +419,7 @@ runs one loop:
   report, risk report, duplicate description report, overview report, tag
   report, tool report, source report, date report, size report, coverage
   report, description length report, source risk report, clean sources
-  report, tag pairs report, clean tags report, clean tools report, tool
+  report, clean authors report, tag pairs report, clean tags report, clean tools report, tool
   pairs report,
   warning skills report, warning tags report,
   warning tools report, warning sources report,
@@ -434,19 +444,21 @@ confidence, the explore confidence with weighted tries, the explore margin
 with base, uncertainty and trend when active, the last run time, the overall average action
 time, the recent average action time, the slowest action kind by average time, the memory health, the recent confidence with weighted tries and
 recent win
-rate with wins and tries for each kind and scope, the explored wins and
+rate with wins and tries for each kind and scope, with kinds and scopes
+sorted by tries from most to fewest, the explored wins and
 tries, the overall
 recent wins, rate, outcomes and trend, the overall no-op win count and the no-op win count
 for each kind and scope, the learned rate, confidence,
 failure streak, last five outcomes (`W` for a win, `N` for a no-op win, `L`
-for a loss) and average action time for each action kind and scope, the
-retry time for active blocks, the number of checks ok out of all checks and
+for a loss) and average action time for each action kind and scope, with
+kinds and scopes sorted by tries from most to fewest, the retry time for
+active blocks, the number of checks ok out of all checks and
 the failed check names from the last observation.
 
 Example report line:
 
 ```text
-agent: Write agent index · hit rate 100% (90/90) · 0 blocked
+agent: Write agent index · hit rate 100% (93/93) · 0 blocked
 ```
 
 The agent module is `tools/agent.py`. It exposes `observe`, `decide`,

@@ -674,9 +674,11 @@ def check_root(root, fix=False, dry_run=False):
     author_counts = collections.Counter()
     author_risky_counts = collections.Counter()
     author_warning_counts = collections.Counter()
+    author_clean_counts = collections.Counter()
     authored_skills = 0
     risky_authored_skills = 0
     warning_authored_skills = 0
+    clean_authored_skills = 0
     unauthored_skills = 0
     date_counts = collections.Counter()
     date_risky_counts = collections.Counter()
@@ -788,9 +790,13 @@ def check_root(root, fix=False, dry_run=False):
             authored_skills += 1
             author_counts[author] += 1
             warning_skill = bool(before_warnings)
+            clean_skill = not before_errors and not before_warnings
             if warning_skill:
                 warning_authored_skills += 1
                 author_warning_counts[author] += 1
+            if clean_skill:
+                clean_authored_skills += 1
+                author_clean_counts[author] += 1
             if risk_value in ("high", "critical"):
                 risky_authored_skills += 1
                 author_risky_counts[author] += 1
@@ -984,9 +990,11 @@ def check_root(root, fix=False, dry_run=False):
         "author_counts": author_counts,
         "author_risky_counts": author_risky_counts,
         "author_warning_counts": author_warning_counts,
+        "author_clean_counts": author_clean_counts,
         "authored_skills": authored_skills,
         "risky_authored_skills": risky_authored_skills,
         "warning_authored_skills": warning_authored_skills,
+        "clean_authored_skills": clean_authored_skills,
         "unauthored_skills": unauthored_skills,
         "date_counts": date_counts,
         "date_risky_counts": date_risky_counts,

@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 30
+SCAN_CACHE_VERSION = 31
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -153,6 +153,10 @@ TOOL_PAIRS_REPORT_PATH = ".agent/skill-tool-pairs.md"
 TOOL_PAIRS_REPORT_MIN_SKILLS = 100
 TOOL_PAIRS_REPORT_MIN_PAIRS = 3
 TOOL_PAIRS_REPORT_LIMIT = 20
+CLEAN_AUTHORS_REPORT_PATH = ".agent/skill-clean-authors.md"
+CLEAN_AUTHORS_REPORT_MIN_SKILLS = 100
+CLEAN_AUTHORS_REPORT_MIN_AUTHORS = 10
+CLEAN_AUTHORS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -182,6 +186,7 @@ AGENT_INDEX_FILES = (
     ("skill-description-lengths.md", "Description length groups and the shortest skill descriptions."),
     ("skill-source-risks.md", "High and critical risk counts by skill source."),
     ("skill-clean-sources.md", "Clean skill counts by skill source."),
+    ("skill-clean-authors.md", "Clean skill counts by skill author."),
     ("skill-warning-skills.md", "Warning counts per skill and the skills with the most warnings."),
     ("skill-warning-tags.md", "Warning counts by skill tag and the tags with the most warning skills."),
     ("skill-warning-tools.md", "Warning counts by skill tool and the tools with the most warning skills."),
@@ -4100,6 +4105,117 @@ def tool_pairs_report_info(root, scan):
     )
 
 
+def clean_authors_report_data(scan):
+    """Return the data shown in the skill clean author report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    clean = _int(scan.get("clean"))
+    clean_authored = _int(scan.get("clean_authored_skills"))
+    clean_counts = scan.get("author_clean_counts") or {}
+    author_counts = scan.get("author_counts") or {}
+    rows = []
+    for author, count in clean_counts.items():
+        clean_count = max(_int(count), 0)
+        if clean_count <= 0:
+            continue
+        total_count = max(_int(author_counts.get(author)), 0)
+        share = round(clean_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(author), clean_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0].lower()))
+    author_total = len(rows)
+    rows = rows[:CLEAN_AUTHORS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "clean": clean,
+        "clean_authored": clean_authored,
+        "authors": author_total,
+        "rows": rows,
+    }
+
+
+def _clean_authors_report_needed(data):
+    return (
+        data["total"] >= CLEAN_AUTHORS_REPORT_MIN_SKILLS
+        and data["clean_authored"] > 0
+        and data["authors"] >= CLEAN_AUTHORS_REPORT_MIN_AUTHORS
+    )
+
+
+def clean_authors_report_text(data):
+    """Return the markdown text of the skill clean author report."""
+    data = data or {}
+    lines = [
+        "# Skill clean authors",
+        "",
+        "Clean skills by author.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('clean')):,} clean, "
+        f"{_int(data.get('clean_authored')):,} clean with authors, "
+        f"{_int(data.get('authors')):,} authors with clean skills.",
+        "",
+        f"Top {CLEAN_AUTHORS_REPORT_LIMIT} authors by clean skill count.",
+        "",
+        "| Author | Clean | Total skills | Clean share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for author, clean_count, total_count, share in rows:
+            lines.append(
+                f"| `{_md_cell(author)}` | {_int(clean_count):,} | {_int(total_count):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def clean_authors_report_info(root, scan):
+    """Check the skill clean author report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "clean": 0,
+            "clean_authored": 0,
+            "authors": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = clean_authors_report_data(scan)
+    base = {
+        "total": data["total"],
+        "clean": data["clean"],
+        "clean_authored": data["clean_authored"],
+        "authors": data["authors"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _clean_authors_report_needed(data):
+        return dict(base, ok=True, detail="no clean authors report needed yet")
+    path = os.path.join(root, CLEAN_AUTHORS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == clean_authors_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['clean_authored']:,} clean skills in {data['authors']:,} authors"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {CLEAN_AUTHORS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {CLEAN_AUTHORS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -4760,9 +4876,13 @@ def _load_scan_cache(path, fingerprint):
     clean["author_warning_counts"] = {
         str(k): _int(v) for k, v in (scan.get("author_warning_counts") or {}).items()
     }
+    clean["author_clean_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("author_clean_counts") or {}).items()
+    }
     clean["authored_skills"] = _int(scan.get("authored_skills"))
     clean["risky_authored_skills"] = _int(scan.get("risky_authored_skills"))
     clean["warning_authored_skills"] = _int(scan.get("warning_authored_skills"))
+    clean["clean_authored_skills"] = _int(scan.get("clean_authored_skills"))
     clean["unauthored_skills"] = _int(scan.get("unauthored_skills"))
     clean["date_counts"] = {str(k): _int(v) for k, v in (scan.get("date_counts") or {}).items()}
     clean["date_risky_counts"] = {
@@ -4948,9 +5068,13 @@ def _scan_skills(root, opts):
         "author_warning_counts": {
             str(k): _int(v) for k, v in (result.get("author_warning_counts") or {}).items()
         },
+        "author_clean_counts": {
+            str(k): _int(v) for k, v in (result.get("author_clean_counts") or {}).items()
+        },
         "authored_skills": _int(result.get("authored_skills")),
         "risky_authored_skills": _int(result.get("risky_authored_skills")),
         "warning_authored_skills": _int(result.get("warning_authored_skills")),
+        "clean_authored_skills": _int(result.get("clean_authored_skills")),
         "unauthored_skills": _int(result.get("unauthored_skills")),
         "date_counts": {str(k): _int(v) for k, v in (result.get("date_counts") or {}).items()},
         "date_risky_counts": {
@@ -5807,6 +5931,14 @@ def observe(options=None):
             "detail": tool_pairs_report["detail"],
         }
     )
+    clean_authors_report = clean_authors_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_clean_authors_report",
+            "ok": clean_authors_report["ok"],
+            "detail": clean_authors_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -6044,6 +6176,13 @@ def observe(options=None):
         "tooled": tool_pairs_report["tooled"],
         "pairs": tool_pairs_report["pairs"],
         "report_current": tool_pairs_report["report_current"],
+    }
+    metrics["clean_authors_report"] = {
+        "total": clean_authors_report["total"],
+        "clean": clean_authors_report["clean"],
+        "clean_authored": clean_authors_report["clean_authored"],
+        "authors": clean_authors_report["authors"],
+        "report_current": clean_authors_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -6980,6 +7119,32 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    clean_authors_report = metrics.get("clean_authors_report") or {}
+    clean_author_total = _int(clean_authors_report.get("total"))
+    clean_author_clean = _int(clean_authors_report.get("clean_authored"))
+    clean_author_count = _int(clean_authors_report.get("authors"))
+    if (
+        clean_author_total >= CLEAN_AUTHORS_REPORT_MIN_SKILLS
+        and clean_author_clean > 0
+        and clean_author_count >= CLEAN_AUTHORS_REPORT_MIN_AUTHORS
+        and not clean_authors_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_clean_authors_report",
+                CLEAN_AUTHORS_REPORT_PATH,
+                "Write clean authors report",
+                f"{clean_author_clean:,} clean skills in "
+                f"{clean_author_count:,} authors; {CLEAN_AUTHORS_REPORT_PATH} is missing or old",
+                f"{CLEAN_AUTHORS_REPORT_PATH} lists clean skills by author",
+                0.11,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -6999,6 +7164,7 @@ def decide(observation, memory=None, options=None):
         "write_tool_pairs_report",
         "write_clean_tags_report",
         "write_clean_tools_report",
+        "write_clean_authors_report",
         "write_warning_skills_report",
         "write_warning_tags_report",
         "write_warning_tools_report",
@@ -8484,6 +8650,40 @@ def _act_write_clean_tools_report(root, opts, dry_run):
     }
 
 
+def _act_write_clean_authors_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = clean_authors_report_data(scan)
+    if not _clean_authors_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no clean authors report needed yet"}
+    path = os.path.join(root, CLEAN_AUTHORS_REPORT_PATH)
+    new_text = clean_authors_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['clean_authored']:,} clean skills in {data['authors']:,} authors"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"clean authors report is up to date ({data['authors']:,} authors)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {CLEAN_AUTHORS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {CLEAN_AUTHORS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -8853,6 +9053,8 @@ def act(candidate, options=None):
             return _act_write_clean_tags_report(root, opts, dry_run)
         if kind == "write_clean_tools_report":
             return _act_write_clean_tools_report(root, opts, dry_run)
+        if kind == "write_clean_authors_report":
+            return _act_write_clean_authors_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -9140,6 +9342,8 @@ def _weighted_avg_seconds(entries, now_dt=None):
     if now_dt is None:
         now_dt = datetime.datetime.now(datetime.timezone.utc)
     window = entries[-RECENCY_WINDOW:]
+    if len(window) == 1:
+        return float(window[0]["seconds"])
     weight = 1.0
     total_weight = 0.0
     weighted = 0.0
@@ -9316,6 +9520,7 @@ def observation_snapshot(observation):
     tag_pairs_report = metrics.get("tag_pairs_report") or {}
     clean_tags_report = metrics.get("clean_tags_report") or {}
     clean_tools_report = metrics.get("clean_tools_report") or {}
+    clean_authors_report = metrics.get("clean_authors_report") or {}
     tool_pairs_report = metrics.get("tool_pairs_report") or {}
     errors = list(observation.get("errors") or [])
     return {
@@ -9523,6 +9728,13 @@ def observation_snapshot(observation):
             "tooled": _int(tool_pairs_report.get("tooled")),
             "pairs": _int(tool_pairs_report.get("pairs")),
             "report_current": bool(tool_pairs_report.get("report_current")),
+        },
+        "clean_authors_report": {
+            "total": _int(clean_authors_report.get("total")),
+            "clean": _int(clean_authors_report.get("clean")),
+            "clean_authored": _int(clean_authors_report.get("clean_authored")),
+            "authors": _int(clean_authors_report.get("authors")),
+            "report_current": bool(clean_authors_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
@@ -9772,7 +9984,10 @@ def main(argv=None):
                 print(f"  no-op wins: {summary.get('noop_wins', 0)}")
             if summary["per_kind"]:
                 print("  kinds:")
-                for kind in sorted(summary["per_kind"]):
+                for kind in sorted(
+                    summary["per_kind"],
+                    key=lambda name: (-summary["per_kind"][name].get("tries", 0), name),
+                ):
                     stats = summary["per_kind"][kind]
                     avg_seconds = stats.get("avg_seconds")
                     avg_text = (
@@ -9797,7 +10012,13 @@ def main(argv=None):
                         f"streak {stats.get('streak', 0)} · "
                         f"recent {stats.get('recent') or '-'}{recent_rate_text}{noop_text}{avg_text}"
                     )
-                    for context in sorted((summary.get("contexts") or {}).get(kind, {})):
+                    for context in sorted(
+                        (summary.get("contexts") or {}).get(kind, {}),
+                        key=lambda name: (
+                            -((summary.get("contexts") or {}).get(kind, {}).get(name) or {}).get("tries", 0),
+                            name,
+                        ),
+                    ):
                         ctx = summary["contexts"][kind][context]
                         avg_seconds = ctx.get("avg_seconds")
                         avg_text = (

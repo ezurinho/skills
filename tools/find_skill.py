@@ -61,7 +61,8 @@ def load_matches(
     tag_filters = [str(value).strip().lower() for value in tag_values if value and str(value).strip()]
     author_filter = author.strip().lower() if author else None
     source_filter = source.strip().lower() if source else None
-    tool_filter = tool.strip().lower() if tool else None
+    tool_values = tool if isinstance(tool, (list, tuple)) else [tool]
+    tool_filters = [str(value).strip().lower() for value in tool_values if value and str(value).strip()]
     missing_filter = missing.strip().lower() if missing else None
     if missing_filter is not None and missing_filter not in MISSING_FIELDS:
         raise ValueError("unknown missing field: " + str(missing))
@@ -107,7 +108,7 @@ def load_matches(
         if source_filter is not None and source_value.strip().lower() != source_filter:
             return None
         tools_lower = [value.lower() for value in tools]
-        if tool_filter is not None and tool_filter not in tools_lower:
+        if tool_filters and not all(value in tools_lower for value in tool_filters):
             return None
 
         haystack = " ".join([
@@ -363,7 +364,11 @@ def main(argv=None):
     )
     parser.add_argument("--author", help="only skills with this author")
     parser.add_argument("--source", help="only skills with this source")
-    parser.add_argument("--tool", help="only skills with this tool")
+    parser.add_argument(
+        "--tool",
+        action="append",
+        help="only skills with this tool (repeat for more tools; all must match)",
+    )
     parser.add_argument(
         "--missing",
         choices=MISSING_FIELDS,
