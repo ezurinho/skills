@@ -2,6 +2,55 @@
 
 All notable changes to this repo.
 
+## 1.42.0 - 2026-12-31
+
+- Add a new report `.agent/skill-clean-tag-pairs.md` with tag pairs that
+  appear together in a clean skill: the top 20 tag pairs by clean skill
+  count with share of clean tagged skills. It is written once 100 or more
+  skills exist, a clean skill has tags and three or more clean tag pairs
+  exist.
+- Add the `skill_clean_tag_pairs_report` check and the
+  `write_clean_tag_pairs_report` action. The skill scan now counts clean
+  tag pairs in `tag_pair_clean_counts` (top 50 pairs) and
+  `tag_pair_clean_total`, and keeps them in scan cache v33.
+- Improve learning: a no-op win now counts half toward time-weighted tries
+  in confidence and exploration, matching its half credit in the learned
+  rate.
+- Add repeatable `--exclude-tag` and `--exclude-tool` to
+  `find_skill.py`; skills with any given tag or tool are skipped.
+- The observation snapshot keeps the clean tag pairs report state.
+- Add 4 tests to `tools/test_tools.py` (214 in total).
+- Real agent run: wrote `.agent/skill-clean-tag-pairs.md` (16,220 skills:
+  728 clean, 728 clean with tags, 7,310 clean tag pairs; top pairs:
+  `seo + tool` 103 (14.1%), `mcp + paid-api` 25 (3.4%),
+  `beatra + mcp` 23 (3.2%), `beatra + paid-api` 23 (3.2%),
+  `frontend + ui` 16 (2.2%),
+  `multi-platform + real-time-communication` 14 (1.9%),
+  `multi-platform + sdk-integration` 14 (1.9%),
+  `multi-platform + trtc` 14 (1.9%),
+  `real-time-communication + sdk-integration` 14 (1.9%),
+  `real-time-communication + trtc` 14 (1.9%)), `.agent/overview.md`
+  (16,220 skills and 34 reports) and `.agent/README.md` with 36 files.
+  Report lines:
+  `agent: Write clean tag pairs report · hit rate 100% (97/97) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (98/98) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (99/99) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (99/99) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.34s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `confidence: 96% (99 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (99 history entries, 0 blocked) and 49/51 checks ok (failed:
+  `skills_check`, `duplicate_skills`). The kinds list starts with
+  `write_agent_readme` (32 tries) and `write_overview_report` (29 tries);
+  `write_overview_report` shows avg 0.61s and recent avg 0.84s.
+- The full test suite ran 214 tests in 36.028s and all passed.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-clean-tag-pairs.md` for 1.42.0.
+
 ## 1.41.0 - 2026-12-31
 
 - Add a new report `.agent/skill-clean-tool-pairs.md` with tool pairs that

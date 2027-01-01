@@ -28,6 +28,8 @@ python tools/find_skill.py --author renat --limit 10
 python tools/find_skill.py --source community --limit 10
 python tools/find_skill.py --tool claude-code
 python tools/find_skill.py --tool cursor --tool claude --limit 5
+python tools/find_skill.py --tool cursor --tool claude --exclude-tag mcp --limit 5
+python tools/find_skill.py --tool claude --exclude-tool cursor --limit 5
 python tools/find_skill.py --missing tags --counts
 python tools/find_skill.py security --sort risk --limit 5
 python tools/find_skill.py security --sort clean --limit 5
@@ -45,6 +47,8 @@ Every word in the search must match. Words are not case sensitive.
 | `--author NAME` | Only skills with this author. |
 | `--source SOURCE` | Only skills with this source. |
 | `--tool TOOL` | Only skills with this tool. Repeat to match skills with every tool. |
+| `--exclude-tag TAG` | Skip skills with this tag. Repeat to skip skills with any of the tags. |
+| `--exclude-tool TOOL` | Skip skills with this tool. Repeat to skip skills with any of the tools. |
 | `--missing FIELD` | Only skills without this field: tags, tools, source, author, date or risk. |
 | `--clean` | Only skills with no errors and no warnings. |
 | `--sort MODE` | Order for the skill list: relevance (default), name, risk, date, author, source, tool, warnings, errors or clean. Warnings and errors go from most to fewest, clean goes from fewest errors and warnings, then risk. Empty values go last. |
@@ -178,7 +182,8 @@ risk level in `risk_warning_counts`. The check also counts skill tags in
 `tag_counts` (lowercase tag to
 skill count), high and critical risk skills by tag in `tag_risky_counts`,
 warning skills by tag in `tag_warning_counts`, tag pairs in
-`tag_pair_counts` and `tag_pair_total`, clean skills by tag in
+`tag_pair_counts` and `tag_pair_total`, clean tag pairs in
+`tag_pair_clean_counts` and `tag_pair_clean_total`, clean skills by tag in
 `tag_clean_counts`, `tagged_skills`,
 `risky_tagged_skills`, `warning_tagged_skills`, `clean_tagged_skills` and
 `untagged_skills`, skill tools in
@@ -235,7 +240,7 @@ checks, picks one safe action, applies it and saves the result:
   skill scan (with a scan cache), README count, version and agent section,
   tools README, docs commands and flags, CHANGELOG history, duplicate skill
   names, skill errors report, skill warnings report, skill folder names
-  report, skill tag report, skill tag pairs report, skill clean tags report, skill tool report, skill clean tools report, skill clean authors report, skill clean tool pairs report, skill tool pairs report, skill source report, skill
+  report, skill tag report, skill tag pairs report, skill clean tags report, skill tool report, skill clean tools report, skill clean authors report, skill clean tool pairs report, skill clean tag pairs report, skill tool pairs report, skill source report, skill
   date report, skill size report, skill coverage report, skill description
   lengths report, skill source risks report, skill clean sources report,
   skill warning skills report,
@@ -252,7 +257,7 @@ checks, picks one safe action, applies it and saves the result:
   groups, the shortest descriptions, the tag pairs that appear together,
   the clean counts by tag, the clean counts by tool, the clean counts by
   author, the tool pairs that appear together, the clean tool pairs that
-  appear together,
+  appear together, the clean tag pairs that appear together,
   the high and critical counts by
   source, the high and critical counts by tag, the high and critical
   counts by author, the high and critical counts by tool, the high and
@@ -275,7 +280,7 @@ checks, picks one safe action, applies it and saves the result:
   the duplicate description report, the tag report, the tag pairs report,
   the clean tags report, the tool report, the clean tools report, the
   tool pairs report, the clean authors report, the clean tool pairs report,
-  source report, the date report, the size report, the coverage report, the
+  the clean tag pairs report, source report, the date report, the size report, the coverage report, the
   description length report, the source risk report, the clean sources
   report, the warning skills report, the warning tags report, the warning tools report, the warning
   sources report, the warning authors report, the tag risk report, the
@@ -305,7 +310,10 @@ checks, picks one safe action, applies it and saves the result:
   skill count with share of tooled skills. The clean tool pairs report is
   written once 100 or more skills exist, a clean skill has tools and three
   or more clean tool pairs exist, and shows the top 20 tool pairs by clean
-  skill count with share of clean tooled skills. The source
+  skill count with share of clean tooled skills. The clean tag pairs report
+  is written once 100 or more skills exist, a clean skill has tags and
+  three or more clean tag pairs exist, and shows the top 20 tag pairs by
+  clean skill count with share of clean tagged skills. The source
   report is written once ten or more different
   sources or authors exist and shows the top 20 sources and top 20 authors.
   The date report is written once skills span three or more months or two
@@ -413,6 +421,10 @@ checks, picks one safe action, applies it and saves the result:
   clean skills and the top 20 tool pairs by clean skill count, once 100 or
   more skills exist, a clean skill has tools and three or more clean tool
   pairs exist), write
+  `.agent/skill-clean-tag-pairs.md` (tag pairs that appear together in
+  clean skills and the top 20 tag pairs by clean skill count, once 100 or
+  more skills exist, a clean skill has tags and three or more clean tag
+  pairs exist), write
   `.agent/skill-tool-pairs.md` (tool pairs that appear together and the top
   20 tool pairs by skill count, once 100 or more skills exist, a skill has
   tools and three or more tool pairs exist), write
@@ -458,8 +470,10 @@ checks, picks one safe action, applies it and saves the result:
   one. After the cooldown it retries once. A success clears the block.
   Outcomes older than 30 days fade with a 30-day half-life, so an idle
   action drifts back to the neutral rate. A win that changed nothing counts
-  half in the recency rate, so real fixes weigh more than no-op wins. The
-  average action time uses the same recency and time weights on successful
+  half in the recency rate, so real fixes weigh more than no-op wins. A
+  no-op win also counts half toward time-weighted tries, so confidence and
+  exploration treat it as weaker evidence. The average action time uses
+  the same recency and time weights on successful
   outcomes that changed something, so one old slow, failed or no-op run
   no longer slows a scope forever. The recent average action time uses the
   last 10 changed wins with no decay. The near-tie rank uses one time
@@ -489,8 +503,8 @@ checks, picks one safe action, applies it and saves the result:
   description report, overview report, tag report, tool report, source
   report, date report, size report, coverage report, description length
   report, source risk report, clean sources report, clean authors report,
-  clean tool pairs report, tag pairs report, clean tags report, clean tools
-  report, tool pairs report, warning skills report, warning tags report,
+  clean tool pairs report, clean tag pairs report, tag pairs report, clean
+  tags report, clean tools report, tool pairs report, warning skills report, warning tags report,
   warning tools report, warning sources report, warning authors report, tag
   risk report, author risk report, tool risk report, date risk report,
   warning dates report, risk warnings report and warning pairs report
@@ -529,6 +543,7 @@ skill clean tags report is `.agent/skill-clean-tags.md`, the
 skill clean tools report is `.agent/skill-clean-tools.md`, the
 skill clean authors report is `.agent/skill-clean-authors.md`, the
 skill clean tool pairs report is `.agent/skill-clean-tool-pairs.md`, the
+skill clean tag pairs report is `.agent/skill-clean-tag-pairs.md`, the
 skill tool pairs report is `.agent/skill-tool-pairs.md`, the
 skill tool report is `.agent/skill-tools.md`, the skill source report is
 `.agent/skill-sources.md`, the skill date report is
@@ -553,7 +568,7 @@ of the agent files once two or more reports exist. The one-line report
 looks like:
 
 ```text
-agent: Write agent index · hit rate 100% (96/96) · 0 blocked
+agent: Write agent index · hit rate 100% (99/99) · 0 blocked
 ```
 
 ## Tests

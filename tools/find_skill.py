@@ -50,6 +50,8 @@ def load_matches(
     author=None,
     source=None,
     tool=None,
+    exclude_tag=None,
+    exclude_tool=None,
     sort="relevance",
     missing=None,
     clean=False,
@@ -63,6 +65,18 @@ def load_matches(
     source_filter = source.strip().lower() if source else None
     tool_values = tool if isinstance(tool, (list, tuple)) else [tool]
     tool_filters = [str(value).strip().lower() for value in tool_values if value and str(value).strip()]
+    exclude_tag_values = exclude_tag if isinstance(exclude_tag, (list, tuple)) else [exclude_tag]
+    exclude_tag_filters = [
+        str(value).strip().lower()
+        for value in exclude_tag_values
+        if value and str(value).strip()
+    ]
+    exclude_tool_values = exclude_tool if isinstance(exclude_tool, (list, tuple)) else [exclude_tool]
+    exclude_tool_filters = [
+        str(value).strip().lower()
+        for value in exclude_tool_values
+        if value and str(value).strip()
+    ]
     missing_filter = missing.strip().lower() if missing else None
     if missing_filter is not None and missing_filter not in MISSING_FIELDS:
         raise ValueError("unknown missing field: " + str(missing))
@@ -103,12 +117,16 @@ def load_matches(
         tags_lower = [value.lower() for value in tags]
         if tag_filters and not all(value in tags_lower for value in tag_filters):
             return None
+        if exclude_tag_filters and any(value in tags_lower for value in exclude_tag_filters):
+            return None
         if author_filter is not None and author_value.strip().lower() != author_filter:
             return None
         if source_filter is not None and source_value.strip().lower() != source_filter:
             return None
         tools_lower = [value.lower() for value in tools]
         if tool_filters and not all(value in tools_lower for value in tool_filters):
+            return None
+        if exclude_tool_filters and any(value in tools_lower for value in exclude_tool_filters):
             return None
 
         haystack = " ".join([
@@ -233,6 +251,8 @@ def search_skills(
     author=None,
     source=None,
     tool=None,
+    exclude_tag=None,
+    exclude_tool=None,
     limit=20,
     sort="relevance",
     missing=None,
@@ -247,6 +267,8 @@ def search_skills(
         author=author,
         source=source,
         tool=tool,
+        exclude_tag=exclude_tag,
+        exclude_tool=exclude_tool,
         sort=sort,
         missing=missing,
         clean=clean,
@@ -259,7 +281,17 @@ def search_skills(
 
 
 def count_skills(
-    root, query="", risk=None, tag=None, author=None, source=None, tool=None, missing=None, clean=False
+    root,
+    query="",
+    risk=None,
+    tag=None,
+    author=None,
+    source=None,
+    tool=None,
+    exclude_tag=None,
+    exclude_tool=None,
+    missing=None,
+    clean=False,
 ):
     """Return counts by risk and tag for all matching skills."""
     matches = load_matches(
@@ -270,6 +302,8 @@ def count_skills(
         author=author,
         source=source,
         tool=tool,
+        exclude_tag=exclude_tag,
+        exclude_tool=exclude_tool,
         missing=missing,
         clean=clean,
     )
@@ -370,6 +404,16 @@ def main(argv=None):
         help="only skills with this tool (repeat for more tools; all must match)",
     )
     parser.add_argument(
+        "--exclude-tag",
+        action="append",
+        help="skip skills with this tag (repeat for more tags; any must match)",
+    )
+    parser.add_argument(
+        "--exclude-tool",
+        action="append",
+        help="skip skills with this tool (repeat for more tools; any must match)",
+    )
+    parser.add_argument(
         "--missing",
         choices=MISSING_FIELDS,
         help="only skills without this field: tags, tools, source, author, date or risk",
@@ -428,6 +472,8 @@ def main(argv=None):
             author=args.author,
             source=args.source,
             tool=args.tool,
+            exclude_tag=args.exclude_tag,
+            exclude_tool=args.exclude_tool,
             missing=args.missing,
             clean=args.clean,
         )
@@ -453,6 +499,8 @@ def main(argv=None):
         author=args.author,
         source=args.source,
         tool=args.tool,
+        exclude_tag=args.exclude_tag,
+        exclude_tool=args.exclude_tool,
         limit=args.limit,
         sort=args.sort,
         missing=args.missing,

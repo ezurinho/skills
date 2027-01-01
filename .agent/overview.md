@@ -37,6 +37,7 @@ Short summary of the skills library from the repo agent.
 - `skill-tags.md`: Top skill tags and how many skills use them.
 - `skill-clean-tags.md`: Clean skill counts by skill tag.
 - `skill-tag-pairs.md`: Tag pairs that appear together in one skill.
+- `skill-clean-tag-pairs.md`: Tag pairs that appear together in a clean skill.
 - `skill-tools.md`: Top skill tools and how many skills use them.
 - `skill-clean-tools.md`: Clean skill counts by skill tool.
 - `skill-tool-pairs.md`: Tool pairs that appear together in one skill.
