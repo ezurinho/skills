@@ -58,6 +58,8 @@ def load_matches(
     sort="relevance",
     missing=None,
     clean=False,
+    has_warnings=False,
+    has_errors=False,
 ):
     """Return sorted (score, folder_lower, item) rows for the filters."""
     words = [word.lower() for word in query.split() if word]
@@ -173,9 +175,13 @@ def load_matches(
             return None
 
         errors = warnings = None
-        if clean or sort_mode in ("warnings", "errors", "clean"):
+        if clean or has_warnings or has_errors or sort_mode in ("warnings", "errors", "clean"):
             errors, warnings = check_skills.check_skill(folder, fields, multiline, fm_error)
             if clean and (errors or warnings):
+                return None
+            if has_warnings and not warnings:
+                return None
+            if has_errors and not errors:
                 return None
 
         score = 0
@@ -292,6 +298,8 @@ def search_skills(
     sort="relevance",
     missing=None,
     clean=False,
+    has_warnings=False,
+    has_errors=False,
 ):
     """Return (results, total_matches) for the given search."""
     matches = load_matches(
@@ -310,6 +318,8 @@ def search_skills(
         sort=sort,
         missing=missing,
         clean=clean,
+        has_warnings=has_warnings,
+        has_errors=has_errors,
     )
     total = len(matches)
     results = [item[2] for item in matches]
@@ -333,6 +343,8 @@ def count_skills(
     exclude_author=None,
     missing=None,
     clean=False,
+    has_warnings=False,
+    has_errors=False,
 ):
     """Return counts by risk and tag for all matching skills."""
     matches = load_matches(
@@ -350,6 +362,8 @@ def count_skills(
         exclude_author=exclude_author,
         missing=missing,
         clean=clean,
+        has_warnings=has_warnings,
+        has_errors=has_errors,
     )
     risk_counts = collections.Counter()
     tag_counts = collections.Counter()
@@ -496,6 +510,16 @@ def main(argv=None):
         help="only skills with no errors and no warnings",
     )
     parser.add_argument(
+        "--has-warnings",
+        action="store_true",
+        help="only skills with one or more warnings",
+    )
+    parser.add_argument(
+        "--has-errors",
+        action="store_true",
+        help="only skills with one or more errors",
+    )
+    parser.add_argument(
         "--limit",
         type=int,
         default=20,
@@ -551,6 +575,8 @@ def main(argv=None):
             exclude_author=args.exclude_author,
             missing=args.missing,
             clean=args.clean,
+            has_warnings=args.has_warnings,
+            has_errors=args.has_errors,
         )
         if args.json:
             tags = list(counts["tags"].items())
@@ -583,6 +609,8 @@ def main(argv=None):
         sort=args.sort,
         missing=args.missing,
         clean=args.clean,
+        has_warnings=args.has_warnings,
+        has_errors=args.has_errors,
     )
     if args.json:
         print(json.dumps(results, indent=2, ensure_ascii=False))

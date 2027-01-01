@@ -42,6 +42,8 @@ def tag_counts(
     exclude_risk=None,
     exclude_source=None,
     exclude_author=None,
+    has_warnings=False,
+    has_errors=False,
 ):
     """Return (total_skills, {tag: count}) sorted by count then tag."""
     counts = find_skill.count_skills(
@@ -57,6 +59,8 @@ def tag_counts(
         exclude_risk=exclude_risk,
         exclude_source=exclude_source,
         exclude_author=exclude_author,
+        has_warnings=has_warnings,
+        has_errors=has_errors,
     )
     return counts["total"], counts["tags"]
 
@@ -77,6 +81,8 @@ def list_by_tags(
     exclude_risk=None,
     exclude_source=None,
     exclude_author=None,
+    has_warnings=False,
+    has_errors=False,
 ):
     """Return (items, total) for skills that have every tag in tags."""
     wanted = clean_tags(tags)
@@ -98,6 +104,8 @@ def list_by_tags(
         exclude_risk=exclude_risk,
         exclude_source=exclude_source,
         exclude_author=exclude_author,
+        has_warnings=has_warnings,
+        has_errors=has_errors,
     )
     if len(wanted) > 1:
         rest = wanted[1:]
@@ -126,6 +134,8 @@ def print_tag_index(
     exclude_risk=None,
     exclude_source=None,
     exclude_author=None,
+    has_warnings=False,
+    has_errors=False,
 ):
     """Print the tag index as short text."""
     filters = []
@@ -147,6 +157,10 @@ def print_tag_index(
         filters.extend("missing " + name for name in filter_values(missing))
     if clean:
         filters.append("clean")
+    if has_warnings:
+        filters.append("warnings")
+    if has_errors:
+        filters.append("errors")
     if exclude_tag:
         excludes.extend("without tag " + name for name in filter_values(exclude_tag))
     if exclude_tool:
@@ -273,6 +287,16 @@ def main(argv=None):
         help="only skills with no errors and no warnings",
     )
     parser.add_argument(
+        "--has-warnings",
+        action="store_true",
+        help="only skills with one or more warnings",
+    )
+    parser.add_argument(
+        "--has-errors",
+        action="store_true",
+        help="only skills with one or more errors",
+    )
+    parser.add_argument(
         "--sort",
         choices=find_skill.SORT_MODES,
         default="relevance",
@@ -320,6 +344,8 @@ def main(argv=None):
             exclude_risk=args.exclude_risk,
             exclude_source=args.exclude_source,
             exclude_author=args.exclude_author,
+            has_warnings=args.has_warnings,
+            has_errors=args.has_errors,
         )
         shown = list(counts.items())
         if args.top > 0:
@@ -343,6 +369,8 @@ def main(argv=None):
                 args.exclude_risk,
                 args.exclude_source,
                 args.exclude_author,
+                args.has_warnings,
+                args.has_errors,
             )
         return 0
 
@@ -363,6 +391,8 @@ def main(argv=None):
         exclude_risk=args.exclude_risk,
         exclude_source=args.exclude_source,
         exclude_author=args.exclude_author,
+        has_warnings=args.has_warnings,
+        has_errors=args.has_errors,
     )
     if args.json:
         print(json.dumps(items, indent=2, ensure_ascii=False))

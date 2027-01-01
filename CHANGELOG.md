@@ -2,6 +2,61 @@
 
 All notable changes to this repo.
 
+## 1.49.0 - 2026-12-31
+
+- Add a new report `.agent/skill-warning-tag-pairs.md` with tag pairs that
+  appear together in warning skills: the top 20 tag pairs by warning skill
+  count with share of warning tagged skills. It is written once 100 or more
+  skills exist, a skill with warnings has tags and three or more warning
+  tag pairs exist.
+- Add the `skill_warning_tag_pairs_report` check and the
+  `write_warning_tag_pairs_report` action. The skill scan now counts warning
+  tag pairs in `tag_pair_warning_counts` and `tag_pair_warning_total`, and
+  keeps them in scan cache v40.
+- Improve status: `status` now shows the fastest action kind by average
+  time and the fastest recent action kind by recent average time, and the
+  summary exposes `fastest_kind` and `fastest_recent_kind`.
+- Add `--has-warnings` and `--has-errors` to `find_skill.py` and
+  `list_by_tag.py` to match only skills with warnings or errors.
+- The observation snapshot keeps the warning tag pairs report state.
+- Add 5 tests to `tools/test_tools.py` (248 in total).
+- Real agent run: wrote `.agent/skill-warning-tag-pairs.md`
+  (16,220 skills: 15,219 with warnings, 972 warning skills with tags,
+  13,011 warning tag pairs; top pairs: `csv + notion`, `csv + sme`,
+  `csv + sql` and `sme + sql` 100 each (10.3%), `notion + sme` and
+  `notion + sql` 99 each (10.2%)), `.agent/overview.md` (16,220 skills and
+  41 reports) and `.agent/README.md` with 43 files. Report lines:
+  `agent: Write warning tag pairs report · hit rate 100% (118/118) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (119/119) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (120/120) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (120/120) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.34s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `fastest kind: write_agent_readme · avg 0.00s`,
+  `best recent kind: write_agent_readme · recent rate 86% (5/5)`,
+  `worst recent kind: fix_risk_words · recent rate 67% (1/1)`,
+  `best recent scope: write_agent_readme [.agent/README.md] · recent rate 86% (5/5)`,
+  `worst recent scope: fix_risk_words [skills] · recent rate 67% (1/1)`,
+  `slowest recent kind: write_source_report · recent avg 5.95s`,
+  `fastest recent kind: write_agent_readme · recent avg 0.00s`,
+  `confidence: 97% (120 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (120 history entries, 0 blocked) and 56/58 checks ok (failed:
+  `skills_check`, `duplicate_skills`). The kinds list starts with
+  `write_agent_readme` (39 tries) and `write_overview_report` (36 tries);
+  `write_overview_report` shows avg 0.52s and recent avg 0.56s.
+- Real filter run: `find_skill.py --has-warnings --counts --top 3` reported
+  15,219 skills (no risk 13,009, critical 1,222, low 943, offensive 34,
+  unknown 11; top tags mcp 112, sql 109, csv 107), and `list_by_tag.py
+  --has-errors --top 3` reported `Skills with errors: 321` with top tags
+  security 3, debugging 2 and action-items 1.
+- The full test suite ran 248 tests in 33.582s and all passed.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-warning-tag-pairs.md` for 1.49.0.
+
 ## 1.48.0 - 2026-12-31
 
 - Add a new report `.agent/skill-warning-description-lengths.md` with

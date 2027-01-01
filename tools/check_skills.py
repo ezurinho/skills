@@ -648,6 +648,7 @@ def check_root(root, fix=False, dry_run=False):
     tag_clean_counts = collections.Counter()
     tag_pair_counts = collections.Counter()
     tag_pair_clean_counts = collections.Counter()
+    tag_pair_warning_counts = collections.Counter()
     tagged_skills = 0
     risky_tagged_skills = 0
     warning_tagged_skills = 0
@@ -761,6 +762,8 @@ def check_root(root, fix=False, dry_run=False):
                         tag_pair_counts[pair_name] += 1
                         if clean_skill:
                             tag_pair_clean_counts[pair_name] += 1
+                        if warning_skill:
+                            tag_pair_warning_counts[pair_name] += 1
         else:
             untagged_skills += 1
         if tools:
@@ -948,6 +951,10 @@ def check_root(root, fix=False, dry_run=False):
     tag_pair_clean_top = dict(
         sorted(tag_pair_clean_counts.items(), key=lambda item: (-item[1], item[0]))[:TAG_PAIR_LIMIT]
     )
+    tag_pair_warning_total = len(tag_pair_warning_counts)
+    tag_pair_warning_top = dict(
+        sorted(tag_pair_warning_counts.items(), key=lambda item: (-item[1], item[0]))[:TAG_PAIR_LIMIT]
+    )
 
     tool_pair_total = len(tool_pair_counts)
     tool_pair_top = dict(
@@ -1011,6 +1018,8 @@ def check_root(root, fix=False, dry_run=False):
         "tag_pair_total": tag_pair_total,
         "tag_pair_clean_counts": tag_pair_clean_top,
         "tag_pair_clean_total": tag_pair_clean_total,
+        "tag_pair_warning_counts": tag_pair_warning_top,
+        "tag_pair_warning_total": tag_pair_warning_total,
         "tagged_skills": tagged_skills,
         "risky_tagged_skills": risky_tagged_skills,
         "warning_tagged_skills": warning_tagged_skills,

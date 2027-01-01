@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 39
+SCAN_CACHE_VERSION = 40
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -165,6 +165,10 @@ CLEAN_TAG_PAIRS_REPORT_PATH = ".agent/skill-clean-tag-pairs.md"
 CLEAN_TAG_PAIRS_REPORT_MIN_SKILLS = 100
 CLEAN_TAG_PAIRS_REPORT_MIN_PAIRS = 3
 CLEAN_TAG_PAIRS_REPORT_LIMIT = 20
+WARNING_TAG_PAIRS_REPORT_PATH = ".agent/skill-warning-tag-pairs.md"
+WARNING_TAG_PAIRS_REPORT_MIN_SKILLS = 100
+WARNING_TAG_PAIRS_REPORT_MIN_PAIRS = 3
+WARNING_TAG_PAIRS_REPORT_LIMIT = 20
 CLEAN_DATES_REPORT_PATH = ".agent/skill-clean-dates.md"
 CLEAN_DATES_REPORT_MIN_SKILLS = 100
 CLEAN_DATES_REPORT_MIN_MONTHS = 3
@@ -238,6 +242,7 @@ AGENT_INDEX_FILES = (
     ("skill-warning-description-lengths.md", "Warning skill counts by description length group."),
     ("skill-warning-dates.md", "Warning counts by skill date month."),
     ("skill-warning-pairs.md", "Warning pairs that appear together in one skill."),
+    ("skill-warning-tag-pairs.md", "Tag pairs that appear together in a warning skill."),
     ("skill-risk-warnings.md", "Warning counts by skill risk level."),
 )
 REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
@@ -701,9 +706,11 @@ def summarize(memory, now=None):
             else None,
         }
     slowest_kind = None
+    fastest_kind = None
     best_recent_kind = None
     worst_recent_kind = None
     slowest_recent_kind = None
+    fastest_recent_kind = None
     for kind, stats in per_kind.items():
         avg = stats.get("avg_seconds")
         if isinstance(avg, (int, float)):
@@ -713,6 +720,12 @@ def summarize(memory, now=None):
                 or (avg == slowest_kind["avg_seconds"] and kind < slowest_kind["kind"])
             ):
                 slowest_kind = {"kind": kind, "avg_seconds": avg}
+            if (
+                fastest_kind is None
+                or avg < fastest_kind["avg_seconds"]
+                or (avg == fastest_kind["avg_seconds"] and kind < fastest_kind["kind"])
+            ):
+                fastest_kind = {"kind": kind, "avg_seconds": avg}
         recent_rate = stats.get("recent_rate")
         recent_tries = stats.get("recent_tries") or 0
         if isinstance(recent_rate, (int, float)) and recent_tries > 0:
@@ -765,6 +778,15 @@ def summarize(memory, now=None):
                 )
             ):
                 slowest_recent_kind = {"kind": kind, "recent_avg_seconds": recent_avg}
+            if (
+                fastest_recent_kind is None
+                or recent_avg < fastest_recent_kind["recent_avg_seconds"]
+                or (
+                    recent_avg == fastest_recent_kind["recent_avg_seconds"]
+                    and kind < fastest_recent_kind["kind"]
+                )
+            ):
+                fastest_recent_kind = {"kind": kind, "recent_avg_seconds": recent_avg}
     contexts = {}
     ctx_map = memory.get("contexts") or {}
     if isinstance(ctx_map, dict):
@@ -892,11 +914,13 @@ def summarize(memory, now=None):
         "recent_avg_seconds": round(recent_avg_seconds, 3) if recent_avg_seconds is not None else None,
         "per_kind": per_kind,
         "slowest_kind": slowest_kind,
+        "fastest_kind": fastest_kind,
         "best_recent_kind": best_recent_kind,
         "worst_recent_kind": worst_recent_kind,
         "best_recent_scope": best_recent_scope,
         "worst_recent_scope": worst_recent_scope,
         "slowest_recent_kind": slowest_recent_kind,
+        "fastest_recent_kind": fastest_recent_kind,
         "contexts": contexts,
         "explored": _explored_stats(history),
         "recent": recent_summary,
@@ -4610,6 +4634,115 @@ def clean_tag_pairs_report_info(root, scan):
     )
 
 
+def warning_tag_pairs_report_data(scan):
+    """Return the data shown in the skill warning tag pair report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    with_warnings = _int(scan.get("with_warnings"))
+    warning_tagged = _int(scan.get("warning_tagged_skills"))
+    pairs_total = _int(scan.get("tag_pair_warning_total"))
+    pair_counts = scan.get("tag_pair_warning_counts") or {}
+    rows = []
+    for pair, count in pair_counts.items():
+        pair_count = max(_int(count), 0)
+        if pair_count <= 0:
+            continue
+        share = round(pair_count * 100.0 / warning_tagged, 1) if warning_tagged else 0.0
+        rows.append([str(pair), pair_count, share])
+    rows.sort(key=lambda item: (-item[1], item[0]))
+    rows = rows[:WARNING_TAG_PAIRS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "with_warnings": with_warnings,
+        "warning_tagged": warning_tagged,
+        "pairs": pairs_total,
+        "rows": rows,
+    }
+
+
+def _warning_tag_pairs_report_needed(data):
+    return (
+        data["total"] >= WARNING_TAG_PAIRS_REPORT_MIN_SKILLS
+        and data["warning_tagged"] > 0
+        and data["pairs"] >= WARNING_TAG_PAIRS_REPORT_MIN_PAIRS
+    )
+
+
+def warning_tag_pairs_report_text(data):
+    """Return the markdown text of the skill warning tag pair report."""
+    data = data or {}
+    lines = [
+        "# Skill warning tag pairs",
+        "",
+        "Tag pairs that appear together in a warning skill.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('with_warnings')):,} with warnings, "
+        f"{_int(data.get('warning_tagged')):,} warning skills with tags, "
+        f"{_int(data.get('pairs')):,} warning tag pairs.",
+        "",
+        f"Top {WARNING_TAG_PAIRS_REPORT_LIMIT} tag pairs by warning skill count.",
+        "",
+        "| Tag pair | Warning skills | Share of warning tagged skills |",
+        "| --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for pair, pair_count, share in rows:
+            lines.append(
+                f"| `{_md_cell(pair)}` | {_int(pair_count):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def warning_tag_pairs_report_info(root, scan):
+    """Check the skill warning tag pair report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "with_warnings": 0,
+            "warning_tagged": 0,
+            "pairs": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = warning_tag_pairs_report_data(scan)
+    base = {
+        "total": data["total"],
+        "with_warnings": data["with_warnings"],
+        "warning_tagged": data["warning_tagged"],
+        "pairs": data["pairs"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _warning_tag_pairs_report_needed(data):
+        return dict(base, ok=True, detail="no warning tag pairs report needed yet")
+    path = os.path.join(root, WARNING_TAG_PAIRS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == warning_tag_pairs_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['warning_tagged']:,} warning skills with tags, {data['pairs']:,} warning tag pairs"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {WARNING_TAG_PAIRS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {WARNING_TAG_PAIRS_REPORT_PATH} is missing or old",
+    )
+
+
 def clean_dates_report_data(scan):
     """Return the data shown in the skill clean date report."""
     scan = scan or {}
@@ -5902,6 +6035,10 @@ def _load_scan_cache(path, fingerprint):
         str(k): _int(v) for k, v in (scan.get("tag_pair_clean_counts") or {}).items()
     }
     clean["tag_pair_clean_total"] = _int(scan.get("tag_pair_clean_total"))
+    clean["tag_pair_warning_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("tag_pair_warning_counts") or {}).items()
+    }
+    clean["tag_pair_warning_total"] = _int(scan.get("tag_pair_warning_total"))
     clean["tagged_skills"] = _int(scan.get("tagged_skills"))
     clean["risky_tagged_skills"] = _int(scan.get("risky_tagged_skills"))
     clean["warning_tagged_skills"] = _int(scan.get("warning_tagged_skills"))
@@ -6130,6 +6267,10 @@ def _scan_skills(root, opts):
             str(k): _int(v) for k, v in (result.get("tag_pair_clean_counts") or {}).items()
         },
         "tag_pair_clean_total": _int(result.get("tag_pair_clean_total")),
+        "tag_pair_warning_counts": {
+            str(k): _int(v) for k, v in (result.get("tag_pair_warning_counts") or {}).items()
+        },
+        "tag_pair_warning_total": _int(result.get("tag_pair_warning_total")),
         "tagged_skills": _int(result.get("tagged_skills")),
         "risky_tagged_skills": _int(result.get("risky_tagged_skills")),
         "warning_tagged_skills": _int(result.get("warning_tagged_skills")),
@@ -7093,6 +7234,14 @@ def observe(options=None):
             "detail": clean_tag_pairs_report["detail"],
         }
     )
+    warning_tag_pairs_report = warning_tag_pairs_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_warning_tag_pairs_report",
+            "ok": warning_tag_pairs_report["ok"],
+            "detail": warning_tag_pairs_report["detail"],
+        }
+    )
     clean_dates_report = clean_dates_report_info(root, scan)
     checks.append(
         {
@@ -7399,6 +7548,13 @@ def observe(options=None):
         "clean_tagged": clean_tag_pairs_report["clean_tagged"],
         "pairs": clean_tag_pairs_report["pairs"],
         "report_current": clean_tag_pairs_report["report_current"],
+    }
+    metrics["warning_tag_pairs_report"] = {
+        "total": warning_tag_pairs_report["total"],
+        "with_warnings": warning_tag_pairs_report["with_warnings"],
+        "warning_tagged": warning_tag_pairs_report["warning_tagged"],
+        "pairs": warning_tag_pairs_report["pairs"],
+        "report_current": warning_tag_pairs_report["report_current"],
     }
     metrics["clean_dates_report"] = {
         "total": clean_dates_report["total"],
@@ -8611,6 +8767,32 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    warning_tag_pairs_report = metrics.get("warning_tag_pairs_report") or {}
+    warning_tag_pair_total = _int(warning_tag_pairs_report.get("total"))
+    warning_tag_pair_tagged = _int(warning_tag_pairs_report.get("warning_tagged"))
+    warning_tag_pair_count = _int(warning_tag_pairs_report.get("pairs"))
+    if (
+        warning_tag_pair_total >= WARNING_TAG_PAIRS_REPORT_MIN_SKILLS
+        and warning_tag_pair_tagged > 0
+        and warning_tag_pair_count >= WARNING_TAG_PAIRS_REPORT_MIN_PAIRS
+        and not warning_tag_pairs_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_warning_tag_pairs_report",
+                WARNING_TAG_PAIRS_REPORT_PATH,
+                "Write warning tag pairs report",
+                f"{warning_tag_pair_tagged:,} warning skills with tags, "
+                f"{warning_tag_pair_count:,} warning tag pairs; {WARNING_TAG_PAIRS_REPORT_PATH} is missing or old",
+                f"{WARNING_TAG_PAIRS_REPORT_PATH} lists tag pairs in warning skills",
+                0.07,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -8639,6 +8821,7 @@ def decide(observation, memory=None, options=None):
         "write_size_risk_report",
         "write_warning_sizes_report",
         "write_warning_description_lengths_report",
+        "write_warning_tag_pairs_report",
         "write_warning_skills_report",
         "write_warning_tags_report",
         "write_warning_tools_report",
@@ -10440,6 +10623,40 @@ def _act_write_warning_description_lengths_report(root, opts, dry_run):
     }
 
 
+def _act_write_warning_tag_pairs_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = warning_tag_pairs_report_data(scan)
+    if not _warning_tag_pairs_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no warning tag pairs report needed yet"}
+    path = os.path.join(root, WARNING_TAG_PAIRS_REPORT_PATH)
+    new_text = warning_tag_pairs_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['warning_tagged']:,} warning skills with tags, {data['pairs']:,} warning tag pairs"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"warning tag pairs report is up to date ({data['pairs']:,} pairs)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {WARNING_TAG_PAIRS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {WARNING_TAG_PAIRS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -10827,6 +11044,8 @@ def act(candidate, options=None):
             return _act_write_warning_sizes_report(root, opts, dry_run)
         if kind == "write_warning_description_lengths_report":
             return _act_write_warning_description_lengths_report(root, opts, dry_run)
+        if kind == "write_warning_tag_pairs_report":
+            return _act_write_warning_tag_pairs_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -11306,6 +11525,7 @@ def observation_snapshot(observation):
     clean_authors_report = metrics.get("clean_authors_report") or {}
     clean_tool_pairs_report = metrics.get("clean_tool_pairs_report") or {}
     clean_tag_pairs_report = metrics.get("clean_tag_pairs_report") or {}
+    warning_tag_pairs_report = metrics.get("warning_tag_pairs_report") or {}
     clean_dates_report = metrics.get("clean_dates_report") or {}
     clean_sizes_report = metrics.get("clean_sizes_report") or {}
     clean_description_lengths_report = metrics.get("clean_description_lengths_report") or {}
@@ -11540,6 +11760,13 @@ def observation_snapshot(observation):
             "clean_tagged": _int(clean_tag_pairs_report.get("clean_tagged")),
             "pairs": _int(clean_tag_pairs_report.get("pairs")),
             "report_current": bool(clean_tag_pairs_report.get("report_current")),
+        },
+        "warning_tag_pairs_report": {
+            "total": _int(warning_tag_pairs_report.get("total")),
+            "with_warnings": _int(warning_tag_pairs_report.get("with_warnings")),
+            "warning_tagged": _int(warning_tag_pairs_report.get("warning_tagged")),
+            "pairs": _int(warning_tag_pairs_report.get("pairs")),
+            "report_current": bool(warning_tag_pairs_report.get("report_current")),
         },
         "clean_dates_report": {
             "total": _int(clean_dates_report.get("total")),
@@ -11783,6 +12010,12 @@ def main(argv=None):
                     f"  slowest kind: {slowest.get('kind')} · "
                     f"avg {float(slowest.get('avg_seconds', 0.0)):.2f}s"
                 )
+            fastest = summary.get("fastest_kind")
+            if isinstance(fastest, dict):
+                print(
+                    f"  fastest kind: {fastest.get('kind')} · "
+                    f"avg {float(fastest.get('avg_seconds', 0.0)):.2f}s"
+                )
             best_recent = summary.get("best_recent_kind")
             if isinstance(best_recent, dict):
                 print(
@@ -11816,6 +12049,12 @@ def main(argv=None):
                 print(
                     f"  slowest recent kind: {slowest_recent.get('kind')} · "
                     f"recent avg {float(slowest_recent.get('recent_avg_seconds', 0.0)):.2f}s"
+                )
+            fastest_recent = summary.get("fastest_recent_kind")
+            if isinstance(fastest_recent, dict):
+                print(
+                    f"  fastest recent kind: {fastest_recent.get('kind')} · "
+                    f"recent avg {float(fastest_recent.get('recent_avg_seconds', 0.0)):.2f}s"
                 )
             print(
                 f"  confidence: {int(round(summary.get('confidence', 0.0) * 100))}% "
