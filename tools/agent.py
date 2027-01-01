@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 31
+SCAN_CACHE_VERSION = 32
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -157,6 +157,10 @@ CLEAN_AUTHORS_REPORT_PATH = ".agent/skill-clean-authors.md"
 CLEAN_AUTHORS_REPORT_MIN_SKILLS = 100
 CLEAN_AUTHORS_REPORT_MIN_AUTHORS = 10
 CLEAN_AUTHORS_REPORT_LIMIT = 20
+CLEAN_TOOL_PAIRS_REPORT_PATH = ".agent/skill-clean-tool-pairs.md"
+CLEAN_TOOL_PAIRS_REPORT_MIN_SKILLS = 100
+CLEAN_TOOL_PAIRS_REPORT_MIN_PAIRS = 3
+CLEAN_TOOL_PAIRS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -177,6 +181,7 @@ AGENT_INDEX_FILES = (
     ("skill-tools.md", "Top skill tools and how many skills use them."),
     ("skill-clean-tools.md", "Clean skill counts by skill tool."),
     ("skill-tool-pairs.md", "Tool pairs that appear together in one skill."),
+    ("skill-clean-tool-pairs.md", "Tool pairs that appear together in a clean skill."),
     ("skill-sources.md", "Top skill sources and authors and how many skills use them."),
     ("skill-dates.md", "Skill dates by year and month and how many skills have no date."),
     ("skill-sizes.md", "SKILL.md file size groups and the largest skill files."),
@@ -631,6 +636,7 @@ def summarize(memory, now=None):
         k_effective_tries = _effective_kind_tries(memory, kind, now_dt)
         avg_seconds = _scope_avg_seconds(memory, kind, None, now_dt)
         recent_kind = _scope_recent(history, kind)
+        recent_avg_seconds = _scope_recent_avg_seconds(memory, kind, None)
         per_kind[kind] = {
             "wins": max(_int(stats.get("wins")), 0),
             "losses": max(_int(stats.get("losses")), 0),
@@ -647,6 +653,9 @@ def summarize(memory, now=None):
             "recent_wins": recent_kind["wins"],
             "recent_tries": recent_kind["tries"],
             "avg_seconds": round(avg_seconds, 3) if avg_seconds is not None else None,
+            "recent_avg_seconds": round(recent_avg_seconds, 3)
+            if recent_avg_seconds is not None
+            else None,
         }
     slowest_kind = None
     for kind, stats in per_kind.items():
@@ -674,6 +683,7 @@ def summarize(memory, now=None):
                 c_effective_tries = _explore_tries(memory, kind, context, now_dt)
                 c_avg_seconds = _scope_avg_seconds(memory, kind, context, now_dt)
                 recent_ctx = _scope_recent(history, kind, context)
+                c_recent_avg_seconds = _scope_recent_avg_seconds(memory, kind, context)
                 contexts.setdefault(kind, {})[context] = {
                     "wins": max(_int(stats.get("wins")), 0),
                     "losses": max(_int(stats.get("losses")), 0),
@@ -690,6 +700,9 @@ def summarize(memory, now=None):
                     "recent_wins": recent_ctx["wins"],
                     "recent_tries": recent_ctx["tries"],
                     "avg_seconds": round(c_avg_seconds, 3) if c_avg_seconds is not None else None,
+                    "recent_avg_seconds": round(c_recent_avg_seconds, 3)
+                    if c_recent_avg_seconds is not None
+                    else None,
                 }
     blocked = []
     for item in memory.get("blocked", []):
@@ -4216,6 +4229,115 @@ def clean_authors_report_info(root, scan):
     )
 
 
+def clean_tool_pairs_report_data(scan):
+    """Return the data shown in the skill clean tool pair report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    clean = _int(scan.get("clean"))
+    clean_tooled = _int(scan.get("clean_tooled_skills"))
+    pairs_total = _int(scan.get("tool_pair_clean_total"))
+    pair_counts = scan.get("tool_pair_clean_counts") or {}
+    rows = []
+    for pair, count in pair_counts.items():
+        pair_count = max(_int(count), 0)
+        if pair_count <= 0:
+            continue
+        share = round(pair_count * 100.0 / clean_tooled, 1) if clean_tooled else 0.0
+        rows.append([str(pair), pair_count, share])
+    rows.sort(key=lambda item: (-item[1], item[0]))
+    rows = rows[:CLEAN_TOOL_PAIRS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "clean": clean,
+        "clean_tooled": clean_tooled,
+        "pairs": pairs_total,
+        "rows": rows,
+    }
+
+
+def _clean_tool_pairs_report_needed(data):
+    return (
+        data["total"] >= CLEAN_TOOL_PAIRS_REPORT_MIN_SKILLS
+        and data["clean_tooled"] > 0
+        and data["pairs"] >= CLEAN_TOOL_PAIRS_REPORT_MIN_PAIRS
+    )
+
+
+def clean_tool_pairs_report_text(data):
+    """Return the markdown text of the skill clean tool pair report."""
+    data = data or {}
+    lines = [
+        "# Skill clean tool pairs",
+        "",
+        "Tool pairs that appear together in a clean skill.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('clean')):,} clean, "
+        f"{_int(data.get('clean_tooled')):,} clean with tools, "
+        f"{_int(data.get('pairs')):,} clean tool pairs.",
+        "",
+        f"Top {CLEAN_TOOL_PAIRS_REPORT_LIMIT} tool pairs by clean skill count.",
+        "",
+        "| Tool pair | Clean skills | Share of clean tooled skills |",
+        "| --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for pair, pair_count, share in rows:
+            lines.append(
+                f"| `{_md_cell(pair)}` | {_int(pair_count):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def clean_tool_pairs_report_info(root, scan):
+    """Check the skill clean tool pair report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "clean": 0,
+            "clean_tooled": 0,
+            "pairs": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = clean_tool_pairs_report_data(scan)
+    base = {
+        "total": data["total"],
+        "clean": data["clean"],
+        "clean_tooled": data["clean_tooled"],
+        "pairs": data["pairs"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _clean_tool_pairs_report_needed(data):
+        return dict(base, ok=True, detail="no clean tool pairs report needed yet")
+    path = os.path.join(root, CLEAN_TOOL_PAIRS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == clean_tool_pairs_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = f"{data['clean_tooled']:,} clean skills with tools, {data['pairs']:,} clean tool pairs"
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {CLEAN_TOOL_PAIRS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {CLEAN_TOOL_PAIRS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -4847,6 +4969,10 @@ def _load_scan_cache(path, fingerprint):
         str(k): _int(v) for k, v in (scan.get("tool_pair_counts") or {}).items()
     }
     clean["tool_pair_total"] = _int(scan.get("tool_pair_total"))
+    clean["tool_pair_clean_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("tool_pair_clean_counts") or {}).items()
+    }
+    clean["tool_pair_clean_total"] = _int(scan.get("tool_pair_clean_total"))
     clean["tooled_skills"] = _int(scan.get("tooled_skills"))
     clean["risky_tooled_skills"] = _int(scan.get("risky_tooled_skills"))
     clean["warning_tooled_skills"] = _int(scan.get("warning_tooled_skills"))
@@ -5041,6 +5167,10 @@ def _scan_skills(root, opts):
             str(k): _int(v) for k, v in (result.get("tool_pair_counts") or {}).items()
         },
         "tool_pair_total": _int(result.get("tool_pair_total")),
+        "tool_pair_clean_counts": {
+            str(k): _int(v) for k, v in (result.get("tool_pair_clean_counts") or {}).items()
+        },
+        "tool_pair_clean_total": _int(result.get("tool_pair_clean_total")),
         "tooled_skills": _int(result.get("tooled_skills")),
         "risky_tooled_skills": _int(result.get("risky_tooled_skills")),
         "warning_tooled_skills": _int(result.get("warning_tooled_skills")),
@@ -5939,6 +6069,14 @@ def observe(options=None):
             "detail": clean_authors_report["detail"],
         }
     )
+    clean_tool_pairs_report = clean_tool_pairs_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_clean_tool_pairs_report",
+            "ok": clean_tool_pairs_report["ok"],
+            "detail": clean_tool_pairs_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -6183,6 +6321,13 @@ def observe(options=None):
         "clean_authored": clean_authors_report["clean_authored"],
         "authors": clean_authors_report["authors"],
         "report_current": clean_authors_report["report_current"],
+    }
+    metrics["clean_tool_pairs_report"] = {
+        "total": clean_tool_pairs_report["total"],
+        "clean": clean_tool_pairs_report["clean"],
+        "clean_tooled": clean_tool_pairs_report["clean_tooled"],
+        "pairs": clean_tool_pairs_report["pairs"],
+        "report_current": clean_tool_pairs_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -7145,6 +7290,32 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    clean_tool_pairs_report = metrics.get("clean_tool_pairs_report") or {}
+    clean_pair_total = _int(clean_tool_pairs_report.get("total"))
+    clean_pair_clean = _int(clean_tool_pairs_report.get("clean_tooled"))
+    clean_pair_count = _int(clean_tool_pairs_report.get("pairs"))
+    if (
+        clean_pair_total >= CLEAN_TOOL_PAIRS_REPORT_MIN_SKILLS
+        and clean_pair_clean > 0
+        and clean_pair_count >= CLEAN_TOOL_PAIRS_REPORT_MIN_PAIRS
+        and not clean_tool_pairs_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_clean_tool_pairs_report",
+                CLEAN_TOOL_PAIRS_REPORT_PATH,
+                "Write clean tool pairs report",
+                f"{clean_pair_clean:,} clean skills with tools, "
+                f"{clean_pair_count:,} clean tool pairs; {CLEAN_TOOL_PAIRS_REPORT_PATH} is missing or old",
+                f"{CLEAN_TOOL_PAIRS_REPORT_PATH} lists tool pairs in clean skills",
+                0.11,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -7165,6 +7336,7 @@ def decide(observation, memory=None, options=None):
         "write_clean_tags_report",
         "write_clean_tools_report",
         "write_clean_authors_report",
+        "write_clean_tool_pairs_report",
         "write_warning_skills_report",
         "write_warning_tags_report",
         "write_warning_tools_report",
@@ -8684,6 +8856,40 @@ def _act_write_clean_authors_report(root, opts, dry_run):
     }
 
 
+def _act_write_clean_tool_pairs_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = clean_tool_pairs_report_data(scan)
+    if not _clean_tool_pairs_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no clean tool pairs report needed yet"}
+    path = os.path.join(root, CLEAN_TOOL_PAIRS_REPORT_PATH)
+    new_text = clean_tool_pairs_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = f"{data['clean_tooled']:,} clean skills with tools, {data['pairs']:,} clean tool pairs"
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"clean tool pairs report is up to date ({data['pairs']:,} pairs)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {CLEAN_TOOL_PAIRS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {CLEAN_TOOL_PAIRS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -9055,6 +9261,8 @@ def act(candidate, options=None):
             return _act_write_clean_tools_report(root, opts, dry_run)
         if kind == "write_clean_authors_report":
             return _act_write_clean_authors_report(root, opts, dry_run)
+        if kind == "write_clean_tool_pairs_report":
+            return _act_write_clean_tool_pairs_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -9415,24 +9623,35 @@ def _overall_avg_seconds(memory, now_dt=None):
     return _weighted_avg_seconds(entries, now_dt)
 
 
-def _recent_avg_seconds(memory, limit=RECENT_TREND_LIMIT):
-    """Return the plain average action time for the last changed wins, or None."""
-    entries = []
-    for entry in (memory or {}).get("history") or []:
+def _entries_recent_avg_seconds(entries, limit=RECENT_TREND_LIMIT):
+    """Return the plain average action time for the last changed wins in entries."""
+    seconds = []
+    for entry in entries or []:
         if (
             not isinstance(entry, dict)
             or entry.get("ok") is False
             or entry.get("changed") is False
         ):
             continue
-        seconds = entry.get("seconds")
-        if isinstance(seconds, bool) or not isinstance(seconds, (int, float)) or seconds < 0:
+        value = entry.get("seconds")
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or value < 0:
             continue
-        entries.append(seconds)
-    if not entries:
+        seconds.append(float(value))
+    if not seconds:
         return None
-    window = entries[-limit:]
+    window = seconds[-limit:]
     return sum(window) / len(window)
+
+
+def _recent_avg_seconds(memory, limit=RECENT_TREND_LIMIT):
+    """Return the plain average action time for the last changed wins, or None."""
+    return _entries_recent_avg_seconds((memory or {}).get("history") or [], limit)
+
+
+def _scope_recent_avg_seconds(memory, kind, context=None, limit=RECENT_TREND_LIMIT):
+    """Return the plain average action time for the last changed wins of one scope or kind."""
+    entries = _scope_entries((memory or {}).get("history") or [], kind, context)
+    return _entries_recent_avg_seconds(entries, limit)
 
 
 def _pick_candidate(candidates, memory):
@@ -9521,6 +9740,7 @@ def observation_snapshot(observation):
     clean_tags_report = metrics.get("clean_tags_report") or {}
     clean_tools_report = metrics.get("clean_tools_report") or {}
     clean_authors_report = metrics.get("clean_authors_report") or {}
+    clean_tool_pairs_report = metrics.get("clean_tool_pairs_report") or {}
     tool_pairs_report = metrics.get("tool_pairs_report") or {}
     errors = list(observation.get("errors") or [])
     return {
@@ -9735,6 +9955,13 @@ def observation_snapshot(observation):
             "clean_authored": _int(clean_authors_report.get("clean_authored")),
             "authors": _int(clean_authors_report.get("authors")),
             "report_current": bool(clean_authors_report.get("report_current")),
+        },
+        "clean_tool_pairs_report": {
+            "total": _int(clean_tool_pairs_report.get("total")),
+            "clean": _int(clean_tool_pairs_report.get("clean")),
+            "clean_tooled": _int(clean_tool_pairs_report.get("clean_tooled")),
+            "pairs": _int(clean_tool_pairs_report.get("pairs")),
+            "report_current": bool(clean_tool_pairs_report.get("report_current")),
         },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
@@ -9993,6 +10220,12 @@ def main(argv=None):
                     avg_text = (
                         f" · avg {avg_seconds:.2f}s" if isinstance(avg_seconds, (int, float)) else ""
                     )
+                    recent_avg_seconds = stats.get("recent_avg_seconds")
+                    recent_avg_text = (
+                        f" · recent avg {recent_avg_seconds:.2f}s"
+                        if isinstance(recent_avg_seconds, (int, float))
+                        else ""
+                    )
                     noop = stats.get("noop_wins") or 0
                     noop_text = f" · no-op wins {noop}" if noop else ""
                     recent_rate = stats.get("recent_rate")
@@ -10010,7 +10243,7 @@ def main(argv=None):
                         f"recent confidence {int(round(stats.get('recent_confidence', 0.0) * 100))}% "
                         f"({stats.get('effective_tries', 0.0):.1f} weighted tries) · "
                         f"streak {stats.get('streak', 0)} · "
-                        f"recent {stats.get('recent') or '-'}{recent_rate_text}{noop_text}{avg_text}"
+                        f"recent {stats.get('recent') or '-'}{recent_rate_text}{noop_text}{avg_text}{recent_avg_text}"
                     )
                     for context in sorted(
                         (summary.get("contexts") or {}).get(kind, {}),
@@ -10024,6 +10257,12 @@ def main(argv=None):
                         avg_text = (
                             f" · avg {avg_seconds:.2f}s"
                             if isinstance(avg_seconds, (int, float))
+                            else ""
+                        )
+                        recent_avg_seconds = ctx.get("recent_avg_seconds")
+                        recent_avg_text = (
+                            f" · recent avg {recent_avg_seconds:.2f}s"
+                            if isinstance(recent_avg_seconds, (int, float))
                             else ""
                         )
                         noop = ctx.get("noop_wins") or 0
@@ -10043,7 +10282,7 @@ def main(argv=None):
                             f"recent confidence {int(round(ctx.get('recent_confidence', 0.0) * 100))}% "
                             f"({ctx.get('effective_tries', 0.0):.1f} weighted tries) · "
                             f"streak {ctx.get('streak', 0)} · "
-                            f"recent {ctx.get('recent') or '-'}{recent_rate_text}{noop_text}{avg_text}"
+                            f"recent {ctx.get('recent') or '-'}{recent_rate_text}{noop_text}{avg_text}{recent_avg_text}"
                         )
             if summary["blocked"]:
                 print("  blocked:")

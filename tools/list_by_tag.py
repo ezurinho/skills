@@ -81,7 +81,13 @@ def print_tag_index(
     if source:
         filters.append("source " + source.strip().lower())
     if tool:
-        filters.append("tool " + tool.strip().lower())
+        tool_values = tool if isinstance(tool, (list, tuple)) else [tool]
+        tool_names = [
+            str(value).strip().lower()
+            for value in tool_values
+            if value and str(value).strip()
+        ]
+        filters.extend("tool " + name for name in tool_names)
     if author:
         filters.append("author " + author.strip())
     if missing:
@@ -144,7 +150,11 @@ def main(argv=None):
     )
     parser.add_argument("--risk", help="only skills with this risk value")
     parser.add_argument("--source", help="only skills with this source")
-    parser.add_argument("--tool", help="only skills with this tool")
+    parser.add_argument(
+        "--tool",
+        action="append",
+        help="only skills with this tool (repeat for more tools; all must match)",
+    )
     parser.add_argument("--author", help="only skills with this author")
     parser.add_argument(
         "--missing",
