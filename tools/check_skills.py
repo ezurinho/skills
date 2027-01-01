@@ -660,6 +660,7 @@ def check_root(root, fix=False, dry_run=False):
     tool_clean_counts = collections.Counter()
     tool_pair_counts = collections.Counter()
     tool_pair_clean_counts = collections.Counter()
+    tool_pair_warning_counts = collections.Counter()
     tooled_skills = 0
     risky_tooled_skills = 0
     warning_tooled_skills = 0
@@ -791,6 +792,8 @@ def check_root(root, fix=False, dry_run=False):
                         tool_pair_counts[pair_name] += 1
                         if clean_skill:
                             tool_pair_clean_counts[pair_name] += 1
+                        if warning_skill:
+                            tool_pair_warning_counts[pair_name] += 1
         else:
             untooled_skills += 1
         if body_ok is False:
@@ -964,6 +967,10 @@ def check_root(root, fix=False, dry_run=False):
     tool_pair_clean_top = dict(
         sorted(tool_pair_clean_counts.items(), key=lambda item: (-item[1], item[0]))[:TOOL_PAIR_LIMIT]
     )
+    tool_pair_warning_total = len(tool_pair_warning_counts)
+    tool_pair_warning_top = dict(
+        sorted(tool_pair_warning_counts.items(), key=lambda item: (-item[1], item[0]))[:TOOL_PAIR_LIMIT]
+    )
 
     duplicate_descriptions = []
     for description in sorted(
@@ -1037,6 +1044,8 @@ def check_root(root, fix=False, dry_run=False):
         "tool_pair_total": tool_pair_total,
         "tool_pair_clean_counts": tool_pair_clean_top,
         "tool_pair_clean_total": tool_pair_clean_total,
+        "tool_pair_warning_counts": tool_pair_warning_top,
+        "tool_pair_warning_total": tool_pair_warning_total,
         "untooled_skills": untooled_skills,
         "empty_body_skills": empty_body_skills,
         "source_counts": source_counts,

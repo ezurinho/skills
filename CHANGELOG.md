@@ -2,6 +2,65 @@
 
 All notable changes to this repo.
 
+## 1.50.0 - 2026-12-31
+
+- Add a new report `.agent/skill-warning-tool-pairs.md` with tool pairs
+  that appear together in warning skills: the top 20 tool pairs by warning
+  skill count with share of warning tooled skills. It is written once 100
+  or more skills exist, a skill with warnings has tools and three or more
+  warning tool pairs exist.
+- Add the `skill_warning_tool_pairs_report` check and the
+  `write_warning_tool_pairs_report` action. The skill scan now counts
+  warning tool pairs in `tool_pair_warning_counts` and
+  `tool_pair_warning_total`, and keeps them in scan cache v41.
+- Improve status: `status` now shows the slowest recent action scope and
+  the fastest recent action scope by recent average time, and the summary
+  exposes `slowest_recent_scope` and `fastest_recent_scope`.
+- Add `--sort size` to `find_skill.py` and `list_by_tag.py` to order skills
+  by SKILL.md size from largest to smallest, and include `size_bytes` in
+  JSON results.
+- The observation snapshot keeps the warning tool pairs report state.
+- Add 5 tests to `tools/test_tools.py` (253 in total).
+- Real agent run: wrote `.agent/skill-warning-tool-pairs.md`
+  (16,220 skills: 15,219 with warnings, 29 warning skills with tools,
+  63 warning tool pairs; top pairs: `bash + read`, `glob + grep`,
+  `glob + read` and `grep + read` 25 each (86.2%), `bash + glob`,
+  `bash + grep`, `bash + write` and `read + write` 22 each (75.9%)),
+  `.agent/overview.md` (16,220 skills and 42 reports) and
+  `.agent/README.md` with 44 files. Report lines:
+  `agent: Write warning tool pairs report · hit rate 100% (121/121) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (122/122) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (123/123) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (123/123) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.34s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `fastest kind: write_agent_readme · avg 0.00s`,
+  `best recent kind: write_agent_readme · recent rate 86% (5/5)`,
+  `worst recent kind: fix_risk_words · recent rate 67% (1/1)`,
+  `best recent scope: write_agent_readme [.agent/README.md] · recent rate 86% (5/5)`,
+  `worst recent scope: fix_risk_words [skills] · recent rate 67% (1/1)`,
+  `slowest recent kind: write_source_report · recent avg 5.95s`,
+  `fastest recent kind: write_agent_readme · recent avg 0.00s`,
+  `slowest recent scope: write_source_report [.agent/skill-sources.md] · recent avg 5.95s`,
+  `fastest recent scope: write_agent_readme [.agent/README.md] · recent avg 0.00s`,
+  `confidence: 97% (123 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (123 history entries, 0 blocked) and 57/59 checks ok (failed:
+  `skills_check`, `duplicate_skills`). The kinds list starts with
+  `write_agent_readme` (40 tries) and `write_overview_report` (37 tries);
+  `write_overview_report` shows avg 0.48s and recent avg 0.53s.
+- Real sort run: `find_skill.py --sort size --limit 3 --json` returned
+  `faceless-youtube-video-creator` (186,743 bytes), `do-in-parallel`
+  (120,588 bytes) and `claude-api` (115,612 bytes); `list_by_tag.py web
+  --sort size --limit 3` returned `client-secret-exposure-audit`,
+  `assay` and `inspo-to-design` (`Showing 3 of 4 skills with tag: web.`).
+- The full test suite ran 253 tests in 36.723s and all passed.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-warning-tool-pairs.md` for 1.50.0.
+
 ## 1.49.0 - 2026-12-31
 
 - Add a new report `.agent/skill-warning-tag-pairs.md` with tag pairs that

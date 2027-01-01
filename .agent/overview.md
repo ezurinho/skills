@@ -70,4 +70,5 @@ Short summary of the skills library from the repo agent.
 - `skill-warning-dates.md`: Warning counts by skill date month.
 - `skill-warning-pairs.md`: Warning pairs that appear together in one skill.
 - `skill-warning-tag-pairs.md`: Tag pairs that appear together in a warning skill.
+- `skill-warning-tool-pairs.md`: Tool pairs that appear together in a warning skill.
 - `skill-risk-warnings.md`: Warning counts by skill risk level.

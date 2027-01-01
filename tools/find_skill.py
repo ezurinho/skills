@@ -14,7 +14,7 @@ from skill_meta import map_skills, read_front_matter  # noqa: E402
 DEFAULT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SNIPPET_CHARS = 160
 NO_RISK = "no risk"
-SORT_MODES = ("relevance", "name", "risk", "date", "author", "source", "tool", "warnings", "errors", "clean")
+SORT_MODES = ("relevance", "name", "risk", "date", "author", "source", "tool", "size", "warnings", "errors", "clean")
 MISSING_FIELDS = ("tags", "tools", "source", "author", "date", "risk")
 RISK_SORT_ORDER = {
     "critical": 0,
@@ -195,6 +195,10 @@ def load_matches(
             else:
                 score = 2
 
+        try:
+            size_bytes = os.path.getsize(path)
+        except OSError:
+            size_bytes = 0
         item = {
             "name": folder,
             "risk": risk_text,
@@ -204,6 +208,7 @@ def load_matches(
             "tools": tools,
             "source": source_value.strip(),
             "date_added": date_value.strip(),
+            "size_bytes": size_bytes,
             "path": folder + "/SKILL.md",
         }
         if clean or sort_mode == "clean":
@@ -252,6 +257,8 @@ def load_matches(
                 item[1],
             )
         )
+    elif sort_mode == "size":
+        matches.sort(key=lambda item: (-item[2]["size_bytes"], item[1]))
     elif sort_mode == "warnings":
         matches.sort(
             key=lambda item: (
@@ -540,7 +547,7 @@ def main(argv=None):
         "--sort",
         choices=SORT_MODES,
         default="relevance",
-        help="order for skill list: relevance, name, risk, date, author, source, tool, warnings, errors or clean (default: relevance)",
+        help="order for skill list: relevance, name, risk, date, author, source, tool, size, warnings, errors or clean (default: relevance)",
     )
     parser.add_argument("--json", action="store_true", help="print JSON")
     parser.add_argument(

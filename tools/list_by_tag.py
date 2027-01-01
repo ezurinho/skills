@@ -300,7 +300,7 @@ def main(argv=None):
         "--sort",
         choices=find_skill.SORT_MODES,
         default="relevance",
-        help="order for the skill list: relevance, name, risk, date, author, source, tool, warnings, errors or clean (default: relevance)",
+        help="order for the skill list: relevance, name, risk, date, author, source, tool, size, warnings, errors or clean (default: relevance)",
     )
     parser.add_argument(
         "--top",
