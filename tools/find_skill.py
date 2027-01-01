@@ -61,11 +61,16 @@ def load_matches(
     has_warnings=False,
     has_errors=False,
     min_warnings=0,
+    max_warnings=None,
 ):
     """Return sorted (score, folder_lower, item) rows for the filters."""
     min_warnings = int(min_warnings or 0)
     if min_warnings < 0:
         raise ValueError("min_warnings must be 0 or more")
+    if max_warnings is not None:
+        max_warnings = int(max_warnings)
+        if max_warnings < 0:
+            raise ValueError("max_warnings must be 0 or more")
     words = [word.lower() for word in query.split() if word]
     risk_values = risk if isinstance(risk, (list, tuple)) else [risk]
     risk_filters = [str(value).strip().lower() for value in risk_values if value and str(value).strip()]
@@ -184,6 +189,7 @@ def load_matches(
             or has_warnings
             or has_errors
             or min_warnings > 0
+            or max_warnings is not None
             or sort_mode in ("warnings", "errors", "clean")
         ):
             errors, warnings = check_skills.check_skill(folder, fields, multiline, fm_error)
@@ -194,6 +200,8 @@ def load_matches(
             if has_errors and not errors:
                 return None
             if min_warnings > 0 and len(warnings) < min_warnings:
+                return None
+            if max_warnings is not None and len(warnings) > max_warnings:
                 return None
 
         score = 0
@@ -230,7 +238,7 @@ def load_matches(
             item["warnings"] = len(warnings)
         elif sort_mode == "errors":
             item["errors"] = len(errors)
-        elif min_warnings > 0:
+        elif min_warnings > 0 or max_warnings is not None:
             item["warnings"] = len(warnings)
         return (score, folder.lower(), item)
 
@@ -322,6 +330,7 @@ def search_skills(
     has_warnings=False,
     has_errors=False,
     min_warnings=0,
+    max_warnings=None,
 ):
     """Return (results, total_matches) for the given search."""
     matches = load_matches(
@@ -343,6 +352,7 @@ def search_skills(
         has_warnings=has_warnings,
         has_errors=has_errors,
         min_warnings=min_warnings,
+        max_warnings=max_warnings,
     )
     total = len(matches)
     results = [item[2] for item in matches]
@@ -369,6 +379,7 @@ def count_skills(
     has_warnings=False,
     has_errors=False,
     min_warnings=0,
+    max_warnings=None,
 ):
     """Return counts by risk and tag for all matching skills."""
     matches = load_matches(
@@ -389,6 +400,7 @@ def count_skills(
         has_warnings=has_warnings,
         has_errors=has_errors,
         min_warnings=min_warnings,
+        max_warnings=max_warnings,
     )
     risk_counts = collections.Counter()
     tag_counts = collections.Counter()
@@ -551,6 +563,12 @@ def main(argv=None):
         help="only skills with at least this many warnings (default: 0)",
     )
     parser.add_argument(
+        "--max-warnings",
+        type=int,
+        default=None,
+        help="only skills with at most this many warnings (default: no limit)",
+    )
+    parser.add_argument(
         "--limit",
         type=int,
         default=20,
@@ -587,6 +605,8 @@ def main(argv=None):
         parser.error("--top must be 0 or more")
     if args.min_warnings < 0:
         parser.error("--min-warnings must be 0 or more")
+    if args.max_warnings is not None and args.max_warnings < 0:
+        parser.error("--max-warnings must be 0 or more")
     if not os.path.isdir(args.root):
         print("Not a folder: %s" % args.root, file=sys.stderr)
         return 2
@@ -611,6 +631,7 @@ def main(argv=None):
             has_warnings=args.has_warnings,
             has_errors=args.has_errors,
             min_warnings=args.min_warnings,
+            max_warnings=args.max_warnings,
         )
         if args.json:
             tags = list(counts["tags"].items())
@@ -646,6 +667,7 @@ def main(argv=None):
         has_warnings=args.has_warnings,
         has_errors=args.has_errors,
         min_warnings=args.min_warnings,
+        max_warnings=args.max_warnings,
     )
     if args.json:
         print(json.dumps(results, indent=2, ensure_ascii=False))

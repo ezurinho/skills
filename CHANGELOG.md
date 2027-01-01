@@ -2,6 +2,77 @@
 
 All notable changes to this repo.
 
+## 1.52.0 - 2026-12-31
+
+- Add a new report `.agent/skill-risky-warning-sources.md` with high and
+  critical risk skills that have warnings, by skill source: the top 20
+  sources by count with total skills and risky warning share. It is written
+  once ten or more sources have a high or critical skill with warnings.
+- Add the `skill_risky_warning_sources_report` check and the
+  `write_risky_warning_sources_report` action. The skill scan now counts
+  high or critical risk skills with warnings by source in
+  `source_risky_warning_counts` and their total in
+  `risky_warning_sourced_skills`, in scan cache v43.
+- Improve status: `status` now shows the best action scope and the worst
+  action scope by rate and tries, and the summary exposes `best_scope` and
+  `worst_scope`.
+- Add `--max-warnings N` to `find_skill.py` and `list_by_tag.py` to match
+  only skills with at most N warnings, and include the `warnings` count in
+  JSON results when either warning filter is used.
+- The observation snapshot keeps the risky warning sources report state.
+- Add 5 tests to `tools/test_tools.py` (263 in total).
+- Real agent run: wrote `.agent/skill-risky-warning-sources.md`
+  (16,220 skills: 2,972 with a source, 1,222 high or critical with warnings,
+  1,222 with a source, 398 sources with high or critical warning skills;
+  top sources: `community` 475 of 1,054 (45.1%), `self` 143 of 743
+  (19.2%), `https://github.com/BagelHole/DevOps-Security-Agent-Skills` 134
+  of 150 (89.3%), `https://github.com/phuryn/product-engineering` 17 of 39
+  (43.6%), `https://github.com/amElnagdy/delegate-skills` 17 of 18
+  (94.4%), `vibeship-spawner-skills (Apache 2.0)` 14 of 45 (31.1%) and
+  `https://github.com/superdesigndev/treg` 7 of 7 (100.0%)),
+  `.agent/overview.md` (16,220 skills and 44 reports) and
+  `.agent/README.md` with 46 files. Report lines:
+  `agent: Write risky warning sources report · hit rate 100% (127/127) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (128/128) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (129/129) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (129/129) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.34s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `fastest kind: write_agent_readme · avg 0.00s`,
+  `slowest scope: write_source_report [.agent/skill-sources.md] · avg 5.95s`,
+  `fastest scope: write_agent_readme [.agent/README.md] · avg 0.00s`,
+  `best scope: write_agent_readme [.agent/README.md] · rate 83% (42/42)`,
+  `worst scope: fix_risk_words [skills] · rate 67% (1/1)`,
+  `best recent kind: write_agent_readme · recent rate 86% (5/5)`,
+  `worst recent kind: fix_risk_words · recent rate 67% (1/1)`,
+  `best recent scope: write_agent_readme [.agent/README.md] · recent rate 86% (5/5)`,
+  `worst recent scope: fix_risk_words [skills] · recent rate 67% (1/1)`,
+  `slowest recent kind: write_source_report · recent avg 5.95s`,
+  `fastest recent kind: write_agent_readme · recent avg 0.00s`,
+  `slowest recent scope: write_source_report [.agent/skill-sources.md] · recent avg 5.95s`,
+  `fastest recent scope: write_agent_readme [.agent/README.md] · recent avg 0.00s`,
+  `confidence: 97% (129 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (129 history entries, 0 blocked) and 59/61 checks ok (failed:
+  `skills_check`, `duplicate_skills`). The kinds list starts with
+  `write_agent_readme` (42 tries) and `write_overview_report` (39 tries);
+  `write_overview_report` shows avg 0.38s and recent avg 0.48s.
+- Real filter run: `find_skill.py --risk critical --min-warnings 2
+  --max-warnings 2 --limit 3` returned `3d-science-shorts`,
+  `60fps-animation` and `accept-session`, each with 2 warnings
+  (`Showing 3 of 975 skills.`). `list_by_tag.py --min-warnings 2
+  --max-warnings 2 --top 3` printed `Skills with exactly 2 warnings: 1,552`
+  and the top tags `ai-enhancement` 1, `content-analysis` 1 and
+  `frameworks` 1 (`Tags (top 3 of 9):`). `list_by_tag.py web
+  --min-warnings 1 --max-warnings 1 --limit 3` printed `inspo-to-design`
+  and `Found 1 skill with tag: web (1 warning).`.
+- The full test suite ran 263 tests in 29.352s and all passed.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-risky-warning-sources.md` for 1.52.0.
+
 ## 1.51.0 - 2026-12-31
 
 - Add a new report `.agent/skill-risky-warning-skills.md` with high and

@@ -46,6 +46,7 @@ Files the repo agent (tools/agent.py) keeps in this folder. The agent runs with 
 - `skill-warning-tag-pairs.md`: Tag pairs that appear together in a warning skill.
 - `skill-warning-tool-pairs.md`: Tool pairs that appear together in a warning skill.
 - `skill-risky-warning-skills.md`: High and critical risk skills with warnings, by warning count.
+- `skill-risky-warning-sources.md`: High and critical risk skills with warnings, by skill source.
 - `skill-risk-warnings.md`: Warning counts by skill risk level.
 
 Commands: `python tools/agent.py run`, `python tools/agent.py status` and

@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 42
+SCAN_CACHE_VERSION = 43
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -176,6 +176,9 @@ WARNING_TOOL_PAIRS_REPORT_LIMIT = 20
 RISKY_WARNING_SKILLS_REPORT_PATH = ".agent/skill-risky-warning-skills.md"
 RISKY_WARNING_SKILLS_REPORT_MIN_SKILLS = 100
 RISKY_WARNING_SKILLS_REPORT_LIMIT = 20
+RISKY_WARNING_SOURCES_REPORT_PATH = ".agent/skill-risky-warning-sources.md"
+RISKY_WARNING_SOURCES_REPORT_MIN_SOURCES = 10
+RISKY_WARNING_SOURCES_REPORT_LIMIT = 20
 CLEAN_DATES_REPORT_PATH = ".agent/skill-clean-dates.md"
 CLEAN_DATES_REPORT_MIN_SKILLS = 100
 CLEAN_DATES_REPORT_MIN_MONTHS = 3
@@ -252,6 +255,7 @@ AGENT_INDEX_FILES = (
     ("skill-warning-tag-pairs.md", "Tag pairs that appear together in a warning skill."),
     ("skill-warning-tool-pairs.md", "Tool pairs that appear together in a warning skill."),
     ("skill-risky-warning-skills.md", "High and critical risk skills with warnings, by warning count."),
+    ("skill-risky-warning-sources.md", "High and critical risk skills with warnings, by skill source."),
     ("skill-risk-warnings.md", "Warning counts by skill risk level."),
 )
 REPORT_FILES = tuple(name for name, _ in AGENT_INDEX_FILES if name != "memory.json")
@@ -832,6 +836,49 @@ def summarize(memory, now=None):
                     if c_recent_avg_seconds is not None
                     else None,
                 }
+    best_scope = None
+    worst_scope = None
+    for kind in sorted(contexts):
+        for context in sorted(contexts[kind]):
+            stats = contexts[kind][context]
+            scope_tries = _int(stats.get("tries"))
+            scope_rate = stats.get("rate")
+            if scope_tries <= 0 or not isinstance(scope_rate, (int, float)):
+                continue
+            if (
+                best_scope is None
+                or scope_rate > best_scope["rate"]
+                or (scope_rate == best_scope["rate"] and scope_tries > best_scope["tries"])
+                or (
+                    scope_rate == best_scope["rate"]
+                    and scope_tries == best_scope["tries"]
+                    and (kind, context) < (best_scope["kind"], best_scope["context"])
+                )
+            ):
+                best_scope = {
+                    "kind": kind,
+                    "context": context,
+                    "rate": scope_rate,
+                    "wins": stats.get("wins", 0),
+                    "tries": scope_tries,
+                }
+            if (
+                worst_scope is None
+                or scope_rate < worst_scope["rate"]
+                or (scope_rate == worst_scope["rate"] and scope_tries > worst_scope["tries"])
+                or (
+                    scope_rate == worst_scope["rate"]
+                    and scope_tries == worst_scope["tries"]
+                    and (kind, context) < (worst_scope["kind"], worst_scope["context"])
+                )
+            ):
+                worst_scope = {
+                    "kind": kind,
+                    "context": context,
+                    "rate": scope_rate,
+                    "wins": stats.get("wins", 0),
+                    "tries": scope_tries,
+                }
     best_recent_scope = None
     worst_recent_scope = None
     for kind in sorted(contexts):
@@ -998,6 +1045,8 @@ def summarize(memory, now=None):
         "worst_recent_scope": worst_recent_scope,
         "slowest_scope": slowest_scope,
         "fastest_scope": fastest_scope,
+        "best_scope": best_scope,
+        "worst_scope": worst_scope,
         "slowest_recent_scope": slowest_recent_scope,
         "fastest_recent_scope": fastest_recent_scope,
         "slowest_recent_kind": slowest_recent_kind,
@@ -5034,6 +5083,117 @@ def risky_warning_skills_report_info(root, scan):
     )
 
 
+def risky_warning_sources_report_data(scan):
+    """Return the data shown in the skill risky warning source report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    sourced = _int(scan.get("sourced_skills"))
+    risky_warning = _int(scan.get("risky_warning_total"))
+    risky_warning_sourced = _int(scan.get("risky_warning_sourced_skills"))
+    risky_counts = scan.get("source_risky_warning_counts") or {}
+    source_counts = scan.get("source_counts") or {}
+    rows = []
+    for source, count in risky_counts.items():
+        risky_count = max(_int(count), 0)
+        if risky_count <= 0:
+            continue
+        total_count = max(_int(source_counts.get(source)), 0)
+        share = round(risky_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([str(source), risky_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], -item[2], item[0].lower()))
+    source_total = len(rows)
+    rows = rows[:RISKY_WARNING_SOURCES_REPORT_LIMIT]
+    return {
+        "total": total,
+        "sourced": sourced,
+        "risky_warning": risky_warning,
+        "risky_warning_sourced": risky_warning_sourced,
+        "sources": source_total,
+        "rows": rows,
+    }
+
+
+def _risky_warning_sources_report_needed(data):
+    return data["sources"] >= RISKY_WARNING_SOURCES_REPORT_MIN_SOURCES
+
+
+def risky_warning_sources_report_text(data):
+    """Return the markdown text of the skill risky warning source report."""
+    data = data or {}
+    lines = [
+        "# Skill risky warning sources",
+        "",
+        "High and critical risk skills with warnings by skill source.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('sourced')):,} with a source, "
+        f"{_int(data.get('risky_warning')):,} high or critical with warnings, "
+        f"{_int(data.get('risky_warning_sourced')):,} with a source, "
+        f"{_int(data.get('sources')):,} sources with high or critical warning skills.",
+        "",
+        f"Top {RISKY_WARNING_SOURCES_REPORT_LIMIT} sources by high or critical warning skill count.",
+        "",
+        "| Source | High or critical with warnings | Total skills | Risky warning share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for source, risky_count, total, share in rows:
+            lines.append(
+                f"| `{_md_cell(source)}` | {_int(risky_count):,} | {_int(total):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def risky_warning_sources_report_info(root, scan):
+    """Check the skill risky warning source report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "risky_warning": 0,
+            "sourced": 0,
+            "sources": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = risky_warning_sources_report_data(scan)
+    base = {
+        "risky_warning": data["risky_warning"],
+        "sourced": data["risky_warning_sourced"],
+        "sources": data["sources"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _risky_warning_sources_report_needed(data):
+        return dict(base, ok=True, detail="no risky warning sources report needed yet")
+    path = os.path.join(root, RISKY_WARNING_SOURCES_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == risky_warning_sources_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = (
+        f"{data['risky_warning_sourced']:,} high or critical skills with warnings and sources "
+        f"in {data['sources']:,} sources"
+    )
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {RISKY_WARNING_SOURCES_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {RISKY_WARNING_SOURCES_REPORT_PATH} is missing or old",
+    )
+
+
 def clean_dates_report_data(scan):
     """Return the data shown in the skill clean date report."""
     scan = scan or {}
@@ -6372,11 +6532,15 @@ def _load_scan_cache(path, fingerprint):
     clean["source_warning_counts"] = {
         str(k): _int(v) for k, v in (scan.get("source_warning_counts") or {}).items()
     }
+    clean["source_risky_warning_counts"] = {
+        str(k): _int(v) for k, v in (scan.get("source_risky_warning_counts") or {}).items()
+    }
     clean["source_clean_counts"] = {
         str(k): _int(v) for k, v in (scan.get("source_clean_counts") or {}).items()
     }
     clean["sourced_skills"] = _int(scan.get("sourced_skills"))
     clean["warning_sourced_skills"] = _int(scan.get("warning_sourced_skills"))
+    clean["risky_warning_sourced_skills"] = _int(scan.get("risky_warning_sourced_skills"))
     clean["clean_sourced_skills"] = _int(scan.get("clean_sourced_skills"))
     clean["unsourced_skills"] = _int(scan.get("unsourced_skills"))
     clean["author_counts"] = {str(k): _int(v) for k, v in (scan.get("author_counts") or {}).items()}
@@ -6612,11 +6776,15 @@ def _scan_skills(root, opts):
         "source_warning_counts": {
             str(k): _int(v) for k, v in (result.get("source_warning_counts") or {}).items()
         },
+        "source_risky_warning_counts": {
+            str(k): _int(v) for k, v in (result.get("source_risky_warning_counts") or {}).items()
+        },
         "source_clean_counts": {
             str(k): _int(v) for k, v in (result.get("source_clean_counts") or {}).items()
         },
         "sourced_skills": _int(result.get("sourced_skills")),
         "warning_sourced_skills": _int(result.get("warning_sourced_skills")),
+        "risky_warning_sourced_skills": _int(result.get("risky_warning_sourced_skills")),
         "clean_sourced_skills": _int(result.get("clean_sourced_skills")),
         "unsourced_skills": _int(result.get("unsourced_skills")),
         "author_counts": {str(k): _int(v) for k, v in (result.get("author_counts") or {}).items()},
@@ -7568,6 +7736,14 @@ def observe(options=None):
             "detail": risky_warning_skills_report["detail"],
         }
     )
+    risky_warning_sources_report = risky_warning_sources_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_risky_warning_sources_report",
+            "ok": risky_warning_sources_report["ok"],
+            "detail": risky_warning_sources_report["detail"],
+        }
+    )
     clean_dates_report = clean_dates_report_info(root, scan)
     checks.append(
         {
@@ -7894,6 +8070,12 @@ def observe(options=None):
         "risky": risky_warning_skills_report["risky"],
         "risky_warning": risky_warning_skills_report["risky_warning"],
         "report_current": risky_warning_skills_report["report_current"],
+    }
+    metrics["risky_warning_sources_report"] = {
+        "risky_warning": risky_warning_sources_report["risky_warning"],
+        "sourced": risky_warning_sources_report["sourced"],
+        "sources": risky_warning_sources_report["sources"],
+        "report_current": risky_warning_sources_report["report_current"],
     }
     metrics["clean_dates_report"] = {
         "total": clean_dates_report["total"],
@@ -9182,6 +9364,28 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    risky_warning_sources_report = metrics.get("risky_warning_sources_report") or {}
+    risky_warning_source_count = _int(risky_warning_sources_report.get("sources"))
+    if (
+        risky_warning_source_count >= RISKY_WARNING_SOURCES_REPORT_MIN_SOURCES
+        and not risky_warning_sources_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_risky_warning_sources_report",
+                RISKY_WARNING_SOURCES_REPORT_PATH,
+                "Write risky warning sources report",
+                f"{risky_warning_source_count:,} sources with high or critical skills with warnings; "
+                f"{RISKY_WARNING_SOURCES_REPORT_PATH} is missing or old",
+                f"{RISKY_WARNING_SOURCES_REPORT_PATH} lists high or critical skills with warnings by skill source",
+                0.05,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -9213,6 +9417,7 @@ def decide(observation, memory=None, options=None):
         "write_warning_tag_pairs_report",
         "write_warning_tool_pairs_report",
         "write_risky_warning_skills_report",
+        "write_risky_warning_sources_report",
         "write_warning_skills_report",
         "write_warning_tags_report",
         "write_warning_tools_report",
@@ -11116,6 +11321,43 @@ def _act_write_risky_warning_skills_report(root, opts, dry_run):
     }
 
 
+def _act_write_risky_warning_sources_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = risky_warning_sources_report_data(scan)
+    if not _risky_warning_sources_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no risky warning sources report needed yet"}
+    path = os.path.join(root, RISKY_WARNING_SOURCES_REPORT_PATH)
+    new_text = risky_warning_sources_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = (
+        f"{data['risky_warning_sourced']:,} high or critical skills with warnings and sources "
+        f"in {data['sources']:,} sources"
+    )
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"risky warning sources report is up to date ({data['sources']:,} sources)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {RISKY_WARNING_SOURCES_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {RISKY_WARNING_SOURCES_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -11509,6 +11751,8 @@ def act(candidate, options=None):
             return _act_write_warning_tool_pairs_report(root, opts, dry_run)
         if kind == "write_risky_warning_skills_report":
             return _act_write_risky_warning_skills_report(root, opts, dry_run)
+        if kind == "write_risky_warning_sources_report":
+            return _act_write_risky_warning_sources_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -11991,6 +12235,7 @@ def observation_snapshot(observation):
     warning_tag_pairs_report = metrics.get("warning_tag_pairs_report") or {}
     warning_tool_pairs_report = metrics.get("warning_tool_pairs_report") or {}
     risky_warning_skills_report = metrics.get("risky_warning_skills_report") or {}
+    risky_warning_sources_report = metrics.get("risky_warning_sources_report") or {}
     clean_dates_report = metrics.get("clean_dates_report") or {}
     clean_sizes_report = metrics.get("clean_sizes_report") or {}
     clean_description_lengths_report = metrics.get("clean_description_lengths_report") or {}
@@ -12245,6 +12490,12 @@ def observation_snapshot(observation):
             "risky": _int(risky_warning_skills_report.get("risky")),
             "risky_warning": _int(risky_warning_skills_report.get("risky_warning")),
             "report_current": bool(risky_warning_skills_report.get("report_current")),
+        },
+        "risky_warning_sources_report": {
+            "risky_warning": _int(risky_warning_sources_report.get("risky_warning")),
+            "sourced": _int(risky_warning_sources_report.get("sourced")),
+            "sources": _int(risky_warning_sources_report.get("sources")),
+            "report_current": bool(risky_warning_sources_report.get("report_current")),
         },
         "clean_dates_report": {
             "total": _int(clean_dates_report.get("total")),
@@ -12507,6 +12758,20 @@ def main(argv=None):
                     f"  fastest scope: {fastest_scope.get('kind')} "
                     f"[{fastest_scope.get('context')}] · "
                     f"avg {float(fastest_scope.get('avg_seconds', 0.0)):.2f}s"
+                )
+            best_scope = summary.get("best_scope")
+            if isinstance(best_scope, dict):
+                print(
+                    f"  best scope: {best_scope.get('kind')} [{best_scope.get('context')}] · "
+                    f"rate {int(round(best_scope.get('rate', 0.0) * 100))}% "
+                    f"({best_scope.get('wins', 0)}/{best_scope.get('tries', 0)})"
+                )
+            worst_scope = summary.get("worst_scope")
+            if isinstance(worst_scope, dict):
+                print(
+                    f"  worst scope: {worst_scope.get('kind')} [{worst_scope.get('context')}] · "
+                    f"rate {int(round(worst_scope.get('rate', 0.0) * 100))}% "
+                    f"({worst_scope.get('wins', 0)}/{worst_scope.get('tries', 0)})"
                 )
             best_recent = summary.get("best_recent_kind")
             if isinstance(best_recent, dict):

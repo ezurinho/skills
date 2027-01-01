@@ -671,9 +671,11 @@ def check_root(root, fix=False, dry_run=False):
     source_counts = collections.Counter()
     source_risky_counts = collections.Counter()
     source_warning_counts = collections.Counter()
+    source_risky_warning_counts = collections.Counter()
     source_clean_counts = collections.Counter()
     sourced_skills = 0
     warning_sourced_skills = 0
+    risky_warning_sourced_skills = 0
     clean_sourced_skills = 0
     unsourced_skills = 0
     author_counts = collections.Counter()
@@ -807,6 +809,9 @@ def check_root(root, fix=False, dry_run=False):
             if warning_skill:
                 warning_sourced_skills += 1
                 source_warning_counts[source] += 1
+                if risk_value in ("high", "critical"):
+                    risky_warning_sourced_skills += 1
+                    source_risky_warning_counts[source] += 1
             if not before_errors and not before_warnings:
                 clean_sourced_skills += 1
                 source_clean_counts[source] += 1
@@ -1062,9 +1067,11 @@ def check_root(root, fix=False, dry_run=False):
         "source_counts": source_counts,
         "source_risky_counts": source_risky_counts,
         "source_warning_counts": source_warning_counts,
+        "source_risky_warning_counts": source_risky_warning_counts,
         "source_clean_counts": source_clean_counts,
         "sourced_skills": sourced_skills,
         "warning_sourced_skills": warning_sourced_skills,
+        "risky_warning_sourced_skills": risky_warning_sourced_skills,
         "clean_sourced_skills": clean_sourced_skills,
         "unsourced_skills": unsourced_skills,
         "author_counts": author_counts,

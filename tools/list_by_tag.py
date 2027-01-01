@@ -45,6 +45,7 @@ def tag_counts(
     has_warnings=False,
     has_errors=False,
     min_warnings=0,
+    max_warnings=None,
 ):
     """Return (total_skills, {tag: count}) sorted by count then tag."""
     counts = find_skill.count_skills(
@@ -63,6 +64,7 @@ def tag_counts(
         has_warnings=has_warnings,
         has_errors=has_errors,
         min_warnings=min_warnings,
+        max_warnings=max_warnings,
     )
     return counts["total"], counts["tags"]
 
@@ -86,6 +88,7 @@ def list_by_tags(
     has_warnings=False,
     has_errors=False,
     min_warnings=0,
+    max_warnings=None,
 ):
     """Return (items, total) for skills that have every tag in tags."""
     wanted = clean_tags(tags)
@@ -110,6 +113,7 @@ def list_by_tags(
         has_warnings=has_warnings,
         has_errors=has_errors,
         min_warnings=min_warnings,
+        max_warnings=max_warnings,
     )
     if len(wanted) > 1:
         rest = wanted[1:]
@@ -141,6 +145,7 @@ def print_tag_index(
     has_warnings=False,
     has_errors=False,
     min_warnings=0,
+    max_warnings=None,
 ):
     """Print the tag index as short text."""
     filters = []
@@ -166,8 +171,17 @@ def print_tag_index(
         filters.append("warnings")
     if has_errors:
         filters.append("errors")
-    if min_warnings:
+    if min_warnings and max_warnings is not None:
+        if min_warnings == max_warnings:
+            count_noun = "warning" if min_warnings == 1 else "warnings"
+            filters.append(f"exactly {min_warnings} {count_noun}")
+        else:
+            filters.append(f"at least {min_warnings} warnings")
+            filters.append(f"at most {max_warnings} warnings")
+    elif min_warnings:
         filters.append(f"at least {min_warnings} warnings")
+    elif max_warnings is not None:
+        filters.append(f"at most {max_warnings} warnings")
     if exclude_tag:
         excludes.extend("without tag " + name for name in filter_values(exclude_tag))
     if exclude_tool:
@@ -201,7 +215,9 @@ def print_tag_index(
         print("  %-*s  %s" % (width, name, f"{count:,}"))
 
 
-def print_items(items, total, wanted, limit=0, clean=False, min_warnings=0):
+def print_items(
+    items, total, wanted, limit=0, clean=False, min_warnings=0, max_warnings=None
+):
     """Print skills for a tag search as short lines."""
     if not items:
         print("No clean skills found." if clean else "No skills found.")
@@ -217,8 +233,16 @@ def print_items(items, total, wanted, limit=0, clean=False, min_warnings=0):
     label = "tag" if len(wanted) == 1 else "tags"
     names = ", ".join(wanted)
     suffix = " (clean)" if clean else ""
-    if min_warnings:
+    if min_warnings and max_warnings is not None:
+        if min_warnings == max_warnings:
+            count_noun = "warning" if min_warnings == 1 else "warnings"
+            suffix += f" ({min_warnings} {count_noun})"
+        else:
+            suffix += f" ({min_warnings} to {max_warnings} warnings)"
+    elif min_warnings:
         suffix += f" (at least {min_warnings} warnings)"
+    elif max_warnings is not None:
+        suffix += f" (at most {max_warnings} warnings)"
     if len(items) < total:
         print("Showing %d of %d %s with %s: %s%s." % (len(items), total, noun, label, names, suffix))
     else:
@@ -312,6 +336,12 @@ def main(argv=None):
         help="only skills with at least this many warnings (default: 0)",
     )
     parser.add_argument(
+        "--max-warnings",
+        type=int,
+        default=None,
+        help="only skills with at most this many warnings (default: no limit)",
+    )
+    parser.add_argument(
         "--sort",
         choices=find_skill.SORT_MODES,
         default="relevance",
@@ -343,6 +373,8 @@ def main(argv=None):
         parser.error("--limit must be 0 or more")
     if args.min_warnings < 0:
         parser.error("--min-warnings must be 0 or more")
+    if args.max_warnings is not None and args.max_warnings < 0:
+        parser.error("--max-warnings must be 0 or more")
     if not os.path.isdir(args.root):
         print("Not a folder: %s" % args.root, file=sys.stderr)
         return 2
@@ -364,6 +396,7 @@ def main(argv=None):
             has_warnings=args.has_warnings,
             has_errors=args.has_errors,
             min_warnings=args.min_warnings,
+            max_warnings=args.max_warnings,
         )
         shown = list(counts.items())
         if args.top > 0:
@@ -390,6 +423,7 @@ def main(argv=None):
                 args.has_warnings,
                 args.has_errors,
                 args.min_warnings,
+                args.max_warnings,
             )
         return 0
 
@@ -413,12 +447,19 @@ def main(argv=None):
         has_warnings=args.has_warnings,
         has_errors=args.has_errors,
         min_warnings=args.min_warnings,
+        max_warnings=args.max_warnings,
     )
     if args.json:
         print(json.dumps(items, indent=2, ensure_ascii=False))
     else:
         print_items(
-            items, total, wanted, args.limit, args.clean, args.min_warnings
+            items,
+            total,
+            wanted,
+            args.limit,
+            args.clean,
+            args.min_warnings,
+            args.max_warnings,
         )
     return 0
 
