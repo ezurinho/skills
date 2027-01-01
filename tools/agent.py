@@ -35,7 +35,7 @@ RECENT_LIMIT = 5
 RECENT_TREND_LIMIT = 10
 OUTCOME_GRACE_DAYS = 30
 OUTCOME_HALF_LIFE_DAYS = 30
-SCAN_CACHE_VERSION = 38
+SCAN_CACHE_VERSION = 39
 TEST_COMMAND = "python tools/test_tools.py"
 TEST_CACHE_SECONDS = 24 * 3600
 TEST_TIMEOUT = 300
@@ -185,6 +185,10 @@ WARNING_SIZES_REPORT_PATH = ".agent/skill-warning-sizes.md"
 WARNING_SIZES_REPORT_MIN_SKILLS = 100
 WARNING_SIZES_REPORT_MIN_BUCKETS = 2
 WARNING_SIZES_REPORT_LIMIT = 20
+WARNING_DESCRIPTION_LENGTHS_REPORT_PATH = ".agent/skill-warning-description-lengths.md"
+WARNING_DESCRIPTION_LENGTHS_REPORT_MIN_SKILLS = 100
+WARNING_DESCRIPTION_LENGTHS_REPORT_MIN_GROUPS = 2
+WARNING_DESCRIPTION_LENGTHS_REPORT_LIMIT = 20
 RISK_REPORT_PATH = ".agent/skill-risks.md"
 DESCRIPTION_REPORT_PATH = ".agent/skill-descriptions.md"
 DESCRIPTION_MIN_CHARS = 30
@@ -231,6 +235,7 @@ AGENT_INDEX_FILES = (
     ("skill-date-risks.md", "High and critical risk counts by skill date month."),
     ("skill-size-risks.md", "High and critical risk counts by SKILL.md size group."),
     ("skill-warning-sizes.md", "Warning skill counts by SKILL.md size group."),
+    ("skill-warning-description-lengths.md", "Warning skill counts by description length group."),
     ("skill-warning-dates.md", "Warning counts by skill date month."),
     ("skill-warning-pairs.md", "Warning pairs that appear together in one skill."),
     ("skill-risk-warnings.md", "Warning counts by skill risk level."),
@@ -797,6 +802,7 @@ def summarize(memory, now=None):
                     else None,
                 }
     best_recent_scope = None
+    worst_recent_scope = None
     for kind in sorted(contexts):
         for context in sorted(contexts[kind]):
             stats = contexts[kind][context]
@@ -824,6 +830,32 @@ def summarize(memory, now=None):
                 )
             ):
                 best_recent_scope = {
+                    "kind": kind,
+                    "context": context,
+                    "recent_rate": recent_rate,
+                    "recent_wins": stats.get("recent_wins", 0),
+                    "recent_tries": recent_tries,
+                }
+            if (
+                worst_recent_scope is None
+                or recent_rate < worst_recent_scope["recent_rate"]
+                or (
+                    recent_rate == worst_recent_scope["recent_rate"]
+                    and recent_tries > worst_recent_scope["recent_tries"]
+                )
+                or (
+                    recent_rate == worst_recent_scope["recent_rate"]
+                    and recent_tries == worst_recent_scope["recent_tries"]
+                    and (
+                        kind < worst_recent_scope["kind"]
+                        or (
+                            kind == worst_recent_scope["kind"]
+                            and context < worst_recent_scope["context"]
+                        )
+                    )
+                )
+            ):
+                worst_recent_scope = {
                     "kind": kind,
                     "context": context,
                     "recent_rate": recent_rate,
@@ -863,6 +895,7 @@ def summarize(memory, now=None):
         "best_recent_kind": best_recent_kind,
         "worst_recent_kind": worst_recent_kind,
         "best_recent_scope": best_recent_scope,
+        "worst_recent_scope": worst_recent_scope,
         "slowest_recent_kind": slowest_recent_kind,
         "contexts": contexts,
         "explored": _explored_stats(history),
@@ -5137,6 +5170,122 @@ def warning_sizes_report_info(root, scan):
     )
 
 
+def warning_description_lengths_report_data(scan):
+    """Return the data shown in the skill warning description length report."""
+    scan = scan or {}
+    total = _int(scan.get("total"))
+    with_warnings = _int(scan.get("with_warnings"))
+    warning_described = _int(scan.get("warning_described_skills"))
+    total_counts = scan.get("description_length_counts") or {}
+    warning_counts = scan.get("description_length_warning_counts") or {}
+    rows = []
+    for key, label in DESCRIPTION_LENGTH_BUCKETS:
+        if key == "missing":
+            continue
+        total_count = _int(total_counts.get(key))
+        if total_count <= 0:
+            continue
+        warning_count = max(_int(warning_counts.get(key)), 0)
+        share = round(warning_count * 100.0 / total_count, 1) if total_count else 0.0
+        rows.append([label, warning_count, total_count, share])
+    rows.sort(key=lambda item: (-item[1], item[0]))
+    group_total = len(rows)
+    rows = rows[:WARNING_DESCRIPTION_LENGTHS_REPORT_LIMIT]
+    return {
+        "total": total,
+        "with_warnings": with_warnings,
+        "warning_described": warning_described,
+        "groups": group_total,
+        "rows": rows,
+    }
+
+
+def _warning_description_lengths_report_needed(data):
+    return (
+        data["total"] >= WARNING_DESCRIPTION_LENGTHS_REPORT_MIN_SKILLS
+        and data["warning_described"] > 0
+        and data["groups"] >= WARNING_DESCRIPTION_LENGTHS_REPORT_MIN_GROUPS
+    )
+
+
+def warning_description_lengths_report_text(data):
+    """Return the markdown text of the skill warning description length report."""
+    data = data or {}
+    lines = [
+        "# Skill warning description lengths",
+        "",
+        "Warning skills by description length group.",
+        "The repo agent only lists them and never edits skills.",
+        "",
+        f"{_int(data.get('total')):,} skills: {_int(data.get('with_warnings')):,} with warnings, "
+        f"{_int(data.get('warning_described')):,} warning skills with descriptions, "
+        f"{_int(data.get('groups')):,} description length groups.",
+        "",
+        f"Top {WARNING_DESCRIPTION_LENGTHS_REPORT_LIMIT} description length groups by warning skill count.",
+        "",
+        "| Length | With warnings | Total skills | Warning share |",
+        "| --- | --- | --- | --- |",
+    ]
+    rows = data.get("rows") or []
+    if rows:
+        for label, warning_count, total_count, share in rows:
+            lines.append(
+                f"| {_md_cell(label)} | {_int(warning_count):,} | {_int(total_count):,} | {share:.1f}% |"
+            )
+    else:
+        lines.append("| none | 0 | 0 | 0.0% |")
+    return "\n".join(lines) + "\n"
+
+
+def warning_description_lengths_report_info(root, scan):
+    """Check the skill warning description length report against the current scan."""
+    if not isinstance(scan, dict):
+        return {
+            "ok": False,
+            "total": 0,
+            "with_warnings": 0,
+            "warning_described": 0,
+            "groups": 0,
+            "report_current": False,
+            "error": "skills scan failed",
+            "detail": "skills scan failed",
+        }
+    data = warning_description_lengths_report_data(scan)
+    base = {
+        "total": data["total"],
+        "with_warnings": data["with_warnings"],
+        "warning_described": data["warning_described"],
+        "groups": data["groups"],
+        "report_current": False,
+        "error": None,
+    }
+    if not _warning_description_lengths_report_needed(data):
+        return dict(base, ok=True, detail="no warning description lengths report needed yet")
+    path = os.path.join(root, WARNING_DESCRIPTION_LENGTHS_REPORT_PATH)
+    current = False
+    if os.path.isfile(path):
+        try:
+            current = read_text(path) == warning_description_lengths_report_text(data)
+        except (OSError, UnicodeDecodeError):
+            current = False
+    summary = (
+        f"{data['warning_described']:,} warning skills with descriptions "
+        f"in {data['groups']:,} length groups"
+    )
+    if current:
+        return dict(
+            base,
+            ok=True,
+            report_current=True,
+            detail=f"{summary} listed in {WARNING_DESCRIPTION_LENGTHS_REPORT_PATH}",
+        )
+    return dict(
+        base,
+        ok=False,
+        detail=f"{summary}; {WARNING_DESCRIPTION_LENGTHS_REPORT_PATH} is missing or old",
+    )
+
+
 def overview_data(root, scan, dups, names_info):
     """Return the data shown in the overview report."""
     scan = scan or {}
@@ -5856,7 +6005,12 @@ def _load_scan_cache(path, fingerprint):
         str(k): _int(v)
         for k, v in (scan.get("description_length_clean_counts") or {}).items()
     }
+    clean["description_length_warning_counts"] = {
+        str(k): _int(v)
+        for k, v in (scan.get("description_length_warning_counts") or {}).items()
+    }
     clean["clean_described_skills"] = _int(scan.get("clean_described_skills"))
+    clean["warning_described_skills"] = _int(scan.get("warning_described_skills"))
     shortest_descriptions = []
     for entry in scan.get("shortest_descriptions") or []:
         if isinstance(entry, (list, tuple)) and len(entry) == 3:
@@ -6077,7 +6231,12 @@ def _scan_skills(root, opts):
             str(k): _int(v)
             for k, v in (result.get("description_length_clean_counts") or {}).items()
         },
+        "description_length_warning_counts": {
+            str(k): _int(v)
+            for k, v in (result.get("description_length_warning_counts") or {}).items()
+        },
         "clean_described_skills": _int(result.get("clean_described_skills")),
+        "warning_described_skills": _int(result.get("warning_described_skills")),
         "shortest_descriptions": [
             [str(folder), _int(length), str(text)]
             for folder, length, text in (result.get("shortest_descriptions") or [])
@@ -6974,6 +7133,14 @@ def observe(options=None):
             "detail": warning_sizes_report["detail"],
         }
     )
+    warning_description_lengths_report = warning_description_lengths_report_info(root, scan)
+    checks.append(
+        {
+            "name": "skill_warning_description_lengths_report",
+            "ok": warning_description_lengths_report["ok"],
+            "detail": warning_description_lengths_report["detail"],
+        }
+    )
     index_info = agent_readme_info(root)
     checks.append({"name": "agent_readme", "ok": index_info["ok"], "detail": index_info["detail"]})
     docs_reports = docs_reports_info(root)
@@ -7267,6 +7434,13 @@ def observe(options=None):
         "warning_sized": warning_sizes_report["warning_sized"],
         "buckets": warning_sizes_report["buckets"],
         "report_current": warning_sizes_report["report_current"],
+    }
+    metrics["warning_description_lengths_report"] = {
+        "total": warning_description_lengths_report["total"],
+        "with_warnings": warning_description_lengths_report["with_warnings"],
+        "warning_described": warning_description_lengths_report["warning_described"],
+        "groups": warning_description_lengths_report["groups"],
+        "report_current": warning_description_lengths_report["report_current"],
     }
     metrics["tests"] = {
         "ok": bool(test_state["ok"]),
@@ -8411,6 +8585,32 @@ def decide(observation, memory=None, options=None):
             )
         )
 
+    warning_description_lengths_report = metrics.get("warning_description_lengths_report") or {}
+    warning_desc_total = _int(warning_description_lengths_report.get("total"))
+    warning_desc_described = _int(warning_description_lengths_report.get("warning_described"))
+    warning_desc_groups = _int(warning_description_lengths_report.get("groups"))
+    if (
+        warning_desc_total >= WARNING_DESCRIPTION_LENGTHS_REPORT_MIN_SKILLS
+        and warning_desc_described > 0
+        and warning_desc_groups >= WARNING_DESCRIPTION_LENGTHS_REPORT_MIN_GROUPS
+        and not warning_description_lengths_report.get("report_current")
+        and fix_skills == 0
+        and risk_count == 0
+    ):
+        candidates.append(
+            make_candidate(
+                "write_warning_description_lengths_report",
+                WARNING_DESCRIPTION_LENGTHS_REPORT_PATH,
+                "Write warning description lengths report",
+                f"{warning_desc_described:,} warning skills with descriptions in "
+                f"{warning_desc_groups:,} length groups; {WARNING_DESCRIPTION_LENGTHS_REPORT_PATH} is missing or old",
+                f"{WARNING_DESCRIPTION_LENGTHS_REPORT_PATH} lists warning skills by description length group",
+                0.08,
+                memory,
+                now=now_dt,
+            )
+        )
+
     index_metrics = metrics.get("agent_readme") or {}
     report_kinds = (
         "write_duplicate_report",
@@ -8438,6 +8638,7 @@ def decide(observation, memory=None, options=None):
         "write_clean_description_lengths_report",
         "write_size_risk_report",
         "write_warning_sizes_report",
+        "write_warning_description_lengths_report",
         "write_warning_skills_report",
         "write_warning_tags_report",
         "write_warning_tools_report",
@@ -10202,6 +10403,43 @@ def _act_write_warning_sizes_report(root, opts, dry_run):
     }
 
 
+def _act_write_warning_description_lengths_report(root, opts, dry_run):
+    scan = _scan_skills(root, dict(opts, dry_run=True))
+    data = warning_description_lengths_report_data(scan)
+    if not _warning_description_lengths_report_needed(data):
+        return {"ok": True, "changed": False, "detail": "no warning description lengths report needed yet"}
+    path = os.path.join(root, WARNING_DESCRIPTION_LENGTHS_REPORT_PATH)
+    new_text = warning_description_lengths_report_text(data)
+    existing = ""
+    if os.path.isfile(path):
+        try:
+            existing = read_text(path)
+        except (OSError, UnicodeDecodeError):
+            existing = ""
+    summary = (
+        f"{data['warning_described']:,} warning skills with descriptions "
+        f"in {data['groups']:,} length groups"
+    )
+    if existing == new_text:
+        return {
+            "ok": True,
+            "changed": False,
+            "detail": f"warning description lengths report is up to date ({data['groups']:,} groups)",
+        }
+    if dry_run:
+        return {
+            "ok": True,
+            "changed": True,
+            "detail": f"would write {summary} to {WARNING_DESCRIPTION_LENGTHS_REPORT_PATH}",
+        }
+    write_text(path, new_text)
+    return {
+        "ok": True,
+        "changed": True,
+        "detail": f"wrote {summary} to {WARNING_DESCRIPTION_LENGTHS_REPORT_PATH}",
+    }
+
+
 def _act_write_risk_report(root, opts, dry_run):
     scan = _scan_skills(root, dict(opts, dry_run=True))
     counts = scan.get("risk_counts") or {}
@@ -10587,6 +10825,8 @@ def act(candidate, options=None):
             return _act_write_size_risk_report(root, opts, dry_run)
         if kind == "write_warning_sizes_report":
             return _act_write_warning_sizes_report(root, opts, dry_run)
+        if kind == "write_warning_description_lengths_report":
+            return _act_write_warning_description_lengths_report(root, opts, dry_run)
         if kind == "write_risk_report":
             return _act_write_risk_report(root, opts, dry_run)
         if kind == "write_description_report":
@@ -11071,6 +11311,7 @@ def observation_snapshot(observation):
     clean_description_lengths_report = metrics.get("clean_description_lengths_report") or {}
     size_risks_report = metrics.get("size_risks_report") or {}
     warning_sizes_report = metrics.get("warning_sizes_report") or {}
+    warning_description_lengths_report = metrics.get("warning_description_lengths_report") or {}
     tool_pairs_report = metrics.get("tool_pairs_report") or {}
     errors = list(observation.get("errors") or [])
     return {
@@ -11335,6 +11576,13 @@ def observation_snapshot(observation):
             "buckets": _int(warning_sizes_report.get("buckets")),
             "report_current": bool(warning_sizes_report.get("report_current")),
         },
+        "warning_description_lengths_report": {
+            "total": _int(warning_description_lengths_report.get("total")),
+            "with_warnings": _int(warning_description_lengths_report.get("with_warnings")),
+            "warning_described": _int(warning_description_lengths_report.get("warning_described")),
+            "groups": _int(warning_description_lengths_report.get("groups")),
+            "report_current": bool(warning_description_lengths_report.get("report_current")),
+        },
         "errors": errors[:3],
         "top_error": errors[0] if errors else None,
     }
@@ -11555,6 +11803,13 @@ def main(argv=None):
                     f"  best recent scope: {best_scope.get('kind')} [{best_scope.get('context')}] · "
                     f"recent rate {int(round(best_scope.get('recent_rate', 0.0) * 100))}% "
                     f"({best_scope.get('recent_wins', 0)}/{best_scope.get('recent_tries', 0)})"
+                )
+            worst_scope = summary.get("worst_recent_scope")
+            if isinstance(worst_scope, dict):
+                print(
+                    f"  worst recent scope: {worst_scope.get('kind')} [{worst_scope.get('context')}] · "
+                    f"recent rate {int(round(worst_scope.get('recent_rate', 0.0) * 100))}% "
+                    f"({worst_scope.get('recent_wins', 0)}/{worst_scope.get('recent_tries', 0)})"
                 )
             slowest_recent = summary.get("slowest_recent_kind")
             if isinstance(slowest_recent, dict):

@@ -40,6 +40,8 @@ def tag_counts(
     exclude_tag=None,
     exclude_tool=None,
     exclude_risk=None,
+    exclude_source=None,
+    exclude_author=None,
 ):
     """Return (total_skills, {tag: count}) sorted by count then tag."""
     counts = find_skill.count_skills(
@@ -53,6 +55,8 @@ def tag_counts(
         exclude_tag=exclude_tag,
         exclude_tool=exclude_tool,
         exclude_risk=exclude_risk,
+        exclude_source=exclude_source,
+        exclude_author=exclude_author,
     )
     return counts["total"], counts["tags"]
 
@@ -71,6 +75,8 @@ def list_by_tags(
     exclude_tag=None,
     exclude_tool=None,
     exclude_risk=None,
+    exclude_source=None,
+    exclude_author=None,
 ):
     """Return (items, total) for skills that have every tag in tags."""
     wanted = clean_tags(tags)
@@ -90,6 +96,8 @@ def list_by_tags(
         exclude_tag=exclude_tag,
         exclude_tool=exclude_tool,
         exclude_risk=exclude_risk,
+        exclude_source=exclude_source,
+        exclude_author=exclude_author,
     )
     if len(wanted) > 1:
         rest = wanted[1:]
@@ -116,6 +124,8 @@ def print_tag_index(
     exclude_tag=None,
     exclude_tool=None,
     exclude_risk=None,
+    exclude_source=None,
+    exclude_author=None,
 ):
     """Print the tag index as short text."""
     filters = []
@@ -143,6 +153,10 @@ def print_tag_index(
         excludes.extend("without tool " + name for name in filter_values(exclude_tool))
     if exclude_risk:
         excludes.extend("without risk " + name for name in filter_values(exclude_risk))
+    if exclude_source:
+        excludes.extend("without source " + name for name in filter_values(exclude_source))
+    if exclude_author:
+        excludes.extend("without author " + name for name in filter_values(exclude_author))
     if filters or excludes:
         parts = []
         if filters:
@@ -211,6 +225,16 @@ def main(argv=None):
         "--exclude-risk",
         action="append",
         help="skip skills with this risk value (repeat for more values; any must match)",
+    )
+    parser.add_argument(
+        "--exclude-source",
+        action="append",
+        help="skip skills with this source (repeat for more values; any must match)",
+    )
+    parser.add_argument(
+        "--exclude-author",
+        action="append",
+        help="skip skills with this author (repeat for more values; any must match)",
     )
     parser.add_argument(
         "--source",
@@ -294,6 +318,8 @@ def main(argv=None):
             exclude_tag=args.exclude_tag,
             exclude_tool=args.exclude_tool,
             exclude_risk=args.exclude_risk,
+            exclude_source=args.exclude_source,
+            exclude_author=args.exclude_author,
         )
         shown = list(counts.items())
         if args.top > 0:
@@ -315,6 +341,8 @@ def main(argv=None):
                 args.exclude_tag,
                 args.exclude_tool,
                 args.exclude_risk,
+                args.exclude_source,
+                args.exclude_author,
             )
         return 0
 
@@ -333,6 +361,8 @@ def main(argv=None):
         exclude_tag=args.exclude_tag,
         exclude_tool=args.exclude_tool,
         exclude_risk=args.exclude_risk,
+        exclude_source=args.exclude_source,
+        exclude_author=args.exclude_author,
     )
     if args.json:
         print(json.dumps(items, indent=2, ensure_ascii=False))

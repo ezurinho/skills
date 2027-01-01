@@ -53,6 +53,8 @@ def load_matches(
     exclude_tag=None,
     exclude_tool=None,
     exclude_risk=None,
+    exclude_source=None,
+    exclude_author=None,
     sort="relevance",
     missing=None,
     clean=False,
@@ -65,6 +67,18 @@ def load_matches(
     exclude_risk_filters = [
         str(value).strip().lower()
         for value in exclude_risk_values
+        if value and str(value).strip()
+    ]
+    exclude_source_values = exclude_source if isinstance(exclude_source, (list, tuple)) else [exclude_source]
+    exclude_source_filters = [
+        str(value).strip().lower()
+        for value in exclude_source_values
+        if value and str(value).strip()
+    ]
+    exclude_author_values = exclude_author if isinstance(exclude_author, (list, tuple)) else [exclude_author]
+    exclude_author_filters = [
+        str(value).strip().lower()
+        for value in exclude_author_values
         if value and str(value).strip()
     ]
     tag_values = tag if isinstance(tag, (list, tuple)) else [tag]
@@ -135,7 +149,11 @@ def load_matches(
             return None
         if author_filters and author_value.strip().lower() not in author_filters:
             return None
+        if exclude_author_filters and author_value.strip().lower() in exclude_author_filters:
+            return None
         if source_filters and source_value.strip().lower() not in source_filters:
+            return None
+        if exclude_source_filters and source_value.strip().lower() in exclude_source_filters:
             return None
         tools_lower = [value.lower() for value in tools]
         if tool_filters and not all(value in tools_lower for value in tool_filters):
@@ -268,6 +286,8 @@ def search_skills(
     exclude_tag=None,
     exclude_tool=None,
     exclude_risk=None,
+    exclude_source=None,
+    exclude_author=None,
     limit=20,
     sort="relevance",
     missing=None,
@@ -285,6 +305,8 @@ def search_skills(
         exclude_tag=exclude_tag,
         exclude_tool=exclude_tool,
         exclude_risk=exclude_risk,
+        exclude_source=exclude_source,
+        exclude_author=exclude_author,
         sort=sort,
         missing=missing,
         clean=clean,
@@ -307,6 +329,8 @@ def count_skills(
     exclude_tag=None,
     exclude_tool=None,
     exclude_risk=None,
+    exclude_source=None,
+    exclude_author=None,
     missing=None,
     clean=False,
 ):
@@ -322,6 +346,8 @@ def count_skills(
         exclude_tag=exclude_tag,
         exclude_tool=exclude_tool,
         exclude_risk=exclude_risk,
+        exclude_source=exclude_source,
+        exclude_author=exclude_author,
         missing=missing,
         clean=clean,
     )
@@ -419,6 +445,16 @@ def main(argv=None):
         help="skip skills with this risk value (repeat for more values; any must match)",
     )
     parser.add_argument(
+        "--exclude-author",
+        action="append",
+        help="skip skills with this author (repeat for more values; any must match)",
+    )
+    parser.add_argument(
+        "--exclude-source",
+        action="append",
+        help="skip skills with this source (repeat for more values; any must match)",
+    )
+    parser.add_argument(
         "--tag",
         action="append",
         help="only skills with this tag (repeat for more tags; all must match)",
@@ -511,6 +547,8 @@ def main(argv=None):
             exclude_tag=args.exclude_tag,
             exclude_tool=args.exclude_tool,
             exclude_risk=args.exclude_risk,
+            exclude_source=args.exclude_source,
+            exclude_author=args.exclude_author,
             missing=args.missing,
             clean=args.clean,
         )
@@ -539,6 +577,8 @@ def main(argv=None):
         exclude_tag=args.exclude_tag,
         exclude_tool=args.exclude_tool,
         exclude_risk=args.exclude_risk,
+        exclude_source=args.exclude_source,
+        exclude_author=args.exclude_author,
         limit=args.limit,
         sort=args.sort,
         missing=args.missing,

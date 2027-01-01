@@ -40,6 +40,7 @@ Files the repo agent (tools/agent.py) keeps in this folder. The agent runs with 
 - `skill-date-risks.md`: High and critical risk counts by skill date month.
 - `skill-size-risks.md`: High and critical risk counts by SKILL.md size group.
 - `skill-warning-sizes.md`: Warning skill counts by SKILL.md size group.
+- `skill-warning-description-lengths.md`: Warning skill counts by description length group.
 - `skill-warning-dates.md`: Warning counts by skill date month.
 - `skill-warning-pairs.md`: Warning pairs that appear together in one skill.
 - `skill-risk-warnings.md`: Warning counts by skill risk level.

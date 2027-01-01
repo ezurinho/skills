@@ -708,8 +708,10 @@ def check_root(root, fix=False, dry_run=False):
     named_skills = 0
     described_skills = 0
     clean_described_skills = 0
+    warning_described_skills = 0
     description_length_counts = collections.Counter()
     description_length_clean_counts = collections.Counter()
+    description_length_warning_counts = collections.Counter()
     shortest_descriptions = []
     warning_skill_buckets = collections.Counter()
     warning_pair_counts = collections.Counter()
@@ -873,6 +875,9 @@ def check_root(root, fix=False, dry_run=False):
             if not before_errors and not before_warnings:
                 clean_described_skills += 1
                 description_length_clean_counts[length_group] += 1
+            if before_warnings:
+                warning_described_skills += 1
+                description_length_warning_counts[length_group] += 1
             shortest_descriptions.append((length, folder, description[:120]))
         else:
             description_length_counts["missing"] += 1
@@ -1068,8 +1073,10 @@ def check_root(root, fix=False, dry_run=False):
         "named_skills": named_skills,
         "described_skills": described_skills,
         "clean_described_skills": clean_described_skills,
+        "warning_described_skills": warning_described_skills,
         "description_length_counts": description_length_counts,
         "description_length_clean_counts": description_length_clean_counts,
+        "description_length_warning_counts": description_length_warning_counts,
         "shortest_descriptions": shortest_skills,
         "warning_skill_buckets": warning_skill_buckets,
         "warning_pair_counts": warning_pair_counts,

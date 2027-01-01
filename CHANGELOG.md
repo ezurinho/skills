@@ -2,6 +2,63 @@
 
 All notable changes to this repo.
 
+## 1.48.0 - 2026-12-31
+
+- Add a new report `.agent/skill-warning-description-lengths.md` with
+  warning skills by description length group: the top 20 description length
+  groups by warning skill count with total skills and warning share. It is
+  written once 100 or more skills exist, a skill with warnings has a
+  description and skills fall into two or more description length groups.
+- Add the `skill_warning_description_lengths_report` check and the
+  `write_warning_description_lengths_report` action. The skill scan now
+  counts warning skills with descriptions in `warning_described_skills` and
+  warning skills by description length group in
+  `description_length_warning_counts`, and keeps them in scan cache v39.
+- Improve status: `status` now shows the worst recent action scope by recent
+  rate and tries, and the summary exposes `worst_recent_scope`.
+- Add repeatable `--exclude-source` and `--exclude-author` to
+  `find_skill.py` and `list_by_tag.py`; skills with any given source or
+  author are skipped.
+- The observation snapshot keeps the warning description lengths report
+  state.
+- Add 5 tests to `tools/test_tools.py` (243 in total).
+- Real agent run: wrote `.agent/skill-warning-description-lengths.md`
+  (16,220 skills: 15,219 with warnings, 15,216 warning skills with
+  descriptions, 4 description length groups; top groups: `160+ chars`
+  10,753/11,056 (97.3%), `80-159 chars` 3,706/4,100 (90.4%), `30-79 chars`
+  735/768 (95.7%), `Under 30 chars` 22/22 (100.0%)), `.agent/overview.md`
+  (16,220 skills and 40 reports) and `.agent/README.md` with 42 files.
+  Report lines:
+  `agent: Write warning description lengths report · hit rate 100% (115/115) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (116/116) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (117/117) · 0 blocked`.
+  A follow-up run reported `agent: nothing to do · hit rate 100% (117/117) · 0 blocked`.
+  `status` shows `avg action time: 0.34s`, `recent avg action time: 0.34s`,
+  `slowest kind: write_source_report · avg 5.95s`,
+  `best recent kind: write_agent_readme · recent rate 86% (5/5)`,
+  `worst recent kind: fix_risk_words · recent rate 67% (1/1)`,
+  `best recent scope: write_agent_readme [.agent/README.md] · recent rate 86% (5/5)`,
+  `worst recent scope: fix_risk_words [skills] · recent rate 67% (1/1)`,
+  `slowest recent kind: write_source_report · recent avg 5.95s`,
+  `confidence: 97% (117 tries)`, `explore confidence: 75% (12.0 weighted tries)`,
+  `explore margin: 0.0250 (base 0.0200 + uncertainty 0.0050)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`,
+  `trend: -8% (recent 92% vs overall 100%)` with memory clean
+  (117 history entries, 0 blocked) and 55/57 checks ok (failed:
+  `skills_check`, `duplicate_skills`). The kinds list starts with
+  `write_agent_readme` (38 tries) and `write_overview_report` (35 tries);
+  `write_overview_report` shows avg 0.54s and recent avg 0.54s.
+- Real filter run: `find_skill.py --exclude-source community
+  --exclude-author alice --counts --top 3` reported 15,166 skills (no risk
+  13,280, low 961, critical 891, offensive 32, unknown 2; top tags mcp 198,
+  seo 140, sql 109), and `list_by_tag.py --exclude-source community
+  --exclude-author alice --top 3` reported `Skills without source community
+  and without author alice: 15,166` with the same top tags.
+- The full test suite ran 243 tests in 37.213s and all passed.
+- Update `README.md`, `tools/README.md`, `CHANGELOG.md`,
+  `.agent/memory.json`, `.agent/README.md`, `.agent/overview.md` and new
+  `.agent/skill-warning-description-lengths.md` for 1.48.0.
+
 ## 1.47.0 - 2026-12-31
 
 - Add a new report `.agent/skill-warning-sizes.md` with warning skills by
