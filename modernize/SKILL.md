@@ -72,9 +72,9 @@ your own; this skill is for a branch that has gone stale, often someone else's.
   asked, or the PR's owner, closes it. Without explicit permission in this
   session, the PR stays open.
 - A comment you post on the PR (a closing note, a thank-you to its author) goes
-  under your bot identity (`capy-ai[bot]` on Capy), never the maintainer's own
+  under your bot identity, never the maintainer's own
   account; with no bot identity, it is a draft in your report for the person to
-  post. On Capy, post through `tools.pr.comment` (it posts as `capy-ai[bot]`),
+  post. Post through your PR comment tool,
   never `gh pr comment`, `gh issue comment` or `gh api`, which run as the
   maintainer. Never email, chat or DM its author.
 - Textual cleanliness is not currency. "Git reports no conflicts" says nothing

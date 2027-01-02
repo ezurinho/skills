@@ -1,0 +1,38 @@
+---
+name: bpa-rules
+description: Author or debug Tabular Editor Best Practice Analyzer rules. Use for Dynamic LINQ, Scope, FixExpression, rule precedence, ruleErrors and CI thresholds.
+---
+
+# BPA rules
+
+A rule is JSON: an `Expression` (Dynamic LINQ, not C#) that is true for each violating object of the `Scope` type. The proof that a rule loads and evaluates is `te bpa run`, not reading it. Reference: [Tabular Editor BPA docs](https://docs.tabulareditor.com/getting-started/bpa.html).
+
+## Rules
+
+- Build and test against a model, never from memory: `te bpa run --model <model> -r rules.json --no-defaults --no-model-rules --rule <ID> --non-interactive --output-format json`. Read `ruleErrors` (rules that failed to compile or evaluate; the message carries the Dynamic LINQ error, `findings` with `objectType: BpaRule`) and `violations`. A rule with `ruleErrors` 0 and `violations` 0 on a model that should violate it is a logic bug
+- Dynamic LINQ has no verbatim strings and no `RegexOptions`: `RegEx.IsMatch(Name, @"^M$")` fails with "No property or field '@' exists in type 'Measure'"; write `"^M$"`, and use `(?i)` inline for case-insensitive. Escape backslashes for JSON and again for the pattern
+- A wrong `Scope` name rejects the whole rule file, not just that rule ("Requested value 'Role' was not found"). The TOM names are listed by `te bpa rules add --help`; `Column` is an alias for the three column scopes
+- Severity: 1 information, 2 warning, 3 or higher error. It is ignored in the TE3 UI and drives the exit code only in the CLI (`te bpa run --fail-on error`, the default, exits 1)
+- `FixExpression` runs through `te bpa run --fix --save`; keep it to a safe property assignment and check the diff before saving
+- LF line endings, `_comment` keys and `"FixExpression": null` all load and evaluate in `te` (tested on 0.8.1.1), so ignore older advice that rule files need CRLF
+- Inspect the target with `te get <path> --properties` and compare existing rules with `te bpa rules list --model <model>`.
+
+## Commands
+
+```bash
+te bpa rules add MY_RULE --name "..." --scope Measure --expression "IsHidden" --category Naming --severity 2
+te bpa run --model <model> --fail-on error --ci github
+te bpa run --model <model> --fix
+```
+
+## Where rules come from
+
+Built-in rules (32 in te 0.8.1.1), rules embedded in the model (`annotation BestPracticeAnalyzer`), rule files or URLs, the local user file `%LocalAppData%\TabularEditor3\BPARules.json` and the machine file `%ProgramData%\TabularEditor\BPARules.json` (note: no `3` in the machine path). For the same `ID`, the model beats the user file, which beats the machine file; a rule file added to the model beats the model's own rules. Details and the embedded-rule annotations: [bpa-model-annotations](../../wiki/bpa-model-annotations.md).
+
+## Wiki and examples
+
+- [Rule format, scopes, locations](../../wiki/bpa-rule-format.md)
+- [Dynamic LINQ gotchas, verified with te](../../wiki/bpa-dynamic-linq.md)
+- [Rules embedded in a model](../../wiki/bpa-model-annotations.md)
+- [A CI rule set and the script that proves each rule fires](../../wiki/bpa-ci-rule-set.md)
+- `examples/`: four rule files that load with 0 rule errors; the bpa-expression-helper agent and the `/suggest-rule` command build on them

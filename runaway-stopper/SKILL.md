@@ -2,7 +2,7 @@
 name: runaway-stopper
 preamble-tier: 1
 version: 2.0.0
-description: "See where a Capy crew's money goes without landing work, in dollars, and fix the cause. Use for: are we burning money, find runaway threads. (gstack)"
+description: "See where a crew's money goes without landing work, in dollars, and fix the cause. Use for: are we burning money, find runaway threads. (gstack)"
 triggers:
   - are we burning money
   - find runaway threads
