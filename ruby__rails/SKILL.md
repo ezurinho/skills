@@ -1,5 +1,5 @@
 ---
-name: "rails"
+name: ruby__rails
 description: "- Building or maintaining a Rails 7+ application"
 ---
 

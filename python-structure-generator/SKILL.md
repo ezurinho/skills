@@ -1,7 +1,6 @@
 ---
 name: python-structure-generator
-description: >
-  Analyze user-provided Python code and generate a standardized, production-ready project directory structure. Use when sharing scripts, modules, or package code and requesting "organize this", "create project layout", or "setup repository tree". Do NOT use for non-Python languages, dependency installation troubleshooting, or generating boilerplate without analyzing existing code context.
+description: Analyze user-provided Python code and generate a standardized, production-ready project directory structure. Use when sharing scripts, modules, or package code and requesting "organize this", "create project layout", or "setup repository tree". Do NOT use for non-Python languages, dependency installation troubleshooting, or generating boilerplate without analyzing existing code context.
 version: "1.0"
 tags: [python, project-structure, scaffolding, layout, organization]
 context_priority: high

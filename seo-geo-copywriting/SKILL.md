@@ -1,10 +1,7 @@
 ---
 name: seo-geo-copywriting
 version: 2026.04.04
-description: |
-  TESA 極限運動品牌的 SEO 與 GEO 文案撰寫技能。使用此技能撰寫網站文案、產品描述、
-  部落格文章、社群貼文等需要搜尋引擎優化的內容。當 Peter 提到 TESA、SEO、GEO、
-  文案、搜尋排名、關鍵字優化時，務必使用此技能。
+description: TESA 極限運動品牌的 SEO 與 GEO 文案撰寫技能。使用此技能撰寫網站文案、產品描述、 部落格文章、社群貼文等需要搜尋引擎優化的內容。當 Peter 提到 TESA、SEO、GEO、 文案、搜尋排名、關鍵字優化時，務必使用此技能。
 last_updated: 2026-04-04T11:30:00+08:00
 update_sources:
   - Google Search Central Blog

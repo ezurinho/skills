@@ -1,12 +1,6 @@
 ---
 name: pytest-api-tester
-description: >-
-  Generates Python API tests with pytest and requests: fixtures for base URL and auth,
-  parametrize for negative cases, and schema validation with jsonschema or pydantic.
-  Use when an SDET says "write pytest API tests for this endpoint", "add negative cases
-  with parametrize", "validate the response schema in Python", or pastes an OpenAPI spec
-  or curl request. Produces a conftest and test module, a draft the engineer runs
-  against a real service.
+description: "Generates Python API tests with pytest and requests: fixtures for base URL and auth, parametrize for negative cases, and schema validation with jsonschema or pydantic. Use when an SDET says \"write pytest API tests for this endpoint\", \"add negative cases with parametrize\", \"validate the response schema in Python\", or pastes an OpenAPI spec or curl request. Produces a conftest and test module, a draft the engineer runs against a real service."
 license: MIT
 metadata:
   author: TheTestingAcademy

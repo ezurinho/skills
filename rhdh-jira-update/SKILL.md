@@ -1,16 +1,6 @@
 ---
 name: rhdh-jira-update
-description: >-
-  Changes an RHDH Jira issue you already have a key for, in RHIDP, RHDHPLAN,
-  RHDHBUGS, or RHDHSUPP: post a progress comment, transition status, add an
-  issue link or a web link to a PR, close with a resolution and rationale, set
-  the missing Team and Components fields from live Jira catalogs and the team
-  ownership reference, and pick and set the assignee from team roster, recent
-  expertise, and sprint capacity. Use for "update jira", "update RHIDP-1234",
-  "log my progress on this", "move this to Review", "close this out", "route
-  RHIDP-1234", "set the team on this issue", "who should take this", or
-  "assign RHIDP-1234". Edits existing work — it does not create issues, audit a
-  backlog, or build a sprint.
+description: "Changes an RHDH Jira issue you already have a key for, in RHIDP, RHDHPLAN, RHDHBUGS, or RHDHSUPP: post a progress comment, transition status, add an issue link or a web link to a PR, close with a resolution and rationale, set the missing Team and Components fields from live Jira catalogs and the team ownership reference, and pick and set the assignee from team roster, recent expertise, and sprint capacity. Use for \"update jira\", \"update RHIDP-1234\", \"log my progress on this\", \"move this to Review\", \"close this out\", \"route RHIDP-1234\", \"set the team on this issue\", \"who should take this\", or \"assign RHIDP-1234\". Edits existing work — it does not create issues, audit a backlog, or build a sprint."
 compatibility: "acli on PATH with a Jira session; git and gh optional for issue detection; an authenticated host Atlassian adapter for web links and roster reads."
 ---
 

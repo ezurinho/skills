@@ -1,5 +1,5 @@
 ---
-name: amazon-kdp-publish-book
+name: publish-book
 description: Creates a new KDP title or completes the full publish wizard — details, categories, content upload, pricing, optional publish. Use when publishing a book start-to-finish on KDP.
 disable-model-invocation: true
 ---

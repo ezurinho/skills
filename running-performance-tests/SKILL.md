@@ -1,13 +1,9 @@
 ---
 name: running-performance-tests
-description: 'Execute load testing, stress testing, and performance benchmarking.
+description: "'Execute load testing, stress testing, and performance benchmarking. Use when performing specialized testing. Trigger with phrases like \"run load tests\", \"test performance\", or \"benchmark the system\". '"
 
-  Use when performing specialized testing.
 
-  Trigger with phrases like "run load tests", "test performance", or "benchmark the
-  system".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(test:perf-*)
 version: 1.30.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

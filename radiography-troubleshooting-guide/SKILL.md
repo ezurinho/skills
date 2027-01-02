@@ -1,8 +1,6 @@
 ---
 name: radiography-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a diagnostic radiographer meets in an imaging department.
-  TRIGGERS - Use when a diagnostic radiographer needs a troubleshooting & problem solving for patients attending for medical imaging in an imaging department.
+description: Diagnose and resolve common problems a diagnostic radiographer meets in an imaging department. TRIGGERS - Use when a diagnostic radiographer needs a troubleshooting & problem solving for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: psychiatry-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
-  TRIGGERS - Use when a psychiatrist needs a session delivery guide for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Prepare for and deliver a professional session or appointment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base. TRIGGERS - Use when a psychiatrist needs a session delivery guide for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

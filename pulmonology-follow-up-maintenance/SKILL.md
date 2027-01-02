@@ -1,8 +1,6 @@
 ---
 name: pulmonology-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients with lung and breathing conditions are checked and sustained.
-  TRIGGERS - Use when a pulmonologist needs a follow-up & maintenance schedule for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Plan follow-up and maintenance so gains for patients with lung and breathing conditions are checked and sustained. TRIGGERS - Use when a pulmonologist needs a follow-up & maintenance schedule for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: sentry-ci-integration
-description: |
-  Build CI jobs that create Sentry releases, associate commits, upload source maps and record deploys in GitHub Actions, GitLab or CircleCI.
-  Use when automating Sentry releases.
-  Trigger with "Sentry GitHub Actions", "upload Sentry source maps from CI builds".
+description: Build CI jobs that create Sentry releases, associate commits, upload source maps and record deploys in GitHub Actions, GitLab or CircleCI. Use when automating Sentry releases. Trigger with "Sentry GitHub Actions", "upload Sentry source maps from CI builds".
 allowed-tools: Read, Write, Edit, Bash(gh:*), Bash(sentry-cli:*), Bash(npm:*), Bash(npx:*),
   Grep, Glob
 version: 1.52.0

@@ -1,15 +1,9 @@
 ---
 name: sagemaker-endpoint-deployer
-description: 'Deploy sagemaker endpoint deployer operations. Auto-activating skill
-  for ML Deployment.
+description: "'Deploy sagemaker endpoint deployer operations. Auto-activating skill for ML Deployment. Triggers on: sagemaker endpoint deployer, sagemaker endpoint deployer Part of the ML Deployment skill category. Use when deploying applications or services. Trigger with phrases like \"sagemaker endpoint deployer\", \"sagemaker deployer\", \"deploy sagemaker endpoint er\". '"
 
-  Triggers on: sagemaker endpoint deployer, sagemaker endpoint deployer
 
-  Part of the ML Deployment skill category. Use when deploying applications or services.
-  Trigger with phrases like "sagemaker endpoint deployer", "sagemaker deployer", "deploy
-  sagemaker endpoint er".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

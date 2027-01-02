@@ -1,8 +1,6 @@
 ---
 name: retail-banking-intake-assessment
-description: |
-  Run a structured intake and initial assessment for personal banking customers in bank branches and contact centres.
-  TRIGGERS - Use when a retail banking adviser needs a intake & initial assessment for personal banking customers in bank branches and contact centres.
+description: Run a structured intake and initial assessment for personal banking customers in bank branches and contact centres. TRIGGERS - Use when a retail banking adviser needs a intake & initial assessment for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

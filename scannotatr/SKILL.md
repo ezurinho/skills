@@ -1,5 +1,5 @@
 ---
-name: bioconductor-scannotatr
+name: scannotatr
 description: The package comprises a set of pretrained machine learning models to predict basic immune cell types. This enables all users to quickly get a first annotation of the cell types present in their dataset without requiring prior knowledge. scAnnotatR also allows users to train their own models to predict new cell types based on specific research needs.
 when_to_use: Use when: 1. Introduction to scAnnotatR; 2. Training basic model; 3. Training child model; Single-cell RNA-seq analysis (scAnnotatR). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

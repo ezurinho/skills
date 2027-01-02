@@ -1,8 +1,6 @@
 ---
 name: restroom-cleaning-protocol
-description: |
-  Create restroom cleaning protocols.
-  TRIGGERS - Use when user needs help with restroom-cleaning-protocol related tasks.
+description: Create restroom cleaning protocols. TRIGGERS - Use when user needs help with restroom-cleaning-protocol related tasks.
 category: Cleaning
 version: 1.0
 ---

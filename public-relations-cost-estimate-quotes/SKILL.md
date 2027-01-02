@@ -1,8 +1,6 @@
 ---
 name: public-relations-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a public relations consultant.
-  TRIGGERS - Use when a public relations consultant needs a cost estimates & quotes for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Build transparent, defensible cost estimates and quotes as a public relations consultant. TRIGGERS - Use when a public relations consultant needs a cost estimates & quotes for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

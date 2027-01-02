@@ -1,8 +1,6 @@
 ---
 name: retail-banking-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a retail banking adviser.
-  TRIGGERS - Use when a retail banking adviser needs a cost estimates & quotes for personal banking customers in bank branches and contact centres.
+description: Build transparent, defensible cost estimates and quotes as a retail banking adviser. TRIGGERS - Use when a retail banking adviser needs a cost estimates & quotes for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

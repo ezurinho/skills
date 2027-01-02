@@ -1,8 +1,6 @@
 ---
 name: sales-compensation-design
-description: |
-  Design sales compensation plans with quotas.
-  TRIGGERS - Use when user needs help with sales-compensation-design related tasks.
+description: Design sales compensation plans with quotas. TRIGGERS - Use when user needs help with sales-compensation-design related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

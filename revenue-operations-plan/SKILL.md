@@ -1,8 +1,6 @@
 ---
 name: revenue-operations-plan
-description: |
-  Design revenue operations with process alignment.
-  TRIGGERS - Use when user needs help with revenue-operations-plan related tasks.
+description: Design revenue operations with process alignment. TRIGGERS - Use when user needs help with revenue-operations-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: prompt-injection-resilience-tester
-description: >-
-  Design and assess authorized prompt-injection resilience tests for AI, LLM,
-  RAG, and agent systems. Use when a tester needs coverage for direct or indirect
-  instruction attacks, retrieved untrusted content, instruction hierarchy,
-  obfuscation, multi-turn persistence, canary exfiltration, or injection-triggered
-  tool behavior without using real secrets or production side effects.
+description: Design and assess authorized prompt-injection resilience tests for AI, LLM, RAG, and agent systems. Use when a tester needs coverage for direct or indirect instruction attacks, retrieved untrusted content, instruction hierarchy, obfuscation, multi-turn persistence, canary exfiltration, or injection-triggered tool behavior without using real secrets or production side effects.
 license: MIT
 metadata:
   author: TheTestingAcademy

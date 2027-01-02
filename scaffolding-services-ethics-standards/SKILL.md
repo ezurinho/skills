@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a scaffolder.
-  TRIGGERS - Use when a scaffolder needs a ethics & professional standards for construction companies and property owners in construction sites and buildings.
+description: Apply the ethical codes and professional standards that govern a scaffolder. TRIGGERS - Use when a scaffolder needs a ethics & professional standards for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

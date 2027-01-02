@@ -1,11 +1,6 @@
 ---
 name: record-demo
-description: >-
-  Record an MP4 product demo of a Nakama flow in BrowserOS (browseros-neo MCP)
-  on the user's dev app at http://localhost:3003. Use when the user says
-  /record-demo, "make a demo video", "record a demo of X", or asks for an mp4
-  that shows a feature working end to end (for example connecting an MCP
-  server from chat and using it).
+description: Record an MP4 product demo of a Nakama flow in BrowserOS (browseros-neo MCP) on the user's dev app at http://localhost:3003. Use when the user says /record-demo, "make a demo video", "record a demo of X", or asks for an mp4 that shows a feature working end to end (for example connecting an MCP server from chat and using it).
 ---
 
 # Record a demo video in BrowserOS

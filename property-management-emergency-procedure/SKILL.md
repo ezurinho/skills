@@ -1,8 +1,6 @@
 ---
 name: property-management-emergency-procedure
-description: |
-  Respond to emergencies in managed properties and management offices calmly, in role and in the right order.
-  TRIGGERS - Use when a property manager needs a emergency response procedure for landlords, tenants and leaseholders in managed properties and management offices.
+description: Respond to emergencies in managed properties and management offices calmly, in role and in the right order. TRIGGERS - Use when a property manager needs a emergency response procedure for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

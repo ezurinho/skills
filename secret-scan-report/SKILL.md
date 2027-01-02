@@ -1,9 +1,6 @@
 ---
 name: secret-scan-report
-description: >-
-  Reports line numbers where pasted text looks like a token, a cloud key, or a
-  private-key header. Use when the user asks whether a diff, a log, or a note
-  contains a secret.
+description: Reports line numbers where pasted text looks like a token, a cloud key, or a private-key header. Use when the user asks whether a diff, a log, or a note contains a secret.
 license: Apache-2.0
 metadata:
   category: security-compliance

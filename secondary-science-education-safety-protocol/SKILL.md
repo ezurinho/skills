@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-safety-protocol
-description: |
-  Work safely in a school science department and laboratories: a practical safety protocol for a secondary science teacher and secondary school students.
-  TRIGGERS - Use when a secondary science teacher needs a safety protocol for secondary school students in a school science department and laboratories.
+description: "Work safely in a school science department and laboratories: a practical safety protocol for a secondary science teacher and secondary school students. TRIGGERS - Use when a secondary science teacher needs a safety protocol for secondary school students in a school science department and laboratories."
 category: Secondary Science Education
 license: MIT
 version: 1.0

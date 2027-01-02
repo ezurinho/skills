@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-safety-protocol
-description: |
-  Work safely in construction projects and offices: a practical safety protocol for a quantity surveyor and developers, contractors and public clients.
-  TRIGGERS - Use when a quantity surveyor needs a safety protocol for developers, contractors and public clients in construction projects and offices.
+description: "Work safely in construction projects and offices: a practical safety protocol for a quantity surveyor and developers, contractors and public clients. TRIGGERS - Use when a quantity surveyor needs a safety protocol for developers, contractors and public clients in construction projects and offices."
 category: Quantity Surveying
 license: MIT
 version: 1.0

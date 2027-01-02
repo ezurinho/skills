@@ -1,10 +1,6 @@
 ---
 name: setup-customize
-description: >
-  Run after setup-infrastructure to map rooms, entities, and preferences to the
-  dashboard and automation templates. Conversational and resumable. Trigger phrases:
-  "customize my home", "set up rooms", "configure automations", "map my entities",
-  "set up my dashboard", "finish setup", "resume setup".
+description: "Run after setup-infrastructure to map rooms, entities, and preferences to the dashboard and automation templates. Conversational and resumable. Trigger phrases: \"customize my home\", \"set up rooms\", \"configure automations\", \"map my entities\", \"set up my dashboard\", \"finish setup\", \"resume setup\"."
 ---
 
 # Setup Customize

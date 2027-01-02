@@ -1,10 +1,6 @@
 ---
 name: python-project-setup
-description: >-
-  Use when setting up a new Python project, scaffolding a src layout, adding
-  or editing pyproject.toml, deciding on a Python client/server split, picking
-  a build backend or dependency groups, writing a one-off PEP 723 script, or
-  choosing whether a Python service needs a Dockerfile.
+description: Use when setting up a new Python project, scaffolding a src layout, adding or editing pyproject.toml, deciding on a Python client/server split, picking a build backend or dependency groups, writing a one-off PEP 723 script, or choosing whether a Python service needs a Dockerfile.
 ---
 
 # Python Project Setup

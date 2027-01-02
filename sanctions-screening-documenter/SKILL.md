@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: sanctions-screening-documenter
-description: >-
-  Document sanctions screening of customers, counterparties, beneficial owners,
-  controllers, vessels, aircraft, addresses, and transactions against applicable
-  official lists and restrictions. Use for onboarding, periodic or event-driven
-  rescreening, alert disposition, ownership-and-control review, and audit evidence.
+description: Document sanctions screening of customers, counterparties, beneficial owners, controllers, vessels, aircraft, addresses, and transactions against applicable official lists and restrictions. Use for onboarding, periodic or event-driven rescreening, alert disposition, ownership-and-control review, and audit evidence.
 ---
 
 # Sanctions Screening Documenter

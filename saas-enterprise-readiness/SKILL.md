@@ -1,8 +1,6 @@
 ---
 name: saas-enterprise-readiness
-description: |
-  Prepare SaaS for enterprise.
-  TRIGGERS - Use when user needs help with saas-enterprise-readiness related tasks.
+description: Prepare SaaS for enterprise. TRIGGERS - Use when user needs help with saas-enterprise-readiness related tasks.
 category: SaaS
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-email-drive-link
+name: recipe-email-drive-link
 description: "Share a Google Drive file and email the link with a message to recipients."
 metadata:
   version: 0.22.5

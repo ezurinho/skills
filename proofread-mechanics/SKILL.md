@@ -1,8 +1,6 @@
 ---
 name: proofread-mechanics
-description: >-
-  Proofreads mechanics in text the user pastes without rewriting voice. Use when
-  the user asks for spelling and grammar fixes only.
+description: Proofreads mechanics in text the user pastes without rewriting voice. Use when the user asks for spelling and grammar fixes only.
 license: Apache-2.0
 metadata:
   category: writing

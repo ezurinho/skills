@@ -1,5 +1,5 @@
 ---
-name: ip-as-logo
+name: s1dashu__ip-as-logo-skill
 description: Create original square logos in two styles, Mascot for simple personified IP characters and App Icon for luminous contemporary app artwork with soft dimensional depth. Use for product branding, mascot design, and app icon concepts, from a named subject or an open product brief.
 ---
 

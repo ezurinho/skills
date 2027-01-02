@@ -1,5 +1,5 @@
 ---
-name: energyplus-assistant
+name: roggerluo0826__energyplus-assistant
 description: 用 EnergyPlus 建模驗算空調容量(冰水主機/末端 RT 數)是否合理的方法論與檢查清單。當使用者拿到業主的配置圖+概算容量(如「5坪/RT」這種經驗法則選出來的噸數),要求用 EnergyPlus 建模覆核冰水主機或末端容量、或提到「容量驗算」「EnergyPlus建模」「負荷模擬」「冰機選型」「敏感度測試」「設計討論日誌」時使用此技能。核心精神:概算容量只是起點不是答案,一定要拆解負荷來源找出真正主宰項目,並用全年8760小時模擬結果覆核容量,而非照抄自動選型數字。
 ---
 

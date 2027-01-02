@@ -1,10 +1,6 @@
 ---
 name: repo-flow
-description: >-
-  Use when initializing a repository, logging changes in DEV_LOG.md, managing
-  develop/stable branches and Vn.0.x tags, writing CHANGELOG.md, designing or
-  auditing OTA updaters, configuring systemd releases, or tracking blocking
-  decisions in PENDIENTES.md.
+description: Use when initializing a repository, logging changes in DEV_LOG.md, managing develop/stable branches and Vn.0.x tags, writing CHANGELOG.md, designing or auditing OTA updaters, configuring systemd releases, or tracking blocking decisions in PENDIENTES.md.
 ---
 
 # Repo Flow

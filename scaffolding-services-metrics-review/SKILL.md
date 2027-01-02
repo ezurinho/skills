@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a scaffolder.
-  TRIGGERS - Use when a scaffolder needs a metrics & outcomes review for construction companies and property owners in construction sites and buildings.
+description: Track, interpret and act on the outcome metrics that matter for a scaffolder. TRIGGERS - Use when a scaffolder needs a metrics & outcomes review for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

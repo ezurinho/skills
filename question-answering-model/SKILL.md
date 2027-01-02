@@ -1,5 +1,5 @@
 ---
-name: DAT-075-question-answering-model
+name: question-answering-model
 description: "Generated Transformative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

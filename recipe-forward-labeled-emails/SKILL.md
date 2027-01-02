@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-forward-labeled-emails
+name: recipe-forward-labeled-emails
 description: "Find Gmail messages with a specific label and forward them to another address."
 metadata:
   version: 0.22.5

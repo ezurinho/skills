@@ -1,5 +1,5 @@
 ---
-name: FIN-042-safe-convertible-note-modeler
+name: safe-convertible-note-modeler
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

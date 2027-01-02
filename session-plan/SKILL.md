@@ -1,9 +1,6 @@
 ---
 name: session-plan
-description: >-
-  Writes a trading session plan with a bias, an invalidation, a max loss, and a
-  time to stop. Use when the user asks for a plan before the session opens or
-  for a checklist before they trade.
+description: Writes a trading session plan with a bias, an invalidation, a max loss, and a time to stop. Use when the user asks for a plan before the session opens or for a checklist before they trade.
 license: Apache-2.0
 metadata:
   category: trading

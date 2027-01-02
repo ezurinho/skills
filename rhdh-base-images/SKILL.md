@@ -1,9 +1,6 @@
 ---
 name: rhdh-base-images
-description: >-
-  Use for weekly RHDH base-image maintenance — UBI/RHEL bumps, RPM lockfiles,
-  Node headers, Go toolchain, catalog and gitlab-runner pins. Do NOT use for
-  plugin dependency bumps or Backstage upgrades.
+description: Use for weekly RHDH base-image maintenance — UBI/RHEL bumps, RPM lockfiles, Node headers, Go toolchain, catalog and gitlab-runner pins. Do NOT use for plugin dependency bumps or Backstage upgrades.
 compatibility: "bash, jq, skopeo, curl, git, python3; podman or docker for toolchain detection; gh or glab for PR/MR creation."
 allowed-tools: "Bash, Read, Grep, Glob, Edit, Write"
 metadata:

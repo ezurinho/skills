@@ -1,14 +1,7 @@
 ---
 name: public-plugin-builder
 category: development-architecture
-description: >
-  Activate when the user wants to build a Claude plugin, create a Claude skill,
-  make a Claude agent, structure a Claude Code plugin, says "build a plugin",
-  "create a skill", "new claude skill", "new agent", "help me make a plugin",
-  "plugin builder", "claude plugin helper", "how do I build a Claude skill",
-  "I want to create a Claude plugin", "plugin building", or asks how to structure
-  a Claude Code plugin or publish to the Claude marketplace. Works on both
-  claude.ai (generates files as code blocks) and Claude Code (writes and pushes files).
+description: Activate when the user wants to build a Claude plugin, create a Claude skill, make a Claude agent, structure a Claude Code plugin, says "build a plugin", "create a skill", "new claude skill", "new agent", "help me make a plugin", "plugin builder", "claude plugin helper", "how do I build a Claude skill", "I want to create a Claude plugin", "plugin building", or asks how to structure a Claude Code plugin or publish to the Claude marketplace. Works on both claude.ai (generates files as code blocks) and Claude Code (writes and pushes files).
 ---
 
 # Claude Plugin Builder

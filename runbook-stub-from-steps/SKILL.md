@@ -1,8 +1,6 @@
 ---
 name: runbook-stub-from-steps
-description: >-
-  Writes a runbook stub from operational steps the user lists. Use when the user
-  asks for a runbook outline before incidents.
+description: Writes a runbook stub from operational steps the user lists. Use when the user asks for a runbook outline before incidents.
 license: Apache-2.0
 metadata:
   category: docs-writing

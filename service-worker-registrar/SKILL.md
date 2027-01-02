@@ -1,5 +1,5 @@
 ---
-name: WEB-097-service-worker-registrar
+name: service-worker-registrar
 description: "Generated Analytical skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

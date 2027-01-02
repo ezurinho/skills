@@ -1,8 +1,6 @@
 ---
 name: public-relations-quality-audit
-description: |
-  Audit the quality of public relations consultant work in PR agencies and client organisations and drive measurable improvement.
-  TRIGGERS - Use when a public relations consultant needs a quality audit for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Audit the quality of public relations consultant work in PR agencies and client organisations and drive measurable improvement. TRIGGERS - Use when a public relations consultant needs a quality audit for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

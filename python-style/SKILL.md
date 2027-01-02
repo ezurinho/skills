@@ -1,7 +1,6 @@
 ---
 name: python-style
-description: >-
-  Applies Google Python Style Guide–aligned conventions and modern Python hygiene: imports, exceptions, typing, pathlib and resources, docstrings, and Ruff/mypy or pyright checks. Use when writing or reviewing Python, fixing sloppy patterns, adding types, refactoring Python modules, or when the user mentions pyguide, PEP 8, ruff, mypy, or Python style. Do not use for non-Python projects or high-level architectural design without python-specific concerns.
+description: "Applies Google Python Style Guide–aligned conventions and modern Python hygiene: imports, exceptions, typing, pathlib and resources, docstrings, and Ruff/mypy or pyright checks. Use when writing or reviewing Python, fixing sloppy patterns, adding types, refactoring Python modules, or when the user mentions pyguide, PEP 8, ruff, mypy, or Python style. Do not use for non-Python projects or high-level architectural design without python-specific concerns."
 ---
 
 # Python style and quality

@@ -1,8 +1,6 @@
 ---
 name: saas-churn-analysis
-description: |
-  Analyze SaaS churn patterns.
-  TRIGGERS - Use when user needs help with saas-churn-analysis related tasks.
+description: Analyze SaaS churn patterns. TRIGGERS - Use when user needs help with saas-churn-analysis related tasks.
 category: SaaS
 version: 1.0
 ---

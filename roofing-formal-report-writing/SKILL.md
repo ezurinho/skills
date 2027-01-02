@@ -1,8 +1,6 @@
 ---
 name: roofing-formal-report-writing
-description: |
-  Write formal reports as a roofer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a roofer needs a formal report writing for homeowners, builders and property managers in rooftops and construction sites.
+description: Write formal reports as a roofer that stand up to scrutiny from any reader. TRIGGERS - Use when a roofer needs a formal report writing for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

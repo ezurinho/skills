@@ -1,14 +1,6 @@
 ---
 name: "realsec-bench-benchmark-evaluating-secure"
-description: >
-  Evaluate and improve secure code generation using the RealSec-bench methodology:
-  multi-stage vulnerability detection with CodeQL SAST scanning, inter-procedural
-  data flow analysis, and composite security+correctness scoring via SecurePass@K.
-  Applies lessons from real-world Java repository vulnerabilities spanning 19 CWE types.
-  Use when: "audit this code for security vulnerabilities", "generate secure Java code",
-  "check for CWE issues in this repo", "evaluate code security with CodeQL",
-  "review this code for injection/crypto/data-flow vulnerabilities",
-  "write secure code that avoids common weaknesses"
+description: "Evaluate and improve secure code generation using the RealSec-bench methodology: multi-stage vulnerability detection with CodeQL SAST scanning, inter-procedural data flow analysis, and composite security+correctness scoring via SecurePass@K. Applies lessons from real-world Java repository vulnerabilities spanning 19 CWE types. Use when: \"audit this code for security vulnerabilities\", \"generate secure Java code\", \"check for CWE issues in this repo\", \"evaluate code security with CodeQL\", \"review this code for injection/crypto/data-flow vulnerabilities\", \"write secure code that avoids common weaknesses\""
 ---
 
 # RealSec-bench: Secure Code Generation Evaluation & Guidance

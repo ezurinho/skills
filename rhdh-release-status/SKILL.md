@@ -1,14 +1,6 @@
 ---
 name: rhdh-release-status
-description: >-
-  Reports what is still open against an RHDH release from Jira RHIDP, RHDHPLAN,
-  RHDHBUGS, and RHDHSUPP: issue counts by type, blocker bugs, CVEs, Engineering
-  EPICs, per-team breakdowns, release-note lifecycle, Post Code Freeze scope, and
-  any query in the RHIDP Operational Rich Filter export. Also reports readiness at
-  the Feature and Program Increment level: PI funnel, feature status matrix,
-  stretch features, epic roll-up, cross-team dependency map, per-Feature coherence,
-  and risk assessment. Use for "release status for 1.10", "what's blocking 1.10.3",
-  "are we ready to ship 1.10", or "PI funnel for 2.1".
+description: "Reports what is still open against an RHDH release from Jira RHIDP, RHDHPLAN, RHDHBUGS, and RHDHSUPP: issue counts by type, blocker bugs, CVEs, Engineering EPICs, per-team breakdowns, release-note lifecycle, Post Code Freeze scope, and any query in the RHIDP Operational Rich Filter export. Also reports readiness at the Feature and Program Increment level: PI funnel, feature status matrix, stretch features, epic roll-up, cross-team dependency map, per-Feature coherence, and risk assessment. Use for \"release status for 1.10\", \"what's blocking 1.10.3\", \"are we ready to ship 1.10\", or \"PI funnel for 2.1\"."
 compatibility: "Python 3.9+ and uv; acli with a Jira session; gog for the per-team breakdown; an RHIDP Operational Rich Filter export for freeze, release-note, and Post Code Freeze scopes."
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: relocation-planning-guide
-description: |
-  Plan relocations.
-  TRIGGERS - Use when user needs help with relocation-planning-guide related tasks.
+description: Plan relocations. TRIGGERS - Use when user needs help with relocation-planning-guide related tasks.
 category: Life Transitions
 version: 1.0
 ---

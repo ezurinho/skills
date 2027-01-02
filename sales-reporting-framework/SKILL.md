@@ -1,8 +1,6 @@
 ---
 name: sales-reporting-framework
-description: |
-  Design sales reporting frameworks.
-  TRIGGERS - Use when user needs help with sales-reporting-framework related tasks.
+description: Design sales reporting frameworks. TRIGGERS - Use when user needs help with sales-reporting-framework related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

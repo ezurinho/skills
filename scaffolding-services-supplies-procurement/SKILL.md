@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in construction sites and buildings.
-  TRIGGERS - Use when a scaffolder needs a supplies & procurement for construction companies and property owners in construction sites and buildings.
+description: Specify, source and manage the supplies and materials used in construction sites and buildings. TRIGGERS - Use when a scaffolder needs a supplies & procurement for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

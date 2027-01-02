@@ -1,8 +1,6 @@
 ---
 name: real-estate-blog-strategy
-description: |
-  Design real estate blog strategies.
-  TRIGGERS - Use when user needs help with real-estate-blog-strategy related tasks.
+description: Design real estate blog strategies. TRIGGERS - Use when user needs help with real-estate-blog-strategy related tasks.
 category: Real Estate
 version: 1.0
 ---

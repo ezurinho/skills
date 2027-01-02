@@ -1,8 +1,6 @@
 ---
 name: ranch-management
-description: |
-  Design ranch management systems with grazing plans.
-  TRIGGERS - Use when user needs help with ranch-management related tasks.
+description: Design ranch management systems with grazing plans. TRIGGERS - Use when user needs help with ranch-management related tasks.
 category: Agriculture
 version: 1.0
 ---

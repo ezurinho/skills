@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a secondary science teacher.
-  TRIGGERS - Use when a secondary science teacher needs a ethics & professional standards for secondary school students in a school science department and laboratories.
+description: Apply the ethical codes and professional standards that govern a secondary science teacher. TRIGGERS - Use when a secondary science teacher needs a ethics & professional standards for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

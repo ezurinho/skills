@@ -1,5 +1,5 @@
 ---
-name: safe-greeting
+name: safe_skill
 description: A simple greeting skill that says hello to users
 triggers:
   - "say hello"

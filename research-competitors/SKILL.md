@@ -1,8 +1,7 @@
 ---
 name: research-competitors
 version: "1.0"
-description: >
-  Analyse a company's competitive landscape — identify direct, strategic, and adjacent competitors, compare features, pricing, audiences, distribution, and brand perception, and flag underserved segments. Trigger whenever the user wants to understand a company's competition, compare competitors, do a competitive analysis, identify market gaps, or assess competitive positioning.
+description: Analyse a company's competitive landscape — identify direct, strategic, and adjacent competitors, compare features, pricing, audiences, distribution, and brand perception, and flag underserved segments. Trigger whenever the user wants to understand a company's competition, compare competitors, do a competitive analysis, identify market gaps, or assess competitive positioning.
 ---
 
 # Research Competitors

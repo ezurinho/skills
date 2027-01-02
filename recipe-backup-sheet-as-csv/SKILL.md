@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-backup-sheet-as-csv
+name: recipe-backup-sheet-as-csv
 description: "Export a Google Sheets spreadsheet as a CSV file for local backup or processing."
 metadata:
   version: 0.22.5

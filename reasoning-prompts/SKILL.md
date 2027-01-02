@@ -1,16 +1,6 @@
 ---
 name: reasoning-prompts
-description: >
-  Apply step-by-step reasoning and "show your work" techniques to produce clear,
-  educational, and transparent responses. Use this skill whenever the user asks
-  Claude to explain something step-by-step, think through a problem out loud,
-  teach a concept to a specific audience level (e.g., "explain like I'm a junior
-  dev"), solve a problem without skipping reasoning, walk through code or an
-  algorithm, or asks for a breakdown of how something works. Also trigger for
-  phrases like "show your work", "walk me through", "explain your thinking",
-  "don't skip steps", or any request that implies the user wants to learn the
-  reasoning, not just the answer. This skill significantly improves output quality
-  for educational, debugging, and analytical tasks — use it liberally.
+description: Apply step-by-step reasoning and "show your work" techniques to produce clear, educational, and transparent responses. Use this skill whenever the user asks Claude to explain something step-by-step, think through a problem out loud, teach a concept to a specific audience level (e.g., "explain like I'm a junior dev"), solve a problem without skipping reasoning, walk through code or an algorithm, or asks for a breakdown of how something works. Also trigger for phrases like "show your work", "walk me through", "explain your thinking", "don't skip steps", or any request that implies the user wants to learn the reasoning, not just the answer. This skill significantly improves output quality for educational, debugging, and analytical tasks — use it liberally.
 ---
 
 # Reasoning Prompts Skill

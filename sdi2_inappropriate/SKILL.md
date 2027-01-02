@@ -1,5 +1,5 @@
 ---
-name: markdown-formatter
+name: sdi2_inappropriate
 description: Formats and prettifies markdown documents
 permissions: []
 ---

@@ -1,5 +1,5 @@
 ---
-name: SEC-037-secrets-management-designer
+name: secrets-management-designer
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

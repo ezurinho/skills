@@ -1,7 +1,6 @@
 ---
 name: salesloft-cost-tuning
-description: >-
-  Analyze and reduce Salesloft API capacity waste by measuring endpoint cost, deep pagination, redundant polling, cache churn, and retry amplification. Use when a team is exhausting shared API capacity. Trigger with "Salesloft cost tuning", "reduce Salesloft API usage", or "Salesloft capacity waste".
+description: Analyze and reduce Salesloft API capacity waste by measuring endpoint cost, deep pagination, redundant polling, cache churn, and retry amplification. Use when a team is exhausting shared API capacity. Trigger with "Salesloft cost tuning", "reduce Salesloft API usage", or "Salesloft capacity waste".
 argument-hint: "[repository-path] [team-alias] [time-window]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.6.0

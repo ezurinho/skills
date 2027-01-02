@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: rti-appeal-drafter
-description: >-
-  Analyse and draft first and second appeals under Section 19 of India's Right to
-  Information Act, 2005, including delay, deemed refusal, exemptions, severability,
-  third-party process, burden, and relief. Use after an RTI response, non-response,
-  excess fee, incomplete disclosure, or First Appellate Authority order.
+description: Analyse and draft first and second appeals under Section 19 of India's Right to Information Act, 2005, including delay, deemed refusal, exemptions, severability, third-party process, burden, and relief. Use after an RTI response, non-response, excess fee, incomplete disclosure, or First Appellate Authority order.
 ---
 
 # India RTI Appeal Drafter

@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
-  TRIGGERS - Use when a respiratory therapist needs a incident reporting & response for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Respond to, record and learn from incidents involving patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics. TRIGGERS - Use when a respiratory therapist needs a incident reporting & response for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

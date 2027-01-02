@@ -1,8 +1,6 @@
 ---
 name: radiography-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients attending for medical imaging in an imaging department.
-  TRIGGERS - Use when a diagnostic radiographer needs a intake & initial assessment for patients attending for medical imaging in an imaging department.
+description: Run a structured intake and initial assessment for patients attending for medical imaging in an imaging department. TRIGGERS - Use when a diagnostic radiographer needs a intake & initial assessment for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

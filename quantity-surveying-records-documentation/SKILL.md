@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with developers, contractors and public clients.
-  TRIGGERS - Use when a quantity surveyor needs a records & documentation for developers, contractors and public clients in construction projects and offices.
+description: Create and maintain accurate, auditable records for work with developers, contractors and public clients. TRIGGERS - Use when a quantity surveyor needs a records & documentation for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

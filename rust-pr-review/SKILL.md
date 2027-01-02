@@ -1,9 +1,6 @@
 ---
 name: rust-pr-review
-description: >
-  Review a Rust PR, branch, or local diff against main. Focus on correctness,
-  smaller code, idiomatic Rust, ownership, error handling, unnecessary clones,
-  needless allocation, async safety, tests, and maintainability.
+description: Review a Rust PR, branch, or local diff against main. Focus on correctness, smaller code, idiomatic Rust, ownership, error handling, unnecessary clones, needless allocation, async safety, tests, and maintainability.
 allowed-tools:
   - Read
   - Grep

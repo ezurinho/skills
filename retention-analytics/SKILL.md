@@ -1,8 +1,6 @@
 ---
 name: retention-analytics
-description: |
-  Build employee retention analytics.
-  TRIGGERS - Use when user needs help with retention-analytics related tasks.
+description: Build employee retention analytics. TRIGGERS - Use when user needs help with retention-analytics related tasks.
 category: Data & Analytics
 version: 1.0
 ---

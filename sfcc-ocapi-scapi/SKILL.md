@@ -2,7 +2,7 @@
 name: sfcc-ocapi-scapi
 description: "Integrate with Salesforce Commerce Cloud's headless APIs (OCAPI and Shopper APIs) to build custom storefronts and mobile commerce experiences"
 category: platform-salesforce-cc
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [salesforce-commerce-cloud, sfcc, ocapi, scapi, shopper-api, headless, b2c, jwt, composable-storefront]

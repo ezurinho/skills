@@ -1,8 +1,6 @@
 ---
 name: real-estate-farm-plan
-description: |
-  Design geographic farming plans.
-  TRIGGERS - Use when user needs help with real-estate-farm-plan related tasks.
+description: Design geographic farming plans. TRIGGERS - Use when user needs help with real-estate-farm-plan related tasks.
 category: Real Estate
 version: 1.0
 ---

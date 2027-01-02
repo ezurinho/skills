@@ -1,14 +1,6 @@
 ---
 name: raleigh
-description: >-
-  Query, search, and download public datasets and civic information for the City
-  of Raleigh. Use for live ArcGIS Hub catalog discovery, ArcGIS FeatureServer
-  and MapServer queries, ImageServer imagery exports, official Raleigh
-  geocoding, GoRaleigh transit feeds, guest-public development records, public
-  RaleighNC.gov content, eSCRIBE public meetings, Raleigh fire incident summaries
-  and published statistics, and the Raleigh-Wake ECC active incident feed. Do not use for
-  private data, authenticated operations, payments, submissions, bulk crawling,
-  or non-public portals.
+description: Query, search, and download public datasets and civic information for the City of Raleigh. Use for live ArcGIS Hub catalog discovery, ArcGIS FeatureServer and MapServer queries, ImageServer imagery exports, official Raleigh geocoding, GoRaleigh transit feeds, guest-public development records, public RaleighNC.gov content, eSCRIBE public meetings, Raleigh fire incident summaries and published statistics, and the Raleigh-Wake ECC active incident feed. Do not use for private data, authenticated operations, payments, submissions, bulk crawling, or non-public portals.
 license: MIT
 metadata:
   source: https://data.raleighnc.gov

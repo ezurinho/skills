@@ -1,7 +1,6 @@
 ---
 name: saas-marketing-playbook
-description: |
-  A curated marketing stack guide for SaaS startups — tools, channels, and metrics organized by growth stage. Know exactly which tools to adopt and when. By @WeiYipei.
+description: A curated marketing stack guide for SaaS startups — tools, channels, and metrics organized by growth stage. Know exactly which tools to adopt and when. By @WeiYipei.
 source: https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/saas-marketing-playbook
 tags:
   - saas-marketing

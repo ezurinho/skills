@@ -1,8 +1,6 @@
 ---
 name: red-team-plan
-description: |
-  Plan red team exercises for security testing.
-  TRIGGERS - Use when user needs help with red-team-plan related tasks.
+description: Plan red team exercises for security testing. TRIGGERS - Use when user needs help with red-team-plan related tasks.
 category: Cybersecurity
 version: 1.0
 ---

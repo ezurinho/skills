@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-service-plan
-description: |
-  Design a realistic, measurable service plan for secondary school students as a secondary science teacher.
-  TRIGGERS - Use when a secondary science teacher needs a service plan design for secondary school students in a school science department and laboratories.
+description: Design a realistic, measurable service plan for secondary school students as a secondary science teacher. TRIGGERS - Use when a secondary science teacher needs a service plan design for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

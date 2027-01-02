@@ -1,5 +1,5 @@
 ---
-name: HEA-098-sepsis-early-warning
+name: sepsis-early-warning
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,5 +1,5 @@
 ---
-name: EDU-082-science-experiment-designer
+name: science-experiment-designer
 description: "Generated Analytical skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

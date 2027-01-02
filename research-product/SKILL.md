@@ -1,8 +1,7 @@
 ---
 name: research-product
 version: "1.0"
-description: >
-  Analyse a company's product — what it is, who it serves, value chain, unit economics, market sizing, and a hands-on experience teardown. Also covers partnerships and ecosystem. Trigger whenever the user wants to understand a product, analyse a product, do a product teardown, assess a product's market, or evaluate a product before an interview, investment, or strategic decision.
+description: Analyse a company's product — what it is, who it serves, value chain, unit economics, market sizing, and a hands-on experience teardown. Also covers partnerships and ecosystem. Trigger whenever the user wants to understand a product, analyse a product, do a product teardown, assess a product's market, or evaluate a product before an interview, investment, or strategic decision.
 ---
 
 # Research Product

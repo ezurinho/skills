@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-referral-coordination
-description: |
-  Refer secondary school students and their parents onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a secondary mathematics teacher needs a referral & coordination for secondary school students and their parents in a secondary school mathematics department.
+description: Refer secondary school students and their parents onward and coordinate with other professionals and services. TRIGGERS - Use when a secondary mathematics teacher needs a referral & coordination for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

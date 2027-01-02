@@ -1,17 +1,6 @@
 ---
 name: rhdh-plugin-nfs-migration
-description: >-
-  Converts a legacy Backstage frontend plugin used by Red Hat Developer Hub to
-  the New Frontend System (NFS): replace createPlugin and
-  createRoutableExtension with createFrontendPlugin, PageBlueprint,
-  EntityContentBlueprint, AppDrawerContentBlueprint and createFrontendModule;
-  map RHDH app-config.dynamic.yaml mount points onto extensions; add the
-  ./alpha export to package.json without breaking legacy consumers; and verify
-  the migrated dynamic plugin in a real RHDH instance. Use for "migrate my
-  plugin to NFS", Blueprint migration, createFrontendPlugin, compatWrapper,
-  alpha versus colocated exports, translations moved into a
-  createFrontendModule with pluginId app, RHDH operator app.extensions and
-  app.routes.bindings, and ENABLE_STANDARD_MODULE_FEDERATION testing.
+description: "Converts a legacy Backstage frontend plugin used by Red Hat Developer Hub to the New Frontend System (NFS): replace createPlugin and createRoutableExtension with createFrontendPlugin, PageBlueprint, EntityContentBlueprint, AppDrawerContentBlueprint and createFrontendModule; map RHDH app-config.dynamic.yaml mount points onto extensions; add the ./alpha export to package.json without breaking legacy consumers; and verify the migrated dynamic plugin in a real RHDH instance. Use for \"migrate my plugin to NFS\", Blueprint migration, createFrontendPlugin, compatWrapper, alpha versus colocated exports, translations moved into a createFrontendModule with pluginId app, RHDH operator app.extensions and app.routes.bindings, and ENABLE_STANDARD_MODULE_FEDERATION testing."
 compatibility: "Node.js 22+ and Yarn, with a checkout of the plugin's workspace; an RHDH instance (local or cluster) for the migration test route."
 ---
 

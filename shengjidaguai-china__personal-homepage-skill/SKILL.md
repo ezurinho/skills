@@ -1,5 +1,5 @@
 ---
-name: personal-homepage-skill
+name: shengjidaguai-china__personal-homepage-skill
 description: Create or edit personal homepages, portfolios, creator or resume websites, and fixed 16:9 HTML presentations with editable text, HTML export, and optional speaker notes.
 ---
 

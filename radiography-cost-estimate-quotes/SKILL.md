@@ -1,8 +1,6 @@
 ---
 name: radiography-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a diagnostic radiographer.
-  TRIGGERS - Use when a diagnostic radiographer needs a cost estimates & quotes for patients attending for medical imaging in an imaging department.
+description: Build transparent, defensible cost estimates and quotes as a diagnostic radiographer. TRIGGERS - Use when a diagnostic radiographer needs a cost estimates & quotes for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

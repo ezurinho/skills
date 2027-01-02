@@ -1,8 +1,6 @@
 ---
 name: roofing-handover-briefing
-description: |
-  Hand over homeowners, builders and property managers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a roofer needs a handover briefing for homeowners, builders and property managers in rooftops and construction sites.
+description: Hand over homeowners, builders and property managers or active work to another professional without losing critical detail. TRIGGERS - Use when a roofer needs a handover briefing for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

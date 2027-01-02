@@ -1,8 +1,6 @@
 ---
 name: radiology-compliance-checklist
-description: |
-  Check work in a hospital imaging department against the laws, standards and codes that govern a radiologist.
-  TRIGGERS - Use when a radiologist needs a compliance & standards checklist for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Check work in a hospital imaging department against the laws, standards and codes that govern a radiologist. TRIGGERS - Use when a radiologist needs a compliance & standards checklist for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

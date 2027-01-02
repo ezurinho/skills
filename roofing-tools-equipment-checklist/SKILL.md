@@ -1,8 +1,6 @@
 ---
 name: roofing-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a roofer relies on.
-  TRIGGERS - Use when a roofer needs a tools & equipment checklist for homeowners, builders and property managers in rooftops and construction sites.
+description: Select, check and maintain the tools and equipment a roofer relies on. TRIGGERS - Use when a roofer needs a tools & equipment checklist for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

@@ -8,10 +8,7 @@ name: repo-harmonization
 skill-dependencies:
   - commit
   - orchestration
-description:
-  Audit two or more interdependent repositories for drift, duplication, and practices one repository uses well and
-  another lacks. Verify every finding mechanically, decide with the user, then apply surgical alignment fixes and
-  adapted transfers per repository.
+description: Audit two or more interdependent repositories for drift, duplication, and practices one repository uses well and another lacks. Verify every finding mechanically, decide with the user, then apply surgical alignment fixes and adapted transfers per repository.
 ---
 
 # Repo Harmonization

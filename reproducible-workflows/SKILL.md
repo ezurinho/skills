@@ -1,11 +1,6 @@
 ---
 name: reproducible-workflows
-description: >
-  Use to make computational analyses reproducible and portable: workflow
-  managers (Nextflow, Snakemake, WDL), containers, lockfiles, environment
-  capture, random seeds, versioned inputs and checksums, project layout, and a
-  provenance snapshot script. Trigger for requests about rerunning, sharing, or
-  archiving an analysis.
+description: "Use to make computational analyses reproducible and portable: workflow managers (Nextflow, Snakemake, WDL), containers, lockfiles, environment capture, random seeds, versioned inputs and checksums, project layout, and a provenance snapshot script. Trigger for requests about rerunning, sharing, or archiving an analysis."
 license: CC-BY-4.0
 ---
 

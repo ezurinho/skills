@@ -1,13 +1,6 @@
 ---
 name: reddit-marketing
-description: >-
-  Advisory-only guidance for showing up credibly on Reddit so your brand is accurately
-  represented in the source layer AI engines cite most. Use when someone asks to "do
-  Reddit marketing," "post on Reddit," "which subreddits should we be in," "get cited on
-  Reddit," "respond to a subreddit thread," "why does AI cite Reddit about us," "fix what
-  Reddit says about our brand," or "my Reddit post got removed / account got banned."
-  WoopSocial does NOT support Reddit — this skill drafts; the human posts as themselves.
-  Never automates, never uses alts or vote manipulation. Pairs with ai-search-optimization.
+description: Advisory-only guidance for showing up credibly on Reddit so your brand is accurately represented in the source layer AI engines cite most. Use when someone asks to "do Reddit marketing," "post on Reddit," "which subreddits should we be in," "get cited on Reddit," "respond to a subreddit thread," "why does AI cite Reddit about us," "fix what Reddit says about our brand," or "my Reddit post got removed / account got banned." WoopSocial does NOT support Reddit — this skill drafts; the human posts as themselves. Never automates, never uses alts or vote manipulation. Pairs with ai-search-optimization.
 version: 1.0.0
 category: marketing
 author: Frank Heijdenrijk

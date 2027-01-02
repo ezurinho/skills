@@ -1,8 +1,6 @@
 ---
 name: property-management-progress-review
-description: |
-  Review progress for landlords, tenants and leaseholders against their plan and adjust it with evidence.
-  TRIGGERS - Use when a property manager needs a progress review & adjustment for landlords, tenants and leaseholders in managed properties and management offices.
+description: Review progress for landlords, tenants and leaseholders against their plan and adjust it with evidence. TRIGGERS - Use when a property manager needs a progress review & adjustment for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

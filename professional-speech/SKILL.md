@@ -1,10 +1,6 @@
 ---
 name: professional-speech
-description: |
-  Structure compelling presentations, talking points, and team communications.
-  Applies consulting storytelling frameworks (Pyramid Principle, SCQA, Minto)
-  to transform unstructured ideas into persuasive narratives.
-  Trigger when users need to prepare for speeches, team meetings, or strategy sessions.
+description: Structure compelling presentations, talking points, and team communications. Applies consulting storytelling frameworks (Pyramid Principle, SCQA, Minto) to transform unstructured ideas into persuasive narratives. Trigger when users need to prepare for speeches, team meetings, or strategy sessions.
 quadrant: hollow-victory
 tier: production
 author: Kaku

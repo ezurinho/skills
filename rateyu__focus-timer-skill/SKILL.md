@@ -1,5 +1,5 @@
 ---
-name: focus-timer
+name: rateyu__focus-timer-skill
 description: Starts a cross-platform Pomodoro-style focus timer that counts down a work session and can put the computer to sleep afterward to force a break. Use when the user asks to start a focus/pomodoro session, set a work timer, or wants the machine to sleep automatically after a period of focused work.
 ---
 

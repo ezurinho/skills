@@ -1,8 +1,6 @@
 ---
 name: property-management-manual
-description: |
-  Write property management manuals.
-  TRIGGERS - Use when user needs help with property-management-manual related tasks.
+description: Write property management manuals. TRIGGERS - Use when user needs help with property-management-manual related tasks.
 category: Real Estate
 version: 1.0
 ---

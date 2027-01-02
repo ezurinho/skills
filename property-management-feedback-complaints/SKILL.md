@@ -1,8 +1,6 @@
 ---
 name: property-management-feedback-complaints
-description: |
-  Collect feedback from landlords, tenants and leaseholders and handle complaints fairly and visibly.
-  TRIGGERS - Use when a property manager needs a feedback & complaints handling for landlords, tenants and leaseholders in managed properties and management offices.
+description: Collect feedback from landlords, tenants and leaseholders and handle complaints fairly and visibly. TRIGGERS - Use when a property manager needs a feedback & complaints handling for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

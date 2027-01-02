@@ -1,16 +1,6 @@
 ---
 name: rangaistuksen-maaraaminen
-description: >
-  Rangaistuksen ja muiden seuraamusten määrääminen Suomen
-  rikosoikeudessa (rikoslaki 39/1889). Käytä tätä skilliä, kun
-  arvioidaan rangaistuslajia ja -asteikkoa, rangaistuksen mittaamista
-  koventamis- ja lieventämisperusteineen, ehdollisen ja ehdottoman
-  vankeuden sekä yhdyskuntaseuraamusten edellytyksiä, yhteistä
-  rangaistusta, menettämisseuraamusta tai syyteoikeuden ja rangaistuksen
-  vanhentumista. Triggeröi sanoista: rangaistuksen mittaaminen,
-  rangaistusasteikko, koventamisperuste, lieventämisperuste, ehdollinen
-  vankeus, ehdoton vankeus, yhdyskuntapalvelu, sakko, päiväsakko,
-  menettämisseuraamus, konfiskaatio, vanhentuminen, yhteinen rangaistus.
+description: "Rangaistuksen ja muiden seuraamusten määrääminen Suomen rikosoikeudessa (rikoslaki 39/1889). Käytä tätä skilliä, kun arvioidaan rangaistuslajia ja -asteikkoa, rangaistuksen mittaamista koventamis- ja lieventämisperusteineen, ehdollisen ja ehdottoman vankeuden sekä yhdyskuntaseuraamusten edellytyksiä, yhteistä rangaistusta, menettämisseuraamusta tai syyteoikeuden ja rangaistuksen vanhentumista. Triggeröi sanoista: rangaistuksen mittaaminen, rangaistusasteikko, koventamisperuste, lieventämisperuste, ehdollinen vankeus, ehdoton vankeus, yhdyskuntapalvelu, sakko, päiväsakko, menettämisseuraamus, konfiskaatio, vanhentuminen, yhteinen rangaistus."
 ---
 
 # Rangaistuksen määrääminen — laji, mittaaminen ja seuraamukset

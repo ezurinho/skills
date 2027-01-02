@@ -1,8 +1,6 @@
 ---
 name: relocation-policy
-description: |
-  Create employee relocation policies.
-  TRIGGERS - Use when user needs help with relocation-policy related tasks.
+description: Create employee relocation policies. TRIGGERS - Use when user needs help with relocation-policy related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: real-estate-drip-campaign
-description: |
-  Design email drip campaigns.
-  TRIGGERS - Use when user needs help with real-estate-drip-campaign related tasks.
+description: Design email drip campaigns. TRIGGERS - Use when user needs help with real-estate-drip-campaign related tasks.
 category: Real Estate
 version: 1.0
 ---

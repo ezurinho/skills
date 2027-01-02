@@ -1,12 +1,6 @@
 ---
 name: prompt-injection-tester
-description: >-
-  Tests LLM apps and agents you are authorized to test against direct and indirect
-  prompt injection, data exfiltration, and jailbreak-style instructions. Use when a
-  security tester or SDET says "test our chatbot for prompt injection", "can a document
-  hijack the agent", "check for system prompt leaks", or describes an LLM app with tools
-  or RAG. Produces a draft injection test suite with canary-based pass/fail checks and
-  a findings report; authorized testing only, reviewed by the engineer.
+description: Tests LLM apps and agents you are authorized to test against direct and indirect prompt injection, data exfiltration, and jailbreak-style instructions. Use when a security tester or SDET says "test our chatbot for prompt injection", "can a document hijack the agent", "check for system prompt leaks", or describes an LLM app with tools or RAG. Produces a draft injection test suite with canary-based pass/fail checks and a findings report; authorized testing only, reviewed by the engineer.
 license: MIT
 metadata:
   author: TheTestingAcademy

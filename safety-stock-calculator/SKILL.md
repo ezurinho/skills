@@ -1,8 +1,6 @@
 ---
 name: safety-stock-calculator
-description: |
-  Calculate safety stock levels.
-  TRIGGERS - Use when user needs help with safety-stock-calculator related tasks.
+description: Calculate safety stock levels. TRIGGERS - Use when user needs help with safety-stock-calculator related tasks.
 category: Supply Chain
 version: 1.0
 ---

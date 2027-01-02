@@ -1,8 +1,6 @@
 ---
 name: public-relations-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising public relations consultant.
-  TRIGGERS - Use when a public relations consultant needs a continuing professional development plan for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Plan and evidence continuing professional development for a practising public relations consultant. TRIGGERS - Use when a public relations consultant needs a continuing professional development plan for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

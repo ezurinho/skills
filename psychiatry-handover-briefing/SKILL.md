@@ -1,8 +1,6 @@
 ---
 name: psychiatry-handover-briefing
-description: |
-  Hand over people experiencing mental illness and psychological distress or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a psychiatrist needs a handover briefing for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Hand over people experiencing mental illness and psychological distress or active work to another professional without losing critical detail. TRIGGERS - Use when a psychiatrist needs a handover briefing for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

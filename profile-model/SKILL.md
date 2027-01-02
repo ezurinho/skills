@@ -1,16 +1,6 @@
 ---
 name: profile-model
-description: >
-  Profile a model running on MAX to find where it spends time and whether the
-  GPU is saturated. Use when the user asks to "profile my model," "where is my
-  model spending time," "why is inference slow," "is my GPU being utilized,"
-  "how much GPU am I using," "get a kernel breakdown," "capture an
-  nsys/rocprof/ncu trace of max serve," or wants to measure MAX inference
-  performance. Works for any model MAX can run — built-in architectures and
-  custom ones loaded with --custom-architectures — from a pip or pixi install
-  (max generate, max serve, or a Python script) on NVIDIA or AMD GPUs. Decide
-  cheapest-first: a GPU utilization check, then a kernel breakdown, then a
-  single-kernel deep dive only when one kernel dominates.
+description: "Profile a model running on MAX to find where it spends time and whether the GPU is saturated. Use when the user asks to \"profile my model,\" \"where is my model spending time,\" \"why is inference slow,\" \"is my GPU being utilized,\" \"how much GPU am I using,\" \"get a kernel breakdown,\" \"capture an nsys/rocprof/ncu trace of max serve,\" or wants to measure MAX inference performance. Works for any model MAX can run — built-in architectures and custom ones loaded with --custom-architectures — from a pip or pixi install (max generate, max serve, or a Python script) on NVIDIA or AMD GPUs. Decide cheapest-first: a GPU utilization check, then a kernel breakdown, then a single-kernel deep dive only when one kernel dominates."
 compatibility: Requires a pip/pixi MAX install and a GPU (NVIDIA or AMD). The kernel-breakdown and deep-dive steps also need the vendor profiler (nsys/ncu for NVIDIA, rocprofv3 for AMD).
 argument-hint: "[model-path] [serve/generate flags]"
 ---

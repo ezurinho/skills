@@ -1,8 +1,6 @@
 ---
 name: salon-client-retention
-description: |
-  Design salon client retention strategies.
-  TRIGGERS - Use when user needs help with salon-client-retention related tasks.
+description: Design salon client retention strategies. TRIGGERS - Use when user needs help with salon-client-retention related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

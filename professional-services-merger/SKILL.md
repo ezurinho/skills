@@ -1,8 +1,6 @@
 ---
 name: professional-services-merger
-description: |
-  Plan firm mergers.
-  TRIGGERS - Use when user needs help with professional-services-merger related tasks.
+description: Plan firm mergers. TRIGGERS - Use when user needs help with professional-services-merger related tasks.
 category: Professional Services
 version: 1.0
 ---

@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: README Template
+name: readme-template
 description: "Apply polished README templates to any project. Use when initializing repos, configuring doc structure, listing feature sections, adding guidelines."
 author: BytesAgain
 homepage: https://bytesagain.com

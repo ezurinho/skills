@@ -1,15 +1,6 @@
 ---
 name: seaslides-html-slides-skill
-description: >
-  AI-driven HTML presentation generation system. Converts source documents
-  (PDF/DOCX/URL/Markdown) into browser-ready HTML slide decks and exports them
-  to SVG, PNG, and native PPTX through multi-role collaboration. Use this skill
-  when the user requests HTML slides, a web presentation, a browser-editable or
-  WYSIWYG-friendly deck, horizontal swipe slides, or document-to-slides work that
-  explicitly requires HTML output. Trigger phrases include "html slides",
-  "html presentation", "web slides", "make html deck", "html ppt",
-  "horizontal swipe deck", "浏览器幻灯片", "HTML 演示文稿", or mentions
-  "seaslides-html-slides-skill".
+description: AI-driven HTML presentation generation system. Converts source documents (PDF/DOCX/URL/Markdown) into browser-ready HTML slide decks and exports them to SVG, PNG, and native PPTX through multi-role collaboration. Use this skill when the user requests HTML slides, a web presentation, a browser-editable or WYSIWYG-friendly deck, horizontal swipe slides, or document-to-slides work that explicitly requires HTML output. Trigger phrases include "html slides", "html presentation", "web slides", "make html deck", "html ppt", "horizontal swipe deck", "浏览器幻灯片", "HTML 演示文稿", or mentions "seaslides-html-slides-skill".
 ---
 
 # SeaSlides HTML Slides Skill

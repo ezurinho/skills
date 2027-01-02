@@ -1,5 +1,5 @@
 ---
-name: FIN-067-regulatory-capital-calculator
+name: regulatory-capital-calculator
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

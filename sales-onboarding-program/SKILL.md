@@ -1,8 +1,6 @@
 ---
 name: sales-onboarding-program
-description: |
-  Design sales rep onboarding programs.
-  TRIGGERS - Use when user needs help with sales-onboarding-program related tasks.
+description: Design sales rep onboarding programs. TRIGGERS - Use when user needs help with sales-onboarding-program related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

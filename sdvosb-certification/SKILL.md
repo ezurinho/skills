@@ -1,8 +1,6 @@
 ---
 name: sdvosb-certification
-description: |
-  Guide SDVOSB certification processes.
-  TRIGGERS - Use when user needs help with sdvosb-certification related tasks.
+description: Guide SDVOSB certification processes. TRIGGERS - Use when user needs help with sdvosb-certification related tasks.
 category: Government
 version: 1.0
 ---

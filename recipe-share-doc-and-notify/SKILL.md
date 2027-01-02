@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-share-doc-and-notify
+name: recipe-share-doc-and-notify
 description: "Share a Google Docs document with edit access and email collaborators the link."
 metadata:
   version: 0.22.5

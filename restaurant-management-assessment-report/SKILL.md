@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-assessment-report
-description: |
-  Assess diners, kitchen and front-of-house teams and write a defensible findings report as a restaurant manager.
-  TRIGGERS - Use when a restaurant manager needs a assessment & findings report for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Assess diners, kitchen and front-of-house teams and write a defensible findings report as a restaurant manager. TRIGGERS - Use when a restaurant manager needs a assessment & findings report for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

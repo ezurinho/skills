@@ -1,8 +1,6 @@
 ---
 name: sales-process-mapping
-description: |
-  Map sales processes.
-  TRIGGERS - Use when user needs help with sales-process-mapping related tasks.
+description: Map sales processes. TRIGGERS - Use when user needs help with sales-process-mapping related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: protocols-io
-description: Search, browse, and retrieve scientific protocols from protocols.io via REST API. Client token authentication
-  for private protocols. Use when user mentions protocols.io, lab protocols, DOI lookup, protocol search, protocol steps,
-  or scientific methods.
+description: Search, browse, and retrieve scientific protocols from protocols.io via REST API. Client token authentication for private protocols. Use when user mentions protocols.io, lab protocols, DOI lookup, protocol search, protocol steps, or scientific methods.
 license: MIT
 metadata:
   version: 0.2.0

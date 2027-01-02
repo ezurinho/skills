@@ -1,11 +1,6 @@
 ---
 name: shell-function
-description: >
-  Create a shell function or alias tailored to the user's current shell (bash, zsh, fish, etc).
-  Generates portable, idiomatic code for the detected shell. Use when the user asks for a
-  shell function, alias, helper, shortcut, or one-liner they want to keep. Triggers: 'shell
-  function', 'alias', 'make me a command', 'add to my shell', 'bash function', 'zsh function',
-  'fish function', or any request to create a reusable shell command.
+description: "Create a shell function or alias tailored to the user's current shell (bash, zsh, fish, etc). Generates portable, idiomatic code for the detected shell. Use when the user asks for a shell function, alias, helper, shortcut, or one-liner they want to keep. Triggers: 'shell function', 'alias', 'make me a command', 'add to my shell', 'bash function', 'zsh function', 'fish function', or any request to create a reusable shell command."
 allowed-tools: "Bash(echo $SHELL:*),Bash(echo $0:*),Bash(which *),Bash(command -v *),Bash(grep -n agentrc *),Bash(bash -n *),Bash(zsh -n *),Bash(fish -n *),AskUserQuestion"
 version: "0.1.0"
 author: "ohnotnow <https://github.com/ohnotnow>"

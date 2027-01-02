@@ -1,5 +1,5 @@
 ---
-name: question-tree
+name: question-tree-matei-clej
 description: "Question-driven drafting for lawyers. Before a pleading, skeleton argument, advice or substantial letter is written, build a question tree: state the proposition as an answer, generate every material follow-up question (Paul's six Socratic categories, Walton-style critical questions, and the opponent's, the court's and the client's questions), answer each in Toulmin slots (answer, evidence, authority, qualifier, rebuttal), and treat each answer as a new proposition to interrogate until a structural closure test passes. The reviewer approves the rendered tree before any prose is written; the tree is then linearised into the document in answer-first order, with peripheral answers kept as a reserve for oral argument. Stdlib-only Python store with integrity seal, staleness tracking and byte-exact approval. Modes: draft (the AI answers, the lawyer reviews) and tutor (the AI asks, the lawyer answers). Triggers: 'question tree', 'Socratic draft', 'answer every question first'."
 license: MIT
 compatibility: "Python 3 (standard library only); macOS or Linux (POSIX file locking)."

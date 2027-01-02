@@ -1,8 +1,6 @@
 ---
 name: pulmonology-quality-audit
-description: |
-  Audit the quality of pulmonologist work in a respiratory ward and lung function laboratory and drive measurable improvement.
-  TRIGGERS - Use when a pulmonologist needs a quality audit for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Audit the quality of pulmonologist work in a respiratory ward and lung function laboratory and drive measurable improvement. TRIGGERS - Use when a pulmonologist needs a quality audit for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

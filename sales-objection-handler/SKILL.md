@@ -1,8 +1,6 @@
 ---
 name: sales-objection-handler
-description: |
-  Prepare responses to common sales objections with scripts and strategies.
-  TRIGGERS - Use when user wants to handle objections, prepare for sales pushback, or create objection-handling scripts.
+description: Prepare responses to common sales objections with scripts and strategies. TRIGGERS - Use when user wants to handle objections, prepare for sales pushback, or create objection-handling scripts.
 ---
 
 # Sales Objection Handler

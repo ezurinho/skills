@@ -1,11 +1,6 @@
 ---
 name: reverse-skill
-description: >-
-  Reverse-engineer Android and iOS mobile apps for debugging, interoperability,
-  security research, and CTFs. Use for APK/AAB/IPA inspection, Java/Kotlin and
-  ObjC/Swift analysis, mobile native libraries, React Native/Hermes, Flutter,
-  Unity/IL2CPP, request-signing reconstruction, and mobile traffic analysis.
-  Shares one mobile workflow and knowledge base across Claude Code and Codex.
+description: Reverse-engineer Android and iOS mobile apps for debugging, interoperability, security research, and CTFs. Use for APK/AAB/IPA inspection, Java/Kotlin and ObjC/Swift analysis, mobile native libraries, React Native/Hermes, Flutter, Unity/IL2CPP, request-signing reconstruction, and mobile traffic analysis. Shares one mobile workflow and knowledge base across Claude Code and Codex.
 ---
 
 # reverse-skill — mobile RE workflow

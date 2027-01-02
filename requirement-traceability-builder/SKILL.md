@@ -1,12 +1,6 @@
 ---
 name: requirement-traceability-builder
-description: >-
-  Build a requirements traceability matrix (RTM) that links requirements and acceptance
-  criteria to scenarios, test cases and defects. Use when a QA lead says
-  "build an RTM for this release", "which requirements have no tests",
-  "find orphan test cases", or pastes requirement and test case exports. Produces the
-  matrix, untraced requirements, orphan tests and a coverage summary, as a draft that
-  stops for human review.
+description: Build a requirements traceability matrix (RTM) that links requirements and acceptance criteria to scenarios, test cases and defects. Use when a QA lead says "build an RTM for this release", "which requirements have no tests", "find orphan test cases", or pastes requirement and test case exports. Produces the matrix, untraced requirements, orphan tests and a coverage summary, as a draft that stops for human review.
 license: MIT
 metadata:
   author: TheTestingAcademy

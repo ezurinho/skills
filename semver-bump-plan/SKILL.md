@@ -1,9 +1,6 @@
 ---
 name: semver-bump-plan
-description: >-
-  Chooses the highest SemVer bump from commit types the user already classified,
-  using the Conventional Commits correlation. Use when the user asks whether the
-  next release is major, minor, patch, or none.
+description: Chooses the highest SemVer bump from commit types the user already classified, using the Conventional Commits correlation. Use when the user asks whether the next release is major, minor, patch, or none.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/plan_bump.py. Reads a local text file. No

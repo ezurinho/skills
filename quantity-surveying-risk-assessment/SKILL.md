@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-risk-assessment
-description: |
-  Identify, score and control the risks in work for developers, contractors and public clients in construction projects and offices.
-  TRIGGERS - Use when a quantity surveyor needs a risk assessment for developers, contractors and public clients in construction projects and offices.
+description: Identify, score and control the risks in work for developers, contractors and public clients in construction projects and offices. TRIGGERS - Use when a quantity surveyor needs a risk assessment for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

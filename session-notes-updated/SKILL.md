@@ -1,5 +1,5 @@
 ---
-name: session-notes
+name: session-notes-updated
 description: Save notes from the current session to a project's session-notes folder. Use this skill whenever the user types /sessionNotes, /session-notes, "save session notes", "save notes for this session", "log what we did", or "capture this session". Captures a summary of the session — what was worked on, files changed, decisions made, and next steps — and writes it to a dated markdown file in the appropriate project's session-notes/ folder.
 ---
 

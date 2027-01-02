@@ -1,7 +1,6 @@
 ---
 name: reputation-intelligence
-description: >
-  Guest review analysis and reputation management for hotels. Use when the user asks to 'analyze reviews', 'check our ratings', 'draft a management response', 'reputation report', 'sentiment analysis', 'guest feedback trends', or any review monitoring and response task.
+description: Guest review analysis and reputation management for hotels. Use when the user asks to 'analyze reviews', 'check our ratings', 'draft a management response', 'reputation report', 'sentiment analysis', 'guest feedback trends', or any review monitoring and response task.
 metadata:
   version: "1.0.0"
   author: "HospitalityOS"

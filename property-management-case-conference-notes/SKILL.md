@@ -1,8 +1,6 @@
 ---
 name: property-management-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a property manager needs a case conference & meeting notes for landlords, tenants and leaseholders in managed properties and management offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a property manager needs a case conference & meeting notes for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

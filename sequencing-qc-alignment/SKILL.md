@@ -1,10 +1,6 @@
 ---
 name: sequencing-qc-alignment
-description: >
-  Use for raw sequencing data handling: FASTQ quality control, adapter and
-  quality trimming, contamination screening, read alignment or pseudoalignment,
-  BAM or CRAM processing, duplicate marking, coverage and mapping metrics,
-  reference genome and annotation selection, and MultiQC-style reporting.
+description: "Use for raw sequencing data handling: FASTQ quality control, adapter and quality trimming, contamination screening, read alignment or pseudoalignment, BAM or CRAM processing, duplicate marking, coverage and mapping metrics, reference genome and annotation selection, and MultiQC-style reporting."
 license: CC-BY-4.0
 ---
 

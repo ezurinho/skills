@@ -1,8 +1,6 @@
 ---
 name: resilience-training-program
-description: |
-  Design resilience training programs.
-  TRIGGERS - Use when user needs help with resilience-training-program related tasks.
+description: Design resilience training programs. TRIGGERS - Use when user needs help with resilience-training-program related tasks.
 category: Wellness
 version: 1.0
 ---

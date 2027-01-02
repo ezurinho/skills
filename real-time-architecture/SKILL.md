@@ -1,8 +1,6 @@
 ---
 name: real-time-architecture
-description: |
-  Design real-time architectures with WebSocket.
-  TRIGGERS - Use when user needs help with real-time-architecture related tasks.
+description: Design real-time architectures with WebSocket. TRIGGERS - Use when user needs help with real-time-architecture related tasks.
 category: Development
 version: 1.0
 ---

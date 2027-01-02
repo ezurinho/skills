@@ -1,10 +1,6 @@
 ---
 name: r-bioconductor
-description: >
-  Use for R and Bioconductor work in genomics: SummarizedExperiment,
-  SingleCellExperiment, GenomicRanges, DESeq2, edgeR, limma, tidyverse data
-  handling, ggplot2 figures, package installation and renv lockfiles,
-  Bioconductor release matching, and common R debugging in bioinformatics.
+description: "Use for R and Bioconductor work in genomics: SummarizedExperiment, SingleCellExperiment, GenomicRanges, DESeq2, edgeR, limma, tidyverse data handling, ggplot2 figures, package installation and renv lockfiles, Bioconductor release matching, and common R debugging in bioinformatics."
 license: CC-BY-4.0
 ---
 

@@ -1,10 +1,6 @@
 ---
 name: send-message
-description: >-
-  Use when an agent session needs to reach another agent session, every session in a
-  project, or every session on this machine without the human relaying between windows —
-  1:1, project-broadcast and machine-broadcast sends through the machine-wide user-DB
-  message bus.
+description: Use when an agent session needs to reach another agent session, every session in a project, or every session on this machine without the human relaying between windows — 1:1, project-broadcast and machine-broadcast sends through the machine-wide user-DB message bus.
 version: 1.0.0
 author: ai-badger
 license: MIT

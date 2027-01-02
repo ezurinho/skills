@@ -1,13 +1,6 @@
 ---
 name: project-todo-html
-description: >
-  This skill should be used ONLY when the user explicitly asks to "generate
-  todo", "create a todo", "master todo", "task tracker", "build me a tracker",
-  or "what's left to build" as a FILE for a specific named project. Outputs a
-  JSON todo, a PRD markdown file, a live-updating HTML tracker with a PRD/todo
-  toggle, and (optionally) injects a short auto-update rule into the project's
-  CLAUDE.md. Do NOT trigger for general planning questions or casual
-  "what should I do?"
+description: This skill should be used ONLY when the user explicitly asks to "generate todo", "create a todo", "master todo", "task tracker", "build me a tracker", or "what's left to build" as a FILE for a specific named project. Outputs a JSON todo, a PRD markdown file, a live-updating HTML tracker with a PRD/todo toggle, and (optionally) injects a short auto-update rule into the project's CLAUDE.md. Do NOT trigger for general planning questions or casual "what should I do?"
 version: 2
 argument-hint: "[project name]"
 ---

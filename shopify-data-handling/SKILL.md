@@ -1,18 +1,11 @@
 ---
 name: shopify-data-handling
-description: 'Handle Shopify customer PII, implement GDPR/CCPA compliance, and manage
-  data retention
+description: "'Handle Shopify customer PII, implement GDPR/CCPA compliance, and manage data retention with Shopify''s mandatory privacy webhooks. Use when building apps that store customer data, preparing for App Store review, or implementing deletion workflows. Trigger with phrases like \"shopify data\", \"shopify PII\", \"shopify GDPR\", \"shopify customer data\", \"shopify privacy\", \"shopify CCPA\", \"shopify data request\". '"
 
-  with Shopify''s mandatory privacy webhooks.
 
-  Use when building apps that store customer data, preparing for App Store review,
-  or implementing deletion workflows.
 
-  Trigger with phrases like "shopify data", "shopify PII", "shopify GDPR",
 
-  "shopify customer data", "shopify privacy", "shopify CCPA", "shopify data request".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 2.7.0
 license: MIT

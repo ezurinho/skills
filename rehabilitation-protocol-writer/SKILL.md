@@ -1,5 +1,5 @@
 ---
-name: HEA-070-rehabilitation-protocol-writer
+name: rehabilitation-protocol-writer
 description: "Generated Transformative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

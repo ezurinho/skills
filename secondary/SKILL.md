@@ -1,5 +1,5 @@
 ---
-name: ticket-routing-helper
+name: secondary
 description: Use when classifying customer support tickets by topic, urgency, sentiment, and routing team. Not for editing unrelated documents.
 ---
 

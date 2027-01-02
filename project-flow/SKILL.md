@@ -1,13 +1,6 @@
 ---
 name: project-flow
-description: >-
-  Use ONLY when explicitly invoked by name (`/project-flow`, "usa
-  project-flow", "inicia flujo de proyecto", "siguiente fase del proyecto") to
-  orchestrate a stateful, phase-by-phase software lifecycle (`init`, `design`,
-  `context`, `implement`, `verify`, `release`) using profiles (`full`,
-  `feature`, `release`), automatic skip rules, human approval gates, and
-  `.agents/project-flow.json`. Never auto-trigger on normal single-task
-  coding, debugging, refactoring, standalone audit, or release prompts.
+description: Use ONLY when explicitly invoked by name (`/project-flow`, "usa project-flow", "inicia flujo de proyecto", "siguiente fase del proyecto") to orchestrate a stateful, phase-by-phase software lifecycle (`init`, `design`, `context`, `implement`, `verify`, `release`) using profiles (`full`, `feature`, `release`), automatic skip rules, human approval gates, and `.agents/project-flow.json`. Never auto-trigger on normal single-task coding, debugging, refactoring, standalone audit, or release prompts.
 ---
 
 # Project Flow

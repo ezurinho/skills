@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe secondary science teacher practice.
-  TRIGGERS - Use when a secondary science teacher needs a mentoring & training junior staff for secondary school students in a school science department and laboratories.
+description: Train and mentor junior colleagues toward competent, safe secondary science teacher practice. TRIGGERS - Use when a secondary science teacher needs a mentoring & training junior staff for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

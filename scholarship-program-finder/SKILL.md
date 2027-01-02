@@ -1,11 +1,6 @@
 ---
 name: scholarship-program-finder
-description: >-
-  Find specific Erasmus Mundus Joint Master programs (and Intra-Africa mobility projects) that fit a person's field
-  and target countries: where each program is taught (host countries and universities), its status, scholarship
-  availability, deadline and English requirement. Use when someone asks "which Erasmus Mundus masters fit me",
-  wants programs in robotics / data science / energy / photonics..., wants programs in a given country, or needs to
-  pick their 3 Erasmus Mundus applications.
+description: "Find specific Erasmus Mundus Joint Master programs (and Intra-Africa mobility projects) that fit a person's field and target countries: where each program is taught (host countries and universities), its status, scholarship availability, deadline and English requirement. Use when someone asks \"which Erasmus Mundus masters fit me\", wants programs in robotics / data science / energy / photonics..., wants programs in a given country, or needs to pick their 3 Erasmus Mundus applications."
 ---
 
 # Program finder (Erasmus Mundus & Intra-Africa)

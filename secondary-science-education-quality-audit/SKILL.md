@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-quality-audit
-description: |
-  Audit the quality of secondary science teacher work in a school science department and laboratories and drive measurable improvement.
-  TRIGGERS - Use when a secondary science teacher needs a quality audit for secondary school students in a school science department and laboratories.
+description: Audit the quality of secondary science teacher work in a school science department and laboratories and drive measurable improvement. TRIGGERS - Use when a secondary science teacher needs a quality audit for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: radiography-service-plan
-description: |
-  Design a realistic, measurable service plan for patients attending for medical imaging as a diagnostic radiographer.
-  TRIGGERS - Use when a diagnostic radiographer needs a service plan design for patients attending for medical imaging in an imaging department.
+description: Design a realistic, measurable service plan for patients attending for medical imaging as a diagnostic radiographer. TRIGGERS - Use when a diagnostic radiographer needs a service plan design for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-compliance-checklist
-description: |
-  Check work in ships' bridges against the laws, standards and codes that govern a ship's navigation officer.
-  TRIGGERS - Use when a ship's navigation officer needs a compliance & standards checklist for ship owners, crews and port authorities in ships' bridges.
+description: Check work in ships' bridges against the laws, standards and codes that govern a ship's navigation officer. TRIGGERS - Use when a ship's navigation officer needs a compliance & standards checklist for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

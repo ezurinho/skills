@@ -1,8 +1,6 @@
 ---
 name: rubric-designer
-description: |
-  Design assessment rubrics with criteria.
-  TRIGGERS - Use when user needs help with rubric-designer related tasks.
+description: Design assessment rubrics with criteria. TRIGGERS - Use when user needs help with rubric-designer related tasks.
 category: Education
 version: 1.0
 ---

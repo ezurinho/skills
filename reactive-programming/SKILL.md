@@ -1,5 +1,5 @@
 ---
-name: 响应式编程
+name: reactive-programming
 description: "基于异步数据流和变化传播的编程范式，用声明式方式处理事件流和异步操作。"
 license: MIT
 ---

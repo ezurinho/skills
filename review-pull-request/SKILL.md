@@ -1,9 +1,6 @@
 ---
 name: review-pull-request
-description: >-
-  Review GitHub pull requests and write structured feedback to REVIEW.md (not
-  on the PR). Commits that file. Use when reviewing a PR, writing PR feedback,
-  or doing code review on a diff or pull request.
+description: Review GitHub pull requests and write structured feedback to REVIEW.md (not on the PR). Commits that file. Use when reviewing a PR, writing PR feedback, or doing code review on a diff or pull request.
 ---
 
 # Review Pull Request

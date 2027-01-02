@@ -1,8 +1,6 @@
 ---
 name: roofing-service-plan
-description: |
-  Design a realistic, measurable service plan for homeowners, builders and property managers as a roofer.
-  TRIGGERS - Use when a roofer needs a service plan design for homeowners, builders and property managers in rooftops and construction sites.
+description: Design a realistic, measurable service plan for homeowners, builders and property managers as a roofer. TRIGGERS - Use when a roofer needs a service plan design for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

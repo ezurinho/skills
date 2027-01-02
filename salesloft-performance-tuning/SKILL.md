@@ -1,7 +1,6 @@
 ---
 name: salesloft-performance-tuning
-description: >-
-  Analyze and improve measured Salesloft sync latency and throughput with cursor polling, bounded page size, safe concurrency, caching, and correctness checks. Use when an integration is slow or falling behind. Trigger with "Salesloft performance", "speed up Salesloft sync", or "Salesloft cursor poller".
+description: Analyze and improve measured Salesloft sync latency and throughput with cursor polling, bounded page size, safe concurrency, caching, and correctness checks. Use when an integration is slow or falling behind. Trigger with "Salesloft performance", "speed up Salesloft sync", or "Salesloft cursor poller".
 argument-hint: "[repository-path] [operation]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.6.0

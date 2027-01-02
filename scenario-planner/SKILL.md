@@ -1,8 +1,6 @@
 ---
 name: scenario-planner
-description: |
-  Build scenario planning models with best, worst, and likely case projections.
-  TRIGGERS - Use when user needs help with scenario-planner related tasks.
+description: Build scenario planning models with best, worst, and likely case projections. TRIGGERS - Use when user needs help with scenario-planner related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-quality-audit
-description: |
-  Audit the quality of ship's navigation officer work in ships' bridges and drive measurable improvement.
-  TRIGGERS - Use when a ship's navigation officer needs a quality audit for ship owners, crews and port authorities in ships' bridges.
+description: Audit the quality of ship's navigation officer work in ships' bridges and drive measurable improvement. TRIGGERS - Use when a ship's navigation officer needs a quality audit for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

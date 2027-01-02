@@ -1,8 +1,6 @@
 ---
 name: radiography-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a diagnostic radiographer relies on.
-  TRIGGERS - Use when a diagnostic radiographer needs a tools & equipment checklist for patients attending for medical imaging in an imaging department.
+description: Select, check and maintain the tools and equipment a diagnostic radiographer relies on. TRIGGERS - Use when a diagnostic radiographer needs a tools & equipment checklist for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

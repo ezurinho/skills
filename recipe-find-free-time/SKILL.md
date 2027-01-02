@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-find-free-time
+name: recipe-find-free-time
 description: "Query Google Calendar free/busy status for multiple users to find a meeting slot."
 metadata:
   version: 0.22.5

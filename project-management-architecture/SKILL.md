@@ -1,8 +1,6 @@
 ---
 name: project-management-architecture
-description: |
-  Design project management for architecture.
-  TRIGGERS - Use when user needs help with project-management-architecture related tasks.
+description: Design project management for architecture. TRIGGERS - Use when user needs help with project-management-architecture related tasks.
 category: Architecture
 version: 1.0
 ---

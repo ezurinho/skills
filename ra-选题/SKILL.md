@@ -1,12 +1,6 @@
 ---
 name: ra-选题
-description: |
-  选题全生命周期调度：记录选题、深化选题、选题推荐、立项分发（视频/图文/文章/实操长片/多形态）、发布归档。
-  Use when the user says 灵感xx, 想法xx, 记录选题, 这个可以做个选题, 先存着这个链接, 深化选题/深化一下xx,
-  给我N个选题, 帮我出选题, 选题推荐, 立项, 做成视频, 制作视频, 做成文章, 制作文章, 做成图文, 制作图文,
-  做成实操长片, 图文视频文章都做/都分发, 我要自己出镜讲, xx发布了, xx要改;
-  or when the user gives a link plus a target form (链接+制作视频/文章/图文).
-  Owns the 00-选题池 card system: one topic = one card; user never moves files — this skill does.
+description: "选题全生命周期调度：记录选题、深化选题、选题推荐、立项分发（视频/图文/文章/实操长片/多形态）、发布归档。 Use when the user says 灵感xx, 想法xx, 记录选题, 这个可以做个选题, 先存着这个链接, 深化选题/深化一下xx, 给我N个选题, 帮我出选题, 选题推荐, 立项, 做成视频, 制作视频, 做成文章, 制作文章, 做成图文, 制作图文, 做成实操长片, 图文视频文章都做/都分发, 我要自己出镜讲, xx发布了, xx要改; or when the user gives a link plus a target form (链接+制作视频/文章/图文). Owns the 00-选题池 card system: one topic = one card; user never moves files — this skill does."
 ---
 
 # ra-选题

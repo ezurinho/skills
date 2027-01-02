@@ -1,8 +1,6 @@
 ---
 name: referral-program-insurance
-description: |
-  Design referral programs for insurance agencies.
-  TRIGGERS - Use when user needs help with referral-program-insurance related tasks.
+description: Design referral programs for insurance agencies. TRIGGERS - Use when user needs help with referral-program-insurance related tasks.
 category: Insurance
 version: 1.0
 ---

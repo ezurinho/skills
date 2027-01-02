@@ -1,8 +1,6 @@
 ---
 name: settings-page-design
-description: |
-  Design settings page patterns.
-  TRIGGERS - Use when user needs help with settings-page-design related tasks.
+description: Design settings page patterns. TRIGGERS - Use when user needs help with settings-page-design related tasks.
 category: UX Design
 version: 1.0
 ---

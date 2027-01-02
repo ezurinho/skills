@@ -1,5 +1,5 @@
 ---
-name: seo-33-seo-agents
+name: seo-agents
 description: SEO agents (SEO). Use when the request involves: seo agent. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

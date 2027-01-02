@@ -1,8 +1,6 @@
 ---
 name: security-assessment
-description: |
-  Conduct security assessments for organizations.
-  TRIGGERS - Use when user needs help with security-assessment related tasks.
+description: Conduct security assessments for organizations. TRIGGERS - Use when user needs help with security-assessment related tasks.
 category: Cybersecurity
 version: 1.0
 ---

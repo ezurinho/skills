@@ -1,13 +1,6 @@
 ---
 name: "query-efficient-agentic-graph-extraction"
-description: >
-  Implements the AGEA framework for budget-constrained extraction of knowledge graphs from
-  GraphRAG systems using novelty-guided adaptive querying, external graph memory, and a
-  two-stage discovery-then-filter pipeline. Use this skill when the user says:
-  "extract the knowledge graph from this RAG system", "audit GraphRAG for data leakage",
-  "test if my GraphRAG API exposes its graph structure", "reconstruct the entity-relation
-  graph behind this endpoint", "red-team my GraphRAG system for extraction attacks",
-  "assess knowledge graph leakage risk in my RAG pipeline".
+description: "Implements the AGEA framework for budget-constrained extraction of knowledge graphs from GraphRAG systems using novelty-guided adaptive querying, external graph memory, and a two-stage discovery-then-filter pipeline. Use this skill when the user says: \"extract the knowledge graph from this RAG system\", \"audit GraphRAG for data leakage\", \"test if my GraphRAG API exposes its graph structure\", \"reconstruct the entity-relation graph behind this endpoint\", \"red-team my GraphRAG system for extraction attacks\", \"assess knowledge graph leakage risk in my RAG pipeline\"."
 ---
 
 # Query-Efficient Agentic Graph Extraction (AGEA)

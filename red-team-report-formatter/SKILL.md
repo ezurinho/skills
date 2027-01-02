@@ -1,5 +1,5 @@
 ---
-name: SEC-088-red-team-report-formatter
+name: red-team-report-formatter
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

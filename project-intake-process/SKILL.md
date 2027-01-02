@@ -1,8 +1,6 @@
 ---
 name: project-intake-process
-description: |
-  Design project intake processes.
-  TRIGGERS - Use when user needs help with project-intake-process related tasks.
+description: Design project intake processes. TRIGGERS - Use when user needs help with project-intake-process related tasks.
 category: Operations
 version: 1.0
 ---

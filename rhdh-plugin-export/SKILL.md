@@ -1,16 +1,6 @@
 ---
 name: rhdh-plugin-export
-description: >-
-  Turns a Backstage plugin you are developing into a deployable Red Hat
-  Developer Hub dynamic plugin artifact: run @red-hat-developer-hub/cli plugin
-  export to produce dist-dynamic and dist-scalprum, choose shared, embedded and
-  bundled dependencies, package as an OCI image, tgz archive or npm package,
-  push to quay.io or another registry, and generate the SHA-512 or sha256
-  digest integrity values a deployment needs. Use for "export my plugin",
-  "package the plugin as OCI", "push the plugin to a registry",
-  --shared-package, --embed-package, plugin-manifest.json, or integrity hashes.
-  For a failing export in the rhdh-plugin-export-overlays repository, use
-  /rhdh-overlay instead.
+description: "Turns a Backstage plugin you are developing into a deployable Red Hat Developer Hub dynamic plugin artifact: run @red-hat-developer-hub/cli plugin export to produce dist-dynamic and dist-scalprum, choose shared, embedded and bundled dependencies, package as an OCI image, tgz archive or npm package, push to quay.io or another registry, and generate the SHA-512 or sha256 digest integrity values a deployment needs. Use for \"export my plugin\", \"package the plugin as OCI\", \"push the plugin to a registry\", --shared-package, --embed-package, plugin-manifest.json, or integrity hashes. For a failing export in the rhdh-plugin-export-overlays repository, use /rhdh-overlay instead."
 compatibility: "Node.js 22+, Yarn, Python 3, and podman, docker, or buildah for OCI images; registry credentials for a push."
 ---
 

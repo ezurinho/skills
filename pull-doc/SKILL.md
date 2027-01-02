@@ -1,10 +1,6 @@
 ---
 name: pull-doc
-description: >-
-  Pull a Google Doc (such as a Gemini web/mobile chat exported via "Export to
-  Docs") into the current repo's docs/specs/ folder as clean Markdown with
-  extracted images and self-aware metadata. Use when the user asks to grab,
-  pull, import, or read a Google Doc or Gemini webchat spec from Drive.
+description: Pull a Google Doc (such as a Gemini web/mobile chat exported via "Export to Docs") into the current repo's docs/specs/ folder as clean Markdown with extracted images and self-aware metadata. Use when the user asks to grab, pull, import, or read a Google Doc or Gemini webchat spec from Drive.
 ---
 
 # Pull Google Doc (Gemini Webchat → Repo Spec)

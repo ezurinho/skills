@@ -1,8 +1,6 @@
 ---
 name: roofing-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a roofer in rooftops and construction sites.
-  TRIGGERS - Use when a roofer needs a scheduling & workload management for homeowners, builders and property managers in rooftops and construction sites.
+description: Plan schedules, caseloads and turnaround times for a roofer in rooftops and construction sites. TRIGGERS - Use when a roofer needs a scheduling & workload management for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

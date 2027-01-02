@@ -1,8 +1,6 @@
 ---
 name: psychiatry-risk-assessment
-description: |
-  Identify, score and control the risks in work for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
-  TRIGGERS - Use when a psychiatrist needs a risk assessment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Identify, score and control the risks in work for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base. TRIGGERS - Use when a psychiatrist needs a risk assessment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

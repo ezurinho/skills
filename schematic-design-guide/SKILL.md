@@ -1,8 +1,6 @@
 ---
 name: schematic-design-guide
-description: |
-  Guide schematic design phase processes.
-  TRIGGERS - Use when user needs help with schematic-design-guide related tasks.
+description: Guide schematic design phase processes. TRIGGERS - Use when user needs help with schematic-design-guide related tasks.
 category: Architecture
 version: 1.0
 ---

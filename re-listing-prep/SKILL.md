@@ -1,11 +1,6 @@
 ---
 name: re-listing-prep
-description: >-
-  Property preparation guidance for Central Indiana listings. Generates an
-  ROI-ranked repair checklist, room-by-room staging instructions, a
-  photography shot list, virtual staging recommendations, vendor coordination
-  notes, and a prep timeline — all personalized to the agent's vendor network
-  and the seller's specific property.
+description: Property preparation guidance for Central Indiana listings. Generates an ROI-ranked repair checklist, room-by-room staging instructions, a photography shot list, virtual staging recommendations, vendor coordination notes, and a prep timeline — all personalized to the agent's vendor network and the seller's specific property.
 argument-hint: "[agent slug or property address + brief property description]"
 ---
 

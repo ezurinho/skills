@@ -1,7 +1,6 @@
 ---
 name: ramp-incident-runbook
-description: >-
-  Analyze, contain, reconcile, and recover a Ramp integration incident involving authentication, webhooks, sync workers, financial writes, or card workflows. Use when responding to an active production degradation. Trigger with "Ramp incident" or "Ramp sync outage".
+description: Analyze, contain, reconcile, and recover a Ramp integration incident involving authentication, webhooks, sync workers, financial writes, or card workflows. Use when responding to an active production degradation. Trigger with "Ramp incident" or "Ramp sync outage".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[integration-or-environment]"

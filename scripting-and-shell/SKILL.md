@@ -1,13 +1,6 @@
 ---
 name: scripting-and-shell
-description: >-
-  Write robust, safe, maintainable scripts in shell (bash, zsh, POSIX sh),
-  PowerShell, or a scripting language such as Python: strict modes, quoting,
-  argument parsing, idempotency, dry-run flags, logging, portability between
-  GNU, BSD/macOS and Windows, safe destructive operations, and knowing when a
-  script has outgrown the shell. Use when asked to write, fix, review or harden
-  a shell script, one-liner, Makefile recipe, install/setup script, glue
-  script, or "a quick script to..." automate something on a machine.
+description: "Write robust, safe, maintainable scripts in shell (bash, zsh, POSIX sh), PowerShell, or a scripting language such as Python: strict modes, quoting, argument parsing, idempotency, dry-run flags, logging, portability between GNU, BSD/macOS and Windows, safe destructive operations, and knowing when a script has outgrown the shell. Use when asked to write, fix, review or harden a shell script, one-liner, Makefile recipe, install/setup script, glue script, or \"a quick script to...\" automate something on a machine."
 metadata:
   category: automation
   related: cli-development, text-processing-and-regex, scheduled-jobs, workflow-automation, error-handling, secure-coding, ci-cd-pipelines

@@ -1,8 +1,6 @@
 ---
 name: recurring-revenue
-description: |
-  Build recurring revenue models for ecommerce.
-  TRIGGERS - Use when user needs help with recurring-revenue related tasks.
+description: Build recurring revenue models for ecommerce. TRIGGERS - Use when user needs help with recurring-revenue related tasks.
 category: Ecommerce
 version: 1.0
 ---

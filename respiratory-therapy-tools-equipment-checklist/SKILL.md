@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a respiratory therapist relies on.
-  TRIGGERS - Use when a respiratory therapist needs a tools & equipment checklist for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Select, check and maintain the tools and equipment a respiratory therapist relies on. TRIGGERS - Use when a respiratory therapist needs a tools & equipment checklist for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

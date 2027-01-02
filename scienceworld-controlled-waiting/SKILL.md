@@ -1,5 +1,5 @@
 ---
-name: controlled-waiting
+name: scienceworld-controlled-waiting
 description: Executes timed waiting using 'wait' or 'wait1' actions to advance the simulation clock. Use when a time-dependent process like plant growth, chemical reaction, or mechanical cycle must progress before you can continue the task.
 ---
 # Skill: Controlled Waiting

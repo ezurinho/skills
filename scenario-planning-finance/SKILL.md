@@ -1,8 +1,6 @@
 ---
 name: scenario-planning-finance
-description: |
-  Build financial scenario planning models.
-  TRIGGERS - Use when user needs help with scenario-planning-finance related tasks.
+description: Build financial scenario planning models. TRIGGERS - Use when user needs help with scenario-planning-finance related tasks.
 category: Finance
 version: 1.0
 ---

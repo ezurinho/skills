@@ -1,5 +1,5 @@
 ---
-name: EDU-056-retrieval-practice-planner
+name: retrieval-practice-planner
 description: "Generated Generative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

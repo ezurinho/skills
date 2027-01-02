@@ -1,8 +1,6 @@
 ---
 name: roofing-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with homeowners, builders and property managers.
-  TRIGGERS - Use when a roofer needs a records & documentation for homeowners, builders and property managers in rooftops and construction sites.
+description: Create and maintain accurate, auditable records for work with homeowners, builders and property managers. TRIGGERS - Use when a roofer needs a records & documentation for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

@@ -1,17 +1,6 @@
 ---
 name: quote-comparator
-description: >
-  Normalizes and compares multiple CRE lender quotes on a common basis, building
-  a weighted scoring matrix across rate, leverage, flexibility, execution
-  certainty, prepayment, and timeline. Produces a ranked comparison with the top
-  three recommendations, risk assessments per lender, total cost of capital over
-  the hold period, and impact on deal returns. Use after collecting indicative
-  quotes or term indications from two or more lenders and need to evaluate them
-  side-by-side on a true apples-to-apples basis. Triggers include any request to
-  "compare quotes," "which lender is best," "normalize these terms," "rank these
-  options," "apples-to-apples comparison," or any attachment of multiple lender
-  quotes or term sheets. Default to this skill for any lender quote comparison
-  request even if the user does not name it.
+description: Normalizes and compares multiple CRE lender quotes on a common basis, building a weighted scoring matrix across rate, leverage, flexibility, execution certainty, prepayment, and timeline. Produces a ranked comparison with the top three recommendations, risk assessments per lender, total cost of capital over the hold period, and impact on deal returns. Use after collecting indicative quotes or term indications from two or more lenders and need to evaluate them side-by-side on a true apples-to-apples basis. Triggers include any request to "compare quotes," "which lender is best," "normalize these terms," "rank these options," "apples-to-apples comparison," or any attachment of multiple lender quotes or term sheets. Default to this skill for any lender quote comparison request even if the user does not name it.
 ---
 
 # Quote comparator

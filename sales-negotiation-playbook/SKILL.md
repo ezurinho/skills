@@ -1,8 +1,6 @@
 ---
 name: sales-negotiation-playbook
-description: |
-  Create sales negotiation playbooks.
-  TRIGGERS - Use when user needs help with sales-negotiation-playbook related tasks.
+description: Create sales negotiation playbooks. TRIGGERS - Use when user needs help with sales-negotiation-playbook related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: royalty-tracking-system
-description: |
-  Design royalty tracking and collection systems.
-  TRIGGERS - Use when user needs help with royalty-tracking-system related tasks.
+description: Design royalty tracking and collection systems. TRIGGERS - Use when user needs help with royalty-tracking-system related tasks.
 category: Music Industry
 version: 1.0
 ---

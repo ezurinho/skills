@@ -1,5 +1,5 @@
 ---
-name: Shell Scripting
+name: shell-scripting
 description: Master shell scripting best practices, error handling, portability, debugging, and performance optimization for reliable automation scripts
 metadata:
   author: cosmicstack-labs

@@ -1,8 +1,6 @@
 ---
 name: roast-writer
-description: |
-  Write roast material with humor and appropriateness.
-  TRIGGERS - Use when user needs help with roast-writer related tasks.
+description: Write roast material with humor and appropriateness. TRIGGERS - Use when user needs help with roast-writer related tasks.
 category: Media
 version: 1.0
 ---

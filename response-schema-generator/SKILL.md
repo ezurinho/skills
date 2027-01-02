@@ -1,15 +1,9 @@
 ---
 name: response-schema-generator
-description: 'Generate response schema generator operations. Auto-activating skill
-  for API Development.
+description: "'Generate response schema generator operations. Auto-activating skill for API Development. Triggers on: response schema generator, response schema generator Part of the API Development skill category. Use when working with response schema generator functionality. Trigger with phrases like \"response schema generator\", \"response generator\", \"response\". '"
 
-  Triggers on: response schema generator, response schema generator
 
-  Part of the API Development skill category. Use when working with response schema
-  generator functionality. Trigger with phrases like "response schema generator",
-  "response generator", "response".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Grep
 version: 1.0.0
 license: MIT

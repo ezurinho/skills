@@ -1,8 +1,6 @@
 ---
 name: rwa-tokenization
-description: |
-  Design real-world asset tokenization.
-  TRIGGERS - Use when user needs help with rwa-tokenization related tasks.
+description: Design real-world asset tokenization. TRIGGERS - Use when user needs help with rwa-tokenization related tasks.
 category: Web3
 version: 1.0
 ---

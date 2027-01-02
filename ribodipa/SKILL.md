@@ -1,5 +1,5 @@
 ---
-name: bioconductor-ribodipa
+name: ribodipa
 description: This package performs differential pattern analysis for Ribo-seq data. It identifies genes with significantly different patterns in the ribosome footprint between two conditions. RiboDiPA contains five major components including bam file processing, P-site mapping, data binning, differential pattern analysis and footprint visualization.
 when_to_use: Use when: RiboDiPA; Differential expression analysis (RiboDiPA); Data normalization and preprocessing (RiboDiPA); Quality control and preprocessing (RiboDiPA). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

@@ -1,8 +1,6 @@
 ---
 name: saas-sales-process
-description: |
-  Design SaaS sales processes.
-  TRIGGERS - Use when user needs help with saas-sales-process related tasks.
+description: Design SaaS sales processes. TRIGGERS - Use when user needs help with saas-sales-process related tasks.
 category: SaaS
 version: 1.0
 ---

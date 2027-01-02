@@ -1,15 +1,6 @@
 ---
 name: runpod-mcp
-description: >-
-  Manage Runpod infrastructure through the connected Runpod MCP server's tool
-  calls (pods, serverless endpoints and jobs, templates, network volumes,
-  registry credentials, secrets, clusters, the GPU/CPU catalog, and billing),
-  and connect the server when it is missing (hosted or local npx). Load it
-  before the first Runpod MCP tool call of a request: it routes the task to the
-  journey skill that carries the procedure, owns the answer contract and the
-  rules on which resources you may change, and defers to runpodctl for the
-  terminal, file transfer, and SSH setup; template project and Hub listing authoring
-  routes to runpod-build-template.
+description: "Manage Runpod infrastructure through the connected Runpod MCP server's tool calls (pods, serverless endpoints and jobs, templates, network volumes, registry credentials, secrets, clusters, the GPU/CPU catalog, and billing), and connect the server when it is missing (hosted or local npx). Load it before the first Runpod MCP tool call of a request: it routes the task to the journey skill that carries the procedure, owns the answer contract and the rules on which resources you may change, and defers to runpodctl for the terminal, file transfer, and SSH setup; template project and Hub listing authoring routes to runpod-build-template."
 allowed-tools: Bash(claude mcp:*)
 compatibility: Linux, macOS, Windows
 metadata:

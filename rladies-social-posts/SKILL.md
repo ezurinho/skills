@@ -1,15 +1,6 @@
 ---
 name: rladies-social-posts
-description: >-
-  Draft, schedule, and curate RLadies+ social media across Bluesky,
-  Mastodon, LinkedIn, Instagram, and YouTube. Use this when writing or reviewing an
-  RLadies+ social post or thread, scheduling content in Buffer, choosing the right
-  image size or Canva template per platform, deciding what the global @rladies
-  account should amplify / retweet / like (or not), running an International Women's
-  Day campaign, or checking whether a post needs leadership review. Builds on
-  rladies-voice for voice and the drafting pass, and rladies-brand for
-  inclusive language. Source: guide.rladies.org social-media-management,
-  community/twitter, and community/iwd.
+description: "Draft, schedule, and curate RLadies+ social media across Bluesky, Mastodon, LinkedIn, Instagram, and YouTube. Use this when writing or reviewing an RLadies+ social post or thread, scheduling content in Buffer, choosing the right image size or Canva template per platform, deciding what the global @rladies account should amplify / retweet / like (or not), running an International Women's Day campaign, or checking whether a post needs leadership review. Builds on rladies-voice for voice and the drafting pass, and rladies-brand for inclusive language. Source: guide.rladies.org social-media-management, community/twitter, and community/iwd."
 ---
 
 # RLadies+ Social Media

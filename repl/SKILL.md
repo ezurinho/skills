@@ -1,11 +1,7 @@
 ---
 name: repl
 version: 1.0.0
-description: >
-  Interactive REPL programming environments reference. Covers
-  IPython magic commands, ptpython, Jupyter console for Python.
-  Node.js REPL tricks, Deno, Ruby pry, Go gore, Rust evcxr.
-  Online REPLs and REPL feature comparison.
+description: Interactive REPL programming environments reference. Covers IPython magic commands, ptpython, Jupyter console for Python. Node.js REPL tricks, Deno, Ruby pry, Go gore, Rust evcxr. Online REPLs and REPL feature comparison.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

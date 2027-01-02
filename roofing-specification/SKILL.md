@@ -1,8 +1,6 @@
 ---
 name: roofing-specification
-description: |
-  Write roofing specifications.
-  TRIGGERS - Use when user needs help with roofing-specification related tasks.
+description: Write roofing specifications. TRIGGERS - Use when user needs help with roofing-specification related tasks.
 category: Construction
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: renewal-management
-description: |
-  Design renewal management processes.
-  TRIGGERS - Use when user needs help with renewal-management related tasks.
+description: Design renewal management processes. TRIGGERS - Use when user needs help with renewal-management related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

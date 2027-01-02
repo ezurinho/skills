@@ -1,8 +1,6 @@
 ---
 name: retail-store-layout
-description: |
-  Design retail store layouts for customer flow.
-  TRIGGERS - Use when user needs help with retail-store-layout related tasks.
+description: Design retail store layouts for customer flow. TRIGGERS - Use when user needs help with retail-store-layout related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

@@ -1,20 +1,6 @@
 ---
 name: robust-rust
-description: >-
-  Writes type-driven, functional Rust. Designs the domain as types before any
-  function body: sealed newtypes for identities and constrained values, enums
-  for states, outcomes, and policies, and typestate with consuming
-  transitions. Writes traits as ML-style module signatures (associated types,
-  generic associated types (GATs) for borrowed sessions and views, blanket
-  impls as functors), parses raw input once at a named boundary, gives each
-  boundary its own error enum, and keeps mutation and unsafe inside small
-  containers. Use whenever you write, design, review, or refactor Rust code
-  (.rs files, crates, Cargo workspaces), and whenever the user mentions Rust
-  structs, enums, traits, generics, lifetimes, GATs, associated types,
-  typestate, state machines, builders, newtypes, ID or hash types, parsers,
-  serde, error types, unwrap or expect, storage or backend traits, derive
-  macros, iterators, functional style, or making illegal states
-  unrepresentable.
+description: "Writes type-driven, functional Rust. Designs the domain as types before any function body: sealed newtypes for identities and constrained values, enums for states, outcomes, and policies, and typestate with consuming transitions. Writes traits as ML-style module signatures (associated types, generic associated types (GATs) for borrowed sessions and views, blanket impls as functors), parses raw input once at a named boundary, gives each boundary its own error enum, and keeps mutation and unsafe inside small containers. Use whenever you write, design, review, or refactor Rust code (.rs files, crates, Cargo workspaces), and whenever the user mentions Rust structs, enums, traits, generics, lifetimes, GATs, associated types, typestate, state machines, builders, newtypes, ID or hash types, parsers, serde, error types, unwrap or expect, storage or backend traits, derive macros, iterators, functional style, or making illegal states unrepresentable."
 license: MPL-2.0
 metadata:
   version: "0.1.0"

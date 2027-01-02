@@ -1,11 +1,6 @@
 ---
 name: rhdh-release-teams
-description: >-
-  Resolves the RHDH team roster from the RHDH Team Mapping spreadsheet — team
-  name, category, team ID, leads, Slack handles, and the Jira Cloud ID used in
-  `"Team[Team]"` JQL clauses. Use for "who leads the Plugins team", "list RHDH
-  teams", "which engineering teams are active", "Cloud ID for COPE", or "what is
-  the Slack handle for the AI team lead".
+description: Resolves the RHDH team roster from the RHDH Team Mapping spreadsheet — team name, category, team ID, leads, Slack handles, and the Jira Cloud ID used in `"Team[Team]"` JQL clauses. Use for "who leads the Plugins team", "list RHDH teams", "which engineering teams are active", "Cloud ID for COPE", or "what is the Slack handle for the AI team lead".
 compatibility: "Python 3.9+ and uv; gog for the RHDH Team Mapping spreadsheet; an RHIDP Operational Rich Filter export when authoritative Cloud IDs are needed."
 ---
 

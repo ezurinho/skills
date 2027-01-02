@@ -1,8 +1,6 @@
 ---
 name: revenue-model-builder
-description: |
-  Build revenue models with assumptions.
-  TRIGGERS - Use when user needs help with revenue-model-builder related tasks.
+description: Build revenue models with assumptions. TRIGGERS - Use when user needs help with revenue-model-builder related tasks.
 category: Finance
 version: 1.0
 ---

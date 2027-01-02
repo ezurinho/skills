@@ -1,12 +1,6 @@
 ---
 name: pw-api-tester
-description: >-
-  Designs and generates API tests using Playwright's request context. Use when an
-  SDET says "write API tests for this endpoint", "test the /orders API", "add
-  schema validation for this response", "cover the negative cases", or pastes an
-  OpenAPI/endpoint spec. Produces happy-path, schema-validation, auth, and
-  negative/boundary tests — a draft the engineer may run only against an approved
-  non-production target with synthetic, owned data and authorized cleanup.
+description: Designs and generates API tests using Playwright's request context. Use when an SDET says "write API tests for this endpoint", "test the /orders API", "add schema validation for this response", "cover the negative cases", or pastes an OpenAPI/endpoint spec. Produces happy-path, schema-validation, auth, and negative/boundary tests — a draft the engineer may run only against an approved non-production target with synthetic, owned data and authorized cleanup.
 license: MIT
 metadata:
   author: TheTestingAcademy

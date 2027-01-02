@@ -1,8 +1,6 @@
 ---
 name: regulatory-compliance-matrix
-description: |
-  Create regulatory compliance matrices.
-  TRIGGERS - Use when user needs help with regulatory-compliance-matrix related tasks.
+description: Create regulatory compliance matrices. TRIGGERS - Use when user needs help with regulatory-compliance-matrix related tasks.
 category: Legal
 version: 1.0
 ---

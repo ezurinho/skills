@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising recruitment consultant.
-  TRIGGERS - Use when a recruitment consultant needs a continuing professional development plan for employers and job candidates in recruitment agencies and client sites.
+description: Plan and evidence continuing professional development for a practising recruitment consultant. TRIGGERS - Use when a recruitment consultant needs a continuing professional development plan for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

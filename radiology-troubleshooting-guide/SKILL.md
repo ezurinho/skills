@@ -1,8 +1,6 @@
 ---
 name: radiology-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a radiologist meets in a hospital imaging department.
-  TRIGGERS - Use when a radiologist needs a troubleshooting & problem solving for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Diagnose and resolve common problems a radiologist meets in a hospital imaging department. TRIGGERS - Use when a radiologist needs a troubleshooting & problem solving for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

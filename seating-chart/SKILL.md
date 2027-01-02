@@ -1,8 +1,6 @@
 ---
 name: seating-chart
-description: |
-  Design seating charts with considerations and protocols.
-  TRIGGERS - Use when user needs help with seating-chart related tasks.
+description: Design seating charts with considerations and protocols. TRIGGERS - Use when user needs help with seating-chart related tasks.
 category: Hospitality
 version: 1.0
 ---

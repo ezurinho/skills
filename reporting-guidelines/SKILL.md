@@ -1,10 +1,6 @@
 ---
 name: reporting-guidelines
-description: >
-  Use when preparing, checking, or reviewing a manuscript, protocol, or study
-  report against a reporting guideline or checklist: CONSORT, STROBE, PRISMA,
-  STARD, TRIPOD, ARRIVE, SPIRIT, CARE, COREQ, SRQR, CHEERS, REMARK, MIAME, or
-  similar. Also use to pick the right guideline for a study type.
+description: "Use when preparing, checking, or reviewing a manuscript, protocol, or study report against a reporting guideline or checklist: CONSORT, STROBE, PRISMA, STARD, TRIPOD, ARRIVE, SPIRIT, CARE, COREQ, SRQR, CHEERS, REMARK, MIAME, or similar. Also use to pick the right guideline for a study type."
 license: CC-BY-4.0
 ---
 

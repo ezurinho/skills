@@ -1,8 +1,6 @@
 ---
 name: samwise-setup
-description: >-
-  Use when the owner wants to change which repos samwise, the codebase gardener,
-  gardens or when its weekly offer goes out. Use for /samwise-setup.
+description: Use when the owner wants to change which repos samwise, the codebase gardener, gardens or when its weekly offer goes out. Use for /samwise-setup.
 ---
 # Samwise setup
 

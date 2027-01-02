@@ -1,10 +1,6 @@
 ---
 name: react-ui-audit
-description: >-
-  Audit React and TypeScript frontend code for unnecessary useEffect hooks,
-  missing loading/empty/error states, stale closures, re-render traps, broken
-  keyboard/accessibility flows, and bundle bloat. Use when reviewing or
-  polishing React UI changes.
+description: Audit React and TypeScript frontend code for unnecessary useEffect hooks, missing loading/empty/error states, stale closures, re-render traps, broken keyboard/accessibility flows, and bundle bloat. Use when reviewing or polishing React UI changes.
 ---
 
 # React / TypeScript UI Audit

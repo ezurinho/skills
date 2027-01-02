@@ -1,9 +1,6 @@
 ---
 name: sentry-sdk-patterns
-description: |
-  Implement Sentry SDK patterns in TypeScript and Python: scoped context, breadcrumbs, beforeSend filters, custom fingerprints and spans; build Express and React handlers.
-  Use when errors lack context or group badly.
-  Trigger with "Sentry best practices", "Sentry fingerprinting".
+description: "Implement Sentry SDK patterns in TypeScript and Python: scoped context, breadcrumbs, beforeSend filters, custom fingerprints and spans; build Express and React handlers. Use when errors lack context or group badly. Trigger with \"Sentry best practices\", \"Sentry fingerprinting\"."
 allowed-tools: Read, Write, Edit, Grep
 version: 1.52.0
 license: MIT

@@ -1,10 +1,6 @@
 ---
 name: render-cv
-description: >
-  Re-render a CV YAML to PDF using RenderCV. Use when the user wants to
-  re-render a template or tailored CV without re-running the full tailor
-  workflow. Accepts an optional file path argument; defaults to prompting
-  the user to choose from available YAMLs.
+description: Re-render a CV YAML to PDF using RenderCV. Use when the user wants to re-render a template or tailored CV without re-running the full tailor workflow. Accepts an optional file path argument; defaults to prompting the user to choose from available YAMLs.
 disable-model-invocation: true
 ---
 

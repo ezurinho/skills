@@ -1,8 +1,6 @@
 ---
 name: retail-analytics-guide
-description: |
-  Guide retail analytics with KPIs and reporting.
-  TRIGGERS - Use when user needs help with retail-analytics-guide related tasks.
+description: Guide retail analytics with KPIs and reporting. TRIGGERS - Use when user needs help with retail-analytics-guide related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

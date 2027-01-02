@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-referral-coordination
-description: |
-  Refer construction companies and property owners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a scaffolder needs a referral & coordination for construction companies and property owners in construction sites and buildings.
+description: Refer construction companies and property owners onward and coordinate with other professionals and services. TRIGGERS - Use when a scaffolder needs a referral & coordination for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

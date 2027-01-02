@@ -1,8 +1,6 @@
 ---
 name: public-relations-service-plan
-description: |
-  Design a realistic, measurable service plan for clients, journalists and stakeholders as a public relations consultant.
-  TRIGGERS - Use when a public relations consultant needs a service plan design for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Design a realistic, measurable service plan for clients, journalists and stakeholders as a public relations consultant. TRIGGERS - Use when a public relations consultant needs a service plan design for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: sparkjs
+name: shi3z__sparkjs-skill
 description: Build 3D Gaussian Splat applications using the SparkJS library (@sparkjsdev/spark). This skill should be used when users want to create, modify, or debug web-based 3D Gaussian splatting scenes with Three.js integration, including loading splat files, procedural splat generation, splat editing with SDF shapes, Level-of-Detail streaming, custom Dyno shaders, and performance optimization.
 ---
 

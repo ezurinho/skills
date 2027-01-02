@@ -1,5 +1,5 @@
 ---
-name: EDU-035-report-card-comment-writer
+name: report-card-comment-writer
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

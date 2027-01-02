@@ -1,8 +1,6 @@
 ---
 name: public-relations-intake-assessment
-description: |
-  Run a structured intake and initial assessment for clients, journalists and stakeholders in PR agencies and client organisations.
-  TRIGGERS - Use when a public relations consultant needs a intake & initial assessment for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Run a structured intake and initial assessment for clients, journalists and stakeholders in PR agencies and client organisations. TRIGGERS - Use when a public relations consultant needs a intake & initial assessment for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

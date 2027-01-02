@@ -1,8 +1,6 @@
 ---
 name: quality-inspection-cleaning
-description: |
-  Design quality inspection programs for cleaning.
-  TRIGGERS - Use when user needs help with quality-inspection-cleaning related tasks.
+description: Design quality inspection programs for cleaning. TRIGGERS - Use when user needs help with quality-inspection-cleaning related tasks.
 category: Cleaning
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: quality-management-system
-description: |
-  Design quality management systems.
-  TRIGGERS - Use when user needs help with quality-management-system related tasks.
+description: Design quality management systems. TRIGGERS - Use when user needs help with quality-management-system related tasks.
 category: Operations
 version: 1.0
 ---

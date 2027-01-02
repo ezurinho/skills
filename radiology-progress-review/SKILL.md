@@ -1,8 +1,6 @@
 ---
 name: radiology-progress-review
-description: |
-  Review progress for patients referred for diagnostic imaging and referring clinicians against their plan and adjust it with evidence.
-  TRIGGERS - Use when a radiologist needs a progress review & adjustment for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Review progress for patients referred for diagnostic imaging and referring clinicians against their plan and adjust it with evidence. TRIGGERS - Use when a radiologist needs a progress review & adjustment for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

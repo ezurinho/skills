@@ -1,8 +1,6 @@
 ---
 name: revenue-cycle-optimization
-description: |
-  Optimize healthcare revenue cycles.
-  TRIGGERS - Use when user needs help with revenue-cycle-optimization related tasks.
+description: Optimize healthcare revenue cycles. TRIGGERS - Use when user needs help with revenue-cycle-optimization related tasks.
 category: Healthcare
 version: 1.0
 ---

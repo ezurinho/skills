@@ -1,11 +1,6 @@
 ---
-name: fixing-react-antipatterns
-description: >-
-  Audits React codebases for anti-patterns (useEffect misuse, missing cleanup,
-  stale closures, derived-state-in-effects, memory leaks) and produces a scored
-  gap analysis table with severity ratings. Applies prioritized fixes on request.
-  Triggers on: audit react code, fix react anti-patterns, review react hooks,
-  scan for react issues, check useEffect cleanup, fix memory leaks in react.
+name: react-fixer
+description: "Audits React codebases for anti-patterns (useEffect misuse, missing cleanup, stale closures, derived-state-in-effects, memory leaks) and produces a scored gap analysis table with severity ratings. Applies prioritized fixes on request. Triggers on: audit react code, fix react anti-patterns, review react hooks, scan for react issues, check useEffect cleanup, fix memory leaks in react."
 ---
 
 # Fixing React Anti-Patterns

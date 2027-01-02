@@ -1,8 +1,6 @@
 ---
 name: rainmaking-strategy
-description: |
-  Design business development.
-  TRIGGERS - Use when user needs help with rainmaking-strategy related tasks.
+description: Design business development. TRIGGERS - Use when user needs help with rainmaking-strategy related tasks.
 category: Professional Services
 version: 1.0
 ---

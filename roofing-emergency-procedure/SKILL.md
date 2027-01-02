@@ -1,8 +1,6 @@
 ---
 name: roofing-emergency-procedure
-description: |
-  Respond to emergencies in rooftops and construction sites calmly, in role and in the right order.
-  TRIGGERS - Use when a roofer needs a emergency response procedure for homeowners, builders and property managers in rooftops and construction sites.
+description: Respond to emergencies in rooftops and construction sites calmly, in role and in the right order. TRIGGERS - Use when a roofer needs a emergency response procedure for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

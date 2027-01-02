@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a secondary science teacher.
-  TRIGGERS - Use when a secondary science teacher needs a metrics & outcomes review for secondary school students in a school science department and laboratories.
+description: Track, interpret and act on the outcome metrics that matter for a secondary science teacher. TRIGGERS - Use when a secondary science teacher needs a metrics & outcomes review for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

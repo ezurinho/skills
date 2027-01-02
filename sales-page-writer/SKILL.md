@@ -1,8 +1,6 @@
 ---
 name: sales-page-writer
-description: |
-  Write long-form sales pages with persuasion.
-  TRIGGERS - Use when user needs help with sales-page-writer related tasks.
+description: Write long-form sales pages with persuasion. TRIGGERS - Use when user needs help with sales-page-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

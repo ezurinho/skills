@@ -2,7 +2,7 @@
 name: referral-viral-loops
 description: "Build referral mechanics with dual-sided rewards, unique tracking links, viral coefficient optimization, and anti-fraud controls for referral abuse"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [referral, viral, word-of-mouth]

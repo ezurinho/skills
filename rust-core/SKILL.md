@@ -1,10 +1,6 @@
 ---
 name: rust-core
-description: >
-  Use when writing, reviewing, or refactoring Rust code. Covers ownership,
-  borrowing, error handling, async patterns, API design, memory optimization,
-  performance, testing, and common anti-patterns. Targets Rust 1.80+ and
-  Edition 2024. Invoke with /rust-core.
+description: Use when writing, reviewing, or refactoring Rust code. Covers ownership, borrowing, error handling, async patterns, API design, memory optimization, performance, testing, and common anti-patterns. Targets Rust 1.80+ and Edition 2024. Invoke with /rust-core.
 metadata:
   author: mte90
   version: "2.0.0"

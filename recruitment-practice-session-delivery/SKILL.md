@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for employers and job candidates in recruitment agencies and client sites.
-  TRIGGERS - Use when a recruitment consultant needs a session delivery guide for employers and job candidates in recruitment agencies and client sites.
+description: Prepare for and deliver a professional session or appointment for employers and job candidates in recruitment agencies and client sites. TRIGGERS - Use when a recruitment consultant needs a session delivery guide for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

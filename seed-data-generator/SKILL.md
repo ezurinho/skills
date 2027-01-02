@@ -1,8 +1,6 @@
 ---
 name: seed-data-generator
-description: |
-  Generate seed data for development and testing.
-  TRIGGERS - Use when user needs help with seed-data-generator related tasks.
+description: Generate seed data for development and testing. TRIGGERS - Use when user needs help with seed-data-generator related tasks.
 category: Development
 version: 1.0
 ---

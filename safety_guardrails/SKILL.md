@@ -1,5 +1,5 @@
 ---
-name: safety-guardrails
+name: safety_guardrails
 version: "1.0"
 description: SQL safety rules, blocked patterns, and refusal templates
 activation_conditions: [validator, intent_classifier, sql_builder]

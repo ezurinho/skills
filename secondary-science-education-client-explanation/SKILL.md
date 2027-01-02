@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-client-explanation
-description: |
-  Explain complex secondary science teacher matters to secondary school students in plain, honest language.
-  TRIGGERS - Use when a secondary science teacher needs a client explanation & communication guide for secondary school students in a school science department and laboratories.
+description: Explain complex secondary science teacher matters to secondary school students in plain, honest language. TRIGGERS - Use when a secondary science teacher needs a client explanation & communication guide for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

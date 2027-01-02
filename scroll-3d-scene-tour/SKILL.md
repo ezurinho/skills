@@ -1,7 +1,6 @@
 ---
 name: scroll-3d-scene-tour
-description: >-
-  Turn any Three.js 3D scene into an editorial scroll-driven multi-chapter tour where scrolling smoothly glides the camera through distinct parts of the scene with per-chapter focal lengths, shallow-focus depth-of-field, continuous time-of-day mood morphing, alternating frosted glass cards, vertical chapter rail, and instant Free Orbit handoff. Use when the user asks to scroll through different parts of a 3D site, add scrollytelling camera chapters to a 3D scene, or shift lighting/time-of-day as you scroll.
+description: Turn any Three.js 3D scene into an editorial scroll-driven multi-chapter tour where scrolling smoothly glides the camera through distinct parts of the scene with per-chapter focal lengths, shallow-focus depth-of-field, continuous time-of-day mood morphing, alternating frosted glass cards, vertical chapter rail, and instant Free Orbit handoff. Use when the user asks to scroll through different parts of a 3D site, add scrollytelling camera chapters to a 3D scene, or shift lighting/time-of-day as you scroll.
 ---
 
 # Scroll 3D Scene Tour

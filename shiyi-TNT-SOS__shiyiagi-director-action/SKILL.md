@@ -1,5 +1,5 @@
 ---
-name: shiyiagi-director-action
+name: shiyi-TNT-SOS__shiyiagi-director-action
 description: 动作片/打斗类 AI 视频导演提示词封装。当用户要做「武打、格斗、战斗、动作戏、奇幻武侠、超现实打斗、一对多、围攻、混战、枪战、地面技」的镜头化呈现，需要把连续打斗拆成可生成的镜头、处理力度与打击感、并把「长镜头/满屏/帅气/炸裂/透视/冲击帧/瞬移/连闪/升格」这类观感词翻译成可执行镜头元件时使用。触发词包括「打斗」「动作片」「武打」「格斗」「战斗分镜」「动作导演」「炸裂」「冲击帧」「帅气打斗」「瞬移」「闪现」「分身」「连续瞬身」「超高速」「升格」「慢动作」「超能力打斗」「一个打三个」「围攻」「混战」「一打多」「枪战」「擒拿」「地面技」。注意：品牌形象片走 shiyiagi-director-ad-tvc；剧情带货走 shiyiagi-director-story-selling；叙事/故事类走 shiyiagi-director-film。
 author: 十一AGI
 version: 1.8.0

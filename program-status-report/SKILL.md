@@ -1,12 +1,6 @@
 ---
 name: program-status-report
-description: >
-  Write a structured weekly or bi-weekly program status report for stakeholders.
-  Use when the user says "write a status report", "program update", "stakeholder
-  update", "weekly status", "RAG status", "program health report", "what do I send
-  to leadership", "write the update for [program]", or needs to communicate delivery
-  progress - even if they don't explicitly say "status report". Produces a concise,
-  scannable report with RAG status, blockers, and decisions needed.
+description: Write a structured weekly or bi-weekly program status report for stakeholders. Use when the user says "write a status report", "program update", "stakeholder update", "weekly status", "RAG status", "program health report", "what do I send to leadership", "write the update for [program]", or needs to communicate delivery progress - even if they don't explicitly say "status report". Produces a concise, scannable report with RAG status, blockers, and decisions needed.
 ---
 
 ## Overview

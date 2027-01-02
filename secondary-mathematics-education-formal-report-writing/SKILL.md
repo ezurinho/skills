@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-formal-report-writing
-description: |
-  Write formal reports as a secondary mathematics teacher that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a secondary mathematics teacher needs a formal report writing for secondary school students and their parents in a secondary school mathematics department.
+description: Write formal reports as a secondary mathematics teacher that stand up to scrutiny from any reader. TRIGGERS - Use when a secondary mathematics teacher needs a formal report writing for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

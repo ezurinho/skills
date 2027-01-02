@@ -1,16 +1,6 @@
 ---
 name: rust-audit-prep
-description: >
-  Prepare Solana/Rust projects for a security audit — test coverage analysis, Rust doc-comment checks,
-  code hygiene sweeps, dependency health verification, compute-unit optimization tips, and best-practice enforcement.
-  Supports both Anchor-based and native solana_program Rust programs.
-  Generates a scored Audit Readiness Report.
-  Use this skill whenever someone mentions "prepare for audit", "audit readiness", "pre-audit check",
-  "audit prep", "get ready for audit", "test coverage", "doc check", or any request to clean up
-  a Solana/Rust codebase before an external security review. Also trigger when a developer asks for help
-  improving test coverage, checking documentation completeness, or reviewing code quality on a Solana project —
-  even if they don't explicitly mention "audit". Also trigger for Anchor projects, Solana programs,
-  or any Rust on-chain program targeting BPF/SBF.
+description: Prepare Solana/Rust projects for a security audit — test coverage analysis, Rust doc-comment checks, code hygiene sweeps, dependency health verification, compute-unit optimization tips, and best-practice enforcement. Supports both Anchor-based and native solana_program Rust programs. Generates a scored Audit Readiness Report. Use this skill whenever someone mentions "prepare for audit", "audit readiness", "pre-audit check", "audit prep", "get ready for audit", "test coverage", "doc check", or any request to clean up a Solana/Rust codebase before an external security review. Also trigger when a developer asks for help improving test coverage, checking documentation completeness, or reviewing code quality on a Solana project — even if they don't explicitly mention "audit". Also trigger for Anchor projects, Solana programs, or any Rust on-chain program targeting BPF/SBF.
 ---
 
 # Solana / Rust Audit Preparation

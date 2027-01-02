@@ -1,7 +1,6 @@
 ---
 name: recurring-tasks
-description: >-
-  Use when the user asks to set up or manage a recurring AI job. Do not use for one-off commands or generic scheduler questions.
+description: Use when the user asks to set up or manage a recurring AI job. Do not use for one-off commands or generic scheduler questions.
 ---
 
 

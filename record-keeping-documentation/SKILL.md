@@ -1,7 +1,6 @@
 ---
 name: record-keeping-documentation
-description: >-
-  Personal record-keeping and documentation practices for legal protection and life management. Use when someone needs to organize vital documents, track work hours, document workplace issues, keep medical records, or build a paper trail for any dispute.
+description: Personal record-keeping and documentation practices for legal protection and life management. Use when someone needs to organize vital documents, track work hours, document workplace issues, keep medical records, or build a paper trail for any dispute.
 metadata:
   category: rights
   tagline: >-

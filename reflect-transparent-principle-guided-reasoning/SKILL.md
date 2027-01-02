@@ -1,12 +1,6 @@
 ---
 name: "reflect-transparent-principle-guided-reasoning"
-description: >
-  Apply the REFLECT constitutional alignment framework to enforce user-defined principles on LLM outputs
-  through a multi-stage pipeline: constitution-conditioned generation, self-evaluation with Likert scoring,
-  self-critique, and principled revision. Use this skill when asked to:
-  "align output to these principles", "apply constitutional review to this response",
-  "reflect on whether this follows our guidelines", "enforce these coding standards on generated code",
-  "review this output against our policy", "run a principled critique and revision pass".
+description: "Apply the REFLECT constitutional alignment framework to enforce user-defined principles on LLM outputs through a multi-stage pipeline: constitution-conditioned generation, self-evaluation with Likert scoring, self-critique, and principled revision. Use this skill when asked to: \"align output to these principles\", \"apply constitutional review to this response\", \"reflect on whether this follows our guidelines\", \"enforce these coding standards on generated code\", \"review this output against our policy\", \"run a principled critique and revision pass\"."
 ---
 
 # REFLECT: Transparent Principle-Guided Reasoning for Constitutional Alignment

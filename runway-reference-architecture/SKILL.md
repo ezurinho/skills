@@ -1,7 +1,6 @@
 ---
 name: runway-reference-architecture
-description: >-
-  Design a Runway integration that separates admission, provider execution, reconciliation, media storage, and governance. Use when reviewing system boundaries. Trigger with: "Runway architecture", "design Runway service", "Runway production topology".
+description: "Design a Runway integration that separates admission, provider execution, reconciliation, media storage, and governance. Use when reviewing system boundaries. Trigger with: \"Runway architecture\", \"design Runway service\", \"Runway production topology\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[system-and-scale]'

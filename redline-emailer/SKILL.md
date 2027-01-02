@@ -1,16 +1,6 @@
 ---
 name: redline-emailer
-description: >
-  Translates contract redlines into client-ready or opposing-counsel emails.
-  Accepts three input modes: (1) a .docx with tracked changes, (2) a redlined
-  PDF with strikethrough/underline formatting, or (3) a verbal description of
-  changes. Produces a copy-paste-ready email, tone-matched to the recipient:
-  plain-English for own clients, professional legal cover for opposing counsel.
-  Use when the attorney says "write the redline email", "summarize these changes
-  for the client", "draft a cover email for the redline", "explain these edits
-  to opposing counsel", or "turn this redline into an email". Do NOT use for
-  drafting contracts or generating redlines — use the relevant drafter skill.
-  Do NOT use for diffing two clean (non-redlined) document versions.
+description: "Translates contract redlines into client-ready or opposing-counsel emails. Accepts three input modes: (1) a .docx with tracked changes, (2) a redlined PDF with strikethrough/underline formatting, or (3) a verbal description of changes. Produces a copy-paste-ready email, tone-matched to the recipient: plain-English for own clients, professional legal cover for opposing counsel. Use when the attorney says \"write the redline email\", \"summarize these changes for the client\", \"draft a cover email for the redline\", \"explain these edits to opposing counsel\", or \"turn this redline into an email\". Do NOT use for drafting contracts or generating redlines — use the relevant drafter skill. Do NOT use for diffing two clean (non-redlined) document versions."
 ---
 
 ## Input Modes

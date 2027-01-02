@@ -1,13 +1,6 @@
 ---
 name: rhdh-backport
-description: >
-  Automate the RHDH plugin backport process from PR cherry-pick to changelog.
-  Handles: cherry-pick with AI conflict resolution, PR creation,
-  CI monitoring, auto-merge, Version Packages detection, and overlays update.
-  Pre-2.1: release-X.Y/{plugin} per-plugin branches. 2.1+: unified release-X.Y branch.
-  Accepts a release version and PR number/URL. Auto-detects plugin from PR files.
-  Modes: auto (full workflow), create (PR only, stops for review), finish (after manual merge).
-  Use when you need to backport changes to a release branch (e.g., "backport PR #3456 to 1.10").
+description: "Automate the RHDH plugin backport process from PR cherry-pick to changelog. Handles: cherry-pick with AI conflict resolution, PR creation, CI monitoring, auto-merge, Version Packages detection, and overlays update. Pre-2.1: release-X.Y/{plugin} per-plugin branches. 2.1+: unified release-X.Y branch. Accepts a release version and PR number/URL. Auto-detects plugin from PR files. Modes: auto (full workflow), create (PR only, stops for review), finish (after manual merge). Use when you need to backport changes to a release branch (e.g., \"backport PR #3456 to 1.10\")."
 ---
 
 <essential_principles>

@@ -1,5 +1,5 @@
 ---
-name: sales-closer
+name: sales.closer
 description: Use when the user needs to finalize a deal, handle tough objections, or create a "Mutual Action Plan" to close a sale.
 ---
 

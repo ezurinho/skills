@@ -1,8 +1,6 @@
 ---
 name: service-mesh-setup
-description: |
-  Set up service mesh for microservices.
-  TRIGGERS - Use when user needs help with service-mesh-setup related tasks.
+description: Set up service mesh for microservices. TRIGGERS - Use when user needs help with service-mesh-setup related tasks.
 category: Development
 version: 1.0
 ---

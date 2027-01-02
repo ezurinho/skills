@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-formal-report-writing
-description: |
-  Write formal reports as a secondary science teacher that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a secondary science teacher needs a formal report writing for secondary school students in a school science department and laboratories.
+description: Write formal reports as a secondary science teacher that stand up to scrutiny from any reader. TRIGGERS - Use when a secondary science teacher needs a formal report writing for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

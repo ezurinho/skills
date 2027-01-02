@@ -1,7 +1,6 @@
 ---
 name: repository-readiness
-description: >-
-  Assess whether humans or coding agents can perform specified engineering operations across software repositories. Use for clean workspace qualification, repository readiness audits, remediation histories, cross-repository reassessment and portfolio comparisons. Do not use for designing a harness, reviewing an individual patch, granting authority or deciding a production launch.
+description: Assess whether humans or coding agents can perform specified engineering operations across software repositories. Use for clean workspace qualification, repository readiness audits, remediation histories, cross-repository reassessment and portfolio comparisons. Do not use for designing a harness, reviewing an individual patch, granting authority or deciding a production launch.
 metadata:
   source: Magnus Hedemark, Repository Readiness for Autonomous Software Engineering, expanded edition 2 (2026)
 ---

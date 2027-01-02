@@ -1,8 +1,6 @@
 ---
 name: sales-champion-builder
-description: |
-  Build internal champion development strategies.
-  TRIGGERS - Use when user needs help with sales-champion-builder related tasks.
+description: Build internal champion development strategies. TRIGGERS - Use when user needs help with sales-champion-builder related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

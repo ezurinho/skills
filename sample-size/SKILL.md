@@ -1,5 +1,5 @@
 ---
-name: bio-experimental-design-sample-size
+name: sample-size
 description: Estimates required sample sizes for differential expression, ChIP-seq, methylation, and proteomics studies. Use when budgeting experiments, writing grant proposals, or determining minimum replicates needed to achieve statistical significance for expected effect sizes.
 tool_type: r
 primary_tool: ssizeRNA

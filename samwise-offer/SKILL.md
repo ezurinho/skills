@@ -1,9 +1,6 @@
 ---
 name: samwise-offer
-description: >-
-  Samwise's weekly offer. Takes a cheap read-only look at new PRs in the repos
-  Samwise gardens since the last offer, and offers a gardening pass if it spotted
-  weeds. Use for /samwise-offer and the weekly T3 scheduled run.
+description: Samwise's weekly offer. Takes a cheap read-only look at new PRs in the repos Samwise gardens since the last offer, and offers a gardening pass if it spotted weeds. Use for /samwise-offer and the weekly T3 scheduled run.
 ---
 # Samwise weekly offer
 

@@ -1,8 +1,6 @@
 ---
 name: production-schedule
-description: |
-  Create production schedules with capacity and sequencing.
-  TRIGGERS - Use when user needs help with production-schedule related tasks.
+description: Create production schedules with capacity and sequencing. TRIGGERS - Use when user needs help with production-schedule related tasks.
 category: Manufacturing
 version: 1.0
 ---

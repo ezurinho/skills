@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-copy-sheet-for-new-month
+name: recipe-copy-sheet-for-new-month
 description: "Duplicate a Google Sheets template tab for a new month of tracking."
 metadata:
   version: 0.22.5

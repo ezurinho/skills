@@ -1,8 +1,6 @@
 ---
 name: self-publishing-guide
-description: |
-  Guide self-publishing.
-  TRIGGERS - Use when user needs help with self-publishing-guide related tasks.
+description: Guide self-publishing. TRIGGERS - Use when user needs help with self-publishing-guide related tasks.
 category: Publishing
 version: 1.0
 ---

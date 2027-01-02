@@ -1,8 +1,6 @@
 ---
 name: program-review-template
-description: |
-  Create program review templates.
-  TRIGGERS - Use when user needs help with program-review-template related tasks.
+description: Create program review templates. TRIGGERS - Use when user needs help with program-review-template related tasks.
 category: Education
 version: 1.0
 ---

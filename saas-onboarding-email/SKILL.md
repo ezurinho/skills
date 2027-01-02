@@ -1,8 +1,6 @@
 ---
 name: saas-onboarding-email
-description: |
-  Create SaaS onboarding email sequences that drive activation and reduce churn.
-  TRIGGERS - Use when user needs help with saas-onboarding-email related tasks.
+description: Create SaaS onboarding email sequences that drive activation and reduce churn. TRIGGERS - Use when user needs help with saas-onboarding-email related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: real-estate-blog
-description: |
-  Write real estate blog posts for SEO and leads.
-  TRIGGERS - Use when user needs help with real-estate-blog related tasks.
+description: Write real estate blog posts for SEO and leads. TRIGGERS - Use when user needs help with real-estate-blog related tasks.
 category: Real Estate
 version: 1.0
 ---

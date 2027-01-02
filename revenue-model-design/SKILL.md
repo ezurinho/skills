@@ -1,8 +1,6 @@
 ---
 name: revenue-model-design
-description: |
-  Design revenue models with optimization.
-  TRIGGERS - Use when user needs help with revenue-model-design related tasks.
+description: Design revenue models with optimization. TRIGGERS - Use when user needs help with revenue-model-design related tasks.
 category: Consulting
 version: 1.0
 ---

@@ -1,17 +1,6 @@
 ---
 name: pull-request-workflow
-description: >-
-  Prepare, open, shepherd and land a code change through review: scoping a
-  pull/merge request to one reviewable purpose, writing a description that
-  explains why, self-reviewing before asking others, stacking dependent
-  changes, responding to review feedback, keeping CI green and trustworthy,
-  choosing a merge strategy (merge, squash, rebase), and cleaning up after.
-  Use when the user says "open a PR", "write the PR description", "split this
-  into smaller PRs", "address the review comments", "CI is failing on my PR",
-  "how should I merge this", or asks how to get a change landed. Includes the
-  rule never to force-push or rewrite a shared branch without consent. Not for
-  reviewing someone else's change (code-review) or general branching and
-  history mechanics (git-workflow).
+description: "Prepare, open, shepherd and land a code change through review: scoping a pull/merge request to one reviewable purpose, writing a description that explains why, self-reviewing before asking others, stacking dependent changes, responding to review feedback, keeping CI green and trustworthy, choosing a merge strategy (merge, squash, rebase), and cleaning up after. Use when the user says \"open a PR\", \"write the PR description\", \"split this into smaller PRs\", \"address the review comments\", \"CI is failing on my PR\", \"how should I merge this\", or asks how to get a change landed. Includes the rule never to force-push or rewrite a shared branch without consent. Not for reviewing someone else's change (code-review) or general branching and history mechanics (git-workflow)."
 metadata:
   category: quality
   related: code-review, git-workflow, ci-cd-pipelines, release-management, technical-writing, verify-before-done, testing-strategy, plan-and-decompose

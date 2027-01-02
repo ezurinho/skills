@@ -1,9 +1,6 @@
 ---
 name: refactor-simplify
-description: >
-  Reduce complexity, eliminate anti-patterns, and improve structural clarity in existing code.
-  Use when requesting "clean up this", "make it more readable", or "reduce cyclomatic complexity".
-  Do NOT use for feature additions, security hardening, or performance profiling without explicit refactoring scope.
+description: Reduce complexity, eliminate anti-patterns, and improve structural clarity in existing code. Use when requesting "clean up this", "make it more readable", or "reduce cyclomatic complexity". Do NOT use for feature additions, security hardening, or performance profiling without explicit refactoring scope.
 version: "1.0"
 tags: [refactoring, clean-code, complexity, maintainability]
 context_priority: high

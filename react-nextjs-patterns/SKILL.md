@@ -1,12 +1,6 @@
 ---
 name: react-nextjs-patterns
-description: >-
-  Unified React and Next.js engineering suite: performance rules, composition
-  patterns, state management, App Router architecture, Turbopack, and native
-  View Transitions. Use when writing, reviewing, refactoring, or debugging
-  React/Next.js code, choosing state management, optimizing rendering or bundle
-  size, or adding route/shared-element transitions. 中文：React/Next.js 性能优化、
-  组件组合、状态管理、App Router、Turbopack 与页面过渡动画时使用。
+description: "Unified React and Next.js engineering suite: performance rules, composition patterns, state management, App Router architecture, Turbopack, and native View Transitions. Use when writing, reviewing, refactoring, or debugging React/Next.js code, choosing state management, optimizing rendering or bundle size, or adding route/shared-element transitions. 中文：React/Next.js 性能优化、 组件组合、状态管理、App Router、Turbopack 与页面过渡动画时使用。"
 version: "2.0.0"
 metadata:
   domain: "react-nextjs-patterns"

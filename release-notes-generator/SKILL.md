@@ -1,15 +1,9 @@
 ---
 name: release-notes-generator
-description: 'Generate release notes generator operations. Auto-activating skill for
-  DevOps Basics.
+description: "'Generate release notes generator operations. Auto-activating skill for DevOps Basics. Triggers on: release notes generator, release notes generator Part of the DevOps Basics skill category. Use when working with release notes generator functionality. Trigger with phrases like \"release notes generator\", \"release generator\", \"release\". '"
 
-  Triggers on: release notes generator, release notes generator
 
-  Part of the DevOps Basics skill category. Use when working with release notes generator
-  functionality. Trigger with phrases like "release notes generator", "release generator",
-  "release".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: DEV-064-rbac-policy-writer
+name: rbac-policy-writer
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

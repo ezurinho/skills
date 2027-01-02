@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-quality-audit
-description: |
-  Audit the quality of restaurant manager work in restaurants and cafes and drive measurable improvement.
-  TRIGGERS - Use when a restaurant manager needs a quality audit for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Audit the quality of restaurant manager work in restaurants and cafes and drive measurable improvement. TRIGGERS - Use when a restaurant manager needs a quality audit for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

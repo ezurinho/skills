@@ -1,14 +1,7 @@
 ---
 name: route-contract-drafting
 version: 0.1.0
-description: >
-  Pick the right LLM for CONTRACT DRAFTING — generating, redlining, or rewriting contract
-  language from instructions. Vendor-neutral routing grounded in mid-2026 legal benchmarks
-  (legalbenchmarks.ai Contract Drafting). Asks up to 4 quick questions (cost, speed, accuracy/
-  stakes, privacy/jurisdiction/language), then recommends a primary model + fallback + what to
-  avoid + what a human must verify. Use when someone asks "which model should I use to draft
-  this clause/agreement", "best AI for drafting contracts", "route this drafting task", or is
-  about to generate/redline contract text and hasn't fixed a model.
+description: Pick the right LLM for CONTRACT DRAFTING — generating, redlining, or rewriting contract language from instructions. Vendor-neutral routing grounded in mid-2026 legal benchmarks (legalbenchmarks.ai Contract Drafting). Asks up to 4 quick questions (cost, speed, accuracy/ stakes, privacy/jurisdiction/language), then recommends a primary model + fallback + what to avoid + what a human must verify. Use when someone asks "which model should I use to draft this clause/agreement", "best AI for drafting contracts", "route this drafting task", or is about to generate/redline contract text and hasn't fixed a model.
 triggers:
   - which model should I use to draft this clause or agreement
   - best AI for drafting contracts

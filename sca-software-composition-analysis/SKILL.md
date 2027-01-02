@@ -1,5 +1,5 @@
 ---
-name: SEC-049-sca-software-composition-analysis
+name: sca-software-composition-analysis
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

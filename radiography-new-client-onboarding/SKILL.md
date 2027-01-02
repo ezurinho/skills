@@ -1,8 +1,6 @@
 ---
 name: radiography-new-client-onboarding
-description: |
-  Onboard patients attending for medical imaging smoothly into a diagnostic radiographer's service in an imaging department.
-  TRIGGERS - Use when a diagnostic radiographer needs a new client onboarding pack for patients attending for medical imaging in an imaging department.
+description: Onboard patients attending for medical imaging smoothly into a diagnostic radiographer's service in an imaging department. TRIGGERS - Use when a diagnostic radiographer needs a new client onboarding pack for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

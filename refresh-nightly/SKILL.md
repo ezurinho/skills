@@ -1,10 +1,6 @@
 ---
 name: refresh-nightly
-description: >-
-  Update main or master, rebase the current branch on top of it, resolve any
-  merge conflicts, force-push the rebased branch, and bundle the macOS app on
-  the nightly channel. Use when the user asks to refresh nightly, rebase onto
-  main/master and rebuild nightly, or invoke the refresh-nightly skill.
+description: Update main or master, rebase the current branch on top of it, resolve any merge conflicts, force-push the rebased branch, and bundle the macOS app on the nightly channel. Use when the user asks to refresh nightly, rebase onto main/master and rebuild nightly, or invoke the refresh-nightly skill.
 ---
 
 # Refresh Nightly

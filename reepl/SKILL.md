@@ -1,5 +1,5 @@
 ---
-name: LinkedIn Content Creation Skill by Reepl
+name: reepl
 description: Manage your LinkedIn presence with Reepl -- create drafts, publish and schedule posts, manage contacts and collections, generate AI images, create carousels, post to Twitter/X, and maintain your voice profile. Requires a Reepl account (reepl.io).
 homepage: https://reepl.io
 metadata: {"openclaw":{"requires":{"env":["REEPL_MCP_KEY"]},"primaryEnv":"REEPL_MCP_KEY"}}

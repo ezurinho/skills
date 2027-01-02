@@ -1,11 +1,6 @@
 ---
 name: se-locator-strategist
-description: >-
-  Recommends and repairs Selenium locator strategy — replaces brittle absolute
-  XPath with By.id, By.cssSelector, or Selenium 4 relative locators, and explains
-  the trade-offs. Use when an SDET says "this XPath keeps breaking", "make this
-  locator more stable", "why is my locator flaky", "convert this XPath to CSS", or
-  pastes selectors to harden. Produces proposals the engineer must verify in the DOM.
+description: Recommends and repairs Selenium locator strategy — replaces brittle absolute XPath with By.id, By.cssSelector, or Selenium 4 relative locators, and explains the trade-offs. Use when an SDET says "this XPath keeps breaking", "make this locator more stable", "why is my locator flaky", "convert this XPath to CSS", or pastes selectors to harden. Produces proposals the engineer must verify in the DOM.
 license: MIT
 metadata:
   author: TheTestingAcademy

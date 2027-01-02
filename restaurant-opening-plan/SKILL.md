@@ -1,8 +1,6 @@
 ---
 name: restaurant-opening-plan
-description: |
-  Plan new restaurant openings.
-  TRIGGERS - Use when user needs help with restaurant-opening-plan related tasks.
+description: Plan new restaurant openings. TRIGGERS - Use when user needs help with restaurant-opening-plan related tasks.
 category: Hospitality
 version: 1.0
 ---

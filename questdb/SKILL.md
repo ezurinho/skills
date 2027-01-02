@@ -1,17 +1,6 @@
 ---
 name: questdb
-description: >
-  Use this skill whenever working with QuestDB, the high-performance
-  time-series database. Trigger on any mention of QuestDB, time-series SQL
-  with SAMPLE BY, LATEST ON, ASOF/HORIZON/WINDOW/LATERAL JOIN, TICK interval
-  syntax, materialized or live views, DEDUP, TTL or storage policies,
-  ingestion or querying with the QuestDB clients (QWP over WebSocket, ILP,
-  PGWire, REST) in Python, Java, Go, Rust, C/C++, .NET, Node.js, Ruby or the
-  browser, building dashboards in the QuestDB Web Console through its MCP
-  server, Grafana on QuestDB, order book or market data analytics, or
-  monitoring a QuestDB instance with sys.metrics. QuestDB extends SQL with
-  time-series keywords and standard PostgreSQL patterns often fail, so read
-  this skill before writing QuestDB SQL or client code.
+description: Use this skill whenever working with QuestDB, the high-performance time-series database. Trigger on any mention of QuestDB, time-series SQL with SAMPLE BY, LATEST ON, ASOF/HORIZON/WINDOW/LATERAL JOIN, TICK interval syntax, materialized or live views, DEDUP, TTL or storage policies, ingestion or querying with the QuestDB clients (QWP over WebSocket, ILP, PGWire, REST) in Python, Java, Go, Rust, C/C++, .NET, Node.js, Ruby or the browser, building dashboards in the QuestDB Web Console through its MCP server, Grafana on QuestDB, order book or market data analytics, or monitoring a QuestDB instance with sys.metrics. QuestDB extends SQL with time-series keywords and standard PostgreSQL patterns often fail, so read this skill before writing QuestDB SQL or client code.
 metadata:
   version: "2026.12.21"
 ---

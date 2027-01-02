@@ -1,8 +1,6 @@
 ---
 name: public-relations-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a public relations consultant.
-  TRIGGERS - Use when a public relations consultant needs a metrics & outcomes review for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Track, interpret and act on the outcome metrics that matter for a public relations consultant. TRIGGERS - Use when a public relations consultant needs a metrics & outcomes review for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

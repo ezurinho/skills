@@ -1,8 +1,6 @@
 ---
 name: radiology-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe radiologist practice.
-  TRIGGERS - Use when a radiologist needs a mentoring & training junior staff for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Train and mentor junior colleagues toward competent, safe radiologist practice. TRIGGERS - Use when a radiologist needs a mentoring & training junior staff for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

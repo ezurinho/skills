@@ -1,8 +1,6 @@
 ---
 name: roofing-new-client-onboarding
-description: |
-  Onboard homeowners, builders and property managers smoothly into a roofer's service in rooftops and construction sites.
-  TRIGGERS - Use when a roofer needs a new client onboarding pack for homeowners, builders and property managers in rooftops and construction sites.
+description: Onboard homeowners, builders and property managers smoothly into a roofer's service in rooftops and construction sites. TRIGGERS - Use when a roofer needs a new client onboarding pack for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

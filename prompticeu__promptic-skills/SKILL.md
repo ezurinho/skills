@@ -1,5 +1,5 @@
 ---
-name: promptic
+name: prompticeu__promptic-skills
 description: Integrate the Promptic Python SDK for LLM observability, tracing, prompt evaluation and optimization, datasets, and Agent Optimization. Use when code imports `promptic_sdk`; when the user asks to trace, evaluate, optimize, benchmark, or deploy an agent or prompt; when running an agent externally and submitting predictions, files, or traces for scoring; or when the user wants Promptic to optimize an Agent automatically with billed Auto Engineer optimization runs. Also use for OpenTelemetry-based LLM, architecture, workflow, and semantic parent/child tracing, canonical datasets, or programmatic AI Component management.
 ---
 

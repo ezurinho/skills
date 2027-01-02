@@ -1,8 +1,6 @@
 ---
 name: real-estate-negotiation
-description: |
-  Guide real estate negotiations.
-  TRIGGERS - Use when user needs help with real-estate-negotiation related tasks.
+description: Guide real estate negotiations. TRIGGERS - Use when user needs help with real-estate-negotiation related tasks.
 category: Real Estate
 version: 1.0
 ---

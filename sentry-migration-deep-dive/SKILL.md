@@ -1,17 +1,11 @@
 ---
 name: sentry-migration-deep-dive
-description: 'Migrate to Sentry from other error tracking tools like Rollbar, Bugsnag,
-  or New Relic.
+description: "'Migrate to Sentry from other error tracking tools like Rollbar, Bugsnag, or New Relic. Use when replacing an existing error tracker with Sentry, running tools in parallel during a transition, or mapping API calls between providers. Trigger with phrases like \"migrate to sentry\", \"switch from rollbar to sentry\", \"replace bugsnag with sentry\", \"sentry migration plan\". '"
 
-  Use when replacing an existing error tracker with Sentry, running tools in parallel
 
-  during a transition, or mapping API calls between providers.
 
-  Trigger with phrases like "migrate to sentry", "switch from rollbar to sentry",
 
-  "replace bugsnag with sentry", "sentry migration plan".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Bash(node:*), Grep, Glob
 version: 1.52.0
 license: MIT

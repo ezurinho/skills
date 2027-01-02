@@ -1,8 +1,6 @@
 ---
 name: public-safety-plan
-description: |
-  Create public safety plans with prevention.
-  TRIGGERS - Use when user needs help with public-safety-plan related tasks.
+description: Create public safety plans with prevention. TRIGGERS - Use when user needs help with public-safety-plan related tasks.
 category: Government
 version: 1.0
 ---

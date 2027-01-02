@@ -1,5 +1,5 @@
 ---
-name: EDU-023-role-play-scenario-designer
+name: role-play-scenario-designer
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

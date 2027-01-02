@@ -1,7 +1,6 @@
 ---
 name: scanning-codebase
-description: >-
-  Scans a Next.js directory to map out routes, components, and API endpoints into a structured JSON format. Use when analyzing a React/Next.js project for migration to understand its architecture and dependencies. Don't use for modifying code, running tests, or analyzing non-React codebases.
+description: Scans a Next.js directory to map out routes, components, and API endpoints into a structured JSON format. Use when analyzing a React/Next.js project for migration to understand its architecture and dependencies. Don't use for modifying code, running tests, or analyzing non-React codebases.
 ---
 
 # Scanning Codebase

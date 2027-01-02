@@ -1,13 +1,6 @@
 ---
-name: sam-voice
-description: >
-  Apply Sam Dumont's personal writing voice and style when drafting reports, blog posts, technical 
-  documentation, client communications, Slack messages, LinkedIn posts, or any written content.
-  Use this skill whenever Sam asks to write, draft, review, or improve text in his voice - 
-  including phrases like "write this for me", "draft a post", "in my style", "my voice",
-  "write a report", "blog post", "client email", "Slack message", or any content creation task 
-  where Sam's personal tone should come through. Also trigger when Sam asks to translate content
-  while maintaining his voice. Works in both English and French.
+name: sams-voice
+description: Apply Sam Dumont's personal writing voice and style when drafting reports, blog posts, technical documentation, client communications, Slack messages, LinkedIn posts, or any written content. Use this skill whenever Sam asks to write, draft, review, or improve text in his voice - including phrases like "write this for me", "draft a post", "in my style", "my voice", "write a report", "blog post", "client email", "Slack message", or any content creation task where Sam's personal tone should come through. Also trigger when Sam asks to translate content while maintaining his voice. Works in both English and French.
 ---
 
 # Sam Dumont - Writing Voice Guide

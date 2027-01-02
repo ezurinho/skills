@@ -1,14 +1,6 @@
 ---
 name: "redsage-cybersecurity-generalist"
-description: |
-  Apply RedSage's agentic augmentation methodology to cybersecurity assistance: structured threat analysis, vulnerability assessment, tool-command generation, and multi-turn security workflows grounded in MITRE ATT&CK, OWASP, CWE/CAPEC, and penetration testing frameworks.
-  Trigger phrases:
-  - "Analyze this CVE and map it to CWE/CAPEC"
-  - "Help me with penetration testing methodology"
-  - "Explain this MITRE ATT&CK technique"
-  - "Generate security tool commands for this scenario"
-  - "Assess this vulnerability and estimate CVSS"
-  - "Walk me through incident response for this alert"
+description: "Apply RedSage's agentic augmentation methodology to cybersecurity assistance: structured threat analysis, vulnerability assessment, tool-command generation, and multi-turn security workflows grounded in MITRE ATT&CK, OWASP, CWE/CAPEC, and penetration testing frameworks. Trigger phrases: - \"Analyze this CVE and map it to CWE/CAPEC\" - \"Help me with penetration testing methodology\" - \"Explain this MITRE ATT&CK technique\" - \"Generate security tool commands for this scenario\" - \"Assess this vulnerability and estimate CVSS\" - \"Walk me through incident response for this alert\""
 ---
 
 # RedSage Cybersecurity Generalist

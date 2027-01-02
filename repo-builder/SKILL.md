@@ -1,12 +1,6 @@
 ---
-name: github-repo-structure-builder
-description: >
-  Scaffold, design, and output standardized GitHub repository directory structures
-  based on project type, language, or framework. Use when the user requests a new
-  repo layout, asks for best-practice folder organization, or needs essential
-  configuration files (.gitignore, CI/CD, docs, src, tests) generated.
-  Do NOT use for executing git commands, writing full application code, managing
-  remote repositories, or generating non-code documentation structures.
+name: repo-builder
+description: Scaffold, design, and output standardized GitHub repository directory structures based on project type, language, or framework. Use when the user requests a new repo layout, asks for best-practice folder organization, or needs essential configuration files (.gitignore, CI/CD, docs, src, tests) generated. Do NOT use for executing git commands, writing full application code, managing remote repositories, or generating non-code documentation structures.
 version: "1.0"
 tags:
   - github

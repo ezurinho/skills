@@ -1,8 +1,6 @@
 ---
 name: restaurant-sop
-description: |
-  Write restaurant standard operating procedures.
-  TRIGGERS - Use when user needs help with restaurant-sop related tasks.
+description: Write restaurant standard operating procedures. TRIGGERS - Use when user needs help with restaurant-sop related tasks.
 category: Food & Beverage
 version: 1.0
 ---

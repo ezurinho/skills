@@ -1,8 +1,6 @@
 ---
 name: sales-onboarding-plan
-description: |
-  Design sales team onboarding programs.
-  TRIGGERS - Use when user needs help with sales-onboarding-plan related tasks.
+description: Design sales team onboarding programs. TRIGGERS - Use when user needs help with sales-onboarding-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

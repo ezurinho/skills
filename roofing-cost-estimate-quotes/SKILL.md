@@ -1,8 +1,6 @@
 ---
 name: roofing-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a roofer.
-  TRIGGERS - Use when a roofer needs a cost estimates & quotes for homeowners, builders and property managers in rooftops and construction sites.
+description: Build transparent, defensible cost estimates and quotes as a roofer. TRIGGERS - Use when a roofer needs a cost estimates & quotes for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: DAT-045-schema-inference-engine
+name: schema-inference-engine
 description: "Generated Transformative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

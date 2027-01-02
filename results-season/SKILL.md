@@ -1,17 +1,7 @@
 ---
 name: results-season
-description: |
-  Reads the price reaction to quarterly results on NSE/BSE stocks. Picks the right reaction session
-  from the announcement time (same day for pre-market/market-hours, next NSE session for after-hours,
-  weekend or holiday releases), measures gap, close, close location, volume vs 50-day, ATR-normalised
-  move, 1-20 session follow-through and gap fill, grades it 0-100 (A-D) with visible weights, watches
-  weekly bars for a post-results drift entry or a failed reaction, ranks many events, and lists
-  positions whose results fall inside a holding window. results.py works offline from CSVs.
+description: "Reads the price reaction to quarterly results on NSE/BSE stocks. Picks the right reaction session from the announcement time (same day for pre-market/market-hours, next NSE session for after-hours, weekend or holiday releases), measures gap, close, close location, volume vs 50-day, ATR-normalised move, 1-20 session follow-through and gap fill, grades it 0-100 (A-D) with visible weights, watches weekly bars for a post-results drift entry or a failed reaction, ranks many events, and lists positions whose results fall inside a holding window. results.py works offline from CSVs. Use when the user asks: \"how did X react to results\", \"was that a good results reaction\", \"should I buy after the results gap\", \"post-earnings drift setup in X\", \"rank this quarter's results reactions\", \"did the gap fill\", \"which of my holdings report before I exit\", \"results calendar check\", or plans a swing trade during results season."
 
-  Use when the user asks: "how did X react to results", "was that a good results reaction", "should
-  I buy after the results gap", "post-earnings drift setup in X", "rank this quarter's results
-  reactions", "did the gap fill", "which of my holdings report before I exit", "results calendar
-  check", or plans a swing trade during results season.
 ---
 
 # Results Season (NSE/BSE)

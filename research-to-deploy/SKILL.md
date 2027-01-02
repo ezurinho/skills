@@ -1,11 +1,6 @@
 ---
 name: research-to-deploy
-description: >
-  Research current infrastructure documentation, generate reviewable deployment
-  configurations and runbooks, and execute scoped deployments when authorized.
-  Use when planning a cloud deployment or creating Terraform, container or
-  Kubernetes configurations. Trigger with "research and deploy", "create Terraform"
-  or "generate infrastructure configs".
+description: Research current infrastructure documentation, generate reviewable deployment configurations and runbooks, and execute scoped deployments when authorized. Use when planning a cloud deployment or creating Terraform, container or Kubernetes configurations. Trigger with "research and deploy", "create Terraform" or "generate infrastructure configs".
 allowed-tools: Read, Write, Edit, Bash(terraform:*), Bash(docker:*), Bash(kubectl:*),
   Glob, Grep, WebSearch, WebFetch
 version: 0.15.0

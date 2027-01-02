@@ -1,19 +1,6 @@
 ---
 name: rare-event-is
-description: >
-  Rare-event probability and tail-expectation estimation, all three attack routes:
-  control-based IS (variance minimization as stochastic optimal control; Markovian
-  projection or policy learning supplies the near-zero-variance tilt), heavy-tailed IS
-  (state-dependent mixtures where exponential tilting provably fails — single big
-  jump), and multilevel splitting/RESTART (no change of measure at all) — plus
-  efficiency-criteria gates (log-efficiency, bounded relative error) and
-  multilevel/multi-index wrapping. Use whenever crude Monte Carlo needs infeasible
-  sample sizes — "estimate P(failure) ~ 1e-6", "tail probability", "huge relative
-  error", "IS keeps blowing up", "exceedance", "heavy-tailed losses" — including
-  reliability, outage, and extreme-load questions. Owns RARE-EVENT ESTIMATOR DESIGN
-  only: NOT MLMC verification (numerical-vv), NOT posterior fitting
-  (bayesian-workflow), NOT experiment informativeness (bayesian-optimal-design), NOT
-  output CIs (simulation-output-analysis).
+description: "Rare-event probability and tail-expectation estimation, all three attack routes: control-based IS (variance minimization as stochastic optimal control; Markovian projection or policy learning supplies the near-zero-variance tilt), heavy-tailed IS (state-dependent mixtures where exponential tilting provably fails — single big jump), and multilevel splitting/RESTART (no change of measure at all) — plus efficiency-criteria gates (log-efficiency, bounded relative error) and multilevel/multi-index wrapping. Use whenever crude Monte Carlo needs infeasible sample sizes — \"estimate P(failure) ~ 1e-6\", \"tail probability\", \"huge relative error\", \"IS keeps blowing up\", \"exceedance\", \"heavy-tailed losses\" — including reliability, outage, and extreme-load questions. Owns RARE-EVENT ESTIMATOR DESIGN only: NOT MLMC verification (numerical-vv), NOT posterior fitting (bayesian-workflow), NOT experiment informativeness (bayesian-optimal-design), NOT output CIs (simulation-output-analysis)."
 compatibility: "Bundled scripts/is_demo.py (stdlib): Gaussian mean-shift IS with
   closed-form benchmark; verifies unbiasedness, variance reduction, and the
   control-error-costs-variance-not-bias invariant. Imports numerical-vv gates (incl.

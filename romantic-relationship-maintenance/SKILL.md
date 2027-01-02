@@ -1,7 +1,6 @@
 ---
 name: romantic-relationship-maintenance
-description: >-
-  Practical relationship maintenance for couples. Use when a relationship feels stale, tense, or on autopilot, when communication has broken down, or when someone wants to strengthen a partnership before it's in crisis.
+description: Practical relationship maintenance for couples. Use when a relationship feels stale, tense, or on autopilot, when communication has broken down, or when someone wants to strengthen a partnership before it's in crisis.
 metadata:
   category: life
   tagline: >-

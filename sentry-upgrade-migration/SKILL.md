@@ -1,16 +1,11 @@
 ---
 name: sentry-upgrade-migration
-description: 'Upgrade Sentry SDK versions and migrate breaking API changes.
+description: "'Upgrade Sentry SDK versions and migrate breaking API changes. Use when upgrading from Sentry v7 to v8, migrating Python SDK v1 to v2, replacing deprecated Hub/Transaction APIs, or running the migr8 codemod. Trigger: \"upgrade sentry\", \"sentry migration\", \"sentry breaking changes\", \"migrate sentry v7 to v8\", \"update sentry sdk\". '"
 
-  Use when upgrading from Sentry v7 to v8, migrating Python SDK v1 to v2,
 
-  replacing deprecated Hub/Transaction APIs, or running the migr8 codemod.
 
-  Trigger: "upgrade sentry", "sentry migration", "sentry breaking changes",
 
-  "migrate sentry v7 to v8", "update sentry sdk".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Bash(pip:*), Bash(node:*),
   Grep, Glob
 version: 1.52.0

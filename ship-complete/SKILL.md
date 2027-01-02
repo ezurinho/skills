@@ -1,17 +1,6 @@
 ---
 name: ship-complete
-description: >-
-  Build and finish a product or feature completely and correctly, so the human finds as few
-  problems as possible when they test it. Installs enforcement into the project (a stop-gate
-  hook that runs the touched packages' checks and rejects "done" without proof, a skeptical
-  verifier subagent, proof packs, a bug ledger), then runs the loop: interview, a brief whose
-  "Done when" lines use the user's words, a pick from 2-3 real samples, a plain list of what
-  can't be done yet, hour-sized slices proven on the real stack, a fresh verifier, a proof pack,
-  and every reported bug turned into a check first. Use whenever the user says "build this
-  app/feature end to end", "finish the product", "make it production ready", "ship it", "I keep
-  finding bugs", "it says done but it doesn't work", starts a long or multi-agent build, or asks
-  in Arabic («خلّص المشروع كامل», «ابنيلي … جاهز», «بدي ياه شغال مية بالمية»), even if they
-  never name this skill.
+description: "Build and finish a product or feature completely and correctly, so the human finds as few problems as possible when they test it. Installs enforcement into the project (a stop-gate hook that runs the touched packages' checks and rejects \"done\" without proof, a skeptical verifier subagent, proof packs, a bug ledger), then runs the loop: interview, a brief whose \"Done when\" lines use the user's words, a pick from 2-3 real samples, a plain list of what can't be done yet, hour-sized slices proven on the real stack, a fresh verifier, a proof pack, and every reported bug turned into a check first. Use whenever the user says \"build this app/feature end to end\", \"finish the product\", \"make it production ready\", \"ship it\", \"I keep finding bugs\", \"it says done but it doesn't work\", starts a long or multi-agent build, or asks in Arabic («خلّص المشروع كامل», «ابنيلي … جاهز», «بدي ياه شغال مية بالمية»), even if they never name this skill."
 license: MIT
 compatibility: Claude Code first (hooks, subagent). Codex, Cursor and Gemini CLI through Agent Skills. The installed gate needs git and Python 3.8+.
 metadata:

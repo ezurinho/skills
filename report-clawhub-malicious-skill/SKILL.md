@@ -1,12 +1,6 @@
 ---
 name: report-clawhub-malicious-skill
-description: >-
-  Use when a researcher, maintainer, or contributor found or suspects a
-  malicious skill on ClawHub and needs a private reporting workflow: opening a
-  GitHub private vulnerability report, preparing a proposal-only PR, creating
-  `proposals/<GHSA-ID>/clawscan.yml`, running ClawScan against the malicious
-  skill, and explaining what evidence belongs in private versus public
-  channels.
+description: "Use when a researcher, maintainer, or contributor found or suspects a malicious skill on ClawHub and needs a private reporting workflow: opening a GitHub private vulnerability report, preparing a proposal-only PR, creating `proposals/<GHSA-ID>/clawscan.yml`, running ClawScan against the malicious skill, and explaining what evidence belongs in private versus public channels."
 ---
 
 # Report ClawHub Malicious Skill

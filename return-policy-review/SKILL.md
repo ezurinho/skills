@@ -1,10 +1,6 @@
 ---
 name: return-policy-review
-description: >
-  RU-unique. Review политики возврата товара / услуги по ЗЗПП. Specifics:
-  ст.18 ЗЗПП (возврат при некачественном), ст.25 (обмен по non-quality
-  reasons — 14 дней), ст.26.1 (дистанционная продажа — 7 дней cooling-off),
-  ст.32 (отказ от услуги).
+description: "RU-unique. Review политики возврата товара / услуги по ЗЗПП. Specifics: ст.18 ЗЗПП (возврат при некачественном), ст.25 (обмен по non-quality reasons — 14 дней), ст.26.1 (дистанционная продажа — 7 дней cooling-off), ст.32 (отказ от услуги)."
 argument-hint: "[path к политике возврата]"
 user_invocable: true
 ported_at: 2026-05-20

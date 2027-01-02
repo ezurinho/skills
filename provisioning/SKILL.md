@@ -1,11 +1,6 @@
 ---
-name: cloud-provisioning
-description: >
-  Provision and operate Elastic Cloud infrastructure: create, connect to, update,
-  and delete Serverless projects (Elasticsearch, Observability, Security); manage
-  traffic filters (IP and AWS PrivateLink network security); and manage the lifecycle
-  of Elastic Cloud Hosted deployments. Use when creating or performing day-2 operations
-  on serverless projects or hosted deployments, or restricting their network access.
+name: provisioning
+description: "Provision and operate Elastic Cloud infrastructure: create, connect to, update, and delete Serverless projects (Elasticsearch, Observability, Security); manage traffic filters (IP and AWS PrivateLink network security); and manage the lifecycle of Elastic Cloud Hosted deployments. Use when creating or performing day-2 operations on serverless projects or hosted deployments, or restricting their network access."
 compatibility: >
   Requires the `elastic` CLI (>= 0.2) with `cloud serverless` and `cloud hosted` support
   and network access to the Elastic Cloud API (api.elastic-cloud.com). Serverless

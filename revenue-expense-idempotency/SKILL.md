@@ -1,11 +1,6 @@
 ---
 name: revenue-expense-idempotency
-description: >-
-  Idempotent create for xituan revenues/expenses (management books): bank-row
-  source_reference, source_type+source_id dedupe, expense bank_row / loan-from
-  expense source. Use when changing createRevenue/createExpense, ledger-intake
-  「创建收支」, RevenueEditModal/ExpenseEditModal initial source fields, or
-  epRevenueSourceType / epExpenseSourceType / ledger-book-idempotency.util.
+description: "Idempotent create for xituan revenues/expenses (management books): bank-row source_reference, source_type+source_id dedupe, expense bank_row / loan-from expense source. Use when changing createRevenue/createExpense, ledger-intake 「创建收支」, RevenueEditModal/ExpenseEditModal initial source fields, or epRevenueSourceType / epExpenseSourceType / ledger-book-idempotency.util."
 ---
 
 # Revenue / expense create idempotency

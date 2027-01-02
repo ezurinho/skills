@@ -1,16 +1,6 @@
 ---
 name: rhdh-rc-verify
-description: >-
-  Verifies a Red Hat Developer Hub release candidate end to end: parse the RC
-  announcement bot message, resolve every announced quay.io/rhdh digest and read
-  the RC Helm chart, classify which nightly Prow jobs actually tested that build,
-  list the required jobs still missing with ready /rhdh-prow-trigger inputs, check
-  the release plugin sanity and catalog index sanity runs, and drive the RC Helm
-  and Operator smoke test. Use for "verify the RC", "release candidate
-  verification", "RC 2.1.1 is available + ready for testing", "check which
-  nightlies picked up the RC", "did the nightlies test the RC", "is the RC
-  covered", or a pasted message from #forum-rhdh-releases. Covers coverage gaps,
-  GitHub sanity checks, and the Slack reply draft.
+description: "Verifies a Red Hat Developer Hub release candidate end to end: parse the RC announcement bot message, resolve every announced quay.io/rhdh digest and read the RC Helm chart, classify which nightly Prow jobs actually tested that build, list the required jobs still missing with ready /rhdh-prow-trigger inputs, check the release plugin sanity and catalog index sanity runs, and drive the RC Helm and Operator smoke test. Use for \"verify the RC\", \"release candidate verification\", \"RC 2.1.1 is available + ready for testing\", \"check which nightlies picked up the RC\", \"did the nightlies test the RC\", \"is the RC covered\", or a pasted message from #forum-rhdh-releases. Covers coverage gaps, GitHub sanity checks, and the Slack reply draft."
 compatibility: >-
   Python 3.9+ and uv; the gh CLI for the GitHub sanity checks; an OpenShift
   cluster for the smoke test.

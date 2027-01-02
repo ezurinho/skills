@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a restaurant manager meets in restaurants and cafes.
-  TRIGGERS - Use when a restaurant manager needs a troubleshooting & problem solving for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Diagnose and resolve common problems a restaurant manager meets in restaurants and cafes. TRIGGERS - Use when a restaurant manager needs a troubleshooting & problem solving for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

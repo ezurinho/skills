@@ -1,8 +1,6 @@
 ---
 name: project-schedule-construction
-description: |
-  Create construction project schedules with phases and milestones.
-  TRIGGERS - Use when user needs help with project-schedule-construction related tasks.
+description: Create construction project schedules with phases and milestones. TRIGGERS - Use when user needs help with project-schedule-construction related tasks.
 category: Construction
 version: 1.0
 ---

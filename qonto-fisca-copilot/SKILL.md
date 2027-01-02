@@ -1,16 +1,6 @@
 ---
 name: qonto-fisca-copilot
-description: >-
-  Proactive tax co-pilot for a Qonto business account. Detects the organization's
-  country and legal form, scans a period's transactions and surfaces the tax reflexes
-  a founder forgets — mileage to log, VAT to reverse-charge on foreign SaaS, receipts
-  to demand, non-recoverable hotel VAT — plus under-used tax breaks, each with its
-  source. France fully verified; DE, IT, ES, AT, BE, NL, PT as draft packs. Use when
-  the user wants tax nudges, "what am I forgetting to deduct", tax breaks, or a review
-  of a month's Qonto transactions. Read-only on Qonto; writes the transactions to a
-  local JSON file for its trigger script, downloads receipts via get_attachment and
-  optionally searches sanitized merchant names to resolve cities after user confirmation.
-  Advisory — not tax or financial advice.
+description: Proactive tax co-pilot for a Qonto business account. Detects the organization's country and legal form, scans a period's transactions and surfaces the tax reflexes a founder forgets — mileage to log, VAT to reverse-charge on foreign SaaS, receipts to demand, non-recoverable hotel VAT — plus under-used tax breaks, each with its source. France fully verified; DE, IT, ES, AT, BE, NL, PT as draft packs. Use when the user wants tax nudges, "what am I forgetting to deduct", tax breaks, or a review of a month's Qonto transactions. Read-only on Qonto; writes the transactions to a local JSON file for its trigger script, downloads receipts via get_attachment and optionally searches sanitized merchant names to resolve cities after user confirmation. Advisory — not tax or financial advice.
 permissions:
   mcp:
     qonto: [get_attachment, get_organization, get_transaction, list_cash_flow_categories, list_labels, list_supplier_invoices, list_transaction_attachments, list_transactions]

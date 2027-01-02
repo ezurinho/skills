@@ -1,5 +1,5 @@
 ---
-name: minimax-h3-prompt-standardizer
+name: sengseng123__minimax-h3-prompt-standardizer
 description: Turn anything from a one-line idea, rough prompt, image request, story, script, dialogue, or shot list into clear production-ready MiniMax H3 video prompts. Use whenever a beginner wants H3 prompt normalization, expansion, simplification, shot planning, reference-image labeling, dialogue and sound alignment, or multi-segment prompts. Supports text-to-video and image/reference-driven video. Do not use for actually generating or editing video files.
 ---
 

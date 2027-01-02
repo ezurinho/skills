@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-safety-protocol
-description: |
-  Work safely in recruitment agencies and client sites: a practical safety protocol for a recruitment consultant and employers and job candidates.
-  TRIGGERS - Use when a recruitment consultant needs a safety protocol for employers and job candidates in recruitment agencies and client sites.
+description: "Work safely in recruitment agencies and client sites: a practical safety protocol for a recruitment consultant and employers and job candidates. TRIGGERS - Use when a recruitment consultant needs a safety protocol for employers and job candidates in recruitment agencies and client sites."
 category: Recruitment Practice
 license: MIT
 version: 1.0

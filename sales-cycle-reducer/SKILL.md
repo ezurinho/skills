@@ -1,8 +1,6 @@
 ---
 name: sales-cycle-reducer
-description: |
-  Reduce sales cycle lengths.
-  TRIGGERS - Use when user needs help with sales-cycle-reducer related tasks.
+description: Reduce sales cycle lengths. TRIGGERS - Use when user needs help with sales-cycle-reducer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: DEV-026-service-mesh-configurator
+name: service-mesh-configurator
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

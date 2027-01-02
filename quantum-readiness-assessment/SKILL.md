@@ -1,8 +1,6 @@
 ---
 name: quantum-readiness-assessment
-description: |
-  Assess quantum readiness.
-  TRIGGERS - Use when user needs help with quantum-readiness-assessment related tasks.
+description: Assess quantum readiness. TRIGGERS - Use when user needs help with quantum-readiness-assessment related tasks.
 category: Quantum Computing
 version: 1.0
 ---

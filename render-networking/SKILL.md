@@ -1,14 +1,6 @@
 ---
 name: render-networking
-description: >-
-  Connects Render services over the private network—internal DNS, service
-  discovery, and cross-service communication. Use when the user needs to wire
-  services together, resolve internal hostnames, troubleshoot connectivity
-  between services, configure environment isolation, or understand which
-  services can reach each other.
-  Don't use for public custom domains or TLS (use render-domains), configuring
-  the private service itself (use render-private-services), or database
-  connection strings (use render-postgres or render-keyvalue).
+description: Connects Render services over the private network—internal DNS, service discovery, and cross-service communication. Use when the user needs to wire services together, resolve internal hostnames, troubleshoot connectivity between services, configure environment isolation, or understand which services can reach each other. Don't use for public custom domains or TLS (use render-domains), configuring the private service itself (use render-private-services), or database connection strings (use render-postgres or render-keyvalue).
 license: MIT
 compatibility: Render services in the same region and workspace
 metadata:

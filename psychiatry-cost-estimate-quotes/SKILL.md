@@ -1,8 +1,6 @@
 ---
 name: psychiatry-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a psychiatrist.
-  TRIGGERS - Use when a psychiatrist needs a cost estimates & quotes for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Build transparent, defensible cost estimates and quotes as a psychiatrist. TRIGGERS - Use when a psychiatrist needs a cost estimates & quotes for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

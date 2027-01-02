@@ -1,5 +1,5 @@
 ---
-name: LEG-005-saas-agreement-drafter
+name: saas-agreement-drafter
 description: "Generated Transformative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

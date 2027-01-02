@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a scaffolder needs a case conference & meeting notes for construction companies and property owners in construction sites and buildings.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a scaffolder needs a case conference & meeting notes for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

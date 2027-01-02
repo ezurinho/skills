@@ -1,8 +1,6 @@
 ---
 name: raci-matrix-builder
-description: |
-  Build RACI matrices for responsibilities.
-  TRIGGERS - Use when user needs help with raci-matrix-builder related tasks.
+description: Build RACI matrices for responsibilities. TRIGGERS - Use when user needs help with raci-matrix-builder related tasks.
 category: Operations
 version: 1.0
 ---

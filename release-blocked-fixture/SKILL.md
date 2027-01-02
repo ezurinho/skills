@@ -1,5 +1,5 @@
 ---
-name: release-fixture-blocked-preparation
+name: release-blocked-fixture
 description: A test fixture that composes release with the packages it calls.
 ---
 

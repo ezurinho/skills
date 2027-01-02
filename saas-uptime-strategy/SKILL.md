@@ -1,8 +1,6 @@
 ---
 name: saas-uptime-strategy
-description: |
-  Design SaaS uptime strategies.
-  TRIGGERS - Use when user needs help with saas-uptime-strategy related tasks.
+description: Design SaaS uptime strategies. TRIGGERS - Use when user needs help with saas-uptime-strategy related tasks.
 category: SaaS
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: pulmonology-feedback-complaints
-description: |
-  Collect feedback from patients with lung and breathing conditions and handle complaints fairly and visibly.
-  TRIGGERS - Use when a pulmonologist needs a feedback & complaints handling for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Collect feedback from patients with lung and breathing conditions and handle complaints fairly and visibly. TRIGGERS - Use when a pulmonologist needs a feedback & complaints handling for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

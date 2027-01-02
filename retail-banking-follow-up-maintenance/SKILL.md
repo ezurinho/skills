@@ -1,8 +1,6 @@
 ---
 name: retail-banking-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for personal banking customers are checked and sustained.
-  TRIGGERS - Use when a retail banking adviser needs a follow-up & maintenance schedule for personal banking customers in bank branches and contact centres.
+description: Plan follow-up and maintenance so gains for personal banking customers are checked and sustained. TRIGGERS - Use when a retail banking adviser needs a follow-up & maintenance schedule for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

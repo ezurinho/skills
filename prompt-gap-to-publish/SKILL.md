@@ -1,16 +1,6 @@
 ---
 name: prompt-gap-to-publish
-description: >
-  Use this skill whenever a user wants to turn AI Visibility data into published content — whether
-  they say "find content gaps", "what should we write about", "which topics have low visibility",
-  "help me get cited by AI models", "create a blog post from our AI Visibility gaps", "we're losing
-  to competitors on these prompts", or any variation where they want to go from AI visibility
-  weakness to a draft article, landing page, or FAQ. This skill connects directly to Amplitude AI
-  Visibility data (topics, prompts, visibility scores, citations, competitor data, full LLM responses
-  and sources) and produces a publish-ready content brief plus full article draft. If the user
-  mentions CMS (WordPress, Webflow, Contentful, Sanity, HubSpot, Ghost, Shopify), also trigger this
-  skill to push the draft directly. Trigger even if they just say something vague like "what content
-  should we create?" in an AI Visibility context.
+description: Use this skill whenever a user wants to turn AI Visibility data into published content — whether they say "find content gaps", "what should we write about", "which topics have low visibility", "help me get cited by AI models", "create a blog post from our AI Visibility gaps", "we're losing to competitors on these prompts", or any variation where they want to go from AI visibility weakness to a draft article, landing page, or FAQ. This skill connects directly to Amplitude AI Visibility data (topics, prompts, visibility scores, citations, competitor data, full LLM responses and sources) and produces a publish-ready content brief plus full article draft. If the user mentions CMS (WordPress, Webflow, Contentful, Sanity, HubSpot, Ghost, Shopify), also trigger this skill to push the draft directly. Trigger even if they just say something vague like "what content should we create?" in an AI Visibility context.
 ---
 
 # Prompt Gap to Publish

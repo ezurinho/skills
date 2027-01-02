@@ -1,10 +1,6 @@
 ---
 name: quality-llm-eval
-description: >-
-  Runs LLM-based quality evals 2 and 3: semantic alignment of compute P-item titles and
-  content against a reference analysis tree, and writes a two-row results CSV.
-  Use when the user asks for a quality LLM eval or to compare generated vs reference
-  analysis.md and category_findings. Skips system-level P-items for content alignment.
+description: "Runs LLM-based quality evals 2 and 3: semantic alignment of compute P-item titles and content against a reference analysis tree, and writes a two-row results CSV. Use when the user asks for a quality LLM eval or to compare generated vs reference analysis.md and category_findings. Skips system-level P-items for content alignment."
 ---
 
 <!--

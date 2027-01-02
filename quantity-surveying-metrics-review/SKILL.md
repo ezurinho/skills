@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a quantity surveyor.
-  TRIGGERS - Use when a quantity surveyor needs a metrics & outcomes review for developers, contractors and public clients in construction projects and offices.
+description: Track, interpret and act on the outcome metrics that matter for a quantity surveyor. TRIGGERS - Use when a quantity surveyor needs a metrics & outcomes review for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

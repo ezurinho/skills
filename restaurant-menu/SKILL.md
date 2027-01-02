@@ -1,8 +1,6 @@
 ---
 name: restaurant-menu
-description: |
-  Design restaurant menus with pricing and descriptions.
-  TRIGGERS - Use when user needs help with restaurant-menu related tasks.
+description: Design restaurant menus with pricing and descriptions. TRIGGERS - Use when user needs help with restaurant-menu related tasks.
 category: Hospitality
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: rm-call-prep-followup
-description: |
-  Prepare an external commercial borrower/prospect relationship call from contact history, or write a memo and draft follow-up from supplied call notes. No terms, pricing, appetite, or commitments. Use when the user says "prep my borrower call", "what do we owe this borrower", "write up this borrower call", "draft the borrower follow-up", or "what did I commit to this client". Do NOT use for internal operating/forecast reviews — use Finance forecast-review-prep if available instead. Do NOT use for standalone stakeholder Q&A — use Finance stakeholder-qa-prep if available instead. Do NOT use for company research alone — use borrower-prospect-research instead. Do NOT use for generic transcript summaries — use meeting-intel instead. Do NOT use for email operations — use outlook-email instead.
+description: Prepare an external commercial borrower/prospect relationship call from contact history, or write a memo and draft follow-up from supplied call notes. No terms, pricing, appetite, or commitments. Use when the user says "prep my borrower call", "what do we owe this borrower", "write up this borrower call", "draft the borrower follow-up", or "what did I commit to this client". Do NOT use for internal operating/forecast reviews — use Finance forecast-review-prep if available instead. Do NOT use for standalone stakeholder Q&A — use Finance stakeholder-qa-prep if available instead. Do NOT use for company research alone — use borrower-prospect-research instead. Do NOT use for generic transcript summaries — use meeting-intel instead. Do NOT use for email operations — use outlook-email instead.
 license: MIT
 metadata:
   plugin: fsi-commercial-banking

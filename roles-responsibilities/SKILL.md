@@ -1,8 +1,6 @@
 ---
 name: roles-responsibilities
-description: |
-  Define clear roles and responsibilities for teams.
-  TRIGGERS - Use when user needs help with roles-responsibilities related tasks.
+description: Define clear roles and responsibilities for teams. TRIGGERS - Use when user needs help with roles-responsibilities related tasks.
 category: HR & People
 version: 1.0
 ---

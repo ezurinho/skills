@@ -1,8 +1,6 @@
 ---
 name: property-management-incident-report
-description: |
-  Respond to, record and learn from incidents involving landlords, tenants and leaseholders in managed properties and management offices.
-  TRIGGERS - Use when a property manager needs a incident reporting & response for landlords, tenants and leaseholders in managed properties and management offices.
+description: Respond to, record and learn from incidents involving landlords, tenants and leaseholders in managed properties and management offices. TRIGGERS - Use when a property manager needs a incident reporting & response for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

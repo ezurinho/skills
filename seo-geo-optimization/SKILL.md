@@ -1,4 +1,5 @@
 ---
+name: seo-geo-optimization
 description: Implementing SEO and GEO in a component-based frontend — choosing a rendering strategy that keeps content crawlable, hydration and islands policy, producing head tags and JSON-LD from components, protecting LCP/CLS/INP at the component level, asset and third-party discipline, and gating pull requests with Lighthouse CI. Complements the `seo` plugin, which owns the canonical tag, schema, and crawl rules. Use when a component-based frontend must be crawlable, citable and fast; for the SEO rules themselves use the seo plugin.
 ---
 

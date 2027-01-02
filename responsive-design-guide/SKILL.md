@@ -1,8 +1,6 @@
 ---
 name: responsive-design-guide
-description: |
-  Design responsive layout guides.
-  TRIGGERS - Use when user needs help with responsive-design-guide related tasks.
+description: Design responsive layout guides. TRIGGERS - Use when user needs help with responsive-design-guide related tasks.
 category: UX Design
 version: 1.0
 ---

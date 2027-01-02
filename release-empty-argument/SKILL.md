@@ -1,5 +1,5 @@
 ---
-name: release-preserves-empty-argument
+name: release-empty-argument
 description: A test fixture that composes release with the packages it calls.
 ---
 

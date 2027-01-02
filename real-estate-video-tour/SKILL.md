@@ -1,8 +1,6 @@
 ---
 name: real-estate-video-tour
-description: |
-  Plan real estate video tours.
-  TRIGGERS - Use when user needs help with real-estate-video-tour related tasks.
+description: Plan real estate video tours. TRIGGERS - Use when user needs help with real-estate-video-tour related tasks.
 category: Real Estate
 version: 1.0
 ---

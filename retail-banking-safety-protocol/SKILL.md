@@ -1,8 +1,6 @@
 ---
 name: retail-banking-safety-protocol
-description: |
-  Work safely in bank branches and contact centres: a practical safety protocol for a retail banking adviser and personal banking customers.
-  TRIGGERS - Use when a retail banking adviser needs a safety protocol for personal banking customers in bank branches and contact centres.
+description: "Work safely in bank branches and contact centres: a practical safety protocol for a retail banking adviser and personal banking customers. TRIGGERS - Use when a retail banking adviser needs a safety protocol for personal banking customers in bank branches and contact centres."
 category: Retail Banking
 license: MIT
 version: 1.0

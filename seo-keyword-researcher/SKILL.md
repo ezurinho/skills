@@ -1,5 +1,5 @@
 ---
-name: MAR-005-seo-keyword-researcher
+name: seo-keyword-researcher
 description: "Generated Transformative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

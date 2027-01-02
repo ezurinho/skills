@@ -1,8 +1,6 @@
 ---
 name: semantic-search-builder
-description: |
-  Build semantic search systems with indexing, ranking, and relevance.
-  TRIGGERS - Use when user needs help with semantic-search-builder related tasks.
+description: Build semantic search systems with indexing, ranking, and relevance. TRIGGERS - Use when user needs help with semantic-search-builder related tasks.
 category: AI & Automation
 version: 1.0
 ---

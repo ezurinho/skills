@@ -1,16 +1,6 @@
 ---
 name: rikosvastuun-perusteet
-description: >
-  Rikosvastuun yleiset edellytykset Suomen rikosoikeudessa (rikoslaki
-  39/1889, yleinen osa). Käytä tätä skilliä, kun arvioidaan täyttyykö
-  rikoksen tunnusmerkistö, onko teko tahallinen vai tuottamuksellinen,
-  onko vastuuvapausperustetta (hätävarjelu, pakkotila), mikä on tekijän,
-  yllyttäjän tai avunantajan asema, tai onko kyse rangaistavasta
-  yrityksestä. Tukee puolustusta, asianomistajan arviota ja compliancea.
-  Triggeröi sanoista: tunnusmerkistö, tahallisuus, tuottamus,
-  syyksiluettavuus, rikosvastuu, hätävarjelu, pakkotila,
-  vastuuvapausperuste, osallisuus, avunanto, yllytys, tekijä, yritys,
-  laillisuusperiaate, syyksilukeminen.
+description: "Rikosvastuun yleiset edellytykset Suomen rikosoikeudessa (rikoslaki 39/1889, yleinen osa). Käytä tätä skilliä, kun arvioidaan täyttyykö rikoksen tunnusmerkistö, onko teko tahallinen vai tuottamuksellinen, onko vastuuvapausperustetta (hätävarjelu, pakkotila), mikä on tekijän, yllyttäjän tai avunantajan asema, tai onko kyse rangaistavasta yrityksestä. Tukee puolustusta, asianomistajan arviota ja compliancea. Triggeröi sanoista: tunnusmerkistö, tahallisuus, tuottamus, syyksiluettavuus, rikosvastuu, hätävarjelu, pakkotila, vastuuvapausperuste, osallisuus, avunanto, yllytys, tekijä, yritys, laillisuusperiaate, syyksilukeminen."
 ---
 
 # Rikosvastuun perusteet — tunnusmerkistö, syyksiluettavuus ja osallisuus

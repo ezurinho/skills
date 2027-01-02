@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-referral-coordination
-description: |
-  Refer developers, contractors and public clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a quantity surveyor needs a referral & coordination for developers, contractors and public clients in construction projects and offices.
+description: Refer developers, contractors and public clients onward and coordinate with other professionals and services. TRIGGERS - Use when a quantity surveyor needs a referral & coordination for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

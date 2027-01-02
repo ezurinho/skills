@@ -1,5 +1,5 @@
 ---
-name: SEC-045-security-champions-program
+name: security-champions-program
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

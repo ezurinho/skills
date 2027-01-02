@@ -1,8 +1,6 @@
 ---
 name: propensity-scoring
-description: |
-  Build propensity scoring models.
-  TRIGGERS - Use when user needs help with propensity-scoring related tasks.
+description: Build propensity scoring models. TRIGGERS - Use when user needs help with propensity-scoring related tasks.
 category: Data & Analytics
 version: 1.0
 ---

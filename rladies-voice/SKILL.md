@@ -1,24 +1,6 @@
 ---
 name: rladies-voice
-description: >-
-  The RLadies+ voice, in full — the identity-level rules (warm, direct,
-  "we"/"our", spotlight people and chapters, one exclamation mark max, 💜 as
-  the signature emoji) and the sentence-level drafting pass that keeps copy
-  from reading corporate or AI-generated. Use this whenever you write or
-  review copy "in the RLadies+ voice" — a blog post, social caption, event
-  announcement, email, Slack message, curator intro, invitation — or when
-  someone asks to "make this sound less like AI", "does this read like
-  ChatGPT wrote it", or "make this sound more human". Covers concrete
-  AI-sounding tells to strip (stock openers, adjective triads, hedging,
-  em-dash/semicolon overload, "not just X, it's Y" constructions,
-  corporate-enthusiasm inflation, generic CTAs, summary endings,
-  inspirational-poster adjectives) paired with before/after rewrites. For
-  naming ("RLadies+"), the non-negotiable inclusive-language rule ("gender
-  minorities in R"), visual identity, and accessibility rules, see
-  rladies-brand. run-brand-check cites both skills during review. The voice
-  section is distilled from guide.rladies.org
-  global-team/social-media-management; the AI-tell material is a practical
-  companion authored alongside it, not extracted from a guide page.
+description: The RLadies+ voice, in full — the identity-level rules (warm, direct, "we"/"our", spotlight people and chapters, one exclamation mark max, 💜 as the signature emoji) and the sentence-level drafting pass that keeps copy from reading corporate or AI-generated. Use this whenever you write or review copy "in the RLadies+ voice" — a blog post, social caption, event announcement, email, Slack message, curator intro, invitation — or when someone asks to "make this sound less like AI", "does this read like ChatGPT wrote it", or "make this sound more human". Covers concrete AI-sounding tells to strip (stock openers, adjective triads, hedging, em-dash/semicolon overload, "not just X, it's Y" constructions, corporate-enthusiasm inflation, generic CTAs, summary endings, inspirational-poster adjectives) paired with before/after rewrites. For naming ("RLadies+"), the non-negotiable inclusive-language rule ("gender minorities in R"), visual identity, and accessibility rules, see rladies-brand. run-brand-check cites both skills during review. The voice section is distilled from guide.rladies.org global-team/social-media-management; the AI-tell material is a practical companion authored alongside it, not extracted from a guide page.
 ---
 
 # The RLadies+ Voice

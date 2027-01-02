@@ -1,10 +1,6 @@
 ---
 name: ship-loop
-description: >
-  Run a chained build→ship→verify→notify pipeline for multi-segment feature work.
-  Use when implementing multiple features in sequence, each as a coding agent task
-  that gets committed, deployed, and verified before moving to the next. Prevents
-  dropped handoffs between segments.
+description: Run a chained build→ship→verify→notify pipeline for multi-segment feature work. Use when implementing multiple features in sequence, each as a coding agent task that gets committed, deployed, and verified before moving to the next. Prevents dropped handoffs between segments.
 metadata:
   openclaw:
     emoji: "🚢"

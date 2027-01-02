@@ -1,8 +1,6 @@
 ---
 name: pulmonology-handover-briefing
-description: |
-  Hand over patients with lung and breathing conditions or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a pulmonologist needs a handover briefing for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Hand over patients with lung and breathing conditions or active work to another professional without losing critical detail. TRIGGERS - Use when a pulmonologist needs a handover briefing for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: pw-page-object-builder
-description: >-
-  Builds a Playwright Page Object Model class from a page or URL. Use when an
-  SDET says "make a page object for the login page", "build a POM for the
-  dashboard", "extract locators into a page class", or wants to refactor inline
-  selectors into a reusable class. Produces locators-as-methods (getByTestId/
-  getByRole), action methods, and a static PATH — a draft to review.
+description: Builds a Playwright Page Object Model class from a page or URL. Use when an SDET says "make a page object for the login page", "build a POM for the dashboard", "extract locators into a page class", or wants to refactor inline selectors into a reusable class. Produces locators-as-methods (getByTestId/ getByRole), action methods, and a static PATH — a draft to review.
 license: MIT
 metadata:
   author: TheTestingAcademy

@@ -1,9 +1,6 @@
 ---
 name: retellai-reliability-patterns
-description: "Retell AI reliability patterns \u2014 AI voice agent and phone call\
-  \ automation.\nUse when working with Retell AI for voice agents, phone calls, or\
-  \ telephony.\nTrigger with phrases like \"retell reliability patterns\", \"retellai-reliability-patterns\"\
-  , \"voice agent\".\n"
+description: "\"Retell AI reliability patterns \\u2014 AI voice agent and phone call\\ \\ automation.\\nUse when working with Retell AI for voice agents, phone calls, or\\ \\ telephony.\\nTrigger with phrases like \\\"retell reliability patterns\\\", \\\"retellai-reliability-patterns\\\"\\ , \\\"voice agent\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.10.0
 license: MIT

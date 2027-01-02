@@ -1,8 +1,6 @@
 ---
 name: rfm-analysis
-description: |
-  Perform RFM (Recency, Frequency, Monetary) analysis for customer segmentation.
-  TRIGGERS - Use when user needs help with rfm-analysis related tasks.
+description: Perform RFM (Recency, Frequency, Monetary) analysis for customer segmentation. TRIGGERS - Use when user needs help with rfm-analysis related tasks.
 category: Data & Analytics
 version: 1.0
 ---

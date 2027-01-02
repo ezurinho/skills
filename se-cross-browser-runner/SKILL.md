@@ -1,11 +1,6 @@
 ---
 name: se-cross-browser-runner
-description: >-
-  Sets up cross-browser Selenium execution across Chrome, Firefox, and Edge via
-  TestNG parameters or a factory, plus a browser matrix. Use when an SDET says "run
-  my tests on Chrome and Firefox", "add cross-browser support", "parameterize the
-  browser in testng.xml", "set up a browser matrix", or wants multi-browser CI runs.
-  Produces config and code the engineer must run per browser to confirm.
+description: Sets up cross-browser Selenium execution across Chrome, Firefox, and Edge via TestNG parameters or a factory, plus a browser matrix. Use when an SDET says "run my tests on Chrome and Firefox", "add cross-browser support", "parameterize the browser in testng.xml", "set up a browser matrix", or wants multi-browser CI runs. Produces config and code the engineer must run per browser to confirm.
 license: MIT
 metadata:
   author: TheTestingAcademy

@@ -1,7 +1,6 @@
 ---
 name: runway-cost-tuning
-description: >-
-  Reduce Runway credit waste through current pricing, duplicate prevention, model policy, and measured usage without publishing stale price tables. Use when reviewing spend. Trigger with: "optimize Runway cost", "Runway credit usage", "reduce Runway spend".
+description: "Reduce Runway credit waste through current pricing, duplicate prevention, model policy, and measured usage without publishing stale price tables. Use when reviewing spend. Trigger with: \"optimize Runway cost\", \"Runway credit usage\", \"reduce Runway spend\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[organization-and-period]'

@@ -1,12 +1,6 @@
 ---
 name: shadow-frog-meditate
-description: >-
-  Clean and consolidate the shadow knowledge base. Scans all shadow files
-  for duplicate discoveries (same claim, different wording), near-duplicates
-  (one extends another), and conflicting entries (contradicting claims).
-  Merges duplicates, resolves conflicts by investigating the code, and
-  asks the user only when resolution is unclear. Invoke periodically to
-  keep the shadow focused and free of noise.
+description: Clean and consolidate the shadow knowledge base. Scans all shadow files for duplicate discoveries (same claim, different wording), near-duplicates (one extends another), and conflicting entries (contradicting claims). Merges duplicates, resolves conflicts by investigating the code, and asks the user only when resolution is unclear. Invoke periodically to keep the shadow focused and free of noise.
 scripts:
   - meditate-repair.py
 ---

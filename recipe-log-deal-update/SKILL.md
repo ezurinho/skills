@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-log-deal-update
+name: recipe-log-deal-update
 description: "Append a deal status update to a Google Sheets sales tracking spreadsheet."
 metadata:
   version: 0.22.5

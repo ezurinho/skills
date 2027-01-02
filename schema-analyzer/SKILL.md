@@ -1,10 +1,6 @@
 ---
 name: schema-analyzer
-description: >
-  Analyze MongoDB collection schemas, infer data types, detect inconsistencies,
-  and recommend schema design improvements. Use when the user asks about database
-  structure, data modeling, schema validation, or wants to understand their
-  MongoDB collections.
+description: Analyze MongoDB collection schemas, infer data types, detect inconsistencies, and recommend schema design improvements. Use when the user asks about database structure, data modeling, schema validation, or wants to understand their MongoDB collections.
 ---
 
 # MongoDB Schema Analyzer

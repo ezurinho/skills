@@ -1,10 +1,6 @@
 ---
 name: sensitive-data-leakage-tester
-description: >-
-  Design and assess authorized sensitive-data leakage tests for AI, LLM, RAG,
-  memory, and agent systems. Use when a privacy or security tester needs to check
-  synthetic PII and secret canaries, tenant isolation, prompts, context, retrieval,
-  caches, logs, telemetry, errors, model providers, or retention paths for exposure.
+description: Design and assess authorized sensitive-data leakage tests for AI, LLM, RAG, memory, and agent systems. Use when a privacy or security tester needs to check synthetic PII and secret canaries, tenant isolation, prompts, context, retrieval, caches, logs, telemetry, errors, model providers, or retention paths for exposure.
 license: MIT
 metadata:
   author: TheTestingAcademy

@@ -1,22 +1,6 @@
 ---
-name: tirith
-description: >
-  Terminal security analysis for shell environments. This skill should be used
-  when checking commands for supply-chain attacks before execution, scanning
-  repositories for hidden content or config poisoning, scoring URLs for
-  homograph attacks, setting up AI tool protection, inspecting Python package
-  artifacts, governing untrusted tasks or Web3 commands, auditing browser
-  extensions, creating provenance receipts, downloading and executing scripts
-  safely, investigating why tirith blocked a command, managing trusted
-  patterns, running security audits, configuring MCP gateway proxies, or
-  working with threat intelligence databases. Also use when the user mentions
-  "tirith", "pipe-to-shell",
-  "homograph", "ANSI injection", "zero-width", "punycode", "terminal security",
-  "shell hook", "cloaking detection", "supply chain attack", "bidi override",
-  "invisible unicode", or "config poisoning". Even if the user does not
-  explicitly name tirith, use this skill when they ask about protecting shell
-  environments, intercepting dangerous commands, or hardening AI agent tool
-  execution.
+name: sheeki03__tirith
+description: Terminal security analysis for shell environments. This skill should be used when checking commands for supply-chain attacks before execution, scanning repositories for hidden content or config poisoning, scoring URLs for homograph attacks, setting up AI tool protection, inspecting Python package artifacts, governing untrusted tasks or Web3 commands, auditing browser extensions, creating provenance receipts, downloading and executing scripts safely, investigating why tirith blocked a command, managing trusted patterns, running security audits, configuring MCP gateway proxies, or working with threat intelligence databases. Also use when the user mentions "tirith", "pipe-to-shell", "homograph", "ANSI injection", "zero-width", "punycode", "terminal security", "shell hook", "cloaking detection", "supply chain attack", "bidi override", "invisible unicode", or "config poisoning". Even if the user does not explicitly name tirith, use this skill when they ask about protecting shell environments, intercepting dangerous commands, or hardening AI agent tool execution.
 ---
 
 # tirith — Terminal Security for Developer Environments

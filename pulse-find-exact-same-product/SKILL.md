@@ -1,18 +1,6 @@
 ---
 name: pulse-find-exact-same-product
-description: >
-  Finds the listings that appear to represent the same real-world product as a
-  reference item, on JoomPulse — Mercado Livre (Brasil) or Shopee Brasil. Use it
-  to find duplicate listings, match a product across listings from a title, a
-  link or an identifier, or check whether a product is already being sold on the
-  other marketplace. Triggers: "find the same product", "duplicate listings",
-  "is this product already on Shopee", "find this item on Shopee"; pt-BR "achar
-  o mesmo produto", "anúncios duplicados", "esse produto já existe na Shopee",
-  "procurar esse item na Shopee". Ask which marketplace when unclear; never mix
-  the two. On Mercado Livre the shared catalogue anchors a match; Shopee has no
-  shared catalogue, so matching is a title search on short terms, confirmed by
-  brand, category and a plausible price band, and photo search is unsupported
-  there.
+description: "Finds the listings that appear to represent the same real-world product as a reference item, on JoomPulse — Mercado Livre (Brasil) or Shopee Brasil. Use it to find duplicate listings, match a product across listings from a title, a link or an identifier, or check whether a product is already being sold on the other marketplace. Triggers: \"find the same product\", \"duplicate listings\", \"is this product already on Shopee\", \"find this item on Shopee\"; pt-BR \"achar o mesmo produto\", \"anúncios duplicados\", \"esse produto já existe na Shopee\", \"procurar esse item na Shopee\". Ask which marketplace when unclear; never mix the two. On Mercado Livre the shared catalogue anchors a match; Shopee has no shared catalogue, so matching is a title search on short terms, confirmed by brand, category and a plausible price band, and photo search is unsupported there."
 ---
 
 # Find Exact Same Product

@@ -1,7 +1,6 @@
 ---
 name: reactive-dashboard-performance
-description: Expert in building blazing-fast reactive dashboards with comprehensive testing. Masters React performance patterns, testing strategies for async components, and real-world patterns from Linear,
-  Vercel, Notion.
+description: Expert in building blazing-fast reactive dashboards with comprehensive testing. Masters React performance patterns, testing strategies for async components, and real-world patterns from Linear, Vercel, Notion.
 allowed-tools:
 - Read
 - Write

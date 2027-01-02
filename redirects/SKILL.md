@@ -1,5 +1,5 @@
 ---
-name: seo-03-redirects
+name: redirects
 description: Redirects and status codes (SEO). Use when the request involves: 301, 302, redirect chain, 404, soft 404, status code. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

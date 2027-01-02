@@ -1,8 +1,6 @@
 ---
 name: property-management-handover-briefing
-description: |
-  Hand over landlords, tenants and leaseholders or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a property manager needs a handover briefing for landlords, tenants and leaseholders in managed properties and management offices.
+description: Hand over landlords, tenants and leaseholders or active work to another professional without losing critical detail. TRIGGERS - Use when a property manager needs a handover briefing for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

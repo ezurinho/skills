@@ -1,8 +1,6 @@
 ---
 name: property-management-compliance-checklist
-description: |
-  Check work in managed properties and management offices against the laws, standards and codes that govern a property manager.
-  TRIGGERS - Use when a property manager needs a compliance & standards checklist for landlords, tenants and leaseholders in managed properties and management offices.
+description: Check work in managed properties and management offices against the laws, standards and codes that govern a property manager. TRIGGERS - Use when a property manager needs a compliance & standards checklist for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

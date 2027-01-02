@@ -1,10 +1,6 @@
 ---
 name: remofirst-local-dev-loop
-description: >-
-  Rehearse RemoFirst imports, report reconciliation, and operator controls
-  offline with synthetic fixtures before touching a client account. Use when
-  testing CSV mappings, payroll controls, or connector cutovers. Trigger with
-  "RemoFirst local rehearsal", "test RemoFirst import", or "RemoFirst dry run".
+description: Rehearse RemoFirst imports, report reconciliation, and operator controls offline with synthetic fixtures before touching a client account. Use when testing CSV mappings, payroll controls, or connector cutovers. Trigger with "RemoFirst local rehearsal", "test RemoFirst import", or "RemoFirst dry run".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workflow> <fixture-directory>"
 version: 2.0.0

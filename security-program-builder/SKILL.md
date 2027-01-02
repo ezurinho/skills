@@ -1,8 +1,6 @@
 ---
 name: security-program-builder
-description: |
-  Build comprehensive security programs.
-  TRIGGERS - Use when user needs help with security-program-builder related tasks.
+description: Build comprehensive security programs. TRIGGERS - Use when user needs help with security-program-builder related tasks.
 category: Cybersecurity
 version: 1.0
 ---

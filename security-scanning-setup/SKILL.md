@@ -1,8 +1,6 @@
 ---
 name: security-scanning-setup
-description: |
-  Set up security scanning in CI/CD.
-  TRIGGERS - Use when user needs help with security-scanning-setup related tasks.
+description: Set up security scanning in CI/CD. TRIGGERS - Use when user needs help with security-scanning-setup related tasks.
 category: Development
 version: 1.0
 ---

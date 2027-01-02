@@ -1,8 +1,6 @@
 ---
 name: public-relations-progress-review
-description: |
-  Review progress for clients, journalists and stakeholders against their plan and adjust it with evidence.
-  TRIGGERS - Use when a public relations consultant needs a progress review & adjustment for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Review progress for clients, journalists and stakeholders against their plan and adjust it with evidence. TRIGGERS - Use when a public relations consultant needs a progress review & adjustment for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

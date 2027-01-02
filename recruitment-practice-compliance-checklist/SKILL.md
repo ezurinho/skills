@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-compliance-checklist
-description: |
-  Check work in recruitment agencies and client sites against the laws, standards and codes that govern a recruitment consultant.
-  TRIGGERS - Use when a recruitment consultant needs a compliance & standards checklist for employers and job candidates in recruitment agencies and client sites.
+description: Check work in recruitment agencies and client sites against the laws, standards and codes that govern a recruitment consultant. TRIGGERS - Use when a recruitment consultant needs a compliance & standards checklist for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

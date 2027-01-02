@@ -1,9 +1,7 @@
 ---
 id: cell_segmentation_index
-name: Cell Segmentation Skills Index
-description: |
-  Cell and nucleus segmentation tools for microscopy images.
-  Covers Cellpose, SAM-based methods, StarDist, InstanSeg, and Mesmer.
+name: segmentation
+description: Cell and nucleus segmentation tools for microscopy images. Covers Cellpose, SAM-based methods, StarDist, InstanSeg, and Mesmer.
 tags: [segmentation, cellpose, sam, stardist, instanseg, mesmer, nucleus, cell]
 ---
 

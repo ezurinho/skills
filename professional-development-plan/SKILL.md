@@ -1,8 +1,6 @@
 ---
 name: professional-development-plan
-description: |
-  Design professional development for educators.
-  TRIGGERS - Use when user needs help with professional-development-plan related tasks.
+description: Design professional development for educators. TRIGGERS - Use when user needs help with professional-development-plan related tasks.
 category: Education
 version: 1.0
 ---

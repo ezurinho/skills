@@ -1,8 +1,6 @@
 ---
 name: quantum-use-case-analysis
-description: |
-  Analyze quantum computing use cases.
-  TRIGGERS - Use when user needs help with quantum-use-case-analysis related tasks.
+description: Analyze quantum computing use cases. TRIGGERS - Use when user needs help with quantum-use-case-analysis related tasks.
 category: Quantum Computing
 version: 1.0
 ---

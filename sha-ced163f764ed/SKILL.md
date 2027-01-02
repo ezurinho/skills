@@ -1,5 +1,5 @@
 ---
-name: memory
+name: sha-ced163f764ed
 description: Keep what a person said, in their exact words once they confirm them, and what an agent found, with its date and sources, by level, and give a turn a bounded index of it, ranked search across it, and any entry by handle.
 ---
 

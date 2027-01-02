@@ -1,5 +1,5 @@
 ---
-name: SEC-068-security-metrics-reporter
+name: security-metrics-reporter
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

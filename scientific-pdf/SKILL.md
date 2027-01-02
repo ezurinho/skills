@@ -1,10 +1,6 @@
 ---
 name: scientific-pdf
-description: >
-  Read scientific articles from PDF reliably: two-column reading order, document identity (title, authors, DOI from
-  metadata or page 1, not the file name), page-by-page text, finding passages, extracting the reference list as DOIs, and
-  handling scanned pages and password-protected PDFs without guessing. Use when asked to read, summarise, quote, compare,
-  or extract data/references from a paper PDF. Kata kunci: baca PDF, artikel ilmiah, jurnal, dua kolom, daftar pustaka.
+description: "Read scientific articles from PDF reliably: two-column reading order, document identity (title, authors, DOI from metadata or page 1, not the file name), page-by-page text, finding passages, extracting the reference list as DOIs, and handling scanned pages and password-protected PDFs without guessing. Use when asked to read, summarise, quote, compare, or extract data/references from a paper PDF. Kata kunci: baca PDF, artikel ilmiah, jurnal, dua kolom, daftar pustaka."
 license: GPL-3.0
 compatibility: Python 3.9+ dengan pypdfium2 (pip install pypdfium2, atau uv run --with pypdfium2); cadangan pdftotext (poppler).
 ---

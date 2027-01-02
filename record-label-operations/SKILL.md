@@ -1,8 +1,6 @@
 ---
 name: record-label-operations
-description: |
-  Design record label operations with workflow.
-  TRIGGERS - Use when user needs help with record-label-operations related tasks.
+description: Design record label operations with workflow. TRIGGERS - Use when user needs help with record-label-operations related tasks.
 category: Music Industry
 version: 1.0
 ---

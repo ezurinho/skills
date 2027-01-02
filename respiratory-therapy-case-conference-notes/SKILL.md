@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a respiratory therapist needs a case conference & meeting notes for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a respiratory therapist needs a case conference & meeting notes for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

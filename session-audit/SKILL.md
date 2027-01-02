@@ -1,13 +1,6 @@
 ---
 name: session-audit
-description: >-
-  End-of-session audit that scans the conversation for corrections,
-  preferences, decisions, and new context that were never saved, then proposes
-  where each belongs in the user's memory files (CLAUDE.md, MEMORY.md, or a
-  memory/ folder). Use whenever the user says "audit this session", "session
-  audit", "what did we miss", "end of session check", or asks to capture what
-  was learned before closing a session. Adapts to whatever memory structure
-  the workspace already has, and proposes a simple one if none exists.
+description: End-of-session audit that scans the conversation for corrections, preferences, decisions, and new context that were never saved, then proposes where each belongs in the user's memory files (CLAUDE.md, MEMORY.md, or a memory/ folder). Use whenever the user says "audit this session", "session audit", "what did we miss", "end of session check", or asks to capture what was learned before closing a session. Adapts to whatever memory structure the workspace already has, and proposes a simple one if none exists.
 ---
 
 # Session Audit

@@ -1,5 +1,5 @@
 ---
-name: runx
+name: runxhq__runx
 description: "Run governed agent skills with runx: find a skill, run it under bounded authority, and read the signed receipt of what it did. For a host with no MCP; a host with MCP attaches runx as one server instead."
 metadata:
   tags: runtime, meta

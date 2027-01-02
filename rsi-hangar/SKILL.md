@@ -1,13 +1,6 @@
 ---
 name: rsi-hangar
-description: >
-  Star Citizen RSI hangar manager. Use this skill whenever the user mentions
-  Star Citizen, RSI, 星际公民, hangar, 机库, CCU, ship upgrades, Perseus,
-  Polaris, Carrack, or any specific Star Citizen ship name, or wants to manage
-  their RSI account, find upgrade paths, compute CCU chains, browse the pledge
-  store, or scrape their hangar. Handles login, automated scraping, ship catalog,
-  CCU chain optimization, and store browsing. Even casual mentions of Star Citizen
-  ships or upgrades should trigger this skill.
+description: Star Citizen RSI hangar manager. Use this skill whenever the user mentions Star Citizen, RSI, 星际公民, hangar, 机库, CCU, ship upgrades, Perseus, Polaris, Carrack, or any specific Star Citizen ship name, or wants to manage their RSI account, find upgrade paths, compute CCU chains, browse the pledge store, or scrape their hangar. Handles login, automated scraping, ship catalog, CCU chain optimization, and store browsing. Even casual mentions of Star Citizen ships or upgrades should trigger this skill.
 ---
 
 # RSI Hangar Manager / 星际公民机库管家

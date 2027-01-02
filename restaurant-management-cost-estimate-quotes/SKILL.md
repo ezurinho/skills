@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a restaurant manager.
-  TRIGGERS - Use when a restaurant manager needs a cost estimates & quotes for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Build transparent, defensible cost estimates and quotes as a restaurant manager. TRIGGERS - Use when a restaurant manager needs a cost estimates & quotes for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

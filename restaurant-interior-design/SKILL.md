@@ -1,8 +1,6 @@
 ---
 name: restaurant-interior-design
-description: |
-  Design restaurant interiors.
-  TRIGGERS - Use when user needs help with restaurant-interior-design related tasks.
+description: Design restaurant interiors. TRIGGERS - Use when user needs help with restaurant-interior-design related tasks.
 category: Interior Design
 version: 1.0
 ---

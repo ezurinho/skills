@@ -1,5 +1,5 @@
 ---
-name: DEV-066-resource-quota-manager
+name: resource-quota-manager
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

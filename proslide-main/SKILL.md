@@ -1,7 +1,6 @@
 ---
-name: proslide
-description: |
-  ProSlide - 智能幻灯片生成器（HTML预览→四层防打回质检→截图→PPTX）。当用户提到"PPT"、"幻灯片"、"汇报"、"presentation"、"HTML预览"、"生成页面"、"优化PPT"、"做成PPT"时必须使用本技能，即使用户没有显式说出 ProSlide。核心流程是多轮确认：参数确认 → 诊断/延伸确认 → HTML预览 → 四层防打回质检 → 用户确认（含讲稿确认）→ 高清截图导出PPTX。
+name: proslide-main
+description: ProSlide - 智能幻灯片生成器（HTML预览→四层防打回质检→截图→PPTX）。当用户提到"PPT"、"幻灯片"、"汇报"、"presentation"、"HTML预览"、"生成页面"、"优化PPT"、"做成PPT"时必须使用本技能，即使用户没有显式说出 ProSlide。核心流程是多轮确认：参数确认 → 诊断/延伸确认 → HTML预览 → 四层防打回质检 → 用户确认（含讲稿确认）→ 高清截图导出PPTX。
 ---
 
 # ProSlide

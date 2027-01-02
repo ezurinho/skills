@@ -1,8 +1,6 @@
 ---
 name: sales-enablement-program
-description: |
-  Design sales enablement programs with content.
-  TRIGGERS - Use when user needs help with sales-enablement-program related tasks.
+description: Design sales enablement programs with content. TRIGGERS - Use when user needs help with sales-enablement-program related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

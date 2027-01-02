@@ -1,8 +1,6 @@
 ---
 name: property-management-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a property manager.
-  TRIGGERS - Use when a property manager needs a metrics & outcomes review for landlords, tenants and leaseholders in managed properties and management offices.
+description: Track, interpret and act on the outcome metrics that matter for a property manager. TRIGGERS - Use when a property manager needs a metrics & outcomes review for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

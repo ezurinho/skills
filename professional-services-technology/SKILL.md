@@ -1,8 +1,6 @@
 ---
 name: professional-services-technology
-description: |
-  Plan technology adoption.
-  TRIGGERS - Use when user needs help with professional-services-technology related tasks.
+description: Plan technology adoption. TRIGGERS - Use when user needs help with professional-services-technology related tasks.
 category: Professional Services
 version: 1.0
 ---

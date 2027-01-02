@@ -1,8 +1,6 @@
 ---
 name: quality-improvement-project
-description: |
-  Design healthcare quality improvement projects.
-  TRIGGERS - Use when user needs help with quality-improvement-project related tasks.
+description: Design healthcare quality improvement projects. TRIGGERS - Use when user needs help with quality-improvement-project related tasks.
 category: Healthcare
 version: 1.0
 ---

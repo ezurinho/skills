@@ -1,8 +1,6 @@
 ---
 name: search-engine-design
-description: |
-  Design search engine systems with Elasticsearch.
-  TRIGGERS - Use when user needs help with search-engine-design related tasks.
+description: Design search engine systems with Elasticsearch. TRIGGERS - Use when user needs help with search-engine-design related tasks.
 category: Development
 version: 1.0
 ---

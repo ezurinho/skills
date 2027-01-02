@@ -1,9 +1,6 @@
 ---
 name: review-repository
-description: >-
-  This repository's own pull request reviewer: a specialists manifest that routes the deployer, the skills, the
-  validation policies, the trust-boundary files, and the documents to briefed reviewers, which review-prs runs. Set
-  it up on a machine, check it, or tune it from canary reviews.
+description: "This repository's own pull request reviewer: a specialists manifest that routes the deployer, the skills, the validation policies, the trust-boundary files, and the documents to briefed reviewers, which review-prs runs. Set it up on a machine, check it, or tune it from canary reviews."
 argument-hint: "[PULL_NUMBER ...]"
 disable-model-invocation: true
 allowed-tools: ["Bash(python -B skills/ejryan89-code-review-core/scripts/review_pipeline.py validate-reviewer *)", "PowerShell(python -B skills/ejryan89-code-review-core/scripts/review_pipeline.py validate-reviewer *)"]

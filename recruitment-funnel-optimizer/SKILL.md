@@ -1,8 +1,6 @@
 ---
 name: recruitment-funnel-optimizer
-description: |
-  Optimize recruitment funnels with metrics.
-  TRIGGERS - Use when user needs help with recruitment-funnel-optimizer related tasks.
+description: Optimize recruitment funnels with metrics. TRIGGERS - Use when user needs help with recruitment-funnel-optimizer related tasks.
 category: HR & People
 version: 1.0
 ---

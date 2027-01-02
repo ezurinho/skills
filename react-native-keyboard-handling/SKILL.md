@@ -1,15 +1,6 @@
 ---
 name: react-native-keyboard-handling
-description: >-
-  Implement frame-perfect, native-feeling keyboard handling in React Native and
-  Expo apps. Use when content is covered by the keyboard, when keyboard
-  animations jank or "snap" on Android, when inputs are hidden behind the
-  keyboard, when the keyboard covers fields on Android 15 / edge-to-edge even
-  though older Android worked, or when building forms, sticky footers, or chat
-  input bars that must track the keyboard. Triggers: "keyboard covers input",
-  "KeyboardAvoidingView not working on Android", "keyboard animation janky",
-  "keyboard sticky footer", "Android 15 keyboard", "edge-to-edge keyboard",
-  react-native-keyboard-controller.
+description: "Implement frame-perfect, native-feeling keyboard handling in React Native and Expo apps. Use when content is covered by the keyboard, when keyboard animations jank or \"snap\" on Android, when inputs are hidden behind the keyboard, when the keyboard covers fields on Android 15 / edge-to-edge even though older Android worked, or when building forms, sticky footers, or chat input bars that must track the keyboard. Triggers: \"keyboard covers input\", \"KeyboardAvoidingView not working on Android\", \"keyboard animation janky\", \"keyboard sticky footer\", \"Android 15 keyboard\", \"edge-to-edge keyboard\", react-native-keyboard-controller."
 ---
 
 # React Native Keyboard Handling

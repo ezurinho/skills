@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-formal-report-writing
-description: |
-  Write formal reports as a scaffolder that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a scaffolder needs a formal report writing for construction companies and property owners in construction sites and buildings.
+description: Write formal reports as a scaffolder that stand up to scrutiny from any reader. TRIGGERS - Use when a scaffolder needs a formal report writing for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

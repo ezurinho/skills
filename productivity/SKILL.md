@@ -1,5 +1,5 @@
 ---
-name: Productivity
+name: productivity
 slug: productivity
 version: 1.0.3
 homepage: https://clawic.com/skills/productivity

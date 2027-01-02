@@ -1,8 +1,6 @@
 ---
 name: reading-system
-description: |
-  Design reading systems for learning.
-  TRIGGERS - Use when user needs help with reading-system related tasks.
+description: Design reading systems for learning. TRIGGERS - Use when user needs help with reading-system related tasks.
 category: Personal Development
 version: 1.0
 ---

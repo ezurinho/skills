@@ -1,8 +1,6 @@
 ---
 name: property-management-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a property manager in managed properties and management offices.
-  TRIGGERS - Use when a property manager needs a scheduling & workload management for landlords, tenants and leaseholders in managed properties and management offices.
+description: Plan schedules, caseloads and turnaround times for a property manager in managed properties and management offices. TRIGGERS - Use when a property manager needs a scheduling & workload management for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

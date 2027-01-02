@@ -1,8 +1,6 @@
 ---
 name: psychiatry-new-client-onboarding
-description: |
-  Onboard people experiencing mental illness and psychological distress smoothly into a psychiatrist's service in a mental health unit and community mental health team base.
-  TRIGGERS - Use when a psychiatrist needs a new client onboarding pack for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Onboard people experiencing mental illness and psychological distress smoothly into a psychiatrist's service in a mental health unit and community mental health team base. TRIGGERS - Use when a psychiatrist needs a new client onboarding pack for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

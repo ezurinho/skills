@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-handover-briefing
-description: |
-  Hand over diners, kitchen and front-of-house teams or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a restaurant manager needs a handover briefing for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Hand over diners, kitchen and front-of-house teams or active work to another professional without losing critical detail. TRIGGERS - Use when a restaurant manager needs a handover briefing for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

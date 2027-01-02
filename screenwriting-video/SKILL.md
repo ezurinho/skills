@@ -2,8 +2,7 @@
 name: screenwriting-video
 version: "1.0.0"
 displayName: "Screenwriting Video Maker — Create Script Writing and Film Story Videos"
-description: >
-  Screenwriting Video Maker — Create Script Writing and Film Story Videos.
+description: Screenwriting Video Maker — Create Script Writing and Film Story Videos.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 ---
 

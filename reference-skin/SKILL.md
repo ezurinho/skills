@@ -1,5 +1,5 @@
 ---
-name: codex-monthly-salary-cat-skin
+name: reference-skin
 description: Apply, launch, verify, update, or restore the animated Monthly Salary Cat skin for the macOS Codex desktop app. Use when the user wants a warm cream, taupe, and cocoa office-cat theme, an animated GIF hero, update-safe CDP reinjection, or a safe rollback without modifying app.asar.
 ---
 

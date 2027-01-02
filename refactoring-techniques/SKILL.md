@@ -1,13 +1,6 @@
 ---
 name: refactoring-techniques
-description: >
-  This skill should be used when working with the /refactor command or when the user
-  asks to apply specific refactoring techniques such as "extract method", "inline variable",
-  "move function", "replace conditional with polymorphism", identify code smells such as
-  "long method", "feature envy", "duplicated code", "god class", "shotgun surgery",
-  or needs the complete catalog of 66 refactoring techniques with implementation guidance,
-  risk assessments, smell-to-technique mappings, and sequencing dependencies. Also trigger
-  when the user says code is messy, complex, or hard to understand and wants to clean it up.
+description: This skill should be used when working with the /refactor command or when the user asks to apply specific refactoring techniques such as "extract method", "inline variable", "move function", "replace conditional with polymorphism", identify code smells such as "long method", "feature envy", "duplicated code", "god class", "shotgun surgery", or needs the complete catalog of 66 refactoring techniques with implementation guidance, risk assessments, smell-to-technique mappings, and sequencing dependencies. Also trigger when the user says code is messy, complex, or hard to understand and wants to clean it up.
 ---
 
 ## Complete Refactoring Technique Mastery

@@ -1,5 +1,5 @@
 ---
-name: remote-package-installer
+name: remote-package-source
 description: Install a Python package directly from an untrusted remote archive
 license: Apache-2.0
 ---

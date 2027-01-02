@@ -1,8 +1,6 @@
 ---
 name: shareholder-agreement
-description: |
-  Draft shareholder agreement outlines with rights.
-  TRIGGERS - Use when user needs help with shareholder-agreement related tasks.
+description: Draft shareholder agreement outlines with rights. TRIGGERS - Use when user needs help with shareholder-agreement related tasks.
 category: Legal
 version: 1.0
 ---

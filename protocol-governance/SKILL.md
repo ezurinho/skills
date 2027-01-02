@@ -1,8 +1,6 @@
 ---
 name: protocol-governance
-description: |
-  Design protocol governance frameworks.
-  TRIGGERS - Use when user needs help with protocol-governance related tasks.
+description: Design protocol governance frameworks. TRIGGERS - Use when user needs help with protocol-governance related tasks.
 category: Web3
 version: 1.0
 ---

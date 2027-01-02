@@ -2,7 +2,7 @@
 name: revenue-recognition-accounting
 description: "Implement ASC 606 / IFRS 15 revenue recognition for subscriptions, bundles, and multi-element arrangements with deferred revenue tracking and journal entries"
 category: data-analytics
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [revenue-recognition, asc-606, accounting]

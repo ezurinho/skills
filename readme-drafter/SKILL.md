@@ -1,9 +1,6 @@
 ---
 name: readme-drafter
-description: >-
-  Drafts a README that says what the project is, how to run it, and how to test
-  it. Use when the user asks for a README or to rewrite one that does not
-  explain how to start.
+description: Drafts a README that says what the project is, how to run it, and how to test it. Use when the user asks for a README or to rewrite one that does not explain how to start.
 license: Apache-2.0
 metadata:
   category: docs-writing

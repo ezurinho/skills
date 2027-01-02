@@ -1,11 +1,6 @@
 ---
 name: question
-description: >
-  Use when the user wants a concise, first-person answer to an application or
-  screening question, grounded in a real resume YAML and a specific role or job
-  description, including cases where the resume or job context is already in
-  the current conversation, especially when the answer should stay to one
-  paragraph and use simple, natural language.
+description: Use when the user wants a concise, first-person answer to an application or screening question, grounded in a real resume YAML and a specific role or job description, including cases where the resume or job context is already in the current conversation, especially when the answer should stay to one paragraph and use simple, natural language.
 ---
 
 # /question

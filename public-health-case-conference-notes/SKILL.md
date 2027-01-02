@@ -1,8 +1,6 @@
 ---
 name: public-health-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a public health practitioner needs a case conference & meeting notes for populations, communities and partner organisations in public health departments and community settings.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a public health practitioner needs a case conference & meeting notes for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

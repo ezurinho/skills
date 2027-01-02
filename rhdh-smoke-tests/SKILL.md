@@ -1,20 +1,6 @@
 ---
 name: rhdh-smoke-tests
-description: >-
-  Walks RHDH smoke tests for an RC or a published GA release: inspect
-  plugin-catalog-index OCI refs first, then Helm and Operator in parallel (one
-  namespace each): install the previous GA, upgrade to the target version, then
-  the next stream's latest GA if not newest. Crosses a major (1.y → 2.y) only on
-  request, keeping PostgreSQL 15, and reports OLM channel heads and upgrade
-  hops. RC = Quay CI chart X.Y-N-CI and IIB; GA = published chart, OperatorHub
-  redhat-operators. Helm values follow the stream major (1.y global/upstream,
-  2.y openshift/root appConfig). Enables Guest, then verifies pods, Guest
-  sign-in, and extensions totalItems. Use for "run the helm smoke tests",
-  "operator RC smoke", "parallel helm and operator smoke", "catalog-index
-  smoke", "inspect catalog OCI refs", "clusterRouterBase", "console URL login",
-  "upgrade 1.10.3 to 1.10.4 RC", "1.9.8 to 1.9.9 then 1.10", "upgrade 1.10.9 to
-  2.1.1", "is 2.1.1 in fast-2.1", "GA smoke test", "z-stream smoke", "smoke test
-  2.1.0", or "SMOKE_TESTS helm and operator".
+description: "Walks RHDH smoke tests for an RC or a published GA release: inspect plugin-catalog-index OCI refs first, then Helm and Operator in parallel (one namespace each): install the previous GA, upgrade to the target version, then the next stream's latest GA if not newest. Crosses a major (1.y → 2.y) only on request, keeping PostgreSQL 15, and reports OLM channel heads and upgrade hops. RC = Quay CI chart X.Y-N-CI and IIB; GA = published chart, OperatorHub redhat-operators. Helm values follow the stream major (1.y global/upstream, 2.y openshift/root appConfig). Enables Guest, then verifies pods, Guest sign-in, and extensions totalItems. Use for \"run the helm smoke tests\", \"operator RC smoke\", \"parallel helm and operator smoke\", \"catalog-index smoke\", \"inspect catalog OCI refs\", \"clusterRouterBase\", \"console URL login\", \"upgrade 1.10.3 to 1.10.4 RC\", \"1.9.8 to 1.9.9 then 1.10\", \"upgrade 1.10.9 to 2.1.1\", \"is 2.1.1 in fast-2.1\", \"GA smoke test\", \"z-stream smoke\", \"smoke test 2.1.0\", or \"SMOKE_TESTS helm and operator\"."
 compatibility: >-
   oc, helm, python3, podman, skopeo, jq, yq, umoci, opm, timeout (GNU coreutils
   on macOS); a dedicated smoke cluster login (not Konflux); an rhdh-plugin-catalog

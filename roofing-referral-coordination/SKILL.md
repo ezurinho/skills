@@ -1,8 +1,6 @@
 ---
 name: roofing-referral-coordination
-description: |
-  Refer homeowners, builders and property managers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a roofer needs a referral & coordination for homeowners, builders and property managers in rooftops and construction sites.
+description: Refer homeowners, builders and property managers onward and coordinate with other professionals and services. TRIGGERS - Use when a roofer needs a referral & coordination for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

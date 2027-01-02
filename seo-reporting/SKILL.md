@@ -1,5 +1,5 @@
 ---
-name: seo-28-seo-reporting
+name: seo-reporting
 description: SEO reporting (SEO). Use when the request involves: seo report. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

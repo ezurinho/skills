@@ -1,5 +1,5 @@
 ---
-name: FIN-034-rebalancing-strategy-planner
+name: rebalancing-strategy-planner
 description: "Generated Conversational skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

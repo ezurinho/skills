@@ -1,11 +1,6 @@
 ---
-name: rxnorm-query
-description: >
-  Query the RxNorm drug naming and normalization API. Use whenever the user asks
-  to look up an RxCUI, normalize a drug name, find drug interactions, retrieve
-  brand/trade names, or resolve any clinical drug name via RxNorm. Supports
-  single drug or batch queries. Trigger on mentions of RxNorm, RxCUI, drug
-  normalization, drug interaction lookup, or brand-name resolution.
+name: rxnorm
+description: Query the RxNorm drug naming and normalization API. Use whenever the user asks to look up an RxCUI, normalize a drug name, find drug interactions, retrieve brand/trade names, or resolve any clinical drug name via RxNorm. Supports single drug or batch queries. Trigger on mentions of RxNorm, RxCUI, drug normalization, drug interaction lookup, or brand-name resolution.
 ---
 
 # RxNorm Query Skill

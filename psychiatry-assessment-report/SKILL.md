@@ -1,8 +1,6 @@
 ---
 name: psychiatry-assessment-report
-description: |
-  Assess people experiencing mental illness and psychological distress and write a defensible findings report as a psychiatrist.
-  TRIGGERS - Use when a psychiatrist needs a assessment & findings report for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Assess people experiencing mental illness and psychological distress and write a defensible findings report as a psychiatrist. TRIGGERS - Use when a psychiatrist needs a assessment & findings report for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

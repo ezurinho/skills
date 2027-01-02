@@ -1,5 +1,5 @@
 ---
-name: raganything-upload
+name: rag-anything-upload
 description: Process a multimodal document (PDF with images, tables, charts, equations) through RAG-Anything into the LightRAG knowledge graph. Use this skill whenever the user wants to ingest a PDF or complex document that contains non-text content like charts, tables, images, or equations. Triggers on phrases like "process this PDF", "raganything upload", "ingest this with raganything", "add this document to the knowledge graph with multimodal support", or any request to process documents that have visual/tabular content.
 ---
 

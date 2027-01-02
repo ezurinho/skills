@@ -1,15 +1,6 @@
 ---
 name: rhdh-jira-authoring
-description: >-
-  Supplies the craft of writing good RHDH Jira work in RHIDP, RHDHPLAN,
-  RHDHBUGS, and RHDHSUPP: the Feature, Epic, Story, Task, and Bug description
-  templates with filled examples, the RHDH challenge matrix that stress-tests
-  scope, sizing, acceptance criteria, and Epic independence, the T-shirt and
-  Fibonacci sizing scales, keyword duplicate detection, and the tracer-bullet
-  rules for breaking a Feature into Epics or an Epic into Stories. Use when
-  drafting or judging the text and shape of an issue such as RHIDP-1234 — how
-  big is this, is this AC testable, should this be one Epic or three, does this
-  already exist. Prose and estimation craft only; it runs no Jira command.
+description: "Supplies the craft of writing good RHDH Jira work in RHIDP, RHDHPLAN, RHDHBUGS, and RHDHSUPP: the Feature, Epic, Story, Task, and Bug description templates with filled examples, the RHDH challenge matrix that stress-tests scope, sizing, acceptance criteria, and Epic independence, the T-shirt and Fibonacci sizing scales, keyword duplicate detection, and the tracer-bullet rules for breaking a Feature into Epics or an Epic into Stories. Use when drafting or judging the text and shape of an issue such as RHIDP-1234 — how big is this, is this AC testable, should this be one Epic or three, does this already exist. Prose and estimation craft only; it runs no Jira command."
 compatibility: "No tools required. The external grilling skill is a prerequisite for the creation interview it feeds."
 ---
 

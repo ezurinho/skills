@@ -1,8 +1,6 @@
 ---
 name: restaurant-loyalty
-description: |
-  Design loyalty programs for restaurants.
-  TRIGGERS - Use when user needs help with restaurant-loyalty related tasks.
+description: Design loyalty programs for restaurants. TRIGGERS - Use when user needs help with restaurant-loyalty related tasks.
 category: Food & Beverage
 version: 1.0
 ---

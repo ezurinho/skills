@@ -1,7 +1,6 @@
 ---
 name: security-reliability-design
-description: >-
-  Design systems that are both secure and reliable using Building Secure & Reliable Systems: tradeoffs, least privilege, resilience to attack, and lifecycle integration. Use when security and reliability requirements collide.
+description: "Design systems that are both secure and reliable using Building Secure & Reliable Systems: tradeoffs, least privilege, resilience to attack, and lifecycle integration. Use when security and reliability requirements collide."
 ---
 
 # Security Reliability Design

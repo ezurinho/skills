@@ -1,14 +1,6 @@
 ---
 name: rhdh-pr-mr
-description: >-
-  Pushes a topic branch and opens a GitHub pull request or GitLab CEE merge
-  request for CI and agent automation after validating AI/tool attribution,
-  adding a linked Jira issue (when one is given) to its description and linking
-  Jira via /rhdh-jira-link. Use for "open a PR", "create the merge request",
-  "push and open PR/MR after a yarn or base-image bump", or when another CI
-  skill needs a shared opener. Not for plugin changeset publish
-  (/rhdh-pr-create) and not a replacement for midstream createPR.sh inside
-  updateBaseImages.sh.
+description: Pushes a topic branch and opens a GitHub pull request or GitLab CEE merge request for CI and agent automation after validating AI/tool attribution, adding a linked Jira issue (when one is given) to its description and linking Jira via /rhdh-jira-link. Use for "open a PR", "create the merge request", "push and open PR/MR after a yarn or base-image bump", or when another CI skill needs a shared opener. Not for plugin changeset publish (/rhdh-pr-create) and not a replacement for midstream createPR.sh inside updateBaseImages.sh.
 compatibility: "bash, git, jq, curl; gh for GitHub; PRIVATE_TOKEN for GitLab CEE (falls back to the host's stored glab login); JIRA_API_TOKEN when linking."
 metadata:
   author: Red Hat Developer Hub

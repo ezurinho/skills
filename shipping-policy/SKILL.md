@@ -1,8 +1,6 @@
 ---
 name: shipping-policy
-description: |
-  Write shipping policies with rates, times, and regions.
-  TRIGGERS - Use when user needs help with shipping-policy related tasks.
+description: Write shipping policies with rates, times, and regions. TRIGGERS - Use when user needs help with shipping-policy related tasks.
 category: Ecommerce
 version: 1.0
 ---

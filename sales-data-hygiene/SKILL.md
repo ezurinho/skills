@@ -1,8 +1,6 @@
 ---
 name: sales-data-hygiene
-description: |
-  Design sales data hygiene programs.
-  TRIGGERS - Use when user needs help with sales-data-hygiene related tasks.
+description: Design sales data hygiene programs. TRIGGERS - Use when user needs help with sales-data-hygiene related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: security-headers-guide
-description: |
-  Implement security headers for web applications.
-  TRIGGERS - Use when user needs help with security-headers-guide related tasks.
+description: Implement security headers for web applications. TRIGGERS - Use when user needs help with security-headers-guide related tasks.
 category: Development
 version: 1.0
 ---

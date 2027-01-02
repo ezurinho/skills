@@ -1,8 +1,6 @@
 ---
 name: project-budget
-description: |
-  Create project budgets with phases and contingency.
-  TRIGGERS - Use when user needs help with project-budget related tasks.
+description: Create project budgets with phases and contingency. TRIGGERS - Use when user needs help with project-budget related tasks.
 category: Finance
 version: 1.0
 ---

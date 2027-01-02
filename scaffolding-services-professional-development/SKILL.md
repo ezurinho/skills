@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising scaffolder.
-  TRIGGERS - Use when a scaffolder needs a continuing professional development plan for construction companies and property owners in construction sites and buildings.
+description: Plan and evidence continuing professional development for a practising scaffolder. TRIGGERS - Use when a scaffolder needs a continuing professional development plan for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

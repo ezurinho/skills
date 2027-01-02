@@ -1,16 +1,11 @@
 ---
 name: sentry-error-capture
-description: 'Implement advanced error capture and context enrichment with Sentry.
+description: "'Implement advanced error capture and context enrichment with Sentry. Use when adding captureException/captureMessage calls, enriching errors with user context, tags, breadcrumbs, or custom fingerprinting. Trigger with \"sentry error capture\", \"sentry context\", \"enrich sentry errors\", \"sentry exception handling\", \"sentry breadcrumbs\", \"sentry fingerprint\". '"
 
-  Use when adding captureException/captureMessage calls, enriching errors
 
-  with user context, tags, breadcrumbs, or custom fingerprinting.
 
-  Trigger with "sentry error capture", "sentry context", "enrich sentry errors",
 
-  "sentry exception handling", "sentry breadcrumbs", "sentry fingerprint".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(npm:*), Bash(npx:*), Bash(pip:*),
   Bash(python:*)
 version: 1.52.0

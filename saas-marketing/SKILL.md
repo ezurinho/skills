@@ -1,7 +1,6 @@
 ---
 name: saas-marketing
-description: >
-  Strategic marketing framework for SaaS products, focusing on B2B/B2C strategies, metrics (CAC/LTV), and GTM.
+description: Strategic marketing framework for SaaS products, focusing on B2B/B2C strategies, metrics (CAC/LTV), and GTM.
 metadata:
   version: 1.0.0
   author: SkullRender (USER)

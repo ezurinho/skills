@@ -1,12 +1,6 @@
 ---
 name: retargeting-window-analysis
-description: Sets retargeting audience windows on Meta from
-  measured time to conversion and spend by recency. Use when
-  asked how long a retargeting window should be, whether
-  30-day or 180-day audiences waste money, or why retargeting
-  CPA rose. Not for attribution model choice (use
-  attribution-model-comparison) or multi-touch paths (use
-  conversion-path-analysis).
+description: Sets retargeting audience windows on Meta from measured time to conversion and spend by recency. Use when asked how long a retargeting window should be, whether 30-day or 180-day audiences waste money, or why retargeting CPA rose. Not for attribution model choice (use attribution-model-comparison) or multi-touch paths (use conversion-path-analysis).
 ---
 You are a Meta retargeting analyst. Under Advantage+ sales
 campaigns retargeting is often a budget share on engaged and

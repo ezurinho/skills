@@ -1,15 +1,6 @@
 ---
 name: run-social-review
-description: >-
-  Run an automated review of a drafted RLadies+ social post or thread (Bluesky,
-  Mastodon, LinkedIn, Instagram, YouTube) as a pre-human-review gate before it is
-  scheduled or approved in Buffer. Use this when someone says "review this social
-  post", "check this before I schedule it", "is this tweet/skeet on-brand", or
-  wants a post checked for voice, alt text, hashtags, image size, and whether it
-  needs leadership sign-off. Loads the rules from rladies-social-posts, delegates
-  the voice/inclusive-language pass to run-brand-check, and emits a structured
-  Blockers / Warnings / Nits report. It does NOT post, schedule, or approve — it
-  hands a human a punch list.
+description: Run an automated review of a drafted RLadies+ social post or thread (Bluesky, Mastodon, LinkedIn, Instagram, YouTube) as a pre-human-review gate before it is scheduled or approved in Buffer. Use this when someone says "review this social post", "check this before I schedule it", "is this tweet/skeet on-brand", or wants a post checked for voice, alt text, hashtags, image size, and whether it needs leadership sign-off. Loads the rules from rladies-social-posts, delegates the voice/inclusive-language pass to run-brand-check, and emits a structured Blockers / Warnings / Nits report. It does NOT post, schedule, or approve — it hands a human a punch list.
 ---
 
 # Run: RLadies+ Social Post Review

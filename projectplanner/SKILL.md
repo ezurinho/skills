@@ -1,5 +1,5 @@
 ---
-name: ProjectPlanner
+name: projectplanner
 description: 编写代码前的系统性需求分析、规划和项目文档管理。覆盖完整开发生命周期：需求对齐（plan.md）、进度追踪（progress.md）、问题记录（FAQ.md）、技术架构（architecture.md）、技术学习路线（learning.md），并强制遵循编码最佳实践。当用户描述一个需要实现的功能或任务时自动应用，先完成分析和规划再开始编码。适用于新功能开发、架构设计、API设计、代码重构、复杂Bug修复等场景。
 ---
 

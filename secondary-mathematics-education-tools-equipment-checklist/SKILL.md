@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a secondary mathematics teacher relies on.
-  TRIGGERS - Use when a secondary mathematics teacher needs a tools & equipment checklist for secondary school students and their parents in a secondary school mathematics department.
+description: Select, check and maintain the tools and equipment a secondary mathematics teacher relies on. TRIGGERS - Use when a secondary mathematics teacher needs a tools & equipment checklist for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

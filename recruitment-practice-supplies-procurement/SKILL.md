@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in recruitment agencies and client sites.
-  TRIGGERS - Use when a recruitment consultant needs a supplies & procurement for employers and job candidates in recruitment agencies and client sites.
+description: Specify, source and manage the supplies and materials used in recruitment agencies and client sites. TRIGGERS - Use when a recruitment consultant needs a supplies & procurement for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

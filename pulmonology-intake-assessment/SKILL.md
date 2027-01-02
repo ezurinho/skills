@@ -1,8 +1,6 @@
 ---
 name: pulmonology-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
-  TRIGGERS - Use when a pulmonologist needs a intake & initial assessment for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Run a structured intake and initial assessment for patients with lung and breathing conditions in a respiratory ward and lung function laboratory. TRIGGERS - Use when a pulmonologist needs a intake & initial assessment for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

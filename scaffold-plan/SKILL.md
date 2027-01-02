@@ -1,8 +1,6 @@
 ---
 name: scaffold-plan
-description: |
-  Design scaffolding plans.
-  TRIGGERS - Use when user needs help with scaffold-plan related tasks.
+description: Design scaffolding plans. TRIGGERS - Use when user needs help with scaffold-plan related tasks.
 category: Construction
 version: 1.0
 ---

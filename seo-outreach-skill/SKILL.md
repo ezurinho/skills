@@ -1,5 +1,5 @@
 ---
-name: link-building-outreach
+name: seo-outreach-skill
 description: Use this skill when the user wants to review link-building outreach opportunities, find contact information for article authors, generate personalized outreach drafts, process a list of opportunities, or prepare an outreach campaign for manual sending. Trigger this skill whenever the user mentions "outreach", "link building", "邮件外链", "contact author", "backlink campaign", "find email for", or asks to process a spreadsheet or CSV of outreach targets.
 metadata:
   author: GEO-SEO

@@ -1,11 +1,6 @@
 ---
 name: qa-retrospective-facilitator
-description: >-
-  Runs a QA retrospective for a release or sprint: what went well, what escaped and why,
-  and process changes with owners. Use when a QA lead says "run a QA retro", "why did
-  these bugs escape", "prepare the release retrospective", or pastes escaped defects and
-  team notes. Produces a blameless retro document with an escape analysis and owned
-  action items, a draft the team reviews and agrees on before it is published.
+description: "Runs a QA retrospective for a release or sprint: what went well, what escaped and why, and process changes with owners. Use when a QA lead says \"run a QA retro\", \"why did these bugs escape\", \"prepare the release retrospective\", or pastes escaped defects and team notes. Produces a blameless retro document with an escape analysis and owned action items, a draft the team reviews and agrees on before it is published."
 license: MIT
 metadata:
   author: TheTestingAcademy

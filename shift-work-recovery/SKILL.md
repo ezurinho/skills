@@ -1,7 +1,6 @@
 ---
 name: shift-work-recovery
-description: >-
-  Sleep and recovery protocols specifically for shift workers. Use when someone works nights, rotating shifts, doubles, or irregular schedules and is struggling with sleep, energy, health, or mental clarity.
+description: Sleep and recovery protocols specifically for shift workers. Use when someone works nights, rotating shifts, doubles, or irregular schedules and is struggling with sleep, energy, health, or mental clarity.
 metadata:
   category: mind
   tagline: >-

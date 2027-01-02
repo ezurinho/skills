@@ -1,8 +1,6 @@
 ---
 name: pulmonology-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a pulmonologist relies on.
-  TRIGGERS - Use when a pulmonologist needs a tools & equipment checklist for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Select, check and maintain the tools and equipment a pulmonologist relies on. TRIGGERS - Use when a pulmonologist needs a tools & equipment checklist for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

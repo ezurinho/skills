@@ -6,8 +6,21 @@ author: Happy Technologies LLC
 tags: [itsm, reference, cheatsheet, quick-start]
 platforms: [claude-code, claude-desktop, chatgpt, cursor, any]
 tools:
-  mcp: [SN-Query-Table, SN-Create-Record, SN-Update-Record, SN-Get-Record, SN-List-Incidents, SN-Create-Incident, SN-Resolve-Incident, SN-Close-Incident, SN-Assign-Incident, SN-Add-Work-Notes, SN-Natural-Language-Search, SN-List-ChangeRequests, SN-List-Problems]
-  rest: [/api/now/table/incident, /api/now/table/change_request, /api/now/table/problem]
+- "mcp: [SN-Query-Table"
+- SN-Create-Record
+- SN-Update-Record
+- SN-Get-Record
+- SN-List-Incidents
+- SN-Create-Incident
+- SN-Resolve-Incident
+- SN-Close-Incident
+- SN-Assign-Incident
+- SN-Add-Work-Notes
+- SN-Natural-Language-Search
+- SN-List-ChangeRequests
+- "SN-List-Problems] rest: [/api/now/table/incident"
+- /api/now/table/change_request
+- /api/now/table/problem]
 complexity: beginner
 estimated_time: 5 minutes
 ---

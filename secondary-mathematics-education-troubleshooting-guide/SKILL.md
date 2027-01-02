@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a secondary mathematics teacher meets in a secondary school mathematics department.
-  TRIGGERS - Use when a secondary mathematics teacher needs a troubleshooting & problem solving for secondary school students and their parents in a secondary school mathematics department.
+description: Diagnose and resolve common problems a secondary mathematics teacher meets in a secondary school mathematics department. TRIGGERS - Use when a secondary mathematics teacher needs a troubleshooting & problem solving for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

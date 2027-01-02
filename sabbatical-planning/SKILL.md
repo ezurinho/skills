@@ -1,8 +1,6 @@
 ---
 name: sabbatical-planning
-description: |
-  Plan sabbaticals.
-  TRIGGERS - Use when user needs help with sabbatical-planning related tasks.
+description: Plan sabbaticals. TRIGGERS - Use when user needs help with sabbatical-planning related tasks.
 category: Life Transitions
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: retail-expansion-plan
-description: |
-  Plan retail expansion with location analysis.
-  TRIGGERS - Use when user needs help with retail-expansion-plan related tasks.
+description: Plan retail expansion with location analysis. TRIGGERS - Use when user needs help with retail-expansion-plan related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

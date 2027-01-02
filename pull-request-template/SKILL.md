@@ -1,8 +1,6 @@
 ---
 name: pull-request-template
-description: |
-  Design pull request templates with checklists.
-  TRIGGERS - Use when user needs help with pull-request-template related tasks.
+description: Design pull request templates with checklists. TRIGGERS - Use when user needs help with pull-request-template related tasks.
 category: Development
 version: 1.0
 ---

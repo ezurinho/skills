@@ -1,10 +1,6 @@
 ---
 name: serena-code-intelligence
-description: |
-  基于 LSP 的语义代码导航（Serena）：符号查找、引用查找、文件大纲。
-  触发词：「查找定义」「谁调用了」「代码大纲」「symbol」「引用分析」「影响面」。
-  适用场景：code/agent 模式下需要跨文件定位函数/类/方法的定义、引用或结构时，优先于 grep 文本搜索使用；修改函数签名或重命名前评估影响面。
-  局限：依赖语言服务器（TS/JS 开箱可用，其他语言需本机安装对应 LSP）；仅提供只读查询，文件修改仍走内置 edit_file / write_text_file。
+description: 基于 LSP 的语义代码导航（Serena）：符号查找、引用查找、文件大纲。 触发词：「查找定义」「谁调用了」「代码大纲」「symbol」「引用分析」「影响面」。 适用场景：code/agent 模式下需要跨文件定位函数/类/方法的定义、引用或结构时，优先于 grep 文本搜索使用；修改函数签名或重命名前评估影响面。 局限：依赖语言服务器（TS/JS 开箱可用，其他语言需本机安装对应 LSP）；仅提供只读查询，文件修改仍走内置 edit_file / write_text_file。
 metadata:
   craft:
     type: skill

@@ -1,9 +1,6 @@
 ---
 name: schema-expand-contract
-description: >-
-  Plans a schema migration as expand, migrate, then contract so old readers keep
-  working. Use when the user asks to add, rename, or drop a warehouse column
-  without taking the table down.
+description: Plans a schema migration as expand, migrate, then contract so old readers keep working. Use when the user asks to add, rename, or drop a warehouse column without taking the table down.
 license: Apache-2.0
 metadata:
   category: data-engineering

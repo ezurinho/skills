@@ -1,5 +1,5 @@
 ---
-name: Rust系统编程
+name: rust-systems
 description: "当进行Rust系统编程时，分析内存管理，优化并发性能，解决安全问题。验证系统架构，设计高性能应用，和最佳实践。"
 license: MIT
 ---

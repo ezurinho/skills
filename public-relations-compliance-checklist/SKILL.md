@@ -1,8 +1,6 @@
 ---
 name: public-relations-compliance-checklist
-description: |
-  Check work in PR agencies and client organisations against the laws, standards and codes that govern a public relations consultant.
-  TRIGGERS - Use when a public relations consultant needs a compliance & standards checklist for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Check work in PR agencies and client organisations against the laws, standards and codes that govern a public relations consultant. TRIGGERS - Use when a public relations consultant needs a compliance & standards checklist for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

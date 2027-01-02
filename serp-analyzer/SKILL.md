@@ -1,8 +1,6 @@
 ---
 name: serp-analyzer
-description: |
-  Analyze search engine results pages for competitive insights and opportunities.
-  TRIGGERS - Use when user needs help with serp-analyzer related tasks.
+description: Analyze search engine results pages for competitive insights and opportunities. TRIGGERS - Use when user needs help with serp-analyzer related tasks.
 category: Data & Analytics
 version: 1.0
 ---

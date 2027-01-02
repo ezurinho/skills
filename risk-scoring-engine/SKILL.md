@@ -1,5 +1,5 @@
 ---
-name: SEC-084-risk-scoring-engine
+name: risk-scoring-engine
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

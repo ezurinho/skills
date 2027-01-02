@@ -1,8 +1,6 @@
 ---
 name: senior-living-marketing
-description: |
-  Create marketing for senior living communities.
-  TRIGGERS - Use when user needs help with senior-living-marketing related tasks.
+description: Create marketing for senior living communities. TRIGGERS - Use when user needs help with senior-living-marketing related tasks.
 category: Senior Care
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: roadside-assistance-plan
-description: |
-  Design roadside assistance programs and logistics.
-  TRIGGERS - Use when user needs help with roadside-assistance-plan related tasks.
+description: Design roadside assistance programs and logistics. TRIGGERS - Use when user needs help with roadside-assistance-plan related tasks.
 category: Automotive
 version: 1.0
 ---

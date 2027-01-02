@@ -1,7 +1,6 @@
 ---
 name: runway-sdk-patterns
-description: >-
-  Implement a typed Runway SDK boundary that survives timeouts, restarts, throttling, and task failures. Use when consolidating production client behavior. Trigger with: "Runway SDK pattern", "wrap Runway client", "recover Runway task".
+description: "Implement a typed Runway SDK boundary that survives timeouts, restarts, throttling, and task failures. Use when consolidating production client behavior. Trigger with: \"Runway SDK pattern\", \"wrap Runway client\", \"recover Runway task\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[client-module]'

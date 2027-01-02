@@ -1,8 +1,6 @@
 ---
 name: roofing-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising roofer.
-  TRIGGERS - Use when a roofer needs a continuing professional development plan for homeowners, builders and property managers in rooftops and construction sites.
+description: Plan and evidence continuing professional development for a practising roofer. TRIGGERS - Use when a roofer needs a continuing professional development plan for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

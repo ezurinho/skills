@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a recruitment consultant meets in recruitment agencies and client sites.
-  TRIGGERS - Use when a recruitment consultant needs a troubleshooting & problem solving for employers and job candidates in recruitment agencies and client sites.
+description: Diagnose and resolve common problems a recruitment consultant meets in recruitment agencies and client sites. TRIGGERS - Use when a recruitment consultant needs a troubleshooting & problem solving for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: risk-assessment-cyber
-description: |
-  Conduct cybersecurity risk assessments.
-  TRIGGERS - Use when user needs help with risk-assessment-cyber related tasks.
+description: Conduct cybersecurity risk assessments. TRIGGERS - Use when user needs help with risk-assessment-cyber related tasks.
 category: Cybersecurity
 version: 1.0
 ---

@@ -2,7 +2,7 @@
 name: pwa-storefront
 description: "Turn your store into an installable Progressive Web App with offline product browsing, push notifications, and home screen access for mobile shoppers"
 category: headless-modern
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [pwa, service-worker, workbox, offline, web-app-manifest, push-notifications, cache-api, installable]

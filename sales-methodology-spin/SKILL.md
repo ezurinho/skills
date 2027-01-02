@@ -1,8 +1,6 @@
 ---
 name: sales-methodology-spin
-description: |
-  Implement SPIN selling methodology with practice.
-  TRIGGERS - Use when user needs help with sales-methodology-spin related tasks.
+description: Implement SPIN selling methodology with practice. TRIGGERS - Use when user needs help with sales-methodology-spin related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

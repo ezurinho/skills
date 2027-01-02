@@ -1,10 +1,6 @@
 ---
-name: agent-bom-runtime
-description: >-
-  AI runtime security monitoring — context graph analysis, runtime audit log
-  correlation with CVE findings, and vulnerability analytics queries. Use when
-  the user mentions runtime monitoring, context graphs, lateral movement analysis,
-  audit log correlation, or vulnerability analytics.
+name: runtime
+description: AI runtime security monitoring — context graph analysis, runtime audit log correlation with CVE findings, and vulnerability analytics queries. Use when the user mentions runtime monitoring, context graphs, lateral movement analysis, audit log correlation, or vulnerability analytics.
 version: 0.75.10
 license: Apache-2.0
 compatibility: >-

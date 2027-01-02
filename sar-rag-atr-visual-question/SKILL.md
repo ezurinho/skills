@@ -1,17 +1,7 @@
 ---
 name: "sar-rag-atr-visual-question"
-description: |
-  Build image retrieval-augmented generation (ImageRAG) pipelines for visual recognition tasks.
-  Combines vision embeddings, vector databases, and multimodal LLMs to classify or describe
-  images by retrieving similar labeled exemplars before generation.
+description: "Build image retrieval-augmented generation (ImageRAG) pipelines for visual recognition tasks. Combines vision embeddings, vector databases, and multimodal LLMs to classify or describe images by retrieving similar labeled exemplars before generation. Use this skill when: - \"Build an image RAG pipeline for visual classification\" - \"Create a retrieval-augmented system for SAR target recognition\" - \"Set up a vector database of image embeddings for similarity search\" - \"Add a visual memory bank to improve image classification accuracy\" - \"Implement ImageRAG for visual question answering\" - \"Retrieve similar images from a database to help an MLLM identify objects\""
 
-  Use this skill when:
-  - "Build an image RAG pipeline for visual classification"
-  - "Create a retrieval-augmented system for SAR target recognition"
-  - "Set up a vector database of image embeddings for similarity search"
-  - "Add a visual memory bank to improve image classification accuracy"
-  - "Implement ImageRAG for visual question answering"
-  - "Retrieve similar images from a database to help an MLLM identify objects"
 ---
 
 # SAR-RAG: Image Retrieval-Augmented Generation for Visual Recognition

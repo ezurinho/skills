@@ -1,8 +1,6 @@
 ---
 name: rpa-designer
-description: |
-  Design RPA solutions with bot workflows and exception handling.
-  TRIGGERS - Use when user needs help with rpa-designer related tasks.
+description: Design RPA solutions with bot workflows and exception handling. TRIGGERS - Use when user needs help with rpa-designer related tasks.
 category: AI & Automation
 version: 1.0
 ---

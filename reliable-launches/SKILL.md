@@ -1,7 +1,6 @@
 ---
 name: reliable-launches
-description: >-
-  Run reliable product launches at scale using Google launch coordination practices: checklists, capacity, flags, and criteria. Use for big launches and production readiness style gates.
+description: "Run reliable product launches at scale using Google launch coordination practices: checklists, capacity, flags, and criteria. Use for big launches and production readiness style gates."
 ---
 
 # Reliable Launches

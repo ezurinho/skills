@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a respiratory therapist in hospital wards, intensive care and clinics.
-  TRIGGERS - Use when a respiratory therapist needs a scheduling & workload management for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Plan schedules, caseloads and turnaround times for a respiratory therapist in hospital wards, intensive care and clinics. TRIGGERS - Use when a respiratory therapist needs a scheduling & workload management for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

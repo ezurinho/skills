@@ -1,4 +1,5 @@
 ---
+name: requirement-templates
 description: Controlled natural language requirement templates — EARS (ubiquitous, event-driven, state-driven, unwanted behaviour, optional, complex) and the MASTeR/Rupp sentence template with its process-word and obligation-level rules. Covers ambiguity elimination, nominalisation and passive-voice traps, quantifier discipline, template selection, quality criteria per ISO/IEC/IEEE 29148, and Markdown templates for a requirement register and a review pass. Use when a requirement can be read in more than one way.
 ---
 

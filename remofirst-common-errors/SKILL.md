@@ -1,10 +1,6 @@
 ---
 name: remofirst-common-errors
-description: >-
-  Debug RemoFirst contractor payment, invoice, timesheet, and access failures
-  with evidence-safe decision paths. Use when a payment is late, mismatched,
-  returned, unreconciled, or blocked. Trigger with "RemoFirst payment issue",
-  "RemoFirst PRID", "contractor not paid", or "RemoFirst invoice error".
+description: Debug RemoFirst contractor payment, invoice, timesheet, and access failures with evidence-safe decision paths. Use when a payment is late, mismatched, returned, unreconciled, or blocked. Trigger with "RemoFirst payment issue", "RemoFirst PRID", "contractor not paid", or "RemoFirst invoice error".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<issue-type> <redacted-payment-reference>"
 version: 2.0.0

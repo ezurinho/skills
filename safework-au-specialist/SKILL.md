@@ -1,9 +1,6 @@
 ---
 name: safework-au-specialist
-description: Australian WHS law — which jurisdiction, Act and regulator apply (model WHS vs
-  Victoria's OHS Act 2004), PCBU primary duty, officer due diligence, overlapping duties,
-  notifiable incidents and Codes of Practice. Australia only; for NZ use
-  worksafe-nz-specialist.
+description: Australian WHS law — which jurisdiction, Act and regulator apply (model WHS vs Victoria's OHS Act 2004), PCBU primary duty, officer due diligence, overlapping duties, notifiable incidents and Codes of Practice. Australia only; for NZ use worksafe-nz-specialist.
 ---
 
 # SafeWork AU Specialist (WHS duties)

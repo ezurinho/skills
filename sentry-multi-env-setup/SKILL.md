@@ -1,9 +1,6 @@
 ---
 name: sentry-multi-env-setup
-description: |
-  Create separate Sentry configurations for development, staging and production, with their own DSNs, sample rates, alert rules and deploy records.
-  Use when dev noise reaches production alerts.
-  Trigger with "Sentry staging setup", "separate Sentry DSN per environment".
+description: Create separate Sentry configurations for development, staging and production, with their own DSNs, sample rates, alert rules and deploy records. Use when dev noise reaches production alerts. Trigger with "Sentry staging setup", "separate Sentry DSN per environment".
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(npm:*), Bash(npx:*), Bash(node:*),
   Bash(sentry-cli:*)
 version: 1.52.0

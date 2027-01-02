@@ -1,8 +1,6 @@
 ---
 name: project-charter-writer
-description: |
-  Write project charters with scope.
-  TRIGGERS - Use when user needs help with project-charter-writer related tasks.
+description: Write project charters with scope. TRIGGERS - Use when user needs help with project-charter-writer related tasks.
 category: Consulting
 version: 1.0
 ---

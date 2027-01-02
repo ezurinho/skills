@@ -1,5 +1,5 @@
 ---
-name: "Quant Simulation Toolkit"
+name: quant-sim-toolkit
 slug: "quant-sim-toolkit"
 version: "1.0.0"
 description: "7 runnable Monte Carlo simulation tools extracted from a viral quant article. Importance sampling, particle filters, copulas, agent-based markets, variance reduction."

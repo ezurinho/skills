@@ -1,8 +1,6 @@
 ---
 name: research-impact-assessment
-description: |
-  Assess research impact.
-  TRIGGERS - Use when user needs help with research-impact-assessment related tasks.
+description: Assess research impact. TRIGGERS - Use when user needs help with research-impact-assessment related tasks.
 category: Science & Research
 version: 1.0
 ---

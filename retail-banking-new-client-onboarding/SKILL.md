@@ -1,8 +1,6 @@
 ---
 name: retail-banking-new-client-onboarding
-description: |
-  Onboard personal banking customers smoothly into a retail banking adviser's service in bank branches and contact centres.
-  TRIGGERS - Use when a retail banking adviser needs a new client onboarding pack for personal banking customers in bank branches and contact centres.
+description: Onboard personal banking customers smoothly into a retail banking adviser's service in bank branches and contact centres. TRIGGERS - Use when a retail banking adviser needs a new client onboarding pack for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

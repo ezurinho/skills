@@ -1,8 +1,6 @@
 ---
 name: promotion-criteria
-description: |
-  Define promotion criteria with processes.
-  TRIGGERS - Use when user needs help with promotion-criteria related tasks.
+description: Define promotion criteria with processes. TRIGGERS - Use when user needs help with promotion-criteria related tasks.
 category: HR & People
 version: 1.0
 ---

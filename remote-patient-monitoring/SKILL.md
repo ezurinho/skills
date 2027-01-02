@@ -1,8 +1,6 @@
 ---
 name: remote-patient-monitoring
-description: |
-  Design remote patient monitoring programs.
-  TRIGGERS - Use when user needs help with remote-patient-monitoring related tasks.
+description: Design remote patient monitoring programs. TRIGGERS - Use when user needs help with remote-patient-monitoring related tasks.
 category: Healthcare
 version: 1.0
 ---

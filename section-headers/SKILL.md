@@ -1,5 +1,5 @@
 ---
-name: Section Headers
+name: section-headers
 description: Design impactful section headers with eyebrows, titles, descriptions, and badges
 ---
 

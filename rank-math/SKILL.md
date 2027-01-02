@@ -1,5 +1,5 @@
 ---
-name: seo-11-rank-math
+name: rank-math
 description: Rank Math (SEO). Use when the request involves: rank math. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

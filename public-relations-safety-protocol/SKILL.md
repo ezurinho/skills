@@ -1,8 +1,6 @@
 ---
 name: public-relations-safety-protocol
-description: |
-  Work safely in PR agencies and client organisations: a practical safety protocol for a public relations consultant and clients, journalists and stakeholders.
-  TRIGGERS - Use when a public relations consultant needs a safety protocol for clients, journalists and stakeholders in PR agencies and client organisations.
+description: "Work safely in PR agencies and client organisations: a practical safety protocol for a public relations consultant and clients, journalists and stakeholders. TRIGGERS - Use when a public relations consultant needs a safety protocol for clients, journalists and stakeholders in PR agencies and client organisations."
 category: Public Relations
 license: MIT
 version: 1.0

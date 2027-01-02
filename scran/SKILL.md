@@ -1,5 +1,5 @@
 ---
-name: bioconductor-scran
+name: scran
 description: Implements miscellaneous functions for interpretation of single-cell RNA-seq data. Methods are provided for assignment of cell cycle phase, detection of highly variable and significantly correlated genes, identification of marker genes, and
 when_to_use: "Use when: Pooling-based normalisation (handles zero inflation); Detecting highly variable genes for HVG selection; Graph-based clustering of single cells; Marker gene detection with pairwise tests; Pseudobulk DE analysis with aggregateAcrossCells"
 user-invocable: false

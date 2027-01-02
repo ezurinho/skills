@@ -1,5 +1,5 @@
 ---
-name: FIN-062-segment-reporting-builder
+name: segment-reporting-builder
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

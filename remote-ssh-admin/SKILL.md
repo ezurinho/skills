@@ -1,11 +1,6 @@
 ---
 name: remote-ssh-admin
-description: >
-  Set up and operate a remote machine over OpenSSH with public-key login only: install and harden sshd on Linux and
-  Windows, an SSH config alias, passwordless sudo for an admin account, backups over SSH (rsync, restricted keys), and,
-  as an advanced procedure, reinstalling the operating system remotely with nobody at the machine. Use when asked to
-  give an agent or user remote admin access, add a server to ~/.ssh/config, back up a remote machine, or wipe and
-  reinstall a remote PC. Kata kunci: ssh, openssh, kunci publik, akses admin, sudo, backup, install ulang OS jarak jauh.
+description: "Set up and operate a remote machine over OpenSSH with public-key login only: install and harden sshd on Linux and Windows, an SSH config alias, passwordless sudo for an admin account, backups over SSH (rsync, restricted keys), and, as an advanced procedure, reinstalling the operating system remotely with nobody at the machine. Use when asked to give an agent or user remote admin access, add a server to ~/.ssh/config, back up a remote machine, or wipe and reinstall a remote PC. Kata kunci: ssh, openssh, kunci publik, akses admin, sudo, backup, install ulang OS jarak jauh."
 license: GPL-3.0
 compatibility: OpenSSH 8+ (Linux, macOS, Windows 10/11 OpenSSH Server), Ubuntu/Debian untuk contoh paket.
 ---

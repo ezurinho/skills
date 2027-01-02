@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-assessment-report
-description: |
-  Assess construction companies and property owners and write a defensible findings report as a scaffolder.
-  TRIGGERS - Use when a scaffolder needs a assessment & findings report for construction companies and property owners in construction sites and buildings.
+description: Assess construction companies and property owners and write a defensible findings report as a scaffolder. TRIGGERS - Use when a scaffolder needs a assessment & findings report for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

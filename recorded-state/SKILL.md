@@ -1,5 +1,5 @@
 ---
-name: contact-consent-recorded-state
+name: recorded-state
 description: A test fixture that composes contact-consent-review with the packages it calls.
 ---
 

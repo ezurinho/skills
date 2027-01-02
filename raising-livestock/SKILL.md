@@ -1,7 +1,6 @@
 ---
 name: raising-livestock
-description: >-
-  Practical small livestock management starting with chickens and progressing to goats. Use when someone wants to raise chickens for eggs, keep goats for milk or meat, or is evaluating whether livestock fits their situation.
+description: Practical small livestock management starting with chickens and progressing to goats. Use when someone wants to raise chickens for eggs, keep goats for milk or meat, or is evaluating whether livestock fits their situation.
 metadata:
   category: skills
   tagline: >-

@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Ragaai Catalyst
+name: rag-evaluator
 description: "Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like a ragaai catalyst, python, agentic-ai."
 ---
 

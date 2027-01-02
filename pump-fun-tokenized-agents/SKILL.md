@@ -1,5 +1,5 @@
 ---
-name: tokenized-agents
+name: pump-fun-tokenized-agents
 description: Build payment flows for Pump Tokenized Agents using @pump-fun/agent-payments-sdk. Use when accepting payments, building accept-payment transactions, integrating Solana wallets, or verifying that a user has paid an invoice on-chain.
 metadata:
   author: pump-fun

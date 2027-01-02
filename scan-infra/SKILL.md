@@ -1,9 +1,6 @@
 ---
-name: agent-bom-scan-infra
-description: >-
-  Scan infrastructure-as-code, cloud configurations, and find secrets. Use when:
-  "check terraform", "scan kubernetes", "IaC", "find secrets",
-  "scan dockerfile", "cloud security", "misconfigurations".
+name: scan-infra
+description: "Scan infrastructure-as-code, cloud configurations, and find secrets. Use when: \"check terraform\", \"scan kubernetes\", \"IaC\", \"find secrets\", \"scan dockerfile\", \"cloud security\", \"misconfigurations\"."
 version: 0.75.10
 license: Apache-2.0
 compatibility: >-

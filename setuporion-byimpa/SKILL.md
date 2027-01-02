@@ -1,5 +1,5 @@
 ---
-name: vps-setup
+name: setuporion-byimpa
 description: Setup completo de VPS Ubuntu/Debian para produção com Docker Swarm, Traefik v3 (SSL/HTTPS automático), Portainer CE e rede overlay. Baseado no SetupOrion v2.8.0. Executa todos os comandos automaticamente.
 metadata:
   openclaw:

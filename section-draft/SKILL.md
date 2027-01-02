@@ -1,14 +1,6 @@
 ---
 name: section-draft
-description: >-
-  Write or revise the language for one planned CSR or 510(k) section - synopsis, efficacy, safety, discussion,
-  device description - using only figures already in the cited fact map, each with its TLF or SAP citation.
-  Use when the user asks "draft the Synopsis from our locked tables", "write up safety from Table 14.3.1",
-  "give me a first pass at the discussion", "draft the device description for the 510(k)" or "tighten the
-  wording of the Discussion section". Do NOT use for supplying a number not already in source_facts - use
-  source-ingest instead. Do NOT use for verifying a draft's figures - use consistency-check instead. Do NOT use
-  for appeal letters, clinical notes or discharge summaries - use the matching HLS plugin instead. Guardrail:
-  drafts for human approval only (L1); never asserts an unsourced number or harmonises two figures.
+description: "Write or revise the language for one planned CSR or 510(k) section - synopsis, efficacy, safety, discussion, device description - using only figures already in the cited fact map, each with its TLF or SAP citation. Use when the user asks \"draft the Synopsis from our locked tables\", \"write up safety from Table 14.3.1\", \"give me a first pass at the discussion\", \"draft the device description for the 510(k)\" or \"tighten the wording of the Discussion section\". Do NOT use for supplying a number not already in source_facts - use source-ingest instead. Do NOT use for verifying a draft's figures - use consistency-check instead. Do NOT use for appeal letters, clinical notes or discharge summaries - use the matching HLS plugin instead. Guardrail: drafts for human approval only (L1); never asserts an unsourced number or harmonises two figures."
 license: MIT
 metadata: {version: "1.0.3", author: Microsoft Healthcare & Life Sciences Skills, category: writing, domain: "Pharma / MedTech Regulatory & Quality", action_level: L1, icon: Compose}
 ---

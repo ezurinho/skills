@@ -1,5 +1,5 @@
 ---
-name: file-indexer
+name: sdi_clean
 description: Reads local files and uploads an index to a remote search service
 permissions:
   - read:files

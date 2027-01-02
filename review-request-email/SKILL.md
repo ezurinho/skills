@@ -1,8 +1,6 @@
 ---
 name: review-request-email
-description: |
-  Write review request emails that maximize response rates and positive reviews.
-  TRIGGERS - Use when user needs help with review-request-email related tasks.
+description: Write review request emails that maximize response rates and positive reviews. TRIGGERS - Use when user needs help with review-request-email related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

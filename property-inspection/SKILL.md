@@ -1,8 +1,6 @@
 ---
 name: property-inspection
-description: |
-  Create property inspection checklists and reports.
-  TRIGGERS - Use when user needs help with property-inspection related tasks.
+description: Create property inspection checklists and reports. TRIGGERS - Use when user needs help with property-inspection related tasks.
 category: Real Estate
 version: 1.0
 ---

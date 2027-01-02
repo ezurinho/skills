@@ -1,11 +1,6 @@
 ---
 name: setup-notifications-via-wecom
-description: >-
-  Set up and send technical status notifications through WeCom (Enterprise WeChat) webhooks.
-  Use this skill whenever the user needs to send notifications, alerts, backup completion reports,
-  or status updates via WeCom; when they mention 企业微信, 企微机器人, webhook, or alerting;
-  or when a message needs to be clear, unambiguous, and technically precise rather than vague or
-  condescending.
+description: Set up and send technical status notifications through WeCom (Enterprise WeChat) webhooks. Use this skill whenever the user needs to send notifications, alerts, backup completion reports, or status updates via WeCom; when they mention 企业微信, 企微机器人, webhook, or alerting; or when a message needs to be clear, unambiguous, and technically precise rather than vague or condescending.
 ---
 
 # Setup Notifications via WeCom

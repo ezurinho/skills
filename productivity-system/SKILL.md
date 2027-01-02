@@ -1,8 +1,6 @@
 ---
 name: productivity-system
-description: |
-  Build personal productivity systems with tools and methods.
-  TRIGGERS - Use when user needs help with productivity-system related tasks.
+description: Build personal productivity systems with tools and methods. TRIGGERS - Use when user needs help with productivity-system related tasks.
 category: Personal Development
 version: 1.0
 ---

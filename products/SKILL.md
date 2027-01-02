@@ -1,5 +1,5 @@
 ---
-name: seo-09-products
+name: products
 description: Products (SEO). Use when the request involves: woocommerce product seo, variable product. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

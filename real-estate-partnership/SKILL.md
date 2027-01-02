@@ -1,8 +1,6 @@
 ---
 name: real-estate-partnership
-description: |
-  Design real estate partnerships.
-  TRIGGERS - Use when user needs help with real-estate-partnership related tasks.
+description: Design real estate partnerships. TRIGGERS - Use when user needs help with real-estate-partnership related tasks.
 category: Real Estate
 version: 1.0
 ---

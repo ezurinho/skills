@@ -1,5 +1,5 @@
 ---
-name: bioconductor-reactomepa
+name: reactomepa
 description: Reactome is a free, open-source, curated and peer-reviewed pathway database. Their goal is to provide intuitive bioinformatics tools for the visualization, interpretation and analysis of pathway knowledge.
 when_to_use: "Use when: Identifying significantly enriched Reactome pathways from differentially expressed gene lists; Functional interpretation of RNA-seq or microarray results; Comparative pathway analysis across supported model organisms; Studies requiring curated, peer-reviewed pathway annotations. Not for: Pathway analysis requiring detailed network topology or edge information; Studies needing pathway visualization beyond enrichment statistics; Organisms outside the seven supported species; Gene lists without Entrez ID mapping; Analyses requiring alte"
 user-invocable: false

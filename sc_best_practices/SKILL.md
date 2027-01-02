@@ -1,9 +1,7 @@
 ---
 id: sc_best_practices_index
-name: "SC Best Practices Skills Index"
-description: |
-  Skills derived from the Single-cell Best Practices book (sc-best-practices.org).
-  Comprehensive workflows and guidelines for single-cell and spatial omics analysis.
+name: sc_best_practices
+description: Skills derived from the Single-cell Best Practices book (sc-best-practices.org). Comprehensive workflows and guidelines for single-cell and spatial omics analysis.
 ---
 
 # SC Best Practices Skills

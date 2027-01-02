@@ -1,8 +1,6 @@
 ---
 name: saas-localization-plan
-description: |
-  Plan SaaS localization.
-  TRIGGERS - Use when user needs help with saas-localization-plan related tasks.
+description: Plan SaaS localization. TRIGGERS - Use when user needs help with saas-localization-plan related tasks.
 category: SaaS
 version: 1.0
 ---

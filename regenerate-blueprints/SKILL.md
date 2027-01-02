@@ -1,7 +1,6 @@
 ---
 name: regenerate-blueprints
-description: >-
-  Use when an existing skill blueprint needs regeneration, whether requested directly or required by another skill. Do not use for ordinary blueprint editing or synchronization.
+description: Use when an existing skill blueprint needs regeneration, whether requested directly or required by another skill. Do not use for ordinary blueprint editing or synchronization.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

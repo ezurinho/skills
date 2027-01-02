@@ -1,8 +1,6 @@
 ---
 name: radiology-assessment-report
-description: |
-  Assess patients referred for diagnostic imaging and referring clinicians and write a defensible findings report as a radiologist.
-  TRIGGERS - Use when a radiologist needs a assessment & findings report for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Assess patients referred for diagnostic imaging and referring clinicians and write a defensible findings report as a radiologist. TRIGGERS - Use when a radiologist needs a assessment & findings report for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

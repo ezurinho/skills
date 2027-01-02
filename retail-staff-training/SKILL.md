@@ -1,8 +1,6 @@
 ---
 name: retail-staff-training
-description: |
-  Design training programs for retail staff.
-  TRIGGERS - Use when user needs help with retail-staff-training related tasks.
+description: Design training programs for retail staff. TRIGGERS - Use when user needs help with retail-staff-training related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

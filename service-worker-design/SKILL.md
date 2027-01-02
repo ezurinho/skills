@@ -1,8 +1,6 @@
 ---
 name: service-worker-design
-description: |
-  Design service worker strategies.
-  TRIGGERS - Use when user needs help with service-worker-design related tasks.
+description: Design service worker strategies. TRIGGERS - Use when user needs help with service-worker-design related tasks.
 category: Development
 version: 1.0
 ---

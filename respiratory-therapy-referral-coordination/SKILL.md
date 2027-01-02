@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-referral-coordination
-description: |
-  Refer patients with acute and chronic breathing disorders onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a respiratory therapist needs a referral & coordination for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Refer patients with acute and chronic breathing disorders onward and coordinate with other professionals and services. TRIGGERS - Use when a respiratory therapist needs a referral & coordination for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

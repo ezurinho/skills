@@ -1,8 +1,6 @@
 ---
 name: professional-liability-guide
-description: |
-  Guide professional liability and E&O insurance selection.
-  TRIGGERS - Use when user needs help with professional-liability-guide related tasks.
+description: Guide professional liability and E&O insurance selection. TRIGGERS - Use when user needs help with professional-liability-guide related tasks.
 category: Insurance
 version: 1.0
 ---

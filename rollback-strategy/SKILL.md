@@ -1,8 +1,6 @@
 ---
 name: rollback-strategy
-description: |
-  Design deployment rollback strategies.
-  TRIGGERS - Use when user needs help with rollback-strategy related tasks.
+description: Design deployment rollback strategies. TRIGGERS - Use when user needs help with rollback-strategy related tasks.
 category: Development
 version: 1.0
 ---

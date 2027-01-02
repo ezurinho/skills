@@ -1,8 +1,6 @@
 ---
 name: psychiatry-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a psychiatrist.
-  TRIGGERS - Use when a psychiatrist needs a metrics & outcomes review for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Track, interpret and act on the outcome metrics that matter for a psychiatrist. TRIGGERS - Use when a psychiatrist needs a metrics & outcomes review for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

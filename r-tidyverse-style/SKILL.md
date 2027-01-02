@@ -1,12 +1,6 @@
 ---
 name: r-tidyverse-style
-description: >
-  Use when the user asks to review or clean up R code for tidyverse style,
-  standardize formatting or names, remove redundant comments or wrappers, or
-  make a behavior-preserving style pass. Also use when writing substantial new
-  R package code if the user requests tidyverse style or the package already
-  follows it. Not for routine small edits or general correctness, security,
-  or test-quality reviews.
+description: Use when the user asks to review or clean up R code for tidyverse style, standardize formatting or names, remove redundant comments or wrappers, or make a behavior-preserving style pass. Also use when writing substantial new R package code if the user requests tidyverse style or the package already follows it. Not for routine small edits or general correctness, security, or test-quality reviews.
 metadata:
   author: Garrick Aden-Buie (@gadenbuie)
   version: "1.0"

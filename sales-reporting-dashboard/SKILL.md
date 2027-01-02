@@ -2,7 +2,7 @@
 name: sales-reporting-dashboard
 description: "Build executive dashboards showing revenue, average order value, conversion rates, and cohort analysis with drill-down by date and channel"
 category: data-analytics
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [analytics, dashboard, revenue, aov, conversion, cohort, reporting, sql, data-visualization]

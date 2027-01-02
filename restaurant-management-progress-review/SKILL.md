@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-progress-review
-description: |
-  Review progress for diners, kitchen and front-of-house teams against their plan and adjust it with evidence.
-  TRIGGERS - Use when a restaurant manager needs a progress review & adjustment for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Review progress for diners, kitchen and front-of-house teams against their plan and adjust it with evidence. TRIGGERS - Use when a restaurant manager needs a progress review & adjustment for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

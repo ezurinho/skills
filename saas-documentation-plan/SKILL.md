@@ -1,8 +1,6 @@
 ---
 name: saas-documentation-plan
-description: |
-  Plan SaaS documentation.
-  TRIGGERS - Use when user needs help with saas-documentation-plan related tasks.
+description: Plan SaaS documentation. TRIGGERS - Use when user needs help with saas-documentation-plan related tasks.
 category: SaaS
 version: 1.0
 ---

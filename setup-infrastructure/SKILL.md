@@ -1,10 +1,6 @@
 ---
 name: setup-infrastructure
-description: >
-  Run when setting up this repo for the first time, configuring HA connection,
-  or verifying the infrastructure still works. Trigger phrases: "set up my HA",
-  "configure connection", "first time setup", "run setup", "reconnect to HA",
-  "my token stopped working", "verify my setup".
+description: "Run when setting up this repo for the first time, configuring HA connection, or verifying the infrastructure still works. Trigger phrases: \"set up my HA\", \"configure connection\", \"first time setup\", \"run setup\", \"reconnect to HA\", \"my token stopped working\", \"verify my setup\"."
 ---
 
 # Setup Infrastructure

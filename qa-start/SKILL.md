@@ -1,13 +1,6 @@
 ---
 name: qa-start
-description: >-
-  Sequenced launcher that bootstraps QA on a project with no QA in place. Chains
-  qa-project-context → test-strategy → test-planning in one guided run, then executes
-  available checks and records evidence. Use when: "set up QA on a new project," "QA from scratch," "no QA
-  exists yet," "/qa-start." Not for: onboarding a QA engineer to an existing team with
-  existing tests — use qa-project-bootstrap. Not for: "which skill do I use" with no
-  clear match — use qa-do.
-  Related: qa-project-context, test-strategy, test-planning, qa-project-bootstrap, qa-do.
+description: "Sequenced launcher that bootstraps QA on a project with no QA in place. Chains qa-project-context → test-strategy → test-planning in one guided run, then executes available checks and records evidence. Use when: \"set up QA on a new project,\" \"QA from scratch,\" \"no QA exists yet,\" \"/qa-start.\" Not for: onboarding a QA engineer to an existing team with existing tests — use qa-project-bootstrap. Not for: \"which skill do I use\" with no clear match — use qa-do. Related: qa-project-context, test-strategy, test-planning, qa-project-bootstrap, qa-do."
 license: MIT
 compatibility: Cross-tool skill instructions. The optional repository CLI requires Node 24; execution needs the project's test tools and any configured target.
 metadata:

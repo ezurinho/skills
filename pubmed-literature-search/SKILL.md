@@ -1,9 +1,6 @@
 ---
 name: pubmed-literature-search
-description: >
-  Search 36M+ citations from PubMed and PubMed Central. Advanced search with
-  boolean operators, MeSH terms, author/journal filters, and full-text
-  access.
+description: Search 36M+ citations from PubMed and PubMed Central. Advanced search with boolean operators, MeSH terms, author/journal filters, and full-text access.
 ---
 
 # PubMed Medical Literature Search

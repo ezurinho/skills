@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in construction projects and offices.
-  TRIGGERS - Use when a quantity surveyor needs a supplies & procurement for developers, contractors and public clients in construction projects and offices.
+description: Specify, source and manage the supplies and materials used in construction projects and offices. TRIGGERS - Use when a quantity surveyor needs a supplies & procurement for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

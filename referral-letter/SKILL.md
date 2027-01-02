@@ -1,8 +1,6 @@
 ---
 name: referral-letter
-description: |
-  Write referral letters with clinical information.
-  TRIGGERS - Use when user needs help with referral-letter related tasks.
+description: Write referral letters with clinical information. TRIGGERS - Use when user needs help with referral-letter related tasks.
 category: Healthcare
 version: 1.0
 ---

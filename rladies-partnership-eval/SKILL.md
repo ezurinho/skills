@@ -1,15 +1,6 @@
 ---
 name: rladies-partnership-eval
-description: >-
-  Assess whether an RLadies+ chapter or the global team should accept a partnership,
-  sponsorship, ally, or conference request — against the RLadies+ mission, values, and
-  rules. Use this when someone asks "should we partner with X", "is this conference/
-  sponsor a good fit", "can a company sponsor our event", "is this org just after
-  diversity points", or needs to vet an external collaboration or co-hosted event for
-  mission alignment, code-of-conduct, and speaker diversity. Also covers approving
-  RLadies+ branded conference participation and speaker funding. Source:
-  guide.rladies.org organizers (partnerships, rules), about (mission, globalteam,
-  datacamp), community/conferences.
+description: "Assess whether an RLadies+ chapter or the global team should accept a partnership, sponsorship, ally, or conference request — against the RLadies+ mission, values, and rules. Use this when someone asks \"should we partner with X\", \"is this conference/ sponsor a good fit\", \"can a company sponsor our event\", \"is this org just after diversity points\", or needs to vet an external collaboration or co-hosted event for mission alignment, code-of-conduct, and speaker diversity. Also covers approving RLadies+ branded conference participation and speaker funding. Source: guide.rladies.org organizers (partnerships, rules), about (mission, globalteam, datacamp), community/conferences."
 ---
 
 # Evaluating an RLadies+ Partnership

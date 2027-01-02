@@ -1,5 +1,5 @@
 ---
-name: HEA-058-remote-monitoring-alert
+name: remote-monitoring-alert
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

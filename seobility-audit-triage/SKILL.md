@@ -1,16 +1,6 @@
 ---
 name: seobility-audit-triage
-description: >
-  Turn a finished Seobility crawl into this week's fix plan, including the site-architecture findings
-  (click depth, weakly linked pages, links pointing at redirects). Reads the Site Audit, groups findings
-  by the single change that resolves them, ranks the groups by Seobility's own severity against the cost
-  of the fix, and says what to do first. Use when someone asks "I ran a crawl and got hundreds of
-  issues, what do I fix this week", "what should I fix first", "which of these errors matter",
-  "prioritise my site audit", "click depth and weakly linked pages, what to fix", "give me a fix plan
-  from my audit", or the same in any other language; also for an audit turned into a work plan for a
-  developer, an agency sprint or a client. Do NOT trigger for keyword opportunities
-  (seobility-ranking-opportunities), whether the project is set up well enough to trust (seobility-setup-check),
-  diagnosing a ranking drop, or writing tickets once the plan exists (seobility-findings-to-tickets).
+description: Turn a finished Seobility crawl into this week's fix plan, including the site-architecture findings (click depth, weakly linked pages, links pointing at redirects). Reads the Site Audit, groups findings by the single change that resolves them, ranks the groups by Seobility's own severity against the cost of the fix, and says what to do first. Use when someone asks "I ran a crawl and got hundreds of issues, what do I fix this week", "what should I fix first", "which of these errors matter", "prioritise my site audit", "click depth and weakly linked pages, what to fix", "give me a fix plan from my audit", or the same in any other language; also for an audit turned into a work plan for a developer, an agency sprint or a client. Do NOT trigger for keyword opportunities (seobility-ranking-opportunities), whether the project is set up well enough to trust (seobility-setup-check), diagnosing a ranking drop, or writing tickets once the plan exists (seobility-findings-to-tickets).
 ---
 
 # Audit triage - from hundreds of issues to this week's fix plan

@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-compliance-checklist
-description: |
-  Check work in restaurants and cafes against the laws, standards and codes that govern a restaurant manager.
-  TRIGGERS - Use when a restaurant manager needs a compliance & standards checklist for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Check work in restaurants and cafes against the laws, standards and codes that govern a restaurant manager. TRIGGERS - Use when a restaurant manager needs a compliance & standards checklist for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

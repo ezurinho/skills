@@ -1,8 +1,6 @@
 ---
 name: sales-executive-alignment
-description: |
-  Design executive alignment plans.
-  TRIGGERS - Use when user needs help with sales-executive-alignment related tasks.
+description: Design executive alignment plans. TRIGGERS - Use when user needs help with sales-executive-alignment related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

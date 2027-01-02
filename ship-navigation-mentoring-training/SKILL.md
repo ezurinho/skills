@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe ship's navigation officer practice.
-  TRIGGERS - Use when a ship's navigation officer needs a mentoring & training junior staff for ship owners, crews and port authorities in ships' bridges.
+description: Train and mentor junior colleagues toward competent, safe ship's navigation officer practice. TRIGGERS - Use when a ship's navigation officer needs a mentoring & training junior staff for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

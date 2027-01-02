@@ -1,8 +1,6 @@
 ---
 name: roofing-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe roofer practice.
-  TRIGGERS - Use when a roofer needs a mentoring & training junior staff for homeowners, builders and property managers in rooftops and construction sites.
+description: Train and mentor junior colleagues toward competent, safe roofer practice. TRIGGERS - Use when a roofer needs a mentoring & training junior staff for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

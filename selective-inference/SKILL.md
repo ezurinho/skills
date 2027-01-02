@@ -1,18 +1,6 @@
 ---
 name: selective-inference
-description: >
-  FDR-controlled selection and honest post-selection inference (Candès school):
-  Benjamini–Hochberg on valid p-values, fixed-X and model-X knockoffs for variable
-  selection without p-values, conformal p-values + BH for outlier/anomaly lists,
-  e-value derandomization for reproducible selections, and the select-then-infer trap
-  (winner's curse) with its remedies. Use whenever many hypotheses/features/units are
-  screened and the SELECTED SET carries the claim — "which features matter with FDR
-  control", "flag anomalous employees/items", "this dashboard tests 50 cuts", "are
-  these selected effects real", "my top performers regressed to the mean" — and as the
-  audit when someone reports CIs on things they selected by looking. Owns SELECTION
-  error control only: NOT prediction coverage (conformal-uq), NOT single-test
-  methodology (statistical-grounding rule 2), NOT causal identification (study-design),
-  NOT streaming/online hypothesis arrival (anytime-valid owns online FDR).
+description: "FDR-controlled selection and honest post-selection inference (Candès school): Benjamini–Hochberg on valid p-values, fixed-X and model-X knockoffs for variable selection without p-values, conformal p-values + BH for outlier/anomaly lists, e-value derandomization for reproducible selections, and the select-then-infer trap (winner's curse) with its remedies. Use whenever many hypotheses/features/units are screened and the SELECTED SET carries the claim — \"which features matter with FDR control\", \"flag anomalous employees/items\", \"this dashboard tests 50 cuts\", \"are these selected effects real\", \"my top performers regressed to the mean\" — and as the audit when someone reports CIs on things they selected by looking. Owns SELECTION error control only: NOT prediction coverage (conformal-uq), NOT single-test methodology (statistical-grounding rule 2), NOT causal identification (study-design), NOT streaming/online hypothesis arrival (anytime-valid owns online FDR)."
 compatibility: "Bundled scripts/fdr.py (stdlib): BH + conformal p-values with
   synthetic-null FDR verification and a quantified winner's-curse demonstration
   (naive CIs on selected nulls cover ~20% vs 90% nominal). Knockoffs encoded as

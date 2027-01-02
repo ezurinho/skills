@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-incident-report
-description: |
-  Respond to, record and learn from incidents involving secondary school students and their parents in a secondary school mathematics department.
-  TRIGGERS - Use when a secondary mathematics teacher needs a incident reporting & response for secondary school students and their parents in a secondary school mathematics department.
+description: Respond to, record and learn from incidents involving secondary school students and their parents in a secondary school mathematics department. TRIGGERS - Use when a secondary mathematics teacher needs a incident reporting & response for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

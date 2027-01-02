@@ -1,8 +1,6 @@
 ---
 name: security-test
-description: |
-  Design security test plans with vulnerability categories.
-  TRIGGERS - Use when user needs help with security-test related tasks.
+description: Design security test plans with vulnerability categories. TRIGGERS - Use when user needs help with security-test related tasks.
 category: Development
 version: 1.0
 ---

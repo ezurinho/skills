@@ -1,5 +1,5 @@
 ---
-name: "python-async"
+name: python__python-async
 description: "Python asyncio patterns: async/await, concurrent tasks, aiohttp, timeouts, queues, background tasks, common pitfalls"
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-emergency-procedure
-description: |
-  Respond to emergencies in a school science department and laboratories calmly, in role and in the right order.
-  TRIGGERS - Use when a secondary science teacher needs a emergency response procedure for secondary school students in a school science department and laboratories.
+description: Respond to emergencies in a school science department and laboratories calmly, in role and in the right order. TRIGGERS - Use when a secondary science teacher needs a emergency response procedure for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

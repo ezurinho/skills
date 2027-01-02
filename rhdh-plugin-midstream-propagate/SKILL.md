@@ -1,14 +1,6 @@
 ---
 name: rhdh-plugin-midstream-propagate
-description: >-
-  Propagates an rhdh-plugins workspace change through overlays and
-  rhdh-plugin-catalog (midstream): changeset + npm publish, overlays source.json
-  to the Version Packages SHA, then a surgical catalog MR (overlay-repo/,
-  workspaces/, plugin_builds/, .tekton PLR tags like 2.0.0--0.0.3) without a full
-  sync-midstream --force-clone. Use when promoting plugin versions, waiting on
-  npm @red-hat-developer-hub packages, bumping overlays repo-ref, or midstream
-  Hermeto/lock/PLR updates for one workspace. For an overlays workspace edit
-  outside this promotion chain, use /rhdh-overlay.
+description: "Propagates an rhdh-plugins workspace change through overlays and rhdh-plugin-catalog (midstream): changeset + npm publish, overlays source.json to the Version Packages SHA, then a surgical catalog MR (overlay-repo/, workspaces/, plugin_builds/, .tekton PLR tags like 2.0.0--0.0.3) without a full sync-midstream --force-clone. Use when promoting plugin versions, waiting on npm @red-hat-developer-hub packages, bumping overlays repo-ref, or midstream Hermeto/lock/PLR updates for one workspace. For an overlays workspace edit outside this promotion chain, use /rhdh-overlay."
 compatibility: >-
   Git, jq, npm, the skills CLI for repos.* config, GitHub CLI, and glab
   authenticated against gitlab.cee.redhat.com; checkouts of rhdh-plugins,

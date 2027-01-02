@@ -1,11 +1,6 @@
 ---
 name: re-property-marketing
-description: >-
-  Generate complete, branded marketing campaigns for Central Indiana listings —
-  social media series (Just Listed through Sold), email blast to agent's sphere,
-  print flyer text, broker open invitation, and video/reel scripts. All output
-  uses brand-kit.yaml for hashtags, tagline, and colors, with fair housing
-  compliance on every piece.
+description: Generate complete, branded marketing campaigns for Central Indiana listings — social media series (Just Listed through Sold), email blast to agent's sphere, print flyer text, broker open invitation, and video/reel scripts. All output uses brand-kit.yaml for hashtags, tagline, and colors, with fair housing compliance on every piece.
 argument-hint: "[property address + key details + agent slug + campaign type needed]"
 ---
 

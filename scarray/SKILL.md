@@ -1,5 +1,5 @@
 ---
-name: bioconductor-scarray
+name: scarray
 description: Provides large-scale single-cell omics data manipulation using Genomic Data Structure (GDS) files. It combines dense and sparse matrices stored in GDS files and the Bioconductor infrastructure framework (SingleCellExperiment and DelayedArray) to provide out-of-memory data storage and large-scale manipulation using the R programming language.
 when_to_use: Use when: Overview; Single-cell RNA-seq data manipulation using GDS files; Single-cell RNA-seq analysis (SCArray). Not for: Requires R ≥ 3.5.0 and Bioconductor ≥ 3.16
 user-invocable: false

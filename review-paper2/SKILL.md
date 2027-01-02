@@ -1,5 +1,5 @@
 ---
-name: review-paper-2
+name: review-paper2
 description: Adversarial paper review simulating a skeptical referee — checks identification, statistical claims, robustness, and presentation against real referee patterns
 ---
 

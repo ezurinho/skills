@@ -1,8 +1,6 @@
 ---
 name: saas-partner-program
-description: |
-  Design SaaS partner programs.
-  TRIGGERS - Use when user needs help with saas-partner-program related tasks.
+description: Design SaaS partner programs. TRIGGERS - Use when user needs help with saas-partner-program related tasks.
 category: SaaS
 version: 1.0
 ---

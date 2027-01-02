@@ -1,8 +1,6 @@
 ---
 name: retail-store-design
-description: |
-  Design retail store interiors with customer flow.
-  TRIGGERS - Use when user needs help with retail-store-design related tasks.
+description: Design retail store interiors with customer flow. TRIGGERS - Use when user needs help with retail-store-design related tasks.
 category: Interior Design
 version: 1.0
 ---

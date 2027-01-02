@@ -1,8 +1,6 @@
 ---
 name: renewable-energy-proposal
-description: |
-  Write renewable energy project proposals.
-  TRIGGERS - Use when user needs help with renewable-energy-proposal related tasks.
+description: Write renewable energy project proposals. TRIGGERS - Use when user needs help with renewable-energy-proposal related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

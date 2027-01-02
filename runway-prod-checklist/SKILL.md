@@ -1,7 +1,6 @@
 ---
 name: runway-prod-checklist
-description: >-
-  Approve or reject a Runway launch using contract, billing, capacity, moderation, storage, observability, and rollback evidence. Use when preparing go-live. Trigger with: "Runway production checklist", "launch Runway integration", "Runway readiness review".
+description: "Approve or reject a Runway launch using contract, billing, capacity, moderation, storage, observability, and rollback evidence. Use when preparing go-live. Trigger with: \"Runway production checklist\", \"launch Runway integration\", \"Runway readiness review\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[service-and-release]'

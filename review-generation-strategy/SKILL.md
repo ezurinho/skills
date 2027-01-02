@@ -1,8 +1,6 @@
 ---
 name: review-generation-strategy
-description: |
-  Design review generation strategies.
-  TRIGGERS - Use when user needs help with review-generation-strategy related tasks.
+description: Design review generation strategies. TRIGGERS - Use when user needs help with review-generation-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

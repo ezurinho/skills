@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-intake-assessment
-description: |
-  Run a structured intake and initial assessment for construction companies and property owners in construction sites and buildings.
-  TRIGGERS - Use when a scaffolder needs a intake & initial assessment for construction companies and property owners in construction sites and buildings.
+description: Run a structured intake and initial assessment for construction companies and property owners in construction sites and buildings. TRIGGERS - Use when a scaffolder needs a intake & initial assessment for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

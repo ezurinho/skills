@@ -1,14 +1,9 @@
 ---
 name: scanning-accessibility
-description: 'Validate WCAG compliance and accessibility standards (ARIA, keyboard
-  navigation).
+description: "'Validate WCAG compliance and accessibility standards (ARIA, keyboard navigation). Use when auditing WCAG compliance or screen reader compatibility. Trigger with phrases like \"scan accessibility\", \"check WCAG compliance\", or \"validate screen readers\". '"
 
-  Use when auditing WCAG compliance or screen reader compatibility.
 
-  Trigger with phrases like "scan accessibility", "check WCAG compliance", or "validate
-  screen readers".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(test:a11y-*)
 version: 1.23.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

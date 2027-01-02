@@ -1,7 +1,6 @@
 ---
 name: seasonal-peak-readiness
-description: >-
-  Prepare for holidays, seasonality, and campaign peaks: dependency scorecards, proven-vs-forecast volume, freeze/war-room discipline, staggered scale, and GO/NO-GO abort criteria. Use for Black Friday/Cyber Monday, year-end, or any correlated traffic surge readiness review.
+description: "Prepare for holidays, seasonality, and campaign peaks: dependency scorecards, proven-vs-forecast volume, freeze/war-room discipline, staggered scale, and GO/NO-GO abort criteria. Use for Black Friday/Cyber Monday, year-end, or any correlated traffic surge readiness review."
 ---
 
 # Seasonal Peak Readiness

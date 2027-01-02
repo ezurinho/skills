@@ -1,5 +1,5 @@
 ---
-name: setup
+name: setup-skill
 description: Personalize a fresh Adam's Builder Club install. Walks the user through their role, tools, tone, and optional add-ons (gstack, compound engineering), then writes a customized ~/.claude/CLAUDE.md. Invoke when a user has just cloned the Adam's Builder Club repo and wants their setup tailored, or when they say "set me up" / "personalize Claude" / "configure my CLAUDE.md".
 ---
 

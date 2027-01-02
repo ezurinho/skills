@@ -1,11 +1,6 @@
 ---
 name: research-ethics-biosafety
-description: >
-  Use when a research task touches human subjects, patient or genomic data,
-  animals, indigenous or community data, pathogens, toxins, gene editing, or
-  dual-use research: IRB and IACUC approvals, consent, privacy, data use
-  agreements, biosafety levels, dual-use concerns, authorship and integrity, and
-  when to escalate to an institutional authority.
+description: "Use when a research task touches human subjects, patient or genomic data, animals, indigenous or community data, pathogens, toxins, gene editing, or dual-use research: IRB and IACUC approvals, consent, privacy, data use agreements, biosafety levels, dual-use concerns, authorship and integrity, and when to escalate to an institutional authority."
 license: CC-BY-4.0
 ---
 

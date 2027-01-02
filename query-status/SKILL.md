@@ -1,11 +1,6 @@
 ---
 name: query-status
-description: >
-  Use this skill when the user asks about the current state of their home or devices.
-  Trigger phrases: "what's the temperature", "are the lights on", "is the door locked",
-  "check my sensors", "what's the humidity", "show my energy usage", "is the garage open",
-  "what devices are on", "check the thermostat", "how much energy", "sensor readings",
-  "what's happening at home", "show me my home status".
+description: "Use this skill when the user asks about the current state of their home or devices. Trigger phrases: \"what's the temperature\", \"are the lights on\", \"is the door locked\", \"check my sensors\", \"what's the humidity\", \"show my energy usage\", \"is the garage open\", \"what devices are on\", \"check the thermostat\", \"how much energy\", \"sensor readings\", \"what's happening at home\", \"show me my home status\"."
 ---
 
 Query Home Assistant for current device states, sensor readings, and history.

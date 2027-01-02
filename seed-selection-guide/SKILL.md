@@ -1,8 +1,6 @@
 ---
 name: seed-selection-guide
-description: |
-  Guide seed selection with variety comparison and climate fit.
-  TRIGGERS - Use when user needs help with seed-selection-guide related tasks.
+description: Guide seed selection with variety comparison and climate fit. TRIGGERS - Use when user needs help with seed-selection-guide related tasks.
 category: Agriculture
 version: 1.0
 ---

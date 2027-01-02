@@ -1,8 +1,6 @@
 ---
 name: security-automation-plan
-description: |
-  Design security automation.
-  TRIGGERS - Use when user needs help with security-automation-plan related tasks.
+description: Design security automation. TRIGGERS - Use when user needs help with security-automation-plan related tasks.
 category: Cybersecurity
 version: 1.0
 ---

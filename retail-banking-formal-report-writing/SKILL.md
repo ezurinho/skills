@@ -1,8 +1,6 @@
 ---
 name: retail-banking-formal-report-writing
-description: |
-  Write formal reports as a retail banking adviser that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a retail banking adviser needs a formal report writing for personal banking customers in bank branches and contact centres.
+description: Write formal reports as a retail banking adviser that stand up to scrutiny from any reader. TRIGGERS - Use when a retail banking adviser needs a formal report writing for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

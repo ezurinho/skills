@@ -1,5 +1,5 @@
 ---
-name: WEB-075-scroll-animation-designer
+name: scroll-animation-designer
 description: "Generated Transformative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

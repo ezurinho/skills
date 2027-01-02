@@ -1,11 +1,6 @@
 ---
 name: se-framework-scaffolder
-description: >-
-  Scaffolds a Maven Selenium framework — TestNG suite, base test, Page Object
-  package, config loader, logging, and reporting hooks. Use when an SDET says
-  "scaffold a Selenium framework", "set up a new Maven Selenium project", "give me
-  a POM/TestNG project structure", or is starting automation from zero. Produces a
-  starter layout and files the engineer must build, run, and adapt.
+description: Scaffolds a Maven Selenium framework — TestNG suite, base test, Page Object package, config loader, logging, and reporting hooks. Use when an SDET says "scaffold a Selenium framework", "set up a new Maven Selenium project", "give me a POM/TestNG project structure", or is starting automation from zero. Produces a starter layout and files the engineer must build, run, and adapt.
 license: MIT
 metadata:
   author: TheTestingAcademy

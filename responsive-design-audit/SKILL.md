@@ -1,8 +1,6 @@
 ---
 name: responsive-design-audit
-description: |
-  Audit responsive design across devices and breakpoints.
-  TRIGGERS - Use when user needs help with responsive-design-audit related tasks.
+description: Audit responsive design across devices and breakpoints. TRIGGERS - Use when user needs help with responsive-design-audit related tasks.
 category: Development
 version: 1.0
 ---

@@ -1,16 +1,6 @@
 ---
 name: render-mcp
-description: >-
-  Connects and configures the Render MCP server for AI coding tools—setup per
-  tool (Cursor, Claude Code, Codex), authentication, workspace selection,
-  capability discovery, and troubleshooting. Use when MCP is not configured, list_services()
-  fails, the user asks about Render MCP setup, or an action skill needs MCP
-  but it's not connected yet.
-  Trigger terms: MCP, Render MCP, list_services, MCP setup, MCP server,
-  OAuth, API key, Bearer token, mcp.render.com, workspace selection.
-  Don't use for Render CLI install or auth (use render-cli), other vendors'
-  MCP servers, or Render actions when MCP is already connected and a
-  task-specific Render skill applies.
+description: "Connects and configures the Render MCP server for AI coding tools—setup per tool (Cursor, Claude Code, Codex), authentication, workspace selection, capability discovery, and troubleshooting. Use when MCP is not configured, list_services() fails, the user asks about Render MCP setup, or an action skill needs MCP but it's not connected yet. Trigger terms: MCP, Render MCP, list_services, MCP setup, MCP server, OAuth, API key, Bearer token, mcp.render.com, workspace selection. Don't use for Render CLI install or auth (use render-cli), other vendors' MCP servers, or Render actions when MCP is already connected and a task-specific Render skill applies."
 license: MIT
 compatibility: Render MCP server (hosted at mcp.render.com)
 metadata:

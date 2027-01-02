@@ -1,8 +1,6 @@
 ---
 name: real-estate-newsletter
-description: |
-  Write real estate newsletters with market insights.
-  TRIGGERS - Use when user needs help with real-estate-newsletter related tasks.
+description: Write real estate newsletters with market insights. TRIGGERS - Use when user needs help with real-estate-newsletter related tasks.
 category: Real Estate
 version: 1.0
 ---

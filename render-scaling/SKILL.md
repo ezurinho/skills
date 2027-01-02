@@ -1,14 +1,6 @@
 ---
 name: render-scaling
-description: >-
-  Scales Render services—configures autoscaling targets, chooses instance
-  compute plans, sets manual instance counts, and optimizes cost. Use when the
-  user needs to handle more traffic, set up autoscaling, pick the right compute
-  plan, reduce costs, or troubleshoot scaling behavior like slow scale-down or
-  stuck instances.
-  Don't use for persistent disk sizing (use render-disks), database plan
-  changes (use render-postgres or render-keyvalue), or diagnosing crashes and
-  OOM errors (use render-debug).
+description: Scales Render services—configures autoscaling targets, chooses instance compute plans, sets manual instance counts, and optimizes cost. Use when the user needs to handle more traffic, set up autoscaling, pick the right compute plan, reduce costs, or troubleshoot scaling behavior like slow scale-down or stuck instances. Don't use for persistent disk sizing (use render-disks), database plan changes (use render-postgres or render-keyvalue), or diagnosing crashes and OOM errors (use render-debug).
 license: MIT
 compatibility: Render web services, private services, and background workers
 metadata:

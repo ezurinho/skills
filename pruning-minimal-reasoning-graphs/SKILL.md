@@ -1,11 +1,6 @@
 ---
 name: "pruning-minimal-reasoning-graphs"
-description: >
-  Build and maintain compact reasoning graphs for retrieval-augmented generation (RAG)
-  that persist across queries, prune low-value structure, and minimize token usage.
-  Based on the AutoPrunedRetriever architecture. Use this skill when the user says:
-  "build a graph-based RAG system", "reduce RAG token costs", "incremental knowledge graph",
-  "persistent reasoning graph", "prune my retrieval graph", or "efficient multi-turn RAG".
+description: "Build and maintain compact reasoning graphs for retrieval-augmented generation (RAG) that persist across queries, prune low-value structure, and minimize token usage. Based on the AutoPrunedRetriever architecture. Use this skill when the user says: \"build a graph-based RAG system\", \"reduce RAG token costs\", \"incremental knowledge graph\", \"persistent reasoning graph\", \"prune my retrieval graph\", or \"efficient multi-turn RAG\"."
 ---
 
 # Pruning Minimal Reasoning Graphs for Efficient RAG

@@ -1,8 +1,6 @@
 ---
 name: residency-program-design
-description: |
-  Design medical residency programs.
-  TRIGGERS - Use when user needs help with residency-program-design related tasks.
+description: Design medical residency programs. TRIGGERS - Use when user needs help with residency-program-design related tasks.
 category: Healthcare
 version: 1.0
 ---

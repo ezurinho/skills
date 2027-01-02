@@ -1,19 +1,6 @@
 ---
 name: real-device-skill
-description: >
-  Runs a user's existing mobile tests on TestMu AI (formerly LambdaTest) real
-  Android and iOS devices, step by step: detect the framework, check
-  credentials, build and upload the app and test suite, pick devices, wire the
-  capabilities, open a tunnel if needed, run, then read results and triage
-  failures. Covers Appium (native and hybrid apps), Espresso, XCUITest,
-  Flutter integration tests, Maestro flows (through HyperExecute) and mobile
-  web on real phone browsers (Appium or Playwright). Use when the user says
-  "run my tests on real devices", "real device cloud", "upload my APK / IPA",
-  "run Espresso / XCUITest on TestMu", "test my app on a real iPhone / Pixel /
-  Galaxy", "lt://APP", "isRealMobile", "App Automation", or "move my mobile
-  tests to TestMu AI / LambdaTest". It runs tests that already exist, or an
-  official sample when there are none; to write new tests, hand over to
-  appium-skill, espresso-skill, xcuitest-skill or flutter-testing-skill.
+description: "Runs a user's existing mobile tests on TestMu AI (formerly LambdaTest) real Android and iOS devices, step by step: detect the framework, check credentials, build and upload the app and test suite, pick devices, wire the capabilities, open a tunnel if needed, run, then read results and triage failures. Covers Appium (native and hybrid apps), Espresso, XCUITest, Flutter integration tests, Maestro flows (through HyperExecute) and mobile web on real phone browsers (Appium or Playwright). Use when the user says \"run my tests on real devices\", \"real device cloud\", \"upload my APK / IPA\", \"run Espresso / XCUITest on TestMu\", \"test my app on a real iPhone / Pixel / Galaxy\", \"lt://APP\", \"isRealMobile\", \"App Automation\", or \"move my mobile tests to TestMu AI / LambdaTest\". It runs tests that already exist, or an official sample when there are none; to write new tests, hand over to appium-skill, espresso-skill, xcuitest-skill or flutter-testing-skill."
 license: MIT
 metadata:
   author: TestMu AI

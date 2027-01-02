@@ -1,8 +1,6 @@
 ---
 name: senior-care-plan
-description: |
-  Create care plans for elderly individuals.
-  TRIGGERS - Use when user needs help with senior-care-plan related tasks.
+description: Create care plans for elderly individuals. TRIGGERS - Use when user needs help with senior-care-plan related tasks.
 category: Senior Care
 version: 1.0
 ---

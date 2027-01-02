@@ -1,7 +1,6 @@
 ---
 name: runway-ci-integration
-description: >-
-  Gate Runway client changes in CI with offline schema fixtures and a separately approved canary lane. Use when preventing API drift without paying on every commit. Trigger with: "test Runway in CI", "Runway contract gate", "Runway canary workflow".
+description: "Gate Runway client changes in CI with offline schema fixtures and a separately approved canary lane. Use when preventing API drift without paying on every commit. Trigger with: \"test Runway in CI\", \"Runway contract gate\", \"Runway canary workflow\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[workflow-file]'

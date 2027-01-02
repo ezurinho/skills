@@ -1,12 +1,6 @@
 ---
 name: revisor-textos
-description: >
-  Orquestador de revisiones academicas sobre textos en Markdown. Ejecuta un
-  pipeline de evaluadores (filologica, heuristica, apa, falacias,
-  defectos-epistemicos, hilo-conductor-historia, teivc, estructura-parrafo)
-  usando subagentes. Pipeline state-machine con state.py read-only.
-  NO usar para: correccion ortografica simple, analisis de sentimiento,
-  traduccion, o textos que no esten en Markdown.
+description: "Orquestador de revisiones academicas sobre textos en Markdown. Ejecuta un pipeline de evaluadores (filologica, heuristica, apa, falacias, defectos-epistemicos, hilo-conductor-historia, teivc, estructura-parrafo) usando subagentes. Pipeline state-machine con state.py read-only. NO usar para: correccion ortografica simple, analisis de sentimiento, traduccion, o textos que no esten en Markdown."
 ---
 
 No simplificar ni recortar el pipeline de revisión académica al aplicar mejoras del modelo base: este skill codifica un flujo deliberado que debe preservarse tal cual.

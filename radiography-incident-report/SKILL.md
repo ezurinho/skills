@@ -1,8 +1,6 @@
 ---
 name: radiography-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients attending for medical imaging in an imaging department.
-  TRIGGERS - Use when a diagnostic radiographer needs a incident reporting & response for patients attending for medical imaging in an imaging department.
+description: Respond to, record and learn from incidents involving patients attending for medical imaging in an imaging department. TRIGGERS - Use when a diagnostic radiographer needs a incident reporting & response for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

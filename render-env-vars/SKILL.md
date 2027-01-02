@@ -1,13 +1,6 @@
 ---
 name: render-env-vars
-description: >-
-  Configures environment variables, secrets, and env groups on Render. Use when
-  the user needs to set env vars, wire secrets between services, create env
-  groups, use generateValue, set sync: false, or troubleshoot missing or
-  incorrect environment variable values in Blueprints or the Dashboard.
-  Don't use for the rest of a render.yaml (use render-blueprints), CLI or MCP
-  API-key setup (use render-cli or render-mcp), or local .env tooling
-  unrelated to Render.
+description: "Configures environment variables, secrets, and env groups on Render. Use when the user needs to set env vars, wire secrets between services, create env groups, use generateValue, set sync: false, or troubleshoot missing or incorrect environment variable values in Blueprints or the Dashboard. Don't use for the rest of a render.yaml (use render-blueprints), CLI or MCP API-key setup (use render-cli or render-mcp), or local .env tooling unrelated to Render."
 license: MIT
 compatibility: Render Dashboard, CLI, or MCP tools
 metadata:

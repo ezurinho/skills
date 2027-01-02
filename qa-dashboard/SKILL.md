@@ -1,15 +1,6 @@
 ---
 name: qa-dashboard
-description: >-
-  Build and visualize QA dashboards and reports with Allure Report, Grafana, and
-  ReportPortal. Covers test execution visualization, stakeholder-facing quality
-  reports, trend/flakiness panels, release-readiness gates, alerting, and CI
-  integration for automated report generation.
-  Use when: "test dashboard," "Allure," "test report," "quality dashboard,"
-  "Grafana," "ReportPortal," "test results visualization."
-  Not for: defining which KPIs to measure or how to interpret them — use qa-metrics
-  (this skill builds the panels; qa-metrics decides what they should show).
-  Related: qa-metrics, ci-cd-integration, ai-bug-triage.
+description: "Build and visualize QA dashboards and reports with Allure Report, Grafana, and ReportPortal. Covers test execution visualization, stakeholder-facing quality reports, trend/flakiness panels, release-readiness gates, alerting, and CI integration for automated report generation. Use when: \"test dashboard,\" \"Allure,\" \"test report,\" \"quality dashboard,\" \"Grafana,\" \"ReportPortal,\" \"test results visualization.\" Not for: defining which KPIs to measure or how to interpret them — use qa-metrics (this skill builds the panels; qa-metrics decides what they should show). Related: qa-metrics, ci-cd-integration, ai-bug-triage."
 license: MIT
 metadata:
   author: kindlmann

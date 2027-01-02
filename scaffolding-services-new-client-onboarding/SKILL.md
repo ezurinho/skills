@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-new-client-onboarding
-description: |
-  Onboard construction companies and property owners smoothly into a scaffolder's service in construction sites and buildings.
-  TRIGGERS - Use when a scaffolder needs a new client onboarding pack for construction companies and property owners in construction sites and buildings.
+description: Onboard construction companies and property owners smoothly into a scaffolder's service in construction sites and buildings. TRIGGERS - Use when a scaffolder needs a new client onboarding pack for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

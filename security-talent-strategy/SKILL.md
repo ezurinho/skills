@@ -1,8 +1,6 @@
 ---
 name: security-talent-strategy
-description: |
-  Design security talent strategies.
-  TRIGGERS - Use when user needs help with security-talent-strategy related tasks.
+description: Design security talent strategies. TRIGGERS - Use when user needs help with security-talent-strategy related tasks.
 category: Cybersecurity
 version: 1.0
 ---

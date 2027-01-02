@@ -1,10 +1,6 @@
 ---
 name: remofirst-hello-world
-description: >-
-  Run a safe first RemoFirst client session and produce a redacted readiness
-  receipt without opening worker records. Use when validating a newly activated
-  account or orienting a new operator. Trigger with "RemoFirst first login",
-  "RemoFirst readiness check", or "start RemoFirst".
+description: Run a safe first RemoFirst client session and produce a redacted readiness receipt without opening worker records. Use when validating a newly activated account or orienting a new operator. Trigger with "RemoFirst first login", "RemoFirst readiness check", or "start RemoFirst".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<company> <operator-role>"
 version: 2.0.0

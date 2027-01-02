@@ -1,8 +1,6 @@
 ---
 name: retail-banking-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a retail banking adviser.
-  TRIGGERS - Use when a retail banking adviser needs a ethics & professional standards for personal banking customers in bank branches and contact centres.
+description: Apply the ethical codes and professional standards that govern a retail banking adviser. TRIGGERS - Use when a retail banking adviser needs a ethics & professional standards for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

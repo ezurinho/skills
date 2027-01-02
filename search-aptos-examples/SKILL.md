@@ -1,9 +1,6 @@
 ---
 name: search-aptos-examples
-description:
-  "Searches aptos-core and daily-move for reference implementations before writing contracts. Triggers on: 'search
-  examples', 'find example', 'check aptos-core', 'is there an example', 'reference implementation', 'how does aptos
-  implement', 'similar contract', 'daily-move'."
+description: "Searches aptos-core and daily-move for reference implementations before writing contracts. Triggers on: 'search examples', 'find example', 'check aptos-core', 'is there an example', 'reference implementation', 'how does aptos implement', 'similar contract', 'daily-move'."
 license: MIT
 metadata:
   author: aptos-labs

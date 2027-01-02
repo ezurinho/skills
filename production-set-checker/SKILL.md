@@ -1,12 +1,7 @@
 ---
 disable-model-invocation: true
 name: production-set-checker
-description: >-
-  Audits document productions before or after disclosure for scope, completeness,
-  format, metadata, numbering, document families, redactions, privilege,
-  confidentiality, technical integrity, exceptions, and delivery records. Use for
-  production quality control, disclosure certification support, deficiency review,
-  rolling-production reconciliation, or remediation of a defective production.
+description: Audits document productions before or after disclosure for scope, completeness, format, metadata, numbering, document families, redactions, privilege, confidentiality, technical integrity, exceptions, and delivery records. Use for production quality control, disclosure certification support, deficiency review, rolling-production reconciliation, or remediation of a defective production.
 ---
 
 # Production Set Checker

@@ -1,8 +1,7 @@
 ---
 name: research-market
 version: "1.0"
-description: >
-  Analyse the market landscape around a company using Porter's Five Forces, legislation tracking, trend analysis, and macro forces. Trigger whenever the user wants to understand a market, analyse market dynamics, assess competitive forces, research industry trends, or prepare market context before an interview or strategic decision.
+description: Analyse the market landscape around a company using Porter's Five Forces, legislation tracking, trend analysis, and macro forces. Trigger whenever the user wants to understand a market, analyse market dynamics, assess competitive forces, research industry trends, or prepare market context before an interview or strategic decision.
 ---
 
 # Research Market

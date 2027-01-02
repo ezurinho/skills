@@ -1,11 +1,6 @@
 ---
 name: review-clawhub-profile-proposal
-description: >-
-  Use when an OpenClaw maintainer or owner is reviewing a ClawHub malicious-skill
-  profile proposal PR: checking `proposals/<GHSA-ID>/clawscan.yml`, reading the
-  private vulnerability context without leaking it, running the SkillTrustBench
-  Profile Gate or equivalent local benchmark, updating the accepted baseline,
-  and promoting an accepted candidate into `internal/profiles/clawhub/clawscan.yml`.
+description: "Use when an OpenClaw maintainer or owner is reviewing a ClawHub malicious-skill profile proposal PR: checking `proposals/<GHSA-ID>/clawscan.yml`, reading the private vulnerability context without leaking it, running the SkillTrustBench Profile Gate or equivalent local benchmark, updating the accepted baseline, and promoting an accepted candidate into `internal/profiles/clawhub/clawscan.yml`."
 ---
 
 # Review ClawHub Profile Proposal

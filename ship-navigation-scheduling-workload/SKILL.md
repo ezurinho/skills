@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a ship's navigation officer in ships' bridges.
-  TRIGGERS - Use when a ship's navigation officer needs a scheduling & workload management for ship owners, crews and port authorities in ships' bridges.
+description: Plan schedules, caseloads and turnaround times for a ship's navigation officer in ships' bridges. TRIGGERS - Use when a ship's navigation officer needs a scheduling & workload management for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: saas-msa-review
-description: >
-  Reference: review of SaaS subscription agreements with attention to the terms
-  that matter most in subscription deals — auto-renewal mechanics, price escalation,
-  data portability, uptime SLAs, and subprocessor rights. Loaded by
-  /commercial-legal:review when a SaaS or subscription agreement is detected.
+description: "Reference: review of SaaS subscription agreements with attention to the terms that matter most in subscription deals — auto-renewal mechanics, price escalation, data portability, uptime SLAs, and subprocessor rights. Loaded by /commercial-legal:review when a SaaS or subscription agreement is detected."
 user-invocable: false
 ---
 

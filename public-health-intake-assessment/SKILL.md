@@ -1,8 +1,6 @@
 ---
 name: public-health-intake-assessment
-description: |
-  Run a structured intake and initial assessment for populations, communities and partner organisations in public health departments and community settings.
-  TRIGGERS - Use when a public health practitioner needs a intake & initial assessment for populations, communities and partner organisations in public health departments and community settings.
+description: Run a structured intake and initial assessment for populations, communities and partner organisations in public health departments and community settings. TRIGGERS - Use when a public health practitioner needs a intake & initial assessment for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

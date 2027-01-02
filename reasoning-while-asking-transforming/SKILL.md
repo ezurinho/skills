@@ -1,8 +1,6 @@
 ---
 name: reasoning-while-asking-transforming
-description: |
-  Proactive Interactive Reasoning (PIR) — instead of guessing when requirements are ambiguous or premises are missing, Claude pauses reasoning to ask the user targeted clarifying questions, then resumes with the new information. Produces more accurate code, math solutions, and document edits while using fewer tokens.
-  Trigger phrases: "help me solve this (but I haven't given all the details)", "write code for this feature", "edit this document to match my intent", "figure out what I mean", "build this but ask me questions first", "reason through this problem with me"
+description: "Proactive Interactive Reasoning (PIR) — instead of guessing when requirements are ambiguous or premises are missing, Claude pauses reasoning to ask the user targeted clarifying questions, then resumes with the new information. Produces more accurate code, math solutions, and document edits while using fewer tokens. Trigger phrases: \"help me solve this (but I haven't given all the details)\", \"write code for this feature\", \"edit this document to match my intent\", \"figure out what I mean\", \"build this but ask me questions first\", \"reason through this problem with me\""
 ---
 
 # Proactive Interactive Reasoning (PIR)

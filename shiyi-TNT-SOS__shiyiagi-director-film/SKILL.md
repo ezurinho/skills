@@ -1,5 +1,5 @@
 ---
-name: shiyiagi-director-film
+name: shiyi-TNT-SOS__shiyiagi-director-film
 description: 故事类/叙事类 AI 视频导演提示词封装。当用户要做「电影感短片、故事片、叙事分镜、剧情片、情绪向镜头」，需要把叙事意图（人物弧光、三幕结构、戏剧功能、潜台词）落成可执行的镜头画面时使用。触发词包括「电影」「故事片」「短片」「叙事」「剧情片」「电影分镜」「叙事导演」「故事分镜」「人物弧光」。注意：武打/动作戏走 shiyiagi-director-action；品牌形象片走 shiyiagi-director-ad-tvc；剧情带货（要转化/CTA）走 shiyiagi-director-story-selling。
 author: 十一AGI
 version: 1.4.0

@@ -1,13 +1,6 @@
 ---
 name: sams-architecture
-description: >
-  Automatically triggered when designing system architecture, planning new projects,
-  creating implementation plans, conducting architecture reviews, or auditing existing
-  codebases for consistency. Applies when discussing: system design, technology choices,
-  architectural patterns, infrastructure decisions, API design, testing strategies,
-  CI/CD pipelines, security architecture, or code organization. Works for Python web APIs,
-  infrastructure/DevOps, Garmin/embedded systems, and frontend projects. Distinguishes
-  between personal projects (strict standards) and client work (adaptive approach).
+description: "Automatically triggered when designing system architecture, planning new projects, creating implementation plans, conducting architecture reviews, or auditing existing codebases for consistency. Applies when discussing: system design, technology choices, architectural patterns, infrastructure decisions, API design, testing strategies, CI/CD pipelines, security architecture, or code organization. Works for Python web APIs, infrastructure/DevOps, Garmin/embedded systems, and frontend projects. Distinguishes between personal projects (strict standards) and client work (adaptive approach)."
 ---
 
 # Sam's Architecture Standards

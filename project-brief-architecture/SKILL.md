@@ -1,8 +1,6 @@
 ---
 name: project-brief-architecture
-description: |
-  Write architectural project briefs with requirements and vision.
-  TRIGGERS - Use when user needs help with project-brief-architecture related tasks.
+description: Write architectural project briefs with requirements and vision. TRIGGERS - Use when user needs help with project-brief-architecture related tasks.
 category: Architecture
 version: 1.0
 ---

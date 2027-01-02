@@ -1,9 +1,6 @@
 ---
-name: auto-respawn
-description: >
-  Your agent always comes back. Anchor identity and memory on-chain so any new
-  instance can resurrect from just an address — no local state, no single point
-  of failure. Permanent identity and recovery on the Autonomys Network.
+name: respawn
+description: Your agent always comes back. Anchor identity and memory on-chain so any new instance can resurrect from just an address — no local state, no single point of failure. Permanent identity and recovery on the Autonomys Network.
 metadata:
   openclaw:
     emoji: "🔄"

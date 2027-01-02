@@ -1,9 +1,6 @@
 ---
 name: semantic-spacetime
-description: >-
-  Model and analyze Semantic Spacetime (SST) graphs, distances, trajectories, drift, and
-  model files. Do not use this skill for promise-theory vocabulary and fundamentals
-  without SST modeling; use `promise-theory` for the substrate concepts.
+description: Model and analyze Semantic Spacetime (SST) graphs, distances, trajectories, drift, and model files. Do not use this skill for promise-theory vocabulary and fundamentals without SST modeling; use `promise-theory` for the substrate concepts.
 license: MIT
 ---
 

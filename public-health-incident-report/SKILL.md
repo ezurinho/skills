@@ -1,8 +1,6 @@
 ---
 name: public-health-incident-report
-description: |
-  Respond to, record and learn from incidents involving populations, communities and partner organisations in public health departments and community settings.
-  TRIGGERS - Use when a public health practitioner needs a incident reporting & response for populations, communities and partner organisations in public health departments and community settings.
+description: Respond to, record and learn from incidents involving populations, communities and partner organisations in public health departments and community settings. TRIGGERS - Use when a public health practitioner needs a incident reporting & response for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

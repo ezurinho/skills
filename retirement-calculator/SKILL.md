@@ -1,8 +1,6 @@
 ---
 name: retirement-calculator
-description: |
-  Calculate retirement needs with savings projections.
-  TRIGGERS - Use when user needs help with retirement-calculator related tasks.
+description: Calculate retirement needs with savings projections. TRIGGERS - Use when user needs help with retirement-calculator related tasks.
 category: Personal Development
 version: 1.0
 ---

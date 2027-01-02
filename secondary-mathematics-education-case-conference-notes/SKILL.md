@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a secondary mathematics teacher needs a case conference & meeting notes for secondary school students and their parents in a secondary school mathematics department.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a secondary mathematics teacher needs a case conference & meeting notes for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

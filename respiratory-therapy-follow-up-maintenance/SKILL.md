@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients with acute and chronic breathing disorders are checked and sustained.
-  TRIGGERS - Use when a respiratory therapist needs a follow-up & maintenance schedule for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Plan follow-up and maintenance so gains for patients with acute and chronic breathing disorders are checked and sustained. TRIGGERS - Use when a respiratory therapist needs a follow-up & maintenance schedule for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

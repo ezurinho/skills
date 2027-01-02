@@ -1,13 +1,6 @@
 ---
 name: re-closing-coordinator
-description: >-
-  Final-mile skill for Central Indiana transactions: from clear-to-close through
-  post-closing follow-up. Generates pre-closing checklist, utility transfer list
-  (IPL/AES Indiana/Duke, Citizens Water, Citizens Gas, CenterPoint Energy,
-  Republic Services, AT&T/Spectrum/Metronet), Closing Disclosure review guide,
-  final walkthrough checklist, closing day prep for buyers and sellers, and
-  the full post-closing sequence: congratulations email, closing gift tracking,
-  review request, and home anniversary scheduling.
+description: "Final-mile skill for Central Indiana transactions: from clear-to-close through post-closing follow-up. Generates pre-closing checklist, utility transfer list (IPL/AES Indiana/Duke, Citizens Water, Citizens Gas, CenterPoint Energy, Republic Services, AT&T/Spectrum/Metronet), Closing Disclosure review guide, final walkthrough checklist, closing day prep for buyers and sellers, and the full post-closing sequence: congratulations email, closing gift tracking, review request, and home anniversary scheduling."
 argument-hint: "[clear to close OR final walkthrough OR closing day OR post-closing] — property address"
 ---
 

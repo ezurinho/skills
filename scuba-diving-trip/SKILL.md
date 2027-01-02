@@ -1,8 +1,6 @@
 ---
 name: scuba-diving-trip
-description: |
-  Plan scuba diving trips.
-  TRIGGERS - Use when user needs help with scuba-diving-trip related tasks.
+description: Plan scuba diving trips. TRIGGERS - Use when user needs help with scuba-diving-trip related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: recommendation-memo
-description: |
-  Write recommendation memos with analysis.
-  TRIGGERS - Use when user needs help with recommendation-memo related tasks.
+description: Write recommendation memos with analysis. TRIGGERS - Use when user needs help with recommendation-memo related tasks.
 category: Consulting
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: punch-list
-description: |
-  Create punch lists for construction completion inspection.
-  TRIGGERS - Use when user needs help with punch-list related tasks.
+description: Create punch lists for construction completion inspection. TRIGGERS - Use when user needs help with punch-list related tasks.
 category: Architecture
 version: 1.0
 ---

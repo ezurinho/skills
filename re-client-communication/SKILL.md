@@ -1,9 +1,6 @@
 ---
 name: re-client-communication
-description: >-
-  On-brand client communication generator. Drafts emails (with subject lines),
-  text messages, phone talking points, and status updates for any transaction
-  stage — all personalized to the agent's voice and signature from config.
+description: On-brand client communication generator. Drafts emails (with subject lines), text messages, phone talking points, and status updates for any transaction stage — all personalized to the agent's voice and signature from config.
 argument-hint: "[communication type and context, e.g. 'email to seller after 2 weeks no offers']"
 ---
 

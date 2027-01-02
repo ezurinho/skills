@@ -1,16 +1,6 @@
 ---
 name: "prompt-driven-development-claude"
-description: |
-  Orchestrate prompt-driven development of large multi-module systems through structured, iterative natural-language workflows.
-  Uses a phased development methodology with prompt taxonomies (feature requests, bug fixes, information sharing, architectural guidance)
-  to build and maintain architectural coherence across thousands of lines of code without the user writing code manually.
-  Trigger phrases:
-  - "Build this entire system using prompt-driven development"
-  - "Help me develop a complete framework/library through prompts only"
-  - "I want to build a large project iteratively without writing code"
-  - "Guide me through prompt-driven development of this application"
-  - "Create a multi-module system using the PDD workflow"
-  - "Develop this TUI/GUI/CLI framework step by step through prompts"
+description: "Orchestrate prompt-driven development of large multi-module systems through structured, iterative natural-language workflows. Uses a phased development methodology with prompt taxonomies (feature requests, bug fixes, information sharing, architectural guidance) to build and maintain architectural coherence across thousands of lines of code without the user writing code manually. Trigger phrases: - \"Build this entire system using prompt-driven development\" - \"Help me develop a complete framework/library through prompts only\" - \"I want to build a large project iteratively without writing code\" - \"Guide me through prompt-driven development of this application\" - \"Create a multi-module system using the PDD workflow\" - \"Develop this TUI/GUI/CLI framework step by step through prompts\""
 ---
 
 # Prompt-Driven Development with Claude Code

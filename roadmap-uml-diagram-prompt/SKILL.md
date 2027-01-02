@@ -1,5 +1,5 @@
 ---
-name: roadmap_uml_diagram_prompt
+name: roadmap-uml-diagram-prompt
 description: Generate Image-2 prompts for roadmap diagrams, technical evolution maps, milestone timelines, and UML-like structured planning visuals.
 ---
 

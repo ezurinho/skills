@@ -1,5 +1,5 @@
 ---
-name: multi-model-review
+name: shengjidaguai-china__multi-model-review
 description: Use when the user requests multi-model review, cross-provider review, voting review, external-model review, cross-model validation, or invokes $multi-model-review to inspect code, technical documents, architecture, configuration, data claims, plans, logs, or mixed project artifacts.
 ---
 

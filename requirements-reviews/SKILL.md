@@ -1,4 +1,5 @@
 ---
+name: requirements-reviews
 description: Reviews, walkthroughs, and inspections of requirements — the formality ladder from desk check to Fagan inspection, defect taxonomy for requirements (ambiguity, incompleteness, contradiction, untestability), perspective-based and checklist-based reading techniques, roles and the entry/exit criteria of a formal inspection, metrics, and Markdown templates for the defect log and the inspection record. Use when a requirements document must be checked before commitment.
 ---
 

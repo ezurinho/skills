@@ -1,11 +1,6 @@
 ---
 name: se-grid-configurator
-description: >-
-  Configures Selenium Grid 4 (hub-and-node or standalone, including Docker) and
-  wires RemoteWebDriver for parallel and distributed runs. Use when an SDET says
-  "set up Selenium Grid", "run my tests on a remote grid", "dockerize Selenium Grid
-  4", "point my tests at RemoteWebDriver", or wants parallel execution across nodes.
-  Produces config and code the engineer must run and validate in their environment.
+description: Configures Selenium Grid 4 (hub-and-node or standalone, including Docker) and wires RemoteWebDriver for parallel and distributed runs. Use when an SDET says "set up Selenium Grid", "run my tests on a remote grid", "dockerize Selenium Grid 4", "point my tests at RemoteWebDriver", or wants parallel execution across nodes. Produces config and code the engineer must run and validate in their environment.
 license: MIT
 metadata:
   author: TheTestingAcademy

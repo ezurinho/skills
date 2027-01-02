@@ -1,8 +1,6 @@
 ---
 name: service-mesh-design
-description: |
-  Design service mesh architectures with Istio.
-  TRIGGERS - Use when user needs help with service-mesh-design related tasks.
+description: Design service mesh architectures with Istio. TRIGGERS - Use when user needs help with service-mesh-design related tasks.
 category: Development
 version: 1.0
 ---

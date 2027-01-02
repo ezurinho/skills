@@ -1,15 +1,6 @@
 ---
 name: rladies-website
-description: >-
-  Maintain the RLadies+ website (rladies.org, the rladies/rladies.github.io Hugo site) —
-  the site-maintenance side, as opposed to writing posts. Use this when reviewing a
-  website pull request, reading the GitHub Actions checks or a Netlify preview, adding or
-  updating a chapter (the chapters JSON), retiring an organizer, creating a redirect /
-  short URL, fixing a Slack/LinkedIn/Bluesky social preview card or SEO, or understanding
-  the directory data pipeline and the Hugo architecture/config. For writing or scheduling
-  a blog post (frontmatter, shortcodes, fork/clone/PR, blog-lint, merge-pending) use
-  rladies-blog-post instead. Source: guide.rladies.org website/admin_guide, chapter,
-  organizers.
+description: "Maintain the RLadies+ website (rladies.org, the rladies/rladies.github.io Hugo site) — the site-maintenance side, as opposed to writing posts. Use this when reviewing a website pull request, reading the GitHub Actions checks or a Netlify preview, adding or updating a chapter (the chapters JSON), retiring an organizer, creating a redirect / short URL, fixing a Slack/LinkedIn/Bluesky social preview card or SEO, or understanding the directory data pipeline and the Hugo architecture/config. For writing or scheduling a blog post (frontmatter, shortcodes, fork/clone/PR, blog-lint, merge-pending) use rladies-blog-post instead. Source: guide.rladies.org website/admin_guide, chapter, organizers."
 ---
 
 # Maintaining the RLadies+ Website

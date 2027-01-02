@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a ship's navigation officer.
-  TRIGGERS - Use when a ship's navigation officer needs a metrics & outcomes review for ship owners, crews and port authorities in ships' bridges.
+description: Track, interpret and act on the outcome metrics that matter for a ship's navigation officer. TRIGGERS - Use when a ship's navigation officer needs a metrics & outcomes review for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

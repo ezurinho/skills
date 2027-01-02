@@ -1,7 +1,6 @@
 ---
 name: public-speaking-embodied
-description: >-
-  Physical presence and delivery skills for public speaking and presentations. Use when someone needs to present at work, speak at an event, lead a meeting, or wants to develop commanding physical presence in group settings.
+description: Physical presence and delivery skills for public speaking and presentations. Use when someone needs to present at work, speak at an event, lead a meeting, or wants to develop commanding physical presence in group settings.
 metadata:
   category: skills
   tagline: >-

@@ -1,5 +1,5 @@
 ---
-name: todo-manager
+name: sample-with-evals
 description: 帮助用户管理待办事项，支持添加、删除、标记完成、列出任务等操作。
 ---
 

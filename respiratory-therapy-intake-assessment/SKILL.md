@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
-  TRIGGERS - Use when a respiratory therapist needs a intake & initial assessment for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Run a structured intake and initial assessment for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics. TRIGGERS - Use when a respiratory therapist needs a intake & initial assessment for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

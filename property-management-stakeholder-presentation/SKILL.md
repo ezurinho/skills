@@ -1,8 +1,6 @@
 ---
 name: property-management-stakeholder-presentation
-description: |
-  Present property manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a property manager needs a stakeholder presentation for landlords, tenants and leaseholders in managed properties and management offices.
+description: Present property manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a property manager needs a stakeholder presentation for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

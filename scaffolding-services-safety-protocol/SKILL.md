@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-safety-protocol
-description: |
-  Work safely in construction sites and buildings: a practical safety protocol for a scaffolder and construction companies and property owners.
-  TRIGGERS - Use when a scaffolder needs a safety protocol for construction companies and property owners in construction sites and buildings.
+description: "Work safely in construction sites and buildings: a practical safety protocol for a scaffolder and construction companies and property owners. TRIGGERS - Use when a scaffolder needs a safety protocol for construction companies and property owners in construction sites and buildings."
 category: Scaffolding Services
 license: MIT
 version: 1.0

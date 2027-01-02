@@ -1,11 +1,6 @@
 ---
-name: compose-photo-memory-archive
-description: >
-  Create editorial photo-memory archive diptychs from supplied photographs.
-  Preserve the photograph unchanged and generate one complete watercolor
-  companion panel containing its own title, three painted color swatches, and
-  empty journaling lines. Use for photo memory archives, abstract photo
-  posters, editorial memory artworks, and photo diptychs.
+name: sbj61188-lab__compose-photo-memory-archive
+description: Create editorial photo-memory archive diptychs from supplied photographs. Preserve the photograph unchanged and generate one complete watercolor companion panel containing its own title, three painted color swatches, and empty journaling lines. Use for photo memory archives, abstract photo posters, editorial memory artworks, and photo diptychs.
 ---
 
 # Compose Photo Memory Archive

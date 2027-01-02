@@ -1,8 +1,6 @@
 ---
 name: seller-consultation-guide
-description: |
-  Guide seller consultation processes.
-  TRIGGERS - Use when user needs help with seller-consultation-guide related tasks.
+description: Guide seller consultation processes. TRIGGERS - Use when user needs help with seller-consultation-guide related tasks.
 category: Real Estate
 version: 1.0
 ---

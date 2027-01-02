@@ -1,11 +1,6 @@
 ---
 name: pva-debug
-description: >-
-  Diagnose and narrowly repair one reproduced NVIDIA PVA operator failure. Use
-  from OpGen or manually for compile, link, cuPVA lifecycle, dataflow, DMA,
-  numerical, EMU-versus-hardware, runtime, or performance failures. Preserve
-  the original evidence and return the repaired source to the caller for a
-  fresh Build-Test.
+description: Diagnose and narrowly repair one reproduced NVIDIA PVA operator failure. Use from OpGen or manually for compile, link, cuPVA lifecycle, dataflow, DMA, numerical, EMU-versus-hardware, runtime, or performance failures. Preserve the original evidence and return the repaired source to the caller for a fresh Build-Test.
 metadata:
   author: "Venkat Balan <venkatramanb@nvidia.com>"
 ---

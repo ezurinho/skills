@@ -1,15 +1,9 @@
 ---
 name: session-security-checker
-description: 'Validate session security checker operations. Auto-activating skill
-  for Security Fundamentals.
+description: "'Validate session security checker operations. Auto-activating skill for Security Fundamentals. Triggers on: session security checker, session security checker Part of the Security Fundamentals skill category. Use when working with session security checker functionality. Trigger with phrases like \"session security checker\", \"session checker\", \"session\". '"
 
-  Triggers on: session security checker, session security checker
 
-  Part of the Security Fundamentals skill category. Use when working with session
-  security checker functionality. Trigger with phrases like "session security checker",
-  "session checker", "session".
 
-  '
 allowed-tools: Read, Write, Grep, Bash(npm:*)
 version: 1.0.0
 license: MIT

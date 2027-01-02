@@ -1,18 +1,6 @@
 ---
 name: saudi-arabia-grc
-description: >
-  Saudi Arabia Governance, Risk & Compliance advisor - a compliance router that first
-  determines WHICH Saudi regulations apply (NCA ECC-2:2024, NCNICC-1:2025 private-sector
-  controls, Saudi PDPL, NCA Cloud Cybersecurity Controls, SAMA Cyber Security Framework,
-  CST cloud regulations, DCC/OTCC/TCC),
-  then guides framework-specific compliance. Use for any Saudi Arabia / KSA compliance
-  question: NCA Essential Cybersecurity Controls, SDAIA and the Personal Data Protection
-  Law (نظام حماية البيانات الشخصية), PDPL breach notification and data transfers, SAMA
-  compliance for banks/insurers/fintechs, cloud data residency in the Kingdom, CST CSP
-  registration, government/CNI cybersecurity obligations, market-entry compliance
-  ("expanding to Saudi Arabia"), gap assessments, and mapping Saudi requirements to
-  ISO 27001 / NIST CSF / SOC 2. Trigger for any KSA, Riyadh, Vision 2030 compliance,
-  NCA, SDAIA, SAMA, or Saudi data protection question even if no framework is named.
+description: "Saudi Arabia Governance, Risk & Compliance advisor - a compliance router that first determines WHICH Saudi regulations apply (NCA ECC-2:2024, NCNICC-1:2025 private-sector controls, Saudi PDPL, NCA Cloud Cybersecurity Controls, SAMA Cyber Security Framework, CST cloud regulations, DCC/OTCC/TCC), then guides framework-specific compliance. Use for any Saudi Arabia / KSA compliance question: NCA Essential Cybersecurity Controls, SDAIA and the Personal Data Protection Law (نظام حماية البيانات الشخصية), PDPL breach notification and data transfers, SAMA compliance for banks/insurers/fintechs, cloud data residency in the Kingdom, CST CSP registration, government/CNI cybersecurity obligations, market-entry compliance (\"expanding to Saudi Arabia\"), gap assessments, and mapping Saudi requirements to ISO 27001 / NIST CSF / SOC 2. Trigger for any KSA, Riyadh, Vision 2030 compliance, NCA, SDAIA, SAMA, or Saudi data protection question even if no framework is named."
 ---
 
 # Saudi Arabia GRC Advisor

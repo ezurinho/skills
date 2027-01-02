@@ -1,5 +1,5 @@
 ---
-name: auto-job-applier
+name: qaaayyyummm__Auto_Job_applier
 description: Generates a tailored CV/resume from a user's own profile data and applies to jobs on their behalf across job sites (LinkedIn, Indeed, NaukriGulf/Naukri, Bayt, and any other job board or company careers page) using browser automation. Use this skill whenever the user asks to find jobs, apply to jobs, mass-apply, auto-apply, build or tailor a CV/resume for a role, or wants help running a job search campaign across multiple platforms - even if they only name one site or don't mention "skill" explicitly. Always read the user's own profile.json (never invent or reuse another person's data) before generating anything or applying anywhere.
 compatibility: Requires a browser-automation tool (e.g. a "Claude in Chrome" style extension, or an equivalent in-app browser) and Node.js for the CV builder script. Works in Claude Code, Claude Desktop, or any agent harness with those two things available.
 ---

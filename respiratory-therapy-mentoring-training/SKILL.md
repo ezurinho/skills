@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe respiratory therapist practice.
-  TRIGGERS - Use when a respiratory therapist needs a mentoring & training junior staff for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Train and mentor junior colleagues toward competent, safe respiratory therapist practice. TRIGGERS - Use when a respiratory therapist needs a mentoring & training junior staff for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: retail-lease-strategy
-description: |
-  Design retail lease strategies.
-  TRIGGERS - Use when user needs help with retail-lease-strategy related tasks.
+description: Design retail lease strategies. TRIGGERS - Use when user needs help with retail-lease-strategy related tasks.
 category: Real Estate
 version: 1.0
 ---

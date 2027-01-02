@@ -1,7 +1,6 @@
 ---
 name: proteomics-clock
-description: Compute organ-specific biological age from Olink proteomic data using Goeminne et al. (2025) elastic net aging
-  clocks.
+description: Compute organ-specific biological age from Olink proteomic data using Goeminne et al. (2025) elastic net aging clocks.
 license: MIT
 metadata:
   version: 0.1.0

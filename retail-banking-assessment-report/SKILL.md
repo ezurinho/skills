@@ -1,8 +1,6 @@
 ---
 name: retail-banking-assessment-report
-description: |
-  Assess personal banking customers and write a defensible findings report as a retail banking adviser.
-  TRIGGERS - Use when a retail banking adviser needs a assessment & findings report for personal banking customers in bank branches and contact centres.
+description: Assess personal banking customers and write a defensible findings report as a retail banking adviser. TRIGGERS - Use when a retail banking adviser needs a assessment & findings report for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

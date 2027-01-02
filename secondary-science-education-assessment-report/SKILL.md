@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-assessment-report
-description: |
-  Assess secondary school students and write a defensible findings report as a secondary science teacher.
-  TRIGGERS - Use when a secondary science teacher needs a assessment & findings report for secondary school students in a school science department and laboratories.
+description: Assess secondary school students and write a defensible findings report as a secondary science teacher. TRIGGERS - Use when a secondary science teacher needs a assessment & findings report for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

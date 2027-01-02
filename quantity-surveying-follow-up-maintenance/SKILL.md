@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for developers, contractors and public clients are checked and sustained.
-  TRIGGERS - Use when a quantity surveyor needs a follow-up & maintenance schedule for developers, contractors and public clients in construction projects and offices.
+description: Plan follow-up and maintenance so gains for developers, contractors and public clients are checked and sustained. TRIGGERS - Use when a quantity surveyor needs a follow-up & maintenance schedule for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

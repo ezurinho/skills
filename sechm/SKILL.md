@@ -1,5 +1,5 @@
 ---
-name: bioconductor-sechm
+name: sechm
 description: sechm provides a simple interface between SummarizedExperiment objects and the ComplexHeatmap package. It enables plotting annotated heatmaps from SE objects, with easy access to rowData and colData columns, and implements a number of features to make the generation of heatmaps easier and more flexible. These functionalities used to be part of the SEtools package.
 when_to_use: Use when: sechm provides a simple interface between SummarizedExperiment objects and the ComplexHeatmap package. Not for: Requires R ≥ 4.0 and Bioconductor ≥ 3.16
 user-invocable: false

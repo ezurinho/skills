@@ -1,11 +1,6 @@
 ---
 name: pva-build-test
-description: >-
-  Build and verify an NVIDIA PVA operator with the public PVA SDK. Use alone or
-  from OpGen. Run optional EMU correctness, a fresh L4T build with
-  the NVVPU or ASIP/Chess backend that Doctor proved, direct-SSH Tegra hardware
-  correctness, and optional hardware performance. Return PASSED, FAILED, or
-  BLOCKED with exact evidence.
+description: Build and verify an NVIDIA PVA operator with the public PVA SDK. Use alone or from OpGen. Run optional EMU correctness, a fresh L4T build with the NVVPU or ASIP/Chess backend that Doctor proved, direct-SSH Tegra hardware correctness, and optional hardware performance. Return PASSED, FAILED, or BLOCKED with exact evidence.
 metadata:
   author: "Venkat Balan <venkatramanb@nvidia.com>"
 ---

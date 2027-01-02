@@ -1,12 +1,6 @@
 ---
 name: scrollytelling-story
-description: |-
-  Creates one interactive HTML scrollytelling explainer: a pinned D3 graphic smoothly rearranges the same data marks as short talk-track steps scroll by. Use when the user says:
-    - "create an HTML that explains…"
-    - "make a scrolly story about…"
-    - "turn this into a scrolling explainer"
-    - "make a scrolling data story"
-    - "build a scroll-driven explainer"
+description: "Creates one interactive HTML scrollytelling explainer: a pinned D3 graphic smoothly rearranges the same data marks as short talk-track steps scroll by. Use when the user says: - \"create an HTML that explains…\" - \"make a scrolly story about…\" - \"turn this into a scrolling explainer\" - \"make a scrolling data story\" - \"build a scroll-driven explainer\""
 ---
 # Scrollytelling Story
 

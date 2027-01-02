@@ -1,8 +1,6 @@
 ---
 name: property-management-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a property manager meets in managed properties and management offices.
-  TRIGGERS - Use when a property manager needs a troubleshooting & problem solving for landlords, tenants and leaseholders in managed properties and management offices.
+description: Diagnose and resolve common problems a property manager meets in managed properties and management offices. TRIGGERS - Use when a property manager needs a troubleshooting & problem solving for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

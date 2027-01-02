@@ -1,8 +1,6 @@
 ---
 name: real-estate-team-building
-description: |
-  Build real estate teams.
-  TRIGGERS - Use when user needs help with real-estate-team-building related tasks.
+description: Build real estate teams. TRIGGERS - Use when user needs help with real-estate-team-building related tasks.
 category: Real Estate
 version: 1.0
 ---

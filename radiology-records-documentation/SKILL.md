@@ -1,8 +1,6 @@
 ---
 name: radiology-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients referred for diagnostic imaging and referring clinicians.
-  TRIGGERS - Use when a radiologist needs a records & documentation for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Create and maintain accurate, auditable records for work with patients referred for diagnostic imaging and referring clinicians. TRIGGERS - Use when a radiologist needs a records & documentation for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

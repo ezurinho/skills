@@ -1,18 +1,11 @@
 ---
 name: sentry-reliability-patterns
-description: 'Build reliable Sentry integrations with graceful degradation, circuit
-  breakers, and offline queuing.
+description: "'Build reliable Sentry integrations with graceful degradation, circuit breakers, and offline queuing. Use when implementing fault-tolerant error tracking, handling SDK initialization failures, building retry logic for Sentry transports, or ensuring apps survive Sentry outages. Trigger with \"sentry reliability\", \"sentry circuit breaker\", \"sentry offline queue\", \"sentry graceful degradation\", \"sentry failover\", or \"resilient sentry setup\". '"
 
-  Use when implementing fault-tolerant error tracking, handling SDK initialization
-  failures,
 
-  building retry logic for Sentry transports, or ensuring apps survive Sentry outages.
 
-  Trigger with "sentry reliability", "sentry circuit breaker", "sentry offline queue",
 
-  "sentry graceful degradation", "sentry failover", or "resilient sentry setup".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(node:*), Bash(pip:*), Bash(python*:*)
 version: 1.52.0
 license: MIT

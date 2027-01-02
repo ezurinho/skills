@@ -1,8 +1,6 @@
 ---
 name: psychiatry-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a psychiatrist needs a case conference & meeting notes for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a psychiatrist needs a case conference & meeting notes for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

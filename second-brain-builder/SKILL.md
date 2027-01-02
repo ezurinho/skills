@@ -1,8 +1,6 @@
 ---
 name: second-brain-builder
-description: |
-  Build second brain knowledge systems.
-  TRIGGERS - Use when user needs help with second-brain-builder related tasks.
+description: Build second brain knowledge systems. TRIGGERS - Use when user needs help with second-brain-builder related tasks.
 category: Personal Development
 version: 1.0
 ---

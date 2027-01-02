@@ -1,15 +1,6 @@
 ---
 name: run-translation-review
-description: >-
-  Run an automated review of a translated RLadies+ website page (Spanish,
-  Portuguese, or French) against its English source, as a pre-human-review gate
-  before a native-speaker reviewer looks. Use this when someone says "review this
-  translation", "check this auto-translated page", "is this translation ready to
-  merge / to drop the auto banner", or wants a translated index.es/pt/fr.md
-  checked for structural parity, which frontmatter was translated, and inclusive
-  language. Loads the rules from rladies-translate-page, delegates the inclusive-
-  language pass to run-brand-check, and emits a structured Blockers / Warnings /
-  Nits report. It does NOT approve or merge — it hands a human a punch list.
+description: Run an automated review of a translated RLadies+ website page (Spanish, Portuguese, or French) against its English source, as a pre-human-review gate before a native-speaker reviewer looks. Use this when someone says "review this translation", "check this auto-translated page", "is this translation ready to merge / to drop the auto banner", or wants a translated index.es/pt/fr.md checked for structural parity, which frontmatter was translated, and inclusive language. Loads the rules from rladies-translate-page, delegates the inclusive- language pass to run-brand-check, and emits a structured Blockers / Warnings / Nits report. It does NOT approve or merge — it hands a human a punch list.
 ---
 
 # Run: RLadies+ Translation Review

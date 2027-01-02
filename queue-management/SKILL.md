@@ -1,8 +1,6 @@
 ---
 name: queue-management
-description: |
-  Design queue management systems.
-  TRIGGERS - Use when user needs help with queue-management related tasks.
+description: Design queue management systems. TRIGGERS - Use when user needs help with queue-management related tasks.
 category: Operations
 version: 1.0
 ---

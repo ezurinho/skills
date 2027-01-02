@@ -1,5 +1,5 @@
 ---
-name: resume-builder
+name: resume-builder-ai
 description: When user asks to create a resume, build CV, update resume, generate cover letter, optimize resume for ATS, tailor resume for a job, format resume, add work experience, add skills, add education, create professional summary, export resume, review resume, or any resume/CV task. 20-feature AI resume builder that creates professional resumes from chat conversation. Supports multiple templates, ATS optimization, cover letters, and interview prep. All data stays local — NO external API calls, NO network requests, NO data sent to any server.
 metadata: {"clawdbot":{"emoji":"📄","requires":{"tools":["read","write"]}}}
 ---

@@ -1,8 +1,6 @@
 ---
 name: saas-content-marketing
-description: |
-  Design SaaS content marketing.
-  TRIGGERS - Use when user needs help with saas-content-marketing related tasks.
+description: Design SaaS content marketing. TRIGGERS - Use when user needs help with saas-content-marketing related tasks.
 category: SaaS
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-watch-drive-changes
+name: recipe-watch-drive-changes
 description: "Subscribe to change notifications on a Google Drive file or folder."
 metadata:
   version: 0.22.5

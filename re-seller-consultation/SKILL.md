@@ -1,10 +1,6 @@
 ---
 name: re-seller-consultation
-description: >-
-  Prepare for and guide seller consultations. Generates goal discovery
-  questionnaires, personalized listing presentations, Indiana agency explanation
-  scripts, pricing strategy frameworks, timeline worksheets, and seller net
-  sheet estimates populated from the agent's fee-structure config.
+description: Prepare for and guide seller consultations. Generates goal discovery questionnaires, personalized listing presentations, Indiana agency explanation scripts, pricing strategy frameworks, timeline worksheets, and seller net sheet estimates populated from the agent's fee-structure config.
 argument-hint: "[seller name, property address, or scenario — e.g., 'motivated seller, 4822 Maple Drive']"
 ---
 

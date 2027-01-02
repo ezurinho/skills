@@ -1,8 +1,6 @@
 ---
 name: public-relations-new-client-onboarding
-description: |
-  Onboard clients, journalists and stakeholders smoothly into a public relations consultant's service in PR agencies and client organisations.
-  TRIGGERS - Use when a public relations consultant needs a new client onboarding pack for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Onboard clients, journalists and stakeholders smoothly into a public relations consultant's service in PR agencies and client organisations. TRIGGERS - Use when a public relations consultant needs a new client onboarding pack for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

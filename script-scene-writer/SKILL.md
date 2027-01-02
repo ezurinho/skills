@@ -1,11 +1,6 @@
 ---
 name: script-scene-writer
-description: >-
-  Writes screenplay scenes in Fountain format from a beat sheet or outline,
-  with a clear goal, conflict and turn in every scene and dialogue built on
-  subtext. Use when the user says "write the scene", "write the script",
-  "screenplay", "Fountain", "dialogue for this scene", "rewrite this dialogue",
-  "the dialogue is on the nose", or after `script-structure`.
+description: Writes screenplay scenes in Fountain format from a beat sheet or outline, with a clear goal, conflict and turn in every scene and dialogue built on subtext. Use when the user says "write the scene", "write the script", "screenplay", "Fountain", "dialogue for this scene", "rewrite this dialogue", "the dialogue is on the nose", or after `script-structure`.
 license: MIT
 metadata:
   discipline: screenwriting

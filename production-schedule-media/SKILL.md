@@ -1,8 +1,6 @@
 ---
 name: production-schedule-media
-description: |
-  Create media production schedules with milestones.
-  TRIGGERS - Use when user needs help with production-schedule-media related tasks.
+description: Create media production schedules with milestones. TRIGGERS - Use when user needs help with production-schedule-media related tasks.
 category: Media
 version: 1.0
 ---

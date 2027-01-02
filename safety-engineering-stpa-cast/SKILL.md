@@ -1,7 +1,6 @@
 ---
 name: safety-engineering-stpa-cast
-description: >-
-  Apply STAMP/STPA/CAST safety engineering for hazard analysis and richer postmortems: model control loops, unsafe control actions, process-model flaws, and feedback blind spots beyond linear root cause. Use for complex incident learning, proactive change safety, and preparing STAMP-ready evidence.
+description: "Apply STAMP/STPA/CAST safety engineering for hazard analysis and richer postmortems: model control loops, unsafe control actions, process-model flaws, and feedback blind spots beyond linear root cause. Use for complex incident learning, proactive change safety, and preparing STAMP-ready evidence."
 ---
 
 # Safety Engineering with STPA / CAST

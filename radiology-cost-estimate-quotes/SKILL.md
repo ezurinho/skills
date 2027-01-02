@@ -1,8 +1,6 @@
 ---
 name: radiology-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a radiologist.
-  TRIGGERS - Use when a radiologist needs a cost estimates & quotes for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Build transparent, defensible cost estimates and quotes as a radiologist. TRIGGERS - Use when a radiologist needs a cost estimates & quotes for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

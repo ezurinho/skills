@@ -1,8 +1,6 @@
 ---
 name: reality-show-concept
-description: |
-  Develop reality show concepts with format and casting.
-  TRIGGERS - Use when user needs help with reality-show-concept related tasks.
+description: Develop reality show concepts with format and casting. TRIGGERS - Use when user needs help with reality-show-concept related tasks.
 category: Media
 version: 1.0
 ---

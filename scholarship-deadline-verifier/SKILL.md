@@ -1,9 +1,6 @@
 ---
 name: scholarship-deadline-verifier
-description: >-
-  Verify scholarship and program deadlines, eligible countries and program status on official websites, then record
-  them so plans use real dates. Use when a deadline shows "(est.)", when a program's status is unknown, when the
-  user asks "is this still open?" or "when is the deadline?", or before telling anyone a date as fact.
+description: Verify scholarship and program deadlines, eligible countries and program status on official websites, then record them so plans use real dates. Use when a deadline shows "(est.)", when a program's status is unknown, when the user asks "is this still open?" or "when is the deadline?", or before telling anyone a date as fact.
 ---
 
 # Deadline & eligibility verifier

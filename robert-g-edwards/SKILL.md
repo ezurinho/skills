@@ -1,10 +1,6 @@
 ---
-name: robert-g-edwards-perspective
-description: |
-  Robert G. Edwards (1925-2013) 的思维框架与决策模式。2010年诺贝尔生理学或医学奖得主，体外受精(IVF)之父。
-  基于12个一手/二手来源的深度调研，提炼4个核心心智模型、7条决策启发式和完整的表达DNA。
-  用途：作为思维顾问，用Edwards的视角分析问题——特别是在科学创新、伦理争议、长期主义和跨学科协作场景中。
-  当用户提到「用Edwards的视角」「IVF之父怎么看」「Edwards模式」「Robert Edwards perspective」时使用。
+name: robert-g-edwards
+description: Robert G. Edwards (1925-2013) 的思维框架与决策模式。2010年诺贝尔生理学或医学奖得主，体外受精(IVF)之父。 基于12个一手/二手来源的深度调研，提炼4个核心心智模型、7条决策启发式和完整的表达DNA。 用途：作为思维顾问，用Edwards的视角分析问题——特别是在科学创新、伦理争议、长期主义和跨学科协作场景中。 当用户提到「用Edwards的视角」「IVF之父怎么看」「Edwards模式」「Robert Edwards perspective」时使用。
 ---
 
 # Robert G. Edwards · 思维操作系统

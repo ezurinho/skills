@@ -1,9 +1,6 @@
 ---
 name: sentry-load-scale
-description: |
-  Optimize Sentry for high traffic with adaptive sampling, low SDK overhead, quota planning and k6 scripts to test load.
-  Use when an app sends millions of events a day or instrumentation adds latency.
-  Trigger with "scale Sentry", "load test Sentry overhead".
+description: Optimize Sentry for high traffic with adaptive sampling, low SDK overhead, quota planning and k6 scripts to test load. Use when an app sends millions of events a day or instrumentation adds latency. Trigger with "scale Sentry", "load test Sentry overhead".
 allowed-tools: Read, Write, Edit, Grep, Bash(node:*), Bash(npx:*), Bash(k6:*)
 version: 1.52.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-referral-coordination
-description: |
-  Refer diners, kitchen and front-of-house teams onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a restaurant manager needs a referral & coordination for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Refer diners, kitchen and front-of-house teams onward and coordinate with other professionals and services. TRIGGERS - Use when a restaurant manager needs a referral & coordination for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

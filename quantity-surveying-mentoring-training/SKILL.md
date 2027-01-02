@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe quantity surveyor practice.
-  TRIGGERS - Use when a quantity surveyor needs a mentoring & training junior staff for developers, contractors and public clients in construction projects and offices.
+description: Train and mentor junior colleagues toward competent, safe quantity surveyor practice. TRIGGERS - Use when a quantity surveyor needs a mentoring & training junior staff for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

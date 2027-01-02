@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: regulatory-filing-preparer
-description: >-
-  Prepare periodic and event-driven regulatory returns, reports, notifications,
-  disclosures, certifications, and portal submissions with controlled data lineage,
-  calculations, validation, approvals, and submission evidence. Use for filing
-  preparation, amendment, resubmission, reconciliation, or readiness review.
+description: Prepare periodic and event-driven regulatory returns, reports, notifications, disclosures, certifications, and portal submissions with controlled data lineage, calculations, validation, approvals, and submission evidence. Use for filing preparation, amendment, resubmission, reconciliation, or readiness review.
 ---
 
 # Regulatory Filing Preparer

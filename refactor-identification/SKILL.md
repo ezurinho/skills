@@ -1,7 +1,6 @@
 ---
 name: refactor-identification
-description: >-
-  Finds refactor candidates in the current branch diff (Java, Scala, JS, TS): missing abstractions, weak encapsulation, poor data types, flags or enums that model variants. Use for "refactor candidates" or "is a refactor worth it in this branch". [DO NOT] use for renames, applying fixes, a simplification or cleanup plan (use pablo-code-simplify), bugs (use qa-adversary), a full branch or PR review (use pablo-code-review or pablo-pr-review), or whole-repo scans.
+description: "Finds refactor candidates in the current branch diff (Java, Scala, JS, TS): missing abstractions, weak encapsulation, poor data types, flags or enums that model variants. Use for \"refactor candidates\" or \"is a refactor worth it in this branch\". [DO NOT] use for renames, applying fixes, a simplification or cleanup plan (use pablo-code-simplify), bugs (use qa-adversary), a full branch or PR review (use pablo-code-review or pablo-pr-review), or whole-repo scans."
 ---
 
 # Refactor Identification: Branch-Scoped Structural Candidates

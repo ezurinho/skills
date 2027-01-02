@@ -1,8 +1,6 @@
 ---
 name: saas-metrics-tracker
-description: |
-  Track SaaS metrics with benchmarks.
-  TRIGGERS - Use when user needs help with saas-metrics-tracker related tasks.
+description: Track SaaS metrics with benchmarks. TRIGGERS - Use when user needs help with saas-metrics-tracker related tasks.
 category: Finance
 version: 1.0
 ---

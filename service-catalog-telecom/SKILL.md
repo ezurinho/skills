@@ -1,8 +1,6 @@
 ---
 name: service-catalog-telecom
-description: |
-  Create telecom service catalogs with pricing.
-  TRIGGERS - Use when user needs help with service-catalog-telecom related tasks.
+description: Create telecom service catalogs with pricing. TRIGGERS - Use when user needs help with service-catalog-telecom related tasks.
 category: Telecom
 version: 1.0
 ---

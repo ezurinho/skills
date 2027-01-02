@@ -1,11 +1,6 @@
 ---
 name: related-skills-surfacer
-description: >
-  Suggest community skills based on recent activity in other plugins. Checks
-  whether the community has built something relevant to a task and mentions it
-  once, non-intrusively. Use when the user says "is there a community skill for
-  this", "what else is out there", or asks for skill recommendations; also runs
-  passively as part of other plugins' workflows.
+description: Suggest community skills based on recent activity in other plugins. Checks whether the community has built something relevant to a task and mentions it once, non-intrusively. Use when the user says "is there a community skill for this", "what else is out there", or asks for skill recommendations; also runs passively as part of other plugins' workflows.
 ---
 
 # /related-skills-surfacer

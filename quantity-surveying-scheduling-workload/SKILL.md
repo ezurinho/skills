@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a quantity surveyor in construction projects and offices.
-  TRIGGERS - Use when a quantity surveyor needs a scheduling & workload management for developers, contractors and public clients in construction projects and offices.
+description: Plan schedules, caseloads and turnaround times for a quantity surveyor in construction projects and offices. TRIGGERS - Use when a quantity surveyor needs a scheduling & workload management for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

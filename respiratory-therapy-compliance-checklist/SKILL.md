@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-compliance-checklist
-description: |
-  Check work in hospital wards, intensive care and clinics against the laws, standards and codes that govern a respiratory therapist.
-  TRIGGERS - Use when a respiratory therapist needs a compliance & standards checklist for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Check work in hospital wards, intensive care and clinics against the laws, standards and codes that govern a respiratory therapist. TRIGGERS - Use when a respiratory therapist needs a compliance & standards checklist for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

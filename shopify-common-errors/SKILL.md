@@ -1,17 +1,11 @@
 ---
 name: shopify-common-errors
-description: 'Diagnose and fix common Shopify API errors including 401, 403, 422,
-  429, and GraphQL errors.
+description: "'Diagnose and fix common Shopify API errors including 401, 403, 422, 429, and GraphQL errors. Use when encountering Shopify errors, debugging failed requests, or troubleshooting integration issues. Trigger with phrases like \"shopify error\", \"fix shopify\", \"shopify not working\", \"debug shopify\", \"shopify 422\". '"
 
-  Use when encountering Shopify errors, debugging failed requests,
 
-  or troubleshooting integration issues.
 
-  Trigger with phrases like "shopify error", "fix shopify",
 
-  "shopify not working", "debug shopify", "shopify 422".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*)
 version: 2.7.0
 license: MIT

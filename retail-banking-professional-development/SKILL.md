@@ -1,8 +1,6 @@
 ---
 name: retail-banking-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising retail banking adviser.
-  TRIGGERS - Use when a retail banking adviser needs a continuing professional development plan for personal banking customers in bank branches and contact centres.
+description: Plan and evidence continuing professional development for a practising retail banking adviser. TRIGGERS - Use when a retail banking adviser needs a continuing professional development plan for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

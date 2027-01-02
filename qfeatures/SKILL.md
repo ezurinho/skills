@@ -1,5 +1,5 @@
 ---
-name: bioconductor-qfeatures
+name: qfeatures
 description: The QFeatures infrastructure enables the management and processing of quantitative features for high-throughput mass spectrometry assays. It provides a familiar Bioconductor user experience to manages quantitative data across different assa
 when_to_use: "Use when: Multi-level Quantitative MS Management: Managing multi-level quantitative mass spectrometry data (e.g., PSMs, peptides, and proteins) within a single, integrated object.; Hierarchical Feature Aggregation: Performing hierarchical aggregation of quantitative features (e.g., aggregating PSMs to peptides, or peptides to proteins) using aggregateFeatures.; Data Visualization: Visualizing the hierarchic. Not for: For general-purpose multi-omics integration without hierarchical mass spectrometry relationships, use MultiAssayExperiment directly.; For single-assay data without hierarchical processing steps or multiple linked sets, use SummarizedExperiment instea"
 user-invocable: false

@@ -1,11 +1,6 @@
 ---
 name: pw-fixture-designer
-description: >-
-  Designs custom Playwright test fixtures (auth/session, seeded data, page
-  objects) with correct setup/teardown and scope. Use when an SDET says "create
-  an auth fixture", "I need a logged-in page fixture", "set up test data
-  fixtures", "share a page object via fixture", or wants to stop repeating login
-  in every test. Produces a typed fixtures module — a draft to wire in and run.
+description: Designs custom Playwright test fixtures (auth/session, seeded data, page objects) with correct setup/teardown and scope. Use when an SDET says "create an auth fixture", "I need a logged-in page fixture", "set up test data fixtures", "share a page object via fixture", or wants to stop repeating login in every test. Produces a typed fixtures module — a draft to wire in and run.
 license: MIT
 metadata:
   author: TheTestingAcademy

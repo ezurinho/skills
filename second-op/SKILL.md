@@ -1,13 +1,6 @@
 ---
 name: second-op
-description: >-
-  Use when the user wants a second-opinion code review, bug/architecture/security
-  diagnosis, and prioritized implementation plan from a stronger AI model or external
-  AI CLI before editing code (e.g., "second-op", "segunda opinion", "second opinion",
-  "revisa esto con otro modelo", "plan de correccion"). Runs a /grill-me intake
-  interview, checks optional security audit skills, and stays strictly read-only.
-  Do not use for standalone security-only audits (use security-audit or
-  deep-security-audit) or direct code editing.
+description: Use when the user wants a second-opinion code review, bug/architecture/security diagnosis, and prioritized implementation plan from a stronger AI model or external AI CLI before editing code (e.g., "second-op", "segunda opinion", "second opinion", "revisa esto con otro modelo", "plan de correccion"). Runs a /grill-me intake interview, checks optional security audit skills, and stays strictly read-only. Do not use for standalone security-only audits (use security-audit or deep-security-audit) or direct code editing.
 ---
 
 # Second-Op

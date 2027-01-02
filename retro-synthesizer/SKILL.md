@@ -1,11 +1,6 @@
 ---
 name: retro-synthesizer
-description: |
-  Synthesize sprint retrospective notes into categorized action items and patterns. Use this skill when:
-  - You have sprint retro notes (raw text, meeting transcript, or structured notes) to process
-  - You need to identify recurring patterns across multiple retros
-  - You want categorized action items with owners and deadlines from retro discussions
-  For a marketing campaign or launch retro that writes learnings to knowledge/, see retro.
+description: "Synthesize sprint retrospective notes into categorized action items and patterns. Use this skill when: - You have sprint retro notes (raw text, meeting transcript, or structured notes) to process - You need to identify recurring patterns across multiple retros - You want categorized action items with owners and deadlines from retro discussions For a marketing campaign or launch retro that writes learnings to knowledge/, see retro."
 ---
 
 # Retro Synthesizer

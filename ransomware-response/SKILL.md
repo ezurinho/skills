@@ -1,8 +1,6 @@
 ---
 name: ransomware-response
-description: |
-  Create ransomware response procedures with recovery.
-  TRIGGERS - Use when user needs help with ransomware-response related tasks.
+description: Create ransomware response procedures with recovery. TRIGGERS - Use when user needs help with ransomware-response related tasks.
 category: Cybersecurity
 version: 1.0
 ---

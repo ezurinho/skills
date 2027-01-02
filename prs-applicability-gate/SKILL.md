@@ -1,9 +1,6 @@
 ---
 name: prs-applicability-gate
-description: >-
-  Deterministic gate for ONE already-computed polygenic score result and ONE person: returns SUPPORTED (raw score,
-  standardised score and reference percentile may be shown), RAW_ONLY (raw score only) or ABSTAIN (nothing), with
-  reason codes, a full rule trace and what would change the result. Never produces absolute risk.
+description: "Deterministic gate for ONE already-computed polygenic score result and ONE person: returns SUPPORTED (raw score, standardised score and reference percentile may be shown), RAW_ONLY (raw score only) or ABSTAIN (nothing), with reason codes, a full rule trace and what would change the result. Never produces absolute risk."
 license: MIT
 metadata:
   version: "2.2.0"

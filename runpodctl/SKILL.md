@@ -1,12 +1,6 @@
 ---
 name: runpodctl
-description: >-
-  Runpod CLI for managing GPU/CPU workloads from the terminal — pods, serverless
-  endpoints, templates, network volumes, Hub deploys, models, SSH, and file
-  transfer (send/receive, network-volume upload/download). Use for
-  terminal/CI/scripting, SSH setup, `doctor`, or when the Runpod MCP tools are
-  not connected; prefer runpod-mcp for structured tool calls in an MCP-enabled
-  session.
+description: Runpod CLI for managing GPU/CPU workloads from the terminal — pods, serverless endpoints, templates, network volumes, Hub deploys, models, SSH, and file transfer (send/receive, network-volume upload/download). Use for terminal/CI/scripting, SSH setup, `doctor`, or when the Runpod MCP tools are not connected; prefer runpod-mcp for structured tool calls in an MCP-enabled session.
 allowed-tools: Bash(runpodctl:*)
 compatibility: Linux, macOS, Windows
 metadata:

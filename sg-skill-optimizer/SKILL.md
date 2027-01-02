@@ -1,10 +1,6 @@
 ---
 name: sg-skill-optimizer
-description: |
-  既有 Agent Skill 的证据驱动诊断与优化：找准真实问题，给出经确认才执行的改进计划，并用回归验证结果。
-  触发方式：用户要求诊断、审计、优化、测试、稳定、打包既有 Skill，或处理触发冲突、输出不稳、边界缺失与 Golden Set。
-  Use when diagnosing or improving an existing Agent Skill with evidence, explicit approval, and regression validation.
-  Not for optimizing ads, products, content, operations, ordinary documents, or unrelated new business Skills unless the target itself is a Skill or Agent.
+description: 既有 Agent Skill 的证据驱动诊断与优化：找准真实问题，给出经确认才执行的改进计划，并用回归验证结果。 触发方式：用户要求诊断、审计、优化、测试、稳定、打包既有 Skill，或处理触发冲突、输出不稳、边界缺失与 Golden Set。 Use when diagnosing or improving an existing Agent Skill with evidence, explicit approval, and regression validation. Not for optimizing ads, products, content, operations, ordinary documents, or unrelated new business Skills unless the target itself is a Skill or Agent.
 license: SGSkills Internal Use License 1.0
 ---
 

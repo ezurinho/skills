@@ -1,8 +1,6 @@
 ---
 name: property-management-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a property manager relies on.
-  TRIGGERS - Use when a property manager needs a tools & equipment checklist for landlords, tenants and leaseholders in managed properties and management offices.
+description: Select, check and maintain the tools and equipment a property manager relies on. TRIGGERS - Use when a property manager needs a tools & equipment checklist for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

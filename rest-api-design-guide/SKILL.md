@@ -1,8 +1,6 @@
 ---
 name: rest-api-design-guide
-description: |
-  Design REST API guidelines.
-  TRIGGERS - Use when user needs help with rest-api-design-guide related tasks.
+description: Design REST API guidelines. TRIGGERS - Use when user needs help with rest-api-design-guide related tasks.
 category: Development
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: recall-notification
-description: |
-  Design recall notification processes and communications.
-  TRIGGERS - Use when user needs help with recall-notification related tasks.
+description: Design recall notification processes and communications. TRIGGERS - Use when user needs help with recall-notification related tasks.
 category: Automotive
 version: 1.0
 ---

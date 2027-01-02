@@ -1,8 +1,6 @@
 ---
 name: renovation-plan
-description: |
-  Plan building renovations with scope, budget, and timeline.
-  TRIGGERS - Use when user needs help with renovation-plan related tasks.
+description: Plan building renovations with scope, budget, and timeline. TRIGGERS - Use when user needs help with renovation-plan related tasks.
 category: Architecture
 version: 1.0
 ---

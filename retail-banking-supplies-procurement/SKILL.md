@@ -1,8 +1,6 @@
 ---
 name: retail-banking-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in bank branches and contact centres.
-  TRIGGERS - Use when a retail banking adviser needs a supplies & procurement for personal banking customers in bank branches and contact centres.
+description: Specify, source and manage the supplies and materials used in bank branches and contact centres. TRIGGERS - Use when a retail banking adviser needs a supplies & procurement for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: pulmonology-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe pulmonologist practice.
-  TRIGGERS - Use when a pulmonologist needs a mentoring & training junior staff for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Train and mentor junior colleagues toward competent, safe pulmonologist practice. TRIGGERS - Use when a pulmonologist needs a mentoring & training junior staff for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

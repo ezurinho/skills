@@ -1,8 +1,6 @@
 ---
 name: release-plan
-description: |
-  Create release plans with scope and deployment strategy.
-  TRIGGERS - Use when user needs help with release-plan related tasks.
+description: Create release plans with scope and deployment strategy. TRIGGERS - Use when user needs help with release-plan related tasks.
 category: Operations
 version: 1.0
 ---

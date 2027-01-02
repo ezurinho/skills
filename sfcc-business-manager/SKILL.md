@@ -2,7 +2,7 @@
 name: sfcc-business-manager
 description: "Configure Salesforce Commerce Cloud via Business Manager — manage catalogs, promotions, site preferences, and run XML import/export jobs"
 category: platform-salesforce-cc
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [salesforce-commerce-cloud, sfcc, business-manager, import-export, xml, site-preferences, promotions, catalog]

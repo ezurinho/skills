@@ -1,7 +1,6 @@
 ---
-name: scotus-argument-analyzer
-description: >-
-  Analyze a U.S. Supreme Court oral argument transcript for a lawyer who has not read it: each advocate's position, authorities discussed, the bench's concerns, tentative judicial leanings, possible dispositions, and advocacy strengths and weaknesses, with transcript pinpoints. Use for oral argument analysis, a SCOTUS argument report, or an assessment of how the justices approached a case. Requires readable transcript content; research, Python tallying, and document creation are optional, with disclosed fallbacks.
+name: scotus-argument-analyzer-seth-chandler
+description: "Analyze a U.S. Supreme Court oral argument transcript for a lawyer who has not read it: each advocate's position, authorities discussed, the bench's concerns, tentative judicial leanings, possible dispositions, and advocacy strengths and weaknesses, with transcript pinpoints. Use for oral argument analysis, a SCOTUS argument report, or an assessment of how the justices approached a case. Requires readable transcript content; research, Python tallying, and document creation are optional, with disclosed fallbacks."
 metadata:
   author: "Seth J. Chandler"
   author_link: "https://legaled.ai"

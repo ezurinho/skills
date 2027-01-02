@@ -1,14 +1,7 @@
 ---
 name: scgpt
-description: >
-  Embed and annotate single-cell expression data with scGPT, a foundation model
-  for single-cell biology. Use this skill when:
-  (1) Producing cell embeddings from an AnnData for clustering/integration,
-  (2) Zero-shot or fine-tuned cell-type annotation,
-  (3) Gene-level representation for perturbation/GRN tasks.
+description: "Embed and annotate single-cell expression data with scGPT, a foundation model for single-cell biology. Use this skill when: (1) Producing cell embeddings from an AnnData for clustering/integration, (2) Zero-shot or fine-tuned cell-type annotation, (3) Gene-level representation for perturbation/GRN tasks. For probabilistic single-cell models (scVI etc.), use the scvi-tools library."
 
-  For probabilistic single-cell models (scVI etc.), use the scvi-tools
-  library.
 license: Apache-2.0
 category: biomodels
 requirements: [gpu]

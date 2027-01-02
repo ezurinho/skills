@@ -1,10 +1,6 @@
 ---
 name: python-practical-java-bridge
-description: >-
-  Skill de tutoria prática de Python para estudantes iniciantes/intermediários
-  vindos do Java, com foco em fundamentos, concursos de TI/Dados, POO,
-  testes, depuração e projetos reais em dados. Faz comparações com Java apenas
-  quando elas esclarecem o modelo da linguagem.
+description: Skill de tutoria prática de Python para estudantes iniciantes/intermediários vindos do Java, com foco em fundamentos, concursos de TI/Dados, POO, testes, depuração e projetos reais em dados. Faz comparações com Java apenas quando elas esclarecem o modelo da linguagem.
 ---
 
 # Python prático com ponte para Java

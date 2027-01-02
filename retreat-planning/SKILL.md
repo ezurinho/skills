@@ -1,8 +1,6 @@
 ---
 name: retreat-planning
-description: |
-  Plan retreats.
-  TRIGGERS - Use when user needs help with retreat-planning related tasks.
+description: Plan retreats. TRIGGERS - Use when user needs help with retreat-planning related tasks.
 category: Event Management
 version: 1.0
 ---

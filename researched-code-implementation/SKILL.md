@@ -1,11 +1,6 @@
 ---
 name: researched-code-implementation
-description: |
-  Analyze comprehensive documentation (local files, URLs, codebase references) to understand
-  implementation requirements, identify optimal code locations through intelligent discovery,
-  and execute production-ready implementations that match existing patterns. Use when implementing
-  features based on documentation, specifications, API docs, or when user requests 'implement
-  based on these docs', 'follow this specification', or provides documentation files for implementation.
+description: Analyze comprehensive documentation (local files, URLs, codebase references) to understand implementation requirements, identify optimal code locations through intelligent discovery, and execute production-ready implementations that match existing patterns. Use when implementing features based on documentation, specifications, API docs, or when user requests 'implement based on these docs', 'follow this specification', or provides documentation files for implementation.
 ---
 
 # Documentation-Driven Implementation

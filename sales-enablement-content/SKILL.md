@@ -1,8 +1,6 @@
 ---
 name: sales-enablement-content
-description: |
-  Create sales enablement content libraries.
-  TRIGGERS - Use when user needs help with sales-enablement-content related tasks.
+description: Create sales enablement content libraries. TRIGGERS - Use when user needs help with sales-enablement-content related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

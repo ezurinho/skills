@@ -1,20 +1,6 @@
 ---
 name: rhdh-konflux-tasks
-description: >-
-  Bumps Konflux Tekton task bundle digests in `.tekton` and `.tekton-templates`,
-  applies each task's MIGRATION.md, regenerates PipelineRuns, and checks pins
-  against data-acceptable-bundles so ECP does not reject expired or untrusted
-  tag@sha256 refs (tasks.unsupported, required_untrusted_task_found). Then
-  invokes /rhdh-base-images for the matching GitHub main or release-* branch so
-  FROM tags, rpms.lock.yaml, and Node headers stay current. Use for
-  "bump konflux task digests", "apply the tekton migration", "ECP violation",
-  "expired task", "trusted task", "missing node headers", node-v*-headers.tar.gz,
-  .nvm/releases, catalog builder.Containerfile, UBI nodejs,
-  quay.io/konflux-ci/tekton-catalog/task-*
-  upgrades such as buildah-oci-ta or prefetch-dependencies-oci-ta, and
-  build-definitions MIGRATION.md URLs that 404. Runs on rhdh-plugin-catalog and
-  RHDH midstream (updateDigests.sh, generatePipelineRuns.sh, updatePLRs.sh;
-  generatePipelineRunsForPlugins.sh is the deprecated 1.9/1.10 name).
+description: Bumps Konflux Tekton task bundle digests in `.tekton` and `.tekton-templates`, applies each task's MIGRATION.md, regenerates PipelineRuns, and checks pins against data-acceptable-bundles so ECP does not reject expired or untrusted tag@sha256 refs (tasks.unsupported, required_untrusted_task_found). Then invokes /rhdh-base-images for the matching GitHub main or release-* branch so FROM tags, rpms.lock.yaml, and Node headers stay current. Use for "bump konflux task digests", "apply the tekton migration", "ECP violation", "expired task", "trusted task", "missing node headers", node-v*-headers.tar.gz, .nvm/releases, catalog builder.Containerfile, UBI nodejs, quay.io/konflux-ci/tekton-catalog/task-* upgrades such as buildah-oci-ta or prefetch-dependencies-oci-ta, and build-definitions MIGRATION.md URLs that 404. Runs on rhdh-plugin-catalog and RHDH midstream (updateDigests.sh, generatePipelineRuns.sh, updatePLRs.sh; generatePipelineRunsForPlugins.sh is the deprecated 1.9/1.10 name).
 compatibility: "bash, skopeo, jq 1.7+, yq, and git; a checkout of the target Konflux branch. gh is optional, for PR creation."
 ---
 

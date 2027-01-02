@@ -1,5 +1,5 @@
 ---
-name: EDU-044-research-paper-outline-builder
+name: research-paper-outline-builder
 description: "Generated Conversational skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

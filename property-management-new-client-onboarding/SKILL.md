@@ -1,8 +1,6 @@
 ---
 name: property-management-new-client-onboarding
-description: |
-  Onboard landlords, tenants and leaseholders smoothly into a property manager's service in managed properties and management offices.
-  TRIGGERS - Use when a property manager needs a new client onboarding pack for landlords, tenants and leaseholders in managed properties and management offices.
+description: Onboard landlords, tenants and leaseholders smoothly into a property manager's service in managed properties and management offices. TRIGGERS - Use when a property manager needs a new client onboarding pack for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

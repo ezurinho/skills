@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-formal-report-writing
-description: |
-  Write formal reports as a ship's navigation officer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a ship's navigation officer needs a formal report writing for ship owners, crews and port authorities in ships' bridges.
+description: Write formal reports as a ship's navigation officer that stand up to scrutiny from any reader. TRIGGERS - Use when a ship's navigation officer needs a formal report writing for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

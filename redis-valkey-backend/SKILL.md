@@ -1,11 +1,6 @@
 ---
 name: redis-valkey-backend
-description: >-
-  Xituan backend Redis/Valkey usage—ElastiCache Serverless Valkey to node migration,
-  ioredis single client, ICacheAdapter, rate-limit middleware, key naming, env vars,
-  and Valkey vs Redis compatibility. Use when implementing Redis cache, API rate limiting,
-  ElastiCache wiring, REDIS_URL, ioredis, Valkey, or migrating from in-memory Map
-  to shared Redis across ECS tasks.
+description: Xituan backend Redis/Valkey usage—ElastiCache Serverless Valkey to node migration, ioredis single client, ICacheAdapter, rate-limit middleware, key naming, env vars, and Valkey vs Redis compatibility. Use when implementing Redis cache, API rate limiting, ElastiCache wiring, REDIS_URL, ioredis, Valkey, or migrating from in-memory Map to shared Redis across ECS tasks.
 ---
 
 # Redis / Valkey backend development

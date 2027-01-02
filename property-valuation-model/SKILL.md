@@ -1,8 +1,6 @@
 ---
 name: property-valuation-model
-description: |
-  Build property valuation models.
-  TRIGGERS - Use when user needs help with property-valuation-model related tasks.
+description: Build property valuation models. TRIGGERS - Use when user needs help with property-valuation-model related tasks.
 category: Real Estate
 version: 1.0
 ---

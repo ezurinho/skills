@@ -1,8 +1,6 @@
 ---
 name: sales-tech-stack-design
-description: |
-  Design sales tech stacks.
-  TRIGGERS - Use when user needs help with sales-tech-stack-design related tasks.
+description: Design sales tech stacks. TRIGGERS - Use when user needs help with sales-tech-stack-design related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

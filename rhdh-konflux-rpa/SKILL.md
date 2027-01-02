@@ -1,9 +1,6 @@
 ---
 name: rhdh-konflux-rpa
-description: >-
-  Updates the RHDH ReleasePlanAdmission tag values in konflux-release-data for
-  one patch release while preserving stream tags and plugin version suffixes.
-  Use for "update the RHDH RPA tags for 1.9.7".
+description: Updates the RHDH ReleasePlanAdmission tag values in konflux-release-data for one patch release while preserving stream tags and plugin version suffixes. Use for "update the RHDH RPA tags for 1.9.7".
 compatibility: "Git 2.x and Python 3.9+; glab authenticated to gitlab.cee.redhat.com for an approved GitLab merge request; tox is optional for schema validation."
 ---
 

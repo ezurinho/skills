@@ -1,5 +1,5 @@
 ---
-name: LEG-084-settlement-agreement-drafter
+name: settlement-agreement-drafter
 description: "Generated Conversational skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

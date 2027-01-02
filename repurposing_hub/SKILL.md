@@ -1,10 +1,6 @@
 ---
-name: Drug-Repurposing-Hub
-description: >
-  Query the Broad Institute Drug Repurposing Hub (~6,800 compounds).
-  Look up drugs by name, gene target, MOA, disease area, Broad ID,
-  or InChIKey.  Returns clinical phase, mechanism of action, targets,
-  disease area, indication, and chemical identifiers.
+name: repurposing_hub
+description: Query the Broad Institute Drug Repurposing Hub (~6,800 compounds). Look up drugs by name, gene target, MOA, disease area, Broad ID, or InChIKey. Returns clinical phase, mechanism of action, targets, disease area, indication, and chemical identifiers.
 ---
 
 # Drug Repurposing Hub Query Skill

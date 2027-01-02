@@ -1,8 +1,6 @@
 ---
 name: sales-operations-planning
-description: |
-  Design S&OP processes.
-  TRIGGERS - Use when user needs help with sales-operations-planning related tasks.
+description: Design S&OP processes. TRIGGERS - Use when user needs help with sales-operations-planning related tasks.
 category: Supply Chain
 version: 1.0
 ---

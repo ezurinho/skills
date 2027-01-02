@@ -1,5 +1,5 @@
 ---
-name: webflow-mcp:safe-publish
+name: safe-publish
 description: Publish a Webflow site with a plan-confirm-publish workflow. Shows what changed since last publish, runs pre-publish checks, and requires explicit confirmation before going live.
 ---
 

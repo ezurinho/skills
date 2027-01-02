@@ -1,5 +1,5 @@
 ---
-name: bioconductor-proteodisco
+name: proteodisco
 description: ProteoDisco is an R package to facilitate proteogenomics studies. It houses functions to create customized (variant) protein databases based on user-submitted genomic variants, splice-junctions, fusion genes and manual transcript sequences. The flexible workflow can be adopted to suit a myriad of research and experimental settings.
 when_to_use: Use when: ProteoDisco is an R package to facilitate proteogenomics studies; knitr init using suppressPackageStartupMessages; label = 'Export FASTA' using exportProteoDiscography; label = 'Logging options' using clearLoggers, registerLogger; label = 'TxDb from FASTA and GTF' using makeTxDbFromGFF, readDNAStringSet; label = 'Inspection' using summary. Not for: Requires R ≥ 4.1.0 and Bioconductor ≥ 3.16
 user-invocable: false

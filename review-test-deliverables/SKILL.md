@@ -1,12 +1,6 @@
 ---
 name: review-test-deliverables
-description: >-
-  Review existing test plans, scenarios, cases, execution summaries, defect reports,
-  coverage reports, and closure artifacts for quality before peer review, release,
-  audit, or client handoff. Use when asked to quality-check a QA deliverable, find
-  inconsistencies, verify its evidence and version, or decide whether it is ready for
-  human review. Produces source-located findings without generating replacement tests,
-  approving an artifact, or changing a source system.
+description: Review existing test plans, scenarios, cases, execution summaries, defect reports, coverage reports, and closure artifacts for quality before peer review, release, audit, or client handoff. Use when asked to quality-check a QA deliverable, find inconsistencies, verify its evidence and version, or decide whether it is ready for human review. Produces source-located findings without generating replacement tests, approving an artifact, or changing a source system.
 license: MIT
 metadata:
   author: TheTestingAcademy

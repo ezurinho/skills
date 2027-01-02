@@ -1,8 +1,6 @@
 ---
 name: sales-analytics-plan
-description: |
-  Design sales analytics with pipeline metrics.
-  TRIGGERS - Use when user needs help with sales-analytics-plan related tasks.
+description: Design sales analytics with pipeline metrics. TRIGGERS - Use when user needs help with sales-analytics-plan related tasks.
 category: Data & Analytics
 version: 1.0
 ---

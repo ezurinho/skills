@@ -1,5 +1,5 @@
 ---
-name: MAR-076-reddit-strategy-planner
+name: reddit-strategy-planner
 description: "Generated Generative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

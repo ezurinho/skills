@@ -1,8 +1,6 @@
 ---
 name: real-time-system-design
-description: |
-  Design real-time systems with WebSockets.
-  TRIGGERS - Use when user needs help with real-time-system-design related tasks.
+description: Design real-time systems with WebSockets. TRIGGERS - Use when user needs help with real-time-system-design related tasks.
 category: Development
 version: 1.0
 ---

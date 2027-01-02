@@ -1,11 +1,6 @@
 ---
 name: requirements-elicitation
-description: >
-  Facilitate structured requirements gathering. Use when the user says "gather requirements",
-  "elicitation session", "stakeholder interview", "requirements workshop", "what do the users need",
-  "discover requirements", "trawl for requirements", "understand the business need",
-  "conduct interviews", or needs to systematically extract requirements from stakeholders -
-  even if they don't explicitly say "elicitation".
+description: Facilitate structured requirements gathering. Use when the user says "gather requirements", "elicitation session", "stakeholder interview", "requirements workshop", "what do the users need", "discover requirements", "trawl for requirements", "understand the business need", "conduct interviews", or needs to systematically extract requirements from stakeholders - even if they don't explicitly say "elicitation".
 ---
 
 ## Reference Files

@@ -1,11 +1,6 @@
 ---
 name: s3-direct-upload-ios
-description: >-
-  iOS Expo direct upload to an opaque putUrl via expo-file-system binary
-  PUT (not FormData, not RN fetch of file://). Covers photo-library permission
-  and HEIC pitfalls from 2026-10 product-image save failures. Use when merchant
-  or customer iOS uploads with presign. Read s3-direct-upload first. Pair with
-  s3-direct-upload-android; keep one shared JS transport.
+description: iOS Expo direct upload to an opaque putUrl via expo-file-system binary PUT (not FormData, not RN fetch of file://). Covers photo-library permission and HEIC pitfalls from 2026-10 product-image save failures. Use when merchant or customer iOS uploads with presign. Read s3-direct-upload first. Pair with s3-direct-upload-android; keep one shared JS transport.
 ---
 
 # S3 direct upload — iOS

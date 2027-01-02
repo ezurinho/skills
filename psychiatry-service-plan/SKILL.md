@@ -1,8 +1,6 @@
 ---
 name: psychiatry-service-plan
-description: |
-  Design a realistic, measurable service plan for people experiencing mental illness and psychological distress as a psychiatrist.
-  TRIGGERS - Use when a psychiatrist needs a service plan design for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Design a realistic, measurable service plan for people experiencing mental illness and psychological distress as a psychiatrist. TRIGGERS - Use when a psychiatrist needs a service plan design for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

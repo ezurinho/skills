@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-progress-review
-description: |
-  Review progress for patients with acute and chronic breathing disorders against their plan and adjust it with evidence.
-  TRIGGERS - Use when a respiratory therapist needs a progress review & adjustment for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Review progress for patients with acute and chronic breathing disorders against their plan and adjust it with evidence. TRIGGERS - Use when a respiratory therapist needs a progress review & adjustment for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a quantity surveyor.
-  TRIGGERS - Use when a quantity surveyor needs a cost estimates & quotes for developers, contractors and public clients in construction projects and offices.
+description: Build transparent, defensible cost estimates and quotes as a quantity surveyor. TRIGGERS - Use when a quantity surveyor needs a cost estimates & quotes for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

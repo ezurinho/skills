@@ -1,8 +1,6 @@
 ---
 name: saas-security-compliance
-description: |
-  Design SaaS security compliance.
-  TRIGGERS - Use when user needs help with saas-security-compliance related tasks.
+description: Design SaaS security compliance. TRIGGERS - Use when user needs help with saas-security-compliance related tasks.
 category: SaaS
 version: 1.0
 ---

@@ -1,17 +1,11 @@
 ---
 name: shopify-core-workflow-a
-description: 'Manage Shopify products, variants, and collections using the GraphQL
-  Admin API.
+description: "'Manage Shopify products, variants, and collections using the GraphQL Admin API. Use when creating, updating, or querying products, managing inventory, or building product catalog integrations. Trigger with phrases like \"shopify products\", \"create shopify product\", \"shopify variants\", \"shopify collections\", \"shopify inventory\". '"
 
-  Use when creating, updating, or querying products, managing inventory,
 
-  or building product catalog integrations.
 
-  Trigger with phrases like "shopify products", "create shopify product",
 
-  "shopify variants", "shopify collections", "shopify inventory".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 2.7.0
 license: MIT

@@ -1,14 +1,6 @@
 ---
 name: rladies-chapter-event
-description: >-
-  Plan, run, and follow up on an RLadies+ chapter event end to end. Use this when a
-  chapter organizer is organising a meetup/talk/workshop — finding and supporting a
-  speaker, choosing a date/venue, hosting online on the shared RLadies+ Zoom, promoting
-  the event, uploading the recording to the RLadies+ YouTube, the day-of checklist
-  (code-of-conduct reminder, pronouns), or thanking speakers and sponsors. Covers
-  speaker diversity, the Zoom host-key workflow, and low-bandwidth alternatives. Builds
-  on rladies-voice for voice and rladies-branded-assets for graphics. Source:
-  guide.rladies.org organizers/events and organizers/intro/thanks.
+description: "Plan, run, and follow up on an RLadies+ chapter event end to end. Use this when a chapter organizer is organising a meetup/talk/workshop — finding and supporting a speaker, choosing a date/venue, hosting online on the shared RLadies+ Zoom, promoting the event, uploading the recording to the RLadies+ YouTube, the day-of checklist (code-of-conduct reminder, pronouns), or thanking speakers and sponsors. Covers speaker diversity, the Zoom host-key workflow, and low-bandwidth alternatives. Builds on rladies-voice for voice and rladies-branded-assets for graphics. Source: guide.rladies.org organizers/events and organizers/intro/thanks."
 ---
 
 # Running an RLadies+ Chapter Event

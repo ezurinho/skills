@@ -1,8 +1,6 @@
 ---
 name: roofing-intake-assessment
-description: |
-  Run a structured intake and initial assessment for homeowners, builders and property managers in rooftops and construction sites.
-  TRIGGERS - Use when a roofer needs a intake & initial assessment for homeowners, builders and property managers in rooftops and construction sites.
+description: Run a structured intake and initial assessment for homeowners, builders and property managers in rooftops and construction sites. TRIGGERS - Use when a roofer needs a intake & initial assessment for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

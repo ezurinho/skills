@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a respiratory therapist.
-  TRIGGERS - Use when a respiratory therapist needs a cost estimates & quotes for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Build transparent, defensible cost estimates and quotes as a respiratory therapist. TRIGGERS - Use when a respiratory therapist needs a cost estimates & quotes for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

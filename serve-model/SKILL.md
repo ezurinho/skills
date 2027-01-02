@@ -1,15 +1,6 @@
 ---
 name: serve-model
-description: >
-  Serve a model with MAX's `max serve` command: set up the environment (pixi or
-  uv with the max-nightly conda channel / nightly wheel index), point the server
-  at a Hugging Face repo or local checkpoint, target a custom architecture with
-  `--custom-architectures`, and pick the right serve flags for the model.
-  Use this whenever the user wants to run, launch, start, or host a model on MAX,
-  bring up an OpenAI-compatible endpoint, serve a custom/ported architecture,
-  debug a `max serve` startup failure, or figure out which serve flags
-  (devices, quantization-encoding, max-length, task, trust-remote-code) a given
-  model needs, even if they don't say "max serve" by name.
+description: "Serve a model with MAX's `max serve` command: set up the environment (pixi or uv with the max-nightly conda channel / nightly wheel index), point the server at a Hugging Face repo or local checkpoint, target a custom architecture with `--custom-architectures`, and pick the right serve flags for the model. Use this whenever the user wants to run, launch, start, or host a model on MAX, bring up an OpenAI-compatible endpoint, serve a custom/ported architecture, debug a `max serve` startup failure, or figure out which serve flags (devices, quantization-encoding, max-length, task, trust-remote-code) a given model needs, even if they don't say \"max serve\" by name."
 compatibility: Requires a pip or pixi MAX (nightly) install and a Hugging Face repo or local checkpoint; serves on GPU by default, CPU for float32 checkpoints.
 ---
 

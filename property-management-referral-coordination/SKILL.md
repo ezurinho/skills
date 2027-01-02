@@ -1,8 +1,6 @@
 ---
 name: property-management-referral-coordination
-description: |
-  Refer landlords, tenants and leaseholders onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a property manager needs a referral & coordination for landlords, tenants and leaseholders in managed properties and management offices.
+description: Refer landlords, tenants and leaseholders onward and coordinate with other professionals and services. TRIGGERS - Use when a property manager needs a referral & coordination for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

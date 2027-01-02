@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a secondary mathematics teacher.
-  TRIGGERS - Use when a secondary mathematics teacher needs a metrics & outcomes review for secondary school students and their parents in a secondary school mathematics department.
+description: Track, interpret and act on the outcome metrics that matter for a secondary mathematics teacher. TRIGGERS - Use when a secondary mathematics teacher needs a metrics & outcomes review for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

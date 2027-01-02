@@ -1,13 +1,7 @@
 ---
 name: proposal-generator
-description: |
-  Create professional client proposals with pricing, scope, timeline, and deliverables.
+description: "Create professional client proposals with pricing, scope, timeline, and deliverables. TRIGGERS - Use this skill when: - User wants to create a client proposal or quote - User mentions proposal, scope of work, or client pitch - User needs to write a project proposal or service agreement - User asks to create a bid or estimate for a client"
   
-  TRIGGERS - Use this skill when:
-  - User wants to create a client proposal or quote
-  - User mentions proposal, scope of work, or client pitch
-  - User needs to write a project proposal or service agreement
-  - User asks to create a bid or estimate for a client
 ---
 
 # Proposal Generator

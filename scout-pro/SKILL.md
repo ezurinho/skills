@@ -1,7 +1,12 @@
 ---
 name: scout-pro
 description: Enhanced skill navigator that maps conversation history, recommends multi-skill chains, identifies patterns from past usage, and learns from session outcomes. Goes beyond basic scout with deep context analysis and workflow orchestration.
-tools: Read, Glob, Grep, WebFetch, WebSearch
+tools:
+- Read
+- Glob
+- Grep
+- WebFetch
+- WebSearch
 model: inherit
 ---
 

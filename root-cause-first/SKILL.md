@@ -1,10 +1,6 @@
 ---
 name: root-cause-first
-description: >-
-  Enforce root-cause-first debugging for all bugfixes. Requires reproducing,
-  isolating via controlled variables, and confirming root cause with evidence
-  before writing any fix. Use when debugging, fixing bugs, investigating errors,
-  or when the user reports unexpected behavior.
+description: Enforce root-cause-first debugging for all bugfixes. Requires reproducing, isolating via controlled variables, and confirming root cause with evidence before writing any fix. Use when debugging, fixing bugs, investigating errors, or when the user reports unexpected behavior.
 ---
 
 # Root-Cause-First Bugfix Protocol

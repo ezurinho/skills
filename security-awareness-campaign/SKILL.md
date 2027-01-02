@@ -1,8 +1,6 @@
 ---
 name: security-awareness-campaign
-description: |
-  Design security awareness campaigns.
-  TRIGGERS - Use when user needs help with security-awareness-campaign related tasks.
+description: Design security awareness campaigns. TRIGGERS - Use when user needs help with security-awareness-campaign related tasks.
 category: Cybersecurity
 version: 1.0
 ---

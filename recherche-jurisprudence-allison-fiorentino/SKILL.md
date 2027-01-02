@@ -1,11 +1,8 @@
 ---
-name: "skill-pour-interroger-judilibre-allison-fiorentino"
-description: >-
-  >Ce skill donne accès à l'API de judilibre. Vous formulez votre demande en français, il interroge la base Judlibre et renvoie les réponses.
+name: recherche-jurisprudence-allison-fiorentino
+description: ">Ce skill donne accès à l'API de judilibre. Vous formulez votre demande en français, il interroge la base Judlibre et renvoie les réponses. Attention le skill ne fonctionne que si des domaines supplémentaires sont utilisés et que l'utilisateur a rentré sa propre clé Judlibre. Ce skill et son auteur n'ont aucun lien avec la Cour de cassation ou Judilibre"
   
-  Attention le skill ne fonctionne que si des domaines supplémentaires sont utilisés et que l'utilisateur a rentré sa propre clé Judlibre.
   
-  Ce skill et son auteur n'ont aucun lien avec la Cour de cassation ou Judilibre
 metadata:
   author: "Allison Fiorentino"
   license: "agpl-3.0"

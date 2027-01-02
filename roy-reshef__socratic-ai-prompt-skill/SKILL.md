@@ -1,5 +1,5 @@
 ---
-name: socratic-architect
+name: roy-reshef__socratic-ai-prompt-skill
 description: Transforms a standard prompt into a domain-specific, inquiry-based Socratic dialogue. It researches the topic, builds a structured questioning framework, and waits for user approval before initiating the dialogue.
 disable-model-invocation: false
 allowed-tools: [google_search, read_file, write_to_file]

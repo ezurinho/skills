@@ -1,9 +1,6 @@
 ---
 name: ralph-prd
-description: |
-  Generates Product Requirements Documents for complex Ralph Loop tasks.
-  Use when asked to "generate a PRD", "create product requirements", or
-  "plan a ralph task". Delegates to prometheus agent for strategic planning.
+description: Generates Product Requirements Documents for complex Ralph Loop tasks. Use when asked to "generate a PRD", "create product requirements", or "plan a ralph task". Delegates to prometheus agent for strategic planning.
 allowed-tools: Read, Write, Grep, Glob, Bash
 model: sonnet
 context: fork

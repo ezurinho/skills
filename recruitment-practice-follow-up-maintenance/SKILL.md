@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for employers and job candidates are checked and sustained.
-  TRIGGERS - Use when a recruitment consultant needs a follow-up & maintenance schedule for employers and job candidates in recruitment agencies and client sites.
+description: Plan follow-up and maintenance so gains for employers and job candidates are checked and sustained. TRIGGERS - Use when a recruitment consultant needs a follow-up & maintenance schedule for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

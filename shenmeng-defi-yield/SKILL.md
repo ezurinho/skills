@@ -1,16 +1,7 @@
 ---
-name: defi-yield
-description: |
-  DeFi 收益聚合器（Yield Aggregator）助手。帮助用户找到最佳收益策略、
-  分析各协议 APY、执行自动复投、追踪仓位收益。
+name: shenmeng-defi-yield
+description: DeFi 收益聚合器（Yield Aggregator）助手。帮助用户找到最佳收益策略、 分析各协议 APY、执行自动复投、追踪仓位收益。 当用户提到以下内容时激活： - "收益聚合"、"DeFi 收益"、"撸收益" - "Yearn Finance"、"Beefy Finance"、"Pendle"、"Gamma" - "APY 查询"、"哪个池子收益最高"、"收益策略" - "自动复投"、"流动性挖矿"、"收益农场" - "质押收益"、"LP 收益"、"稳定币收益" - 查询 APY、对比收益、分析风险、执行操作
 
-  当用户提到以下内容时激活：
-  - "收益聚合"、"DeFi 收益"、"撸收益"
-  - "Yearn Finance"、"Beefy Finance"、"Pendle"、"Gamma"
-  - "APY 查询"、"哪个池子收益最高"、"收益策略"
-  - "自动复投"、"流动性挖矿"、"收益农场"
-  - "质押收益"、"LP 收益"、"稳定币收益"
-  - 查询 APY、对比收益、分析风险、执行操作
 ---
 
 # DeFi Yield Aggregator Skill

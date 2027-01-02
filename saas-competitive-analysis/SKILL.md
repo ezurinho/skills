@@ -1,8 +1,6 @@
 ---
 name: saas-competitive-analysis
-description: |
-  Analyze SaaS competitors.
-  TRIGGERS - Use when user needs help with saas-competitive-analysis related tasks.
+description: Analyze SaaS competitors. TRIGGERS - Use when user needs help with saas-competitive-analysis related tasks.
 category: SaaS
 version: 1.0
 ---

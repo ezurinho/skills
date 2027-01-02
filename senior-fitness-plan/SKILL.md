@@ -1,8 +1,6 @@
 ---
 name: senior-fitness-plan
-description: |
-  Design senior fitness plans.
-  TRIGGERS - Use when user needs help with senior-fitness-plan related tasks.
+description: Design senior fitness plans. TRIGGERS - Use when user needs help with senior-fitness-plan related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

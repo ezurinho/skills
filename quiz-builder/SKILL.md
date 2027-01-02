@@ -1,8 +1,6 @@
 ---
 name: quiz-builder
-description: |
-  Build quizzes with question types and scoring.
-  TRIGGERS - Use when user needs help with quiz-builder related tasks.
+description: Build quizzes with question types and scoring. TRIGGERS - Use when user needs help with quiz-builder related tasks.
 category: Education
 version: 1.0
 ---

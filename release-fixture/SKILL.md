@@ -1,5 +1,5 @@
 ---
-name: release-fixture-end-to-end
+name: release-fixture
 description: A test fixture that composes release with the packages it calls.
 ---
 

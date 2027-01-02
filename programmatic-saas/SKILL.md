@@ -1,5 +1,5 @@
 ---
-name: seo-12-programmatic-saas
+name: programmatic-saas
 description: Programmatic SaaS pages (SEO). Use when the request involves: programmatic saas, templates at scale. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: public-health-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a public health practitioner.
-  TRIGGERS - Use when a public health practitioner needs a cost estimates & quotes for populations, communities and partner organisations in public health departments and community settings.
+description: Build transparent, defensible cost estimates and quotes as a public health practitioner. TRIGGERS - Use when a public health practitioner needs a cost estimates & quotes for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

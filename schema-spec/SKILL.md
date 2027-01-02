@@ -1,11 +1,6 @@
 ---
 name: schema-spec
-description: >
-  Write a data schema specification document. Use when the user says "schema spec",
-  "document this schema", "schema design doc", "data model spec", "table spec",
-  "field definitions", "schema contract", "data dictionary", "define these fields",
-  or needs to formally document a database schema, event schema, or API payload schema
-  - even if they don't explicitly say "schema spec".
+description: Write a data schema specification document. Use when the user says "schema spec", "document this schema", "schema design doc", "data model spec", "table spec", "field definitions", "schema contract", "data dictionary", "define these fields", or needs to formally document a database schema, event schema, or API payload schema - even if they don't explicitly say "schema spec".
 ---
 
 ## Overview

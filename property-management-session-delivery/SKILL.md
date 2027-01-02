@@ -1,8 +1,6 @@
 ---
 name: property-management-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for landlords, tenants and leaseholders in managed properties and management offices.
-  TRIGGERS - Use when a property manager needs a session delivery guide for landlords, tenants and leaseholders in managed properties and management offices.
+description: Prepare for and deliver a professional session or appointment for landlords, tenants and leaseholders in managed properties and management offices. TRIGGERS - Use when a property manager needs a session delivery guide for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

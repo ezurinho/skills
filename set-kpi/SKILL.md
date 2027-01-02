@@ -1,12 +1,6 @@
 ---
 name: set-kpi
-description: >
-  Create KPI docs, compensation structures, screening questions, and hiring templates for any
-  contractor role. Use this skill whenever the user wants to hire someone, set KPIs, define
-  compensation, create a job post, write screening questions, or build a hiring doc — for ANY
-  role including community managers, YouTube managers, producers, marketers, developers, VAs,
-  or any contractor. Also trigger when the user says "set KPI", "hiring doc", "job post",
-  "comp structure", "screening questions", or "Fiverr post".
+description: Create KPI docs, compensation structures, screening questions, and hiring templates for any contractor role. Use this skill whenever the user wants to hire someone, set KPIs, define compensation, create a job post, write screening questions, or build a hiring doc — for ANY role including community managers, YouTube managers, producers, marketers, developers, VAs, or any contractor. Also trigger when the user says "set KPI", "hiring doc", "job post", "comp structure", "screening questions", or "Fiverr post".
 ---
 
 # Set KPI — Contractor Hiring Doc Generator

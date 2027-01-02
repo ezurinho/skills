@@ -1,8 +1,6 @@
 ---
 name: return-to-office-plan
-description: |
-  Plan return-to-office transitions with communication.
-  TRIGGERS - Use when user needs help with return-to-office-plan related tasks.
+description: Plan return-to-office transitions with communication. TRIGGERS - Use when user needs help with return-to-office-plan related tasks.
 category: HR & People
 version: 1.0
 ---

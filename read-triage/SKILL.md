@@ -1,5 +1,5 @@
 ---
-name: github-common-reader-to-issue-triage
+name: read-triage
 description: A test fixture that composes github with the packages it calls.
 ---
 

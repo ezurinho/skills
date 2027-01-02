@@ -1,5 +1,5 @@
 ---
-name: linkedin-scheduling
+name: scheduling
 description: Optimize LinkedIn posting times, frequency, and the Golden Hour routine. Use when the user asks about best time to post on LinkedIn, posting frequency, content calendar, consistency, content velocity, or the Golden Hour. Do NOT use for content writing (use storytelling) or format selection (use formats).
 ---
 

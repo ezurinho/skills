@@ -1,7 +1,6 @@
 ---
 name: runway-performance-tuning
-description: >-
-  Analyze and improve Runway submission, queue, generation, download, and storage latency without unsafe polling or duplicate tasks. Use when an integration is slow. Trigger with: "speed up Runway", "Runway latency", "tune Runway performance".
+description: "Analyze and improve Runway submission, queue, generation, download, and storage latency without unsafe polling or duplicate tasks. Use when an integration is slow. Trigger with: \"speed up Runway\", \"Runway latency\", \"tune Runway performance\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[service-and-slo]'

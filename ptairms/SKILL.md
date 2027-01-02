@@ -1,5 +1,5 @@
 ---
-name: bioconductor-ptairms
+name: ptairms
 description: This package implements a suite of methods to preprocess data from PTR-TOF-MS instruments (HDF5 format) and generates the 'sample by features' table of peak intensities in addition to the sample and feature metadata (as a single ExpressionSet object for subsequent statistical analysis). This package also permit usefull tools for cohorts management as analyzing data progressively, visualization tools and quality control. The steps include calibration, expiration detection, peak detection and qua
 when_to_use: Use when: ptaiMS: Processing and analysis of PTR-TOF-MS data; Metabolomics data analysis (ptairMS). Not for: Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

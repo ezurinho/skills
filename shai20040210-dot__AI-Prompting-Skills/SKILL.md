@@ -1,5 +1,5 @@
 ---
-name: craft-ai-prompts
+name: shai20040210-dot__AI-Prompting-Skills
 description: Turn vague ideas, goals, or rough questions into clear, ready-to-copy prompts for AI models and agents. Use when the user asks how to ask an AI, requests a prompt or question template, wants an existing prompt revised, needs requirements converted into a structured prompt, or needs prompts for research, planning, comparison, coding, learning, writing, image generation, video, storyboards, agent workflows, or Skill training and evaluation. Do not use for a direct answer or execution when the user does not also want a reusable prompt.
 ---
 

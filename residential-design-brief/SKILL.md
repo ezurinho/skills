@@ -1,8 +1,6 @@
 ---
 name: residential-design-brief
-description: |
-  Write residential design briefs with lifestyle.
-  TRIGGERS - Use when user needs help with residential-design-brief related tasks.
+description: Write residential design briefs with lifestyle. TRIGGERS - Use when user needs help with residential-design-brief related tasks.
 category: Interior Design
 version: 1.0
 ---

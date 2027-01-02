@@ -1,5 +1,5 @@
 ---
-name: mailblastr-ai-skill
+name: shekhu10__mailblastr-ai-skill
 description: Set up or repair a production-ready MailBlastr integration in an application codebase. Use when an agent needs to inspect the host stack, guide the user through dashboard-only API-key and domain setup, install the appropriate MailBlastr SDK or REST client, implement transactional or marketing sending, signed webhooks, inbound mail, templates, idempotency, error handling, and verify the integration without exposing secrets.
 ---
 

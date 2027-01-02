@@ -1,15 +1,6 @@
 ---
 name: seo-agi
-description: >
-  Write SEO pages that rank in Google AND get cited by LLMs (ChatGPT, Perplexity, Claude).
-  Use when creating airport parking pages, local service pages, listicles, comparison pages,
-  pricing pages, or any content that must pass the Reddit Test -- meaning a knowledgeable
-  practitioner would upvote it, not call it AI slop. Enforces information gain, 500-token
-  chunk architecture, real HTML tables, verification tags, and honest "Not For You" sections.
-  Triggers on: "write an SEO page", "seo-agi", "seo agi", "seo page for [keyword]", "create a landing page",
-  "rank for [keyword]", "rewrite this page for SEO", "optimize this content", "GEO", "AEO",
-  "generative engine optimization", "seo-agi", "write a page that ranks".
-  Do NOT trigger for pure technical SEO audits (crawl errors, robots.txt, sitemap validation).
+description: "Write SEO pages that rank in Google AND get cited by LLMs (ChatGPT, Perplexity, Claude). Use when creating airport parking pages, local service pages, listicles, comparison pages, pricing pages, or any content that must pass the Reddit Test -- meaning a knowledgeable practitioner would upvote it, not call it AI slop. Enforces information gain, 500-token chunk architecture, real HTML tables, verification tags, and honest \"Not For You\" sections. Triggers on: \"write an SEO page\", \"seo-agi\", \"seo agi\", \"seo page for [keyword]\", \"create a landing page\", \"rank for [keyword]\", \"rewrite this page for SEO\", \"optimize this content\", \"GEO\", \"AEO\", \"generative engine optimization\", \"seo-agi\", \"write a page that ranks\". Do NOT trigger for pure technical SEO audits (crawl errors, robots.txt, sitemap validation)."
 metadata:
   openclaw:
     emoji: "\U0001F969"

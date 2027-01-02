@@ -1,8 +1,6 @@
 ---
 name: sepsis-protocol
-description: |
-  Design sepsis recognition and treatment protocols.
-  TRIGGERS - Use when user needs help with sepsis-protocol related tasks.
+description: Design sepsis recognition and treatment protocols. TRIGGERS - Use when user needs help with sepsis-protocol related tasks.
 category: Healthcare
 version: 1.0
 ---

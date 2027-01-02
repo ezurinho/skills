@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for diners, kitchen and front-of-house teams in restaurants and cafes.
-  TRIGGERS - Use when a restaurant manager needs a session delivery guide for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Prepare for and deliver a professional session or appointment for diners, kitchen and front-of-house teams in restaurants and cafes. TRIGGERS - Use when a restaurant manager needs a session delivery guide for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

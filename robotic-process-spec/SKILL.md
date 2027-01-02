@@ -1,8 +1,6 @@
 ---
 name: robotic-process-spec
-description: |
-  Write robotic process specifications.
-  TRIGGERS - Use when user needs help with robotic-process-spec related tasks.
+description: Write robotic process specifications. TRIGGERS - Use when user needs help with robotic-process-spec related tasks.
 category: Robotics
 version: 1.0
 ---

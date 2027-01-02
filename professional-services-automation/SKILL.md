@@ -1,8 +1,6 @@
 ---
 name: professional-services-automation
-description: |
-  Automate professional services.
-  TRIGGERS - Use when user needs help with professional-services-automation related tasks.
+description: Automate professional services. TRIGGERS - Use when user needs help with professional-services-automation related tasks.
 category: Professional Services
 version: 1.0
 ---

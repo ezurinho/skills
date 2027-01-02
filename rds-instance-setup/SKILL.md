@@ -1,14 +1,9 @@
 ---
 name: rds-instance-setup
-description: 'Configure rds instance setup operations. Auto-activating skill for AWS
-  Skills.
+description: "'Configure rds instance setup operations. Auto-activating skill for AWS Skills. Triggers on: rds instance setup, rds instance setup Part of the AWS Skills skill category. Use when working with rds instance setup functionality. Trigger with phrases like \"rds instance setup\", \"rds setup\", \"rds\". '"
 
-  Triggers on: rds instance setup, rds instance setup
 
-  Part of the AWS Skills skill category. Use when working with rds instance setup
-  functionality. Trigger with phrases like "rds instance setup", "rds setup", "rds".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*)
 version: 1.0.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: reinsurance-strategy
-description: |
-  Design reinsurance strategies with placement.
-  TRIGGERS - Use when user needs help with reinsurance-strategy related tasks.
+description: Design reinsurance strategies with placement. TRIGGERS - Use when user needs help with reinsurance-strategy related tasks.
 category: Banking
 version: 1.0
 ---

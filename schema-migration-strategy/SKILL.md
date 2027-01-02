@@ -1,8 +1,6 @@
 ---
 name: schema-migration-strategy
-description: |
-  Design database schema migration strategies.
-  TRIGGERS - Use when user needs help with schema-migration-strategy related tasks.
+description: Design database schema migration strategies. TRIGGERS - Use when user needs help with schema-migration-strategy related tasks.
 category: Development
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: service-level-agreement
-description: |
-  Write SLAs with metrics, penalties, and reviews.
-  TRIGGERS - Use when user needs help with service-level-agreement related tasks.
+description: Write SLAs with metrics, penalties, and reviews. TRIGGERS - Use when user needs help with service-level-agreement related tasks.
 category: Consulting
 version: 1.0
 ---

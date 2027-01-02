@@ -1,10 +1,6 @@
 ---
 name: radicle
-description: >
-  Radicle code forge operations — issues, patches, sync, clone, inspect.
-  Use when working with rad CLI, Radicle repos, patches (Radicle PRs),
-  or Radicle issues. Auto-trigger on: rad commands, RID references,
-  Radicle workflow questions, patch/issue management in Radicle repos.
+description: "Radicle code forge operations — issues, patches, sync, clone, inspect. Use when working with rad CLI, Radicle repos, patches (Radicle PRs), or Radicle issues. Auto-trigger on: rad commands, RID references, Radicle workflow questions, patch/issue management in Radicle repos."
 triggers:
   - rad
   - radicle

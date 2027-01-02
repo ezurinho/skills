@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-quality-audit
-description: |
-  Audit the quality of recruitment consultant work in recruitment agencies and client sites and drive measurable improvement.
-  TRIGGERS - Use when a recruitment consultant needs a quality audit for employers and job candidates in recruitment agencies and client sites.
+description: Audit the quality of recruitment consultant work in recruitment agencies and client sites and drive measurable improvement. TRIGGERS - Use when a recruitment consultant needs a quality audit for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: pdf-invoice-to-excel
+name: shalomjaison__pdf-invoice-to-excel-skill
 description: Extracts structured line-item data from invoice PDFs — both text-based and scanned image PDFs — into clean Excel files. One Excel file per invoice. Use when someone uploads invoice PDFs and needs the data in Excel, says "extract line items from this invoice", "convert this invoice to Excel", or explicitly calls /pdf-invoice-to-excel.
 ---
 

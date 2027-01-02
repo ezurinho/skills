@@ -1,13 +1,6 @@
 ---
 name: rhdh-platform-lifecycle
-description: >-
-  Reports vendor support phases and end-of-life dates for RHDH and the platforms
-  it runs on: OpenShift, ARO, OSD, ROSA, AKS, EKS, GKE, PostgreSQL, Red Hat build
-  of Keycloak, and Quay. Use for "is OCP 4.16 still supported", "when does
-  PostgreSQL 15 go EOL", "which Kubernetes version should AKS be on", "which OCP
-  versions does RHDH 1.10 support", or an RHBK or Quay lifecycle lookup. Product
-  lifecycle only — RHDH milestone dates such as Code Freeze belong to
-  rhdh-release-schedule.
+description: "Reports vendor support phases and end-of-life dates for RHDH and the platforms it runs on: OpenShift, ARO, OSD, ROSA, AKS, EKS, GKE, PostgreSQL, Red Hat build of Keycloak, and Quay. Use for \"is OCP 4.16 still supported\", \"when does PostgreSQL 15 go EOL\", \"which Kubernetes version should AKS be on\", \"which OCP versions does RHDH 1.10 support\", or an RHBK or Quay lifecycle lookup. Product lifecycle only — RHDH milestone dates such as Code Freeze belong to rhdh-release-schedule."
 compatibility: "Python 3.9+; uv for PEP 723 YAML-backed scripts; gh for remote openshift/release access."
 ---
 

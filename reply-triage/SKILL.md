@@ -1,11 +1,6 @@
 ---
 name: reply-triage
-description: >-
-  Sorts creator replies / emails / automation results into 5 priority buckets, outputs
-  an actionable processing order, and suggests a next step per item (drafting a reply
-  when asked). Use when the user wants to process replies, triage the inbox, or see
-  what came in today. Affiliate (分销) context.
-  Chinese triggers: 处理回复 / 整理 inbox / triage / 看今天收到什么 / 分类待处理.
+description: "Sorts creator replies / emails / automation results into 5 priority buckets, outputs an actionable processing order, and suggests a next step per item (drafting a reply when asked). Use when the user wants to process replies, triage the inbox, or see what came in today. Affiliate (分销) context. Chinese triggers: 处理回复 / 整理 inbox / triage / 看今天收到什么 / 分类待处理."
 ---
 
 # Reply Triage · 回复分诊

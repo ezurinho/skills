@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for secondary school students are checked and sustained.
-  TRIGGERS - Use when a secondary science teacher needs a follow-up & maintenance schedule for secondary school students in a school science department and laboratories.
+description: Plan follow-up and maintenance so gains for secondary school students are checked and sustained. TRIGGERS - Use when a secondary science teacher needs a follow-up & maintenance schedule for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

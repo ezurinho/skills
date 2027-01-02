@@ -1,12 +1,6 @@
 ---
 name: re-transaction-manager
-description: >-
-  Post-contract command center for Central Indiana transactions. Generates a
-  complete deadline calendar from contract terms, creates Google Calendar events
-  for every deadline, produces weekly status updates, coordinates all parties
-  (lender, title, agents, inspector), and handles mid-transaction issues including
-  inspection extensions, appraisal delays, financing extensions, title problems,
-  and amendment tracking. Active from contract acceptance through clear-to-close.
+description: Post-contract command center for Central Indiana transactions. Generates a complete deadline calendar from contract terms, creates Google Calendar events for every deadline, produces weekly status updates, coordinates all parties (lender, title, agents, inspector), and handles mid-transaction issues including inspection extensions, appraisal delays, financing extensions, title problems, and amendment tracking. Active from contract acceptance through clear-to-close.
 argument-hint: "[new transaction OR deadline update OR weekly update] — property address and contract terms"
 ---
 

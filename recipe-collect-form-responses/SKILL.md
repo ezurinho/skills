@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-collect-form-responses
+name: recipe-collect-form-responses
 description: "Retrieve and review responses from a Google Form."
 metadata:
   version: 0.22.5

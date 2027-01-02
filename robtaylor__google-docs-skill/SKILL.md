@@ -1,5 +1,5 @@
 ---
-name: google-docs
+name: robtaylor__google-docs-skill
 description: Manage Google Docs and Google Drive with full document operations and file management. Includes Markdown support for creating formatted documents with headings, bold, italic, lists, tables, and checkboxes. Also supports Drive operations (upload, download, share, search).
 when_to_use: Document content operations, formatted document creation from Markdown, tables, Drive file management, sharing files. Keywords - Google Doc, document, edit doc, format text, insert text, Drive upload, share file.
 allowed-tools: Read, Bash(scripts/docs_manager.rb:*), Bash(scripts/drive_manager.rb:*)

@@ -1,4 +1,5 @@
 ---
+name: project-layout
 description: Go project layout — standard directory structure for CLI tools and backend services, module setup, and internal package boundaries. Use when starting a Go project or restructuring its packages.
 ---
 

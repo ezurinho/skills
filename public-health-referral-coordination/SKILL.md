@@ -1,8 +1,6 @@
 ---
 name: public-health-referral-coordination
-description: |
-  Refer populations, communities and partner organisations onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a public health practitioner needs a referral & coordination for populations, communities and partner organisations in public health departments and community settings.
+description: Refer populations, communities and partner organisations onward and coordinate with other professionals and services. TRIGGERS - Use when a public health practitioner needs a referral & coordination for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

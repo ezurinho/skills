@@ -1,5 +1,5 @@
 ---
-name: performance-profiling
+name: profiling
 description: Guide performance profiling with Instruments, diagnose hangs, memory issues, slow launches, and energy drain. Use when reviewing app performance or investigating specific bottlenecks.
 allowed-tools: [Read, Glob, Grep, Bash]
 last_verified: 2026-07-16

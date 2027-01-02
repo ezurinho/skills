@@ -1,8 +1,6 @@
 ---
 name: project-closeout
-description: |
-  Create project closeout procedures with documentation.
-  TRIGGERS - Use when user needs help with project-closeout related tasks.
+description: Create project closeout procedures with documentation. TRIGGERS - Use when user needs help with project-closeout related tasks.
 category: Architecture
 version: 1.0
 ---

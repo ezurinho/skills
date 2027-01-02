@@ -1,9 +1,7 @@
 ---
 name: shekel-hyperliquid
 version: 1.10.1
-description: >
-  AI-powered perpetual futures trading on Hyperliquid DEX.
-  Handles full account creation, USDC onboarding, and autonomous trade execution.
+description: AI-powered perpetual futures trading on Hyperliquid DEX. Handles full account creation, USDC onboarding, and autonomous trade execution.
 author: shekel
 runtime: node>=20
 metadata:

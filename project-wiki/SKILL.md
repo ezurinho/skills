@@ -1,17 +1,6 @@
 ---
 name: project-wiki
-description: >
-  Use this skill to create, update, or extend a structured project wiki for any software project.
-  Helps AI agents and developers understand architecture, conventions, database schema, tooling,
-  and project memory. TRIGGER whenever the user: says "create a wiki", "set up a CLAUDE.md",
-  "document my project", "add to the wiki", "update the wiki", "remember how things work",
-  mentions "CLAUDE.md" or ".claude/wiki", wants to onboard an agent to a codebase, or asks to
-  document conventions, architecture, decisions, or bugs. Handles five modes: (1) create wiki from
-  scratch via scan + interview, (2) add a new wiki file, (3) update existing wiki content,
-  (4) save shared team memory after solving a problem, (5) auto-detect wiki drift after code
-  changes and propose updates. Also slims a bloated CLAUDE.md ("CLAUDE.md is too big",
-  "wiki uses too much context"). Generates Mermaid diagrams. Language-aware for JS/TS, Python,
-  Go, Ruby, and Rust with detect-and-confirm best practices.
+description: "Use this skill to create, update, or extend a structured project wiki for any software project. Helps AI agents and developers understand architecture, conventions, database schema, tooling, and project memory. TRIGGER whenever the user: says \"create a wiki\", \"set up a CLAUDE.md\", \"document my project\", \"add to the wiki\", \"update the wiki\", \"remember how things work\", mentions \"CLAUDE.md\" or \".claude/wiki\", wants to onboard an agent to a codebase, or asks to document conventions, architecture, decisions, or bugs. Handles five modes: (1) create wiki from scratch via scan + interview, (2) add a new wiki file, (3) update existing wiki content, (4) save shared team memory after solving a problem, (5) auto-detect wiki drift after code changes and propose updates. Also slims a bloated CLAUDE.md (\"CLAUDE.md is too big\", \"wiki uses too much context\"). Generates Mermaid diagrams. Language-aware for JS/TS, Python, Go, Ruby, and Rust with detect-and-confirm best practices."
 ---
 
 # Project Wiki Skill

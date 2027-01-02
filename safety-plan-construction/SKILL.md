@@ -1,8 +1,6 @@
 ---
 name: safety-plan-construction
-description: |
-  Create construction safety plans with OSHA compliance.
-  TRIGGERS - Use when user needs help with safety-plan-construction related tasks.
+description: Create construction safety plans with OSHA compliance. TRIGGERS - Use when user needs help with safety-plan-construction related tasks.
 category: Architecture
 version: 1.0
 ---

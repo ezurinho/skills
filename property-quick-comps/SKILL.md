@@ -1,10 +1,6 @@
 ---
 name: property-quick-comps
-description: |
-  Get comparable sales data for a UK postcode. Returns median price, transaction
-  count, price per square foot, and recent sales. Quick lookup — one tool call.
-  Use when someone asks "what are houses going for in [postcode]?" or "comps for
-  [area]". Requires the Property MCP server (property-shared) to be connected.
+description: Get comparable sales data for a UK postcode. Returns median price, transaction count, price per square foot, and recent sales. Quick lookup — one tool call. Use when someone asks "what are houses going for in [postcode]?" or "comps for [area]". Requires the Property MCP server (property-shared) to be connected.
 ---
 
 # Quick Property Comps

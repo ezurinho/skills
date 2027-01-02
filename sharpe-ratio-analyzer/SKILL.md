@@ -1,5 +1,5 @@
 ---
-name: FIN-032-sharpe-ratio-analyzer
+name: sharpe-ratio-analyzer
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: radiology-quality-audit
-description: |
-  Audit the quality of radiologist work in a hospital imaging department and drive measurable improvement.
-  TRIGGERS - Use when a radiologist needs a quality audit for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Audit the quality of radiologist work in a hospital imaging department and drive measurable improvement. TRIGGERS - Use when a radiologist needs a quality audit for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

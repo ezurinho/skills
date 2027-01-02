@@ -1,8 +1,6 @@
 ---
 name: psychiatry-progress-review
-description: |
-  Review progress for people experiencing mental illness and psychological distress against their plan and adjust it with evidence.
-  TRIGGERS - Use when a psychiatrist needs a progress review & adjustment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Review progress for people experiencing mental illness and psychological distress against their plan and adjust it with evidence. TRIGGERS - Use when a psychiatrist needs a progress review & adjustment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

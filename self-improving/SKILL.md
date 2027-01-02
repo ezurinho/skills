@@ -1,5 +1,5 @@
 ---
-name: Self-Improving Agent (Proactive Self-Reflection)
+name: self-improving
 slug: self-improving
 version: 1.2.10
 homepage: https://clawic.com/skills/self-improving

@@ -1,5 +1,5 @@
 ---
-name: SEC-041-security-awareness-training-builder
+name: security-awareness-training-builder
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

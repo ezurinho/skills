@@ -1,5 +1,5 @@
 ---
-name: enrichment-to-qualification
+name: qualify
 description: A test fixture that composes lead-enrichment with the packages it calls.
 ---
 

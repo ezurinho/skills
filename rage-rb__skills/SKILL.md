@@ -1,5 +1,5 @@
 ---
-name: rage-framework
+name: rage-rb__skills
 description: Develop and maintain Rage apps (Gemfile includes `gem "rage-rb"`) - controllers, routing, server-sent events, deferred jobs, events, websockets, OpenAPI, logging/telemetry, sessions/cookies, and RSpec.
 ---
 

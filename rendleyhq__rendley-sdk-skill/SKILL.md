@@ -1,5 +1,5 @@
 ---
-name: rendley-sdk
+name: rendleyhq__rendley-sdk-skill
 description: Use when building, integrating, or debugging anything with the Rendley Video SDK (@rendley/sdk) — browser-based video editing, timeline/clip manipulation, media library, subtitles, effects, keyframe animation, export/rendering, undo, or project serialization. Routes to focused reference files — load the one matching the task.
 ---
 

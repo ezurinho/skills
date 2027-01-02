@@ -1,7 +1,6 @@
 ---
 name: runway-debug-bundle
-description: >-
-  Assemble a support-ready Runway failure bundle with task, contract, timing, and media metadata while excluding secrets and signed URLs. Use when escalating a reproducible issue. Trigger with: "Runway debug bundle", "collect Runway evidence", "escalate Runway task".
+description: "Assemble a support-ready Runway failure bundle with task, contract, timing, and media metadata while excluding secrets and signed URLs. Use when escalating a reproducible issue. Trigger with: \"Runway debug bundle\", \"collect Runway evidence\", \"escalate Runway task\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[operation-or-task-id]'

@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-service-plan
-description: |
-  Design a realistic, measurable service plan for developers, contractors and public clients as a quantity surveyor.
-  TRIGGERS - Use when a quantity surveyor needs a service plan design for developers, contractors and public clients in construction projects and offices.
+description: Design a realistic, measurable service plan for developers, contractors and public clients as a quantity surveyor. TRIGGERS - Use when a quantity surveyor needs a service plan design for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

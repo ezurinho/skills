@@ -1,5 +1,5 @@
 ---
-name: scv-scan
+name: scv
 description: Systematically audit Solidity smart contract codebases for security vulnerabilities using a 4-phase approach - load a vulnerability cheatsheet, sweep code with grep and semantic analysis, deep-validate candidates against reference files, and output a severity-ranked findings
 ---
 

@@ -1,10 +1,6 @@
 ---
 name: recruiting-sourcing-planner
-description: >-
-  Converts a job description into a structured candidate-sourcing
-  workflow. Use when the user provides a role and wants candidate
-  criteria, search terms, source recommendations, and a screening
-  process. Must avoid sourcing on sensitive personal attributes.
+description: Converts a job description into a structured candidate-sourcing workflow. Use when the user provides a role and wants candidate criteria, search terms, source recommendations, and a screening process. Must avoid sourcing on sensitive personal attributes.
 license: MIT
 metadata:
   author: ProfileSpider

@@ -1,8 +1,6 @@
 ---
 name: quarterly-close-checklist
-description: |
-  Create quarterly close checklists.
-  TRIGGERS - Use when user needs help with quarterly-close-checklist related tasks.
+description: Create quarterly close checklists. TRIGGERS - Use when user needs help with quarterly-close-checklist related tasks.
 category: Finance
 version: 1.0
 ---

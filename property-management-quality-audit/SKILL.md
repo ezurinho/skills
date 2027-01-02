@@ -1,8 +1,6 @@
 ---
 name: property-management-quality-audit
-description: |
-  Audit the quality of property manager work in managed properties and management offices and drive measurable improvement.
-  TRIGGERS - Use when a property manager needs a quality audit for landlords, tenants and leaseholders in managed properties and management offices.
+description: Audit the quality of property manager work in managed properties and management offices and drive measurable improvement. TRIGGERS - Use when a property manager needs a quality audit for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

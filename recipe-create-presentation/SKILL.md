@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-create-presentation
+name: recipe-create-presentation
 description: "Create a new Google Slides presentation and add initial slides."
 metadata:
   version: 0.22.5

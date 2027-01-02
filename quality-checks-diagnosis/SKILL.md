@@ -1,14 +1,6 @@
 ---
 name: quality-checks-diagnosis
-description: |
-  Use when designing or interpreting survey checks — especially when the user can't tell which check to use.
-  Triggers: "should I add attention checks?" / "how many attention checks?" / "is this a manipulation check?" /
-  "what's the difference between comprehension and attention check?" / "my respondents are failing checks, what do I do?" /
-  "I need to verify my experimental manipulation worked".
-  Three diagnostic instruments get conflated: attention check (is respondent paying attention?),
-  comprehension check (are instructions clear?), manipulation check (did the experimental treatment land?).
-  Different checks have different implications. Excess attention checks bias the sample.
-  Not for: design-time question-wording fixes (use clarity-concreteness); operational flow (use pilot-protocol).
+description: "Use when designing or interpreting survey checks — especially when the user can't tell which check to use. Triggers: \"should I add attention checks?\" / \"how many attention checks?\" / \"is this a manipulation check?\" / \"what's the difference between comprehension and attention check?\" / \"my respondents are failing checks, what do I do?\" / \"I need to verify my experimental manipulation worked\". Three diagnostic instruments get conflated: attention check (is respondent paying attention?), comprehension check (are instructions clear?), manipulation check (did the experimental treatment land?). Different checks have different implications. Excess attention checks bias the sample. Not for: design-time question-wording fixes (use clarity-concreteness); operational flow (use pilot-protocol)."
 source_book: "Survey Curious? Start-Up Guide" — Bergman, Chinco, Hartzmark, Sussman (2020)
 source_chapter: §2.7, §3.2
 tags: [survey, attention-check, manipulation-check, comprehension-check, diagnostics]

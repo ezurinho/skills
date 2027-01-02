@@ -1,8 +1,6 @@
 ---
 name: security-operations-center
-description: |
-  Design security operations center procedures.
-  TRIGGERS - Use when user needs help with security-operations-center related tasks.
+description: Design security operations center procedures. TRIGGERS - Use when user needs help with security-operations-center related tasks.
 category: Cybersecurity
 version: 1.0
 ---

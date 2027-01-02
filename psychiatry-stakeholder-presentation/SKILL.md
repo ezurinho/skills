@@ -1,8 +1,6 @@
 ---
 name: psychiatry-stakeholder-presentation
-description: |
-  Present psychiatrist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a psychiatrist needs a stakeholder presentation for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Present psychiatrist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a psychiatrist needs a stakeholder presentation for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

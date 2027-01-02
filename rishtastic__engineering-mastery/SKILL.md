@@ -1,5 +1,5 @@
 ---
-name: engineering-mastery
+name: rishtastic__engineering-mastery
 description: Initialize and operate evidence-based, project-driven learning programmes for technical subjects, including curriculum design, interactive instruction, engineering review, assessment and remediation.
 ---
 # Engineering Mastery

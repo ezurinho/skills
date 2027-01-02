@@ -1,5 +1,5 @@
 ---
-name: EDU-018-scaffolded-learning-designer
+name: scaffolded-learning-designer
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

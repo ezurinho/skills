@@ -1,13 +1,7 @@
 ---
 name: rsi-divergence
-description: |
-  Detect and trade RSI(14) divergences on NSE/BSE stocks and indices: regular divergence (reversal
-  warning) and hidden divergence (trend continuation), with strength grading, confirmation rules,
-  entries, stops and Fibonacci targets. ta.py divergence finds them automatically from swing points.
+description: "Detect and trade RSI(14) divergences on NSE/BSE stocks and indices: regular divergence (reversal warning) and hidden divergence (trend continuation), with strength grading, confirmation rules, entries, stops and Fibonacci targets. ta.py divergence finds them automatically from swing points. Use when the user asks: \"RSI divergence on X\", \"is there bullish/bearish divergence\", \"momentum divergence\", \"RSI showing weakness\", \"hidden divergence\", or wants to know if momentum confirms a new high/low."
 
-  Use when the user asks: "RSI divergence on X", "is there bullish/bearish divergence", "momentum
-  divergence", "RSI showing weakness", "hidden divergence", or wants to know if momentum confirms
-  a new high/low.
 ---
 
 # RSI Divergence

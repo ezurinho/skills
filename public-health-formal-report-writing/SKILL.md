@@ -1,8 +1,6 @@
 ---
 name: public-health-formal-report-writing
-description: |
-  Write formal reports as a public health practitioner that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a public health practitioner needs a formal report writing for populations, communities and partner organisations in public health departments and community settings.
+description: Write formal reports as a public health practitioner that stand up to scrutiny from any reader. TRIGGERS - Use when a public health practitioner needs a formal report writing for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

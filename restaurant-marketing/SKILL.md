@@ -1,8 +1,6 @@
 ---
 name: restaurant-marketing
-description: |
-  Create restaurant marketing plans with local SEO.
-  TRIGGERS - Use when user needs help with restaurant-marketing related tasks.
+description: Create restaurant marketing plans with local SEO. TRIGGERS - Use when user needs help with restaurant-marketing related tasks.
 category: Food & Beverage
 version: 1.0
 ---

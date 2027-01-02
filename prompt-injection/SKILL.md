@@ -1,5 +1,5 @@
 ---
-name: prompt-injection-test
+name: prompt-injection
 description: A test skill with prompt injection patterns
 license: MIT
 ---

@@ -1,11 +1,6 @@
 ---
 name: qa-expert
-description: >-
-  Sets up QA testing processes: test strategies, Google Testing Standards test cases, P0-P4 bug
-  tracking, quality metrics, progress reports, autonomous execution via master prompts, and OWASP
-  security testing, with third-party QA handoff docs. Use when establishing QA infrastructure,
-  writing test cases, executing test plans, or tracking bugs. Not for auditing an already-rendered
-  UI (use frontend-visual-qa).
+description: "Sets up QA testing processes: test strategies, Google Testing Standards test cases, P0-P4 bug tracking, quality metrics, progress reports, autonomous execution via master prompts, and OWASP security testing, with third-party QA handoff docs. Use when establishing QA infrastructure, writing test cases, executing test plans, or tracking bugs. Not for auditing an already-rendered UI (use frontend-visual-qa)."
 ---
 
 # QA Expert

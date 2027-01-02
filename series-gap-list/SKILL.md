@@ -1,9 +1,6 @@
 ---
 name: series-gap-list
-description: >-
-  Lists missing timestamps in a regular series such as daily bars or hourly
-  events. Use when the user asks which intervals are absent from a CSV they
-  already have.
+description: Lists missing timestamps in a regular series such as daily bars or hourly events. Use when the user asks which intervals are absent from a CSV they already have.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/list_gaps.py. No network and no extra

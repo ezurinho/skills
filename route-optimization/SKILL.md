@@ -1,8 +1,6 @@
 ---
 name: route-optimization
-description: |
-  Optimize delivery routes for efficiency.
-  TRIGGERS - Use when user needs help with route-optimization related tasks.
+description: Optimize delivery routes for efficiency. TRIGGERS - Use when user needs help with route-optimization related tasks.
 category: Manufacturing
 version: 1.0
 ---

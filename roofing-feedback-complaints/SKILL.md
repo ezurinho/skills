@@ -1,8 +1,6 @@
 ---
 name: roofing-feedback-complaints
-description: |
-  Collect feedback from homeowners, builders and property managers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a roofer needs a feedback & complaints handling for homeowners, builders and property managers in rooftops and construction sites.
+description: Collect feedback from homeowners, builders and property managers and handle complaints fairly and visibly. TRIGGERS - Use when a roofer needs a feedback & complaints handling for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

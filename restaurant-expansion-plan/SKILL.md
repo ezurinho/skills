@@ -1,8 +1,6 @@
 ---
 name: restaurant-expansion-plan
-description: |
-  Plan restaurant expansion.
-  TRIGGERS - Use when user needs help with restaurant-expansion-plan related tasks.
+description: Plan restaurant expansion. TRIGGERS - Use when user needs help with restaurant-expansion-plan related tasks.
 category: Food & Beverage
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: MAR-048-referral-program-builder
+name: referral-program-builder
 description: "Generated Agentic skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

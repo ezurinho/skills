@@ -1,12 +1,6 @@
 ---
 name: s3-direct-upload-android
-description: >-
-  Android Expo direct upload to an opaque putUrl via expo-file-system binary
-  PUT. Covers content:// URIs, expo-image-picker ActivityResultLauncher crashes
-  (use DocumentPicker for product gallery), and FormData fetch pitfalls from
-  2026-10. Use when merchant or customer Android uploads with presign. Read
-  s3-direct-upload first. Pair with s3-direct-upload-ios; keep one shared JS
-  transport.
+description: Android Expo direct upload to an opaque putUrl via expo-file-system binary PUT. Covers content:// URIs, expo-image-picker ActivityResultLauncher crashes (use DocumentPicker for product gallery), and FormData fetch pitfalls from 2026-10. Use when merchant or customer Android uploads with presign. Read s3-direct-upload first. Pair with s3-direct-upload-ios; keep one shared JS transport.
 ---
 
 # S3 direct upload — Android

@@ -1,8 +1,6 @@
 ---
 name: radiography-quality-audit
-description: |
-  Audit the quality of diagnostic radiographer work in an imaging department and drive measurable improvement.
-  TRIGGERS - Use when a diagnostic radiographer needs a quality audit for patients attending for medical imaging in an imaging department.
+description: Audit the quality of diagnostic radiographer work in an imaging department and drive measurable improvement. TRIGGERS - Use when a diagnostic radiographer needs a quality audit for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

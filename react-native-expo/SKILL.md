@@ -1,9 +1,7 @@
 ---
 name: react-native-expo
-description: |
-  Build React Native 0.76+ apps with Expo SDK 52. Covers mandatory New Architecture (0.82+), React 19 changes (propTypes/forwardRef removal), new CSS (display: contents, mixBlendMode, outline), Swift iOS template, and DevTools migration.
+description: "Build React Native 0.76+ apps with Expo SDK 52. Covers mandatory New Architecture (0.82+), React 19 changes (propTypes/forwardRef removal), new CSS (display: contents, mixBlendMode, outline), Swift iOS template, and DevTools migration. Use when: building Expo apps, migrating to New Architecture, or troubleshooting \"Fabric component not found\", \"propTypes not a function\", \"TurboModule not registered\", or Swift AppDelegate errors."
 
-  Use when: building Expo apps, migrating to New Architecture, or troubleshooting "Fabric component not found", "propTypes not a function", "TurboModule not registered", or Swift AppDelegate errors.
 ---
 
 # React Native Expo (0.76-0.82+ / SDK 52+)

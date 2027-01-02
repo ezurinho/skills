@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a secondary science teacher.
-  TRIGGERS - Use when a secondary science teacher needs a cost estimates & quotes for secondary school students in a school science department and laboratories.
+description: Build transparent, defensible cost estimates and quotes as a secondary science teacher. TRIGGERS - Use when a secondary science teacher needs a cost estimates & quotes for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

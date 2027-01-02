@@ -1,8 +1,6 @@
 ---
 name: psychiatry-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe psychiatrist practice.
-  TRIGGERS - Use when a psychiatrist needs a mentoring & training junior staff for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Train and mentor junior colleagues toward competent, safe psychiatrist practice. TRIGGERS - Use when a psychiatrist needs a mentoring & training junior staff for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

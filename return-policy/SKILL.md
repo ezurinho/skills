@@ -1,8 +1,6 @@
 ---
 name: return-policy
-description: |
-  Write return policies with conditions and processes.
-  TRIGGERS - Use when user needs help with return-policy related tasks.
+description: Write return policies with conditions and processes. TRIGGERS - Use when user needs help with return-policy related tasks.
 category: Ecommerce
 version: 1.0
 ---

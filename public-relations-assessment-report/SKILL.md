@@ -1,8 +1,6 @@
 ---
 name: public-relations-assessment-report
-description: |
-  Assess clients, journalists and stakeholders and write a defensible findings report as a public relations consultant.
-  TRIGGERS - Use when a public relations consultant needs a assessment & findings report for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Assess clients, journalists and stakeholders and write a defensible findings report as a public relations consultant. TRIGGERS - Use when a public relations consultant needs a assessment & findings report for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

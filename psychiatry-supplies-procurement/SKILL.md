@@ -1,8 +1,6 @@
 ---
 name: psychiatry-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a mental health unit and community mental health team base.
-  TRIGGERS - Use when a psychiatrist needs a supplies & procurement for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Specify, source and manage the supplies and materials used in a mental health unit and community mental health team base. TRIGGERS - Use when a psychiatrist needs a supplies & procurement for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

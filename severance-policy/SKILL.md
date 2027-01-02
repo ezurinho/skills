@@ -1,8 +1,6 @@
 ---
 name: severance-policy
-description: |
-  Create severance policies with terms.
-  TRIGGERS - Use when user needs help with severance-policy related tasks.
+description: Create severance policies with terms. TRIGGERS - Use when user needs help with severance-policy related tasks.
 category: HR & People
 version: 1.0
 ---

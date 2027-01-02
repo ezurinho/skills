@@ -1,5 +1,5 @@
 ---
-name: seo-15-programmatic-internal-linking
+name: programmatic-internal-linking
 description: Programmatic internal linking (SEO). Use when the request involves: internal linking automation, index bloat. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

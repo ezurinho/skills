@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising secondary science teacher.
-  TRIGGERS - Use when a secondary science teacher needs a continuing professional development plan for secondary school students in a school science department and laboratories.
+description: Plan and evidence continuing professional development for a practising secondary science teacher. TRIGGERS - Use when a secondary science teacher needs a continuing professional development plan for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

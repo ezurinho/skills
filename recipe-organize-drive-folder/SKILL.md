@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-organize-drive-folder
+name: recipe-organize-drive-folder
 description: "Create a Google Drive folder structure and move files into the right locations."
 metadata:
   version: 0.22.5

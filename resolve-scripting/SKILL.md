@@ -2,7 +2,7 @@
 name: resolve-scripting
 description: Practical DaVinci Resolve Studio scripting knowledge for building edits from code - timelines from a template, frame-exact appends, zoom, grades, custom frame sizes, subtitles, renders, and the traps that silently fail or crash Resolve 21. Use when writing or debugging any script that talks to Resolve.
 category: media
-risk: safe
+risk: low
 author: appariciojunior
 license: CC-BY-NC-4.0
 source_repo: appariciojunior/video-editor-skills

@@ -1,10 +1,6 @@
 ---
 name: registry-browser
-description: >
-  Search watched registries for community legal skills, showing matches with
-  descriptions and offering to show the full SKILL.md before install. Use when
-  the user says "browse", "search skills", "find a skill for", "what's out
-  there for", or wants to add a new registry to the watchlist.
+description: Search watched registries for community legal skills, showing matches with descriptions and offering to show the full SKILL.md before install. Use when the user says "browse", "search skills", "find a skill for", "what's out there for", or wants to add a new registry to the watchlist.
 argument-hint: "[search query]"
 ---
 

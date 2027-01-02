@@ -1,5 +1,5 @@
 ---
-name: original-name
+name: renamed-directory
 description: Doctor fixture whose name no longer matches its directory.
 ---
 

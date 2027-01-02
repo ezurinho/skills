@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-referral-coordination
-description: |
-  Refer secondary school students onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a secondary science teacher needs a referral & coordination for secondary school students in a school science department and laboratories.
+description: Refer secondary school students onward and coordinate with other professionals and services. TRIGGERS - Use when a secondary science teacher needs a referral & coordination for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

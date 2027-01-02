@@ -1,19 +1,6 @@
 ---
 name: rhdh-package-impact
-description: >-
-  Use when assessing Dependabot alerts, CVE bumps on rhdh-plugins,
-  community-plugins, or rhdh core, deciding if a CVE is runner-only vs shipped,
-  interactively closing Dependabot alerts, or doing a downstream catalog
-  Dependabot CVE lockfile bump on release-X.Y (skip-sync workspaces,
-  reexport-dist-dynamic) when alerts come from an upstream GitHub Dependabot
-  host. Classifies whether an npm package in a Backstage-style plugins monorepo
-  (rhdh-plugins / community-plugins, workspaces/WS/), the RHDH core repo
-  (redhat-developer/rhdh, root yarn.lock), or a GitLab rhdh-plugin-catalog
-  release workspace reaches shipped code (PLUGIN_PROD / CORE_PROD), plugin or
-  core dev harnesses, local runners (plugins monorepo only), or workspace root
-  (WORKSPACE_DEV). Discovers packages from open Dependabot alerts, classifies
-  impact, checks first_patched_version, and bumps via yarn up -R. Not for
-  Version Packages / overlay promote into catalog.
+description: Use when assessing Dependabot alerts, CVE bumps on rhdh-plugins, community-plugins, or rhdh core, deciding if a CVE is runner-only vs shipped, interactively closing Dependabot alerts, or doing a downstream catalog Dependabot CVE lockfile bump on release-X.Y (skip-sync workspaces, reexport-dist-dynamic) when alerts come from an upstream GitHub Dependabot host. Classifies whether an npm package in a Backstage-style plugins monorepo (rhdh-plugins / community-plugins, workspaces/WS/), the RHDH core repo (redhat-developer/rhdh, root yarn.lock), or a GitLab rhdh-plugin-catalog release workspace reaches shipped code (PLUGIN_PROD / CORE_PROD), plugin or core dev harnesses, local runners (plugins monorepo only), or workspace root (WORKSPACE_DEV). Discovers packages from open Dependabot alerts, classifies impact, checks first_patched_version, and bumps via yarn up -R. Not for Version Packages / overlay promote into catalog.
 metadata:
   author: Red Hat Developer Hub
   tags:

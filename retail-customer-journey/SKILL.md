@@ -1,8 +1,6 @@
 ---
 name: retail-customer-journey
-description: |
-  Map retail customer journeys across touchpoints.
-  TRIGGERS - Use when user needs help with retail-customer-journey related tasks.
+description: Map retail customer journeys across touchpoints. TRIGGERS - Use when user needs help with retail-customer-journey related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

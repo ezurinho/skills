@@ -1,9 +1,6 @@
 ---
 name: research-log
-description: >
-  Automatic documentation of every decision, iteration, and rationale in the econometric
-  analysis workflow. Use whenever any other skill in the MaRCo@BIS suite completes
-  a stage, or when the user asks for an audit trail, reproducibility log, or session summary.
+description: Automatic documentation of every decision, iteration, and rationale in the econometric analysis workflow. Use whenever any other skill in the MaRCo@BIS suite completes a stage, or when the user asks for an audit trail, reproducibility log, or session summary.
 ---
 
 # Research log

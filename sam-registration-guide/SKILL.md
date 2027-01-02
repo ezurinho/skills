@@ -1,8 +1,6 @@
 ---
 name: sam-registration-guide
-description: |
-  Guide SAM registration for government contractors.
-  TRIGGERS - Use when user needs help with sam-registration-guide related tasks.
+description: Guide SAM registration for government contractors. TRIGGERS - Use when user needs help with sam-registration-guide related tasks.
 category: Government
 version: 1.0
 ---

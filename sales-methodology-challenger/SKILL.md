@@ -1,8 +1,6 @@
 ---
 name: sales-methodology-challenger
-description: |
-  Implement Challenger sale methodology.
-  TRIGGERS - Use when user needs help with sales-methodology-challenger related tasks.
+description: Implement Challenger sale methodology. TRIGGERS - Use when user needs help with sales-methodology-challenger related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

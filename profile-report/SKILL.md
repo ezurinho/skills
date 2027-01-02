@@ -1,7 +1,6 @@
 ---
 name: profile-report
-description: Unified personal genomic profile report — reads a PatientProfile JSON and synthesizes all skill results into
-  a single "Your Genomic Profile" document.
+description: Unified personal genomic profile report — reads a PatientProfile JSON and synthesizes all skill results into a single "Your Genomic Profile" document.
 license: MIT
 metadata:
   version: 0.1.0

@@ -1,8 +1,6 @@
 ---
 name: pulse-survey-program
-description: |
-  Design pulse survey programs.
-  TRIGGERS - Use when user needs help with pulse-survey-program related tasks.
+description: Design pulse survey programs. TRIGGERS - Use when user needs help with pulse-survey-program related tasks.
 category: HR & People
 version: 1.0
 ---

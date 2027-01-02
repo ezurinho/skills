@@ -1,8 +1,6 @@
 ---
 name: property-management-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising property manager.
-  TRIGGERS - Use when a property manager needs a continuing professional development plan for landlords, tenants and leaseholders in managed properties and management offices.
+description: Plan and evidence continuing professional development for a practising property manager. TRIGGERS - Use when a property manager needs a continuing professional development plan for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

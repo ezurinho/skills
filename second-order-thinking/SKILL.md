@@ -1,8 +1,6 @@
 ---
 name: second-order-thinking
-description: |
-  Apply second-order thinking.
-  TRIGGERS - Use when user needs help with second-order-thinking related tasks.
+description: Apply second-order thinking. TRIGGERS - Use when user needs help with second-order-thinking related tasks.
 category: Mental Models
 version: 1.0
 ---

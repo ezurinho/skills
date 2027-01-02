@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-formal-report-writing
-description: |
-  Write formal reports as a respiratory therapist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a respiratory therapist needs a formal report writing for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Write formal reports as a respiratory therapist that stand up to scrutiny from any reader. TRIGGERS - Use when a respiratory therapist needs a formal report writing for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

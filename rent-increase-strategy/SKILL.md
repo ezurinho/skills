@@ -1,8 +1,6 @@
 ---
 name: rent-increase-strategy
-description: |
-  Design rent increase strategies.
-  TRIGGERS - Use when user needs help with rent-increase-strategy related tasks.
+description: Design rent increase strategies. TRIGGERS - Use when user needs help with rent-increase-strategy related tasks.
 category: Real Estate
 version: 1.0
 ---

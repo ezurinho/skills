@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-formal-report-writing
-description: |
-  Write formal reports as a quantity surveyor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a quantity surveyor needs a formal report writing for developers, contractors and public clients in construction projects and offices.
+description: Write formal reports as a quantity surveyor that stand up to scrutiny from any reader. TRIGGERS - Use when a quantity surveyor needs a formal report writing for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: wechat-exporter
+name: robbin__wechat-exporter
 description: Use when the user says "wechat-exporter", "导出微信", "更新微信聊天记录", or wants to implement, decrypt, export, or refresh authorized local WeChat databases on macOS using the bundled implementation guide.
 ---
 

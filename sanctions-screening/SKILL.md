@@ -1,10 +1,6 @@
 ---
 name: sanctions-screening
-description: >
-  Multi-jurisdictional sanctions screening — US OFAC, EU, UK, UN, РФ контр-санкции.
-  РФ post-2022 — особо критичная area: Указы Президента 79, 81, 95, 252, 281, 322,
-  430, 618, 950 и др. + соответствующие постановления Правительства. Sanctioned
-  parties в client base = automatic freeze + report.
+description: "Multi-jurisdictional sanctions screening — US OFAC, EU, UK, UN, РФ контр-санкции. РФ post-2022 — особо критичная area: Указы Президента 79, 81, 95, 252, 281, 322, 430, 618, 950 и др. + соответствующие постановления Правительства. Sanctioned parties в client base = automatic freeze + report."
 argument-hint: "[name / ИНН / address для screening]"
 user_invocable: true
 ported_at: 2026-05-19

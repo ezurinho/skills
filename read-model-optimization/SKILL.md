@@ -1,5 +1,5 @@
 ---
-name: 读模型优化
+name: read-model-optimization
 description: "为查询场景专门设计的数据模型，通过反规范化、物化视图等技术优化读取性能。"
 ---
 

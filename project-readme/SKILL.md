@@ -1,13 +1,6 @@
 ---
 name: project-readme
-description: >-
-  Generate or refresh README files and developer onboarding guides for
-  .NET and Angular repositories: setup instructions, prerequisites,
-  how to run/test/build, project structure overview. Use whenever the user
-  asks for a README, onboarding doc, "getting started" guide, contributor
-  guide, or says a new developer needs to understand the repo — including
-  phrases like "readme", "onboarding", "jak uruchomić projekt",
-  "dokumentacja dla nowego developera".
+description: "Generate or refresh README files and developer onboarding guides for .NET and Angular repositories: setup instructions, prerequisites, how to run/test/build, project structure overview. Use whenever the user asks for a README, onboarding doc, \"getting started\" guide, contributor guide, or says a new developer needs to understand the repo — including phrases like \"readme\", \"onboarding\", \"jak uruchomić projekt\", \"dokumentacja dla nowego developera\"."
 ---
 
 # README & Onboarding Generator

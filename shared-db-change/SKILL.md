@@ -1,10 +1,6 @@
 ---
 name: shared-db-change
-description: >-
-  Discipline for structural changes to the shared database, including schema,
-  migrations, security rules, and cross-app contracts. It also explains that
-  ordinary application data belongs to the application session and that
-  read-only inspection is allowed from every application repository.
+description: Discipline for structural changes to the shared database, including schema, migrations, security rules, and cross-app contracts. It also explains that ordinary application data belongs to the application session and that read-only inspection is allowed from every application repository.
 ---
 
 # shared-db-change

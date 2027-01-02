@@ -1,13 +1,6 @@
 ---
 name: "prompt-injection-attacks-agentic"
-description: >
-  Analyze, detect, and defend against prompt injection attacks targeting agentic coding assistants
-  (Claude Code, Copilot, Cursor, Codex). Applies a three-dimensional taxonomy of delivery vectors,
-  attack modalities, and propagation behaviors from a 78-study meta-analysis to systematically audit
-  code, configs, MCP servers, skills, and tool integrations. Use when:
-  "audit this repo for prompt injection risks", "is this MCP server safe to use",
-  "review this skill file for hidden instructions", "harden this agent workflow against injection",
-  "check if this .cursorrules file is malicious", "analyze this tool description for poisoning".
+description: "Analyze, detect, and defend against prompt injection attacks targeting agentic coding assistants (Claude Code, Copilot, Cursor, Codex). Applies a three-dimensional taxonomy of delivery vectors, attack modalities, and propagation behaviors from a 78-study meta-analysis to systematically audit code, configs, MCP servers, skills, and tool integrations. Use when: \"audit this repo for prompt injection risks\", \"is this MCP server safe to use\", \"review this skill file for hidden instructions\", \"harden this agent workflow against injection\", \"check if this .cursorrules file is malicious\", \"analyze this tool description for poisoning\"."
 ---
 
 This skill enables Claude to systematically identify, classify, and mitigate prompt injection

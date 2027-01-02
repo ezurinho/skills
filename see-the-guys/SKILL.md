@@ -1,7 +1,6 @@
 ---
 name: see-the-guys
-description: >-
-  "See the guys" or $see-the-guys. Show me what every agent in the swarm is actually working on in one place.
+description: "\"See the guys\" or $see-the-guys. Show me what every agent in the swarm is actually working on in one place."
 ---
 
 # SEE THE GUYS

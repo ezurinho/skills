@@ -1,8 +1,6 @@
 ---
 name: salon-sop-manual
-description: |
-  Write standard operating procedures for salons.
-  TRIGGERS - Use when user needs help with salon-sop-manual related tasks.
+description: Write standard operating procedures for salons. TRIGGERS - Use when user needs help with salon-sop-manual related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: retention-marketing-plan
-description: |
-  Design retention marketing strategies.
-  TRIGGERS - Use when user needs help with retention-marketing-plan related tasks.
+description: Design retention marketing strategies. TRIGGERS - Use when user needs help with retention-marketing-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

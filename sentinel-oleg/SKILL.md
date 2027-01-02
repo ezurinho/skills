@@ -1,12 +1,6 @@
 ---
-name: claw-sentinel
-description: >
-  Runtime security layer for OpenClaw agents. Intercepts and scans all external input
-  (emails, API responses, web content, chat messages, calendar events) for prompt injection,
-  data exfiltration, credential leaks, and social engineering BEFORE the agent processes it.
-  Also monitors agent output for secret leakage and suspicious command requests.
-  Use when: your agent processes untrusted external data, you need automatic input sanitization,
-  output monitoring to prevent data leaks, or multi-language injection detection (EN/RU/ZH/ES/AR).
+name: sentinel-oleg
+description: "Runtime security layer for OpenClaw agents. Intercepts and scans all external input (emails, API responses, web content, chat messages, calendar events) for prompt injection, data exfiltration, credential leaks, and social engineering BEFORE the agent processes it. Also monitors agent output for secret leakage and suspicious command requests. Use when: your agent processes untrusted external data, you need automatic input sanitization, output monitoring to prevent data leaks, or multi-language injection detection (EN/RU/ZH/ES/AR)."
 version: 1.0.0
 tags: [security, prompt-injection, runtime-protection, sanitization, data-leak-prevention]
 author: oleglegegg

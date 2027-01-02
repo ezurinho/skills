@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-progress-review
-description: |
-  Review progress for construction companies and property owners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a scaffolder needs a progress review & adjustment for construction companies and property owners in construction sites and buildings.
+description: Review progress for construction companies and property owners against their plan and adjust it with evidence. TRIGGERS - Use when a scaffolder needs a progress review & adjustment for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

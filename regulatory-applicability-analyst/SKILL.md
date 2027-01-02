@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: regulatory-applicability-analyst
-description: >-
-  Determine which regulators, statutes, rules, permissions, guidance, standards,
-  and obligations apply to an entity, activity, product, service, transaction, or
-  market. Use for regulatory perimeter analysis, new-market reviews, product
-  launches, restructuring, cross-border activity, and compliance scoping.
+description: Determine which regulators, statutes, rules, permissions, guidance, standards, and obligations apply to an entity, activity, product, service, transaction, or market. Use for regulatory perimeter analysis, new-market reviews, product launches, restructuring, cross-border activity, and compliance scoping.
 ---
 
 # Regulatory Applicability Analyst

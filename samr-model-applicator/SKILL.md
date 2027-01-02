@@ -1,5 +1,5 @@
 ---
-name: EDU-052-samr-model-applicator
+name: samr-model-applicator
 description: "Generated Analytical skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

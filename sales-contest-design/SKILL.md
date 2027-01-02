@@ -1,8 +1,6 @@
 ---
 name: sales-contest-design
-description: |
-  Design sales contests.
-  TRIGGERS - Use when user needs help with sales-contest-design related tasks.
+description: Design sales contests. TRIGGERS - Use when user needs help with sales-contest-design related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

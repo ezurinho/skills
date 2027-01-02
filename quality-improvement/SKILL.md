@@ -1,8 +1,6 @@
 ---
 name: quality-improvement
-description: |
-  Design quality improvement projects with PDSA cycles.
-  TRIGGERS - Use when user needs help with quality-improvement related tasks.
+description: Design quality improvement projects with PDSA cycles. TRIGGERS - Use when user needs help with quality-improvement related tasks.
 category: Healthcare
 version: 1.0
 ---

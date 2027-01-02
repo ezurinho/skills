@@ -1,15 +1,6 @@
 ---
 name: revenue-recognition-agent
-description: >
-  ASC 606 / IFRS 15 revenue recognition analysis and compliance for SaaS, services,
-  and multi-element arrangements. Guides the 5-step recognition model, identifies
-  performance obligations, determines transaction prices, allocates revenue across
-  obligations, and tracks deferred/contract revenue. Produces journal entries,
-  deferred revenue schedules, and disclosure checklists for audit-ready financials.
-  Use when: recognizing revenue for contracts with customers, reviewing SaaS subscription
-  treatment, analyzing multi-element bundles, booking deferred revenue, or preparing
-  ASC 606 footnote disclosures. NOT for: tax revenue recognition (different rules),
-  government contracts under ASC 808, or lease accounting (use ASC 842 guidance).
+description: "ASC 606 / IFRS 15 revenue recognition analysis and compliance for SaaS, services, and multi-element arrangements. Guides the 5-step recognition model, identifies performance obligations, determines transaction prices, allocates revenue across obligations, and tracks deferred/contract revenue. Produces journal entries, deferred revenue schedules, and disclosure checklists for audit-ready financials. Use when: recognizing revenue for contracts with customers, reviewing SaaS subscription treatment, analyzing multi-element bundles, booking deferred revenue, or preparing ASC 606 footnote disclosures. NOT for: tax revenue recognition (different rules), government contracts under ASC 808, or lease accounting (use ASC 842 guidance)."
 version: 1.0.0
 author: PrecisionLedger
 tags:

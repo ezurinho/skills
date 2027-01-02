@@ -1,8 +1,6 @@
 ---
 name: public-health-compliance-checklist
-description: |
-  Check work in public health departments and community settings against the laws, standards and codes that govern a public health practitioner.
-  TRIGGERS - Use when a public health practitioner needs a compliance & standards checklist for populations, communities and partner organisations in public health departments and community settings.
+description: Check work in public health departments and community settings against the laws, standards and codes that govern a public health practitioner. TRIGGERS - Use when a public health practitioner needs a compliance & standards checklist for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

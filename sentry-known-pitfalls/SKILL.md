@@ -1,16 +1,11 @@
 ---
 name: sentry-known-pitfalls
-description: 'Identify and fix common Sentry SDK pitfalls that cause silent data loss,
+description: "'Identify and fix common Sentry SDK pitfalls that cause silent data loss, cost overruns, and missed alerts. Covers 10 anti-patterns with fix code. Use when auditing Sentry config, debugging missing events, or reviewing SDK setup. Trigger: \"sentry pitfalls\", \"sentry anti-patterns\", \"sentry mistakes\", \"why are sentry events missing\". '"
 
-  cost overruns, and missed alerts. Covers 10 anti-patterns with fix code.
 
-  Use when auditing Sentry config, debugging missing events, or reviewing
 
-  SDK setup. Trigger: "sentry pitfalls", "sentry anti-patterns",
 
-  "sentry mistakes", "why are sentry events missing".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(node:*), Bash(npm:*), Bash(npx:*),
   Bash(grep:*), Bash(find:*)
 version: 1.52.0

@@ -1,8 +1,6 @@
 ---
 name: rental-market-analysis
-description: |
-  Analyze rental markets.
-  TRIGGERS - Use when user needs help with rental-market-analysis related tasks.
+description: Analyze rental markets. TRIGGERS - Use when user needs help with rental-market-analysis related tasks.
 category: Real Estate
 version: 1.0
 ---

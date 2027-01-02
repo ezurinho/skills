@@ -1,8 +1,6 @@
 ---
 name: salon-operations-manual
-description: |
-  Create salon operations manuals with procedures.
-  TRIGGERS - Use when user needs help with salon-operations-manual related tasks.
+description: Create salon operations manuals with procedures. TRIGGERS - Use when user needs help with salon-operations-manual related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

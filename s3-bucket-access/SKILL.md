@@ -1,11 +1,6 @@
 ---
 name: s3-bucket-access
-description: >-
-  Xituan S3 bucket access ops: Block Public Access, CloudFront OAC Allow,
-  private-prefix Deny of anonymous CDN GET, CORS for presigned PUT, and
-  merge-safe bucket-policy edits. Use when changing S3 keys, bucket policy,
-  CloudFront/content/media URLs, presign GET/PUT, ledger-intake files,
-  partner PDFs, or any object that must not be anonymously readable via CDN.
+description: "Xituan S3 bucket access ops: Block Public Access, CloudFront OAC Allow, private-prefix Deny of anonymous CDN GET, CORS for presigned PUT, and merge-safe bucket-policy edits. Use when changing S3 keys, bucket policy, CloudFront/content/media URLs, presign GET/PUT, ledger-intake files, partner PDFs, or any object that must not be anonymously readable via CDN."
 ---
 
 # S3 bucket access (ops + feature)

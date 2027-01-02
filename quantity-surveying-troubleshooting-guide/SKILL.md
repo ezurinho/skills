@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a quantity surveyor meets in construction projects and offices.
-  TRIGGERS - Use when a quantity surveyor needs a troubleshooting & problem solving for developers, contractors and public clients in construction projects and offices.
+description: Diagnose and resolve common problems a quantity surveyor meets in construction projects and offices. TRIGGERS - Use when a quantity surveyor needs a troubleshooting & problem solving for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

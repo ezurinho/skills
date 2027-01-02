@@ -1,12 +1,6 @@
 ---
 name: review-recent-rust
-description: >-
-  Audits a Rust crate for stable language and std features relative to
-  its MSRV. Reports what can be adopted now versus what a higher MSRV
-  would unlock. Use when the user asks to check unused stable Rust
-  features, whether to bump rust-version, or invokes
-  /review-recent-rust. Do not use when writing new code or doing a
-  general bug review.
+description: Audits a Rust crate for stable language and std features relative to its MSRV. Reports what can be adopted now versus what a higher MSRV would unlock. Use when the user asks to check unused stable Rust features, whether to bump rust-version, or invokes /review-recent-rust. Do not use when writing new code or doing a general bug review.
 ---
 
 # review-recent-rust

@@ -1,11 +1,6 @@
 ---
 name: s3-direct-upload
-description: >-
-  Unified S3 direct-upload contract for xituan: presign, PUT the opaque putUrl,
-  then complete. PUT host is the upload CloudFront distribution (upload-incoming/
-  prefix, CloudFront-signed URL). Use when adding or changing browser, iOS,
-  Android, WeChat, CMS, Site, or Expo uploads that should skip backend multipart.
-  Read reference.md for the live distribution IDs, then the matching platform skill.
+description: "Unified S3 direct-upload contract for xituan: presign, PUT the opaque putUrl, then complete. PUT host is the upload CloudFront distribution (upload-incoming/ prefix, CloudFront-signed URL). Use when adding or changing browser, iOS, Android, WeChat, CMS, Site, or Expo uploads that should skip backend multipart. Read reference.md for the live distribution IDs, then the matching platform skill."
 ---
 
 # S3 direct upload (unified contract)

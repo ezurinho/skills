@@ -1,8 +1,6 @@
 ---
 name: public-health-progress-review
-description: |
-  Review progress for populations, communities and partner organisations against their plan and adjust it with evidence.
-  TRIGGERS - Use when a public health practitioner needs a progress review & adjustment for populations, communities and partner organisations in public health departments and community settings.
+description: Review progress for populations, communities and partner organisations against their plan and adjust it with evidence. TRIGGERS - Use when a public health practitioner needs a progress review & adjustment for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

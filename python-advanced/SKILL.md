@@ -1,5 +1,5 @@
 ---
-name: Python高级特性
+name: python-advanced
 description: "当应用Python高级特性时，分析高级语法，优化代码结构，解决复杂问题。验证特性应用，设计优雅架构，和最佳实践。"
 license: MIT
 ---

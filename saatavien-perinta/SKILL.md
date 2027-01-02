@@ -1,16 +1,6 @@
 ---
 name: saatavien-perinta
-description: >
-  Saatavan perinnän elinkaari Suomen oikeuden mukaan: vapaaehtoinen perintä
-  ja hyvä perintätapa (perintälaki 513/1999), velan vanhentumisen hallinta
-  ja katkaisu (728/2003), oikeudellinen perintä ja ulosotto (ulosottokaari
-  705/2007). Käytä tätä skilliä, kun käyttäjä perii saatavaa tai
-  puolustautuu perintää vastaan: maksumuistutus, maksuvaatimus,
-  perintäkulut, tratta, vanhentumisen katkaisu, maksusopimus, summaarinen
-  velkomus, ulosottohakemus tai ulosoton rajoitukset. Triggeröi sanoista:
-  perintä, maksumuistutus, maksuvaatimus, perintäkulut, erääntynyt lasku,
-  velkomus, vanhentuminen, katkaisu, tratta, ulosotto, ulosmittaus,
-  maksuhäiriömerkintä.
+description: "Saatavan perinnän elinkaari Suomen oikeuden mukaan: vapaaehtoinen perintä ja hyvä perintätapa (perintälaki 513/1999), velan vanhentumisen hallinta ja katkaisu (728/2003), oikeudellinen perintä ja ulosotto (ulosottokaari 705/2007). Käytä tätä skilliä, kun käyttäjä perii saatavaa tai puolustautuu perintää vastaan: maksumuistutus, maksuvaatimus, perintäkulut, tratta, vanhentumisen katkaisu, maksusopimus, summaarinen velkomus, ulosottohakemus tai ulosoton rajoitukset. Triggeröi sanoista: perintä, maksumuistutus, maksuvaatimus, perintäkulut, erääntynyt lasku, velkomus, vanhentuminen, katkaisu, tratta, ulosotto, ulosmittaus, maksuhäiriömerkintä."
 ---
 
 # Saatavien perintä — vapaaehtoisesta perinnästä ulosottoon

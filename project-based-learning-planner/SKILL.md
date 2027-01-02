@@ -1,5 +1,5 @@
 ---
-name: EDU-019-project-based-learning-planner
+name: project-based-learning-planner
 description: "Generated Conversational skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

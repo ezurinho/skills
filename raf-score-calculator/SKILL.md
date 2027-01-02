@@ -1,8 +1,6 @@
 ---
 name: raf-score-calculator
-description: >
-  Risk Adjustment Factor (RAF) score calculator with Hierarchical Condition
-  Category (HCC) capture from encounter documentation for Medicare Advantage.
+description: Risk Adjustment Factor (RAF) score calculator with Hierarchical Condition Category (HCC) capture from encounter documentation for Medicare Advantage.
 ---
 
 # RAF Score & HCC Calculator

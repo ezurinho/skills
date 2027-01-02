@@ -1,12 +1,6 @@
 ---
 name: release-readiness-checker
-description: >-
-  Checks a release against a go-live checklist (exit criteria, open defects by severity,
-  performance and security sign-offs, rollback plan, monitoring) and presents the
-  evidence. Use when a release manager or QA lead says "are we ready to release",
-  "prepare the go/no-go", "check the exit criteria", or pastes a release checklist with
-  test and defect data. Produces an evidence table with gaps marked; humans make the
-  go/no-go decision.
+description: Checks a release against a go-live checklist (exit criteria, open defects by severity, performance and security sign-offs, rollback plan, monitoring) and presents the evidence. Use when a release manager or QA lead says "are we ready to release", "prepare the go/no-go", "check the exit criteria", or pastes a release checklist with test and defect data. Produces an evidence table with gaps marked; humans make the go/no-go decision.
 license: MIT
 metadata:
   author: TheTestingAcademy

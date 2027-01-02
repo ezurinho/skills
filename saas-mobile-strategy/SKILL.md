@@ -1,8 +1,6 @@
 ---
 name: saas-mobile-strategy
-description: |
-  Design SaaS mobile strategies.
-  TRIGGERS - Use when user needs help with saas-mobile-strategy related tasks.
+description: Design SaaS mobile strategies. TRIGGERS - Use when user needs help with saas-mobile-strategy related tasks.
 category: SaaS
 version: 1.0
 ---

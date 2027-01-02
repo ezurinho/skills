@@ -1,10 +1,7 @@
 ---
 name: servicenow-ticket
 version: 1.0.0
-description: >
-  Create a ServiceNow incident via the Table API. Requires SERVICENOW_INSTANCE,
-  SERVICENOW_USER, and SERVICENOW_PASSWORD environment variables on the server.
-  Trigger on: create a ServiceNow incident, raise an ITSM ticket, log an incident.
+description: "Create a ServiceNow incident via the Table API. Requires SERVICENOW_INSTANCE, SERVICENOW_USER, and SERVICENOW_PASSWORD environment variables on the server. Trigger on: create a ServiceNow incident, raise an ITSM ticket, log an incident."
 author: sarveshtalele
 license: MIT
 category: integrations

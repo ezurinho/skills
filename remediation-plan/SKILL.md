@@ -1,8 +1,6 @@
 ---
 name: remediation-plan
-description: |
-  Create environmental remediation plans.
-  TRIGGERS - Use when user needs help with remediation-plan related tasks.
+description: Create environmental remediation plans. TRIGGERS - Use when user needs help with remediation-plan related tasks.
 category: Environmental
 version: 1.0
 ---

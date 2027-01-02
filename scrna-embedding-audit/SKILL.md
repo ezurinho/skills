@@ -1,10 +1,6 @@
 ---
 name: scrna-embedding-audit
-description: >-
-  Score one or more single-cell embeddings stored in an h5ad (obsm) against
-  cell-type labels and batch with scIB-style metrics, compute a PCA baseline
-  from the same cells' raw counts in the same run, and state per metric whether
-  each embedding scored higher, lower or not separably from that baseline.
+description: Score one or more single-cell embeddings stored in an h5ad (obsm) against cell-type labels and batch with scIB-style metrics, compute a PCA baseline from the same cells' raw counts in the same run, and state per metric whether each embedding scored higher, lower or not separably from that baseline.
 license: MIT
 metadata:
   version: "0.1.0"

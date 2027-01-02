@@ -1,13 +1,6 @@
 ---
 name: reviewing-ai-papers
-description: >-
-  Analyzes an AI/ML publication — paper, preprint, article, technical blog
-  post — and extracts what an enterprise AI engineer should do about it. Use
-  when someone supplies a URL or document on RAG, embeddings, fine-tuning,
-  prompt engineering, agents, or LLM deployment and asks "review this
-  paper", "what do you make of this", "is this worth adopting", or
-  "summarise the method and its limits". The subject matter must itself be
-  machine learning.
+description: Analyzes an AI/ML publication — paper, preprint, article, technical blog post — and extracts what an enterprise AI engineer should do about it. Use when someone supplies a URL or document on RAG, embeddings, fine-tuning, prompt engineering, agents, or LLM deployment and asks "review this paper", "what do you make of this", "is this worth adopting", or "summarise the method and its limits". The subject matter must itself be machine learning.
 metadata:
   version: 0.4.0
 ---

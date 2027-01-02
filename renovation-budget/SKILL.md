@@ -1,8 +1,6 @@
 ---
 name: renovation-budget
-description: |
-  Build renovation budgets with line items and contingency.
-  TRIGGERS - Use when user needs help with renovation-budget related tasks.
+description: Build renovation budgets with line items and contingency. TRIGGERS - Use when user needs help with renovation-budget related tasks.
 category: Real Estate
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: Python分析器
+name: python-analyzer
 description: "当进行Python代码审查、性能优化、类型安全检查或测试策略规划时，分析Python代码质量和最佳实践。"
 license: MIT
 ---

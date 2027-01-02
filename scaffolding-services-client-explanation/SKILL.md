@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-client-explanation
-description: |
-  Explain complex scaffolder matters to construction companies and property owners in plain, honest language.
-  TRIGGERS - Use when a scaffolder needs a client explanation & communication guide for construction companies and property owners in construction sites and buildings.
+description: Explain complex scaffolder matters to construction companies and property owners in plain, honest language. TRIGGERS - Use when a scaffolder needs a client explanation & communication guide for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

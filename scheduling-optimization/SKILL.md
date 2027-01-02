@@ -1,8 +1,6 @@
 ---
 name: scheduling-optimization
-description: |
-  Optimize scheduling with algorithms.
-  TRIGGERS - Use when user needs help with scheduling-optimization related tasks.
+description: Optimize scheduling with algorithms. TRIGGERS - Use when user needs help with scheduling-optimization related tasks.
 category: Operations
 version: 1.0
 ---

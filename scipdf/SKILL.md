@@ -1,10 +1,6 @@
 ---
 name: scipdf
-description: >
-  Download academic paper PDFs via scipdf MCP (or CLI). Workflow: resolve DOI
-  (Crossref/OpenAlex) → download_paper(s) → return local paths + citations.
-  Triggers: /scipdf, 下载论文, 找论文, 全文, PDF, download paper, bibliography,
-  文献, DOI batch, bib/ris import.
+description: "Download academic paper PDFs via scipdf MCP (or CLI). Workflow: resolve DOI (Crossref/OpenAlex) → download_paper(s) → return local paths + citations. Triggers: /scipdf, 下载论文, 找论文, 全文, PDF, download paper, bibliography, 文献, DOI batch, bib/ris import."
 metadata:
   short-description: "DOI → scipdf MCP → local PDF path + citation"
 ---

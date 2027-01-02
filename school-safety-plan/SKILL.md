@@ -1,8 +1,6 @@
 ---
 name: school-safety-plan
-description: |
-  Design school safety plans.
-  TRIGGERS - Use when user needs help with school-safety-plan related tasks.
+description: Design school safety plans. TRIGGERS - Use when user needs help with school-safety-plan related tasks.
 category: Education
 version: 1.0
 ---

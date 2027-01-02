@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-compliance-checklist
-description: |
-  Check work in construction sites and buildings against the laws, standards and codes that govern a scaffolder.
-  TRIGGERS - Use when a scaffolder needs a compliance & standards checklist for construction companies and property owners in construction sites and buildings.
+description: Check work in construction sites and buildings against the laws, standards and codes that govern a scaffolder. TRIGGERS - Use when a scaffolder needs a compliance & standards checklist for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

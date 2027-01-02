@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-compliance-checklist
-description: |
-  Check work in a secondary school mathematics department against the laws, standards and codes that govern a secondary mathematics teacher.
-  TRIGGERS - Use when a secondary mathematics teacher needs a compliance & standards checklist for secondary school students and their parents in a secondary school mathematics department.
+description: Check work in a secondary school mathematics department against the laws, standards and codes that govern a secondary mathematics teacher. TRIGGERS - Use when a secondary mathematics teacher needs a compliance & standards checklist for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: rental-property-analysis
-description: |
-  Analyze rental properties for cash flow and returns.
-  TRIGGERS - Use when user needs help with rental-property-analysis related tasks.
+description: Analyze rental properties for cash flow and returns. TRIGGERS - Use when user needs help with rental-property-analysis related tasks.
 category: Real Estate
 version: 1.0
 ---

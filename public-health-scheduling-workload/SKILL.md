@@ -1,8 +1,6 @@
 ---
 name: public-health-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a public health practitioner in public health departments and community settings.
-  TRIGGERS - Use when a public health practitioner needs a scheduling & workload management for populations, communities and partner organisations in public health departments and community settings.
+description: Plan schedules, caseloads and turnaround times for a public health practitioner in public health departments and community settings. TRIGGERS - Use when a public health practitioner needs a scheduling & workload management for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

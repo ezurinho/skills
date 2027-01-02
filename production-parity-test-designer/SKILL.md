@@ -1,13 +1,6 @@
 ---
 name: production-parity-test-designer
-description: |
-  本番と同じ失敗を本番前に検出するためのテスト階層設計スキル。
-  DB方言差、実依存関係、永続化確認、timezone差、packaging整合性、
-  adversarial regressionをunit/integration/e2e/smoke/packagingに
-  適切に割り振り、PR CIで最低限の本番同等性を保証する。
-  Use when designing production-parity tests, closing test blind spots,
-  building smoke suites for real dependencies, verifying persistence
-  beyond UI success, or creating adversarial regression backlogs.
+description: 本番と同じ失敗を本番前に検出するためのテスト階層設計スキル。 DB方言差、実依存関係、永続化確認、timezone差、packaging整合性、 adversarial regressionをunit/integration/e2e/smoke/packagingに 適切に割り振り、PR CIで最低限の本番同等性を保証する。 Use when designing production-parity tests, closing test blind spots, building smoke suites for real dependencies, verifying persistence beyond UI success, or creating adversarial regression backlogs.
 ---
 
 # Production Parity Test Designer

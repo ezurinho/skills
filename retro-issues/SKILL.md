@@ -1,10 +1,6 @@
 ---
 name: retro-issues
-description: >
-  Use when mapping an existing git repository's history to GitHub epics and
-  issues — user says "map our history to issues", "retrospectively create
-  issues", "backfill GitHub from git log", or invokes /retro-issues.
-  One-off, on-demand only. Never auto-triggered.
+description: Use when mapping an existing git repository's history to GitHub epics and issues — user says "map our history to issues", "retrospectively create issues", "backfill GitHub from git log", or invokes /retro-issues. One-off, on-demand only. Never auto-triggered.
 ---
 
 # Retro Issues

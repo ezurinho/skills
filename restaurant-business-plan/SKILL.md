@@ -1,8 +1,6 @@
 ---
 name: restaurant-business-plan
-description: |
-  Create restaurant business plans with financials.
-  TRIGGERS - Use when user needs help with restaurant-business-plan related tasks.
+description: Create restaurant business plans with financials. TRIGGERS - Use when user needs help with restaurant-business-plan related tasks.
 category: Food & Beverage
 version: 1.0
 ---

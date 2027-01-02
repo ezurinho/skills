@@ -1,8 +1,6 @@
 ---
 name: recipe-standardizer
-description: |
-  Standardize recipes with portions, costs, and procedures.
-  TRIGGERS - Use when user needs help with recipe-standardizer related tasks.
+description: Standardize recipes with portions, costs, and procedures. TRIGGERS - Use when user needs help with recipe-standardizer related tasks.
 category: Food & Beverage
 version: 1.0
 ---

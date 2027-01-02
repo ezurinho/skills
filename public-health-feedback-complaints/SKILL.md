@@ -1,8 +1,6 @@
 ---
 name: public-health-feedback-complaints
-description: |
-  Collect feedback from populations, communities and partner organisations and handle complaints fairly and visibly.
-  TRIGGERS - Use when a public health practitioner needs a feedback & complaints handling for populations, communities and partner organisations in public health departments and community settings.
+description: Collect feedback from populations, communities and partner organisations and handle complaints fairly and visibly. TRIGGERS - Use when a public health practitioner needs a feedback & complaints handling for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

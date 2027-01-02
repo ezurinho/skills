@@ -1,5 +1,5 @@
 ---
-name: "settlement-demand-package"
+name: settlement-demand-package-elijah-stone
 description: "Drafts Texas pre-suit demands and the evidence package behind them: Stowers policy-limits demands on third-party injury and death claims, and Insurance Code Chapter 542A notices that double as first-party demands, with deadlines, releases, lien disclosure and proof of delivery. Use when a demand, pre-suit notice or settlement package is drafted, priced, sent, or attacked as defective. Does not plead the lawsuit; use texas-civil-litigation for that."
 license: "cc-by-4.0"
 metadata:

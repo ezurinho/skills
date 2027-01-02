@@ -1,8 +1,6 @@
 ---
 name: service-agreement-template
-description: |
-  Create service agreement templates.
-  TRIGGERS - Use when user needs help with service-agreement-template related tasks.
+description: Create service agreement templates. TRIGGERS - Use when user needs help with service-agreement-template related tasks.
 category: Legal
 version: 1.0
 ---

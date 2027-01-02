@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a respiratory therapist.
-  TRIGGERS - Use when a respiratory therapist needs a ethics & professional standards for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Apply the ethical codes and professional standards that govern a respiratory therapist. TRIGGERS - Use when a respiratory therapist needs a ethics & professional standards for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

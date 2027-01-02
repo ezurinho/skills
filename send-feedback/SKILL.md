@@ -1,7 +1,6 @@
 ---
 name: send-feedback
-description: >-
-  Use when the user asks to send feedback, report a problem, or describe a failed Famulus workflow to its maintainer. Do not use for ordinary email or for reviewing document content.
+description: Use when the user asks to send feedback, report a problem, or describe a failed Famulus workflow to its maintainer. Do not use for ordinary email or for reviewing document content.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

@@ -1,10 +1,6 @@
 ---
 name: project-blueprint
-description: >
-  Generate complete project setup recipes combining Vibery templates, MCPs, and configurations.
-  Outputs: Install commands, CLAUDE.md, folder structure, workflow setup.
-  Use when starting new projects or adding major features to existing ones.
-  Triggers: start new project, setup project, project blueprint, /blueprint
+description: "Generate complete project setup recipes combining Vibery templates, MCPs, and configurations. Outputs: Install commands, CLAUDE.md, folder structure, workflow setup. Use when starting new projects or adding major features to existing ones. Triggers: start new project, setup project, project blueprint, /blueprint"
 ---
 
 # Project Blueprint

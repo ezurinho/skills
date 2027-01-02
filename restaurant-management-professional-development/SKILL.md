@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising restaurant manager.
-  TRIGGERS - Use when a restaurant manager needs a continuing professional development plan for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Plan and evidence continuing professional development for a practising restaurant manager. TRIGGERS - Use when a restaurant manager needs a continuing professional development plan for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

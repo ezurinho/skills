@@ -1,14 +1,6 @@
 ---
 name: rladies-branded-assets
-description: >-
-  Produce RLadies+ visual assets from the official templates — chapter
-  logos and hex stickers, social-media graphics, slide decks, and documents. Use this
-  when someone wants to make or customise an RLadies+ logo, hex sticker, Canva social
-  graphic, event flyer, Google Slides / PowerPoint deck, or branded document, or asks
-  how to fill the R+ submark with a photo, recolour it, or where the templates live.
-  Builds on rladies-brand for the colours, fonts, logo-integrity and accessibility
-  rules. Source: guide.rladies.org branding (canva-logo, affinity-logo, hex-logos,
-  canva-social-media, slidedeck-templates, chapter-branding).
+description: "Produce RLadies+ visual assets from the official templates — chapter logos and hex stickers, social-media graphics, slide decks, and documents. Use this when someone wants to make or customise an RLadies+ logo, hex sticker, Canva social graphic, event flyer, Google Slides / PowerPoint deck, or branded document, or asks how to fill the R+ submark with a photo, recolour it, or where the templates live. Builds on rladies-brand for the colours, fonts, logo-integrity and accessibility rules. Source: guide.rladies.org branding (canva-logo, affinity-logo, hex-logos, canva-social-media, slidedeck-templates, chapter-branding)."
 ---
 
 # Making RLadies+ Branded Assets

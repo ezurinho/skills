@@ -1,5 +1,5 @@
 ---
-name: SEC-046-secure-sdlc-integrator
+name: secure-sdlc-integrator
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

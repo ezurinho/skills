@@ -1,8 +1,6 @@
 ---
 name: public-safety-technology
-description: |
-  Plan public safety technology.
-  TRIGGERS - Use when user needs help with public-safety-technology related tasks.
+description: Plan public safety technology. TRIGGERS - Use when user needs help with public-safety-technology related tasks.
 category: Government
 version: 1.0
 ---

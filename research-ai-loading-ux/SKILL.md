@@ -1,9 +1,6 @@
 ---
 name: research-ai-loading-ux
-description: >-
-  Designs and implements trustworthy loading UX for XingAI AI/search flows.
-  Use when a feature waits on AI, search, API polling, background jobs,
-  indexing, scraping, report/email/PDF generation, RAG, or long-running agents.
+description: Designs and implements trustworthy loading UX for XingAI AI/search flows. Use when a feature waits on AI, search, API polling, background jobs, indexing, scraping, report/email/PDF generation, RAG, or long-running agents.
 ---
 
 # Research AI Loading UX

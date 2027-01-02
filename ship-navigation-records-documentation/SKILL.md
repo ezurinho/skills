@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with ship owners, crews and port authorities.
-  TRIGGERS - Use when a ship's navigation officer needs a records & documentation for ship owners, crews and port authorities in ships' bridges.
+description: Create and maintain accurate, auditable records for work with ship owners, crews and port authorities. TRIGGERS - Use when a ship's navigation officer needs a records & documentation for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: sales-multi-threading
-description: |
-  Design multi-threading strategies.
-  TRIGGERS - Use when user needs help with sales-multi-threading related tasks.
+description: Design multi-threading strategies. TRIGGERS - Use when user needs help with sales-multi-threading related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

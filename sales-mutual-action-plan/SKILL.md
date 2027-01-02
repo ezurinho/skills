@@ -1,8 +1,6 @@
 ---
 name: sales-mutual-action-plan
-description: |
-  Create mutual action plans for complex sales.
-  TRIGGERS - Use when user needs help with sales-mutual-action-plan related tasks.
+description: Create mutual action plans for complex sales. TRIGGERS - Use when user needs help with sales-mutual-action-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

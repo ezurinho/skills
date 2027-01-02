@@ -1,8 +1,6 @@
 ---
 name: radiography-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a diagnostic radiographer.
-  TRIGGERS - Use when a diagnostic radiographer needs a metrics & outcomes review for patients attending for medical imaging in an imaging department.
+description: Track, interpret and act on the outcome metrics that matter for a diagnostic radiographer. TRIGGERS - Use when a diagnostic radiographer needs a metrics & outcomes review for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

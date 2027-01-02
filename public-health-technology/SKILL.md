@@ -1,8 +1,6 @@
 ---
 name: public-health-technology
-description: |
-  Plan public health technology.
-  TRIGGERS - Use when user needs help with public-health-technology related tasks.
+description: Plan public health technology. TRIGGERS - Use when user needs help with public-health-technology related tasks.
 category: Government
 version: 1.0
 ---

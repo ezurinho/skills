@@ -1,8 +1,6 @@
 ---
 name: quality-control-plan
-description: |
-  Design quality control plans with inspection criteria.
-  TRIGGERS - Use when user needs help with quality-control-plan related tasks.
+description: Design quality control plans with inspection criteria. TRIGGERS - Use when user needs help with quality-control-plan related tasks.
 category: Manufacturing
 version: 1.0
 ---

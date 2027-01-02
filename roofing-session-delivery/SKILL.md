@@ -1,8 +1,6 @@
 ---
 name: roofing-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for homeowners, builders and property managers in rooftops and construction sites.
-  TRIGGERS - Use when a roofer needs a session delivery guide for homeowners, builders and property managers in rooftops and construction sites.
+description: Prepare for and deliver a professional session or appointment for homeowners, builders and property managers in rooftops and construction sites. TRIGGERS - Use when a roofer needs a session delivery guide for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

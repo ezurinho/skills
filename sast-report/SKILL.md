@@ -1,11 +1,6 @@
 ---
 name: sast-report
-description: >-
-  Consolidate all SAST vulnerability results from the sast/ folder into a single
-  final report ranked by severity and confidentiality impact. Reads all
-  *-results.md files and produces sast/final-report.md. Run after all
-  vulnerability detection skills complete. Use when asked to generate a final
-  report, consolidate findings, or summarize security results.
+description: Consolidate all SAST vulnerability results from the sast/ folder into a single final report ranked by severity and confidentiality impact. Reads all *-results.md files and produces sast/final-report.md. Run after all vulnerability detection skills complete. Use when asked to generate a final report, consolidate findings, or summarize security results.
 ---
 
 # Final Security Report Generation

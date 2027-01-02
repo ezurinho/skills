@@ -1,13 +1,6 @@
 ---
-name: monte-carlo-reinforce-agent
-description: |
-  Reinforces an AI agent by turning Monte Carlo's reinforcement loop diagnosis into fixes. Reads an
-  agent's report, or one issue handed over from Monte Carlo, proposes a fix and, with the user's
-  approval at each step, opens a pull request or, for a Snowflake Cortex agent, commits a new agent
-  version, then marks the issue fixed. Activates on "fix my agent", "reinforce my agent", an agent
-  health issue link. Not for one agent alert or trace (monte-carlo-troubleshoot-agent-traces),
-  agent monitors (monte-carlo-monitoring-advisor), or instrumenting an agent
-  (monte-carlo-instrument-agent).
+name: reinforce-agent
+description: Reinforces an AI agent by turning Monte Carlo's reinforcement loop diagnosis into fixes. Reads an agent's report, or one issue handed over from Monte Carlo, proposes a fix and, with the user's approval at each step, opens a pull request or, for a Snowflake Cortex agent, commits a new agent version, then marks the issue fixed. Activates on "fix my agent", "reinforce my agent", an agent health issue link. Not for one agent alert or trace (monte-carlo-troubleshoot-agent-traces), agent monitors (monte-carlo-monitoring-advisor), or instrumenting an agent (monte-carlo-instrument-agent).
 when_to_use: |
   Use when the user wants to act on an AI agent's diagnosed health problems and land fixes:
   "fix my agent", "reinforce my agent", "what should I fix in <agent>", "help me fix this issue

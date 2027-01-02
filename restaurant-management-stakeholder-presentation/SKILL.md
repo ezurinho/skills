@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-stakeholder-presentation
-description: |
-  Present restaurant manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a restaurant manager needs a stakeholder presentation for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Present restaurant manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a restaurant manager needs a stakeholder presentation for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

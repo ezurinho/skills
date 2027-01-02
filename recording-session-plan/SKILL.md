@@ -1,8 +1,6 @@
 ---
 name: recording-session-plan
-description: |
-  Plan recording sessions with scheduling and setup.
-  TRIGGERS - Use when user needs help with recording-session-plan related tasks.
+description: Plan recording sessions with scheduling and setup. TRIGGERS - Use when user needs help with recording-session-plan related tasks.
 category: Music & Audio
 version: 1.0
 ---

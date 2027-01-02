@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a scaffolder meets in construction sites and buildings.
-  TRIGGERS - Use when a scaffolder needs a troubleshooting & problem solving for construction companies and property owners in construction sites and buildings.
+description: Diagnose and resolve common problems a scaffolder meets in construction sites and buildings. TRIGGERS - Use when a scaffolder needs a troubleshooting & problem solving for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

@@ -1,14 +1,6 @@
 ---
 name: python-clean-architecture
-description: >-
-  Where Python backend code goes and how its layers may depend on each other, following
-  the cleancut standard: business modules with one facade, ports, use cases and a pure
-  domain, plus persistence, integrations, platform, injector composition and delivery
-  outside them. Use before adding or changing business behaviour (a workflow, endpoint,
-  job, command or rule), when deciding where a new file belongs, when wiring adapters, when
-  fixing a `cleancut check` finding, when bootstrapping a service or adopting cleancut in a
-  repository, and when reviewing a module or diff for boundary, transaction or tenant-scope
-  problems. Not for frontend work, copy or config tweaks, or test-only changes.
+description: "Where Python backend code goes and how its layers may depend on each other, following the cleancut standard: business modules with one facade, ports, use cases and a pure domain, plus persistence, integrations, platform, injector composition and delivery outside them. Use before adding or changing business behaviour (a workflow, endpoint, job, command or rule), when deciding where a new file belongs, when wiring adapters, when fixing a `cleancut check` finding, when bootstrapping a service or adopting cleancut in a repository, and when reviewing a module or diff for boundary, transaction or tenant-scope problems. Not for frontend work, copy or config tweaks, or test-only changes."
 ---
 
 # Python clean architecture

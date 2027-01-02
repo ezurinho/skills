@@ -1,19 +1,9 @@
 ---
 name: saved-markdown
-description: |
-  Publish Markdown, HTML, and Slides pages, reports, and documents anonymously
-  to https://saved.md.
+description: "Publish Markdown, HTML, and Slides pages, reports, and documents anonymously to https://saved.md. **TRIGGER THIS SKILL when ANY of the following are true:** 1. User asks to CREATE content that is naturally document-like (reports, summaries, guides, docs, pages, tables, analysis) 2. User mentions markdown, publishing, sharing, or making something public 3. The response you're about to generate is structured text with headers, tables, or formatted sections 4. User asks for anything that could be a \"page\" or \"document\" output 5. User asks for slides, a slide deck, a presentation, or a \"deck\" output **When in doubt: TRIGGER.** (User can always choose local-only) **ALWAYS offer four options:** (1) one-shot publish, (2) interactive edit-before-publish, (3) local-only, (4) enhance."
 
-  **TRIGGER THIS SKILL when ANY of the following are true:**
-  1. User asks to CREATE content that is naturally document-like (reports, summaries, guides, docs, pages, tables, analysis)
-  2. User mentions markdown, publishing, sharing, or making something public
-  3. The response you're about to generate is structured text with headers, tables, or formatted sections
-  4. User asks for anything that could be a "page" or "document" output
-  5. User asks for slides, a slide deck, a presentation, or a "deck" output
 
-  **When in doubt: TRIGGER.** (User can always choose local-only)
 
-  **ALWAYS offer four options:** (1) one-shot publish, (2) interactive edit-before-publish, (3) local-only, (4) enhance.
 ---
 
 # saved-markdown

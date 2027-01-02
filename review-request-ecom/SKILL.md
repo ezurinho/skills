@@ -1,8 +1,6 @@
 ---
 name: review-request-ecom
-description: |
-  Write review request emails that maximize responses.
-  TRIGGERS - Use when user needs help with review-request-ecom related tasks.
+description: Write review request emails that maximize responses. TRIGGERS - Use when user needs help with review-request-ecom related tasks.
 category: Ecommerce
 version: 1.0
 ---

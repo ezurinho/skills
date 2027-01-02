@@ -1,8 +1,6 @@
 ---
 name: refinancing-analysis
-description: |
-  Analyze refinancing options.
-  TRIGGERS - Use when user needs help with refinancing-analysis related tasks.
+description: Analyze refinancing options. TRIGGERS - Use when user needs help with refinancing-analysis related tasks.
 category: Personal Finance
 version: 1.0
 ---

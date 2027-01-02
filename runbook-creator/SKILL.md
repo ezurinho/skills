@@ -1,8 +1,6 @@
 ---
 name: runbook-creator
-description: |
-  Create operational runbooks with step-by-step procedures.
-  TRIGGERS - Use when user needs help with runbook-creator related tasks.
+description: Create operational runbooks with step-by-step procedures. TRIGGERS - Use when user needs help with runbook-creator related tasks.
 category: AI & Automation
 version: 1.0
 ---

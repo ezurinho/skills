@@ -1,5 +1,5 @@
 ---
-name: acontext-installer
+name: public
 version: 1.0.0
 description: Install Acontext, Login & Init Acontext Project, Add Skill Memory to Agent.
 keywords:

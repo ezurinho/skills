@@ -1,8 +1,6 @@
 ---
 name: sales-closing-strategy
-description: |
-  Design sales closing strategies with techniques.
-  TRIGGERS - Use when user needs help with sales-closing-strategy related tasks.
+description: Design sales closing strategies with techniques. TRIGGERS - Use when user needs help with sales-closing-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

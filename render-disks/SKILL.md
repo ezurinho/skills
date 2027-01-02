@@ -1,15 +1,6 @@
 ---
 name: render-disks
-description: >-
-  Attaches and manages persistent disks on Render services—mount paths, sizing,
-  snapshots, file transfers, and single-instance constraints. Use when the user
-  needs persistent storage, file uploads, a custom database on disk, CMS media
-  storage, or needs to understand why their service can't scale horizontally
-  or use zero-downtime deploys.
-  Trigger terms: persistent disk, disk, storage, mount path, sizeGB, SSD,
-  file uploads, snapshots, disk restore, ephemeral filesystem.
-  Don't use for Render Postgres or Key Value storage (use render-postgres or
-  render-keyvalue) or for object storage such as S3.
+description: "Attaches and manages persistent disks on Render services—mount paths, sizing, snapshots, file transfers, and single-instance constraints. Use when the user needs persistent storage, file uploads, a custom database on disk, CMS media storage, or needs to understand why their service can't scale horizontally or use zero-downtime deploys. Trigger terms: persistent disk, disk, storage, mount path, sizeGB, SSD, file uploads, snapshots, disk restore, ephemeral filesystem. Don't use for Render Postgres or Key Value storage (use render-postgres or render-keyvalue) or for object storage such as S3."
 license: MIT
 compatibility: Render paid web services, private services, and background workers
 metadata:

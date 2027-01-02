@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
-  TRIGGERS - Use when a respiratory therapist needs a session delivery guide for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Prepare for and deliver a professional session or appointment for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics. TRIGGERS - Use when a respiratory therapist needs a session delivery guide for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

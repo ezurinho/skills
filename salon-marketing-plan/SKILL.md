@@ -1,8 +1,6 @@
 ---
 name: salon-marketing-plan
-description: |
-  Create marketing plans for salons and spas.
-  TRIGGERS - Use when user needs help with salon-marketing-plan related tasks.
+description: Create marketing plans for salons and spas. TRIGGERS - Use when user needs help with salon-marketing-plan related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

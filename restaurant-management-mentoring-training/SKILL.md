@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe restaurant manager practice.
-  TRIGGERS - Use when a restaurant manager needs a mentoring & training junior staff for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Train and mentor junior colleagues toward competent, safe restaurant manager practice. TRIGGERS - Use when a restaurant manager needs a mentoring & training junior staff for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

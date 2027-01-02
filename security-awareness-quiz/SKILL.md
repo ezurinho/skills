@@ -1,5 +1,5 @@
 ---
-name: SEC-091-security-awareness-quiz
+name: security-awareness-quiz
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

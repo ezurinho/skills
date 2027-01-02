@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-new-client-onboarding
-description: |
-  Onboard secondary school students and their parents smoothly into a secondary mathematics teacher's service in a secondary school mathematics department.
-  TRIGGERS - Use when a secondary mathematics teacher needs a new client onboarding pack for secondary school students and their parents in a secondary school mathematics department.
+description: Onboard secondary school students and their parents smoothly into a secondary mathematics teacher's service in a secondary school mathematics department. TRIGGERS - Use when a secondary mathematics teacher needs a new client onboarding pack for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

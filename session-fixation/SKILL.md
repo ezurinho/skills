@@ -1,11 +1,6 @@
 ---
 name: session-fixation
-description: >
-  Detect and exploit session fixation (WSTG-SESS-01, WSTG-SESS-03) and session exposure
-  (WSTG-SESS-04) by testing whether the server issues a new session token post-authentication,
-  whether pre-login tokens remain valid after login, and whether session IDs are transmitted over
-  HTTP or included in GET parameters. Analyze token randomness via Burp Sequencer. Test JSESSIONID,
-  ASP.NET Forms Auth cookies. Tools: OWASP ZAP, Burp Suite Repeater/Sequencer, JHijack.
+description: "Detect and exploit session fixation (WSTG-SESS-01, WSTG-SESS-03) and session exposure (WSTG-SESS-04) by testing whether the server issues a new session token post-authentication, whether pre-login tokens remain valid after login, and whether session IDs are transmitted over HTTP or included in GET parameters. Analyze token randomness via Burp Sequencer. Test JSESSIONID, ASP.NET Forms Auth cookies. Tools: OWASP ZAP, Burp Suite Repeater/Sequencer, JHijack."
 license: MIT
 compatibility: Designed for Claude Code. Requires Burp Suite or OWASP ZAP.
 metadata:

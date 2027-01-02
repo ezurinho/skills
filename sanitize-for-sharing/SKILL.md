@@ -1,13 +1,6 @@
 ---
 name: sanitize-for-sharing
-description: >
-  Prepare an internal skill, prompt, or markdown document for public
-  sharing: strip internal references (company and product names, people,
-  private paths, internal URLs, workspace-specific context) and replace
-  them with generic placeholders, returning a change summary and the
-  sanitized file for human review. A content-rewriting pass only, not a
-  release-assurance gate. Use when preparing any internal document for a
-  public or shared repository, as the first step of a longer release path.
+description: "Prepare an internal skill, prompt, or markdown document for public sharing: strip internal references (company and product names, people, private paths, internal URLs, workspace-specific context) and replace them with generic placeholders, returning a change summary and the sanitized file for human review. A content-rewriting pass only, not a release-assurance gate. Use when preparing any internal document for a public or shared repository, as the first step of a longer release path."
 ---
 
 # Sanitize for Sharing

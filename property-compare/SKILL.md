@@ -1,12 +1,6 @@
 ---
 name: property-compare
-description: |
-  Compare up to 3 UK properties side by side — comparable sales, EPC ratings,
-  rental yields, stamp duty, and a relative ranking. Use when someone shares
-  2 or 3 addresses, postcodes, or Rightmove URLs and asks "which is the better
-  investment?", "compare these properties", "rank these for me", or "which
-  should I buy?". Produces a structured 3-column report with a clear winner.
-  Requires the Property MCP server (property-shared) to be connected.
+description: Compare up to 3 UK properties side by side — comparable sales, EPC ratings, rental yields, stamp duty, and a relative ranking. Use when someone shares 2 or 3 addresses, postcodes, or Rightmove URLs and asks "which is the better investment?", "compare these properties", "rank these for me", or "which should I buy?". Produces a structured 3-column report with a clear winner. Requires the Property MCP server (property-shared) to be connected.
 license: Apache-2.0
 compatibility: Requires the BOUCH property MCP server (property-shared) and Python 3 for post-processing scripts.
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
-  TRIGGERS - Use when a respiratory therapist needs a risk assessment for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Identify, score and control the risks in work for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics. TRIGGERS - Use when a respiratory therapist needs a risk assessment for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

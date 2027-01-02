@@ -1,19 +1,6 @@
 ---
 name: prompt-crafter
-description: >-
-  Write, edit, and review reusable agent prompts: system configuration
-  payloads (CLAUDE.md / AGENTS.md style files, custom instructions) and
-  pasteable chat instructions, for Claude, ChatGPT/Codex, and similar tools.
-  Use when the user asks to author a new prompt payload, make a cross-cutting
-  edit to shared prompt principles, review or audit existing prompts for
-  adherence problems, align prompt variants across tools, or asks how well
-  their agent config files actually work. Also use before handing off a new
-  or substantially changed skill prompt (a SKILL.md or its reference files),
-  and when the user mentions "prompt payload", "shared core", or "per-tool
-  tail". Not for scaffolding AGENTS.md files or syncing managed workflow
-  sections (the agent-setup skill's job), not for one-off conversational
-  prompts, and not for API-level prompt engineering (tool schemas,
-  application system prompts).
+description: "Write, edit, and review reusable agent prompts: system configuration payloads (CLAUDE.md / AGENTS.md style files, custom instructions) and pasteable chat instructions, for Claude, ChatGPT/Codex, and similar tools. Use when the user asks to author a new prompt payload, make a cross-cutting edit to shared prompt principles, review or audit existing prompts for adherence problems, align prompt variants across tools, or asks how well their agent config files actually work. Also use before handing off a new or substantially changed skill prompt (a SKILL.md or its reference files), and when the user mentions \"prompt payload\", \"shared core\", or \"per-tool tail\". Not for scaffolding AGENTS.md files or syncing managed workflow sections (the agent-setup skill's job), not for one-off conversational prompts, and not for API-level prompt engineering (tool schemas, application system prompts)."
 ---
 
 # Prompt Crafter

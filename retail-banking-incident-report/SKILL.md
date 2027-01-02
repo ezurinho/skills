@@ -1,8 +1,6 @@
 ---
 name: retail-banking-incident-report
-description: |
-  Respond to, record and learn from incidents involving personal banking customers in bank branches and contact centres.
-  TRIGGERS - Use when a retail banking adviser needs a incident reporting & response for personal banking customers in bank branches and contact centres.
+description: Respond to, record and learn from incidents involving personal banking customers in bank branches and contact centres. TRIGGERS - Use when a retail banking adviser needs a incident reporting & response for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

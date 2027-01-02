@@ -1,8 +1,6 @@
 ---
 name: seqtk-downsample
-description: >-
-  Randomly downsample FASTQ files to N reads or a fraction with `seqtk sample`,
-  single-end or paired-end, fixed seed (default 12345), gzip in and out.
+description: Randomly downsample FASTQ files to N reads or a fraction with `seqtk sample`, single-end or paired-end, fixed seed (default 12345), gzip in and out.
 license: MIT
 metadata:
   version: "0.1.0"

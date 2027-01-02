@@ -1,8 +1,6 @@
 ---
 name: search-implementation
-description: |
-  Implement search with indexing, ranking, and UI.
-  TRIGGERS - Use when user needs help with search-implementation related tasks.
+description: Implement search with indexing, ranking, and UI. TRIGGERS - Use when user needs help with search-implementation related tasks.
 category: Development
 version: 1.0
 ---

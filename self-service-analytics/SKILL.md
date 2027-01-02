@@ -1,8 +1,6 @@
 ---
 name: self-service-analytics
-description: |
-  Design self-service analytics platforms.
-  TRIGGERS - Use when user needs help with self-service-analytics related tasks.
+description: Design self-service analytics platforms. TRIGGERS - Use when user needs help with self-service-analytics related tasks.
 category: Data & Analytics
 version: 1.0
 ---

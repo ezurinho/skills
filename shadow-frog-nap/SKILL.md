@@ -1,14 +1,6 @@
 ---
 name: shadow-frog-nap
-description: >-
-  Generate grounded software feature-task briefs with a small, bounded
-  ideation budget instead of implementing every idea. Read focused source
-  and optional shadow/dream evidence, grow or resume a persistent proposal
-  tree, and obtain independent shortlist judgments. Run only decision-changing
-  probes of existing behavior. Use mode=coherent to connect each child to
-  its parent's findings or design while encouraging diverse siblings.
-  Use for lightweight ideation, nap runs, or preparing SWE implementation
-  tasks; use shadow-frog-dream for full implementation-backed experiments.
+description: Generate grounded software feature-task briefs with a small, bounded ideation budget instead of implementing every idea. Read focused source and optional shadow/dream evidence, grow or resume a persistent proposal tree, and obtain independent shortlist judgments. Run only decision-changing probes of existing behavior. Use mode=coherent to connect each child to its parent's findings or design while encouraging diverse siblings. Use for lightweight ideation, nap runs, or preparing SWE implementation tasks; use shadow-frog-dream for full implementation-backed experiments.
 scripts:
   - nap.py
 ---

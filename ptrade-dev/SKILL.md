@@ -1,14 +1,7 @@
 ---
 name: ptrade-dev
 version: 1.0.0
-description: |
-  PTrade/SimTradeLab strategy development guardrails. Auto-loads PTrade API reference,
-  enforces platform constraints (no f-string, no import io/sys), validates lifecycle
-  function usage, and prevents common API misuse. Use when writing, editing, or reviewing
-  any PTrade strategy code or SimTradeLab backtest code.
-  TRIGGER: when editing files in strategies/, src/simtradelab/ptrade/, or any .py file
-  that imports from simtradelab or uses PTrade API functions (initialize, handle_data,
-  set_universe, get_history, order, etc).
+description: "PTrade/SimTradeLab strategy development guardrails. Auto-loads PTrade API reference, enforces platform constraints (no f-string, no import io/sys), validates lifecycle function usage, and prevents common API misuse. Use when writing, editing, or reviewing any PTrade strategy code or SimTradeLab backtest code. TRIGGER: when editing files in strategies/, src/simtradelab/ptrade/, or any .py file that imports from simtradelab or uses PTrade API functions (initialize, handle_data, set_universe, get_history, order, etc)."
 allowed-tools:
   - Read
   - Edit

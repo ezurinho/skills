@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-client-explanation
-description: |
-  Explain complex ship's navigation officer matters to ship owners, crews and port authorities in plain, honest language.
-  TRIGGERS - Use when a ship's navigation officer needs a client explanation & communication guide for ship owners, crews and port authorities in ships' bridges.
+description: Explain complex ship's navigation officer matters to ship owners, crews and port authorities in plain, honest language. TRIGGERS - Use when a ship's navigation officer needs a client explanation & communication guide for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: search-ux-design
-description: |
-  Design search UX patterns.
-  TRIGGERS - Use when user needs help with search-ux-design related tasks.
+description: Design search UX patterns. TRIGGERS - Use when user needs help with search-ux-design related tasks.
 category: UX Design
 version: 1.0
 ---

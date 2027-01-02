@@ -1,15 +1,6 @@
 ---
 name: senior-engineer-audit
-description: >
-  Act as a senior engineer who just joined an unfamiliar codebase: reverse-engineer the architecture
-  and complete data flow, then surface bad architecture decisions, duplicate logic, performance
-  bottlenecks, scalability risks, and maintainability issues. Delivers a clean architecture breakdown,
-  prioritized critical problem areas, refactoring strategies, and improved production-grade code. Use
-  when the user asks to audit, review, or assess an entire codebase, understand an unfamiliar/inherited
-  project, do a deep code review, find architectural or scalability problems, or "act like a senior
-  engineer" auditing the code. For .NET-specific design-pattern review use dotnet:dotnet-design-pattern-review;
-  for security-focused review use security:security-owasp; for a product roadmap with competitive
-  analysis and a re-runnable findings report in plans/, use common:create-assessment-report.
+description: "Act as a senior engineer who just joined an unfamiliar codebase: reverse-engineer the architecture and complete data flow, then surface bad architecture decisions, duplicate logic, performance bottlenecks, scalability risks, and maintainability issues. Delivers a clean architecture breakdown, prioritized critical problem areas, refactoring strategies, and improved production-grade code. Use when the user asks to audit, review, or assess an entire codebase, understand an unfamiliar/inherited project, do a deep code review, find architectural or scalability problems, or \"act like a senior engineer\" auditing the code. For .NET-specific design-pattern review use dotnet:dotnet-design-pattern-review; for security-focused review use security:security-owasp; for a product roadmap with competitive analysis and a re-runnable findings report in plans/, use common:create-assessment-report."
 ---
 
 # Senior Engineer Audit

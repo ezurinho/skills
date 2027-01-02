@@ -1,13 +1,6 @@
 ---
 name: self-hosted-runner-poisoning
-description: >
-  Use when hunting self-hosted GitHub Actions runner vulnerabilities where fork pull
-  requests can execute on privileged non-ephemeral runners. Trigger on: "self-hosted
-  runner", "runs-on self-hosted", "fork PR workflow", "non-ephemeral runner",
-  "first-time contributor approval", "runner images", "azure-builds runner",
-  "outside collaborator approval", "runs-on matrix", "persistent runner",
-  "Gato GitHub Attack Toolkit", "runner agent", self-hosted CI/CD runner abuse,
-  "git config token", "workflow log deletion", runner C2.
+description: "Use when hunting self-hosted GitHub Actions runner vulnerabilities where fork pull requests can execute on privileged non-ephemeral runners. Trigger on: \"self-hosted runner\", \"runs-on self-hosted\", \"fork PR workflow\", \"non-ephemeral runner\", \"first-time contributor approval\", \"runner images\", \"azure-builds runner\", \"outside collaborator approval\", \"runs-on matrix\", \"persistent runner\", \"Gato GitHub Attack Toolkit\", \"runner agent\", self-hosted CI/CD runner abuse, \"git config token\", \"workflow log deletion\", runner C2."
 license: MIT
 compatibility: Designed for Claude Code. Gato toolkit recommended for enumeration.
 metadata:

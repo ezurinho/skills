@@ -1,11 +1,6 @@
 ---
 name: pw-locator-fixer
-description: >-
-  Scans a Playwright spec or Page Object for brittle locators and rewrites them
-  to resilient ones. Use when an SDET says "fix these locators", "my selectors
-  are flaky", "replace XPath with getByRole", "make these locators resilient",
-  or pastes code full of nth-child/CSS-class/text selectors. Produces a before/
-  after rewrite map plus patched code — the engineer verifies each swap.
+description: Scans a Playwright spec or Page Object for brittle locators and rewrites them to resilient ones. Use when an SDET says "fix these locators", "my selectors are flaky", "replace XPath with getByRole", "make these locators resilient", or pastes code full of nth-child/CSS-class/text selectors. Produces a before/ after rewrite map plus patched code — the engineer verifies each swap.
 license: MIT
 metadata:
   author: TheTestingAcademy

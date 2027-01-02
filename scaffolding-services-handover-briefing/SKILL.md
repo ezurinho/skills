@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-handover-briefing
-description: |
-  Hand over construction companies and property owners or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a scaffolder needs a handover briefing for construction companies and property owners in construction sites and buildings.
+description: Hand over construction companies and property owners or active work to another professional without losing critical detail. TRIGGERS - Use when a scaffolder needs a handover briefing for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

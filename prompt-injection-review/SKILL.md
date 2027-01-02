@@ -1,9 +1,6 @@
 ---
 name: prompt-injection-review
-description: >-
-  Marks untrusted text that tries to override an agent's instructions, hide a
-  command, or push data out. Use when the user asks to check a prompt, a web
-  page, a tool result, or a retrieved document before an agent reads it.
+description: Marks untrusted text that tries to override an agent's instructions, hide a command, or push data out. Use when the user asks to check a prompt, a web page, a tool result, or a retrieved document before an agent reads it.
 license: Apache-2.0
 metadata:
   category: security-compliance

@@ -2,10 +2,7 @@
 name: review-migration
 type: atomic
 license: MIT
-description: >
-  Use when planning or reviewing a production Rails migration.
-  Never mix schema change and backfill. Trigger words: migration, add column,
-  index, backfill, zero-downtime.
+description: "Use when planning or reviewing a production Rails migration. Never mix schema change and backfill. Trigger words: migration, add column, index, backfill, zero-downtime."
 metadata:
   version: 1.0.0
   user-invocable: "true"

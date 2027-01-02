@@ -1,7 +1,6 @@
 ---
 name: runway-core-workflow-a
-description: >-
-  Design a Runway text-to-video job from the current model-discriminated API contract and preserve its asynchronous evidence. Use when implementing direct model generation. Trigger with: "Runway text to video", "choose Runway video model", "submit Runway generation".
+description: "Design a Runway text-to-video job from the current model-discriminated API contract and preserve its asynchronous evidence. Use when implementing direct model generation. Trigger with: \"Runway text to video\", \"choose Runway video model\", \"submit Runway generation\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[prompt-and-output-contract]'

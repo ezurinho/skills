@@ -1,8 +1,6 @@
 ---
 name: saas-pricing-strategy
-description: |
-  Design SaaS pricing strategies.
-  TRIGGERS - Use when user needs help with saas-pricing-strategy related tasks.
+description: Design SaaS pricing strategies. TRIGGERS - Use when user needs help with saas-pricing-strategy related tasks.
 category: SaaS
 version: 1.0
 ---

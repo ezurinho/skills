@@ -1,5 +1,5 @@
 ---
-name: dd-audit-security-investigation
+name: security-investigation
 description: Answer "who did what" security questions from Audit Trail — deletions, config changes, login activity, permission changes, actions from a specific user or IP.
 metadata:
   version: "0.1.0"

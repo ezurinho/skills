@@ -1,8 +1,6 @@
 ---
 name: public-health-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe public health practitioner practice.
-  TRIGGERS - Use when a public health practitioner needs a mentoring & training junior staff for populations, communities and partner organisations in public health departments and community settings.
+description: Train and mentor junior colleagues toward competent, safe public health practitioner practice. TRIGGERS - Use when a public health practitioner needs a mentoring & training junior staff for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

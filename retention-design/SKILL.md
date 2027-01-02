@@ -1,11 +1,6 @@
 ---
 name: retention-design
-description: >
-  Design retention and engagement features using the Hook Model. Use when the user says
-  "improve retention", "reduce churn", "make it habit-forming", "engagement design",
-  "hook model", "trigger action reward", "users aren't coming back", "increase DAU/MAU",
-  or wants to design features that bring users back repeatedly
-  - even if they don't explicitly say "Hook Model".
+description: Design retention and engagement features using the Hook Model. Use when the user says "improve retention", "reduce churn", "make it habit-forming", "engagement design", "hook model", "trigger action reward", "users aren't coming back", "increase DAU/MAU", or wants to design features that bring users back repeatedly - even if they don't explicitly say "Hook Model".
 ---
 
 ## Overview

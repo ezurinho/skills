@@ -1,8 +1,6 @@
 ---
 name: readmission-reduction
-description: |
-  Design readmission reduction programs.
-  TRIGGERS - Use when user needs help with readmission-reduction related tasks.
+description: Design readmission reduction programs. TRIGGERS - Use when user needs help with readmission-reduction related tasks.
 category: Healthcare
 version: 1.0
 ---

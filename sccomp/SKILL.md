@@ -1,5 +1,5 @@
 ---
-name: bioconductor-sccomp
+name: sccomp
 description: A robust and outlier-aware method for testing differential tissue composition from single-cell data. This model can infer changes in tissue composition and heterogeneity, and can produce realistic data simulations based on any existing dataset. This model can also transfer knowledge from a large set of integrated datasets to increase accuracy further.
 when_to_use: Use when: sccomp; Differential expression analysis (sccomp); Single-cell RNA-seq analysis (sccomp). Not for: Requires R ≥ 4.2.0 and Bioconductor ≥ 3.16
 user-invocable: false

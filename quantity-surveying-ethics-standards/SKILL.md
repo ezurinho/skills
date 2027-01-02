@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a quantity surveyor.
-  TRIGGERS - Use when a quantity surveyor needs a ethics & professional standards for developers, contractors and public clients in construction projects and offices.
+description: Apply the ethical codes and professional standards that govern a quantity surveyor. TRIGGERS - Use when a quantity surveyor needs a ethics & professional standards for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

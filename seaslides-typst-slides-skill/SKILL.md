@@ -1,18 +1,6 @@
 ---
 name: seaslides-typst-slides-skill
-description: >
-  AI-driven presentation generation system using Touying/Typst. Converts source documents
-  (PDF/DOCX/URL/Markdown) into high-quality Typst slides through either a multi-role Full Mode
-  workflow or direct existing-theme Quick Mode authoring, and exports to PDF/PNG/PPTX. Use this
-  skill whenever the user
-  wants to create slides, make a presentation, build a deck, convert a PDF/document to slides,
-  turn notes into a presentation, or anything involving Typst/Touying slide generation.
-  Trigger phrases include: "create slides", "make presentation", "generate slides",
-  "convert to slides", "turn into a deck", "keynote", "PPT", "slide deck",
-  "生成PPT", "做幻灯片", "制作演示文稿", "用Typst做演示", "做个汇报", "转成幻灯片",
-  or mentions "seaslides-typst-slides-skill". Even if the user does not explicitly say "slides" or
-  "presentation", use this skill when the intent is clearly to create visual presentation
-  materials from source content.
+description: "AI-driven presentation generation system using Touying/Typst. Converts source documents (PDF/DOCX/URL/Markdown) into high-quality Typst slides through either a multi-role Full Mode workflow or direct existing-theme Quick Mode authoring, and exports to PDF/PNG/PPTX. Use this skill whenever the user wants to create slides, make a presentation, build a deck, convert a PDF/document to slides, turn notes into a presentation, or anything involving Typst/Touying slide generation. Trigger phrases include: \"create slides\", \"make presentation\", \"generate slides\", \"convert to slides\", \"turn into a deck\", \"keynote\", \"PPT\", \"slide deck\", \"生成PPT\", \"做幻灯片\", \"制作演示文稿\", \"用Typst做演示\", \"做个汇报\", \"转成幻灯片\", or mentions \"seaslides-typst-slides-skill\". Even if the user does not explicitly say \"slides\" or \"presentation\", use this skill when the intent is clearly to create visual presentation materials from source content."
 ---
 
 # SeaSlides Typst Slides Skill

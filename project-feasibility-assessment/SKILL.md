@@ -1,5 +1,5 @@
 ---
-name: 项目可行性评估与问题分解
+name: project-feasibility-assessment
 description: 当开始寻找解决方案之前、起草项目建议书时或评估是否接受项目时使用。通过系统化评估避免后期资源不足或不可行导致的危机。
 ---
 

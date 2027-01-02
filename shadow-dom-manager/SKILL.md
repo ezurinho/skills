@@ -1,5 +1,5 @@
 ---
-name: WEB-096-shadow-dom-manager
+name: shadow-dom-manager
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

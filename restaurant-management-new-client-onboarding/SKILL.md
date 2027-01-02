@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-new-client-onboarding
-description: |
-  Onboard diners, kitchen and front-of-house teams smoothly into a restaurant manager's service in restaurants and cafes.
-  TRIGGERS - Use when a restaurant manager needs a new client onboarding pack for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Onboard diners, kitchen and front-of-house teams smoothly into a restaurant manager's service in restaurants and cafes. TRIGGERS - Use when a restaurant manager needs a new client onboarding pack for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

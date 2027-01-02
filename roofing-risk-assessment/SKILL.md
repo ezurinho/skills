@@ -1,8 +1,6 @@
 ---
 name: roofing-risk-assessment
-description: |
-  Identify, score and control the risks in work for homeowners, builders and property managers in rooftops and construction sites.
-  TRIGGERS - Use when a roofer needs a risk assessment for homeowners, builders and property managers in rooftops and construction sites.
+description: Identify, score and control the risks in work for homeowners, builders and property managers in rooftops and construction sites. TRIGGERS - Use when a roofer needs a risk assessment for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

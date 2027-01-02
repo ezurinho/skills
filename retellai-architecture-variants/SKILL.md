@@ -1,9 +1,6 @@
 ---
 name: retellai-architecture-variants
-description: "Retell AI architecture variants \u2014 AI voice agent and phone call\
-  \ automation.\nUse when working with Retell AI for voice agents, phone calls, or\
-  \ telephony.\nTrigger with phrases like \"retell architecture variants\", \"retellai-architecture-variants\"\
-  , \"voice agent\".\n"
+description: "\"Retell AI architecture variants \\u2014 AI voice agent and phone call\\ \\ automation.\\nUse when working with Retell AI for voice agents, phone calls, or\\ \\ telephony.\\nTrigger with phrases like \\\"retell architecture variants\\\", \\\"retellai-architecture-variants\\\"\\ , \\\"voice agent\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.10.0
 license: MIT

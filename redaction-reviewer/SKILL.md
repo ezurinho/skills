@@ -1,12 +1,7 @@
 ---
 disable-model-invocation: true
 name: redaction-reviewer
-description: >-
-  Reviews proposed or completed legal redactions for an identified disclosure,
-  filing, publication, investigation, or information-access process. Use when
-  testing the legal basis, scope, consistency, document-family treatment,
-  redaction labels, reversibility, hidden text or metadata leakage, clean and
-  confidential versions, or a redaction challenge and justification schedule.
+description: Reviews proposed or completed legal redactions for an identified disclosure, filing, publication, investigation, or information-access process. Use when testing the legal basis, scope, consistency, document-family treatment, redaction labels, reversibility, hidden text or metadata leakage, clean and confidential versions, or a redaction challenge and justification schedule.
 ---
 
 # Redaction Reviewer

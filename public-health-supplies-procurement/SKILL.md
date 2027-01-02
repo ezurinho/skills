@@ -1,8 +1,6 @@
 ---
 name: public-health-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in public health departments and community settings.
-  TRIGGERS - Use when a public health practitioner needs a supplies & procurement for populations, communities and partner organisations in public health departments and community settings.
+description: Specify, source and manage the supplies and materials used in public health departments and community settings. TRIGGERS - Use when a public health practitioner needs a supplies & procurement for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: semantic-layer-design
-description: |
-  Design semantic layers for analytics.
-  TRIGGERS - Use when user needs help with semantic-layer-design related tasks.
+description: Design semantic layers for analytics. TRIGGERS - Use when user needs help with semantic-layer-design related tasks.
 category: Data & Analytics
 version: 1.0
 ---

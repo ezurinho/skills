@@ -1,8 +1,6 @@
 ---
 name: purchase-requisition
-description: |
-  Create purchase requisition templates and workflows.
-  TRIGGERS - Use when user needs help with purchase-requisition related tasks.
+description: Create purchase requisition templates and workflows. TRIGGERS - Use when user needs help with purchase-requisition related tasks.
 category: Manufacturing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: pulmonology-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a pulmonologist in a respiratory ward and lung function laboratory.
-  TRIGGERS - Use when a pulmonologist needs a scheduling & workload management for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Plan schedules, caseloads and turnaround times for a pulmonologist in a respiratory ward and lung function laboratory. TRIGGERS - Use when a pulmonologist needs a scheduling & workload management for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

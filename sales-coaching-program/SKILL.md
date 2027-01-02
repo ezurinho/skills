@@ -1,8 +1,6 @@
 ---
 name: sales-coaching-program
-description: |
-  Design sales coaching programs.
-  TRIGGERS - Use when user needs help with sales-coaching-program related tasks.
+description: Design sales coaching programs. TRIGGERS - Use when user needs help with sales-coaching-program related tasks.
 category: Coaching
 version: 1.0
 ---

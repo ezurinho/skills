@@ -1,9 +1,6 @@
 ---
 name: prs-abstain
-description: >-
-  Gates polygenic risk score percentiles on trait applicability, score integrity and
-  ancestry transferability, withholding the percentile when it would be
-  uninterpretable and attributing the error to individual SNPs.
+description: Gates polygenic risk score percentiles on trait applicability, score integrity and ancestry transferability, withholding the percentile when it would be uninterpretable and attributing the error to individual SNPs.
 license: MIT
 metadata:
   data_license: CC0-1.0

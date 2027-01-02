@@ -1,8 +1,6 @@
 ---
 name: roofing-progress-review
-description: |
-  Review progress for homeowners, builders and property managers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a roofer needs a progress review & adjustment for homeowners, builders and property managers in rooftops and construction sites.
+description: Review progress for homeowners, builders and property managers against their plan and adjust it with evidence. TRIGGERS - Use when a roofer needs a progress review & adjustment for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

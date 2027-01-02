@@ -1,8 +1,6 @@
 ---
 name: self-serve-analytics
-description: |
-  Build self-serve analytics platforms.
-  TRIGGERS - Use when user needs help with self-serve-analytics related tasks.
+description: Build self-serve analytics platforms. TRIGGERS - Use when user needs help with self-serve-analytics related tasks.
 category: Data & Analytics
 version: 1.0
 ---

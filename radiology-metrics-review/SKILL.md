@@ -1,8 +1,6 @@
 ---
 name: radiology-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a radiologist.
-  TRIGGERS - Use when a radiologist needs a metrics & outcomes review for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Track, interpret and act on the outcome metrics that matter for a radiologist. TRIGGERS - Use when a radiologist needs a metrics & outcomes review for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

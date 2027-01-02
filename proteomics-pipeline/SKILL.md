@@ -1,5 +1,5 @@
 ---
-name: bio-workflows-proteomics-pipeline
+name: proteomics-pipeline
 description: End-to-end proteomics workflow from MaxQuant output to differential protein abundance. Orchestrates data import, normalization, imputation, and statistical testing with limma (default) or MSstats for complex feature-level designs. Use when processing mass spectrometry proteomics.
 tool_type: mixed
 primary_tool: limma

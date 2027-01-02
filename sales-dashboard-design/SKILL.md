@@ -1,8 +1,6 @@
 ---
 name: sales-dashboard-design
-description: |
-  Design sales dashboards.
-  TRIGGERS - Use when user needs help with sales-dashboard-design related tasks.
+description: Design sales dashboards. TRIGGERS - Use when user needs help with sales-dashboard-design related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

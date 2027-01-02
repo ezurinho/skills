@@ -1,10 +1,6 @@
 ---
 name: pymatgen-structure
-description: >
-  Structure manipulation and crystal analysis workflows based on pymatgen.
-  USE WHEN you need to read/write common atomistic formats (CIF, POSCAR, XYZ),
-  build supercells, perform site substitution/doping, inspect symmetry
-  (space group), or compute local structure descriptors for materials tasks.
+description: Structure manipulation and crystal analysis workflows based on pymatgen. USE WHEN you need to read/write common atomistic formats (CIF, POSCAR, XYZ), build supercells, perform site substitution/doping, inspect symmetry (space group), or compute local structure descriptors for materials tasks.
 compatibility: Requires Python 3.10+ and pymatgen (recommended via uv).
 license: LGPL-3.0-or-later
 metadata:

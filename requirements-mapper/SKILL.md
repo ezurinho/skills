@@ -1,12 +1,6 @@
 ---
 name: requirements-mapper
-description: >
-  Maps every explicit and implicit RFP requirement to available evidence from the
-  collateral brief. Produces a coverage matrix so downstream skills know where to
-  ground claims, where to assert, and where to acknowledge gaps. Trigger when the
-  user says "map the requirements," "build the coverage matrix," "what can we
-  substantiate," or after the collateral analyzer has produced brief.md and
-  gap-report.md.
+description: Maps every explicit and implicit RFP requirement to available evidence from the collateral brief. Produces a coverage matrix so downstream skills know where to ground claims, where to assert, and where to acknowledge gaps. Trigger when the user says "map the requirements," "build the coverage matrix," "what can we substantiate," or after the collateral analyzer has produced brief.md and gap-report.md.
 ---
 
 ## Inputs

@@ -1,8 +1,6 @@
 ---
 name: rebranding-strategy
-description: |
-  Design comprehensive rebranding strategies.
-  TRIGGERS - Use when user needs help with rebranding-strategy related tasks.
+description: Design comprehensive rebranding strategies. TRIGGERS - Use when user needs help with rebranding-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

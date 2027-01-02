@@ -1,8 +1,6 @@
 ---
 name: property-management-plan
-description: |
-  Create property management plans with maintenance.
-  TRIGGERS - Use when user needs help with property-management-plan related tasks.
+description: Create property management plans with maintenance. TRIGGERS - Use when user needs help with property-management-plan related tasks.
 category: Architecture
 version: 1.0
 ---

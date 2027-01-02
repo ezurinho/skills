@@ -1,8 +1,6 @@
 ---
 name: reggio-emilia-program
-description: |
-  Design Reggio Emilia programs.
-  TRIGGERS - Use when user needs help with reggio-emilia-program related tasks.
+description: Design Reggio Emilia programs. TRIGGERS - Use when user needs help with reggio-emilia-program related tasks.
 category: Childcare
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: "rust"
+name: rust__rust
 description: "- Writing or reviewing Rust code with ownership, borrow checker, or lifetime errors"
 ---
 

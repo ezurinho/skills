@@ -1,8 +1,6 @@
 ---
 name: report-preview
-description: >-
-  List the reports a repository's site would publish, by reading its reports folder. Use it when asked which
-  reports the site shows.
+description: List the reports a repository's site would publish, by reading its reports folder. Use it when asked which reports the site shows.
 allowed-tools: ["Bash(python -B scripts/collect.py *)", "PowerShell(python -B scripts/collect.py *)"]
 ---
 

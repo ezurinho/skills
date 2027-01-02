@@ -1,8 +1,6 @@
 ---
 name: qbr-template-sales
-description: |
-  Create QBR templates for sales review.
-  TRIGGERS - Use when user needs help with qbr-template-sales related tasks.
+description: Create QBR templates for sales review. TRIGGERS - Use when user needs help with qbr-template-sales related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

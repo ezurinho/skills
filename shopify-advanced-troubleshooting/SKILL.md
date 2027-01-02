@@ -1,17 +1,11 @@
 ---
 name: shopify-advanced-troubleshooting
-description: 'Debug complex Shopify API issues using cost analysis, request tracing,
+description: "'Debug complex Shopify API issues using cost analysis, request tracing, webhook delivery inspection, and GraphQL introspection. Use when encountering intermittent failures, throttling mysteries, or webhook delivery gaps. Trigger with phrases like \"shopify hard bug\", \"shopify mystery error\", \"shopify deep debug\", \"difficult shopify issue\", \"shopify intermittent failure\". '"
 
-  webhook delivery inspection, and GraphQL introspection.
 
-  Use when encountering intermittent failures, throttling mysteries, or webhook delivery
-  gaps.
 
-  Trigger with phrases like "shopify hard bug", "shopify mystery error",
 
-  "shopify deep debug", "difficult shopify issue", "shopify intermittent failure".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*), Bash(node:*)
 version: 2.7.0
 license: MIT

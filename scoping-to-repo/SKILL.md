@@ -1,9 +1,6 @@
 ---
 name: scoping-to-repo
-description: >-
-  Promote a ready project-store scoping page into a GitHub repo as the
-  source of truth: docs/scoping.md, CLAUDE.md, and the docs/changes/ and
-  docs/specs/ layout. Use for "/scoping-to-repo <project-name>".
+description: "Promote a ready project-store scoping page into a GitHub repo as the source of truth: docs/scoping.md, CLAUDE.md, and the docs/changes/ and docs/specs/ layout. Use for \"/scoping-to-repo <project-name>\"."
 disable-model-invocation: true
 ---
 

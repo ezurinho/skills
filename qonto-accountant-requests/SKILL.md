@@ -1,15 +1,6 @@
 ---
 name: qonto-accountant-requests
-description: >-
-  Turns an accountant's request for missing documents into a ready-to-review
-  reply. Splits the request into items (monthly bank statements, receipts for
-  given debits, client or supplier invoices, explanations of transactions),
-  finds each one in Qonto, and drafts an answer listing what is attached and
-  what is still to provide, with the next action for each. Read-only, never
-  sends anything. Use when the user pastes or forwards a message from their
-  accountant, bookkeeper or accounting firm asking for documents, statements,
-  receipts or explanations ("il nous manque", "pièces manquantes", "missing
-  documents", "please send the statement for").
+description: Turns an accountant's request for missing documents into a ready-to-review reply. Splits the request into items (monthly bank statements, receipts for given debits, client or supplier invoices, explanations of transactions), finds each one in Qonto, and drafts an answer listing what is attached and what is still to provide, with the next action for each. Read-only, never sends anything. Use when the user pastes or forwards a message from their accountant, bookkeeper or accounting firm asking for documents, statements, receipts or explanations ("il nous manque", "pièces manquantes", "missing documents", "please send the statement for").
 license: MIT
 allowed-tools: >-
   mcp__qonto__get_organization mcp__qonto__list_bank_accounts

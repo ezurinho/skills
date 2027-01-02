@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-handover-briefing
-description: |
-  Hand over secondary school students and their parents or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a secondary mathematics teacher needs a handover briefing for secondary school students and their parents in a secondary school mathematics department.
+description: Hand over secondary school students and their parents or active work to another professional without losing critical detail. TRIGGERS - Use when a secondary mathematics teacher needs a handover briefing for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

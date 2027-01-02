@@ -1,7 +1,6 @@
 ---
 name: runway-upgrade-migration
-description: >-
-  Migrate Runway SDK, API, model, or request contracts through inventory, compatibility fixtures, canaries, and reversible rollout. Use when removing retired behavior. Trigger with: "upgrade Runway SDK", "migrate gen3a_turbo", "Runway API migration".
+description: "Migrate Runway SDK, API, model, or request contracts through inventory, compatibility fixtures, canaries, and reversible rollout. Use when removing retired behavior. Trigger with: \"upgrade Runway SDK\", \"migrate gen3a_turbo\", \"Runway API migration\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[current-to-target]'

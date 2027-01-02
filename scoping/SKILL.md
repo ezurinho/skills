@@ -1,19 +1,6 @@
 ---
-name: zenml-scoping
-description: >-
-  Scope and decompose ML workflow ideas into realistic ZenML pipeline
-  architectures. Runs an in-depth interview to help users break down ambitious
-  or over-engineered plans into well-composed multi-pipeline setups, identify
-  what belongs in a pipeline vs. what doesn't, define cross-pipeline data flow
-  via the Model Control Plane, and select an MVP to build first. Produces a
-  pipeline_architecture.md specification document. Use this skill whenever a user
-  describes a complex ML workflow, mentions multiple pipelines, talks about
-  end-to-end ML platforms, asks how to structure their ML system in ZenML, or
-  seems to be over-engineering their pipeline design. Also use when the user's
-  pipeline idea sounds like it's trying to do too many things at once, or when
-  they ask about composing pipelines together. Even if the user just says "I
-  want to build an ML pipeline" with a long list of requirements, this skill
-  helps scope it down before the pipeline-authoring skill takes over.
+name: scoping
+description: Scope and decompose ML workflow ideas into realistic ZenML pipeline architectures. Runs an in-depth interview to help users break down ambitious or over-engineered plans into well-composed multi-pipeline setups, identify what belongs in a pipeline vs. what doesn't, define cross-pipeline data flow via the Model Control Plane, and select an MVP to build first. Produces a pipeline_architecture.md specification document. Use this skill whenever a user describes a complex ML workflow, mentions multiple pipelines, talks about end-to-end ML platforms, asks how to structure their ML system in ZenML, or seems to be over-engineering their pipeline design. Also use when the user's pipeline idea sounds like it's trying to do too many things at once, or when they ask about composing pipelines together. Even if the user just says "I want to build an ML pipeline" with a long list of requirements, this skill helps scope it down before the pipeline-authoring skill takes over.
 ---
 
 # Scope ZenML Pipeline Architectures

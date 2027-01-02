@@ -1,11 +1,6 @@
 ---
 name: run-ai-clis
-description: >
-  Use when the user asks an agent to call local AI coding CLIs from the
-  terminal, including `codex`, `opencode`, or Claude Code's `claude` CLI.
-  Contains exact local command templates, model IDs, effort flags, and
-  cross-tool execution rules so the agent can run the requested CLI directly
-  instead of rediscovering syntax.
+description: Use when the user asks an agent to call local AI coding CLIs from the terminal, including `codex`, `opencode`, or Claude Code's `claude` CLI. Contains exact local command templates, model IDs, effort flags, and cross-tool execution rules so the agent can run the requested CLI directly instead of rediscovering syntax.
 ---
 
 # Run AI CLIs

@@ -1,14 +1,6 @@
 ---
 name: "secure-code-generation-via"
-description: |
-  Generates secure, vulnerability-free code by applying the SecCoderX reasoning framework — systematically analyzing code for CWE-classified vulnerabilities while preserving full functionality. Combines vulnerability-aware task decomposition with a reasoning-based security audit pass on every code output.
-  Trigger phrases:
-  - "Write secure code for..."
-  - "Generate code without vulnerabilities"
-  - "Security-hardened implementation of..."
-  - "Check this code for CWE vulnerabilities"
-  - "Fix the security issues in this code"
-  - "Write this function with security best practices"
+description: "Generates secure, vulnerability-free code by applying the SecCoderX reasoning framework — systematically analyzing code for CWE-classified vulnerabilities while preserving full functionality. Combines vulnerability-aware task decomposition with a reasoning-based security audit pass on every code output. Trigger phrases: - \"Write secure code for...\" - \"Generate code without vulnerabilities\" - \"Security-hardened implementation of...\" - \"Check this code for CWE vulnerabilities\" - \"Fix the security issues in this code\" - \"Write this function with security best practices\""
 ---
 
 # Secure Code Generation via Vulnerability Reasoning (SecCoderX)

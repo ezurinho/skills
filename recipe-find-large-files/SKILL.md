@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-find-large-files
+name: recipe-find-large-files
 description: "Identify large Google Drive files consuming storage quota."
 metadata:
   version: 0.22.5

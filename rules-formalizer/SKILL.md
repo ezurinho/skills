@@ -1,15 +1,6 @@
 ---
 name: rules-formalizer
-description: >
-  Write game rules with mathematical precision — unambiguous, complete,
-  edge-case-aware. For tabletop, this IS the game. For digital, this is the
-  systems specification. Use this skill when: (1) translating a core loop and
-  mechanics concepts into precise rule definitions, (2) writing a tabletop
-  rulebook or digital systems spec, (3) identifying and resolving edge cases
-  and rule conflicts, (4) building a glossary of game terms with precise
-  definitions, (5) evaluating whether rules as written match rules as intended,
-  (6) creating rule dependency graphs to understand which rules reference which.
-  Medium-agnostic — works for digital, tabletop, and hybrid games.
+description: "Write game rules with mathematical precision — unambiguous, complete, edge-case-aware. For tabletop, this IS the game. For digital, this is the systems specification. Use this skill when: (1) translating a core loop and mechanics concepts into precise rule definitions, (2) writing a tabletop rulebook or digital systems spec, (3) identifying and resolving edge cases and rule conflicts, (4) building a glossary of game terms with precise definitions, (5) evaluating whether rules as written match rules as intended, (6) creating rule dependency graphs to understand which rules reference which. Medium-agnostic — works for digital, tabletop, and hybrid games."
 category: game-development
 author: SDF-01
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: real-estate-tax-strategy
-description: |
-  Design real estate tax strategies.
-  TRIGGERS - Use when user needs help with real-estate-tax-strategy related tasks.
+description: Design real estate tax strategies. TRIGGERS - Use when user needs help with real-estate-tax-strategy related tasks.
 category: Real Estate
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: "api-design"
+name: python__api-design
 description: "REST API design: resource naming, versioning, pagination, error responses, rate limiting headers, idempotency, OpenAPI documentation"
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: sales-operations-plan
-description: |
-  Design sales operations processes.
-  TRIGGERS - Use when user needs help with sales-operations-plan related tasks.
+description: Design sales operations processes. TRIGGERS - Use when user needs help with sales-operations-plan related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
 name: python-dev
-description: >
-  Use when writing new Python code, fixing bugs, refactoring, or adding
-  tests — user says "implement", "fix", "refactor", "add tests", or is
-  editing .py files, pyproject.toml, requirements.txt, or setup.py.
-  Does NOT apply to reading or discussing existing code without changes.
+description: Use when writing new Python code, fixing bugs, refactoring, or adding tests — user says "implement", "fix", "refactor", "add tests", or is editing .py files, pyproject.toml, requirements.txt, or setup.py. Does NOT apply to reading or discussing existing code without changes.
 slash-command: false
 ---
 

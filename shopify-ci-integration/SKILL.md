@@ -1,18 +1,11 @@
 ---
 name: shopify-ci-integration
-description: 'Configure CI/CD pipelines for Shopify apps with GitHub Actions, API
-  version testing,
+description: "'Configure CI/CD pipelines for Shopify apps with GitHub Actions, API version testing, and Shopify CLI deployment. Use when setting up automated testing, deployment pipelines, or API version monitoring for Shopify apps. Trigger with phrases like \"shopify CI\", \"shopify GitHub Actions\", \"shopify automated tests\", \"CI shopify\", \"shopify deploy pipeline\". '"
 
-  and Shopify CLI deployment.
 
-  Use when setting up automated testing, deployment pipelines, or API version monitoring
-  for Shopify apps.
 
-  Trigger with phrases like "shopify CI", "shopify GitHub Actions",
 
-  "shopify automated tests", "CI shopify", "shopify deploy pipeline".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gh:*)
 version: 2.7.0
 license: MIT

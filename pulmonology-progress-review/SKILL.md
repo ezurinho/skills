@@ -1,8 +1,6 @@
 ---
 name: pulmonology-progress-review
-description: |
-  Review progress for patients with lung and breathing conditions against their plan and adjust it with evidence.
-  TRIGGERS - Use when a pulmonologist needs a progress review & adjustment for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Review progress for patients with lung and breathing conditions against their plan and adjust it with evidence. TRIGGERS - Use when a pulmonologist needs a progress review & adjustment for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

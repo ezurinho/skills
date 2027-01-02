@@ -1,8 +1,6 @@
 ---
 name: rent-roll-analysis
-description: |
-  Analyze rent rolls with optimization.
-  TRIGGERS - Use when user needs help with rent-roll-analysis related tasks.
+description: Analyze rent rolls with optimization. TRIGGERS - Use when user needs help with rent-roll-analysis related tasks.
 category: Real Estate
 version: 1.0
 ---

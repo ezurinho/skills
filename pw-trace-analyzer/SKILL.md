@@ -1,11 +1,6 @@
 ---
 name: pw-trace-analyzer
-description: >-
-  Analyzes a Playwright trace.zip or test failure to pinpoint the root cause. Use
-  when an SDET says "read this trace", "why did this test fail", "analyze the
-  trace.zip", "my CI run failed — what broke", or pastes an error + trace. Reads
-  the timeline, isolates the failing action/assertion, and recommends the fix — a
-  diagnosis the engineer confirms by re-running.
+description: Analyzes a Playwright trace.zip or test failure to pinpoint the root cause. Use when an SDET says "read this trace", "why did this test fail", "analyze the trace.zip", "my CI run failed — what broke", or pastes an error + trace. Reads the timeline, isolates the failing action/assertion, and recommends the fix — a diagnosis the engineer confirms by re-running.
 license: MIT
 metadata:
   author: TheTestingAcademy

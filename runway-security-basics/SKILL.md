@@ -1,7 +1,6 @@
 ---
 name: runway-security-basics
-description: >-
-  Harden Runway keys, organization access, prompts, media, generated outputs, and support evidence. Use when threat-modeling an integration. Trigger with: "secure Runway API", "Runway key rotation", "Runway media privacy".
+description: "Harden Runway keys, organization access, prompts, media, generated outputs, and support evidence. Use when threat-modeling an integration. Trigger with: \"secure Runway API\", \"Runway key rotation\", \"Runway media privacy\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[service-and-data-class]'

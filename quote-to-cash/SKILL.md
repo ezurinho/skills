@@ -1,8 +1,6 @@
 ---
 name: quote-to-cash
-description: |
-  Design quote-to-cash processes with automation.
-  TRIGGERS - Use when user needs help with quote-to-cash related tasks.
+description: Design quote-to-cash processes with automation. TRIGGERS - Use when user needs help with quote-to-cash related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

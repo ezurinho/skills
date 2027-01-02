@@ -2,7 +2,7 @@
 name: seasonal-campaign-automation
 description: "Automate seasonal marketing campaigns for Black Friday, holidays, and shopping events with templated workflows, countdown sequences, and year-round planning"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [seasonal, black-friday, holiday-marketing]

@@ -1,5 +1,5 @@
 ---
-name: security-sentinel
+name: security-sentinel-skill
 description: Detect prompt injection, jailbreak, role-hijack, and system extraction attempts. Applies multi-layer defense with semantic analysis and penalty scoring.
 metadata:
   openclaw:

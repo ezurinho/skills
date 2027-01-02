@@ -1,13 +1,6 @@
 ---
 name: rhdh-translation-upload
-description: >-
-  Extracts translation strings from rhdh-plugins, rhdh, community-plugins, and
-  backstage, compares against the source of truth to find new keys and changed
-  English values, applies RHDH-priority overrides for backstage, and uploads
-  delta reference JSON files to TMS (Memsource). English SOT lives in
-  rhdh-plugins/workspaces/cli-modules/packages/translations-cli/sot/. Use for
-  "extract translation strings", "generate translation delta", "upload
-  translations to TMS", or "prepare translations for upload".
+description: Extracts translation strings from rhdh-plugins, rhdh, community-plugins, and backstage, compares against the source of truth to find new keys and changed English values, applies RHDH-priority overrides for backstage, and uploads delta reference JSON files to TMS (Memsource). English SOT lives in rhdh-plugins/workspaces/cli-modules/packages/translations-cli/sot/. Use for "extract translation strings", "generate translation delta", "upload translations to TMS", or "prepare translations for upload".
 compatibility: "Python 3.9+, Node 22+, yarn, translations-cli built in rhdh-plugins/workspaces/cli-modules, memsource CLI for upload, gh CLI for PR creation, all four repos cloned as siblings."
 ---
 

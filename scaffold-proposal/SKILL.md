@@ -1,12 +1,6 @@
 ---
 name: scaffold-proposal
-description: >
-  Creates a structured scaffold (template with guidance) for a grant proposal. Use this skill
-  whenever the user mentions grant writing, grant proposals, grant applications, funding proposals,
-  or asks for help applying for a grant — even if they only say "I need to write a grant" or
-  "help me apply for funding." The skill walks the user through describing their grant, optionally
-  analyzing example successful grants, and then produces a clear, well-organized scaffold saved
-  to grant_proposal_scaffold.md that a first-time grant writer can follow.
+description: Creates a structured scaffold (template with guidance) for a grant proposal. Use this skill whenever the user mentions grant writing, grant proposals, grant applications, funding proposals, or asks for help applying for a grant — even if they only say "I need to write a grant" or "help me apply for funding." The skill walks the user through describing their grant, optionally analyzing example successful grants, and then produces a clear, well-organized scaffold saved to grant_proposal_scaffold.md that a first-time grant writer can follow.
 ---
 
 # Grant Proposal Scaffold Skill

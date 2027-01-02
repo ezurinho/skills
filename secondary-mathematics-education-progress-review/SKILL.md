@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-progress-review
-description: |
-  Review progress for secondary school students and their parents against their plan and adjust it with evidence.
-  TRIGGERS - Use when a secondary mathematics teacher needs a progress review & adjustment for secondary school students and their parents in a secondary school mathematics department.
+description: Review progress for secondary school students and their parents against their plan and adjust it with evidence. TRIGGERS - Use when a secondary mathematics teacher needs a progress review & adjustment for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

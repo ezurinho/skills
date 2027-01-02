@@ -1,8 +1,6 @@
 ---
 name: public-relations-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a public relations consultant needs a case conference & meeting notes for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a public relations consultant needs a case conference & meeting notes for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: seasonal-marketing-plan
-description: |
-  Plan seasonal marketing campaigns.
-  TRIGGERS - Use when user needs help with seasonal-marketing-plan related tasks.
+description: Plan seasonal marketing campaigns. TRIGGERS - Use when user needs help with seasonal-marketing-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

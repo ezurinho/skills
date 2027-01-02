@@ -1,7 +1,6 @@
 ---
 name: release-engineering
-description: >-
-  Apply Google release engineering: repeatable builds, hermeticity, policy as code, and separation of release roles. Use when improving CI/CD reliability and release process design.
+description: "Apply Google release engineering: repeatable builds, hermeticity, policy as code, and separation of release roles. Use when improving CI/CD reliability and release process design."
 ---
 
 # Release Engineering

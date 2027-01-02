@@ -1,15 +1,9 @@
 ---
 name: response-transformer
-description: 'Transform response transformer operations. Auto-activating skill for
-  API Integration.
+description: "'Transform response transformer operations. Auto-activating skill for API Integration. Triggers on: response transformer, response transformer Part of the API Integration skill category. Use when working with response transformer functionality. Trigger with phrases like \"response transformer\", \"response transformer\", \"response\". '"
 
-  Triggers on: response transformer, response transformer
 
-  Part of the API Integration skill category. Use when working with response transformer
-  functionality. Trigger with phrases like "response transformer", "response transformer",
-  "response".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

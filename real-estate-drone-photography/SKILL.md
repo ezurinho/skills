@@ -1,8 +1,6 @@
 ---
 name: real-estate-drone-photography
-description: |
-  Plan drone photography for listings.
-  TRIGGERS - Use when user needs help with real-estate-drone-photography related tasks.
+description: Plan drone photography for listings. TRIGGERS - Use when user needs help with real-estate-drone-photography related tasks.
 category: Real Estate
 version: 1.0
 ---

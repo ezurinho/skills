@@ -1,8 +1,6 @@
 ---
 name: sales-analytics-dashboard
-description: |
-  Design sales analytics dashboards.
-  TRIGGERS - Use when user needs help with sales-analytics-dashboard related tasks.
+description: Design sales analytics dashboards. TRIGGERS - Use when user needs help with sales-analytics-dashboard related tasks.
 category: Data & Analytics
 version: 1.0
 ---

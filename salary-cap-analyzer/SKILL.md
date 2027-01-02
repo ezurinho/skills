@@ -1,8 +1,6 @@
 ---
 name: salary-cap-analyzer
-description: |
-  Analyze salary cap situations with projections.
-  TRIGGERS - Use when user needs help with salary-cap-analyzer related tasks.
+description: Analyze salary cap situations with projections. TRIGGERS - Use when user needs help with salary-cap-analyzer related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

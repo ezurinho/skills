@@ -1,8 +1,6 @@
 ---
 name: property-management-formal-report-writing
-description: |
-  Write formal reports as a property manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a property manager needs a formal report writing for landlords, tenants and leaseholders in managed properties and management offices.
+description: Write formal reports as a property manager that stand up to scrutiny from any reader. TRIGGERS - Use when a property manager needs a formal report writing for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

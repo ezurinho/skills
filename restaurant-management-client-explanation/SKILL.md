@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-client-explanation
-description: |
-  Explain complex restaurant manager matters to diners, kitchen and front-of-house teams in plain, honest language.
-  TRIGGERS - Use when a restaurant manager needs a client explanation & communication guide for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Explain complex restaurant manager matters to diners, kitchen and front-of-house teams in plain, honest language. TRIGGERS - Use when a restaurant manager needs a client explanation & communication guide for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

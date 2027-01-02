@@ -1,11 +1,6 @@
 ---
 name: regression-suite-selector
-description: >-
-  Pick a targeted regression subset for a change instead of running the whole suite. Use
-  when an engineer says "what regression should I run for this PR", "pick regression tests",
-  or describes a change and wants the affected tests identified. Maps changed areas to the
-  tests that exercise them, ranks by risk, and proposes a run set with a rationale — plus a
-  safety net of always-run tests. It recommends; a human confirms before anything is skipped.
+description: Pick a targeted regression subset for a change instead of running the whole suite. Use when an engineer says "what regression should I run for this PR", "pick regression tests", or describes a change and wants the affected tests identified. Maps changed areas to the tests that exercise them, ranks by risk, and proposes a run set with a rationale — plus a safety net of always-run tests. It recommends; a human confirms before anything is skipped.
 license: MIT
 metadata:
   author: TheTestingAcademy

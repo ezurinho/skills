@@ -1,8 +1,6 @@
 ---
 name: saas-customer-success
-description: |
-  Design SaaS customer success programs.
-  TRIGGERS - Use when user needs help with saas-customer-success related tasks.
+description: Design SaaS customer success programs. TRIGGERS - Use when user needs help with saas-customer-success related tasks.
 category: SaaS
 version: 1.0
 ---

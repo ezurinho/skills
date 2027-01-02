@@ -1,10 +1,6 @@
 ---
 name: research-data-management
-description: >
-  Use for planning, organizing, documenting, and sharing research data: data
-  management plans, FAIR principles, file naming, metadata standards, data
-  dictionaries, repositories and accessions, licenses, versioning, backup,
-  de-identification, and controlled-access data.
+description: "Use for planning, organizing, documenting, and sharing research data: data management plans, FAIR principles, file naming, metadata standards, data dictionaries, repositories and accessions, licenses, versioning, backup, de-identification, and controlled-access data."
 license: CC-BY-4.0
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: HR-054-reasonable-accommodation-tracker
+name: reasonable-accommodation-tracker
 description: "Generated Conversational skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

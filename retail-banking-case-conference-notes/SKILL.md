@@ -1,8 +1,6 @@
 ---
 name: retail-banking-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a retail banking adviser needs a case conference & meeting notes for personal banking customers in bank branches and contact centres.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a retail banking adviser needs a case conference & meeting notes for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

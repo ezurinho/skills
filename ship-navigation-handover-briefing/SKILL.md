@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-handover-briefing
-description: |
-  Hand over ship owners, crews and port authorities or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a ship's navigation officer needs a handover briefing for ship owners, crews and port authorities in ships' bridges.
+description: Hand over ship owners, crews and port authorities or active work to another professional without losing critical detail. TRIGGERS - Use when a ship's navigation officer needs a handover briefing for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

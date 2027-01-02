@@ -1,10 +1,6 @@
 ---
 name: prompt-skill-engineer
-description: >-
-  Use this skill when designing system prompts, agent workflows, evaluation rubrics,
-  or creating and refining SKILL.md agent skills to teach AI new capabilities.
-  Kích hoạt khi người dùng muốn viết prompt chuyên sâu, huấn luyện AI làm tác vụ mới,
-  tạo hoặc nâng cấp file SKILL.md, hoặc tối ưu chất lượng phản hồi của AI.
+description: Use this skill when designing system prompts, agent workflows, evaluation rubrics, or creating and refining SKILL.md agent skills to teach AI new capabilities. Kích hoạt khi người dùng muốn viết prompt chuyên sâu, huấn luyện AI làm tác vụ mới, tạo hoặc nâng cấp file SKILL.md, hoặc tối ưu chất lượng phản hồi của AI.
 ---
 
 # Prompt & Skill Engineer

@@ -1,8 +1,6 @@
 ---
 name: recommerce-strategy
-description: |
-  Design recommerce and resale strategies.
-  TRIGGERS - Use when user needs help with recommerce-strategy related tasks.
+description: Design recommerce and resale strategies. TRIGGERS - Use when user needs help with recommerce-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

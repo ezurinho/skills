@@ -1,8 +1,6 @@
 ---
 name: roofing-compliance-checklist
-description: |
-  Check work in rooftops and construction sites against the laws, standards and codes that govern a roofer.
-  TRIGGERS - Use when a roofer needs a compliance & standards checklist for homeowners, builders and property managers in rooftops and construction sites.
+description: Check work in rooftops and construction sites against the laws, standards and codes that govern a roofer. TRIGGERS - Use when a roofer needs a compliance & standards checklist for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

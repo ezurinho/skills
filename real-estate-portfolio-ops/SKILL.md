@@ -1,8 +1,6 @@
 ---
 name: real-estate-portfolio-ops
-description: |
-  Manage real estate portfolios.
-  TRIGGERS - Use when user needs help with real-estate-portfolio-ops related tasks.
+description: Manage real estate portfolios. TRIGGERS - Use when user needs help with real-estate-portfolio-ops related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: code-review-helper
+name: sample-no-evals
 description: 帮助用户进行代码审查，识别常见代码问题并给出修改建议。
 ---
 

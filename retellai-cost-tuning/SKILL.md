@@ -1,9 +1,6 @@
 ---
 name: retellai-cost-tuning
-description: "Retell AI cost tuning \u2014 AI voice agent and phone call automation.\n\
-  Use when working with Retell AI for voice agents, phone calls, or telephony.\nTrigger\
-  \ with phrases like \"retell cost tuning\", \"retellai-cost-tuning\", \"voice agent\"\
-  .\n"
+description: "\"Retell AI cost tuning \\u2014 AI voice agent and phone call automation.\\n\\ Use when working with Retell AI for voice agents, phone calls, or telephony.\\nTrigger\\ \\ with phrases like \\\"retell cost tuning\\\", \\\"retellai-cost-tuning\\\", \\\"voice agent\\\"\\ .\\n\""
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.10.0
 license: MIT

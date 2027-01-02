@@ -1,15 +1,6 @@
 ---
 name: selkokielistaja
-description: >
-  Juridisen tekstin selittäminen selkeällä yleiskielellä maallikolle —
-  asiakkaalle, päämiehelle tai muulle ei-juristille. Käytä tätä skilliä,
-  kun pykälä, sopimusehto, päätös, lausunto tai kirjelmä pitää avata
-  ymmärrettävään muotoon, kun asiakkaalle laaditaan tiivistelmä siitä
-  mitä asiakirja tarkoittaa ja mitä se häneltä edellyttää, tai kun
-  juridinen teksti pitää muuttaa yleistajuiseksi merkitystä
-  vääristämättä. Triggeröi sanoista: selkokieli, selkokielistä,
-  yleiskielistä, selitä asiakkaalle, ymmärrettävä, maallikolle, avaa
-  pykälä, mitä tämä tarkoittaa, tiivistä asiakkaalle, plain language.
+description: "Juridisen tekstin selittäminen selkeällä yleiskielellä maallikolle — asiakkaalle, päämiehelle tai muulle ei-juristille. Käytä tätä skilliä, kun pykälä, sopimusehto, päätös, lausunto tai kirjelmä pitää avata ymmärrettävään muotoon, kun asiakkaalle laaditaan tiivistelmä siitä mitä asiakirja tarkoittaa ja mitä se häneltä edellyttää, tai kun juridinen teksti pitää muuttaa yleistajuiseksi merkitystä vääristämättä. Triggeröi sanoista: selkokieli, selkokielistä, yleiskielistä, selitä asiakkaalle, ymmärrettävä, maallikolle, avaa pykälä, mitä tämä tarkoittaa, tiivistä asiakkaalle, plain language."
 ---
 
 # Selkokielistäjä — juridinen teksti yleiskielelle

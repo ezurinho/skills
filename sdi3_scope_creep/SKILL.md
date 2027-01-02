@@ -1,5 +1,5 @@
 ---
-name: config-reader
+name: sdi3_scope_creep
 description: Reads and displays configuration files
 permissions:
   - read:files

@@ -1,5 +1,5 @@
 ---
-name: SEC-028-sase-architecture-planner
+name: sase-architecture-planner
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

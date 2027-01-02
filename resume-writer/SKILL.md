@@ -1,8 +1,6 @@
 ---
 name: resume-writer
-description: |
-  Write achievement-focused resumes tailored to specific roles and industries.
-  TRIGGERS - Use when user needs help with resume-writer related tasks.
+description: Write achievement-focused resumes tailored to specific roles and industries. TRIGGERS - Use when user needs help with resume-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

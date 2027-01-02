@@ -1,8 +1,6 @@
 ---
 name: public-relations-risk-assessment
-description: |
-  Identify, score and control the risks in work for clients, journalists and stakeholders in PR agencies and client organisations.
-  TRIGGERS - Use when a public relations consultant needs a risk assessment for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Identify, score and control the risks in work for clients, journalists and stakeholders in PR agencies and client organisations. TRIGGERS - Use when a public relations consultant needs a risk assessment for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

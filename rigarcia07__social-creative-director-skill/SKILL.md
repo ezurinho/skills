@@ -1,5 +1,5 @@
 ---
-name: Social Creative Director
+name: rigarcia07__social-creative-director-skill
 description: Generate agency-quality social media creative strategy, graphic direction, on-graphic copy, captions, CTAs, and platform-specific post variations for branded content workflows.
 ---
 

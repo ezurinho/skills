@@ -1,8 +1,6 @@
 ---
 name: queue-system-design
-description: |
-  Design message queue systems with processing.
-  TRIGGERS - Use when user needs help with queue-system-design related tasks.
+description: Design message queue systems with processing. TRIGGERS - Use when user needs help with queue-system-design related tasks.
 category: Development
 version: 1.0
 ---

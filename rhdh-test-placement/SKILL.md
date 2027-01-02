@@ -1,15 +1,6 @@
 ---
 name: rhdh-test-placement
-description: >-
-  Advises where a permanent automated test for the Red Hat Developer Hub
-  dynamic-plugin ecosystem should live: which repository (rhdh, rhdh-plugins,
-  or rhdh-plugin-export-overlays), which layer (L1 unit, L2 startTestBackend
-  integration, L3 React Testing Library component, L4a cluster-free Playwright,
-  or L4b cluster e2e), which harness, and which neighbouring file to mirror.
-  Use for "where should this test live", "which repo and layer for this test",
-  "does this need a cluster", "is this e2e too expensive", or a review comment
-  that a test sits at the wrong layer. Advice only — it recommends a placement
-  and names a template; it writes no test and changes no file.
+description: "Advises where a permanent automated test for the Red Hat Developer Hub dynamic-plugin ecosystem should live: which repository (rhdh, rhdh-plugins, or rhdh-plugin-export-overlays), which layer (L1 unit, L2 startTestBackend integration, L3 React Testing Library component, L4a cluster-free Playwright, or L4b cluster e2e), which harness, and which neighbouring file to mirror. Use for \"where should this test live\", \"which repo and layer for this test\", \"does this need a cluster\", \"is this e2e too expensive\", or a review comment that a test sits at the wrong layer. Advice only — it recommends a placement and names a template; it writes no test and changes no file."
 compatibility: "Read access to the target checkout on its current default branch; no build or cluster required."
 ---
 

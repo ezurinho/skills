@@ -1,8 +1,6 @@
 ---
 name: psychiatry-client-explanation
-description: |
-  Explain complex psychiatrist matters to people experiencing mental illness and psychological distress in plain, honest language.
-  TRIGGERS - Use when a psychiatrist needs a client explanation & communication guide for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Explain complex psychiatrist matters to people experiencing mental illness and psychological distress in plain, honest language. TRIGGERS - Use when a psychiatrist needs a client explanation & communication guide for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

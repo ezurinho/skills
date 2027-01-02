@@ -1,7 +1,6 @@
 ---
 name: research-project-brief
-description: |
-  Maintains a living research project brief for higher-education faculty and research staff: literature, methods, collaborator input, decisions, milestones, disagreements, and open questions, with source freshness tracked across runs. Use when the user asks to "update my research project brief", "what's the state of this project", "summarize where the literature and methods stand", "what did collaborators decide", or "what's blocking the next milestone". Do NOT use for public web literature reviews with citations (use deep-research) or for grant evidence packages (use evidence-package-for-education).
+description: "Maintains a living research project brief for higher-education faculty and research staff: literature, methods, collaborator input, decisions, milestones, disagreements, and open questions, with source freshness tracked across runs. Use when the user asks to \"update my research project brief\", \"what's the state of this project\", \"summarize where the literature and methods stand\", \"what did collaborators decide\", or \"what's blocking the next milestone\". Do NOT use for public web literature reviews with citations (use deep-research) or for grant evidence packages (use evidence-package-for-education)."
 metadata:
   category: research
   icon: BookOpen

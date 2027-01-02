@@ -1,8 +1,6 @@
 ---
-name: python-audit
-description: >
-  Auditoría de calidad, arquitectura y performance para proyectos Python.
-  Trigger: Cuando se audita un repositorio Python, se inicia un refactor o se configura CI/CD.
+name: python_audit
+description: "Auditoría de calidad, arquitectura y performance para proyectos Python. Trigger: Cuando se audita un repositorio Python, se inicia un refactor o se configura CI/CD."
 metadata:
   version: 1.1.0
   author: SkullRender (Antigravity)

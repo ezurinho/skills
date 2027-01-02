@@ -1,11 +1,6 @@
 ---
 name: repo-capability-analyst
-description: >-
-  Analyzes a codebase to produce a role-agnostic capability profile and a
-  prioritized growth plan from file evidence and optional git history. Writes
-  PROFILE-REPORT.md and GROWTH-PLAN.md to the repo root. Use when the user asks
-  to analyze their repo, infer their skills from code, profile a codebase, or
-  generate growth gaps and epics.
+description: Analyzes a codebase to produce a role-agnostic capability profile and a prioritized growth plan from file evidence and optional git history. Writes PROFILE-REPORT.md and GROWTH-PLAN.md to the repo root. Use when the user asks to analyze their repo, infer their skills from code, profile a codebase, or generate growth gaps and epics.
 ---
 
 # Repo Capability Analyst

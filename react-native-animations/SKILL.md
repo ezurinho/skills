@@ -1,11 +1,6 @@
 ---
 name: react-native-animations
-description: >
-  Encodes motion design and animation engineering philosophy for React Native
-  apps using Reanimated, Gesture Handler, and Skia. Use when building or
-  reviewing mobile animations, gestures, transitions, or interactive UI polish.
-  Triggers on animation tasks, micro-interactions, gesture handling, or when
-  the user mentions Reanimated, worklets, shared values, Skia, or mobile motion.
+description: Encodes motion design and animation engineering philosophy for React Native apps using Reanimated, Gesture Handler, and Skia. Use when building or reviewing mobile animations, gestures, transitions, or interactive UI polish. Triggers on animation tasks, micro-interactions, gesture handling, or when the user mentions Reanimated, worklets, shared values, Skia, or mobile motion.
 license: MIT
 metadata:
   author: madebyecho

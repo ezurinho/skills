@@ -1,8 +1,6 @@
 ---
 name: robotics-project-plan
-description: |
-  Plan robotics projects.
-  TRIGGERS - Use when user needs help with robotics-project-plan related tasks.
+description: Plan robotics projects. TRIGGERS - Use when user needs help with robotics-project-plan related tasks.
 category: Robotics
 version: 1.0
 ---

@@ -1,13 +1,9 @@
 ---
 name: running-smoke-tests
-description: 'Execute fast smoke tests validating critical functionality after deployment.
+description: "'Execute fast smoke tests validating critical functionality after deployment. Use when performing specialized testing. Trigger with phrases like \"run smoke tests\", \"quick validation\", or \"test critical paths\". '"
 
-  Use when performing specialized testing.
 
-  Trigger with phrases like "run smoke tests", "quick validation", or "test critical
-  paths".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(test:smoke-*)
 version: 1.20.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

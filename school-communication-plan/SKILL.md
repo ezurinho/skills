@@ -1,8 +1,6 @@
 ---
 name: school-communication-plan
-description: |
-  Design school communication plans.
-  TRIGGERS - Use when user needs help with school-communication-plan related tasks.
+description: Design school communication plans. TRIGGERS - Use when user needs help with school-communication-plan related tasks.
 category: Education
 version: 1.0
 ---

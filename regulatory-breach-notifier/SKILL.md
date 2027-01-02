@@ -1,5 +1,5 @@
 ---
-name: SEC-081-regulatory-breach-notifier
+name: regulatory-breach-notifier
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

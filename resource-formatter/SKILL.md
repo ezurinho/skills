@@ -1,11 +1,6 @@
 ---
 name: resource-formatter
-description: >
-  Use this skill whenever a URL is shared and needs to be formatted as a resource entry
-  for a curated resource guide. Triggers when someone pastes a link to an article, report,
-  tool, training, newsletter, blog, or any web resource and wants it formatted consistently.
-  Also triggers on phrases like "format this link", "add this to the guide", or "here's a
-  new resource". Activate proactively when a bare URL is shared without explanation.
+description: Use this skill whenever a URL is shared and needs to be formatted as a resource entry for a curated resource guide. Triggers when someone pastes a link to an article, report, tool, training, newsletter, blog, or any web resource and wants it formatted consistently. Also triggers on phrases like "format this link", "add this to the guide", or "here's a new resource". Activate proactively when a bare URL is shared without explanation.
 ---
 
 # Resource Formatter

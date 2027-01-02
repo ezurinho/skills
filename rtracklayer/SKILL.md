@@ -1,5 +1,5 @@
 ---
-name: bioconductor-rtracklayer
+name: rtracklayer
 description: Extensible framework for interacting with multiple genome browsers (currently UCSC built-in) and manipulating annotation tracks in various formats (currently GFF, BED, bedGraph, BED15, WIG, BigWig and 2bit built-in). The user may export/imp
 when_to_use: "Use when: Genomic Track Import/Export: Importing and exporting genomic annotation tracks (e.g., BED, GFF, WIG) into R as GRanges objects using import and export.; UCSC Genome Browser Interaction: Interacting programmatically with the UCSC genome browser via browserSession.; Custom Track Uploads: Uploading custom annotation tracks to a genome browser using the track<- function.; UCSC Table Queries: Querying . Not for: For core manipulation of genomic intervals without file I/O, use GenomicRanges instead.; For parsing raw sequencing alignments, use GenomicAlignments or Rsamtools instead, as rtracklayer is designed for annotation tracks."
 user-invocable: false

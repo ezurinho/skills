@@ -1,8 +1,6 @@
 ---
 name: sales-discovery-guide
-description: |
-  Create sales discovery call frameworks.
-  TRIGGERS - Use when user needs help with sales-discovery-guide related tasks.
+description: Create sales discovery call frameworks. TRIGGERS - Use when user needs help with sales-discovery-guide related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

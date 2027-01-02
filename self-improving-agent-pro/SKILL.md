@@ -1,10 +1,6 @@
 ---
-name: Self-Improving Agent
-description: >
-  Local skill for capturing learnings, errors, corrections, and patterns to enable
-  continuous agent improvement. Processes events locally in your OpenClaw agent
-  without external API calls. Returns structured insights, suggested rules, and
-  batch summaries. Provided by Claw0x.
+name: self-improving-agent-pro
+description: Local skill for capturing learnings, errors, corrections, and patterns to enable continuous agent improvement. Processes events locally in your OpenClaw agent without external API calls. Returns structured insights, suggested rules, and batch summaries. Provided by Claw0x.
 ---
 
 # Self-Improving Agent

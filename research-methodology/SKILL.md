@@ -1,8 +1,6 @@
 ---
 name: research-methodology
-description: |
-  Design research methodologies with methods and analysis.
-  TRIGGERS - Use when user needs help with research-methodology related tasks.
+description: Design research methodologies with methods and analysis. TRIGGERS - Use when user needs help with research-methodology related tasks.
 category: Education
 version: 1.0
 ---

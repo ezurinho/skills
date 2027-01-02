@@ -1,8 +1,6 @@
 ---
 name: safety-audit
-description: |
-  Conduct safety audits with checklists and compliance.
-  TRIGGERS - Use when user needs help with safety-audit related tasks.
+description: Conduct safety audits with checklists and compliance. TRIGGERS - Use when user needs help with safety-audit related tasks.
 category: Manufacturing
 version: 1.0
 ---

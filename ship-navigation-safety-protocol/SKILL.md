@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-safety-protocol
-description: |
-  Work safely in ships' bridges: a practical safety protocol for a ship's navigation officer and ship owners, crews and port authorities.
-  TRIGGERS - Use when a ship's navigation officer needs a safety protocol for ship owners, crews and port authorities in ships' bridges.
+description: "Work safely in ships' bridges: a practical safety protocol for a ship's navigation officer and ship owners, crews and port authorities. TRIGGERS - Use when a ship's navigation officer needs a safety protocol for ship owners, crews and port authorities in ships' bridges."
 category: Ship Navigation
 license: MIT
 version: 1.0

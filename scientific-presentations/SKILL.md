@@ -1,9 +1,6 @@
 ---
 name: scientific-presentations
-description: >
-  Use for building conference talks, lab meeting slides, thesis defenses, and
-  scientific posters: story structure, slide design, figure simplification,
-  timing, speaker notes, anticipated questions, and accessible visuals.
+description: "Use for building conference talks, lab meeting slides, thesis defenses, and scientific posters: story structure, slide design, figure simplification, timing, speaker notes, anticipated questions, and accessible visuals."
 license: CC-BY-4.0
 ---
 

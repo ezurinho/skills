@@ -1,9 +1,6 @@
 ---
 name: publish-blog
-description: >
-  Use when publishing blog entries to external platforms via blog-routing.yaml
-  — user says "publish blog", "publish entries", "cross-post this entry", or
-  invokes /publish-blog. NOT for writing new entries (use write-content with diary type for that).
+description: Use when publishing blog entries to external platforms via blog-routing.yaml — user says "publish blog", "publish entries", "cross-post this entry", or invokes /publish-blog. NOT for writing new entries (use write-content with diary type for that).
 ---
 
 # Publish Blog

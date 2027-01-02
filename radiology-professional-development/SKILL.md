@@ -1,8 +1,6 @@
 ---
 name: radiology-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising radiologist.
-  TRIGGERS - Use when a radiologist needs a continuing professional development plan for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Plan and evidence continuing professional development for a practising radiologist. TRIGGERS - Use when a radiologist needs a continuing professional development plan for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

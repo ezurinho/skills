@@ -1,10 +1,6 @@
 ---
 name: regel-check
-description: >-
-  Der Regel-Check. Prüft jeden Clip gegen die Regeln der Kampagne (Länge, Wasserzeichen,
-  Pflicht-Tags, Erwähnung, Plattform, Frist), bevor er rausgeht. Nutze ihn immer vor dem
-  Posten, oder wenn der Nutzer sagt "prüf den Clip", "darf ich das posten", "Regeln checken"
-  oder "ist der Clip okay".
+description: Der Regel-Check. Prüft jeden Clip gegen die Regeln der Kampagne (Länge, Wasserzeichen, Pflicht-Tags, Erwähnung, Plattform, Frist), bevor er rausgeht. Nutze ihn immer vor dem Posten, oder wenn der Nutzer sagt "prüf den Clip", "darf ich das posten", "Regeln checken" oder "ist der Clip okay".
 argument-hint: "[Clip]"
 ---
 

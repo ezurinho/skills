@@ -1,8 +1,6 @@
 ---
 name: property-insurance-audit
-description: |
-  Audit property insurance coverage for adequacy.
-  TRIGGERS - Use when user needs help with property-insurance-audit related tasks.
+description: Audit property insurance coverage for adequacy. TRIGGERS - Use when user needs help with property-insurance-audit related tasks.
 category: Insurance
 version: 1.0
 ---

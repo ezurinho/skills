@@ -1,12 +1,6 @@
 ---
 name: rhdh-test-plan-review
-description: >-
-  Reviews the platform and integration version tables and the key-date table in
-  an RHDH test-plan Jira issue against vendor lifecycle data and the release
-  schedule, then applies the accepted edits. Covers OCP, ARO, OSD, ROSA, AKS,
-  EKS, GKE, PostgreSQL, RHBK, and Quay rows. Use for "review the test plan for
-  1.11", "which platform versions should the 1.10 test plan list", "update the
-  test plan dates", or a test-plan Jira URL or key such as RHIDP-1234.
+description: Reviews the platform and integration version tables and the key-date table in an RHDH test-plan Jira issue against vendor lifecycle data and the release schedule, then applies the accepted edits. Covers OCP, ARO, OSD, ROSA, AKS, EKS, GKE, PostgreSQL, RHBK, and Quay rows. Use for "review the test plan for 1.11", "which platform versions should the 1.10 test plan list", "update the test plan dates", or a test-plan Jira URL or key such as RHIDP-1234.
 compatibility: "Python 3.9+ and uv; /rhdh-jira-api for the plan issue; gog for the RHDH release schedule spreadsheet."
 ---
 

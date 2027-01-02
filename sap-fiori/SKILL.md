@@ -1,8 +1,6 @@
 ---
 name: sap-fiori
-description: >
-  Query @sap-ux/fiori-mcp-server before writing CDS annotations, Fiori Elements
-  config, or manifest.json. Triggers on annotation files in app/ and manifests.
+description: Query @sap-ux/fiori-mcp-server before writing CDS annotations, Fiori Elements config, or manifest.json. Triggers on annotation files in app/ and manifests.
 paths:
   - "**/app/**/*.cds"
   - "**/app/**/manifest.json"

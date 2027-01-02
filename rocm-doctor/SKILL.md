@@ -1,19 +1,6 @@
 ---
 name: rocm-doctor
-description: >-
-  Diagnoses why ROCm, the HIP SDK, PyTorch, or llama.cpp is broken on an AMD GPU
-  on Linux, Windows, or WSL2, then applies a low-risk fix with consent or hands
-  back the exact next step. Also routes Lemonade, LM Studio, and Ollama problems to the
-  right upstream channel. Use when the user reports that ROCm or HIP "isn't
-  working", torch.cuda.is_available() is False, rocminfo / hipInfo can't see the
-  GPU, a vLLM startup out-of-memory error, a libtorch_cuda.so OSError/ImportError
-  at vLLM start, or hits hipErrorNoBinaryForGpu, HSA_STATUS_ERROR_INVALID_ISA, "invalid
-  device function", "no kernel image is available", cannot open /dev/kfd,
-  permission denied on /dev/kfd, "ROCk module is NOT loaded", a missing
-  libamdhip64.so / amdhip64_6.dll / hipblas.dll / vcruntime140_1.dll, an
-  HSA_OVERRIDE_GFX_VERSION page fault, an iGPU+dGPU crash, a container that can't
-  see the GPU, or a repo-native package-manager install (formerly `amdgpu-install`) / DKMS
-  failure. Backed by the `rocm` CLI (`rocm examine` / `diagnose` / `fix`).
+description: Diagnoses why ROCm, the HIP SDK, PyTorch, or llama.cpp is broken on an AMD GPU on Linux, Windows, or WSL2, then applies a low-risk fix with consent or hands back the exact next step. Also routes Lemonade, LM Studio, and Ollama problems to the right upstream channel. Use when the user reports that ROCm or HIP "isn't working", torch.cuda.is_available() is False, rocminfo / hipInfo can't see the GPU, a vLLM startup out-of-memory error, a libtorch_cuda.so OSError/ImportError at vLLM start, or hits hipErrorNoBinaryForGpu, HSA_STATUS_ERROR_INVALID_ISA, "invalid device function", "no kernel image is available", cannot open /dev/kfd, permission denied on /dev/kfd, "ROCk module is NOT loaded", a missing libamdhip64.so / amdhip64_6.dll / hipblas.dll / vcruntime140_1.dll, an HSA_OVERRIDE_GFX_VERSION page fault, an iGPU+dGPU crash, a container that can't see the GPU, or a repo-native package-manager install (formerly `amdgpu-install`) / DKMS failure. Backed by the `rocm` CLI (`rocm examine` / `diagnose` / `fix`).
 ---
 
 # ROCm Doctor

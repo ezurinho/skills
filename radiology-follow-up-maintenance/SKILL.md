@@ -1,8 +1,6 @@
 ---
 name: radiology-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients referred for diagnostic imaging and referring clinicians are checked and sustained.
-  TRIGGERS - Use when a radiologist needs a follow-up & maintenance schedule for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Plan follow-up and maintenance so gains for patients referred for diagnostic imaging and referring clinicians are checked and sustained. TRIGGERS - Use when a radiologist needs a follow-up & maintenance schedule for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

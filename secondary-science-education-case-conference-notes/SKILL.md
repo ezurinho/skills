@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a secondary science teacher needs a case conference & meeting notes for secondary school students in a school science department and laboratories.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a secondary science teacher needs a case conference & meeting notes for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: scrollbar-gutter
-description: >-
-  Prevent 12-15px horizontal layout shift when classic scrollbars appear or
-  disappear (overflowing lists/tables with right-aligned values, and
-  modal/drawer scroll-lock on html) using scrollbar-gutter: stable with cross-OS
-  and scroll-lock library guardrails.
+description: "Prevent 12-15px horizontal layout shift when classic scrollbars appear or disappear (overflowing lists/tables with right-aligned values, and modal/drawer scroll-lock on html) using scrollbar-gutter: stable with cross-OS and scroll-lock library guardrails."
 category: frontend
 author: julianromli
 license: see-upstream

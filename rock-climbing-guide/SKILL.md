@@ -1,8 +1,6 @@
 ---
 name: rock-climbing-guide
-description: |
-  Guide rock climbing planning.
-  TRIGGERS - Use when user needs help with rock-climbing-guide related tasks.
+description: Guide rock climbing planning. TRIGGERS - Use when user needs help with rock-climbing-guide related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: radiology-client-explanation
-description: |
-  Explain complex radiologist matters to patients referred for diagnostic imaging and referring clinicians in plain, honest language.
-  TRIGGERS - Use when a radiologist needs a client explanation & communication guide for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Explain complex radiologist matters to patients referred for diagnostic imaging and referring clinicians in plain, honest language. TRIGGERS - Use when a radiologist needs a client explanation & communication guide for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

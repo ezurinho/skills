@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-feedback-complaints
-description: |
-  Collect feedback from construction companies and property owners and handle complaints fairly and visibly.
-  TRIGGERS - Use when a scaffolder needs a feedback & complaints handling for construction companies and property owners in construction sites and buildings.
+description: Collect feedback from construction companies and property owners and handle complaints fairly and visibly. TRIGGERS - Use when a scaffolder needs a feedback & complaints handling for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

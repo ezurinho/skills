@@ -1,5 +1,5 @@
 ---
-name: aws-security-audit
+name: security-aws-security-audit
 description: Comprehensive AWS security posture assessment using AWS CLI and security best practices 
 category: Security & Systems
 source: antigravity

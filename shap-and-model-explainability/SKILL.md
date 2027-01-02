@@ -1,8 +1,6 @@
 ---
 name: shap-and-model-explainability
-description: >-
-  [TODO] Define the specific workflow this skill standardises, including default libraries,
-  quality checks, and expected deliverables.
+description: "[TODO] Define the specific workflow this skill standardises, including default libraries, quality checks, and expected deliverables."
 version: 1.0.0
 tags:
   - data-science

@@ -1,8 +1,6 @@
 ---
 name: radiology-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
-  TRIGGERS - Use when a radiologist needs a session delivery guide for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Prepare for and deliver a professional session or appointment for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department. TRIGGERS - Use when a radiologist needs a session delivery guide for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: qa-status-reporter
-description: >-
-  Writes a daily or weekly QA status update for an active test cycle from real execution
-  data. Use when a QA lead says "write today's QA status", "send the weekly test
-  report", "summarize where testing stands", or pastes a test run export and defect
-  list. Produces progress, pass rate, blockers, risks, and asks with a RAG status, as a
-  draft the lead reviews before it goes to stakeholders.
+description: Writes a daily or weekly QA status update for an active test cycle from real execution data. Use when a QA lead says "write today's QA status", "send the weekly test report", "summarize where testing stands", or pastes a test run export and defect list. Produces progress, pass rate, blockers, risks, and asks with a RAG status, as a draft the lead reviews before it goes to stakeholders.
 license: MIT
 metadata:
   author: TheTestingAcademy

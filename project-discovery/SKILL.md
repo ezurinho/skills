@@ -1,11 +1,6 @@
 ---
 name: project-discovery
-description: >
-  Discovers the core attributes of the current code repository and its projects — languages, frameworks, tooling, and
-  where things live — and writes a concise reference section directly into the project's AGENTS.md or CLAUDE.md for
-  other skills, agents, and hooks to consume. Use when scanning, analyzing, or detecting the project's technology stack,
-  build tools, or repository structure. Does not create or update project documentation — use project-documentation for
-  writing feature or system docs.
+description: Discovers the core attributes of the current code repository and its projects — languages, frameworks, tooling, and where things live — and writes a concise reference section directly into the project's AGENTS.md or CLAUDE.md for other skills, agents, and hooks to consume. Use when scanning, analyzing, or detecting the project's technology stack, build tools, or repository structure. Does not create or update project documentation — use project-documentation for writing feature or system docs.
 allowed-tools:
   Read, Write, Edit, Glob, Grep, Agent, Bash(git symbolic-ref *), Bash(find *),
   Bash(bash "${CLAUDE_PLUGIN_ROOT}/scripts/han-config-dir.sh")

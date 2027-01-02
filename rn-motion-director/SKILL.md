@@ -1,11 +1,6 @@
 ---
 name: rn-motion-director
-description: >
-  Motion-first AI video director for topic-to-video creation. Use when the user
-  gives a theme, idea, article, script, or brief and wants AI to freely create a
-  real animated video instead of a PPT/slideshow-style explainer; when deciding
-  visual metaphors, motion grammar, scene beats, component choices, generated
-  image needs, HyperFrames/Remotion implementation strategy, and anti-PPT QC.
+description: Motion-first AI video director for topic-to-video creation. Use when the user gives a theme, idea, article, script, or brief and wants AI to freely create a real animated video instead of a PPT/slideshow-style explainer; when deciding visual metaphors, motion grammar, scene beats, component choices, generated image needs, HyperFrames/Remotion implementation strategy, and anti-PPT QC.
 ---
 
 # AI 动效导演元 Skill

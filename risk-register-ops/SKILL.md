@@ -1,8 +1,6 @@
 ---
 name: risk-register-ops
-description: |
-  Create operational risk registers.
-  TRIGGERS - Use when user needs help with risk-register-ops related tasks.
+description: Create operational risk registers. TRIGGERS - Use when user needs help with risk-register-ops related tasks.
 category: Operations
 version: 1.0
 ---

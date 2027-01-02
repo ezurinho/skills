@@ -1,11 +1,6 @@
 ---
 name: pw-accessibility-auditor
-description: >-
-  Integrates automated accessibility checks into Playwright tests using axe-core.
-  Use when an SDET says "add a11y checks", "run axe on this page", "screen for
-  selected WCAG rules", or "triage these accessibility violations". Produces
-  @axe-core/playwright-based tests and evidence mapped to a supplied accessibility
-  policy; it never determines WCAG compliance, and automated checks cover only a fraction.
+description: Integrates automated accessibility checks into Playwright tests using axe-core. Use when an SDET says "add a11y checks", "run axe on this page", "screen for selected WCAG rules", or "triage these accessibility violations". Produces @axe-core/playwright-based tests and evidence mapped to a supplied accessibility policy; it never determines WCAG compliance, and automated checks cover only a fraction.
 license: MIT
 metadata:
   author: TheTestingAcademy

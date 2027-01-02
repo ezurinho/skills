@@ -1,8 +1,6 @@
 ---
 name: property-management-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a property manager.
-  TRIGGERS - Use when a property manager needs a ethics & professional standards for landlords, tenants and leaseholders in managed properties and management offices.
+description: Apply the ethical codes and professional standards that govern a property manager. TRIGGERS - Use when a property manager needs a ethics & professional standards for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

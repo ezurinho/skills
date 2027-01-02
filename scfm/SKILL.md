@@ -1,10 +1,7 @@
 ---
 id: scfm_skills_index
-name: Single-Cell Foundation Models Skills Index
-description: |
-  Workflow guidance and model reference for single-cell foundation models
-  (scGPT, Geneformer, UCE, scBERT, etc.). Covers model selection,
-  validation-first workflow, and per-model I/O contracts.
+name: scfm
+description: Workflow guidance and model reference for single-cell foundation models (scGPT, Geneformer, UCE, scBERT, etc.). Covers model selection, validation-first workflow, and per-model I/O contracts.
 tags: [scfm, foundation-models, scGPT, geneformer, UCE, embeddings]
 ---
 

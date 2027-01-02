@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for ship owners, crews and port authorities in ships' bridges.
-  TRIGGERS - Use when a ship's navigation officer needs a session delivery guide for ship owners, crews and port authorities in ships' bridges.
+description: Prepare for and deliver a professional session or appointment for ship owners, crews and port authorities in ships' bridges. TRIGGERS - Use when a ship's navigation officer needs a session delivery guide for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

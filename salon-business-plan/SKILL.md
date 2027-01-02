@@ -1,8 +1,6 @@
 ---
 name: salon-business-plan
-description: |
-  Create salon business plans with services and financials.
-  TRIGGERS - Use when user needs help with salon-business-plan related tasks.
+description: Create salon business plans with services and financials. TRIGGERS - Use when user needs help with salon-business-plan related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

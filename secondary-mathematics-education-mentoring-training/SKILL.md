@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe secondary mathematics teacher practice.
-  TRIGGERS - Use when a secondary mathematics teacher needs a mentoring & training junior staff for secondary school students and their parents in a secondary school mathematics department.
+description: Train and mentor junior colleagues toward competent, safe secondary mathematics teacher practice. TRIGGERS - Use when a secondary mathematics teacher needs a mentoring & training junior staff for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

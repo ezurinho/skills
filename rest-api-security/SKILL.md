@@ -1,11 +1,6 @@
 ---
 name: rest-api-security
-description: >
-  Use when registering WordPress REST API routes with register_rest_route or building
-  custom endpoints. Sets a real permission_callback (never __return_true for writes),
-  defines args with sanitize_callback and validate_callback, enforces capabilities and
-  per-object checks, and escapes any HTML in responses. Prevents broken access control
-  and injection via the REST surface. Apply proactively to every registered route.
+description: Use when registering WordPress REST API routes with register_rest_route or building custom endpoints. Sets a real permission_callback (never __return_true for writes), defines args with sanitize_callback and validate_callback, enforces capabilities and per-object checks, and escapes any HTML in responses. Prevents broken access control and injection via the REST surface. Apply proactively to every registered route.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

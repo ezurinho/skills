@@ -1,8 +1,6 @@
 ---
 name: property-management-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with landlords, tenants and leaseholders.
-  TRIGGERS - Use when a property manager needs a records & documentation for landlords, tenants and leaseholders in managed properties and management offices.
+description: Create and maintain accurate, auditable records for work with landlords, tenants and leaseholders. TRIGGERS - Use when a property manager needs a records & documentation for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

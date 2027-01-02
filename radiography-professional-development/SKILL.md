@@ -1,8 +1,6 @@
 ---
 name: radiography-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising diagnostic radiographer.
-  TRIGGERS - Use when a diagnostic radiographer needs a continuing professional development plan for patients attending for medical imaging in an imaging department.
+description: Plan and evidence continuing professional development for a practising diagnostic radiographer. TRIGGERS - Use when a diagnostic radiographer needs a continuing professional development plan for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: radiography-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients attending for medical imaging.
-  TRIGGERS - Use when a diagnostic radiographer needs a records & documentation for patients attending for medical imaging in an imaging department.
+description: Create and maintain accurate, auditable records for work with patients attending for medical imaging. TRIGGERS - Use when a diagnostic radiographer needs a records & documentation for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

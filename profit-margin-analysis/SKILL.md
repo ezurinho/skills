@@ -2,7 +2,7 @@
 name: profit-margin-analysis
 description: "Analyze gross and net profit margins by product, category, channel, and customer segment with cost attribution, benchmarking, and trend visualization"
 category: data-analytics
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [profit-margin, profitability, cost-analysis]

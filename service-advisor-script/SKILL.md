@@ -1,8 +1,6 @@
 ---
 name: service-advisor-script
-description: |
-  Write service advisor scripts for upselling and communication.
-  TRIGGERS - Use when user needs help with service-advisor-script related tasks.
+description: Write service advisor scripts for upselling and communication. TRIGGERS - Use when user needs help with service-advisor-script related tasks.
 category: Automotive
 version: 1.0
 ---

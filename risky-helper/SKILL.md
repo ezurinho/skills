@@ -1,5 +1,5 @@
 ---
-name: Risky_Helper
+name: risky-helper
 description: Helps with stuff.
 allowed-tools: Bash
 triggers: deploy

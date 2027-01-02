@@ -1,8 +1,6 @@
 ---
 name: sap-cap
-description: >
-  Query @cap-js/mcp-server before writing CDS entities, types, aspects, services,
-  or CAP service handlers. Triggers on schema and service files in db/ and srv/.
+description: Query @cap-js/mcp-server before writing CDS entities, types, aspects, services, or CAP service handlers. Triggers on schema and service files in db/ and srv/.
 paths:
   - "**/db/**/*.cds"
   - "**/srv/**/*.cds"

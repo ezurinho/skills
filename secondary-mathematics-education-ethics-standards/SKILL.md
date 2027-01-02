@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a secondary mathematics teacher.
-  TRIGGERS - Use when a secondary mathematics teacher needs a ethics & professional standards for secondary school students and their parents in a secondary school mathematics department.
+description: Apply the ethical codes and professional standards that govern a secondary mathematics teacher. TRIGGERS - Use when a secondary mathematics teacher needs a ethics & professional standards for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

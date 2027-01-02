@@ -1,12 +1,7 @@
 ---
-name: Humanizer
+name: runesleo-humanizer
 version: 1.0.0
-description: |
-  Remove signs of AI-generated writing from text. Detects and fixes 24 common
-  AI patterns including inflated symbolism, promotional language, superficial
-  analyses, vague attributions, em dash overuse, rule of three, AI vocabulary
-  words, negative parallelisms, and sycophantic tone. Based on Wikipedia's
-  "Signs of AI writing" guide maintained by WikiProject AI Cleanup.
+description: Remove signs of AI-generated writing from text. Detects and fixes 24 common AI patterns including inflated symbolism, promotional language, superficial analyses, vague attributions, em dash overuse, rule of three, AI vocabulary words, negative parallelisms, and sycophantic tone. Based on Wikipedia's "Signs of AI writing" guide maintained by WikiProject AI Cleanup.
 when_to_use: when editing or reviewing text to make it sound more natural and human-written
 languages: all
 attribution: Based on Wikipedia "Signs of AI writing" (CC BY-SA 4.0). Patterns and examples adapted for skill format.

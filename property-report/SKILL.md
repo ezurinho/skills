@@ -1,12 +1,6 @@
 ---
 name: property-report
-description: |
-  UK property analysis: comparable sales, EPC ratings, rental yields,
-  stamp duty, market context, and a BUY/WATCH/PASS verdict for a named
-  address or postcode. Use to analyse a property, value a house, check
-  what a place is worth, compare area prices, assess rental yield, or
-  pull a full investment report. British spelling, UK stamp duty bands,
-  real Land Registry and Rightmove data via the BOUCH property MCP.
+description: "UK property analysis: comparable sales, EPC ratings, rental yields, stamp duty, market context, and a BUY/WATCH/PASS verdict for a named address or postcode. Use to analyse a property, value a house, check what a place is worth, compare area prices, assess rental yield, or pull a full investment report. British spelling, UK stamp duty bands, real Land Registry and Rightmove data via the BOUCH property MCP."
 license: Apache-2.0
 compatibility: Requires the BOUCH property MCP server (property-shared) and Python 3 for post-processing scripts.
 metadata:

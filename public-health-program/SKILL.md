@@ -1,8 +1,6 @@
 ---
 name: public-health-program
-description: |
-  Design public health programs.
-  TRIGGERS - Use when user needs help with public-health-program related tasks.
+description: Design public health programs. TRIGGERS - Use when user needs help with public-health-program related tasks.
 category: Healthcare
 version: 1.0
 ---

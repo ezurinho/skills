@@ -1,8 +1,6 @@
 ---
 name: salon-renovation-plan
-description: |
-  Plan salon renovations with design and budget.
-  TRIGGERS - Use when user needs help with salon-renovation-plan related tasks.
+description: Plan salon renovations with design and budget. TRIGGERS - Use when user needs help with salon-renovation-plan related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

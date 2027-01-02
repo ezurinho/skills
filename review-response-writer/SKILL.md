@@ -1,7 +1,11 @@
 ---
 name: review-response-writer
 description: Respond to Google, Yelp, and industry reviews in the owner's voice -- gracious on the 5-stars, masterful on the 1-stars. Handles the angry customer, the unfair review, the fake review, and the one that mentions a legal or health issue. Every response written for the thousand future customers reading it.
-tools: Read, Write, Bash, WebFetch
+tools:
+- Read
+- Write
+- Bash
+- WebFetch
 model: inherit
 ---
 

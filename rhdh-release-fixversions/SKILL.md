@@ -1,19 +1,6 @@
 ---
 name: rhdh-release-fixversions
-description: >-
-  Lists and synchronizes Jira fix versions across RHIDP, RHDHPLAN, and RHDHBUGS
-  using the invoker's local Jira credentials — create missing versions, align
-  dates and released or archived flags, and delete or archive orphans when
-  explicitly requested. Mirrors each shipped x.y.0 release into RHDHSUPP as an
-  X.Y stream version — once a patch version exists or the release is marked
-  released — so support-case issues can carry their reported version.
-  Use for "sync fix versions", "create fix version 1.11.0 in all projects",
-  "list fix versions", "fix version drift", "align Jira versions for the
-  release", "backfill RHDHSUPP stream versions", or preparing version fields
-  before a release starts. Release-manager scope only — requires Administer
-  Projects on the three managed keys (RHDHSUPP write access is optional; its
-  operations are skipped without it); ordinary Jira issue work is a different
-  skill.
+description: Lists and synchronizes Jira fix versions across RHIDP, RHDHPLAN, and RHDHBUGS using the invoker's local Jira credentials — create missing versions, align dates and released or archived flags, and delete or archive orphans when explicitly requested. Mirrors each shipped x.y.0 release into RHDHSUPP as an X.Y stream version — once a patch version exists or the release is marked released — so support-case issues can carry their reported version. Use for "sync fix versions", "create fix version 1.11.0 in all projects", "list fix versions", "fix version drift", "align Jira versions for the release", "backfill RHDHSUPP stream versions", or preparing version fields before a release starts. Release-manager scope only — requires Administer Projects on the three managed keys (RHDHSUPP write access is optional; its operations are skipped without it); ordinary Jira issue work is a different skill.
 compatibility: >-
   Python 3.9+ and uv; Jira REST via the invoker's API token (JIRA_API_TOKEN,
   JIRA_EMAIL, or .jira-token next to acli). Staging: --staging with

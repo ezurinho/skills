@@ -1,8 +1,6 @@
 ---
 name: public-meeting-agenda
-description: |
-  Create public meeting agendas with participation.
-  TRIGGERS - Use when user needs help with public-meeting-agenda related tasks.
+description: Create public meeting agendas with participation. TRIGGERS - Use when user needs help with public-meeting-agenda related tasks.
 category: Nonprofit
 version: 1.0
 ---

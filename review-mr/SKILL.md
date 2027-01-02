@@ -1,13 +1,6 @@
 ---
 name: review-mr
-description: >-
-  Use when the user asks to review a pull request or merge request that already exists on GitHub
-  or GitLab, usually written by someone else: "revisa la PR de <compañero>", "haz la CR de esta MR",
-  "pásale una review a #123 / !393", a GitHub PR URL or a GitLab MR URL, "me han pedido revisión".
-  Reads the PR/MR, its linked ticket or issues and its history, reviews it with an agent budget
-  sized to the diff, tells the findings in chat first and posts inline comments only after the
-  user's OK. Not for the user's own work before pushing (that is craft-review) and not when they
-  want a single automatic comment posted at once.
+description: "Use when the user asks to review a pull request or merge request that already exists on GitHub or GitLab, usually written by someone else: \"revisa la PR de <compañero>\", \"haz la CR de esta MR\", \"pásale una review a #123 / !393\", a GitHub PR URL or a GitLab MR URL, \"me han pedido revisión\". Reads the PR/MR, its linked ticket or issues and its history, reviews it with an agent budget sized to the diff, tells the findings in chat first and posts inline comments only after the user's OK. Not for the user's own work before pushing (that is craft-review) and not when they want a single automatic comment posted at once."
 ---
 
 # Revisar una PR/MR ajena

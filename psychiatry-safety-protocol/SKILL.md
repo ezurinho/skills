@@ -1,8 +1,6 @@
 ---
 name: psychiatry-safety-protocol
-description: |
-  Work safely in a mental health unit and community mental health team base: a practical safety protocol for a psychiatrist and people experiencing mental illness and psychological distress.
-  TRIGGERS - Use when a psychiatrist needs a safety protocol for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: "Work safely in a mental health unit and community mental health team base: a practical safety protocol for a psychiatrist and people experiencing mental illness and psychological distress. TRIGGERS - Use when a psychiatrist needs a safety protocol for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base."
 category: Psychiatry
 license: MIT
 version: 1.0

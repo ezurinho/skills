@@ -1,8 +1,6 @@
 ---
 name: retail-banking-feedback-complaints
-description: |
-  Collect feedback from personal banking customers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a retail banking adviser needs a feedback & complaints handling for personal banking customers in bank branches and contact centres.
+description: Collect feedback from personal banking customers and handle complaints fairly and visibly. TRIGGERS - Use when a retail banking adviser needs a feedback & complaints handling for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

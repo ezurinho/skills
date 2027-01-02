@@ -1,8 +1,6 @@
 ---
 name: real-estate-development-plan
-description: |
-  Create real estate development plans with feasibility.
-  TRIGGERS - Use when user needs help with real-estate-development-plan related tasks.
+description: Create real estate development plans with feasibility. TRIGGERS - Use when user needs help with real-estate-development-plan related tasks.
 category: Architecture
 version: 1.0
 ---

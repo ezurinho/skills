@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a secondary science teacher meets in a school science department and laboratories.
-  TRIGGERS - Use when a secondary science teacher needs a troubleshooting & problem solving for secondary school students in a school science department and laboratories.
+description: Diagnose and resolve common problems a secondary science teacher meets in a school science department and laboratories. TRIGGERS - Use when a secondary science teacher needs a troubleshooting & problem solving for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

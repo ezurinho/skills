@@ -1,5 +1,5 @@
 ---
-name: DAT-072-quantile-regressor
+name: quantile-regressor
 description: "Generated Analytical skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

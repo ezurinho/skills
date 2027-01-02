@@ -1,5 +1,5 @@
 ---
-name: WEB-067-rich-text-editor-integrator
+name: rich-text-editor-integrator
 description: "Generated Analytical skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

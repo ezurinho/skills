@@ -1,8 +1,6 @@
 ---
 name: sales-methodology-meddic
-description: |
-  Implement MEDDIC sales methodology with training.
-  TRIGGERS - Use when user needs help with sales-methodology-meddic related tasks.
+description: Implement MEDDIC sales methodology with training. TRIGGERS - Use when user needs help with sales-methodology-meddic related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

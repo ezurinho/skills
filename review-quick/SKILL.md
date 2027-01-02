@@ -1,10 +1,6 @@
 ---
 name: review-quick
-description: >-
-  Wykonuje szybką auto-weryfikację przyrostu w trakcie realizacji zadania:
-  sprawdza zakres, zgodność z regułami i ryzyka. Użyj, gdy potrzebujesz
-  checkpointu workflow albo jawnie prosisz o szybkie sprawdzenie. Samodzielne
-  zlecenie review kodu lub aktualnych zmian należy do code-review.
+description: "Wykonuje szybką auto-weryfikację przyrostu w trakcie realizacji zadania: sprawdza zakres, zgodność z regułami i ryzyka. Użyj, gdy potrzebujesz checkpointu workflow albo jawnie prosisz o szybkie sprawdzenie. Samodzielne zlecenie review kodu lub aktualnych zmian należy do code-review."
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

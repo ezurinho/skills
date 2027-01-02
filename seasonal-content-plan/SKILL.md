@@ -1,8 +1,6 @@
 ---
 name: seasonal-content-plan
-description: |
-  Plan seasonal content with themes and timing.
-  TRIGGERS - Use when user needs help with seasonal-content-plan related tasks.
+description: Plan seasonal content with themes and timing. TRIGGERS - Use when user needs help with seasonal-content-plan related tasks.
 category: Content Creation
 version: 1.0
 ---

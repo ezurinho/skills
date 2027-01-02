@@ -1,8 +1,6 @@
 ---
 name: roofing-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in rooftops and construction sites.
-  TRIGGERS - Use when a roofer needs a supplies & procurement for homeowners, builders and property managers in rooftops and construction sites.
+description: Specify, source and manage the supplies and materials used in rooftops and construction sites. TRIGGERS - Use when a roofer needs a supplies & procurement for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

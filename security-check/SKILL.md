@@ -1,5 +1,5 @@
 ---
-name: security-audit
+name: security-check
 description: Comprehensive security auditing for Clawdbot deployments. Scans for exposed credentials, open ports, weak configs, and vulnerabilities. Auto-fix mode included.
 ---
 

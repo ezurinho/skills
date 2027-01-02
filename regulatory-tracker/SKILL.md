@@ -1,8 +1,6 @@
 ---
 name: regulatory-tracker
-description: |
-  Track regulatory requirements and compliance deadlines.
-  TRIGGERS - Use when user needs help with regulatory-tracker related tasks.
+description: Track regulatory requirements and compliance deadlines. TRIGGERS - Use when user needs help with regulatory-tracker related tasks.
 category: Finance
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: Release Guard
+name: release-guard
 description: OpenClaw personal agent release guard from the demo home directory.
 ---
 

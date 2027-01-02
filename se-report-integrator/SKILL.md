@@ -1,11 +1,6 @@
 ---
 name: se-report-integrator
-description: >-
-  Integrates reporting (Allure or ExtentReports) into a Selenium + TestNG suite
-  with listeners, screenshot-on-failure, and step logging. Use when an SDET says
-  "add Allure to my tests", "set up ExtentReports", "capture a screenshot on
-  failure", "add a TestNG listener for reporting", or wants readable run reports.
-  Produces listener and config code the engineer must run to generate a report.
+description: Integrates reporting (Allure or ExtentReports) into a Selenium + TestNG suite with listeners, screenshot-on-failure, and step logging. Use when an SDET says "add Allure to my tests", "set up ExtentReports", "capture a screenshot on failure", "add a TestNG listener for reporting", or wants readable run reports. Produces listener and config code the engineer must run to generate a report.
 license: MIT
 metadata:
   author: TheTestingAcademy

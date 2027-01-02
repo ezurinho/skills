@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for developers, contractors and public clients in construction projects and offices.
-  TRIGGERS - Use when a quantity surveyor needs a session delivery guide for developers, contractors and public clients in construction projects and offices.
+description: Prepare for and deliver a professional session or appointment for developers, contractors and public clients in construction projects and offices. TRIGGERS - Use when a quantity surveyor needs a session delivery guide for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

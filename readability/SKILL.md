@@ -1,4 +1,5 @@
 ---
+name: readability
 description: Measuring text readability in English and German — Flesch Reading Ease and the Amstad German adaptation, Flesch-Kincaid, Gunning Fog, SMOG, Dale-Chall, LIX, and the Wiener Sachtextformeln, with exact formulas, interpretation scales, target values per text type, why English formulas must not be applied to German, counting pitfalls that corrupt scores, tooling, and the difference between improving a text and gaming its score. Use when scoring a text, choosing an index or target value, or checking a readability claim.
 ---
 

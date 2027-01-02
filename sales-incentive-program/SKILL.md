@@ -1,8 +1,6 @@
 ---
 name: sales-incentive-program
-description: |
-  Design sales incentive programs.
-  TRIGGERS - Use when user needs help with sales-incentive-program related tasks.
+description: Design sales incentive programs. TRIGGERS - Use when user needs help with sales-incentive-program related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

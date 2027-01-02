@@ -1,11 +1,6 @@
 ---
 name: pw-test-generator
-description: >-
-  Generates a Playwright TypeScript spec from an approved, detailed test case with
-  preconditions, ordered steps, expected results, and test data. Use when an SDET
-  says "automate this approved case" or supplies a reviewed case ID ready for
-  Playwright. Route raw requirements through test-scenario-designer and human approval,
-  then test-case-writer and case approval. Produces a runnable draft the engineer reviews.
+description: Generates a Playwright TypeScript spec from an approved, detailed test case with preconditions, ordered steps, expected results, and test data. Use when an SDET says "automate this approved case" or supplies a reviewed case ID ready for Playwright. Route raw requirements through test-scenario-designer and human approval, then test-case-writer and case approval. Produces a runnable draft the engineer reviews.
 license: MIT
 metadata:
   author: TheTestingAcademy

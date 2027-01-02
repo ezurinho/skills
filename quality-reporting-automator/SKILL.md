@@ -1,5 +1,5 @@
 ---
-name: HEA-087-quality-reporting-automator
+name: quality-reporting-automator
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

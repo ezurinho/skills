@@ -1,8 +1,6 @@
 ---
 name: saas-onboarding-flow
-description: |
-  Design SaaS onboarding flows.
-  TRIGGERS - Use when user needs help with saas-onboarding-flow related tasks.
+description: Design SaaS onboarding flows. TRIGGERS - Use when user needs help with saas-onboarding-flow related tasks.
 category: SaaS
 version: 1.0
 ---

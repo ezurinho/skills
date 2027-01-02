@@ -1,12 +1,6 @@
 ---
 name: runpod-build-template
-description: >-
-  Create or improve a complete Runpod template project from an application request,
-  local code, or GitHub repository, with a documented Dockerfile and app-specific
-  files for Pods or queue/load-balanced Serverless. Use runpod-templates for finding
-  or operating existing official templates, runpod-mcp/runpodctl to register an
-  already-built image as a template, runpod-flash for its code-first workflow,
-  and runpod-companion-clis for standalone image build/push commands.
+description: Create or improve a complete Runpod template project from an application request, local code, or GitHub repository, with a documented Dockerfile and app-specific files for Pods or queue/load-balanced Serverless. Use runpod-templates for finding or operating existing official templates, runpod-mcp/runpodctl to register an already-built image as a template, runpod-flash for its code-first workflow, and runpod-companion-clis for standalone image build/push commands.
 metadata:
   author: runpod
   version: "2.6.1" # x-release-please-version

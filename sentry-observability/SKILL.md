@@ -1,9 +1,6 @@
 ---
 name: sentry-observability
-description: |
-  Build links between Sentry and the rest of a monitoring stack: event IDs in winston, pino or structlog logs, Datadog trace links and Grafana annotations.
-  Use when correlating errors with logs or traces.
-  Trigger with "connect Sentry to Datadog", "Sentry event ID in logs".
+description: "Build links between Sentry and the rest of a monitoring stack: event IDs in winston, pino or structlog logs, Datadog trace links and Grafana annotations. Use when correlating errors with logs or traces. Trigger with \"connect Sentry to Datadog\", \"Sentry event ID in logs\"."
 allowed-tools: Read, Write, Edit, Grep, Bash(node:*), Bash(npx:*), Bash(pip:*)
 version: 1.52.0
 license: MIT

@@ -1,15 +1,6 @@
 ---
 name: repo-governance-audit
-description: >-
-  Universal entry point of the Agentic Repository Governance Kit for the
-  repository open in the workspace. Offers three modes: full-audit (discovery,
-  documentation and governance planning, approved implementation — Parts 1-4),
-  update (incremental refresh of existing docs, rules, skills, and agents via
-  the kit's RE_AUDIT drift delta), and install-only (just install or refresh
-  this skill in the target repo). Use when the user asks to audit a
-  repository, update or refresh project documentation/governance, install the
-  governance kit skill, clean up redundant governance, or run repo discovery
-  and agentic governance planning.
+description: "Universal entry point of the Agentic Repository Governance Kit for the repository open in the workspace. Offers three modes: full-audit (discovery, documentation and governance planning, approved implementation — Parts 1-4), update (incremental refresh of existing docs, rules, skills, and agents via the kit's RE_AUDIT drift delta), and install-only (just install or refresh this skill in the target repo). Use when the user asks to audit a repository, update or refresh project documentation/governance, install the governance kit skill, clean up redundant governance, or run repo discovery and agentic governance planning."
 ---
 
 # Repository governance audit

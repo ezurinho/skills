@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in hospital wards, intensive care and clinics.
-  TRIGGERS - Use when a respiratory therapist needs a supplies & procurement for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Specify, source and manage the supplies and materials used in hospital wards, intensive care and clinics. TRIGGERS - Use when a respiratory therapist needs a supplies & procurement for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

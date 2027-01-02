@@ -1,8 +1,6 @@
 ---
 name: reseller-program
-description: |
-  Design reseller programs with enablement.
-  TRIGGERS - Use when user needs help with reseller-program related tasks.
+description: Design reseller programs with enablement. TRIGGERS - Use when user needs help with reseller-program related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

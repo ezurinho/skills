@@ -1,8 +1,6 @@
 ---
 name: pulmonology-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
-  TRIGGERS - Use when a pulmonologist needs a session delivery guide for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Prepare for and deliver a professional session or appointment for patients with lung and breathing conditions in a respiratory ward and lung function laboratory. TRIGGERS - Use when a pulmonologist needs a session delivery guide for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

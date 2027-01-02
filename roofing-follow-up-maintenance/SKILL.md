@@ -1,8 +1,6 @@
 ---
 name: roofing-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for homeowners, builders and property managers are checked and sustained.
-  TRIGGERS - Use when a roofer needs a follow-up & maintenance schedule for homeowners, builders and property managers in rooftops and construction sites.
+description: Plan follow-up and maintenance so gains for homeowners, builders and property managers are checked and sustained. TRIGGERS - Use when a roofer needs a follow-up & maintenance schedule for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

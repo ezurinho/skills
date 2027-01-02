@@ -1,13 +1,6 @@
 ---
 name: rhdh-yarn-bump
-description: >-
-  Bumps Yarn Berry across the RHDH repos — rhdh-plugins, rhdh midstream,
-  rhdh-plugin-export-overlays, rhdh-cli, and GitLab CEE rhidp/rhdh and
-  rhdh-plugin-catalog — with `yarn set version` plus install, and rewrites the
-  pins Yarn cannot see: `packageManager`, `yarnPath`, `ENV YARN=`, and
-  Containerfile lines. Use for "bump yarn to 4.17.1", "upgrade Yarn Berry across
-  the repos", "weekly yarn bump", "which Yarn version is each repo pinned to",
-  or scanning yarn pins.
+description: "Bumps Yarn Berry across the RHDH repos — rhdh-plugins, rhdh midstream, rhdh-plugin-export-overlays, rhdh-cli, and GitLab CEE rhidp/rhdh and rhdh-plugin-catalog — with `yarn set version` plus install, and rewrites the pins Yarn cannot see: `packageManager`, `yarnPath`, `ENV YARN=`, and Containerfile lines. Use for \"bump yarn to 4.17.1\", \"upgrade Yarn Berry across the repos\", \"weekly yarn bump\", \"which Yarn version is each repo pinned to\", or scanning yarn pins."
 compatibility: "Node, yarn, git, gh, jq on PATH; PRIVATE_TOKEN + gitlab.cee.redhat.com for GitLab CEE MRs; optional JIRA_ISSUE standing ticket for Jira linkage."
 ---
 

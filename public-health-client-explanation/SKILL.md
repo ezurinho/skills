@@ -1,8 +1,6 @@
 ---
 name: public-health-client-explanation
-description: |
-  Explain complex public health practitioner matters to populations, communities and partner organisations in plain, honest language.
-  TRIGGERS - Use when a public health practitioner needs a client explanation & communication guide for populations, communities and partner organisations in public health departments and community settings.
+description: Explain complex public health practitioner matters to populations, communities and partner organisations in plain, honest language. TRIGGERS - Use when a public health practitioner needs a client explanation & communication guide for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: scorm-package-guide
-description: |
-  Guide SCORM package creation for LMS compatibility.
-  TRIGGERS - Use when user needs help with scorm-package-guide related tasks.
+description: Guide SCORM package creation for LMS compatibility. TRIGGERS - Use when user needs help with scorm-package-guide related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: seed-round-strategy
-description: |
-  Design seed round strategies.
-  TRIGGERS - Use when user needs help with seed-round-strategy related tasks.
+description: Design seed round strategies. TRIGGERS - Use when user needs help with seed-round-strategy related tasks.
 category: Startup
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: DAT-087-relation-extractor
+name: relation-extractor
 description: "Generated Analytical skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

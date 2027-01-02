@@ -1,8 +1,6 @@
 ---
 name: saas-analytics-implementation
-description: |
-  Implement SaaS analytics.
-  TRIGGERS - Use when user needs help with saas-analytics-implementation related tasks.
+description: Implement SaaS analytics. TRIGGERS - Use when user needs help with saas-analytics-implementation related tasks.
 category: SaaS
 version: 1.0
 ---

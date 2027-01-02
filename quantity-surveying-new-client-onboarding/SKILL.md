@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-new-client-onboarding
-description: |
-  Onboard developers, contractors and public clients smoothly into a quantity surveyor's service in construction projects and offices.
-  TRIGGERS - Use when a quantity surveyor needs a new client onboarding pack for developers, contractors and public clients in construction projects and offices.
+description: Onboard developers, contractors and public clients smoothly into a quantity surveyor's service in construction projects and offices. TRIGGERS - Use when a quantity surveyor needs a new client onboarding pack for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

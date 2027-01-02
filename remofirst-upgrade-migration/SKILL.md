@@ -1,10 +1,6 @@
 ---
 name: remofirst-upgrade-migration
-description: >-
-  Control a RemoFirst workflow cutover to supported Workday, ADP, report, or CSV
-  exchange with reconciliation and rollback. Use when replacing a manual data
-  handoff or changing a connector. Trigger with "migrate to RemoFirst", "RemoFirst
-  cutover", or "change RemoFirst integration".
+description: Control a RemoFirst workflow cutover to supported Workday, ADP, report, or CSV exchange with reconciliation and rollback. Use when replacing a manual data handoff or changing a connector. Trigger with "migrate to RemoFirst", "RemoFirst cutover", or "change RemoFirst integration".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<current-process> <target-boundary>"
 version: 2.0.0

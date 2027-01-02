@@ -1,15 +1,6 @@
 ---
 name: rhdh-jira-refine
-description: >-
-  Judges whether RHDH Jira work that already exists is ready to move forward —
-  in RHIDP, RHDHPLAN, RHDHBUGS, and RHDHSUPP. Checks an issue, a JQL result, a
-  sprint, or a backlog against the exit criteria for its status, then reports
-  missing fields, hierarchy gaps, likely duplicates, unaddressed comments, stale
-  work, and Feature Exploration readiness. Use for "is RHIDP-1234 ready",
-  "refine this", "refine the backlog", "backlog hygiene", "what's missing on
-  this epic", "run the Feature Exploration checklist", or "which of these are
-  stale". Assesses existing work; it does not open new issues and does not build
-  a sprint.
+description: Judges whether RHDH Jira work that already exists is ready to move forward — in RHIDP, RHDHPLAN, RHDHBUGS, and RHDHSUPP. Checks an issue, a JQL result, a sprint, or a backlog against the exit criteria for its status, then reports missing fields, hierarchy gaps, likely duplicates, unaddressed comments, stale work, and Feature Exploration readiness. Use for "is RHIDP-1234 ready", "refine this", "refine the backlog", "backlog hygiene", "what's missing on this epic", "run the Feature Exploration checklist", or "which of these are stale". Assesses existing work; it does not open new issues and does not build a sprint.
 compatibility: "acli on PATH with a Jira session; Python 3.9+ and uv. Deliberately not gated on the grilling skill."
 ---
 

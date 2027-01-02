@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-create-gmail-filter
+name: recipe-create-gmail-filter
 description: "Create a Gmail filter to automatically label, star, or categorize incoming messages."
 metadata:
   version: 0.22.5

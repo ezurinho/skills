@@ -1,8 +1,6 @@
 ---
 name: progress-tracker
-description: |
-  Create progress tracking systems for learners.
-  TRIGGERS - Use when user needs help with progress-tracker related tasks.
+description: Create progress tracking systems for learners. TRIGGERS - Use when user needs help with progress-tracker related tasks.
 category: Education
 version: 1.0
 ---

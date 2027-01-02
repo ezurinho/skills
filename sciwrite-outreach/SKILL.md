@@ -1,18 +1,6 @@
 ---
 name: sciwrite-outreach
-description: >
-  Communicate science to non-specialists: lay summaries, plain-language abstracts,
-  press releases, science news stories, talking to journalists, presenting risk
-  numbers honestly, interviewing a scientist, and using social media. Based on
-  Stanford's Writing in the Sciences. Use this skill whenever someone needs to
-  explain research to a general, non-expert or non-technical audience — "write a
-  lay summary", "plain language summary", "my funder wants a public abstract", "a
-  journalist has contacted me", "I have a press interview", "draft a press
-  release", "explain this paper to my family", "write a blog post about our
-  results", "how do I tweet about this paper", "make this accessible" — or when
-  they are writing about someone else's research for a general readership. Also
-  use it when presenting risk or probability to non-specialists. Do NOT use it for
-  writing the paper itself (sciwrite-manuscript).
+description: "Communicate science to non-specialists: lay summaries, plain-language abstracts, press releases, science news stories, talking to journalists, presenting risk numbers honestly, interviewing a scientist, and using social media. Based on Stanford's Writing in the Sciences. Use this skill whenever someone needs to explain research to a general, non-expert or non-technical audience — \"write a lay summary\", \"plain language summary\", \"my funder wants a public abstract\", \"a journalist has contacted me\", \"I have a press interview\", \"draft a press release\", \"explain this paper to my family\", \"write a blog post about our results\", \"how do I tweet about this paper\", \"make this accessible\" — or when they are writing about someone else's research for a general readership. Also use it when presenting risk or probability to non-specialists. Do NOT use it for writing the paper itself (sciwrite-manuscript)."
 ---
 
 # Writing for general audiences

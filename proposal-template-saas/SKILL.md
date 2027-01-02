@@ -1,8 +1,6 @@
 ---
 name: proposal-template-saas
-description: |
-  Create SaaS proposal templates.
-  TRIGGERS - Use when user needs help with proposal-template-saas related tasks.
+description: Create SaaS proposal templates. TRIGGERS - Use when user needs help with proposal-template-saas related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

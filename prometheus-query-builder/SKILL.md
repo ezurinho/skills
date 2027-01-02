@@ -1,5 +1,5 @@
 ---
-name: DEV-093-prometheus-query-builder
+name: prometheus-query-builder
 description: "Generated Agentic skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

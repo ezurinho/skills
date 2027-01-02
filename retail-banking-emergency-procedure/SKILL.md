@@ -1,8 +1,6 @@
 ---
 name: retail-banking-emergency-procedure
-description: |
-  Respond to emergencies in bank branches and contact centres calmly, in role and in the right order.
-  TRIGGERS - Use when a retail banking adviser needs a emergency response procedure for personal banking customers in bank branches and contact centres.
+description: Respond to emergencies in bank branches and contact centres calmly, in role and in the right order. TRIGGERS - Use when a retail banking adviser needs a emergency response procedure for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

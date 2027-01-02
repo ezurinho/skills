@@ -1,18 +1,6 @@
 ---
 name: scenario-stress-tester
-description: >
-  Runs 27 scenario permutations on an existing base case financial model to
-  stress-test a multifamily or mixed-use CRE acquisition. Varies rent growth,
-  expense growth, and exit cap rate across downside, base, and upside states,
-  then calculates probability-weighted returns, identifies best and worst cases,
-  runs stress tests against DSCR, cash flow, IRR, and principal thresholds, and
-  ranks variable sensitivities by IRR spread. Use after a pro forma has been
-  built (from the acquisition-model-builder skill or any equivalent source) and
-  before the IC memo. Triggers include any request to "stress-test the deal,"
-  "run scenarios," "sensitivity analysis," "what if rent growth is lower," "how
-  does the deal hold up in a downturn," or any attachment of a completed pro
-  forma with deal terms. Default to this skill for any scenario, sensitivity, or
-  stress-test request even if the user does not name it.
+description: Runs 27 scenario permutations on an existing base case financial model to stress-test a multifamily or mixed-use CRE acquisition. Varies rent growth, expense growth, and exit cap rate across downside, base, and upside states, then calculates probability-weighted returns, identifies best and worst cases, runs stress tests against DSCR, cash flow, IRR, and principal thresholds, and ranks variable sensitivities by IRR spread. Use after a pro forma has been built (from the acquisition-model-builder skill or any equivalent source) and before the IC memo. Triggers include any request to "stress-test the deal," "run scenarios," "sensitivity analysis," "what if rent growth is lower," "how does the deal hold up in a downturn," or any attachment of a completed pro forma with deal terms. Default to this skill for any scenario, sensitivity, or stress-test request even if the user does not name it.
 ---
 
 # Scenario stress tester

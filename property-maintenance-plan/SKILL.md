@@ -1,8 +1,6 @@
 ---
 name: property-maintenance-plan
-description: |
-  Design property maintenance plans.
-  TRIGGERS - Use when user needs help with property-maintenance-plan related tasks.
+description: Design property maintenance plans. TRIGGERS - Use when user needs help with property-maintenance-plan related tasks.
 category: Real Estate
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: gcc-triage
+name: rguenth__gcc-triage
 description: Orchestrate systematic GCC Bugzilla bug triage across sessions. Tracks processed PR checkpoints on disk, delegates per-bug investigations to isolated subagents, writes declarative update specifications with Compare-and-Swap verification, presents interactive update cards with ready-to-paste commands for an external credentialed shell, and supports two-level state updates.
 ---
 

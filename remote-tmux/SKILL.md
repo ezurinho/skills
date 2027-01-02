@@ -1,14 +1,6 @@
 ---
 name: remote-tmux
-description: >
-  Use this skill whenever the agent needs to run commands on a remote server over SSH,
-  especially when: the session needs to survive disconnects, sudo or other
-  interactive credentials are needed, the user wants to observe commands executing
-  in real time, or a persistent shell environment (activated virtualenvs, loaded
-  SSH agents, aws-vault sessions, etc.) must be shared with the agent.
-  Trigger when the user says things like "work on the remote server", "SSH into X
-  and do Y", "run this on the server", "use my tmux session", or any task that
-  involves executing commands on a remote host rather than locally.
+description: "Use this skill whenever the agent needs to run commands on a remote server over SSH, especially when: the session needs to survive disconnects, sudo or other interactive credentials are needed, the user wants to observe commands executing in real time, or a persistent shell environment (activated virtualenvs, loaded SSH agents, aws-vault sessions, etc.) must be shared with the agent. Trigger when the user says things like \"work on the remote server\", \"SSH into X and do Y\", \"run this on the server\", \"use my tmux session\", or any task that involves executing commands on a remote host rather than locally."
 ---
 
 # Remote tmux Skill

@@ -1,8 +1,6 @@
 ---
 name: radiography-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients attending for medical imaging are checked and sustained.
-  TRIGGERS - Use when a diagnostic radiographer needs a follow-up & maintenance schedule for patients attending for medical imaging in an imaging department.
+description: Plan follow-up and maintenance so gains for patients attending for medical imaging are checked and sustained. TRIGGERS - Use when a diagnostic radiographer needs a follow-up & maintenance schedule for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

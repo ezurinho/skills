@@ -1,8 +1,6 @@
 ---
 name: public-relations-emergency-procedure
-description: |
-  Respond to emergencies in PR agencies and client organisations calmly, in role and in the right order.
-  TRIGGERS - Use when a public relations consultant needs a emergency response procedure for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Respond to emergencies in PR agencies and client organisations calmly, in role and in the right order. TRIGGERS - Use when a public relations consultant needs a emergency response procedure for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

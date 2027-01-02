@@ -1,8 +1,6 @@
 ---
 name: restaurant-review-response
-description: |
-  Write responses to restaurant reviews online.
-  TRIGGERS - Use when user needs help with restaurant-review-response related tasks.
+description: Write responses to restaurant reviews online. TRIGGERS - Use when user needs help with restaurant-review-response related tasks.
 category: Food & Beverage
 version: 1.0
 ---

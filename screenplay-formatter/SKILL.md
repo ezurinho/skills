@@ -1,8 +1,6 @@
 ---
 name: screenplay-formatter
-description: |
-  Format screenplays with proper industry-standard formatting and structure.
-  TRIGGERS - Use when user needs help with screenplay-formatter related tasks.
+description: Format screenplays with proper industry-standard formatting and structure. TRIGGERS - Use when user needs help with screenplay-formatter related tasks.
 category: Content Creation
 version: 1.0
 ---

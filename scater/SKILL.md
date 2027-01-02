@@ -1,5 +1,5 @@
 ---
-name: bioconductor-scater
+name: scater
 description: A collection of tools for doing various analyses of single-cell RNA-seq gene expression data, with a focus on quality control and visualization.
 when_to_use: "Use when: Compute per-cell QC metrics (nGenes, total UMI, % mitochondrial); Identify and remove low-quality cells using adaptive thresholds; Visualize dimensionality reductions (PCA, UMAP, t-SNE); Diagnostic plots for expression distributions before/after normalization"
 user-invocable: false

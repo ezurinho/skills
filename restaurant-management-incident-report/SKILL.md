@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-incident-report
-description: |
-  Respond to, record and learn from incidents involving diners, kitchen and front-of-house teams in restaurants and cafes.
-  TRIGGERS - Use when a restaurant manager needs a incident reporting & response for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Respond to, record and learn from incidents involving diners, kitchen and front-of-house teams in restaurants and cafes. TRIGGERS - Use when a restaurant manager needs a incident reporting & response for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

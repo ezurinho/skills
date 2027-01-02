@@ -1,8 +1,6 @@
 ---
 name: radiography-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a diagnostic radiographer.
-  TRIGGERS - Use when a diagnostic radiographer needs a ethics & professional standards for patients attending for medical imaging in an imaging department.
+description: Apply the ethical codes and professional standards that govern a diagnostic radiographer. TRIGGERS - Use when a diagnostic radiographer needs a ethics & professional standards for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

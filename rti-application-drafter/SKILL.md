@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: rti-application-drafter
-description: >-
-  Draft focused applications under India's Right to Information Act, 2005 for
-  identifiable existing records held or controlled by the correct public authority.
-  Use to convert a research objective, grievance, transaction, or event into an RTI
-  request, inspection demand, certified-copy request, or electronic-record request.
+description: Draft focused applications under India's Right to Information Act, 2005 for identifiable existing records held or controlled by the correct public authority. Use to convert a research objective, grievance, transaction, or event into an RTI request, inspection demand, certified-copy request, or electronic-record request.
 ---
 
 # India RTI Application Drafter

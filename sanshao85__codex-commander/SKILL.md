@@ -1,5 +1,5 @@
 ---
-name: codex-commander
+name: sanshao85__codex-commander
 description: "Clarify a project with a bounded grill-me-style interview, agree on engineering depth, and coordinate the smallest useful Codex team with completion reports. Use when the user wants a project commander, reusable sidebar agents, cross-task team coordination, or interview-to-execution workflow; also for 总指挥、组建团队、侧边栏代理、跨任务协作、先问清需求再执行."
 ---
 

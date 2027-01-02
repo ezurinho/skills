@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-safety-protocol
-description: |
-  Work safely in a secondary school mathematics department: a practical safety protocol for a secondary mathematics teacher and secondary school students and their parents.
-  TRIGGERS - Use when a secondary mathematics teacher needs a safety protocol for secondary school students and their parents in a secondary school mathematics department.
+description: "Work safely in a secondary school mathematics department: a practical safety protocol for a secondary mathematics teacher and secondary school students and their parents. TRIGGERS - Use when a secondary mathematics teacher needs a safety protocol for secondary school students and their parents in a secondary school mathematics department."
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

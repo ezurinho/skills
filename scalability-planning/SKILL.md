@@ -1,9 +1,6 @@
 ---
 name: scalability-planning
-description: |
-  Analyze bottlenecks and design scaling strategies for system growth. Covers capacity planning,
-  horizontal/vertical scaling, auto-scaling design, load distribution, SPOF elimination, and
-  database/cache scaling. Use when planning for growth or identifying performance bottlenecks.
+description: Analyze bottlenecks and design scaling strategies for system growth. Covers capacity planning, horizontal/vertical scaling, auto-scaling design, load distribution, SPOF elimination, and database/cache scaling. Use when planning for growth or identifying performance bottlenecks.
 ---
 
 # Scalability Planning

@@ -1,5 +1,5 @@
 ---
-name: renqing-shiggu
+name: renqing-skill
 description: "人情世故 AI 顾问 — 中国式人际关系、社交礼仪、职场处世、送礼请客、高情商沟通的全方位智慧指南。| Chinese social intelligence advisor — master guanxi, mianzi, gift-giving, banquet etiquette, and workplace navigation."
 version: "1.0.0"
 user-invocable: true

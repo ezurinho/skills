@@ -1,8 +1,6 @@
 ---
 name: property-management-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe property manager practice.
-  TRIGGERS - Use when a property manager needs a mentoring & training junior staff for landlords, tenants and leaseholders in managed properties and management offices.
+description: Train and mentor junior colleagues toward competent, safe property manager practice. TRIGGERS - Use when a property manager needs a mentoring & training junior staff for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

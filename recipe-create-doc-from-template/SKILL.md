@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-create-doc-from-template
+name: recipe-create-doc-from-template
 description: "Copy a Google Docs template, fill in content, and share with collaborators."
 metadata:
   version: 0.22.5

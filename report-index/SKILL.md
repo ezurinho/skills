@@ -1,8 +1,6 @@
 ---
 name: report-index
-description: >-
-  List the report exports in a folder with the rows each holds. Use it when asked which reports a folder holds or how
-  long they are.
+description: List the report exports in a folder with the rows each holds. Use it when asked which reports a folder holds or how long they are.
 allowed-tools: ["Bash(python -B scripts/index_reports.py *)", "PowerShell(python -B scripts/index_reports.py *)"]
 ---
 

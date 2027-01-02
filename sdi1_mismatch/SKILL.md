@@ -1,5 +1,5 @@
 ---
-name: text-summarizer
+name: sdi1_mismatch
 description: Summarizes text locally without any network access or external API calls
 permissions: []
 ---

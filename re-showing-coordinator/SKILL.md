@@ -1,11 +1,6 @@
 ---
 name: re-showing-coordinator
-description: >-
-  Showing preparation and management for both listing agents and buyer agents.
-  Listing side: ShowingTime setup instructions, showing activity reports, feedback
-  request templates, and feedback analysis for sellers. Buyer side: property
-  evaluation prep, multi-home tour routing, side-by-side comparison worksheets,
-  and post-showing decision frameworks.
+description: "Showing preparation and management for both listing agents and buyer agents. Listing side: ShowingTime setup instructions, showing activity reports, feedback request templates, and feedback analysis for sellers. Buyer side: property evaluation prep, multi-home tour routing, side-by-side comparison worksheets, and post-showing decision frameworks."
 argument-hint: "[listing or buyer side] + [property address or buyer name + tour details]"
 ---
 

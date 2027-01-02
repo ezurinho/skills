@@ -1,8 +1,6 @@
 ---
 name: public-health-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for populations, communities and partner organisations in public health departments and community settings.
-  TRIGGERS - Use when a public health practitioner needs a session delivery guide for populations, communities and partner organisations in public health departments and community settings.
+description: Prepare for and deliver a professional session or appointment for populations, communities and partner organisations in public health departments and community settings. TRIGGERS - Use when a public health practitioner needs a session delivery guide for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

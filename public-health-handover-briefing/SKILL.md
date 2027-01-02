@@ -1,8 +1,6 @@
 ---
 name: public-health-handover-briefing
-description: |
-  Hand over populations, communities and partner organisations or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a public health practitioner needs a handover briefing for populations, communities and partner organisations in public health departments and community settings.
+description: Hand over populations, communities and partner organisations or active work to another professional without losing critical detail. TRIGGERS - Use when a public health practitioner needs a handover briefing for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

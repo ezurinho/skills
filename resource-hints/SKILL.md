@@ -1,4 +1,5 @@
 ---
+name: resource-hints
 description: Resource hints for the browser preloader — preconnect, dns-prefetch, preload, modulepreload, prefetch, fetchpriority, and Speculation Rules. When each hint helps Core Web Vitals (LCP especially), when it hurts, font-preload patterns, the deprecated HTTP/2 Server Push status, hint ordering, and a validation checklist for auditing existing pages. Use when adding or auditing preconnect, preload, prefetch and priority hints.
 ---
 

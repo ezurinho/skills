@@ -1,13 +1,6 @@
 ---
 name: scrapy-extra
-description: >-
-  Read this BEFORE writing, modifying, debugging, or explaining any Scrapy or
-  web-poet code — spiders, page objects, pipelines, settings, selectors —
-  down to a one-line fix, or scaffolding/configuring a Scrapy project,
-  scrapy-poet, scrapy-zyte-api, or browser rendering. These libraries moved
-  on since your training cutoff; invoke this FIRST. NOT for building a
-  scraper for a given site (scrape), a saved HTML file (scrape-analyze-page),
-  or Scrapy Cloud deploy/jobs (zyte).
+description: Read this BEFORE writing, modifying, debugging, or explaining any Scrapy or web-poet code — spiders, page objects, pipelines, settings, selectors — down to a one-line fix, or scaffolding/configuring a Scrapy project, scrapy-poet, scrapy-zyte-api, or browser rendering. These libraries moved on since your training cutoff; invoke this FIRST. NOT for building a scraper for a given site (scrape), a saved HTML file (scrape-analyze-page), or Scrapy Cloud deploy/jobs (zyte).
 allowed-tools: Bash, Read, Write, Edit
 ---
 

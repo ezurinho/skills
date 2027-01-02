@@ -1,8 +1,6 @@
 ---
 name: sales-methodology-design
-description: |
-  Design sales methodologies.
-  TRIGGERS - Use when user needs help with sales-methodology-design related tasks.
+description: Design sales methodologies. TRIGGERS - Use when user needs help with sales-methodology-design related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

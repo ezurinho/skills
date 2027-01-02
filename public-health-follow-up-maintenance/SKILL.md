@@ -1,8 +1,6 @@
 ---
 name: public-health-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for populations, communities and partner organisations are checked and sustained.
-  TRIGGERS - Use when a public health practitioner needs a follow-up & maintenance schedule for populations, communities and partner organisations in public health departments and community settings.
+description: Plan follow-up and maintenance so gains for populations, communities and partner organisations are checked and sustained. TRIGGERS - Use when a public health practitioner needs a follow-up & maintenance schedule for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

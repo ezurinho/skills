@@ -1,8 +1,6 @@
 ---
 name: psychiatry-feedback-complaints
-description: |
-  Collect feedback from people experiencing mental illness and psychological distress and handle complaints fairly and visibly.
-  TRIGGERS - Use when a psychiatrist needs a feedback & complaints handling for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Collect feedback from people experiencing mental illness and psychological distress and handle complaints fairly and visibly. TRIGGERS - Use when a psychiatrist needs a feedback & complaints handling for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

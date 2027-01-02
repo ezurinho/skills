@@ -1,8 +1,6 @@
 ---
 name: publishing-rights-guide
-description: |
-  Guide publishing rights.
-  TRIGGERS - Use when user needs help with publishing-rights-guide related tasks.
+description: Guide publishing rights. TRIGGERS - Use when user needs help with publishing-rights-guide related tasks.
 category: Publishing
 version: 1.0
 ---

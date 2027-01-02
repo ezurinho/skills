@@ -1,8 +1,6 @@
 ---
 name: saas-financial-model
-description: |
-  Build SaaS financial models with metrics.
-  TRIGGERS - Use when user needs help with saas-financial-model related tasks.
+description: Build SaaS financial models with metrics. TRIGGERS - Use when user needs help with saas-financial-model related tasks.
 category: Finance
 version: 1.0
 ---

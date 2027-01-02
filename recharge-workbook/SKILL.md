@@ -1,23 +1,7 @@
 ---
 name: recharge-workbook
 version: 0.1.0
-description: |
-  Interview-driven assistant that fills out the WashU ISP Research
-  Compliance Workbook for a recharge center, with embedded federal /
-  WashU recharge-policy guidance. Ingests the center's cost & budget
-  docs and the prior-year statement (no video, no lab-specific
-  branding), interviews the user for what it can't read, offers
-  rate-setting strategy (break-even vs subsidized-deficit reframe,
-  depreciation include/exclude, external markup, surplus/deficit
-  recovery windows), then writes the workbook's input cells while
-  preserving every formula. Produces a formula master + a
-  calculated-values snapshot, a rate-rationale supporting doc, and a
-  submission checklist. Optionally generates a plain (unbranded)
-  internal/external rate sheet. Never invents cost numbers — asks or
-  ingests, and flags placeholders. Triggers: "set recharge rates",
-  "fill the ISP workbook", "ISP compliance workbook", "recharge
-  center rates", "recharge rate setting", "/isp-rates",
-  "/recharge-workbook".
+description: "Interview-driven assistant that fills out the WashU ISP Research Compliance Workbook for a recharge center, with embedded federal / WashU recharge-policy guidance. Ingests the center's cost & budget docs and the prior-year statement (no video, no lab-specific branding), interviews the user for what it can't read, offers rate-setting strategy (break-even vs subsidized-deficit reframe, depreciation include/exclude, external markup, surplus/deficit recovery windows), then writes the workbook's input cells while preserving every formula. Produces a formula master + a calculated-values snapshot, a rate-rationale supporting doc, and a submission checklist. Optionally generates a plain (unbranded) internal/external rate sheet. Never invents cost numbers — asks or ingests, and flags placeholders. Triggers: \"set recharge rates\", \"fill the ISP workbook\", \"ISP compliance workbook\", \"recharge center rates\", \"recharge rate setting\", \"/isp-rates\", \"/recharge-workbook\"."
 allowed-tools:
   - Read
   - Write

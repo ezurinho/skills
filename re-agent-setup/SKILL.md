@@ -1,10 +1,6 @@
 ---
 name: re-agent-setup
-description: >-
-  Onboard a new Indiana real estate agent into the plugin. Conversationally gathers
-  identity, brokerage, voice, market areas, vendor network, fees, and team info.
-  Creates the Monday.com registry entry and all 7 local YAML config files.
-  Run this once per agent before using any other skill.
+description: Onboard a new Indiana real estate agent into the plugin. Conversationally gathers identity, brokerage, voice, market areas, vendor network, fees, and team info. Creates the Monday.com registry entry and all 7 local YAML config files. Run this once per agent before using any other skill.
 argument-hint: "[agent-name or 'new']"
 ---
 

@@ -1,11 +1,6 @@
 ---
 name: pva-spec
-description: >-
-  Create and validate an NVIDIA PVA operator specification, test matrix,
-  evidence manifest, and deterministic OpGen handoff. Use after Doctor for
-  new operators, changes, or repairs, using requirements, a partial spec,
-  reference code, or an existing operator. Accept text, files, and public
-  URLs. Record unresolved requirements without inventing behavior.
+description: Create and validate an NVIDIA PVA operator specification, test matrix, evidence manifest, and deterministic OpGen handoff. Use after Doctor for new operators, changes, or repairs, using requirements, a partial spec, reference code, or an existing operator. Accept text, files, and public URLs. Record unresolved requirements without inventing behavior.
 metadata:
   author: "Venkat Balan <venkatramanb@nvidia.com>"
   tags: [pva, specification, test-design]

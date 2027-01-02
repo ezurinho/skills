@@ -1,8 +1,6 @@
 ---
 name: reputation-management
-description: |
-  Design online reputation management strategies.
-  TRIGGERS - Use when user needs help with reputation-management related tasks.
+description: Design online reputation management strategies. TRIGGERS - Use when user needs help with reputation-management related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

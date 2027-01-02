@@ -1,8 +1,6 @@
 ---
 name: retail-banking-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a retail banking adviser meets in bank branches and contact centres.
-  TRIGGERS - Use when a retail banking adviser needs a troubleshooting & problem solving for personal banking customers in bank branches and contact centres.
+description: Diagnose and resolve common problems a retail banking adviser meets in bank branches and contact centres. TRIGGERS - Use when a retail banking adviser needs a troubleshooting & problem solving for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

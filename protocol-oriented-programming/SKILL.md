@@ -1,5 +1,5 @@
 ---
-name: 面向协议编程
+name: protocol-oriented-programming
 description: "以协议（接口/trait）为核心的编程范式，通过协议定义行为契约，支持灵活的多态和代码复用。"
 license: MIT
 ---

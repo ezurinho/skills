@@ -1,10 +1,6 @@
 ---
 name: remofirst-prod-checklist
-description: >-
-  Review and gate a RemoFirst payroll and invoice cycle with deadline, amount, approval,
-  payment-method, and escalation checks. Use when preparing final payroll
-  approval or invoice funding. Trigger with "approve RemoFirst payroll", "RemoFirst payroll
-  checklist", or "RemoFirst invoice readiness".
+description: Review and gate a RemoFirst payroll and invoice cycle with deadline, amount, approval, payment-method, and escalation checks. Use when preparing final payroll approval or invoice funding. Trigger with "approve RemoFirst payroll", "RemoFirst payroll checklist", or "RemoFirst invoice readiness".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<payroll-period> <country-or-team-scope>"
 version: 2.0.0

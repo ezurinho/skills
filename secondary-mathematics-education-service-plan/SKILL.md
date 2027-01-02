@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-service-plan
-description: |
-  Design a realistic, measurable service plan for secondary school students and their parents as a secondary mathematics teacher.
-  TRIGGERS - Use when a secondary mathematics teacher needs a service plan design for secondary school students and their parents in a secondary school mathematics department.
+description: Design a realistic, measurable service plan for secondary school students and their parents as a secondary mathematics teacher. TRIGGERS - Use when a secondary mathematics teacher needs a service plan design for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

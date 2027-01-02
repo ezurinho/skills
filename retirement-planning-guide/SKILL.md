@@ -1,8 +1,6 @@
 ---
 name: retirement-planning-guide
-description: |
-  Guide retirement planning processes.
-  TRIGGERS - Use when user needs help with retirement-planning-guide related tasks.
+description: Guide retirement planning processes. TRIGGERS - Use when user needs help with retirement-planning-guide related tasks.
 category: Personal Development
 version: 1.0
 ---

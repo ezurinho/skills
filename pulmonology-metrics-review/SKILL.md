@@ -1,8 +1,6 @@
 ---
 name: pulmonology-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a pulmonologist.
-  TRIGGERS - Use when a pulmonologist needs a metrics & outcomes review for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Track, interpret and act on the outcome metrics that matter for a pulmonologist. TRIGGERS - Use when a pulmonologist needs a metrics & outcomes review for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

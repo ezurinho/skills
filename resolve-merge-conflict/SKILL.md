@@ -1,8 +1,6 @@
 ---
 name: resolve-merge-conflict
-description: "Resolve a merge conflict by reconstructing both sides' intent, preserving both where possible,\
-  \ and flagging \u2014 never silently choosing \u2014 where the intents truly collide. Use when a merge\
-  \ or rebase reports conflicts."
+description: "\"Resolve a merge conflict by reconstructing both sides' intent, preserving both where possible,\\ \\ and flagging \\u2014 never silently choosing \\u2014 where the intents truly collide. Use when a merge\\ \\ or rebase reports conflicts.\""
 ---
 
 # resolve-merge-conflict

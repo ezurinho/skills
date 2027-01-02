@@ -1,5 +1,5 @@
 ---
-name: bioconductor-rblast
+name: rblast
 description: Seamlessly interfaces the Basic Local Alignment Search Tool (BLAST) to search genetic sequence data bases. This work was partially supported by grant no. R21HG005912 from the National Human Genome Research Institute.
 when_to_use: Use when: rBLAST: R Interface for the Basic Local Alignment Search Tool with rBLAST. Not for: rBLAST requires R/Bioconductor; see installation guide
 user-invocable: false

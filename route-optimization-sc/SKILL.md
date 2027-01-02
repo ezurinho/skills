@@ -1,8 +1,6 @@
 ---
 name: route-optimization-sc
-description: |
-  Optimize delivery routes.
-  TRIGGERS - Use when user needs help with route-optimization-sc related tasks.
+description: Optimize delivery routes. TRIGGERS - Use when user needs help with route-optimization-sc related tasks.
 category: Supply Chain
 version: 1.0
 ---

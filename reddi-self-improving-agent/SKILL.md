@@ -1,11 +1,7 @@
 ---
 version: 1.0.12
 name: reddi-self-improving-agent
-description: >
-  reddi.tech fork of self-improving-agent. Captures learnings, errors, and corrections to
-  enable continuous improvement. Use when: a command fails, user corrects Claude, a
-  capability is missing, an external API fails, knowledge is outdated, or a better approach
-  is discovered. Also review learnings before major tasks.
+description: "reddi.tech fork of self-improving-agent. Captures learnings, errors, and corrections to enable continuous improvement. Use when: a command fails, user corrects Claude, a capability is missing, an external API fails, knowledge is outdated, or a better approach is discovered. Also review learnings before major tasks."
 fork-of: self-improving-agent
 metadata:
   openclaw:

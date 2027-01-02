@@ -1,5 +1,5 @@
 ---
-name: flaky-skill
+name: retry-and-parallelism
 description: A skill with potentially flaky behavior for testing retry
 version: 1.0.0
 ---

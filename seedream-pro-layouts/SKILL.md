@@ -1,10 +1,6 @@
 ---
 name: seedream-pro-layouts
-description: >
-  Compose layout, multi-element, and poster-like stills via NexLLM MCP
-  generate_image, preferring Seedream 5.0 pro after discovery. Use for
-  "poster layout", "multi-element still", "seedream pro", "layout
-  composition", or "poster-like image".
+description: Compose layout, multi-element, and poster-like stills via NexLLM MCP generate_image, preferring Seedream 5.0 pro after discovery. Use for "poster layout", "multi-element still", "seedream pro", "layout composition", or "poster-like image".
 ---
 
 # Seedream pro layouts

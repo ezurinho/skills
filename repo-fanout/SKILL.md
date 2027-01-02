@@ -8,9 +8,7 @@ name: repo-fanout
 skill-dependencies:
   - commit
   - orchestration
-description:
-  Run one task or skill across many repositories with per-repository agents, coordination claims, validation, commits,
-  and one results table. Use when the same task must run in several repositories.
+description: Run one task or skill across many repositories with per-repository agents, coordination claims, validation, commits, and one results table. Use when the same task must run in several repositories.
 ---
 
 # Repo Fan-out

@@ -1,11 +1,6 @@
 ---
 name: rca-analyzer
-description: >-
-  Run a structured root-cause analysis on a defect. Use when someone says "do an RCA for
-  this bug", "why did this escape", or wants to understand a failure beyond its symptom.
-  Applies 5-Whys and a fishbone across people, process, tooling, data, and environment,
-  separates root cause from symptom, and proposes corrective and preventive actions.
-  Reasons only from evidence supplied; unknown links are marked as hypotheses to verify.
+description: Run a structured root-cause analysis on a defect. Use when someone says "do an RCA for this bug", "why did this escape", or wants to understand a failure beyond its symptom. Applies 5-Whys and a fishbone across people, process, tooling, data, and environment, separates root cause from symptom, and proposes corrective and preventive actions. Reasons only from evidence supplied; unknown links are marked as hypotheses to verify.
 license: MIT
 metadata:
   author: TheTestingAcademy

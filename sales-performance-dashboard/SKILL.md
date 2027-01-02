@@ -1,8 +1,6 @@
 ---
 name: sales-performance-dashboard
-description: |
-  Design sales performance dashboards.
-  TRIGGERS - Use when user needs help with sales-performance-dashboard related tasks.
+description: Design sales performance dashboards. TRIGGERS - Use when user needs help with sales-performance-dashboard related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: run-automation-suite
-description: >-
-  Run local Appium test scripts against Kobiton devices. Guides through app
-  upload, device selection, capability parsing, and local execution. Use when
-  the user asks to run mobile tests, validate an APK or IPA on Kobiton
-  devices, or kick off an Appium suite from a local script directory.
-  Trigger with "run kobiton tests" or "execute appium on kobiton".
+description: Run local Appium test scripts against Kobiton devices. Guides through app upload, device selection, capability parsing, and local execution. Use when the user asks to run mobile tests, validate an APK or IPA on Kobiton devices, or kick off an Appium suite from a local script directory. Trigger with "run kobiton tests" or "execute appium on kobiton".
 allowed-tools: >-
   Read, Edit,
   Bash(node:*), Bash(npm:*), Bash(npx:*), Bash(yarn:*), Bash(pnpm:*),

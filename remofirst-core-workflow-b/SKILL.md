@@ -1,11 +1,6 @@
 ---
 name: remofirst-core-workflow-b
-description: >-
-  Manage RemoFirst contractor onboarding from engagement choice through
-  agreement, identity, tax, bank, timesheet, invoice, and first-payout readiness.
-  Use when engaging or paying an international contractor. Trigger with
-  "onboard RemoFirst contractor", "contractor payout readiness", or "RemoFirst
-  contractor payment".
+description: Manage RemoFirst contractor onboarding from engagement choice through agreement, identity, tax, bank, timesheet, invoice, and first-payout readiness. Use when engaging or paying an international contractor. Trigger with "onboard RemoFirst contractor", "contractor payout readiness", or "RemoFirst contractor payment".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<contractor-country> <rate-type> <first-payment-period>"
 version: 2.0.0

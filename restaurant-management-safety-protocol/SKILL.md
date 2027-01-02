@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-safety-protocol
-description: |
-  Work safely in restaurants and cafes: a practical safety protocol for a restaurant manager and diners, kitchen and front-of-house teams.
-  TRIGGERS - Use when a restaurant manager needs a safety protocol for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: "Work safely in restaurants and cafes: a practical safety protocol for a restaurant manager and diners, kitchen and front-of-house teams. TRIGGERS - Use when a restaurant manager needs a safety protocol for diners, kitchen and front-of-house teams in restaurants and cafes."
 category: Restaurant Management
 license: MIT
 version: 1.0

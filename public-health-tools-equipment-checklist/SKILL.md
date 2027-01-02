@@ -1,8 +1,6 @@
 ---
 name: public-health-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a public health practitioner relies on.
-  TRIGGERS - Use when a public health practitioner needs a tools & equipment checklist for populations, communities and partner organisations in public health departments and community settings.
+description: Select, check and maintain the tools and equipment a public health practitioner relies on. TRIGGERS - Use when a public health practitioner needs a tools & equipment checklist for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

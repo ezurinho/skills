@@ -1,8 +1,6 @@
 ---
 name: robotics-curriculum
-description: |
-  Design robotics curricula.
-  TRIGGERS - Use when user needs help with robotics-curriculum related tasks.
+description: Design robotics curricula. TRIGGERS - Use when user needs help with robotics-curriculum related tasks.
 category: Robotics
 version: 1.0
 ---

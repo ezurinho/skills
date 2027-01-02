@@ -1,8 +1,6 @@
 ---
 name: pulmonology-safety-protocol
-description: |
-  Work safely in a respiratory ward and lung function laboratory: a practical safety protocol for a pulmonologist and patients with lung and breathing conditions.
-  TRIGGERS - Use when a pulmonologist needs a safety protocol for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: "Work safely in a respiratory ward and lung function laboratory: a practical safety protocol for a pulmonologist and patients with lung and breathing conditions. TRIGGERS - Use when a pulmonologist needs a safety protocol for patients with lung and breathing conditions in a respiratory ward and lung function laboratory."
 category: Pulmonology
 license: MIT
 version: 1.0

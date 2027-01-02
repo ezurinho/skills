@@ -1,8 +1,6 @@
 ---
 name: purchase-order
-description: |
-  Create purchase order templates with approval workflows.
-  TRIGGERS - Use when user needs help with purchase-order related tasks.
+description: Create purchase order templates with approval workflows. TRIGGERS - Use when user needs help with purchase-order related tasks.
 category: Finance
 version: 1.0
 ---

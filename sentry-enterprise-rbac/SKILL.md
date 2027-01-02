@@ -1,18 +1,12 @@
 ---
 name: sentry-enterprise-rbac
-description: 'Configure enterprise role-based access control, SSO/SAML2, and SCIM
+description: "'Configure enterprise role-based access control, SSO/SAML2, and SCIM provisioning in Sentry. Use when setting up organization hierarchy, team permissions, identity provider integration, API token governance, or audit logging for compliance. Trigger: \"sentry rbac\", \"sentry permissions\", \"sentry team access\", \"sentry sso setup\", \"sentry scim\", \"sentry audit log\". '"
 
-  provisioning in Sentry. Use when setting up organization hierarchy,
 
-  team permissions, identity provider integration, API token governance,
 
-  or audit logging for compliance.
 
-  Trigger: "sentry rbac", "sentry permissions", "sentry team access",
 
-  "sentry sso setup", "sentry scim", "sentry audit log".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(curl:*), Bash(python3:*), Bash(jq:*)
 version: 1.52.0
 license: MIT

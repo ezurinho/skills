@@ -1,7 +1,6 @@
 ---
 name: scrna-embedding
-description: Local scVI/scANVI-based single-cell latent embedding and batch-aware integration from raw-count .h5ad or 10x
-  Matrix Market input, with stable integrated AnnData export for downstream latent analysis.
+description: Local scVI/scANVI-based single-cell latent embedding and batch-aware integration from raw-count .h5ad or 10x Matrix Market input, with stable integrated AnnData export for downstream latent analysis.
 license: MIT
 metadata:
   version: 0.1.0

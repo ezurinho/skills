@@ -1,8 +1,6 @@
 ---
 name: resource-allocator
-description: |
-  Allocate resources across projects with optimization.
-  TRIGGERS - Use when user needs help with resource-allocator related tasks.
+description: Allocate resources across projects with optimization. TRIGGERS - Use when user needs help with resource-allocator related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: security-audit-logging
-description: >
-  Use when designing or reviewing security audit events, their redaction, durable storage,
-  integrity, or failure policies in Spring Boot. General metrics and debugging logs belong
-  to production observability rather than this security-event workflow.
+description: Use when designing or reviewing security audit events, their redaction, durable storage, integrity, or failure policies in Spring Boot. General metrics and debugging logs belong to production observability rather than this security-event workflow.
 ---
 
 # Security Audit Logging

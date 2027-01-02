@@ -1,10 +1,6 @@
 ---
 name: render-mermaid-in-session
-description: >-
-  Render Mermaid diagrams as PNG images and open them in macOS Preview. MUST use whenever
-  showing any Mermaid diagram in conversation (architecture, flowchart, sequence, ER, state,
-  class diagrams, etc.) — never output raw ```mermaid code blocks in chat; always render to an
-  image instead.
+description: Render Mermaid diagrams as PNG images and open them in macOS Preview. MUST use whenever showing any Mermaid diagram in conversation (architecture, flowchart, sequence, ER, state, class diagrams, etc.) — never output raw ```mermaid code blocks in chat; always render to an image instead.
 ---
 
 # Render Mermaid Diagram

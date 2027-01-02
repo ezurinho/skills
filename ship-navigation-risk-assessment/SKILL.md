@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-risk-assessment
-description: |
-  Identify, score and control the risks in work for ship owners, crews and port authorities in ships' bridges.
-  TRIGGERS - Use when a ship's navigation officer needs a risk assessment for ship owners, crews and port authorities in ships' bridges.
+description: Identify, score and control the risks in work for ship owners, crews and port authorities in ships' bridges. TRIGGERS - Use when a ship's navigation officer needs a risk assessment for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

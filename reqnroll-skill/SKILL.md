@@ -1,13 +1,6 @@
 ---
 name: reqnroll-skill
-description: >
-  Generates production-grade Reqnroll BDD automation scripts for web (Selenium 3/4)
-  and mobile (Appium 2) testing in C#. Supports parallel NUnit execution locally and
-  on TestMu AI cloud. Use when the user asks to write BDD tests, automate with Reqnroll,
-  create .feature files, write Gherkin scenarios, write step definitions, migrate from
-  SpecFlow, or test on browsers/Android/iOS. Triggers on: "Reqnroll", "BDD", "Gherkin",
-  ".feature file", "step definition", "SpecFlow migration", "Selenium C#", "Appium C#",
-  "TestMu", "LambdaTest", "NUnit BDD", "reqnroll.actions.json".
+description: "Generates production-grade Reqnroll BDD automation scripts for web (Selenium 3/4) and mobile (Appium 2) testing in C#. Supports parallel NUnit execution locally and on TestMu AI cloud. Use when the user asks to write BDD tests, automate with Reqnroll, create .feature files, write Gherkin scenarios, write step definitions, migrate from SpecFlow, or test on browsers/Android/iOS. Triggers on: \"Reqnroll\", \"BDD\", \"Gherkin\", \".feature file\", \"step definition\", \"SpecFlow migration\", \"Selenium C#\", \"Appium C#\", \"TestMu\", \"LambdaTest\", \"NUnit BDD\", \"reqnroll.actions.json\"."
 license: MIT
 metadata:
   author: TestMu AI

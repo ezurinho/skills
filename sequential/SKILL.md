@@ -1,5 +1,5 @@
 ---
-name: sequential-echo
+name: sequential
 description: A test fixture that runs json-output, then echo with the message json-output returned.
 ---
 

@@ -1,17 +1,7 @@
 ---
 name: sciplot-skill
-description: >-
-  Scientific visualization architect that transforms raw tabular data (CSV or similar)
-  into elegant, publication-ready Python plotting code meeting the strict standards of
-  high-impact journals (Nature, Science, Cell, Nature Communications).
+description: "Scientific visualization architect that transforms raw tabular data (CSV or similar) into elegant, publication-ready Python plotting code meeting the strict standards of high-impact journals (Nature, Science, Cell, Nature Communications). USE THIS SKILL whenever the user asks to: create a figure or plot from a data file, generate publication-quality charts, visualize CSV/tabular data scientifically, make scatter plots / boxplots / multi-panel figures, add statistical annotations (p-values, regression lines, confidence intervals), produce journal-ready figures, or requests any chart that needs to look \"clean\", \"publication-quality\", or \"like a Nature paper\". Also trigger when the user says things like \"make a nice plot\", \"generate visualization code\", \"plot X vs Y from my data\", or \"create a figure for my manuscript\"."
 
-  USE THIS SKILL whenever the user asks to: create a figure or plot from a data file,
-  generate publication-quality charts, visualize CSV/tabular data scientifically, make
-  scatter plots / boxplots / multi-panel figures, add statistical annotations (p-values,
-  regression lines, confidence intervals), produce journal-ready figures, or requests
-  any chart that needs to look "clean", "publication-quality", or "like a Nature paper".
-  Also trigger when the user says things like "make a nice plot", "generate visualization
-  code", "plot X vs Y from my data", or "create a figure for my manuscript".
 ---
 
 # SciPlot Architect

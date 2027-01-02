@@ -1,14 +1,6 @@
 ---
 name: refactor-safely
-description: >-
-  Use when renaming, moving, extracting, or removing code and every affected location must be
-  known before the first edit — a rename that spans call sites, an extraction that changes a
-  signature, or a removal that might delete something still in use. Trigger phrases: "refactor
-  this safely", "rename X everywhere", "is this code still used", "find everything that calls this
-  before I change it", "preview this refactor". Not for reconciling a feature whose implementation
-  has drifted from its intended design — that is `differential-feature-refactor`, a design
-  question to answer first; this skill is the mechanical preview-apply-verify discipline once the
-  refactor's scope is already known.
+description: "Use when renaming, moving, extracting, or removing code and every affected location must be known before the first edit — a rename that spans call sites, an extraction that changes a signature, or a removal that might delete something still in use. Trigger phrases: \"refactor this safely\", \"rename X everywhere\", \"is this code still used\", \"find everything that calls this before I change it\", \"preview this refactor\". Not for reconciling a feature whose implementation has drifted from its intended design — that is `differential-feature-refactor`, a design question to answer first; this skill is the mechanical preview-apply-verify discipline once the refactor's scope is already known."
 version: 1.0.0
 author: ai-badger, after the code-review-graph skill templates
 license: MIT

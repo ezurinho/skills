@@ -1,7 +1,6 @@
 ---
 name: self-defense-fundamentals
-description: >-
-  Personal safety awareness and basic physical self-defense techniques. Use when someone wants to feel safer in public, works late shifts, walks alone, or wants practical self-defense knowledge without martial arts training.
+description: Personal safety awareness and basic physical self-defense techniques. Use when someone wants to feel safer in public, works late shifts, walks alone, or wants practical self-defense knowledge without martial arts training.
 metadata:
   category: safety
   tagline: >-

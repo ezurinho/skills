@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-progress-review
-description: |
-  Review progress for ship owners, crews and port authorities against their plan and adjust it with evidence.
-  TRIGGERS - Use when a ship's navigation officer needs a progress review & adjustment for ship owners, crews and port authorities in ships' bridges.
+description: Review progress for ship owners, crews and port authorities against their plan and adjust it with evidence. TRIGGERS - Use when a ship's navigation officer needs a progress review & adjustment for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: sales-methodology-gap
-description: |
-  Implement gap selling methodology.
-  TRIGGERS - Use when user needs help with sales-methodology-gap related tasks.
+description: Implement gap selling methodology. TRIGGERS - Use when user needs help with sales-methodology-gap related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

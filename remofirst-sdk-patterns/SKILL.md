@@ -1,10 +1,6 @@
 ---
 name: remofirst-sdk-patterns
-description: >-
-  Build a supported RemoFirst integration boundary across Workday, ADP,
-  reports, CSV, and provider-approved private contracts. Use when designing data
-  exchange with RemoFirst. Trigger with "RemoFirst integration", "RemoFirst
-  SDK", or "connect HRIS to RemoFirst".
+description: Build a supported RemoFirst integration boundary across Workday, ADP, reports, CSV, and provider-approved private contracts. Use when designing data exchange with RemoFirst. Trigger with "RemoFirst integration", "RemoFirst SDK", or "connect HRIS to RemoFirst".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<source-system> <workflow>"
 version: 2.0.0

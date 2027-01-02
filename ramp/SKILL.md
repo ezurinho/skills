@@ -1,11 +1,6 @@
 ---
 name: ramp
-description: >
-  Student semester onboarding — clinic procedures, tool walkthrough, practice
-  exercises before real cases. Reads the handbook the professor uploaded at
-  setup and teaches it interactively. Use when a new clinic student says
-  "onboard me", "I'm new to the clinic", "getting started", or at the start of
-  each semester; pass --card for the one-page reference.
+description: Student semester onboarding — clinic procedures, tool walkthrough, practice exercises before real cases. Reads the handbook the professor uploaded at setup and teaches it interactively. Use when a new clinic student says "onboard me", "I'm new to the clinic", "getting started", or at the start of each semester; pass --card for the one-page reference.
 argument-hint: "[--card for the one-page reference]"
 ---
 

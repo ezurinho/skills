@@ -1,5 +1,5 @@
 ---
-name: QuickNote
+name: quicknote
 description: "Jot down ideas, reminders, and snippets instantly. Use when adding thoughts, planning outlines, tracking daily notes, reviewing captured ideas."
 version: "2.0.0"
 author: "BytesAgain"

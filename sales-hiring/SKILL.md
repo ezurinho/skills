@@ -1,10 +1,6 @@
 ---
 name: sales-hiring
-description: >-
-  Drafts an SDR or AE hiring packet: a scorecard, an interview loop, one
-  mock-call prompt, and a 30-60-90 outline, from the role the user is opening.
-  Use when the user asks to hire a sales rep. It does not source candidates or
-  post a job.
+description: "Drafts an SDR or AE hiring packet: a scorecard, an interview loop, one mock-call prompt, and a 30-60-90 outline, from the role the user is opening. Use when the user asks to hire a sales rep. It does not source candidates or post a job."
 license: MIT
 metadata:
   category: people

@@ -1,11 +1,6 @@
 ---
 name: roast-my-idea
-description: >
-  Critically review a user's idea through Socratic grilling and structured
-  frameworks. Suggests improvements, alternate methodologies, and pushes back
-  on problematic assumptions. Use when asked to "roast my idea", "critique
-  this idea", "poke holes", "stress test my idea", "what's wrong with this",
-  "devil's advocate", or "challenge my thinking".
+description: Critically review a user's idea through Socratic grilling and structured frameworks. Suggests improvements, alternate methodologies, and pushes back on problematic assumptions. Use when asked to "roast my idea", "critique this idea", "poke holes", "stress test my idea", "what's wrong with this", "devil's advocate", or "challenge my thinking".
 license: MIT
 metadata:
   author: kirsche

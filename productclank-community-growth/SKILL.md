@@ -1,5 +1,5 @@
 ---
-name: productclank-campaigns
+name: productclank-community-growth
 description: Community-powered growth for builders. Boost amplifies your social posts with authentic community engagement (replies, likes, reposts). Discover finds relevant conversations and generates AI-powered replies at scale. Use Boost when the user has a post URL. Use Discover when the user wants to find and engage in conversations about their product.
 license: Proprietary
 metadata:

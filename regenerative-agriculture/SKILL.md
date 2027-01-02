@@ -1,8 +1,6 @@
 ---
 name: regenerative-agriculture
-description: |
-  Design regenerative agriculture plans.
-  TRIGGERS - Use when user needs help with regenerative-agriculture related tasks.
+description: Design regenerative agriculture plans. TRIGGERS - Use when user needs help with regenerative-agriculture related tasks.
 category: Agriculture
 version: 1.0
 ---

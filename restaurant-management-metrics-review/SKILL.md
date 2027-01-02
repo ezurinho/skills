@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a restaurant manager.
-  TRIGGERS - Use when a restaurant manager needs a metrics & outcomes review for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Track, interpret and act on the outcome metrics that matter for a restaurant manager. TRIGGERS - Use when a restaurant manager needs a metrics & outcomes review for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

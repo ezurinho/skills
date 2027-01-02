@@ -1,8 +1,6 @@
 ---
 name: service-level-telecom
-description: |
-  Design SLA frameworks for telecom services.
-  TRIGGERS - Use when user needs help with service-level-telecom related tasks.
+description: Design SLA frameworks for telecom services. TRIGGERS - Use when user needs help with service-level-telecom related tasks.
 category: Telecom
 version: 1.0
 ---

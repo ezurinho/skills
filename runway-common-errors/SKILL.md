@@ -1,7 +1,6 @@
 ---
 name: runway-common-errors
-description: >-
-  Diagnose Runway transport errors, queued states, moderation failures, and malformed model requests without duplicate generation. Use when a task or API call fails. Trigger with: "debug Runway error", "Runway task failed", "Runway 429".
+description: "Diagnose Runway transport errors, queued states, moderation failures, and malformed model requests without duplicate generation. Use when a task or API call fails. Trigger with: \"debug Runway error\", \"Runway task failed\", \"Runway 429\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[task-id-or-redacted-error]'

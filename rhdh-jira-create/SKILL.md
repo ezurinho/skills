@@ -1,15 +1,6 @@
 ---
 name: rhdh-jira-create
-description: >-
-  Opens new work in RHDH Jira and decides what kind of work it is — Feature or
-  Feature Request in RHDHPLAN, Epic, Story, Task, Spike or Vulnerability in
-  RHIDP, Bug in RHDHBUGS, support conversation in RHDHSUPP — then interviews,
-  drafts, and creates it with the right fields and parent link. Use for "file a
-  ticket", "create a feature", "open an epic for this", "raise a bug", "log a
-  spike", "we should track this in Jira", or turning an RHDHSUPP support case
-  into an RHDHBUGS defect or an RHDHPLAN feature request. Picking the issue type
-  is this skill's job, not the caller's. Editing or transitioning an issue that
-  already exists, such as RHIDP-1234, is not creation.
+description: Opens new work in RHDH Jira and decides what kind of work it is — Feature or Feature Request in RHDHPLAN, Epic, Story, Task, Spike or Vulnerability in RHIDP, Bug in RHDHBUGS, support conversation in RHDHSUPP — then interviews, drafts, and creates it with the right fields and parent link. Use for "file a ticket", "create a feature", "open an epic for this", "raise a bug", "log a spike", "we should track this in Jira", or turning an RHDHSUPP support case into an RHDHBUGS defect or an RHDHPLAN feature request. Picking the issue type is this skill's job, not the caller's. Editing or transitioning an issue that already exists, such as RHIDP-1234, is not creation.
 compatibility: "acli on PATH with a Jira session; Python 3.9+ and uv. Requires the external grilling skill — creation is blocked without it."
 ---
 

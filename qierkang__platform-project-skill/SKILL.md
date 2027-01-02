@@ -1,5 +1,5 @@
 ---
-name: platform-project-skill
+name: qierkang__platform-project-skill
 description: Use when initializing a new *-platform project, deriving from omni-platform, upgrading an existing codebase for AI handoff, establishing project principles, or planning and delivering complex features with Spec Kit.
 metadata:
   version: "0.9.0"

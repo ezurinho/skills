@@ -1,8 +1,6 @@
 ---
 name: quality-system-pharma
-description: |
-  Design pharmaceutical quality systems with GxP.
-  TRIGGERS - Use when user needs help with quality-system-pharma related tasks.
+description: Design pharmaceutical quality systems with GxP. TRIGGERS - Use when user needs help with quality-system-pharma related tasks.
 category: Biotech
 version: 1.0
 ---

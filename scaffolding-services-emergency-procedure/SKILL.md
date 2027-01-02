@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-emergency-procedure
-description: |
-  Respond to emergencies in construction sites and buildings calmly, in role and in the right order.
-  TRIGGERS - Use when a scaffolder needs a emergency response procedure for construction companies and property owners in construction sites and buildings.
+description: Respond to emergencies in construction sites and buildings calmly, in role and in the right order. TRIGGERS - Use when a scaffolder needs a emergency response procedure for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

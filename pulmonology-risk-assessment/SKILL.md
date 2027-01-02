@@ -1,8 +1,6 @@
 ---
 name: pulmonology-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
-  TRIGGERS - Use when a pulmonologist needs a risk assessment for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Identify, score and control the risks in work for patients with lung and breathing conditions in a respiratory ward and lung function laboratory. TRIGGERS - Use when a pulmonologist needs a risk assessment for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

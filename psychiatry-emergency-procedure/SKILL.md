@@ -1,8 +1,6 @@
 ---
 name: psychiatry-emergency-procedure
-description: |
-  Respond to emergencies in a mental health unit and community mental health team base calmly, in role and in the right order.
-  TRIGGERS - Use when a psychiatrist needs a emergency response procedure for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Respond to emergencies in a mental health unit and community mental health team base calmly, in role and in the right order. TRIGGERS - Use when a psychiatrist needs a emergency response procedure for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: release-app
-description: >
-  Global release skill for deploying Flutter apps to TestFlight, App Store, and Google Play.
-  Use when user says "release", "deploy", "上架", "發版", "push to TF/store",
-  or wants to publish an app update. Handles version bump, localized changelogs,
-  build, and upload. Supports iOS (TestFlight/App Store) and Android (Play Store).
+description: Global release skill for deploying Flutter apps to TestFlight, App Store, and Google Play. Use when user says "release", "deploy", "上架", "發版", "push to TF/store", or wants to publish an app update. Handles version bump, localized changelogs, build, and upload. Supports iOS (TestFlight/App Store) and Android (Play Store).
 ---
 
 # Release App

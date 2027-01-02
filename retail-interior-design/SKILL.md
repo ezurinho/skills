@@ -1,8 +1,6 @@
 ---
 name: retail-interior-design
-description: |
-  Design retail interiors.
-  TRIGGERS - Use when user needs help with retail-interior-design related tasks.
+description: Design retail interiors. TRIGGERS - Use when user needs help with retail-interior-design related tasks.
 category: Interior Design
 version: 1.0
 ---

@@ -1,13 +1,6 @@
 ---
 name: react-native-skia-shaders
-description: >
-  Comprehensive SKSL (Skia Shading Language) shader techniques for
-  react-native-skia — ray marching, SDF modeling, procedural noise, lighting,
-  post-processing, image filters, BackdropFilter, child shaders, gesture- and
-  Reanimated-driven uniforms. Triggers on tasks involving Shader, RuntimeEffect,
-  SKSL, custom visual effects, animated backgrounds, image distortion, blur,
-  glow, glass / liquid effects, or any request to "write a shader" in a React
-  Native or Expo app using @shopify/react-native-skia.
+description: Comprehensive SKSL (Skia Shading Language) shader techniques for react-native-skia — ray marching, SDF modeling, procedural noise, lighting, post-processing, image filters, BackdropFilter, child shaders, gesture- and Reanimated-driven uniforms. Triggers on tasks involving Shader, RuntimeEffect, SKSL, custom visual effects, animated backgrounds, image distortion, blur, glow, glass / liquid effects, or any request to "write a shader" in a React Native or Expo app using @shopify/react-native-skia.
 license: MIT
 metadata:
   author: madebyecho

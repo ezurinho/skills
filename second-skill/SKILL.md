@@ -1,5 +1,5 @@
 ---
-name: Second Skill A
+name: second-skill
 description: A second skill in pkg-a
 ---
 

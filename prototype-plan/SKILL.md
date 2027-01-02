@@ -1,8 +1,6 @@
 ---
 name: prototype-plan
-description: |
-  Plan prototyping with fidelity.
-  TRIGGERS - Use when user needs help with prototype-plan related tasks.
+description: Plan prototyping with fidelity. TRIGGERS - Use when user needs help with prototype-plan related tasks.
 category: UX Design
 version: 1.0
 ---

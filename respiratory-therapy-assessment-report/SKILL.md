@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-assessment-report
-description: |
-  Assess patients with acute and chronic breathing disorders and write a defensible findings report as a respiratory therapist.
-  TRIGGERS - Use when a respiratory therapist needs a assessment & findings report for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Assess patients with acute and chronic breathing disorders and write a defensible findings report as a respiratory therapist. TRIGGERS - Use when a respiratory therapist needs a assessment & findings report for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

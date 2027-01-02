@@ -1,17 +1,6 @@
 ---
 name: ros2-engineering-skills
-description: >
-  Comprehensive ROS 2 engineering guide covering workspace setup, node architecture,
-  communication patterns (topics/services/actions with QoS), lifecycle and component nodes,
-  launch composition, tf2/URDF, ros2_control hardware interfaces, real-time constraints,
-  Nav2, MoveIt 2, perception pipelines, simulation (Gazebo/Isaac Sim), security (SROS2/DDS),
-  micro-ROS (MCU/RTOS), multi-robot systems (fleet management/Open-RMF),
-  testing, debugging, deployment, and ROS 1 migration.
-  Trigger whenever the user works on ROS 2 code, packages, launch files, URDF/xacro,
-  DDS configuration, ros2_control, Nav2, MoveIt 2, or any robotics middleware task
-  involving rclcpp, rclpy, colcon, ament, rosbag2, ros2 CLI tools, Gazebo/Isaac Sim,
-  micro-ROS, SROS2, or multi-robot coordination. Also trigger for ROS 1 to ROS 2 migration,
-  cross-compilation, Docker-based ROS 2 workflows, and CI/CD for robotics.
+description: Comprehensive ROS 2 engineering guide covering workspace setup, node architecture, communication patterns (topics/services/actions with QoS), lifecycle and component nodes, launch composition, tf2/URDF, ros2_control hardware interfaces, real-time constraints, Nav2, MoveIt 2, perception pipelines, simulation (Gazebo/Isaac Sim), security (SROS2/DDS), micro-ROS (MCU/RTOS), multi-robot systems (fleet management/Open-RMF), testing, debugging, deployment, and ROS 1 migration. Trigger whenever the user works on ROS 2 code, packages, launch files, URDF/xacro, DDS configuration, ros2_control, Nav2, MoveIt 2, or any robotics middleware task involving rclcpp, rclpy, colcon, ament, rosbag2, ros2 CLI tools, Gazebo/Isaac Sim, micro-ROS, SROS2, or multi-robot coordination. Also trigger for ROS 1 to ROS 2 migration, cross-compilation, Docker-based ROS 2 workflows, and CI/CD for robotics.
 ---
 
 # ROS 2 Engineering Skills

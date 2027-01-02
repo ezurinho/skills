@@ -1,8 +1,6 @@
 ---
 name: public-relations-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for clients, journalists and stakeholders in PR agencies and client organisations.
-  TRIGGERS - Use when a public relations consultant needs a session delivery guide for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Prepare for and deliver a professional session or appointment for clients, journalists and stakeholders in PR agencies and client organisations. TRIGGERS - Use when a public relations consultant needs a session delivery guide for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

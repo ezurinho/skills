@@ -1,8 +1,6 @@
 ---
 name: real-estate-social-media
-description: |
-  Design real estate social media.
-  TRIGGERS - Use when user needs help with real-estate-social-media related tasks.
+description: Design real estate social media. TRIGGERS - Use when user needs help with real-estate-social-media related tasks.
 category: Real Estate
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: repair-order-system
-description: |
-  Design repair order systems for service departments.
-  TRIGGERS - Use when user needs help with repair-order-system related tasks.
+description: Design repair order systems for service departments. TRIGGERS - Use when user needs help with repair-order-system related tasks.
 category: Automotive
 version: 1.0
 ---

@@ -1,20 +1,6 @@
 ---
 name: seller-copilot
-description: >
-  Deeper Mercado Livre (Brasil) and Shopee Brasil seller analyses on JoomPulse
-  data, beyond what a single skill in this repo answers: real margins and fees
-  ("minha margem real", "taxas do ML"); pricing and price wars ("qual preço
-  cobrar", "estou caro?"); is a product worth selling ("vale a pena vender
-  isso"); finding new products ("o que vender agora"); vetting a supplier and
-  import-vs-domestic ("vale a pena importar"); a listing that does not sell
-  ("meu anúncio não vende"); who my competitors are and where I lose to them
-  ("quem são meus concorrentes", "onde estou perdendo"); market structure ("quem
-  domina a categoria"); trends and when to stock ("quando estocar",
-  "sazonalidade"). Covers both marketplaces, including Shopee ("vender na
-  Shopee", "minha loja na Shopee"), and asks which one when unclear. Also takes
-  vague or multi-part requests ("me ajuda a crescer", "por onde começo") and
-  asks one or two questions first. Sales and revenue are JoomPulse estimates,
-  not real transactions.
+description: "Deeper Mercado Livre (Brasil) and Shopee Brasil seller analyses on JoomPulse data, beyond what a single skill in this repo answers: real margins and fees (\"minha margem real\", \"taxas do ML\"); pricing and price wars (\"qual preço cobrar\", \"estou caro?\"); is a product worth selling (\"vale a pena vender isso\"); finding new products (\"o que vender agora\"); vetting a supplier and import-vs-domestic (\"vale a pena importar\"); a listing that does not sell (\"meu anúncio não vende\"); who my competitors are and where I lose to them (\"quem são meus concorrentes\", \"onde estou perdendo\"); market structure (\"quem domina a categoria\"); trends and when to stock (\"quando estocar\", \"sazonalidade\"). Covers both marketplaces, including Shopee (\"vender na Shopee\", \"minha loja na Shopee\"), and asks which one when unclear. Also takes vague or multi-part requests (\"me ajuda a crescer\", \"por onde começo\") and asks one or two questions first. Sales and revenue are JoomPulse estimates, not real transactions."
 ---
 
 # Seller Copilot

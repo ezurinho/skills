@@ -1,9 +1,6 @@
 ---
 name: setup-knowledge-base
-description: |
-  Interactive onboarding to create a structured knowledge base. Defines categories,
-  scaffolds the directory structure, creates the index, and optionally imports initial content.
-  Run this first before using /kb-answer or /kb-import.
+description: Interactive onboarding to create a structured knowledge base. Defines categories, scaffolds the directory structure, creates the index, and optionally imports initial content. Run this first before using /kb-answer or /kb-import.
 ---
 
 # Knowledge Base Setup

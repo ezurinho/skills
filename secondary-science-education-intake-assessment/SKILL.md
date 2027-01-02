@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-intake-assessment
-description: |
-  Run a structured intake and initial assessment for secondary school students in a school science department and laboratories.
-  TRIGGERS - Use when a secondary science teacher needs a intake & initial assessment for secondary school students in a school science department and laboratories.
+description: Run a structured intake and initial assessment for secondary school students in a school science department and laboratories. TRIGGERS - Use when a secondary science teacher needs a intake & initial assessment for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

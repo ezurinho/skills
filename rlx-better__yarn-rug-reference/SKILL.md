@@ -1,5 +1,5 @@
 ---
-name: yarn-rug-reference
+name: rlx-better__yarn-rug-reference
 description: Create strict reference-based 1080x1620 comparison images that transform a user image into a low-color handmade yarn, rug, blanket, or tufted textile artwork. Use when the user provides an original image and optionally a reference image, and wants faithful composition preservation, 6-8 total colors, unified color blocks, realistic soft fiber texture, natural fuzzy edges, and a clean 2:3 vertical before-after layout.
 ---
 

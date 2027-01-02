@@ -1,8 +1,6 @@
 ---
 name: radiography-assessment-report
-description: |
-  Assess patients attending for medical imaging and write a defensible findings report as a diagnostic radiographer.
-  TRIGGERS - Use when a diagnostic radiographer needs a assessment & findings report for patients attending for medical imaging in an imaging department.
+description: Assess patients attending for medical imaging and write a defensible findings report as a diagnostic radiographer. TRIGGERS - Use when a diagnostic radiographer needs a assessment & findings report for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

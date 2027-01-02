@@ -1,8 +1,6 @@
 ---
 name: public-health-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a public health practitioner.
-  TRIGGERS - Use when a public health practitioner needs a metrics & outcomes review for populations, communities and partner organisations in public health departments and community settings.
+description: Track, interpret and act on the outcome metrics that matter for a public health practitioner. TRIGGERS - Use when a public health practitioner needs a metrics & outcomes review for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

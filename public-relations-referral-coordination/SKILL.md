@@ -1,8 +1,6 @@
 ---
 name: public-relations-referral-coordination
-description: |
-  Refer clients, journalists and stakeholders onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a public relations consultant needs a referral & coordination for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Refer clients, journalists and stakeholders onward and coordinate with other professionals and services. TRIGGERS - Use when a public relations consultant needs a referral & coordination for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

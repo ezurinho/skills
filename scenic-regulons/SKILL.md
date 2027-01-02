@@ -1,5 +1,5 @@
 ---
-name: bio-gene-regulatory-networks-scenic-regulons
+name: scenic-regulons
 description: Infer gene regulatory networks and identify transcription factor regulons from single-cell RNA-seq data using pySCENIC. Discovers co-expression modules with GRNBoost2, prunes by cis-regulatory motif enrichment, and scores regulon activity per cell with AUCell. Use when identifying transcription factor regulons, scoring TF activity in single cells, or finding master regulators of cell identity.
 tool_type: python
 primary_tool: pySCENIC

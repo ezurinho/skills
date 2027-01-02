@@ -1,8 +1,6 @@
 ---
 name: progressive-enhancement
-description: |
-  Apply progressive enhancement for broad compatibility.
-  TRIGGERS - Use when user needs help with progressive-enhancement related tasks.
+description: Apply progressive enhancement for broad compatibility. TRIGGERS - Use when user needs help with progressive-enhancement related tasks.
 category: Development
 version: 1.0
 ---

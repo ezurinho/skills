@@ -1,16 +1,6 @@
 ---
 name: qa-test-planning
-description: >-
-  Plan quality assurance for a feature, release, or product: decide what to
-  test and how deeply based on risk, derive test cases with equivalence
-  partitioning, boundary values, decision tables, and state-transition
-  analysis, write exploratory testing charters, choose device/browser/OS
-  coverage matrices, set entry and exit criteria, and write bug reports that
-  reproduce. Use when asked for a "test plan", "QA plan", "test cases", "what
-  should we test", "regression checklist", "test matrix", "exploratory
-  testing", "how do I report this bug", or when a feature is about to go to QA.
-  For the overall automated test architecture of a codebase use
-  testing-strategy; for writing browser automation use end-to-end-testing.
+description: "Plan quality assurance for a feature, release, or product: decide what to test and how deeply based on risk, derive test cases with equivalence partitioning, boundary values, decision tables, and state-transition analysis, write exploratory testing charters, choose device/browser/OS coverage matrices, set entry and exit criteria, and write bug reports that reproduce. Use when asked for a \"test plan\", \"QA plan\", \"test cases\", \"what should we test\", \"regression checklist\", \"test matrix\", \"exploratory testing\", \"how do I report this bug\", or when a feature is about to go to QA. For the overall automated test architecture of a codebase use testing-strategy; for writing browser automation use end-to-end-testing."
 metadata:
   category: quality
   related: testing-strategy, end-to-end-testing, requirements-analysis, user-stories, release-readiness, accessibility-audit, web-performance-audit, debugging

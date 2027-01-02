@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-client-explanation
-description: |
-  Explain complex recruitment consultant matters to employers and job candidates in plain, honest language.
-  TRIGGERS - Use when a recruitment consultant needs a client explanation & communication guide for employers and job candidates in recruitment agencies and client sites.
+description: Explain complex recruitment consultant matters to employers and job candidates in plain, honest language. TRIGGERS - Use when a recruitment consultant needs a client explanation & communication guide for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

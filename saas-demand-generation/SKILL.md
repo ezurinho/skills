@@ -1,8 +1,6 @@
 ---
 name: saas-demand-generation
-description: |
-  Design SaaS demand generation.
-  TRIGGERS - Use when user needs help with saas-demand-generation related tasks.
+description: Design SaaS demand generation. TRIGGERS - Use when user needs help with saas-demand-generation related tasks.
 category: SaaS
 version: 1.0
 ---

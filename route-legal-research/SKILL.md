@@ -1,14 +1,7 @@
 ---
 name: route-legal-research
 version: 0.1.0
-description: >
-  Pick the right LLM for LEGAL RESEARCH & ANALYSIS — issue-spotting, rule application, case/statute
-  analysis, memos, and multi-step agentic research. Vendor-neutral routing grounded in mid-2026
-  benchmarks (Vals AI LegalBench across 124 models; Harvey Legal Agent Benchmark for agentic work).
-  Asks up to 4 quick questions (cost, speed, accuracy/stakes, privacy/jurisdiction/language), then
-  recommends a primary model + fallback + what to avoid + what a human must verify. Use when someone
-  asks "which model for legal research / case analysis / a memo", "best AI for legal reasoning",
-  "route this research task", or is starting legal analysis without a fixed model.
+description: Pick the right LLM for LEGAL RESEARCH & ANALYSIS — issue-spotting, rule application, case/statute analysis, memos, and multi-step agentic research. Vendor-neutral routing grounded in mid-2026 benchmarks (Vals AI LegalBench across 124 models; Harvey Legal Agent Benchmark for agentic work). Asks up to 4 quick questions (cost, speed, accuracy/stakes, privacy/jurisdiction/language), then recommends a primary model + fallback + what to avoid + what a human must verify. Use when someone asks "which model for legal research / case analysis / a memo", "best AI for legal reasoning", "route this research task", or is starting legal analysis without a fixed model.
 triggers:
   - which model for legal research or case analysis or a memo
   - best AI for legal reasoning

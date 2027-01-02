@@ -2,9 +2,7 @@
 argument-hint: <new-name> | <source-path> <destination-path> [--dry-run]
 disable-model-invocation: true
 name: repo-rename
-description:
-  "Preview or rename a GitHub repo, or move a local repo to another parent directory. Preserve Codex CLI and Claude Code
-  continuity references."
+description: Preview or rename a GitHub repo, or move a local repo to another parent directory. Preserve Codex CLI and Claude Code continuity references.
 ---
 
 # Repo Rename

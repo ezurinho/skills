@@ -1,14 +1,6 @@
 ---
 name: rladies-translate-page
-description: >-
-  Translate and review pages on the RLadies+ website (rladies.org) into Spanish,
-  Portuguese, or French. Use this when reviewing an auto-translated page, translating
-  an RLadies+ page or blog post, replacing the orange "auto-translated" banner content
-  with a human translation, deciding which frontmatter to translate vs leave, handling
-  inclusive/gender-neutral language and code comments in a translation, opening a
-  translation PR for @rladies/translation, or registering a brand-new language on the
-  site. Builds on rladies-brand for inclusive language. Source: guide.rladies.org
-  website/mulit-lingual.
+description: "Translate and review pages on the RLadies+ website (rladies.org) into Spanish, Portuguese, or French. Use this when reviewing an auto-translated page, translating an RLadies+ page or blog post, replacing the orange \"auto-translated\" banner content with a human translation, deciding which frontmatter to translate vs leave, handling inclusive/gender-neutral language and code comments in a translation, opening a translation PR for @rladies/translation, or registering a brand-new language on the site. Builds on rladies-brand for inclusive language. Source: guide.rladies.org website/mulit-lingual."
 ---
 
 # Translating RLadies+ Website Pages

@@ -1,8 +1,6 @@
 ---
 name: resort-activities-program
-description: |
-  Design resort activities programs.
-  TRIGGERS - Use when user needs help with resort-activities-program related tasks.
+description: Design resort activities programs. TRIGGERS - Use when user needs help with resort-activities-program related tasks.
 category: Hospitality
 version: 1.0
 ---

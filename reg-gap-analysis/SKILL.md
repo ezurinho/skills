@@ -1,12 +1,6 @@
 ---
 name: reg-gap-analysis
-description: >
-  Diff a new AI regulation or guidance against your current governance posture —
-  surfaces gaps, priorities, and a remediation plan with owners and deadlines.
-  Use when an AI regulation moves (or you learn about one you missed), or when
-  user says "new reg just dropped", "does [regulation] affect us", "gap analysis
-  for EU AI Act", "compliance check against [AI law or guidance]", or pastes
-  regulatory text.
+description: Diff a new AI regulation or guidance against your current governance posture — surfaces gaps, priorities, and a remediation plan with owners and deadlines. Use when an AI regulation moves (or you learn about one you missed), or when user says "new reg just dropped", "does [regulation] affect us", "gap analysis for EU AI Act", "compliance check against [AI law or guidance]", or pastes regulatory text.
 argument-hint: "[regulation name, or paste regulatory text, or attach a document]"
 ---
 

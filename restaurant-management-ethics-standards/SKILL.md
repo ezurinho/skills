@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a restaurant manager.
-  TRIGGERS - Use when a restaurant manager needs a ethics & professional standards for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Apply the ethical codes and professional standards that govern a restaurant manager. TRIGGERS - Use when a restaurant manager needs a ethics & professional standards for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

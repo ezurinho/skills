@@ -1,10 +1,6 @@
 ---
 name: re-neighborhood-research
-description: >-
-  Local area expert report compiler. Generates a buyer-ready neighborhood
-  research report covering schools, taxes, commutes, HOA, flood zones,
-  utilities, and amenities — personalized to the agent's brand and
-  the buyer's specific priorities.
+description: Local area expert report compiler. Generates a buyer-ready neighborhood research report covering schools, taxes, commutes, HOA, flood zones, utilities, and amenities — personalized to the agent's brand and the buyer's specific priorities.
 argument-hint: "[neighborhood, city, or zip code + buyer profile]"
 ---
 

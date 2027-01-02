@@ -1,16 +1,6 @@
 ---
 name: qgis-plugin
-description: >-
-  Author, debug, package, and publish QGIS (3.x/4.x, PyQt5/PyQt6) Python plugins.
-  Covers dock/UI patterns, the runtime crash pitfalls that segfault QGIS, Qt5-to-Qt6
-  migration, the plugins.qgis.org security gates (Bandit/secrets/flake8), a
-  self-verifying build, local-deploy testing, the release flow, and Windows/OSGeo4W
-  specifics. Use for ANY QGIS plugin work - creating, upgrading, debugging a crash in,
-  packaging, or publishing - including anything touching metadata.txt,
-  __init__.py/classFactory, a QGIS dock widget or QgsTask, the plugin zip,
-  plugins.qgis.org uploads, or QGIS's own Python (python-qgis.bat / OSGeo4W).
-  Triggers: "QGIS plugin", "plugins.qgis.org", "metadata.txt", "qgisMinimumVersion",
-  "PyQGIS dock", "classFactory", "QgsMapLayer", "Install from ZIP", "pb_tool".
+description: "Author, debug, package, and publish QGIS (3.x/4.x, PyQt5/PyQt6) Python plugins. Covers dock/UI patterns, the runtime crash pitfalls that segfault QGIS, Qt5-to-Qt6 migration, the plugins.qgis.org security gates (Bandit/secrets/flake8), a self-verifying build, local-deploy testing, the release flow, and Windows/OSGeo4W specifics. Use for ANY QGIS plugin work - creating, upgrading, debugging a crash in, packaging, or publishing - including anything touching metadata.txt, __init__.py/classFactory, a QGIS dock widget or QgsTask, the plugin zip, plugins.qgis.org uploads, or QGIS's own Python (python-qgis.bat / OSGeo4W). Triggers: \"QGIS plugin\", \"plugins.qgis.org\", \"metadata.txt\", \"qgisMinimumVersion\", \"PyQGIS dock\", \"classFactory\", \"QgsMapLayer\", \"Install from ZIP\", \"pb_tool\"."
 ---
 
 # QGIS Plugin Development & Publishing

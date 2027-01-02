@@ -1,8 +1,6 @@
 ---
 name: property-management-client-explanation
-description: |
-  Explain complex property manager matters to landlords, tenants and leaseholders in plain, honest language.
-  TRIGGERS - Use when a property manager needs a client explanation & communication guide for landlords, tenants and leaseholders in managed properties and management offices.
+description: Explain complex property manager matters to landlords, tenants and leaseholders in plain, honest language. TRIGGERS - Use when a property manager needs a client explanation & communication guide for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

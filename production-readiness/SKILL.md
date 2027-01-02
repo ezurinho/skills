@@ -1,10 +1,6 @@
 ---
 name: production-readiness
-description: >-
-  Define risk-scaled evidence packets and go/no-go/defer/exception launch gates with
-  accountable owners. Do not use this skill for cross-domain production composition; use
-  `production-excellence` for assembling migration, recovery, capacity, and incident
-  evidence.
+description: Define risk-scaled evidence packets and go/no-go/defer/exception launch gates with accountable owners. Do not use this skill for cross-domain production composition; use `production-excellence` for assembling migration, recovery, capacity, and incident evidence.
 license: MIT
 compatibility: Platform-agnostic methodology. No runtime dependency.
 metadata:

@@ -1,10 +1,6 @@
 ---
 name: revops-hiring
-description: >-
-  Drafts a RevOps or Sales Ops hiring packet: the archetype, an outcome
-  scorecard, an interview loop, and a 30-60-90 ramp, from the role the user is
-  opening. Use when the user asks to hire a RevOps or sales ops person. It does
-  not source candidates or post a job.
+description: "Drafts a RevOps or Sales Ops hiring packet: the archetype, an outcome scorecard, an interview loop, and a 30-60-90 ramp, from the role the user is opening. Use when the user asks to hire a RevOps or sales ops person. It does not source candidates or post a job."
 license: MIT
 metadata:
   category: people

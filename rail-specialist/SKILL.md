@@ -1,9 +1,6 @@
 ---
 name: rail-specialist
-description: Rail sector safety — heavy, metro and light rail, rail freight. Track-worker
-  protection and possessions, level crossings, shunting and yards, overhead traction lines,
-  SPAD, rail-safety-worker fatigue. AU ONRSR and Rail Safety National Law; NZ Railways Act
-  2005, TAIC.
+description: Rail sector safety — heavy, metro and light rail, rail freight. Track-worker protection and possessions, level crossings, shunting and yards, overhead traction lines, SPAD, rail-safety-worker fatigue. AU ONRSR and Rail Safety National Law; NZ Railways Act 2005, TAIC.
 ---
 
 # Rail Specialist (rail-sector SME)

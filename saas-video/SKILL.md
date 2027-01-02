@@ -1,11 +1,6 @@
 ---
 name: saas-video
-description: >
-  Make a SaaS demo or explainer video with Pexo. Describe your software (or paste your app URL or a
-  screenshot) and Pexo writes the script, generates the visuals, picks the models, adds narration
-  and captions, and returns a finished, publish-ready video — for your landing page, onboarding, or
-  sales. Use for SaaS and software videos: "saas video", "saas demo video", "software demo", "app
-  explainer video". NOT for live screen recording — Pexo generates the visuals.
+description: "Make a SaaS demo or explainer video with Pexo. Describe your software (or paste your app URL or a screenshot) and Pexo writes the script, generates the visuals, picks the models, adds narration and captions, and returns a finished, publish-ready video — for your landing page, onboarding, or sales. Use for SaaS and software videos: \"saas video\", \"saas demo video\", \"software demo\", \"app explainer video\". NOT for live screen recording — Pexo generates the visuals."
 homepage: https://pexo.ai
 repository: https://github.com/pexoai/pexo-skills
 version: "0.1.0"

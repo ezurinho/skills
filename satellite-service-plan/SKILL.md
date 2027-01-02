@@ -1,8 +1,6 @@
 ---
 name: satellite-service-plan
-description: |
-  Plan satellite services.
-  TRIGGERS - Use when user needs help with satellite-service-plan related tasks.
+description: Plan satellite services. TRIGGERS - Use when user needs help with satellite-service-plan related tasks.
 category: Space
 version: 1.0
 ---

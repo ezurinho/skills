@@ -1,7 +1,6 @@
 ---
 name: saas-digital-marketing
-description: >
-  Tactical execution of digital marketing: SEO, Content Calendars, Paid Ads, and Email sequences.
+description: "Tactical execution of digital marketing: SEO, Content Calendars, Paid Ads, and Email sequences."
 metadata:
   version: 1.0.0
   author: SkullRender (USER)

@@ -1,5 +1,5 @@
 ---
-name: "django"
+name: python__django
 description: "Django project layout, ORM models, migrations, DRF serializers, viewsets, Celery tasks, admin customization"
 ---
 

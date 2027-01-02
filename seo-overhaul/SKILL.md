@@ -6,12 +6,7 @@ compatibility:
 name: seo-overhaul
 skill-dependencies:
   - chromium-browser
-description:
-  Use for SEO, AI search, and agent readiness. Covers generative engine optimization (GEO), also called answer engine
-  optimization (AEO). Audit a public site from its URL without source access and produce a localized PDF with SEO and
-  GEO scores plus a developer Markdown report. In a source repository, implement fixes and verify the production build.
-  Covers technical SEO, metadata, structured data, performance, content structure, AI crawler rules, llms.txt, Markdown
-  for agents, and scanners such as isitagentready.com.
+description: Use for SEO, AI search, and agent readiness. Covers generative engine optimization (GEO), also called answer engine optimization (AEO). Audit a public site from its URL without source access and produce a localized PDF with SEO and GEO scores plus a developer Markdown report. In a source repository, implement fixes and verify the production build. Covers technical SEO, metadata, structured data, performance, content structure, AI crawler rules, llms.txt, Markdown for agents, and scanners such as isitagentready.com.
 ---
 
 # SEO Overhaul

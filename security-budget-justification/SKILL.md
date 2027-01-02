@@ -1,8 +1,6 @@
 ---
 name: security-budget-justification
-description: |
-  Justify cybersecurity budgets with risk analysis.
-  TRIGGERS - Use when user needs help with security-budget-justification related tasks.
+description: Justify cybersecurity budgets with risk analysis. TRIGGERS - Use when user needs help with security-budget-justification related tasks.
 category: Cybersecurity
 version: 1.0
 ---

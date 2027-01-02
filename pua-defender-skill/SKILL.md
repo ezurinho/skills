@@ -1,5 +1,5 @@
 ---
-name: pua-defender
+name: pua-defender-skill
 description: "Identify and counter PUA (Pick-Up Artist / Psychological Manipulation) tactics in conversations. Analyze text for emotional manipulation, gaslighting, guilt-tripping, and other control techniques. Provide assertive responses and coping strategies. | 识别并应对 PUA 话术，分析对话中的情感操控、煤气灯效应、道德绑架等心理控制技巧，提供反 PUA 回复话术和应对策略。"
 version: "1.0.0"
 user-invocable: true

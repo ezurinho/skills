@@ -1,8 +1,6 @@
 ---
 name: radiography-progress-review
-description: |
-  Review progress for patients attending for medical imaging against their plan and adjust it with evidence.
-  TRIGGERS - Use when a diagnostic radiographer needs a progress review & adjustment for patients attending for medical imaging in an imaging department.
+description: Review progress for patients attending for medical imaging against their plan and adjust it with evidence. TRIGGERS - Use when a diagnostic radiographer needs a progress review & adjustment for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

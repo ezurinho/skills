@@ -1,10 +1,6 @@
 ---
 name: review-port
-description: >-
-  Use for an independent review of a fast-genetics port or extension, including
-  following findings through fixes, verification and a patch release. Make the
-  held-out set before reading the port, preserve the first verdict, and keep
-  the reviewer independent of the person or agent who fixes the tool.
+description: Use for an independent review of a fast-genetics port or extension, including following findings through fixes, verification and a patch release. Make the held-out set before reading the port, preserve the first verdict, and keep the reviewer independent of the person or agent who fixes the tool.
 ---
 
 # Reviewing a port

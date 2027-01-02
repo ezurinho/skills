@@ -1,8 +1,6 @@
 ---
 name: reading-plan
-description: |
-  Design reading plans with retention strategies.
-  TRIGGERS - Use when user needs help with reading-plan related tasks.
+description: Design reading plans with retention strategies. TRIGGERS - Use when user needs help with reading-plan related tasks.
 category: Personal Development
 version: 1.0
 ---

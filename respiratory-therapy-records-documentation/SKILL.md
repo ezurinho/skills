@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients with acute and chronic breathing disorders.
-  TRIGGERS - Use when a respiratory therapist needs a records & documentation for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Create and maintain accurate, auditable records for work with patients with acute and chronic breathing disorders. TRIGGERS - Use when a respiratory therapist needs a records & documentation for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

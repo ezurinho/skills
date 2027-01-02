@@ -1,8 +1,6 @@
 ---
 name: real-estate-lease-template
-description: |
-  Create commercial lease templates.
-  TRIGGERS - Use when user needs help with real-estate-lease-template related tasks.
+description: Create commercial lease templates. TRIGGERS - Use when user needs help with real-estate-lease-template related tasks.
 category: Legal
 version: 1.0
 ---

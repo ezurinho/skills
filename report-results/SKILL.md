@@ -1,14 +1,6 @@
 ---
 name: report-results
-description: >-
-  Hand finished or partial work back to the person who asked for it: lead
-  with the outcome, say what changed and where, separate verified from
-  unverified, surface decisions and risks that need the reader, and fit
-  length and detail to the audience and medium. Use when finishing any task,
-  at milestones in long work, when stopping because you are blocked, and when
-  summarizing work for someone who was not involved (a reviewer, manager, or
-  another agent). Not for status reporting across a whole project (see
-  project-management) or general business writing (see business-communication).
+description: "Hand finished or partial work back to the person who asked for it: lead with the outcome, say what changed and where, separate verified from unverified, surface decisions and risks that need the reader, and fit length and detail to the audience and medium. Use when finishing any task, at milestones in long work, when stopping because you are blocked, and when summarizing work for someone who was not involved (a reviewer, manager, or another agent). Not for status reporting across a whole project (see project-management) or general business writing (see business-communication)."
 metadata:
   category: meta
   related: verify-before-done, clarify-requirements, manage-context, technical-writing, business-communication, pull-request-workflow, project-management

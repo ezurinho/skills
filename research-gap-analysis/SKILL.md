@@ -1,9 +1,6 @@
 ---
 name: research-gap-analysis
-description: >-
-  Identifies missing information required to complete qualification,
-  segmentation, or outreach preparation. Use when the user provides
-  records and a goal and wants prioritized research gaps with sources.
+description: Identifies missing information required to complete qualification, segmentation, or outreach preparation. Use when the user provides records and a goal and wants prioritized research gaps with sources.
 license: MIT
 metadata:
   author: ProfileSpider

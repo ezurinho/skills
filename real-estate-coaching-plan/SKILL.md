@@ -1,8 +1,6 @@
 ---
 name: real-estate-coaching-plan
-description: |
-  Design real estate coaching.
-  TRIGGERS - Use when user needs help with real-estate-coaching-plan related tasks.
+description: Design real estate coaching. TRIGGERS - Use when user needs help with real-estate-coaching-plan related tasks.
 category: Real Estate
 version: 1.0
 ---

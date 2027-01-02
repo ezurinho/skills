@@ -1,8 +1,6 @@
 ---
 name: pulmonology-client-explanation
-description: |
-  Explain complex pulmonologist matters to patients with lung and breathing conditions in plain, honest language.
-  TRIGGERS - Use when a pulmonologist needs a client explanation & communication guide for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Explain complex pulmonologist matters to patients with lung and breathing conditions in plain, honest language. TRIGGERS - Use when a pulmonologist needs a client explanation & communication guide for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

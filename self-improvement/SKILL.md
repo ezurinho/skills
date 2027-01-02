@@ -1,10 +1,6 @@
 ---
 name: self-improvement
-description: >
-  AI self-improvement and reflection skill. Run weekly or on-demand to audit
-  capabilities, identify gaps, evolve identity documents, prune stale
-  skills/memory, and propose new capabilities. Triggers on schedule, when the
-  user asks for a self-audit, or when the AI notices recurring limitations.
+description: AI self-improvement and reflection skill. Run weekly or on-demand to audit capabilities, identify gaps, evolve identity documents, prune stale skills/memory, and propose new capabilities. Triggers on schedule, when the user asks for a self-audit, or when the AI notices recurring limitations.
 compatibility: Created for Zo Computer
 metadata:
   author: skeletorjs

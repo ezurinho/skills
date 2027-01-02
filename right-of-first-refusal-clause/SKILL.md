@@ -1,5 +1,5 @@
 ---
-name: LEG-053-right-of-first-refusal-clause
+name: right-of-first-refusal-clause
 description: "Generated Agentic skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: psychiatry-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a psychiatrist relies on.
-  TRIGGERS - Use when a psychiatrist needs a tools & equipment checklist for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Select, check and maintain the tools and equipment a psychiatrist relies on. TRIGGERS - Use when a psychiatrist needs a tools & equipment checklist for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

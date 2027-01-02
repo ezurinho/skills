@@ -1,5 +1,5 @@
 ---
-name: seo-29-seo-apis
+name: seo-apis
 description: SEO APIs (SEO). Use when the request involves: gsc api, ga4 api, pagespeed api, dataforseo. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

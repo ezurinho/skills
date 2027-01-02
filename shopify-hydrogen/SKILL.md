@@ -2,7 +2,7 @@
 name: shopify-hydrogen
 description: "Build a custom Shopify storefront using the Hydrogen React framework with Remix routing and deploy it to Shopify's Oxygen edge hosting"
 category: headless-modern
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [shopify, hydrogen, remix, oxygen, storefront-api, headless, react, vite]

@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-service-plan
-description: |
-  Design a realistic, measurable service plan for patients with acute and chronic breathing disorders as a respiratory therapist.
-  TRIGGERS - Use when a respiratory therapist needs a service plan design for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Design a realistic, measurable service plan for patients with acute and chronic breathing disorders as a respiratory therapist. TRIGGERS - Use when a respiratory therapist needs a service plan design for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

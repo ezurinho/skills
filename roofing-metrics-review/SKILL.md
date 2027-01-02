@@ -1,8 +1,6 @@
 ---
 name: roofing-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a roofer.
-  TRIGGERS - Use when a roofer needs a metrics & outcomes review for homeowners, builders and property managers in rooftops and construction sites.
+description: Track, interpret and act on the outcome metrics that matter for a roofer. TRIGGERS - Use when a roofer needs a metrics & outcomes review for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

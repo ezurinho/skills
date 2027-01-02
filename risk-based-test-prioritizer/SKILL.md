@@ -1,11 +1,6 @@
 ---
 name: risk-based-test-prioritizer
-description: >-
-  Score features by likelihood x impact into a risk matrix and turn it into test depth and
-  execution order. Use when a QA lead says "prioritize testing by risk",
-  "build a risk matrix for this release", "we only have 3 days, what do we test first", or
-  pastes a feature or change list. Produces scored risks, a heat map, test depth per band
-  and an ordered run list, as a draft that stops for human review.
+description: Score features by likelihood x impact into a risk matrix and turn it into test depth and execution order. Use when a QA lead says "prioritize testing by risk", "build a risk matrix for this release", "we only have 3 days, what do we test first", or pastes a feature or change list. Produces scored risks, a heat map, test depth per band and an ordered run list, as a draft that stops for human review.
 license: MIT
 metadata:
   author: TheTestingAcademy

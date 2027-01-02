@@ -1,5 +1,5 @@
 ---
-name: MAR-057-seasonal-campaign-planner
+name: seasonal-campaign-planner
 description: "Generated Analytical skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

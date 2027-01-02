@@ -1,5 +1,5 @@
 ---
-name: SEC-073-secure-code-review-checklist
+name: secure-code-review-checklist
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

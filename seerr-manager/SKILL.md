@@ -1,11 +1,6 @@
 ---
-name: seerr-cli
-description: >-
-  CLI for the Seerr media request management API. Search movies and TV shows,
-  create and manage media requests, manage users, track issues, and administer
-  a self-hosted Seerr instance. Use when asked to find, request, or manage media
-  content, check what is trending, look up actors or collections, manage users,
-  or check system status.
+name: seerr-manager
+description: CLI for the Seerr media request management API. Search movies and TV shows, create and manage media requests, manage users, track issues, and administer a self-hosted Seerr instance. Use when asked to find, request, or manage media content, check what is trending, look up actors or collections, manage users, or check system status.
 metadata:
   author: electather
   repo: https://github.com/electather/seerr-cli

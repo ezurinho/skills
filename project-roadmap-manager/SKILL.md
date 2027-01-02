@@ -1,5 +1,5 @@
 ---
-name: roadmap
+name: project-roadmap-manager
 description: Create and maintain the project ROADMAP.md file. Use whenever the user wants to plan an app or project before starting work, after a plan has been agreed on and must be saved to disk, or when a task or phase from the roadmap is completed and the file needs to be updated.
 ---
 

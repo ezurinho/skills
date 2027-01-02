@@ -1,8 +1,6 @@
 ---
 name: radiography-feedback-complaints
-description: |
-  Collect feedback from patients attending for medical imaging and handle complaints fairly and visibly.
-  TRIGGERS - Use when a diagnostic radiographer needs a feedback & complaints handling for patients attending for medical imaging in an imaging department.
+description: Collect feedback from patients attending for medical imaging and handle complaints fairly and visibly. TRIGGERS - Use when a diagnostic radiographer needs a feedback & complaints handling for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

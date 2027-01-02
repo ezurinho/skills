@@ -1,15 +1,6 @@
 ---
 name: rig-onboarding
-description: >
-  How a coding agent gets to know a robot setup (a rig: robot plus cameras and other devices)
-  before writing programs for it: take the operator's description, compare it with what is
-  actually connected, look through each camera and say what it sees, make one small approved
-  motion and measure the result, then write a rig record that later work cites. Use this skill
-  whenever a robot, arm, camera setup or rig is new to the session or has changed: "this is my
-  SO-101", "get to know my robot", "set up my arm and cameras", "I moved the camera", "which port
-  is the follower", "check the robot works", or before the first task on unfamiliar hardware.
-  Also use it when a program fails on a rig nobody has checked recently. Pair it with
-  physical-safety-protocol for the motion step.
+description: "How a coding agent gets to know a robot setup (a rig: robot plus cameras and other devices) before writing programs for it: take the operator's description, compare it with what is actually connected, look through each camera and say what it sees, make one small approved motion and measure the result, then write a rig record that later work cites. Use this skill whenever a robot, arm, camera setup or rig is new to the session or has changed: \"this is my SO-101\", \"get to know my robot\", \"set up my arm and cameras\", \"I moved the camera\", \"which port is the follower\", \"check the robot works\", or before the first task on unfamiliar hardware. Also use it when a program fails on a rig nobody has checked recently. Pair it with physical-safety-protocol for the motion step."
 ---
 
 # Rig Onboarding

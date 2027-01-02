@@ -1,8 +1,6 @@
 ---
 name: sales-meeting-cadence
-description: |
-  Design sales meeting cadences.
-  TRIGGERS - Use when user needs help with sales-meeting-cadence related tasks.
+description: Design sales meeting cadences. TRIGGERS - Use when user needs help with sales-meeting-cadence related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

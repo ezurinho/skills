@@ -1,8 +1,6 @@
 ---
 name: school-technology-plan
-description: |
-  Plan school technology.
-  TRIGGERS - Use when user needs help with school-technology-plan related tasks.
+description: Plan school technology. TRIGGERS - Use when user needs help with school-technology-plan related tasks.
 category: Education
 version: 1.0
 ---

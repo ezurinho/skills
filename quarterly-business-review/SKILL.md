@@ -1,8 +1,6 @@
 ---
 name: quarterly-business-review
-description: |
-  Structure quarterly business reviews.
-  TRIGGERS - Use when user needs help with quarterly-business-review related tasks.
+description: Structure quarterly business reviews. TRIGGERS - Use when user needs help with quarterly-business-review related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: se-flaky-debugger
-description: >-
-  Diagnoses flaky Selenium tests — StaleElementReferenceException, timing and
-  synchronization races, dynamic/late-rendering elements — and proposes robust
-  fixes. Use when an SDET says "my test is flaky", "StaleElementReferenceException
-  keeps happening", "passes locally fails in CI", "intermittent NoSuchElement", or
-  pastes a stack trace. Produces fixes and a finite rerun plan the engineer uses
-  to measure confidence while retaining residual risk.
+description: Diagnoses flaky Selenium tests — StaleElementReferenceException, timing and synchronization races, dynamic/late-rendering elements — and proposes robust fixes. Use when an SDET says "my test is flaky", "StaleElementReferenceException keeps happening", "passes locally fails in CI", "intermittent NoSuchElement", or pastes a stack trace. Produces fixes and a finite rerun plan the engineer uses to measure confidence while retaining residual risk.
 license: MIT
 metadata:
   author: TheTestingAcademy

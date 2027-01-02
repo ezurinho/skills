@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-assessment-report
-description: |
-  Assess developers, contractors and public clients and write a defensible findings report as a quantity surveyor.
-  TRIGGERS - Use when a quantity surveyor needs a assessment & findings report for developers, contractors and public clients in construction projects and offices.
+description: Assess developers, contractors and public clients and write a defensible findings report as a quantity surveyor. TRIGGERS - Use when a quantity surveyor needs a assessment & findings report for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

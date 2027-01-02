@@ -1,10 +1,6 @@
 ---
-name: RepurposeDrugs-query
-description: >
-  Query the RepurposeDrugs single-agent drug repurposing database. Use whenever
-  the user asks about drug-disease repurposing associations, clinical trial phases
-  for repurposed drugs, or wants to look up any entity (drug name, disease name,
-  NCT ID) in RepurposeDrugs.
+name: repurposedrugs
+description: Query the RepurposeDrugs single-agent drug repurposing database. Use whenever the user asks about drug-disease repurposing associations, clinical trial phases for repurposed drugs, or wants to look up any entity (drug name, disease name, NCT ID) in RepurposeDrugs.
 ---
 
 # RepurposeDrugs Query Skill

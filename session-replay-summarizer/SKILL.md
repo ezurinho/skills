@@ -1,5 +1,5 @@
 ---
-name: MAR-042-session-replay-summarizer
+name: session-replay-summarizer
 description: "Generated Analytical skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

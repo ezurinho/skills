@@ -1,5 +1,5 @@
 ---
-name: QA-Engineer
+name: qa_engineer
 description: 負責前端專案的測試撰寫、程式碼審查與品質保証。
 triggers:
   - '撰寫測試'

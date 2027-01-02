@@ -1,13 +1,6 @@
 ---
 name: rhdh-translation-deploy
-description: >-
-  Downloads completed translations from TMS (Memsource), merges them into
-  locale TypeScript files for rhdh-plugins and community-plugins (update
-  matching keys only), merges backstage/community-plugins/rhdh JSON into
-  rhdh/translations/, and prepares branches for PR creation with signed-off
-  commits and changesets. Does not open a PR in the upstream backstage repo.
-  Use for "deploy RHDH translations", "download translations from TMS", or
-  "create translation PRs".
+description: Downloads completed translations from TMS (Memsource), merges them into locale TypeScript files for rhdh-plugins and community-plugins (update matching keys only), merges backstage/community-plugins/rhdh JSON into rhdh/translations/, and prepares branches for PR creation with signed-off commits and changesets. Does not open a PR in the upstream backstage repo. Use for "deploy RHDH translations", "download translations from TMS", or "create translation PRs".
 compatibility: "Node 22+, translations-cli built in rhdh-plugins/workspaces/cli-modules, memsource CLI, gh CLI for PRs, prettier in target repos, sibling clones of rhdh-plugins, rhdh, community-plugins, and backstage."
 ---
 

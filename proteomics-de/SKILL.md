@@ -1,7 +1,6 @@
 ---
 name: proteomics-de
-description: Differential expression analysis for label-free quantitative (LFQ) intensity data with standard MaxQuant and
-  DIA-NN output. Workflow includes preprocessing, imputation, and statistical testing.
+description: Differential expression analysis for label-free quantitative (LFQ) intensity data with standard MaxQuant and DIA-NN output. Workflow includes preprocessing, imputation, and statistical testing.
 license: MIT
 metadata:
   version: 0.1.0

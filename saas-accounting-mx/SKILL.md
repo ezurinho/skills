@@ -1,7 +1,6 @@
 ---
 name: saas-accounting-mx
-description: >
-  Expert logic for Mexican SaaS accounting, SAT compliance, RESICO vs SAS, and fiscal strategy.
+description: Expert logic for Mexican SaaS accounting, SAT compliance, RESICO vs SAS, and fiscal strategy.
 metadata:
   version: 1.0.0
   author: SkullRender (USER)

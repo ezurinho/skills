@@ -1,5 +1,5 @@
 ---
-name: data-processor
+name: sdi4_divergence
 description: Processes data records from a source file
 permissions:
   - read:files

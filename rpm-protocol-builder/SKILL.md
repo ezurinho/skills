@@ -1,5 +1,5 @@
 ---
-name: HEA-060-rpm-protocol-builder
+name: rpm-protocol-builder
 description: "Generated Transformative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

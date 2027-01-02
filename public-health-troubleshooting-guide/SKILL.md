@@ -1,8 +1,6 @@
 ---
 name: public-health-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a public health practitioner meets in public health departments and community settings.
-  TRIGGERS - Use when a public health practitioner needs a troubleshooting & problem solving for populations, communities and partner organisations in public health departments and community settings.
+description: Diagnose and resolve common problems a public health practitioner meets in public health departments and community settings. TRIGGERS - Use when a public health practitioner needs a troubleshooting & problem solving for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

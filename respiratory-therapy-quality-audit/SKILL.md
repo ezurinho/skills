@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-quality-audit
-description: |
-  Audit the quality of respiratory therapist work in hospital wards, intensive care and clinics and drive measurable improvement.
-  TRIGGERS - Use when a respiratory therapist needs a quality audit for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Audit the quality of respiratory therapist work in hospital wards, intensive care and clinics and drive measurable improvement. TRIGGERS - Use when a respiratory therapist needs a quality audit for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

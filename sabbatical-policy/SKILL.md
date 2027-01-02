@@ -1,8 +1,6 @@
 ---
 name: sabbatical-policy
-description: |
-  Design sabbatical policies for retention.
-  TRIGGERS - Use when user needs help with sabbatical-policy related tasks.
+description: Design sabbatical policies for retention. TRIGGERS - Use when user needs help with sabbatical-policy related tasks.
 category: HR & People
 version: 1.0
 ---

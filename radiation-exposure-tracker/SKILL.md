@@ -1,9 +1,6 @@
 ---
 name: radiation-exposure-tracker
-description: >
-  Track cumulative radiation exposure from medical imaging procedures
-  (X-rays, CT scans). Includes body surface area adjustments and radioactive
-  decay models for comprehensive dosimetry.
+description: Track cumulative radiation exposure from medical imaging procedures (X-rays, CT scans). Includes body surface area adjustments and radioactive decay models for comprehensive dosimetry.
 ---
 
 # Medical Radiation Exposure Tracker

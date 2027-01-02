@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a recruitment consultant needs a case conference & meeting notes for employers and job candidates in recruitment agencies and client sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a recruitment consultant needs a case conference & meeting notes for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

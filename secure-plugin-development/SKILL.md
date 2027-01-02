@@ -1,12 +1,6 @@
 ---
 name: secure-plugin-development
-description: >
-  Use when starting a new WordPress plugin or theme, scaffolding a plugin file,
-  wiring hooks, or adding any feature that handles requests, options, or output.
-  Establishes the secure-by-default baseline — ABSPATH guard, the
-  capability + nonce + sanitize + escape flow, prepared queries, and safe defaults —
-  and routes to the focused security skills for each concern. Apply proactively at
-  the start of any WordPress build.
+description: Use when starting a new WordPress plugin or theme, scaffolding a plugin file, wiring hooks, or adding any feature that handles requests, options, or output. Establishes the secure-by-default baseline — ABSPATH guard, the capability + nonce + sanitize + escape flow, prepared queries, and safe defaults — and routes to the focused security skills for each concern. Apply proactively at the start of any WordPress build.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

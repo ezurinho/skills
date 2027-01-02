@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-risk-assessment
-description: |
-  Identify, score and control the risks in work for construction companies and property owners in construction sites and buildings.
-  TRIGGERS - Use when a scaffolder needs a risk assessment for construction companies and property owners in construction sites and buildings.
+description: Identify, score and control the risks in work for construction companies and property owners in construction sites and buildings. TRIGGERS - Use when a scaffolder needs a risk assessment for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

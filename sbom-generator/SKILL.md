@@ -1,5 +1,5 @@
 ---
-name: DEV-037-sbom-generator
+name: sbom-generator
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: seasonal-planning-ecommerce
-description: |
-  Plan seasonal ecommerce campaigns.
-  TRIGGERS - Use when user needs help with seasonal-planning-ecommerce related tasks.
+description: Plan seasonal ecommerce campaigns. TRIGGERS - Use when user needs help with seasonal-planning-ecommerce related tasks.
 category: Ecommerce
 version: 1.0
 ---

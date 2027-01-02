@@ -1,8 +1,6 @@
 ---
 name: retail-banking-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe retail banking adviser practice.
-  TRIGGERS - Use when a retail banking adviser needs a mentoring & training junior staff for personal banking customers in bank branches and contact centres.
+description: Train and mentor junior colleagues toward competent, safe retail banking adviser practice. TRIGGERS - Use when a retail banking adviser needs a mentoring & training junior staff for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: pulmonology-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a pulmonologist.
-  TRIGGERS - Use when a pulmonologist needs a cost estimates & quotes for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Build transparent, defensible cost estimates and quotes as a pulmonologist. TRIGGERS - Use when a pulmonologist needs a cost estimates & quotes for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

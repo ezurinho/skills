@@ -1,15 +1,6 @@
 ---
 name: requirements-capture
-description: >
-  Capture OR refine requirements from a conversation into docs/specs/requirements.md.
-  Trigger on CAPTURE: "capture this requirement", "add requirement", "log this feature",
-  "write this up as a requirement", "save this to specs", "requirement for X", or when a
-  conversation has settled on what to build and needs to be recorded before coding starts.
-  Trigger on REFINE: "refine this requirement", "improve the spec", "tighten FR-xxx",
-  "this requirement is too vague", "fill in the gaps", "make this clearer", "review my spec",
-  "what's missing from this requirement", or when the user pastes a rough or incomplete
-  requirement and wants it made implementation-ready.
-  Never starts implementation — output is always a spec only.
+description: "Capture OR refine requirements from a conversation into docs/specs/requirements.md. Trigger on CAPTURE: \"capture this requirement\", \"add requirement\", \"log this feature\", \"write this up as a requirement\", \"save this to specs\", \"requirement for X\", or when a conversation has settled on what to build and needs to be recorded before coding starts. Trigger on REFINE: \"refine this requirement\", \"improve the spec\", \"tighten FR-xxx\", \"this requirement is too vague\", \"fill in the gaps\", \"make this clearer\", \"review my spec\", \"what's missing from this requirement\", or when the user pastes a rough or incomplete requirement and wants it made implementation-ready. Never starts implementation — output is always a spec only."
 ---
 
 # Requirements Capture & Refine Skill

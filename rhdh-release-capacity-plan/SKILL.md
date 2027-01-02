@@ -1,17 +1,6 @@
 ---
 name: rhdh-release-capacity-plan
-description: >-
-  Forecasts whether a named RHDH scrum team can take the rhdh-X.Y-candidate
-  Features for a release from Jira RHIDP, RHDHPLAN, RHDHBUGS, and RHDHSUPP:
-  three-week remaining sprints through Code Freeze, PTO from the shared
-  calendar, sample-sprint velocity with interrupt reserved rather than filled,
-  Epic-first demand with a placeholder T-shirt→Fibonacci map when children
-  have no story points, and two capacity ledgers — fillable planned-work
-  versus theoretical availability after meetings and interrupt. Use for
-  "capacity for the 2.2 release", "can Plugins fit these 2.2 candidates",
-  "release capacity plan", "how much interrupt into 2.1 planning", or "will
-  COPE have room for 1.10 candidates". A whole-release horizon for one team —
-  not filling the next sprint, and not whether the release is ready to ship.
+description: "Forecasts whether a named RHDH scrum team can take the rhdh-X.Y-candidate Features for a release from Jira RHIDP, RHDHPLAN, RHDHBUGS, and RHDHSUPP: three-week remaining sprints through Code Freeze, PTO from the shared calendar, sample-sprint velocity with interrupt reserved rather than filled, Epic-first demand with a placeholder T-shirt→Fibonacci map when children have no story points, and two capacity ledgers — fillable planned-work versus theoretical availability after meetings and interrupt. Use for \"capacity for the 2.2 release\", \"can Plugins fit these 2.2 candidates\", \"release capacity plan\", \"how much interrupt into 2.1 planning\", or \"will COPE have room for 1.10 candidates\". A whole-release horizon for one team — not filling the next sprint, and not whether the release is ready to ship."
 compatibility: "acli on PATH with a Jira session; Python 3.9+ and uv; a Jira team ID and board ID; gog for the team mapping, release schedule, and shared PTO calendar. Greenhopper sprint reports use the /rhdh-jira-api token-file adapter when the local .jira-token file is readable."
 ---
 

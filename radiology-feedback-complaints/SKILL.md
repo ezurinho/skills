@@ -1,8 +1,6 @@
 ---
 name: radiology-feedback-complaints
-description: |
-  Collect feedback from patients referred for diagnostic imaging and referring clinicians and handle complaints fairly and visibly.
-  TRIGGERS - Use when a radiologist needs a feedback & complaints handling for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Collect feedback from patients referred for diagnostic imaging and referring clinicians and handle complaints fairly and visibly. TRIGGERS - Use when a radiologist needs a feedback & complaints handling for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

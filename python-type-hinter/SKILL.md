@@ -1,9 +1,6 @@
 ---
 name: python-type-hinter
-description: >
-  Adds PEP 484 type hints to existing Python code.
-  Use when requesting "add type hints", "annotate this function", or "improve typing coverage".
-  Do NOT use for runtime type checking, generating stubs for C extensions, or converting to static types (e.g., mypyc).
+description: Adds PEP 484 type hints to existing Python code. Use when requesting "add type hints", "annotate this function", or "improve typing coverage". Do NOT use for runtime type checking, generating stubs for C extensions, or converting to static types (e.g., mypyc).
 version: "1.1"
 tags: [python, typing, pep484, mypy, static-analysis]
 context_priority: medium

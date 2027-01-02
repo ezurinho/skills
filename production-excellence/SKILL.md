@@ -1,10 +1,6 @@
 ---
 name: production-excellence
-description: >-
-  Build cross-domain production evidence from readiness, migration, recovery,
-  capacity/cost, and incident learning into launch or operational decisions. Do not use
-  this skill for a single specialist's risk packet and launch gate; use
-  `production-readiness` for that readiness review.
+description: Build cross-domain production evidence from readiness, migration, recovery, capacity/cost, and incident learning into launch or operational decisions. Do not use this skill for a single specialist's risk packet and launch gate; use `production-readiness` for that readiness review.
 license: MIT
 compatibility: Platform-agnostic methodology. No runtime dependencies, API keys, or external services required.
 metadata:

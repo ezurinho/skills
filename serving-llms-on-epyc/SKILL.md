@@ -1,15 +1,6 @@
 ---
 name: serving-llms-on-epyc
-description: >-
-  Serves an LLM on a supported AMD EPYC server CPU using vLLM with zentorch, in
-  Docker, Podman, or conda. Use for "vLLM on CPU", "zentorch serving", or an
-  EPYC CPU endpoint, including on a host that also has AMD Instinct GPUs.
-  Detects the EPYC generation, validates the runtime, checks model support and
-  RAM fit, sizes threads/KV/NUMA, confirms the plan, launches, and verifies the
-  endpoint. Runs one instance on one socket and its memory. Reports and stops
-  on failure; does not retry or debug. Use serving-llms-on-instinct when the
-  endpoint should run on a GPU. Excludes multi-node, EPYC 4000, and pre-Zen4
-  EPYC without AVX-512.
+description: Serves an LLM on a supported AMD EPYC server CPU using vLLM with zentorch, in Docker, Podman, or conda. Use for "vLLM on CPU", "zentorch serving", or an EPYC CPU endpoint, including on a host that also has AMD Instinct GPUs. Detects the EPYC generation, validates the runtime, checks model support and RAM fit, sizes threads/KV/NUMA, confirms the plan, launches, and verifies the endpoint. Runs one instance on one socket and its memory. Reports and stops on failure; does not retry or debug. Use serving-llms-on-instinct when the endpoint should run on a GPU. Excludes multi-node, EPYC 4000, and pre-Zen4 EPYC without AVX-512.
 allowed-tools: Bash, Read
 ---
 

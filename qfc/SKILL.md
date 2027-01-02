@@ -1,5 +1,5 @@
 ---
-name: qfc-openclaw-skill
+name: qfc
 description: QFC blockchain interaction — wallet, faucet, chain queries, staking, epoch & finality, AI inference
 homepage: https://github.com/qfc-network/qfc-openclaw-skill
 license: MIT

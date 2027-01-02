@@ -1,8 +1,6 @@
 ---
 name: quarterly-planning-process
-description: |
-  Design quarterly planning processes.
-  TRIGGERS - Use when user needs help with quarterly-planning-process related tasks.
+description: Design quarterly planning processes. TRIGGERS - Use when user needs help with quarterly-planning-process related tasks.
 category: Operations
 version: 1.0
 ---

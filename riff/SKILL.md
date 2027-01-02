@@ -1,5 +1,5 @@
 ---
-name: editing-prose-with-riff
+name: riff
 description: Use the Riff prose linter to review and edit Markdown, articles, launch copy, documentation or release notes. Reduce filler while preserving the writer’s voice, claims, links, caveats and technical details. Use for Riff findings, AI-sounding prose or a before-and-after copy audit.
 ---
 

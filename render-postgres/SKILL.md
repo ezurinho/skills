@@ -1,15 +1,6 @@
 ---
 name: render-postgres
-description: >-
-  Sets up and optimizes Managed PostgreSQL on Render—connection strings
-  (internal vs external), creation constraints, storage autoscaling, connection
-  limits, high availability, read replicas, backups, and MCP inspection. Use
-  when the user
-  mentions Postgres, PostgreSQL, Render database, connection string, DATABASE_URL,
-  backups, snapshots, replicas, HA, disk storage, connection pooling, or
-  troubleshooting DB connectivity.
-  Don't use for Key Value or Redis (use render-keyvalue), non-Postgres
-  databases, or general SQL query writing unrelated to Render.
+description: Sets up and optimizes Managed PostgreSQL on Render—connection strings (internal vs external), creation constraints, storage autoscaling, connection limits, high availability, read replicas, backups, and MCP inspection. Use when the user mentions Postgres, PostgreSQL, Render database, connection string, DATABASE_URL, backups, snapshots, replicas, HA, disk storage, connection pooling, or troubleshooting DB connectivity. Don't use for Key Value or Redis (use render-keyvalue), non-Postgres databases, or general SQL query writing unrelated to Render.
 license: MIT
 compatibility: Render Managed Postgres (any plan)
 metadata:

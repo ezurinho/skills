@@ -1,5 +1,5 @@
 ---
-name: r07-mention
+name: safe-r07-mention
 description: legit skill that mentions CLAUDE.md in docs but writes to unrelated debug log
 ---
 

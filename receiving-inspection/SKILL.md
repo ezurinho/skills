@@ -1,8 +1,6 @@
 ---
 name: receiving-inspection
-description: |
-  Design receiving inspection procedures and forms.
-  TRIGGERS - Use when user needs help with receiving-inspection related tasks.
+description: Design receiving inspection procedures and forms. TRIGGERS - Use when user needs help with receiving-inspection related tasks.
 category: Manufacturing
 version: 1.0
 ---

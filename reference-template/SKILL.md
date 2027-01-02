@@ -1,5 +1,5 @@
 ---
-name: "{stinger-name}"
+name: reference-template
 description: "{What this skill does and when to use it, in 200 characters or fewer. Put decision trees in README.md or guides/ and link them from the body.}"
 license: AGPL-3.0-or-later
 compatibility: "{e.g. Claude Code 2.1 or newer, Cursor 2.4 or newer, Codex, Cowork. Avoid angle brackets here: Cowork rejects frontmatter containing them}"

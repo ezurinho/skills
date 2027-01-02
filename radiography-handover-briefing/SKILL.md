@@ -1,8 +1,6 @@
 ---
 name: radiography-handover-briefing
-description: |
-  Hand over patients attending for medical imaging or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a diagnostic radiographer needs a handover briefing for patients attending for medical imaging in an imaging department.
+description: Hand over patients attending for medical imaging or active work to another professional without losing critical detail. TRIGGERS - Use when a diagnostic radiographer needs a handover briefing for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

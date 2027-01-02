@@ -1,8 +1,6 @@
 ---
 name: retainage-tracker
-description: |
-  Track construction retainage.
-  TRIGGERS - Use when user needs help with retainage-tracker related tasks.
+description: Track construction retainage. TRIGGERS - Use when user needs help with retainage-tracker related tasks.
 category: Construction
 version: 1.0
 ---

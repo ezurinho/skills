@@ -1,8 +1,6 @@
 ---
 name: radiography-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a diagnostic radiographer in an imaging department.
-  TRIGGERS - Use when a diagnostic radiographer needs a scheduling & workload management for patients attending for medical imaging in an imaging department.
+description: Plan schedules, caseloads and turnaround times for a diagnostic radiographer in an imaging department. TRIGGERS - Use when a diagnostic radiographer needs a scheduling & workload management for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

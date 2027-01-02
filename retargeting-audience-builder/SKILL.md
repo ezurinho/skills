@@ -1,5 +1,5 @@
 ---
-name: MAR-035-retargeting-audience-builder
+name: retargeting-audience-builder
 description: "Generated Transformative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

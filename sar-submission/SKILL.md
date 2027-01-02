@@ -1,10 +1,6 @@
 ---
 name: sar-submission
-description: >
-  Подача СПО (Сообщение Подозрительная Операция) — SAR equivalent в РФ — в
-  Росфинмониторинг (ФСФР). Срок: 3 раб.дня для обязательного контроля, 1 раб.день
-  для подозрительных. Format: установленная форма через electronic channels.
-  Конфиденциальность report — strictly enforced (запрет "tipping off").
+description: "Подача СПО (Сообщение Подозрительная Операция) — SAR equivalent в РФ — в Росфинмониторинг (ФСФР). Срок: 3 раб.дня для обязательного контроля, 1 раб.день для подозрительных. Format: установленная форма через electronic channels. Конфиденциальность report — strictly enforced (запрет \"tipping off\")."
 argument-hint: "[transaction context / matter ID]"
 user_invocable: true
 ported_at: 2026-05-19

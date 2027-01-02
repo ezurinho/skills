@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-progress-review
-description: |
-  Review progress for developers, contractors and public clients against their plan and adjust it with evidence.
-  TRIGGERS - Use when a quantity surveyor needs a progress review & adjustment for developers, contractors and public clients in construction projects and offices.
+description: Review progress for developers, contractors and public clients against their plan and adjust it with evidence. TRIGGERS - Use when a quantity surveyor needs a progress review & adjustment for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

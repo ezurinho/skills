@@ -1,8 +1,6 @@
 ---
 name: rice-scoring-model
-description: |
-  Apply RICE scoring for prioritization.
-  TRIGGERS - Use when user needs help with rice-scoring-model related tasks.
+description: Apply RICE scoring for prioritization. TRIGGERS - Use when user needs help with rice-scoring-model related tasks.
 category: Product Management
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: radiography-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients attending for medical imaging in an imaging department.
-  TRIGGERS - Use when a diagnostic radiographer needs a session delivery guide for patients attending for medical imaging in an imaging department.
+description: Prepare for and deliver a professional session or appointment for patients attending for medical imaging in an imaging department. TRIGGERS - Use when a diagnostic radiographer needs a session delivery guide for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

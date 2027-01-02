@@ -1,9 +1,6 @@
 ---
 name: refactor-to-conventions
-description: >-
-  Brings existing code in line with .agents/instructions/conventions.md: shared helpers, explicit
-  config, module layout, naming, tests, and docs. Use on files a task already touches, or when the
-  user asks for this refactor directly.
+description: "Brings existing code in line with .agents/instructions/conventions.md: shared helpers, explicit config, module layout, naming, tests, and docs. Use on files a task already touches, or when the user asks for this refactor directly."
 ---
 
 # Refactor to conventions

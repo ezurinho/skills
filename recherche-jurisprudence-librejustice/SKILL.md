@@ -1,5 +1,5 @@
 ---
-name: legal-research
+name: recherche-jurisprudence-librejustice
 description: "Research the law with the LibreJustice MCP tools: the case law, legal texts and official journals of European (France, Switzerland, Belgium, Luxembourg, the Netherlands, Monaco), African (Senegal, Morocco, Tunisia, Benin…) and Canadian law, the European Union, OHADA and the CEDH. Use whenever the user asks how courts rule on an issue or needs authorities for a brief, an appeal or an opinion (Cour de cassation, Conseil d'État, Bundesgericht, Hoge Raad, Supreme Court of Canada, courts of appeal); asks what a code, statute, treaty or collective agreement says or said at a given date, which version or which text applies, or which laws were enacted over a period; looks for a publication: a decree or an appointment in the Journal officiel, the Moniteur belge or the Swiss Recueil officiel, a prefecture's order, a BODACC or JOAFE notice, a company's deed, a public tender; or looks up a French company or association, its officers or the decisions naming it. Even if they never mention LibreJustice."
 ---
 

@@ -1,8 +1,6 @@
 ---
-name: doris-debug-resource-isolation
-description: >
-  Use for Doris Workload Group / resource tag queue starvation, CPU/memory isolation
-  leaks, and workload policy debugging. Commands: SHOW WORKLOAD GROUPS, EXPLAIN resource.
+name: resource-isolation
+description: "Use for Doris Workload Group / resource tag queue starvation, CPU/memory isolation leaks, and workload policy debugging. Commands: SHOW WORKLOAD GROUPS, EXPLAIN resource."
 version: 0.2.0
 category: resource-isolation
 ---

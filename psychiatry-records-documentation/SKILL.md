@@ -1,8 +1,6 @@
 ---
 name: psychiatry-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with people experiencing mental illness and psychological distress.
-  TRIGGERS - Use when a psychiatrist needs a records & documentation for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Create and maintain accurate, auditable records for work with people experiencing mental illness and psychological distress. TRIGGERS - Use when a psychiatrist needs a records & documentation for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

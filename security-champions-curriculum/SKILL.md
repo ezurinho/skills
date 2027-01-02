@@ -1,5 +1,5 @@
 ---
-name: SEC-075-security-champions-curriculum
+name: security-champions-curriculum
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

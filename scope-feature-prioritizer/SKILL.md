@@ -1,13 +1,6 @@
 ---
 name: scope-feature-prioritizer
-description: >
-  Decide what to build and in what order. The skill of cutting the right things.
-  Use this skill when: (1) applying MoSCoW prioritization mapped to design
-  pillars, (2) defining the Minimum Viable Game, (3) building feature dependency
-  graphs (what must exist before what), (4) making risk-weighted priority
-  decisions (high risk = prototype early), (5) managing scope creep by evaluating
-  features against pillars, (6) creating and maintaining a cut list with
-  reasoning. Medium-agnostic — works for digital, tabletop, and hybrid games.
+description: "Decide what to build and in what order. The skill of cutting the right things. Use this skill when: (1) applying MoSCoW prioritization mapped to design pillars, (2) defining the Minimum Viable Game, (3) building feature dependency graphs (what must exist before what), (4) making risk-weighted priority decisions (high risk = prototype early), (5) managing scope creep by evaluating features against pillars, (6) creating and maintaining a cut list with reasoning. Medium-agnostic — works for digital, tabletop, and hybrid games."
 category: game-development
 author: SDF-01
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-compliance-checklist
-description: |
-  Check work in construction projects and offices against the laws, standards and codes that govern a quantity surveyor.
-  TRIGGERS - Use when a quantity surveyor needs a compliance & standards checklist for developers, contractors and public clients in construction projects and offices.
+description: Check work in construction projects and offices against the laws, standards and codes that govern a quantity surveyor. TRIGGERS - Use when a quantity surveyor needs a compliance & standards checklist for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

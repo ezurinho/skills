@@ -1,8 +1,6 @@
 ---
 name: school-improvement-plan
-description: |
-  Design school improvement plans.
-  TRIGGERS - Use when user needs help with school-improvement-plan related tasks.
+description: Design school improvement plans. TRIGGERS - Use when user needs help with school-improvement-plan related tasks.
 category: Education
 version: 1.0
 ---

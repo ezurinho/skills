@@ -1,11 +1,6 @@
 ---
 name: re-negotiation-advisor
-description: >-
-  Strategic negotiation coaching for both buyer and seller agents in Central
-  Indiana transactions. Covers inspection response strategy, appraisal gap
-  tactics, multiple-offer management for listing agents, concession frameworks,
-  walk-away analysis, and emotional coaching scripts for difficult situations.
-  Market-condition aware: buyer's vs seller's market tactics differ throughout.
+description: "Strategic negotiation coaching for both buyer and seller agents in Central Indiana transactions. Covers inspection response strategy, appraisal gap tactics, multiple-offer management for listing agents, concession frameworks, walk-away analysis, and emotional coaching scripts for difficult situations. Market-condition aware: buyer's vs seller's market tactics differ throughout."
 argument-hint: "[negotiation scenario — e.g., 'inspection came back with $18K of issues, buyer side']"
 ---
 

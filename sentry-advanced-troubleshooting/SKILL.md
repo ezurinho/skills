@@ -1,9 +1,6 @@
 ---
 name: sentry-advanced-troubleshooting
-description: |
-  Debug Sentry when events vanish, source maps fail to resolve, traces break between services, breadcrumbs leak memory, or OpenTelemetry conflicts; test each layer.
-  Use when basic setup is correct but problems remain.
-  Trigger with "Sentry events missing", "Sentry source maps broken".
+description: Debug Sentry when events vanish, source maps fail to resolve, traces break between services, breadcrumbs leak memory, or OpenTelemetry conflicts; test each layer. Use when basic setup is correct but problems remain. Trigger with "Sentry events missing", "Sentry source maps broken".
 allowed-tools: Read, Write, Edit, Grep, Bash(node:*), Bash(npm:*), Bash(npx:*), Bash(curl:*),
   Bash(sentry-cli:*), Bash(dig:*)
 version: 1.52.0

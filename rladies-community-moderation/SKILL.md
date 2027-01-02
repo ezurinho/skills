@@ -1,15 +1,6 @@
 ---
 name: rladies-community-moderation
-description: >-
-  Moderate the RLadies+ community Slack and uphold the Code of Conduct. Use this when
-  managing or moderating the RLadies+ Slack — welcoming members, keeping channels
-  focused, encouraging threads, handling @channel/@here, deciding whether a post is
-  allowed (commercial promotion, inappropriate content), enforcing inclusive language,
-  or responding to a Code-of-Conduct concern / harassment report and escalating it. Also
-  covers who the Slack is for and how the Code of Conduct is kept in sync. Builds on
-  rladies-brand for the broader inclusive-language rule and rladies-voice for tone in
-  any reply you draft. Source: guide.rladies.org community/slack and
-  global-team/code-of-conduct.
+description: "Moderate the RLadies+ community Slack and uphold the Code of Conduct. Use this when managing or moderating the RLadies+ Slack — welcoming members, keeping channels focused, encouraging threads, handling @channel/@here, deciding whether a post is allowed (commercial promotion, inappropriate content), enforcing inclusive language, or responding to a Code-of-Conduct concern / harassment report and escalating it. Also covers who the Slack is for and how the Code of Conduct is kept in sync. Builds on rladies-brand for the broader inclusive-language rule and rladies-voice for tone in any reply you draft. Source: guide.rladies.org community/slack and global-team/code-of-conduct."
 ---
 
 # Moderating the RLadies+ Community

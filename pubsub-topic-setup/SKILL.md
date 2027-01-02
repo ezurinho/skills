@@ -1,14 +1,9 @@
 ---
 name: pubsub-topic-setup
-description: 'Configure pubsub topic setup operations. Auto-activating skill for GCP
-  Skills.
+description: "'Configure pubsub topic setup operations. Auto-activating skill for GCP Skills. Triggers on: pubsub topic setup, pubsub topic setup Part of the GCP Skills skill category. Use when working with pubsub topic setup functionality. Trigger with phrases like \"pubsub topic setup\", \"pubsub setup\", \"pubsub\". '"
 
-  Triggers on: pubsub topic setup, pubsub topic setup
 
-  Part of the GCP Skills skill category. Use when working with pubsub topic setup
-  functionality. Trigger with phrases like "pubsub topic setup", "pubsub setup", "pubsub".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gcloud:*)
 version: 1.0.0
 license: MIT

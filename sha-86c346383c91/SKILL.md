@@ -1,5 +1,5 @@
 ---
-name: agent
+name: sha-86c346383c91
 description: Work one turn as runx's agent, driven by runx's own model or worked by a host's agent. Read, search and ask in the read method; also edit the workspace and run commands in the write method; answer the person in the workspace's conversation, what Talk to runx messages, in the converse method. Every call is admitted, recorded and receipted, and the turn ends with a summary of what it did.
 ---
 

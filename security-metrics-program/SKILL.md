@@ -1,8 +1,6 @@
 ---
 name: security-metrics-program
-description: |
-  Design security metrics programs.
-  TRIGGERS - Use when user needs help with security-metrics-program related tasks.
+description: Design security metrics programs. TRIGGERS - Use when user needs help with security-metrics-program related tasks.
 category: Cybersecurity
 version: 1.0
 ---

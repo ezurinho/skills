@@ -1,12 +1,6 @@
 ---
 name: reddit-skill
-description: |
-  Reddit: чтение постов и комментариев без ключей через веб-инструмент агента,
-  RSS и публичный JSON; API для пользователей, сабреддитов и поиска. OAuth2, кеш,
-  автоматический переход на RSS при отказе авторизации, опциональные write-операции
-  с двойным предохранителем (REDDIT_ENABLE_WRITE=1 + --confirm).
-  Triggers: reddit, reddit api, reddit subreddit, reddit user, reddit post,
-  reddit search, парсинг reddit, посты reddit, комментарии reddit, реддит.
+description: "Reddit: чтение постов и комментариев без ключей через веб-инструмент агента, RSS и публичный JSON; API для пользователей, сабреддитов и поиска. OAuth2, кеш, автоматический переход на RSS при отказе авторизации, опциональные write-операции с двойным предохранителем (REDDIT_ENABLE_WRITE=1 + --confirm). Triggers: reddit, reddit api, reddit subreddit, reddit user, reddit post, reddit search, парсинг reddit, посты reddit, комментарии reddit, реддит."
 ---
 
 # reddit-skill

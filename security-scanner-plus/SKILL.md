@@ -1,11 +1,6 @@
 ---
-name: Security Scanner
-description: >
-  Scan AI agent skills for security vulnerabilities, dangerous code patterns,
-  and undeclared permissions. Three-layer analysis: dependency CVE scanning,
-  static code analysis, and permission auditing. Returns structured JSON risk 
-  report. Use when the user asks to scan a skill for security issues, check 
-  for vulnerabilities, audit permissions, or assess skill safety.
+name: security-scanner-plus
+description: "Scan AI agent skills for security vulnerabilities, dangerous code patterns, and undeclared permissions. Three-layer analysis: dependency CVE scanning, static code analysis, and permission auditing. Returns structured JSON risk report. Use when the user asks to scan a skill for security issues, check for vulnerabilities, audit permissions, or assess skill safety."
 metadata:
   requires:
     env:

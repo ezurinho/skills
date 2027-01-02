@@ -1,8 +1,6 @@
 ---
 name: resource-center-design
-description: |
-  Design resource centers with organization.
-  TRIGGERS - Use when user needs help with resource-center-design related tasks.
+description: Design resource centers with organization. TRIGGERS - Use when user needs help with resource-center-design related tasks.
 category: Content Creation
 version: 1.0
 ---

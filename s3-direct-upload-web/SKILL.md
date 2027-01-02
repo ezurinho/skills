@@ -1,10 +1,6 @@
 ---
 name: s3-direct-upload-web
-description: >-
-  Browser direct upload for CMS and Site: fetch PUT of a File/Blob to the opaque
-  putUrl, with Content-Type match, checksum-safe presign, and short retries.
-  Use when a web page uploads bytes with presign/putUrl (expense batch OCR,
-  future catalog images). Read s3-direct-upload first for the shared contract.
+description: "Browser direct upload for CMS and Site: fetch PUT of a File/Blob to the opaque putUrl, with Content-Type match, checksum-safe presign, and short retries. Use when a web page uploads bytes with presign/putUrl (expense batch OCR, future catalog images). Read s3-direct-upload first for the shared contract."
 ---
 
 # S3 direct upload — web

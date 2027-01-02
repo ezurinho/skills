@@ -1,9 +1,6 @@
 ---
 name: ralph-invoke
-description: |
-  Allows Claude to directly start Ralph-Wiggum autonomous loops without user commands.
-  Use when user asks to "start a ralph loop", "run ralph", "keep working until done",
-  or when a complex task would benefit from multiple iterations.
+description: Allows Claude to directly start Ralph-Wiggum autonomous loops without user commands. Use when user asks to "start a ralph loop", "run ralph", "keep working until done", or when a complex task would benefit from multiple iterations.
 allowed-tools: Read, Bash
 model: haiku
 context: fork

@@ -1,8 +1,6 @@
 ---
 name: reference-check-guide
-description: |
-  Design reference check processes.
-  TRIGGERS - Use when user needs help with reference-check-guide related tasks.
+description: Design reference check processes. TRIGGERS - Use when user needs help with reference-check-guide related tasks.
 category: HR & People
 version: 1.0
 ---

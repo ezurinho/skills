@@ -2,7 +2,7 @@
 name: shopify-app-development
 description: "Build embedded Shopify apps using the Remix framework, App Bridge for UI integration, Polaris components, and OAuth authentication flow"
 category: platform-shopify
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [shopify, app, oauth, app-bridge, polaris, remix, embedded-app, cli]

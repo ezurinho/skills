@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Competitor Analysis
+name: rivalwatch
 description: "Generate competitor analysis with SWOT and market positioning. Use when comparing features, checking market share, analyzing differentiation strategies."
 ---
 

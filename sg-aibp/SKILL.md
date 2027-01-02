@@ -1,10 +1,6 @@
 ---
 name: sg-aibp
-description: |
-  把尚未明确归属、跨多个能力或需要先后顺序的商业与电商任务，路由到 AIBP 中最合适的专业 Skill。
-  触发方式：用户不知道该用哪个 AIBP Skill、同时提出多个专业任务、要求先诊断再选择能力，或明确调用 $sg-aibp 时使用。
-  不用于替代专业 Skill 完成分析、研究、写标题、处理报表或修改 Skill，也不为简单翻译、润色、通用写作和非 AIBP 任务强行分流。
-  Use when the user needs help selecting or sequencing AIBP Skills; not for replacing the selected specialist Skill.
+description: 把尚未明确归属、跨多个能力或需要先后顺序的商业与电商任务，路由到 AIBP 中最合适的专业 Skill。 触发方式：用户不知道该用哪个 AIBP Skill、同时提出多个专业任务、要求先诊断再选择能力，或明确调用 $sg-aibp 时使用。 不用于替代专业 Skill 完成分析、研究、写标题、处理报表或修改 Skill，也不为简单翻译、润色、通用写作和非 AIBP 任务强行分流。 Use when the user needs help selecting or sequencing AIBP Skills; not for replacing the selected specialist Skill.
 license: SGSkills Internal Use License 1.0
 ---
 

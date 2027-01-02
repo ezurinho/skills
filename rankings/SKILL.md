@@ -1,5 +1,5 @@
 ---
-name: seo-32-rankings
+name: rankings
 description: Rank tracking (SEO). Use when the request involves: rank tracking, keyword rankings. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,16 +1,11 @@
 ---
 name: sentry-install-auth
-description: 'Install and configure Sentry SDK authentication with DSN setup.
+description: "'Install and configure Sentry SDK authentication with DSN setup. Use when setting up Sentry error tracking, configuring DSN, or initializing Sentry in a Node.js or Python project. Trigger with \"install sentry\", \"setup sentry\", \"sentry auth\", \"configure sentry DSN\". '"
 
-  Use when setting up Sentry error tracking, configuring DSN,
 
-  or initializing Sentry in a Node.js or Python project.
 
-  Trigger with "install sentry", "setup sentry", "sentry auth",
 
-  "configure sentry DSN".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
 version: 1.52.0
 license: MIT

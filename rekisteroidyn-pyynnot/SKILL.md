@@ -1,13 +1,6 @@
 ---
 name: rekisteroidyn-pyynnot
-description: >
-  Rekisteröidyn oikeuksien toteuttaminen ja tietopyyntöihin vastaaminen EU:n
-  tietosuoja-asetuksen (15–22 art) mukaan: tarkastusoikeus, oikaisu, poisto, käsittelyn
-  rajoittaminen, siirto-oikeus, vastustaminen ja automatisoidut päätökset. Käytä tätä
-  skilliä, kun käyttäjä on saanut rekisteröidyltä tietopyynnön tai vaatimuksen, haluaa
-  vastata siihen, arvioida onko se hyväksyttävä, tai mainitsee tarkastuspyynnön,
-  tietojen poistopyynnön, "oikeuden tulla unohdetuksi", omien tietojen pyytämisen tai
-  rekisteröidyn oikeudet.
+description: "Rekisteröidyn oikeuksien toteuttaminen ja tietopyyntöihin vastaaminen EU:n tietosuoja-asetuksen (15–22 art) mukaan: tarkastusoikeus, oikaisu, poisto, käsittelyn rajoittaminen, siirto-oikeus, vastustaminen ja automatisoidut päätökset. Käytä tätä skilliä, kun käyttäjä on saanut rekisteröidyltä tietopyynnön tai vaatimuksen, haluaa vastata siihen, arvioida onko se hyväksyttävä, tai mainitsee tarkastuspyynnön, tietojen poistopyynnön, \"oikeuden tulla unohdetuksi\", omien tietojen pyytämisen tai rekisteröidyn oikeudet."
 ---
 
 # Rekisteröidyn pyynnöt — oikeuksien toteuttaminen

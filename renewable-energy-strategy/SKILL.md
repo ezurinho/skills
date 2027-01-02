@@ -1,8 +1,6 @@
 ---
 name: renewable-energy-strategy
-description: |
-  Develop renewable energy transition strategies.
-  TRIGGERS - Use when user needs help with renewable-energy-strategy related tasks.
+description: Develop renewable energy transition strategies. TRIGGERS - Use when user needs help with renewable-energy-strategy related tasks.
 category: Energy
 version: 1.0
 ---

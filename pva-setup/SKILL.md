@@ -1,9 +1,6 @@
 ---
 name: pva-setup
-description: >-
-  Install and configure the NVIDIA PVA SDK, NVVPU compiler, and L4T target
-  runtime from the selected installation guide. Use when
-  the user requests PVA environment setup on a development host and board.
+description: Install and configure the NVIDIA PVA SDK, NVVPU compiler, and L4T target runtime from the selected installation guide. Use when the user requests PVA environment setup on a development host and board.
 metadata:
   author: "Venkat Balan <venkatramanb@nvidia.com>"
 ---

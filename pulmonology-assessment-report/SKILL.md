@@ -1,8 +1,6 @@
 ---
 name: pulmonology-assessment-report
-description: |
-  Assess patients with lung and breathing conditions and write a defensible findings report as a pulmonologist.
-  TRIGGERS - Use when a pulmonologist needs a assessment & findings report for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Assess patients with lung and breathing conditions and write a defensible findings report as a pulmonologist. TRIGGERS - Use when a pulmonologist needs a assessment & findings report for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
-name: resend
-description: |
-  Resend API integration with managed authentication. Send transactional emails, manage domains, contacts, templates, and broadcasts.
-  Use this skill when users want to send emails, manage email templates, create contact lists, or set up email broadcasts.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
+name: resend-api
+description: Resend API integration with managed authentication. Send transactional emails, manage domains, contacts, templates, and broadcasts. Use this skill when users want to send emails, manage email templates, create contact lists, or set up email broadcasts. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
 compatibility: Requires network access and valid Maton API key
 metadata:
   author: maton

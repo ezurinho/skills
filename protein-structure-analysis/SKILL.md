@@ -1,9 +1,6 @@
 ---
 name: protein-structure-analysis
-description: >
-  Access AlphaFold Protein Structure Database and Protein Data Bank (PDB) for
-  structural biology research. Analyze protein structures and molecular
-  interactions.
+description: Access AlphaFold Protein Structure Database and Protein Data Bank (PDB) for structural biology research. Analyze protein structures and molecular interactions.
 ---
 
 # Protein Structure Database (AlphaFold & PDB)

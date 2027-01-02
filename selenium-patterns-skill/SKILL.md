@@ -1,14 +1,6 @@
 ---
 name: selenium-patterns-skill
-description: >
-  Review and hardening rules for Selenium WebDriver tests: explicit waits,
-  locator priority, driver lifecycle, page objects and the exceptions that
-  cause most failures. Use when reviewing, fixing or stabilising existing
-  Selenium tests or page objects, or when the user mentions WebDriverWait,
-  "implicit wait", StaleElementReferenceException, NoSuchElementException,
-  ElementClickInterceptedException, Thread.sleep or "Selenium best practices".
-  To scaffold a new Selenium project or run on TestMu AI cloud, use
-  selenium-skill.
+description: "Review and hardening rules for Selenium WebDriver tests: explicit waits, locator priority, driver lifecycle, page objects and the exceptions that cause most failures. Use when reviewing, fixing or stabilising existing Selenium tests or page objects, or when the user mentions WebDriverWait, \"implicit wait\", StaleElementReferenceException, NoSuchElementException, ElementClickInterceptedException, Thread.sleep or \"Selenium best practices\". To scaffold a new Selenium project or run on TestMu AI cloud, use selenium-skill."
 license: MIT
 metadata:
   author: TestMu AI

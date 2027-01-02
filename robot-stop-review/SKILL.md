@@ -1,9 +1,6 @@
 ---
 name: robot-stop-review
-description: >-
-  Writes a robot stop and envelope review from stated e-stop, soft-limit, and
-  keep-out facts. Use when the user asks to review stops, fault clear, or work
-  envelope before any motion.
+description: Writes a robot stop and envelope review from stated e-stop, soft-limit, and keep-out facts. Use when the user asks to review stops, fault clear, or work envelope before any motion.
 license: Apache-2.0
 metadata:
   category: robotics

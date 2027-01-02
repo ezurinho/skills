@@ -1,8 +1,6 @@
 ---
 name: sales-coaching-framework
-description: |
-  Design sales coaching frameworks with cadence.
-  TRIGGERS - Use when user needs help with sales-coaching-framework related tasks.
+description: Design sales coaching frameworks with cadence. TRIGGERS - Use when user needs help with sales-coaching-framework related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

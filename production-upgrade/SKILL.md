@@ -1,13 +1,6 @@
 ---
 name: production-upgrade
-description: |
-  Upgrade an existing skill, plugin, agent, MCP integration, or agent-system
-  package to a security-first production standard using pain research,
-  architecture decisions, migration planning, deterministic implementation,
-  adversarial tests, independent review, and revision-bound evidence. Use when
-  modernizing a legacy capability or asking for Databricks-level diligence.
-  Trigger with "production upgrade", "modernize this skill", "bring this pack
-  to production quality", or "audit and rebuild this plugin".
+description: Upgrade an existing skill, plugin, agent, MCP integration, or agent-system package to a security-first production standard using pain research, architecture decisions, migration planning, deterministic implementation, adversarial tests, independent review, and revision-bound evidence. Use when modernizing a legacy capability or asking for Databricks-level diligence. Trigger with "production upgrade", "modernize this skill", "bring this pack to production quality", or "audit and rebuild this plugin".
 allowed-tools: Read,Write,Edit
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

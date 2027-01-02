@@ -1,8 +1,6 @@
 ---
 name: sales-methodology-sandler
-description: |
-  Implement Sandler selling system.
-  TRIGGERS - Use when user needs help with sales-methodology-sandler related tasks.
+description: Implement Sandler selling system. TRIGGERS - Use when user needs help with sales-methodology-sandler related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

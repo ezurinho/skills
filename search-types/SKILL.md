@@ -1,5 +1,5 @@
 ---
-name: qdrant-hybrid-search-prefetches
+name: search-types
 description: "Use when someone asks 'how to combine lexical and semantic retrieval', 'dense and sparse in one search?', 'how to combine multiple fields for retrieval?', 'payloads or sparse vectors for lexical?', 'which sparse embedding model to use?', 'BM25 vs SPLADE?'"
 ---
 

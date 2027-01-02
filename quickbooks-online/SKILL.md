@@ -1,10 +1,6 @@
 ---
-name: qb-cli
-description: >
-  QuickBooks Online CLI tool. Manage customers, invoices, payments, bills,
-  vendors, accounts, items, expenses, journal entries, deposits, transfers,
-  estimates, purchase orders, and run financial reports directly via the Intuit API.
-  164 commands across 29 command groups. All commands return JSON by default for agent consumption.
+name: quickbooks-online
+description: QuickBooks Online CLI tool. Manage customers, invoices, payments, bills, vendors, accounts, items, expenses, journal entries, deposits, transfers, estimates, purchase orders, and run financial reports directly via the Intuit API. 164 commands across 29 command groups. All commands return JSON by default for agent consumption.
 version: 1.0.0
 metadata:
   openclaw:

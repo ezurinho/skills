@@ -1,12 +1,6 @@
 ---
 name: rhdh-release-schedule
-description: >-
-  Gives the milestone dates for an RHDH version — Feature Freeze, Code Freeze,
-  Docs Input Freeze, Docs Freeze, Go/No Go & Push, and GA announce — reading
-  active releases from the RHDHPLAN release Feature in Jira and planned ones from
-  the RHDH release schedule spreadsheet. Use for "when is code freeze for 1.11",
-  "RHDH release dates", "GA date for 2.1", "what are the key dates for 1.10.3",
-  or "has 1.10 passed feature freeze yet".
+description: Gives the milestone dates for an RHDH version — Feature Freeze, Code Freeze, Docs Input Freeze, Docs Freeze, Go/No Go & Push, and GA announce — reading active releases from the RHDHPLAN release Feature in Jira and planned ones from the RHDH release schedule spreadsheet. Use for "when is code freeze for 1.11", "RHDH release dates", "GA date for 2.1", "what are the key dates for 1.10.3", or "has 1.10 passed feature freeze yet".
 compatibility: "Python 3.9+ and uv; acli with a Jira session for active releases; gog for the release schedule spreadsheet."
 ---
 

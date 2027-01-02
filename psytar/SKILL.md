@@ -1,10 +1,6 @@
 ---
-name: psytar-query
-description: >
-  Query the PsyTAR psychiatric adverse-reaction corpus. Use when the user asks
-  about patient-reported ADRs, withdrawal symptoms, drug indications, or
-  effectiveness for Zoloft, Lexapro, Cymbalta, or Effexor XR.  Accepts drug
-  names (brand or generic), symptom terms, or UMLS CUIs.
+name: psytar
+description: Query the PsyTAR psychiatric adverse-reaction corpus. Use when the user asks about patient-reported ADRs, withdrawal symptoms, drug indications, or effectiveness for Zoloft, Lexapro, Cymbalta, or Effexor XR. Accepts drug names (brand or generic), symptom terms, or UMLS CUIs.
 ---
 
 # PsyTAR Query Skill

@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for construction companies and property owners in construction sites and buildings.
-  TRIGGERS - Use when a scaffolder needs a session delivery guide for construction companies and property owners in construction sites and buildings.
+description: Prepare for and deliver a professional session or appointment for construction companies and property owners in construction sites and buildings. TRIGGERS - Use when a scaffolder needs a session delivery guide for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

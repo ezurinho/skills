@@ -1,8 +1,6 @@
 ---
 name: research-collaboration-plan
-description: |
-  Plan research collaborations.
-  TRIGGERS - Use when user needs help with research-collaboration-plan related tasks.
+description: Plan research collaborations. TRIGGERS - Use when user needs help with research-collaboration-plan related tasks.
 category: Science & Research
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: rental-vs-buy-analysis
-description: |
-  Analyze rent vs buy decisions.
-  TRIGGERS - Use when user needs help with rental-vs-buy-analysis related tasks.
+description: Analyze rent vs buy decisions. TRIGGERS - Use when user needs help with rental-vs-buy-analysis related tasks.
 category: Personal Finance
 version: 1.0
 ---

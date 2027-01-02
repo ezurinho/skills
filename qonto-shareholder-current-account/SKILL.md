@@ -1,15 +1,6 @@
 ---
 name: qonto-shareholder-current-account
-description: >-
-  Rebuilds the shareholder current account (compte courant d'associé) of a
-  French company from its Qonto transactions. Lists each associate's advances
-  and repayments, computes the closing and weighted-average balance, and
-  produces the evidence file the accountant asks for at closing — read-only,
-  with every uncertain match flagged for the user to confirm. Use for
-  "compte courant d'associé", "CCA", "avances en compte courant",
-  "remboursement d'associé", "combien la société me doit", "combien la
-  société doit à mon associé", "shareholder current account", "what do we owe
-  the founders", or when the accountant asks for the current-account statement.
+description: Rebuilds the shareholder current account (compte courant d'associé) of a French company from its Qonto transactions. Lists each associate's advances and repayments, computes the closing and weighted-average balance, and produces the evidence file the accountant asks for at closing — read-only, with every uncertain match flagged for the user to confirm. Use for "compte courant d'associé", "CCA", "avances en compte courant", "remboursement d'associé", "combien la société me doit", "combien la société doit à mon associé", "shareholder current account", "what do we owe the founders", or when the accountant asks for the current-account statement.
 permissions:
   mcp:
     qonto: [get_organization, list_bank_accounts, list_labels, list_transactions]

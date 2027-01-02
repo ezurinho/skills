@@ -1,8 +1,6 @@
 ---
 name: service-level-framework
-description: |
-  Design service level frameworks.
-  TRIGGERS - Use when user needs help with service-level-framework related tasks.
+description: Design service level frameworks. TRIGGERS - Use when user needs help with service-level-framework related tasks.
 category: Operations
 version: 1.0
 ---

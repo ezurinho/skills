@@ -1,8 +1,6 @@
 ---
 name: restaurant-tech-stack
-description: |
-  Guide restaurant technology selection and setup.
-  TRIGGERS - Use when user needs help with restaurant-tech-stack related tasks.
+description: Guide restaurant technology selection and setup. TRIGGERS - Use when user needs help with restaurant-tech-stack related tasks.
 category: Food & Beverage
 version: 1.0
 ---

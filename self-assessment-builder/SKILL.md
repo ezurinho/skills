@@ -1,5 +1,5 @@
 ---
-name: HR-028-self-assessment-builder
+name: self-assessment-builder
 description: "Generated Agentic skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

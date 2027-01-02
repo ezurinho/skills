@@ -1,11 +1,6 @@
 ---
 name: rightmove-investment-finder
-description: |
-  Search Rightmove for investment properties matching your criteria, then
-  analyse each for yield, comps, and stamp duty. Produces a ranked shortlist
-  with BUY/WATCH/PASS ratings. Use when someone asks "find me investment
-  properties in [area]" or "what's available under 200k?". Requires the
-  Property MCP server. Optional: UK Legal MCP for BTL tax and leasehold checks.
+description: "Search Rightmove for investment properties matching your criteria, then analyse each for yield, comps, and stamp duty. Produces a ranked shortlist with BUY/WATCH/PASS ratings. Use when someone asks \"find me investment properties in [area]\" or \"what's available under 200k?\". Requires the Property MCP server. Optional: UK Legal MCP for BTL tax and leasehold checks."
 ---
 
 # Rightmove Investment Finder

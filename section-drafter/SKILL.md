@@ -1,12 +1,6 @@
 ---
 name: section-drafter
-description: >
-  Writes one markdown file per RFP response section, grounded in the coverage matrix
-  and collateral brief. Every claim is either traced to a source or flagged as an
-  assertion. Trigger when the user says "draft the sections," "write the response,"
-  "start drafting," or after the requirements mapper has produced coverage-matrix.md.
-  Can also be triggered for a single section: "draft the technical approach" or
-  "write the security section."
+description: "Writes one markdown file per RFP response section, grounded in the coverage matrix and collateral brief. Every claim is either traced to a source or flagged as an assertion. Trigger when the user says \"draft the sections,\" \"write the response,\" \"start drafting,\" or after the requirements mapper has produced coverage-matrix.md. Can also be triggered for a single section: \"draft the technical approach\" or \"write the security section.\""
 ---
 
 ## Inputs

@@ -1,10 +1,6 @@
 ---
 name: remofirst-security-basics
-description: >-
-  Review RemoFirst account, group, report, connector, and worker-data controls.
-  Use when onboarding an operator, auditing access, or preparing a sensitive
-  workflow. Trigger with "RemoFirst security", "review RemoFirst access", or
-  "RemoFirst least privilege".
+description: Review RemoFirst account, group, report, connector, and worker-data controls. Use when onboarding an operator, auditing access, or preparing a sensitive workflow. Trigger with "RemoFirst security", "review RemoFirst access", or "RemoFirst least privilege".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<operator-or-workflow> <scope>"
 version: 2.0.0

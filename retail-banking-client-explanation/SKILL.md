@@ -1,8 +1,6 @@
 ---
 name: retail-banking-client-explanation
-description: |
-  Explain complex retail banking adviser matters to personal banking customers in plain, honest language.
-  TRIGGERS - Use when a retail banking adviser needs a client explanation & communication guide for personal banking customers in bank branches and contact centres.
+description: Explain complex retail banking adviser matters to personal banking customers in plain, honest language. TRIGGERS - Use when a retail banking adviser needs a client explanation & communication guide for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-handover-briefing
-description: |
-  Hand over developers, contractors and public clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a quantity surveyor needs a handover briefing for developers, contractors and public clients in construction projects and offices.
+description: Hand over developers, contractors and public clients or active work to another professional without losing critical detail. TRIGGERS - Use when a quantity surveyor needs a handover briefing for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

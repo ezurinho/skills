@@ -1,5 +1,5 @@
 ---
-name: SEC-058-s3-bucket-auditor
+name: s3-bucket-auditor
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,10 +1,6 @@
 ---
 name: remofirst-core-workflow-a
-description: >-
-  Manage and control a RemoFirst Employer-of-Record employee onboarding with
-  country, contract, compensation, leave, benefit, and document checkpoints.
-  Use when hiring a full-time worker through RemoFirst. Trigger with "onboard
-  RemoFirst employee", "RemoFirst EOR hire", or "global employee checklist".
+description: Manage and control a RemoFirst Employer-of-Record employee onboarding with country, contract, compensation, leave, benefit, and document checkpoints. Use when hiring a full-time worker through RemoFirst. Trigger with "onboard RemoFirst employee", "RemoFirst EOR hire", or "global employee checklist".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<country> <target-start-date>"
 version: 2.0.0

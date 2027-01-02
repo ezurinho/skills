@@ -1,8 +1,6 @@
 ---
 name: schema-design-nosql
-description: |
-  Design NoSQL schema patterns.
-  TRIGGERS - Use when user needs help with schema-design-nosql related tasks.
+description: Design NoSQL schema patterns. TRIGGERS - Use when user needs help with schema-design-nosql related tasks.
 category: Development
 version: 1.0
 ---

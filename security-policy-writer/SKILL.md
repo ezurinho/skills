@@ -1,8 +1,6 @@
 ---
 name: security-policy-writer
-description: |
-  Write comprehensive cybersecurity policies.
-  TRIGGERS - Use when user needs help with security-policy-writer related tasks.
+description: Write comprehensive cybersecurity policies. TRIGGERS - Use when user needs help with security-policy-writer related tasks.
 category: Cybersecurity
 version: 1.0
 ---

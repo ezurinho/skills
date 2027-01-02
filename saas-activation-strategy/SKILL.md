@@ -1,8 +1,6 @@
 ---
 name: saas-activation-strategy
-description: |
-  Design SaaS activation strategies.
-  TRIGGERS - Use when user needs help with saas-activation-strategy related tasks.
+description: Design SaaS activation strategies. TRIGGERS - Use when user needs help with saas-activation-strategy related tasks.
 category: SaaS
 version: 1.0
 ---

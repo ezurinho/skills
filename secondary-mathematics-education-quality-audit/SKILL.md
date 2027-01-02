@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-quality-audit
-description: |
-  Audit the quality of secondary mathematics teacher work in a secondary school mathematics department and drive measurable improvement.
-  TRIGGERS - Use when a secondary mathematics teacher needs a quality audit for secondary school students and their parents in a secondary school mathematics department.
+description: Audit the quality of secondary mathematics teacher work in a secondary school mathematics department and drive measurable improvement. TRIGGERS - Use when a secondary mathematics teacher needs a quality audit for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

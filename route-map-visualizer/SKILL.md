@@ -1,15 +1,6 @@
 ---
 name: route-map-visualizer
-description: >-
-  Use this skill to visualize routes and locations on a map — especially after
-  an upstream tool call (routing connector, Azure Maps, Bing Maps connector,
-  HERE, Mapbox, Dataverse, CRM, SharePoint, or any connector that returns
-  coordinates) has returned ordered stops, coordinates, distances, or road
-  geometry. Produces PNG, interactive HTML, GeoJSON, KML, deep links, and QR
-  codes. Also use for marker maps (weather, CRM data, site lists) and for any
-  request to "show these on a map", "map these locations", or "visualize this
-  route". DO NOT use this skill to compute routing — call a routing connector
-  first, then pass the result here for visualization.
+description: Use this skill to visualize routes and locations on a map — especially after an upstream tool call (routing connector, Azure Maps, Bing Maps connector, HERE, Mapbox, Dataverse, CRM, SharePoint, or any connector that returns coordinates) has returned ordered stops, coordinates, distances, or road geometry. Produces PNG, interactive HTML, GeoJSON, KML, deep links, and QR codes. Also use for marker maps (weather, CRM data, site lists) and for any request to "show these on a map", "map these locations", or "visualize this route". DO NOT use this skill to compute routing — call a routing connector first, then pass the result here for visualization.
 ---
 
 Visualizes pre-ordered routes and location maps via `scripts/map_generator.py`.

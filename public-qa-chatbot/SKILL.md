@@ -1,10 +1,6 @@
 ---
 name: public-qa-chatbot
-description: >
-  Best practices for building an unauthenticated public Q&A chatbot widget.
-  Covers rate limiting, security hardening, cost optimization, semantic caching,
-  observability, UX patterns, chat scroll behavior, and architecture.
-  Tech-agnostic with concrete examples from a production implementation.
+description: Best practices for building an unauthenticated public Q&A chatbot widget. Covers rate limiting, security hardening, cost optimization, semantic caching, observability, UX patterns, chat scroll behavior, and architecture. Tech-agnostic with concrete examples from a production implementation.
 license: MIT
 metadata:
   author: aidotengineer

@@ -1,10 +1,6 @@
 ---
 name: protein-binder-design
-description: >
-  Use whenever a user plans or runs an RFdiffusion → ProteinMPNN → Boltz2/OpenFold3
-  binder workflow, including preparation-only backbone/sequence/refold handoffs,
-  lineage and validation criteria. RFD4 and Proteina-Complexa co-design use their
-  own workflows.
+description: Use whenever a user plans or runs an RFdiffusion → ProteinMPNN → Boltz2/OpenFold3 binder workflow, including preparation-only backbone/sequence/refold handoffs, lineage and validation criteria. RFD4 and Proteina-Complexa co-design use their own workflows.
 license: Apache-2.0
 compatibility: "numpy>=1.24; requests>=2.28"
 allowed-tools: Read, Write, WebFetch, AskUserQuestion

@@ -1,8 +1,6 @@
 ---
 name: radiology-handover-briefing
-description: |
-  Hand over patients referred for diagnostic imaging and referring clinicians or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a radiologist needs a handover briefing for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Hand over patients referred for diagnostic imaging and referring clinicians or active work to another professional without losing critical detail. TRIGGERS - Use when a radiologist needs a handover briefing for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a scaffolder.
-  TRIGGERS - Use when a scaffolder needs a cost estimates & quotes for construction companies and property owners in construction sites and buildings.
+description: Build transparent, defensible cost estimates and quotes as a scaffolder. TRIGGERS - Use when a scaffolder needs a cost estimates & quotes for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

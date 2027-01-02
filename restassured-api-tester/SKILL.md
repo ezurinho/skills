@@ -1,11 +1,6 @@
 ---
 name: restassured-api-tester
-description: >-
-  Generates REST Assured API tests in Java (given/when/then) with status, JSON schema,
-  and auth checks. Use when an SDET says "write REST Assured tests for this endpoint",
-  "add JSON schema validation in Java", "cover auth and negative cases with
-  RestAssured", or pastes an OpenAPI spec or curl request. Produces JUnit 5 test classes
-  with a shared request spec, a draft the engineer runs against a real service.
+description: Generates REST Assured API tests in Java (given/when/then) with status, JSON schema, and auth checks. Use when an SDET says "write REST Assured tests for this endpoint", "add JSON schema validation in Java", "cover auth and negative cases with RestAssured", or pastes an OpenAPI spec or curl request. Produces JUnit 5 test classes with a shared request spec, a draft the engineer runs against a real service.
 license: MIT
 metadata:
   author: TheTestingAcademy

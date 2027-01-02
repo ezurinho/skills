@@ -1,12 +1,6 @@
 ---
-name: setup-browser-sdk-sourcemaps
-description: >
-  Configure build-time JavaScript sourcemap upload to Datadog using the Datadog build plugin
-  (@datadog/esbuild-plugin, @datadog/rollup-plugin, @datadog/rspack-plugin, @datadog/vite-plugin,
-  @datadog/webpack-plugin), so RUM and Error Tracking show un-minified stack traces with git
-  metadata attached. Use when errors in Datadog show minified stack traces, when asked to
-  "upload sourcemaps", "set up sourcemaps", "unminify errors", or "configure the Datadog build
-  plugin", or when a project has a bundler config and @datadog/browser-rum but no sourcemap upload.
+name: setup-sourcemaps
+description: Configure build-time JavaScript sourcemap upload to Datadog using the Datadog build plugin (@datadog/esbuild-plugin, @datadog/rollup-plugin, @datadog/rspack-plugin, @datadog/vite-plugin, @datadog/webpack-plugin), so RUM and Error Tracking show un-minified stack traces with git metadata attached. Use when errors in Datadog show minified stack traces, when asked to "upload sourcemaps", "set up sourcemaps", "unminify errors", or "configure the Datadog build plugin", or when a project has a bundler config and @datadog/browser-rum but no sourcemap upload.
 metadata:
   version: "1.0.0"
   author: datadog-labs

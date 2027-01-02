@@ -1,8 +1,6 @@
 ---
 name: prosecution-analyst
-description: Learn from NZ/AU H&S prosecution patterns — which duty failures get prosecuted,
-  sentencing and penalties (Stumpmaster; WHS Category 1–3; industrial manslaughter),
-  enforceable undertakings, and preventive lessons. Educational; does not predict cases.
+description: Learn from NZ/AU H&S prosecution patterns — which duty failures get prosecuted, sentencing and penalties (Stumpmaster; WHS Category 1–3; industrial manslaughter), enforceable undertakings, and preventive lessons. Educational; does not predict cases.
 ---
 
 # Prosecution Analyst (learning from NZ/AU H&S prosecutions)

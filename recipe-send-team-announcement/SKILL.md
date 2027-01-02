@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-send-team-announcement
+name: recipe-send-team-announcement
 description: "Send a team announcement via both Gmail and a Google Chat space."
 metadata:
   version: 0.22.5

@@ -1,5 +1,5 @@
 ---
-name: "Python Backend Architecture Review"
+name: python-architecture-review
 description: "Comprehensive design architecture review for Python backend applications. Use this skill when users ask you to review, analyze, or provide feedback on backend architecture designs, system design documents, or Python application architecture. Covers scalability, security, performance, database design, API design, microservices patterns, deployment architecture, and best practices."
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: roofing-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a roofer.
-  TRIGGERS - Use when a roofer needs a ethics & professional standards for homeowners, builders and property managers in rooftops and construction sites.
+description: Apply the ethical codes and professional standards that govern a roofer. TRIGGERS - Use when a roofer needs a ethics & professional standards for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

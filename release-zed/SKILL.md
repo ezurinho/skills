@@ -1,11 +1,6 @@
 ---
 name: release-zed
-description: >-
-  Cut a GitHub release for the current Zed branch, sanitize and zip
-  `/Applications/Zed Nightly.app` for distribution without Gatekeeper/xattr
-  issues, generate branch-specific release notes, and upload `Zed-Nightly.zip`.
-  Use when the user asks to release Zed, cut a Zed GitHub release, upload
-  `Zed Nightly.app` to a release, or invoke the `release-zed` skill.
+description: Cut a GitHub release for the current Zed branch, sanitize and zip `/Applications/Zed Nightly.app` for distribution without Gatekeeper/xattr issues, generate branch-specific release notes, and upload `Zed-Nightly.zip`. Use when the user asks to release Zed, cut a Zed GitHub release, upload `Zed Nightly.app` to a release, or invoke the `release-zed` skill.
 ---
 
 # Release Zed

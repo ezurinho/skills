@@ -1,8 +1,6 @@
 ---
 name: public-health-safety-protocol
-description: |
-  Work safely in public health departments and community settings: a practical safety protocol for a public health practitioner and populations, communities and partner organisations.
-  TRIGGERS - Use when a public health practitioner needs a safety protocol for populations, communities and partner organisations in public health departments and community settings.
+description: "Work safely in public health departments and community settings: a practical safety protocol for a public health practitioner and populations, communities and partner organisations. TRIGGERS - Use when a public health practitioner needs a safety protocol for populations, communities and partner organisations in public health departments and community settings."
 category: Public Health
 license: MIT
 version: 1.0

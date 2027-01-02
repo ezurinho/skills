@@ -1,10 +1,6 @@
 ---
 name: runpod-usage
-description: >-
-  Explain Runpod architecture and design choices: Pods versus Serverless, GPU/VRAM,
-  image construction, storage, networking, and workload development. For creating
-  or improving a complete template project use runpod-build-template; execute
-  infrastructure with runpodctl/runpod-mcp and code-first work with runpod-flash.
+description: "Explain Runpod architecture and design choices: Pods versus Serverless, GPU/VRAM, image construction, storage, networking, and workload development. For creating or improving a complete template project use runpod-build-template; execute infrastructure with runpodctl/runpod-mcp and code-first work with runpod-flash."
 metadata:
   author: runpod
   version: "2.6.1" # x-release-please-version

@@ -1,8 +1,6 @@
 ---
 name: sap-ui5
-description: >
-  Query @ui5/mcp-server before writing SAPUI5 controllers, XML views, control
-  APIs, or model bindings. Triggers on views and controller extensions in app/.
+description: Query @ui5/mcp-server before writing SAPUI5 controllers, XML views, control APIs, or model bindings. Triggers on views and controller extensions in app/.
 paths:
   - "**/app/**/*.xml"
   - "**/app/**/ext/**/*.js"

@@ -1,5 +1,5 @@
 ---
-name: bioconductor-qvalue
+name: qvalue
 description: This package takes a list of p-values resulting from the simultaneous testing of many hypotheses and estimates their q-values and local FDR values. The q-value of a test measures the proportion of false positives incurred (called the false
 when_to_use: "Use when: False Discovery Rate Estimation: When analyzing thousands of features (e.g., differential gene expression) to estimate q-values and control the false discovery rate using qvalue.; Estimating True Nulls: When you need to estimate the overall proportion of true null hypotheses ($\\pi_0$) from a distribution of p-values using pi0est.; Local FDR Calculation: When you want to calculate the empirical Bay. Not for: Dependent Test Statistics: When tests are strongly dependent or have uncorrected batch effects (indicated by a U-shaped p-value histogram), use the sva package first to correct the data.; Small-scale hypothesis testing: For experiments with very few"
 user-invocable: false

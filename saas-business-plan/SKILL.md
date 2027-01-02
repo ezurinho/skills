@@ -1,8 +1,6 @@
 ---
 name: saas-business-plan
-description: |
-  Plan SaaS businesses.
-  TRIGGERS - Use when user needs help with saas-business-plan related tasks.
+description: Plan SaaS businesses. TRIGGERS - Use when user needs help with saas-business-plan related tasks.
 category: SaaS
 version: 1.0
 ---

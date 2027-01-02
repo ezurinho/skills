@@ -1,12 +1,6 @@
 ---
 name: remote-systems-administration
-description: >-
-  Administer and troubleshoot remote Linux, FreeBSD, NetBSD, OpenBSD, and macOS systems
-  safely, one host or a fleet at a time. Use when a task requires SSH, Ansible,
-  Paramiko, POSIX diagnostics, service management, software updates, system
-  configuration, firewall changes, or evidence-led remote operations. Do not use for
-  local-only desktop administration, container or cluster orchestration (route to
-  kubernetes), or cloud consoles that expose no remote shell.
+description: Administer and troubleshoot remote Linux, FreeBSD, NetBSD, OpenBSD, and macOS systems safely, one host or a fleet at a time. Use when a task requires SSH, Ansible, Paramiko, POSIX diagnostics, service management, software updates, system configuration, firewall changes, or evidence-led remote operations. Do not use for local-only desktop administration, container or cluster orchestration (route to kubernetes), or cloud consoles that expose no remote shell.
 license: MIT
 compatibility: Requires legitimate remote access. Native SSH is the baseline; Ansible or Python with Paramiko is optional for fleet automation.
 ---

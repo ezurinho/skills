@@ -1,8 +1,6 @@
 ---
 name: scaling-strategy
-description: |
-  Design scaling strategies for growing applications.
-  TRIGGERS - Use when user needs help with scaling-strategy related tasks.
+description: Design scaling strategies for growing applications. TRIGGERS - Use when user needs help with scaling-strategy related tasks.
 category: Development
 version: 1.0
 ---

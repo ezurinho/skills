@@ -1,8 +1,6 @@
 ---
 name: retail-banking-quality-audit
-description: |
-  Audit the quality of retail banking adviser work in bank branches and contact centres and drive measurable improvement.
-  TRIGGERS - Use when a retail banking adviser needs a quality audit for personal banking customers in bank branches and contact centres.
+description: Audit the quality of retail banking adviser work in bank branches and contact centres and drive measurable improvement. TRIGGERS - Use when a retail banking adviser needs a quality audit for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

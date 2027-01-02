@@ -1,8 +1,6 @@
 ---
 name: returns-process-design
-description: |
-  Design returns and refund processes.
-  TRIGGERS - Use when user needs help with returns-process-design related tasks.
+description: Design returns and refund processes. TRIGGERS - Use when user needs help with returns-process-design related tasks.
 category: Operations
 version: 1.0
 ---

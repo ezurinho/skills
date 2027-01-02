@@ -1,4 +1,5 @@
 ---
+name: prototyping
 description: Prototypes, wireframes, and mockups as UI requirements — choosing fidelity, paper and clickable prototypes, Wizard of Oz and concierge approaches, fake-door tests, what a prototype must specify beyond the happy path (empty, loading, error, edge-case states), annotation for handover, and Markdown templates for a prototype brief, a state inventory, and a UI specification. Use when an interface is being argued about in text only.
 ---
 

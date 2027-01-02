@@ -1,8 +1,6 @@
 ---
 name: scientific-paper-writer
-description: |
-  Write scientific papers.
-  TRIGGERS - Use when user needs help with scientific-paper-writer related tasks.
+description: Write scientific papers. TRIGGERS - Use when user needs help with scientific-paper-writer related tasks.
 category: Science & Research
 version: 1.0
 ---

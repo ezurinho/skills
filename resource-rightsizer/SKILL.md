@@ -1,5 +1,5 @@
 ---
-name: DEV-046-resource-rightsizer
+name: resource-rightsizer
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

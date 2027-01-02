@@ -1,8 +1,6 @@
 ---
 name: saas-marketplace-strategy
-description: |
-  Design SaaS marketplace strategies.
-  TRIGGERS - Use when user needs help with saas-marketplace-strategy related tasks.
+description: Design SaaS marketplace strategies. TRIGGERS - Use when user needs help with saas-marketplace-strategy related tasks.
 category: SaaS
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-stakeholder-presentation
-description: |
-  Present respiratory therapist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a respiratory therapist needs a stakeholder presentation for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Present respiratory therapist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a respiratory therapist needs a stakeholder presentation for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a secondary mathematics teacher.
-  TRIGGERS - Use when a secondary mathematics teacher needs a cost estimates & quotes for secondary school students and their parents in a secondary school mathematics department.
+description: Build transparent, defensible cost estimates and quotes as a secondary mathematics teacher. TRIGGERS - Use when a secondary mathematics teacher needs a cost estimates & quotes for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

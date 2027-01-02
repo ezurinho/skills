@@ -1,5 +1,5 @@
 ---
-name: quantitative-physiology
+name: qp
 description: This skill should be used when calculating physiological parameters, modeling membrane transport, analyzing cardiovascular hemodynamics, computing renal clearance, simulating action potentials, or explaining quantitative relationships in any human physiological system. Use for physiology homework, medical calculations, computational biology modeling, and pharmacokinetic analysis.
 version: 3.0.0
 equation_count: 248

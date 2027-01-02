@@ -1,12 +1,6 @@
 ---
 name: scaffold-documentation
-description: >-
-  Use when a repository has no documentation tree yet, or the canonical docs layout is missing,
-  incomplete or was hand-created — "set up docs", "scaffold documentation", "create the docs
-  structure", a fresh repo with only a README, a docs directory missing its directory READMEs, or a
-  structure check that reports absent directories. Not for adding or editing a document (use
-  update-documentation), and not for reorganising docs that already exist (use
-  migrate-documentation).
+description: Use when a repository has no documentation tree yet, or the canonical docs layout is missing, incomplete or was hand-created — "set up docs", "scaffold documentation", "create the docs structure", a fresh repo with only a README, a docs directory missing its directory READMEs, or a structure check that reports absent directories. Not for adding or editing a document (use update-documentation), and not for reorganising docs that already exist (use migrate-documentation).
 version: 1.0.0
 author: ai-badger
 license: MIT

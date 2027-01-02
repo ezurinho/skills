@@ -1,16 +1,11 @@
 ---
 name: sentry-reference-architecture
-description: 'Design production-grade Sentry architecture for multi-service organizations.
+description: "'Design production-grade Sentry architecture for multi-service organizations. Use when planning Sentry rollout, structuring projects across teams, building shared config modules, or setting up distributed tracing. Trigger: \"sentry architecture\", \"sentry project structure\", \"sentry reference design\", \"sentry distributed tracing\". '"
 
-  Use when planning Sentry rollout, structuring projects across teams,
 
-  building shared config modules, or setting up distributed tracing.
 
-  Trigger: "sentry architecture", "sentry project structure",
 
-  "sentry reference design", "sentry distributed tracing".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Glob, Grep
 version: 1.52.0
 license: MIT

@@ -1,10 +1,6 @@
 ---
 name: prop-firm-rule-check
-description: >-
-  Checks a proposed trade or day plan against prop-firm rules and account
-  numbers the user supplies, then reports pass or fail with remaining headroom.
-  Use when the user asks whether a trade still fits a daily loss limit, trailing
-  drawdown, contract cap, news blackout, or consistency rule.
+description: Checks a proposed trade or day plan against prop-firm rules and account numbers the user supplies, then reports pass or fail with remaining headroom. Use when the user asks whether a trade still fits a daily loss limit, trailing drawdown, contract cap, news blackout, or consistency rule.
 license: Apache-2.0
 metadata:
   category: trading

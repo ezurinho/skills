@@ -1,8 +1,6 @@
 ---
 name: sales-multi-thread-strategy
-description: |
-  Design multi-threading strategies for enterprise.
-  TRIGGERS - Use when user needs help with sales-multi-thread-strategy related tasks.
+description: Design multi-threading strategies for enterprise. TRIGGERS - Use when user needs help with sales-multi-thread-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: scope3-emissions-plan
-description: |
-  Plan Scope 3 emissions reduction.
-  TRIGGERS - Use when user needs help with scope3-emissions-plan related tasks.
+description: Plan Scope 3 emissions reduction. TRIGGERS - Use when user needs help with scope3-emissions-plan related tasks.
 category: Sustainability
 version: 1.0
 ---

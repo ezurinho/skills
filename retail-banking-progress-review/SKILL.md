@@ -1,8 +1,6 @@
 ---
 name: retail-banking-progress-review
-description: |
-  Review progress for personal banking customers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a retail banking adviser needs a progress review & adjustment for personal banking customers in bank branches and contact centres.
+description: Review progress for personal banking customers against their plan and adjust it with evidence. TRIGGERS - Use when a retail banking adviser needs a progress review & adjustment for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: sample-size-calculator
-description: |
-  Calculate sample sizes for experiments.
-  TRIGGERS - Use when user needs help with sample-size-calculator related tasks.
+description: Calculate sample sizes for experiments. TRIGGERS - Use when user needs help with sample-size-calculator related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
 name: shadow-frog-viewer
-description: >-
-  Help users browse and visualize the shadow knowledge base: overview, search for files
-  or symbols or text, view preferences, or see recent discoveries.
-  Invoke when the user wants to see what's in the shadow, get an
-  overview, or find specific knowledge.
+description: "Help users browse and visualize the shadow knowledge base: overview, search for files or symbols or text, view preferences, or see recent discoveries. Invoke when the user wants to see what's in the shadow, get an overview, or find specific knowledge."
 scripts:
   - shadow-viewer.py
   - dream-lineage.py

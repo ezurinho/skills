@@ -1,5 +1,5 @@
 ---
-name: webflow-mcp:review-comments
+name: review-comments
 description: Review open comment threads on a Webflow site and triage each one.
 ---
 Review open comment threads on a Webflow site and triage each one.

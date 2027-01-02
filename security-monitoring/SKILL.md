@@ -1,5 +1,5 @@
 ---
-name: Security Monitoring
+name: security-monitoring
 description: Automate security monitoring, threat detection, incident response, and compliance workflows
 version: 1.0.0
 author: Claude Office Skills

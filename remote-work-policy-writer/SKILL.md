@@ -1,5 +1,5 @@
 ---
-name: LEG-076-remote-work-policy-writer
+name: remote-work-policy-writer
 description: "Generated Generative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

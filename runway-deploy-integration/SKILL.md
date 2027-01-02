@@ -1,7 +1,6 @@
 ---
 name: runway-deploy-integration
-description: >-
-  Deploy a restart-safe Runway generation service with durable tasks, bounded polling, cancellation, and output ownership. Use when moving an integration to production. Trigger with: "deploy Runway worker", "productionize Runway API", "Runway job architecture".
+description: "Deploy a restart-safe Runway generation service with durable tasks, bounded polling, cancellation, and output ownership. Use when moving an integration to production. Trigger with: \"deploy Runway worker\", \"productionize Runway API\", \"Runway job architecture\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[service-and-environment]'

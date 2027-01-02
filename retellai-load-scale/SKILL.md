@@ -1,9 +1,6 @@
 ---
 name: retellai-load-scale
-description: "Retell AI load scale \u2014 AI voice agent and phone call automation.\n\
-  Use when working with Retell AI for voice agents, phone calls, or telephony.\nTrigger\
-  \ with phrases like \"retell load scale\", \"retellai-load-scale\", \"voice agent\"\
-  .\n"
+description: "\"Retell AI load scale \\u2014 AI voice agent and phone call automation.\\n\\ Use when working with Retell AI for voice agents, phone calls, or telephony.\\nTrigger\\ \\ with phrases like \\\"retell load scale\\\", \\\"retellai-load-scale\\\", \\\"voice agent\\\"\\ .\\n\""
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.10.0
 license: MIT

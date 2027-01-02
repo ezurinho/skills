@@ -1,15 +1,6 @@
 ---
 name: "reliable-responsible-foundation-comprehensive"
-description: |
-  Audit and harden AI/ML systems for reliability and responsibility using an 8-dimension framework
-  covering bias, security, privacy, hallucination, uncertainty, explainability, distribution shift,
-  alignment, and AIGC detection. Use this skill when users say things like:
-  - "Audit my LLM application for safety and fairness"
-  - "Add responsible AI checks to my ML pipeline"
-  - "How do I detect hallucinations in my model output?"
-  - "Harden my AI system against adversarial attacks"
-  - "Add bias detection to my NLP pipeline"
-  - "Implement watermarking for AI-generated content"
+description: "Audit and harden AI/ML systems for reliability and responsibility using an 8-dimension framework covering bias, security, privacy, hallucination, uncertainty, explainability, distribution shift, alignment, and AIGC detection. Use this skill when users say things like: - \"Audit my LLM application for safety and fairness\" - \"Add responsible AI checks to my ML pipeline\" - \"How do I detect hallucinations in my model output?\" - \"Harden my AI system against adversarial attacks\" - \"Add bias detection to my NLP pipeline\" - \"Implement watermarking for AI-generated content\""
 ---
 
 # Reliable & Responsible Foundation Model Auditing

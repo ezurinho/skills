@@ -1,8 +1,6 @@
 ---
 name: rfi-template
-description: |
-  Create Request for Information templates for construction.
-  TRIGGERS - Use when user needs help with rfi-template related tasks.
+description: Create Request for Information templates for construction. TRIGGERS - Use when user needs help with rfi-template related tasks.
 category: Construction
 version: 1.0
 ---

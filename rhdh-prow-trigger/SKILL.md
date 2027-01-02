@@ -1,13 +1,6 @@
 ---
 name: rhdh-prow-trigger
-description: >-
-  Runs an RHDH nightly ProwJob on demand through the OpenShift CI Gangway REST
-  API, for `periodic-ci-redhat-developer-rhdh-*-nightly` and
-  `periodic-ci-redhat-developer-rhdh-plugin-export-overlays-*-nightly` jobs, with
-  optional image registry/repo/tag, catalog-index, Helm chart, Playwright, fork,
-  and Slack-alert overrides. Use for "trigger the nightly", "run the e2e job
-  now", "kick off the AKS operator job on 1.9", RC or GA image verification runs,
-  or listing the available nightly jobs and quay.io tags.
+description: Runs an RHDH nightly ProwJob on demand through the OpenShift CI Gangway REST API, for `periodic-ci-redhat-developer-rhdh-*-nightly` and `periodic-ci-redhat-developer-rhdh-plugin-export-overlays-*-nightly` jobs, with optional image registry/repo/tag, catalog-index, Helm chart, Playwright, fork, and Slack-alert overrides. Use for "trigger the nightly", "run the e2e job now", "kick off the AKS operator job on 1.9", RC or GA image verification runs, or listing the available nightly jobs and quay.io tags.
 compatibility: "Python 3.9+ and uv; the oc CLI with an existing OpenShift CI session in ~/.config/openshift-ci/kubeconfig."
 ---
 

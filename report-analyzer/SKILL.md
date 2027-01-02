@@ -1,9 +1,6 @@
 ---
-name: Report Analyzer
-description: >-
-  Analyzes evaluation results after every run, clusters failures, detects
-  regressions, identifies flaky tests, and AUTOMATICALLY fixes issues.
-  Does not just report — implements fixes for all actionable findings.
+name: report-analyzer
+description: Analyzes evaluation results after every run, clusters failures, detects regressions, identifies flaky tests, and AUTOMATICALLY fixes issues. Does not just report — implements fixes for all actionable findings.
 triggers:
   - "analyze results"
   - "what went wrong"

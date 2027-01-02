@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for construction companies and property owners are checked and sustained.
-  TRIGGERS - Use when a scaffolder needs a follow-up & maintenance schedule for construction companies and property owners in construction sites and buildings.
+description: Plan follow-up and maintenance so gains for construction companies and property owners are checked and sustained. TRIGGERS - Use when a scaffolder needs a follow-up & maintenance schedule for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

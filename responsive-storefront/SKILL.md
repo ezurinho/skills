@@ -2,7 +2,7 @@
 name: responsive-storefront
 description: "Build a mobile-first storefront with thumb-friendly navigation, sticky add-to-cart buttons, and touch-optimized components for high mobile conversion"
 category: storefront-ui
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [responsive, mobile-first, css, ux, cart, buy-button, touch, layout]

@@ -3,7 +3,7 @@ name: research-explainer
 description: "Make a scientifically accurate, 3Blue1Brown-style explainer video (and optionally a matching slide deck) about research: a paper, a collection of papers, or the user's own experiments, project or study. Built with Manim Community Edition, Playwright diorama, or HyperFrames vertical shorts. Features real data traceability, motion rules, critique loop, and multi-format templates."
 category: media
 tags: ["research-explainer", "manim", "3blue1brown", "video", "science", "paper-to-video", "animation", "slides", "data-visualization"]
-risk: safe
+risk: low
 author: "sepi2p"
 license: "MIT"
 source_repo: "sepi2p/research-explainer-skill"

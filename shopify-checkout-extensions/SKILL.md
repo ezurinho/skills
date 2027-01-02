@@ -1,19 +1,11 @@
 ---
 name: shopify-checkout-extensions
-description: 'Build Checkout UI Extensions to customize Shopify checkout with sandboxed
-  React-like components.
+description: "'Build Checkout UI Extensions to customize Shopify checkout with sandboxed React-like components. Use when replacing checkout.liquid (deprecated Aug 2025), adding custom fields to checkout, displaying banners, or reading checkout state with hooks. Trigger with phrases like \"shopify checkout extension\", \"shopify checkout ui\", \"checkout customization shopify\", \"checkout.liquid migration\", \"shopify checkout components\". '"
 
-  Use when replacing checkout.liquid (deprecated Aug 2025), adding custom fields to
-  checkout,
 
-  displaying banners, or reading checkout state with hooks.
 
-  Trigger with phrases like "shopify checkout extension", "shopify checkout ui",
 
-  "checkout customization shopify", "checkout.liquid migration", "shopify checkout
-  components".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 2.7.0
 license: MIT

@@ -1,18 +1,6 @@
 ---
 name: seobility-ranking-opportunities
-description: >
-  Overview of the ranking opportunities in a Seobility-tracked site: keywords in positions 4-20,
-  sorted into a quick win (one concrete change) or a case for a deeper analysis of content and
-  links. Screens the monitored rankings against the current SERP's search intent and the page's crawl
-  data, and writes up to three quick-win guides.
-  Use when someone asks "which keywords am I close to winning", "where are my quick wins", "what
-  are my ranking opportunities", "which keywords are just off page 1", "three talking points about
-  ranking potential for a client call", or the same in any other language; also for a short list
-  of low-effort ranking opportunities. An open "what should I work on this week" belongs to
-  seobility-weekly-checkin, not here. Do NOT trigger for choosing a keyword for a page that does
-  not exist yet (keyword research), diagnosing a ranking drop, working through a full site audit
-  (seobility-audit-triage), or checking whether the project is set up well enough to trust
-  (seobility-setup-check).
+description: "Overview of the ranking opportunities in a Seobility-tracked site: keywords in positions 4-20, sorted into a quick win (one concrete change) or a case for a deeper analysis of content and links. Screens the monitored rankings against the current SERP's search intent and the page's crawl data, and writes up to three quick-win guides. Use when someone asks \"which keywords am I close to winning\", \"where are my quick wins\", \"what are my ranking opportunities\", \"which keywords are just off page 1\", \"three talking points about ranking potential for a client call\", or the same in any other language; also for a short list of low-effort ranking opportunities. An open \"what should I work on this week\" belongs to seobility-weekly-checkin, not here. Do NOT trigger for choosing a keyword for a page that does not exist yet (keyword research), diagnosing a ranking drop, working through a full site audit (seobility-audit-triage), or checking whether the project is set up well enough to trust (seobility-setup-check)."
 ---
 
 # Ranking opportunities: where you are close, and what it takes

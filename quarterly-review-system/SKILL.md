@@ -1,8 +1,6 @@
 ---
 name: quarterly-review-system
-description: |
-  Design quarterly review systems.
-  TRIGGERS - Use when user needs help with quarterly-review-system related tasks.
+description: Design quarterly review systems. TRIGGERS - Use when user needs help with quarterly-review-system related tasks.
 category: Personal Development
 version: 1.0
 ---

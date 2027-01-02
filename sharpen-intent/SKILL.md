@@ -1,14 +1,6 @@
 ---
 name: sharpen-intent
-description: >-
-  Use ONLY when the user explicitly asks to sharpen, pressure-test, interrogate,
-  or stress-test an idea, decision, or plan they are holding. Triggers on
-  "sharpen this", "interrogate my idea", "pressure-test this decision", "grill me
-  on X", "help me get this crisp before I act". Grills the human 2-3 questions at
-  a time until their intent is stated cleanly enough that a stranger could act on
-  it with zero ambiguity, then writes a sharpened-intent artifact. Manual-only:
-  do NOT self-activate on "I want to build X" (that is spec-and-ship). Skip when
-  intent is already clear, or the idea is small enough to just do.
+description: "Use ONLY when the user explicitly asks to sharpen, pressure-test, interrogate, or stress-test an idea, decision, or plan they are holding. Triggers on \"sharpen this\", \"interrogate my idea\", \"pressure-test this decision\", \"grill me on X\", \"help me get this crisp before I act\". Grills the human 2-3 questions at a time until their intent is stated cleanly enough that a stranger could act on it with zero ambiguity, then writes a sharpened-intent artifact. Manual-only: do NOT self-activate on \"I want to build X\" (that is spec-and-ship). Skip when intent is already clear, or the idea is small enough to just do."
 ---
 
 # Sharpen Intent

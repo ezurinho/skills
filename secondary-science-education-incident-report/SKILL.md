@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-incident-report
-description: |
-  Respond to, record and learn from incidents involving secondary school students in a school science department and laboratories.
-  TRIGGERS - Use when a secondary science teacher needs a incident reporting & response for secondary school students in a school science department and laboratories.
+description: Respond to, record and learn from incidents involving secondary school students in a school science department and laboratories. TRIGGERS - Use when a secondary science teacher needs a incident reporting & response for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

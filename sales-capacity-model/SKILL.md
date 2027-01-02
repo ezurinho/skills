@@ -1,8 +1,6 @@
 ---
 name: sales-capacity-model
-description: |
-  Build sales capacity planning models.
-  TRIGGERS - Use when user needs help with sales-capacity-model related tasks.
+description: Build sales capacity planning models. TRIGGERS - Use when user needs help with sales-capacity-model related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

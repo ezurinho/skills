@@ -1,8 +1,6 @@
 ---
 name: security-operations-playbook
-description: |
-  Write security operations playbooks.
-  TRIGGERS - Use when user needs help with security-operations-playbook related tasks.
+description: Write security operations playbooks. TRIGGERS - Use when user needs help with security-operations-playbook related tasks.
 category: Cybersecurity
 version: 1.0
 ---

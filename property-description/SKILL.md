@@ -1,8 +1,6 @@
 ---
 name: property-description
-description: |
-  Write compelling property descriptions for marketing.
-  TRIGGERS - Use when user needs help with property-description related tasks.
+description: Write compelling property descriptions for marketing. TRIGGERS - Use when user needs help with property-description related tasks.
 category: Real Estate
 version: 1.0
 ---

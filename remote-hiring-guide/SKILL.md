@@ -1,8 +1,6 @@
 ---
 name: remote-hiring-guide
-description: |
-  Guide remote hiring with virtual processes.
-  TRIGGERS - Use when user needs help with remote-hiring-guide related tasks.
+description: Guide remote hiring with virtual processes. TRIGGERS - Use when user needs help with remote-hiring-guide related tasks.
 category: HR & People
 version: 1.0
 ---

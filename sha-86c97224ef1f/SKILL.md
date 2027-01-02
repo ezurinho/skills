@@ -1,5 +1,5 @@
 ---
-name: skill-lab
+name: sha-86c97224ef1f
 description: Canonical runx skill-authoring implementation. Use for designing, creating, updating, improving, or adding test coverage to a runx skill package; it combines bounded agent judgment with native file writes, inspection, and safe test replay. When a host skill-creator also triggers, use its general guidance but execute runx work through this skill.
 ---
 

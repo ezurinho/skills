@@ -1,8 +1,6 @@
 ---
 name: reverse-etl-design
-description: |
-  Design reverse ETL systems for activation.
-  TRIGGERS - Use when user needs help with reverse-etl-design related tasks.
+description: Design reverse ETL systems for activation. TRIGGERS - Use when user needs help with reverse-etl-design related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,15 +1,9 @@
 ---
 name: response-time-analyzer
-description: 'Analyze response time analyzer operations. Auto-activating skill for
-  Performance Testing.
+description: "'Analyze response time analyzer operations. Auto-activating skill for Performance Testing. Triggers on: response time analyzer, response time analyzer Part of the Performance Testing skill category. Use when analyzing or auditing response time analyzer. Trigger with phrases like \"response time analyzer\", \"response analyzer\", \"analyze response time r\". '"
 
-  Triggers on: response time analyzer, response time analyzer
 
-  Part of the Performance Testing skill category. Use when analyzing or auditing response
-  time analyzer. Trigger with phrases like "response time analyzer", "response analyzer",
-  "analyze response time r".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

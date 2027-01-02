@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a ship's navigation officer relies on.
-  TRIGGERS - Use when a ship's navigation officer needs a tools & equipment checklist for ship owners, crews and port authorities in ships' bridges.
+description: Select, check and maintain the tools and equipment a ship's navigation officer relies on. TRIGGERS - Use when a ship's navigation officer needs a tools & equipment checklist for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

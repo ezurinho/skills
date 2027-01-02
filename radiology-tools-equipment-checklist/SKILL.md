@@ -1,8 +1,6 @@
 ---
 name: radiology-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a radiologist relies on.
-  TRIGGERS - Use when a radiologist needs a tools & equipment checklist for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Select, check and maintain the tools and equipment a radiologist relies on. TRIGGERS - Use when a radiologist needs a tools & equipment checklist for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

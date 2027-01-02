@@ -1,8 +1,6 @@
 ---
 name: runai-get-workload-health-summary
-description: >-
-  Summarizes scoped Run:ai workload health or one workload. Not for root cause,
-  quota, cluster health, fleet utilization, history, or mutations.
+description: Summarizes scoped Run:ai workload health or one workload. Not for root cause, quota, cluster health, fleet utilization, history, or mutations.
 license: Apache-2.0 AND CC-BY-4.0
 metadata:
   author: Run:ai <runai-skills@nvidia.com>

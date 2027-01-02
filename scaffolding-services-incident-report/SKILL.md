@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-incident-report
-description: |
-  Respond to, record and learn from incidents involving construction companies and property owners in construction sites and buildings.
-  TRIGGERS - Use when a scaffolder needs a incident reporting & response for construction companies and property owners in construction sites and buildings.
+description: Respond to, record and learn from incidents involving construction companies and property owners in construction sites and buildings. TRIGGERS - Use when a scaffolder needs a incident reporting & response for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

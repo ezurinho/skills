@@ -1,12 +1,6 @@
 ---
 name: prose-editing
-description: >-
-  Edits or audits prose that the caller supplies as text or a file, preserves
-  its claims and voice, removes machine-writing patterns, and verifies the
-  result with the bundled linter. Use for explicit requests such as "rewrite
-  this draft", "edit this existing PR body", "make this sound human", or
-  "audit this prose without changing it". It does not review code, decide what
-  a pull request or Jira issue should say, or compose from a blank sheet.
+description: Edits or audits prose that the caller supplies as text or a file, preserves its claims and voice, removes machine-writing patterns, and verifies the result with the bundled linter. Use for explicit requests such as "rewrite this draft", "edit this existing PR body", "make this sound human", or "audit this prose without changing it". It does not review code, decide what a pull request or Jira issue should say, or compose from a blank sheet.
 compatibility: "Python 3.9+; the bundled linter is stdlib-only"
 ---
 

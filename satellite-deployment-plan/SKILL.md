@@ -1,8 +1,6 @@
 ---
 name: satellite-deployment-plan
-description: |
-  Plan satellite deployment with launch and operations.
-  TRIGGERS - Use when user needs help with satellite-deployment-plan related tasks.
+description: Plan satellite deployment with launch and operations. TRIGGERS - Use when user needs help with satellite-deployment-plan related tasks.
 category: Aviation
 version: 1.0
 ---

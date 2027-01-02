@@ -1,8 +1,6 @@
 ---
 name: sensor-interface-plan
-description: >-
-  Plans sensor wiring and sampling from interfaces the user names. Use when the
-  user asks how to connect and sample a sensor.
+description: Plans sensor wiring and sampling from interfaces the user names. Use when the user asks how to connect and sample a sensor.
 license: Apache-2.0
 metadata:
   category: hardware-iot

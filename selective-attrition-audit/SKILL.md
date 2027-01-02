@@ -1,15 +1,6 @@
 ---
 name: selective-attrition-audit
-description: |
-  Use AFTER the survey has been fielded and the user is analyzing results, OR as a pre-launch diagnostic
-  (does the design risk differential drop-out?).
-  Triggers: "my treatment arm has more dropouts" / "is the completion rate different across conditions?" /
-  "I have asymmetric missing data" / "different pass-rates across groups" / "internal validity audit" /
-  "I want to check whether my comparison is still random".
-  Default audit: Compare (a) completion rate per condition, (b) attention-check pass-rate per condition,
-  (c) response-time distribution per condition, (d) demographics per condition. If any differs,
-  the comparison is confounded with respondent type.
-  Not for: pre-design (use survey-design-checklist); instrument-interpretation (use relative-vs-absolute).
+description: "Use AFTER the survey has been fielded and the user is analyzing results, OR as a pre-launch diagnostic (does the design risk differential drop-out?). Triggers: \"my treatment arm has more dropouts\" / \"is the completion rate different across conditions?\" / \"I have asymmetric missing data\" / \"different pass-rates across groups\" / \"internal validity audit\" / \"I want to check whether my comparison is still random\". Default audit: Compare (a) completion rate per condition, (b) attention-check pass-rate per condition, (c) response-time distribution per condition, (d) demographics per condition. If any differs, the comparison is confounded with respondent type. Not for: pre-design (use survey-design-checklist); instrument-interpretation (use relative-vs-absolute)."
 source_book: "Survey Curious? Start-Up Guide" — Bergman, Chinco, Hartzmark, Sussman (2020)
 source_chapter: §3.2
 tags: [survey, attrition, internal-validity, audit]

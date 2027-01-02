@@ -1,7 +1,6 @@
 ---
 name: production-meetings
-description: >-
-  Run effective production meetings using Google SRE agendas: SLO health, incidents, risks, and actions. Use for weekly/biweekly prod reviews.
+description: "Run effective production meetings using Google SRE agendas: SLO health, incidents, risks, and actions. Use for weekly/biweekly prod reviews."
 ---
 
 # Production Meetings

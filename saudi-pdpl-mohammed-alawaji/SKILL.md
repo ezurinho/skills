@@ -1,5 +1,5 @@
 ---
-name: saudi-pdpl
+name: saudi-pdpl-mohammed-alawaji
 description: "Saudi PDPL only: personal data under Saudi Arabia's Personal Data Protection Law (a controller subject to it, or data subjects in the Kingdom); not for the GDPR or other countries' laws, or NDI/NDMO questions. Five modes: (1) records of processing (RoPA) with Implementing Regulation Art. 33 fields, incl. a pasted record with a request to confirm compliance; (2) impact assessment (DPIA): Art. 25 screen, risk register; declines to certify a system; (3) breach triage: harm test, 72-hour SDAIA deadline, notices; (4) transfers outside the Kingdom, incl. hosting, cloud, processors or a group company abroad (Law Art. 29); (5) data subject requests: access, correction, destruction, consent withdrawal, 30-day deadline. Drafts for qualified review. Arabic: سجلات أنشطة المعالجة، تقويم الأثر، تسرب البيانات الشخصية، نقل البيانات الشخصية إلى خارج المملكة، طلب صاحب البيانات الشخصية، العدول عن الموافقة."
 license: CC-BY-4.0
 metadata:

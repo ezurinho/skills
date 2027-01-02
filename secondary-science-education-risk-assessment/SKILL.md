@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-risk-assessment
-description: |
-  Identify, score and control the risks in work for secondary school students in a school science department and laboratories.
-  TRIGGERS - Use when a secondary science teacher needs a risk assessment for secondary school students in a school science department and laboratories.
+description: Identify, score and control the risks in work for secondary school students in a school science department and laboratories. TRIGGERS - Use when a secondary science teacher needs a risk assessment for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

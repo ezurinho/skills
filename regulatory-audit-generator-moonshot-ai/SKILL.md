@@ -1,5 +1,5 @@
 ---
-name: regulatory-audit-generator
+name: regulatory-audit-generator-moonshot-ai
 description: "Builds compliance checklists for business scenarios involving GDPR, PIPL, or advertising/data laws. Outputs a structured checklist with check items, legal basis, risk levels, and actionable recommendations. Triggered by requests like \"run a compliance check,\" \"GDPR/PIPL compliance,\" \"pre-launch review,\" \"privacy impact assessment (PIA/DPIA),\" or asking if a feature is compliant."
 license: MIT
 ---

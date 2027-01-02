@@ -1,5 +1,5 @@
 ---
-name: FIN-009-ratio-analysis-engine
+name: ratio-analysis-engine
 description: "Generated Conversational skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

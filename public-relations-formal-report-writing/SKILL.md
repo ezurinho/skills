@@ -1,8 +1,6 @@
 ---
 name: public-relations-formal-report-writing
-description: |
-  Write formal reports as a public relations consultant that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a public relations consultant needs a formal report writing for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Write formal reports as a public relations consultant that stand up to scrutiny from any reader. TRIGGERS - Use when a public relations consultant needs a formal report writing for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

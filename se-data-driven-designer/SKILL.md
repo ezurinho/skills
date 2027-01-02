@@ -1,11 +1,6 @@
 ---
 name: se-data-driven-designer
-description: >-
-  Designs data-driven Selenium tests with TestNG @DataProvider (or Excel/CSV/JSON
-  sources), covering valid, invalid, and boundary data sets. Use when an SDET says
-  "make this test data-driven", "add a @DataProvider", "parameterize this login
-  test", "read test data from CSV/Excel/JSON", or wants coverage across many inputs.
-  Produces test scaffolding and data the engineer must run and review.
+description: Designs data-driven Selenium tests with TestNG @DataProvider (or Excel/CSV/JSON sources), covering valid, invalid, and boundary data sets. Use when an SDET says "make this test data-driven", "add a @DataProvider", "parameterize this login test", "read test data from CSV/Excel/JSON", or wants coverage across many inputs. Produces test scaffolding and data the engineer must run and review.
 license: MIT
 metadata:
   author: TheTestingAcademy

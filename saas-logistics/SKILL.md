@@ -1,7 +1,6 @@
 ---
 name: saas-logistics
-description: >
-  Logistics for digital service delivery, including SLAs, Support Tiers, and CI/CD from a business perspective.
+description: Logistics for digital service delivery, including SLAs, Support Tiers, and CI/CD from a business perspective.
 metadata:
   version: 1.0.0
   author: SkullRender (USER)

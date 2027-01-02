@@ -1,5 +1,5 @@
 ---
-name: DEV-021-secret-rotation-handler
+name: secret-rotation-handler
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

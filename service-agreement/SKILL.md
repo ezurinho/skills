@@ -1,8 +1,6 @@
 ---
 name: service-agreement
-description: |
-  Draft service agreement outlines with SLAs.
-  TRIGGERS - Use when user needs help with service-agreement related tasks.
+description: Draft service agreement outlines with SLAs. TRIGGERS - Use when user needs help with service-agreement related tasks.
 category: Legal
 version: 1.0
 ---

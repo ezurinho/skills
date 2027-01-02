@@ -1,8 +1,6 @@
 ---
 name: review-compilation-guide
-description: |
-  Guide review and compilation engagements.
-  TRIGGERS - Use when user needs help with review-compilation-guide related tasks.
+description: Guide review and compilation engagements. TRIGGERS - Use when user needs help with review-compilation-guide related tasks.
 category: Accounting
 version: 1.0
 ---

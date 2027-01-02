@@ -1,8 +1,6 @@
 ---
 name: roofing-client-explanation
-description: |
-  Explain complex roofer matters to homeowners, builders and property managers in plain, honest language.
-  TRIGGERS - Use when a roofer needs a client explanation & communication guide for homeowners, builders and property managers in rooftops and construction sites.
+description: Explain complex roofer matters to homeowners, builders and property managers in plain, honest language. TRIGGERS - Use when a roofer needs a client explanation & communication guide for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

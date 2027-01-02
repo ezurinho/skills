@@ -1,8 +1,6 @@
 ---
 name: quantum-strategy
-description: |
-  Design quantum computing strategies.
-  TRIGGERS - Use when user needs help with quantum-strategy related tasks.
+description: Design quantum computing strategies. TRIGGERS - Use when user needs help with quantum-strategy related tasks.
 category: Quantum Computing
 version: 1.0
 ---

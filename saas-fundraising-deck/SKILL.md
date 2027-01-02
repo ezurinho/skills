@@ -1,8 +1,6 @@
 ---
 name: saas-fundraising-deck
-description: |
-  Create SaaS fundraising decks.
-  TRIGGERS - Use when user needs help with saas-fundraising-deck related tasks.
+description: Create SaaS fundraising decks. TRIGGERS - Use when user needs help with saas-fundraising-deck related tasks.
 category: SaaS
 version: 1.0
 ---

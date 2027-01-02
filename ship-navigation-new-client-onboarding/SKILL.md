@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-new-client-onboarding
-description: |
-  Onboard ship owners, crews and port authorities smoothly into a ship's navigation officer's service in ships' bridges.
-  TRIGGERS - Use when a ship's navigation officer needs a new client onboarding pack for ship owners, crews and port authorities in ships' bridges.
+description: Onboard ship owners, crews and port authorities smoothly into a ship's navigation officer's service in ships' bridges. TRIGGERS - Use when a ship's navigation officer needs a new client onboarding pack for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

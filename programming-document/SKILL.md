@@ -1,8 +1,6 @@
 ---
 name: programming-document
-description: |
-  Write architectural programming documents.
-  TRIGGERS - Use when user needs help with programming-document related tasks.
+description: Write architectural programming documents. TRIGGERS - Use when user needs help with programming-document related tasks.
 category: Architecture
 version: 1.0
 ---

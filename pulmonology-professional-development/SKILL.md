@@ -1,8 +1,6 @@
 ---
 name: pulmonology-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising pulmonologist.
-  TRIGGERS - Use when a pulmonologist needs a continuing professional development plan for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Plan and evidence continuing professional development for a practising pulmonologist. TRIGGERS - Use when a pulmonologist needs a continuing professional development plan for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

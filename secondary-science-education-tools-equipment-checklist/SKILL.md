@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a secondary science teacher relies on.
-  TRIGGERS - Use when a secondary science teacher needs a tools & equipment checklist for secondary school students in a school science department and laboratories.
+description: Select, check and maintain the tools and equipment a secondary science teacher relies on. TRIGGERS - Use when a secondary science teacher needs a tools & equipment checklist for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

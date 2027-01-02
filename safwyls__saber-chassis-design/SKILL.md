@@ -1,5 +1,5 @@
 ---
-name: saber-chassis-design
+name: safwyls__saber-chassis-design
 description: Design, review, check and document high-end multi-material lightsaber electronics chassis (SLS nylon sled plus lost-wax brass, Proffieboard, crystal chamber, PiXL/neopixel, OLED, speaker, 18650) for any hilt. Use this skill whenever the user mentions a saber chassis, electronics sled, crystal chamber, master or grand master chassis, hilt internals, or fitting a Proffieboard, battery, speaker, motor or blade connector into a hilt, and for follow-up work on such a design - review notes on screenshots, wire room, fit or clearance checks, brass or nylon print limits, assembly guides, print files, renders or animations - even if they never say "chassis design". Includes tested scripts for hilt fit, walls, wire room, assembly order, rotor clearance, SolidCraft builds, print exports and Blender renders.
 ---
 

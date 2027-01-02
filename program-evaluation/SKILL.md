@@ -1,8 +1,6 @@
 ---
 name: program-evaluation
-description: |
-  Design program evaluation frameworks with metrics.
-  TRIGGERS - Use when user needs help with program-evaluation related tasks.
+description: Design program evaluation frameworks with metrics. TRIGGERS - Use when user needs help with program-evaluation related tasks.
 category: Nonprofit
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: quality-inspection-construction
-description: |
-  Design quality inspection procedures for construction.
-  TRIGGERS - Use when user needs help with quality-inspection-construction related tasks.
+description: Design quality inspection procedures for construction. TRIGGERS - Use when user needs help with quality-inspection-construction related tasks.
 category: Construction
 version: 1.0
 ---

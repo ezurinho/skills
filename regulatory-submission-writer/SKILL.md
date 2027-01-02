@@ -1,5 +1,5 @@
 ---
-name: HEA-040-regulatory-submission-writer
+name: regulatory-submission-writer
 description: "Generated Transformative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

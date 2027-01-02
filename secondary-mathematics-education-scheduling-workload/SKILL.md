@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a secondary mathematics teacher in a secondary school mathematics department.
-  TRIGGERS - Use when a secondary mathematics teacher needs a scheduling & workload management for secondary school students and their parents in a secondary school mathematics department.
+description: Plan schedules, caseloads and turnaround times for a secondary mathematics teacher in a secondary school mathematics department. TRIGGERS - Use when a secondary mathematics teacher needs a scheduling & workload management for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: excalidraw-diagrams
+name: robtaylor__excalidraw-diagrams
 description: Creates Excalidraw diagrams programmatically. Use when the user wants flowcharts, architecture diagrams, system designs, or any visual diagram instead of ASCII art. Outputs .excalidraw files that can be opened directly in Excalidraw or VS Code with the Excalidraw extension.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: quick-start-guide
-description: |
-  Write quick start guides that get users to value in under 5 minutes.
-  TRIGGERS - Use when user needs help with quick-start-guide related tasks.
+description: Write quick start guides that get users to value in under 5 minutes. TRIGGERS - Use when user needs help with quick-start-guide related tasks.
 category: Content Creation
 version: 1.0
 ---

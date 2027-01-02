@@ -1,11 +1,6 @@
 ---
 name: runai-diagnose-failed-workload
-description: >-
-  Use to diagnose failed, crashed, stopped, OOMKilled, CrashLoopBackOff,
-  ImagePullBackOff, init, mount, node, or policy-terminated Run:ai workloads.
-  Investigate one workload's failure; use other skills for workload health
-  summaries, cluster health, scheduling-only Pending, or inference latency
-  without a confirmed failure.
+description: Use to diagnose failed, crashed, stopped, OOMKilled, CrashLoopBackOff, ImagePullBackOff, init, mount, node, or policy-terminated Run:ai workloads. Investigate one workload's failure; use other skills for workload health summaries, cluster health, scheduling-only Pending, or inference latency without a confirmed failure.
 license: Apache-2.0 AND CC-BY-4.0
 metadata:
   author: Run:ai <runai-skills@nvidia.com>

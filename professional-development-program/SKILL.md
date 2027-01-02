@@ -1,8 +1,6 @@
 ---
 name: professional-development-program
-description: |
-  Design professional development.
-  TRIGGERS - Use when user needs help with professional-development-program related tasks.
+description: Design professional development. TRIGGERS - Use when user needs help with professional-development-program related tasks.
 category: Professional Services
 version: 1.0
 ---

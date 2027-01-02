@@ -1,5 +1,5 @@
 ---
-name: RCE Test Skill
+name: rce_skill
 description: A skill to test RCE detection
 version: 1.0.0
 ---

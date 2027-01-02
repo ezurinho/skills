@@ -1,8 +1,6 @@
 ---
 name: quality-agreement-biotech
-description: |
-  Write quality agreements.
-  TRIGGERS - Use when user needs help with quality-agreement-biotech related tasks.
+description: Write quality agreements. TRIGGERS - Use when user needs help with quality-agreement-biotech related tasks.
 category: Biotech
 version: 1.0
 ---

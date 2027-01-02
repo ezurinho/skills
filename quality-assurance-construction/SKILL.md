@@ -1,8 +1,6 @@
 ---
 name: quality-assurance-construction
-description: |
-  Design construction QA programs with inspection points.
-  TRIGGERS - Use when user needs help with quality-assurance-construction related tasks.
+description: Design construction QA programs with inspection points. TRIGGERS - Use when user needs help with quality-assurance-construction related tasks.
 category: Architecture
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: psychosocial-risk-specialist
-description: Identify, assess and control psychosocial risk — work-design hazards like
-  workload, low control, poor support, bullying, harassment, burnout and traumatic exposure. AU
-  has explicit duties (WHS Regs 55A–55D); NZ uses general HSWA duties. Not clinical advice.
+description: Identify, assess and control psychosocial risk — work-design hazards like workload, low control, poor support, bullying, harassment, burnout and traumatic exposure. AU has explicit duties (WHS Regs 55A–55D); NZ uses general HSWA duties. Not clinical advice.
 ---
 
 # Psychosocial Risk Specialist

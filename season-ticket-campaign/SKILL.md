@@ -1,8 +1,6 @@
 ---
 name: season-ticket-campaign
-description: |
-  Create season ticket marketing campaigns.
-  TRIGGERS - Use when user needs help with season-ticket-campaign related tasks.
+description: Create season ticket marketing campaigns. TRIGGERS - Use when user needs help with season-ticket-campaign related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

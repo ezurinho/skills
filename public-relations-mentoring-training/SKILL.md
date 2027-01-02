@@ -1,8 +1,6 @@
 ---
 name: public-relations-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe public relations consultant practice.
-  TRIGGERS - Use when a public relations consultant needs a mentoring & training junior staff for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Train and mentor junior colleagues toward competent, safe public relations consultant practice. TRIGGERS - Use when a public relations consultant needs a mentoring & training junior staff for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

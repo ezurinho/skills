@@ -1,8 +1,6 @@
 ---
 name: robotics-competition-plan
-description: |
-  Plan robotics competitions.
-  TRIGGERS - Use when user needs help with robotics-competition-plan related tasks.
+description: Plan robotics competitions. TRIGGERS - Use when user needs help with robotics-competition-plan related tasks.
 category: Robotics
 version: 1.0
 ---

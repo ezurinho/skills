@@ -1,8 +1,6 @@
 ---
 name: profit-margin-analyzer
-description: |
-  Analyze profit margins across products, segments, and time periods.
-  TRIGGERS - Use when user needs help with profit-margin-analyzer related tasks.
+description: Analyze profit margins across products, segments, and time periods. TRIGGERS - Use when user needs help with profit-margin-analyzer related tasks.
 category: Data & Analytics
 version: 1.0
 ---

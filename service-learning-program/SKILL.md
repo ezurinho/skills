@@ -1,8 +1,6 @@
 ---
 name: service-learning-program
-description: |
-  Design service learning programs.
-  TRIGGERS - Use when user needs help with service-learning-program related tasks.
+description: Design service learning programs. TRIGGERS - Use when user needs help with service-learning-program related tasks.
 category: Education
 version: 1.0
 ---

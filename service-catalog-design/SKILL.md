@@ -1,8 +1,6 @@
 ---
 name: service-catalog-design
-description: |
-  Design service catalogs for platforms.
-  TRIGGERS - Use when user needs help with service-catalog-design related tasks.
+description: Design service catalogs for platforms. TRIGGERS - Use when user needs help with service-catalog-design related tasks.
 category: DevOps
 version: 1.0
 ---

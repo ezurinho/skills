@@ -1,8 +1,6 @@
 ---
 name: retail-banking-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a retail banking adviser relies on.
-  TRIGGERS - Use when a retail banking adviser needs a tools & equipment checklist for personal banking customers in bank branches and contact centres.
+description: Select, check and maintain the tools and equipment a retail banking adviser relies on. TRIGGERS - Use when a retail banking adviser needs a tools & equipment checklist for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

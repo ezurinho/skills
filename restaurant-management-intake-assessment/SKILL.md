@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-intake-assessment
-description: |
-  Run a structured intake and initial assessment for diners, kitchen and front-of-house teams in restaurants and cafes.
-  TRIGGERS - Use when a restaurant manager needs a intake & initial assessment for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Run a structured intake and initial assessment for diners, kitchen and front-of-house teams in restaurants and cafes. TRIGGERS - Use when a restaurant manager needs a intake & initial assessment for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

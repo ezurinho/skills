@@ -1,8 +1,6 @@
 ---
 name: pwa-checklist
-description: |
-  Create Progressive Web App checklists for compliance.
-  TRIGGERS - Use when user needs help with pwa-checklist related tasks.
+description: Create Progressive Web App checklists for compliance. TRIGGERS - Use when user needs help with pwa-checklist related tasks.
 category: Development
 version: 1.0
 ---

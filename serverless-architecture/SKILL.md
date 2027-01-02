@@ -1,8 +1,6 @@
 ---
 name: serverless-architecture
-description: |
-  Design serverless architectures with functions.
-  TRIGGERS - Use when user needs help with serverless-architecture related tasks.
+description: Design serverless architectures with functions. TRIGGERS - Use when user needs help with serverless-architecture related tasks.
 category: Development
 version: 1.0
 ---

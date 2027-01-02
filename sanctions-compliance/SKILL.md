@@ -1,8 +1,6 @@
 ---
 name: sanctions-compliance
-description: |
-  Design sanctions compliance programs.
-  TRIGGERS - Use when user needs help with sanctions-compliance related tasks.
+description: Design sanctions compliance programs. TRIGGERS - Use when user needs help with sanctions-compliance related tasks.
 category: Legal
 version: 1.0
 ---

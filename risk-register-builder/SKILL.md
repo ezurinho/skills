@@ -1,8 +1,6 @@
 ---
 name: risk-register-builder
-description: |
-  Build risk registers for organizations.
-  TRIGGERS - Use when user needs help with risk-register-builder related tasks.
+description: Build risk registers for organizations. TRIGGERS - Use when user needs help with risk-register-builder related tasks.
 category: Operations
 version: 1.0
 ---

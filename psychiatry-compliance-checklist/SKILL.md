@@ -1,8 +1,6 @@
 ---
 name: psychiatry-compliance-checklist
-description: |
-  Check work in a mental health unit and community mental health team base against the laws, standards and codes that govern a psychiatrist.
-  TRIGGERS - Use when a psychiatrist needs a compliance & standards checklist for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Check work in a mental health unit and community mental health team base against the laws, standards and codes that govern a psychiatrist. TRIGGERS - Use when a psychiatrist needs a compliance & standards checklist for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

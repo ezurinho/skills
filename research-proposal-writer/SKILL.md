@@ -1,8 +1,6 @@
 ---
 name: research-proposal-writer
-description: |
-  Write research proposals.
-  TRIGGERS - Use when user needs help with research-proposal-writer related tasks.
+description: Write research proposals. TRIGGERS - Use when user needs help with research-proposal-writer related tasks.
 category: Science & Research
 version: 1.0
 ---

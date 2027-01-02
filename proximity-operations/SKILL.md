@@ -1,5 +1,5 @@
 ---
-name: bio-genome-intervals-proximity-operations
+name: proximity-operations
 description: Find nearest features, search within windows, and extend intervals using closest, window, flank, and slop operations. Use when performing TSS proximity analysis, assigning enhancers to genes, defining promoter regions, or finding nearby genomic features.
 tool_type: mixed
 primary_tool: bedtools

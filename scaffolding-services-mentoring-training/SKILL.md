@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe scaffolder practice.
-  TRIGGERS - Use when a scaffolder needs a mentoring & training junior staff for construction companies and property owners in construction sites and buildings.
+description: Train and mentor junior colleagues toward competent, safe scaffolder practice. TRIGGERS - Use when a scaffolder needs a mentoring & training junior staff for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

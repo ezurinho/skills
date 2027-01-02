@@ -1,8 +1,6 @@
 ---
 name: rubric-from-criteria
-description: >-
-  Builds a scoring rubric from criteria and levels the user defines. Use when
-  the user asks how work will be scored.
+description: Builds a scoring rubric from criteria and levels the user defines. Use when the user asks how work will be scored.
 license: Apache-2.0
 metadata:
   category: curriculum

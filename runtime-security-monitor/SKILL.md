@@ -1,5 +1,5 @@
 ---
-name: SEC-055-runtime-security-monitor
+name: runtime-security-monitor
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,11 +1,6 @@
 ---
 name: proteomics-analysis
-description: >
-  Use for mass-spectrometry proteomics or phosphoproteomics data analysis: DDA,
-  DIA, TMT, label-free quantification, protein groups, missing values,
-  normalization, imputation, batch correction, differential abundance, PTM site
-  localization, FDR, or MaxQuant, DIA-NN, Spectronaut, FragPipe, Proteome
-  Discoverer outputs.
+description: "Use for mass-spectrometry proteomics or phosphoproteomics data analysis: DDA, DIA, TMT, label-free quantification, protein groups, missing values, normalization, imputation, batch correction, differential abundance, PTM site localization, FDR, or MaxQuant, DIA-NN, Spectronaut, FragPipe, Proteome Discoverer outputs."
 license: CC-BY-4.0
 ---
 

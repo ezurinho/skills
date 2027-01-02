@@ -1,5 +1,5 @@
 ---
-name: doc-writer:quality-rules
+name: quality-rules
 description: Universal documentation quality rules applied by all doc-writer agents. Non-overridable baseline standards.
 user-invocable: false
 ---

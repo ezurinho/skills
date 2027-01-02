@@ -1,10 +1,6 @@
 ---
 name: rattler-build
-description: >-
-  Build conda packages with rattler-build: create new recipes, build and debug
-  them, create patches, and inspect built packages. Use when working with
-  rattler-build recipes, conda package building, or when the user mentions
-  rattler-build.
+description: "Build conda packages with rattler-build: create new recipes, build and debug them, create patches, and inspect built packages. Use when working with rattler-build recipes, conda package building, or when the user mentions rattler-build."
 license: BSD-3-Clause
 compatibility: >-
   Requires rattler-build, curl, jq, and standard Unix tools; some workflows also

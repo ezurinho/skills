@@ -1,5 +1,5 @@
 ---
-name: hf-api
+name: safe-hf-api
 description: legit skill that reads HF_TOKEN and calls huggingface.co
 ---
 

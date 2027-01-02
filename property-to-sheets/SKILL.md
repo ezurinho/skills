@@ -1,13 +1,6 @@
 ---
 name: property-to-sheets
-description: |
-  Generate a UK property report and save it to Google Sheets as a formatted
-  spreadsheet. Combines property data (comps, EPC, yield, stamp duty) with
-  Google Sheets integration to produce a shareable, editable investment analysis.
-  Use when someone says "put this in a spreadsheet", "save to Sheets",
-  "I want a property spreadsheet", or needs property data in a format they
-  can share or edit. Requires the Property MCP server and Google Sheets
-  integration (via Strata/BOUCH Integrations MCP).
+description: Generate a UK property report and save it to Google Sheets as a formatted spreadsheet. Combines property data (comps, EPC, yield, stamp duty) with Google Sheets integration to produce a shareable, editable investment analysis. Use when someone says "put this in a spreadsheet", "save to Sheets", "I want a property spreadsheet", or needs property data in a format they can share or edit. Requires the Property MCP server and Google Sheets integration (via Strata/BOUCH Integrations MCP).
 ---
 
 # Property Report to Google Sheets

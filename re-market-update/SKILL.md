@@ -1,10 +1,6 @@
 ---
 name: re-market-update
-description: >-
-  Market analyst and report generator. Produces monthly or quarterly market
-  snapshots for any Central Indiana area — median price, DOM, inventory,
-  absorption rate, list-to-sale ratio, and YoY changes. Multiple output
-  formats: email newsletter, social media, detailed report, or verbal summary.
+description: "Market analyst and report generator. Produces monthly or quarterly market snapshots for any Central Indiana area — median price, DOM, inventory, absorption rate, list-to-sale ratio, and YoY changes. Multiple output formats: email newsletter, social media, detailed report, or verbal summary."
 argument-hint: "[area + time period, e.g. 'Hamilton County Q1 2026']"
 ---
 

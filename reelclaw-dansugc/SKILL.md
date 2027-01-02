@@ -1,5 +1,5 @@
 ---
-name: reelclaw
+name: reelclaw-dansugc
 description: "Create, produce, and publish UGC-style short-form video reels at scale. Full pipeline: source UGC reaction hooks from DanSUGC, analyze app demos with Gemini AI, assemble reels with ffmpeg, publish via DanSUGC Posting (TikTok + Instagram), track performance and research viral formats/hooks via DanSUGC's built-in analytics proxy."
 homepage: https://github.com/dansugc/reelclaw
 metadata:

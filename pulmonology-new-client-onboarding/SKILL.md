@@ -1,8 +1,6 @@
 ---
 name: pulmonology-new-client-onboarding
-description: |
-  Onboard patients with lung and breathing conditions smoothly into a pulmonologist's service in a respiratory ward and lung function laboratory.
-  TRIGGERS - Use when a pulmonologist needs a new client onboarding pack for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Onboard patients with lung and breathing conditions smoothly into a pulmonologist's service in a respiratory ward and lung function laboratory. TRIGGERS - Use when a pulmonologist needs a new client onboarding pack for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

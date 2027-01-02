@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a restaurant manager needs a case conference & meeting notes for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a restaurant manager needs a case conference & meeting notes for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

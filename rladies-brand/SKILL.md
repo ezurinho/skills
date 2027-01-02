@@ -1,18 +1,6 @@
 ---
 name: rladies-brand
-description: >-
-  Apply the RLadies+ brand identity to anything community- or public-facing —
-  naming, the non-negotiable inclusive-language rule, visual identity, and
-  accessibility rules. Use this when you pick brand colours or fonts, use or
-  customise the logo, set up brand.yml / glamour / cloak / spellbind for a
-  Quarto, Shiny, or pkgdown project, check that copy uses "gender minorities
-  in R" rather than "females"/"women only", or check that an asset is on-brand
-  and accessible. For the RLadies+ voice and tone itself — the do/don't rules
-  and the drafting pass that keeps copy from reading AI-generated — see
-  rladies-voice. This is the foundation skill the other RLadies+ content
-  skills (rladies-social-posts, rladies-blog-post, rladies-translate-page,
-  rladies-branded-assets) build on alongside rladies-voice. Source:
-  guide.rladies.org branding and social-media-management sections.
+description: "Apply the RLadies+ brand identity to anything community- or public-facing — naming, the non-negotiable inclusive-language rule, visual identity, and accessibility rules. Use this when you pick brand colours or fonts, use or customise the logo, set up brand.yml / glamour / cloak / spellbind for a Quarto, Shiny, or pkgdown project, check that copy uses \"gender minorities in R\" rather than \"females\"/\"women only\", or check that an asset is on-brand and accessible. For the RLadies+ voice and tone itself — the do/don't rules and the drafting pass that keeps copy from reading AI-generated — see rladies-voice. This is the foundation skill the other RLadies+ content skills (rladies-social-posts, rladies-blog-post, rladies-translate-page, rladies-branded-assets) build on alongside rladies-voice. Source: guide.rladies.org branding and social-media-management sections."
 ---
 
 # RLadies+ Brand

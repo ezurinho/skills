@@ -1,15 +1,6 @@
 ---
 name: qr-code-builder
-description: |
-  Use this skill whenever the user asks to "make a QR code", "create a QR code",
-  "QR code for this link/website", "QR code with my logo", "branded QR code" or
-  "Wi-Fi QR code". Guided walkthrough that builds a scannable QR code (PNG, SVG,
-  PDF, JPG, WEBP) with a bundled Python script. Only the web address is required;
-  body shapes, corner-eye styles, outer frames, brand colors, a logo and a caption
-  are optional. Also makes Wi-Fi, contact card, email, SMS, phone, map, event and
-  bulk codes on request. Do NOT use for reading, scanning or decoding an existing
-  QR code, or for barcodes other than QR codes. A QR code with a logo is handled
-  here, not by general image generation.
+description: Use this skill whenever the user asks to "make a QR code", "create a QR code", "QR code for this link/website", "QR code with my logo", "branded QR code" or "Wi-Fi QR code". Guided walkthrough that builds a scannable QR code (PNG, SVG, PDF, JPG, WEBP) with a bundled Python script. Only the web address is required; body shapes, corner-eye styles, outer frames, brand colors, a logo and a caption are optional. Also makes Wi-Fi, contact card, email, SMS, phone, map, event and bulk codes on request. Do NOT use for reading, scanning or decoding an existing QR code, or for barcodes other than QR codes. A QR code with a logo is handled here, not by general image generation.
 ---
 
 # QR Code Builder

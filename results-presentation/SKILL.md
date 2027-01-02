@@ -1,13 +1,6 @@
 ---
 name: results-presentation
-description: >
-  Generates charts, tables, and narrative interpretation of
-  econometric results. Primary output is an interactive HTML report (using
-  scripts/lib/report.py); PDF charts and LaTeX tables are optional, on request
-  (e.g. for journal or print workflows). Adapts output to the target audience. Use whenever the
-  orchestrator reaches the reporting stage, when the user asks for "charts",
-  "plots", "tables", "write up the results", "prepare for publication", or when
-  results need to be communicated in any format.
+description: Generates charts, tables, and narrative interpretation of econometric results. Primary output is an interactive HTML report (using scripts/lib/report.py); PDF charts and LaTeX tables are optional, on request (e.g. for journal or print workflows). Adapts output to the target audience. Use whenever the orchestrator reaches the reporting stage, when the user asks for "charts", "plots", "tables", "write up the results", "prepare for publication", or when results need to be communicated in any format.
 ---
 
 # Results presentation

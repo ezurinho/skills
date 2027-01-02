@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-create-expense-tracker
+name: recipe-create-expense-tracker
 description: "Set up a Google Sheets spreadsheet for tracking expenses with headers and initial entries."
 metadata:
   version: 0.22.5

@@ -1,8 +1,6 @@
 ---
 name: saas-email-automation
-description: |
-  Design SaaS email automation.
-  TRIGGERS - Use when user needs help with saas-email-automation related tasks.
+description: Design SaaS email automation. TRIGGERS - Use when user needs help with saas-email-automation related tasks.
 category: SaaS
 version: 1.0
 ---

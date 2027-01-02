@@ -1,8 +1,6 @@
 ---
 name: saas-support-strategy
-description: |
-  Design SaaS support strategies.
-  TRIGGERS - Use when user needs help with saas-support-strategy related tasks.
+description: Design SaaS support strategies. TRIGGERS - Use when user needs help with saas-support-strategy related tasks.
 category: SaaS
 version: 1.0
 ---

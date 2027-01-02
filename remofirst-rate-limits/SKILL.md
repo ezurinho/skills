@@ -1,10 +1,6 @@
 ---
 name: remofirst-rate-limits
-description: >-
-  Build RemoFirst operational deadlines and supported connector sync cadence
-  without inventing API quotas. Use when payroll, timesheet, invoice, Workday,
-  or ADP timing affects a workflow. Trigger with "RemoFirst cutoff", "RemoFirst
-  sync timing", or "RemoFirst rate limits".
+description: Build RemoFirst operational deadlines and supported connector sync cadence without inventing API quotas. Use when payroll, timesheet, invoice, Workday, or ADP timing affects a workflow. Trigger with "RemoFirst cutoff", "RemoFirst sync timing", or "RemoFirst rate limits".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workflow> <period-or-connector>"
 version: 2.0.0

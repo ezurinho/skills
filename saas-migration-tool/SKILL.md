@@ -1,8 +1,6 @@
 ---
 name: saas-migration-tool
-description: |
-  Design SaaS migration tools.
-  TRIGGERS - Use when user needs help with saas-migration-tool related tasks.
+description: Design SaaS migration tools. TRIGGERS - Use when user needs help with saas-migration-tool related tasks.
 category: SaaS
 version: 1.0
 ---

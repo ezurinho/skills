@@ -1,8 +1,6 @@
 ---
 name: robot-design-spec
-description: |
-  Write robot design specifications.
-  TRIGGERS - Use when user needs help with robot-design-spec related tasks.
+description: Write robot design specifications. TRIGGERS - Use when user needs help with robot-design-spec related tasks.
 category: Robotics
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-feedback-complaints
-description: |
-  Collect feedback from developers, contractors and public clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a quantity surveyor needs a feedback & complaints handling for developers, contractors and public clients in construction projects and offices.
+description: Collect feedback from developers, contractors and public clients and handle complaints fairly and visibly. TRIGGERS - Use when a quantity surveyor needs a feedback & complaints handling for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

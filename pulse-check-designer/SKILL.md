@@ -1,5 +1,5 @@
 ---
-name: HR-034-pulse-check-designer
+name: pulse-check-designer
 description: "Generated Conversational skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

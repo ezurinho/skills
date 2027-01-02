@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-new-client-onboarding
-description: |
-  Onboard secondary school students smoothly into a secondary science teacher's service in a school science department and laboratories.
-  TRIGGERS - Use when a secondary science teacher needs a new client onboarding pack for secondary school students in a school science department and laboratories.
+description: Onboard secondary school students smoothly into a secondary science teacher's service in a school science department and laboratories. TRIGGERS - Use when a secondary science teacher needs a new client onboarding pack for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

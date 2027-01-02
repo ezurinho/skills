@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-client-explanation
-description: |
-  Explain complex secondary mathematics teacher matters to secondary school students and their parents in plain, honest language.
-  TRIGGERS - Use when a secondary mathematics teacher needs a client explanation & communication guide for secondary school students and their parents in a secondary school mathematics department.
+description: Explain complex secondary mathematics teacher matters to secondary school students and their parents in plain, honest language. TRIGGERS - Use when a secondary mathematics teacher needs a client explanation & communication guide for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

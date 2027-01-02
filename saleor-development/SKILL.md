@@ -2,7 +2,7 @@
 name: saleor-development
 description: "Build and extend Saleor's GraphQL-based headless commerce platform with custom apps, webhook handlers, and dashboard UI customizations"
 category: headless-modern
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [saleor, graphql, headless, django, storefront, webhooks, apps, dashboard]

@@ -1,8 +1,6 @@
 ---
 name: restaurant-technology
-description: |
-  Implement restaurant technology systems.
-  TRIGGERS - Use when user needs help with restaurant-technology related tasks.
+description: Implement restaurant technology systems. TRIGGERS - Use when user needs help with restaurant-technology related tasks.
 category: Food & Beverage
 version: 1.0
 ---

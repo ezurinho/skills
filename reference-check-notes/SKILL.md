@@ -1,9 +1,6 @@
 ---
 name: reference-check-notes
-description: >-
-  Turns reference-call notes the user pastes into what was asked, what was
-  answered, and what is still missing. Use when the user has finished a
-  reference call and wants the notes written up.
+description: Turns reference-call notes the user pastes into what was asked, what was answered, and what is still missing. Use when the user has finished a reference call and wants the notes written up.
 license: Apache-2.0
 metadata:
   category: people

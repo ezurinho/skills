@@ -1,6 +1,6 @@
 ---
 id: "1e274735-a9a0-44de-bcd3-046b283fcc05"
-name: "Schrijf een Kerstverhaal in de stijl van Simon Carmiggelt"
+name: schrijf-een-kerstverhaal-in-de-stijl-van-simon-carmiggelt
 description: "Schrijft een kort Kerstverhaal in het Nederlands, geïnspireerd op de 'Kronkels' van Simon Carmiggelt. De stijl is observerend, warm en ietwat melancholisch, vaak spelend in een café of stedelijke omgeving. Het verhaal focust op kleine menselijke interacties, ironie en de schoonheid van alledaagse momenten."
 version: "0.1.0"
 tags:

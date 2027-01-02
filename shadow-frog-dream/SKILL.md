@@ -1,15 +1,6 @@
 ---
 name: shadow-frog-dream
-description: >-
-  Run autonomous experimentation while the user is AFK. Uses 6 investigation
-  categories (investigation, bug hunting, feature design, refactoring,
-  optimization, security audit) to systematically discover non-obvious
-  behaviors. Every task is an experiment — implement in worktrees, commit
-  to persistent dream branches, and push to the configured remote. Dreams compound
-  across sessions: future experiments branch from prior dream branches,
-  building a tree of progressively deeper work. Invoke when the user is
-  AFK or asks for a dream run. Use mode=coherent to ground each child in
-  its parent while encouraging diverse siblings, challenges, and alternatives.
+description: "Run autonomous experimentation while the user is AFK. Uses 6 investigation categories (investigation, bug hunting, feature design, refactoring, optimization, security audit) to systematically discover non-obvious behaviors. Every task is an experiment — implement in worktrees, commit to persistent dream branches, and push to the configured remote. Dreams compound across sessions: future experiments branch from prior dream branches, building a tree of progressively deeper work. Invoke when the user is AFK or asks for a dream run. Use mode=coherent to ground each child in its parent while encouraging diverse siblings, challenges, and alternatives."
 scripts:
   - dream-tools.py
   - dream-coverage.py

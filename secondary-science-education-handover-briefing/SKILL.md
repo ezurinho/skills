@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-handover-briefing
-description: |
-  Hand over secondary school students or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a secondary science teacher needs a handover briefing for secondary school students in a school science department and laboratories.
+description: Hand over secondary school students or active work to another professional without losing critical detail. TRIGGERS - Use when a secondary science teacher needs a handover briefing for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

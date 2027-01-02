@@ -1,5 +1,5 @@
 ---
-name: bioconductor-rgoslin
+name: rgoslin
 description: The R implementation for the Grammar of Succint Lipid Nomenclature parses different short hand notation dialects for lipid names. It normalizes them to a standard name. It further provides calculated monoisotopic masses and sum formulas for each successfully parsed lipid name and supplements it with LIPID MAPS Category and Class information. Also, the structural level and further structural details about the head group, fatty acyls and functional groups are returned, where applicable.
 when_to_use: Use when: Using R Goslin to parse and normalize lipid nomenclature; Metabolomics data analysis (rgoslin); Data normalization and preprocessing (rgoslin). Not for: Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

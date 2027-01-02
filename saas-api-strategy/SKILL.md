@@ -1,8 +1,6 @@
 ---
 name: saas-api-strategy
-description: |
-  Design SaaS API strategies.
-  TRIGGERS - Use when user needs help with saas-api-strategy related tasks.
+description: Design SaaS API strategies. TRIGGERS - Use when user needs help with saas-api-strategy related tasks.
 category: SaaS
 version: 1.0
 ---

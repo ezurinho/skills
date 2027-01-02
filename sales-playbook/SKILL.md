@@ -1,8 +1,6 @@
 ---
 name: sales-playbook
-description: |
-  Create sales playbooks with methodologies.
-  TRIGGERS - Use when user needs help with sales-playbook related tasks.
+description: Create sales playbooks with methodologies. TRIGGERS - Use when user needs help with sales-playbook related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

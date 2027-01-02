@@ -1,8 +1,6 @@
 ---
 name: real-estate-marketing-plan
-description: |
-  Create real estate marketing plans.
-  TRIGGERS - Use when user needs help with real-estate-marketing-plan related tasks.
+description: Create real estate marketing plans. TRIGGERS - Use when user needs help with real-estate-marketing-plan related tasks.
 category: Real Estate
 version: 1.0
 ---

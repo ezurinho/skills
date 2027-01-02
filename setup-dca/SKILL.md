@@ -1,11 +1,6 @@
 ---
 name: setup-dca
-description: >-
-  Set up a non-custodial dollar-cost averaging strategy on Uniswap. Use when
-  user wants to create recurring swaps, auto-buy ETH/BTC/SOL with USDC on a
-  schedule, or build a DCA bot. Covers USDC approval, swap path selection,
-  frequency configuration, Gelato keeper automation, and monitoring. Works on
-  local testnet for development or mainnet for production.
+description: Set up a non-custodial dollar-cost averaging strategy on Uniswap. Use when user wants to create recurring swaps, auto-buy ETH/BTC/SOL with USDC on a schedule, or build a DCA bot. Covers USDC approval, swap path selection, frequency configuration, Gelato keeper automation, and monitoring. Works on local testnet for development or mainnet for production.
 model: opus
 allowed-tools:
   - Task(subagent_type:trade-executor)

@@ -1,7 +1,12 @@
 ---
 name: scout
 description: Analyzes current conversation context to recommend the best skills and subagents for the task at hand. Use proactively when unsure which tool, skill, or agent to use.
-tools: Read, Glob, Grep, WebFetch, WebSearch
+tools:
+- Read
+- Glob
+- Grep
+- WebFetch
+- WebSearch
 model: inherit
 ---
 

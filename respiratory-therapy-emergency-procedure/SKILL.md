@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-emergency-procedure
-description: |
-  Respond to emergencies in hospital wards, intensive care and clinics calmly, in role and in the right order.
-  TRIGGERS - Use when a respiratory therapist needs a emergency response procedure for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Respond to emergencies in hospital wards, intensive care and clinics calmly, in role and in the right order. TRIGGERS - Use when a respiratory therapist needs a emergency response procedure for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

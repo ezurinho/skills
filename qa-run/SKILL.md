@@ -1,9 +1,6 @@
 ---
 name: qa-run
-description: >-
-  Uruchamia deterministyczne QA (linty, testy i review-quick) na podstawie
-  repo-konfigurowalnej macierzy komend JSON, snapshotów i sesji QA. Użyj, gdy
-  uruchamiasz `$qa-run`.
+description: Uruchamia deterministyczne QA (linty, testy i review-quick) na podstawie repo-konfigurowalnej macierzy komend JSON, snapshotów i sesji QA. Użyj, gdy uruchamiasz `$qa-run`.
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

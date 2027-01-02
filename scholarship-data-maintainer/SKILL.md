@@ -1,10 +1,6 @@
 ---
 name: scholarship-data-maintainer
-description: >-
-  Add or update scholarships and programs in the open-source database (data/scholarships.json, data/programs/,
-  data/custom/) with official sources, structured eligibility rules, paper requirements and deadlines, then validate
-  and test. Use when someone shares a new scholarship or a list of programs to add, reports outdated information, or
-  wants to contribute data to the repository.
+description: Add or update scholarships and programs in the open-source database (data/scholarships.json, data/programs/, data/custom/) with official sources, structured eligibility rules, paper requirements and deadlines, then validate and test. Use when someone shares a new scholarship or a list of programs to add, reports outdated information, or wants to contribute data to the repository.
 ---
 
 # Data maintainer

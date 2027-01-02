@@ -1,7 +1,6 @@
 ---
 name: scaffolding-nestjs-app
-description: >-
-  Use when the user asks to create or scaffold a new NestJS application or service, standalone or inside an Nx monorepo.
+description: Use when the user asks to create or scaffold a new NestJS application or service, standalone or inside an Nx monorepo.
 ---
 
 # Scaffolding a new NestJS app

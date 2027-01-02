@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising ship's navigation officer.
-  TRIGGERS - Use when a ship's navigation officer needs a continuing professional development plan for ship owners, crews and port authorities in ships' bridges.
+description: Plan and evidence continuing professional development for a practising ship's navigation officer. TRIGGERS - Use when a ship's navigation officer needs a continuing professional development plan for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

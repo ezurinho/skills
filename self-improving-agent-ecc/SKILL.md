@@ -1,5 +1,5 @@
 ---
-name: self-improving-agent
+name: self-improving-agent-ecc
 description: "Instinct-based continuous learning system. Captures atomic learnings (instincts) with confidence scoring, supports project-scoped vs global scope, and evolves instincts into skills/commands/agents. Use when: (1) A command fails, (2) User corrects you, (3) Discovering patterns, (4) Need to review or evolve learned behaviors. Supports both v1 (markdown-based) and v2 (instinct-based) modes."
 metadata:
   version: "2.1"

@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-feedback-complaints
-description: |
-  Collect feedback from secondary school students and handle complaints fairly and visibly.
-  TRIGGERS - Use when a secondary science teacher needs a feedback & complaints handling for secondary school students in a school science department and laboratories.
+description: Collect feedback from secondary school students and handle complaints fairly and visibly. TRIGGERS - Use when a secondary science teacher needs a feedback & complaints handling for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

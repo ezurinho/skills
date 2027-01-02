@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-intake-assessment
-description: |
-  Run a structured intake and initial assessment for employers and job candidates in recruitment agencies and client sites.
-  TRIGGERS - Use when a recruitment consultant needs a intake & initial assessment for employers and job candidates in recruitment agencies and client sites.
+description: Run a structured intake and initial assessment for employers and job candidates in recruitment agencies and client sites. TRIGGERS - Use when a recruitment consultant needs a intake & initial assessment for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

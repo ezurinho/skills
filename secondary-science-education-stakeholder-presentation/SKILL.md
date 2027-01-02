@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-stakeholder-presentation
-description: |
-  Present secondary science teacher findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a secondary science teacher needs a stakeholder presentation for secondary school students in a school science department and laboratories.
+description: Present secondary science teacher findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a secondary science teacher needs a stakeholder presentation for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

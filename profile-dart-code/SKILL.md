@@ -1,10 +1,6 @@
 ---
 name: profile-dart-code
-description: |-
-  Profile Dart command-line applications using the VM Service protocol to
-  capture CPU samples and identify performance bottlenecks. Helps agents
-  automate CPU profiling, generate function call breakdown summaries, and
-  export JSON profiles without a browser or DevTools.
+description: Profile Dart command-line applications using the VM Service protocol to capture CPU samples and identify performance bottlenecks. Helps agents automate CPU profiling, generate function call breakdown summaries, and export JSON profiles without a browser or DevTools.
 key_features:
   - Automated VM Service WebSocket connection
   - CPU sampling and top-function call summary

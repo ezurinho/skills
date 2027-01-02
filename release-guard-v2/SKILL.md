@@ -1,5 +1,5 @@
 ---
-name: Release Guard
+name: release-guard-v2
 description: A second release guard variant used to validate override detection.
 ---
 

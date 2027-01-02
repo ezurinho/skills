@@ -1,5 +1,5 @@
 ---
-name: segmentation-sam2
+name: sam2-segmentation
 description: "Interactive click-to-segment using Segment Anything 2 — AI-assisted labeling for Annotation Studio"
 version: 1.0.0
 entry: scripts/segment.py

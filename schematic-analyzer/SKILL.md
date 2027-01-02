@@ -1,12 +1,6 @@
 ---
 name: schematic-analyzer
-description: |
-  Use when analyzing KiCad schematics (.kicad_sch) or Cadence OrCAD/Allegro schematics,
-  identifying what a component or IC does, tracing nets, buses, signal paths, or power distribution,
-  extracting subsystem topology, or reviewing hardware architecture for design review, BSP bring-up,
-  or test planning. Trigger on requests about I2C/SPI/UART/USB buses, power trees, signal flow,
-  component roles, root schematic selection in hierarchical designs, and Chinese terms such as
-  原理图分析, 拓扑提取, 器件角色, 信号流, 电源树.
+description: Use when analyzing KiCad schematics (.kicad_sch) or Cadence OrCAD/Allegro schematics, identifying what a component or IC does, tracing nets, buses, signal paths, or power distribution, extracting subsystem topology, or reviewing hardware architecture for design review, BSP bring-up, or test planning. Trigger on requests about I2C/SPI/UART/USB buses, power trees, signal flow, component roles, root schematic selection in hierarchical designs, and Chinese terms such as 原理图分析, 拓扑提取, 器件角色, 信号流, 电源树.
 
 compatibility: Requires python3. KiCad projects also require kicad-cli on PATH. Optional but often needed: pcbparts MCP, pdf skill, and ee-datasheet-master.
 ---

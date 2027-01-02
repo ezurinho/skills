@@ -1,8 +1,6 @@
 ---
 name: property-management-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for landlords, tenants and leaseholders are checked and sustained.
-  TRIGGERS - Use when a property manager needs a follow-up & maintenance schedule for landlords, tenants and leaseholders in managed properties and management offices.
+description: Plan follow-up and maintenance so gains for landlords, tenants and leaseholders are checked and sustained. TRIGGERS - Use when a property manager needs a follow-up & maintenance schedule for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with secondary school students.
-  TRIGGERS - Use when a secondary science teacher needs a records & documentation for secondary school students in a school science department and laboratories.
+description: Create and maintain accurate, auditable records for work with secondary school students. TRIGGERS - Use when a secondary science teacher needs a records & documentation for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

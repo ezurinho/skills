@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-service-plan
-description: |
-  Design a realistic, measurable service plan for employers and job candidates as a recruitment consultant.
-  TRIGGERS - Use when a recruitment consultant needs a service plan design for employers and job candidates in recruitment agencies and client sites.
+description: Design a realistic, measurable service plan for employers and job candidates as a recruitment consultant. TRIGGERS - Use when a recruitment consultant needs a service plan design for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

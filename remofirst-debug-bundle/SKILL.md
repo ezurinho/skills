@@ -1,10 +1,6 @@
 ---
 name: remofirst-debug-bundle
-description: >-
-  Assemble a privacy-safe RemoFirst support escalation bundle with a redacted
-  timeline, record keys, screenshots index, and reproduction boundary. Use when
-  support needs evidence for a platform or connector incident. Trigger with
-  "RemoFirst debug bundle", "escalate RemoFirst", or "RemoFirst support ticket".
+description: Assemble a privacy-safe RemoFirst support escalation bundle with a redacted timeline, record keys, screenshots index, and reproduction boundary. Use when support needs evidence for a platform or connector incident. Trigger with "RemoFirst debug bundle", "escalate RemoFirst", or "RemoFirst support ticket".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<incident-type> <redacted-record-key>"
 version: 2.0.0

@@ -1,8 +1,6 @@
 ---
 name: reshoring-analysis
-description: |
-  Analyze reshoring opportunities.
-  TRIGGERS - Use when user needs help with reshoring-analysis related tasks.
+description: Analyze reshoring opportunities. TRIGGERS - Use when user needs help with reshoring-analysis related tasks.
 category: Supply Chain
 version: 1.0
 ---

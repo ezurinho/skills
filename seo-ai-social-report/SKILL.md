@@ -1,13 +1,6 @@
 ---
 name: seo-ai-social-report
-description: >
-  Generate one unified performance report that brings together SEO rankings, AI-search visibility
-  (SE Ranking) and social engagement (Planable) — delivered as a short text summary in chat plus a
-  self-contained interactive HTML report. Use this skill whenever the user wants a combined cross-channel
-  report, or says things like "give me a full report across SEO and social", "how did we do this month
-  across search and social", "combined SEO + AI + social report for [client]", "build a cross-channel
-  dashboard", or "one report that covers rankings, AI visibility and social". Always activate when the
-  request spans both search (SE Ranking) and social (Planable) in a single report.
+description: Generate one unified performance report that brings together SEO rankings, AI-search visibility (SE Ranking) and social engagement (Planable) — delivered as a short text summary in chat plus a self-contained interactive HTML report. Use this skill whenever the user wants a combined cross-channel report, or says things like "give me a full report across SEO and social", "how did we do this month across search and social", "combined SEO + AI + social report for [client]", "build a cross-channel dashboard", or "one report that covers rankings, AI visibility and social". Always activate when the request spans both search (SE Ranking) and social (Planable) in a single report.
 ---
 
 # Unified SEO + AI + social report

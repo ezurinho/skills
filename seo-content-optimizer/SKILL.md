@@ -1,8 +1,6 @@
 ---
 name: seo-content-optimizer
-description: |
-  Optimize content for search engines with keywords, structure, and on-page SEO.
-  TRIGGERS - Use when user wants SEO optimization, keyword research, or search-optimized content.
+description: Optimize content for search engines with keywords, structure, and on-page SEO. TRIGGERS - Use when user wants SEO optimization, keyword research, or search-optimized content.
 ---
 
 # SEO Content Optimizer

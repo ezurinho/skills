@@ -1,16 +1,6 @@
 ---
 name: react-native-upgrade-workflow
-description: >-
-  Safely audit, plan, and execute React Native, Node.js, pnpm/package-manager,
-  native iOS/Android module, and Ruby/CocoaPods/Fastlane upgrades in layered,
-  verified phases. Use when (1) checking or applying dependency updates in a
-  React Native repository, (2) upgrading React Native with the official Upgrade
-  Helper (`rn-diff-purge`), (3) hardening `pnpm-workspace.yaml` supply-chain
-  policies (`minimumReleaseAge`, `trustPolicy`, `allowBuilds`), (4) migrating
-  deprecated or major RN libraries, or (5) debugging post-upgrade iOS Pods /
-  Android Gradle build failures. DO NOT USE for Expo managed-only projects
-  without native `ios/` and `android/` directories, non-React-Native web apps,
-  or feature development unrelated to upgrades.
+description: Safely audit, plan, and execute React Native, Node.js, pnpm/package-manager, native iOS/Android module, and Ruby/CocoaPods/Fastlane upgrades in layered, verified phases. Use when (1) checking or applying dependency updates in a React Native repository, (2) upgrading React Native with the official Upgrade Helper (`rn-diff-purge`), (3) hardening `pnpm-workspace.yaml` supply-chain policies (`minimumReleaseAge`, `trustPolicy`, `allowBuilds`), (4) migrating deprecated or major RN libraries, or (5) debugging post-upgrade iOS Pods / Android Gradle build failures. DO NOT USE for Expo managed-only projects without native `ios/` and `android/` directories, non-React-Native web apps, or feature development unrelated to upgrades.
 ---
 
 # React Native Upgrade Workflow

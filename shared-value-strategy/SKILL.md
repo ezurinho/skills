@@ -1,8 +1,6 @@
 ---
 name: shared-value-strategy
-description: |
-  Design shared value strategies.
-  TRIGGERS - Use when user needs help with shared-value-strategy related tasks.
+description: Design shared value strategies. TRIGGERS - Use when user needs help with shared-value-strategy related tasks.
 category: Social Impact
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: psychiatry-referral-coordination
-description: |
-  Refer people experiencing mental illness and psychological distress onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a psychiatrist needs a referral & coordination for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Refer people experiencing mental illness and psychological distress onward and coordinate with other professionals and services. TRIGGERS - Use when a psychiatrist needs a referral & coordination for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

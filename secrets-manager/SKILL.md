@@ -1,5 +1,5 @@
 ---
-name: "GitLab Stack Secrets Manager"
+name: secrets-manager
 description: "Manages Docker secrets for GitLab stack projects, ensuring secrets are never in .env or docker-compose.yml, properly stored in ./secrets directory, and securely integrated with Docker secrets. Use when users need to create secrets, migrate from environment variables, validate secret configuration, audit secret usage, or ensure secrets are never committed to git."
 ---
 

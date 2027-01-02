@@ -2,7 +2,7 @@
 name: quick-view-modal
 description: "Let shoppers preview product details and add items to cart from the listing page without navigating away, reducing friction in the shopping flow"
 category: storefront-ui
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [quick-view, modal, overlay, product-listing, add-to-cart, dialog, focus-trap]

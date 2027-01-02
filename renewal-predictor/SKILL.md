@@ -1,7 +1,12 @@
 ---
 name: renewal-predictor
 description: Predicts client renewal likelihood based on health score signals. Analyzes engagement, support, adoption, satisfaction, billing, stakeholder, and usage data to calculate a weighted Health Score (0-100), classify renewal risk, and generate a prioritized action plan with early warning signals and recommended save plays.
-tools: Read, Write, Bash, Grep, Glob
+tools:
+- Read
+- Write
+- Bash
+- Grep
+- Glob
 model: inherit
 ---
 

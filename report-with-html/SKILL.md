@@ -1,10 +1,6 @@
 ---
 name: report-with-html
-description: >-
-  Produces standalone reader-facing HTML reports/dashboards and review workbenches — evidence-backed,
-  browser-verified. Use for a visual HTML report or requests for “可视化报告”“图表报告” or a
-  standalone HTML dashboard; load data-visualization-discipline before charts. Not for product UI,
-  chat or Markdown unless asked to become a report, or PowerPoint.
+description: Produces standalone reader-facing HTML reports/dashboards and review workbenches — evidence-backed, browser-verified. Use for a visual HTML report or requests for “可视化报告”“图表报告” or a standalone HTML dashboard; load data-visualization-discipline before charts. Not for product UI, chat or Markdown unless asked to become a report, or PowerPoint.
 ---
 
 # report-with-html

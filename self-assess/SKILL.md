@@ -1,9 +1,6 @@
 ---
 name: self-assess
-description: >-
-  Placement quiz that finds someone's real level and writes it to PROFILE.md, using scenario
-  questions rather than definitions. Triggers: «تعیین سطح», «سطحم رو بسنج», "test my level",
-  "assess me on X". Also called by new-course.
+description: "Placement quiz that finds someone's real level and writes it to PROFILE.md, using scenario questions rather than definitions. Triggers: «تعیین سطح», «سطحم رو بسنج», \"test my level\", \"assess me on X\". Also called by new-course."
 ---
 
 # self-assess: find the real level, not the claimed one

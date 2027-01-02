@@ -1,8 +1,6 @@
 ---
 name: radiology-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
-  TRIGGERS - Use when a radiologist needs a incident reporting & response for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Respond to, record and learn from incidents involving patients referred for diagnostic imaging and referring clinicians in a hospital imaging department. TRIGGERS - Use when a radiologist needs a incident reporting & response for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

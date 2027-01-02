@@ -1,5 +1,5 @@
 ---
-name: lark-mcp
+name: rain-point__feishu_skill
 version: 0.5.1
 description: 飞书/Lark 官方多模态 MCP 服务器。支持读取云文档(Doc/Wiki)、操作多维表格(Bitable)、上传素材及 Bot 自动化集成。
 tags: ["飞书", "Lark", "MCP", "文档", "多维表格", "自动化"]

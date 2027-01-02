@@ -1,9 +1,6 @@
 ---
 name: remove-deprecations
-description: >-
-  Find and remediate overdue deprecation warnings in Ansible collection code.
-  Identifies deprecated code past removal date/version and helps implement
-  necessary changes. Use when preparing releases or cleaning up technical debt.
+description: Find and remediate overdue deprecation warnings in Ansible collection code. Identifies deprecated code past removal date/version and helps implement necessary changes. Use when preparing releases or cleaning up technical debt.
 user-invocable: true
 ---
 

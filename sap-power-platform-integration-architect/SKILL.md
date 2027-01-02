@@ -1,15 +1,6 @@
 ---
 name: sap-power-platform-integration-architect
-description: >-
-  Use this skill whenever the user asks how to connect, integrate or extend SAP (ECC, S/4HANA,
-  RISE, S/4HANA Cloud, SuccessFactors, BTP) with Microsoft Power Platform or Copilot Studio: which
-  SAP connector, gateway, API layer or single sign-on option to choose; why use Copilot Studio or
-  Microsoft 365 Copilot when SAP Joule exists and how Joule and Copilot work together; or whether to
-  extend inside SAP (Fiori, key-user, ABAP Cloud, SAP Build, BTP) or with Power Apps, Power Automate,
-  Power Pages or Copilot Studio. Also when the user uploads an SAP landscape or requirements document
-  and asks for an architecture. Run it BEFORE answering: it answers straight away with stated
-  assumptions that follow Microsoft's and SAP's documented patterns, attaches an architecture report,
-  and offers a pre-filled template the user can complete to refine the answer.
+description: "Use this skill whenever the user asks how to connect, integrate or extend SAP (ECC, S/4HANA, RISE, S/4HANA Cloud, SuccessFactors, BTP) with Microsoft Power Platform or Copilot Studio: which SAP connector, gateway, API layer or single sign-on option to choose; why use Copilot Studio or Microsoft 365 Copilot when SAP Joule exists and how Joule and Copilot work together; or whether to extend inside SAP (Fiori, key-user, ABAP Cloud, SAP Build, BTP) or with Power Apps, Power Automate, Power Pages or Copilot Studio. Also when the user uploads an SAP landscape or requirements document and asks for an architecture. Run it BEFORE answering: it answers straight away with stated assumptions that follow Microsoft's and SAP's documented patterns, attaches an architecture report, and offers a pre-filled template the user can complete to refine the answer."
 ---
 
 Advise on SAP ↔ Microsoft architecture: answer straight away with clearly stated assumptions, then

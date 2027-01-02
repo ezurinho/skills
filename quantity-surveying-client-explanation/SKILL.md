@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-client-explanation
-description: |
-  Explain complex quantity surveyor matters to developers, contractors and public clients in plain, honest language.
-  TRIGGERS - Use when a quantity surveyor needs a client explanation & communication guide for developers, contractors and public clients in construction projects and offices.
+description: Explain complex quantity surveyor matters to developers, contractors and public clients in plain, honest language. TRIGGERS - Use when a quantity surveyor needs a client explanation & communication guide for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

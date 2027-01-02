@@ -1,8 +1,6 @@
 ---
 name: programmatic-ads-plan
-description: |
-  Plan programmatic advertising strategies.
-  TRIGGERS - Use when user needs help with programmatic-ads-plan related tasks.
+description: Plan programmatic advertising strategies. TRIGGERS - Use when user needs help with programmatic-ads-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

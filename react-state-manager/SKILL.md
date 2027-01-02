@@ -1,5 +1,5 @@
 ---
-name: WEB-005-react-state-manager
+name: react-state-manager
 description: "Generated Transformative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

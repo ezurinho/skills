@@ -1,12 +1,6 @@
 ---
 name: rn-replica-qc
-description: >
-  Analyze, recreate, align, and verify reference-video motion. Use when the
-  user asks to recreate, copy, match, align, pixel-align, or compare a video;
-  when a HyperFrames or Remotion remake is judged not aligned; when fixed
-  reference playback and reusable motion components must be separated; or when
-  delivery needs full-frame runtime, render, decode, boundary, timing, and
-  archive evidence instead of sampled screenshots alone.
+description: Analyze, recreate, align, and verify reference-video motion. Use when the user asks to recreate, copy, match, align, pixel-align, or compare a video; when a HyperFrames or Remotion remake is judged not aligned; when fixed reference playback and reusable motion components must be separated; or when delivery needs full-frame runtime, render, decode, boundary, timing, and archive evidence instead of sampled screenshots alone.
 ---
 
 # Reference Video Replica QC

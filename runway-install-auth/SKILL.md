@@ -1,7 +1,6 @@
 ---
 name: runway-install-auth
-description: >-
-  Install and verify a server-side Runway Dev client without spending generation credits or exposing an organization key. Use when bootstrapping or rotating an integration. Trigger with: "configure Runway API", "install Runway SDK", "verify Runway authentication".
+description: "Install and verify a server-side Runway Dev client without spending generation credits or exposing an organization key. Use when bootstrapping or rotating an integration. Trigger with: \"configure Runway API\", \"install Runway SDK\", \"verify Runway authentication\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[node|python|rest]'

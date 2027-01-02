@@ -1,8 +1,6 @@
 ---
 name: radiology-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
-  TRIGGERS - Use when a radiologist needs a intake & initial assessment for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Run a structured intake and initial assessment for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department. TRIGGERS - Use when a radiologist needs a intake & initial assessment for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

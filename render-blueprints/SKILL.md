@@ -1,16 +1,6 @@
 ---
 name: render-blueprints
-description: >-
-  Authors and validates render.yaml Blueprints for Render infrastructure. Use
-  when the user needs to write or edit a render.yaml, wire services together
-  with fromDatabase/fromService/fromGroup, set up projects and environments
-  for multi-service apps, configure preview environments, validate against
-  the schema, or fix immutable field errors. Trigger terms: render.yaml,
-  Blueprint, IaC, fromDatabase, fromService, envVarGroups, previews, projects,
-  environments.
-  Don't use for deploying an app end to end (use render-deploy), env var
-  questions outside render.yaml (use render-env-vars), or non-Render IaC such
-  as Terraform or Kubernetes manifests.
+description: "Authors and validates render.yaml Blueprints for Render infrastructure. Use when the user needs to write or edit a render.yaml, wire services together with fromDatabase/fromService/fromGroup, set up projects and environments for multi-service apps, configure preview environments, validate against the schema, or fix immutable field errors. Trigger terms: render.yaml, Blueprint, IaC, fromDatabase, fromService, envVarGroups, previews, projects, environments. Don't use for deploying an app end to end (use render-deploy), env var questions outside render.yaml (use render-env-vars), or non-Render IaC such as Terraform or Kubernetes manifests."
 license: MIT
 compatibility: >-
   Git repository on GitHub, GitLab, or Bitbucket for Blueprint sync. Render CLI

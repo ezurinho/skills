@@ -1,9 +1,6 @@
 ---
 name: rfc
-description: >-
-  Write a concise 1-page design brief before implementing non-trivial features,
-  refactors, or database/API changes. Use when planning architecture, comparing
-  tradeoffs, or designing schema and contract changes before coding.
+description: Write a concise 1-page design brief before implementing non-trivial features, refactors, or database/API changes. Use when planning architecture, comparing tradeoffs, or designing schema and contract changes before coding.
 ---
 
 # 1-Page Design Brief (RFC)

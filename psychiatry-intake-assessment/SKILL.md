@@ -1,8 +1,6 @@
 ---
 name: psychiatry-intake-assessment
-description: |
-  Run a structured intake and initial assessment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
-  TRIGGERS - Use when a psychiatrist needs a intake & initial assessment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Run a structured intake and initial assessment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base. TRIGGERS - Use when a psychiatrist needs a intake & initial assessment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

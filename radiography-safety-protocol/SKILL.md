@@ -1,8 +1,6 @@
 ---
 name: radiography-safety-protocol
-description: |
-  Work safely in an imaging department: a practical safety protocol for a diagnostic radiographer and patients attending for medical imaging.
-  TRIGGERS - Use when a diagnostic radiographer needs a safety protocol for patients attending for medical imaging in an imaging department.
+description: "Work safely in an imaging department: a practical safety protocol for a diagnostic radiographer and patients attending for medical imaging. TRIGGERS - Use when a diagnostic radiographer needs a safety protocol for patients attending for medical imaging in an imaging department."
 category: Radiography
 license: MIT
 version: 1.0

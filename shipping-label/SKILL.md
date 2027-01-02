@@ -1,8 +1,6 @@
 ---
 name: shipping-label
-description: |
-  Design shipping label templates and processes.
-  TRIGGERS - Use when user needs help with shipping-label related tasks.
+description: Design shipping label templates and processes. TRIGGERS - Use when user needs help with shipping-label related tasks.
 category: Manufacturing
 version: 1.0
 ---

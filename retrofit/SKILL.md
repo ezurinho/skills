@@ -1,18 +1,6 @@
 ---
 name: retrofit
-description: >
-  Build and maintain a Retrofit HTTP client in a Java or Kotlin/Android
-  app. Use this skill when the user defines a typed API interface and its
-  request annotations (@GET/@POST, @Path, @Query, @Body, @Field, @Part,
-  @Header); builds or configures a Retrofit instance; adds converters
-  (Gson, Moshi, kotlinx.serialization, Jackson, XML, protobuf, scalars) or
-  call adapters (RxJava, Guava, Scala, coroutine suspend); handles
-  responses and error bodies; rewrites URLs or hosts at runtime; adds
-  per-method logging or metrics via interceptors; or mocks a service for
-  tests. Applies even when the user doesn't say "Retrofit" by name — e.g.
-  "turn this REST API into a Kotlin interface," "call this JSON endpoint
-  from Android," or "my @GET / suspend fun won't deserialize." Skip for
-  raw OkHttp/HttpURLConnection work, Ktor, or non-JVM HTTP clients.
+description: Build and maintain a Retrofit HTTP client in a Java or Kotlin/Android app. Use this skill when the user defines a typed API interface and its request annotations (@GET/@POST, @Path, @Query, @Body, @Field, @Part, @Header); builds or configures a Retrofit instance; adds converters (Gson, Moshi, kotlinx.serialization, Jackson, XML, protobuf, scalars) or call adapters (RxJava, Guava, Scala, coroutine suspend); handles responses and error bodies; rewrites URLs or hosts at runtime; adds per-method logging or metrics via interceptors; or mocks a service for tests. Applies even when the user doesn't say "Retrofit" by name — e.g. "turn this REST API into a Kotlin interface," "call this JSON endpoint from Android," or "my @GET / suspend fun won't deserialize." Skip for raw OkHttp/HttpURLConnection work, Ktor, or non-JVM HTTP clients.
 ---
 
 # Retrofit

@@ -1,8 +1,6 @@
 ---
 name: property-management-safety-protocol
-description: |
-  Work safely in managed properties and management offices: a practical safety protocol for a property manager and landlords, tenants and leaseholders.
-  TRIGGERS - Use when a property manager needs a safety protocol for landlords, tenants and leaseholders in managed properties and management offices.
+description: "Work safely in managed properties and management offices: a practical safety protocol for a property manager and landlords, tenants and leaseholders. TRIGGERS - Use when a property manager needs a safety protocol for landlords, tenants and leaseholders in managed properties and management offices."
 category: Property Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-service-plan
-description: |
-  Design a realistic, measurable service plan for diners, kitchen and front-of-house teams as a restaurant manager.
-  TRIGGERS - Use when a restaurant manager needs a service plan design for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Design a realistic, measurable service plan for diners, kitchen and front-of-house teams as a restaurant manager. TRIGGERS - Use when a restaurant manager needs a service plan design for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

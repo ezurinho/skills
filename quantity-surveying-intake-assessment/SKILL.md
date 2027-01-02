@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-intake-assessment
-description: |
-  Run a structured intake and initial assessment for developers, contractors and public clients in construction projects and offices.
-  TRIGGERS - Use when a quantity surveyor needs a intake & initial assessment for developers, contractors and public clients in construction projects and offices.
+description: Run a structured intake and initial assessment for developers, contractors and public clients in construction projects and offices. TRIGGERS - Use when a quantity surveyor needs a intake & initial assessment for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

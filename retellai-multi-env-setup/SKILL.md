@@ -1,9 +1,6 @@
 ---
 name: retellai-multi-env-setup
-description: "Retell AI multi env setup \u2014 AI voice agent and phone call automation.\n\
-  Use when working with Retell AI for voice agents, phone calls, or telephony.\nTrigger\
-  \ with phrases like \"retell multi env setup\", \"retellai-multi-env-setup\", \"\
-  voice agent\".\n"
+description: "\"Retell AI multi env setup \\u2014 AI voice agent and phone call automation.\\n\\ Use when working with Retell AI for voice agents, phone calls, or telephony.\\nTrigger\\ \\ with phrases like \\\"retell multi env setup\\\", \\\"retellai-multi-env-setup\\\", \\\"\\ voice agent\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.10.0
 license: MIT

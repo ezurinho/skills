@@ -1,7 +1,6 @@
 ---
 name: rare-high-impact-variants
-description: >-
-  Count rare, high-impact loss-of-function variants carried in a VCF, annotated with molecular consequence and population allele frequency
+description: Count rare, high-impact loss-of-function variants carried in a VCF, annotated with molecular consequence and population allele frequency
 license: MIT
 metadata:
   version: 0.1.0

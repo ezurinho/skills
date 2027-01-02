@@ -1,12 +1,6 @@
 ---
 name: scholar-slides
-description: >-
-  Turn a paper, arXiv/DOI link or research topic into a journal-club walkthrough,
-  lab meeting (组会汇报、论文精读), thesis defense (答辩幻灯片), or an equation-heavy
-  HTML, PDF and PPTX deck. Use for standalone audits of existing native PowerPoint
-  tables against independent CSVs (数字溯源、表格错位). For invited talks, multi-paper
-  conference narratives, supplied event templates and targeted PPTX revisions,
-  use conference-talk-slides. Excludes pitch decks, posters and manuscript writing.
+description: Turn a paper, arXiv/DOI link or research topic into a journal-club walkthrough, lab meeting (组会汇报、论文精读), thesis defense (答辩幻灯片), or an equation-heavy HTML, PDF and PPTX deck. Use for standalone audits of existing native PowerPoint tables against independent CSVs (数字溯源、表格错位). For invited talks, multi-paper conference narratives, supplied event templates and targeted PPTX revisions, use conference-talk-slides. Excludes pitch decks, posters and manuscript writing.
 ---
 
 # scholar-slides

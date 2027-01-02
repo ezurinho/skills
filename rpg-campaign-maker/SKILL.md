@@ -1,18 +1,6 @@
 ---
 name: rpg-campaign-maker
-description: >-
-  Turn a short RPG campaign slice — original or a dropped campaign book —
-  into a playable one-sitting game. Covers campaign lock, nested choice trees,
-  stats/checks/items, engine-ready art (chroma, per-scene FX), original-voice
-  copy, CC audio, a playable shell, and in-sitting photo/voice/video as a
-  clip-library on the tree. For product_form doki-mesh-world, C3 mounts a content
-  pack on the existing DokiDemo GameShell (frame-by-frame parity with the shipped
-  Strahd AVG) and C5 cannot accept a thinner paper shell. Use when the user runs
-  /rpg-campaign-maker, says "make a campaign", "campaign book", "ChoiceScript",
-  "adventure path", "one-shot RPG", "short campaign", "drag this module in", or
-  wants a playable AVG/RPG from a PDF, .txt, Foundry, or World of Darkness book.
-  Not for dating-sim calendars, grid crawls, companion OS (Candy-class chat+live
-  video), or digital-human R1.
+description: Turn a short RPG campaign slice — original or a dropped campaign book — into a playable one-sitting game. Covers campaign lock, nested choice trees, stats/checks/items, engine-ready art (chroma, per-scene FX), original-voice copy, CC audio, a playable shell, and in-sitting photo/voice/video as a clip-library on the tree. For product_form doki-mesh-world, C3 mounts a content pack on the existing DokiDemo GameShell (frame-by-frame parity with the shipped Strahd AVG) and C5 cannot accept a thinner paper shell. Use when the user runs /rpg-campaign-maker, says "make a campaign", "campaign book", "ChoiceScript", "adventure path", "one-shot RPG", "short campaign", "drag this module in", or wants a playable AVG/RPG from a PDF, .txt, Foundry, or World of Darkness book. Not for dating-sim calendars, grid crawls, companion OS (Candy-class chat+live video), or digital-human R1.
 ---
 
 # RPG Campaign Maker

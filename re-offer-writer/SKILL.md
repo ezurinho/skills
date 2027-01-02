@@ -1,13 +1,6 @@
 ---
 name: re-offer-writer
-description: >-
-  Dual-purpose offer skill for Central Indiana transactions. Buyer side: purchase
-  price strategy, contingency selection, earnest money recommendations, escalation
-  clause drafting, personal letter guidance, and IAR Form 150 (Purchase Agreement)
-  PDF generation. Seller side: offer comparison spreadsheet, offer terms explanation,
-  multiple-offer management framework, and counteroffer drafting. Uses Indiana
-  Purchase Agreement norms and MIBOR forms. After the agent approves offer terms,
-  offers to fill and generate the IAR Form 150 Purchase Agreement PDF.
+description: "Dual-purpose offer skill for Central Indiana transactions. Buyer side: purchase price strategy, contingency selection, earnest money recommendations, escalation clause drafting, personal letter guidance, and IAR Form 150 (Purchase Agreement) PDF generation. Seller side: offer comparison spreadsheet, offer terms explanation, multiple-offer management framework, and counteroffer drafting. Uses Indiana Purchase Agreement norms and MIBOR forms. After the agent approves offer terms, offers to fill and generate the IAR Form 150 Purchase Agreement PDF."
 argument-hint: "[buyer offer OR seller offer review] — property address, price, and key terms"
 ---
 

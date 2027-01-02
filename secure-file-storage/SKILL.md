@@ -1,9 +1,6 @@
 ---
 name: secure-file-storage
-description: >
-  Use when implementing multipart uploads, private file storage, signed downloads or
-  file lifecycle authorization in Spring Boot 3. Covers bounded streams, quarantine
-  and tenant/owner checks; not arbitrary filesystem cleanup or malware analysis.
+description: Use when implementing multipart uploads, private file storage, signed downloads or file lifecycle authorization in Spring Boot 3. Covers bounded streams, quarantine and tenant/owner checks; not arbitrary filesystem cleanup or malware analysis.
 ---
 
 # Secure File Storage

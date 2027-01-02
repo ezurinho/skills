@@ -1,8 +1,6 @@
 ---
 name: research-communication-plan
-description: |
-  Plan research communication.
-  TRIGGERS - Use when user needs help with research-communication-plan related tasks.
+description: Plan research communication. TRIGGERS - Use when user needs help with research-communication-plan related tasks.
 category: Science & Research
 version: 1.0
 ---

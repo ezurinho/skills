@@ -1,9 +1,6 @@
 ---
-name: ogm
-description: >-
-  OpenGraphMemory (OGM) Hybrid RAG, Codebase AST Search, Knowledge Graph, and Persistent Agent Operational Memory.
-  Trigger whenever investigating bugs, researching architecture, navigating code symbols/call-graphs,
-  querying hybrid RAG evidence, syncing code files, or persisting verified bug fixes and operational lessons.
+name: resources
+description: OpenGraphMemory (OGM) Hybrid RAG, Codebase AST Search, Knowledge Graph, and Persistent Agent Operational Memory. Trigger whenever investigating bugs, researching architecture, navigating code symbols/call-graphs, querying hybrid RAG evidence, syncing code files, or persisting verified bug fixes and operational lessons.
 license: MIT
 compatibility: Compatible with Antigravity, Cursor, Claude Code, OpenCode, Hermes Agent, OpenClaw, and Codex.
 ---

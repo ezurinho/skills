@@ -1,5 +1,5 @@
 ---
-name: memory-routine
+name: routine
 description: Recall exact recorded words or draft with a person's memory, under the calling run's authority.
 ---
 

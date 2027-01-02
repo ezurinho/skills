@@ -1,8 +1,6 @@
 ---
 name: public-transportation-plan
-description: |
-  Plan public transportation.
-  TRIGGERS - Use when user needs help with public-transportation-plan related tasks.
+description: Plan public transportation. TRIGGERS - Use when user needs help with public-transportation-plan related tasks.
 category: Government
 version: 1.0
 ---

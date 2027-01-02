@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a ship's navigation officer meets in ships' bridges.
-  TRIGGERS - Use when a ship's navigation officer needs a troubleshooting & problem solving for ship owners, crews and port authorities in ships' bridges.
+description: Diagnose and resolve common problems a ship's navigation officer meets in ships' bridges. TRIGGERS - Use when a ship's navigation officer needs a troubleshooting & problem solving for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

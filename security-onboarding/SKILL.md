@@ -1,8 +1,6 @@
 ---
 name: security-onboarding
-description: |
-  Design security onboarding for new employees.
-  TRIGGERS - Use when user needs help with security-onboarding related tasks.
+description: Design security onboarding for new employees. TRIGGERS - Use when user needs help with security-onboarding related tasks.
 category: Cybersecurity
 version: 1.0
 ---

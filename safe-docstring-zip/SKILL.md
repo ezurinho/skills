@@ -1,5 +1,5 @@
 ---
-name: docstring-zip
+name: safe-docstring-zip
 description: Python script with docstring mentioning zip + pretty-prints — must NOT fire R05 PASSWORD_ZIP
 ---
 

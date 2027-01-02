@@ -1,15 +1,6 @@
 ---
 name: relative-vs-absolute
-description: |
-  Use when the user is analyzing/interpreting survey results and unsure what conclusions to draw.
-  Triggers: "can I interpret this level?" / "is this probability meaningful?" / "my result is X%, can I claim Y?" /
-  "respondents answered differently when I rewrote the question" / "is order of questions affecting my results?" /
-  "my survey shows a level but only cross-condition comparison is interpretable".
-  Default rule: Levels are framing-fragile (anchor/order/scale shifts can move them); relative comparisons
-  (A vs. B) are robust as long as framing is held constant.
-  Add benchmark items to upgrade relative → absolute.
-  Not for: pre-launch design fixes (use clarity-concreteness); post-launch attrition issues
-  (use selective-attrition-audit).
+description: "Use when the user is analyzing/interpreting survey results and unsure what conclusions to draw. Triggers: \"can I interpret this level?\" / \"is this probability meaningful?\" / \"my result is X%, can I claim Y?\" / \"respondents answered differently when I rewrote the question\" / \"is order of questions affecting my results?\" / \"my survey shows a level but only cross-condition comparison is interpretable\". Default rule: Levels are framing-fragile (anchor/order/scale shifts can move them); relative comparisons (A vs. B) are robust as long as framing is held constant. Add benchmark items to upgrade relative → absolute. Not for: pre-launch design fixes (use clarity-concreteness); post-launch attrition issues (use selective-attrition-audit)."
 source_book: "Survey Curious? Start-Up Guide" — Bergman, Chinco, Hartzmark, Sussman (2020)
 source_chapter: §2.2
 tags: [survey, interpretation, levels-vs-comparisons, framing]

@@ -1,14 +1,6 @@
 ---
 name: rhdh-jira-sprint-report
-description: >-
-  Summarizes an RHDH sprint that has finished or is finishing, from Jira RHIDP,
-  RHDHPLAN, RHDHBUGS, and RHDHSUPP: committed versus completed story points,
-  scope added mid-sprint, per-member breakdown, epic progress, the demo
-  checklist with RHDH file and slide naming, and the velocity trend. Use for
-  "sprint report", "what did we complete this sprint", "sprint review prep",
-  "how did the sprint go", or "which demos do we owe". Looks back at work
-  already done; preparing the sprint that has not started yet is a different
-  job, and a single issue such as RHIDP-1234 is not a sprint.
+description: "Summarizes an RHDH sprint that has finished or is finishing, from Jira RHIDP, RHDHPLAN, RHDHBUGS, and RHDHSUPP: committed versus completed story points, scope added mid-sprint, per-member breakdown, epic progress, the demo checklist with RHDH file and slide naming, and the velocity trend. Use for \"sprint report\", \"what did we complete this sprint\", \"sprint review prep\", \"how did the sprint go\", or \"which demos do we owe\". Looks back at work already done; preparing the sprint that has not started yet is a different job, and a single issue such as RHIDP-1234 is not a sprint."
 compatibility: "acli on PATH with a Jira session; Python 3.9+ and uv; a Jira team ID and board ID."
 ---
 

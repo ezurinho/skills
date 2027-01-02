@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-emergency-procedure
-description: |
-  Respond to emergencies in recruitment agencies and client sites calmly, in role and in the right order.
-  TRIGGERS - Use when a recruitment consultant needs a emergency response procedure for employers and job candidates in recruitment agencies and client sites.
+description: Respond to emergencies in recruitment agencies and client sites calmly, in role and in the right order. TRIGGERS - Use when a recruitment consultant needs a emergency response procedure for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

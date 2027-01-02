@@ -1,8 +1,6 @@
 ---
 name: return-policy-design
-description: |
-  Design return policies for satisfaction.
-  TRIGGERS - Use when user needs help with return-policy-design related tasks.
+description: Design return policies for satisfaction. TRIGGERS - Use when user needs help with return-policy-design related tasks.
 category: Ecommerce
 version: 1.0
 ---

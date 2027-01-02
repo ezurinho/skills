@@ -1,5 +1,5 @@
 ---
-name: seo-06-seo-copywriting
+name: seo-copywriting
 description: SEO copywriting (SEO). Use when the request involves: seo copywriting, write seo article. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

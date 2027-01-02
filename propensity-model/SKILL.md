@@ -1,8 +1,6 @@
 ---
 name: propensity-model
-description: |
-  Build propensity models for behavior prediction.
-  TRIGGERS - Use when user needs help with propensity-model related tasks.
+description: Build propensity models for behavior prediction. TRIGGERS - Use when user needs help with propensity-model related tasks.
 category: Data & Analytics
 version: 1.0
 ---

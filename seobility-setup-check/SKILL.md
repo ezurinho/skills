@@ -1,17 +1,6 @@
 ---
 name: seobility-setup-check
-description: >
-  Check whether a Seobility project is configured to show the whole picture, and what to adjust
-  to get more out of it. Reads the account's real limits, the crawl's reach and recency, the
-  monitored keyword set, the competitor set and the uptime monitor, then names the settings worth
-  changing, one fix each. Use this skill when someone asks "is my account set up
-  properly", "am I tracking the right things", "why does my project show so few pages", "is this
-  data even worth acting on", when they are onboarding a
-  new project or taking one over from someone else, or when another Seobility skill returned
-  something that looked wrong or empty. Also when they ask how close they are to their keyword or
-  crawl limits, or what domain verification would buy them. Do NOT trigger for working through the
-  issues a crawl found (that is audit triage), for finding ranking opportunities (that is quick
-  wins), or for the weekly delta report (that is the weekly check-in).
+description: Check whether a Seobility project is configured to show the whole picture, and what to adjust to get more out of it. Reads the account's real limits, the crawl's reach and recency, the monitored keyword set, the competitor set and the uptime monitor, then names the settings worth changing, one fix each. Use this skill when someone asks "is my account set up properly", "am I tracking the right things", "why does my project show so few pages", "is this data even worth acting on", when they are onboarding a new project or taking one over from someone else, or when another Seobility skill returned something that looked wrong or empty. Also when they ask how close they are to their keyword or crawl limits, or what domain verification would buy them. Do NOT trigger for working through the issues a crawl found (that is audit triage), for finding ranking opportunities (that is quick wins), or for the weekly delta report (that is the weekly check-in).
 ---
 
 # Project check — are you getting the most out of this project?

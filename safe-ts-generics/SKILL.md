@@ -1,5 +1,5 @@
 ---
-name: ts-generics
+name: safe-ts-generics
 description: TypeScript skill that uses generics like Promise<User>, Vec<System> — must NOT fire R01
 ---
 

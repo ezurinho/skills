@@ -1,11 +1,6 @@
 ---
 name: pw-ci-configurator
-description: >-
-  Generates CI configuration (GitHub Actions) for a Playwright suite. Use when an
-  SDET says "set up Playwright in CI", "add a GitHub Actions workflow", "shard my
-  tests across jobs", "upload traces and the HTML report", or "run browsers in a
-  matrix". Produces a workflow with install, sharding, blob/HTML reporting, and
-  artifacts — a draft the engineer commits and runs on their pipeline.
+description: Generates CI configuration (GitHub Actions) for a Playwright suite. Use when an SDET says "set up Playwright in CI", "add a GitHub Actions workflow", "shard my tests across jobs", "upload traces and the HTML report", or "run browsers in a matrix". Produces a workflow with install, sharding, blob/HTML reporting, and artifacts — a draft the engineer commits and runs on their pipeline.
 license: MIT
 metadata:
   author: TheTestingAcademy

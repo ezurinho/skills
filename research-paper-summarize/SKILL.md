@@ -1,10 +1,6 @@
 ---
 name: research-paper-summarize
-description: >-
-  Summarize the innovations, architecture, and engineering tradeoffs of a
-  research paper, arXiv link, PDF, or technical system. Use when the user asks
-  to summarize innovations in a paper, break down a technical paper's
-  contributions, or analyze a system design paper with critical rigor.
+description: Summarize the innovations, architecture, and engineering tradeoffs of a research paper, arXiv link, PDF, or technical system. Use when the user asks to summarize innovations in a paper, break down a technical paper's contributions, or analyze a system design paper with critical rigor.
 ---
 
 # Research Paper Innovation Summary

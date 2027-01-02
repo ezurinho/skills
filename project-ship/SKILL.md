@@ -1,11 +1,6 @@
 ---
 name: project-ship
-description: >-
-  Work on this project, get latest code and build no error push to git and fly.io.
-  Use when the user invokes /project-ship or asks to pull latest, build cleanly,
-  push to git, and deploy the current repo to Fly.io. Auto-detects repo, build
-  command, fly.toml, and health checks. For xingai-invest-ai or xingai-growth-monitor,
-  product-specific skills (invest-deploy, growth-deploy) are equivalent shortcuts.
+description: Work on this project, get latest code and build no error push to git and fly.io. Use when the user invokes /project-ship or asks to pull latest, build cleanly, push to git, and deploy the current repo to Fly.io. Auto-detects repo, build command, fly.toml, and health checks. For xingai-invest-ai or xingai-growth-monitor, product-specific skills (invest-deploy, growth-deploy) are equivalent shortcuts.
 ---
 
 # Project Ship — Pull, Build, Push, Fly Deploy

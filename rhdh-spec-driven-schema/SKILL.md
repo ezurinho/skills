@@ -1,19 +1,6 @@
 ---
 name: rhdh-spec-driven-schema
-description: >-
-  Owns RHDH's project-local OpenSpec workflow definition — the
-  `rhdh-spec-driven` schema (proposal -> {specs, design} -> tasks -> apply),
-  its four artifact templates, the Canonical Touchpoints rule that ties a
-  change back to `specifications/prd/`, `specifications/adr/`, and
-  `openspec/specs/<capability>/spec.md`, and the shared artifact-creation-loop
-  mechanics every openspec-* skill drives through the `openspec` CLI. Also
-  installs `config.yaml` and `schemas/rhdh-spec-driven/` into a product repo's
-  `openspec/` so the CLI can resolve that schema. Invoked by name from
-  openspec-new-change, openspec-continue-change, openspec-ff-change, and
-  openspec-onboard; not a standalone entry point. Use for "what does the
-  spec-driven schema require", "install the rhdh-spec-driven schema", "what
-  goes in Canonical Touchpoints", "how do I fill in an artifact template", or
-  "why did an artifact instruction reject my capability name".
+description: Owns RHDH's project-local OpenSpec workflow definition — the `rhdh-spec-driven` schema (proposal -> {specs, design} -> tasks -> apply), its four artifact templates, the Canonical Touchpoints rule that ties a change back to `specifications/prd/`, `specifications/adr/`, and `openspec/specs/<capability>/spec.md`, and the shared artifact-creation-loop mechanics every openspec-* skill drives through the `openspec` CLI. Also installs `config.yaml` and `schemas/rhdh-spec-driven/` into a product repo's `openspec/` so the CLI can resolve that schema. Invoked by name from openspec-new-change, openspec-continue-change, openspec-ff-change, and openspec-onboard; not a standalone entry point. Use for "what does the spec-driven schema require", "install the rhdh-spec-driven schema", "what goes in Canonical Touchpoints", "how do I fill in an artifact template", or "why did an artifact instruction reject my capability name".
 compatibility: "openspec CLI on PATH for --schema rhdh-spec-driven. Python 3 for the install helper."
 ---
 

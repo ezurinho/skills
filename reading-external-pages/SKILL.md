@@ -1,7 +1,6 @@
 ---
 name: reading-external-pages
-description: >-
-  Use when the user gives a link to a Confluence page or another public web page and asks to read it, find a fact in it, or summarize it — "прочитай страницу", "что написано по ссылке", "найди в Confluence", "read this page" — or asks to find Confluence pages by keywords when there is no link ("найди страницу в Confluence", "search confluence"). Keeps the page body out of the main chat.
+description: Use when the user gives a link to a Confluence page or another public web page and asks to read it, find a fact in it, or summarize it — "прочитай страницу", "что написано по ссылке", "найди в Confluence", "read this page" — or asks to find Confluence pages by keywords when there is no link ("найди страницу в Confluence", "search confluence"). Keeps the page body out of the main chat.
 ---
 
 # Reading external pages

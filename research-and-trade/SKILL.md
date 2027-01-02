@@ -1,11 +1,6 @@
 ---
 name: research-and-trade
-description: >-
-  Research a token and execute a trade if it passes due diligence. Autonomous
-  research-to-trade pipeline: researches the token, evaluates risk, and only
-  trades if the risk assessment approves. Stops and reports if risk is too high.
-  Use when user wants "research X and buy if it looks good" or "due diligence
-  then trade."
+description: "Research a token and execute a trade if it passes due diligence. Autonomous research-to-trade pipeline: researches the token, evaluates risk, and only trades if the risk assessment approves. Stops and reports if risk is too high. Use when user wants \"research X and buy if it looks good\" or \"due diligence then trade.\""
 model: opus
 allowed-tools:
   - Task(subagent_type:token-analyst)

@@ -1,8 +1,6 @@
 ---
 name: restaurant-staff-training
-description: |
-  Design restaurant staff training programs.
-  TRIGGERS - Use when user needs help with restaurant-staff-training related tasks.
+description: Design restaurant staff training programs. TRIGGERS - Use when user needs help with restaurant-staff-training related tasks.
 category: Food & Beverage
 version: 1.0
 ---

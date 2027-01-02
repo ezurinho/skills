@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for ship owners, crews and port authorities are checked and sustained.
-  TRIGGERS - Use when a ship's navigation officer needs a follow-up & maintenance schedule for ship owners, crews and port authorities in ships' bridges.
+description: Plan follow-up and maintenance so gains for ship owners, crews and port authorities are checked and sustained. TRIGGERS - Use when a ship's navigation officer needs a follow-up & maintenance schedule for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

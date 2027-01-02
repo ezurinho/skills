@@ -1,8 +1,6 @@
 ---
 name: real-estate-brokerage-plan
-description: |
-  Create real estate brokerage business plans.
-  TRIGGERS - Use when user needs help with real-estate-brokerage-plan related tasks.
+description: Create real estate brokerage business plans. TRIGGERS - Use when user needs help with real-estate-brokerage-plan related tasks.
 category: Real Estate
 version: 1.0
 ---

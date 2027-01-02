@@ -1,5 +1,5 @@
 ---
-name: LEG-098-real-estate-syndication-docs
+name: real-estate-syndication-docs
 description: "Generated Agentic skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

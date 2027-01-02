@@ -1,11 +1,6 @@
 ---
 name: project-builder
-description: >
-  Scaffolds a new project idea into a fully initialized GitHub repository.
-  Use this skill ALWAYS when the user says: "scaffold project", "new project",
-  "initialize repo", "build this idea", "start the project", or any variation
-  of wanting to turn an idea into a working codebase on GitHub.
-  THIS SKILL EXECUTES — it creates real files and pushes to GitHub.
+description: "Scaffolds a new project idea into a fully initialized GitHub repository. Use this skill ALWAYS when the user says: \"scaffold project\", \"new project\", \"initialize repo\", \"build this idea\", \"start the project\", or any variation of wanting to turn an idea into a working codebase on GitHub. THIS SKILL EXECUTES — it creates real files and pushes to GitHub."
 compatibility: "Requires bash tool, git. Optional: gh CLI or GITHUB_TOKEN for auto GitHub repo creation."
 ---
 # Project Builder

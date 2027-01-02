@@ -1,8 +1,6 @@
 ---
 name: public-relations-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a public relations consultant relies on.
-  TRIGGERS - Use when a public relations consultant needs a tools & equipment checklist for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Select, check and maintain the tools and equipment a public relations consultant relies on. TRIGGERS - Use when a public relations consultant needs a tools & equipment checklist for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

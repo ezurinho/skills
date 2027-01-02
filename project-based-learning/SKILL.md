@@ -1,8 +1,6 @@
 ---
 name: project-based-learning
-description: |
-  Design project-based learning experiences.
-  TRIGGERS - Use when user needs help with project-based-learning related tasks.
+description: Design project-based learning experiences. TRIGGERS - Use when user needs help with project-based-learning related tasks.
 category: Education
 version: 1.0
 ---

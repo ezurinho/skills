@@ -1,5 +1,5 @@
 ---
-name: prose-revision-simple 
+name: prose-revision
 description: Revise draft prose by diagnosing and improving idea flow before sentence-level polish. Use when the user asks for comments on a paragraph or sentence, says prose feels awkward, asks for better flow, wording alternatives, restructuring, rewriting, polishing, or general improvement of non-final prose. Default to this skill for paragraph-level writing questions unless the user explicitly asks for proofreading, typo checks, or final copyediting.
 ---
 

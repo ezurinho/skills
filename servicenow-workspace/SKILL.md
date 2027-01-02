@@ -1,9 +1,6 @@
 ---
 name: servicenow-workspace
-description: >-
-  Browse, triage and edit ServiceNow records in the NowAIKit workspace view instead of printing record
-  tables in chat. Use when the user wants to see, filter, triage or work through lists of incidents,
-  changes, problems, requested items, catalog tasks, work orders, assets, CIs, knowledge articles or users.
+description: Browse, triage and edit ServiceNow records in the NowAIKit workspace view instead of printing record tables in chat. Use when the user wants to see, filter, triage or work through lists of incidents, changes, problems, requested items, catalog tasks, work orders, assets, CIs, knowledge articles or users.
 ---
 
 ## When to open the workspace

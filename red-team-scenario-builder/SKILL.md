@@ -1,5 +1,5 @@
 ---
-name: SEC-077-red-team-scenario-builder
+name: red-team-scenario-builder
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

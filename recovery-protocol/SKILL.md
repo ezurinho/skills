@@ -1,8 +1,6 @@
 ---
 name: recovery-protocol
-description: |
-  Design recovery protocols with modalities and timing.
-  TRIGGERS - Use when user needs help with recovery-protocol related tasks.
+description: Design recovery protocols with modalities and timing. TRIGGERS - Use when user needs help with recovery-protocol related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

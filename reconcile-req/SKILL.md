@@ -1,11 +1,6 @@
 ---
 name: reconcile-req
-description: "Reuse gate. Given a REQUIREMENT or acceptance criterion, load the project capability index and classify
-  every existing capability against it (FULLY-MEETS / PARTIALLY-MEETS / CONFLICTS-WITH / NULLIFIES), then emit a REUSE
-  MAP with a recommended disposition per finding (REUSE / EXTEND / REFACTOR / NET-NEW) for a guided human call. Use this
-  skill before writing net-new domain code, when the user says 'do we already have this', 'reconcile this requirement',
-  'is there a reuse path', 'reuse gate', 'check for duplication before I build', or before an objective locks in
-  borg-plan. Prevents fragmented write paths and duplicate capabilities."
+description: "\"Reuse gate. Given a REQUIREMENT or acceptance criterion, load the project capability index and classify every existing capability against it (FULLY-MEETS / PARTIALLY-MEETS / CONFLICTS-WITH / NULLIFIES), then emit a REUSE MAP with a recommended disposition per finding (REUSE / EXTEND / REFACTOR / NET-NEW) for a guided human call. Use this skill before writing net-new domain code, when the user says 'do we already have this', 'reconcile this requirement', 'is there a reuse path', 'reuse gate', 'check for duplication before I build', or before an objective locks in borg-plan. Prevents fragmented write paths and duplicate capabilities.\""
 ---
 
 # Reconcile Requirement (Reuse Gate)

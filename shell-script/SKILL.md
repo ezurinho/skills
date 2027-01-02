@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Shell Script Helper
+name: shell-script
 description: "Generate, explain, and debug shell scripts with ready-made templates. Use when writing Bash, debugging errors, creating cron jobs, checking syntax."
 author: BytesAgain
 homepage: https://bytesagain.com

@@ -1,8 +1,6 @@
 ---
 name: roi-of-training
-description: |
-  Calculate ROI of training programs with metrics.
-  TRIGGERS - Use when user needs help with roi-of-training related tasks.
+description: Calculate ROI of training programs with metrics. TRIGGERS - Use when user needs help with roi-of-training related tasks.
 category: Education
 version: 1.0
 ---

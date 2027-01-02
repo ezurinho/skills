@@ -1,12 +1,6 @@
 ---
 name: quick-check
-description: |
-  Fast evidence-based feedback on one piece of instructional work, with no setup. Reviews
-  a pasted or attached learning objective, quiz question, rubric, slide, script, activity,
-  module page, or syllabus section, and gives a maximum of five findings with citations
-  and a corrected version. Use when asked to "check this", "review my objectives", "is
-  this a good quiz question", "give me feedback on this slide", or for a quick review of
-  one item, not a full course. (idstack)
+description: Fast evidence-based feedback on one piece of instructional work, with no setup. Reviews a pasted or attached learning objective, quiz question, rubric, slide, script, activity, module page, or syllabus section, and gives a maximum of five findings with citations and a corrected version. Use when asked to "check this", "review my objectives", "is this a good quiz question", "give me feedback on this slide", or for a quick review of one item, not a full course. (idstack)
 allowed-tools:
   - Bash
   - Read

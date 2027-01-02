@@ -1,8 +1,6 @@
 ---
 name: roofing-incident-report
-description: |
-  Respond to, record and learn from incidents involving homeowners, builders and property managers in rooftops and construction sites.
-  TRIGGERS - Use when a roofer needs a incident reporting & response for homeowners, builders and property managers in rooftops and construction sites.
+description: Respond to, record and learn from incidents involving homeowners, builders and property managers in rooftops and construction sites. TRIGGERS - Use when a roofer needs a incident reporting & response for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: MAR-090-push-notification-copywriter
+name: push-notification-copywriter
 description: "Generated Transformative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

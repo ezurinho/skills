@@ -1,8 +1,6 @@
 ---
 name: radiography-emergency-procedure
-description: |
-  Respond to emergencies in an imaging department calmly, in role and in the right order.
-  TRIGGERS - Use when a diagnostic radiographer needs a emergency response procedure for patients attending for medical imaging in an imaging department.
+description: Respond to emergencies in an imaging department calmly, in role and in the right order. TRIGGERS - Use when a diagnostic radiographer needs a emergency response procedure for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

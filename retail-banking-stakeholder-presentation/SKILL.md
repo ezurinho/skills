@@ -1,8 +1,6 @@
 ---
 name: retail-banking-stakeholder-presentation
-description: |
-  Present retail banking adviser findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a retail banking adviser needs a stakeholder presentation for personal banking customers in bank branches and contact centres.
+description: Present retail banking adviser findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a retail banking adviser needs a stakeholder presentation for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

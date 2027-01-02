@@ -1,16 +1,6 @@
 ---
 name: seobility-findings-to-tickets
-description: >
-  Turn Seobility Website Audit findings into developer tickets that need no SEO tool to act on, and
-  separate out the findings that need no ticket. Reads the audit via the Seobility MCP, splits each
-  report into the separate defects it contains, decides who fixes each, and writes one ticket per
-  fixable unit: affected URLs, acceptance criterion from the tool's own thresholds, a label. What the
-  reader can fix themselves comes back as a checklist. Use when someone asks to "turn the audit into
-  tickets", "something I can hand to my developer", "tickets for IT", "make GitHub issues from the
-  Seobility findings", "Jira tickets from the crawl", "what goes to the developer and what can I do
-  myself", or the same in any other language; also for a triaged fix plan that needs writing up as
-  tickets. Do NOT trigger for deciding what to fix first (audit-triage), what changed since last week
-  (weekly-checkin), whether the project is trustworthy (setup-check), or keyword and ranking work.
+description: "Turn Seobility Website Audit findings into developer tickets that need no SEO tool to act on, and separate out the findings that need no ticket. Reads the audit via the Seobility MCP, splits each report into the separate defects it contains, decides who fixes each, and writes one ticket per fixable unit: affected URLs, acceptance criterion from the tool's own thresholds, a label. What the reader can fix themselves comes back as a checklist. Use when someone asks to \"turn the audit into tickets\", \"something I can hand to my developer\", \"tickets for IT\", \"make GitHub issues from the Seobility findings\", \"Jira tickets from the crawl\", \"what goes to the developer and what can I do myself\", or the same in any other language; also for a triaged fix plan that needs writing up as tickets. Do NOT trigger for deciding what to fix first (audit-triage), what changed since last week (weekly-checkin), whether the project is trustworthy (setup-check), or keyword and ranking work."
 ---
 
 # Findings to dev tickets

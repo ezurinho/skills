@@ -1,8 +1,6 @@
 ---
 name: public-health-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with populations, communities and partner organisations.
-  TRIGGERS - Use when a public health practitioner needs a records & documentation for populations, communities and partner organisations in public health departments and community settings.
+description: Create and maintain accurate, auditable records for work with populations, communities and partner organisations. TRIGGERS - Use when a public health practitioner needs a records & documentation for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

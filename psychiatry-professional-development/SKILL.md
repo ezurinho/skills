@@ -1,8 +1,6 @@
 ---
 name: psychiatry-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising psychiatrist.
-  TRIGGERS - Use when a psychiatrist needs a continuing professional development plan for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Plan and evidence continuing professional development for a practising psychiatrist. TRIGGERS - Use when a psychiatrist needs a continuing professional development plan for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

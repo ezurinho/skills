@@ -1,18 +1,7 @@
 ---
-name: puzle-read-skill
+name: puzle-read
 version: 0.1.0-beta
-description: >-
-  Connect to Puzle Read — an intelligent reading workbench that helps users turn articles
-  and documents into searchable personal knowledge. Save web articles (by URL or pre-fetched
-  content), upload documents and files to the user's reading library, and search across
-  everything they've read to find relevant insights. Use this skill whenever the user wants
-  to: save or read web articles, add documents to their reading library, look up something
-  from their reading collection, process PDFs or other files for deeper understanding,
-  or build knowledge workflows around their readings. This skill also applies when the user
-  wants to: save something for later reading ("read it later", "bookmark this", "save this
-  article"), get a summary or analysis of an article or document, upload a file (PDF, image,
-  audio, etc.) for processing, or organize their reading collection. Also trigger when you
-  see imports of `puzle_reading` or `PuzleReadingClient`, or when the user mentions Puzle.
+description: "Connect to Puzle Read — an intelligent reading workbench that helps users turn articles and documents into searchable personal knowledge. Save web articles (by URL or pre-fetched content), upload documents and files to the user's reading library, and search across everything they've read to find relevant insights. Use this skill whenever the user wants to: save or read web articles, add documents to their reading library, look up something from their reading collection, process PDFs or other files for deeper understanding, or build knowledge workflows around their readings. This skill also applies when the user wants to: save something for later reading (\"read it later\", \"bookmark this\", \"save this article\"), get a summary or analysis of an article or document, upload a file (PDF, image, audio, etc.) for processing, or organize their reading collection. Also trigger when you see imports of `puzle_reading` or `PuzleReadingClient`, or when the user mentions Puzle."
 compatibility: requires python3, requests
 ---
 

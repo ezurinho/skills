@@ -1,8 +1,6 @@
 ---
 name: public-relations-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a public relations consultant in PR agencies and client organisations.
-  TRIGGERS - Use when a public relations consultant needs a scheduling & workload management for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Plan schedules, caseloads and turnaround times for a public relations consultant in PR agencies and client organisations. TRIGGERS - Use when a public relations consultant needs a scheduling & workload management for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: regression-analyzer
-description: |
-  Design and interpret regression analyses for business insights.
-  TRIGGERS - Use when user needs help with regression-analyzer related tasks.
+description: Design and interpret regression analyses for business insights. TRIGGERS - Use when user needs help with regression-analyzer related tasks.
 category: Data & Analytics
 version: 1.0
 ---

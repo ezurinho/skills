@@ -1,7 +1,6 @@
 ---
 name: repro-enforcer
-description: Export any bioinformatics analysis as a reproducible bundle with Conda environment, Singularity container definition,
-  and Nextflow pipeline.
+description: Export any bioinformatics analysis as a reproducible bundle with Conda environment, Singularity container definition, and Nextflow pipeline.
 license: MIT
 metadata:
   version: 0.1.0

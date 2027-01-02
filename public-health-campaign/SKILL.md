@@ -1,8 +1,6 @@
 ---
 name: public-health-campaign
-description: |
-  Design public health campaigns with messaging.
-  TRIGGERS - Use when user needs help with public-health-campaign related tasks.
+description: Design public health campaigns with messaging. TRIGGERS - Use when user needs help with public-health-campaign related tasks.
 category: Government
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: recipe-development
-description: |
-  Develop recipes with testing and scaling for production.
-  TRIGGERS - Use when user needs help with recipe-development related tasks.
+description: Develop recipes with testing and scaling for production. TRIGGERS - Use when user needs help with recipe-development related tasks.
 category: Food & Beverage
 version: 1.0
 ---

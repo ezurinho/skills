@@ -1,12 +1,6 @@
 ---
 name: rhdh-prepare-refinement
-description: >-
-  Intelligent refinement brief for RHDH scrum teams. Analyzes the queue,
-  surfaces non-obvious risks (scope unclear, blockers, stale work, timeline
-  unrealistic), identifies patterns, and makes recommendations about what to
-  discuss. Say "prepare refinement for Install on 2.1.0" and get actionable
-  insights, not field validation. Use for "prepare refinement", "refinement
-  prep", or "what should we discuss in refinement for [team] on [version]".
+description: Intelligent refinement brief for RHDH scrum teams. Analyzes the queue, surfaces non-obvious risks (scope unclear, blockers, stale work, timeline unrealistic), identifies patterns, and makes recommendations about what to discuss. Say "prepare refinement for Install on 2.1.0" and get actionable insights, not field validation. Use for "prepare refinement", "refinement prep", or "what should we discuss in refinement for [team] on [version]".
 compatibility: "acli on PATH with a Jira session."
 ---
 

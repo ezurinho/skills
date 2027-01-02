@@ -1,15 +1,9 @@
 ---
 name: security-headers-generator
-description: 'Generate security headers generator operations. Auto-activating skill
-  for Security Fundamentals.
+description: "'Generate security headers generator operations. Auto-activating skill for Security Fundamentals. Triggers on: security headers generator, security headers generator Part of the Security Fundamentals skill category. Use when working with security headers generator functionality. Trigger with phrases like \"security headers generator\", \"security generator\", \"security\". '"
 
-  Triggers on: security headers generator, security headers generator
 
-  Part of the Security Fundamentals skill category. Use when working with security
-  headers generator functionality. Trigger with phrases like "security headers generator",
-  "security generator", "security".
 
-  '
 allowed-tools: Read, Write, Grep, Bash(npm:*)
 version: 1.0.0
 license: MIT

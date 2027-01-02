@@ -1,8 +1,6 @@
 ---
 name: radiology-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a radiologist in a hospital imaging department.
-  TRIGGERS - Use when a radiologist needs a scheduling & workload management for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Plan schedules, caseloads and turnaround times for a radiologist in a hospital imaging department. TRIGGERS - Use when a radiologist needs a scheduling & workload management for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

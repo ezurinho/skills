@@ -1,14 +1,9 @@
 ---
 name: sdk-wrapper-creator
-description: 'Create sdk wrapper creator operations. Auto-activating skill for API
-  Integration.
+description: "'Create sdk wrapper creator operations. Auto-activating skill for API Integration. Triggers on: sdk wrapper creator, sdk wrapper creator Part of the API Integration skill category. Use when working with sdk wrapper creator functionality. Trigger with phrases like \"sdk wrapper creator\", \"sdk creator\", \"sdk\". '"
 
-  Triggers on: sdk wrapper creator, sdk wrapper creator
 
-  Part of the API Integration skill category. Use when working with sdk wrapper creator
-  functionality. Trigger with phrases like "sdk wrapper creator", "sdk creator", "sdk".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

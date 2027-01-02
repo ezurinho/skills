@@ -1,8 +1,6 @@
 ---
 name: robots-txt-writer
-description: |
-  Write robots.txt files with crawl directives.
-  TRIGGERS - Use when user needs help with robots-txt-writer related tasks.
+description: Write robots.txt files with crawl directives. TRIGGERS - Use when user needs help with robots-txt-writer related tasks.
 category: Development
 version: 1.0
 ---

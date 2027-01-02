@@ -1,9 +1,6 @@
 ---
 name: rfi-drafter
-description: >
-  Draft RFIs and manage the ambient issue registry. Reviews issues surfaced
-  by other skills, escalates to formal RFIs. Triggers: 'draft RFI', 'write
-  RFI', 'drawing conflict', 'review issues', 'issue queue'.
+description: "Draft RFIs and manage the ambient issue registry. Reviews issues surfaced by other skills, escalates to formal RFIs. Triggers: 'draft RFI', 'write RFI', 'drawing conflict', 'review issues', 'issue queue'."
 argument-hint: "[issue id or description of the conflict]"
 disable-model-invocation: true
 ---

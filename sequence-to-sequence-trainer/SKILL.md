@@ -1,5 +1,5 @@
 ---
-name: DAT-074-sequence-to-sequence-trainer
+name: sequence-to-sequence-trainer
 description: "Generated Conversational skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

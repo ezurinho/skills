@@ -1,8 +1,6 @@
 ---
 name: restaurant-concept-development
-description: |
-  Develop restaurant concepts with branding.
-  TRIGGERS - Use when user needs help with restaurant-concept-development related tasks.
+description: Develop restaurant concepts with branding. TRIGGERS - Use when user needs help with restaurant-concept-development related tasks.
 category: Food & Beverage
 version: 1.0
 ---

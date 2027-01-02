@@ -1,15 +1,9 @@
 ---
 name: roadmap-generator
-description: 'Generate roadmap generator operations. Auto-activating skill for Enterprise
-  Workflows.
+description: "'Generate roadmap generator operations. Auto-activating skill for Enterprise Workflows. Triggers on: roadmap generator, roadmap generator Part of the Enterprise Workflows skill category. Use when working with roadmap generator functionality. Trigger with phrases like \"roadmap generator\", \"roadmap generator\", \"roadmap\". '"
 
-  Triggers on: roadmap generator, roadmap generator
 
-  Part of the Enterprise Workflows skill category. Use when working with roadmap generator
-  functionality. Trigger with phrases like "roadmap generator", "roadmap generator",
-  "roadmap".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

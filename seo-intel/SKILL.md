@@ -1,5 +1,5 @@
 ---
-name: SEO Intel by Froggo
+name: seo-intel
 description: Competitive SEO intelligence — crawl, extract, analyze, and generate gap reports for your domains vs competitors. Runs fully local with local AI (Ollama/Qwen) for extraction and your cloud LLM for analysis.
 homepage: https://froggo.pro/seo-intel
 user-invocable: true

@@ -1,5 +1,5 @@
 ---
-name: homepage-roaster
+name: sarah-charlton__homepage-roaster
 description: Quick, pointed homepage hero assessment designed to be shareable. Scores a B2B SaaS homepage on four dimensions (target buyer clarity, differentiation via competitor swap test, scroll motivation, hero image quality) with commentary that scales from gentle nudge (4/5) to full roast (1/5). Uses a browser MCP to screenshot the hero and a web search tool to identify 2-3 real competitors. Use when the user asks to roast a homepage, do a quick homepage check, grade a homepage hero, or asks what's wrong with a homepage. Platform-agnostic, intended for B2B SaaS sites. For a full diagnostic beyond the hero, use a homepage-grader skill instead.
 license: MIT
 compatibility: Best with a browser MCP (Claude in Chrome, Claude Preview, or similar) for hero screenshots; falls back to text-only mode otherwise. Also uses a web search tool (Perplexity, WebSearch, or equivalent) for competitor research.

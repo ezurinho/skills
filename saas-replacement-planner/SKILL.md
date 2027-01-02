@@ -1,7 +1,15 @@
 ---
 name: saas-replacement-planner
 description: Evaluates which SaaS tools can be replaced with AI agents. Takes a list of current SaaS subscriptions with costs, assesses replacement feasibility, estimates build vs buy economics, identifies Claude+MCP alternatives, and generates a comprehensive replacement plan with priority matrix, ROI analysis, implementation timeline, and risk assessment.
-tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch
+tools:
+- Read
+- Write
+- Edit
+- Glob
+- Grep
+- Bash
+- WebSearch
+- WebFetch
 model: inherit
 ---
 

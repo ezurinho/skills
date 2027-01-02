@@ -1,8 +1,6 @@
 ---
 name: roofing-business-plan
-description: |
-  Plan roofing businesses.
-  TRIGGERS - Use when user needs help with roofing-business-plan related tasks.
+description: Plan roofing businesses. TRIGGERS - Use when user needs help with roofing-business-plan related tasks.
 category: Skilled Trades
 version: 1.0
 ---

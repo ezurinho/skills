@@ -1,8 +1,6 @@
 ---
 name: regulatory-reporting
-description: |
-  Design regulatory reporting processes and systems.
-  TRIGGERS - Use when user needs help with regulatory-reporting related tasks.
+description: Design regulatory reporting processes and systems. TRIGGERS - Use when user needs help with regulatory-reporting related tasks.
 category: Banking
 version: 1.0
 ---

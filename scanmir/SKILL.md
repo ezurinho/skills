@@ -1,5 +1,5 @@
 ---
-name: bioconductor-scanmir
+name: scanmir
 description: A set of tools for working with miRNA affinity models (KdModels), efficiently scanning for miRNA binding sites, and predicting target repression. It supports scanning using miRNA seeds, full miRNA sequences (enabling 3' alignment) and KdModels, and includes the prediction of slicing and TDMD sites. Finally, it includes utility and plotting functions (e.g. for the visual representation of miRNA-target alignment).
 when_to_use: Use when: A set of tools for working with miRNA affinity models (KdModels), efficiently scanning for miRNA binding sites, and pred. Not for: Requires R ≥ 4.0 and Bioconductor ≥ 3.16
 user-invocable: false

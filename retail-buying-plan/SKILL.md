@@ -1,8 +1,6 @@
 ---
 name: retail-buying-plan
-description: |
-  Create retail buying plans with OTB management.
-  TRIGGERS - Use when user needs help with retail-buying-plan related tasks.
+description: Create retail buying plans with OTB management. TRIGGERS - Use when user needs help with retail-buying-plan related tasks.
 category: Fashion
 version: 1.0
 ---

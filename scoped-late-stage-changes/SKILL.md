@@ -1,13 +1,6 @@
 ---
 name: scoped-late-stage-changes
-description: >
-  Manages small, targeted change requests on an existing, largely
-  finished project (e.g. "just change X", "fix this one thing",
-  "tweak the button color"). Locks the agent into minimal-diff mode:
-  touch only what's necessary, no drive-by refactors, no new
-  dependencies or architecture changes unless explicitly asked. Use
-  whenever the request is a modification to working code rather than
-  new feature work.
+description: "Manages small, targeted change requests on an existing, largely finished project (e.g. \"just change X\", \"fix this one thing\", \"tweak the button color\"). Locks the agent into minimal-diff mode: touch only what's necessary, no drive-by refactors, no new dependencies or architecture changes unless explicitly asked. Use whenever the request is a modification to working code rather than new feature work."
 ---
 
 # Scoped Editing for Late-Stage Changes

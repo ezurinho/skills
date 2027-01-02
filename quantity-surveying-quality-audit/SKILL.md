@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-quality-audit
-description: |
-  Audit the quality of quantity surveyor work in construction projects and offices and drive measurable improvement.
-  TRIGGERS - Use when a quantity surveyor needs a quality audit for developers, contractors and public clients in construction projects and offices.
+description: Audit the quality of quantity surveyor work in construction projects and offices and drive measurable improvement. TRIGGERS - Use when a quantity surveyor needs a quality audit for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

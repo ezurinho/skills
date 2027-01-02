@@ -1,8 +1,6 @@
 ---
 name: sales-territory-plan
-description: |
-  Plan sales territories with quota and coverage.
-  TRIGGERS - Use when user needs help with sales-territory-plan related tasks.
+description: Plan sales territories with quota and coverage. TRIGGERS - Use when user needs help with sales-territory-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

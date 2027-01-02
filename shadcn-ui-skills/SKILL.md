@@ -1,11 +1,6 @@
 ---
-name: shadcn
-description: >-
-  Manages shadcn components and projects — adding, searching, fixing, debugging,
-  styling, and composing UI. Provides project context, component docs, and usage
-  examples. Applies when working with shadcn/ui, component registries, presets,
-  --preset codes, or any project with a components.json file. Also triggers for
-  "shadcn init", "create an app with --preset", or "switch to --preset".
+name: shadcn-ui-skills
+description: Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI. Provides project context, component docs, and usage examples. Applies when working with shadcn/ui, component registries, presets, --preset codes, or any project with a components.json file. Also triggers for "shadcn init", "create an app with --preset", or "switch to --preset".
 user-invocable: false
 version: 0.1.1
 ---

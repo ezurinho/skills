@@ -1,14 +1,6 @@
 ---
 name: research-paper-assistant
-description: >
-  스마트팜·농업 도메인 논문을 작성하거나 AI/ML 실험 코드를 구현할 때 사용하는 스킬.
-  Use when: writing or reviewing paper sections (introduction, methods, results,
-  discussion), implementing sensor time-series models, designing ablation studies,
-  generating result tables for publication, or improving academic writing.
-  Triggers on: 논문 작성, 논문 수정, introduction 작성, 서론, 관련 연구,
-  연구 방법, 실험 설계, 모델링, 시계열, LSTM, 회귀, 분류, 이상탐지, 재현성,
-  train test split, data leakage, k-fold, cross validation, ablation study,
-  결과 테이블, figure, 시각화, 논문 영작, academic writing, paper writing.
+description: "스마트팜·농업 도메인 논문을 작성하거나 AI/ML 실험 코드를 구현할 때 사용하는 스킬. Use when: writing or reviewing paper sections (introduction, methods, results, discussion), implementing sensor time-series models, designing ablation studies, generating result tables for publication, or improving academic writing. Triggers on: 논문 작성, 논문 수정, introduction 작성, 서론, 관련 연구, 연구 방법, 실험 설계, 모델링, 시계열, LSTM, 회귀, 분류, 이상탐지, 재현성, train test split, data leakage, k-fold, cross validation, ablation study, 결과 테이블, figure, 시각화, 논문 영작, academic writing, paper writing."
 allowed-tools: Read, Write, Bash
 ---
 

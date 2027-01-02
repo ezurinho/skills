@@ -1,10 +1,6 @@
 ---
 name: research-extraction
-description: >-
-  Multi-axis deep extraction of research corpora (theses, papers, reports) into
-  confidence-annotated Markdown drafts in topic/drafts/. Uses disk-persisted
-  state and reviewer verification per axis. Do NOT use for single-paper
-  analysis — use research-paper instead.
+description: Multi-axis deep extraction of research corpora (theses, papers, reports) into confidence-annotated Markdown drafts in topic/drafts/. Uses disk-persisted state and reviewer verification per axis. Do NOT use for single-paper analysis — use research-paper instead.
 metadata:
   version: "0.6.0"
 ---

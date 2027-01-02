@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-progress-review
-description: |
-  Review progress for secondary school students against their plan and adjust it with evidence.
-  TRIGGERS - Use when a secondary science teacher needs a progress review & adjustment for secondary school students in a school science department and laboratories.
+description: Review progress for secondary school students against their plan and adjust it with evidence. TRIGGERS - Use when a secondary science teacher needs a progress review & adjustment for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

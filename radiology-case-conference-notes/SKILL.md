@@ -1,8 +1,6 @@
 ---
 name: radiology-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a radiologist needs a case conference & meeting notes for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a radiologist needs a case conference & meeting notes for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

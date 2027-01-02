@@ -1,17 +1,7 @@
 ---
 name: proteina-complexa
-description: >
-  Proteina-Complexa flow-based protein backbone generation with fold-conditioned sampling guidance.
-  Use this skill when: (1) Generating de novo protein backbones with hierarchical fold conditioning,
-  (2) Exploring long-chain backbone generation beyond standard diffusion baselines,
-  (3) Using NVIDIA Proteina-style flow matching workflows for controllable backbone design,
-  (4) Comparing flow-based backbone generation against RFdiffusion or BoltzGen,
-  (5) Prototyping fold-guided backbone campaigns before sequence design.
+description: "Proteina-Complexa flow-based protein backbone generation with fold-conditioned sampling guidance. Use this skill when: (1) Generating de novo protein backbones with hierarchical fold conditioning, (2) Exploring long-chain backbone generation beyond standard diffusion baselines, (3) Using NVIDIA Proteina-style flow matching workflows for controllable backbone design, (4) Comparing flow-based backbone generation against RFdiffusion or BoltzGen, (5) Prototyping fold-guided backbone campaigns before sequence design. This skill is based on the public NVIDIA Digital Bio Proteina project and uses \"Proteina-Complexa\" as the BioClaw-facing skill label. For sequence design after backbone generation, use proteinmpnn or solublempnn. For QC thresholds, use protein-design-qc."
 
-  This skill is based on the public NVIDIA Digital Bio Proteina project and uses
-  "Proteina-Complexa" as the BioClaw-facing skill label.
-  For sequence design after backbone generation, use proteinmpnn or solublempnn.
-  For QC thresholds, use protein-design-qc.
 license: MIT
 category: design-tools
 tags: [structure-design, backbone-generation, flow-matching, fold-conditioning]

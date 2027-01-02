@@ -1,8 +1,6 @@
 ---
 name: scanning-input-validation-practices
-description: Scan for input validation vulnerabilities and injection risks. Use when
-  reviewing user input handling. Trigger with 'scan input validation', 'check injection
-  vulnerabilities', or 'validate sanitization'.
+description: Scan for input validation vulnerabilities and injection risks. Use when reviewing user input handling. Trigger with 'scan input validation', 'check injection vulnerabilities', or 'validate sanitization'.
 version: 1.25.0
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(security:*), Bash(scan:*), Bash(audit:*)
 license: MIT

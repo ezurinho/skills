@@ -1,8 +1,6 @@
 ---
 name: production-order
-description: |
-  Create production orders with specifications and routing.
-  TRIGGERS - Use when user needs help with production-order related tasks.
+description: Create production orders with specifications and routing. TRIGGERS - Use when user needs help with production-order related tasks.
 category: Manufacturing
 version: 1.0
 ---

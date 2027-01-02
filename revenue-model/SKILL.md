@@ -1,8 +1,6 @@
 ---
 name: revenue-model
-description: |
-  Design revenue models with streams, pricing, and growth.
-  TRIGGERS - Use when user needs help with revenue-model related tasks.
+description: Design revenue models with streams, pricing, and growth. TRIGGERS - Use when user needs help with revenue-model related tasks.
 category: Finance
 version: 1.0
 ---

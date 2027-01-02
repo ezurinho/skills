@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-feedback-complaints
-description: |
-  Collect feedback from employers and job candidates and handle complaints fairly and visibly.
-  TRIGGERS - Use when a recruitment consultant needs a feedback & complaints handling for employers and job candidates in recruitment agencies and client sites.
+description: Collect feedback from employers and job candidates and handle complaints fairly and visibly. TRIGGERS - Use when a recruitment consultant needs a feedback & complaints handling for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

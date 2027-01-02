@@ -1,7 +1,6 @@
 ---
 name: rate-proposal
-description: >
-  Rates each section of a grant proposal on a scale of 1–10 and provides specific, actionable improvement recommendations. Use this skill whenever a user shares a grant proposal, funding application, or any section of one and wants feedback, scoring, critique, or suggestions. Trigger on phrases like "rate my proposal", "review this grant", "score my application", "give feedback on my proposal", "how strong is this section", or when the user pastes proposal text and asks for help improving it. Also trigger if the user uploads or shares a document described as a grant, proposal, or funding application.
+description: Rates each section of a grant proposal on a scale of 1–10 and provides specific, actionable improvement recommendations. Use this skill whenever a user shares a grant proposal, funding application, or any section of one and wants feedback, scoring, critique, or suggestions. Trigger on phrases like "rate my proposal", "review this grant", "score my application", "give feedback on my proposal", "how strong is this section", or when the user pastes proposal text and asks for help improving it. Also trigger if the user uploads or shares a document described as a grant, proposal, or funding application.
 ---
 
 # Rate-Proposal Skill

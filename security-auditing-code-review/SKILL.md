@@ -1,11 +1,6 @@
 ---
 name: security-auditing-code-review
-description: >
-  Use when auditing or code-reviewing an existing WordPress plugin or theme for security
-  issues, triaging a vulnerability report, or hardening inherited code. Provides a
-  systematic methodology — locate trust boundaries, inventory sensitive sinks, trace
-  their controls and data flows, then triage confirmed issues and report with fixes.
-  Apply proactively before shipping or when reviewing third-party code.
+description: Use when auditing or code-reviewing an existing WordPress plugin or theme for security issues, triaging a vulnerability report, or hardening inherited code. Provides a systematic methodology — locate trust boundaries, inventory sensitive sinks, trace their controls and data flows, then triage confirmed issues and report with fixes. Apply proactively before shipping or when reviewing third-party code.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

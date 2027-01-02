@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-emergency-procedure
-description: |
-  Respond to emergencies in construction projects and offices calmly, in role and in the right order.
-  TRIGGERS - Use when a quantity surveyor needs a emergency response procedure for developers, contractors and public clients in construction projects and offices.
+description: Respond to emergencies in construction projects and offices calmly, in role and in the right order. TRIGGERS - Use when a quantity surveyor needs a emergency response procedure for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

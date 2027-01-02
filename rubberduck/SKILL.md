@@ -1,11 +1,6 @@
 ---
 name: rubberduck
-description: >
-  Use this skill when the user wants to think through a problem before solving it,
-  needs help clarifying what they're actually trying to do, or is stuck and unsure
-  where to start. Activate when the user says things like "let me think through this,"
-  "I'm not sure how to approach," "help me figure out," or invokes /rubberduck—even
-  for non-coding problems like decisions, writing, or planning.
+description: Use this skill when the user wants to think through a problem before solving it, needs help clarifying what they're actually trying to do, or is stuck and unsure where to start. Activate when the user says things like "let me think through this," "I'm not sure how to approach," "help me figure out," or invokes /rubberduck—even for non-coding problems like decisions, writing, or planning.
 ---
 
 # Rubberduck

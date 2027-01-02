@@ -1,8 +1,6 @@
 ---
 name: radiology-service-plan
-description: |
-  Design a realistic, measurable service plan for patients referred for diagnostic imaging and referring clinicians as a radiologist.
-  TRIGGERS - Use when a radiologist needs a service plan design for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Design a realistic, measurable service plan for patients referred for diagnostic imaging and referring clinicians as a radiologist. TRIGGERS - Use when a radiologist needs a service plan design for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

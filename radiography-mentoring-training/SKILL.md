@@ -1,8 +1,6 @@
 ---
 name: radiography-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe diagnostic radiographer practice.
-  TRIGGERS - Use when a diagnostic radiographer needs a mentoring & training junior staff for patients attending for medical imaging in an imaging department.
+description: Train and mentor junior colleagues toward competent, safe diagnostic radiographer practice. TRIGGERS - Use when a diagnostic radiographer needs a mentoring & training junior staff for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

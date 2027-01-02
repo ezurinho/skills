@@ -1,8 +1,6 @@
 ---
 name: schematic-review-note
-description: >-
-  Reviews a schematic description for missing nets, power paths, and part
-  identity. Use when the user pastes a schematic summary and asks for a review.
+description: Reviews a schematic description for missing nets, power paths, and part identity. Use when the user pastes a schematic summary and asks for a review.
 license: Apache-2.0
 metadata:
   category: electronics

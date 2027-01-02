@@ -1,8 +1,6 @@
 ---
 name: regulatory-submission
-description: |
-  Prepare regulatory submission documents for FDA/EMA.
-  TRIGGERS - Use when user needs help with regulatory-submission related tasks.
+description: Prepare regulatory submission documents for FDA/EMA. TRIGGERS - Use when user needs help with regulatory-submission related tasks.
 category: Biotech
 version: 1.0
 ---

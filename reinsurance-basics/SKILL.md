@@ -1,8 +1,6 @@
 ---
 name: reinsurance-basics
-description: |
-  Guide reinsurance concepts and placement basics.
-  TRIGGERS - Use when user needs help with reinsurance-basics related tasks.
+description: Guide reinsurance concepts and placement basics. TRIGGERS - Use when user needs help with reinsurance-basics related tasks.
 category: Insurance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: saas-retention-strategy
-description: |
-  Design SaaS retention strategies.
-  TRIGGERS - Use when user needs help with saas-retention-strategy related tasks.
+description: Design SaaS retention strategies. TRIGGERS - Use when user needs help with saas-retention-strategy related tasks.
 category: SaaS
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: saas-feature-comparison
-description: |
-  Build feature comparison matrices.
-  TRIGGERS - Use when user needs help with saas-feature-comparison related tasks.
+description: Build feature comparison matrices. TRIGGERS - Use when user needs help with saas-feature-comparison related tasks.
 category: SaaS
 version: 1.0
 ---

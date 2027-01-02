@@ -1,8 +1,6 @@
 ---
 name: renewable-energy-certificate
-description: |
-  Guide renewable energy certificate procurement.
-  TRIGGERS - Use when user needs help with renewable-energy-certificate related tasks.
+description: Guide renewable energy certificate procurement. TRIGGERS - Use when user needs help with renewable-energy-certificate related tasks.
 category: Sustainability
 version: 1.0
 ---

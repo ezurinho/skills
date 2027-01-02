@@ -1,10 +1,6 @@
 ---
 name: re-cma
-description: >-
-  Comparative market analysis for Central Indiana listings — comp selection,
-  adjustment framework, pricing strategy (at-market / aggressive / aspirational),
-  absorption rate analysis, and branded seller net sheet. Agents supply comp data;
-  this skill guides the analysis and produces formatted output for seller presentations.
+description: Comparative market analysis for Central Indiana listings — comp selection, adjustment framework, pricing strategy (at-market / aggressive / aspirational), absorption rate analysis, and branded seller net sheet. Agents supply comp data; this skill guides the analysis and produces formatted output for seller presentations.
 argument-hint: "address or property description + any known comps or market notes"
 ---
 

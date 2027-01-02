@@ -1,19 +1,6 @@
 ---
 name: rhdh-overlay
-description: >-
-  Manages the rhdh-plugin-export-overlays repository and Extensions Catalog:
-  onboard plugins, update upstream versions, repair export or publish failures,
-  inspect workspace health, triage the overlay PR backlog by label, staleness
-  and merge readiness, decide what an overlay PR needs next, run the PR
-  commands /publish, /update-versions, /update-commit, /smoketest, and
-  /override-backstage, and track a local list of PRs through the trusted-user
-  gate, publish, and e2e to merge. Use for source.json, plugins-list.yaml,
-  backstage.json, catalog metadata, overlay CI, plugin import, overlay PRs,
-  "where are these PRs now", "which of these can merge", a PR that is stuck or
-  never turns green, or testing exact PR artifacts before merge. For
-  code-level review of a pull request, use /rhdh-pr-review. To promote an
-  rhdh-plugins release through overlays into rhdh-plugin-catalog, use
-  /rhdh-plugin-midstream-propagate.
+description: "Manages the rhdh-plugin-export-overlays repository and Extensions Catalog: onboard plugins, update upstream versions, repair export or publish failures, inspect workspace health, triage the overlay PR backlog by label, staleness and merge readiness, decide what an overlay PR needs next, run the PR commands /publish, /update-versions, /update-commit, /smoketest, and /override-backstage, and track a local list of PRs through the trusted-user gate, publish, and e2e to merge. Use for source.json, plugins-list.yaml, backstage.json, catalog metadata, overlay CI, plugin import, overlay PRs, \"where are these PRs now\", \"which of these can merge\", a PR that is stuck or never turns green, or testing exact PR artifacts before merge. For code-level review of a pull request, use /rhdh-pr-review. To promote an rhdh-plugins release through overlays into rhdh-plugin-catalog, use /rhdh-plugin-midstream-propagate."
 compatibility: "Git, GitHub CLI, Python 3, and a checkout of rhdh-plugin-export-overlays."
 ---
 

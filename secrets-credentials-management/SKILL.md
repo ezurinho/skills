@@ -1,11 +1,6 @@
 ---
 name: secrets-credentials-management
-description: >
-  Use when handling passwords, API keys, tokens, or third-party credentials in a
-  WordPress plugin or theme. Hashes passwords with wp_hash_password /
-  wp_check_password, generates tokens with wp_generate_password, keeps secrets
-  out of code and the database in plaintext, and uses Application Passwords for
-  API auth. Prevents credential leakage and insecure storage.
+description: Use when handling passwords, API keys, tokens, or third-party credentials in a WordPress plugin or theme. Hashes passwords with wp_hash_password / wp_check_password, generates tokens with wp_generate_password, keeps secrets out of code and the database in plaintext, and uses Application Passwords for API auth. Prevents credential leakage and insecure storage.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

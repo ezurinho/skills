@@ -1,11 +1,6 @@
 ---
 name: self-healing
-description: >
-  Recovers from unexpected command, test, build, lint, environment, dependency,
-  API or tool failures and missing helpers. For coding tasks load skill-pipeline
-  first when available. Diagnose, patch, rerun the blocked operation and file a
-  verified HEAL before returning to the caller for task verification. Skip
-  intentional failing regression tests.
+description: Recovers from unexpected command, test, build, lint, environment, dependency, API or tool failures and missing helpers. For coding tasks load skill-pipeline first when available. Diagnose, patch, rerun the blocked operation and file a verified HEAL before returning to the caller for task verification. Skip intentional failing regression tests.
 ---
 
 # Self-Healing

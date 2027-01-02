@@ -1,8 +1,6 @@
 ---
 name: seasonal-menu-planner
-description: |
-  Plan seasonal menu changes with sourcing.
-  TRIGGERS - Use when user needs help with seasonal-menu-planner related tasks.
+description: Plan seasonal menu changes with sourcing. TRIGGERS - Use when user needs help with seasonal-menu-planner related tasks.
 category: Food & Beverage
 version: 1.0
 ---

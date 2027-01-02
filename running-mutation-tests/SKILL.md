@@ -1,13 +1,9 @@
 ---
 name: running-mutation-tests
-description: 'Execute mutation testing to evaluate test suite effectiveness.
+description: "'Execute mutation testing to evaluate test suite effectiveness. Use when performing specialized testing. Trigger with phrases like \"run mutation tests\", \"test the tests\", or \"validate test effectiveness\". '"
 
-  Use when performing specialized testing.
 
-  Trigger with phrases like "run mutation tests", "test the tests", or "validate test
-  effectiveness".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(test:mutation-*)
 version: 1.27.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

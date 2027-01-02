@@ -1,8 +1,6 @@
 ---
 name: rehab-program
-description: |
-  Design rehabilitation programs with progression.
-  TRIGGERS - Use when user needs help with rehab-program related tasks.
+description: Design rehabilitation programs with progression. TRIGGERS - Use when user needs help with rehab-program related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

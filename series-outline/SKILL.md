@@ -1,8 +1,6 @@
 ---
 name: series-outline
-description: |
-  Outline series with season arcs and episode breakdowns.
-  TRIGGERS - Use when user needs help with series-outline related tasks.
+description: Outline series with season arcs and episode breakdowns. TRIGGERS - Use when user needs help with series-outline related tasks.
 category: Media
 version: 1.0
 ---

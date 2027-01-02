@@ -1,8 +1,6 @@
 ---
 name: scientific-paper-outline
-description: |
-  Outline scientific papers with methodology sections.
-  TRIGGERS - Use when user needs help with scientific-paper-outline related tasks.
+description: Outline scientific papers with methodology sections. TRIGGERS - Use when user needs help with scientific-paper-outline related tasks.
 category: Biotech
 version: 1.0
 ---

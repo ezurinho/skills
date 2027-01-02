@@ -1,5 +1,5 @@
 ---
-name: copilot-skill-validation-skill
+name: rkttu__copilot-skill-validation-skill
 description: Judges whether a SKILL.md-based skill (folder, ZIP, or single Markdown file) will upload and run on Microsoft 365 Copilot Agent Builder, Microsoft 365 Agents Toolkit, Copilot Studio (GitHub Copilot harness and Customer Conversation harness), and Microsoft Foundry Agent Service, and proposes concrete fixes per platform. Use when porting a skill built for Claude Code or GitHub Copilot to Copilot or Foundry, when an uploaded skill does not load or is silently skipped, or when checking whether the name and description format, file types, package size, folder depth, or a script's network and package dependencies hit platform limits. Use it even when the user only asks whether a skill is compatible, will upload, or needs a pre-upload check. Do not use it for deciding between Copilot Studio topics and skills.
 license: Apache-2.0
 ---

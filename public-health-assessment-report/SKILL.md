@@ -1,8 +1,6 @@
 ---
 name: public-health-assessment-report
-description: |
-  Assess populations, communities and partner organisations and write a defensible findings report as a public health practitioner.
-  TRIGGERS - Use when a public health practitioner needs a assessment & findings report for populations, communities and partner organisations in public health departments and community settings.
+description: Assess populations, communities and partner organisations and write a defensible findings report as a public health practitioner. TRIGGERS - Use when a public health practitioner needs a assessment & findings report for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

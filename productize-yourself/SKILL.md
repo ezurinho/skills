@@ -1,10 +1,6 @@
 ---
 name: productize-yourself
-description: |
-  当用户在纠结职业/副业/自由职业方向、问「我该做什么才能赚钱/不被替代」、或想找到自己的独特优势时调用。
-  核心理念: 特殊知识(不可培训、对你像玩对别人像工作) × 产品化(杠杆规模化) = 无可替代的致富定位。
-  不适用于: 纯求职投递、写简历、已有明确方向的执行细节。
-  Triggers: 找方向/独特优势/副业/不可替代/productize/special knowledge/moat
+description: "当用户在纠结职业/副业/自由职业方向、问「我该做什么才能赚钱/不被替代」、或想找到自己的独特优势时调用。 核心理念: 特殊知识(不可培训、对你像玩对别人像工作) × 产品化(杠杆规模化) = 无可替代的致富定位。 不适用于: 纯求职投递、写简历、已有明确方向的执行细节。 Triggers: 找方向/独特优势/副业/不可替代/productize/special knowledge/moat"
 source_book: 《纳瓦尔宝典：财富与幸福指南》 纳瓦尔·拉维坎特
 source_chapter: 第一章·财富 / 第一节 创造财富 / 认识如何创造财富
 tags: [wealth, career, positioning, moat, leverage]

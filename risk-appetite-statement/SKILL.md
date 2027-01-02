@@ -1,8 +1,6 @@
 ---
 name: risk-appetite-statement
-description: |
-  Write risk appetite statements for financial institutions.
-  TRIGGERS - Use when user needs help with risk-appetite-statement related tasks.
+description: Write risk appetite statements for financial institutions. TRIGGERS - Use when user needs help with risk-appetite-statement related tasks.
 category: Banking
 version: 1.0
 ---

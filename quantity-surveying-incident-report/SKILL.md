@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-incident-report
-description: |
-  Respond to, record and learn from incidents involving developers, contractors and public clients in construction projects and offices.
-  TRIGGERS - Use when a quantity surveyor needs a incident reporting & response for developers, contractors and public clients in construction projects and offices.
+description: Respond to, record and learn from incidents involving developers, contractors and public clients in construction projects and offices. TRIGGERS - Use when a quantity surveyor needs a incident reporting & response for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

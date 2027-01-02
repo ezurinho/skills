@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a quantity surveyor relies on.
-  TRIGGERS - Use when a quantity surveyor needs a tools & equipment checklist for developers, contractors and public clients in construction projects and offices.
+description: Select, check and maintain the tools and equipment a quantity surveyor relies on. TRIGGERS - Use when a quantity surveyor needs a tools & equipment checklist for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

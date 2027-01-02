@@ -1,8 +1,6 @@
 ---
 name: sales-kickoff-plan
-description: |
-  Plan sales kickoff events with training and motivation.
-  TRIGGERS - Use when user needs help with sales-kickoff-plan related tasks.
+description: Plan sales kickoff events with training and motivation. TRIGGERS - Use when user needs help with sales-kickoff-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

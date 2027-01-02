@@ -2,8 +2,7 @@
 name: qwen-ai
 version: 1.0.4
 displayName: "Qwen AI Video Analysis & Chat — Powered by ClawHub"
-description: >
-  Unlock deep video understanding with qwen-ai on ClawHub. This skill connects Alibaba's Qwen multimodal language model to your video files, enabling natural-language Q&A, scene summarization, content extraction, and timestamp-anchored insights. Ask questions about what's happening on screen, identify speakers, extract key moments, or generate structured notes — all through conversation. Supports mp4, mov, avi, webm, and mkv formats.
+description: Unlock deep video understanding with qwen-ai on ClawHub. This skill connects Alibaba's Qwen multimodal language model to your video files, enabling natural-language Q&A, scene summarization, content extraction, and timestamp-anchored insights. Ask questions about what's happening on screen, identify speakers, extract key moments, or generate structured notes — all through conversation. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🧠", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 repository: https://github.com/nemovideo/nemovideo_skills

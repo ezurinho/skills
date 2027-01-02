@@ -1,14 +1,6 @@
 ---
 name: proof-engine
-description: >
-  Transforms every result [PRINCIPAL_NAME] achieves into deployable proof
-  across all business domains. Captures P&L, agent performance, funnel
-  revenue, testimonials, milestones, and media mentions. Converts raw data
-  into compelling stories via the Storytelling Engine. Generates
-  proof-based content ready for all platforms. Tracks a multi-channel
-  financial dashboard. Scans high-potential business opportunities for
-  2026. Deploys proof automatically into funnels, brand, outreach, and
-  VSL scripts. The credibility engine that makes everything else convert.
+description: Transforms every result [PRINCIPAL_NAME] achieves into deployable proof across all business domains. Captures P&L, agent performance, funnel revenue, testimonials, milestones, and media mentions. Converts raw data into compelling stories via the Storytelling Engine. Generates proof-based content ready for all platforms. Tracks a multi-channel financial dashboard. Scans high-potential business opportunities for 2026. Deploys proof automatically into funnels, brand, outreach, and VSL scripts. The credibility engine that makes everything else convert.
 version: 1.1.0
 author: Wesley Armando (Georges Andronescu)
 license: MIT

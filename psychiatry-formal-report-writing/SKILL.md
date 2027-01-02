@@ -1,8 +1,6 @@
 ---
 name: psychiatry-formal-report-writing
-description: |
-  Write formal reports as a psychiatrist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a psychiatrist needs a formal report writing for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Write formal reports as a psychiatrist that stand up to scrutiny from any reader. TRIGGERS - Use when a psychiatrist needs a formal report writing for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

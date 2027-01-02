@@ -1,8 +1,6 @@
 ---
 name: prompt-suite
-description: >-
-  Master prompt orchestrator. Analyzes complex or multi-task requests and routes sub-calls to 
-  reasoning-prompt (precision, navigation, filtering) and achieve-prompt (ideation, coordination, safety nets).
+description: Master prompt orchestrator. Analyzes complex or multi-task requests and routes sub-calls to reasoning-prompt (precision, navigation, filtering) and achieve-prompt (ideation, coordination, safety nets).
 metadata:
   version: "3.0.0"
   author: "Trustworthy AI Engineering"

@@ -1,8 +1,6 @@
 ---
 name: refund-policy
-description: |
-  Write refund policies with timelines and conditions.
-  TRIGGERS - Use when user needs help with refund-policy related tasks.
+description: Write refund policies with timelines and conditions. TRIGGERS - Use when user needs help with refund-policy related tasks.
 category: Ecommerce
 version: 1.0
 ---

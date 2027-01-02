@@ -1,8 +1,6 @@
 ---
 name: retail-loss-prevention
-description: |
-  Design loss prevention programs for retail.
-  TRIGGERS - Use when user needs help with retail-loss-prevention related tasks.
+description: Design loss prevention programs for retail. TRIGGERS - Use when user needs help with retail-loss-prevention related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

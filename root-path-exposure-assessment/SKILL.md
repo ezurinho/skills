@@ -1,11 +1,6 @@
 ---
 name: root-path-exposure-assessment
-description: >
-  Use for authorized pentest/bug-bounty recon to assess whether a target
-  exposes or permits unauthenticated discovery of its filesystem/document
-  root (path disclosure via errors, directory listing, misconfig). Stops
-  immediately once root-path exposure is proven; never accesses private
-  files/data/credentials. Requires written authorization/bug-bounty scope.
+description: Use for authorized pentest/bug-bounty recon to assess whether a target exposes or permits unauthenticated discovery of its filesystem/document root (path disclosure via errors, directory listing, misconfig). Stops immediately once root-path exposure is proven; never accesses private files/data/credentials. Requires written authorization/bug-bounty scope.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

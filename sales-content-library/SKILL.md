@@ -1,8 +1,6 @@
 ---
 name: sales-content-library
-description: |
-  Build sales content libraries.
-  TRIGGERS - Use when user needs help with sales-content-library related tasks.
+description: Build sales content libraries. TRIGGERS - Use when user needs help with sales-content-library related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

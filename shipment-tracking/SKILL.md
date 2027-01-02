@@ -2,7 +2,7 @@
 name: shipment-tracking
 description: "Give customers live package tracking by aggregating carrier status updates via webhooks and sending proactive delivery notifications"
 category: fulfillment-shipping
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [shipment-tracking, carrier-webhooks, tracking-updates, UPS, FedEx, USPS, EasyPost, Shippo]

@@ -1,16 +1,6 @@
 ---
 name: shadow-frog
-description: >-
-  Use a shadow knowledge base to understand any codebase. The .shadow/
-  directory mirrors the source tree with markdown files containing
-  behavioral insights — known bugs, edge cases, implicit contracts,
-  and user preferences. Always check the shadow before editing,
-  debugging, or investigating code. When the user shares important
-  context, write it to the shadow immediately. Invoke shadow-frog-init
-  to create it, shadow-frog-update to refresh it, shadow-frog-dream
-  for autonomous experiments, shadow-frog-nap for lightweight feature-task
-  ideation, shadow-frog-meditate for shadow hygiene,
-  or shadow-frog-viewer for user-facing browsing and visualization.
+description: Use a shadow knowledge base to understand any codebase. The .shadow/ directory mirrors the source tree with markdown files containing behavioral insights — known bugs, edge cases, implicit contracts, and user preferences. Always check the shadow before editing, debugging, or investigating code. When the user shares important context, write it to the shadow immediately. Invoke shadow-frog-init to create it, shadow-frog-update to refresh it, shadow-frog-dream for autonomous experiments, shadow-frog-nap for lightweight feature-task ideation, shadow-frog-meditate for shadow hygiene, or shadow-frog-viewer for user-facing browsing and visualization.
 scripts:
   - shadow-cite.py
 ---

@@ -1,8 +1,6 @@
 ---
 name: reduction-in-force
-description: |
-  Plan reduction in force with compliance.
-  TRIGGERS - Use when user needs help with reduction-in-force related tasks.
+description: Plan reduction in force with compliance. TRIGGERS - Use when user needs help with reduction-in-force related tasks.
 category: HR & People
 version: 1.0
 ---

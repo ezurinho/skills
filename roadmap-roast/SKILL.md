@@ -1,7 +1,6 @@
 ---
 name: roadmap-roast
-description: >
-  Evaluates a product roadmap using live market research, multiple strategic lenses, and a self-assessment step before feedback lands. Delivers a severity-triaged critique calibrated to the user's product fluency — direct about what's wrong, bookended with genuine strengths and actionable craft improvements. Trigger whenever the user shares a roadmap, priority list, or product plan and wants honest feedback. Also trigger on "roast my roadmap", "critique my product plan", "is this roadmap any good", "sense-check my priorities", or any pasted feature list with a request for perspective. Trigger for founders and non-PMs too — the skill calibrates language to fluency level automatically.
+description: Evaluates a product roadmap using live market research, multiple strategic lenses, and a self-assessment step before feedback lands. Delivers a severity-triaged critique calibrated to the user's product fluency — direct about what's wrong, bookended with genuine strengths and actionable craft improvements. Trigger whenever the user shares a roadmap, priority list, or product plan and wants honest feedback. Also trigger on "roast my roadmap", "critique my product plan", "is this roadmap any good", "sense-check my priorities", or any pasted feature list with a request for perspective. Trigger for founders and non-PMs too — the skill calibrates language to fluency level automatically.
 ---
 
 # Roadmap Roast

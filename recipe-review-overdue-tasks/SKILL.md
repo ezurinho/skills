@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-review-overdue-tasks
+name: recipe-review-overdue-tasks
 description: "Find Google Tasks that are past due and need attention."
 metadata:
   version: 0.22.5

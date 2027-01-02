@@ -6,9 +6,14 @@ author: Happy Technologies LLC
 tags: [admin, schema, tables, discovery, metadata, development]
 platforms: [claude-code, claude-desktop, chatgpt, cursor, any]
 tools:
-  mcp: [SN-Get-Table-Schema, SN-List-Available-Tables, SN-Discover-Table-Schema, SN-Explain-Field, SN-Query-Table]
-  rest: [/api/now/table/sys_dictionary, /api/now/table/sys_db_object, /api/now/table/sys_documentation]
-  native: [Bash, Read]
+- "mcp: [SN-Get-Table-Schema"
+- SN-List-Available-Tables
+- SN-Discover-Table-Schema
+- SN-Explain-Field
+- "SN-Query-Table] rest: [/api/now/table/sys_dictionary"
+- /api/now/table/sys_db_object
+- "/api/now/table/sys_documentation] native: [Bash"
+- Read]
 complexity: intermediate
 estimated_time: 10-30 minutes
 ---

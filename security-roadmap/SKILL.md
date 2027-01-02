@@ -1,8 +1,6 @@
 ---
 name: security-roadmap
-description: |
-  Design security program roadmaps.
-  TRIGGERS - Use when user needs help with security-roadmap related tasks.
+description: Design security program roadmaps. TRIGGERS - Use when user needs help with security-roadmap related tasks.
 category: Cybersecurity
 version: 1.0
 ---

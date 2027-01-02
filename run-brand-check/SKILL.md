@@ -1,17 +1,6 @@
 ---
 name: run-brand-check
-description: >-
-  Run an automated RLadies+ brand and voice review on a piece of copy or an
-  asset, as a pre-human-review gate. Use this when someone says "run a brand
-  check", "review this in the RLadies+ voice", "does this pass the brand
-  rules", "does this sound like AI wrote it", or wants an email / slide /
-  announcement / any copy checked for voice, AI-sounding tells, inclusive
-  language, accessibility, and visual identity before a person signs off.
-  Loads the rules from rladies-voice and rladies-brand and emits a structured
-  Blockers / Warnings / Nits report. It does NOT approve or publish — it
-  hands a human a punch list. The content run-* reviews (run-blog-review,
-  run-social-review, run-translation-review) delegate their brand/voice pass
-  to this skill.
+description: Run an automated RLadies+ brand and voice review on a piece of copy or an asset, as a pre-human-review gate. Use this when someone says "run a brand check", "review this in the RLadies+ voice", "does this pass the brand rules", "does this sound like AI wrote it", or wants an email / slide / announcement / any copy checked for voice, AI-sounding tells, inclusive language, accessibility, and visual identity before a person signs off. Loads the rules from rladies-voice and rladies-brand and emits a structured Blockers / Warnings / Nits report. It does NOT approve or publish — it hands a human a punch list. The content run-* reviews (run-blog-review, run-social-review, run-translation-review) delegate their brand/voice pass to this skill.
 ---
 
 # Run: RLadies+ Brand Check

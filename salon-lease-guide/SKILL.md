@@ -1,8 +1,6 @@
 ---
 name: salon-lease-guide
-description: |
-  Guide salon lease negotiation and evaluation.
-  TRIGGERS - Use when user needs help with salon-lease-guide related tasks.
+description: Guide salon lease negotiation and evaluation. TRIGGERS - Use when user needs help with salon-lease-guide related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

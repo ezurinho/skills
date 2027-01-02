@@ -1,19 +1,6 @@
 ---
 name: risk-measure-estimation
-description: >
-  Estimation of risk functionals of a simulated loss distribution (Giles-Haji-Ali-
-  Krumscheid school): nested expectation estimators for P(loss beyond threshold) with
-  adaptive inner sampling, stochastic root-finding for quantiles/VaR, CVaR/expected
-  shortfall via Rockafellar-Uryasev, and MLMC estimation of CDFs, central moments
-  (h-statistics), and robustness indicators - one multilevel run yielding CDF + quantile
-  + CVaR to tolerance (Krumscheid-Nobile). Use whenever a tail or risk quantity OF A
-  DISTRIBUTION is the target - "estimate the 99% VaR", "expected shortfall",
-  "probability of large portfolio loss with inner repricing", "nested simulation too
-  expensive", "CDF via MLMC", "CVA risk", any nested expectation E[f(E[X|Y])]. Owns
-  RISK-FUNCTIONAL estimation only: NOT rare-event tilt design (rare-event-is), NOT
-  output CIs (simulation-output-analysis), NOT MLMC code verification (numerical-vv),
-  NOT which loss matters (statistical-grounding rule 3 - this skill supplies the
-  quantities that rule demands).
+description: "Estimation of risk functionals of a simulated loss distribution (Giles-Haji-Ali- Krumscheid school): nested expectation estimators for P(loss beyond threshold) with adaptive inner sampling, stochastic root-finding for quantiles/VaR, CVaR/expected shortfall via Rockafellar-Uryasev, and MLMC estimation of CDFs, central moments (h-statistics), and robustness indicators - one multilevel run yielding CDF + quantile + CVaR to tolerance (Krumscheid-Nobile). Use whenever a tail or risk quantity OF A DISTRIBUTION is the target - \"estimate the 99% VaR\", \"expected shortfall\", \"probability of large portfolio loss with inner repricing\", \"nested simulation too expensive\", \"CDF via MLMC\", \"CVA risk\", any nested expectation E[f(E[X|Y])]. Owns RISK-FUNCTIONAL estimation only: NOT rare-event tilt design (rare-event-is), NOT output CIs (simulation-output-analysis), NOT MLMC code verification (numerical-vv), NOT which loss matters (statistical-grounding rule 3 - this skill supplies the quantities that rule demands)."
 compatibility: "Bundled scripts/risk_demo.py (stdlib): Gaussian closed-form anchor (VaR/CVaR recovery, Rockafellar-Uryasev identity, nested-bias law vs analytic form). Imports numerical-vv gates for MLMC deployments; composes with rare-event-is when the tail event is rare. Author: Alvaro Moraes. v1.0. Provenance: Tempone coauthor exploration P1, novelty-gate SHARPEN-ADOPT 2026-07-07; primaries web-verified."
 metadata:
   version: "1.0"

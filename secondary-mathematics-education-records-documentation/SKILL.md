@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with secondary school students and their parents.
-  TRIGGERS - Use when a secondary mathematics teacher needs a records & documentation for secondary school students and their parents in a secondary school mathematics department.
+description: Create and maintain accurate, auditable records for work with secondary school students and their parents. TRIGGERS - Use when a secondary mathematics teacher needs a records & documentation for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

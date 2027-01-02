@@ -1,11 +1,6 @@
 ---
 name: rhdh-playwright
-description: >-
-  Use when navigating, testing, or verifying a RHDH instance via
-  playwright-cli. Covers guest login, sidebar navigation, catalog browsing,
-  entity page inspection, tab verification, and plugin exploration. Trigger on
-  "check RHDH", "verify catalog entity", "entity should have tab",
-  "navigate RHDH", or any RHDH UI testing task.
+description: Use when navigating, testing, or verifying a RHDH instance via playwright-cli. Covers guest login, sidebar navigation, catalog browsing, entity page inspection, tab verification, and plugin exploration. Trigger on "check RHDH", "verify catalog entity", "entity should have tab", "navigate RHDH", or any RHDH UI testing task.
 compatibility: "playwright-cli on PATH."
 allowed-tools: Bash(playwright-cli:*)
 ---

@@ -1,8 +1,6 @@
 ---
 name: public-relations-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a public relations consultant meets in PR agencies and client organisations.
-  TRIGGERS - Use when a public relations consultant needs a troubleshooting & problem solving for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Diagnose and resolve common problems a public relations consultant meets in PR agencies and client organisations. TRIGGERS - Use when a public relations consultant needs a troubleshooting & problem solving for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

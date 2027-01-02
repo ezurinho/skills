@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising quantity surveyor.
-  TRIGGERS - Use when a quantity surveyor needs a continuing professional development plan for developers, contractors and public clients in construction projects and offices.
+description: Plan and evidence continuing professional development for a practising quantity surveyor. TRIGGERS - Use when a quantity surveyor needs a continuing professional development plan for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

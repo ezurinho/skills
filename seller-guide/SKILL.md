@@ -1,8 +1,6 @@
 ---
 name: seller-guide
-description: |
-  Create home seller guides with preparation tips.
-  TRIGGERS - Use when user needs help with seller-guide related tasks.
+description: Create home seller guides with preparation tips. TRIGGERS - Use when user needs help with seller-guide related tasks.
 category: Real Estate
 version: 1.0
 ---

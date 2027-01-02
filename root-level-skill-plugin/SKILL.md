@@ -1,9 +1,6 @@
 ---
-name: root-level-skill-fixture
-description: |
-  Minimal fixture skill for regression coverage of root-level SKILL.md discovery.
-  Use when validating that find_skill_files picks up Anthropic-spec layout.
-  Trigger with "root level skill fixture".
+name: root-level-skill-plugin
+description: Minimal fixture skill for regression coverage of root-level SKILL.md discovery. Use when validating that find_skill_files picks up Anthropic-spec layout. Trigger with "root level skill fixture".
 allowed-tools: Read
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

@@ -1,13 +1,6 @@
 ---
 name: qwen-vision
-description: >
-  Use when the user asks to "analyze video", "watch this video", "what happens in this video",
-  "describe this clip", "review this footage", "classify these videos", "compare videos",
-  "analyze this image", "what's in this screenshot", or when the user provides a video/image
-  file path and expects visual understanding. Also trigger on: "qwen", "video bridge",
-  "multimodal analysis", "motion analysis", "video reference", "video breakdown",
-  "batch classify", or any task requiring understanding of video content that Claude
-  cannot do natively.
+description: "Use when the user asks to \"analyze video\", \"watch this video\", \"what happens in this video\", \"describe this clip\", \"review this footage\", \"classify these videos\", \"compare videos\", \"analyze this image\", \"what's in this screenshot\", or when the user provides a video/image file path and expects visual understanding. Also trigger on: \"qwen\", \"video bridge\", \"multimodal analysis\", \"motion analysis\", \"video reference\", \"video breakdown\", \"batch classify\", or any task requiring understanding of video content that Claude cannot do natively."
 version: 0.1.0
 ---
 

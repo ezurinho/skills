@@ -1,8 +1,6 @@
 ---
 name: public-relations-stakeholder-presentation
-description: |
-  Present public relations consultant findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a public relations consultant needs a stakeholder presentation for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Present public relations consultant findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a public relations consultant needs a stakeholder presentation for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

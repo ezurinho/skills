@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: regulatory-change-monitor
-description: >-
-  Monitor specified official regulatory sources, detect and classify changes,
-  compare them with a controlled baseline, and map operational impact, owners, and
-  deadlines. Use for recurring horizon scanning, rule-change alerts, consultation
-  tracking, implementation programmes, and point-in-time regulatory updates.
+description: Monitor specified official regulatory sources, detect and classify changes, compare them with a controlled baseline, and map operational impact, owners, and deadlines. Use for recurring horizon scanning, rule-change alerts, consultation tracking, implementation programmes, and point-in-time regulatory updates.
 ---
 
 # Regulatory Change Monitor

@@ -2,7 +2,7 @@
 name: recently-viewed-products
 description: "Show shoppers the products they recently browsed using browser storage so they can easily pick up where they left off on your store"
 category: storefront-ui
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [recently-viewed, browsing-history, sessionStorage, cookies, personalization, recommendations]

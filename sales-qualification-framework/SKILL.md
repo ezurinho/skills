@@ -1,8 +1,6 @@
 ---
 name: sales-qualification-framework
-description: |
-  Design qualification frameworks.
-  TRIGGERS - Use when user needs help with sales-qualification-framework related tasks.
+description: Design qualification frameworks. TRIGGERS - Use when user needs help with sales-qualification-framework related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

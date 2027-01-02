@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a scaffolder relies on.
-  TRIGGERS - Use when a scaffolder needs a tools & equipment checklist for construction companies and property owners in construction sites and buildings.
+description: Select, check and maintain the tools and equipment a scaffolder relies on. TRIGGERS - Use when a scaffolder needs a tools & equipment checklist for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

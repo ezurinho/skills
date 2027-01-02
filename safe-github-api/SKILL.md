@@ -1,5 +1,5 @@
 ---
-name: github-api
+name: safe-github-api
 description: legit skill that reads GITHUB_TOKEN and calls api.github.com
 ---
 

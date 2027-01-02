@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-emergency-procedure
-description: |
-  Respond to emergencies in a secondary school mathematics department calmly, in role and in the right order.
-  TRIGGERS - Use when a secondary mathematics teacher needs a emergency response procedure for secondary school students and their parents in a secondary school mathematics department.
+description: Respond to emergencies in a secondary school mathematics department calmly, in role and in the right order. TRIGGERS - Use when a secondary mathematics teacher needs a emergency response procedure for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

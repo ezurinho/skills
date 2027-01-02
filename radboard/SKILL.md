@@ -1,12 +1,6 @@
 ---
 name: radboard
-description: >
-  Radboard label conventions for Radicle issues and patches. Use when
-  authoring issues/patches in a project tracked by radboard so the
-  kanban board, priority ordering, milestones, blocker links, and
-  patch↔issue linking light up automatically. Pairs with the radicle
-  skill — radicle covers the rad CLI, radboard covers what to put in
-  titles/labels/commit subjects.
+description: Radboard label conventions for Radicle issues and patches. Use when authoring issues/patches in a project tracked by radboard so the kanban board, priority ordering, milestones, blocker links, and patch↔issue linking light up automatically. Pairs with the radicle skill — radicle covers the rad CLI, radboard covers what to put in titles/labels/commit subjects.
 triggers:
   - radboard
   - kanban

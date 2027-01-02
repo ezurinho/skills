@@ -1,8 +1,6 @@
 ---
 name: radiology-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a radiologist.
-  TRIGGERS - Use when a radiologist needs a ethics & professional standards for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Apply the ethical codes and professional standards that govern a radiologist. TRIGGERS - Use when a radiologist needs a ethics & professional standards for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: EDU-064-restorative-justice-script
+name: restorative-justice-script
 description: "Generated Conversational skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,10 +1,6 @@
 ---
 name: rightmove-quick-search
-description: |
-  Search Rightmove and compare asking prices against recent sales data.
-  Shows what is on the market and whether asking prices look fair. Use
-  when someone asks "what's on Rightmove in [area]?" or "show me properties
-  under [price]". Requires the Property MCP server.
+description: Search Rightmove and compare asking prices against recent sales data. Shows what is on the market and whether asking prices look fair. Use when someone asks "what's on Rightmove in [area]?" or "show me properties under [price]". Requires the Property MCP server.
 ---
 
 # Quick Rightmove Search

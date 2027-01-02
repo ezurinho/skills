@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-feedback-complaints
-description: |
-  Collect feedback from diners, kitchen and front-of-house teams and handle complaints fairly and visibly.
-  TRIGGERS - Use when a restaurant manager needs a feedback & complaints handling for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Collect feedback from diners, kitchen and front-of-house teams and handle complaints fairly and visibly. TRIGGERS - Use when a restaurant manager needs a feedback & complaints handling for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

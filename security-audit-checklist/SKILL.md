@@ -1,8 +1,6 @@
 ---
 name: security-audit-checklist
-description: |
-  Create security audit checklists.
-  TRIGGERS - Use when user needs help with security-audit-checklist related tasks.
+description: Create security audit checklists. TRIGGERS - Use when user needs help with security-audit-checklist related tasks.
 category: Cybersecurity
 version: 1.0
 ---

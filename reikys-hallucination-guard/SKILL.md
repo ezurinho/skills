@@ -1,5 +1,5 @@
 ---
-name: hallucination-guard
+name: reikys-hallucination-guard
 version: 1.0.0
 author: reikys
 description: Execution-based verification guardrail with 14 check items for AI agent output

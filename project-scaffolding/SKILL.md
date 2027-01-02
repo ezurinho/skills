@@ -1,15 +1,6 @@
 ---
 name: project-scaffolding
-description: >-
-  Start a new software repository well: choose a language toolchain and
-  package manager from the real constraints, lay out directories for the
-  project type (library, CLI, service, web app, monorepo), and set up
-  formatting, linting, type checking, tests, CI, environment configuration,
-  scripts, README, licence and ignore files from day one — the minimum that
-  pays off, not every tool available. Use when someone says "start a new
-  project", "set up a repo", "bootstrap", "scaffold", "initialize", "create a
-  starter", "what should my folder structure be", or needs to add missing
-  foundations (tests, lint, CI, env handling) to a young repository.
+description: "Start a new software repository well: choose a language toolchain and package manager from the real constraints, lay out directories for the project type (library, CLI, service, web app, monorepo), and set up formatting, linting, type checking, tests, CI, environment configuration, scripts, README, licence and ignore files from day one — the minimum that pays off, not every tool available. Use when someone says \"start a new project\", \"set up a repo\", \"bootstrap\", \"scaffold\", \"initialize\", \"create a starter\", \"what should my folder structure be\", or needs to add missing foundations (tests, lint, CI, env handling) to a young repository."
 metadata:
   category: app-generation
   related: full-stack-app-build, mvp-prototyping, dependency-management, ci-cd-pipelines, git-workflow, testing-strategy, code-documentation, technical-decision-making, cli-development, containerization, secure-coding

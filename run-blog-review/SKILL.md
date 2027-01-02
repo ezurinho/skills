@@ -1,15 +1,6 @@
 ---
 name: run-blog-review
-description: >-
-  Run an automated review of an RLadies+ blog post — a local draft, a branch, or
-  a GitHub PR on rladies/rladies.github.io — as a pre-human-review gate before an
-  editor or website reviewer looks. Use this when someone says "review this blog
-  post", "run a blog review / blog-lint on this draft or PR", "is this post ready
-  to submit", or wants a post checked for frontmatter, image alt text, shortcodes,
-  voice, and CI expectations. Loads the rules from rladies-blog-post, delegates
-  the voice/inclusive-language pass to run-brand-check, and emits a structured
-  Blockers / Warnings / Nits report. It does NOT approve, merge, or add the
-  pending label — it hands a human a punch list.
+description: Run an automated review of an RLadies+ blog post — a local draft, a branch, or a GitHub PR on rladies/rladies.github.io — as a pre-human-review gate before an editor or website reviewer looks. Use this when someone says "review this blog post", "run a blog review / blog-lint on this draft or PR", "is this post ready to submit", or wants a post checked for frontmatter, image alt text, shortcodes, voice, and CI expectations. Loads the rules from rladies-blog-post, delegates the voice/inclusive-language pass to run-brand-check, and emits a structured Blockers / Warnings / Nits report. It does NOT approve, merge, or add the pending label — it hands a human a punch list.
 ---
 
 # Run: RLadies+ Blog Post Review

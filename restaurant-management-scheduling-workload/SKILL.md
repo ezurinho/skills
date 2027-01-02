@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a restaurant manager in restaurants and cafes.
-  TRIGGERS - Use when a restaurant manager needs a scheduling & workload management for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Plan schedules, caseloads and turnaround times for a restaurant manager in restaurants and cafes. TRIGGERS - Use when a restaurant manager needs a scheduling & workload management for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

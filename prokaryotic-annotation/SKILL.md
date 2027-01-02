@@ -1,5 +1,5 @@
 ---
-name: bio-genome-annotation-prokaryotic-annotation
+name: prokaryotic-annotation
 description: Annotate bacterial and archaeal genomes with Bakta for comprehensive structural and functional annotation, or Prokka for lightweight annotation. Generates GFF3, GenBank, and FASTA outputs with NCBI-compatible locus tags. Use when annotating a newly assembled prokaryotic genome or preparing annotations for NCBI submission.
 tool_type: cli
 primary_tool: Bakta

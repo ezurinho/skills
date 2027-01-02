@@ -1,9 +1,6 @@
 ---
 name: retrieval-practice-set
-description: >-
-  Writes retrieval-practice prompts from a source the user pastes, and holds
-  the answer key apart from the prompts. Use when the user wants practice
-  questions, a drill, or an exit ticket from notes they already have.
+description: Writes retrieval-practice prompts from a source the user pastes, and holds the answer key apart from the prompts. Use when the user wants practice questions, a drill, or an exit ticket from notes they already have.
 license: Apache-2.0
 metadata:
   category: education

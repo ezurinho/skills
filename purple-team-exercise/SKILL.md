@@ -1,8 +1,6 @@
 ---
 name: purple-team-exercise
-description: |
-  Design purple team exercises.
-  TRIGGERS - Use when user needs help with purple-team-exercise related tasks.
+description: Design purple team exercises. TRIGGERS - Use when user needs help with purple-team-exercise related tasks.
 category: Cybersecurity
 version: 1.0
 ---

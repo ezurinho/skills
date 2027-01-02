@@ -1,8 +1,6 @@
 ---
 name: roofing-assessment-report
-description: |
-  Assess homeowners, builders and property managers and write a defensible findings report as a roofer.
-  TRIGGERS - Use when a roofer needs a assessment & findings report for homeowners, builders and property managers in rooftops and construction sites.
+description: Assess homeowners, builders and property managers and write a defensible findings report as a roofer. TRIGGERS - Use when a roofer needs a assessment & findings report for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

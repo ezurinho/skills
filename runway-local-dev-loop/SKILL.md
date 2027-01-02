@@ -1,7 +1,6 @@
 ---
 name: runway-local-dev-loop
-description: >-
-  Build and test a Runway integration locally with recorded contracts, deterministic task states, and an opt-in paid canary. Use when shortening iteration without duplicate spend. Trigger with: "develop Runway locally", "mock Runway tasks", "Runway dev loop".
+description: "Build and test a Runway integration locally with recorded contracts, deterministic task states, and an opt-in paid canary. Use when shortening iteration without duplicate spend. Trigger with: \"develop Runway locally\", \"mock Runway tasks\", \"Runway dev loop\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[service-or-test-path]'

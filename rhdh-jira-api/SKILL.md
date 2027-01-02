@@ -1,15 +1,6 @@
 ---
 name: rhdh-jira-api
-description: >-
-  Reads RHDH Jira and owns the mechanics every other RHDH Jira skill needs:
-  `acli` flags and their traps, JQL for RHIDP, RHDHPLAN, RHDHBUGS and RHDHSUPP,
-  custom field IDs, GraphQL and REST fallbacks, board and sprint IDs, the
-  component catalog, and the workflow states with their exit criteria. Use to
-  look up an issue such as RHIDP-1234, to write or debug a JQL query, to answer
-  "which field is Story Points", "why is my search returning 30 rows", or "what
-  does Release Pending require". Reading and query mechanics only — deciding
-  what to file, judging readiness, or changing an issue belongs to the Jira
-  skill that owns that verb.
+description: "Reads RHDH Jira and owns the mechanics every other RHDH Jira skill needs: `acli` flags and their traps, JQL for RHIDP, RHDHPLAN, RHDHBUGS and RHDHSUPP, custom field IDs, GraphQL and REST fallbacks, board and sprint IDs, the component catalog, and the workflow states with their exit criteria. Use to look up an issue such as RHIDP-1234, to write or debug a JQL query, to answer \"which field is Story Points\", \"why is my search returning 30 rows\", or \"what does Release Pending require\". Reading and query mechanics only — deciding what to file, judging readiness, or changing an issue belongs to the Jira skill that owns that verb."
 compatibility: "acli on PATH with a Jira session; Python 3.9+ and uv for the bundled scripts; an authenticated host Atlassian adapter for GraphQL, REST fallbacks, and MCP tool calls. Windows, macOS, Linux."
 ---
 

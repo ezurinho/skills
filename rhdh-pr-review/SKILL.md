@@ -1,11 +1,6 @@
 ---
 name: rhdh-pr-review
-description: >-
-  Reviews Red Hat Developer Hub pull request code on GitHub in rhdh,
-  rhdh-operator, rhdh-plugins, or community-plugins. Use for a GitHub PR URL
-  or number, "review this PR", analysis-only review, or posting inline
-  comments. For label and merge-readiness triage of the overlay PR backlog,
-  use /rhdh-overlay.
+description: Reviews Red Hat Developer Hub pull request code on GitHub in rhdh, rhdh-operator, rhdh-plugins, or community-plugins. Use for a GitHub PR URL or number, "review this PR", analysis-only review, or posting inline comments. For label and merge-readiness triage of the overlay PR backlog, use /rhdh-overlay.
 compatibility: "GitHub CLI and Python 3. Requires the external /code-review skill — analysis is blocked without it."
 ---
 

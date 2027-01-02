@@ -1,7 +1,6 @@
 ---
 name: saas-administration
-description: >
-  Operational management for SaaS companies, covering legal structure, HR, and resource allocation.
+description: Operational management for SaaS companies, covering legal structure, HR, and resource allocation.
 metadata:
   version: 1.0.0
   author: SkullRender (USER)

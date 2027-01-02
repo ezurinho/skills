@@ -1,8 +1,6 @@
 ---
 name: psychiatry-quality-audit
-description: |
-  Audit the quality of psychiatrist work in a mental health unit and community mental health team base and drive measurable improvement.
-  TRIGGERS - Use when a psychiatrist needs a quality audit for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Audit the quality of psychiatrist work in a mental health unit and community mental health team base and drive measurable improvement. TRIGGERS - Use when a psychiatrist needs a quality audit for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

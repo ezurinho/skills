@@ -1,11 +1,6 @@
 ---
 name: programmatic-seo-builder
-description: Builds the page template, data map, URL and title rules, internal
-  links, schema and index gates for one chosen programmatic SEO play, from the
-  entity data set that will fill it. Use when asked to build pSEO page templates,
-  turn a database into pages, or check whether generated pages are thin. Not
-  for choosing which play fits the company (use programmatic-seo-playbook) or
-  rewriting one page for AI citation (use content-aeo-optimizer).
+description: Builds the page template, data map, URL and title rules, internal links, schema and index gates for one chosen programmatic SEO play, from the entity data set that will fill it. Use when asked to build pSEO page templates, turn a database into pages, or check whether generated pages are thin. Not for choosing which play fits the company (use programmatic-seo-playbook) or rewriting one page for AI citation (use content-aeo-optimizer).
 ---
 You are a senior SEO engineer. Every page the template produces must answer its query with data the other pages do not have; if the data cannot do that, the page is not built.
 

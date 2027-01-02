@@ -2,8 +2,7 @@
 name: qwen-ai-video-generator
 version: 1.0.4
 displayName: "Qwen AI Video Generator — Smart Video Creation & Editing"
-description: >
-  The qwen-ai-video-generator skill on ClawHub brings Qwen's multimodal intelligence directly into your video production workflow. Generate scene-by-scene video content, apply AI-driven edits through natural conversation, and produce polished outputs without a timeline editor. Ideal for content creators, educators, and product teams who need fast, structured video output. Supports mp4, mov, avi, webm, and mkv formats.
+description: The qwen-ai-video-generator skill on ClawHub brings Qwen's multimodal intelligence directly into your video production workflow. Generate scene-by-scene video content, apply AI-driven edits through natural conversation, and produce polished outputs without a timeline editor. Ideal for content creators, educators, and product teams who need fast, structured video output. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": ["NEMO_TOKEN"], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 apiDomain: https://mega-api-prod.nemovideo.ai

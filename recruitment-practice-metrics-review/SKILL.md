@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a recruitment consultant.
-  TRIGGERS - Use when a recruitment consultant needs a metrics & outcomes review for employers and job candidates in recruitment agencies and client sites.
+description: Track, interpret and act on the outcome metrics that matter for a recruitment consultant. TRIGGERS - Use when a recruitment consultant needs a metrics & outcomes review for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

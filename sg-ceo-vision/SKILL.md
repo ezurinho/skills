@@ -1,9 +1,6 @@
 ---
 name: sg-ceo-vision
-description: |
-  把指定商业资料转化为有证据、可验证、可停止的经营方向、资源取舍与未来 12 个月路径。
-  触发方式：用户需要跨行业寻找商业机会、审查战略选择或规划年度主线，且问题涉及整体方向与资源配置；明确的单点专业诊断、MECE 问题拆解、单纯润色或非商业任务不适用。
-  Turns business materials into evidence-backed strategic choices and a conditional 12-month path. Use for direction and resource allocation, not a single specialist diagnosis.
+description: 把指定商业资料转化为有证据、可验证、可停止的经营方向、资源取舍与未来 12 个月路径。 触发方式：用户需要跨行业寻找商业机会、审查战略选择或规划年度主线，且问题涉及整体方向与资源配置；明确的单点专业诊断、MECE 问题拆解、单纯润色或非商业任务不适用。 Turns business materials into evidence-backed strategic choices and a conditional 12-month path. Use for direction and resource allocation, not a single specialist diagnosis.
 license: SGSkills Internal Use License 1.0
 ---
 

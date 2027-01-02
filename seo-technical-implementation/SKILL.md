@@ -1,8 +1,6 @@
 ---
 name: seo-technical-implementation
-description: |
-  Implement technical SEO.
-  TRIGGERS - Use when user needs help with seo-technical-implementation related tasks.
+description: Implement technical SEO. TRIGGERS - Use when user needs help with seo-technical-implementation related tasks.
 category: Development
 version: 1.0
 ---

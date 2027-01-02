@@ -1,8 +1,6 @@
 ---
 name: sales-coverage-model
-description: |
-  Design sales coverage models with segmentation.
-  TRIGGERS - Use when user needs help with sales-coverage-model related tasks.
+description: Design sales coverage models with segmentation. TRIGGERS - Use when user needs help with sales-coverage-model related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: seo-technical-audit
-description: |
-  Audit technical SEO with crawlability and indexing.
-  TRIGGERS - Use when user needs help with seo-technical-audit related tasks.
+description: Audit technical SEO with crawlability and indexing. TRIGGERS - Use when user needs help with seo-technical-audit related tasks.
 category: Development
 version: 1.0
 ---

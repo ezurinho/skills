@@ -1,8 +1,6 @@
 ---
 name: remote-work-policy
-description: |
-  Create remote work policies with expectations.
-  TRIGGERS - Use when user needs help with remote-work-policy related tasks.
+description: Create remote work policies with expectations. TRIGGERS - Use when user needs help with remote-work-policy related tasks.
 category: HR & People
 version: 1.0
 ---

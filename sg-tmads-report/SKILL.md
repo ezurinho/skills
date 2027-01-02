@@ -1,9 +1,6 @@
 ---
 name: sg-tmads-report
-description: |
-  把天猫推广报表转化为可追溯的数据审计、投放诊断、计划优先级和可验证下一步。
-  触发方式：用户需要审表、救援错位或杂乱报表，并在字段与口径允许时分析投产、商品毛利口径推广贡献盈亏；模糊跨模块经营问题先让位给 sg-mece。
-  Audits and diagnoses Tmall advertising reports with traceable calculations. Not for non-Tmall ads, backend operation, platform-rule Q&A, or pure HTML styling.
+description: 把天猫推广报表转化为可追溯的数据审计、投放诊断、计划优先级和可验证下一步。 触发方式：用户需要审表、救援错位或杂乱报表，并在字段与口径允许时分析投产、商品毛利口径推广贡献盈亏；模糊跨模块经营问题先让位给 sg-mece。 Audits and diagnoses Tmall advertising reports with traceable calculations. Not for non-Tmall ads, backend operation, platform-rule Q&A, or pure HTML styling.
 license: SGSkills Internal Use License 1.0
 ---
 

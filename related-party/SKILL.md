@@ -1,5 +1,5 @@
 ---
-name: tyc-related-party
+name: related-party
 description: 关联方穿透识别 — 股权穿透 + 实控人控制企业 + 共同董监高识别，IPO 关联交易披露核心
 category: invest
 version: 1.0

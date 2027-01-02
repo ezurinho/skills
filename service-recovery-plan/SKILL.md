@@ -1,8 +1,6 @@
 ---
 name: service-recovery-plan
-description: |
-  Design service recovery plans for customer complaints.
-  TRIGGERS - Use when user needs help with service-recovery-plan related tasks.
+description: Design service recovery plans for customer complaints. TRIGGERS - Use when user needs help with service-recovery-plan related tasks.
 category: Consulting
 version: 1.0
 ---

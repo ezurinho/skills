@@ -1,8 +1,6 @@
 ---
 name: respite-care-guide
-description: |
-  Guide respite care options and planning.
-  TRIGGERS - Use when user needs help with respite-care-guide related tasks.
+description: Guide respite care options and planning. TRIGGERS - Use when user needs help with respite-care-guide related tasks.
 category: Senior Care
 version: 1.0
 ---

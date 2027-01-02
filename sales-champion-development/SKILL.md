@@ -1,8 +1,6 @@
 ---
 name: sales-champion-development
-description: |
-  Develop sales champions.
-  TRIGGERS - Use when user needs help with sales-champion-development related tasks.
+description: Develop sales champions. TRIGGERS - Use when user needs help with sales-champion-development related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

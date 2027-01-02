@@ -1,10 +1,6 @@
 ---
 name: proposal-draft-price
-description: >
-  Draft ценовой части заявки. РФ specifics: антидемпинговые меры (ст.37 ФЗ-44 —
-  bid > 25% ниже НМЦК triggers удвоенное обеспечение или обоснование); МСП
-  льготы (минимальный шаг 0.5%); demпинг как стратегия — high-risk но valid
-  approach.
+description: "Draft ценовой части заявки. РФ specifics: антидемпинговые меры (ст.37 ФЗ-44 — bid > 25% ниже НМЦК triggers удвоенное обеспечение или обоснование); МСП льготы (минимальный шаг 0.5%); demпинг как стратегия — high-risk но valid approach."
 argument-hint: "[номер закупки + наш target margin]"
 user_invocable: true
 ported_at: 2026-05-19

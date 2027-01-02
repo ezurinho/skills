@@ -1,8 +1,6 @@
 ---
 name: quantum-workforce-plan
-description: |
-  Plan quantum workforce development.
-  TRIGGERS - Use when user needs help with quantum-workforce-plan related tasks.
+description: Plan quantum workforce development. TRIGGERS - Use when user needs help with quantum-workforce-plan related tasks.
 category: Quantum Computing
 version: 1.0
 ---

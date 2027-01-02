@@ -1,12 +1,6 @@
 ---
 name: runpod-flash
-description: >-
-  Code-first serverless with the Runpod Python SDK (`runpod` 2.0): define a
-  `runpod.App` with `@app.queue` / `@app.api` / `@app.task`, iterate on remote
-  GPUs/CPUs with `rp flash dev`, ship with `rp flash deploy`, and maintain or
-  migrate legacy `runpod-flash` projects (`from runpod_flash import Endpoint`).
-  Use runpod-build-template for explicit Dockerfile/template project authoring,
-  and runpodctl/runpod-mcp for infrastructure management.
+description: "Code-first serverless with the Runpod Python SDK (`runpod` 2.0): define a `runpod.App` with `@app.queue` / `@app.api` / `@app.task`, iterate on remote GPUs/CPUs with `rp flash dev`, ship with `rp flash deploy`, and maintain or migrate legacy `runpod-flash` projects (`from runpod_flash import Endpoint`). Use runpod-build-template for explicit Dockerfile/template project authoring, and runpodctl/runpod-mcp for infrastructure management."
 metadata:
   author: runpod
   version: "2.6.1" # x-release-please-version

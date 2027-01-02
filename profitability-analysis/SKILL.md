@@ -1,8 +1,6 @@
 ---
 name: profitability-analysis
-description: |
-  Build profitability analysis by segment.
-  TRIGGERS - Use when user needs help with profitability-analysis related tasks.
+description: Build profitability analysis by segment. TRIGGERS - Use when user needs help with profitability-analysis related tasks.
 category: Finance
 version: 1.0
 ---

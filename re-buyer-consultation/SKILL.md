@@ -1,11 +1,6 @@
 ---
 name: re-buyer-consultation
-description: >-
-  Buyer needs assessment and onboarding for Central Indiana buyers. Generates
-  needs discovery questionnaires, financing education (conventional, FHA, VA,
-  USDA, IHCDA), buyer agency agreement explanations compliant with post-August
-  2024 NAR requirements, branded buyer presentations, pre-approval checklists,
-  and lender referrals from the agent's vendor network.
+description: Buyer needs assessment and onboarding for Central Indiana buyers. Generates needs discovery questionnaires, financing education (conventional, FHA, VA, USDA, IHCDA), buyer agency agreement explanations compliant with post-August 2024 NAR requirements, branded buyer presentations, pre-approval checklists, and lender referrals from the agent's vendor network.
 argument-hint: "[buyer name or scenario — e.g., 'first-time buyer, Sarah & Tom, budget $350K']"
 ---
 

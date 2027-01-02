@@ -1,8 +1,6 @@
 ---
 name: radiography-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in an imaging department.
-  TRIGGERS - Use when a diagnostic radiographer needs a supplies & procurement for patients attending for medical imaging in an imaging department.
+description: Specify, source and manage the supplies and materials used in an imaging department. TRIGGERS - Use when a diagnostic radiographer needs a supplies & procurement for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

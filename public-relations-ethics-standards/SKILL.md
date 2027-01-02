@@ -1,8 +1,6 @@
 ---
 name: public-relations-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a public relations consultant.
-  TRIGGERS - Use when a public relations consultant needs a ethics & professional standards for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Apply the ethical codes and professional standards that govern a public relations consultant. TRIGGERS - Use when a public relations consultant needs a ethics & professional standards for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

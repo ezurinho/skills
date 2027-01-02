@@ -1,5 +1,5 @@
 ---
-name: research-defense-radar
+name: research-defense-radar-main
 description: Assess and monitor an ongoing research project's competitor landscape, novelty risk, and method/data opportunities from a proposal, paper, research question, data or method notes, or a suspected competing paper. Use for baseline competitor scans, paper-versus-project novelty comparisons, revision rescans, and recurring scholarly monitoring. Do not use for standalone paper summaries, narrative literature reviews, citation formatting, bibliography cleanup, or citation verification unless they are part of a project-specific novelty assessment.
 license: MIT
 compatibility: Requires web search and page retrieval for current literature verification. Scheduled-task support and durable writable storage are optional but required for unattended longitudinal monitoring.

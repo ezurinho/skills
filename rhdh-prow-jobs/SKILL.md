@@ -1,13 +1,6 @@
 ---
 name: rhdh-prow-jobs
-description: >-
-  Lists, generates, and removes RHDH test entries and Hive ClusterPools in the
-  openshift/release Prow ci-operator configuration. Covers OCP
-  `e2e-ocp-vX-Y-helm-nightly` entries, `cluster_claim.version`, the
-  `rhdh-cluster-pool` Hive pools, and AKS/EKS/GKE entries with
-  `MAPT_KUBERNETES_VERSION`. Use for "add an OCP test entry", "which OCP versions
-  are we testing", "list the cluster pools", "what AKS/EKS/GKE version is
-  configured", or an OCP coverage-gap analysis.
+description: Lists, generates, and removes RHDH test entries and Hive ClusterPools in the openshift/release Prow ci-operator configuration. Covers OCP `e2e-ocp-vX-Y-helm-nightly` entries, `cluster_claim.version`, the `rhdh-cluster-pool` Hive pools, and AKS/EKS/GKE entries with `MAPT_KUBERNETES_VERSION`. Use for "add an OCP test entry", "which OCP versions are we testing", "list the cluster pools", "what AKS/EKS/GKE version is configured", or an OCP coverage-gap analysis.
 compatibility: "Python 3.9+ and uv; gh for remote openshift/release reads; a local openshift/release checkout plus make for generation and removal."
 ---
 

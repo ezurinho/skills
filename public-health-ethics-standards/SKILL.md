@@ -1,8 +1,6 @@
 ---
 name: public-health-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a public health practitioner.
-  TRIGGERS - Use when a public health practitioner needs a ethics & professional standards for populations, communities and partner organisations in public health departments and community settings.
+description: Apply the ethical codes and professional standards that govern a public health practitioner. TRIGGERS - Use when a public health practitioner needs a ethics & professional standards for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

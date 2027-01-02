@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a school science department and laboratories.
-  TRIGGERS - Use when a secondary science teacher needs a supplies & procurement for secondary school students in a school science department and laboratories.
+description: Specify, source and manage the supplies and materials used in a school science department and laboratories. TRIGGERS - Use when a secondary science teacher needs a supplies & procurement for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

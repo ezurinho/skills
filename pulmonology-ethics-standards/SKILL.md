@@ -1,8 +1,6 @@
 ---
 name: pulmonology-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a pulmonologist.
-  TRIGGERS - Use when a pulmonologist needs a ethics & professional standards for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Apply the ethical codes and professional standards that govern a pulmonologist. TRIGGERS - Use when a pulmonologist needs a ethics & professional standards for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

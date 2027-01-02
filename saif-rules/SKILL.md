@@ -1,9 +1,6 @@
 ---
 name: saif-rules
-description: >-
-  Enforces minimal, straightforward code changes and brief, theme-grouped
-  replies without exhaustive file lists. Use on every coding, review, or
-  summary task to avoid overengineering and verbose output.
+description: Enforces minimal, straightforward code changes and brief, theme-grouped replies without exhaustive file lists. Use on every coding, review, or summary task to avoid overengineering and verbose output.
 ---
 
 # Saif Rules

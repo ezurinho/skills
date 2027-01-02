@@ -1,8 +1,6 @@
 ---
 name: sales-culture-builder
-description: |
-  Build sales team cultures.
-  TRIGGERS - Use when user needs help with sales-culture-builder related tasks.
+description: Build sales team cultures. TRIGGERS - Use when user needs help with sales-culture-builder related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

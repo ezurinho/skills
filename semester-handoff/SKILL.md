@@ -1,11 +1,6 @@
 ---
 name: semester-handoff
-description: >
-  End-of-semester case handoff memos — the mirror of /ramp. Produces per-case
-  transition memos and a cohort summary so the departing cohort hands work to
-  the incoming cohort cleanly. Reads deadlines, client-comms, and case history.
-  Use when the professor or departing students need to wrap up the semester,
-  build transition memos, or offboard a graduating/withdrawing student.
+description: End-of-semester case handoff memos — the mirror of /ramp. Produces per-case transition memos and a cohort summary so the departing cohort hands work to the incoming cohort cleanly. Reads deadlines, client-comms, and case history. Use when the professor or departing students need to wrap up the semester, build transition memos, or offboard a graduating/withdrawing student.
 argument-hint: "[--semester=YYYY-term (default: current)] [--case=[case_id] (for a single case)]"
 ---
 

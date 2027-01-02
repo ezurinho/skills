@@ -1,9 +1,6 @@
 ---
-name: repodb-query
-description: >
-  Query the RepoDB drug repurposing database. Use whenever the user asks about
-  drug-disease associations, drug repurposing candidates, or wants to look up
-  any entity (drug name, indication, DrugBank ID, UMLS CUI, NCT ID) in RepoDB.
+name: repodb
+description: Query the RepoDB drug repurposing database. Use whenever the user asks about drug-disease associations, drug repurposing candidates, or wants to look up any entity (drug name, indication, DrugBank ID, UMLS CUI, NCT ID) in RepoDB.
 ---
 
 # RepoDB Query Skill

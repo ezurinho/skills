@@ -1,11 +1,6 @@
 ---
 name: re-open-house
-description: >-
-  Full open house lifecycle management for Central Indiana listings. Pre-event:
-  2-week promotion schedule, social posts, email blast, signage text, and
-  property-specific talking points. During: sign-in sheet, conversation starters,
-  and security reminders. Post-event: same-day thank-you through 1-week follow-up
-  sequence, feedback collection, and seller report.
+description: "Full open house lifecycle management for Central Indiana listings. Pre-event: 2-week promotion schedule, social posts, email blast, signage text, and property-specific talking points. During: sign-in sheet, conversation starters, and security reminders. Post-event: same-day thank-you through 1-week follow-up sequence, feedback collection, and seller report."
 argument-hint: "[property address + open house date/time + agent slug]"
 ---
 

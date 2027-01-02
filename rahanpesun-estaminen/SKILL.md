@@ -1,16 +1,6 @@
 ---
 name: rahanpesun-estaminen
-description: >
-  Rahanpesun ja terrorismin rahoittamisen estäminen Suomessa (laki
-  444/2017). Käytä tätä skilliä, kun organisaatio arvioi, onko se
-  ilmoitusvelvollinen, rakentaa tai päivittää AML-compliance-ohjelmaa
-  (riskiarvio, asiakkaan tunteminen, monitorointi), selvittää
-  tosiasiallisia edunsaajia, käsittelee epäilyttävää liiketoimea tai
-  ilmoitusta selvittelykeskukselle, tai valmistautuu valvojan
-  (Finanssivalvonta, aluehallinnon AML-valvoja) tarkastukseen. Triggeröi
-  sanoista: rahanpesu, AML, KYC, asiakkaan tunteminen, tosiasiallinen
-  edunsaaja, PEP, poliittisesti vaikutusvaltainen, epäilyttävä liiketoimi,
-  selvittelykeskus, goAML, tehostettu tuntemisvelvollisuus, pakotteet.
+description: "Rahanpesun ja terrorismin rahoittamisen estäminen Suomessa (laki 444/2017). Käytä tätä skilliä, kun organisaatio arvioi, onko se ilmoitusvelvollinen, rakentaa tai päivittää AML-compliance-ohjelmaa (riskiarvio, asiakkaan tunteminen, monitorointi), selvittää tosiasiallisia edunsaajia, käsittelee epäilyttävää liiketoimea tai ilmoitusta selvittelykeskukselle, tai valmistautuu valvojan (Finanssivalvonta, aluehallinnon AML-valvoja) tarkastukseen. Triggeröi sanoista: rahanpesu, AML, KYC, asiakkaan tunteminen, tosiasiallinen edunsaaja, PEP, poliittisesti vaikutusvaltainen, epäilyttävä liiketoimi, selvittelykeskus, goAML, tehostettu tuntemisvelvollisuus, pakotteet."
 ---
 
 # Rahanpesun estäminen — velvoitteet ja compliance

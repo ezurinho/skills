@@ -1,11 +1,6 @@
 ---
 name: react-native-accessibility
-description: >
-  Automatically applies accessibility best practices to React Native and Expo
-  projects. Use when working on mobile apps that need VoiceOver (iOS) or
-  TalkBack (Android) support, WCAG compliance, or accessibility audits.
-  Triggers on React Native accessibility tasks, a11y improvements, or when the
-  user mentions accessibility, VoiceOver, TalkBack, or screen reader support.
+description: Automatically applies accessibility best practices to React Native and Expo projects. Use when working on mobile apps that need VoiceOver (iOS) or TalkBack (Android) support, WCAG compliance, or accessibility audits. Triggers on React Native accessibility tasks, a11y improvements, or when the user mentions accessibility, VoiceOver, TalkBack, or screen reader support.
 license: MIT
 metadata:
   author: madebyecho

@@ -1,8 +1,6 @@
 ---
 name: program-evaluation-design
-description: |
-  Design program evaluations.
-  TRIGGERS - Use when user needs help with program-evaluation-design related tasks.
+description: Design program evaluations. TRIGGERS - Use when user needs help with program-evaluation-design related tasks.
 category: Nonprofit
 version: 1.0
 ---

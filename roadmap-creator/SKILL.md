@@ -1,8 +1,6 @@
 ---
 name: roadmap-creator
-description: |
-  Create visual roadmaps with themes, timelines, and milestones.
-  TRIGGERS - Use when user needs help with roadmap-creator related tasks.
+description: Create visual roadmaps with themes, timelines, and milestones. TRIGGERS - Use when user needs help with roadmap-creator related tasks.
 category: Operations
 version: 1.0
 ---

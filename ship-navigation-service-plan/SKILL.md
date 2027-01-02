@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-service-plan
-description: |
-  Design a realistic, measurable service plan for ship owners, crews and port authorities as a ship's navigation officer.
-  TRIGGERS - Use when a ship's navigation officer needs a service plan design for ship owners, crews and port authorities in ships' bridges.
+description: Design a realistic, measurable service plan for ship owners, crews and port authorities as a ship's navigation officer. TRIGGERS - Use when a ship's navigation officer needs a service plan design for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Roast Generator
+name: roast-generator
 description: "Generate comedic roasts in gentle or savage mode. Use when writing friendly jabs, composing rap battles, crafting celebrity roasts, listing self-burns."
 author: BytesAgain
 homepage: https://bytesagain.com

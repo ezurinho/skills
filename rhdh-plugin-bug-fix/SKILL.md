@@ -1,14 +1,6 @@
 ---
 name: rhdh-plugin-bug-fix
-description: >-
-  Reproduces, diagnoses, and fixes a defect in a Backstage plugin inside the
-  rhdh-plugins or community-plugins repositories: resolve the report from a
-  RHIDP, RHDHBUGS, RHDHPLAN or RHDHSUPP Jira key, a GitHub issue, or plain
-  prose; locate the owning workspace; write a throwaway reproduction test that
-  fails for the stated reason; record before and after Playwright video
-  evidence for a UI defect; then apply the smallest fix and verify it. Use for
-  "fix this plugin bug", "reproduce RHIDP-1234", a plugin that renders the
-  wrong thing, or a regression that needs evidence before and after.
+description: "Reproduces, diagnoses, and fixes a defect in a Backstage plugin inside the rhdh-plugins or community-plugins repositories: resolve the report from a RHIDP, RHDHBUGS, RHDHPLAN or RHDHSUPP Jira key, a GitHub issue, or plain prose; locate the owning workspace; write a throwaway reproduction test that fails for the stated reason; record before and after Playwright video evidence for a UI defect; then apply the smallest fix and verify it. Use for \"fix this plugin bug\", \"reproduce RHIDP-1234\", a plugin that renders the wrong thing, or a regression that needs evidence before and after."
 compatibility: "Node.js 22+, Yarn, Git, and a rhdh-plugins or community-plugins checkout; Playwright and ffmpeg for UI evidence; GitHub CLI or Jira access to read the report."
 ---
 

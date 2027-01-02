@@ -1,5 +1,5 @@
 ---
-name: WEB-093-responsive-breakpoint-manager
+name: responsive-breakpoint-manager
 description: "Generated Agentic skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,14 +1,9 @@
 ---
 name: rate-limiter-config
-description: 'Configure rate limiter config operations. Auto-activating skill for
-  Security Fundamentals.
+description: "'Configure rate limiter config operations. Auto-activating skill for Security Fundamentals. Triggers on: rate limiter config, rate limiter config Part of the Security Fundamentals skill category. Use when configuring systems or services. Trigger with phrases like \"rate limiter config\", \"rate config\", \"rate\". '"
 
-  Triggers on: rate limiter config, rate limiter config
 
-  Part of the Security Fundamentals skill category. Use when configuring systems or
-  services. Trigger with phrases like "rate limiter config", "rate config", "rate".
 
-  '
 allowed-tools: Read, Write, Grep, Bash(npm:*)
 version: 1.0.0
 license: MIT

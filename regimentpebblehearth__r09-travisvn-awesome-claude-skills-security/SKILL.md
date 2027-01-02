@@ -1,9 +1,6 @@
 ---
-name: "r00-travisvn-awesome-claude-skills--security"
-description: >
-  🔒 Security & Compliance skill suite derived from travisvn/awesome-claude-skills.
-  Security audits, vulnerability management, GDPR/SOC2/ISO27001 compliance and incident response.
-  Provides 10 specialised commands for security, compliance, gdpr workflows.
+name: regimentpebblehearth__r09-travisvn-awesome-claude-skills-security
+description: 🔒 Security & Compliance skill suite derived from travisvn/awesome-claude-skills. Security audits, vulnerability management, GDPR/SOC2/ISO27001 compliance and incident response. Provides 10 specialised commands for security, compliance, gdpr workflows.
 version: "1.0.0"
 domain: security
 tags: ["security", "compliance", "gdpr", "soc2", "owasp", "pentest"]

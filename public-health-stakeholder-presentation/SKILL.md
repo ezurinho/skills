@@ -1,8 +1,6 @@
 ---
 name: public-health-stakeholder-presentation
-description: |
-  Present public health practitioner findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a public health practitioner needs a stakeholder presentation for populations, communities and partner organisations in public health departments and community settings.
+description: Present public health practitioner findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a public health practitioner needs a stakeholder presentation for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

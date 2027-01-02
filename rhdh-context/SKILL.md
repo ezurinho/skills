@@ -1,17 +1,6 @@
 ---
 name: rhdh-context
-description: >-
-  Resolves the environment the other RHDH skills start from and hands back one
-  JSON document: which RHDH repositories are checked out and where — rhdh,
-  rhdh-operator, rhdh-plugins, rhdh-plugin-export-overlays, rhdh-plugin-catalog,
-  rhdh-cli, rhdh-chart, rhdh-local, backstage and the rest — which tools are on
-  PATH, and the target RHDH and Backstage versions with the source that produced
-  them. Also owns the `rhdh` CLI behind workspace status, worklogs, and todos.
-  Use for RHDH orientation, "where is my rhdh checkout", "which Backstage version
-  goes with RHDH 1.10", `rhdh status`, `rhdh doctor`, `rhdh config`,
-  `rhdh workspace`, `rhdh log`, `rhdh todo`, and for the read-only context
-  another RHDH skill needs before it starts. Read-only — implementation work
-  belongs to the domain skill that owns the requested outcome.
+description: "Resolves the environment the other RHDH skills start from and hands back one JSON document: which RHDH repositories are checked out and where — rhdh, rhdh-operator, rhdh-plugins, rhdh-plugin-export-overlays, rhdh-plugin-catalog, rhdh-cli, rhdh-chart, rhdh-local, backstage and the rest — which tools are on PATH, and the target RHDH and Backstage versions with the source that produced them. Also owns the `rhdh` CLI behind workspace status, worklogs, and todos. Use for RHDH orientation, \"where is my rhdh checkout\", \"which Backstage version goes with RHDH 1.10\", `rhdh status`, `rhdh doctor`, `rhdh config`, `rhdh workspace`, `rhdh log`, `rhdh todo`, and for the read-only context another RHDH skill needs before it starts. Read-only — implementation work belongs to the domain skill that owns the requested outcome."
 compatibility: "Python 3.9+ and uv. git optional; the CLI reports a repository as unconfigured rather than failing."
 ---
 

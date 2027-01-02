@@ -1,8 +1,6 @@
 ---
 name: retail-banking-referral-coordination
-description: |
-  Refer personal banking customers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a retail banking adviser needs a referral & coordination for personal banking customers in bank branches and contact centres.
+description: Refer personal banking customers onward and coordinate with other professionals and services. TRIGGERS - Use when a retail banking adviser needs a referral & coordination for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: public-engagement-plan
-description: |
-  Plan public engagement with outreach and feedback.
-  TRIGGERS - Use when user needs help with public-engagement-plan related tasks.
+description: Plan public engagement with outreach and feedback. TRIGGERS - Use when user needs help with public-engagement-plan related tasks.
 category: Government
 version: 1.0
 ---

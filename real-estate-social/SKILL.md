@@ -1,8 +1,6 @@
 ---
 name: real-estate-social
-description: |
-  Create real estate social media content strategies.
-  TRIGGERS - Use when user needs help with real-estate-social related tasks.
+description: Create real estate social media content strategies. TRIGGERS - Use when user needs help with real-estate-social related tasks.
 category: Real Estate
 version: 1.0
 ---

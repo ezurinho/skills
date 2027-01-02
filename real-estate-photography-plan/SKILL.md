@@ -1,8 +1,6 @@
 ---
 name: real-estate-photography-plan
-description: |
-  Plan real estate photography sessions.
-  TRIGGERS - Use when user needs help with real-estate-photography-plan related tasks.
+description: Plan real estate photography sessions. TRIGGERS - Use when user needs help with real-estate-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

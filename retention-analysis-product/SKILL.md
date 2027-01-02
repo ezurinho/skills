@@ -1,8 +1,6 @@
 ---
 name: retention-analysis-product
-description: |
-  Analyze product retention.
-  TRIGGERS - Use when user needs help with retention-analysis-product related tasks.
+description: Analyze product retention. TRIGGERS - Use when user needs help with retention-analysis-product related tasks.
 category: Product Management
 version: 1.0
 ---

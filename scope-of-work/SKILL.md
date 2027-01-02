@@ -1,8 +1,6 @@
 ---
 name: scope-of-work
-description: |
-  Create detailed scope of work documents for client projects.
-  TRIGGERS - Use when user wants a scope of work, SOW, project scope, or client agreement.
+description: Create detailed scope of work documents for client projects. TRIGGERS - Use when user wants a scope of work, SOW, project scope, or client agreement.
 ---
 
 # Scope of Work Generator

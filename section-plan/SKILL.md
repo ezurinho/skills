@@ -1,14 +1,6 @@
 ---
 name: section-plan
-description: >-
-  Work out which sections a CSR or 510(k) requires, from the templates in config, check each one against the
-  cited fact map, and name what is missing before a word is drafted. Use when the user asks "what do we still
-  need before we can draft the CSR?", "which sections are ready to start?", "what's blocking the performance
-  data section?", "do we have everything for the synopsis?" or "map our tables to the E3 structure". Do NOT use
-  for writing section language - use section-draft instead. Do NOT use for cross-checking a finished draft - use
-  consistency-check instead. Do NOT use for outlining general Word documents or business reports - use the
-  built-in docx skill instead. Only structures with a template in config are supported. Guardrail: plans only;
-  never marks a section ready on a missing fact and never invents a structure.
+description: "Work out which sections a CSR or 510(k) requires, from the templates in config, check each one against the cited fact map, and name what is missing before a word is drafted. Use when the user asks \"what do we still need before we can draft the CSR?\", \"which sections are ready to start?\", \"what's blocking the performance data section?\", \"do we have everything for the synopsis?\" or \"map our tables to the E3 structure\". Do NOT use for writing section language - use section-draft instead. Do NOT use for cross-checking a finished draft - use consistency-check instead. Do NOT use for outlining general Word documents or business reports - use the built-in docx skill instead. Only structures with a template in config are supported. Guardrail: plans only; never marks a section ready on a missing fact and never invents a structure."
 license: MIT
 metadata: {version: "1.0.3", author: Microsoft Healthcare & Life Sciences Skills, category: analysis, domain: "Pharma / MedTech Regulatory & Quality", action_level: L0, icon: DocumentFlowchart}
 ---

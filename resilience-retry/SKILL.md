@@ -1,8 +1,6 @@
 ---
 name: resilience-retry
-description: >
-  Use when adding retries, backoff, or concurrency protection to Spring Boot 3 / Spring Framework 6
-  services. Covers Spring Retry or Resilience4j selection, proxy behavior, and transaction limits.
+description: Use when adding retries, backoff, or concurrency protection to Spring Boot 3 / Spring Framework 6 services. Covers Spring Retry or Resilience4j selection, proxy behavior, and transaction limits.
 ---
 
 # Resilience and Retry (Boot 3)

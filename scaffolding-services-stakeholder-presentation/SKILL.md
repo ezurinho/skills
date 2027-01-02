@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-stakeholder-presentation
-description: |
-  Present scaffolder findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a scaffolder needs a stakeholder presentation for construction companies and property owners in construction sites and buildings.
+description: Present scaffolder findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a scaffolder needs a stakeholder presentation for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

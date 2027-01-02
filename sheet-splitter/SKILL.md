@@ -1,12 +1,6 @@
 ---
 name: sheet-splitter
-description: >
-  Split a bound drawing set PDF into individual sheet PDFs. Extracts sheet
-  numbers from title blocks via vision, renames files, and records where the
-  cover sheet's drawing index disagrees with the set, logging the ones that need
-  an RFI for rfi-drafter. Triggers: 'split
-  drawings', 'break up the drawing set', 'separate sheets'. Run after
-  /project-setup.
+description: "Split a bound drawing set PDF into individual sheet PDFs. Extracts sheet numbers from title blocks via vision, renames files, and records where the cover sheet's drawing index disagrees with the set, logging the ones that need an RFI for rfi-drafter. Triggers: 'split drawings', 'break up the drawing set', 'separate sheets'. Run after /project-setup."
 argument-hint: "<drawing_set.pdf> [--output-dir <path>]"
 disable-model-invocation: true
 ---

@@ -1,11 +1,7 @@
 ---
 name: python-services
 class: language
-description: >-
-  Python failure modes that a plain read misses: patterns and prompts against real input,
-  lost results, cleanup that throws, retries, async cancellation. Use when writing,
-  reviewing, or testing Python services, workers, CLIs, asyncio or FastAPI code, parsers,
-  or LLM pipelines, or when configuring uv, ruff, ty, or pytest.
+description: "Python failure modes that a plain read misses: patterns and prompts against real input, lost results, cleanup that throws, retries, async cancellation. Use when writing, reviewing, or testing Python services, workers, CLIs, asyncio or FastAPI code, parsers, or LLM pipelines, or when configuring uv, ruff, ty, or pytest."
 paths:
   - "**/*.py"
   - "**/pyproject.toml"

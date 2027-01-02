@@ -1,8 +1,6 @@
 ---
 name: revenue-forecaster
-description: |
-  Forecast revenue with multiple models and confidence intervals.
-  TRIGGERS - Use when user needs help with revenue-forecaster related tasks.
+description: Forecast revenue with multiple models and confidence intervals. TRIGGERS - Use when user needs help with revenue-forecaster related tasks.
 category: Data & Analytics
 version: 1.0
 ---

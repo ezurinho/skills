@@ -1,8 +1,6 @@
 ---
 name: radiography-formal-report-writing
-description: |
-  Write formal reports as a diagnostic radiographer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a diagnostic radiographer needs a formal report writing for patients attending for medical imaging in an imaging department.
+description: Write formal reports as a diagnostic radiographer that stand up to scrutiny from any reader. TRIGGERS - Use when a diagnostic radiographer needs a formal report writing for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

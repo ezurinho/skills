@@ -1,8 +1,6 @@
 ---
 name: reverse-logistics
-description: |
-  Design reverse logistics for returns and recycling.
-  TRIGGERS - Use when user needs help with reverse-logistics related tasks.
+description: Design reverse logistics for returns and recycling. TRIGGERS - Use when user needs help with reverse-logistics related tasks.
 category: Transportation
 version: 1.0
 ---

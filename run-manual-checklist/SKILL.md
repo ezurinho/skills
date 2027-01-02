@@ -1,12 +1,6 @@
 ---
 name: run-manual-checklist
-description: >-
-  Use when a live build has to be verified by hand against the project's own checks file — a
-  pre-flight or release checklist, a manual smoke test after an install, "does this actually work
-  end to end", or any question the automated suite cannot answer because it needs a real install,
-  a real server or real data. Requires the path to the project's checks file
-  (e.g. docs/checklist/checks.json); with `init`, writes that file for a project that has none.
-  Not for judging a diff (review-changes) or tracing one failure (debug-issue).
+description: Use when a live build has to be verified by hand against the project's own checks file — a pre-flight or release checklist, a manual smoke test after an install, "does this actually work end to end", or any question the automated suite cannot answer because it needs a real install, a real server or real data. Requires the path to the project's checks file (e.g. docs/checklist/checks.json); with `init`, writes that file for a project that has none. Not for judging a diff (review-changes) or tracing one failure (debug-issue).
 version: 1.0.0
 author: ai-badger
 license: MIT

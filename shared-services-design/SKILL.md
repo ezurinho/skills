@@ -1,8 +1,6 @@
 ---
 name: shared-services-design
-description: |
-  Design shared services centers.
-  TRIGGERS - Use when user needs help with shared-services-design related tasks.
+description: Design shared services centers. TRIGGERS - Use when user needs help with shared-services-design related tasks.
 category: Operations
 version: 1.0
 ---

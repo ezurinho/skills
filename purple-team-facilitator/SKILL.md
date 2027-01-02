@@ -1,5 +1,5 @@
 ---
-name: SEC-078-purple-team-facilitator
+name: purple-team-facilitator
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: seller-presentation
-description: |
-  Create seller listing presentations with CMA data.
-  TRIGGERS - Use when user needs help with seller-presentation related tasks.
+description: Create seller listing presentations with CMA data. TRIGGERS - Use when user needs help with seller-presentation related tasks.
 category: Real Estate
 version: 1.0
 ---

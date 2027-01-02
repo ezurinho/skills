@@ -1,17 +1,6 @@
 ---
 name: "quarterly-workback"
-description: >-
-  Drafts a recurring work-back plan email and proposes its matching calendar
-  invites for a period close or planning cycle. Finds the previous cycle's equivalent email
-  in Sent Items, reuses its recipients, structure, and file links, collects the
-  new cycle's dates from the user, pulls attendees from the prior occurrence of
-  each meeting, and produces one email draft plus a proposed invite list.
-  Calendar invites are created only after you approve them. Use when the user
-  asks to "build the work-back plan for next quarter", "roll forward last
-  quarter's deliverables email", "set up the close calendar for the next cycle",
-  or "draft the quarterly deliverables email and invites". Do NOT use for
-  close-week status (use close-status-digest), a brief for one review meeting
-  (use forecast-review-prep), or one-off emails.
+description: Drafts a recurring work-back plan email and proposes its matching calendar invites for a period close or planning cycle. Finds the previous cycle's equivalent email in Sent Items, reuses its recipients, structure, and file links, collects the new cycle's dates from the user, pulls attendees from the prior occurrence of each meeting, and produces one email draft plus a proposed invite list. Calendar invites are created only after you approve them. Use when the user asks to "build the work-back plan for next quarter", "roll forward last quarter's deliverables email", "set up the close calendar for the next cycle", or "draft the quarterly deliverables email and invites". Do NOT use for close-week status (use close-status-digest), a brief for one review meeting (use forecast-review-prep), or one-off emails.
 metadata:
   icon: CalendarDataBar
 license: MIT

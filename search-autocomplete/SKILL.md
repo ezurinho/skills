@@ -2,7 +2,7 @@
 name: search-autocomplete
 description: "Speed up product discovery with instant search suggestions, fuzzy typo matching, and category-aware results powered by Algolia or Elasticsearch"
 category: storefront-ui
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [search, autocomplete, typeahead, fuzzy-matching, merchandising, algolia, elasticsearch]

@@ -1,9 +1,6 @@
 ---
 name: schedule-extractor
-description: >
-  Extract tabular schedule data from construction drawings — door, window,
-  finish, fixture, panel schedules — and output to Excel. Triggers: 'door
-  schedule', 'extract schedule', 'schedule to Excel', 'panel schedule'.
+description: "Extract tabular schedule data from construction drawings — door, window, finish, fixture, panel schedules — and output to Excel. Triggers: 'door schedule', 'extract schedule', 'schedule to Excel', 'panel schedule'."
 argument-hint: "<sheet_number> [schedule_type]"
 disable-model-invocation: true
 ---

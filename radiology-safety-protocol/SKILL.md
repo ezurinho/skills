@@ -1,8 +1,6 @@
 ---
 name: radiology-safety-protocol
-description: |
-  Work safely in a hospital imaging department: a practical safety protocol for a radiologist and patients referred for diagnostic imaging and referring clinicians.
-  TRIGGERS - Use when a radiologist needs a safety protocol for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: "Work safely in a hospital imaging department: a practical safety protocol for a radiologist and patients referred for diagnostic imaging and referring clinicians. TRIGGERS - Use when a radiologist needs a safety protocol for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department."
 category: Radiology
 license: MIT
 version: 1.0

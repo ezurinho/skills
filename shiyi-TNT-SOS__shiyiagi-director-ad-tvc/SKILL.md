@@ -1,5 +1,5 @@
 ---
-name: shiyiagi-director-ad-tvc
+name: shiyi-TNT-SOS__shiyiagi-director-ad-tvc
 description: 品牌广告片（TVC / 形象片 / 产品广告 / 品牌宣传片）导演提示词封装。当用户需要以导演视角产出广告片创意、调性定位、分镜脚本、镜头语言设定，或要把分镜转成即梦/可灵/Seedance/Grok 等视频模型的单镜头提示词时使用。触发词包括「广告片」「TVC」「品牌片」「形象片」「产品广告」「广告分镜」「广告导演」「品牌宣传片」。注意：纯带货转化向（选品、口播脚本、爆款拆解）请用 ecommerce-video-workbench；剧情化卖货请用 shiyiagi-director-story-selling。
 author: 十一AGI
 version: 1.4.0

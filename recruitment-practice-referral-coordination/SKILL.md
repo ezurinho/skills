@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-referral-coordination
-description: |
-  Refer employers and job candidates onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a recruitment consultant needs a referral & coordination for employers and job candidates in recruitment agencies and client sites.
+description: Refer employers and job candidates onward and coordinate with other professionals and services. TRIGGERS - Use when a recruitment consultant needs a referral & coordination for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

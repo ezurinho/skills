@@ -1,10 +1,6 @@
 ---
 name: sentry-data-handling
-description:
-  Review Sentry telemetry privacy, scrubbing coverage and data-subject erasure plans. Use when
-  configuring privacy controls, investigating sensitive telemetry or preparing an erasure request. Trigger
-  with "sentry pii scrubbing", "sentry data privacy", "sentry gdpr", "sentry retention" or "sentry deletion
-  review".
+description: Review Sentry telemetry privacy, scrubbing coverage and data-subject erasure plans. Use when configuring privacy controls, investigating sensitive telemetry or preparing an erasure request. Trigger with "sentry pii scrubbing", "sentry data privacy", "sentry gdpr", "sentry retention" or "sentry deletion review".
 allowed-tools: Read, Write, Edit, Grep
 version: 1.52.0
 license: MIT

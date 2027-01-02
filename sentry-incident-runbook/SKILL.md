@@ -1,16 +1,11 @@
 ---
 name: sentry-incident-runbook
-description: 'Execute incident response procedures using Sentry error monitoring.
+description: "'Execute incident response procedures using Sentry error monitoring. Use when investigating production outages, triaging error spikes, classifying incident severity, or building postmortem reports from Sentry data. Trigger with phrases like \"sentry incident\", \"sentry triage\", \"investigate sentry error\", \"sentry runbook\", \"production incident sentry\". '"
 
-  Use when investigating production outages, triaging error spikes,
 
-  classifying incident severity, or building postmortem reports from Sentry data.
 
-  Trigger with phrases like "sentry incident", "sentry triage",
 
-  "investigate sentry error", "sentry runbook", "production incident sentry".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(curl:*), Bash(node:*), Bash(npx:*), Bash(python3:*)
 version: 1.52.0
 license: MIT

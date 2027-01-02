@@ -1,13 +1,6 @@
 ---
 name: rails-architecture
-description: >-
-  Guides modern Rails 8 code architecture decisions and patterns. Use when
-  deciding where to put code, choosing between patterns (service objects vs
-  concerns vs query objects), designing feature architecture, refactoring
-  for better organization, or when user mentions architecture, code
-  organization, design patterns, or layered design. WHEN NOT: Implementing
-  specific patterns (use specialist agents like service-agent or query-agent),
-  writing tests, or debugging runtime errors.
+description: "Guides modern Rails 8 code architecture decisions and patterns. Use when deciding where to put code, choosing between patterns (service objects vs concerns vs query objects), designing feature architecture, refactoring for better organization, or when user mentions architecture, code organization, design patterns, or layered design. WHEN NOT: Implementing specific patterns (use specialist agents like service-agent or query-agent), writing tests, or debugging runtime errors."
 model: sonnet
 effort: high
 ---

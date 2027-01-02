@@ -1,5 +1,5 @@
 ---
-name: EDU-009-reading-list-curator
+name: reading-list-curator
 description: "Generated Conversational skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

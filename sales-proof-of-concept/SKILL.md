@@ -1,8 +1,6 @@
 ---
 name: sales-proof-of-concept
-description: |
-  Design POC processes for sales.
-  TRIGGERS - Use when user needs help with sales-proof-of-concept related tasks.
+description: Design POC processes for sales. TRIGGERS - Use when user needs help with sales-proof-of-concept related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

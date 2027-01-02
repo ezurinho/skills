@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for secondary school students in a school science department and laboratories.
-  TRIGGERS - Use when a secondary science teacher needs a session delivery guide for secondary school students in a school science department and laboratories.
+description: Prepare for and deliver a professional session or appointment for secondary school students in a school science department and laboratories. TRIGGERS - Use when a secondary science teacher needs a session delivery guide for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

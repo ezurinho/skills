@@ -1,8 +1,6 @@
 ---
 name: property-management-service-plan
-description: |
-  Design a realistic, measurable service plan for landlords, tenants and leaseholders as a property manager.
-  TRIGGERS - Use when a property manager needs a service plan design for landlords, tenants and leaseholders in managed properties and management offices.
+description: Design a realistic, measurable service plan for landlords, tenants and leaseholders as a property manager. TRIGGERS - Use when a property manager needs a service plan design for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

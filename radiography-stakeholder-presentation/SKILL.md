@@ -1,8 +1,6 @@
 ---
 name: radiography-stakeholder-presentation
-description: |
-  Present diagnostic radiographer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a diagnostic radiographer needs a stakeholder presentation for patients attending for medical imaging in an imaging department.
+description: Present diagnostic radiographer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a diagnostic radiographer needs a stakeholder presentation for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

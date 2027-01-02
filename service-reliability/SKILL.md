@@ -1,13 +1,6 @@
 ---
-name: observability-service-reliability
-description: >
-  Design and operate service reliability targets in Elastic Observability: choose
-  an SLI type and a defensible target, pick a time window and budgeting method, create
-  and maintain SLOs through the Kibana API, attach burn-rate alert rules, and decide
-  when an SLO is the wrong instrument and a threshold rule, anomaly job, or synthetics
-  monitor is right. Use when defining or reviewing SLOs and error budgets, tuning
-  burn-rate alerting, reducing alert noise, or setting up availability monitoring
-  for a user-facing endpoint.
+name: service-reliability
+description: "Design and operate service reliability targets in Elastic Observability: choose an SLI type and a defensible target, pick a time window and budgeting method, create and maintain SLOs through the Kibana API, attach burn-rate alert rules, and decide when an SLO is the wrong instrument and a threshold rule, anomaly job, or synthetics monitor is right. Use when defining or reviewing SLOs and error budgets, tuning burn-rate alerting, reducing alert noise, or setting up availability monitoring for a user-facing endpoint."
 compatibility: >
   Requires Kibana 8.x or 9.x with a matching Elasticsearch cluster (self-managed,
   Elastic Cloud Hosted, or Serverless) and the Observability solution enabled. The

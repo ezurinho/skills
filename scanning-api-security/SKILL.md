@@ -1,14 +1,9 @@
 ---
 name: scanning-api-security
-description: 'Detect API security vulnerabilities including injection, broken auth,
-  and data exposure.
+description: "'Detect API security vulnerabilities including injection, broken auth, and data exposure. Use when scanning APIs for security vulnerabilities. Trigger with phrases like \"scan API security\", \"check for vulnerabilities\", or \"audit API security\". '"
 
-  Use when scanning APIs for security vulnerabilities.
 
-  Trigger with phrases like "scan API security", "check for vulnerabilities", or "audit
-  API security".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:security-*)
 version: 1.26.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

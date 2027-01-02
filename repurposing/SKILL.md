@@ -1,5 +1,5 @@
 ---
-name: linkedin-repurposing
+name: repurposing
 description: Repurpose LinkedIn content across formats and leverage creator tools. Use when the user asks about repurposing content, turning posts into carousels, LinkedIn newsletters, LinkedIn Live, audio events, collaborative articles, content recycling, or getting more mileage from existing content. Do NOT use for writing new original content (use storytelling) or format specs (use formats).
 ---
 

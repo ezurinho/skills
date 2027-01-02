@@ -1,8 +1,6 @@
 ---
 name: retail-banking-service-plan
-description: |
-  Design a realistic, measurable service plan for personal banking customers as a retail banking adviser.
-  TRIGGERS - Use when a retail banking adviser needs a service plan design for personal banking customers in bank branches and contact centres.
+description: Design a realistic, measurable service plan for personal banking customers as a retail banking adviser. TRIGGERS - Use when a retail banking adviser needs a service plan design for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: Animation Principles - Refresher
+name: refresher
 description: Use when an experienced animator needs a quick reminder of the 12 principles without basic explanations
 ---
 

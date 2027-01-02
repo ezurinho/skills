@@ -1,8 +1,6 @@
 ---
 name: season-pass-design
-description: |
-  Design season pass systems for games.
-  TRIGGERS - Use when user needs help with season-pass-design related tasks.
+description: Design season pass systems for games. TRIGGERS - Use when user needs help with season-pass-design related tasks.
 category: Gaming
 version: 1.0
 ---

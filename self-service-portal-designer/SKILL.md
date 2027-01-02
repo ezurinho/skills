@@ -1,5 +1,5 @@
 ---
-name: HR-078-self-service-portal-designer
+name: self-service-portal-designer
 description: "Generated Agentic skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

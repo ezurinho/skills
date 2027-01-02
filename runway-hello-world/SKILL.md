@@ -1,7 +1,6 @@
 ---
 name: runway-hello-world
-description: >-
-  Create, observe, and preserve one approved Runway text-to-video task using the current per-model contract. Use when proving the first billable generation path. Trigger with: "Runway hello world", "first Runway video", "smoke test Runway generation".
+description: "Create, observe, and preserve one approved Runway text-to-video task using the current per-model contract. Use when proving the first billable generation path. Trigger with: \"Runway hello world\", \"first Runway video\", \"smoke test Runway generation\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[prompt-and-model-policy]'

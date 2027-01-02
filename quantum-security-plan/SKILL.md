@@ -1,8 +1,6 @@
 ---
 name: quantum-security-plan
-description: |
-  Plan quantum security measures.
-  TRIGGERS - Use when user needs help with quantum-security-plan related tasks.
+description: Plan quantum security measures. TRIGGERS - Use when user needs help with quantum-security-plan related tasks.
 category: Quantum Computing
 version: 1.0
 ---

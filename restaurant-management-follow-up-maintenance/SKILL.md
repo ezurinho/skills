@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for diners, kitchen and front-of-house teams are checked and sustained.
-  TRIGGERS - Use when a restaurant manager needs a follow-up & maintenance schedule for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Plan follow-up and maintenance so gains for diners, kitchen and front-of-house teams are checked and sustained. TRIGGERS - Use when a restaurant manager needs a follow-up & maintenance schedule for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

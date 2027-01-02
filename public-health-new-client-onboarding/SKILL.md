@@ -1,8 +1,6 @@
 ---
 name: public-health-new-client-onboarding
-description: |
-  Onboard populations, communities and partner organisations smoothly into a public health practitioner's service in public health departments and community settings.
-  TRIGGERS - Use when a public health practitioner needs a new client onboarding pack for populations, communities and partner organisations in public health departments and community settings.
+description: Onboard populations, communities and partner organisations smoothly into a public health practitioner's service in public health departments and community settings. TRIGGERS - Use when a public health practitioner needs a new client onboarding pack for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

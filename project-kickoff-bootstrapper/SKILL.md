@@ -1,18 +1,6 @@
 ---
 name: project-kickoff-bootstrapper
-description: |
-  新しいプロジェクトまたは既存リポジトリに Claude 用の kickoff 文脈を導入するスキル。
-  テンプレートとリポジトリ証跡、ユーザー入力をもとに `CLAUDE.md`、`docs/PROJECT_BRIEF.md`、
-  `docs/SKILL_ROUTING.md`、`docs/QUALITY_GATES.md`、`docs/TEST_STRATEGY.md`、
-  `docs/DECISION_LOG.md`、`docs/HIDDEN_CONTRACT_REGISTER.md`、
-  `docs/CROSS_MODULE_CONSISTENCY_MATRIX.md`、`.claude/rules/*`、
-  `.claude/commands/project-kickoff.md` を必要に応じて作成・更新する。
-  Use when starting a new project, retrofitting AI project context into an existing repository,
-  bootstrapping Claude memory, or standardizing kickoff documents, rules, and slash-command scaffolding.
-  Distinct from project-manager / project-plan-creator (which plan work),
-  and from completion-quality-gate-designer / hidden-contract-investigator /
-  safe-by-default-architect / cross-module-consistency-auditor /
-  production-parity-test-designer (which deeply refine individual artifacts after bootstrap).
+description: 新しいプロジェクトまたは既存リポジトリに Claude 用の kickoff 文脈を導入するスキル。 テンプレートとリポジトリ証跡、ユーザー入力をもとに `CLAUDE.md`、`docs/PROJECT_BRIEF.md`、 `docs/SKILL_ROUTING.md`、`docs/QUALITY_GATES.md`、`docs/TEST_STRATEGY.md`、 `docs/DECISION_LOG.md`、`docs/HIDDEN_CONTRACT_REGISTER.md`、 `docs/CROSS_MODULE_CONSISTENCY_MATRIX.md`、`.claude/rules/*`、 `.claude/commands/project-kickoff.md` を必要に応じて作成・更新する。 Use when starting a new project, retrofitting AI project context into an existing repository, bootstrapping Claude memory, or standardizing kickoff documents, rules, and slash-command scaffolding. Distinct from project-manager / project-plan-creator (which plan work), and from completion-quality-gate-designer / hidden-contract-investigator / safe-by-default-architect / cross-module-consistency-auditor / production-parity-test-designer (which deeply refine individual artifacts after bootstrap).
 ---
 
 # Project Kickoff Bootstrapper

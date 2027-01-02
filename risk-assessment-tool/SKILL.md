@@ -1,5 +1,5 @@
 ---
-name: FIN-028-risk-assessment-tool
+name: risk-assessment-tool
 description: "Generated Agentic skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

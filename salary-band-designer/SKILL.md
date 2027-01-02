@@ -1,8 +1,6 @@
 ---
 name: salary-band-designer
-description: |
-  Design salary bands with levels and progression.
-  TRIGGERS - Use when user needs help with salary-band-designer related tasks.
+description: Design salary bands with levels and progression. TRIGGERS - Use when user needs help with salary-band-designer related tasks.
 category: HR & People
 version: 1.0
 ---

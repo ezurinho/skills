@@ -1,8 +1,6 @@
 ---
 name: revenue-management-hotel
-description: |
-  Design hotel revenue management strategies.
-  TRIGGERS - Use when user needs help with revenue-management-hotel related tasks.
+description: Design hotel revenue management strategies. TRIGGERS - Use when user needs help with revenue-management-hotel related tasks.
 category: Hospitality
 version: 1.0
 ---

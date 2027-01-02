@@ -1,10 +1,6 @@
 ---
 name: scholarship-essay-writer
-description: >-
-  Write, improve and review scholarship essays, motivation letters, personal statements, study plans, research
-  proposals, development-impact statements and referee requests inside the candidate's workspace. Use when someone
-  asks to write or fix a Chevening essay, an Erasmus Mundus or DAAD motivation letter, a Swedish Institute statement,
-  a Fulbright personal statement, a statement of purpose, or wants feedback on a draft.
+description: Write, improve and review scholarship essays, motivation letters, personal statements, study plans, research proposals, development-impact statements and referee requests inside the candidate's workspace. Use when someone asks to write or fix a Chevening essay, an Erasmus Mundus or DAAD motivation letter, a Swedish Institute statement, a Fulbright personal statement, a statement of purpose, or wants feedback on a draft.
 ---
 
 # Essay & letter writer

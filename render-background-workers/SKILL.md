@@ -1,16 +1,6 @@
 ---
 name: render-background-workers
-description: >-
-  Sets up and configures background workers on Render for queue-based job
-  processing. Use when the user needs to process async jobs, consume from a
-  queue, run Celery/Sidekiq/BullMQ/Asynq/Oban workers, handle graceful
-  shutdown with SIGTERM, wire a worker to Key Value, or choose between
-  workers and cron jobs for background work.
-  Trigger terms: background worker, async jobs, queue consumer, Celery,
-  Sidekiq, BullMQ, Asynq, Oban, job processing, SIGTERM, graceful shutdown.
-  Don't use for scheduled jobs (use render-cron-jobs), durable multi-step
-  pipelines or on-demand tasks (use render-workflows), or internal HTTP
-  services (use render-private-services).
+description: "Sets up and configures background workers on Render for queue-based job processing. Use when the user needs to process async jobs, consume from a queue, run Celery/Sidekiq/BullMQ/Asynq/Oban workers, handle graceful shutdown with SIGTERM, wire a worker to Key Value, or choose between workers and cron jobs for background work. Trigger terms: background worker, async jobs, queue consumer, Celery, Sidekiq, BullMQ, Asynq, Oban, job processing, SIGTERM, graceful shutdown. Don't use for scheduled jobs (use render-cron-jobs), durable multi-step pipelines or on-demand tasks (use render-workflows), or internal HTTP services (use render-private-services)."
 license: MIT
 compatibility: Render background worker services
 metadata:

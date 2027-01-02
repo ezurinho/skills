@@ -1,8 +1,6 @@
 ---
 name: series-a-prep
-description: |
-  Prepare for Series A fundraising.
-  TRIGGERS - Use when user needs help with series-a-prep related tasks.
+description: Prepare for Series A fundraising. TRIGGERS - Use when user needs help with series-a-prep related tasks.
 category: Startup
 version: 1.0
 ---

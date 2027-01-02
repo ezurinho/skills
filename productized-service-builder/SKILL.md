@@ -1,8 +1,6 @@
 ---
 name: productized-service-builder
-description: |
-  Build productized services from freelance skills.
-  TRIGGERS - Use when user needs help with productized-service-builder related tasks.
+description: Build productized services from freelance skills. TRIGGERS - Use when user needs help with productized-service-builder related tasks.
 category: Freelance
 version: 1.0
 ---

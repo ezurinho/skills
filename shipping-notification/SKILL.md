@@ -1,8 +1,6 @@
 ---
 name: shipping-notification
-description: |
-  Write shipping notification emails with tracking.
-  TRIGGERS - Use when user needs help with shipping-notification related tasks.
+description: Write shipping notification emails with tracking. TRIGGERS - Use when user needs help with shipping-notification related tasks.
 category: Ecommerce
 version: 1.0
 ---

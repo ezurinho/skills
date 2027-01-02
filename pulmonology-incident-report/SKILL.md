@@ -1,8 +1,6 @@
 ---
 name: pulmonology-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
-  TRIGGERS - Use when a pulmonologist needs a incident reporting & response for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Respond to, record and learn from incidents involving patients with lung and breathing conditions in a respiratory ward and lung function laboratory. TRIGGERS - Use when a pulmonologist needs a incident reporting & response for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

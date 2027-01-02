@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with construction companies and property owners.
-  TRIGGERS - Use when a scaffolder needs a records & documentation for construction companies and property owners in construction sites and buildings.
+description: Create and maintain accurate, auditable records for work with construction companies and property owners. TRIGGERS - Use when a scaffolder needs a records & documentation for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

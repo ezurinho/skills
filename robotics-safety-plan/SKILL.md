@@ -1,8 +1,6 @@
 ---
 name: robotics-safety-plan
-description: |
-  Design robotics safety plans.
-  TRIGGERS - Use when user needs help with robotics-safety-plan related tasks.
+description: Design robotics safety plans. TRIGGERS - Use when user needs help with robotics-safety-plan related tasks.
 category: Robotics
 version: 1.0
 ---

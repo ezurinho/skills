@@ -1,11 +1,6 @@
 ---
 name: safe-by-default-architect
-description: |
-  再発しやすい危険な実装パターンを、安全側に倒れる標準パターン・禁止事項・共通層・静的ルール候補へ
-  変換するスキル。ORM強制、deny-by-default認可、サービス経由I/O、永続化確認後の成功表示などを設計する。
-  レビューで危険コードを見つけるのではなく、危険コードを書きにくくする設計標準を作ることが目的。
-  Use when turning repeated defect patterns into safe architectural defaults, forbidden-to-safe
-  mapping tables, common layer designs, and enforceable static analysis rules.
+description: 再発しやすい危険な実装パターンを、安全側に倒れる標準パターン・禁止事項・共通層・静的ルール候補へ 変換するスキル。ORM強制、deny-by-default認可、サービス経由I/O、永続化確認後の成功表示などを設計する。 レビューで危険コードを見つけるのではなく、危険コードを書きにくくする設計標準を作ることが目的。 Use when turning repeated defect patterns into safe architectural defaults, forbidden-to-safe mapping tables, common layer designs, and enforceable static analysis rules.
 ---
 
 # Safe By Default Architect

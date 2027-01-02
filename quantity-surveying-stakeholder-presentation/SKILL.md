@@ -1,8 +1,6 @@
 ---
 name: quantity-surveying-stakeholder-presentation
-description: |
-  Present quantity surveyor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a quantity surveyor needs a stakeholder presentation for developers, contractors and public clients in construction projects and offices.
+description: Present quantity surveyor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a quantity surveyor needs a stakeholder presentation for developers, contractors and public clients in construction projects and offices.
 category: Quantity Surveying
 license: MIT
 version: 1.0

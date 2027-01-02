@@ -1,10 +1,6 @@
 ---
 name: scholarship-intake
-description: >-
-  Interview a person about their background and goals and turn the answers into a scholarship profile and workspace.
-  Use when someone wants to start finding scholarships, says "help me find a scholarship", shares their CV, grades or
-  test scores, or when a workspace is missing or has "Needs Check" gaps (missing date of birth, graduation year,
-  English test date...). Works in any language (Arabic, French, English...).
+description: Interview a person about their background and goals and turn the answers into a scholarship profile and workspace. Use when someone wants to start finding scholarships, says "help me find a scholarship", shares their CV, grades or test scores, or when a workspace is missing or has "Needs Check" gaps (missing date of birth, graduation year, English test date...). Works in any language (Arabic, French, English...).
 ---
 
 # Scholarship intake interview

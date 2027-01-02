@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a secondary science teacher in a school science department and laboratories.
-  TRIGGERS - Use when a secondary science teacher needs a scheduling & workload management for secondary school students in a school science department and laboratories.
+description: Plan schedules, caseloads and turnaround times for a secondary science teacher in a school science department and laboratories. TRIGGERS - Use when a secondary science teacher needs a scheduling & workload management for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

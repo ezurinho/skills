@@ -1,8 +1,6 @@
 ---
 name: sales-referral-program
-description: |
-  Design sales referral programs with incentives.
-  TRIGGERS - Use when user needs help with sales-referral-program related tasks.
+description: Design sales referral programs with incentives. TRIGGERS - Use when user needs help with sales-referral-program related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: autoprompt
+name: reasonix
 description: "Run explicitly requested Autoprompt work with task routing, owned assignments, independent checks, and bounded recovery."
 invocation: manual
 ---

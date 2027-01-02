@@ -1,7 +1,6 @@
 ---
 name: sales-pipeline
-description: >
-  Hotel sales pipeline and group business management. Use when the user asks about 'group pipeline', 'RFP response', 'displacement analysis', 'catering proposal', 'sales production report', 'total revenue contribution', 'tentative blocks', or any hotel sales and events management task.
+description: Hotel sales pipeline and group business management. Use when the user asks about 'group pipeline', 'RFP response', 'displacement analysis', 'catering proposal', 'sales production report', 'total revenue contribution', 'tentative blocks', or any hotel sales and events management task.
 metadata:
   version: "1.0.0"
   author: "HospitalityOS"

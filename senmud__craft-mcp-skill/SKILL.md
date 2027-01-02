@@ -1,5 +1,5 @@
 ---
-name: craft-mcp
+name: senmud__craft-mcp-skill
 version: 1.3.0
 description: "Craft.do MCP 操作手册 - 通过 craft_client.py 或 mcporter 管理 Craft 文档。当用户说'记录下来'、'存下来'、'保存'、'归档'、'记到Craft'时触发。"
 ---

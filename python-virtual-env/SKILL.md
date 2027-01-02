@@ -1,11 +1,6 @@
 ---
 name: python-virtual-env
-description: >-
-  Creates or validates a project-local Python virtual environment (.venv by default)
-  for isolated pip installs and local tooling. Typically invoked by setup-python-venv command.
-  Use when setting up local Python dev, installing Python dependencies with pip, or before
-  running non-Docker Python commands. Do not use when the user requests system Python,
-  containers only, or ansible-test --docker.
+description: Creates or validates a project-local Python virtual environment (.venv by default) for isolated pip installs and local tooling. Typically invoked by setup-python-venv command. Use when setting up local Python dev, installing Python dependencies with pip, or before running non-Docker Python commands. Do not use when the user requests system Python, containers only, or ansible-test --docker.
 user-invocable: true
 ---
 

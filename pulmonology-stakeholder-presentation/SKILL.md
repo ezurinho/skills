@@ -1,8 +1,6 @@
 ---
 name: pulmonology-stakeholder-presentation
-description: |
-  Present pulmonologist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a pulmonologist needs a stakeholder presentation for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Present pulmonologist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a pulmonologist needs a stakeholder presentation for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

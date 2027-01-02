@@ -1,8 +1,6 @@
 ---
 name: public-health-quality-audit
-description: |
-  Audit the quality of public health practitioner work in public health departments and community settings and drive measurable improvement.
-  TRIGGERS - Use when a public health practitioner needs a quality audit for populations, communities and partner organisations in public health departments and community settings.
+description: Audit the quality of public health practitioner work in public health departments and community settings and drive measurable improvement. TRIGGERS - Use when a public health practitioner needs a quality audit for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

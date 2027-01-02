@@ -1,5 +1,5 @@
 ---
-name: EDU-005-rubric-generator
+name: rubric-generator
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

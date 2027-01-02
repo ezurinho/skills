@@ -1,9 +1,6 @@
 ---
 name: retellai-core-workflow-b
-description: "Retell AI core workflow b \u2014 AI voice agent and phone call automation.\n\
-  Use when working with Retell AI for voice agents, phone calls, or telephony.\nTrigger\
-  \ with phrases like \"retell core workflow b\", \"retellai-core-workflow-b\", \"\
-  voice agent\".\n"
+description: "\"Retell AI core workflow b \\u2014 AI voice agent and phone call automation.\\n\\ Use when working with Retell AI for voice agents, phone calls, or telephony.\\nTrigger\\ \\ with phrases like \\\"retell core workflow b\\\", \\\"retellai-core-workflow-b\\\", \\\"\\ voice agent\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.10.0
 license: MIT

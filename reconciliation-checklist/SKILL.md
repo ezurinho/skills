@@ -1,8 +1,6 @@
 ---
 name: reconciliation-checklist
-description: |
-  Create reconciliation checklists for bank and accounts.
-  TRIGGERS - Use when user needs help with reconciliation-checklist related tasks.
+description: Create reconciliation checklists for bank and accounts. TRIGGERS - Use when user needs help with reconciliation-checklist related tasks.
 category: Finance
 version: 1.0
 ---

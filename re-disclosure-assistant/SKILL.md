@@ -1,10 +1,6 @@
 ---
 name: re-disclosure-assistant
-description: >-
-  Indiana disclosure compliance advisor. Walks agents through the Seller's
-  Disclosure form (IC 32-21-5-10) section by section, explains lead paint
-  requirements for pre-1978 homes, flags fair housing risks, and provides
-  decision trees for common disclosure questions.
+description: Indiana disclosure compliance advisor. Walks agents through the Seller's Disclosure form (IC 32-21-5-10) section by section, explains lead paint requirements for pre-1978 homes, flags fair housing risks, and provides decision trees for common disclosure questions.
 argument-hint: "[property address or 'new disclosure']"
 ---
 

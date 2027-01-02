@@ -1,8 +1,6 @@
 ---
 name: real-estate-proforma
-description: |
-  Build real estate pro forma financial models.
-  TRIGGERS - Use when user needs help with real-estate-proforma related tasks.
+description: Build real estate pro forma financial models. TRIGGERS - Use when user needs help with real-estate-proforma related tasks.
 category: Real Estate
 version: 1.0
 ---

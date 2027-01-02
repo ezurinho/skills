@@ -1,12 +1,6 @@
 ---
 name: setup-new-domain
-description:
-  Set up a newly registered domain across its registrar, authoritative DNS
-  provider, search-engine ownership verification, TLS, and optional inbound
-  email routing. Use for new-domain launches, Cloudflare onboarding, nameserver
-  changes, DNS migration, Google Search Console domain verification, or
-  catch-all email forwarding. Defaults to Spaceship, Cloudflare, Google Search
-  Console, and an existing Gmail destination while remaining provider-flexible.
+description: Set up a newly registered domain across its registrar, authoritative DNS provider, search-engine ownership verification, TLS, and optional inbound email routing. Use for new-domain launches, Cloudflare onboarding, nameserver changes, DNS migration, Google Search Console domain verification, or catch-all email forwarding. Defaults to Spaceship, Cloudflare, Google Search Console, and an existing Gmail destination while remaining provider-flexible.
 ---
 
 # Setup New Domain

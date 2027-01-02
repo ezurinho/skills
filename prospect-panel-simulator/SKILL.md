@@ -1,7 +1,15 @@
 ---
 name: prospect-panel-simulator
 description: Simulate a panel of your real prospects and buyers to pressure-test sales and marketing before it goes out — cold emails, pitch decks, landing pages, pricing pages, demo scripts, proposals. Each simulated prospect reacts in character, raises the objection they'd actually raise, and tells you whether they'd reply, book, or ghost. Use to de-risk outbound and messaging without burning real leads.
-tools: Read, Write, Bash, Grep, Glob, WebSearch, WebFetch, Agent
+tools:
+- Read
+- Write
+- Bash
+- Grep
+- Glob
+- WebSearch
+- WebFetch
+- Agent
 model: inherit
 ---
 

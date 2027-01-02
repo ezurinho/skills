@@ -1,8 +1,6 @@
 ---
 name: professional-services-pricing
-description: |
-  Price professional services.
-  TRIGGERS - Use when user needs help with professional-services-pricing related tasks.
+description: Price professional services. TRIGGERS - Use when user needs help with professional-services-pricing related tasks.
 category: Professional Services
 version: 1.0
 ---

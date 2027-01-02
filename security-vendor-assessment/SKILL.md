@@ -1,8 +1,6 @@
 ---
 name: security-vendor-assessment
-description: |
-  Assess security vendors.
-  TRIGGERS - Use when user needs help with security-vendor-assessment related tasks.
+description: Assess security vendors. TRIGGERS - Use when user needs help with security-vendor-assessment related tasks.
 category: Cybersecurity
 version: 1.0
 ---

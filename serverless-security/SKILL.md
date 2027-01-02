@@ -1,8 +1,6 @@
 ---
 name: serverless-security
-description: |
-  Secure serverless architectures.
-  TRIGGERS - Use when user needs help with serverless-security related tasks.
+description: Secure serverless architectures. TRIGGERS - Use when user needs help with serverless-security related tasks.
 category: Cybersecurity
 version: 1.0
 ---

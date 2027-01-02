@@ -1,13 +1,6 @@
 ---
 name: rhdh-local
-description: >-
-  Operates a local Red Hat Developer Hub environment with the
-  rhdh-local-setup customization system: enable or disable dynamic plugins,
-  apply configuration, switch pristine and customized modes, start or stop
-  containers, inspect health and logs, run plugin verification, and back up or
-  restore customizations. Use for local RHDH, podman compose plugin testing,
-  PR artifact verification, 504 or startup troubleshooting, and local
-  Extensions Catalog checks.
+description: "Operates a local Red Hat Developer Hub environment with the rhdh-local-setup customization system: enable or disable dynamic plugins, apply configuration, switch pristine and customized modes, start or stop containers, inspect health and logs, run plugin verification, and back up or restore customizations. Use for local RHDH, podman compose plugin testing, PR artifact verification, 504 or startup troubleshooting, and local Extensions Catalog checks."
 compatibility: "Python 3 and podman or docker; rhdh-local-setup checkout for runtime operations."
 ---
 

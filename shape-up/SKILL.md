@@ -11,12 +11,7 @@ difficulty: intermediate
 category: product
 tags: [product-management, development-methodology, planning, agile, basecamp]
 platforms: [opencode, openclaw, claude, cursor, codex, cline, kimi]
-description: >
-  Apply Shape Up methodology to escape estimate-driven development.
-  Use when: 'shape up', 'shaping session', 'set an appetite', 'scope without estimates',
-  'betting table', 'ship in fixed cycles', 'escape the estimate trap', '6-week cycles'.
-  Returns: shaped pitches, appetite settings, scoped work.
-  Works with: jobs-to-be-done, opportunity-solution-trees, status-update-writer.
+description: "Apply Shape Up methodology to escape estimate-driven development. Use when: 'shape up', 'shaping session', 'set an appetite', 'scope without estimates', 'betting table', 'ship in fixed cycles', 'escape the estimate trap', '6-week cycles'. Returns: shaped pitches, appetite settings, scoped work. Works with: jobs-to-be-done, opportunity-solution-trees, status-update-writer."
 ---
 
 

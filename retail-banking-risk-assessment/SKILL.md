@@ -1,8 +1,6 @@
 ---
 name: retail-banking-risk-assessment
-description: |
-  Identify, score and control the risks in work for personal banking customers in bank branches and contact centres.
-  TRIGGERS - Use when a retail banking adviser needs a risk assessment for personal banking customers in bank branches and contact centres.
+description: Identify, score and control the risks in work for personal banking customers in bank branches and contact centres. TRIGGERS - Use when a retail banking adviser needs a risk assessment for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: public-relations-handover-briefing
-description: |
-  Hand over clients, journalists and stakeholders or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a public relations consultant needs a handover briefing for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Hand over clients, journalists and stakeholders or active work to another professional without losing critical detail. TRIGGERS - Use when a public relations consultant needs a handover briefing for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: LEG-019-regulatory-compliance-mapper
+name: regulatory-compliance-mapper
 description: "Generated Conversational skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

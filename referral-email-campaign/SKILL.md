@@ -1,8 +1,6 @@
 ---
 name: referral-email-campaign
-description: |
-  Write referral campaign emails.
-  TRIGGERS - Use when user needs help with referral-email-campaign related tasks.
+description: Write referral campaign emails. TRIGGERS - Use when user needs help with referral-email-campaign related tasks.
 category: Content Creation
 version: 1.0
 ---

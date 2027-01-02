@@ -1,8 +1,6 @@
 ---
 name: psychiatry-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for people experiencing mental illness and psychological distress are checked and sustained.
-  TRIGGERS - Use when a psychiatrist needs a follow-up & maintenance schedule for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Plan follow-up and maintenance so gains for people experiencing mental illness and psychological distress are checked and sustained. TRIGGERS - Use when a psychiatrist needs a follow-up & maintenance schedule for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

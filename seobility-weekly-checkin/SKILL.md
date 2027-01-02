@@ -1,16 +1,6 @@
 ---
 name: seobility-weekly-checkin
-description: >-
-  Report what changed on a site since last week and turn it into three jobs for this week.
-  Collects the deltas a Seobility project already stores (ranking movement, new and lost
-  backlinks, new and resolved crawl issues, uptime events), filters out the noise, and names
-  the few changes worth acting on. Use when someone asks "what changed this week", "what
-  happened since last week", "give me the deltas", "what should I work on this week" (the
-  default owner of this open question), "my weekly SEO check", or the same in any other language; 
-  also for a short standing update for a client or team channel, or what moved after a release. 
-  Do NOT trigger for finding ranking opportunities (seobility-ranking-opportunities), working through the full issue
-  backlog (seobility-audit-triage), checking whether the project is set up well enough to
-  trust (seobility-setup-check), or diagnosing one ranking drop in depth.
+description: Report what changed on a site since last week and turn it into three jobs for this week. Collects the deltas a Seobility project already stores (ranking movement, new and lost backlinks, new and resolved crawl issues, uptime events), filters out the noise, and names the few changes worth acting on. Use when someone asks "what changed this week", "what happened since last week", "give me the deltas", "what should I work on this week" (the default owner of this open question), "my weekly SEO check", or the same in any other language; also for a short standing update for a client or team channel, or what moved after a release. Do NOT trigger for finding ranking opportunities (seobility-ranking-opportunities), working through the full issue backlog (seobility-audit-triage), checking whether the project is set up well enough to trust (seobility-setup-check), or diagnosing one ranking drop in depth.
 ---
 
 # Weekly check-in — what changed, and the three jobs that follow

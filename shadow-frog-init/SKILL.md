@@ -1,10 +1,6 @@
 ---
 name: shadow-frog-init
-description: >-
-  Initialize a shadow knowledge base for any codebase. Creates a .shadow/
-  directory that mirrors the source tree with markdown files for AI-discovered
-  insights. Run this once per repo before using other shadow-frog skills.
-  Refuses to overwrite an existing .shadow/ unless --reset is passed.
+description: Initialize a shadow knowledge base for any codebase. Creates a .shadow/ directory that mirrors the source tree with markdown files for AI-discovered insights. Run this once per repo before using other shadow-frog skills. Refuses to overwrite an existing .shadow/ unless --reset is passed.
 scripts:
   - shadow-init.py
 ---

@@ -1,9 +1,6 @@
 ---
 name: score-cv
-description: >
-  Score a tailored CV against a previously saved job analysis artifact.
-  Use when the user wants a grounded 0-100 match score without re-running
-  job extraction.
+description: Score a tailored CV against a previously saved job analysis artifact. Use when the user wants a grounded 0-100 match score without re-running job extraction.
 disable-model-invocation: true
 ---
 

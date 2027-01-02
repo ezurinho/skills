@@ -1,8 +1,6 @@
 ---
 name: public-relations-incident-report
-description: |
-  Respond to, record and learn from incidents involving clients, journalists and stakeholders in PR agencies and client organisations.
-  TRIGGERS - Use when a public relations consultant needs a incident reporting & response for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Respond to, record and learn from incidents involving clients, journalists and stakeholders in PR agencies and client organisations. TRIGGERS - Use when a public relations consultant needs a incident reporting & response for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

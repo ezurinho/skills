@@ -1,10 +1,6 @@
 ---
 name: ralph-graceful-exit
-description: |
-  Detects Ralph Loop completion beyond <promise> tags. Use when checking if a task
-  is complete, verifying completion status, or detecting graceful exit conditions.
-  Implements 4-signal detection: test loops, done signals, completion indicators,
-  and fix plan verification.
+description: "Detects Ralph Loop completion beyond <promise> tags. Use when checking if a task is complete, verifying completion status, or detecting graceful exit conditions. Implements 4-signal detection: test loops, done signals, completion indicators, and fix plan verification."
 allowed-tools: Read, Grep, Bash
 model: haiku
 context: fork

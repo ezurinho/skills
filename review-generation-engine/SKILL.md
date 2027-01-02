@@ -2,7 +2,7 @@
 name: review-generation-engine
 description: "Automatically request and collect product reviews post-purchase with timed email/SMS sequences, photo incentives, and fraud detection for fake reviews"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [reviews, ratings, social-proof]

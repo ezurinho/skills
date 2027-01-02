@@ -1,6 +1,6 @@
 ---
 id: schema-exploration
-name: 库表探索
+name: schema-exploration
 description: 只帮我找相关表与核心字段，不急着写完整 SQL
 icon: 🔎
 placeholder: 例如：推荐算法实验分流相关的表有哪些，包含哪些核心字段

@@ -1,8 +1,6 @@
 ---
 name: server-training-manual
-description: |
-  Create server training manuals with service standards.
-  TRIGGERS - Use when user needs help with server-training-manual related tasks.
+description: Create server training manuals with service standards. TRIGGERS - Use when user needs help with server-training-manual related tasks.
 category: Food & Beverage
 version: 1.0
 ---

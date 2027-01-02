@@ -1,8 +1,6 @@
 ---
 name: research-methods-guide
-description: |
-  Guide research methods with methodology.
-  TRIGGERS - Use when user needs help with research-methods-guide related tasks.
+description: Guide research methods with methodology. TRIGGERS - Use when user needs help with research-methods-guide related tasks.
 category: Education
 version: 1.0
 ---

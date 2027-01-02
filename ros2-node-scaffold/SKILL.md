@@ -1,9 +1,6 @@
 ---
 name: ros2-node-scaffold
-description: >-
-  Scaffolds a minimal ROS 2 package and node outline from stated language and
-  interfaces. Use when the user asks for a new ROS 2 package, node stub, or
-  publisher and subscriber skeleton before coding.
+description: Scaffolds a minimal ROS 2 package and node outline from stated language and interfaces. Use when the user asks for a new ROS 2 package, node stub, or publisher and subscriber skeleton before coding.
 license: Apache-2.0
 metadata:
   category: robotics

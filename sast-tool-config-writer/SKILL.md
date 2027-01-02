@@ -1,5 +1,5 @@
 ---
-name: SEC-047-sast-tool-config-writer
+name: sast-tool-config-writer
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

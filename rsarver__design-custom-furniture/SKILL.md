@@ -1,5 +1,5 @@
 ---
-name: design-custom-furniture
+name: rsarver__design-custom-furniture
 description: Design and commission custom furniture from room photos, measurements and use. Find local or remote workshops likely to build a specific piece, check their completed work and compare quotes. Use for custom desks, tables, cabinets, shelving, fitted joinery and similar pieces at any stage, including design options, ergonomics, fit checks, structural calculations, sag, wobble, bracing, tipping stability, joinery, concealed power, drawings, renderings, workshop briefs, maker budget questions, delivery estimates and public design carousels. Skip general shopping or unrelated interior decorating.
 metadata:
   author: Ryan Sarver

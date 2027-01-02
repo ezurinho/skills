@@ -1,7 +1,6 @@
 ---
 name: sharpening
-description: >-
-  Sharpening techniques for knives, tools, and bladed implements. Use when someone has dull kitchen knives, needs to maintain garden tools, axes, or shop tools, or wants to learn the foundational maintenance skill for all cutting implements.
+description: Sharpening techniques for knives, tools, and bladed implements. Use when someone has dull kitchen knives, needs to maintain garden tools, axes, or shop tools, or wants to learn the foundational maintenance skill for all cutting implements.
 metadata:
   category: skills
   tagline: >-

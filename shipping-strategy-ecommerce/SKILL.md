@@ -1,8 +1,6 @@
 ---
 name: shipping-strategy-ecommerce
-description: |
-  Design ecommerce shipping strategies.
-  TRIGGERS - Use when user needs help with shipping-strategy-ecommerce related tasks.
+description: Design ecommerce shipping strategies. TRIGGERS - Use when user needs help with shipping-strategy-ecommerce related tasks.
 category: Ecommerce
 version: 1.0
 ---

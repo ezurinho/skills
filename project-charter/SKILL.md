@@ -1,8 +1,6 @@
 ---
 name: project-charter
-description: |
-  Write project charters with scope, objectives, and governance.
-  TRIGGERS - Use when user needs help with project-charter related tasks.
+description: Write project charters with scope, objectives, and governance. TRIGGERS - Use when user needs help with project-charter related tasks.
 category: Consulting
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: service-design-blueprint
-description: |
-  Create service design blueprints.
-  TRIGGERS - Use when user needs help with service-design-blueprint related tasks.
+description: Create service design blueprints. TRIGGERS - Use when user needs help with service-design-blueprint related tasks.
 category: Consulting
 version: 1.0
 ---

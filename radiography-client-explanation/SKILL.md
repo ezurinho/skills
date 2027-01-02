@@ -1,8 +1,6 @@
 ---
 name: radiography-client-explanation
-description: |
-  Explain complex diagnostic radiographer matters to patients attending for medical imaging in plain, honest language.
-  TRIGGERS - Use when a diagnostic radiographer needs a client explanation & communication guide for patients attending for medical imaging in an imaging department.
+description: Explain complex diagnostic radiographer matters to patients attending for medical imaging in plain, honest language. TRIGGERS - Use when a diagnostic radiographer needs a client explanation & communication guide for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

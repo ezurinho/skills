@@ -1,5 +1,5 @@
 ---
-name: ns-game-apple-arm-port
+name: realskyrin__ns-game-apple-arm-port
 license: MIT
 description: 将 Nintendo Switch（NS）游戏适配到 Apple Silicon macOS、iPadOS 和 iOS，以 Rust 原生兼容层与 Metal 为核心，涵盖版本识别、ARM64 离线改写、Horizon 服务、NVN 到 Metal、输入音频、签名部署及实机验收。用于原生移植、跨游戏或版本适配、黑屏花屏卡死排查、移植进度评估；普通模拟器安装配置不属于本 skill。
 ---

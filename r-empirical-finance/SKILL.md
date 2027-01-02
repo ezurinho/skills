@@ -1,11 +1,6 @@
 ---
 name: r-empirical-finance
-description: >
-  Conventions for writing empirical finance R code with data.table, fixest,
-  arrow, and ggplot2. Use this skill whenever writing, reviewing, refactoring,
-  or debugging R scripts for panel data, event studies, DiD, IV/2SLS,
-  regressions, or data pipelines — even if the user just says "write some R
-  code" or "clean this data."
+description: Conventions for writing empirical finance R code with data.table, fixest, arrow, and ggplot2. Use this skill whenever writing, reviewing, refactoring, or debugging R scripts for panel data, event studies, DiD, IV/2SLS, regressions, or data pipelines — even if the user just says "write some R code" or "clean this data."
 ---
 
 # R Empirical Finance Code Standards

@@ -1,7 +1,6 @@
 ---
 name: rasta-strategy-skill
-description: >-
-  چارچوب RASTA برای تدوین، ارزیابی، اولویت‌بندی، اجرا و بازنگری راهبرد مسئولانه هوش مصنوعی در هر سازمان. Use for enterprise AI strategy, AI transformation roadmaps, AI investment portfolios, operating-model redesign, build-buy-partner decisions, value realization, AI governance, and strategic assessment. Supports CEO, strategy leader and professional consultant modes, as well as comprehensive and problem-focused entry paths.
+description: چارچوب RASTA برای تدوین، ارزیابی، اولویت‌بندی، اجرا و بازنگری راهبرد مسئولانه هوش مصنوعی در هر سازمان. Use for enterprise AI strategy, AI transformation roadmaps, AI investment portfolios, operating-model redesign, build-buy-partner decisions, value realization, AI governance, and strategic assessment. Supports CEO, strategy leader and professional consultant modes, as well as comprehensive and problem-focused entry paths.
 metadata:
   version: "1.1.0"
   language: "fa-IR"

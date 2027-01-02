@@ -1,15 +1,9 @@
 ---
 name: rabbitmq-queue-setup
-description: 'Configure rabbitmq queue setup operations. Auto-activating skill for
-  Backend Development.
+description: "'Configure rabbitmq queue setup operations. Auto-activating skill for Backend Development. Triggers on: rabbitmq queue setup, rabbitmq queue setup Part of the Backend Development skill category. Use when working with rabbitmq queue setup functionality. Trigger with phrases like \"rabbitmq queue setup\", \"rabbitmq setup\", \"rabbitmq\". '"
 
-  Triggers on: rabbitmq queue setup, rabbitmq queue setup
 
-  Part of the Backend Development skill category. Use when working with rabbitmq queue
-  setup functionality. Trigger with phrases like "rabbitmq queue setup", "rabbitmq
-  setup", "rabbitmq".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

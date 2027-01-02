@@ -1,8 +1,6 @@
 ---
 name: senior-safety-assessment
-description: |
-  Conduct home safety assessments for seniors.
-  TRIGGERS - Use when user needs help with senior-safety-assessment related tasks.
+description: Conduct home safety assessments for seniors. TRIGGERS - Use when user needs help with senior-safety-assessment related tasks.
 category: Senior Care
 version: 1.0
 ---

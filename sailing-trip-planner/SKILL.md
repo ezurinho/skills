@@ -1,8 +1,6 @@
 ---
 name: sailing-trip-planner
-description: |
-  Plan sailing trips.
-  TRIGGERS - Use when user needs help with sailing-trip-planner related tasks.
+description: Plan sailing trips. TRIGGERS - Use when user needs help with sailing-trip-planner related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

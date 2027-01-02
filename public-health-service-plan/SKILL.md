@@ -1,8 +1,6 @@
 ---
 name: public-health-service-plan
-description: |
-  Design a realistic, measurable service plan for populations, communities and partner organisations as a public health practitioner.
-  TRIGGERS - Use when a public health practitioner needs a service plan design for populations, communities and partner organisations in public health departments and community settings.
+description: Design a realistic, measurable service plan for populations, communities and partner organisations as a public health practitioner. TRIGGERS - Use when a public health practitioner needs a service plan design for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

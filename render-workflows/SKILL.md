@@ -1,14 +1,6 @@
 ---
 name: render-workflows
-description: >-
-  Sets up, builds, tests locally, deploys, and troubleshoots Render Workflows
-  (durable flows with ctx.step, ctx.sleep, ctx.invoke, and signals, plus
-  tasks) using the Python or TypeScript SDK. Use for first-time onboarding,
-  defining or chaining flows and tasks, adding the SDK to a project, `render
-  workflows dev`, `type: workflow` in render.yaml, triggering runs from app
-  code, and replay or recovery errors. Don't use for always-on queue consumers
-  such as Celery or BullMQ (use render-background-workers), simple recurring
-  schedules (use render-cron-jobs), or untrusted code (use render-sandboxes).
+description: "Sets up, builds, tests locally, deploys, and troubleshoots Render Workflows (durable flows with ctx.step, ctx.sleep, ctx.invoke, and signals, plus tasks) using the Python or TypeScript SDK. Use for first-time onboarding, defining or chaining flows and tasks, adding the SDK to a project, `render workflows dev`, `type: workflow` in render.yaml, triggering runs from app code, and replay or recovery errors. Don't use for always-on queue consumers such as Celery or BullMQ (use render-background-workers), simple recurring schedules (use render-cron-jobs), or untrusted code (use render-sandboxes)."
 license: MIT
 compatibility: >-
   Requires Render SDK 1.x (Python SDK 1.9.0+ requires Python 3.11+) and Render

@@ -1,8 +1,6 @@
 ---
 name: public-health-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising public health practitioner.
-  TRIGGERS - Use when a public health practitioner needs a continuing professional development plan for populations, communities and partner organisations in public health departments and community settings.
+description: Plan and evidence continuing professional development for a practising public health practitioner. TRIGGERS - Use when a public health practitioner needs a continuing professional development plan for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

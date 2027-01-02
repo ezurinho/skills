@@ -1,8 +1,6 @@
 ---
 name: radio-promotion-plan
-description: |
-  Plan radio promotion strategies for releases.
-  TRIGGERS - Use when user needs help with radio-promotion-plan related tasks.
+description: Plan radio promotion strategies for releases. TRIGGERS - Use when user needs help with radio-promotion-plan related tasks.
 category: Music & Audio
 version: 1.0
 ---

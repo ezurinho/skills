@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-intake-assessment
-description: |
-  Run a structured intake and initial assessment for secondary school students and their parents in a secondary school mathematics department.
-  TRIGGERS - Use when a secondary mathematics teacher needs a intake & initial assessment for secondary school students and their parents in a secondary school mathematics department.
+description: Run a structured intake and initial assessment for secondary school students and their parents in a secondary school mathematics department. TRIGGERS - Use when a secondary mathematics teacher needs a intake & initial assessment for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

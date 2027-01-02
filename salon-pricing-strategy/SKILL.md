@@ -1,8 +1,6 @@
 ---
 name: salon-pricing-strategy
-description: |
-  Design pricing strategies for salon services.
-  TRIGGERS - Use when user needs help with salon-pricing-strategy related tasks.
+description: Design pricing strategies for salon services. TRIGGERS - Use when user needs help with salon-pricing-strategy related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

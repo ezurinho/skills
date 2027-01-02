@@ -1,9 +1,6 @@
 ---
 name: sg-mece
-description: |
-  把边界不清、跨经营模块的电商问题拆成可验证的原因、优先级和下一步行动。
-  触发方式：用户尚未定义清楚问题或不知道先查哪个电商模块；CEO 层面的方向与资源选择、明确的推广等单点专业诊断、非电商任务、润色或泛化问答不适用。
-  Structures ambiguous cross-functional ecommerce problems into testable causes and actions. Use for problem decomposition, not CEO strategy or a known specialist task.
+description: 把边界不清、跨经营模块的电商问题拆成可验证的原因、优先级和下一步行动。 触发方式：用户尚未定义清楚问题或不知道先查哪个电商模块；CEO 层面的方向与资源选择、明确的推广等单点专业诊断、非电商任务、润色或泛化问答不适用。 Structures ambiguous cross-functional ecommerce problems into testable causes and actions. Use for problem decomposition, not CEO strategy or a known specialist task.
 license: SGSkills Internal Use License 1.0
 ---
 

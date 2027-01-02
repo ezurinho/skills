@@ -1,11 +1,7 @@
 ---
 name: react-frontend
 class: language
-description: >-
-  React failure modes that types and unit tests miss: choices that outlive a refetch,
-  late answers, cached errors, dates, focus. Use when writing, reviewing, or testing
-  React or Next.js components, hooks, data fetching, Tailwind classes, or locale files.
-  For visual design, use ia-frontend-design.
+description: "React failure modes that types and unit tests miss: choices that outlive a refetch, late answers, cached errors, dates, focus. Use when writing, reviewing, or testing React or Next.js components, hooks, data fetching, Tailwind classes, or locale files. For visual design, use ia-frontend-design."
 paths:
   - "**/*.tsx"
   - "**/*.jsx"

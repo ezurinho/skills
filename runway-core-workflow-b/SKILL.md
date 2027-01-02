@@ -1,7 +1,6 @@
 ---
 name: runway-core-workflow-b
-description: >-
-  Prepare, submit, and preserve Runway image-to-video or video-to-video work with validated media provenance. Use when a generation begins from an asset. Trigger with: "Runway image to video", "Runway video transformation", "upload media to Runway".
+description: "Prepare, submit, and preserve Runway image-to-video or video-to-video work with validated media provenance. Use when a generation begins from an asset. Trigger with: \"Runway image to video\", \"Runway video transformation\", \"upload media to Runway\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[input-asset-and-intent]'

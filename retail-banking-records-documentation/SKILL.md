@@ -1,8 +1,6 @@
 ---
 name: retail-banking-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with personal banking customers.
-  TRIGGERS - Use when a retail banking adviser needs a records & documentation for personal banking customers in bank branches and contact centres.
+description: Create and maintain accurate, auditable records for work with personal banking customers. TRIGGERS - Use when a retail banking adviser needs a records & documentation for personal banking customers in bank branches and contact centres.
 category: Retail Banking
 license: MIT
 version: 1.0

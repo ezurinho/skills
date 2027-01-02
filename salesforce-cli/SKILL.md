@@ -1,11 +1,6 @@
 ---
 name: salesforce-cli
-description: >
-  Safety-first Salesforce CLI skill wrapping `sf` (v2). This skill should be used when
-  performing Salesforce operations — SOQL/SOSL queries, metadata deploy/retrieve, data
-  import/export, Apex execution, org management, auth, and platform events. Enforces
-  risk classification w/ mandatory confirmation for all write/destructive operations.
-  Integrates w/ Salesforce MCP servers and file-converter skill for format conversion.
+description: Safety-first Salesforce CLI skill wrapping `sf` (v2). This skill should be used when performing Salesforce operations — SOQL/SOSL queries, metadata deploy/retrieve, data import/export, Apex execution, org management, auth, and platform events. Enforces risk classification w/ mandatory confirmation for all write/destructive operations. Integrates w/ Salesforce MCP servers and file-converter skill for format conversion.
 author: George Khananaev
 ---
 

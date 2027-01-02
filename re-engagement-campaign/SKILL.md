@@ -1,8 +1,6 @@
 ---
 name: re-engagement-campaign
-description: |
-  Write re-engagement email campaigns.
-  TRIGGERS - Use when user needs help with re-engagement-campaign related tasks.
+description: Write re-engagement email campaigns. TRIGGERS - Use when user needs help with re-engagement-campaign related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: public-health-risk-assessment
-description: |
-  Identify, score and control the risks in work for populations, communities and partner organisations in public health departments and community settings.
-  TRIGGERS - Use when a public health practitioner needs a risk assessment for populations, communities and partner organisations in public health departments and community settings.
+description: Identify, score and control the risks in work for populations, communities and partner organisations in public health departments and community settings. TRIGGERS - Use when a public health practitioner needs a risk assessment for populations, communities and partner organisations in public health departments and community settings.
 category: Public Health
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: shippo-official
-description: >
-  Ship packages with Shippo. Multi-carrier rate shopping, label generation,
-  package tracking, address validation, customs declarations, and batch
-  processing from CSV files.
+description: Ship packages with Shippo. Multi-carrier rate shopping, label generation, package tracking, address validation, customs declarations, and batch processing from CSV files.
 version: 1.0.1
 metadata:
   openclaw:

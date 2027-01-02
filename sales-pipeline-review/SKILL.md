@@ -1,8 +1,6 @@
 ---
 name: sales-pipeline-review
-description: |
-  Design pipeline review processes.
-  TRIGGERS - Use when user needs help with sales-pipeline-review related tasks.
+description: Design pipeline review processes. TRIGGERS - Use when user needs help with sales-pipeline-review related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

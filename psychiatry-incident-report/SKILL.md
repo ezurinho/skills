@@ -1,8 +1,6 @@
 ---
 name: psychiatry-incident-report
-description: |
-  Respond to, record and learn from incidents involving people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
-  TRIGGERS - Use when a psychiatrist needs a incident reporting & response for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
+description: Respond to, record and learn from incidents involving people experiencing mental illness and psychological distress in a mental health unit and community mental health team base. TRIGGERS - Use when a psychiatrist needs a incident reporting & response for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.
 category: Psychiatry
 license: MIT
 version: 1.0

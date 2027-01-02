@@ -1,5 +1,5 @@
 ---
-name: shll-run
+name: shll-skills
 description: Execute DeFi transactions on BSC via SHLL AgentNFA. The AI handles all commands and users only need to chat.
 version: 6.0.5
 author: SHLL Team

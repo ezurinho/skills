@@ -1,8 +1,6 @@
 ---
 name: real-estate-syndication
-description: |
-  Design real estate syndication structures.
-  TRIGGERS - Use when user needs help with real-estate-syndication related tasks.
+description: Design real estate syndication structures. TRIGGERS - Use when user needs help with real-estate-syndication related tasks.
 category: Real Estate
 version: 1.0
 ---

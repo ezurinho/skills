@@ -1,5 +1,5 @@
 ---
-name: WEB-010-pwa-builder
+name: pwa-builder
 description: "Generated Transformative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

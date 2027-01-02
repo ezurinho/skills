@@ -1,15 +1,6 @@
 ---
 name: rladies-chapter-setup
-description: >-
-  Start, onboard, and keep an RLadies+ chapter compliant over its lifetime (as opposed
-  to running an individual event). Use this when someone wants to start a new RLadies+
-  chapter, onboard or add co-organizers, set up chapter tech (the chapter email,
-  Meetup, password manager / 2FA, Posit Cloud), understand the chapter rules and the
-  one-event-every-6-months activity requirement, transition organizers, or retire /
-  reactivate a chapter — and for the global-team side of onboarding a new chapter from
-  the chapters@rladies.org inbox. For running an event use rladies-chapter-event; for
-  the chapter's website JSON use rladies-website. Source: guide.rladies.org organizers
-  (intro, tech, rules) and global-team (onboarding, monitoring, meetup).
+description: "Start, onboard, and keep an RLadies+ chapter compliant over its lifetime (as opposed to running an individual event). Use this when someone wants to start a new RLadies+ chapter, onboard or add co-organizers, set up chapter tech (the chapter email, Meetup, password manager / 2FA, Posit Cloud), understand the chapter rules and the one-event-every-6-months activity requirement, transition organizers, or retire / reactivate a chapter — and for the global-team side of onboarding a new chapter from the chapters@rladies.org inbox. For running an event use rladies-chapter-event; for the chapter's website JSON use rladies-website. Source: guide.rladies.org organizers (intro, tech, rules) and global-team (onboarding, monitoring, meetup)."
 ---
 
 # Starting & Running an RLadies+ Chapter

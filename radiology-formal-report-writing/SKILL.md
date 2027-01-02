@@ -1,8 +1,6 @@
 ---
 name: radiology-formal-report-writing
-description: |
-  Write formal reports as a radiologist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a radiologist needs a formal report writing for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Write formal reports as a radiologist that stand up to scrutiny from any reader. TRIGGERS - Use when a radiologist needs a formal report writing for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

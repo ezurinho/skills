@@ -1,24 +1,6 @@
 ---
-name: sagemaker-to-zenml-migration
-description: >-
-  Migrate Amazon SageMaker Pipelines and workflow code to idiomatic ZenML
-  pipelines. Handles concept mapping (Pipeline->@pipeline,
-  ProcessingStep/TrainingStep->@step, PropertyFile/JsonGet->artifacts),
-  code translation, SagemakerOrchestratorSettings mapping, scheduling,
-  model-registration strategy, and flags unsupported or high-risk patterns
-  (CallbackStep, LambdaStep handshake semantics, step.properties placeholders,
-  dynamic-pipeline scheduling on SageMaker) for human review. Use this skill
-  whenever the user mentions SageMaker migration, converting SageMaker
-  Pipelines, porting workflow code from SageMaker, replacing SageMaker DSL
-  authoring with ZenML, or asks how a SageMaker Pipelines concept maps to
-  ZenML -- even if they do not explicitly say "migrate". Also use when they
-  paste `sagemaker.workflow.*` code and ask to make it work with ZenML, or
-  when they describe a workflow using SageMaker terms (`ProcessingStep`,
-  `TrainingStep`, `ConditionStep`, `PropertyFile`, `JsonGet`, `ModelStep`,
-  `PipelineSession`) in a ZenML context. If the user just asks a quick
-  conceptual question ("what's the ZenML equivalent of PropertyFile?"), answer
-  it directly from the concept map -- no need to run the full migration
-  workflow.
+name: sagemaker-migration
+description: Migrate Amazon SageMaker Pipelines and workflow code to idiomatic ZenML pipelines. Handles concept mapping (Pipeline->@pipeline, ProcessingStep/TrainingStep->@step, PropertyFile/JsonGet->artifacts), code translation, SagemakerOrchestratorSettings mapping, scheduling, model-registration strategy, and flags unsupported or high-risk patterns (CallbackStep, LambdaStep handshake semantics, step.properties placeholders, dynamic-pipeline scheduling on SageMaker) for human review. Use this skill whenever the user mentions SageMaker migration, converting SageMaker Pipelines, porting workflow code from SageMaker, replacing SageMaker DSL authoring with ZenML, or asks how a SageMaker Pipelines concept maps to ZenML -- even if they do not explicitly say "migrate". Also use when they paste `sagemaker.workflow.*` code and ask to make it work with ZenML, or when they describe a workflow using SageMaker terms (`ProcessingStep`, `TrainingStep`, `ConditionStep`, `PropertyFile`, `JsonGet`, `ModelStep`, `PipelineSession`) in a ZenML context. If the user just asks a quick conceptual question ("what's the ZenML equivalent of PropertyFile?"), answer it directly from the concept map -- no need to run the full migration workflow.
 ---
 
 # Migrate SageMaker Pipelines to ZenML

@@ -1,8 +1,6 @@
 ---
 name: rail-freight-plan
-description: |
-  Plan rail freight operations with scheduling.
-  TRIGGERS - Use when user needs help with rail-freight-plan related tasks.
+description: Plan rail freight operations with scheduling. TRIGGERS - Use when user needs help with rail-freight-plan related tasks.
 category: Transportation
 version: 1.0
 ---

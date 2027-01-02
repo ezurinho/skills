@@ -1,13 +1,6 @@
 ---
 name: s7-objects
-description: >
-  Use when defining or changing R classes, generics, or methods with S7, using
-  S7 in a package, or updating S7 code written before version 1.0. Triggers:
-  new_class, new_generic, new_property, method registration, S7_dispatch, super, convert,
-  S7_inherits, @ on an S7 object, methods_register, "Can't find method for",
-  "object properties are invalid", or validation failures. For tests and
-  comparisons, see testing-s7-objects. Not for S3, S4, or R6 classes. For S7 in targets
-  pipelines, also see targets-pipelines.
+description: "Use when defining or changing R classes, generics, or methods with S7, using S7 in a package, or updating S7 code written before version 1.0. Triggers: new_class, new_generic, new_property, method registration, S7_dispatch, super, convert, S7_inherits, @ on an S7 object, methods_register, \"Can't find method for\", \"object properties are invalid\", or validation failures. For tests and comparisons, see testing-s7-objects. Not for S3, S4, or R6 classes. For S7 in targets pipelines, also see targets-pipelines."
 compatibility: R>=4.3, S7>=1.0.0
 ---
 

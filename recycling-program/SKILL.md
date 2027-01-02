@@ -1,8 +1,6 @@
 ---
 name: recycling-program
-description: |
-  Design recycling programs for organizations.
-  TRIGGERS - Use when user needs help with recycling-program related tasks.
+description: Design recycling programs for organizations. TRIGGERS - Use when user needs help with recycling-program related tasks.
 category: Environmental
 version: 1.0
 ---

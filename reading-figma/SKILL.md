@@ -1,7 +1,6 @@
 ---
 name: reading-figma
-description: >-
-  Use when the user gives a figma.com/design link and asks to read the mockup, implement UI from it, find a screen in it, take icons or images from it, or make a reference image for screenshot tests — "сверстай по макету", "посмотри макет", "найди экран", "сделай эталон", "implement this design".
+description: Use when the user gives a figma.com/design link and asks to read the mockup, implement UI from it, find a screen in it, take icons or images from it, or make a reference image for screenshot tests — "сверстай по макету", "посмотри макет", "найди экран", "сделай эталон", "implement this design".
 ---
 
 # Reading Figma

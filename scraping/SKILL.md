@@ -1,5 +1,5 @@
 ---
-name: seo-29-scraping
+name: scraping
 description: Scraping (compliant) (SEO). Use when the request involves: scrape serp, scraping. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,11 +1,6 @@
 ---
 name: reduced-listings
-description: |
-  Find motivated sellers in a UK postcode. Pulls reduced Rightmove listings,
-  benchmarks against Land Registry comps, and assesses motivation signals.
-  Use when someone asks about reduced properties, motivated sellers, price
-  drops, bargains, or who has been on the market longest.
-  Requires the Property MCP server (property-shared) to be connected.
+description: Find motivated sellers in a UK postcode. Pulls reduced Rightmove listings, benchmarks against Land Registry comps, and assesses motivation signals. Use when someone asks about reduced properties, motivated sellers, price drops, bargains, or who has been on the market longest. Requires the Property MCP server (property-shared) to be connected.
 ---
 
 # Motivated Seller Finder

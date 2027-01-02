@@ -1,18 +1,6 @@
 ---
 name: saucelabs-migration-skill
-description: >
-  Migrate test automation from Sauce Labs to TestMu AI (formerly LambdaTest)
-  in any language or framework. Covers Selenium and Appium on
-  ondemand.REGION.saucelabs.com, saucectl (Playwright, Cypress, TestCafe,
-  Espresso, XCUITest, Replay), Sauce Connect 4 and 5, Sauce Storage,
-  @wdio/sauce-service, @saucelabs/playwright-reporter, Sauce Visual. Use this
-  whenever someone wants to move, switch, port, migrate or point tests from
-  Sauce Labs to TestMu AI or LambdaTest, asks what the TestMu or LT:Options
-  equivalent is for a capability, config, CLI flag or API from Sauce Labs,
-  mentions sauce:options, saucectl, .sauce/config.yml, Sauce Connect, sc run,
-  SAUCE_USERNAME, sauce:job-result, storage:filename=, or wants a migration
-  plan, estimate, PR or checklist for a repo currently on Sauce Labs, even
-  without the word migrate.
+description: Migrate test automation from Sauce Labs to TestMu AI (formerly LambdaTest) in any language or framework. Covers Selenium and Appium on ondemand.REGION.saucelabs.com, saucectl (Playwright, Cypress, TestCafe, Espresso, XCUITest, Replay), Sauce Connect 4 and 5, Sauce Storage, @wdio/sauce-service, @saucelabs/playwright-reporter, Sauce Visual. Use this whenever someone wants to move, switch, port, migrate or point tests from Sauce Labs to TestMu AI or LambdaTest, asks what the TestMu or LT:Options equivalent is for a capability, config, CLI flag or API from Sauce Labs, mentions sauce:options, saucectl, .sauce/config.yml, Sauce Connect, sc run, SAUCE_USERNAME, sauce:job-result, storage:filename=, or wants a migration plan, estimate, PR or checklist for a repo currently on Sauce Labs, even without the word migrate.
 license: MIT
 metadata:
   author: TestMu AI

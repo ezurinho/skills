@@ -1,12 +1,6 @@
 ---
 name: "rethinking-reranker-boundary-aware-evidence"
-description: >
-  Implement boundary-aware evidence selection for RAG systems using the BAR-RAG technique.
-  Replaces relevance-only reranking with difficulty-calibrated evidence selection that targets
-  the generator's competence boundary -- passages that are challenging yet solvable.
-  Use when: "build a robust RAG pipeline", "improve reranking for noisy retrieval",
-  "select better evidence for question answering", "make my RAG system handle noisy documents",
-  "implement boundary-aware reranking", "calibrate evidence difficulty for my LLM generator".
+description: "Implement boundary-aware evidence selection for RAG systems using the BAR-RAG technique. Replaces relevance-only reranking with difficulty-calibrated evidence selection that targets the generator's competence boundary -- passages that are challenging yet solvable. Use when: \"build a robust RAG pipeline\", \"improve reranking for noisy retrieval\", \"select better evidence for question answering\", \"make my RAG system handle noisy documents\", \"implement boundary-aware reranking\", \"calibrate evidence difficulty for my LLM generator\"."
 ---
 
 # Boundary-Aware Evidence Selection for Robust RAG

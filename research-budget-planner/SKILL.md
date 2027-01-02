@@ -1,8 +1,6 @@
 ---
 name: research-budget-planner
-description: |
-  Plan research budgets.
-  TRIGGERS - Use when user needs help with research-budget-planner related tasks.
+description: Plan research budgets. TRIGGERS - Use when user needs help with research-budget-planner related tasks.
 category: Science & Research
 version: 1.0
 ---

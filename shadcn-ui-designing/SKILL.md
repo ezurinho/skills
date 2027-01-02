@@ -1,5 +1,5 @@
 ---
-name: "Shadcn UI Designer"
+name: shadcn-ui-designing
 description: "Designs modern, clean UI components and pages following Shadcn principles with minimalism, accessibility, and beautiful defaults. Use when building new UI components, redesigning pages, or creating consistent UI or simply wanting to use shadcn."
 version: "1.0.0"
 allowed-tools: ["file_write", "file_read", "shadcn"]

@@ -1,17 +1,6 @@
 ---
 name: research-paper
-description: >
-  Use when the user asks to write, draft or revise an ORIGINAL RESEARCH ARTICLE
-  or any single section of one — abstract, introduction, methods, results,
-  discussion or conclusion — for an IMRaD paper, conference paper or
-  short/workshop paper reporting their own experiments, in English or Chinese
-  (研究论文/期刊论文/会议论文, or one part such as 摘要, 引言, 方法, 结果, 讨论部分).
-  Triggers: "write the paper", "draft our manuscript", "write the Discussion
-  of our paper", "把我们这篇工作写成论文", "帮我写论文的讨论部分", "论文写作".
-  Results-first: the user's actual results (tables, metrics, figures) are the
-  raw material; this skill never invents an experiment or a number. NOT for
-  literature reviews/surveys or their sections (use medical-imaging-review),
-  NOT for proposals (use research-proposal), NOT for grant applications.
+description: "Use when the user asks to write, draft or revise an ORIGINAL RESEARCH ARTICLE or any single section of one — abstract, introduction, methods, results, discussion or conclusion — for an IMRaD paper, conference paper or short/workshop paper reporting their own experiments, in English or Chinese (研究论文/期刊论文/会议论文, or one part such as 摘要, 引言, 方法, 结果, 讨论部分). Triggers: \"write the paper\", \"draft our manuscript\", \"write the Discussion of our paper\", \"把我们这篇工作写成论文\", \"帮我写论文的讨论部分\", \"论文写作\". Results-first: the user's actual results (tables, metrics, figures) are the raw material; this skill never invents an experiment or a number. NOT for literature reviews/surveys or their sections (use medical-imaging-review), NOT for proposals (use research-proposal), NOT for grant applications."
 ---
 
 # Research Paper Writer

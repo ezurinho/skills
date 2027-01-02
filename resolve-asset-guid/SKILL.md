@@ -1,14 +1,9 @@
 ---
 name: resolve-asset-guid
-description: |-
-  把用户能说出的业务信息（板块/项目/数据源 + 表名/字段名/资产名）拼成资产 GUID，回读校验后交给下游 skill。
-  当用户要 GUID、界面查不到 GUID、下游接口要传 Guid/TableGuid/WatchObjectId 时进入。
+description: 把用户能说出的业务信息（板块/项目/数据源 + 表名/字段名/资产名）拼成资产 GUID，回读校验后交给下游 skill。 当用户要 GUID、界面查不到 GUID、下游接口要传 Guid/TableGuid/WatchObjectId 时进入。 触发场景：只知表名却要 GUID（写资产属性/配质量规则/查资产详情/落标）；问 GUID 怎么拼；核对已有 GUID。 触发词：资产GUID、拼GUID、Guid、TableGuid、dp_table、dp_ds_table、odps.、dp_index、cust_index、biz_index、dp_api、qbi_page。 关键限制：**开场必问两事（资产类型 + 该类型所需信息），类型不得从名字推断；每段取值须逐段确认后才能拼**，禁止按表名相似外推；含内部ID的类型(dp_index/biz_index/dp_api/qbi_page)只能查；逻辑表第三段是板块名；项目名转小写不加_dev；前缀由引擎定(19种)、表名大小写看引擎；dp_ds_table 段数不定；GUID 错了接口不报错，必须回读校验。
 
-  触发场景：只知表名却要 GUID（写资产属性/配质量规则/查资产详情/落标）；问 GUID 怎么拼；核对已有 GUID。
 
-  触发词：资产GUID、拼GUID、Guid、TableGuid、dp_table、dp_ds_table、odps.、dp_index、cust_index、biz_index、dp_api、qbi_page。
 
-  关键限制：**开场必问两事（资产类型 + 该类型所需信息），类型不得从名字推断；每段取值须逐段确认后才能拼**，禁止按表名相似外推；含内部ID的类型(dp_index/biz_index/dp_api/qbi_page)只能查；逻辑表第三段是板块名；项目名转小写不加_dev；前缀由引擎定(19种)、表名大小写看引擎；dp_ds_table 段数不定；GUID 错了接口不报错，必须回读校验。
 ---
 
 # 资产 GUID 解析（按类型拼接 + 回读校验）

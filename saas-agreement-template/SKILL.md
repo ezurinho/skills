@@ -1,8 +1,6 @@
 ---
 name: saas-agreement-template
-description: |
-  Create SaaS agreement templates.
-  TRIGGERS - Use when user needs help with saas-agreement-template related tasks.
+description: Create SaaS agreement templates. TRIGGERS - Use when user needs help with saas-agreement-template related tasks.
 category: Legal
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: settlement-agreement
-description: |
-  Draft settlement agreement outlines with terms.
-  TRIGGERS - Use when user needs help with settlement-agreement related tasks.
+description: Draft settlement agreement outlines with terms. TRIGGERS - Use when user needs help with settlement-agreement related tasks.
 category: Legal
 version: 1.0
 ---

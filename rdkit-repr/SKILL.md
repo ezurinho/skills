@@ -1,11 +1,6 @@
 ---
 name: rdkit-repr
-description: >
-  A standardized CLI wrapper for RDKit molecular featurization workflows that handles
-  physicochemical descriptor computation (outputs .csv) and molecular fingerprint extraction
-  (outputs .npy or .csv), with built-in SMILES validation.
-  USE WHEN you need to compute RDKit molecular descriptors or fingerprints from SMILES
-  datasets (.csv/.smi), or when you want to list all available descriptor names and presets.
+description: A standardized CLI wrapper for RDKit molecular featurization workflows that handles physicochemical descriptor computation (outputs .csv) and molecular fingerprint extraction (outputs .npy or .csv), with built-in SMILES validation. USE WHEN you need to compute RDKit molecular descriptors or fingerprints from SMILES datasets (.csv/.smi), or when you want to list all available descriptor names and presets.
 compatibility: Requires uv. Dependencies (rdkit, pandas, numpy) are declared as PEP 723 inline script metadata and are installed automatically when the script is invoked with `uv run <script_path>` (do NOT use `uv run python <script_path>` -- that bypasses the inline metadata and will not install dependencies automatically).
 metadata:
   author: luzitian

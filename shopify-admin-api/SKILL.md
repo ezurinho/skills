@@ -2,7 +2,7 @@
 name: shopify-admin-api
 description: "Automate Shopify store operations — products, orders, inventory, and customers — using the GraphQL Admin API with bulk operation support"
 category: platform-shopify
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [shopify, admin-api, graphql, rest, products, orders, customers, bulk-operations]

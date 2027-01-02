@@ -1,15 +1,6 @@
 ---
 name: security-headers-csp
-description: >
-  Use when adding HTTP response headers to a WordPress site or plugin:
-  Content-Security-Policy (or Report-Only), X-Content-Type-Options, frame
-  protection (X-Frame-Options or frame-ancestors), Referrer-Policy,
-  Permissions-Policy, HSTS, Secure/HttpOnly/SameSite cookie flags, or CORS on
-  REST responses. Covers the wp_headers filter, the send_headers, login_init
-  and admin_init surfaces, per-request CSP nonces via script_loader_tag, and
-  REST origin restriction through core's allowlist. Headers are the second XSS
-  layer after output escaping, and they also stop clickjacking and MIME
-  sniffing.
+description: "Use when adding HTTP response headers to a WordPress site or plugin: Content-Security-Policy (or Report-Only), X-Content-Type-Options, frame protection (X-Frame-Options or frame-ancestors), Referrer-Policy, Permissions-Policy, HSTS, Secure/HttpOnly/SameSite cookie flags, or CORS on REST responses. Covers the wp_headers filter, the send_headers, login_init and admin_init surfaces, per-request CSP nonces via script_loader_tag, and REST origin restriction through core's allowlist. Headers are the second XSS layer after output escaping, and they also stop clickjacking and MIME sniffing."
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

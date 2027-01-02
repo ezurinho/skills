@@ -1,9 +1,6 @@
 ---
 name: prospect-list-cleanup
-description: >-
-  Normalizes and improves the consistency of prospect-list data. Use
-  when the user provides a messy prospect or lead export and wants
-  standardized records, flagged issues, and a cleanup summary.
+description: Normalizes and improves the consistency of prospect-list data. Use when the user provides a messy prospect or lead export and wants standardized records, flagged issues, and a cleanup summary.
 license: MIT
 metadata:
   author: ProfileSpider

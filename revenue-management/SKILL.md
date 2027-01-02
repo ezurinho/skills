@@ -1,7 +1,6 @@
 ---
 name: revenue-management
-description: >
-  Hotel revenue management and dynamic pricing analysis. Use when the user asks about 'rate optimization', 'STR benchmarking', 'RevPAR analysis', 'pickup pace', 'compression night pricing', 'channel mix', 'displacement analysis', or any room pricing and demand strategy question for a hotel property.
+description: Hotel revenue management and dynamic pricing analysis. Use when the user asks about 'rate optimization', 'STR benchmarking', 'RevPAR analysis', 'pickup pace', 'compression night pricing', 'channel mix', 'displacement analysis', or any room pricing and demand strategy question for a hotel property.
 metadata:
   version: "1.0.0"
   author: "HospitalityOS"

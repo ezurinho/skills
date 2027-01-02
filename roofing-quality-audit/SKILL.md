@@ -1,8 +1,6 @@
 ---
 name: roofing-quality-audit
-description: |
-  Audit the quality of roofer work in rooftops and construction sites and drive measurable improvement.
-  TRIGGERS - Use when a roofer needs a quality audit for homeowners, builders and property managers in rooftops and construction sites.
+description: Audit the quality of roofer work in rooftops and construction sites and drive measurable improvement. TRIGGERS - Use when a roofer needs a quality audit for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

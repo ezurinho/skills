@@ -1,8 +1,6 @@
 ---
 name: scaffolding-services-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a scaffolder in construction sites and buildings.
-  TRIGGERS - Use when a scaffolder needs a scheduling & workload management for construction companies and property owners in construction sites and buildings.
+description: Plan schedules, caseloads and turnaround times for a scaffolder in construction sites and buildings. TRIGGERS - Use when a scaffolder needs a scheduling & workload management for construction companies and property owners in construction sites and buildings.
 category: Scaffolding Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: public-relations-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in PR agencies and client organisations.
-  TRIGGERS - Use when a public relations consultant needs a supplies & procurement for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Specify, source and manage the supplies and materials used in PR agencies and client organisations. TRIGGERS - Use when a public relations consultant needs a supplies & procurement for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

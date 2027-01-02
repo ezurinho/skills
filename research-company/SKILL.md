@@ -1,8 +1,7 @@
 ---
 name: research-company
 version: "1.0"
-description: >
-  Research a company's background, financials, culture, growth model, and technology landscape from multiple external perspectives. Trigger whenever the user wants to research a company, understand a company, do due diligence on a company, or learn about a company before an interview, meeting, or partnership discussion. Also trigger when the user says things like 'tell me about [company]', 'research [company]', 'what do we know about [company]', 'dig into [company]', or 'company intel on [company]'.
+description: Research a company's background, financials, culture, growth model, and technology landscape from multiple external perspectives. Trigger whenever the user wants to research a company, understand a company, do due diligence on a company, or learn about a company before an interview, meeting, or partnership discussion. Also trigger when the user says things like 'tell me about [company]', 'research [company]', 'what do we know about [company]', 'dig into [company]', or 'company intel on [company]'.
 ---
 
 Build a comprehensive intelligence profile of a company from multiple external perspectives. This skill produces a structured output covering what the company does, how it grows, what technology underpins it, its financial health, and what different stakeholders say about it.

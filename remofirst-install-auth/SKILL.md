@@ -1,11 +1,6 @@
 ---
 name: remofirst-install-auth
-description: >-
-  Prepare secure RemoFirst client access with account activation, 2FA, billing
-  contacts, and least-privilege manager groups. Use when onboarding an operator
-  or repairing access without inventing API credentials. Trigger with
-  "RemoFirst access", "RemoFirst 2FA", "RemoFirst roles", or "activate
-  RemoFirst account".
+description: Prepare secure RemoFirst client access with account activation, 2FA, billing contacts, and least-privilege manager groups. Use when onboarding an operator or repairing access without inventing API credentials. Trigger with "RemoFirst access", "RemoFirst 2FA", "RemoFirst roles", or "activate RemoFirst account".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<client-role> <company-or-team>"
 version: 2.0.0

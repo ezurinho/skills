@@ -1,8 +1,6 @@
 ---
 name: second-act-career
-description: |
-  Plan second act careers.
-  TRIGGERS - Use when user needs help with second-act-career related tasks.
+description: Plan second act careers. TRIGGERS - Use when user needs help with second-act-career related tasks.
 category: Life Transitions
 version: 1.0
 ---

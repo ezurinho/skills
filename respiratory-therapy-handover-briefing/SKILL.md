@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-handover-briefing
-description: |
-  Hand over patients with acute and chronic breathing disorders or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a respiratory therapist needs a handover briefing for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Hand over patients with acute and chronic breathing disorders or active work to another professional without losing critical detail. TRIGGERS - Use when a respiratory therapist needs a handover briefing for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: pw-visual-regression
-description: >-
-  Sets up Playwright visual/screenshot regression testing. Use when an SDET says
-  "add visual regression", "snapshot this component", "set up toHaveScreenshot",
-  "mask the dynamic parts of this page", or "manage baselines". Produces snapshot
-  tests with masking, thresholds, and a baseline strategy — a draft the engineer
-  runs to generate and review the first baselines.
+description: Sets up Playwright visual/screenshot regression testing. Use when an SDET says "add visual regression", "snapshot this component", "set up toHaveScreenshot", "mask the dynamic parts of this page", or "manage baselines". Produces snapshot tests with masking, thresholds, and a baseline strategy — a draft the engineer runs to generate and review the first baselines.
 license: MIT
 metadata:
   author: TheTestingAcademy

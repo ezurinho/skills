@@ -1,8 +1,6 @@
 ---
 name: rolling-forecast-model
-description: |
-  Build rolling forecast financial models.
-  TRIGGERS - Use when user needs help with rolling-forecast-model related tasks.
+description: Build rolling forecast financial models. TRIGGERS - Use when user needs help with rolling-forecast-model related tasks.
 category: Finance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: roofing-stakeholder-presentation
-description: |
-  Present roofer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a roofer needs a stakeholder presentation for homeowners, builders and property managers in rooftops and construction sites.
+description: Present roofer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a roofer needs a stakeholder presentation for homeowners, builders and property managers in rooftops and construction sites.
 category: Roofing
 license: MIT
 version: 1.0

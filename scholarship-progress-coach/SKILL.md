@@ -1,10 +1,6 @@
 ---
 name: scholarship-progress-coach
-description: >-
-  Weekly check-in for an active scholarship applicant: what is overdue, what to do this week, which papers arrived,
-  which drafts are done, and which applications were submitted. Use when someone asks "what should I do now / this
-  week?", reports progress ("I got my transcript", "I submitted Chevening", "I got an interview"), or wants a
-  status update on their applications.
+description: "Weekly check-in for an active scholarship applicant: what is overdue, what to do this week, which papers arrived, which drafts are done, and which applications were submitted. Use when someone asks \"what should I do now / this week?\", reports progress (\"I got my transcript\", \"I submitted Chevening\", \"I got an interview\"), or wants a status update on their applications."
 ---
 
 # Progress coach

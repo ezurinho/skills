@@ -1,8 +1,6 @@
 ---
 name: property-management-risk-assessment
-description: |
-  Identify, score and control the risks in work for landlords, tenants and leaseholders in managed properties and management offices.
-  TRIGGERS - Use when a property manager needs a risk assessment for landlords, tenants and leaseholders in managed properties and management offices.
+description: Identify, score and control the risks in work for landlords, tenants and leaseholders in managed properties and management offices. TRIGGERS - Use when a property manager needs a risk assessment for landlords, tenants and leaseholders in managed properties and management offices.
 category: Property Management
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: retellai-core-workflow-a
-description: >-
-  Build a Retell AI voice agent with a custom prompt and function calling, set voice and silence
-  behavior, and test the call flow. Use when an agent must book appointments or call an API
-  mid-call. Trigger with "build a retell agent", "retell function calling", "configure retell
-  voice".
+description: Build a Retell AI voice agent with a custom prompt and function calling, set voice and silence behavior, and test the call flow. Use when an agent must book appointments or call an API mid-call. Trigger with "build a retell agent", "retell function calling", "configure retell voice".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.10.0
 license: MIT

@@ -1,11 +1,6 @@
 ---
 name: pw-network-mocker
-description: >-
-  Designs Playwright route interception and mocking. Use when an SDET says "mock
-  this API", "stub the /orders response", "force a 500 error state", "make this
-  test deterministic without the backend", or "intercept network calls". Produces
-  page.route / fulfill handlers to stub responses, simulate errors, and remove
-  backend flakiness — a draft the engineer wires in and runs.
+description: Designs Playwright route interception and mocking. Use when an SDET says "mock this API", "stub the /orders response", "force a 500 error state", "make this test deterministic without the backend", or "intercept network calls". Produces page.route / fulfill handlers to stub responses, simulate errors, and remove backend flakiness — a draft the engineer wires in and runs.
 license: MIT
 metadata:
   author: TheTestingAcademy

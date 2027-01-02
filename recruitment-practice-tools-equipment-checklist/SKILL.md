@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a recruitment consultant relies on.
-  TRIGGERS - Use when a recruitment consultant needs a tools & equipment checklist for employers and job candidates in recruitment agencies and client sites.
+description: Select, check and maintain the tools and equipment a recruitment consultant relies on. TRIGGERS - Use when a recruitment consultant needs a tools & equipment checklist for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: scouting-report
-description: |
-  Write scouting reports with player and team analysis.
-  TRIGGERS - Use when user needs help with scouting-report related tasks.
+description: Write scouting reports with player and team analysis. TRIGGERS - Use when user needs help with scouting-report related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

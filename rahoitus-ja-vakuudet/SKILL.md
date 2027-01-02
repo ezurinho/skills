@@ -1,16 +1,6 @@
 ---
 name: rahoitus-ja-vakuudet
-description: >
-  Rahoitussopimukset ja vakuudet Suomen oikeuden mukaan. Käytä tätä
-  skilliä, kun käyttäjä laatii tai tarkistaa velkakirjaa, lainasopimusta
-  tai rahoitussopimusta kovenantteineen, suunnittelee tai arvioi
-  vakuuksia (pantti, kiinteistöpanttioikeus, yrityskiinnitys, takaus,
-  vierasvelkapanttaus, saatavien panttaus), arvioi eräännyttämistä tai
-  kovenanttirikkomusta, tai jäsentää konsernin rahoitus- ja
-  vakuusrakennetta. Triggeröi sanoista: velkakirja, lainasopimus,
-  kovenantti, eräännyttäminen, cross default, pantti, panttaus,
-  yrityskiinnitys, takaus, omavelkainen takaus, vierasvelkapanttaus,
-  vakuusagentti, syndikoitu laina, viivästyskorko, negative pledge.
+description: "Rahoitussopimukset ja vakuudet Suomen oikeuden mukaan. Käytä tätä skilliä, kun käyttäjä laatii tai tarkistaa velkakirjaa, lainasopimusta tai rahoitussopimusta kovenantteineen, suunnittelee tai arvioi vakuuksia (pantti, kiinteistöpanttioikeus, yrityskiinnitys, takaus, vierasvelkapanttaus, saatavien panttaus), arvioi eräännyttämistä tai kovenanttirikkomusta, tai jäsentää konsernin rahoitus- ja vakuusrakennetta. Triggeröi sanoista: velkakirja, lainasopimus, kovenantti, eräännyttäminen, cross default, pantti, panttaus, yrityskiinnitys, takaus, omavelkainen takaus, vierasvelkapanttaus, vakuusagentti, syndikoitu laina, viivästyskorko, negative pledge."
 ---
 
 # Rahoitus ja vakuudet — sopimukset, vakuuspaketti ja riskit

@@ -1,8 +1,6 @@
 ---
 name: pulmonology-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients with lung and breathing conditions.
-  TRIGGERS - Use when a pulmonologist needs a records & documentation for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Create and maintain accurate, auditable records for work with patients with lung and breathing conditions. TRIGGERS - Use when a pulmonologist needs a records & documentation for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

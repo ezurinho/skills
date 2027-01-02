@@ -1,9 +1,6 @@
 ---
 name: review-ai-conference
-description: >-
-  Assist with first-round AI conference reviewing, especially agent and LLM research,
-  and skill trials using public papers, the user's own papers, or synthetic examples.
-  用于 AI 会议首轮审稿及非正式材料试用，按提供的模板形成中文讨论稿，确认后生成英文意见。
+description: Assist with first-round AI conference reviewing, especially agent and LLM research, and skill trials using public papers, the user's own papers, or synthetic examples. 用于 AI 会议首轮审稿及非正式材料试用，按提供的模板形成中文讨论稿，确认后生成英文意见。
 ---
 
 # AI 会议首轮审稿

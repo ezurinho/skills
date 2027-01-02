@@ -1,5 +1,5 @@
 ---
-name: seo-03-robots
+name: robots
 description: robots.txt (SEO). Use when the request involves: robots.txt, disallow, blocked resources. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

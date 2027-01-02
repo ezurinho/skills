@@ -1,8 +1,6 @@
 ---
 name: science-based-targets
-description: |
-  Set science-based targets.
-  TRIGGERS - Use when user needs help with science-based-targets related tasks.
+description: Set science-based targets. TRIGGERS - Use when user needs help with science-based-targets related tasks.
 category: Sustainability
 version: 1.0
 ---

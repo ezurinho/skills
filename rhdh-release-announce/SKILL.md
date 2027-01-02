@@ -1,12 +1,6 @@
 ---
 name: rhdh-release-announce
-description: >-
-  Drafts the Slack message for an RHDH Feature Freeze or Code Freeze — either the
-  milestone announcement sent on the day or the status update sent ahead of it —
-  filling team counts, blocker bugs, CVEs, release notes, feature demos, and Test
-  Day figures from Jira RHIDP and RHDHPLAN. Use for "announce feature freeze",
-  "draft the code freeze message for 1.10", "send the freeze update for 1.11", or
-  "write the freeze post for the release channel".
+description: Drafts the Slack message for an RHDH Feature Freeze or Code Freeze — either the milestone announcement sent on the day or the status update sent ahead of it — filling team counts, blocker bugs, CVEs, release notes, feature demos, and Test Day figures from Jira RHIDP and RHDHPLAN. Use for "announce feature freeze", "draft the code freeze message for 1.10", "send the freeze update for 1.11", or "write the freeze post for the release channel".
 compatibility: "Python 3.9+ and uv; acli with a Jira session; gog for team data; an RHIDP Operational Rich Filter export."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: 仓储
+name: repository
 description: "为聚合提供持久化抽象，隐藏数据访问细节，让领域层不依赖具体的存储技术。"
 ---
 

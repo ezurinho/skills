@@ -1,5 +1,5 @@
 ---
-name: DAT-084-readability-scorer
+name: readability-scorer
 description: "Generated Conversational skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

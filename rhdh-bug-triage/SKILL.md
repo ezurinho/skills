@@ -1,18 +1,6 @@
 ---
 name: rhdh-bug-triage
-description: >-
-  Investigates picked RHDHBUGS bugs and delivers the verdict, cited evidence,
-  current-release validation or honest uncertainty, a fix plan, and the Jira
-  outcome for each bug — preparing a locally tested patch and PR proposal
-  when the evidence warrants one. Use for "triage aged bugs". Reviews open
-  RHDHBUGS bugs opted in with the `rhdh-auto-triage-candidate` label, five
-  per batch: RHDH-Customer-labelled bugs oldest first, then non-customer
-  Blocker/Critical/Major bugs newest first, then the rest oldest first.
-  Naming a single key (e.g. RHDHBUGS-1234) bypasses the label gate and
-  restricts selection to that issue. Ask for triage-only to stop at verdict,
-  fix plan, and Jira proposals without a local patch. Each external write
-  goes through the approval gate. Ask for dry-run or read-only mode to stop
-  at local previews instead.
+description: "Investigates picked RHDHBUGS bugs and delivers the verdict, cited evidence, current-release validation or honest uncertainty, a fix plan, and the Jira outcome for each bug — preparing a locally tested patch and PR proposal when the evidence warrants one. Use for \"triage aged bugs\". Reviews open RHDHBUGS bugs opted in with the `rhdh-auto-triage-candidate` label, five per batch: RHDH-Customer-labelled bugs oldest first, then non-customer Blocker/Critical/Major bugs newest first, then the rest oldest first. Naming a single key (e.g. RHDHBUGS-1234) bypasses the label gate and restricts selection to that issue. Ask for triage-only to stop at verdict, fix plan, and Jira proposals without a local patch. Each external write goes through the approval gate. Ask for dry-run or read-only mode to stop at local previews instead."
 metadata:
   author: RHDH Agent Skills Team
   tags: [jira, triage, rhdhbugs, delivery]

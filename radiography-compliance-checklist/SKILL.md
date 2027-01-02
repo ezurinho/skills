@@ -1,8 +1,6 @@
 ---
 name: radiography-compliance-checklist
-description: |
-  Check work in an imaging department against the laws, standards and codes that govern a diagnostic radiographer.
-  TRIGGERS - Use when a diagnostic radiographer needs a compliance & standards checklist for patients attending for medical imaging in an imaging department.
+description: Check work in an imaging department against the laws, standards and codes that govern a diagnostic radiographer. TRIGGERS - Use when a diagnostic radiographer needs a compliance & standards checklist for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

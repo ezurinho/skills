@@ -1,8 +1,6 @@
 ---
 name: resource-allocation-model
-description: |
-  Build resource allocation models.
-  TRIGGERS - Use when user needs help with resource-allocation-model related tasks.
+description: Build resource allocation models. TRIGGERS - Use when user needs help with resource-allocation-model related tasks.
 category: Operations
 version: 1.0
 ---

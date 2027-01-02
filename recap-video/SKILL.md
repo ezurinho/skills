@@ -1,12 +1,6 @@
 ---
 name: recap-video
-description: >-
-  Edit an event, conference, summit, trip, or behind-the-scenes recap from spoken
-  takes and supplied B-roll. Choose the strongest take for each line, remove
-  pauses and restarts, match footage to the narration, mix full-screen and split
-  layouts, add captions and selective graphics, then render, verify and revise.
-  Use for "recap video", "event recap", or "edit this summit like this reference";
-  not for a text summary or a product screen-demo edit.
+description: Edit an event, conference, summit, trip, or behind-the-scenes recap from spoken takes and supplied B-roll. Choose the strongest take for each line, remove pauses and restarts, match footage to the narration, mix full-screen and split layouts, add captions and selective graphics, then render, verify and revise. Use for "recap video", "event recap", or "edit this summit like this reference"; not for a text summary or a product screen-demo edit.
 ---
 
 # Recap Video

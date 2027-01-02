@@ -1,8 +1,6 @@
 ---
 name: room-use-summary
-description: >-
-  Summarizes how rooms are used from occupancy and purpose facts the user
-  supplies. Use when the user asks for a space-use note.
+description: Summarizes how rooms are used from occupancy and purpose facts the user supplies. Use when the user asks for a space-use note.
 license: Apache-2.0
 metadata:
   category: built-environment

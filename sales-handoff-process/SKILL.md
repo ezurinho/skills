@@ -1,8 +1,6 @@
 ---
 name: sales-handoff-process
-description: |
-  Design sales-to-CS handoff processes.
-  TRIGGERS - Use when user needs help with sales-handoff-process related tasks.
+description: Design sales-to-CS handoff processes. TRIGGERS - Use when user needs help with sales-handoff-process related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

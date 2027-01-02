@@ -1,14 +1,9 @@
 ---
 name: retellai-sdk-patterns
-description: 'Production-ready Retell AI SDK patterns for voice agent applications.
+description: "'Production-ready Retell AI SDK patterns for voice agent applications. Use when building production voice agents, implementing retry logic, or establishing patterns. Trigger with phrases like \"retell patterns\", \"voice agent patterns\", \"retell best practices\". '"
 
-  Use when building production voice agents, implementing retry logic, or establishing
-  patterns.
 
-  Trigger with phrases like "retell patterns", "voice agent patterns", "retell best
-  practices".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.10.0
 license: MIT

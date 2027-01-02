@@ -1,15 +1,6 @@
 ---
 name: red-pen
-description: >
-  A strict editorial reviewer that checks writing principles inspired by George Orwell's
-  "Politics and the English Language" rules and Matthew Butterick's Practical
-  Typography. Use this skill whenever the user says "red pen", "check my prose",
-  "edit this for clarity", "typography check", "tighten this up",
-  "review this draft for style", or wants a rigorous line-edit focused on cutting
-  flab, killing dead metaphors, fixing passive voice, and correcting typographic
-  errors like straight quotes, wrong dashes, and double spaces. Also use when
-  the user asks you to be a "tough editor", "strict editor", or "copy editor",
-  or wants feedback on prose quality rather than content or structure.
+description: A strict editorial reviewer that checks writing principles inspired by George Orwell's "Politics and the English Language" rules and Matthew Butterick's Practical Typography. Use this skill whenever the user says "red pen", "check my prose", "edit this for clarity", "typography check", "tighten this up", "review this draft for style", or wants a rigorous line-edit focused on cutting flab, killing dead metaphors, fixing passive voice, and correcting typographic errors like straight quotes, wrong dashes, and double spaces. Also use when the user asks you to be a "tough editor", "strict editor", or "copy editor", or wants feedback on prose quality rather than content or structure.
 ---
 
 # Red Pen

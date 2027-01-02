@@ -1,14 +1,6 @@
 ---
 name: rhdh-forge
-description: >-
-  Reads GitHub and GitLab and constructs unexecuted forge payloads for the other
-  RHDH skills: parse an issue, pull request, or merge request reference, fetch
-  issue detail, resolve a plugin workspace, inspect checks or pipelines, read
-  repository files, or build the exact command for a GitHub pull request,
-  GitLab merge request, comment, label, assignee, approval, or /publish write.
-  Use for a forge URL, a bare #number, a !number merge request, "which workspace
-  is this issue in", a stale statusCheckRollup, "why did that check fail", or
-  safe gh, glab, and jq command construction.
+description: "Reads GitHub and GitLab and constructs unexecuted forge payloads for the other RHDH skills: parse an issue, pull request, or merge request reference, fetch issue detail, resolve a plugin workspace, inspect checks or pipelines, read repository files, or build the exact command for a GitHub pull request, GitLab merge request, comment, label, assignee, approval, or /publish write. Use for a forge URL, a bare #number, a !number merge request, \"which workspace is this issue in\", a stale statusCheckRollup, \"why did that check fail\", or safe gh, glab, and jq command construction."
 compatibility: >-
   GitHub CLI authenticated through gh auth login, plus Python 3. glab is
   optional and needed only for GitLab work, authenticated through

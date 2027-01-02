@@ -1,16 +1,6 @@
 ---
 name: roadmap-and-prioritization
-description: >-
-  Decide what to work on and in what order, and communicate it as a roadmap:
-  use prioritization frameworks (RICE, ICE, MoSCoW, Kano, cost of delay /
-  WSJF, opportunity scoring) as lenses with known failure modes rather than
-  oracles, build outcome-based instead of output-based roadmaps, sequence by
-  dependency, risk and learning, say no well, and communicate confidence and
-  uncertainty honestly. Use when someone asks to "prioritize the backlog",
-  "build a roadmap", "score these features", "what should we do next quarter",
-  "how do I say no to this request", or must present plans to stakeholders.
-  Not for writing the spec of a chosen item (product-requirements), running
-  delivery (project-management), or sizing work (estimate-effort).
+description: "Decide what to work on and in what order, and communicate it as a roadmap: use prioritization frameworks (RICE, ICE, MoSCoW, Kano, cost of delay / WSJF, opportunity scoring) as lenses with known failure modes rather than oracles, build outcome-based instead of output-based roadmaps, sequence by dependency, risk and learning, say no well, and communicate confidence and uncertainty honestly. Use when someone asks to \"prioritize the backlog\", \"build a roadmap\", \"score these features\", \"what should we do next quarter\", \"how do I say no to this request\", or must present plans to stakeholders. Not for writing the spec of a chosen item (product-requirements), running delivery (project-management), or sizing work (estimate-effort)."
 metadata:
   category: product-and-communication
   related: product-requirements, user-stories, project-management, estimate-effort, technical-decision-making, competitive-analysis, experiment-design, business-communication, presentations

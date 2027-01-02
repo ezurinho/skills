@@ -1,9 +1,6 @@
 ---
-name: science-skills-common
-description: >-
-  Shared Python package for Science Skills, currently containing http_client --
-  a unified HTTP client with rate limiting, retries, and exponential backoff.
-  Not a standalone agent skill. Do not invoke directly.
+name: science_skills_common
+description: Shared Python package for Science Skills, currently containing http_client -- a unified HTTP client with rate limiting, retries, and exponential backoff. Not a standalone agent skill. Do not invoke directly.
 ---
 
 # Science Skills Common

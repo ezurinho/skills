@@ -1,8 +1,6 @@
 ---
 name: publishing-business-plan
-description: |
-  Create publishing business plans with revenue models.
-  TRIGGERS - Use when user needs help with publishing-business-plan related tasks.
+description: Create publishing business plans with revenue models. TRIGGERS - Use when user needs help with publishing-business-plan related tasks.
 category: Journalism
 version: 1.0
 ---

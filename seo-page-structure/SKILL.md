@@ -1,4 +1,5 @@
 ---
+name: seo-page-structure
 description: SEO + GEO optimized HTML page structure — semantic landmarks, heading hierarchy, content order, lists, tables, figures, breadcrumbs, links, time/address elements, and the anti-patterns that hurt crawlers, AI engines, and assistive technology. Includes per-page-type skeletons and a validation checklist. Use when writing or auditing the body markup of a page.
 ---
 

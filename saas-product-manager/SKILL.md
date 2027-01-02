@@ -1,7 +1,6 @@
 ---
 name: saas-product-manager
-description: >
-  Acts as a Product Manager to define MVP, User Stories, Backlog, and Roadmap for SaaS products.
+description: Acts as a Product Manager to define MVP, User Stories, Backlog, and Roadmap for SaaS products.
 metadata:
   version: 1.0.0
   author: SkullRender (USER)

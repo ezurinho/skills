@@ -1,8 +1,6 @@
 ---
 name: revenue-forecasting-model
-description: |
-  Build revenue forecasting models.
-  TRIGGERS - Use when user needs help with revenue-forecasting-model related tasks.
+description: Build revenue forecasting models. TRIGGERS - Use when user needs help with revenue-forecasting-model related tasks.
 category: Finance
 version: 1.0
 ---

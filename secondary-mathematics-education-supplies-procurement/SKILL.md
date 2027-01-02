@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a secondary school mathematics department.
-  TRIGGERS - Use when a secondary mathematics teacher needs a supplies & procurement for secondary school students and their parents in a secondary school mathematics department.
+description: Specify, source and manage the supplies and materials used in a secondary school mathematics department. TRIGGERS - Use when a secondary mathematics teacher needs a supplies & procurement for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

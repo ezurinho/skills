@@ -1,9 +1,6 @@
 ---
-name: schema-optimization-orchestrator
-description: |
-  Multi-phase schema optimization workflow orchestrator. Creates session directories,
-  spawns phase agents sequentially, validates outputs, aggregates results.
-  Trigger: "run schema optimization", "optimize schema workflow", "execute schema phases"
+name: schema-optimization
+description: "Multi-phase schema optimization workflow orchestrator. Creates session directories, spawns phase agents sequentially, validates outputs, aggregates results. Trigger: \"run schema optimization\", \"optimize schema workflow\", \"execute schema phases\""
 allowed-tools: Read, Write, Bash, Task
 version: 1.0.0
 license: MIT

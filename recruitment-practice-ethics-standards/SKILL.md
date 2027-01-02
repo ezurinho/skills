@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a recruitment consultant.
-  TRIGGERS - Use when a recruitment consultant needs a ethics & professional standards for employers and job candidates in recruitment agencies and client sites.
+description: Apply the ethical codes and professional standards that govern a recruitment consultant. TRIGGERS - Use when a recruitment consultant needs a ethics & professional standards for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

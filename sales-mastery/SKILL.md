@@ -1,15 +1,6 @@
 ---
 name: sales-mastery
-description: >
-  World-class autonomous sales and revenue skill system. Use ANY time the user asks to sell, pitch, prospect, close,
-  negotiate, launch, monetize, build funnels, write outreach, craft proposals, develop pricing, design offers, write
-  sales copy, create email sequences, plan campaigns, position products, handle objections, create playbooks, build
-  pipeline, forecast revenue, develop GTM strategy, optimize conversions, write ad copy, create sales decks, score
-  leads, nurture prospects, upsell, cross-sell, retain customers, write case studies, price products, structure
-  enterprise deals, create battle cards, script discovery calls, build affiliate programs, plan product launches,
-  create webinar funnels, design pricing pages, A/B test offers, analyze unit economics, calculate LTV/CAC, or ANY
-  other sales, revenue, monetization, go-to-market, or commercial growth task. If it involves selling, revenue,
-  deals, pipeline, or commercial strategy — USE THIS SKILL. Trigger aggressively.
+description: World-class autonomous sales and revenue skill system. Use ANY time the user asks to sell, pitch, prospect, close, negotiate, launch, monetize, build funnels, write outreach, craft proposals, develop pricing, design offers, write sales copy, create email sequences, plan campaigns, position products, handle objections, create playbooks, build pipeline, forecast revenue, develop GTM strategy, optimize conversions, write ad copy, create sales decks, score leads, nurture prospects, upsell, cross-sell, retain customers, write case studies, price products, structure enterprise deals, create battle cards, script discovery calls, build affiliate programs, plan product launches, create webinar funnels, design pricing pages, A/B test offers, analyze unit economics, calculate LTV/CAC, or ANY other sales, revenue, monetization, go-to-market, or commercial growth task. If it involves selling, revenue, deals, pipeline, or commercial strategy — USE THIS SKILL. Trigger aggressively.
 ---
 
 # Sales Mastery — Autonomous Revenue Agent Skill System

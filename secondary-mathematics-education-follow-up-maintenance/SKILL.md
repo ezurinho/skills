@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for secondary school students and their parents are checked and sustained.
-  TRIGGERS - Use when a secondary mathematics teacher needs a follow-up & maintenance schedule for secondary school students and their parents in a secondary school mathematics department.
+description: Plan follow-up and maintenance so gains for secondary school students and their parents are checked and sustained. TRIGGERS - Use when a secondary mathematics teacher needs a follow-up & maintenance schedule for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

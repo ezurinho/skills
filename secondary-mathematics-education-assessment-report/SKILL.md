@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-assessment-report
-description: |
-  Assess secondary school students and their parents and write a defensible findings report as a secondary mathematics teacher.
-  TRIGGERS - Use when a secondary mathematics teacher needs a assessment & findings report for secondary school students and their parents in a secondary school mathematics department.
+description: Assess secondary school students and their parents and write a defensible findings report as a secondary mathematics teacher. TRIGGERS - Use when a secondary mathematics teacher needs a assessment & findings report for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

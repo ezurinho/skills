@@ -1,11 +1,6 @@
 ---
 name: se-wait-fixer
-description: >-
-  Scans Selenium Java code for Thread.sleep and for implicit+explicit wait mixing,
-  then replaces them with WebDriverWait/ExpectedConditions or FluentWait to fix
-  synchronization. Use when an SDET says "remove Thread.sleep from my tests",
-  "fix the flaky waits", "my implicit and explicit waits conflict", or pastes code
-  full of hard sleeps. Produces refactors the engineer must run and confirm.
+description: Scans Selenium Java code for Thread.sleep and for implicit+explicit wait mixing, then replaces them with WebDriverWait/ExpectedConditions or FluentWait to fix synchronization. Use when an SDET says "remove Thread.sleep from my tests", "fix the flaky waits", "my implicit and explicit waits conflict", or pastes code full of hard sleeps. Produces refactors the engineer must run and confirm.
 license: MIT
 metadata:
   author: TheTestingAcademy

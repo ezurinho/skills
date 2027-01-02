@@ -1,15 +1,9 @@
 ---
 name: report-template-generator
-description: 'Generate report template generator operations. Auto-activating skill
-  for Data Analytics.
+description: "'Generate report template generator operations. Auto-activating skill for Data Analytics. Triggers on: report template generator, report template generator Part of the Data Analytics skill category. Use when working with report template generator functionality. Trigger with phrases like \"report template generator\", \"report generator\", \"report\". '"
 
-  Triggers on: report template generator, report template generator
 
-  Part of the Data Analytics skill category. Use when working with report template
-  generator functionality. Trigger with phrases like "report template generator",
-  "report generator", "report".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

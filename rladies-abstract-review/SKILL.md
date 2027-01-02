@@ -1,13 +1,6 @@
 ---
 name: rladies-abstract-review
-description: >-
-  Coordinate the RLadies+ abstract review service — matching conference-abstract and
-  funding-application feedback requests from women and gender minorities to volunteer
-  reviewers, and tracking them in Airtable. Use this when handling an incoming abstract
-  review request, assigning or chasing reviewers, drafting the reviewer invitation,
-  updating the abstracts/volunteers/tasks tables, onboarding a new review volunteer, or
-  giving guidance on writing supportive abstract feedback. Source: guide.rladies.org
-  community/abstract-review and global-team/airtable/abstract-review.
+description: "Coordinate the RLadies+ abstract review service — matching conference-abstract and funding-application feedback requests from women and gender minorities to volunteer reviewers, and tracking them in Airtable. Use this when handling an incoming abstract review request, assigning or chasing reviewers, drafting the reviewer invitation, updating the abstracts/volunteers/tasks tables, onboarding a new review volunteer, or giving guidance on writing supportive abstract feedback. Source: guide.rladies.org community/abstract-review and global-team/airtable/abstract-review."
 ---
 
 # RLadies+ Abstract Review

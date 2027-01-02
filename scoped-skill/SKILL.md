@@ -1,5 +1,5 @@
 ---
-name: Test Skill B
+name: scoped-skill
 description: A test skill in scoped pkg-b
 ---
 

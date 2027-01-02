@@ -1,10 +1,6 @@
 ---
 name: repo-plan-review-commit
-description: >-
-  Plan, implement, review, and verify non-trivial repository changes such as features,
-  fixes, refactors, or deployment and configuration edits. Use the repository's workflow
-  and commit only when in scope. Applies to change requests that stop at a patch.
-  Skip for read-only tasks and review-only requests.
+description: Plan, implement, review, and verify non-trivial repository changes such as features, fixes, refactors, or deployment and configuration edits. Use the repository's workflow and commit only when in scope. Applies to change requests that stop at a patch. Skip for read-only tasks and review-only requests.
 ---
 
 # Repo Plan, Review, and Commit

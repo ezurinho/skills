@@ -1,8 +1,6 @@
 ---
 name: self-publishing-plan
-description: |
-  Plan self-publishing.
-  TRIGGERS - Use when user needs help with self-publishing-plan related tasks.
+description: Plan self-publishing. TRIGGERS - Use when user needs help with self-publishing-plan related tasks.
 category: Writing
 version: 1.0
 ---

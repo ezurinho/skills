@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-stakeholder-presentation
-description: |
-  Present ship's navigation officer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a ship's navigation officer needs a stakeholder presentation for ship owners, crews and port authorities in ships' bridges.
+description: Present ship's navigation officer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a ship's navigation officer needs a stakeholder presentation for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

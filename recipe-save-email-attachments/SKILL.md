@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-save-email-attachments
+name: recipe-save-email-attachments
 description: "Find Gmail messages with attachments and save them to a Google Drive folder."
 metadata:
   version: 0.22.5

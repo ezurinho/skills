@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for secondary school students and their parents in a secondary school mathematics department.
-  TRIGGERS - Use when a secondary mathematics teacher needs a session delivery guide for secondary school students and their parents in a secondary school mathematics department.
+description: Prepare for and deliver a professional session or appointment for secondary school students and their parents in a secondary school mathematics department. TRIGGERS - Use when a secondary mathematics teacher needs a session delivery guide for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

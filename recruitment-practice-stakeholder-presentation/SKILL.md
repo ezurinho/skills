@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-stakeholder-presentation
-description: |
-  Present recruitment consultant findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a recruitment consultant needs a stakeholder presentation for employers and job candidates in recruitment agencies and client sites.
+description: Present recruitment consultant findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a recruitment consultant needs a stakeholder presentation for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

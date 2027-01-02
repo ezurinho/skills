@@ -1,8 +1,6 @@
 ---
 name: sales-win-rate-optimizer
-description: |
-  Optimize sales win rates.
-  TRIGGERS - Use when user needs help with sales-win-rate-optimizer related tasks.
+description: Optimize sales win rates. TRIGGERS - Use when user needs help with sales-win-rate-optimizer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

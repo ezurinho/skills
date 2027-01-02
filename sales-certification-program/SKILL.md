@@ -1,8 +1,6 @@
 ---
 name: sales-certification-program
-description: |
-  Design sales certification programs.
-  TRIGGERS - Use when user needs help with sales-certification-program related tasks.
+description: Design sales certification programs. TRIGGERS - Use when user needs help with sales-certification-program related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

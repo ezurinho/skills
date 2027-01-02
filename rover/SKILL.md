@@ -1,16 +1,6 @@
 ---
 name: rover
-description: >
-  Guide for using Apollo Rover CLI to manage GraphQL schemas and federation. Use this skill when:
-  (1) publishing or fetching subgraph/graph schemas,
-  (2) composing supergraph schemas locally or via GraphOS,
-  (3) running local supergraph development with rover dev,
-  (4) validating schemas with check and lint commands,
-  (5) configuring Rover authentication and environment,
-  (6) exploring or searching a graph's schema for agent-driven discovery (rover schema describe / rover schema search),
-  (7) initializing a new graph project or MCP server with rover init,
-  (8) working with Apollo Connectors, contracts, persisted queries, or client operations,
-  (9) managing API keys, plugins, templates, or graph artifacts.
+description: "Guide for using Apollo Rover CLI to manage GraphQL schemas and federation. Use this skill when: (1) publishing or fetching subgraph/graph schemas, (2) composing supergraph schemas locally or via GraphOS, (3) running local supergraph development with rover dev, (4) validating schemas with check and lint commands, (5) configuring Rover authentication and environment, (6) exploring or searching a graph's schema for agent-driven discovery (rover schema describe / rover schema search), (7) initializing a new graph project or MCP server with rover init, (8) working with Apollo Connectors, contracts, persisted queries, or client operations, (9) managing API keys, plugins, templates, or graph artifacts."
 license: MIT
 compatibility: Node.js v18+, Linux/macOS/Windows
 metadata:

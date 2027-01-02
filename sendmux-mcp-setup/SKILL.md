@@ -1,7 +1,7 @@
 ---
 name: sendmux-mcp-setup
 description: "Configure hosted or local Sendmux MCP servers for mailbox, management, and sending tools."
-risk: safe
+risk: low
 source: https://github.com/Sendmux/skills/tree/main/skills/sendmux-mcp-setup
 ---
 

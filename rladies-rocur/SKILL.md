@@ -1,13 +1,6 @@
 ---
 name: rladies-rocur
-description: >-
-  Run the WeAreRLadies rotating curation (RoCur) — the Bluesky account where a different
-  R-Lady curates each week. Use this when an admin is recruiting or onboarding a curator,
-  scheduling the rotation, making the intro graphic, rotating the Bluesky app password,
-  drafting the curator emails, or answering a curator's questions about posting; or when
-  a curator wants the pre-curation checklist, the curating agreement, or posting/alt-text
-  tips. Builds on rladies-voice for voice and rladies-social-posts for the wider social
-  picture. Source: guide.rladies.org rocur (about, guide, admin guide, faq).
+description: "Run the WeAreRLadies rotating curation (RoCur) — the Bluesky account where a different R-Lady curates each week. Use this when an admin is recruiting or onboarding a curator, scheduling the rotation, making the intro graphic, rotating the Bluesky app password, drafting the curator emails, or answering a curator's questions about posting; or when a curator wants the pre-curation checklist, the curating agreement, or posting/alt-text tips. Builds on rladies-voice for voice and rladies-social-posts for the wider social picture. Source: guide.rladies.org rocur (about, guide, admin guide, faq)."
 ---
 
 # WeAreRLadies Rotating Curation (RoCur)

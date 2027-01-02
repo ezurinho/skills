@@ -1,8 +1,6 @@
 ---
 name: retirement-transition-plan
-description: |
-  Plan retirement transitions.
-  TRIGGERS - Use when user needs help with retirement-transition-plan related tasks.
+description: Plan retirement transitions. TRIGGERS - Use when user needs help with retirement-transition-plan related tasks.
 category: Life Transitions
 version: 1.0
 ---

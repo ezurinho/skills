@@ -1,9 +1,6 @@
 ---
 name: retellai-upgrade-migration
-description: "Retell AI upgrade migration \u2014 AI voice agent and phone call automation.\n\
-  Use when working with Retell AI for voice agents, phone calls, or telephony.\nTrigger\
-  \ with phrases like \"retell upgrade migration\", \"retellai-upgrade-migration\"\
-  , \"voice agent\".\n"
+description: "\"Retell AI upgrade migration \\u2014 AI voice agent and phone call automation.\\n\\ Use when working with Retell AI for voice agents, phone calls, or telephony.\\nTrigger\\ \\ with phrases like \\\"retell upgrade migration\\\", \\\"retellai-upgrade-migration\\\"\\ , \\\"voice agent\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.10.0
 license: MIT

@@ -1,17 +1,6 @@
 ---
 name: render-static-sites
-description: >-
-  Deploys and configures static sites on Render's global CDN—build commands,
-  publish paths, SPA routing, redirects, custom headers, and PR previews. Use
-  when the user needs to deploy a static site, set up a React/Vue/Hugo/Gatsby
-  frontend, configure SPA fallback routing, add redirect rules, customize
-  response headers, or choose between a static site and a web service for
-  their frontend.
-  Trigger terms: static site, CDN, SPA, single-page app, React deploy,
-  Vue deploy, Hugo, Gatsby, Docusaurus, Jekyll, staticPublishPath.
-  Don't use for server-rendered apps or APIs that need a running process (use
-  render-web-services) or for custom domain and TLS setup (use
-  render-domains).
+description: "Deploys and configures static sites on Render's global CDN—build commands, publish paths, SPA routing, redirects, custom headers, and PR previews. Use when the user needs to deploy a static site, set up a React/Vue/Hugo/Gatsby frontend, configure SPA fallback routing, add redirect rules, customize response headers, or choose between a static site and a web service for their frontend. Trigger terms: static site, CDN, SPA, single-page app, React deploy, Vue deploy, Hugo, Gatsby, Docusaurus, Jekyll, staticPublishPath. Don't use for server-rendered apps or APIs that need a running process (use render-web-services) or for custom domain and TLS setup (use render-domains)."
 license: MIT
 compatibility: Render static sites (free tier available)
 metadata:

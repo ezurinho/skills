@@ -1,12 +1,6 @@
 ---
 name: rich-html-presentation
-description: >-
-  Use this skill whenever the user asks to create, build, or revise a
-  self-contained HTML or web slide presentation, browser slideshow,
-  keynote-style deck, arrow-key-navigable presentation, or a deck matching a
-  previous HTML presentation. Use it before authoring the HTML so the shared
-  design system, channel-specific delivery, and verification steps are applied.
-  Do not use it for PowerPoint (.pptx), static documents, or data dashboards.
+description: Use this skill whenever the user asks to create, build, or revise a self-contained HTML or web slide presentation, browser slideshow, keynote-style deck, arrow-key-navigable presentation, or a deck matching a previous HTML presentation. Use it before authoring the HTML so the shared design system, channel-specific delivery, and verification steps are applied. Do not use it for PowerPoint (.pptx), static documents, or data dashboards.
 ---
 
 ## Instructions

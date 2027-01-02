@@ -1,8 +1,6 @@
 ---
 name: relocation-guide
-description: |
-  Create relocation guides for new area residents.
-  TRIGGERS - Use when user needs help with relocation-guide related tasks.
+description: Create relocation guides for new area residents. TRIGGERS - Use when user needs help with relocation-guide related tasks.
 category: Real Estate
 version: 1.0
 ---

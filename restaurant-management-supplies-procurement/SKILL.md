@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in restaurants and cafes.
-  TRIGGERS - Use when a restaurant manager needs a supplies & procurement for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Specify, source and manage the supplies and materials used in restaurants and cafes. TRIGGERS - Use when a restaurant manager needs a supplies & procurement for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

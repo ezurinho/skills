@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a respiratory therapist.
-  TRIGGERS - Use when a respiratory therapist needs a metrics & outcomes review for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Track, interpret and act on the outcome metrics that matter for a respiratory therapist. TRIGGERS - Use when a respiratory therapist needs a metrics & outcomes review for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

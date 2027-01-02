@@ -1,17 +1,6 @@
 ---
 name: seobility-competitor-gap
-description: >
-  Compare one page with the pages that outrank it for one keyword and show where the page is
-  behind, level or ahead: possible factors, never claimed as the cause of a position, ending in
-  a ranked list of suggested improvements with evidence. Use when someone asks "why does the competition rank better", "why are the pages
-  above me ahead", "what is my page missing", "content gap for this keyword", "compare my page
-  with the top 3", "what do the competitors do differently",
-  "content gap analysis", or the same in any other language;
-  also as the deeper look for keywords that seobility-ranking-opportunities marked "Deeper
-  analysis needed", and for planning a new article. Do NOT trigger for
-  finding which keywords are worth working on (seobility-ranking-opportunities), a site-wide
-  audit (seobility-audit-triage), keyword research for a topic without a target page, a backlink
-  analysis of a whole domain, or writing the content itself.
+description: "Compare one page with the pages that outrank it for one keyword and show where the page is behind, level or ahead: possible factors, never claimed as the cause of a position, ending in a ranked list of suggested improvements with evidence. Use when someone asks \"why does the competition rank better\", \"why are the pages above me ahead\", \"what is my page missing\", \"content gap for this keyword\", \"compare my page with the top 3\", \"what do the competitors do differently\", \"content gap analysis\", or the same in any other language; also as the deeper look for keywords that seobility-ranking-opportunities marked \"Deeper analysis needed\", and for planning a new article. Do NOT trigger for finding which keywords are worth working on (seobility-ranking-opportunities), a site-wide audit (seobility-audit-triage), keyword research for a topic without a target page, a backlink analysis of a whole domain, or writing the content itself."
 ---
 
 # Competitor gap: how your page compares with the pages above it

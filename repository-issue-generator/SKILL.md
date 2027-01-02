@@ -1,9 +1,6 @@
 ---
 name: repository-issue-generator
-description: Convierte requerimientos, minutas o notas técnicas en un backlog de issues
-  con criterios de aceptación, dependencias y preguntas pendientes. Úsala para preparar
-  tickets de GitHub, GitLab o Jira, agrupar duplicados y separar trabajo accionable
-  de propuestas todavía indefinidas.
+description: Convierte requerimientos, minutas o notas técnicas en un backlog de issues con criterios de aceptación, dependencias y preguntas pendientes. Úsala para preparar tickets de GitHub, GitLab o Jira, agrupar duplicados y separar trabajo accionable de propuestas todavía indefinidas.
 metadata:
   id: repository.issue.generator
   version: 0.3.0

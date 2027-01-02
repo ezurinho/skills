@@ -1,15 +1,6 @@
 ---
 name: rhdh-jira-sprint-plan
-description: >-
-  Builds the planning package for an RHDH scrum team's next sprint from Jira
-  RHIDP, RHDHPLAN, RHDHBUGS, and RHDHSUPP: carryover from the active sprint,
-  three-sprint velocity, per-member capacity, the ready-for-planning queue,
-  available capacity, suggested fill, critical customer bugs, and retro action
-  items. Use for "plan the sprint", "sprint planning prep", "what's our capacity
-  next sprint", "what can we commit to", or "what's carrying over". Works on a
-  team and a sprint, not on one issue — a bare key such as RHIDP-1234 is not a
-  sprint. Looks forward at the sprint that has not started; summarizing the one
-  that just ended is a different job.
+description: "Builds the planning package for an RHDH scrum team's next sprint from Jira RHIDP, RHDHPLAN, RHDHBUGS, and RHDHSUPP: carryover from the active sprint, three-sprint velocity, per-member capacity, the ready-for-planning queue, available capacity, suggested fill, critical customer bugs, and retro action items. Use for \"plan the sprint\", \"sprint planning prep\", \"what's our capacity next sprint\", \"what can we commit to\", or \"what's carrying over\". Works on a team and a sprint, not on one issue — a bare key such as RHIDP-1234 is not a sprint. Looks forward at the sprint that has not started; summarizing the one that just ended is a different job."
 compatibility: "acli on PATH with a Jira session; Python 3.9+ and uv; a Jira team ID and board ID."
 ---
 

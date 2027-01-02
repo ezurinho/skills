@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-feedback-complaints
-description: |
-  Collect feedback from secondary school students and their parents and handle complaints fairly and visibly.
-  TRIGGERS - Use when a secondary mathematics teacher needs a feedback & complaints handling for secondary school students and their parents in a secondary school mathematics department.
+description: Collect feedback from secondary school students and their parents and handle complaints fairly and visibly. TRIGGERS - Use when a secondary mathematics teacher needs a feedback & complaints handling for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

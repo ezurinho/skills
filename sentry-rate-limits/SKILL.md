@@ -1,9 +1,6 @@
 ---
 name: sentry-rate-limits
-description: |
-  Manage Sentry event volume with sampling, beforeSend filters, inbound filters, per-key limits and spike protection, and monitor quota by category.
-  Use when Sentry returns 429s or quota runs out early.
-  Trigger with "reduce Sentry events", "Sentry quota exceeded".
+description: Manage Sentry event volume with sampling, beforeSend filters, inbound filters, per-key limits and spike protection, and monitor quota by category. Use when Sentry returns 429s or quota runs out early. Trigger with "reduce Sentry events", "Sentry quota exceeded".
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(curl:*), Bash(node:*), Bash(python3:*),
   Bash(pip:*)
 version: 1.52.0

@@ -1,9 +1,6 @@
 ---
 name: review-se-conference
-description: >-
-  Assist with first-round software engineering conference reviewing, especially agent and LLM research,
-  and skill trials using public papers, the user's own papers, or synthetic examples.
-  用于软件工程会议首轮审稿及非正式材料试用，重视工程贡献与实证证据，按模板先中文讨论、后英文定稿。
+description: Assist with first-round software engineering conference reviewing, especially agent and LLM research, and skill trials using public papers, the user's own papers, or synthetic examples. 用于软件工程会议首轮审稿及非正式材料试用，重视工程贡献与实证证据，按模板先中文讨论、后英文定稿。
 ---
 
 # 软件工程会议首轮审稿

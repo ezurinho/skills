@@ -1,13 +1,6 @@
 ---
 name: runtime-judge
-description: >-
-  Use when a design or change affects how work executes: threads, processes, workers, queues, async
-  loops, locks, rate limits, long or slow external calls, long-lived in-memory objects, timeouts,
-  cancellation, or fallbacks. Checks that slow calls stay outside locks, shared pools are not starved,
-  long-lived memory is bounded, timeout meanings are distinct, and failures stay visible. Proportionate:
-  answers only the questions the change actually triggers. Complements state-judge, which covers
-  persistence correctness and data-access cost.
-  Part of the dev-loop skill pack (entry: dev-loop).
+description: "Use when a design or change affects how work executes: threads, processes, workers, queues, async loops, locks, rate limits, long or slow external calls, long-lived in-memory objects, timeouts, cancellation, or fallbacks. Checks that slow calls stay outside locks, shared pools are not starved, long-lived memory is bounded, timeout meanings are distinct, and failures stay visible. Proportionate: answers only the questions the change actually triggers. Complements state-judge, which covers persistence correctness and data-access cost. Part of the dev-loop skill pack (entry: dev-loop)."
 ---
 # Runtime judge
 

@@ -1,5 +1,5 @@
 ---
-name: 'quoted: skill'
+name: quoted-skill
 description: 'has a # hash and a: colon inside'
 ---
 # Quoted Skill

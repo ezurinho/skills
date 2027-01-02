@@ -1,8 +1,6 @@
 ---
 name: real-estate-crm-setup
-description: |
-  Set up real estate CRM systems.
-  TRIGGERS - Use when user needs help with real-estate-crm-setup related tasks.
+description: Set up real estate CRM systems. TRIGGERS - Use when user needs help with real-estate-crm-setup related tasks.
 category: Real Estate
 version: 1.0
 ---

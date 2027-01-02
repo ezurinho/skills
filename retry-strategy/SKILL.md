@@ -1,8 +1,6 @@
 ---
 name: retry-strategy
-description: |
-  Design retry strategies with backoff.
-  TRIGGERS - Use when user needs help with retry-strategy related tasks.
+description: Design retry strategies with backoff. TRIGGERS - Use when user needs help with retry-strategy related tasks.
 category: Development
 version: 1.0
 ---

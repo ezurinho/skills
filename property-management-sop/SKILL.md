@@ -1,8 +1,6 @@
 ---
 name: property-management-sop
-description: |
-  Create property management SOPs.
-  TRIGGERS - Use when user needs help with property-management-sop related tasks.
+description: Create property management SOPs. TRIGGERS - Use when user needs help with property-management-sop related tasks.
 category: Real Estate
 version: 1.0
 ---

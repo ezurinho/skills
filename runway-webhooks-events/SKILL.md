@@ -1,7 +1,6 @@
 ---
 name: runway-webhooks-events
-description: >-
-  Convert authoritative Runway task polling into durable internal events or signed customer callbacks without claiming native provider webhooks. Use when downstream systems need completion notifications. Trigger with: "Runway task events", "Runway completion webhook", "notify when Runway finishes".
+description: "Convert authoritative Runway task polling into durable internal events or signed customer callbacks without claiming native provider webhooks. Use when downstream systems need completion notifications. Trigger with: \"Runway task events\", \"Runway completion webhook\", \"notify when Runway finishes\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[consumer-and-delivery-policy]'

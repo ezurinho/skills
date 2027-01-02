@@ -1,5 +1,5 @@
 ---
-name: autoprompt
+name: reasonix-v1
 description: "Explicit-only useful-first orchestration. Invoke /autoprompt to turn a mission into one executable roadmap, build dependency-safe lanes, and verify the result with independent reviewers. Never infer invocation from ordinary requests. Never resume from leftover artifacts without an explicit resume instruction."
 invocation: manual
 ---

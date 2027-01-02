@@ -1,5 +1,5 @@
 ---
-name: HEA-029-risk-score-calculator
+name: risk-score-calculator
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

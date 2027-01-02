@@ -1,5 +1,5 @@
 ---
-name: DAT-031-sample-size-estimator
+name: sample-size-estimator
 description: "Generated Generative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

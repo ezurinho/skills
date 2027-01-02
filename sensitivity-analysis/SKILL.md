@@ -1,8 +1,6 @@
 ---
 name: sensitivity-analysis
-description: |
-  Run sensitivity analysis on key variables to understand business model risks.
-  TRIGGERS - Use when user needs help with sensitivity-analysis related tasks.
+description: Run sensitivity analysis on key variables to understand business model risks. TRIGGERS - Use when user needs help with sensitivity-analysis related tasks.
 category: Data & Analytics
 version: 1.0
 ---

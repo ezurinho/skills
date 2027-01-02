@@ -1,8 +1,6 @@
 ---
 name: secondary-science-education-compliance-checklist
-description: |
-  Check work in a school science department and laboratories against the laws, standards and codes that govern a secondary science teacher.
-  TRIGGERS - Use when a secondary science teacher needs a compliance & standards checklist for secondary school students in a school science department and laboratories.
+description: Check work in a school science department and laboratories against the laws, standards and codes that govern a secondary science teacher. TRIGGERS - Use when a secondary science teacher needs a compliance & standards checklist for secondary school students in a school science department and laboratories.
 category: Secondary Science Education
 license: MIT
 version: 1.0

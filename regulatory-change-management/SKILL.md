@@ -1,8 +1,6 @@
 ---
 name: regulatory-change-management
-description: |
-  Manage regulatory changes.
-  TRIGGERS - Use when user needs help with regulatory-change-management related tasks.
+description: Manage regulatory changes. TRIGGERS - Use when user needs help with regulatory-change-management related tasks.
 category: Legal
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising secondary mathematics teacher.
-  TRIGGERS - Use when a secondary mathematics teacher needs a continuing professional development plan for secondary school students and their parents in a secondary school mathematics department.
+description: Plan and evidence continuing professional development for a practising secondary mathematics teacher. TRIGGERS - Use when a secondary mathematics teacher needs a continuing professional development plan for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

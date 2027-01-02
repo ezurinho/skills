@@ -1,5 +1,5 @@
 ---
-name: HR-004-scoring-rubric-creator
+name: scoring-rubric-creator
 description: "Generated Conversational skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

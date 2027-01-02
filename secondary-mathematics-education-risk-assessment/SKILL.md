@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-risk-assessment
-description: |
-  Identify, score and control the risks in work for secondary school students and their parents in a secondary school mathematics department.
-  TRIGGERS - Use when a secondary mathematics teacher needs a risk assessment for secondary school students and their parents in a secondary school mathematics department.
+description: Identify, score and control the risks in work for secondary school students and their parents in a secondary school mathematics department. TRIGGERS - Use when a secondary mathematics teacher needs a risk assessment for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

@@ -1,15 +1,6 @@
 ---
-name: plane-sync
-description: >-
-  Read and update issues/tasks in a Plane.so project via its API — list issues and
-  their states, move issues between states (e.g. Todo → In Progress → Done), add
-  comments explaining what shipped, extract the affected-URL list from an issue's
-  description, and verify those URLs against the live site. Use this whenever the
-  user wants to "update Plane", "update the flow/board", "mark tasks done", "sync
-  our issues", "update task status", reconcile a project tracker with completed
-  work, or re-verify tickets against their attached URLs — even if they only paste
-  a Plane URL or a token CSV without saying the word "Plane". Also use it to check
-  a Plane project's current status.
+name: profitelai__plane-sync
+description: Read and update issues/tasks in a Plane.so project via its API — list issues and their states, move issues between states (e.g. Todo → In Progress → Done), add comments explaining what shipped, extract the affected-URL list from an issue's description, and verify those URLs against the live site. Use this whenever the user wants to "update Plane", "update the flow/board", "mark tasks done", "sync our issues", "update task status", reconcile a project tracker with completed work, or re-verify tickets against their attached URLs — even if they only paste a Plane URL or a token CSV without saying the word "Plane". Also use it to check a Plane project's current status.
 ---
 
 # Plane sync

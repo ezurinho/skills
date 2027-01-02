@@ -1,8 +1,6 @@
 ---
 name: returns-management-system
-description: |
-  Design returns management systems.
-  TRIGGERS - Use when user needs help with returns-management-system related tasks.
+description: Design returns management systems. TRIGGERS - Use when user needs help with returns-management-system related tasks.
 category: Supply Chain
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: rules-sync
-description: >-
-  Synchronizuje lokalne wytyczne współpracy i jakości z baseline `_shared`:
-  usuwa duplikaty z `AGENTS.md` i docs, zostawia lokalne nadpisania i raportuje
-  je jawnie. Użyj, gdy porządkujesz zasady po synchronizacji skilli.
+description: "Synchronizuje lokalne wytyczne współpracy i jakości z baseline `_shared`: usuwa duplikaty z `AGENTS.md` i docs, zostawia lokalne nadpisania i raportuje je jawnie. Użyj, gdy porządkujesz zasady po synchronizacji skilli."
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

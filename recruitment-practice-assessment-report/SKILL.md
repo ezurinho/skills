@@ -1,8 +1,6 @@
 ---
 name: recruitment-practice-assessment-report
-description: |
-  Assess employers and job candidates and write a defensible findings report as a recruitment consultant.
-  TRIGGERS - Use when a recruitment consultant needs a assessment & findings report for employers and job candidates in recruitment agencies and client sites.
+description: Assess employers and job candidates and write a defensible findings report as a recruitment consultant. TRIGGERS - Use when a recruitment consultant needs a assessment & findings report for employers and job candidates in recruitment agencies and client sites.
 category: Recruitment Practice
 license: MIT
 version: 1.0

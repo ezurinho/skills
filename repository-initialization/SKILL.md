@@ -1,9 +1,6 @@
 ---
 name: repository-initialization
-description: Prepara la estructura inicial de un repositorio Git, su documentación
-  y una estrategia de pruebas proporcional. Úsala al comenzar un proyecto, organizar
-  código o documentos iniciales, o preparar un repositorio vacío para colaboración.
-  Respeta la estructura del framework y las restricciones existentes.
+description: Prepara la estructura inicial de un repositorio Git, su documentación y una estrategia de pruebas proporcional. Úsala al comenzar un proyecto, organizar código o documentos iniciales, o preparar un repositorio vacío para colaboración. Respeta la estructura del framework y las restricciones existentes.
 metadata:
   id: repository.initialization
   version: 0.4.0

@@ -1,8 +1,6 @@
 ---
 name: recruiting-email
-description: |
-  Write recruiting outreach emails that get responses.
-  TRIGGERS - Use when user needs help with recruiting-email related tasks.
+description: Write recruiting outreach emails that get responses. TRIGGERS - Use when user needs help with recruiting-email related tasks.
 category: HR & People
 version: 1.0
 ---

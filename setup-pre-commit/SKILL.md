@@ -1,9 +1,6 @@
 ---
 name: setup-pre-commit
-description: >-
-  Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the
-  current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged,
-  or add commit-time formatting/typechecking/testing.
+description: Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.
 category: "devops"
 risk: "critical"
 source: "https://github.com/mattpocock/skills/tree/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/misc/setup-pre-commit"

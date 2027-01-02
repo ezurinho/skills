@@ -1,5 +1,5 @@
 ---
-name: camera-provider-reolink
+name: reolink
 description: "Reolink camera integration — RTSP and HTTP API"
 version: 1.0.0
 

@@ -1,9 +1,6 @@
 ---
 name: root-path-discovery-security-audit
-description: >
-  Use on an already-authorized server/SSH/cPanel/local env to auto-discover
-  the filesystem/document root and audit for path/permission/privilege
-  misconfigurations. Security assessment only, not authentication bypass.
+description: Use on an already-authorized server/SSH/cPanel/local env to auto-discover the filesystem/document root and audit for path/permission/privilege misconfigurations. Security assessment only, not authentication bypass.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

@@ -1,8 +1,6 @@
 ---
 name: real-time-dashboard-design
-description: |
-  Design real-time analytics dashboards.
-  TRIGGERS - Use when user needs help with real-time-dashboard-design related tasks.
+description: Design real-time analytics dashboards. TRIGGERS - Use when user needs help with real-time-dashboard-design related tasks.
 category: Data & Analytics
 version: 1.0
 ---

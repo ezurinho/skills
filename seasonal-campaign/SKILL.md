@@ -1,8 +1,6 @@
 ---
 name: seasonal-campaign
-description: |
-  Design seasonal marketing campaigns tied to holidays, events, and cultural moments.
-  TRIGGERS - Use when user needs help with seasonal-campaign related tasks.
+description: Design seasonal marketing campaigns tied to holidays, events, and cultural moments. TRIGGERS - Use when user needs help with seasonal-campaign related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: SEC-095-scada-risk-assessor
+name: scada-risk-assessor
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

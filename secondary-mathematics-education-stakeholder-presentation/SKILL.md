@@ -1,8 +1,6 @@
 ---
 name: secondary-mathematics-education-stakeholder-presentation
-description: |
-  Present secondary mathematics teacher findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a secondary mathematics teacher needs a stakeholder presentation for secondary school students and their parents in a secondary school mathematics department.
+description: Present secondary mathematics teacher findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a secondary mathematics teacher needs a stakeholder presentation for secondary school students and their parents in a secondary school mathematics department.
 category: Secondary Mathematics Education
 license: MIT
 version: 1.0

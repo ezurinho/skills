@@ -1,8 +1,6 @@
 ---
 name: roofing-safety-protocol
-description: |
-  Work safely in rooftops and construction sites: a practical safety protocol for a roofer and homeowners, builders and property managers.
-  TRIGGERS - Use when a roofer needs a safety protocol for homeowners, builders and property managers in rooftops and construction sites.
+description: "Work safely in rooftops and construction sites: a practical safety protocol for a roofer and homeowners, builders and property managers. TRIGGERS - Use when a roofer needs a safety protocol for homeowners, builders and property managers in rooftops and construction sites."
 category: Roofing
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: route-model
-description: >-
-  Recommend a model and effort for a specific assignment or reviewer seat.
-  Use when a person or calling skill asks "Which model should plan this?",
-  "Pick a model for this task", or "Which model should review this change?"
-  Skip ordinary requests to plan, implement, delegate, or run a review.
+description: Recommend a model and effort for a specific assignment or reviewer seat. Use when a person or calling skill asks "Which model should plan this?", "Pick a model for this task", or "Which model should review this change?" Skip ordinary requests to plan, implement, delegate, or run a review.
 ---
 
 # Route Model

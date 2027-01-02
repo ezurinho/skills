@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a respiratory therapist meets in hospital wards, intensive care and clinics.
-  TRIGGERS - Use when a respiratory therapist needs a troubleshooting & problem solving for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Diagnose and resolve common problems a respiratory therapist meets in hospital wards, intensive care and clinics. TRIGGERS - Use when a respiratory therapist needs a troubleshooting & problem solving for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-formal-report-writing
-description: |
-  Write formal reports as a restaurant manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a restaurant manager needs a formal report writing for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Write formal reports as a restaurant manager that stand up to scrutiny from any reader. TRIGGERS - Use when a restaurant manager needs a formal report writing for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

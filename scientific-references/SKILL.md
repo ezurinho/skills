@@ -1,11 +1,6 @@
 ---
 name: scientific-references
-description: >
-  Cite scientific literature without fabrication: search registries before writing (OpenAlex, Crossref), take official
-  BibTeX from the DOI registry instead of typing entries, verify every DOI (registered in Crossref/DataCite, title, year,
-  first author), check \cite keys against the .bib file, and never claim Scopus/WoS indexing without checking. Use when
-  writing a literature review, introduction, related work, bibliography, BibTeX, or answering with references/DOIs.
-  Kata kunci: sitasi, daftar pustaka, rujukan, DOI, BibTeX, tanpa halusinasi.
+description: "Cite scientific literature without fabrication: search registries before writing (OpenAlex, Crossref), take official BibTeX from the DOI registry instead of typing entries, verify every DOI (registered in Crossref/DataCite, title, year, first author), check \\cite keys against the .bib file, and never claim Scopus/WoS indexing without checking. Use when writing a literature review, introduction, related work, bibliography, BibTeX, or answering with references/DOIs. Kata kunci: sitasi, daftar pustaka, rujukan, DOI, BibTeX, tanpa halusinasi."
 license: GPL-3.0
 compatibility: Butuh akses internet (api.openalex.org, api.crossref.org, api.datacite.org, doi.org) dan Python 3.9+.
 ---

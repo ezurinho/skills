@@ -1,5 +1,5 @@
 ---
-name: n8n-self-hosting
+name: self-hosting
 description: Deploy and scale self-hosted n8n with Docker, PostgreSQL, and queue mode. Use when the user asks about self-hosting n8n, n8n Docker setup, n8n Docker Compose, n8n PostgreSQL config, n8n queue mode, n8n workers, n8n scaling, n8n environment variables, or n8n infrastructure costs. Triggers on "self-host n8n", "n8n Docker", "n8n Docker Compose", "n8n PostgreSQL", "n8n queue mode", "n8n workers", "n8n scaling", "n8n infrastructure", "N8N_ENCRYPTION_KEY", "n8n environment variables". Do NOT use for cloud n8n setup or general workflow questions.
 ---
 

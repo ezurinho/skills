@@ -1,8 +1,6 @@
 ---
 name: ship-navigation-referral-coordination
-description: |
-  Refer ship owners, crews and port authorities onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a ship's navigation officer needs a referral & coordination for ship owners, crews and port authorities in ships' bridges.
+description: Refer ship owners, crews and port authorities onward and coordinate with other professionals and services. TRIGGERS - Use when a ship's navigation officer needs a referral & coordination for ship owners, crews and port authorities in ships' bridges.
 category: Ship Navigation
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: redline-summary
-description: >-
-  Summarizes insertions and deletions in a redline the user pasted, without
-  judging who should win. Use when the user asks what a redline changes. This
-  is not legal advice.
+description: Summarizes insertions and deletions in a redline the user pasted, without judging who should win. Use when the user asks what a redline changes. This is not legal advice.
 license: Apache-2.0
 metadata:
   category: legal-contracts

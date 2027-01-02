@@ -1,11 +1,6 @@
 ---
 name: shadow-frog-update
-description: >-
-  Update the shadow knowledge base after code changes and from conversational
-  insights. Detects what changed via git diff, refreshes per-file shadows,
-  captures knowledge shared by the user during the session, and updates
-  cross-cutting discoveries. Invoke manually with /shadow-frog-update; the
-  preToolUse hook will remind the agent when the shadow is behind HEAD.
+description: Update the shadow knowledge base after code changes and from conversational insights. Detects what changed via git diff, refreshes per-file shadows, captures knowledge shared by the user during the session, and updates cross-cutting discoveries. Invoke manually with /shadow-frog-update; the preToolUse hook will remind the agent when the shadow is behind HEAD.
 ---
 
 # ShadowFrog Update

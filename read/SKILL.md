@@ -1,9 +1,6 @@
 ---
 name: read
-description: >
-  Preview a distilled wiki page from inside Claude Code. Prints title,
-  summary, source count, and the local md path. Full body lives on disk —
-  open with the user's editor. Invoked as `/read <title_or_id>`.
+description: Preview a distilled wiki page from inside Claude Code. Prints title, summary, source count, and the local md path. Full body lives on disk — open with the user's editor. Invoked as `/read <title_or_id>`.
 argument-hint: "<title_or_id>"
 allowed-tools: ["mcp__plugin_origin_origin__get_page", "mcp__plugin_origin_origin__search_pages", "mcp__plugin_origin_origin__get_page_links", "Bash"]
 ---

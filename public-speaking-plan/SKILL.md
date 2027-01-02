@@ -1,8 +1,6 @@
 ---
 name: public-speaking-plan
-description: |
-  Design public speaking development plans.
-  TRIGGERS - Use when user needs help with public-speaking-plan related tasks.
+description: Design public speaking development plans. TRIGGERS - Use when user needs help with public-speaking-plan related tasks.
 category: Personal Development
 version: 1.0
 ---

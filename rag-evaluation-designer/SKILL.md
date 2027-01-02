@@ -1,12 +1,6 @@
 ---
 name: rag-evaluation-designer
-description: >-
-  Designs an evaluation for a RAG pipeline that scores retrieval and generation
-  separately against a labeled question set. Use when an SDET says "evaluate our RAG",
-  "is retrieval or the LLM the problem", "measure context precision and recall", or
-  describes a retrieval-augmented chatbot or search feature. Produces a draft eval
-  design and harness (hit rate, MRR, context precision/recall, faithfulness, answer
-  relevancy) using RAGAS or DeepEval, for the engineer to run and review.
+description: Designs an evaluation for a RAG pipeline that scores retrieval and generation separately against a labeled question set. Use when an SDET says "evaluate our RAG", "is retrieval or the LLM the problem", "measure context precision and recall", or describes a retrieval-augmented chatbot or search feature. Produces a draft eval design and harness (hit rate, MRR, context precision/recall, faithfulness, answer relevancy) using RAGAS or DeepEval, for the engineer to run and review.
 license: MIT
 metadata:
   author: TheTestingAcademy

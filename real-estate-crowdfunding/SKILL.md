@@ -1,8 +1,6 @@
 ---
 name: real-estate-crowdfunding
-description: |
-  Design real estate crowdfunding strategies.
-  TRIGGERS - Use when user needs help with real-estate-crowdfunding related tasks.
+description: Design real estate crowdfunding strategies. TRIGGERS - Use when user needs help with real-estate-crowdfunding related tasks.
 category: Real Estate
 version: 1.0
 ---

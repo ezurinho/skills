@@ -1,11 +1,6 @@
 ---
 name: refine-exposition
-description: >-
-  Revise explanatory or argumentative prose for natural reading while
-  preserving its meaning, voice, and useful repetition. Use for substantial
-  prose revisions, side-by-side rewrites, calibration from an author's
-  feedback, or section-by-section manuscript passes. Ordinary short replies,
-  proofreading alone, fiction, and poetry do not need this workflow.
+description: Revise explanatory or argumentative prose for natural reading while preserving its meaning, voice, and useful repetition. Use for substantial prose revisions, side-by-side rewrites, calibration from an author's feedback, or section-by-section manuscript passes. Ordinary short replies, proofreading alone, fiction, and poetry do not need this workflow.
 ---
 
 # Refine Exposition

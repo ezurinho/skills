@@ -1,5 +1,5 @@
 ---
-name: HEA-092-readmission-risk-predictor
+name: readmission-risk-predictor
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

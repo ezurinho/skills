@@ -1,5 +1,5 @@
 ---
-name: LEG-063-real-estate-purchase-agreement
+name: real-estate-purchase-agreement
 description: "Generated Agentic skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

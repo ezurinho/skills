@@ -1,8 +1,6 @@
 ---
 name: radiology-referral-coordination
-description: |
-  Refer patients referred for diagnostic imaging and referring clinicians onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a radiologist needs a referral & coordination for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
+description: Refer patients referred for diagnostic imaging and referring clinicians onward and coordinate with other professionals and services. TRIGGERS - Use when a radiologist needs a referral & coordination for patients referred for diagnostic imaging and referring clinicians in a hospital imaging department.
 category: Radiology
 license: MIT
 version: 1.0

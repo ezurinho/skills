@@ -1,5 +1,5 @@
 ---
-name: FIN-014-revenue-recognition-advisor
+name: revenue-recognition-advisor
 description: "Generated Conversational skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

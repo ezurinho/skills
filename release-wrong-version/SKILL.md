@@ -1,5 +1,5 @@
 ---
-name: release-rejects-truncated-identity
+name: release-wrong-version
 description: A test fixture that composes release with the packages it calls.
 ---
 

@@ -1,4 +1,5 @@
 ---
+name: quality-attributes
 description: Eliciting and structuring non-functional requirements — Quality Attribute Workshop and ATAM-lite, the six-part quality attribute scenario, ISO/IEC 25010 characteristics as a checklist, utility trees for prioritisation, tactics and trade-off analysis, sensitivity and risk points, and Markdown + Mermaid templates for scenarios, the utility tree, and the trade-off record. Use when quality requirements such as fast, secure or reliable have no numbers.
 ---
 

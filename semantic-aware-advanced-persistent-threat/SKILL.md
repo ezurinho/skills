@@ -1,11 +1,6 @@
 ---
 name: "semantic-aware-advanced-persistent-threat"
-description: >
-  Build anomaly detection pipelines for Advanced Persistent Threat (APT) detection
-  by encoding system logs into semantic embeddings with sentence-transformer LLMs
-  and training autoencoders on reconstruction error. Trigger phrases: "detect APT
-  in system logs", "semantic log anomaly detection", "autoencoder on log embeddings",
-  "LLM-based threat detection", "provenance log analysis", "system log anomaly pipeline".
+description: "Build anomaly detection pipelines for Advanced Persistent Threat (APT) detection by encoding system logs into semantic embeddings with sentence-transformer LLMs and training autoencoders on reconstruction error. Trigger phrases: \"detect APT in system logs\", \"semantic log anomaly detection\", \"autoencoder on log embeddings\", \"LLM-based threat detection\", \"provenance log analysis\", \"system log anomaly pipeline\"."
 ---
 
 # Semantic-Aware APT Detection via LLM-Encoded System Logs

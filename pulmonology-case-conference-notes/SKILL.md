@@ -1,8 +1,6 @@
 ---
 name: pulmonology-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a pulmonologist needs a case conference & meeting notes for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a pulmonologist needs a case conference & meeting notes for patients with lung and breathing conditions in a respiratory ward and lung function laboratory.
 category: Pulmonology
 license: MIT
 version: 1.0

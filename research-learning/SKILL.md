@@ -1,11 +1,6 @@
 ---
 name: research-learning
-description: >-
-  Consolidate research and experiment results into evidence-linked, conditional
-  lessons. Use to learn from successful or failed trials, reconcile contradictory
-  findings, update a research playbook, or check whether prior lessons transfer
-  before another research round. Not a generic coding retrospective or a request
-  to write personal agent memory.
+description: Consolidate research and experiment results into evidence-linked, conditional lessons. Use to learn from successful or failed trials, reconcile contradictory findings, update a research playbook, or check whether prior lessons transfer before another research round. Not a generic coding retrospective or a request to write personal agent memory.
 ---
 
 # Research learning

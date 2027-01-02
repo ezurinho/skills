@@ -1,7 +1,6 @@
 ---
 name: sensory-render-verify
-description: >-
-  【主动必执·交付前渲染与视听检查】交付网页 UI、3D/WebGL 画布、PDF、图片、macOS 界面或音视频成品前自动执行。含亮度标准差检查、pdf-press 逐页看图、3D 三级门禁与音视频指标核验。
+description: 【主动必执·交付前渲染与视听检查】交付网页 UI、3D/WebGL 画布、PDF、图片、macOS 界面或音视频成品前自动执行。含亮度标准差检查、pdf-press 逐页看图、3D 三级门禁与音视频指标核验。
 ---
 
 # Sensory Render Verify — 交付前渲染与视听检查（主动必执）

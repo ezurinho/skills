@@ -1,8 +1,6 @@
 ---
 name: renewal-strategy
-description: |
-  Design policy renewal strategies with market analysis.
-  TRIGGERS - Use when user needs help with renewal-strategy related tasks.
+description: Design policy renewal strategies with market analysis. TRIGGERS - Use when user needs help with renewal-strategy related tasks.
 category: Insurance
 version: 1.0
 ---

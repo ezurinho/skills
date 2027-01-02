@@ -1,15 +1,6 @@
 ---
 name: robotics-software-principles
-description: >
-  Foundational software design principles applied specifically to robotics module development.
-  Use this skill when designing robot software modules, structuring codebases, making architecture
-  decisions, reviewing robotics code, or building reusable robotics libraries. Trigger whenever the
-  user mentions SOLID principles for robots, modular robotics software, clean architecture for robots,
-  dependency injection in robotics, interface design for hardware, real-time design constraints, error
-  handling strategies for robots, configuration management, separation of concerns in perception-planning-
-  control, composability of robot behaviors, or any discussion of software craftsmanship in a robotics
-  context. Also trigger for code reviews of robotics code, refactoring robot software, or designing
-  APIs for robotics libraries.
+description: Foundational software design principles applied specifically to robotics module development. Use this skill when designing robot software modules, structuring codebases, making architecture decisions, reviewing robotics code, or building reusable robotics libraries. Trigger whenever the user mentions SOLID principles for robots, modular robotics software, clean architecture for robots, dependency injection in robotics, interface design for hardware, real-time design constraints, error handling strategies for robots, configuration management, separation of concerns in perception-planning- control, composability of robot behaviors, or any discussion of software craftsmanship in a robotics context. Also trigger for code reviews of robotics code, refactoring robot software, or designing APIs for robotics libraries.
 ---
 
 # Robotics Software Design Principles

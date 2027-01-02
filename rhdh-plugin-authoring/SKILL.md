@@ -1,16 +1,6 @@
 ---
 name: rhdh-plugin-authoring
-description: >-
-  Writes Backstage plugin source for Red Hat Developer Hub in rhdh-plugins or
-  community-plugins: scaffold a backend dynamic plugin with createBackendPlugin
-  or createBackendModule from @backstage/backend-plugin-api, scaffold a
-  frontend dynamic plugin, and implement features against Backstage UI
-  (@backstage/ui), MUI, Scalprum bundles, fetchApi, i18n, and the Backstage
-  test utilities. Use for "scaffold a backend dynamic plugin", "create a
-  frontend dynamic plugin", "implement this plugin feature", entity cards,
-  scaffolder actions, catalog processors, backend extension points,
-  renderInTestApp and TestApiProvider tests, dev app setup, and the local
-  build gates yarn tsc:full and yarn build:api-reports:only.
+description: "Writes Backstage plugin source for Red Hat Developer Hub in rhdh-plugins or community-plugins: scaffold a backend dynamic plugin with createBackendPlugin or createBackendModule from @backstage/backend-plugin-api, scaffold a frontend dynamic plugin, and implement features against Backstage UI (@backstage/ui), MUI, Scalprum bundles, fetchApi, i18n, and the Backstage test utilities. Use for \"scaffold a backend dynamic plugin\", \"create a frontend dynamic plugin\", \"implement this plugin feature\", entity cards, scaffolder actions, catalog processors, backend extension points, renderInTestApp and TestApiProvider tests, dev app setup, and the local build gates yarn tsc:full and yarn build:api-reports:only."
 compatibility: "Node.js 22+, Yarn, and Python 3 for the bundled scaffold and context-detection scripts."
 ---
 

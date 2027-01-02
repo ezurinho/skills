@@ -1,10 +1,6 @@
 ---
 name: re-news-briefing
-description: >-
-  Personalized daily real estate news briefing. Fetches IBJ and Google News
-  RSS feeds, de-duplicates headlines, categorizes stories, and formats a
-  scannable morning briefing tailored to the agent's market areas. Optional:
-  generate a social media post from the top story.
+description: "Personalized daily real estate news briefing. Fetches IBJ and Google News RSS feeds, de-duplicates headlines, categorizes stories, and formats a scannable morning briefing tailored to the agent's market areas. Optional: generate a social media post from the top story."
 argument-hint: "[optional: focus area or 'full briefing']"
 ---
 

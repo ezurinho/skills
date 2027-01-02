@@ -1,5 +1,5 @@
 ---
-name: SEC-035-service-account-auditor
+name: service-account-auditor
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

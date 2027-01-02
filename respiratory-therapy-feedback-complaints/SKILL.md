@@ -1,8 +1,6 @@
 ---
 name: respiratory-therapy-feedback-complaints
-description: |
-  Collect feedback from patients with acute and chronic breathing disorders and handle complaints fairly and visibly.
-  TRIGGERS - Use when a respiratory therapist needs a feedback & complaints handling for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
+description: Collect feedback from patients with acute and chronic breathing disorders and handle complaints fairly and visibly. TRIGGERS - Use when a respiratory therapist needs a feedback & complaints handling for patients with acute and chronic breathing disorders in hospital wards, intensive care and clinics.
 category: Respiratory Therapy
 license: MIT
 version: 1.0

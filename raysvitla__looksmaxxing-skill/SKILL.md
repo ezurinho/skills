@@ -1,5 +1,5 @@
 ---
-name: looksmaxxing-skill
+name: raysvitla__looksmaxxing-skill
 description: Use when someone wants practical, evidence-aware guidance on hair, grooming, glasses, skincare, style, or facial presentation. Turn observations into reversible next steps without diagnosing, shaming, or selling certainty.
 version: 2.0.0
 author: Ray Svitla

@@ -1,5 +1,5 @@
 ---
-name: LEG-037-representation-warranty-analyzer
+name: representation-warranty-analyzer
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

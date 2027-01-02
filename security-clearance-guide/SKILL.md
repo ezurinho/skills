@@ -1,8 +1,6 @@
 ---
 name: security-clearance-guide
-description: |
-  Guide security clearance processes.
-  TRIGGERS - Use when user needs help with security-clearance-guide related tasks.
+description: Guide security clearance processes. TRIGGERS - Use when user needs help with security-clearance-guide related tasks.
 category: Government
 version: 1.0
 ---

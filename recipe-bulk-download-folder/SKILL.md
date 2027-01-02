@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-bulk-download-folder
+name: recipe-bulk-download-folder
 description: "List and download all files from a Google Drive folder."
 metadata:
   version: 0.22.5

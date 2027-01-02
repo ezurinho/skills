@@ -1,8 +1,6 @@
 ---
 name: season-planning-sports
-description: |
-  Plan athletic seasons with periodization.
-  TRIGGERS - Use when user needs help with season-planning-sports related tasks.
+description: Plan athletic seasons with periodization. TRIGGERS - Use when user needs help with season-planning-sports related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

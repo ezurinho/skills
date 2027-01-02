@@ -1,8 +1,6 @@
 ---
 name: research-ethics-application
-description: |
-  Write ethics applications.
-  TRIGGERS - Use when user needs help with research-ethics-application related tasks.
+description: Write ethics applications. TRIGGERS - Use when user needs help with research-ethics-application related tasks.
 category: Science & Research
 version: 1.0
 ---

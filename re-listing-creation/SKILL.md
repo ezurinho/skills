@@ -1,11 +1,6 @@
 ---
 name: re-listing-creation
-description: >-
-  Generates all MLS listing content for Central Indiana properties: BLC remarks
-  (500-character limit), extended marketing description (1,000–1,500 words),
-  Instagram and Facebook social captions, and a fair housing compliance check.
-  Content is written in the agent's brand voice using their brand-kit config and
-  follows all MIBOR BLC rules and HUD Fair Housing guidelines.
+description: "Generates all MLS listing content for Central Indiana properties: BLC remarks (500-character limit), extended marketing description (1,000–1,500 words), Instagram and Facebook social captions, and a fair housing compliance check. Content is written in the agent's brand voice using their brand-kit config and follows all MIBOR BLC rules and HUD Fair Housing guidelines."
 argument-hint: "[agent slug] + property details (beds, baths, sqft, year, features, price range)"
 ---
 

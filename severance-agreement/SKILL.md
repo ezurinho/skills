@@ -1,8 +1,6 @@
 ---
 name: severance-agreement
-description: |
-  Draft severance agreement outlines with terms.
-  TRIGGERS - Use when user needs help with severance-agreement related tasks.
+description: Draft severance agreement outlines with terms. TRIGGERS - Use when user needs help with severance-agreement related tasks.
 category: HR & People
 version: 1.0
 ---

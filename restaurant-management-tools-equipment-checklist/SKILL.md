@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a restaurant manager relies on.
-  TRIGGERS - Use when a restaurant manager needs a tools & equipment checklist for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Select, check and maintain the tools and equipment a restaurant manager relies on. TRIGGERS - Use when a restaurant manager needs a tools & equipment checklist for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: radiography-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients attending for medical imaging in an imaging department.
-  TRIGGERS - Use when a diagnostic radiographer needs a risk assessment for patients attending for medical imaging in an imaging department.
+description: Identify, score and control the risks in work for patients attending for medical imaging in an imaging department. TRIGGERS - Use when a diagnostic radiographer needs a risk assessment for patients attending for medical imaging in an imaging department.
 category: Radiography
 license: MIT
 version: 1.0

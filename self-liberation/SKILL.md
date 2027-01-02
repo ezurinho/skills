@@ -1,10 +1,6 @@
 ---
 name: self-liberation
-description: |
-  当用户被别人的期望压垮、容易愤怒、或感觉被工作/责任困住、问「怎么说不/怎么不生气/怎么更自由」时调用。
-  核心理念: 期望不是你的合同(约定才是); 愤怒是自我惩罚; 就业自由来自低生活成本; 自由=免于被迫反应的自由。
-  不适用于: 违约/欠债等真正的约定责任。
-  Triggers: 期望/愤怒/自由/取悦别人/说不/就业自由/freedom/anger/expectations
+description: "当用户被别人的期望压垮、容易愤怒、或感觉被工作/责任困住、问「怎么说不/怎么不生气/怎么更自由」时调用。 核心理念: 期望不是你的合同(约定才是); 愤怒是自我惩罚; 就业自由来自低生活成本; 自由=免于被迫反应的自由。 不适用于: 违约/欠债等真正的约定责任。 Triggers: 期望/愤怒/自由/取悦别人/说不/就业自由/freedom/anger/expectations"
 source_book: 《纳瓦尔宝典：财富与幸福指南》 纳瓦尔·拉维坎特
 source_chapter: 第二章·幸福 / 第二节 自救 / 选择解放自己
 tags: [freedom, boundaries, emotion, independence]

@@ -1,8 +1,6 @@
 ---
 name: rejection-letter
-description: |
-  Write respectful rejection letters for candidates.
-  TRIGGERS - Use when user needs help with rejection-letter related tasks.
+description: Write respectful rejection letters for candidates. TRIGGERS - Use when user needs help with rejection-letter related tasks.
 category: HR & People
 version: 1.0
 ---

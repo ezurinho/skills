@@ -1,12 +1,6 @@
 ---
 name: proposal-assembler
-description: >
-  Assembles all reviewed, validated sections into a single proposal-final.md. Inserts
-  front matter, enforces section order, attaches appendices, performs a final compliance
-  pre-flight, and surfaces any unresolved issues. Trigger when the user says "assemble
-  the proposal," "build the final document," "put it together," or after the compliance
-  validator has produced compliance-report.md. Will refuse to assemble if critical
-  compliance failures exist.
+description: Assembles all reviewed, validated sections into a single proposal-final.md. Inserts front matter, enforces section order, attaches appendices, performs a final compliance pre-flight, and surfaces any unresolved issues. Trigger when the user says "assemble the proposal," "build the final document," "put it together," or after the compliance validator has produced compliance-report.md. Will refuse to assemble if critical compliance failures exist.
 ---
 
 ## Inputs

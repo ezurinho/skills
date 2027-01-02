@@ -1,8 +1,6 @@
 ---
 name: public-policy-analysis
-description: |
-  Analyze public policies with impact assessment.
-  TRIGGERS - Use when user needs help with public-policy-analysis related tasks.
+description: Analyze public policies with impact assessment. TRIGGERS - Use when user needs help with public-policy-analysis related tasks.
 category: Government
 version: 1.0
 ---

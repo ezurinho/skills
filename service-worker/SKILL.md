@@ -1,8 +1,6 @@
 ---
 name: service-worker
-description: |
-  Build service workers for offline and caching.
-  TRIGGERS - Use when user needs help with service-worker related tasks.
+description: Build service workers for offline and caching. TRIGGERS - Use when user needs help with service-worker related tasks.
 category: Development
 version: 1.0
 ---

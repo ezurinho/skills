@@ -1,5 +1,5 @@
 ---
-name: gworkspace-recipe-share-event-materials
+name: recipe-share-event-materials
 description: "Share Google Drive files with all attendees of a Google Calendar event."
 metadata:
   version: 0.22.5

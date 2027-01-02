@@ -1,18 +1,6 @@
 ---
 name: rladies-blog-post
-description: >-
-  Write, structure, and ship a blog post on the RLadies+ website (rladies.org,
-  the rladies/rladies.github.io Hugo site). Use this when someone wants to draft,
-  propose, format, or submit an RLadies+ blog post or news item — scaffolding the
-  page bundle, filling the YAML frontmatter (author/editor directory_id,
-  contributions, date, image alt), authoring in Markdown / R Markdown / Quarto,
-  using the site's shortcodes and render hooks (callout, button, rlogo, figures,
-  mermaid), passing the blog-lint / Lighthouse / i18n CI checks, and getting it
-  scheduled via the pending label and merge-pending workflow. Builds on
-  rladies-voice for voice and the drafting pass, and rladies-brand for
-  naming/inclusive-language/visual identity. For translating an existing
-  post use rladies-translate-page. Source: guide.rladies.org website/blog
-  and admin_guide.
+description: "Write, structure, and ship a blog post on the RLadies+ website (rladies.org, the rladies/rladies.github.io Hugo site). Use this when someone wants to draft, propose, format, or submit an RLadies+ blog post or news item — scaffolding the page bundle, filling the YAML frontmatter (author/editor directory_id, contributions, date, image alt), authoring in Markdown / R Markdown / Quarto, using the site's shortcodes and render hooks (callout, button, rlogo, figures, mermaid), passing the blog-lint / Lighthouse / i18n CI checks, and getting it scheduled via the pending label and merge-pending workflow. Builds on rladies-voice for voice and the drafting pass, and rladies-brand for naming/inclusive-language/visual identity. For translating an existing post use rladies-translate-page. Source: guide.rladies.org website/blog and admin_guide."
 ---
 
 # Writing an RLadies+ Blog Post

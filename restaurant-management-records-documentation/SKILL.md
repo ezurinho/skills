@@ -1,8 +1,6 @@
 ---
 name: restaurant-management-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with diners, kitchen and front-of-house teams.
-  TRIGGERS - Use when a restaurant manager needs a records & documentation for diners, kitchen and front-of-house teams in restaurants and cafes.
+description: Create and maintain accurate, auditable records for work with diners, kitchen and front-of-house teams. TRIGGERS - Use when a restaurant manager needs a records & documentation for diners, kitchen and front-of-house teams in restaurants and cafes.
 category: Restaurant Management
 license: MIT
 version: 1.0

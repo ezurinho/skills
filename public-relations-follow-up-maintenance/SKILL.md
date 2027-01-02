@@ -1,8 +1,6 @@
 ---
 name: public-relations-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for clients, journalists and stakeholders are checked and sustained.
-  TRIGGERS - Use when a public relations consultant needs a follow-up & maintenance schedule for clients, journalists and stakeholders in PR agencies and client organisations.
+description: Plan follow-up and maintenance so gains for clients, journalists and stakeholders are checked and sustained. TRIGGERS - Use when a public relations consultant needs a follow-up & maintenance schedule for clients, journalists and stakeholders in PR agencies and client organisations.
 category: Public Relations
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: saas-integration-strategy
-description: |
-  Design SaaS integration strategies.
-  TRIGGERS - Use when user needs help with saas-integration-strategy related tasks.
+description: Design SaaS integration strategies. TRIGGERS - Use when user needs help with saas-integration-strategy related tasks.
 category: SaaS
 version: 1.0
 ---

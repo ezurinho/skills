@@ -1,5 +1,5 @@
 ---
-name: ugc-expert-ad-prompting
+name: sagarvagoni57-ship-it__ugc-expert-ad-prompting
 description: Create reference-led, realistic 20-second ecommerce UGC ad prompts for Seedance 2.5 from a product link, product images, or product details. Use for creator-style demos, unboxings, try-ons, tutorials, reviews, POV concepts, and product-led social ads; do not use for cinematic commercials, static ads, or motion-only briefs.
 ---
 

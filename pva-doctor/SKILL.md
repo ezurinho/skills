@@ -1,12 +1,6 @@
 ---
 name: pva-doctor
-description: >-
-  Check whether a host is ready for requested NVIDIA PVA work. Use before Spec,
-  OpGen, Build-Test, or Debug. Verify references to the installed SDK
-  documentation, inspect only the requested capabilities, and prove that either
-  NVVPU or ASIP/Chess can compile target VPU code when L4T compilation is
-  required. Report READY, READY_WITH_LIMITATIONS, or NOT_READY. Do not install
-  or configure software.
+description: Check whether a host is ready for requested NVIDIA PVA work. Use before Spec, OpGen, Build-Test, or Debug. Verify references to the installed SDK documentation, inspect only the requested capabilities, and prove that either NVVPU or ASIP/Chess can compile target VPU code when L4T compilation is required. Report READY, READY_WITH_LIMITATIONS, or NOT_READY. Do not install or configure software.
 metadata:
   author: "Venkat Balan <venkatramanb@nvidia.com>"
 ---
