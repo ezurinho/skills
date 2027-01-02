@@ -1,8 +1,6 @@
 ---
 name: carpentry-formal-report-writing
-description: |
-  Write formal reports as a carpenter that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a carpenter needs a formal report writing for homeowners, builders and commercial clients in workshops and construction sites.
+description: Write formal reports as a carpenter that stand up to scrutiny from any reader. TRIGGERS - Use when a carpenter needs a formal report writing for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: biodiversity-strategy
-description: |
-  Design biodiversity strategies.
-  TRIGGERS - Use when user needs help with biodiversity-strategy related tasks.
+description: Design biodiversity strategies. TRIGGERS - Use when user needs help with biodiversity-strategy related tasks.
 category: Sustainability
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
-name: cadec-query
-description: >
-  Query the CADEC (CSIRO Adverse Drug Event Corpus). Use whenever the user asks
-  about adverse drug event mentions in consumer health text, entity annotations
-  from patient forum posts, MedDRA/SNOMED-CT normalised ADR spans, or wants to
-  look up drugs, symptoms, or coded entities in the CADEC corpus.
+name: cadec
+description: Query the CADEC (CSIRO Adverse Drug Event Corpus). Use whenever the user asks about adverse drug event mentions in consumer health text, entity annotations from patient forum posts, MedDRA/SNOMED-CT normalised ADR spans, or wants to look up drugs, symptoms, or coded entities in the CADEC corpus.
 ---
 
 # CADEC Query Skill

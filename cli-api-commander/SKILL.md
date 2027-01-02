@@ -1,10 +1,6 @@
 ---
 name: cli-api-commander
-description: >-
-  Automates Tosca Commander via TCShell.exe, .tcs batch scripts, TCAPI (.NET), or
-  Remote Control. Use for /cli-api-commander, JumpToNode, checkout/checkinall,
-  workspace locked, batch mode, .tws workspaces, execution lists, or GUI RC.
-  Detects runtimes first. Does NOT cover Data Integrity or in-process Commander automation.
+description: Automates Tosca Commander via TCShell.exe, .tcs batch scripts, TCAPI (.NET), or Remote Control. Use for /cli-api-commander, JumpToNode, checkout/checkinall, workspace locked, batch mode, .tws workspaces, execution lists, or GUI RC. Detects runtimes first. Does NOT cover Data Integrity or in-process Commander automation.
 version: "1.1.0"
 primary-axis: product
 status: distributed

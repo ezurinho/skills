@@ -4,7 +4,7 @@
 # ═══════════════════════════════════════════════════════════════════════════════
 
 # Basic Information
-name: Chat with PDF
+name: chat-with-pdf
 description: "Answer questions about PDF content, summarize, and extract information"
 version: "1.0"
 author: claude-office-skills

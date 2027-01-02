@@ -1,9 +1,7 @@
 ---
 name: citedy-video-shorts
 title: "AI Video Shorts"
-description: >
-  Generate branded AI avatar lip-sync video shorts for TikTok, Reels, and YouTube Shorts.
-  Create 15-second talking-head videos with custom avatars, auto-generated scripts, and burned-in subtitles for $1.85.
+description: Generate branded AI avatar lip-sync video shorts for TikTok, Reels, and YouTube Shorts. Create 15-second talking-head videos with custom avatars, auto-generated scripts, and burned-in subtitles for $1.85.
 version: "1.0.0"
 author: Citedy
 tags:

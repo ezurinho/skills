@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with process plants and manufacturing clients.
-  TRIGGERS - Use when a chemical engineer needs a records & documentation for process plants and manufacturing clients in chemical plants and design offices.
+description: Create and maintain accurate, auditable records for work with process plants and manufacturing clients. TRIGGERS - Use when a chemical engineer needs a records & documentation for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

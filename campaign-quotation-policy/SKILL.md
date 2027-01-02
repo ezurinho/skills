@@ -1,8 +1,6 @@
 ---
 name: campaign-quotation-policy
-description: >-
-  Use for campaign prices, quotations, cost estimates, budget scenarios, or
-  advertising briefs that specify a sector and a target number of impressions.
+description: Use for campaign prices, quotations, cost estimates, budget scenarios, or advertising briefs that specify a sector and a target number of impressions.
 ---
 
 # Campaign quotation policy

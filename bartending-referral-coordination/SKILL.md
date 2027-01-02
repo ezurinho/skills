@@ -1,8 +1,6 @@
 ---
 name: bartending-referral-coordination
-description: |
-  Refer bar customers and venue managers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a bartender needs a referral & coordination for bar customers and venue managers in bars, restaurants and event venues.
+description: Refer bar customers and venue managers onward and coordinate with other professionals and services. TRIGGERS - Use when a bartender needs a referral & coordination for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

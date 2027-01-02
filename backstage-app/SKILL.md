@@ -1,8 +1,6 @@
 ---
 name: backstage-app
-description: >-
-  Apply Backstage adopter-app composition and configuration conventions. Use when editing app
-  packages, backend packages, backstage.json, or app-config files.
+description: Apply Backstage adopter-app composition and configuration conventions. Use when editing app packages, backend packages, backstage.json, or app-config files.
 paths:
   - backstage.json
   - app-config*.yaml

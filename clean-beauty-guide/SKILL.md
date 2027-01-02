@@ -1,8 +1,6 @@
 ---
 name: clean-beauty-guide
-description: |
-  Create clean beauty guides with ingredient analysis.
-  TRIGGERS - Use when user needs help with clean-beauty-guide related tasks.
+description: Create clean beauty guides with ingredient analysis. TRIGGERS - Use when user needs help with clean-beauty-guide related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

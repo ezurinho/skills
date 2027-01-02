@@ -1,8 +1,6 @@
 ---
 name: clinical-research-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a clinical research practitioner.
-  TRIGGERS - Use when a clinical research practitioner needs a ethics & professional standards for trial participants, sponsors and investigators in hospitals and research sites.
+description: Apply the ethical codes and professional standards that govern a clinical research practitioner. TRIGGERS - Use when a clinical research practitioner needs a ethics & professional standards for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

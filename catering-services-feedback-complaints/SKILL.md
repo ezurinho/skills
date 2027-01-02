@@ -1,8 +1,6 @@
 ---
 name: catering-services-feedback-complaints
-description: |
-  Collect feedback from event clients and their guests and handle complaints fairly and visibly.
-  TRIGGERS - Use when a caterer needs a feedback & complaints handling for event clients and their guests in venues, events and production kitchens.
+description: Collect feedback from event clients and their guests and handle complaints fairly and visibly. TRIGGERS - Use when a caterer needs a feedback & complaints handling for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

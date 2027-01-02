@@ -1,8 +1,6 @@
 ---
 name: bartending-progress-review
-description: |
-  Review progress for bar customers and venue managers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a bartender needs a progress review & adjustment for bar customers and venue managers in bars, restaurants and event venues.
+description: Review progress for bar customers and venue managers against their plan and adjust it with evidence. TRIGGERS - Use when a bartender needs a progress review & adjustment for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

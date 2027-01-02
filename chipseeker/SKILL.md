@@ -1,5 +1,5 @@
 ---
-name: bioconductor-chipseeker
+name: chipseeker
 description: ChIPseeker is a Bioconductor package for annotating ChIP-seq data analysis. Peak Annotation is performed by the annotatePeak function. The position and strand information of nearest genes are reported, in addition to the distance from the p
 when_to_use: "Use when: Annotate ChIP-seq/ATAC-seq peaks to promoters, exons, introns, intergenic regions; Profile read coverage around TSS (transcription start sites); Compare peak sets across experiments; Functional enrichment of annotated peaks"
 user-invocable: false

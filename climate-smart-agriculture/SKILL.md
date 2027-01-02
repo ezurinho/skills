@@ -1,8 +1,6 @@
 ---
 name: climate-smart-agriculture
-description: |
-  Design climate-smart agriculture.
-  TRIGGERS - Use when user needs help with climate-smart-agriculture related tasks.
+description: Design climate-smart agriculture. TRIGGERS - Use when user needs help with climate-smart-agriculture related tasks.
 category: Agriculture
 version: 1.0
 ---

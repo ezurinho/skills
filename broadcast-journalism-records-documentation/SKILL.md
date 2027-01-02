@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with audiences, contributors and news editors.
-  TRIGGERS - Use when a broadcast journalist needs a records & documentation for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Create and maintain accurate, auditable records for work with audiences, contributors and news editors. TRIGGERS - Use when a broadcast journalist needs a records & documentation for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a civil engineer.
-  TRIGGERS - Use when a civil engineer needs a ethics & professional standards for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Apply the ethical codes and professional standards that govern a civil engineer. TRIGGERS - Use when a civil engineer needs a ethics & professional standards for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

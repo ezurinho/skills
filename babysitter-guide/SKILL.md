@@ -1,8 +1,6 @@
 ---
 name: babysitter-guide
-description: |
-  Create babysitter guides with emergency procedures.
-  TRIGGERS - Use when user needs help with babysitter-guide related tasks.
+description: Create babysitter guides with emergency procedures. TRIGGERS - Use when user needs help with babysitter-guide related tasks.
 category: Childcare
 version: 1.0
 ---

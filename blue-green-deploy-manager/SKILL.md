@@ -1,5 +1,5 @@
 ---
-name: DEV-018-blue-green-deploy-manager
+name: blue-green-deploy-manager
 description: "Generated Agentic skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

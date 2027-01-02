@@ -1,9 +1,6 @@
 ---
 name: ci-log-triage
-description: >-
-  Names the first failing step in a pasted CI log and separates the error line
-  from noise around it. Use when the user asks why a GitHub Actions, Vercel, or
-  other build log failed.
+description: Names the first failing step in a pasted CI log and separates the error line from noise around it. Use when the user asks why a GitHub Actions, Vercel, or other build log failed.
 license: Apache-2.0
 metadata:
   category: devops-cloud

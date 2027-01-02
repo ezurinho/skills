@@ -1,8 +1,6 @@
 ---
 name: coaching-curriculum
-description: |
-  Design coaching curricula with session plans.
-  TRIGGERS - Use when user needs help with coaching-curriculum related tasks.
+description: Design coaching curricula with session plans. TRIGGERS - Use when user needs help with coaching-curriculum related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: clickup-prod-checklist
-description: >-
-  Issue an evidence-backed go or no-go decision for a ClickUp integration across auth, versions, plans, data, limits, webhooks, recovery, and ownership. Use when reviewing a production launch or major change. Trigger with "ClickUp production checklist", "ClickUp go-live", or "review ClickUp release".
+description: Issue an evidence-backed go or no-go decision for a ClickUp integration across auth, versions, plans, data, limits, webhooks, recovery, and ownership. Use when reviewing a production launch or major change. Trigger with "ClickUp production checklist", "ClickUp go-live", or "review ClickUp release".
 argument-hint: "[release-ref] [environment]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.8.0

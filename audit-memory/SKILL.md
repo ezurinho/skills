@@ -1,7 +1,6 @@
 ---
 name: audit-memory
-description: |
-  Prune Claude's saved memories: cut files that don't earn their place, consolidate, archive stale claims.
+description: "Prune Claude's saved memories: cut files that don't earn their place, consolidate, archive stale claims."
 disable-model-invocation: true
 allowed-tools: Bash Read Grep Glob Edit Write AskUserQuestion Agent
 metadata:

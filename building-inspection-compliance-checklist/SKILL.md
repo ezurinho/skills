@@ -1,8 +1,6 @@
 ---
 name: building-inspection-compliance-checklist
-description: |
-  Check work in properties and construction sites against the laws, standards and codes that govern a building inspector and surveyor.
-  TRIGGERS - Use when a building inspector and surveyor needs a compliance & standards checklist for homeowners, buyers and local authorities in properties and construction sites.
+description: Check work in properties and construction sites against the laws, standards and codes that govern a building inspector and surveyor. TRIGGERS - Use when a building inspector and surveyor needs a compliance & standards checklist for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

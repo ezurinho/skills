@@ -1,8 +1,6 @@
 ---
 name: behavioral-health-program
-description: |
-  Design behavioral health programs with integration.
-  TRIGGERS - Use when user needs help with behavioral-health-program related tasks.
+description: Design behavioral health programs with integration. TRIGGERS - Use when user needs help with behavioral-health-program related tasks.
 category: Healthcare
 version: 1.0
 ---

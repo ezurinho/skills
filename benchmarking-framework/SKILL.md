@@ -1,8 +1,6 @@
 ---
 name: benchmarking-framework
-description: |
-  Design benchmarking frameworks for comparison.
-  TRIGGERS - Use when user needs help with benchmarking-framework related tasks.
+description: Design benchmarking frameworks for comparison. TRIGGERS - Use when user needs help with benchmarking-framework related tasks.
 category: Data & Analytics
 version: 1.0
 ---

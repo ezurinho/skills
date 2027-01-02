@@ -1,14 +1,6 @@
 ---
 name: cinematic-deck
-description: >-
-  Build a talk as a film the speaker steps through: one offline HTML file in
-  which every slide is a live 3D scene and every step is a beat with its own
-  line. Use when asked for a cinematic deck, a 3D presentation in the browser,
-  or an animated keynote. Brings a ready engine (three.js, bundled with
-  esbuild), a kit for scenes, presenter controls, and a check script that
-  measures text size, contrast, light, backward play and failing scenes. The
-  "Cinematic Deck" contract says what a deck has to be; this skill is the
-  how-to and the code.
+description: "Build a talk as a film the speaker steps through: one offline HTML file in which every slide is a live 3D scene and every step is a beat with its own line. Use when asked for a cinematic deck, a 3D presentation in the browser, or an animated keynote. Brings a ready engine (three.js, bundled with esbuild), a kit for scenes, presenter controls, and a check script that measures text size, contrast, light, backward play and failing scenes. The \"Cinematic Deck\" contract says what a deck has to be; this skill is the how-to and the code."
 metadata:
   author: LLM-Coding
   version: "0.1"

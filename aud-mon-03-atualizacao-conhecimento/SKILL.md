@@ -1,4 +1,5 @@
 ---
+name: aud-mon-03-atualizacao-conhecimento
 type: Skill
 nome: aud-mon-03-atualizacao-conhecimento
 rotulo: Atualização da base de conhecimento institucional

@@ -1,5 +1,5 @@
 ---
-name: webarchive-to-markdown
+name: aubreypwd__SKILL-webarchive-to-markdown
 description: Read, inspect, decode, identify, and optionally convert macOS .webarchive files. Use when a user asks to inspect a .webarchive, extract or understand its contents, recover the real page title or URL from a saved archive, compare archive contents with local files, or convert a .webarchive to Markdown or text.
 ---
 

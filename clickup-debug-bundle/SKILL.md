@@ -1,7 +1,6 @@
 ---
 name: clickup-debug-bundle
-description: >-
-  Collect a minimal redacted ClickUp connectivity and contract bundle without task bodies, tokens, or webhook secrets. Use when escalating a ClickUp API incident. Trigger with "ClickUp debug bundle", "ClickUp diagnostics", or "collect ClickUp evidence".
+description: Collect a minimal redacted ClickUp connectivity and contract bundle without task bodies, tokens, or webhook secrets. Use when escalating a ClickUp API incident. Trigger with "ClickUp debug bundle", "ClickUp diagnostics", or "collect ClickUp evidence".
 argument-hint: "[incident-id] [output-directory]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.8.0

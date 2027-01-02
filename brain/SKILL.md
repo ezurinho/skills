@@ -1,10 +1,6 @@
 ---
 name: brain
-description: |
-  Search and analyze governed notes, decisions, runbooks, and conventions, returning
-  a qmd:// citation for every supported claim. Use when checking what the brain has
-  captured about architecture, infrastructure, decisions, or operating practices.
-  Trigger with "/brain", "ask the brain", or "check my knowledge base".
+description: Search and analyze governed notes, decisions, runbooks, and conventions, returning a qmd:// citation for every supported claim. Use when checking what the brain has captured about architecture, infrastructure, decisions, or operating practices. Trigger with "/brain", "ask the brain", or "check my knowledge base".
 allowed-tools: "mcp__governed-brain__brain_search"
 version: 1.2.2
 author: Jeremy Longshore <jeremy@intentsolutions.io>

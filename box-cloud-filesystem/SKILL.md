@@ -1,11 +1,6 @@
 ---
 name: box-cloud-filesystem
-description: |
-  Manage Box files with the official Box CLI using reviewed, receipt-backed
-  reads, uploads, version updates, and sharing. Use when a user asks to search,
-  download, upload, update, organize, share, or synchronize Box content,
-  and trigger with "upload to Box", "search Box", "share this Box file", or
-  "review my Box sync queue."
+description: Manage Box files with the official Box CLI using reviewed, receipt-backed reads, uploads, version updates, and sharing. Use when a user asks to search, download, upload, update, organize, share, or synchronize Box content, and trigger with "upload to Box", "search Box", "share this Box file", or "review my Box sync queue."
 allowed-tools: "Read,Write,Edit,Glob,Grep,Bash(box:*)"
 argument-hint: "[search|download|upload|update|share|sync] [target]"
 version: "2.0.0"

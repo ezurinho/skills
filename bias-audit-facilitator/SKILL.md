@@ -1,5 +1,5 @@
 ---
-name: HR-064-bias-audit-facilitator
+name: bias-audit-facilitator
 description: "Generated Conversational skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

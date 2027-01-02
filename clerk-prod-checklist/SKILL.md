@@ -1,16 +1,11 @@
 ---
 name: clerk-prod-checklist
-description: 'Production readiness checklist for Clerk deployment.
+description: "'Production readiness checklist for Clerk deployment. Use when preparing to deploy, reviewing production configuration, or auditing Clerk implementation before launch. Trigger with phrases like \"clerk production\", \"clerk deploy checklist\", \"clerk go-live\", \"clerk launch ready\". '"
 
-  Use when preparing to deploy, reviewing production configuration,
 
-  or auditing Clerk implementation before launch.
 
-  Trigger with phrases like "clerk production", "clerk deploy checklist",
 
-  "clerk go-live", "clerk launch ready".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(npm:*)
 version: 1.15.0
 license: MIT

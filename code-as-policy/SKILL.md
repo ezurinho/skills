@@ -1,16 +1,6 @@
 ---
 name: code-as-policy
-description: >
-  Entry point for writing robot behaviour as an executable program (a code policy): a program of
-  named steps that perceives with cameras, moves with motion primitives, checks its own results
-  and is repaired from recorded evidence. Use this skill whenever an agent is asked to make a
-  robot, arm or simulated rig do a task by writing code: "make the robot pick up the block",
-  "write a policy for stacking", "code as policy", "program the arm from the camera", "run it in
-  ARMATURE", `rah live`, or any pick-and-place, sorting, stacking or manipulation task solved
-  with a program rather than a trained model. It routes each stage to its skill:
-  policy-perception, policy-motion, step-structured-programs, policy-monitoring, failure-repair,
-  trial-evaluation, task-contracts, and for real hardware physical-safety-protocol and
-  rig-onboarding.
+description: "Entry point for writing robot behaviour as an executable program (a code policy): a program of named steps that perceives with cameras, moves with motion primitives, checks its own results and is repaired from recorded evidence. Use this skill whenever an agent is asked to make a robot, arm or simulated rig do a task by writing code: \"make the robot pick up the block\", \"write a policy for stacking\", \"code as policy\", \"program the arm from the camera\", \"run it in ARMATURE\", `rah live`, or any pick-and-place, sorting, stacking or manipulation task solved with a program rather than a trained model. It routes each stage to its skill: policy-perception, policy-motion, step-structured-programs, policy-monitoring, failure-repair, trial-evaluation, task-contracts, and for real hardware physical-safety-protocol and rig-onboarding."
 ---
 
 # Code as Policy

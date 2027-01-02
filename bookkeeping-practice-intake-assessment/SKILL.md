@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-intake-assessment
-description: |
-  Run a structured intake and initial assessment for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
-  TRIGGERS - Use when a bookkeeper needs a intake & initial assessment for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Run a structured intake and initial assessment for small businesses, sole traders and accountants in a bookkeeping practice and client premises. TRIGGERS - Use when a bookkeeper needs a intake & initial assessment for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

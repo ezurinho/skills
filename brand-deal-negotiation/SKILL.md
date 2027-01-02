@@ -1,8 +1,6 @@
 ---
 name: brand-deal-negotiation
-description: |
-  Negotiate brand deals.
-  TRIGGERS - Use when user needs help with brand-deal-negotiation related tasks.
+description: Negotiate brand deals. TRIGGERS - Use when user needs help with brand-deal-negotiation related tasks.
 category: Creator Economy
 version: 1.0
 ---

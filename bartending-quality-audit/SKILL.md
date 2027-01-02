@@ -1,8 +1,6 @@
 ---
 name: bartending-quality-audit
-description: |
-  Audit the quality of bartender work in bars, restaurants and event venues and drive measurable improvement.
-  TRIGGERS - Use when a bartender needs a quality audit for bar customers and venue managers in bars, restaurants and event venues.
+description: Audit the quality of bartender work in bars, restaurants and event venues and drive measurable improvement. TRIGGERS - Use when a bartender needs a quality audit for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

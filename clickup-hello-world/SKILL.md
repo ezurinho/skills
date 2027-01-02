@@ -1,7 +1,6 @@
 ---
 name: clickup-hello-world
-description: >-
-  Prove the smallest safe ClickUp API connection by reading the authorized user and Workspaces without creating work. Use when validating a new ClickUp credential. Trigger with "ClickUp hello world", "test ClickUp token", or "first ClickUp API call".
+description: Prove the smallest safe ClickUp API connection by reading the authorized user and Workspaces without creating work. Use when validating a new ClickUp credential. Trigger with "ClickUp hello world", "test ClickUp token", or "first ClickUp API call".
 argument-hint: "[personal-token|oauth] [expected-workspace-id]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.8.0

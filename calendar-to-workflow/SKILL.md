@@ -1,17 +1,11 @@
 ---
 name: calendar-to-workflow
-description: 'Converts calendar events and schedules into Claude Code workflows, meeting
-  prep
+description: "'Converts calendar events and schedules into Claude Code workflows, meeting prep documents, and standup notes. Use when the user mentions calendar events, meeting prep, standup generation, or scheduling workflows. Trigger with phrases like \"prep for my meetings\", \"generate standup notes\", \"create workflow from calendar\", or \"summarize today''s schedule\". '"
 
-  documents, and standup notes. Use when the user mentions calendar events, meeting
 
-  prep, standup generation, or scheduling workflows. Trigger with phrases like
 
-  "prep for my meetings", "generate standup notes", "create workflow from calendar",
 
-  or "summarize today''s schedule".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(git:*), Bash(gh:*), Bash(chmod:*), Glob, Grep
 version: 0.14.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

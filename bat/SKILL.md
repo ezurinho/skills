@@ -1,6 +1,6 @@
 ---
 version: "2.0.2"
-name: Bat
+name: bat
 description: "Log and search local text entries from the command line. Use when adding quick notes, searching past entries, or exporting a simple activity log."
 author: BytesAgain
 homepage: https://bytesagain.com

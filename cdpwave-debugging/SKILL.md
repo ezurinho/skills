@@ -1,5 +1,5 @@
 ---
-name: CDPWave Debugging
+name: cdpwave-debugging
 version: 1.0.0
 author: Mathias Paulenko Echeverz
 description: "Advanced debugging with cdpwave. Breakpoints, step debugging, CPU profiling, heap snapshots, code coverage, DOM debugger."

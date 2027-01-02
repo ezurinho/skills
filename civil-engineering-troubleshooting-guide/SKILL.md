@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a civil engineer meets in engineering consultancies and construction sites.
-  TRIGGERS - Use when a civil engineer needs a troubleshooting & problem solving for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Diagnose and resolve common problems a civil engineer meets in engineering consultancies and construction sites. TRIGGERS - Use when a civil engineer needs a troubleshooting & problem solving for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

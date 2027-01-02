@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for food, pharmaceutical and healthcare shippers are checked and sustained.
-  TRIGGERS - Use when a cold chain manager needs a follow-up & maintenance schedule for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Plan follow-up and maintenance so gains for food, pharmaceutical and healthcare shippers are checked and sustained. TRIGGERS - Use when a cold chain manager needs a follow-up & maintenance schedule for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

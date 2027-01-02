@@ -1,5 +1,5 @@
 ---
-name: "ATR — Average True Range Volatility Meter"
+name: atr
 description: "Use when measuring volatility with ATR, setting ATR-based stop-losses, calculating position sizes by risk tolerance, or comparing volatility across timeframes."
 version: "2.0.1"
 author: "BytesAgain"

@@ -1,8 +1,6 @@
 ---
 name: backstage-ai
-description: >-
-  Apply Backstage AI Catalog, Actions Registry, and MCP Actions conventions. Use when editing
-  AiResource or mcp-server entities, backend actions, or MCP Actions configuration.
+description: Apply Backstage AI Catalog, Actions Registry, and MCP Actions conventions. Use when editing AiResource or mcp-server entities, backend actions, or MCP Actions configuration.
 paths:
   - "**/catalog-info.yaml"
   - app-config*.yaml

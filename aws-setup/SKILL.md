@@ -1,14 +1,6 @@
 ---
 name: aws-setup
-description: >
-  Deploy OpenSearch search applications to Amazon OpenSearch Service or
-  Amazon OpenSearch Serverless. Use this skill when the user wants to
-  provision an OpenSearch domain or serverless collection on AWS, deploy
-  search configurations to AWS, set up Bedrock connectors, configure IAM
-  roles for OpenSearch, migrate a local search setup to AWS, or manage
-  Amazon OpenSearch infrastructure. Activate even if the user says AOS,
-  AOSS, OpenSearch Service, serverless collection, Bedrock connector,
-  SigV4, or AWS deployment without mentioning search.
+description: Deploy OpenSearch search applications to Amazon OpenSearch Service or Amazon OpenSearch Serverless. Use this skill when the user wants to provision an OpenSearch domain or serverless collection on AWS, deploy search configurations to AWS, set up Bedrock connectors, configure IAM roles for OpenSearch, migrate a local search setup to AWS, or manage Amazon OpenSearch infrastructure. Activate even if the user says AOS, AOSS, OpenSearch Service, serverless collection, Bedrock connector, SigV4, or AWS deployment without mentioning search.
 compatibility: >
   Requires AWS credentials (IAM role or access keys), awslabs.aws-api-mcp-server,
   and opensearch-mcp-server. A local search setup (from opensearch-launchpad) is

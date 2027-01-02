@@ -1,8 +1,6 @@
 ---
 name: birthday-party-planner
-description: |
-  Plan birthday parties.
-  TRIGGERS - Use when user needs help with birthday-party-planner related tasks.
+description: Plan birthday parties. TRIGGERS - Use when user needs help with birthday-party-planner related tasks.
 category: Parenting
 version: 1.0
 ---

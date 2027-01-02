@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-referral-coordination
-description: |
-  Refer hospitals, device manufacturers and patients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a biomedical engineer needs a referral & coordination for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Refer hospitals, device manufacturers and patients onward and coordinate with other professionals and services. TRIGGERS - Use when a biomedical engineer needs a referral & coordination for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-service-plan
-description: |
-  Design a realistic, measurable service plan for small businesses, sole traders and accountants as a bookkeeper.
-  TRIGGERS - Use when a bookkeeper needs a service plan design for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Design a realistic, measurable service plan for small businesses, sole traders and accountants as a bookkeeper. TRIGGERS - Use when a bookkeeper needs a service plan design for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: "CAM — Computer-Aided Manufacturing Toolpath Reference"
+name: cam
 description: "Use when calculating CNC speeds and feeds, selecting cutting tools, referencing G-code commands, looking up material cutting data, or computing machining parameters."
 version: "2.0.1"
 author: "BytesAgain"

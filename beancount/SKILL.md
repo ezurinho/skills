@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Bookkeeping
+name: beancount
 description: "Record income and expenses, generate monthly reports, and track savings. Use when logging transactions, reviewing budgets, or planning goals."
 author: BytesAgain
 homepage: https://bytesagain.com

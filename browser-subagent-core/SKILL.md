@@ -1,4 +1,5 @@
 ---
+name: browser-subagent-core
 description: Khả năng điều khiển trình duyệt Web để thu thập dữ liệu (Browser Subagent Core).
 ---
 

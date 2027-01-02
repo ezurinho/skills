@@ -1,8 +1,6 @@
 ---
 name: building-inspection-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for homeowners, buyers and local authorities are checked and sustained.
-  TRIGGERS - Use when a building inspector and surveyor needs a follow-up & maintenance schedule for homeowners, buyers and local authorities in properties and construction sites.
+description: Plan follow-up and maintenance so gains for homeowners, buyers and local authorities are checked and sustained. TRIGGERS - Use when a building inspector and surveyor needs a follow-up & maintenance schedule for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

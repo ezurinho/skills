@@ -1,9 +1,6 @@
 ---
 name: autoclaw-im-cron
-description: >
-  Create scheduled tasks or reminders from AutoClaw IM channels. Use this for
-  QQ, Weixin, DingTalk, Feishu, and WeCom when the user asks to create, list,
-  remove, or test a scheduled IM task, reminder, cron job, or delayed reply.
+description: Create scheduled tasks or reminders from AutoClaw IM channels. Use this for QQ, Weixin, DingTalk, Feishu, and WeCom when the user asks to create, list, remove, or test a scheduled IM task, reminder, cron job, or delayed reply.
 ---
 
 # AutoClaw IM Cron

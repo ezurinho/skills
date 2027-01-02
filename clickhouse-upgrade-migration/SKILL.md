@@ -1,12 +1,6 @@
 ---
 name: clickhouse-upgrade-migration
-description: |
-  Use when upgrading ClickHouse server versions or the @clickhouse/client SDK,
-  handling breaking changes between versions, or migrating from older client
-  libraries — covers version checks, changelog review, staged upgrade, post-upgrade
-  validation, and rollback.
-  Trigger with phrases like "upgrade clickhouse", "clickhouse version upgrade",
-  "update clickhouse client", "clickhouse breaking changes", "new clickhouse version".
+description: Use when upgrading ClickHouse server versions or the @clickhouse/client SDK, handling breaking changes between versions, or migrating from older client libraries — covers version checks, changelog review, staged upgrade, post-upgrade validation, and rollback. Trigger with phrases like "upgrade clickhouse", "clickhouse version upgrade", "update clickhouse client", "clickhouse breaking changes", "new clickhouse version".
 allowed-tools: Read, Edit, Bash(npm:*), Bash(git:*)
 version: 1.7.0
 license: MIT

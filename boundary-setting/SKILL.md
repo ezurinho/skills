@@ -1,8 +1,6 @@
 ---
 name: boundary-setting
-description: |
-  Guide boundary setting in personal and professional life.
-  TRIGGERS - Use when user needs help with boundary-setting related tasks.
+description: Guide boundary setting in personal and professional life. TRIGGERS - Use when user needs help with boundary-setting related tasks.
 category: Personal Development
 version: 1.0
 ---

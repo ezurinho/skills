@@ -1,8 +1,6 @@
 ---
 name: bartending-client-explanation
-description: |
-  Explain complex bartender matters to bar customers and venue managers in plain, honest language.
-  TRIGGERS - Use when a bartender needs a client explanation & communication guide for bar customers and venue managers in bars, restaurants and event venues.
+description: Explain complex bartender matters to bar customers and venue managers in plain, honest language. TRIGGERS - Use when a bartender needs a client explanation & communication guide for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

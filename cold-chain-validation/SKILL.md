@@ -1,8 +1,6 @@
 ---
 name: cold-chain-validation
-description: |
-  Validate cold chain processes.
-  TRIGGERS - Use when user needs help with cold-chain-validation related tasks.
+description: Validate cold chain processes. TRIGGERS - Use when user needs help with cold-chain-validation related tasks.
 category: Biotech
 version: 1.0
 ---

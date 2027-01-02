@@ -1,11 +1,6 @@
 ---
 name: chinese-content-writing-guideline
-description: >-
-  Language-specific guidelines for producing high-quality Traditional Chinese (zh-TW) content: script, full-width punctuation, spacing, forms of address, grammar constraints, and Taiwan terminology.
-  Includes collocation checks for verb–object, verb–noun part of speech, and classifier–noun mismatches, the no-calque rule against literal translations of English phrasal verbs such as 折入 for fold in, and the no-coined-nouns rule for concepts that already have a zh-TW name.
-  Use when writing any kind of Chinese content. Including blog posts, notes, technical articles, technical writing, chitchat, social media posts, etc., even when you are just sending a text message.
-  Also use when reviewing or editing existing Chinese content for language and terminology compliance.
-  Always apply `writing-style-guideline` alongside this skill for structure, tone, rhetorical constraints, and banned phrases.
+description: "Language-specific guidelines for producing high-quality Traditional Chinese (zh-TW) content: script, full-width punctuation, spacing, forms of address, grammar constraints, and Taiwan terminology. Includes collocation checks for verb–object, verb–noun part of speech, and classifier–noun mismatches, the no-calque rule against literal translations of English phrasal verbs such as 折入 for fold in, and the no-coined-nouns rule for concepts that already have a zh-TW name. Use when writing any kind of Chinese content. Including blog posts, notes, technical articles, technical writing, chitchat, social media posts, etc., even when you are just sending a text message. Also use when reviewing or editing existing Chinese content for language and terminology compliance. Always apply `writing-style-guideline` alongside this skill for structure, tone, rhetorical constraints, and banned phrases."
 license: GFDL-1.3-or-later
 metadata:
   author: Jim@ChenJ.im

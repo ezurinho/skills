@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-stakeholder-presentation
-description: |
-  Present civil engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a civil engineer needs a stakeholder presentation for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Present civil engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a civil engineer needs a stakeholder presentation for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

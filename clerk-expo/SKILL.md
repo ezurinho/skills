@@ -1,10 +1,6 @@
 ---
 name: clerk-expo
-description: Add Clerk authentication to Expo and React Native apps using @clerk/expo.
-  Use for Expo setup, prebuilt native components (AuthView, UserButton), custom sign-in/sign-up
-  flows (email, password, SMS/phone OTP, MFA), OAuth/SSO, native Google/Apple sign-in,
-  Expo Router protected routes, biometrics, and push notifications. Do not use for
-  native Swift/iOS, native Android/Kotlin, or web-only framework projects.
+description: Add Clerk authentication to Expo and React Native apps using @clerk/expo. Use for Expo setup, prebuilt native components (AuthView, UserButton), custom sign-in/sign-up flows (email, password, SMS/phone OTP, MFA), OAuth/SSO, native Google/Apple sign-in, Expo Router protected routes, biometrics, and push notifications. Do not use for native Swift/iOS, native Android/Kotlin, or web-only framework projects.
 license: MIT
 allowed-tools: WebFetch
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: coderabbit-deploy-integration
-description: >-
-  Roll out CodeRabbit with staged installation, central configuration, ownership, evidence, and rollback. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "deploy CodeRabbit organization-wide".
+description: Roll out CodeRabbit with staged installation, central configuration, ownership, evidence, and rollback. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "deploy CodeRabbit organization-wide".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

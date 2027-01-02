@@ -1,5 +1,5 @@
 ---
-name: DEV-047-auto-scaling-policy-designer
+name: auto-scaling-policy-designer
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

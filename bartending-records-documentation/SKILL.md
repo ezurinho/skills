@@ -1,8 +1,6 @@
 ---
 name: bartending-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with bar customers and venue managers.
-  TRIGGERS - Use when a bartender needs a records & documentation for bar customers and venue managers in bars, restaurants and event venues.
+description: Create and maintain accurate, auditable records for work with bar customers and venue managers. TRIGGERS - Use when a bartender needs a records & documentation for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

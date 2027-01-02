@@ -1,4 +1,5 @@
 ---
+name: async-and-background-work
 description: Running slow AI work without blocking the API — choosing between inline, background task, and queue; async vs threads vs processes; the job pattern with status polling and SSE; idempotency and deduplication of expensive calls; concurrency limits and backpressure; cancellation and timeouts; retries that do not double-charge; and worker deployment. Use when a request takes longer than a client should wait, or when choosing a queue.
 ---
 

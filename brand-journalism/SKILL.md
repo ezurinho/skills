@@ -1,8 +1,6 @@
 ---
 name: brand-journalism
-description: |
-  Create brand journalism programs with editorial.
-  TRIGGERS - Use when user needs help with brand-journalism related tasks.
+description: Create brand journalism programs with editorial. TRIGGERS - Use when user needs help with brand-journalism related tasks.
 category: Content Creation
 version: 1.0
 ---

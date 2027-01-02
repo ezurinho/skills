@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a cold chain manager meets in cold stores, vehicles and distribution hubs.
-  TRIGGERS - Use when a cold chain manager needs a troubleshooting & problem solving for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Diagnose and resolve common problems a cold chain manager meets in cold stores, vehicles and distribution hubs. TRIGGERS - Use when a cold chain manager needs a troubleshooting & problem solving for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

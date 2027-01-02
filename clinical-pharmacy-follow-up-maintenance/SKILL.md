@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients with complex medication needs and prescribing teams are checked and sustained.
-  TRIGGERS - Use when a clinical pharmacist needs a follow-up & maintenance schedule for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Plan follow-up and maintenance so gains for patients with complex medication needs and prescribing teams are checked and sustained. TRIGGERS - Use when a clinical pharmacist needs a follow-up & maintenance schedule for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

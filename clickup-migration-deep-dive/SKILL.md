@@ -1,7 +1,6 @@
 ---
 name: clickup-migration-deep-dive
-description: >-
-  Plan and execute resumable migrations into or between ClickUp Workspaces with explicit mapping, stable source IDs, bounded writes, and reconciliation. Use when moving Jira, Asana, Trello, or ClickUp data. Trigger with "migrate to ClickUp", "ClickUp migration", or "clone ClickUp Workspace".
+description: Plan and execute resumable migrations into or between ClickUp Workspaces with explicit mapping, stable source IDs, bounded writes, and reconciliation. Use when moving Jira, Asana, Trello, or ClickUp data. Trigger with "migrate to ClickUp", "ClickUp migration", or "clone ClickUp Workspace".
 argument-hint: "[source-system] [destination-workspace-id] [dry-run|pilot|apply]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.8.0

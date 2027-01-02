@@ -1,8 +1,6 @@
 ---
 name: carpentry-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for homeowners, builders and commercial clients in workshops and construction sites.
-  TRIGGERS - Use when a carpenter needs a session delivery guide for homeowners, builders and commercial clients in workshops and construction sites.
+description: Prepare for and deliver a professional session or appointment for homeowners, builders and commercial clients in workshops and construction sites. TRIGGERS - Use when a carpenter needs a session delivery guide for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

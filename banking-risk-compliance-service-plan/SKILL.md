@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-service-plan
-description: |
-  Design a realistic, measurable service plan for banks, regulators and boards as a risk and compliance officer.
-  TRIGGERS - Use when a risk and compliance officer needs a service plan design for banks, regulators and boards in bank risk and compliance departments.
+description: Design a realistic, measurable service plan for banks, regulators and boards as a risk and compliance officer. TRIGGERS - Use when a risk and compliance officer needs a service plan design for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

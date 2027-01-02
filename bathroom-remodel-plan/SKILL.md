@@ -1,8 +1,6 @@
 ---
 name: bathroom-remodel-plan
-description: |
-  Plan bathroom remodels.
-  TRIGGERS - Use when user needs help with bathroom-remodel-plan related tasks.
+description: Plan bathroom remodels. TRIGGERS - Use when user needs help with bathroom-remodel-plan related tasks.
 category: Home & DIY
 version: 1.0
 ---

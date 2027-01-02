@@ -1,8 +1,6 @@
 ---
 name: bartending-intake-assessment
-description: |
-  Run a structured intake and initial assessment for bar customers and venue managers in bars, restaurants and event venues.
-  TRIGGERS - Use when a bartender needs a intake & initial assessment for bar customers and venue managers in bars, restaurants and event venues.
+description: Run a structured intake and initial assessment for bar customers and venue managers in bars, restaurants and event venues. TRIGGERS - Use when a bartender needs a intake & initial assessment for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

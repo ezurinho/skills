@@ -1,8 +1,6 @@
 ---
 name: cleaning-business-plan
-description: |
-  Create cleaning business plans with services.
-  TRIGGERS - Use when user needs help with cleaning-business-plan related tasks.
+description: Create cleaning business plans with services. TRIGGERS - Use when user needs help with cleaning-business-plan related tasks.
 category: Cleaning
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: boundaries-saying-no
-description: >-
-  Setting and maintaining personal boundaries across all relationships. Use when someone can't say no, feels constantly drained by others' demands, is being guilt-tripped, or needs to establish limits with family, work, friends, or partners.
+description: Setting and maintaining personal boundaries across all relationships. Use when someone can't say no, feels constantly drained by others' demands, is being guilt-tripped, or needs to establish limits with family, work, friends, or partners.
 metadata:
   category: mind
   tagline: >-

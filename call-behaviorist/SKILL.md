@@ -1,10 +1,6 @@
 ---
 name: call-behaviorist
-description: >-
-  Use when ai-badger's own machinery needs to be observed — "did that hook even run?", "enable
-  debug logging", "why is the drift notice silent?", "turn on the audit log", "what did the
-  hooks do?" — or to check, tail, or switch off that logging. Records which hook ran, in which
-  project, under which version, to an append-only log.
+description: Use when ai-badger's own machinery needs to be observed — "did that hook even run?", "enable debug logging", "why is the drift notice silent?", "turn on the audit log", "what did the hooks do?" — or to check, tail, or switch off that logging. Records which hook ran, in which project, under which version, to an append-only log.
 version: 1.0.0
 author: ai-badger
 license: MIT

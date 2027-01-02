@@ -1,5 +1,5 @@
 ---
-name: HR-036-attrition-risk-predictor
+name: attrition-risk-predictor
 description: "Generated Generative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

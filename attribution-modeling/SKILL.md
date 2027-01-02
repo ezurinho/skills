@@ -1,8 +1,6 @@
 ---
 name: attribution-modeling
-description: |
-  Build multi-touch attribution models.
-  TRIGGERS - Use when user needs help with attribution-modeling related tasks.
+description: Build multi-touch attribution models. TRIGGERS - Use when user needs help with attribution-modeling related tasks.
 category: Data & Analytics
 version: 1.0
 ---

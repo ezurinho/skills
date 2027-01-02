@@ -1,12 +1,6 @@
 ---
 name: clawarr-suite
-description: >
-  Comprehensive management for self-hosted media stacks (Sonarr, Radarr, Lidarr, Readarr,
-  Prowlarr, Bazarr, Overseerr, Plex, Tautulli, SABnzbd, Recyclarr, Unpackerr, Notifiarr,
-  Maintainerr, Kometa, FlareSolverr). Deep library exploration, analytics, dashboard generation,
-  content management, request handling, subtitle management, indexer control, download monitoring,
-  quality profile sync, library cleanup automation, notification routing, collection/overlay
-  management, and media tracker integration (Trakt, Letterboxd, Simkl).
+description: Comprehensive management for self-hosted media stacks (Sonarr, Radarr, Lidarr, Readarr, Prowlarr, Bazarr, Overseerr, Plex, Tautulli, SABnzbd, Recyclarr, Unpackerr, Notifiarr, Maintainerr, Kometa, FlareSolverr). Deep library exploration, analytics, dashboard generation, content management, request handling, subtitle management, indexer control, download monitoring, quality profile sync, library cleanup automation, notification routing, collection/overlay management, and media tracker integration (Trakt, Letterboxd, Simkl).
 homepage: https://github.com/omiron33/clawarr-suite
 metadata:
   {

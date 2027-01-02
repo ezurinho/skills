@@ -1,8 +1,6 @@
 ---
 name: code-analysis-building
-description: |
-  Conduct building code analysis for projects.
-  TRIGGERS - Use when user needs help with code-analysis-building related tasks.
+description: Conduct building code analysis for projects. TRIGGERS - Use when user needs help with code-analysis-building related tasks.
 category: Architecture
 version: 1.0
 ---

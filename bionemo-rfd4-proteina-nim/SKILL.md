@@ -1,9 +1,6 @@
 ---
-name: rfd4-proteina-nim
-description: >-
-  Run RFD4-Proteina NIM for joint protein structure and sequence design,
-  conditioned generation, and reward-guided search using the NVIDIA hosted API
-  or a self-hosted NIM. Not for the older RFdiffusion contigs API.
+name: bionemo-rfd4-proteina-nim
+description: Run RFD4-Proteina NIM for joint protein structure and sequence design, conditioned generation, and reward-guided search using the NVIDIA hosted API or a self-hosted NIM. Not for the older RFdiffusion contigs API.
 allowed-tools: Read Write Env WebFetch Bash(python scripts/design.py:*) Bash(python3 scripts/design.py:*)
 metadata:
   author: "NVIDIA BioNeMo <bionemofeedback@nvidia.com>"

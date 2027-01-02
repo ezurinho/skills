@@ -1,12 +1,6 @@
 ---
 name: auto-refine
-description: |
-  An automated pipeline that tests and improves the claude-md-creator native evaluation system's prompts.
-  Runs native_evaluator against a golden set (evals.json), compares results with expected values to detect
-  failure modes, then modifies the prompts. If a numeric argument is provided, it automatically runs
-  N iterations via Ralph Loop.
-  Triggers: "/auto-refine", "eval test", "prompt improvement", "golden set test",
-  "native eval test", "evaluation accuracy test"
+description: "An automated pipeline that tests and improves the claude-md-creator native evaluation system's prompts. Runs native_evaluator against a golden set (evals.json), compares results with expected values to detect failure modes, then modifies the prompts. If a numeric argument is provided, it automatically runs N iterations via Ralph Loop. Triggers: \"/auto-refine\", \"eval test\", \"prompt improvement\", \"golden set test\", \"native eval test\", \"evaluation accuracy test\""
 ---
 
 # Auto-Refine — Automated Native Evaluation Prompt Improvement

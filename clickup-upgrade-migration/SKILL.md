@@ -1,7 +1,6 @@
 ---
 name: clickup-upgrade-migration
-description: >-
-  Migrate ClickUp endpoints, schemas, clients, and terminology with version inventory, dual contracts, canaries, and rollback. Use when adopting selected API v3 surfaces or provider changes. Trigger with "upgrade ClickUp API", "ClickUp v3 migration", or "ClickUp schema change".
+description: Migrate ClickUp endpoints, schemas, clients, and terminology with version inventory, dual contracts, canaries, and rollback. Use when adopting selected API v3 surfaces or provider changes. Trigger with "upgrade ClickUp API", "ClickUp v3 migration", or "ClickUp schema change".
 argument-hint: "[repository-path] [target-endpoint-or-version]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.8.0

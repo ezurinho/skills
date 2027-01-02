@@ -1,8 +1,6 @@
 ---
 name: batch-processing-plan
-description: |
-  Design batch processing for large-scale data operations.
-  TRIGGERS - Use when user needs help with batch-processing-plan related tasks.
+description: Design batch processing for large-scale data operations. TRIGGERS - Use when user needs help with batch-processing-plan related tasks.
 category: AI & Automation
 version: 1.0
 ---

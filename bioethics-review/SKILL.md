@@ -1,8 +1,6 @@
 ---
 name: bioethics-review
-description: |
-  Design bioethics review processes and criteria.
-  TRIGGERS - Use when user needs help with bioethics-review related tasks.
+description: Design bioethics review processes and criteria. TRIGGERS - Use when user needs help with bioethics-review related tasks.
 category: Biotech
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-incident-report
-description: |
-  Respond to, record and learn from incidents involving airline passengers and flight crew in aircraft cabins.
-  TRIGGERS - Use when a cabin crew member needs a incident reporting & response for airline passengers and flight crew in aircraft cabins.
+description: Respond to, record and learn from incidents involving airline passengers and flight crew in aircraft cabins. TRIGGERS - Use when a cabin crew member needs a incident reporting & response for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

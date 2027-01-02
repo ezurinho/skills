@@ -1,8 +1,6 @@
 ---
 name: channel-partner-program
-description: |
-  Design channel partner programs with tiers.
-  TRIGGERS - Use when user needs help with channel-partner-program related tasks.
+description: Design channel partner programs with tiers. TRIGGERS - Use when user needs help with channel-partner-program related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

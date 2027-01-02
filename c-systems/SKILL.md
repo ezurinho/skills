@@ -1,11 +1,7 @@
 ---
 name: c-systems
 class: language
-description: >-
-  Traps in C that pass review and a green sanitizer run: ownership, untrusted
-  input, undefined behavior, stale builds, and PHP extension rules. Use when
-  writing, reviewing, or debugging C, sanitizer or Valgrind reports, or native
-  extensions. For C++, use ia-cpp-systems.
+description: "Traps in C that pass review and a green sanitizer run: ownership, untrusted input, undefined behavior, stale builds, and PHP extension rules. Use when writing, reviewing, or debugging C, sanitizer or Valgrind reports, or native extensions. For C++, use ia-cpp-systems."
 paths:
   - "**/*.c"
   - "**/*.h"

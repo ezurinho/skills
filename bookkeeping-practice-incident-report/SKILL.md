@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-incident-report
-description: |
-  Respond to, record and learn from incidents involving small businesses, sole traders and accountants in a bookkeeping practice and client premises.
-  TRIGGERS - Use when a bookkeeper needs a incident reporting & response for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Respond to, record and learn from incidents involving small businesses, sole traders and accountants in a bookkeeping practice and client premises. TRIGGERS - Use when a bookkeeper needs a incident reporting & response for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

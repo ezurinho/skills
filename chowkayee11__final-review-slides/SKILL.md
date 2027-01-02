@@ -1,5 +1,5 @@
 ---
-name: final-review-slides
+name: chowkayee11__final-review-slides
 description: Create Chinese-, English-, or bilingual final-exam review packs and source-grounded mock exams from PDF/PPTX lecture decks in Codex, DeepSeek Harness, or another tool-capable agent harness. Use for 一次一题, 继续错题, 学习诊断, 考前冲刺, 开卷索引, 章节自测, 期末复习, 课件总结, 考点整理, 模拟题, final review notes, formula/concept sheets, misconception guides, or source-cited exam preparation materials. Preserve lecture and slide order, inspect visual evidence, retain LaTeX sources, and apply strict coverage, depth, assessment, and rendering gates.
 ---
 

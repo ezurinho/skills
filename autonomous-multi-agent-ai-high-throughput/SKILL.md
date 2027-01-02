@@ -1,18 +1,6 @@
 ---
 name: "autonomous-multi-agent-ai-high-throughput"
-description: |
-  Build multi-agent AI systems for high-throughput scientific workflows with metacognitive self-assessment.
-  Implements the Polymer Research Lifecycle (PRL) architecture: a Planner Agent decomposes complex
-  scientific tasks into subtasks assigned to specialized domain agents (Research, Characterization,
-  ML Model, Safety, Synthesis, Execution, Reporting), which produce consensus predictions with
-  uncertainty estimates and continuously self-optimize via three-layer metacognitive reflection.
-  Trigger phrases:
-  - "Build a multi-agent pipeline for materials property prediction"
-  - "Create a high-throughput screening system with agent consensus"
-  - "Implement metacognitive self-assessment for an agent swarm"
-  - "Design an autonomous scientific workflow with specialized agents"
-  - "Set up a polymer informatics pipeline with uncertainty quantification"
-  - "Orchestrate domain-specific agents for computational chemistry"
+description: "Build multi-agent AI systems for high-throughput scientific workflows with metacognitive self-assessment. Implements the Polymer Research Lifecycle (PRL) architecture: a Planner Agent decomposes complex scientific tasks into subtasks assigned to specialized domain agents (Research, Characterization, ML Model, Safety, Synthesis, Execution, Reporting), which produce consensus predictions with uncertainty estimates and continuously self-optimize via three-layer metacognitive reflection. Trigger phrases: - \"Build a multi-agent pipeline for materials property prediction\" - \"Create a high-throughput screening system with agent consensus\" - \"Implement metacognitive self-assessment for an agent swarm\" - \"Design an autonomous scientific workflow with specialized agents\" - \"Set up a polymer informatics pipeline with uncertainty quantification\" - \"Orchestrate domain-specific agents for computational chemistry\""
 ---
 
 # Autonomous Multi-Agent AI for High-Throughput Scientific Workflows

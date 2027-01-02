@@ -1,8 +1,6 @@
 ---
 name: beauty-franchise-plan
-description: |
-  Plan beauty franchise expansion.
-  TRIGGERS - Use when user needs help with beauty-franchise-plan related tasks.
+description: Plan beauty franchise expansion. TRIGGERS - Use when user needs help with beauty-franchise-plan related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

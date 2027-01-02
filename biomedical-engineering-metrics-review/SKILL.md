@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a biomedical engineer.
-  TRIGGERS - Use when a biomedical engineer needs a metrics & outcomes review for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Track, interpret and act on the outcome metrics that matter for a biomedical engineer. TRIGGERS - Use when a biomedical engineer needs a metrics & outcomes review for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

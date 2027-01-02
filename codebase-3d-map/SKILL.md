@@ -1,19 +1,6 @@
 ---
 name: codebase-3d-map
-description: >
-  Deeply analyze ANY software project's real source/config, then build a live, animated
-  WebGL "system map" (an orbiting 3D force-graph of the whole ecosystem) PLUS a static
-  PlantUML "analysed" architecture diagram — both driven by ONE code-verified data file,
-  with real-time telemetry pulled from the project's own public endpoints. Use this skill
-  whenever the user wants a system map, an architecture/ecosystem diagram, an interactive
-  dependency or service graph, "show me / visualize the whole system", a force-directed
-  graph of services, a live status/telemetry map, or a PlantUML component diagram generated
-  from real code. Output is one self-contained static HTML page + a generated SVG,
-  deployable to any static host, with no backend of its own. NEVER invents data — every
-  node, edge, and number is verified against the real codebase or a live endpoint.
-  Trigger on: "system map", "architecture diagram", "ecosystem graph", "WebGL graph",
-  "force graph of our services", "visualize the whole platform/stack", "live infra map",
-  "plantuml from our code", "dependency map".
+description: "Deeply analyze ANY software project's real source/config, then build a live, animated WebGL \"system map\" (an orbiting 3D force-graph of the whole ecosystem) PLUS a static PlantUML \"analysed\" architecture diagram — both driven by ONE code-verified data file, with real-time telemetry pulled from the project's own public endpoints. Use this skill whenever the user wants a system map, an architecture/ecosystem diagram, an interactive dependency or service graph, \"show me / visualize the whole system\", a force-directed graph of services, a live status/telemetry map, or a PlantUML component diagram generated from real code. Output is one self-contained static HTML page + a generated SVG, deployable to any static host, with no backend of its own. NEVER invents data — every node, edge, and number is verified against the real codebase or a live endpoint. Trigger on: \"system map\", \"architecture diagram\", \"ecosystem graph\", \"WebGL graph\", \"force graph of our services\", \"visualize the whole platform/stack\", \"live infra map\", \"plantuml from our code\", \"dependency map\"."
 ---
 
 # Codebase 3D Map + PlantUML Visualization (universal)

@@ -1,8 +1,6 @@
 ---
 name: business-email-compromise
-description: |
-  Design BEC prevention and response procedures.
-  TRIGGERS - Use when user needs help with business-email-compromise related tasks.
+description: Design BEC prevention and response procedures. TRIGGERS - Use when user needs help with business-email-compromise related tasks.
 category: Cybersecurity
 version: 1.0
 ---

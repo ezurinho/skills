@@ -1,10 +1,6 @@
 ---
 name: caption-und-hashtags
-description: >-
-  Caption und Hashtags. Schreibt Titel, Caption und Hashtags je Plattform (TikTok, YouTube
-  Shorts, Instagram Reels) und baut Pflicht-Tags und Erwähnungen der Kampagne ein. Nutze ihn,
-  wenn der Nutzer sagt "Caption", "Hashtags", "Titel", "Beschreibung für den Clip" oder "was
-  schreibe ich dazu".
+description: Caption und Hashtags. Schreibt Titel, Caption und Hashtags je Plattform (TikTok, YouTube Shorts, Instagram Reels) und baut Pflicht-Tags und Erwähnungen der Kampagne ein. Nutze ihn, wenn der Nutzer sagt "Caption", "Hashtags", "Titel", "Beschreibung für den Clip" oder "was schreibe ich dazu".
 argument-hint: "[Clip, Plattformen]"
 ---
 

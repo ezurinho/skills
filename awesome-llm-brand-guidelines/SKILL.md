@@ -1,5 +1,5 @@
 ---
-name: brand-guidelines
+name: awesome-llm-brand-guidelines
 description: Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting
 category: Business & Marketing
 source: awesome-llm

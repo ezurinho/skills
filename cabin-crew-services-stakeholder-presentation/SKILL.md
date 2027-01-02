@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-stakeholder-presentation
-description: |
-  Present cabin crew member findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a cabin crew member needs a stakeholder presentation for airline passengers and flight crew in aircraft cabins.
+description: Present cabin crew member findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a cabin crew member needs a stakeholder presentation for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

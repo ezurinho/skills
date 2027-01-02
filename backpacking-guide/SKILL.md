@@ -1,8 +1,6 @@
 ---
 name: backpacking-guide
-description: |
-  Create backpacking guides with budget and routes.
-  TRIGGERS - Use when user needs help with backpacking-guide related tasks.
+description: Create backpacking guides with budget and routes. TRIGGERS - Use when user needs help with backpacking-guide related tasks.
 category: Travel
 version: 1.0
 ---

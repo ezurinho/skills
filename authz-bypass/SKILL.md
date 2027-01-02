@@ -1,11 +1,6 @@
 ---
 name: authz-bypass
-description: >
-  Test horizontal and vertical authorization bypass via session ID swapping between accounts,
-  IDOR through parameter manipulation (invoice=, user=, menuitem=, EventID=), and special header
-  injection (X-Original-URL, X-Rewrite-URL, X-Forwarded-For, X-Remote-IP, X-Client-IP with
-  127.0.0.1/localhost/RFC1918 values). Tools: Burp Suite with Autorize/AuthMatrix extensions,
-  OWASP ZAP Access Control Testing add-on.
+description: "Test horizontal and vertical authorization bypass via session ID swapping between accounts, IDOR through parameter manipulation (invoice=, user=, menuitem=, EventID=), and special header injection (X-Original-URL, X-Rewrite-URL, X-Forwarded-For, X-Remote-IP, X-Client-IP with 127.0.0.1/localhost/RFC1918 values). Tools: Burp Suite with Autorize/AuthMatrix extensions, OWASP ZAP Access Control Testing add-on."
 license: MIT
 compatibility: Designed for Claude Code. Requires Burp Suite with Autorize or AuthMatrix extension.
 metadata:

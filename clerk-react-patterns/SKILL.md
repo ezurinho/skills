@@ -1,9 +1,6 @@
 ---
 name: clerk-react-patterns
-description: 'React SPA auth patterns with @clerk/react for Vite/CRA - ClerkProvider
-  setup, useAuth/useUser/useClerk hooks, React Router protected routes, custom sign-in
-  flows. Triggers on: Vite Clerk setup, React Router auth, useAuth hook, protected
-  route, custom sign-in form React.'
+description: "'React SPA auth patterns with @clerk/react for Vite/CRA - ClerkProvider setup, useAuth/useUser/useClerk hooks, React Router protected routes, custom sign-in flows. Triggers on: Vite Clerk setup, React Router auth, useAuth hook, protected route, custom sign-in form React.'"
 license: MIT
 allowed-tools: WebFetch
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: carpentry-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a carpenter meets in workshops and construction sites.
-  TRIGGERS - Use when a carpenter needs a troubleshooting & problem solving for homeowners, builders and commercial clients in workshops and construction sites.
+description: Diagnose and resolve common problems a carpenter meets in workshops and construction sites. TRIGGERS - Use when a carpenter needs a troubleshooting & problem solving for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

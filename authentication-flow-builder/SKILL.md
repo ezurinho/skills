@@ -1,5 +1,5 @@
 ---
-name: WEB-004-authentication-flow-builder
+name: authentication-flow-builder
 description: "Generated Conversational skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

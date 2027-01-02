@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with airline passengers and flight crew.
-  TRIGGERS - Use when a cabin crew member needs a records & documentation for airline passengers and flight crew in aircraft cabins.
+description: Create and maintain accurate, auditable records for work with airline passengers and flight crew. TRIGGERS - Use when a cabin crew member needs a records & documentation for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: cupotential-install
+name: bionemo-cupotential-install
 description: Install cuPotential's OpenMM plugin in a selected Python environment, verify CUDA execution, and diagnose driver, package, or shared-library loading problems. Use for installation, upgrade planning, missing nv_openmm_plugin, or a plugin that imports but cannot run.
 license: Apache-2.0
 metadata:

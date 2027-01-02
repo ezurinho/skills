@@ -1,10 +1,6 @@
 ---
 name: bamboohr-ci-integration
-description: >-
-  Build CI gates for a BambooHR connector using current OpenAPI contracts,
-  synthetic HR fixtures, secret scanning, and an opt-in tenant smoke test. Use
-  when adding regression coverage or blocking unsafe releases. Trigger with
-  "BambooHR CI", "BambooHR contract tests", or "test BambooHR integration".
+description: Build CI gates for a BambooHR connector using current OpenAPI contracts, synthetic HR fixtures, secret scanning, and an opt-in tenant smoke test. Use when adding regression coverage or blocking unsafe releases. Trigger with "BambooHR CI", "BambooHR contract tests", or "test BambooHR integration".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> [unit|contract|smoke]"
 version: 1.5.0

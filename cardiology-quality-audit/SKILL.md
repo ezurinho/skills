@@ -1,8 +1,6 @@
 ---
 name: cardiology-quality-audit
-description: |
-  Audit the quality of cardiologist work in a hospital cardiology department and outpatient clinic and drive measurable improvement.
-  TRIGGERS - Use when a cardiologist needs a quality audit for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Audit the quality of cardiologist work in a hospital cardiology department and outpatient clinic and drive measurable improvement. TRIGGERS - Use when a cardiologist needs a quality audit for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

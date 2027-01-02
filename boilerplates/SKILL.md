@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Boilerplates
+name: boilerplates
 description: "This is my personal template collection. Here you'll find templates, and configurations for various boilerplates, python, ansible, docker, docker-compose."
 author: BytesAgain
 homepage: https://bytesagain.com

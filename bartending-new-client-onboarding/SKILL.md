@@ -1,8 +1,6 @@
 ---
 name: bartending-new-client-onboarding
-description: |
-  Onboard bar customers and venue managers smoothly into a bartender's service in bars, restaurants and event venues.
-  TRIGGERS - Use when a bartender needs a new client onboarding pack for bar customers and venue managers in bars, restaurants and event venues.
+description: Onboard bar customers and venue managers smoothly into a bartender's service in bars, restaurants and event venues. TRIGGERS - Use when a bartender needs a new client onboarding pack for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

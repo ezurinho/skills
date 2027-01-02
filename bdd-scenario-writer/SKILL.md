@@ -1,11 +1,6 @@
 ---
 name: bdd-scenario-writer
-description: >-
-  Write Gherkin feature files (Feature, Background, Scenario Outline with Examples, tags)
-  from acceptance criteria, using declarative business-language steps. Use when a tester
-  or SDET says "write BDD scenarios for this story", "convert these ACs to Gherkin",
-  "create a feature file", or pastes acceptance criteria. Produces a tagged .feature draft
-  traced to each AC, and stops for human review before it is automated.
+description: Write Gherkin feature files (Feature, Background, Scenario Outline with Examples, tags) from acceptance criteria, using declarative business-language steps. Use when a tester or SDET says "write BDD scenarios for this story", "convert these ACs to Gherkin", "create a feature file", or pastes acceptance criteria. Produces a tagged .feature draft traced to each AC, and stops for human review before it is automated.
 license: MIT
 metadata:
   author: TheTestingAcademy

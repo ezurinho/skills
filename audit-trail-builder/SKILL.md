@@ -1,5 +1,5 @@
 ---
-name: FIN-055-audit-trail-builder
+name: audit-trail-builder
 description: "Generated Transformative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

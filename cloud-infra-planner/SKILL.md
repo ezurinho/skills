@@ -1,13 +1,6 @@
 ---
 name: cloud-infra-planner
-description: >
-  Plan cloud infrastructure, size servers, recommend hosting, and estimate costs for any
-  tech stack or cloud provider, then produce ready-to-use Terraform + Ansible, an
-  architecture diagram, and a client report. Use whenever a user asks to "plan infra for",
-  "what servers do we need", "estimate cloud costs", "plan deployment for", "DigitalOcean /
-  AWS sizing", "infra for Laravel / Next.js / Node / NestJS", "terraform for", "provision
-  servers", or any variation — even if they never say "infrastructure" or "cloud" but are
-  asking how to host, provision, or run a project in production.
+description: Plan cloud infrastructure, size servers, recommend hosting, and estimate costs for any tech stack or cloud provider, then produce ready-to-use Terraform + Ansible, an architecture diagram, and a client report. Use whenever a user asks to "plan infra for", "what servers do we need", "estimate cloud costs", "plan deployment for", "DigitalOcean / AWS sizing", "infra for Laravel / Next.js / Node / NestJS", "terraform for", "provision servers", or any variation — even if they never say "infrastructure" or "cloud" but are asking how to host, provision, or run a project in production.
 metadata:
   version: 1.0.0
   author: Nagendra K V

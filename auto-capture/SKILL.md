@@ -1,15 +1,6 @@
 ---
 name: auto-capture
-description: >
-  Use this skill whenever the user expresses something that adds signal to their evolving
-  intelligence layer — decisions, priority shifts, preferences, stated opinions, reactions
-  strong enough to be preferences, writing-style or tone-of-voice observations, non-trivial
-  new facts about projects, people, tools, or topics they care about. The skill writes the
-  signal to a configured drop folder (default: `Atlas/Resources/context/`) as a single
-  markdown file, then continues the conversation. Capture liberally; consolidate decides
-  what's worth keeping. Do NOT use for purely time-bounded task details ("try X next",
-  "remind me in this conversation"), polite-conversation noise, or to restate signals
-  already covered by a recent capture.
+description: "Use this skill whenever the user expresses something that adds signal to their evolving intelligence layer — decisions, priority shifts, preferences, stated opinions, reactions strong enough to be preferences, writing-style or tone-of-voice observations, non-trivial new facts about projects, people, tools, or topics they care about. The skill writes the signal to a configured drop folder (default: `Atlas/Resources/context/`) as a single markdown file, then continues the conversation. Capture liberally; consolidate decides what's worth keeping. Do NOT use for purely time-bounded task details (\"try X next\", \"remind me in this conversation\"), polite-conversation noise, or to restate signals already covered by a recent capture."
 ---
 
 # Auto-capture

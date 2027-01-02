@@ -1,5 +1,5 @@
 ---
-name: "ppocr - 飞桨OCR"
+name: autogo-ppocr
 description: "提供基于PaddleOCR的文字检测和识别功能，支持屏幕截图OCR、图片OCR、Base64图片OCR、文件路径OCR等。当用户需要文字识别、OCR提取文字、读取图片中的文字时调用。"
 ---
 

@@ -1,13 +1,6 @@
 ---
 name: binskim-scan
-description: >
-  Run BinSkim binary security analysis locally against a dotnet repository.
-  Use when asked to scan binaries, check BinSkim compliance, verify a fix for a rule violation,
-  or run a local SDL scan. Also use when asked "run binskim", "binary security scan", "scan binaries",
-  "check binskim", "verify my fix", "repro BA2008 locally", or "verify BA2008 fix". DO NOT USE FOR:
-  investigating official pipeline results or portal findings (use binskim-analysis), source code
-  analysis (use CodeQL), credential scanning (use CredScan), or general build/test failures
-  (use ci-analysis).
+description: "Run BinSkim binary security analysis locally against a dotnet repository. Use when asked to scan binaries, check BinSkim compliance, verify a fix for a rule violation, or run a local SDL scan. Also use when asked \"run binskim\", \"binary security scan\", \"scan binaries\", \"check binskim\", \"verify my fix\", \"repro BA2008 locally\", or \"verify BA2008 fix\". DO NOT USE FOR: investigating official pipeline results or portal findings (use binskim-analysis), source code analysis (use CodeQL), credential scanning (use CredScan), or general build/test failures (use ci-analysis)."
 ---
 
 # BinSkim Local Scanning

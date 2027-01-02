@@ -1,7 +1,6 @@
 ---
 name: assemblyai-deploy-integration
-description: >-
-  Deploy AssemblyAI workers, Streaming v3 token services, and authenticated callback receivers with reversible controls. Use when shipping cloud infrastructure. Trigger with "deploy AssemblyAI" or "AssemblyAI webhook deployment".
+description: Deploy AssemblyAI workers, Streaming v3 token services, and authenticated callback receivers with reversible controls. Use when shipping cloud infrastructure. Trigger with "deploy AssemblyAI" or "AssemblyAI webhook deployment".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<platform> <environment> <region>"
 version: 1.12.0

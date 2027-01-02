@@ -1,14 +1,6 @@
 ---
 name: benchmark-model
-description: >
-  Benchmark a model served on MAX with the `max benchmark` command: measure
-  throughput (tokens/sec), latency (TTFT, TPOT, inter-token latency), and GPU
-  utilization by driving load against a running `max serve` endpoint. Use this
-  whenever the user wants to benchmark, load-test, or measure the performance of
-  a MAX model, get tokens-per-second / TTFT / TPOT numbers, run a concurrency or
-  request-rate sweep, compare latency vs throughput, size a deployment, or
-  produce benchmark JSON, even if they don't say "benchmark" by name. Also use
-  when a `max benchmark` run fails to connect or reports zero/garbage numbers.
+description: "Benchmark a model served on MAX with the `max benchmark` command: measure throughput (tokens/sec), latency (TTFT, TPOT, inter-token latency), and GPU utilization by driving load against a running `max serve` endpoint. Use this whenever the user wants to benchmark, load-test, or measure the performance of a MAX model, get tokens-per-second / TTFT / TPOT numbers, run a concurrency or request-rate sweep, compare latency vs throughput, size a deployment, or produce benchmark JSON, even if they don't say \"benchmark\" by name. Also use when a `max benchmark` run fails to connect or reports zero/garbage numbers."
 compatibility: Requires a pip or pixi MAX install and a running `max serve` endpoint; GPU stats (`--collect-gpu-stats`) need the benchmark to run on the same NVIDIA machine as the server.
 argument-hint: "[what to measure, for example 'single-request latency' or 'peak throughput']"
 ---

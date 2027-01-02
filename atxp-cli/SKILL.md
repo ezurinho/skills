@@ -1,5 +1,5 @@
 ---
-name: atxp
+name: atxp-cli
 description: Agent wallet, identity, and paid tools in one package. Register an agent, fund it via Stripe or USDC, then use the balance for web search, AI image generation, AI video generation, AI music creation, X/Twitter search, email send/receive, SMS and voice calls, contacts management, and 100+ LLM models. The funding and identity layer for autonomous agents that need to spend money, send messages, make phone calls, or call paid APIs.
 compatibility: Requires Node.js >=18 and npx. Requires ATXP_CONNECTION env var (sensitive auth token). Network access to *.atxp.ai (HTTPS only). Writes to ~/.atxp/config. Runtime code download via npx from npm registry.
 tags: [payments, wallet, agent-funding, identity, web-search, image-generation, video-generation, music-generation, email, phone, sms, voice-calls, contacts, x-twitter, llm, mcp, stripe, usdc, crypto, api-tools, search, ai-tools]

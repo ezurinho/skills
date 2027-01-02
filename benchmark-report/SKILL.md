@@ -1,8 +1,6 @@
 ---
 name: benchmark-report
-description: |
-  Create benchmark report templates with data.
-  TRIGGERS - Use when user needs help with benchmark-report related tasks.
+description: Create benchmark report templates with data. TRIGGERS - Use when user needs help with benchmark-report related tasks.
 category: Content Creation
 version: 1.0
 ---

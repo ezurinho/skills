@@ -1,19 +1,6 @@
 ---
 name: auditing-cors-policy
-description: |
-  Audit a target's CORS posture — Access-Control-Allow-Origin handling,
-  reflected-origin bypass, credentials+wildcard mismatch, preflight
-  OPTIONS behavior, Vary header correctness.
-  Use when: a third-party integration is failing CORS preflight and
-  someone proposes "just set Allow-Origin to *" as the fix, OR your
-  bug-bounty inbox has a credential-reuse exploit chain.
-  Threshold: any reflection of arbitrary Origin into Allow-Origin,
-  Allow-Credentials:true with wildcard origin (browser-rejected combo
-  but server config wrong), missing Vary:Origin on per-origin responses,
-  preflight cached over 86400s, OR Allow-Origin trust of attacker-
-  controlled subdomain pattern.
-  Trigger with: "audit cors", "check cors policy", "cors bypass",
-  "preflight check".
+description: "Audit a target's CORS posture — Access-Control-Allow-Origin handling, reflected-origin bypass, credentials+wildcard mismatch, preflight OPTIONS behavior, Vary header correctness. Use when: a third-party integration is failing CORS preflight and someone proposes \"just set Allow-Origin to *\" as the fix, OR your bug-bounty inbox has a credential-reuse exploit chain. Threshold: any reflection of arbitrary Origin into Allow-Origin, Allow-Credentials:true with wildcard origin (browser-rejected combo but server config wrong), missing Vary:Origin on per-origin responses, preflight cached over 86400s, OR Allow-Origin trust of attacker- controlled subdomain pattern. Trigger with: \"audit cors\", \"check cors policy\", \"cors bypass\", \"preflight check\"."
 allowed-tools:
   - Read
   - Bash(python3:*)

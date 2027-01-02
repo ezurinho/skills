@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-risk-assessment
-description: |
-  Identify, score and control the risks in work for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
-  TRIGGERS - Use when a bookkeeper needs a risk assessment for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Identify, score and control the risks in work for small businesses, sole traders and accountants in a bookkeeping practice and client premises. TRIGGERS - Use when a bookkeeper needs a risk assessment for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

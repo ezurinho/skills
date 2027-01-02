@@ -1,8 +1,6 @@
 ---
 name: carpentry-referral-coordination
-description: |
-  Refer homeowners, builders and commercial clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a carpenter needs a referral & coordination for homeowners, builders and commercial clients in workshops and construction sites.
+description: Refer homeowners, builders and commercial clients onward and coordinate with other professionals and services. TRIGGERS - Use when a carpenter needs a referral & coordination for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

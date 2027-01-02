@@ -1,11 +1,7 @@
 ---
 name: cockroach
 version: 1.0.0
-description: >
-  CockroachDB distributed SQL database reference. Covers
-  PostgreSQL-compatible SQL, serializable transactions, multi-region
-  deployment with locality controls, survival goals, hash-sharded
-  indexes, backup/restore, and operational monitoring.
+description: CockroachDB distributed SQL database reference. Covers PostgreSQL-compatible SQL, serializable transactions, multi-region deployment with locality controls, survival goals, hash-sharded indexes, backup/restore, and operational monitoring.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

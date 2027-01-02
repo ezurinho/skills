@@ -1,5 +1,5 @@
 ---
-name: LEG-015-cease-and-desist-writer
+name: cease-and-desist-writer
 description: "Generated Transformative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

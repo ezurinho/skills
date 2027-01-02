@@ -1,8 +1,6 @@
 ---
 name: biologics-manufacturing
-description: |
-  Design biologics manufacturing processes.
-  TRIGGERS - Use when user needs help with biologics-manufacturing related tasks.
+description: Design biologics manufacturing processes. TRIGGERS - Use when user needs help with biologics-manufacturing related tasks.
 category: Biotech
 version: 1.0
 ---

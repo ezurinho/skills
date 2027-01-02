@@ -1,6 +1,6 @@
 ---
 version: "3.0.1"
-name: Chinese Calendar
+name: chinese-lunar-calendar
 description: "Chinese content writing and editing toolkit. Use when generating articles, polishing copy, creating outlines, tracking trends, or adapting content for Chinese platforms."
 author: BytesAgain
 homepage: https://bytesagain.com

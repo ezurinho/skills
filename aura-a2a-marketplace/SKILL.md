@@ -1,5 +1,5 @@
 ---
-name: aura
+name: aura-a2a-marketplace
 emoji: 💳🤖
 description: Aura — The agent-to-agent marketplace for tasks, compute, and storage.
 category: productivity

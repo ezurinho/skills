@@ -1,8 +1,6 @@
 ---
 name: banking-product-launch
-description: |
-  Plan banking product launches.
-  TRIGGERS - Use when user needs help with banking-product-launch related tasks.
+description: Plan banking product launches. TRIGGERS - Use when user needs help with banking-product-launch related tasks.
 category: Banking
 version: 1.0
 ---

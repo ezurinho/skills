@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-emergency-procedure
-description: |
-  Respond to emergencies in a bookkeeping practice and client premises calmly, in role and in the right order.
-  TRIGGERS - Use when a bookkeeper needs a emergency response procedure for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Respond to emergencies in a bookkeeping practice and client premises calmly, in role and in the right order. TRIGGERS - Use when a bookkeeper needs a emergency response procedure for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: cleaning-sop
-description: |
-  Write cleaning standard operating procedures.
-  TRIGGERS - Use when user needs help with cleaning-sop related tasks.
+description: Write cleaning standard operating procedures. TRIGGERS - Use when user needs help with cleaning-sop related tasks.
 category: Cleaning
 version: 1.0
 ---

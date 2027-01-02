@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-formal-report-writing
-description: |
-  Write formal reports as a cabin crew member that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a cabin crew member needs a formal report writing for airline passengers and flight crew in aircraft cabins.
+description: Write formal reports as a cabin crew member that stand up to scrutiny from any reader. TRIGGERS - Use when a cabin crew member needs a formal report writing for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

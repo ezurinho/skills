@@ -1,9 +1,6 @@
 ---
 name: clade-prod-checklist
-description: "Production readiness checklist for Claude-powered applications \u2014\
-  \nUse when working with prod-checklist patterns.\nerror handling, monitoring, fallbacks,\
-  \ cost controls, and security.\nTrigger with \"anthropic production\", \"claude\
-  \ production ready\",\n\"anthropic launch checklist\", \"go live with claude\".\n"
+description: "\"Production readiness checklist for Claude-powered applications \\u2014\\ \\nUse when working with prod-checklist patterns.\\nerror handling, monitoring, fallbacks,\\ \\ cost controls, and security.\\nTrigger with \\\"anthropic production\\\", \\\"claude\\ \\ production ready\\\",\\n\\\"anthropic launch checklist\\\", \\\"go live with claude\\\".\\n\""
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

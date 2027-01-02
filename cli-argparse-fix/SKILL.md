@@ -1,5 +1,5 @@
 ---
-name: recipe-fix-argparse-rejection
+name: cli-argparse-fix
 description: Remediation recipe for the exit_code=2 / argparse_rejection defect class — invented or paraphrased manage-* subcommands and flags that do not exist in the script's argparse choices
 user-invocable: false
 mode: workflow

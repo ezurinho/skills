@@ -1,16 +1,11 @@
 ---
 name: clerk-reference-architecture
-description: 'Reference architecture patterns for Clerk authentication.
+description: "'Reference architecture patterns for Clerk authentication. Use when designing application architecture, planning auth flows, or implementing enterprise-grade authentication. Trigger with phrases like \"clerk architecture\", \"clerk design\", \"clerk system design\", \"clerk integration patterns\". '"
 
-  Use when designing application architecture, planning auth flows,
 
-  or implementing enterprise-grade authentication.
 
-  Trigger with phrases like "clerk architecture", "clerk design",
 
-  "clerk system design", "clerk integration patterns".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.15.0
 license: MIT

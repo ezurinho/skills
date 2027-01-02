@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-setup
-description: |
-  Set up bookkeeping systems with chart of accounts.
-  TRIGGERS - Use when user needs help with bookkeeping-setup related tasks.
+description: Set up bookkeeping systems with chart of accounts. TRIGGERS - Use when user needs help with bookkeeping-setup related tasks.
 category: Finance
 version: 1.0
 ---

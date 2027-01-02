@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-referral-coordination
-description: |
-  Refer patients with complex medication needs and prescribing teams onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a clinical pharmacist needs a referral & coordination for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Refer patients with complex medication needs and prescribing teams onward and coordinate with other professionals and services. TRIGGERS - Use when a clinical pharmacist needs a referral & coordination for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

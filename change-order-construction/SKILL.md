@@ -1,8 +1,6 @@
 ---
 name: change-order-construction
-description: |
-  Process construction change orders with documentation.
-  TRIGGERS - Use when user needs help with change-order-construction related tasks.
+description: Process construction change orders with documentation. TRIGGERS - Use when user needs help with change-order-construction related tasks.
 category: Architecture
 version: 1.0
 ---

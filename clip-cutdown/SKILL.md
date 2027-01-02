@@ -1,9 +1,6 @@
 ---
 name: clip-cutdown
-description: >-
-  Turns a transcript the user pastes into podcast notes and short clip
-  suggestions, each tied to a timestamp or a quote. Use when the user asks for
-  show notes or social clips from a recording they already transcribed.
+description: Turns a transcript the user pastes into podcast notes and short clip suggestions, each tied to a timestamp or a quote. Use when the user asks for show notes or social clips from a recording they already transcribed.
 license: Apache-2.0
 metadata:
   category: media-content

@@ -1,5 +1,5 @@
 ---
-name: microsoft-azure-kubernetes
+name: azure-kubernetes
 license: MIT
 metadata:
   author: Microsoft

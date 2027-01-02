@@ -1,11 +1,6 @@
 ---
 name: clerk-orgs
-description: Clerk Organizations for B2B and multi-tenant apps - org switching,
-  roles and permissions, verified domains, and enterprise SSO. Use for team workspaces,
-  RBAC, org-scoped routing, member management. Also load this when a project treats
-  teams, workspaces, tenants, or companies as its customers - shared accounts, inviting
-  teammates, per-seat pricing, per-company data isolation - even when the words
-  "organization" or "B2B" are never used.
+description: Clerk Organizations for B2B and multi-tenant apps - org switching, roles and permissions, verified domains, and enterprise SSO. Use for team workspaces, RBAC, org-scoped routing, member management. Also load this when a project treats teams, workspaces, tenants, or companies as its customers - shared accounts, inviting teammates, per-seat pricing, per-company data isolation - even when the words "organization" or "B2B" are never used.
 allowed-tools: WebFetch
 license: MIT
 compatibility: Requires NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY and CLERK_SECRET_KEY. Organizations must be enabled in Clerk Dashboard → Organizations. Membership mode (required vs optional) must match the B2B vs B2C + B2B coexistence story of your app.

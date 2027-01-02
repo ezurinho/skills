@@ -1,8 +1,6 @@
 ---
 name: cash-flow-analyzer
-description: |
-  Analyze cash flow patterns and forecast future cash positions.
-  TRIGGERS - Use when user needs help with cash-flow-analyzer related tasks.
+description: Analyze cash flow patterns and forecast future cash positions. TRIGGERS - Use when user needs help with cash-flow-analyzer related tasks.
 category: Data & Analytics
 version: 1.0
 ---

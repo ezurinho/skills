@@ -1,7 +1,6 @@
 ---
 name: cohere-enterprise-rbac
-description: >-
-  Map Cohere Team Owner and User roles to application authorization, key ownership, tenant isolation, and audit controls. Use when governing multi-team Cohere access. Trigger with "Cohere RBAC", "Cohere team roles", or "Cohere enterprise keys".
+description: Map Cohere Team Owner and User roles to application authorization, key ownership, tenant isolation, and audit controls. Use when governing multi-team Cohere access. Trigger with "Cohere RBAC", "Cohere team roles", or "Cohere enterprise keys".
 argument-hint: "[team] [environment] [role-review]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.6.0

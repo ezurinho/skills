@@ -1,8 +1,6 @@
 ---
 name: auto-service-advisor-script
-description: |
-  Write service advisor scripts for customer interactions.
-  TRIGGERS - Use when user needs help with auto-service-advisor-script related tasks.
+description: Write service advisor scripts for customer interactions. TRIGGERS - Use when user needs help with auto-service-advisor-script related tasks.
 category: Automotive
 version: 1.0
 ---

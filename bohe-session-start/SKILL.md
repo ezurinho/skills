@@ -1,7 +1,6 @@
 ---
 name: bohe-session-start
-description: >-
-  Context-loading skill for session start: the running agent absorbs the previous session log's decisions, open items and TODOs so it is ready to continue. Also provides a frontmatter-based session-log search mode. Use on requests like "session start", "where were we", "continue", "what did we do last time", "load context", "latest session log", "search session logs", "find related sessions", "세션 시작", "업무 준비", "이어서", "세션 로그 검색".
+description: "Context-loading skill for session start: the running agent absorbs the previous session log's decisions, open items and TODOs so it is ready to continue. Also provides a frontmatter-based session-log search mode. Use on requests like \"session start\", \"where were we\", \"continue\", \"what did we do last time\", \"load context\", \"latest session log\", \"search session logs\", \"find related sessions\", \"세션 시작\", \"업무 준비\", \"이어서\", \"세션 로그 검색\"."
 ---
 
 # bohe-session-start: Context load at session start + session-log search

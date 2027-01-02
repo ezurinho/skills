@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with small businesses, sole traders and accountants.
-  TRIGGERS - Use when a bookkeeper needs a records & documentation for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Create and maintain accurate, auditable records for work with small businesses, sole traders and accountants. TRIGGERS - Use when a bookkeeper needs a records & documentation for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

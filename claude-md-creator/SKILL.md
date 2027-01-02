@@ -1,15 +1,6 @@
 ---
 name: claude-md-creator
-description: |
-  Create, evaluate, and improve CLAUDE.md files for Claude Code projects. Use this skill whenever
-  the user mentions CLAUDE.md, project instructions, Claude Code memory, project rules, .claude/rules/,
-  or wants to set up persistent instructions for Claude Code. Also trigger when users say "init my project
-  for Claude", "set up Claude Code", "evaluate my CLAUDE.md", "improve my CLAUDE.md", "create project rules",
-  "audit my CLAUDE.md", "evaluate all CLAUDE.md", "audit all", "check all CLAUDE.md files",
-  or ask about best practices for Claude Code memory. Also trigger when users provide
-  a GitHub URL and ask to evaluate its CLAUDE.md, or say "evaluate this repo's CLAUDE.md",
-  "review this repo's CLAUDE.md", "check this repo's CLAUDE.md". This skill handles creating new CLAUDE.md files,
-  evaluating existing ones (local or from GitHub), evaluating all CLAUDE.md files recursively, and improving them.
+description: Create, evaluate, and improve CLAUDE.md files for Claude Code projects. Use this skill whenever the user mentions CLAUDE.md, project instructions, Claude Code memory, project rules, .claude/rules/, or wants to set up persistent instructions for Claude Code. Also trigger when users say "init my project for Claude", "set up Claude Code", "evaluate my CLAUDE.md", "improve my CLAUDE.md", "create project rules", "audit my CLAUDE.md", "evaluate all CLAUDE.md", "audit all", "check all CLAUDE.md files", or ask about best practices for Claude Code memory. Also trigger when users provide a GitHub URL and ask to evaluate its CLAUDE.md, or say "evaluate this repo's CLAUDE.md", "review this repo's CLAUDE.md", "check this repo's CLAUDE.md". This skill handles creating new CLAUDE.md files, evaluating existing ones (local or from GitHub), evaluating all CLAUDE.md files recursively, and improving them.
 ---
 
 # CLAUDE.md Creator & Evaluator

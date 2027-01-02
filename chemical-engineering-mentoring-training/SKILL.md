@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe chemical engineer practice.
-  TRIGGERS - Use when a chemical engineer needs a mentoring & training junior staff for process plants and manufacturing clients in chemical plants and design offices.
+description: Train and mentor junior colleagues toward competent, safe chemical engineer practice. TRIGGERS - Use when a chemical engineer needs a mentoring & training junior staff for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

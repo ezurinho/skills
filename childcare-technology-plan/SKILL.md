@@ -1,8 +1,6 @@
 ---
 name: childcare-technology-plan
-description: |
-  Plan childcare technology.
-  TRIGGERS - Use when user needs help with childcare-technology-plan related tasks.
+description: Plan childcare technology. TRIGGERS - Use when user needs help with childcare-technology-plan related tasks.
 category: Childcare
 version: 1.0
 ---

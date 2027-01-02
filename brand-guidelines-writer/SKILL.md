@@ -1,8 +1,6 @@
 ---
 name: brand-guidelines-writer
-description: |
-  Write brand guidelines.
-  TRIGGERS - Use when user needs help with brand-guidelines-writer related tasks.
+description: Write brand guidelines. TRIGGERS - Use when user needs help with brand-guidelines-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

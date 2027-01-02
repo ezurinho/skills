@@ -1,5 +1,5 @@
 ---
-name: FIN-008-balance-sheet-analyzer
+name: balance-sheet-analyzer
 description: "Generated Agentic skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

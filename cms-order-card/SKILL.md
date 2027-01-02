@@ -1,11 +1,6 @@
 ---
 name: cms-order-card
-description: >-
-  CMS and merchant-app order list cards (CmsActivityOrderCard / ActivityOrderCard):
-  avatar/nickname, status background tone, order/payment badges (btn vs state),
-  pack-ready, fulfillment, payment ref, products. Use when changing 订单卡片,
-  order card modal/detail header, payment badge clickability (committed vs pending),
-  or aligning CMS ↔ merchant card logic.
+description: "CMS and merchant-app order list cards (CmsActivityOrderCard / ActivityOrderCard): avatar/nickname, status background tone, order/payment badges (btn vs state), pack-ready, fulfillment, payment ref, products. Use when changing 订单卡片, order card modal/detail header, payment badge clickability (committed vs pending), or aligning CMS ↔ merchant card logic."
 ---
 
 # 订单卡片（CMS + Merchant App）

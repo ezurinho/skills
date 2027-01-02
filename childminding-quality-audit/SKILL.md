@@ -1,8 +1,6 @@
 ---
 name: childminding-quality-audit
-description: |
-  Audit the quality of registered childminder work in the childminder's home and drive measurable improvement.
-  TRIGGERS - Use when a registered childminder needs a quality audit for young children and their parents in the childminder's home.
+description: Audit the quality of registered childminder work in the childminder's home and drive measurable improvement. TRIGGERS - Use when a registered childminder needs a quality audit for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

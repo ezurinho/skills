@@ -1,15 +1,6 @@
 ---
 name: authentication-and-authorization
-description: >-
-  Design and implement who-are-you and what-may-you-do correctly: choosing
-  between managed identity providers, auth libraries, and custom code; sessions
-  vs. tokens (JWT, opaque, refresh); OAuth 2.0 and OpenID Connect flows (auth
-  code + PKCE, client credentials, device flow); password storage, reset, and
-  account recovery; MFA and passkeys/WebAuthn; API keys and service-to-service
-  auth; RBAC, ABAC, and relationship-based access control; multi-tenant
-  isolation; and the common auth bugs. Use when adding login, signup, SSO,
-  social login, MFA, API authentication, roles and permissions, tenant
-  isolation, or when debugging or reviewing auth code.
+description: "Design and implement who-are-you and what-may-you-do correctly: choosing between managed identity providers, auth libraries, and custom code; sessions vs. tokens (JWT, opaque, refresh); OAuth 2.0 and OpenID Connect flows (auth code + PKCE, client credentials, device flow); password storage, reset, and account recovery; MFA and passkeys/WebAuthn; API keys and service-to-service auth; RBAC, ABAC, and relationship-based access control; multi-tenant isolation; and the common auth bugs. Use when adding login, signup, SSO, social login, MFA, API authentication, roles and permissions, tenant isolation, or when debugging or reviewing auth code."
 metadata:
   category: development
   related: secure-coding, api-design, backend-development, frontend-development, database-design, security-audit, mobile-app-development, system-design

@@ -1,10 +1,6 @@
 ---
 name: bamboohr-hello-world
-description: >-
-  Prove a BambooHR tenant connection with one minimal, low-sensitivity request
-  and a redacted receipt. Use when starting an integration or isolating host,
-  credential, and permission failures. Trigger with "BambooHR hello world",
-  "test BambooHR connection", or "first BambooHR request".
+description: Prove a BambooHR tenant connection with one minimal, low-sensitivity request and a redacted receipt. Use when starting an integration or isolating host, credential, and permission failures. Trigger with "BambooHR hello world", "test BambooHR connection", or "first BambooHR request".
 allowed-tools: Read,Glob,Grep,Write,Edit,Bash(curl:*)
 argument-hint: "<tenant-subdomain> [oauth|api-key]"
 version: 1.5.0

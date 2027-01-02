@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-compliance-checklist
-description: |
-  Check work in insurance offices and loss sites against the laws, standards and codes that govern a claims adjuster.
-  TRIGGERS - Use when a claims adjuster needs a compliance & standards checklist for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Check work in insurance offices and loss sites against the laws, standards and codes that govern a claims adjuster. TRIGGERS - Use when a claims adjuster needs a compliance & standards checklist for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

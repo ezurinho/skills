@@ -1,9 +1,6 @@
 ---
 name: biostatistics-analyzer
-description: >
-  Perform common biostatistical analyses for medical research including
-  survival analysis, logistic regression, ROC curves, and sample size
-  calculations.
+description: Perform common biostatistical analyses for medical research including survival analysis, logistic regression, ROC curves, and sample size calculations.
 ---
 
 # Biostatistics Analysis Tool

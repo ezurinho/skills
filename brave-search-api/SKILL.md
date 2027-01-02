@@ -1,9 +1,6 @@
 ---
-name: brave-search
-description: |
-  Brave Search API integration with managed authentication. Search the web, images, news, and videos with privacy-focused search.
-  Use this skill when users want to search the web, find images, get news, or search videos using Brave Search.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
+name: brave-search-api
+description: Brave Search API integration with managed authentication. Search the web, images, news, and videos with privacy-focused search. Use this skill when users want to search the web, find images, get news, or search videos using Brave Search. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
 compatibility: Requires network access and valid Maton API key
 metadata:
   author: maton

@@ -1,9 +1,6 @@
 ---
 name: clade-incident-runbook
-description: "Respond to Anthropic API incidents \u2014 outages, degraded performance,\n\
-  Use when working with incident-runbook patterns.\nerror spikes, and rate limit issues\
-  \ in production.\nTrigger with \"anthropic down\", \"claude outage\", \"anthropic\
-  \ incident\",\n\"claude not responding\", \"anthropic 529\".\n"
+description: "\"Respond to Anthropic API incidents \\u2014 outages, degraded performance,\\n\\ Use when working with incident-runbook patterns.\\nerror spikes, and rate limit issues\\ \\ in production.\\nTrigger with \\\"anthropic down\\\", \\\"claude outage\\\", \\\"anthropic\\ \\ incident\\\",\\n\\\"claude not responding\\\", \\\"anthropic 529\\\".\\n\""
 allowed-tools: Read, Grep, Bash(curl:*)
 version: 1.1.0
 license: MIT

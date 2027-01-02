@@ -1,8 +1,6 @@
 ---
 name: blended-learning-model
-description: |
-  Design blended learning models.
-  TRIGGERS - Use when user needs help with blended-learning-model related tasks.
+description: Design blended learning models. TRIGGERS - Use when user needs help with blended-learning-model related tasks.
 category: Education
 version: 1.0
 ---

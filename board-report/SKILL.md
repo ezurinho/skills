@@ -1,8 +1,6 @@
 ---
 name: board-report
-description: |
-  Write board reports with KPIs and strategic updates.
-  TRIGGERS - Use when user needs help with board-report related tasks.
+description: Write board reports with KPIs and strategic updates. TRIGGERS - Use when user needs help with board-report related tasks.
 category: Operations
 version: 1.0
 ---

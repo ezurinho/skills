@@ -1,8 +1,6 @@
 ---
 name: burn-rate-analyzer
-description: |
-  Analyze burn rate and runway scenarios.
-  TRIGGERS - Use when user needs help with burn-rate-analyzer related tasks.
+description: Analyze burn rate and runway scenarios. TRIGGERS - Use when user needs help with burn-rate-analyzer related tasks.
 category: Finance
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
-name: ai-pair
-description: |
-  Get two other AI CLIs to work with the current session, from Claude Code, Codex or Antigravity.
-  1. Review: both read the same text or code separately and report problems.
-  2. Dev team / content team: the current session writes, the other two review, then recheck the revision.
-  3. Debate: both answer a question separately, challenge each other if they differ, and the current session judges.
-  Trigger: ai-pair, 双模型审查, 结对, dev-team, content-team, debate, council, 让几家 AI 一起讨论.
+name: axtonliu__ai-pair
+description: "Get two other AI CLIs to work with the current session, from Claude Code, Codex or Antigravity. 1. Review: both read the same text or code separately and report problems. 2. Dev team / content team: the current session writes, the other two review, then recheck the revision. 3. Debate: both answer a question separately, challenge each other if they differ, and the current session judges. Trigger: ai-pair, 双模型审查, 结对, dev-team, content-team, debate, council, 让几家 AI 一起讨论."
 metadata:
   version: 2.2.0
 ---

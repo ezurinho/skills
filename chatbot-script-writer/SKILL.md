@@ -1,8 +1,6 @@
 ---
 name: chatbot-script-writer
-description: |
-  Write chatbot conversation scripts with flows.
-  TRIGGERS - Use when user needs help with chatbot-script-writer related tasks.
+description: Write chatbot conversation scripts with flows. TRIGGERS - Use when user needs help with chatbot-script-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

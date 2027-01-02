@@ -1,8 +1,6 @@
 ---
 name: circular-economy-tech
-description: |
-  Design circular economy technology.
-  TRIGGERS - Use when user needs help with circular-economy-tech related tasks.
+description: Design circular economy technology. TRIGGERS - Use when user needs help with circular-economy-tech related tasks.
 category: Climate Tech
 version: 1.0
 ---

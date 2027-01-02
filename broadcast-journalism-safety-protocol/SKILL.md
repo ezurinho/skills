@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-safety-protocol
-description: |
-  Work safely in newsrooms and outside broadcasts: a practical safety protocol for a broadcast journalist and audiences, contributors and news editors.
-  TRIGGERS - Use when a broadcast journalist needs a safety protocol for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: "Work safely in newsrooms and outside broadcasts: a practical safety protocol for a broadcast journalist and audiences, contributors and news editors. TRIGGERS - Use when a broadcast journalist needs a safety protocol for audiences, contributors and news editors in newsrooms and outside broadcasts."
 category: Broadcast Journalism
 license: MIT
 version: 1.0

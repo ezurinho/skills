@@ -1,9 +1,6 @@
 ---
 name: auditing-ui-ux
-description: >-
-  Performs a comprehensive UI/UX design audit on application screens or components. 
-  Use when a user asks to review design, audit UI/UX, improve visual hierarchy, or polish an interface. 
-  Don't use for code reviews, performance audits, or backend architecture reviews.
+description: Performs a comprehensive UI/UX design audit on application screens or components. Use when a user asks to review design, audit UI/UX, improve visual hierarchy, or polish an interface. Don't use for code reviews, performance audits, or backend architecture reviews.
 ---
 
 # UI/UX Auditing Workflow

@@ -1,8 +1,6 @@
 ---
 name: coderabbit-security-basics
-description: >-
-  Configure and audit security review capabilities as one layer in a defense-in-depth pull-request program. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "secure CodeRabbit reviews".
+description: Configure and audit security review capabilities as one layer in a defense-in-depth pull-request program. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "secure CodeRabbit reviews".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

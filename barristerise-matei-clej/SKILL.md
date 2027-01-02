@@ -1,5 +1,5 @@
 ---
-name: barristerise
+name: barristerise-matei-clej
 description: "Rewrite a piece of legal prose so that it (1) carries no marks of AI drafting and (2) reads as English counsel's work, in the register its document type calls for. Strips the AI vocabulary cluster, stock phrases, mechanical connectives, the 'not X, but Y' frame, em-dash overuse, rhetorical-question clusters and uniform paragraphs; replaces American legal terms and spellings; puts submissions in counsel's voice; puts judgment pinpoints in the form [26]; and replaces timing adverbs with dates already in the material. A standard-library Python locator flags the surface patterns, skipping quoted matter; the agent then reads the text through for cadence, voice and generic statements. Never alters quotations, citations or prescribed wording, never invents a fact or a deadline, never changes the legal substance. Returns the rewritten text and a short change log. Use when the user says 'barristerise', 'de-AI this', 'make this sound like a barrister wrote it', 'scrub the AI tells', or 'put this in counsel's voice'."
 license: CC-BY-4.0
 compatibility: "Python 3.9+ (standard library only) for scripts/tells.py. .docx, .md and .txt read everywhere; .pdf needs pdftotext (poppler); .rtf/.doc need macOS textutil."

@@ -1,13 +1,7 @@
 ---
 name: build-with-arcgis-maps-sdk-for-qt
 license: Apache-2.0
-description: >-
-  Use when building, extending, debugging, or reviewing native GIS applications with ArcGIS Maps
-  SDK for Qt in C++ with a Qt Quick/QML or Qt Widgets UI. Guide SDK setup, compatible Qt kits,
-  CMake integration, maps and scenes, layers, graphics, queries, editing, location, offline
-  workflows, authentication, licensing, Toolkit components, and deployment. Consult
-  follow-arcgis-authentication-patterns to select an authentication model. Not for Qt Location's
-  Map item or other ArcGIS SDKs.
+description: Use when building, extending, debugging, or reviewing native GIS applications with ArcGIS Maps SDK for Qt in C++ with a Qt Quick/QML or Qt Widgets UI. Guide SDK setup, compatible Qt kits, CMake integration, maps and scenes, layers, graphics, queries, editing, location, offline workflows, authentication, licensing, Toolkit components, and deployment. Consult follow-arcgis-authentication-patterns to select an authentication model. Not for Qt Location's Map item or other ArcGIS SDKs.
 metadata:
   author: esri
 ---

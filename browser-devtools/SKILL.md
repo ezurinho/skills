@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Chromedeveditor
+name: browser-devtools
 description: "Build Chrome Apps and Web Apps with integrated developer tooling. Use when prototyping extensions, debugging web apps, or packaging Chrome apps."
 author: BytesAgain
 homepage: https://bytesagain.com

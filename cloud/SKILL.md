@@ -1,9 +1,6 @@
 ---
-name: doris-debug-cloud
-description: >
-  Use for Doris storage-compute separation (cloud mode) issues: meta-service
-  latency, cache miss storms, object store throughput, and shared-nothing config
-  conflicts in compute groups.
+name: cloud
+description: "Use for Doris storage-compute separation (cloud mode) issues: meta-service latency, cache miss storms, object store throughput, and shared-nothing config conflicts in compute groups."
 version: 0.2.0
 category: cloud
 ---

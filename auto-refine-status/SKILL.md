@@ -1,10 +1,6 @@
 ---
 name: auto-refine-status
-description: |
-  Checks the progress and improvement history of the auto-refine pipeline. Reads summary.json to
-  display the current pass rate, failed scenarios, prompt modification history, and iteration trends.
-  Triggers: "/auto-refine-status", "refine status", "improvement status", "auto refine status",
-  "auto-refine progress", "test status", "eval test status"
+description: "Checks the progress and improvement history of the auto-refine pipeline. Reads summary.json to display the current pass rate, failed scenarios, prompt modification history, and iteration trends. Triggers: \"/auto-refine-status\", \"refine status\", \"improvement status\", \"auto refine status\", \"auto-refine progress\", \"test status\", \"eval test status\""
 ---
 
 # Auto-Refine Status — Progress Check

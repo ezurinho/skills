@@ -1,8 +1,6 @@
 ---
 name: cardiology-feedback-complaints
-description: |
-  Collect feedback from patients with heart and circulation conditions and handle complaints fairly and visibly.
-  TRIGGERS - Use when a cardiologist needs a feedback & complaints handling for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Collect feedback from patients with heart and circulation conditions and handle complaints fairly and visibly. TRIGGERS - Use when a cardiologist needs a feedback & complaints handling for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

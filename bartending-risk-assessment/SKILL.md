@@ -1,8 +1,6 @@
 ---
 name: bartending-risk-assessment
-description: |
-  Identify, score and control the risks in work for bar customers and venue managers in bars, restaurants and event venues.
-  TRIGGERS - Use when a bartender needs a risk assessment for bar customers and venue managers in bars, restaurants and event venues.
+description: Identify, score and control the risks in work for bar customers and venue managers in bars, restaurants and event venues. TRIGGERS - Use when a bartender needs a risk assessment for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

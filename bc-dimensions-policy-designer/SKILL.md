@@ -1,10 +1,6 @@
 ---
 name: bc-dimensions-policy-designer
-description: >-
-  Use when a user asks to design or review a Business Central dimension policy
-  from reporting requirements or existing configuration. Propose dimension
-  values, global/shortcut choices, defaults, priorities, and combination rules
-  before implementation. Do not use to change setup or correct posted entries.
+description: Use when a user asks to design or review a Business Central dimension policy from reporting requirements or existing configuration. Propose dimension values, global/shortcut choices, defaults, priorities, and combination rules before implementation. Do not use to change setup or correct posted entries.
 ---
 
 ## 1. Establish scope and evidence

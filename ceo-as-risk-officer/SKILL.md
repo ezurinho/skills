@@ -1,9 +1,6 @@
 ---
 name: ceo-as-risk-officer
-description: |
-  用户在分析企业风险管理、CEO职责边界，或评估组织是否真正重视风险控制时。
-  语言信号:"风险管理应该谁来管"/"为什么要CEO亲自管风险"/"风控部门不够吗"/"CEO最大的责任是什么"
-  不适用于:不涉及组织风险管理的纯投资分析。
+description: 用户在分析企业风险管理、CEO职责边界，或评估组织是否真正重视风险控制时。 语言信号:"风险管理应该谁来管"/"为什么要CEO亲自管风险"/"风控部门不够吗"/"CEO最大的责任是什么" 不适用于:不涉及组织风险管理的纯投资分析。
 source_book: 《巴菲特致股东的信》 沃伦·巴菲特
 source_chapter: 2009年信 / 2022年信 / 2001年信
 tags: [risk-management, ceo, governance, preparedness]

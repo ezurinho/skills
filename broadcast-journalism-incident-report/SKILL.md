@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-incident-report
-description: |
-  Respond to, record and learn from incidents involving audiences, contributors and news editors in newsrooms and outside broadcasts.
-  TRIGGERS - Use when a broadcast journalist needs a incident reporting & response for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Respond to, record and learn from incidents involving audiences, contributors and news editors in newsrooms and outside broadcasts. TRIGGERS - Use when a broadcast journalist needs a incident reporting & response for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

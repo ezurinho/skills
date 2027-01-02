@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-feedback-complaints
-description: |
-  Collect feedback from audiences, contributors and news editors and handle complaints fairly and visibly.
-  TRIGGERS - Use when a broadcast journalist needs a feedback & complaints handling for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Collect feedback from audiences, contributors and news editors and handle complaints fairly and visibly. TRIGGERS - Use when a broadcast journalist needs a feedback & complaints handling for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

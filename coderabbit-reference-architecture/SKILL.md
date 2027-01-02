@@ -1,8 +1,6 @@
 ---
 name: coderabbit-reference-architecture
-description: >-
-  Design a governed deployment across provider, configuration, review, knowledge, tools, data, identity, and observability. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "design CodeRabbit architecture".
+description: Design a governed deployment across provider, configuration, review, knowledge, tools, data, identity, and observability. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "design CodeRabbit architecture".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

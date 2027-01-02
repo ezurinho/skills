@@ -1,5 +1,5 @@
 ---
-name: FIN-053-collections-priority-engine
+name: collections-priority-engine
 description: "Generated Agentic skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

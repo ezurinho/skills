@@ -1,5 +1,5 @@
 ---
-name: shibayaba-illustrations
+name: avnermikhael__shibayaba-illustration
 description: Plan, generate, and edit ShibaYaba-style body illustrations for English or Japanese articles, posts, blogs, and Notion documents. Use when the user explicitly mentions ShibaYaba or requests article/body-text illustration strategy, shot lists, generation, or edits in a sparse hand-drawn explanatory style. Defaults to the ShibaYaba IP, pure white background, black line art, and minimal rust/mustard/teal annotations in the source article's language.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: carrier-selection
-description: |
-  Design carrier selection and management processes.
-  TRIGGERS - Use when user needs help with carrier-selection related tasks.
+description: Design carrier selection and management processes. TRIGGERS - Use when user needs help with carrier-selection related tasks.
 category: Logistics
 version: 1.0
 ---

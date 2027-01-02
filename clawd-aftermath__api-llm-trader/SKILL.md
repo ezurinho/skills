@@ -1,9 +1,6 @@
 ---
-name: api-llm-trader
-description: >-
-  Trade on Aftermath Finance perpetuals — query orderbooks, funding rates,
-  candles, positions, place limit/market orders, cancel-and-place atomically,
-  set leverage, deposit/withdraw USDC collateral. Uses native Aftermath API.
+name: clawd-aftermath__api-llm-trader
+description: Trade on Aftermath Finance perpetuals — query orderbooks, funding rates, candles, positions, place limit/market orders, cancel-and-place atomically, set leverage, deposit/withdraw USDC collateral. Uses native Aftermath API.
 allowed-tools:
   - Bash
 compatibility: >-

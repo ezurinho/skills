@@ -1,8 +1,6 @@
 ---
 name: awards-submission
-description: |
-  Write award submissions with achievements, impact, and supporting evidence.
-  TRIGGERS - Use when user needs help with awards-submission related tasks.
+description: Write award submissions with achievements, impact, and supporting evidence. TRIGGERS - Use when user needs help with awards-submission related tasks.
 category: Content Creation
 version: 1.0
 ---

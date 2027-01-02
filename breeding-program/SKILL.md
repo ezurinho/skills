@@ -1,8 +1,6 @@
 ---
 name: breeding-program
-description: |
-  Design livestock breeding programs with genetics management.
-  TRIGGERS - Use when user needs help with breeding-program related tasks.
+description: Design livestock breeding programs with genetics management. TRIGGERS - Use when user needs help with breeding-program related tasks.
 category: Agriculture
 version: 1.0
 ---

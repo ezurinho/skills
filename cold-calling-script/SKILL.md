@@ -1,8 +1,6 @@
 ---
 name: cold-calling-script
-description: |
-  Write cold calling scripts with objection handling.
-  TRIGGERS - Use when user needs help with cold-calling-script related tasks.
+description: Write cold calling scripts with objection handling. TRIGGERS - Use when user needs help with cold-calling-script related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

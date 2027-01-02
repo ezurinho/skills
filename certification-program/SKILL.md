@@ -1,8 +1,6 @@
 ---
 name: certification-program
-description: |
-  Design certification programs with assessments.
-  TRIGGERS - Use when user needs help with certification-program related tasks.
+description: Design certification programs with assessments. TRIGGERS - Use when user needs help with certification-program related tasks.
 category: HR & People
 version: 1.0
 ---

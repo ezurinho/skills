@@ -1,5 +1,5 @@
 ---
-name: argparse-subcommand-validator-chain
+name: cli-subcommand-validator
 description: Structure multi-mode CLI with nested subcommands and a composable chain of pure-function validators
 category: cli
 version: 1.0.0

@@ -1,8 +1,6 @@
 ---
 name: channel-partner-plan
-description: |
-  Design channel partner programs with recruitment, enablement, and incentives.
-  TRIGGERS - Use when user needs help with channel-partner-plan related tasks.
+description: Design channel partner programs with recruitment, enablement, and incentives. TRIGGERS - Use when user needs help with channel-partner-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

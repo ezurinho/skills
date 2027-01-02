@@ -1,5 +1,5 @@
 ---
-name: bioconductor-bloodgen3module
+name: bloodgen3module
 description: The BloodGen3Module package provides functions for R user performing module repertoire analyses and generating fingerprint representations. Functions can perform group comparison or individual sample analysis and visualization by fingerprint grid plot or fingerprint heatmap. Module repertoire analyses typically involve determining the percentage of the constitutive genes for each module that are significantly increased or decreased. As we describe in details;https://www.biorxiv.org/content/10.11
 when_to_use: Use when: BloodGen3Module: Modular Repertoire Analysis and Visualization. Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

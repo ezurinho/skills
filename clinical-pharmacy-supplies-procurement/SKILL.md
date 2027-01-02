@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in hospital wards and clinics.
-  TRIGGERS - Use when a clinical pharmacist needs a supplies & procurement for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Specify, source and manage the supplies and materials used in hospital wards and clinics. TRIGGERS - Use when a clinical pharmacist needs a supplies & procurement for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

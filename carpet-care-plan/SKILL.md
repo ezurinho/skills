@@ -1,8 +1,6 @@
 ---
 name: carpet-care-plan
-description: |
-  Design carpet care and maintenance plans.
-  TRIGGERS - Use when user needs help with carpet-care-plan related tasks.
+description: Design carpet care and maintenance plans. TRIGGERS - Use when user needs help with carpet-care-plan related tasks.
 category: Cleaning
 version: 1.0
 ---

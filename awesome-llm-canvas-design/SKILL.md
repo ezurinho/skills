@@ -1,5 +1,5 @@
 ---
-name: canvas-design
+name: awesome-llm-canvas-design
 description: Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori
 category: Creative & Media
 source: awesome-llm

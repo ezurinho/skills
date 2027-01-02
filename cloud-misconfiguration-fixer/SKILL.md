@@ -1,5 +1,5 @@
 ---
-name: SEC-076-cloud-misconfiguration-fixer
+name: cloud-misconfiguration-fixer
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,4 +1,5 @@
 ---
+name: bytesagain-social-copywriter
 description: "Generate platform-optimized copy for Twitter, LinkedIn, Instagram, and Weibo. Use when writing tweet threads, creating LinkedIn posts, drafting Instagram captions, or generating A/B test hook variants."
 author: BytesAgain
 homepage: https://bytesagain.com

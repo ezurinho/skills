@@ -1,5 +1,5 @@
 ---
-name: bioconductor-clusterprofiler
+name: clusterprofiler
 description: This package supports functional characteristics of both coding and non-coding genomics data for thousands of species with up-to-date gene annotation. It provides a univeral interface for gene functional annotation from a variety of sources
 when_to_use: "Use when: Performing Over-Representation Analysis or Gene Set Enrichment Analysis.; Comparing biological themes among gene clusters.; Visualizing functional profiles of genomic coordinates (supported by ChIPseeker), genes, and gene clusters.; Querying Gene Ontology annotations online via AnnotationHub or KEGG Pathway and Module data.. Not for: For purely interactive web-based enrichment without an R environment (use web portals like DAVID directly).; When analyzing species not supported by online databases (unless providing customized user annotations)."
 user-invocable: false

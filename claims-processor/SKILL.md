@@ -1,5 +1,5 @@
 ---
-name: FIN-075-claims-processor
+name: claims-processor
 description: "Generated Transformative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

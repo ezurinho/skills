@@ -1,8 +1,6 @@
 ---
 name: coderabbit-debug-bundle
-description: >-
-  Assemble a minimal redacted diagnostic package for configuration, review, CLI, or provider failures. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "build a CodeRabbit debug bundle".
+description: Assemble a minimal redacted diagnostic package for configuration, review, CLI, or provider failures. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "build a CodeRabbit debug bundle".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

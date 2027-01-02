@@ -1,5 +1,5 @@
 ---
-name: bioconductor-awst
+name: awst
 description: We propose an Asymmetric Within-Sample Transformation (AWST) to regularize RNA-seq read counts and reduce the effect of noise on the classification of samples. AWST comprises two main steps: standardization and smoothing. These steps transform gene expression data to reduce the noise of the lowly expressed features, which suffer from background effects and low signal-to-noise ratio, and the influence of the highly expressed features, which may be the result of amplification bias and other experi
 when_to_use: Use when: We propose an Asymmetric Within-Sample Transformation (AWST) to regularize RNA-seq read counts and reduce the effect of; "install" using install, valid; filtering using rowMeans, table; raw awst using awst, plot; genefilter using gene_filter; pca using prcomp, ggplot. Not for: awst requires R/Bioconductor; see installation guide
 user-invocable: false

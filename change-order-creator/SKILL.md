@@ -1,5 +1,5 @@
 ---
-name: LEG-030-change-order-creator
+name: change-order-creator
 description: "Generated Transformative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

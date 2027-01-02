@@ -1,8 +1,6 @@
 ---
 name: backup-recovery-cyber
-description: |
-  Design backup and recovery plans for cyber events.
-  TRIGGERS - Use when user needs help with backup-recovery-cyber related tasks.
+description: Design backup and recovery plans for cyber events. TRIGGERS - Use when user needs help with backup-recovery-cyber related tasks.
 category: Cybersecurity
 version: 1.0
 ---

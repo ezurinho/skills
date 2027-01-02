@@ -1,11 +1,6 @@
 ---
 name: claude-code-memory
-description: >
-  Bridges Claude Code TUI sessions with OpenClaw's LanceDB Pro memory system.
-  Automatically recalls relevant past experience on every message, and distills
-  Claude Code session history into shared long-term memory via hourly cron.
-  Use when you want Claude Code to remember knowledge across sessions and share
-  memory bidirectionally with OpenClaw agents.
+description: Bridges Claude Code TUI sessions with OpenClaw's LanceDB Pro memory system. Automatically recalls relevant past experience on every message, and distills Claude Code session history into shared long-term memory via hourly cron. Use when you want Claude Code to remember knowledge across sessions and share memory bidirectionally with OpenClaw agents.
 ---
 
 # Claude Code Memory

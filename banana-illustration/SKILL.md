@@ -1,10 +1,6 @@
 ---
 name: banana-illustration
-description: >-
-  Generate illustrations in various styles — flat vector, watercolor, line art,
-  3D clay render, pixel art, and isometric. Auto-detects style from context.
-  Triggers on: illustration, illustrate, flat design, watercolor, line art,
-  pixel art, 3D illustration, isometric, sketch, cartoon, vector art, hand drawn.
+description: "Generate illustrations in various styles — flat vector, watercolor, line art, 3D clay render, pixel art, and isometric. Auto-detects style from context. Triggers on: illustration, illustrate, flat design, watercolor, line art, pixel art, 3D illustration, isometric, sketch, cartoon, vector art, hand drawn."
 allowed-tools: Bash(uv:*), Bash(ls:*), Read
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: deepread
+name: clawdhub-skill
 description: AI-native OCR platform that turns documents into high-accuracy data in minutes. Using multi-model consensus, DeepRead achieves 95%+ accuracy and flags only uncertain fields for review—reducing manual work from 100% to 5-10%. Zero prompt engineering required.
 metadata:
   {

@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-assessment-report
-description: |
-  Assess policyholders, insurers and repairers and write a defensible findings report as a claims adjuster.
-  TRIGGERS - Use when a claims adjuster needs a assessment & findings report for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Assess policyholders, insurers and repairers and write a defensible findings report as a claims adjuster. TRIGGERS - Use when a claims adjuster needs a assessment & findings report for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

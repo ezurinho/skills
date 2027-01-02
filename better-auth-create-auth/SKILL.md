@@ -1,5 +1,5 @@
 ---
-name: create-auth-skill
+name: better-auth-create-auth
 description: 'Scaffold Better Auth in TypeScript apps: framework handlers, DB adapters, OAuth, email/password, and auth UI. Use when adding login, sign-up, session handling, or Better Auth plugins.'
 metadata:
   author: epicenter

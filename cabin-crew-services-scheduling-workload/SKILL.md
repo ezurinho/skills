@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a cabin crew member in aircraft cabins.
-  TRIGGERS - Use when a cabin crew member needs a scheduling & workload management for airline passengers and flight crew in aircraft cabins.
+description: Plan schedules, caseloads and turnaround times for a cabin crew member in aircraft cabins. TRIGGERS - Use when a cabin crew member needs a scheduling & workload management for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

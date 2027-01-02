@@ -1,9 +1,6 @@
 ---
 name: clade-sdk-patterns
-description: "Production-ready Anthropic SDK patterns \u2014 client config, retries,\
-  \ timeouts,\nUse when working with sdk-patterns patterns.\nerror handling, TypeScript\
-  \ types, and async patterns.\nTrigger with \"anthropic sdk\", \"claude client setup\"\
-  , \"anthropic typescript\",\n\"anthropic python patterns\".\n"
+description: "\"Production-ready Anthropic SDK patterns \\u2014 client config, retries,\\ \\ timeouts,\\nUse when working with sdk-patterns patterns.\\nerror handling, TypeScript\\ \\ types, and async patterns.\\nTrigger with \\\"anthropic sdk\\\", \\\"claude client setup\\\"\\ , \\\"anthropic typescript\\\",\\n\\\"anthropic python patterns\\\".\\n\""
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

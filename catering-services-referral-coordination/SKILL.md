@@ -1,8 +1,6 @@
 ---
 name: catering-services-referral-coordination
-description: |
-  Refer event clients and their guests onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a caterer needs a referral & coordination for event clients and their guests in venues, events and production kitchens.
+description: Refer event clients and their guests onward and coordinate with other professionals and services. TRIGGERS - Use when a caterer needs a referral & coordination for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

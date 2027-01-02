@@ -1,11 +1,6 @@
 ---
 name: clearance
-description: >
-  Trademark clearance first pass — knockout + similar-marks check producing a
-  flag list, not a clearance opinion. Use when a new mark is proposed, when
-  asked whether a mark is available or to run a knockout search, or when
-  assessing likelihood-of-confusion factors before a full professional search.
-  This skill never concludes a mark is clear.
+description: Trademark clearance first pass — knockout + similar-marks check producing a flag list, not a clearance opinion. Use when a new mark is proposed, when asked whether a mark is available or to run a knockout search, or when assessing likelihood-of-confusion factors before a full professional search. This skill never concludes a mark is clear.
 argument-hint: "[describe the proposed mark, goods/services, and jurisdictions — or just the mark and I'll ask]"
 ---
 

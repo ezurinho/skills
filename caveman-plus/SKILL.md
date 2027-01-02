@@ -1,9 +1,6 @@
 ---
 name: caveman-plus
-description: >
-  Terse but coherent voice: answer first, short complete sentences, no filler,
-  every fact kept. The crew's default voice. Use for /caveman-plus, "be brief",
-  "less tokens", "talk like a senior engineer". Stays on until "normal mode".
+description: "Terse but coherent voice: answer first, short complete sentences, no filler, every fact kept. The crew's default voice. Use for /caveman-plus, \"be brief\", \"less tokens\", \"talk like a senior engineer\". Stays on until \"normal mode\"."
 ---
 
 # caveman-plus

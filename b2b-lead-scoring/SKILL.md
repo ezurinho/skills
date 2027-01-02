@@ -1,8 +1,6 @@
 ---
 name: b2b-lead-scoring
-description: |
-  Design B2B lead scoring models with criteria.
-  TRIGGERS - Use when user needs help with b2b-lead-scoring related tasks.
+description: Design B2B lead scoring models with criteria. TRIGGERS - Use when user needs help with b2b-lead-scoring related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

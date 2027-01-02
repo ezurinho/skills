@@ -1,10 +1,7 @@
 ---
 disable-model-invocation: true
 name: chain-of-custody-documenter
-description: >-
-  Build and audit defensible chain-of-custody records for physical and digital
-  evidence. Use when documenting collection, transfer, storage, access,
-  examination, retention, or disposition, or testing custody for unexplained gaps.
+description: Build and audit defensible chain-of-custody records for physical and digital evidence. Use when documenting collection, transfer, storage, access, examination, retention, or disposition, or testing custody for unexplained gaps.
 ---
 
 # Chain of Custody Documenter

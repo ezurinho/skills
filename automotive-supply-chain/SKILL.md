@@ -1,8 +1,6 @@
 ---
 name: automotive-supply-chain
-description: |
-  Design automotive supply chains.
-  TRIGGERS - Use when user needs help with automotive-supply-chain related tasks.
+description: Design automotive supply chains. TRIGGERS - Use when user needs help with automotive-supply-chain related tasks.
 category: Automotive
 version: 1.0
 ---

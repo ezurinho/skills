@@ -1,5 +1,5 @@
 ---
-name: DEV-022-certificate-renewal-manager
+name: certificate-renewal-manager
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

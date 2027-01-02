@@ -1,8 +1,6 @@
 ---
 name: automotive-social-media
-description: |
-  Create social media strategies for automotive businesses.
-  TRIGGERS - Use when user needs help with automotive-social-media related tasks.
+description: Create social media strategies for automotive businesses. TRIGGERS - Use when user needs help with automotive-social-media related tasks.
 category: Automotive
 version: 1.0
 ---

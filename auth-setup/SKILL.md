@@ -1,7 +1,6 @@
 ---
 name: auth-setup
-description: >
-  Trigger when the user wants to add authentication to their app — sign up, sign in, session management, protected routes, or role-based access control. Also trigger for switching auth providers, debugging auth issues, or adding OAuth/SSO.
+description: Trigger when the user wants to add authentication to their app — sign up, sign in, session management, protected routes, or role-based access control. Also trigger for switching auth providers, debugging auth issues, or adding OAuth/SSO.
 source:
   repository: armaneker/claude-code-skills
   original_path: saas-builder-kit/skills/auth-setup

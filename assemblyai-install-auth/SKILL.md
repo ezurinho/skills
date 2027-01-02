@@ -1,7 +1,6 @@
 ---
 name: assemblyai-install-auth
-description: >-
-  Configure AssemblyAI keys, regional endpoints, and server-versus-browser authentication safely. Use when installing or authenticating an integration. Trigger with "AssemblyAI auth", "AssemblyAI API key", or "AssemblyAI endpoint setup".
+description: Configure AssemblyAI keys, regional endpoints, and server-versus-browser authentication safely. Use when installing or authenticating an integration. Trigger with "AssemblyAI auth", "AssemblyAI API key", or "AssemblyAI endpoint setup".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <region> <runtime>"
 version: 1.12.0

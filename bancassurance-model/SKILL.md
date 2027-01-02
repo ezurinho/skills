@@ -1,8 +1,6 @@
 ---
 name: bancassurance-model
-description: |
-  Design bancassurance distribution models.
-  TRIGGERS - Use when user needs help with bancassurance-model related tasks.
+description: Design bancassurance distribution models. TRIGGERS - Use when user needs help with bancassurance-model related tasks.
 category: Banking
 version: 1.0
 ---

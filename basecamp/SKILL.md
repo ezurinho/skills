@@ -1,9 +1,6 @@
 ---
 name: basecamp
-description: |
-  Interact with Basecamp through the Basecamp CLI. Use for any Basecamp question
-  or action, including projects, todos, cards, messages, files, schedules,
-  check-ins, people, assignments, notifications, search, and account settings.
+description: Interact with Basecamp through the Basecamp CLI. Use for any Basecamp question or action, including projects, todos, cards, messages, files, schedules, check-ins, people, assignments, notifications, search, and account settings.
 triggers:
   - basecamp
   - /basecamp

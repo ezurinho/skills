@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a chemical engineer needs a case conference & meeting notes for process plants and manufacturing clients in chemical plants and design offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a chemical engineer needs a case conference & meeting notes for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

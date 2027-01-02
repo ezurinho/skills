@@ -1,8 +1,6 @@
 ---
 name: cap-rate-analysis
-description: |
-  Conduct cap rate analyses.
-  TRIGGERS - Use when user needs help with cap-rate-analysis related tasks.
+description: Conduct cap rate analyses. TRIGGERS - Use when user needs help with cap-rate-analysis related tasks.
 category: Real Estate
 version: 1.0
 ---

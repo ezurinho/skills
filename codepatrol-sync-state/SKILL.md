@@ -1,8 +1,6 @@
 ---
 name: codepatrol-sync-state
-description: >-
-  セキュリティ調査で検出された問題を直すpull requestの状態を、トリアージページと調査レポートに反映する。
-  codepatrol skillが起動したsubagentが実行する。ユーザーが直接呼び出す事は想定していない。
+description: セキュリティ調査で検出された問題を直すpull requestの状態を、トリアージページと調査レポートに反映する。 codepatrol skillが起動したsubagentが実行する。ユーザーが直接呼び出す事は想定していない。
 ---
 
 # 状態同期

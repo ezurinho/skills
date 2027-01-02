@@ -1,8 +1,6 @@
 ---
 name: coderabbit-enterprise-rbac
-description: >-
-  Design and audit roles, seats, API access, and administrative separation for an enterprise organization. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "audit CodeRabbit RBAC".
+description: Design and audit roles, seats, API access, and administrative separation for an enterprise organization. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "audit CodeRabbit RBAC".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

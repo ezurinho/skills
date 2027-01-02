@@ -1,23 +1,8 @@
 ---
-name: audit-rgpd-site-internet
-description: |
-  Audit de conformité RGPD complet d'un site internet. Réalise une observation
-  systématique du site selon une checklist de 10 sections (mentions légales,
-  hébergeur, formulaires, newsletter, politique de confidentialité, cookies et
-  bandeau, mots de passe, trackers et mesure d'audience, sous-traitants et
-  transferts hors UE, accessibilité du recueil des droits) plus une annexe
-  22 items reproduisant les exigences des articles 13 et 14 RGPD. Produit un
-  rapport structuré avec niveau de conformité global, points bloquants
-  (risque 3), points de vigilance (risque 2), recommandations prioritaires
-  et notes techniques.
+name: audit-conformite-rgpd-site-internet-hugo-salard
+description: "Audit de conformité RGPD complet d'un site internet. Réalise une observation systématique du site selon une checklist de 10 sections (mentions légales, hébergeur, formulaires, newsletter, politique de confidentialité, cookies et bandeau, mots de passe, trackers et mesure d'audience, sous-traitants et transferts hors UE, accessibilité du recueil des droits) plus une annexe 22 items reproduisant les exigences des articles 13 et 14 RGPD. Produit un rapport structuré avec niveau de conformité global, points bloquants (risque 3), points de vigilance (risque 2), recommandations prioritaires et notes techniques. Le skill est tool-agnostique : il fonctionne avec un outil de navigation automatique (Claude in Chrome, Cowork ou équivalent) ou en mode dégradé copier-coller. Triggers : \"audit RGPD site\", \"audit site internet\", \"vérifie ce site\", \"scanne ce site\", \"audit conformité site\", \"audite la conformité de [URL]\", \"audit cookies site\", \"audit politique de confidentialité site\"."
 
-  Le skill est tool-agnostique : il fonctionne avec un outil de navigation
-  automatique (Claude in Chrome, Cowork ou équivalent) ou en mode dégradé
-  copier-coller.
 
-  Triggers : "audit RGPD site", "audit site internet", "vérifie ce site",
-  "scanne ce site", "audit conformité site", "audite la conformité de [URL]",
-  "audit cookies site", "audit politique de confidentialité site".
 metadata:
   author: "Hugo Salard"
   license: "agpl-3.0"

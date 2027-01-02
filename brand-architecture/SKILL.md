@@ -1,8 +1,6 @@
 ---
 name: brand-architecture
-description: |
-  Design brand architectures with sub-brand strategy.
-  TRIGGERS - Use when user needs help with brand-architecture related tasks.
+description: Design brand architectures with sub-brand strategy. TRIGGERS - Use when user needs help with brand-architecture related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

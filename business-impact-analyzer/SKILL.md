@@ -1,5 +1,5 @@
 ---
-name: SEC-074-business-impact-analyzer
+name: business-impact-analyzer
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

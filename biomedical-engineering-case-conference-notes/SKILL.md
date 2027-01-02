@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a biomedical engineer needs a case conference & meeting notes for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a biomedical engineer needs a case conference & meeting notes for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

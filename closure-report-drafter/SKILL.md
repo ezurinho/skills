@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: closure-report-drafter
-description: >-
-  Close legal matters with a source-backed report, final client communication,
-  decisions and obligations schedule, financial reconciliation, file disposition,
-  retention plan, conflict update, and lessons note. Use after completion,
-  settlement, judgment, transfer, withdrawal, or termination of a retainer.
+description: Close legal matters with a source-backed report, final client communication, decisions and obligations schedule, financial reconciliation, file disposition, retention plan, conflict update, and lessons note. Use after completion, settlement, judgment, transfer, withdrawal, or termination of a retainer.
 ---
 
 # Closure Report Drafter

@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-referral-coordination
-description: |
-  Refer small businesses, sole traders and accountants onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a bookkeeper needs a referral & coordination for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Refer small businesses, sole traders and accountants onward and coordinate with other professionals and services. TRIGGERS - Use when a bookkeeper needs a referral & coordination for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

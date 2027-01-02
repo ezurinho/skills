@@ -1,5 +1,5 @@
 ---
-name: FIN-033-asset-allocation-optimizer
+name: asset-allocation-optimizer
 description: "Generated Agentic skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

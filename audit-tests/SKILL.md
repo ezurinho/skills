@@ -1,14 +1,6 @@
 ---
 name: audit-tests
-description: "Diagnostic-only test suite auditor. Classifies repo type, maps against\
-  \ 7-layer testing taxonomy (git hooks \u2192 static \u2192 unit \u2192 integration\
-  \ \u2192 system \u2192 E2E \u2192 acceptance), runs deterministic quality gates\
-  \ (coverage, mutation, CRAP, architecture, escape-scan), builds RTM / personas /\
-  \ journeys traceability, produces TEST_AUDIT.md, updates tests/TESTING.md, and mandatorily\
-  \ hands off to implement-tests when gaps are found. Use when auditing test quality,\
-  \ finding test gaps, or running the full 7-layer sweep. Trigger with \"audit tests\"\
-  , \"find gaps\", \"test audit\", \"check test quality\", \"full sweep\", \"7-layer\
-  \ audit\", \"rtm check\"."
+description: "\"Diagnostic-only test suite auditor. Classifies repo type, maps against\\ \\ 7-layer testing taxonomy (git hooks \\u2192 static \\u2192 unit \\u2192 integration\\ \\ \\u2192 system \\u2192 E2E \\u2192 acceptance), runs deterministic quality gates\\ \\ (coverage, mutation, CRAP, architecture, escape-scan), builds RTM / personas /\\ \\ journeys traceability, produces TEST_AUDIT.md, updates tests/TESTING.md, and mandatorily\\ \\ hands off to implement-tests when gaps are found. Use when auditing test quality,\\ \\ finding test gaps, or running the full 7-layer sweep. Trigger with \\\"audit tests\\\"\\ , \\\"find gaps\\\", \\\"test audit\\\", \\\"check test quality\\\", \\\"full sweep\\\", \\\"7-layer\\ \\ audit\\\", \\\"rtm check\\\".\""
 version: 7.3.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT

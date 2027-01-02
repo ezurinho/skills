@@ -1,8 +1,6 @@
 ---
 name: capacity-planning-infra
-description: |
-  Plan infrastructure capacity.
-  TRIGGERS - Use when user needs help with capacity-planning-infra related tasks.
+description: Plan infrastructure capacity. TRIGGERS - Use when user needs help with capacity-planning-infra related tasks.
 category: DevOps
 version: 1.0
 ---

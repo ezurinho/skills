@@ -1,15 +1,9 @@
 ---
 name: cloudformation-template-creator
-description: 'Create cloudformation template creator operations. Auto-activating skill
-  for AWS Skills.
+description: "'Create cloudformation template creator operations. Auto-activating skill for AWS Skills. Triggers on: cloudformation template creator, cloudformation template creator Part of the AWS Skills skill category. Use when working with cloudformation template creator functionality. Trigger with phrases like \"cloudformation template creator\", \"cloudformation creator\", \"cloudformation\". '"
 
-  Triggers on: cloudformation template creator, cloudformation template creator
 
-  Part of the AWS Skills skill category. Use when working with cloudformation template
-  creator functionality. Trigger with phrases like "cloudformation template creator",
-  "cloudformation creator", "cloudformation".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*)
 version: 1.0.0
 license: MIT

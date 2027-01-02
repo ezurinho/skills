@@ -1,8 +1,6 @@
 ---
 name: clinical-research-client-explanation
-description: |
-  Explain complex clinical research practitioner matters to trial participants, sponsors and investigators in plain, honest language.
-  TRIGGERS - Use when a clinical research practitioner needs a client explanation & communication guide for trial participants, sponsors and investigators in hospitals and research sites.
+description: Explain complex clinical research practitioner matters to trial participants, sponsors and investigators in plain, honest language. TRIGGERS - Use when a clinical research practitioner needs a client explanation & communication guide for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

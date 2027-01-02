@@ -1,11 +1,6 @@
 ---
 name: bryntum-drag-and-drop
-description: >
-  Drag-and-drop INTO a Bryntum Scheduler (any tier, incl. the former Scheduler Pro) / Gantt from an outside source —
-  a sidebar of unscheduled jobs, plain <div>s, a third-party grid (AG Grid), or a Bryntum
-  Grid. Use alongside the `bryntum` skill whenever items are dragged onto the timeline.
-  Trigger on phrases like "drag from sidebar", "drag unscheduled tasks", "drag onto the
-  scheduler", "external drag source", "DragHelper", or a drop being "rejected"/"not working".
+description: Drag-and-drop INTO a Bryntum Scheduler (any tier, incl. the former Scheduler Pro) / Gantt from an outside source — a sidebar of unscheduled jobs, plain <div>s, a third-party grid (AG Grid), or a Bryntum Grid. Use alongside the `bryntum` skill whenever items are dragged onto the timeline. Trigger on phrases like "drag from sidebar", "drag unscheduled tasks", "drag onto the scheduler", "external drag source", "DragHelper", or a drop being "rejected"/"not working".
 metadata:
   tags: bryntum, drag, drop, draghelper, scheduler, schedulerpro, gantt, external-source, grid
 ---

@@ -1,12 +1,6 @@
 ---
 name: ci-crash-dump
-description: >
-  Download and debug crash dumps from CI test failures in dotnet repositories.
-  Use when a CI test crashed (not just failed), when the user wants to debug a crash dump
-  from a PR or build, or when asked "debug dump", "download dump", "crash dump from CI",
-  "test crashed", "analyze crash in PR", or "why did the test crash".
-  DO NOT USE FOR: test failures that are not crashes (use ci-analysis),
-  build failures, performance analysis, or analyzing dumps you already have locally.
+description: "Download and debug crash dumps from CI test failures in dotnet repositories. Use when a CI test crashed (not just failed), when the user wants to debug a crash dump from a PR or build, or when asked \"debug dump\", \"download dump\", \"crash dump from CI\", \"test crashed\", \"analyze crash in PR\", or \"why did the test crash\". DO NOT USE FOR: test failures that are not crashes (use ci-analysis), build failures, performance analysis, or analyzing dumps you already have locally."
 ---
 
 # CI Crash Dump Analysis

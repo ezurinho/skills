@@ -1,8 +1,6 @@
 ---
 name: book-cover-brief
-description: |
-  Write book cover briefs.
-  TRIGGERS - Use when user needs help with book-cover-brief related tasks.
+description: Write book cover briefs. TRIGGERS - Use when user needs help with book-cover-brief related tasks.
 category: Publishing
 version: 1.0
 ---

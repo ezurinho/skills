@@ -1,11 +1,6 @@
 ---
 name: classic-to-spfx-migration
-description: >-
-  [MM] SharePoint Classic (ASPX/CEWP/JSOM/jQuery) ကို SPFx web parts/extensions သို့
-  style.css pixel-level visual parity ဖြင့် ပြောင်း။ Trigger: classic site migration,
-  ASPX to SPFx, CEWP/SEWP, JSOM to PnPjs, Style Library, DBS-FFW-classicsite
-  (FFW / LFC home, past-events, back-door), bulk scaffold / baseline wave,
-  classic look (font, color, spacing, hover, animation, @media) SPFx နဲ့ မတူ။
+description: "[MM] SharePoint Classic (ASPX/CEWP/JSOM/jQuery) ကို SPFx web parts/extensions သို့ style.css pixel-level visual parity ဖြင့် ပြောင်း။ Trigger: classic site migration, ASPX to SPFx, CEWP/SEWP, JSOM to PnPjs, Style Library, DBS-FFW-classicsite (FFW / LFC home, past-events, back-door), bulk scaffold / baseline wave, classic look (font, color, spacing, hover, animation, @media) SPFx နဲ့ မတူ။"
 ---
 
 # Classic Site → SPFx Migration

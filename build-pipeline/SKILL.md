@@ -1,4 +1,5 @@
 ---
+name: build-pipeline
 description: Frontend CI/CD build pipeline — lint, type-check, test, build, preview deployment, and release stages with GitHub Actions. Use when setting up or reviewing CI/CD for a frontend project.
 ---
 

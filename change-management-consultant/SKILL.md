@@ -1,10 +1,6 @@
 ---
 name: change-management-consultant
-description: |
-  組織変革管理の専門コンサルタントスキル。システム導入、組織変革、DXプロジェクトにおける変革管理を支援。
-  ADKAR、Kotter 8-Stepフレームワークに基づき、ステークホルダー影響度分析、コミュニケーション計画、抵抗管理戦略を提供。
-  Use when managing organizational change, system implementations, digital transformation projects, or improving user adoption rates.
-  Triggers: "change management", "organizational change", "system implementation", "user adoption", "change strategy", "stakeholder engagement".
+description: "組織変革管理の専門コンサルタントスキル。システム導入、組織変革、DXプロジェクトにおける変革管理を支援。 ADKAR、Kotter 8-Stepフレームワークに基づき、ステークホルダー影響度分析、コミュニケーション計画、抵抗管理戦略を提供。 Use when managing organizational change, system implementations, digital transformation projects, or improving user adoption rates. Triggers: \"change management\", \"organizational change\", \"system implementation\", \"user adoption\", \"change strategy\", \"stakeholder engagement\"."
 ---
 
 # Change Management Consultant（組織変革管理コンサルタント）

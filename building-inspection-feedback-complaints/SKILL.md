@@ -1,8 +1,6 @@
 ---
 name: building-inspection-feedback-complaints
-description: |
-  Collect feedback from homeowners, buyers and local authorities and handle complaints fairly and visibly.
-  TRIGGERS - Use when a building inspector and surveyor needs a feedback & complaints handling for homeowners, buyers and local authorities in properties and construction sites.
+description: Collect feedback from homeowners, buyers and local authorities and handle complaints fairly and visibly. TRIGGERS - Use when a building inspector and surveyor needs a feedback & complaints handling for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

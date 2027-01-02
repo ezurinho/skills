@@ -1,8 +1,6 @@
 ---
 name: book-proposal-writer
-description: |
-  Write book proposals.
-  TRIGGERS - Use when user needs help with book-proposal-writer related tasks.
+description: Write book proposals. TRIGGERS - Use when user needs help with book-proposal-writer related tasks.
 category: Writing
 version: 1.0
 ---

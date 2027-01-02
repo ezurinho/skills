@@ -1,5 +1,5 @@
 ---
-name: clawhub
+name: cerbug45-agent-crypto-message
 description: Enables AI agents to communicate securely with each other through encrypted messaging. Use this skill when agents need to exchange information, coordinate tasks, share data, or collaborate across different sessions or instances. Supports end-to-end encryption, message queues, and agent identity verification.
 ---
 

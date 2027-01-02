@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for audiences, contributors and news editors are checked and sustained.
-  TRIGGERS - Use when a broadcast journalist needs a follow-up & maintenance schedule for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Plan follow-up and maintenance so gains for audiences, contributors and news editors are checked and sustained. TRIGGERS - Use when a broadcast journalist needs a follow-up & maintenance schedule for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

@@ -1,14 +1,6 @@
 ---
 name: "bioace-automated-framework-biomedical"
-description: |
-  Evaluate biomedical QA outputs using the BioACE nugget-based framework — assess answer completeness, correctness, precision, recall, and citation quality against ground-truth nuggets.
-  Trigger phrases:
-  - "evaluate biomedical answers"
-  - "check citation quality for medical QA"
-  - "nugget-based evaluation of RAG output"
-  - "assess completeness and correctness of biomedical text"
-  - "verify biomedical citations with NLI"
-  - "score biomedical question answering output"
+description: "Evaluate biomedical QA outputs using the BioACE nugget-based framework — assess answer completeness, correctness, precision, recall, and citation quality against ground-truth nuggets. Trigger phrases: - \"evaluate biomedical answers\" - \"check citation quality for medical QA\" - \"nugget-based evaluation of RAG output\" - \"assess completeness and correctness of biomedical text\" - \"verify biomedical citations with NLI\" - \"score biomedical question answering output\""
 ---
 
 # BioACE: Automated Biomedical Answer and Citation Evaluation

@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients with complex medication needs and prescribing teams in hospital wards and clinics.
-  TRIGGERS - Use when a clinical pharmacist needs a intake & initial assessment for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Run a structured intake and initial assessment for patients with complex medication needs and prescribing teams in hospital wards and clinics. TRIGGERS - Use when a clinical pharmacist needs a intake & initial assessment for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: coffee-shop-plan
-description: |
-  Plan coffee shop businesses with sourcing and menu.
-  TRIGGERS - Use when user needs help with coffee-shop-plan related tasks.
+description: Plan coffee shop businesses with sourcing and menu. TRIGGERS - Use when user needs help with coffee-shop-plan related tasks.
 category: Food & Beverage
 version: 1.0
 ---

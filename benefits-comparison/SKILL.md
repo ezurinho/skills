@@ -1,8 +1,6 @@
 ---
 name: benefits-comparison
-description: |
-  Compare benefits packages across providers.
-  TRIGGERS - Use when user needs help with benefits-comparison related tasks.
+description: Compare benefits packages across providers. TRIGGERS - Use when user needs help with benefits-comparison related tasks.
 category: HR & People
 version: 1.0
 ---

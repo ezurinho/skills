@@ -1,14 +1,9 @@
 ---
 name: auditing-wallet-security
-description: 'Audit wallet security by analyzing token approvals, permissions, and
-  transaction patterns.
+description: "'Audit wallet security by analyzing token approvals, permissions, and transaction patterns. Use when checking wallet security, reviewing approvals, or assessing risk exposure. Trigger with phrases like \"audit wallet\", \"check approvals\", \"security scan\", or \"revoke tokens\". '"
 
-  Use when checking wallet security, reviewing approvals, or assessing risk exposure.
 
-  Trigger with phrases like "audit wallet", "check approvals", "security scan", or
-  "revoke tokens".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(crypto:wallet-*)
 version: 1.18.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

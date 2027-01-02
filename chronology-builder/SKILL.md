@@ -1,10 +1,7 @@
 ---
 disable-model-invocation: true
 name: chronology-builder
-description: >-
-  Build source-linked litigation chronologies from pleadings, correspondence,
-  records, evidence, filings, and testimony. Use when reconstructing events,
-  knowledge, notice, accrual, procedural history, delay, causation, or evidential gaps.
+description: Build source-linked litigation chronologies from pleadings, correspondence, records, evidence, filings, and testimony. Use when reconstructing events, knowledge, notice, accrual, procedural history, delay, causation, or evidential gaps.
 ---
 
 # Chronology Builder

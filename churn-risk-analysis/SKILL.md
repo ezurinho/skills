@@ -1,11 +1,6 @@
 ---
 name: churn-risk-analysis
-description: >
-  Analyze customer health signals, identify churn risk flags, and generate an intervention
-  playbook. Use when user says "churn risk", "customer at risk", "red account", "at-risk
-  customer", "health score dropped", "renewal at risk", "customer going dark", "cancel risk",
-  or "what's wrong with this account" - even if they don't say "churn" explicitly.
-  Applies to CSMs triaging accounts or building proactive retention workflows.
+description: Analyze customer health signals, identify churn risk flags, and generate an intervention playbook. Use when user says "churn risk", "customer at risk", "red account", "at-risk customer", "health score dropped", "renewal at risk", "customer going dark", "cancel risk", or "what's wrong with this account" - even if they don't say "churn" explicitly. Applies to CSMs triaging accounts or building proactive retention workflows.
 ---
 
 ## Overview

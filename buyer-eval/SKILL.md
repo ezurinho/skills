@@ -1,12 +1,7 @@
 ---
 name: buyer-eval
 version: 3.5.0
-description: |
-  Structured B2B software vendor evaluation for buyers. Researches your company,
-  asks domain-expert questions, engages vendor AI agents via the Salespeak Frontdoor
-  API, scores vendors across 7 dimensions, and produces a comparative recommendation
-  with evidence transparency. Use when asked to evaluate, compare, or research B2B
-  software vendors.
+description: Structured B2B software vendor evaluation for buyers. Researches your company, asks domain-expert questions, engages vendor AI agents via the Salespeak Frontdoor API, scores vendors across 7 dimensions, and produces a comparative recommendation with evidence transparency. Use when asked to evaluate, compare, or research B2B software vendors.
 allowed-tools:
   - Bash
   - Read

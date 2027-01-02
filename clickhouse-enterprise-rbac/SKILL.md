@@ -1,12 +1,6 @@
 ---
 name: clickhouse-enterprise-rbac
-description: |
-  Configure ClickHouse enterprise RBAC — SQL-based users, roles, row policies,
-  column-level grants, and quota management.
-  Use when setting up multi-user access control, implementing tenant isolation,
-  or configuring enterprise security for ClickHouse.
-  Trigger with "clickhouse RBAC", "clickhouse roles", "clickhouse permissions",
-  "clickhouse row policy", "clickhouse enterprise access", "clickhouse GRANT".
+description: Configure ClickHouse enterprise RBAC — SQL-based users, roles, row policies, column-level grants, and quota management. Use when setting up multi-user access control, implementing tenant isolation, or configuring enterprise security for ClickHouse. Trigger with "clickhouse RBAC", "clickhouse roles", "clickhouse permissions", "clickhouse row policy", "clickhouse enterprise access", "clickhouse GRANT".
 allowed-tools: Read, Write
 version: 1.7.0
 license: MIT

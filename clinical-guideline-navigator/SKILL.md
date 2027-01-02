@@ -1,9 +1,6 @@
 ---
 name: clinical-guideline-navigator
-description: >
-  Search and navigate clinical practice guidelines from major organizations
-  (AHA, ACC, ACP, IDSA, etc.). Provides evidence-graded recommendations for
-  common clinical scenarios.
+description: Search and navigate clinical practice guidelines from major organizations (AHA, ACC, ACP, IDSA, etc.). Provides evidence-graded recommendations for common clinical scenarios.
 ---
 
 # Clinical Practice Guideline Navigator

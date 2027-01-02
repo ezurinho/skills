@@ -1,9 +1,6 @@
 ---
 name: benchmark-table
-description: >-
-  Lays out benchmark numbers the user already measured, with the case count and
-  the metric they named. Use when the user asks to compare agent runs and has
-  the scores in hand.
+description: Lays out benchmark numbers the user already measured, with the case count and the metric they named. Use when the user asks to compare agent runs and has the scores in hand.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/bench_table.py. No network and no extra packages.

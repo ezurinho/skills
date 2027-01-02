@@ -1,5 +1,5 @@
 ---
-name: "system - 系统功能"
+name: autogo-system
 description: "提供与系统相关的功能,包括进程管理和资源查询。当用户需要管理进程、查询系统资源或控制脚本执行时调用。"
 ---
 

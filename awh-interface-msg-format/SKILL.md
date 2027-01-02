@@ -1,7 +1,5 @@
 ---
-description: |
-  Use this skill when creating, reviewing, or validating .msg, .srv, or .action files for ROS 2 nodes to align with Autoware's style guidelines.
-  Include the path to message files in the argument.
+description: Use this skill when creating, reviewing, or validating .msg, .srv, or .action files for ROS 2 nodes to align with Autoware's style guidelines. Include the path to message files in the argument.
 name: awh-interface-msg-format
 allowed-tools: Glob Grep Read WebFetch
 context: fork

@@ -1,8 +1,6 @@
 ---
 name: building-inspection-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a building inspector and surveyor needs a case conference & meeting notes for homeowners, buyers and local authorities in properties and construction sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a building inspector and surveyor needs a case conference & meeting notes for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

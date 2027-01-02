@@ -1,8 +1,6 @@
 ---
 name: carpentry-compliance-checklist
-description: |
-  Check work in workshops and construction sites against the laws, standards and codes that govern a carpenter.
-  TRIGGERS - Use when a carpenter needs a compliance & standards checklist for homeowners, builders and commercial clients in workshops and construction sites.
+description: Check work in workshops and construction sites against the laws, standards and codes that govern a carpenter. TRIGGERS - Use when a carpenter needs a compliance & standards checklist for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

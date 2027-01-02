@@ -1,8 +1,6 @@
 ---
 name: author-platform-builder
-description: |
-  Build author platforms.
-  TRIGGERS - Use when user needs help with author-platform-builder related tasks.
+description: Build author platforms. TRIGGERS - Use when user needs help with author-platform-builder related tasks.
 category: Writing
 version: 1.0
 ---

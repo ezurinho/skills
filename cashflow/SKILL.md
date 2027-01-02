@@ -1,5 +1,5 @@
 ---
-name: CashFlow
+name: cashflow
 version: "2.0.0"
 author: "BytesAgain"
 homepage: https://bytesagain.com

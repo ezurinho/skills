@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-compliance-checklist
-description: |
-  Check work in newsrooms and outside broadcasts against the laws, standards and codes that govern a broadcast journalist.
-  TRIGGERS - Use when a broadcast journalist needs a compliance & standards checklist for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Check work in newsrooms and outside broadcasts against the laws, standards and codes that govern a broadcast journalist. TRIGGERS - Use when a broadcast journalist needs a compliance & standards checklist for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

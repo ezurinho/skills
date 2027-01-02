@@ -1,12 +1,6 @@
 ---
 name: clickhouse-incident-runbook
-description: |
-  ClickHouse incident response — triage, diagnose, and remediate server issues
-  using system tables, kill stuck queries, and execute recovery procedures.
-  Use when ClickHouse is slow, unresponsive, OOM-killed, out of disk, backing up
-  merges, or producing errors in production and you need an on-call playbook.
-  Trigger with "clickhouse incident", "clickhouse outage", "clickhouse down",
-  "clickhouse emergency", "clickhouse on-call", "clickhouse broken".
+description: ClickHouse incident response — triage, diagnose, and remediate server issues using system tables, kill stuck queries, and execute recovery procedures. Use when ClickHouse is slow, unresponsive, OOM-killed, out of disk, backing up merges, or producing errors in production and you need an on-call playbook. Trigger with "clickhouse incident", "clickhouse outage", "clickhouse down", "clickhouse emergency", "clickhouse on-call", "clickhouse broken".
 allowed-tools: Read, Bash(kubectl:*), Bash(curl:*)
 version: 1.7.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: DAT-055-calibration-checker
+name: calibration-checker
 description: "Generated Transformative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

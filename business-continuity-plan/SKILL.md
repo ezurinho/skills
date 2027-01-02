@@ -1,8 +1,6 @@
 ---
 name: business-continuity-plan
-description: |
-  Design continuity plans for disruption scenarios.
-  TRIGGERS - Use when user needs help with business-continuity-plan related tasks.
+description: Design continuity plans for disruption scenarios. TRIGGERS - Use when user needs help with business-continuity-plan related tasks.
 category: Operations
 version: 1.0
 ---

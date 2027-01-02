@@ -1,10 +1,6 @@
 ---
 name: cda-plan
-description: >-
-  Create or update implementation plans under foam/plans/ from an approved PRD and
-  GitHub Kanban issue. Links ADR constraints from foam, produces a task checklist
-  before coding. Use when the PRD of multi-PR or architecture work is approved, or
-  when the user asks for an implementation plan.
+description: Create or update implementation plans under foam/plans/ from an approved PRD and GitHub Kanban issue. Links ADR constraints from foam, produces a task checklist before coding. Use when the PRD of multi-PR or architecture work is approved, or when the user asks for an implementation plan.
 ---
 
 # Foam plan authoring

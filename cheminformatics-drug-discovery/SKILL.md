@@ -1,11 +1,6 @@
 ---
 name: cheminformatics-drug-discovery
-description: >
-  Use for computational chemistry and early drug discovery data analysis:
-  SMILES standardization, RDKit workflows, ChEMBL or PubChem bioactivity
-  curation, descriptors, fingerprints, similarity, scaffold-aware data splits,
-  QSAR models, ADMET-style property prediction, docking interpretation, and
-  hit triage. Not for synthesis of hazardous or harmful compounds.
+description: "Use for computational chemistry and early drug discovery data analysis: SMILES standardization, RDKit workflows, ChEMBL or PubChem bioactivity curation, descriptors, fingerprints, similarity, scaffold-aware data splits, QSAR models, ADMET-style property prediction, docking interpretation, and hit triage. Not for synthesis of hazardous or harmful compounds."
 license: CC-BY-4.0
 ---
 

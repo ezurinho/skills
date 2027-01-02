@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-safety-protocol
-description: |
-  Work safely in engineering consultancies and construction sites: a practical safety protocol for a civil engineer and infrastructure clients, contractors and the public.
-  TRIGGERS - Use when a civil engineer needs a safety protocol for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: "Work safely in engineering consultancies and construction sites: a practical safety protocol for a civil engineer and infrastructure clients, contractors and the public. TRIGGERS - Use when a civil engineer needs a safety protocol for infrastructure clients, contractors and the public in engineering consultancies and construction sites."
 category: Civil Engineering
 license: MIT
 version: 1.0

@@ -1,15 +1,6 @@
 ---
 name: cdh-metadata-verify
-description: >
-  Adversarial verification of a Climate Data Hub (CDH) metadata record against the data it
-  describes and the sources it cites. Use this skill whenever a CDH YAML record exists and someone
-  wants to know whether it is TRUE — not just schema-valid: "check this record", "verify the
-  metadata", "review this submission", "is this catalog entry correct", "QA the YAML before I
-  submit it", "what's wrong with this record", or as the last step after the cdh-metadata skill
-  has generated a record. Also use it to review a cdh-catalog pull request. It runs a deterministic
-  script that opens every data asset and diffs it against the record, then guides a hostile
-  human-style review of the fields no script can settle, then has a metadata-only sub-agent try
-  to use the data and log where it gets stuck. It never edits the record.
+description: "Adversarial verification of a Climate Data Hub (CDH) metadata record against the data it describes and the sources it cites. Use this skill whenever a CDH YAML record exists and someone wants to know whether it is TRUE — not just schema-valid: \"check this record\", \"verify the metadata\", \"review this submission\", \"is this catalog entry correct\", \"QA the YAML before I submit it\", \"what's wrong with this record\", or as the last step after the cdh-metadata skill has generated a record. Also use it to review a cdh-catalog pull request. It runs a deterministic script that opens every data asset and diffs it against the record, then guides a hostile human-style review of the fields no script can settle, then has a metadata-only sub-agent try to use the data and log where it gets stuck. It never edits the record."
 ---
 
 # CDH Metadata Verify — assume every field is wrong until the data or a primary source proves it

@@ -1,8 +1,6 @@
 ---
 name: board-financial-report
-description: |
-  Write financial reports for board presentations.
-  TRIGGERS - Use when user needs help with board-financial-report related tasks.
+description: Write financial reports for board presentations. TRIGGERS - Use when user needs help with board-financial-report related tasks.
 category: Finance
 version: 1.0
 ---

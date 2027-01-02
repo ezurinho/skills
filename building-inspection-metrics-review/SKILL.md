@@ -1,8 +1,6 @@
 ---
 name: building-inspection-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a building inspector and surveyor.
-  TRIGGERS - Use when a building inspector and surveyor needs a metrics & outcomes review for homeowners, buyers and local authorities in properties and construction sites.
+description: Track, interpret and act on the outcome metrics that matter for a building inspector and surveyor. TRIGGERS - Use when a building inspector and surveyor needs a metrics & outcomes review for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

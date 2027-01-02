@@ -1,8 +1,6 @@
 ---
 name: cold-chain-management
-description: |
-  Design cold chain logistics with temperature monitoring.
-  TRIGGERS - Use when user needs help with cold-chain-management related tasks.
+description: Design cold chain logistics with temperature monitoring. TRIGGERS - Use when user needs help with cold-chain-management related tasks.
 category: Transportation
 version: 1.0
 ---

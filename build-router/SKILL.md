@@ -1,8 +1,6 @@
 ---
 name: build-router
-description: |
-  Unified router for development, infrastructure, and documentation tasks.
-  Absorbs development-router + infrastructure-router + documentation-router.
+description: Unified router for development, infrastructure, and documentation tasks. Absorbs development-router + infrastructure-router + documentation-router.
 ---
 
 # Build Router (Unified)

@@ -1,8 +1,6 @@
 ---
 name: board-meeting-template
-description: |
-  Create board meeting templates.
-  TRIGGERS - Use when user needs help with board-meeting-template related tasks.
+description: Create board meeting templates. TRIGGERS - Use when user needs help with board-meeting-template related tasks.
 category: Nonprofit
 version: 1.0
 ---

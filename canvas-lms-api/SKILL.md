@@ -1,11 +1,6 @@
 ---
 name: canvas-lms-api
-description: >
-  Use this skill whenever working with the Canvas LMS REST API — including creating or
-  updating modules, pages, and files for a course, building sync scripts, managing course
-  structure programmatically, or uploading files and linking them in pages. Trigger this
-  skill any time the user mentions Canvas, LMS, course sync, module pages, or file uploads
-  to Canvas. Also use when writing or debugging any Python script that calls the Canvas API.
+description: Use this skill whenever working with the Canvas LMS REST API — including creating or updating modules, pages, and files for a course, building sync scripts, managing course structure programmatically, or uploading files and linking them in pages. Trigger this skill any time the user mentions Canvas, LMS, course sync, module pages, or file uploads to Canvas. Also use when writing or debugging any Python script that calls the Canvas API.
 ---
 
 # Canvas LMS API Skill

@@ -1,8 +1,6 @@
 ---
 name: coderabbit-multi-env-setup
-description: >-
-  Design behavior for default, development, release, and hotfix targets using supported auto-review controls. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "configure CodeRabbit by branch".
+description: Design behavior for default, development, release, and hotfix targets using supported auto-review controls. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "configure CodeRabbit by branch".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

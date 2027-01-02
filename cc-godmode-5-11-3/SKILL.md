@@ -1,5 +1,5 @@
 ---
-name: cc-godmode
+name: cc-godmode-5-11-3
 description: "Self-orchestrating multi-agent development workflows. You say WHAT, the AI decides HOW."
 metadata:
   clawdbot:

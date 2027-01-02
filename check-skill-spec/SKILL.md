@@ -1,11 +1,6 @@
 ---
 name: check-skill-spec
-description: >
-  Compare the agentskills.io specification against this project's extended
-  frontmatter allowlist to determine whether the custom validation hook
-  (scripts/check_skill_frontmatter.py) is still needed. Use this skill when
-  checking if the upstream spec has adopted the extended fields, when planning
-  to remove the custom hook, or when a new spec release is announced.
+description: Compare the agentskills.io specification against this project's extended frontmatter allowlist to determine whether the custom validation hook (scripts/check_skill_frontmatter.py) is still needed. Use this skill when checking if the upstream spec has adopted the extended fields, when planning to remove the custom hook, or when a new spec release is announced.
 user-invocable: true
 metadata:
   author: ai-forge

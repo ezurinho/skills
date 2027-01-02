@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-quality-audit
-description: |
-  Audit the quality of chemical engineer work in chemical plants and design offices and drive measurable improvement.
-  TRIGGERS - Use when a chemical engineer needs a quality audit for process plants and manufacturing clients in chemical plants and design offices.
+description: Audit the quality of chemical engineer work in chemical plants and design offices and drive measurable improvement. TRIGGERS - Use when a chemical engineer needs a quality audit for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

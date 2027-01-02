@@ -1,8 +1,6 @@
 ---
 name: code-review-guidelines
-description: |
-  Create code review guidelines with checklist.
-  TRIGGERS - Use when user needs help with code-review-guidelines related tasks.
+description: Create code review guidelines with checklist. TRIGGERS - Use when user needs help with code-review-guidelines related tasks.
 category: Development
 version: 1.0
 ---

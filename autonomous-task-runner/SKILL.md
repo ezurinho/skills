@@ -1,10 +1,6 @@
 ---
-name: task-runner
-description: >
-  Persistent task queue system. Users add tasks at any time via natural language; tasks are stored
-  in a single persistent queue file and executed asynchronously via subagents. A heartbeat/cron
-  dispatcher wakes periodically to check pending tasks, spawn workers, and report completions.
-  The system never "finishes" — it always remains ready for the next task.
+name: autonomous-task-runner
+description: Persistent task queue system. Users add tasks at any time via natural language; tasks are stored in a single persistent queue file and executed asynchronously via subagents. A heartbeat/cron dispatcher wakes periodically to check pending tasks, spawn workers, and report completions. The system never "finishes" — it always remains ready for the next task.
 metadata:
   author: skill-engineer
   version: 2.1.0

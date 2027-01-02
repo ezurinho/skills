@@ -1,8 +1,6 @@
 ---
 name: catering-services-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a caterer.
-  TRIGGERS - Use when a caterer needs a cost estimates & quotes for event clients and their guests in venues, events and production kitchens.
+description: Build transparent, defensible cost estimates and quotes as a caterer. TRIGGERS - Use when a caterer needs a cost estimates & quotes for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

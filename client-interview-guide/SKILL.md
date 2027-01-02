@@ -1,8 +1,6 @@
 ---
 name: client-interview-guide
-description: |
-  Design client interview guides.
-  TRIGGERS - Use when user needs help with client-interview-guide related tasks.
+description: Design client interview guides. TRIGGERS - Use when user needs help with client-interview-guide related tasks.
 category: Consulting
 version: 1.0
 ---

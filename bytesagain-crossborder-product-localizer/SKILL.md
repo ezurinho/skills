@@ -1,5 +1,5 @@
 ---
-name: "BytesAgain Crossborder Product Localizer"
+name: bytesagain-crossborder-product-localizer
 description: "Localize product listings across English and Chinese ecommerce channels. Use when adapting Amazon, Shopify, Taobao, Pinduoduo, TK, or independent-site copy."
 version: "1.0.0"
 author: "BytesAgain"

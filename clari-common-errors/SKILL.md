@@ -1,7 +1,6 @@
 ---
 name: clari-common-errors
-description: >-
-  Analyze and resolve Clari authentication, authorization, job, ingestion, schema, and empty-result failures from redacted evidence. Use when an integration fails or returns incomplete data. Trigger with: "debug Clari", "triage a Clari error", "fix an empty Clari export".
+description: "Analyze and resolve Clari authentication, authorization, job, ingestion, schema, and empty-result failures from redacted evidence. Use when an integration fails or returns incomplete data. Trigger with: \"debug Clari\", \"triage a Clari error\", \"fix an empty Clari export\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[surface-endpoint-job-id-and-symptom]'

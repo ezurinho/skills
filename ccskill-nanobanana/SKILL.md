@@ -1,12 +1,6 @@
 ---
 name: ccskill-nanobanana
-description: |
-  Skill for image generation needs.
-  Generate and edit high-quality images via Google Nano Banana (Gemini Image API).
-  Three models: Nano Banana 3 (default; transparent PNGs, layer decomposition,
-  editable layered SVG, upscaling, mask editing, up to 8K), Nano Banana 2 Lite
-  (fastest), and Nano Banana Pro (dense text, complex instruction following).
-  Supports logos, infographics, illustrations, photorealistic images, and more.
+description: "Skill for image generation needs. Generate and edit high-quality images via Google Nano Banana (Gemini Image API). Three models: Nano Banana 3 (default; transparent PNGs, layer decomposition, editable layered SVG, upscaling, mask editing, up to 8K), Nano Banana 2 Lite (fastest), and Nano Banana Pro (dense text, complex instruction following). Supports logos, infographics, illustrations, photorealistic images, and more."
 ---
 
 # ccskill-nanobanana — Nano Banana Image Generation Skill

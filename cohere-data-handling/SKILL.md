@@ -1,7 +1,6 @@
 ---
 name: cohere-data-handling
-description: >-
-  Govern data sent to Cohere with classification, minimization, tenant controls, redaction, retention mapping, and contractual evidence. Use when processing sensitive or regulated data. Trigger with "Cohere privacy", "Cohere PII", or "Cohere data retention".
+description: Govern data sent to Cohere with classification, minimization, tenant controls, redaction, retention mapping, and contractual evidence. Use when processing sensitive or regulated data. Trigger with "Cohere privacy", "Cohere PII", or "Cohere data retention".
 argument-hint: "[data-class] [jurisdiction] [environment]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.6.0

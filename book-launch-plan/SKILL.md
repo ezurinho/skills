@@ -1,8 +1,6 @@
 ---
 name: book-launch-plan
-description: |
-  Plan book launches with marketing and events.
-  TRIGGERS - Use when user needs help with book-launch-plan related tasks.
+description: Plan book launches with marketing and events. TRIGGERS - Use when user needs help with book-launch-plan related tasks.
 category: Journalism
 version: 1.0
 ---

@@ -1,17 +1,7 @@
 ---
 name: clean-core-extensibility-atc-assessment
-description: >
-  Generates a Clean Core ATC Assessment Dashboard from an SAP ATC findings ZIP export.
-  Produces a self-contained HTML report in SAP Horizon look & feel covering:
-  Technical Debt Score, successor-aware Potential Score, Clean Core Level Distribution,
-  object/package debt rankings, Level D investigation, referenced SAP object impact,
-  Fix-Once Leverage for shared includes, package filtering, and optional production usage.
+description: "Generates a Clean Core ATC Assessment Dashboard from an SAP ATC findings ZIP export. Produces a self-contained HTML report in SAP Horizon look & feel covering: Technical Debt Score, successor-aware Potential Score, Clean Core Level Distribution, object/package debt rankings, Level D investigation, referenced SAP object impact, Fix-Once Leverage for shared includes, package filtering, and optional production usage. Use this skill whenever the user provides or mentions an ATC findings ZIP file, wants to analyse their clean core technical debt, asks for a clean core dashboard, wants to understand their Level D / Level C distribution, or wants their own technical debt score, potential score, or successor-available findings calculated. Produces HTML only — not for a customer-facing PowerPoint or get clean plan."
 
-  Use this skill whenever the user provides or mentions an ATC findings ZIP file,
-  wants to analyse their clean core technical debt, asks for a clean core dashboard,
-  wants to understand their Level D / Level C distribution, or wants their own technical
-  debt score, potential score, or successor-available findings calculated. Produces HTML only —
-  not for a customer-facing PowerPoint or get clean plan.
 compatibility: Requires Python 3.10+ and shell execution. Optional XLSX usage input needs xlsx2csv or openpyxl. Report charts and Excel export use CDN libraries unless supplied locally.
 metadata:
   version: "2.4.5"

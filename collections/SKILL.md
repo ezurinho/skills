@@ -1,5 +1,5 @@
 ---
-name: seo-10-collections
+name: collections
 description: Collections (SEO). Use when the request involves: shopify collection seo. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

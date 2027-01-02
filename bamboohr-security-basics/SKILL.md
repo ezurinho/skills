@@ -1,10 +1,6 @@
 ---
 name: bamboohr-security-basics
-description: >-
-  Threat-model and harden a BambooHR integration that handles employee PII,
-  OAuth tokens, API keys, files, and webhooks. Use when reviewing access,
-  storage, logging, or incident controls. Trigger with "secure BambooHR",
-  "BambooHR PII", "BambooHR threat model", or "BambooHR secrets".
+description: Threat-model and harden a BambooHR integration that handles employee PII, OAuth tokens, API keys, files, and webhooks. Use when reviewing access, storage, logging, or incident controls. Trigger with "secure BambooHR", "BambooHR PII", "BambooHR threat model", or "BambooHR secrets".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<integration-path> [auth|data|webhooks|full]"
 version: 1.5.0

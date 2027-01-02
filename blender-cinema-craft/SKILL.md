@@ -1,7 +1,6 @@
 ---
 name: blender-cinema-craft
-description: >-
-  【被动触发·电影级Blender高精度建模】使用 Blender 制作角色、载具、建筑、高精度 3D 场景或电影级静帧/动画时加载。禁止基本体拼积木，串联 MPFB2 真人体、CC0/Sketchfab 高模库、云端 Image-to-3D、反平铺做旧着色器、Cycles AgX 与四级反积木质检门禁。
+description: 【被动触发·电影级Blender高精度建模】使用 Blender 制作角色、载具、建筑、高精度 3D 场景或电影级静帧/动画时加载。禁止基本体拼积木，串联 MPFB2 真人体、CC0/Sketchfab 高模库、云端 Image-to-3D、反平铺做旧着色器、Cycles AgX 与四级反积木质检门禁。
 ---
 
 # Blender Cinema Craft — 电影级高精度 3D 建模与 Look-Dev 工作流（被动触发）

@@ -1,5 +1,5 @@
 ---
-name: "plugin - APK插件加载"
+name: autogo-plugin
 description: "提供动态加载外部APK插件的功能,通过JNI实现Go代码与Java代码的交互。可以加载APK中的类、创建实例并调用方法,支持参数自动转换和Bitmap内存管理。"
 ---
 

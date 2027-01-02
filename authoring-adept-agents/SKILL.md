@@ -1,4 +1,5 @@
 ---
+name: authoring-adept-agents
 id: authoring-adept-agents
 description: "Write a good, portable adept agent (subagent): trigger-shaped description, one job per agent, generator/evaluator separation, explicit boundaries, restricted tools. Apply when creating or editing an agent file or running `adept agent add`."
 activation: agent

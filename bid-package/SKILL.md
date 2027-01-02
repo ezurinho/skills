@@ -1,8 +1,6 @@
 ---
 name: bid-package
-description: |
-  Prepare bid packages with specifications and requirements.
-  TRIGGERS - Use when user needs help with bid-package related tasks.
+description: Prepare bid packages with specifications and requirements. TRIGGERS - Use when user needs help with bid-package related tasks.
 category: Architecture
 version: 1.0
 ---

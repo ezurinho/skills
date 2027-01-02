@@ -1,10 +1,6 @@
 ---
 name: choose-ecosystem-integrations
-description: >
-  Map tanstack ecosystem partner metadata to installable add-on ids using
-  tanstack ecosystem --json, tanstack create --list-add-ons --json, and
-  tanstack create --addon-details --json. Covers exclusive categories,
-  provider options, and router-only compatibility constraints.
+description: Map tanstack ecosystem partner metadata to installable add-on ids using tanstack ecosystem --json, tanstack create --list-add-ons --json, and tanstack create --addon-details --json. Covers exclusive categories, provider options, and router-only compatibility constraints.
 metadata:
   type: composition
   library: tanstack-cli

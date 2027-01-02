@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a clinical pharmacist.
-  TRIGGERS - Use when a clinical pharmacist needs a cost estimates & quotes for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Build transparent, defensible cost estimates and quotes as a clinical pharmacist. TRIGGERS - Use when a clinical pharmacist needs a cost estimates & quotes for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

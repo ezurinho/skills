@@ -1,10 +1,6 @@
 ---
-name: brevo
-description: |
-  Brevo API integration with managed OAuth. Email marketing, transactional emails, SMS, contacts, and CRM.
-  Use this skill when users want to send emails, manage contacts, create campaigns, or work with Brevo lists and templates.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
-  Requires network access and valid Maton API key.
+name: brevo-api
+description: Brevo API integration with managed OAuth. Email marketing, transactional emails, SMS, contacts, and CRM. Use this skill when users want to send emails, manage contacts, create campaigns, or work with Brevo lists and templates. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway). Requires network access and valid Maton API key.
 metadata:
   author: maton
   version: "1.0"

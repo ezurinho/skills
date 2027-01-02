@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a bookkeeper.
-  TRIGGERS - Use when a bookkeeper needs a cost estimates & quotes for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Build transparent, defensible cost estimates and quotes as a bookkeeper. TRIGGERS - Use when a bookkeeper needs a cost estimates & quotes for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

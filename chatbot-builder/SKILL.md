@@ -1,8 +1,6 @@
 ---
 name: chatbot-builder
-description: |
-  Design conversational chatbot flows with intents, responses, and escalation logic.
-  TRIGGERS - Use when user wants to build a chatbot, design conversation flows, or create automated chat responses.
+description: Design conversational chatbot flows with intents, responses, and escalation logic. TRIGGERS - Use when user wants to build a chatbot, design conversation flows, or create automated chat responses.
 ---
 
 # Chatbot Builder

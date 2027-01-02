@@ -1,8 +1,6 @@
 ---
 name: canary-deployment
-description: |
-  Implement canary deployment strategies.
-  TRIGGERS - Use when user needs help with canary-deployment related tasks.
+description: Implement canary deployment strategies. TRIGGERS - Use when user needs help with canary-deployment related tasks.
 category: Development
 version: 1.0
 ---

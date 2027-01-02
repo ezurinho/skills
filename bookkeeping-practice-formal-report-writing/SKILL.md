@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-formal-report-writing
-description: |
-  Write formal reports as a bookkeeper that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a bookkeeper needs a formal report writing for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Write formal reports as a bookkeeper that stand up to scrutiny from any reader. TRIGGERS - Use when a bookkeeper needs a formal report writing for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

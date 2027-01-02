@@ -1,8 +1,6 @@
 ---
 name: bartending-assessment-report
-description: |
-  Assess bar customers and venue managers and write a defensible findings report as a bartender.
-  TRIGGERS - Use when a bartender needs a assessment & findings report for bar customers and venue managers in bars, restaurants and event venues.
+description: Assess bar customers and venue managers and write a defensible findings report as a bartender. TRIGGERS - Use when a bartender needs a assessment & findings report for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

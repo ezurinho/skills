@@ -2,8 +2,7 @@
 name: blue-picture-video-editor-app
 version: "1.0.3"
 displayName: "Blue Picture Video Editor App — AI-Powered Editing for Every Creator"
-description: >
-  The blue-picture-video-editor-app skill brings conversational video editing directly into your ClawHub workflow. Trim clips, adjust color grading, apply transitions, and export polished timelines — all by describing what you want in plain language. Built for indie filmmakers, content creators, and social media teams who need fast iteration without a steep learning curve. Supports mp4, mov, avi, webm, and mkv formats.
+description: The blue-picture-video-editor-app skill brings conversational video editing directly into your ClawHub workflow. Trim clips, adjust color grading, apply transitions, and export polished timelines — all by describing what you want in plain language. Built for indie filmmakers, content creators, and social media teams who need fast iteration without a steep learning curve. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 repository: https://github.com/nemovideo/nemovideo_skills

@@ -1,14 +1,6 @@
 ---
 name: claude-settings
-description: >
-  Configure Claude Code project settings for autonomous, unattended work. Creates or updates
-  .claude/settings.json (shared, committed) and .claude/settings.local.json (personal, gitignored)
-  with tool permissions, hooks, environment variables, MCP servers, and plugin configuration.
-  Eliminates unnecessary permission prompts by configuring allow/deny patterns tailored to the
-  project's tech stack. Use when setting up a new project for Claude Code, reducing permission
-  prompts, configuring hooks for linting or formatting, managing plugins or MCP servers, or when
-  the user wants Claude Code to work autonomously with fewer interruptions. Also use when the user
-  mentions settings.json, settings.local.json, permissions, or unattended operation.
+description: Configure Claude Code project settings for autonomous, unattended work. Creates or updates .claude/settings.json (shared, committed) and .claude/settings.local.json (personal, gitignored) with tool permissions, hooks, environment variables, MCP servers, and plugin configuration. Eliminates unnecessary permission prompts by configuring allow/deny patterns tailored to the project's tech stack. Use when setting up a new project for Claude Code, reducing permission prompts, configuring hooks for linting or formatting, managing plugins or MCP servers, or when the user wants Claude Code to work autonomously with fewer interruptions. Also use when the user mentions settings.json, settings.local.json, permissions, or unattended operation.
 ---
 
 # Claude Settings

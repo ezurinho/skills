@@ -1,15 +1,6 @@
 ---
 name: chief-of-staff-methodology
-description: >-
-  Prepare accountable executive decisions, decision support, briefings, information
-  triage, calendar choices, and institutional memory. Use for chief of staff or CoS,
-  executive operations, founder operations, operating rhythm, strategic attention,
-  executive office, board materials, organizational sensing, team health, leadership
-  transitions, gatekeeping, decision memos, executive briefing, strategic time,
-  attention allocation, calendar triage, or meeting audits for a solo operator or organization.
-  Do not use for generic personal assistance, employee surveillance, inferred
-  commitments, automatic task mutation, meeting facilitation, org structure design,
-  or business operating-process design; route to the owning specialist.
+description: Prepare accountable executive decisions, decision support, briefings, information triage, calendar choices, and institutional memory. Use for chief of staff or CoS, executive operations, founder operations, operating rhythm, strategic attention, executive office, board materials, organizational sensing, team health, leadership transitions, gatekeeping, decision memos, executive briefing, strategic time, attention allocation, calendar triage, or meeting audits for a solo operator or organization. Do not use for generic personal assistance, employee surveillance, inferred commitments, automatic task mutation, meeting facilitation, org structure design, or business operating-process design; route to the owning specialist.
 license: MIT
 compatibility: No runtime dependency.
 metadata:

@@ -1,9 +1,6 @@
 ---
 name: beamer-slides-teaching
-description: >
-  Generate LaTeX Beamer slide decks using my defined style and conventions.
-  Use this skill whenever the user asks to create slides, a presentation,
-  a lecture deck, or Beamer content — for teaching.
+description: Generate LaTeX Beamer slide decks using my defined style and conventions. Use this skill whenever the user asks to create slides, a presentation, a lecture deck, or Beamer content — for teaching.
 ---
 
 # Beamer Slide Generation — UTS House Style

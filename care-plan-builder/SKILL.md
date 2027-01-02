@@ -1,5 +1,5 @@
 ---
-name: HEA-016-care-plan-builder
+name: care-plan-builder
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

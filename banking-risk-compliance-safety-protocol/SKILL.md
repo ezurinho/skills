@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-safety-protocol
-description: |
-  Work safely in bank risk and compliance departments: a practical safety protocol for a risk and compliance officer and banks, regulators and boards.
-  TRIGGERS - Use when a risk and compliance officer needs a safety protocol for banks, regulators and boards in bank risk and compliance departments.
+description: "Work safely in bank risk and compliance departments: a practical safety protocol for a risk and compliance officer and banks, regulators and boards. TRIGGERS - Use when a risk and compliance officer needs a safety protocol for banks, regulators and boards in bank risk and compliance departments."
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

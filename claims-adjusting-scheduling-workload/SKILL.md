@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a claims adjuster in insurance offices and loss sites.
-  TRIGGERS - Use when a claims adjuster needs a scheduling & workload management for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Plan schedules, caseloads and turnaround times for a claims adjuster in insurance offices and loss sites. TRIGGERS - Use when a claims adjuster needs a scheduling & workload management for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

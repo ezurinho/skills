@@ -1,14 +1,6 @@
 ---
 name: "audit-evidence-package"
-description: >-
-  Maps auditor or reviewer requests to supporting evidence, summarizes what each
-  document proves, and makes missing support visible before review rather than
-  during it. Produces a request-by-request package with an evidence index and a
-  gap list. Use when the user asks to "build the audit evidence package", "map
-  these PBC requests to support", "what support are we missing for the
-  auditors", "prepare for the audit walkthrough", or "pull evidence for this
-  request list". Do NOT use for performing the audit or issuing an opinion,
-  ledger or subledger reconciliation, or interpreting accounting standards.
+description: Maps auditor or reviewer requests to supporting evidence, summarizes what each document proves, and makes missing support visible before review rather than during it. Produces a request-by-request package with an evidence index and a gap list. Use when the user asks to "build the audit evidence package", "map these PBC requests to support", "what support are we missing for the auditors", "prepare for the audit walkthrough", or "pull evidence for this request list". Do NOT use for performing the audit or issuing an opinion, ledger or subledger reconciliation, or interpreting accounting standards.
 metadata:
   icon: DocumentBulletList
 license: MIT

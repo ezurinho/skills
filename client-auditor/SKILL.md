@@ -1,9 +1,6 @@
 ---
 name: client-auditor
-description: >
-  Use when auditing, reviewing, or finding vulnerabilities in a blockchain node,
-  execution client, consensus client, or any Go/Rust/C++ codebase with P2P networking,
-  consensus logic, RPC handlers, or bridge components.
+description: Use when auditing, reviewing, or finding vulnerabilities in a blockchain node, execution client, consensus client, or any Go/Rust/C++ codebase with P2P networking, consensus logic, RPC handlers, or bridge components.
 allowed-tools: Read, Grep, Glob, Bash, Agent, Write, Edit
 metadata:
   argument-hint: "start [path] | verify [path] [deep] | report [path]"

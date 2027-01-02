@@ -1,5 +1,5 @@
 ---
-name: dieu_google_flow_video_prompting
+name: bandepdao123__dieu_google_flow_video_prompting
 description: Chuyển kịch bản, asset, phong cách, brief hoặc dữ liệu hỗn hợp thành bộ prompt copy-ready cho Google Flow; ưu tiên tuyệt đối tính nhất quán nhân vật, bối cảnh, đạo cụ, hình ảnh, âm thanh và continuity xuyên nhiều clip.
 version: 2.1.0
 author: Trump Creative

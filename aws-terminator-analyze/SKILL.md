@@ -1,12 +1,6 @@
 ---
 name: aws-terminator-analyze
-description: >-
-  Use this skill when analyzing an Ansible AWS collection PR to determine what
-  aws-terminator terminator classes and IAM permissions are needed. Fetches PR
-  changes, checks existing terminator coverage, and generates a structured
-  analysis report with implementation recommendations. Invoke for "analyze aws
-  terminator", "check terminator coverage", or "what terminator classes
-  needed".
+description: Use this skill when analyzing an Ansible AWS collection PR to determine what aws-terminator terminator classes and IAM permissions are needed. Fetches PR changes, checks existing terminator coverage, and generates a structured analysis report with implementation recommendations. Invoke for "analyze aws terminator", "check terminator coverage", or "what terminator classes needed".
 allowed-tools: Read Bash(command:gh *) Bash(command:git *) Bash(command:grep *)
 argument-hint: "--pr <number> [--repo <owner/repo>]"
 triggers:

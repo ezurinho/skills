@@ -1,5 +1,5 @@
 ---
-name: boyfriend-coach
+name: boyfriend-skill
 description: "AI 男朋友参谋：解读女朋友的话、分析她的真实意图、提供高情商回复建议。导入聊天记录可定制化分析。| AI Boyfriend Coach: decode what your girlfriend really means, analyze her true intentions, and provide high-EQ response suggestions."
 argument-hint: "[message-or-situation]"
 version: "1.0.0"

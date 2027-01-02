@@ -1,8 +1,6 @@
 ---
 name: beauty-regulatory-guide
-description: |
-  Guide beauty regulatory compliance.
-  TRIGGERS - Use when user needs help with beauty-regulatory-guide related tasks.
+description: Guide beauty regulatory compliance. TRIGGERS - Use when user needs help with beauty-regulatory-guide related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

@@ -1,11 +1,7 @@
 ---
 name: cassandra
 version: 1.0.0
-description: >
-  Apache Cassandra distributed NoSQL database reference. Covers
-  CQL queries, data modeling with query-driven design, partition
-  key strategies, consistency levels, compaction, nodetool
-  administration, scaling, and multi-datacenter replication.
+description: Apache Cassandra distributed NoSQL database reference. Covers CQL queries, data modeling with query-driven design, partition key strategies, consistency levels, compaction, nodetool administration, scaling, and multi-datacenter replication.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

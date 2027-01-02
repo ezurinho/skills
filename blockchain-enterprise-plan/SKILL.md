@@ -1,8 +1,6 @@
 ---
 name: blockchain-enterprise-plan
-description: |
-  Plan enterprise blockchain adoption.
-  TRIGGERS - Use when user needs help with blockchain-enterprise-plan related tasks.
+description: Plan enterprise blockchain adoption. TRIGGERS - Use when user needs help with blockchain-enterprise-plan related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: childminding-intake-assessment
-description: |
-  Run a structured intake and initial assessment for young children and their parents in the childminder's home.
-  TRIGGERS - Use when a registered childminder needs a intake & initial assessment for young children and their parents in the childminder's home.
+description: Run a structured intake and initial assessment for young children and their parents in the childminder's home. TRIGGERS - Use when a registered childminder needs a intake & initial assessment for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

@@ -1,16 +1,11 @@
 ---
 name: clade-enterprise-rbac
-description: 'Manage Anthropic workspaces, API keys, team access, and spending limits
+description: "'Manage Anthropic workspaces, API keys, team access, and spending limits Use when working with enterprise-rbac patterns. for enterprise Claude deployments. Trigger with \"anthropic workspace\", \"anthropic team management\", \"claude enterprise\", \"anthropic api key management\". '"
 
-  Use when working with enterprise-rbac patterns.
 
-  for enterprise Claude deployments.
 
-  Trigger with "anthropic workspace", "anthropic team management",
 
-  "claude enterprise", "anthropic api key management".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

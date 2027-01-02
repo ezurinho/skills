@@ -1,8 +1,6 @@
 ---
 name: biophilic-design-plan
-description: |
-  Design biophilic interiors with nature elements.
-  TRIGGERS - Use when user needs help with biophilic-design-plan related tasks.
+description: Design biophilic interiors with nature elements. TRIGGERS - Use when user needs help with biophilic-design-plan related tasks.
 category: Interior Design
 version: 1.0
 ---

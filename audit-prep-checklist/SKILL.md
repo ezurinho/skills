@@ -1,8 +1,6 @@
 ---
 name: audit-prep-checklist
-description: |
-  Prepare audit checklists with documentation requirements.
-  TRIGGERS - Use when user needs help with audit-prep-checklist related tasks.
+description: Prepare audit checklists with documentation requirements. TRIGGERS - Use when user needs help with audit-prep-checklist related tasks.
 category: Finance
 version: 1.0
 ---

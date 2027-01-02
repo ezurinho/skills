@@ -1,10 +1,6 @@
 ---
 name: auszahlungs-tracker
-description: >-
-  Der Auszahlungs-Tracker. Führt eine Tabelle je Clip mit Kampagne, Aufrufen, Satz und
-  erwarteter Auszahlung und rechnet nur mit echten Zahlen, die der Nutzer einträgt. Nutze ihn,
-  wenn der Nutzer sagt "wie viel habe ich verdient", "Tracker", "Aufrufe eintragen",
-  "Auszahlung" oder "lohnt sich das".
+description: Der Auszahlungs-Tracker. Führt eine Tabelle je Clip mit Kampagne, Aufrufen, Satz und erwarteter Auszahlung und rechnet nur mit echten Zahlen, die der Nutzer einträgt. Nutze ihn, wenn der Nutzer sagt "wie viel habe ich verdient", "Tracker", "Aufrufe eintragen", "Auszahlung" oder "lohnt sich das".
 argument-hint: "[Clip, Aufrufe, Satz]"
 ---
 

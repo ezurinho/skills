@@ -1,9 +1,6 @@
 ---
 name: azure-terraform-terratest-module-testing
-description: >-
-  Creates, repairs, and runs scoped Terratest coverage for Open Horizons Terraform modules under
-  tests/terraform. Use when adding module tests, testing validation failures, selecting static or
-  plan coverage, or running an explicitly approved Azure integration test with safe cleanup.
+description: Creates, repairs, and runs scoped Terratest coverage for Open Horizons Terraform modules under tests/terraform. Use when adding module tests, testing validation failures, selecting static or plan coverage, or running an explicitly approved Azure integration test with safe cleanup.
 ---
 
 <!-- Generated from harness/github-copilot/plugins/azure-cloud-development/skills/azure-terraform-terratest-module-testing/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

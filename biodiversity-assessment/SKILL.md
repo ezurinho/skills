@@ -1,8 +1,6 @@
 ---
 name: biodiversity-assessment
-description: |
-  Conduct biodiversity impact assessments.
-  TRIGGERS - Use when user needs help with biodiversity-assessment related tasks.
+description: Conduct biodiversity impact assessments. TRIGGERS - Use when user needs help with biodiversity-assessment related tasks.
 category: Sustainability
 version: 1.0
 ---

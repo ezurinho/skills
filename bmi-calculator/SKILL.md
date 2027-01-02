@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: BMI Calculator
+name: bmi-calculator
 description: "Calculate BMI, ideal weight, and health plans for adults and children. Use when checking body metrics, interpreting results, or tracking weight."
 author: BytesAgain
 homepage: https://bytesagain.com

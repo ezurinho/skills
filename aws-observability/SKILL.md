@@ -1,18 +1,6 @@
 ---
 name: aws-observability
-description: >-
-  Builds, configures, debugs, and optimizes AWS observability - operator-symptom questions
-  and detecting Omni vs classic CloudWatch. CloudWatch on an already-reporting service:
-  Log Insights, metric/composite/anomaly alarms, custom metrics/EMF, dashboards, X-Ray/ADOT
-  tracing, canaries, CloudTrail, Dynamic Instrumentation (live breakpoints/snapshots),
-  the Application Signals service map, and fleet health views. CloudWatch Omni on
-  an existing Space: SQL over logs and traces, PromQL over metrics, Omni dashboards,
-  Omni alerts, context graph for root cause, programmatic/IaC access (API/SDK/CLI/CloudFormation),
-  driving Omni from a coding agent or skills, and evaluating AI agent quality from
-  traces - on-demand and online scoring of live traffic, readback, custom evaluators.
-  For first-time setup - creating an Omni Space, granting access, ingestion, or ADOT
-  instrumentation for Application Signals (ServiceEvents, CI/CD metadata) or Omni
-  - use setting-up-cloudwatch-observability. Not for app logging or threat detection.
+description: "Builds, configures, debugs, and optimizes AWS observability - operator-symptom questions and detecting Omni vs classic CloudWatch. CloudWatch on an already-reporting service: Log Insights, metric/composite/anomaly alarms, custom metrics/EMF, dashboards, X-Ray/ADOT tracing, canaries, CloudTrail, Dynamic Instrumentation (live breakpoints/snapshots), the Application Signals service map, and fleet health views. CloudWatch Omni on an existing Space: SQL over logs and traces, PromQL over metrics, Omni dashboards, Omni alerts, context graph for root cause, programmatic/IaC access (API/SDK/CLI/CloudFormation), driving Omni from a coding agent or skills, and evaluating AI agent quality from traces - on-demand and online scoring of live traffic, readback, custom evaluators. For first-time setup - creating an Omni Space, granting access, ingestion, or ADOT instrumentation for Application Signals (ServiceEvents, CI/CD metadata) or Omni - use setting-up-cloudwatch-observability. Not for app logging or threat detection."
 version: 10
 category: cloud
 author: SDF-01

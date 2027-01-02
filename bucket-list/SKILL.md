@@ -1,8 +1,6 @@
 ---
 name: bucket-list
-description: |
-  Create bucket lists with categorization and planning.
-  TRIGGERS - Use when user needs help with bucket-list related tasks.
+description: Create bucket lists with categorization and planning. TRIGGERS - Use when user needs help with bucket-list related tasks.
 category: Personal Development
 version: 1.0
 ---

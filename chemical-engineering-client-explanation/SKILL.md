@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-client-explanation
-description: |
-  Explain complex chemical engineer matters to process plants and manufacturing clients in plain, honest language.
-  TRIGGERS - Use when a chemical engineer needs a client explanation & communication guide for process plants and manufacturing clients in chemical plants and design offices.
+description: Explain complex chemical engineer matters to process plants and manufacturing clients in plain, honest language. TRIGGERS - Use when a chemical engineer needs a client explanation & communication guide for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

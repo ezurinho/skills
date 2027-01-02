@@ -1,8 +1,6 @@
 ---
 name: blockchain-integration
-description: |
-  Plan blockchain integration for existing systems.
-  TRIGGERS - Use when user needs help with blockchain-integration related tasks.
+description: Plan blockchain integration for existing systems. TRIGGERS - Use when user needs help with blockchain-integration related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

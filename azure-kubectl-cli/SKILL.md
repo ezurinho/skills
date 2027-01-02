@@ -1,10 +1,6 @@
 ---
 name: azure-kubectl-cli
-description: >-
-  kubectl CLI operations inspect and manage AKS and Kubernetes resources directly, including
-  health checks, manifests, rollout status, logs, events, namespaces, pod troubleshooting, service
-  debugging, secrets inspection by name, and network policy validation. Use this skill when
-  working with kubectl get, describe, logs, apply, diff, exec, top, or rollout workflows.
+description: kubectl CLI operations inspect and manage AKS and Kubernetes resources directly, including health checks, manifests, rollout status, logs, events, namespaces, pod troubleshooting, service debugging, secrets inspection by name, and network policy validation. Use this skill when working with kubectl get, describe, logs, apply, diff, exec, top, or rollout workflows.
 ---
 
 <!-- Generated from harness/github-copilot/plugins/azure-kubernetes-development/skills/azure-kubectl-cli/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

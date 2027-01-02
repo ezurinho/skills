@@ -1,5 +1,5 @@
 ---
-name: HR-010-buddy-program-designer
+name: buddy-program-designer
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

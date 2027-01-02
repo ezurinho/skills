@@ -1,8 +1,6 @@
 ---
 name: chapter-outline-writer
-description: |
-  Write detailed chapter outlines with sections, key points, and transitions.
-  TRIGGERS - Use when user needs help with chapter-outline-writer related tasks.
+description: Write detailed chapter outlines with sections, key points, and transitions. TRIGGERS - Use when user needs help with chapter-outline-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

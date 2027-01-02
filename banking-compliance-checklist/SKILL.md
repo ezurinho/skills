@@ -1,8 +1,6 @@
 ---
 name: banking-compliance-checklist
-description: |
-  Create banking regulatory compliance checklists.
-  TRIGGERS - Use when user needs help with banking-compliance-checklist related tasks.
+description: Create banking regulatory compliance checklists. TRIGGERS - Use when user needs help with banking-compliance-checklist related tasks.
 category: Banking
 version: 1.0
 ---

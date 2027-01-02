@@ -1,8 +1,6 @@
 ---
 name: childminding-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a registered childminder in the childminder's home.
-  TRIGGERS - Use when a registered childminder needs a scheduling & workload management for young children and their parents in the childminder's home.
+description: Plan schedules, caseloads and turnaround times for a registered childminder in the childminder's home. TRIGGERS - Use when a registered childminder needs a scheduling & workload management for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

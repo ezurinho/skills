@@ -1,7 +1,6 @@
 ---
 name: business-ethics
-description: >
-  Ethical framework for SaaS, focusing on Data Privacy (LFPDPPP), Dark Patterns, and Sustainability.
+description: Ethical framework for SaaS, focusing on Data Privacy (LFPDPPP), Dark Patterns, and Sustainability.
 metadata:
   version: 1.0.0
   author: SkullRender (USER)

@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a civil engineer.
-  TRIGGERS - Use when a civil engineer needs a cost estimates & quotes for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Build transparent, defensible cost estimates and quotes as a civil engineer. TRIGGERS - Use when a civil engineer needs a cost estimates & quotes for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-progress-review
-description: |
-  Review progress for food, pharmaceutical and healthcare shippers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a cold chain manager needs a progress review & adjustment for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Review progress for food, pharmaceutical and healthcare shippers against their plan and adjust it with evidence. TRIGGERS - Use when a cold chain manager needs a progress review & adjustment for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

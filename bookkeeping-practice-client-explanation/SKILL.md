@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-client-explanation
-description: |
-  Explain complex bookkeeper matters to small businesses, sole traders and accountants in plain, honest language.
-  TRIGGERS - Use when a bookkeeper needs a client explanation & communication guide for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Explain complex bookkeeper matters to small businesses, sole traders and accountants in plain, honest language. TRIGGERS - Use when a bookkeeper needs a client explanation & communication guide for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

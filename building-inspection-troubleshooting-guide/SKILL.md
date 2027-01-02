@@ -1,8 +1,6 @@
 ---
 name: building-inspection-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a building inspector and surveyor meets in properties and construction sites.
-  TRIGGERS - Use when a building inspector and surveyor needs a troubleshooting & problem solving for homeowners, buyers and local authorities in properties and construction sites.
+description: Diagnose and resolve common problems a building inspector and surveyor meets in properties and construction sites. TRIGGERS - Use when a building inspector and surveyor needs a troubleshooting & problem solving for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

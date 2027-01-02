@@ -1,5 +1,5 @@
 ---
-name: BugReport
+name: bugreport
 description: 生成标准化的 Markdown 格式 Bug 报告。当用户报告 Bug、要求生成 Bug 报告或在代码执行过程中发现 Bug 时调用。
 ---
 

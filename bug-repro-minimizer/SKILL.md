@@ -1,12 +1,6 @@
 ---
 name: bug-repro-minimizer
-description: >-
-  Reduces a long or intermittent bug reproduction to the minimal reliable steps and
-  conditions by bisecting steps, data, environment, and timing. Use when a tester says
-  "shrink this repro", "find the minimal steps", "this bug only happens sometimes", or
-  pastes a 20-step repro the developer cannot follow. Produces a minimal repro with
-  required conditions and measured frequency, a draft for human review before the bug is
-  updated.
+description: Reduces a long or intermittent bug reproduction to the minimal reliable steps and conditions by bisecting steps, data, environment, and timing. Use when a tester says "shrink this repro", "find the minimal steps", "this bug only happens sometimes", or pastes a 20-step repro the developer cannot follow. Produces a minimal repro with required conditions and measured frequency, a draft for human review before the bug is updated.
 license: MIT
 metadata:
   author: TheTestingAcademy

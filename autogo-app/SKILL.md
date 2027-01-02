@@ -1,5 +1,5 @@
 ---
-name: "app - 应用"
+name: autogo-app
 description: "提供应用交互与管理API，包括启动应用、打开链接、发送广播、Intent意图、获取应用列表、打开文件等。当用户需要启动或切换应用、发送Intent、与其他应用交互时调用。"
 ---
 

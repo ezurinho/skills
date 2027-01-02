@@ -1,10 +1,6 @@
 ---
 name: clerk-chrome-extension-patterns
-description: 'Chrome Extension auth with @clerk/chrome-extension -- popup/sidepanel
-  setup, syncHost for OAuth/SAML via web app, createClerkClient for service workers
-  and headless extensions, stable CRX ID. Triggers on: Chrome extension auth, Plasmo
-  clerk, popup sign-in, syncHost, background service worker token, createClerkClient,
-  headless extension.'
+description: "'Chrome Extension auth with @clerk/chrome-extension -- popup/sidepanel setup, syncHost for OAuth/SAML via web app, createClerkClient for service workers and headless extensions, stable CRX ID. Triggers on: Chrome extension auth, Plasmo clerk, popup sign-in, syncHost, background service worker token, createClerkClient, headless extension.'"
 license: MIT
 allowed-tools: WebFetch
 compatibility: Requires PLASMO_PUBLIC_CLERK_PUBLISHABLE_KEY (Plasmo prefix for public env vars) and CLERK_FRONTEND_API.

@@ -1,17 +1,6 @@
 ---
 name: "capture-flags-family-based-evaluation"
-description: >
-  Generate semantics-preserving variants of Python CTF challenges to stress-test
-  agentic LLM robustness. Applies the Evolve-CTF methodology: identifier renaming,
-  dead code insertion, composite transforms, and obfuscation to create challenge
-  families that share a single exploit but vary in surface-level code.
-  Trigger phrases:
-  - "generate CTF variants"
-  - "obfuscate this challenge"
-  - "create a challenge family"
-  - "test agent robustness on CTF"
-  - "semantics-preserving transformation"
-  - "evolve this CTF challenge"
+description: "Generate semantics-preserving variants of Python CTF challenges to stress-test agentic LLM robustness. Applies the Evolve-CTF methodology: identifier renaming, dead code insertion, composite transforms, and obfuscation to create challenge families that share a single exploit but vary in surface-level code. Trigger phrases: - \"generate CTF variants\" - \"obfuscate this challenge\" - \"create a challenge family\" - \"test agent robustness on CTF\" - \"semantics-preserving transformation\" - \"evolve this CTF challenge\""
 ---
 
 # Capture-the-Flag Family-Based Evaluation via Semantics-Preserving Transformations

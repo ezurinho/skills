@@ -1,15 +1,9 @@
 ---
 name: cdc-pipeline-creator
-description: 'Create cdc pipeline creator operations. Auto-activating skill for Data
-  Pipelines.
+description: "'Create cdc pipeline creator operations. Auto-activating skill for Data Pipelines. Triggers on: cdc pipeline creator, cdc pipeline creator Part of the Data Pipelines skill category. Use when working with cdc pipeline creator functionality. Trigger with phrases like \"cdc pipeline creator\", \"cdc creator\", \"cdc\". '"
 
-  Triggers on: cdc pipeline creator, cdc pipeline creator
 
-  Part of the Data Pipelines skill category. Use when working with cdc pipeline creator
-  functionality. Trigger with phrases like "cdc pipeline creator", "cdc creator",
-  "cdc".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

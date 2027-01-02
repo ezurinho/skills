@@ -1,5 +1,5 @@
 ---
-name: HEA-034-clinical-trial-matcher
+name: clinical-trial-matcher
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

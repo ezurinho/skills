@@ -1,8 +1,6 @@
 ---
 name: ciso-dashboard
-description: |
-  Design CISO security dashboards.
-  TRIGGERS - Use when user needs help with ciso-dashboard related tasks.
+description: Design CISO security dashboards. TRIGGERS - Use when user needs help with ciso-dashboard related tasks.
 category: Cybersecurity
 version: 1.0
 ---

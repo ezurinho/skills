@@ -1,8 +1,6 @@
 ---
 name: cis-controls-implementation
-description: |
-  Implement CIS security controls.
-  TRIGGERS - Use when user needs help with cis-controls-implementation related tasks.
+description: Implement CIS security controls. TRIGGERS - Use when user needs help with cis-controls-implementation related tasks.
 category: Cybersecurity
 version: 1.0
 ---

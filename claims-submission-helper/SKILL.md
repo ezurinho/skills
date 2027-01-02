@@ -1,5 +1,5 @@
 ---
-name: HEA-008-claims-submission-helper
+name: claims-submission-helper
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

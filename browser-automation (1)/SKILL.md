@@ -1,5 +1,5 @@
 ---
-name: "browser-automation"
+name: browser-automation (1)
 description: "Use when the user asks to automate browser tasks, scrape websites, fill forms, capture screenshots, extract structured data from web pages, or build web automation workflows. NOT for testing — use playwright-pro for that."
 ---
 

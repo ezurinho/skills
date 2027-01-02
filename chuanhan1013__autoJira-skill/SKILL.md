@@ -1,10 +1,6 @@
 ---
-name: autojira-skill
-description: |
-  Lab version of our Git ↔ Jira automation skill for Codex + Moltbot.
-  Use when: acting as an engineer in Codex, doing git workflow (branch/commit/MR/merge) that contains a Jira issue key (e.g. QQ-9 / PROJ-123), and you need Jira to be synced via Jira MCP.
-  Expected outputs: Jira status transitions + evidence comments (branch name, commit SHA, MR link, merge commit).
-  Workflow fallback: if Jira has only 待辦事項/進行中/完成 (no In Review), treat MR-open as 進行中 and communicate via comments.
+name: chuanhan1013__autoJira-skill
+description: "Lab version of our Git ↔ Jira automation skill for Codex + Moltbot. Use when: acting as an engineer in Codex, doing git workflow (branch/commit/MR/merge) that contains a Jira issue key (e.g. QQ-9 / PROJ-123), and you need Jira to be synced via Jira MCP. Expected outputs: Jira status transitions + evidence comments (branch name, commit SHA, MR link, merge commit). Workflow fallback: if Jira has only 待辦事項/進行中/完成 (no In Review), treat MR-open as 進行中 and communicate via comments."
 ---
 
 # autojira-skill (lab)

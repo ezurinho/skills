@@ -1,7 +1,6 @@
 ---
 name: build-html-report
-description: >-
-  Convert a Markdown technical or alignment document into a standalone, single-file paper-white editorial HTML report with outline-first confirmation, inline light-mode SVGs, semantic color-coded left-tree right-change diagrams, seamless collapsible details, and headless Chrome visual verification.
+description: Convert a Markdown technical or alignment document into a standalone, single-file paper-white editorial HTML report with outline-first confirmation, inline light-mode SVGs, semantic color-coded left-tree right-change diagrams, seamless collapsible details, and headless Chrome visual verification.
 ---
 
 # 从文档创建编辑风 HTML 报告

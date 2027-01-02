@@ -1,10 +1,6 @@
 ---
-name: chebi-query
-description: >
-  Query the ChEBI (Chemical Entities of Biological Interest) database.
-  Use whenever the user asks about small molecule identifiers, chemical
-  ontology roles, molecular formulae, SMILES, InChI, synonyms, or
-  cross-references for biologically relevant chemical compounds via ChEBI.
+name: chebi
+description: Query the ChEBI (Chemical Entities of Biological Interest) database. Use whenever the user asks about small molecule identifiers, chemical ontology roles, molecular formulae, SMILES, InChI, synonyms, or cross-references for biologically relevant chemical compounds via ChEBI.
 ---
 
 # ChEBI Query Skill

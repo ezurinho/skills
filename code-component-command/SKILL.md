@@ -1,5 +1,5 @@
 ---
-name: webflow-cli:code-component
+name: code-component-command
 description: Create and deploy reusable React components for Webflow Designer. Configure existing React projects with webflow.json, build and bundle code, validate output, and deploy to workspace using devlink import. Use when building custom components for designers.
 ---
 

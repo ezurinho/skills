@@ -1,13 +1,6 @@
 ---
 name: clickhouse-debug-bundle
-description: |
-  Collect ClickHouse diagnostic data — system tables, query logs, merge status,
-  and server metrics for support tickets and troubleshooting.
-  Use when investigating persistent issues, preparing debug artifacts,
-  or collecting evidence for ClickHouse support.
-  Trigger with "clickhouse debug", "clickhouse diagnostics",
-  "clickhouse support bundle", "collect clickhouse logs",
-  "clickhouse system tables".
+description: Collect ClickHouse diagnostic data — system tables, query logs, merge status, and server metrics for support tickets and troubleshooting. Use when investigating persistent issues, preparing debug artifacts, or collecting evidence for ClickHouse support. Trigger with "clickhouse debug", "clickhouse diagnostics", "clickhouse support bundle", "collect clickhouse logs", "clickhouse system tables".
 allowed-tools: Read, Bash(curl:*), Bash(tar:*)
 version: 1.7.0
 license: MIT

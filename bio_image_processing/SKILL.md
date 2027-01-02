@@ -1,9 +1,7 @@
 ---
 id: bio_image_processing_index
-name: Bio Image Processing Skills Index
-description: |
-  Skills for biological image analysis: cell/nucleus segmentation,
-  image restoration, and spatial data processing.
+name: bio_image_processing
+description: "Skills for biological image analysis: cell/nucleus segmentation, image restoration, and spatial data processing."
 tags: [image, segmentation, microscopy, cell]
 ---
 

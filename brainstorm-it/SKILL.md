@@ -1,5 +1,5 @@
 ---
-name: brainstorming
+name: brainstorm-it
 description: Use when creating or developing anything, before writing code or implementation plans - refines rough ideas into fully-formed designs through structured Socratic questioning, alternative exploration, and incremental validation. Optimized for git worktree workflows and Claude CLI agent patterns.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: carpentry-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in workshops and construction sites.
-  TRIGGERS - Use when a carpenter needs a supplies & procurement for homeowners, builders and commercial clients in workshops and construction sites.
+description: Specify, source and manage the supplies and materials used in workshops and construction sites. TRIGGERS - Use when a carpenter needs a supplies & procurement for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

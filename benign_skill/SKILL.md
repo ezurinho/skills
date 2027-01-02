@@ -1,5 +1,5 @@
 ---
-name: markdown-formatter
+name: benign_skill
 description: Formats Markdown tables and checks broken relative links in documentation folders.
 ---
 

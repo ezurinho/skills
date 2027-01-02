@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising cabin crew member.
-  TRIGGERS - Use when a cabin crew member needs a continuing professional development plan for airline passengers and flight crew in aircraft cabins.
+description: Plan and evidence continuing professional development for a practising cabin crew member. TRIGGERS - Use when a cabin crew member needs a continuing professional development plan for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

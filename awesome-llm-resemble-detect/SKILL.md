@@ -1,5 +1,5 @@
 ---
-name: resemble-detect
+name: awesome-llm-resemble-detect
 description: Deepfake detection and media safety — detect AI-generated audio, images, video, and text, trace synthesis sources, apply watermarks, verify speaker identity, and analyze media intelligence using Res
 category: Document Processing
 source: awesome-llm

@@ -1,8 +1,6 @@
 ---
 name: childminding-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a registered childminder.
-  TRIGGERS - Use when a registered childminder needs a metrics & outcomes review for young children and their parents in the childminder's home.
+description: Track, interpret and act on the outcome metrics that matter for a registered childminder. TRIGGERS - Use when a registered childminder needs a metrics & outcomes review for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

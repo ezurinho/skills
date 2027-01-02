@@ -1,11 +1,6 @@
 ---
 name: cda-onboard
-description: >-
-  Audit and enable a project for the kit: report what is missing or stale (agents / foam,
-  toolchain, cdamux roots and worker opt-in, modules) with the exact fix, and record it in
-  `.cda/onboard.json`. Use when the user says "cda-onboard", "onboard this project", "audit
-  the project setup", asks why a worker was denied `pnpm build` or a similar project
-  command, or after a kit / cdamux update.
+description: "Audit and enable a project for the kit: report what is missing or stale (agents / foam, toolchain, cdamux roots and worker opt-in, modules) with the exact fix, and record it in `.cda/onboard.json`. Use when the user says \"cda-onboard\", \"onboard this project\", \"audit the project setup\", asks why a worker was denied `pnpm build` or a similar project command, or after a kit / cdamux update."
 ---
 
 # cda-onboard

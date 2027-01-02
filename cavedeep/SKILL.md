@@ -1,12 +1,6 @@
 ---
 name: cavedeep
-description: >-
-  Use when the user activates extreme bare-minimum output mode (e.g., "cavedeep",
-  "modo cavedeep", "solo lo esencial", "sin rodeos", "muy breve", "bare minimum",
-  "no fluff") or demands strictly capped telegraphic responses with zero preamble,
-  zero filler, and zero follow-up chatter. For standard multi-level token saving
-  (lite/full/ultra), use caveman instead. Do not use for one-off length-capped
-  document summaries.
+description: Use when the user activates extreme bare-minimum output mode (e.g., "cavedeep", "modo cavedeep", "solo lo esencial", "sin rodeos", "muy breve", "bare minimum", "no fluff") or demands strictly capped telegraphic responses with zero preamble, zero filler, and zero follow-up chatter. For standard multi-level token saving (lite/full/ultra), use caveman instead. Do not use for one-off length-capped document summaries.
 ---
 
 # Cavedeep Mode

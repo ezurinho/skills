@@ -1,8 +1,6 @@
 ---
 name: climate-adaptation-plan
-description: |
-  Design climate adaptation plans.
-  TRIGGERS - Use when user needs help with climate-adaptation-plan related tasks.
+description: Design climate adaptation plans. TRIGGERS - Use when user needs help with climate-adaptation-plan related tasks.
 category: Climate Tech
 version: 1.0
 ---

@@ -1,4 +1,5 @@
 ---
+name: authoring-adept-loops
 id: authoring-adept-loops
 description: "Compose a loop — a scheduled system that discovers work, hands it to agents, verifies with an independent evaluator, persists state, and reschedules itself. Apply when the user wants automation that runs on a timer, a triage/babysitter routine, or asks about `adept loop add`."
 activation: agent

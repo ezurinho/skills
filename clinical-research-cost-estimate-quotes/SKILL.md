@@ -1,8 +1,6 @@
 ---
 name: clinical-research-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a clinical research practitioner.
-  TRIGGERS - Use when a clinical research practitioner needs a cost estimates & quotes for trial participants, sponsors and investigators in hospitals and research sites.
+description: Build transparent, defensible cost estimates and quotes as a clinical research practitioner. TRIGGERS - Use when a clinical research practitioner needs a cost estimates & quotes for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

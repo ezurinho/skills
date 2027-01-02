@@ -1,8 +1,6 @@
 ---
 name: childminding-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in the childminder's home.
-  TRIGGERS - Use when a registered childminder needs a supplies & procurement for young children and their parents in the childminder's home.
+description: Specify, source and manage the supplies and materials used in the childminder's home. TRIGGERS - Use when a registered childminder needs a supplies & procurement for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

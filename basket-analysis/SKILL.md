@@ -1,8 +1,6 @@
 ---
 name: basket-analysis
-description: |
-  Analyze purchase basket data for cross-sell and merchandising insights.
-  TRIGGERS - Use when user needs help with basket-analysis related tasks.
+description: Analyze purchase basket data for cross-sell and merchandising insights. TRIGGERS - Use when user needs help with basket-analysis related tasks.
 category: Data & Analytics
 version: 1.0
 ---

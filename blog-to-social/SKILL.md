@@ -1,8 +1,6 @@
 ---
 name: blog-to-social
-description: |
-  Repurpose blog posts, articles, or long-form content into social media posts across platforms.
-  TRIGGERS - Use when user wants to repurpose content, turn a blog into social posts, or create multi-platform content from one piece.
+description: Repurpose blog posts, articles, or long-form content into social media posts across platforms. TRIGGERS - Use when user wants to repurpose content, turn a blog into social posts, or create multi-platform content from one piece.
 ---
 
 # Blog to Social Repurposer

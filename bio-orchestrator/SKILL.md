@@ -1,7 +1,6 @@
 ---
 name: bio-orchestrator
-description: Meta-agent that routes bioinformatics requests to specialised sub-skills. Handles file type detection, analysis
-  planning, report generation, and reproducibility export.
+description: Meta-agent that routes bioinformatics requests to specialised sub-skills. Handles file type detection, analysis planning, report generation, and reproducibility export.
 license: MIT
 metadata:
   version: 0.1.0

@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-compliance-checklist
-description: |
-  Check work in engineering consultancies and construction sites against the laws, standards and codes that govern a civil engineer.
-  TRIGGERS - Use when a civil engineer needs a compliance & standards checklist for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Check work in engineering consultancies and construction sites against the laws, standards and codes that govern a civil engineer. TRIGGERS - Use when a civil engineer needs a compliance & standards checklist for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

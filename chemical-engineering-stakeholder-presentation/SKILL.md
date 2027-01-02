@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-stakeholder-presentation
-description: |
-  Present chemical engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a chemical engineer needs a stakeholder presentation for process plants and manufacturing clients in chemical plants and design offices.
+description: Present chemical engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a chemical engineer needs a stakeholder presentation for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

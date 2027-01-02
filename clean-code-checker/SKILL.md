@@ -1,5 +1,5 @@
 ---
-name: "Clean Code Checker"
+name: clean-code-checker
 description: "A skill that helps check and optimize code according to Clean Code principles step by step, supporting JavaScript, TypeScript, and Python."
 ---
 

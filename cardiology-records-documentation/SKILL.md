@@ -1,8 +1,6 @@
 ---
 name: cardiology-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients with heart and circulation conditions.
-  TRIGGERS - Use when a cardiologist needs a records & documentation for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Create and maintain accurate, auditable records for work with patients with heart and circulation conditions. TRIGGERS - Use when a cardiologist needs a records & documentation for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

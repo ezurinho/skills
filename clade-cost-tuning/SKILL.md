@@ -1,9 +1,6 @@
 ---
 name: clade-cost-tuning
-description: "Optimize Anthropic API costs \u2014 model selection, prompt caching,\
-  \ batches,\nUse when working with cost-tuning patterns.\ntoken reduction, and usage\
-  \ monitoring.\nTrigger with \"anthropic pricing\", \"claude cost\", \"reduce anthropic\
-  \ spend\",\n\"anthropic billing\", \"claude cheaper\".\n"
+description: "\"Optimize Anthropic API costs \\u2014 model selection, prompt caching,\\ \\ batches,\\nUse when working with cost-tuning patterns.\\ntoken reduction, and usage\\ \\ monitoring.\\nTrigger with \\\"anthropic pricing\\\", \\\"claude cost\\\", \\\"reduce anthropic\\ \\ spend\\\",\\n\\\"anthropic billing\\\", \\\"claude cheaper\\\".\\n\""
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

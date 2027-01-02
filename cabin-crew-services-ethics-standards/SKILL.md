@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a cabin crew member.
-  TRIGGERS - Use when a cabin crew member needs a ethics & professional standards for airline passengers and flight crew in aircraft cabins.
+description: Apply the ethical codes and professional standards that govern a cabin crew member. TRIGGERS - Use when a cabin crew member needs a ethics & professional standards for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

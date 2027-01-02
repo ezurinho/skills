@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a cabin crew member.
-  TRIGGERS - Use when a cabin crew member needs a metrics & outcomes review for airline passengers and flight crew in aircraft cabins.
+description: Track, interpret and act on the outcome metrics that matter for a cabin crew member. TRIGGERS - Use when a cabin crew member needs a metrics & outcomes review for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

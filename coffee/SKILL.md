@@ -1,5 +1,5 @@
 ---
-name: "Coffee Specialist — Professional Brewing Guide & Reference"
+name: coffee
 description: "A comprehensive reference for specialty coffee. Includes detailed guides for Pour Over, Espresso, French Press, and Cold Brew. Covers bean origins from Ethiopia to Brazil with flavor profiles and ratio calculators. Use when learning barista techniques or mastering home brewing."
 version: "1.0.1"
 author: "BytesAgain"

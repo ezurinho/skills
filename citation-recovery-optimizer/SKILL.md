@@ -1,16 +1,6 @@
 ---
 name: citation-recovery-optimizer
-description: >
-  Use this skill whenever a user wants to improve existing pages on their website to get cited more
-  by AI models — whether they say "our pages aren't getting cited", "improve this page for AI
-  visibility", "which of our pages should we update", "make this article more cite-worthy", "our
-  competitors are getting cited instead of us", "update our content for AI search", or any variation
-  where the goal is improving an existing asset rather than creating something new. This skill pulls
-  owned pages from AI Visibility, identifies which ones have citation potential but are
-  underperforming, compares them against the external pages that are winning citations on the same
-  topics, and produces section-level rewrites or a full-page update — then pushes the revision to
-  the CMS as a draft. Trigger even if the user just says "help me get cited more" or "why is
-  [competitor] getting cited instead of us".
+description: Use this skill whenever a user wants to improve existing pages on their website to get cited more by AI models — whether they say "our pages aren't getting cited", "improve this page for AI visibility", "which of our pages should we update", "make this article more cite-worthy", "our competitors are getting cited instead of us", "update our content for AI search", or any variation where the goal is improving an existing asset rather than creating something new. This skill pulls owned pages from AI Visibility, identifies which ones have citation potential but are underperforming, compares them against the external pages that are winning citations on the same topics, and produces section-level rewrites or a full-page update — then pushes the revision to the CMS as a draft. Trigger even if the user just says "help me get cited more" or "why is [competitor] getting cited instead of us".
 ---
 
 # Citation Recovery Optimizer

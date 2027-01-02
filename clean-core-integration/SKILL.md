@@ -1,18 +1,6 @@
 ---
 name: clean-core-integration
-description: >
-  Use this skill when the user asks questions about SAP Clean Core Integration — including
-  what clean core integration is, the four integration levels A–D, the three architectural
-  patterns (SAP Integration Suite, API-managed connectivity, event-driven architecture),
-  the SAP API policy, integration design guidelines, the ICoE, the SSB, SAP ISAM,
-  stay-clean and get-clean journeys, modernization of IDocs/RFCs/BAPIs, SAP LeanIX as
-  integration repository, end-to-end monitoring with SAP Cloud ALM and AIF, SAP Integration
-  Suite capabilities, SAP Master Data Integration, SAP Datasphere, or the clean core
-  classification of any integration technology. Also use when the user asks about
-  integration KPIs, governance maturity practices (INT-01 through INT-06), or how the
-  RISE with SAP Methodology Dashboard measures integration KPIs. For the full dashboard
-  reference, use `clean-core-general`. For broad clean core questions, use
-  `clean-core-general` first.
+description: Use this skill when the user asks questions about SAP Clean Core Integration — including what clean core integration is, the four integration levels A–D, the three architectural patterns (SAP Integration Suite, API-managed connectivity, event-driven architecture), the SAP API policy, integration design guidelines, the ICoE, the SSB, SAP ISAM, stay-clean and get-clean journeys, modernization of IDocs/RFCs/BAPIs, SAP LeanIX as integration repository, end-to-end monitoring with SAP Cloud ALM and AIF, SAP Integration Suite capabilities, SAP Master Data Integration, SAP Datasphere, or the clean core classification of any integration technology. Also use when the user asks about integration KPIs, governance maturity practices (INT-01 through INT-06), or how the RISE with SAP Methodology Dashboard measures integration KPIs. For the full dashboard reference, use `clean-core-general`. For broad clean core questions, use `clean-core-general` first.
 metadata:
   version: "2.4.5"
   sap-clean-core-suite: "clean-core-assistant"

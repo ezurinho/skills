@@ -1,11 +1,6 @@
 ---
 name: auto-review
-description: >-
-  Run a multi-agent code review on a set of changes, triage findings against
-  real source code, spawn a dev agent to auto-fix clear issues, and prompt the
-  user only for decisions that need human judgment. Use when the user asks to
-  auto-review changes, run a multi-agent review, or review and fix a diff,
-  branch, commit range, or PR.
+description: Run a multi-agent code review on a set of changes, triage findings against real source code, spawn a dev agent to auto-fix clear issues, and prompt the user only for decisions that need human judgment. Use when the user asks to auto-review changes, run a multi-agent review, or review and fix a diff, branch, commit range, or PR.
 ---
 
 # Auto Review

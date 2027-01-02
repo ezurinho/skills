@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-service-plan
-description: |
-  Design a realistic, measurable service plan for process plants and manufacturing clients as a chemical engineer.
-  TRIGGERS - Use when a chemical engineer needs a service plan design for process plants and manufacturing clients in chemical plants and design offices.
+description: Design a realistic, measurable service plan for process plants and manufacturing clients as a chemical engineer. TRIGGERS - Use when a chemical engineer needs a service plan design for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

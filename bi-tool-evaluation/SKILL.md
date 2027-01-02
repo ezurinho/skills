@@ -1,8 +1,6 @@
 ---
 name: bi-tool-evaluation
-description: |
-  Evaluate BI tools for organizations.
-  TRIGGERS - Use when user needs help with bi-tool-evaluation related tasks.
+description: Evaluate BI tools for organizations. TRIGGERS - Use when user needs help with bi-tool-evaluation related tasks.
 category: Data & Analytics
 version: 1.0
 ---

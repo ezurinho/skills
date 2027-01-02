@@ -1,8 +1,6 @@
 ---
 name: building-inspection-assessment-report
-description: |
-  Assess homeowners, buyers and local authorities and write a defensible findings report as a building inspector and surveyor.
-  TRIGGERS - Use when a building inspector and surveyor needs a assessment & findings report for homeowners, buyers and local authorities in properties and construction sites.
+description: Assess homeowners, buyers and local authorities and write a defensible findings report as a building inspector and surveyor. TRIGGERS - Use when a building inspector and surveyor needs a assessment & findings report for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

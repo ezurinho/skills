@@ -1,9 +1,6 @@
 ---
-name: security-case-management
-description: >
-  Create, search, update, delete, and manage SOC cases via the Kibana Cases API. Use
-  when tracking incidents, linking alerts to cases, adding investigation notes, or
-  managing triage output.
+name: case-management
+description: Create, search, update, delete, and manage SOC cases via the Kibana Cases API. Use when tracking incidents, linking alerts to cases, adding investigation notes, or managing triage output.
 compatibility: >
   Requires an `elastic` CLI version later than 0.8.0, configured for the target Kibana.
 metadata:

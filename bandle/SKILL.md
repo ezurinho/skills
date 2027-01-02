@@ -1,5 +1,5 @@
 ---
-name: bioconductor-bandle
+name: bandle
 description: The Bandle package enables the analysis and visualisation of differential localisation experiments using mass-spectrometry data. Experimental methods supported include dynamic LOPIT-DC, hyperLOPIT, Dynamic Organellar Maps, Dynamic PCP. It provides Bioconductor infrastructure to analyse these data.
 when_to_use: Use when: Analysing differential localisation experiments with BANDLE: Vignette 1; Analysing differential localisation experiments with BANDLE: Vignette 2; Proteomics quantification (bandle); Quality control and preprocessing (bandle). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

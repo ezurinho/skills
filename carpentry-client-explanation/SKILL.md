@@ -1,8 +1,6 @@
 ---
 name: carpentry-client-explanation
-description: |
-  Explain complex carpenter matters to homeowners, builders and commercial clients in plain, honest language.
-  TRIGGERS - Use when a carpenter needs a client explanation & communication guide for homeowners, builders and commercial clients in workshops and construction sites.
+description: Explain complex carpenter matters to homeowners, builders and commercial clients in plain, honest language. TRIGGERS - Use when a carpenter needs a client explanation & communication guide for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
 name: azure-kusto-irql-graph
-description: >-
-  Apply IRQL graph functions to existing KQL or IRQL query results for Kusto Explorer
-  visualization, generating Lift_To_Graph mappings and composing Graph_Render_View,
-  Graph_Fold_By_Property, Extract_Node_*, Enrich_Node_*, and Enrich_Graph_* calls. Use when the
-  user supplies a query and wants Lift_To_Graph, Graph_Render_View, Graph_Fold_By_Property, IRQL
-  graph enrichment, graph mapping for existing results, an icon-decorated graph, or folded graph
-  nodes.
+description: Apply IRQL graph functions to existing KQL or IRQL query results for Kusto Explorer visualization, generating Lift_To_Graph mappings and composing Graph_Render_View, Graph_Fold_By_Property, Extract_Node_*, Enrich_Node_*, and Enrich_Graph_* calls. Use when the user supplies a query and wants Lift_To_Graph, Graph_Render_View, Graph_Fold_By_Property, IRQL graph enrichment, graph mapping for existing results, an icon-decorated graph, or folded graph nodes.
 license: MIT
 metadata:
   author: Microsoft

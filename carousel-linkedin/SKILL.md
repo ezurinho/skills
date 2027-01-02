@@ -1,8 +1,6 @@
 ---
 name: carousel-linkedin
-description: |
-  Design LinkedIn carousel posts with slide-by-slide content and hooks.
-  TRIGGERS - Use when user needs help with carousel-linkedin related tasks.
+description: Design LinkedIn carousel posts with slide-by-slide content and hooks. TRIGGERS - Use when user needs help with carousel-linkedin related tasks.
 category: Content Creation
 version: 1.0
 ---

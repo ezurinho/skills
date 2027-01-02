@@ -1,5 +1,5 @@
 ---
-name: beauty-generation-free
+name: beauty-generation-api
 description: FREE AI portrait generation with 140+ nationalities, diverse styles, professional headshots, character design, and fashion visualization. Fast generation (3-5 seconds), built-in content safety, API key authentication, daily quota management. Perfect for creative projects, character design, professional portraits, and diverse representation.
 version: 1.2.42
 keywords:

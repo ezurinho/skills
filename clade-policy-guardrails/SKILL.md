@@ -1,10 +1,6 @@
 ---
 name: clade-policy-guardrails
-description: "Implement content safety guardrails for Claude \u2014 input filtering,\n\
-  Use when working with policy-guardrails patterns.\noutput validation, usage policies,\
-  \ and prompt injection defense.\nTrigger with \"anthropic content policy\", \"claude\
-  \ safety\", \"claude guardrails\",\n\"anthropic prompt injection\", \"claude content\
-  \ filtering\".\n"
+description: "\"Implement content safety guardrails for Claude \\u2014 input filtering,\\n\\ Use when working with policy-guardrails patterns.\\noutput validation, usage policies,\\ \\ and prompt injection defense.\\nTrigger with \\\"anthropic content policy\\\", \\\"claude\\ \\ safety\\\", \\\"claude guardrails\\\",\\n\\\"anthropic prompt injection\\\", \\\"claude content\\ \\ filtering\\\".\\n\""
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

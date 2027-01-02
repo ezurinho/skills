@@ -1,7 +1,12 @@
 ---
 name: board-deck-generator
 description: Generates professional board meeting presentation content (board-deck.md) with executive summary, financials, product updates, GTM metrics, team/hiring, strategic decisions, and appendix. Supports early-stage, growth-stage, and pre-IPO formats. Use when preparing board meeting materials, quarterly board updates, or investor presentations.
-tools: Read, Write, Glob, Grep, Bash
+tools:
+- Read
+- Write
+- Glob
+- Grep
+- Bash
 model: inherit
 ---
 

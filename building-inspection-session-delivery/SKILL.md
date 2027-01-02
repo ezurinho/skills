@@ -1,8 +1,6 @@
 ---
 name: building-inspection-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for homeowners, buyers and local authorities in properties and construction sites.
-  TRIGGERS - Use when a building inspector and surveyor needs a session delivery guide for homeowners, buyers and local authorities in properties and construction sites.
+description: Prepare for and deliver a professional session or appointment for homeowners, buyers and local authorities in properties and construction sites. TRIGGERS - Use when a building inspector and surveyor needs a session delivery guide for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

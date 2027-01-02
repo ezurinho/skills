@@ -1,11 +1,6 @@
 ---
 name: bryntum-from-extjs
-description: >
-  Moved to `bryntum-extjs-migration`. Use alongside the `bryntum` skill whenever Ext JS habits
-  could leak in — `store.first()`, `component.down()`, `store.get(id)`, `Ext.getCmp`,
-  `Ext.create`, `Ext.define`, `xtype`, `dataIndex`, `renderTo`, `Ext.Msg`, `Ext.Ajax`,
-  `grid.getStore()`, `getSelectionModel()`, `store.sync()`, or when the user mentions Ext JS,
-  ExtJS, Sencha, `Sch.panel.SchedulerGrid` or `Gnt.panel.Gantt`.
+description: Moved to `bryntum-extjs-migration`. Use alongside the `bryntum` skill whenever Ext JS habits could leak in — `store.first()`, `component.down()`, `store.get(id)`, `Ext.getCmp`, `Ext.create`, `Ext.define`, `xtype`, `dataIndex`, `renderTo`, `Ext.Msg`, `Ext.Ajax`, `grid.getStore()`, `getSelectionModel()`, `store.sync()`, or when the user mentions Ext JS, ExtJS, Sencha, `Sch.panel.SchedulerGrid` or `Gnt.panel.Gantt`.
 metadata:
   tags: bryntum, extjs, sencha, migration, moved
 ---

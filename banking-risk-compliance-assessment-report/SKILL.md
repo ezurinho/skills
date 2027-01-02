@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-assessment-report
-description: |
-  Assess banks, regulators and boards and write a defensible findings report as a risk and compliance officer.
-  TRIGGERS - Use when a risk and compliance officer needs a assessment & findings report for banks, regulators and boards in bank risk and compliance departments.
+description: Assess banks, regulators and boards and write a defensible findings report as a risk and compliance officer. TRIGGERS - Use when a risk and compliance officer needs a assessment & findings report for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

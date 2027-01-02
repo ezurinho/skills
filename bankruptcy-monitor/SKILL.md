@@ -1,5 +1,5 @@
 ---
-name: tyc-bankruptcy-monitor
+name: bankruptcy-monitor
 description: 债权管理中的破产风险持续监控工具，破产重整/清算公告关键节点实时预警
 category: invest
 version: 1.0

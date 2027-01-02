@@ -1,5 +1,5 @@
 ---
-name: HR-030-coaching-script-generator
+name: coaching-script-generator
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,5 +1,5 @@
 ---
-name: "yolo - 目标检测"
+name: autogo-yolo
 description: "提供基于YOLO的目标检测功能，支持YOLOv5和YOLOv8模型，包括屏幕截图检测、图片检测、Base64图片检测、文件路径检测等。当用户需要进行目标检测、物体识别、定位屏幕上的目标时调用。"
 ---
 

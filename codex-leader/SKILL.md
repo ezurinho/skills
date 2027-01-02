@@ -1,10 +1,6 @@
 ---
 name: codex-leader
-description: >-
-  Orchestrate OpenAI Codex (CLI + Desktop) as a real-time observable Executor / Sub-Agent
-  through the `codex-bridge` MCP server (or CLI). Use this skill whenever acting as a Leader
-  agent delegating coding, debugging, refactoring, research, or long-running `/goal` work to
-  Codex while keeping every invocation traceable and live-visible in Codex Desktop.
+description: Orchestrate OpenAI Codex (CLI + Desktop) as a real-time observable Executor / Sub-Agent through the `codex-bridge` MCP server (or CLI). Use this skill whenever acting as a Leader agent delegating coding, debugging, refactoring, research, or long-running `/goal` work to Codex while keeping every invocation traceable and live-visible in Codex Desktop.
 ---
 
 # Codex Leader — Orchestrating Codex as Your Executor

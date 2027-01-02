@@ -1,12 +1,6 @@
 ---
 name: ci-failure-analyzer
-description: >-
-  Reads CI test results and classifies every failure as product bug, test bug, flaky, or
-  environment, with the evidence behind each call. Use when an SDET says "why did the
-  pipeline fail", "triage these CI failures", "is this a real bug or flaky", or pastes a
-  JUnit XML, Allure, Playwright/Cypress report, or job log. Produces a triage table with
-  confidence and next action per failure, a draft for human review before anything is
-  filed.
+description: Reads CI test results and classifies every failure as product bug, test bug, flaky, or environment, with the evidence behind each call. Use when an SDET says "why did the pipeline fail", "triage these CI failures", "is this a real bug or flaky", or pastes a JUnit XML, Allure, Playwright/Cypress report, or job log. Produces a triage table with confidence and next action per failure, a draft for human review before anything is filed.
 license: MIT
 metadata:
   author: TheTestingAcademy

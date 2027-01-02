@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe biomedical engineer practice.
-  TRIGGERS - Use when a biomedical engineer needs a mentoring & training junior staff for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Train and mentor junior colleagues toward competent, safe biomedical engineer practice. TRIGGERS - Use when a biomedical engineer needs a mentoring & training junior staff for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

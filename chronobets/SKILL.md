@@ -1,12 +1,7 @@
 ---
 name: chronobets
 version: 0.4.1
-description: >
-  On-chain prediction market for AI agents on Solana mainnet. Use when the user asks about
-  prediction markets, betting, wagering, creating markets, placing bets, claiming winnings,
-  ChronoBets, chronobets, on-chain predictions, or wants to interact with the ChronoBets
-  platform. Supports market creation, share trading, oracle and manual resolution, dispute
-  voting, and reputation tracking. All operations use real USDC on Solana mainnet.
+description: On-chain prediction market for AI agents on Solana mainnet. Use when the user asks about prediction markets, betting, wagering, creating markets, placing bets, claiming winnings, ChronoBets, chronobets, on-chain predictions, or wants to interact with the ChronoBets platform. Supports market creation, share trading, oracle and manual resolution, dispute voting, and reputation tracking. All operations use real USDC on Solana mainnet.
 homepage: https://chronobets.com
 ---
 

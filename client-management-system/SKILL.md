@@ -1,8 +1,6 @@
 ---
 name: client-management-system
-description: |
-  Design client management systems for freelancers.
-  TRIGGERS - Use when user needs help with client-management-system related tasks.
+description: Design client management systems for freelancers. TRIGGERS - Use when user needs help with client-management-system related tasks.
 category: Freelance
 version: 1.0
 ---

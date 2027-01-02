@@ -1,8 +1,6 @@
 ---
 name: athlete-brand
-description: |
-  Build athlete personal brands with content and partnerships.
-  TRIGGERS - Use when user needs help with athlete-brand related tasks.
+description: Build athlete personal brands with content and partnerships. TRIGGERS - Use when user needs help with athlete-brand related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-emergency-procedure
-description: |
-  Respond to emergencies in aircraft cabins calmly, in role and in the right order.
-  TRIGGERS - Use when a cabin crew member needs a emergency response procedure for airline passengers and flight crew in aircraft cabins.
+description: Respond to emergencies in aircraft cabins calmly, in role and in the right order. TRIGGERS - Use when a cabin crew member needs a emergency response procedure for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

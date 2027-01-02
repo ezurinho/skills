@@ -1,8 +1,6 @@
 ---
 name: coderabbit-local-dev-loop
-description: >-
-  Operate CLI reviews inside an agentic coding loop with bounded diffs, current authentication, and fix verification. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "review local changes with CodeRabbit".
+description: Operate CLI reviews inside an agentic coding loop with bounded diffs, current authentication, and fix verification. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "review local changes with CodeRabbit".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-compliance-checklist
-description: |
-  Check work in hospital engineering departments and laboratories against the laws, standards and codes that govern a biomedical engineer.
-  TRIGGERS - Use when a biomedical engineer needs a compliance & standards checklist for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Check work in hospital engineering departments and laboratories against the laws, standards and codes that govern a biomedical engineer. TRIGGERS - Use when a biomedical engineer needs a compliance & standards checklist for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

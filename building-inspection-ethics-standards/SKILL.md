@@ -1,8 +1,6 @@
 ---
 name: building-inspection-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a building inspector and surveyor.
-  TRIGGERS - Use when a building inspector and surveyor needs a ethics & professional standards for homeowners, buyers and local authorities in properties and construction sites.
+description: Apply the ethical codes and professional standards that govern a building inspector and surveyor. TRIGGERS - Use when a building inspector and surveyor needs a ethics & professional standards for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

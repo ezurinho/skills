@@ -1,12 +1,6 @@
 ---
 name: bonsai-impl-qto
-description: >
-  Use when calculating quantities from IFC elements in Bonsai -- area, length, volume,
-  weight, or custom quantity sets. Prevents the common mistake of manually computing
-  quantities instead of using QtoCalculator for automated base quantity extraction from
-  geometry. Covers IfcElementQuantity sets, bulk quantity operations, and the complete
-  QTO pipeline from geometry analysis to export.
-  Keywords: quantity takeoff, QTO, IfcElementQuantity, area, volume, length, weight, QtoCalculator, base quantities, cost estimation, calculate area, how much material, measure building.
+description: "Use when calculating quantities from IFC elements in Bonsai -- area, length, volume, weight, or custom quantity sets. Prevents the common mistake of manually computing quantities instead of using QtoCalculator for automated base quantity extraction from geometry. Covers IfcElementQuantity sets, bulk quantity operations, and the complete QTO pipeline from geometry analysis to export. Keywords: quantity takeoff, QTO, IfcElementQuantity, area, volume, length, weight, QtoCalculator, base quantities, cost estimation, calculate area, how much material, measure building."
 license: MIT
 compatibility: Designed for Claude Code. Requires Python 3.x.
 metadata:

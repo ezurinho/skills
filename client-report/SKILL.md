@@ -1,8 +1,6 @@
 ---
 name: client-report
-description: |
-  Generate professional client deliverable reports with findings, recommendations, and next steps.
-  TRIGGERS - Use when user wants to create a client report, deliverable, or findings document.
+description: Generate professional client deliverable reports with findings, recommendations, and next steps. TRIGGERS - Use when user wants to create a client report, deliverable, or findings document.
 ---
 
 # Client Report Generator

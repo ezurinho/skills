@@ -1,9 +1,6 @@
 ---
 name: audio-script-writer
-description: Convert written medical content into podcast or video scripts optimized 
-  for audio delivery. Transforms academic papers, reports, and educational materials 
-  into engaging spoken-word formats with pronunciation guides, timing markers, and 
-  audio-friendly structure.
+description: Convert written medical content into podcast or video scripts optimized for audio delivery. Transforms academic papers, reports, and educational materials into engaging spoken-word formats with pronunciation guides, timing markers, and audio-friendly structure.
 allowed-tools: [Read, Write, Bash, Edit]
 license: MIT
 metadata:

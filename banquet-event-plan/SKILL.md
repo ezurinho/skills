@@ -1,8 +1,6 @@
 ---
 name: banquet-event-plan
-description: |
-  Plan banquet events with service.
-  TRIGGERS - Use when user needs help with banquet-event-plan related tasks.
+description: Plan banquet events with service. TRIGGERS - Use when user needs help with banquet-event-plan related tasks.
 category: Hospitality
 version: 1.0
 ---

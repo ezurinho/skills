@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-quality-audit
-description: |
-  Audit the quality of civil engineer work in engineering consultancies and construction sites and drive measurable improvement.
-  TRIGGERS - Use when a civil engineer needs a quality audit for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Audit the quality of civil engineer work in engineering consultancies and construction sites and drive measurable improvement. TRIGGERS - Use when a civil engineer needs a quality audit for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

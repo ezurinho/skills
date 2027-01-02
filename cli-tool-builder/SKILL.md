@@ -1,5 +1,5 @@
 ---
-name: WEB-055-cli-tool-builder
+name: cli-tool-builder
 description: "Generated Transformative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

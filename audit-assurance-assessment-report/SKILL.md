@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-assessment-report
-description: |
-  Assess companies, charities and public bodies requiring an audit and write a defensible findings report as a external auditor.
-  TRIGGERS - Use when a external auditor needs a assessment & findings report for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Assess companies, charities and public bodies requiring an audit and write a defensible findings report as a external auditor. TRIGGERS - Use when a external auditor needs a assessment & findings report for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

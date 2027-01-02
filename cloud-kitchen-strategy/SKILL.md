@@ -1,8 +1,6 @@
 ---
 name: cloud-kitchen-strategy
-description: |
-  Design cloud kitchen strategies.
-  TRIGGERS - Use when user needs help with cloud-kitchen-strategy related tasks.
+description: Design cloud kitchen strategies. TRIGGERS - Use when user needs help with cloud-kitchen-strategy related tasks.
 category: Food & Beverage
 version: 1.0
 ---

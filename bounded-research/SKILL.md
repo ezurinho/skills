@@ -1,9 +1,6 @@
 ---
 name: bounded-research
-description: >-
-  Run decision-focused research with explicit source scope, stop conditions
-  and evidence limits. Use when uncertainty could change a concrete choice;
-  skip it for routine implementation or already-settled decisions.
+description: Run decision-focused research with explicit source scope, stop conditions and evidence limits. Use when uncertainty could change a concrete choice; skip it for routine implementation or already-settled decisions.
 ---
 
 # Bounded research

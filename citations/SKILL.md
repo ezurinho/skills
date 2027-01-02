@@ -1,5 +1,5 @@
 ---
-name: seo-07-citations
+name: citations
 description: Citations / NAP (SEO). Use when the request involves: citations, nap, directories. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

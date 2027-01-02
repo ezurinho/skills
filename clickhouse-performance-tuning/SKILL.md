@@ -1,13 +1,6 @@
 ---
 name: clickhouse-performance-tuning
-description: |
-  Optimize ClickHouse query performance with indexing, projections, settings
-  tuning, and query analysis using system tables.
-  Use when queries are slow, investigating performance bottlenecks, or tuning
-  ClickHouse server settings.
-  Trigger with "clickhouse performance", "optimize clickhouse query",
-  "clickhouse slow query", "clickhouse indexing", "clickhouse tuning",
-  "clickhouse projections".
+description: Optimize ClickHouse query performance with indexing, projections, settings tuning, and query analysis using system tables. Use when queries are slow, investigating performance bottlenecks, or tuning ClickHouse server settings. Trigger with "clickhouse performance", "optimize clickhouse query", "clickhouse slow query", "clickhouse indexing", "clickhouse tuning", "clickhouse projections".
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

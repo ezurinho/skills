@@ -1,12 +1,6 @@
 ---
 name: clickhouse-security-basics
-description: |
-  Secure ClickHouse with user management, network restrictions, TLS, and
-  audit logging. Use when hardening a ClickHouse deployment, creating restricted
-  users, enforcing multi-tenant row isolation, or configuring network-level
-  access controls. Trigger with "clickhouse security", "clickhouse user
-  management", "secure clickhouse", "clickhouse TLS", "clickhouse access
-  control", "clickhouse firewall".
+description: Secure ClickHouse with user management, network restrictions, TLS, and audit logging. Use when hardening a ClickHouse deployment, creating restricted users, enforcing multi-tenant row isolation, or configuring network-level access controls. Trigger with "clickhouse security", "clickhouse user management", "secure clickhouse", "clickhouse TLS", "clickhouse access control", "clickhouse firewall".
 allowed-tools: Read
 version: 1.7.0
 license: MIT

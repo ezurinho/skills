@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-feedback-complaints
-description: |
-  Collect feedback from process plants and manufacturing clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a chemical engineer needs a feedback & complaints handling for process plants and manufacturing clients in chemical plants and design offices.
+description: Collect feedback from process plants and manufacturing clients and handle complaints fairly and visibly. TRIGGERS - Use when a chemical engineer needs a feedback & complaints handling for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

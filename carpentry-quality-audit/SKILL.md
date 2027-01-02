@@ -1,8 +1,6 @@
 ---
 name: carpentry-quality-audit
-description: |
-  Audit the quality of carpenter work in workshops and construction sites and drive measurable improvement.
-  TRIGGERS - Use when a carpenter needs a quality audit for homeowners, builders and commercial clients in workshops and construction sites.
+description: Audit the quality of carpenter work in workshops and construction sites and drive measurable improvement. TRIGGERS - Use when a carpenter needs a quality audit for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

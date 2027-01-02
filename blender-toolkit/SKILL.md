@@ -1,7 +1,6 @@
 ---
 name: blender-toolkit
-description: >
-  Automate Blender tasks like creating 3D shapes, managing materials, and retargeting Mixamo animations with real-time control.
+description: Automate Blender tasks like creating 3D shapes, managing materials, and retargeting Mixamo animations with real-time control.
 license: MIT
 author: https://github.com/Dev-GOM/claude-code-marketplace/tree/main/plugins/blender-toolkit/skills
 depends_on_skill:

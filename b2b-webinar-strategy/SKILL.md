@@ -1,8 +1,6 @@
 ---
 name: b2b-webinar-strategy
-description: |
-  Design B2B webinar strategies with lead generation.
-  TRIGGERS - Use when user needs help with b2b-webinar-strategy related tasks.
+description: Design B2B webinar strategies with lead generation. TRIGGERS - Use when user needs help with b2b-webinar-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

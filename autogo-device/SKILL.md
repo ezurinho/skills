@@ -1,5 +1,5 @@
 ---
-name: "device - 设备"
+name: autogo-device
 description: "提供设备信息与操作API，包括屏幕分辨率、IMEI、Android ID、IP地址、MAC地址、电量、音量、亮度、震动、息屏挂机、唤醒设备、保持屏幕常亮、重启等。当用户需要获取设备信息或控制设备硬件时调用。"
 ---
 

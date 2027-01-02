@@ -1,8 +1,6 @@
 ---
 name: cap-table-manager
-description: |
-  Design cap tables with equity tracking and dilution modeling.
-  TRIGGERS - Use when user needs help with cap-table-manager related tasks.
+description: Design cap tables with equity tracking and dilution modeling. TRIGGERS - Use when user needs help with cap-table-manager related tasks.
 category: Finance
 version: 1.0
 ---

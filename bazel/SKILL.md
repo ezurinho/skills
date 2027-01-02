@@ -1,11 +1,7 @@
 ---
 name: bazel
 version: 1.0.0
-description: >
-  Bazel build system reference by Google. Covers BUILD files,
-  Starlark rules for C++/Java/Python/Go/Rust, Bzlmod dependency
-  management, query/cquery/aquery, remote caching and execution,
-  cross-compilation, custom rules, and monorepo patterns.
+description: Bazel build system reference by Google. Covers BUILD files, Starlark rules for C++/Java/Python/Go/Rust, Bzlmod dependency management, query/cquery/aquery, remote caching and execution, cross-compilation, custom rules, and monorepo patterns.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

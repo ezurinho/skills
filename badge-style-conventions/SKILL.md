@@ -1,11 +1,6 @@
 ---
 name: badge-style-conventions
-description: >-
-  badge 状态样式 (soft .badge-state) vs badge 按钮样式 (filled .badge-btn). Visual contract
-  lives in xituan_agent/devDesign/badge.md. Implementation: CMS/Site badge-style.css +
-  xituan_codebase badge-style enums/utils. Use when the user says badge 状态样式, badge 按钮样式,
-  状态 badge, 实心 badge, pill, chip, or unifying CMS status/publish badges.
-  Do not use Ant Design Tag for badge buttons.
+description: "badge 状态样式 (soft .badge-state) vs badge 按钮样式 (filled .badge-btn). Visual contract lives in xituan_agent/devDesign/badge.md. Implementation: CMS/Site badge-style.css + xituan_codebase badge-style enums/utils. Use when the user says badge 状态样式, badge 按钮样式, 状态 badge, 实心 badge, pill, chip, or unifying CMS status/publish badges. Do not use Ant Design Tag for badge buttons."
 ---
 
 # Badge 实现入口（瘦 skill）

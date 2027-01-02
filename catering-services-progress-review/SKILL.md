@@ -1,8 +1,6 @@
 ---
 name: catering-services-progress-review
-description: |
-  Review progress for event clients and their guests against their plan and adjust it with evidence.
-  TRIGGERS - Use when a caterer needs a progress review & adjustment for event clients and their guests in venues, events and production kitchens.
+description: Review progress for event clients and their guests against their plan and adjust it with evidence. TRIGGERS - Use when a caterer needs a progress review & adjustment for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

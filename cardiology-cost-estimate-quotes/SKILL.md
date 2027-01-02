@@ -1,8 +1,6 @@
 ---
 name: cardiology-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a cardiologist.
-  TRIGGERS - Use when a cardiologist needs a cost estimates & quotes for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Build transparent, defensible cost estimates and quotes as a cardiologist. TRIGGERS - Use when a cardiologist needs a cost estimates & quotes for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

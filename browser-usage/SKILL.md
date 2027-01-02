@@ -1,9 +1,6 @@
 ---
 name: browser-usage
-description: >-
-  Use when interacting with web pages, running manual E2E browser tests, testing UI flows, or
-  inspecting live web surfaces via Playwright MCP. Employs text-first accessibility snapshots
-  and element refs, network inspection, form filling, and custom Playwright script execution.
+description: Use when interacting with web pages, running manual E2E browser tests, testing UI flows, or inspecting live web surfaces via Playwright MCP. Employs text-first accessibility snapshots and element refs, network inspection, form filling, and custom Playwright script execution.
 version: 1.0.0
 author: ai-badger
 license: MIT

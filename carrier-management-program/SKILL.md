@@ -1,8 +1,6 @@
 ---
 name: carrier-management-program
-description: |
-  Design carrier management programs.
-  TRIGGERS - Use when user needs help with carrier-management-program related tasks.
+description: Design carrier management programs. TRIGGERS - Use when user needs help with carrier-management-program related tasks.
 category: Supply Chain
 version: 1.0
 ---

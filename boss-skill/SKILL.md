@@ -1,5 +1,5 @@
 ---
-name: create-boss
+name: boss-skill
 description: "Distill your boss into an AI Skill. Import meeting notes, chat logs, emails, generate Management Style + Persona, with continuous evolution. | 把老板蒸馏成 AI Skill，导入会议纪要/聊天记录/邮件，生成管理风格 + Persona，支持持续进化。"
 argument-hint: "[boss-name-or-slug]"
 version: "1.0.0"

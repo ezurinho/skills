@@ -1,8 +1,6 @@
 ---
 name: closeout-documents
-description: |
-  Compile construction closeout documents and warranties.
-  TRIGGERS - Use when user needs help with closeout-documents related tasks.
+description: Compile construction closeout documents and warranties. TRIGGERS - Use when user needs help with closeout-documents related tasks.
 category: Construction
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: cda-design
-description: >-
-  UI design router. Use for (1) bold, distinctive frontend UI when no brand
-  DESIGN.md applies, (2) anti-slop landing pages, portfolios and redesigns,
-  (3) a brand DESIGN.md matching Linear, Notion, Cal, Raycast, Cursor or Resend,
-  (4) UI accessibility / UX audit ("review my UI", "check accessibility",
-  "audit design", "check my site against best practices").
+description: UI design router. Use for (1) bold, distinctive frontend UI when no brand DESIGN.md applies, (2) anti-slop landing pages, portfolios and redesigns, (3) a brand DESIGN.md matching Linear, Notion, Cal, Raycast, Cursor or Resend, (4) UI accessibility / UX audit ("review my UI", "check accessibility", "audit design", "check my site against best practices").
 ---
 
 # CDA design

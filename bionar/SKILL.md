@@ -1,5 +1,5 @@
 ---
-name: bioconductor-bionar
+name: bionar
 description: the R package BioNAR, developed to step by step analysis of PPI network. The aim is to quantify and rank each protein’s simultaneous impact into multiple complexes based on network topology and clustering. Package also enables estimating of co-occurrence of diseases across the network and specific clusters pointing towards shared/common mechanisms.
 when_to_use: Use when: BioNAR: Biological Network Analysis in R. Not for: Requires R ≥ 3.5.0 and Bioconductor ≥ 3.16
 user-invocable: false

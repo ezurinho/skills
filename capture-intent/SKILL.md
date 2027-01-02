@@ -1,10 +1,6 @@
 ---
 name: capture-intent
-description: >-
-  Interview the user and write one uncommitted root INTENT.md. Use when the
-  user asks to capture or shape intent, wants to explore an idea or defect
-  before filing an issue, or asks for INTENT.md. Does not create a GitHub
-  issue.
+description: Interview the user and write one uncommitted root INTENT.md. Use when the user asks to capture or shape intent, wants to explore an idea or defect before filing an issue, or asks for INTENT.md. Does not create a GitHub issue.
 ---
 
 # Capture intent

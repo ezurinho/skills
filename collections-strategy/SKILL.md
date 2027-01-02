@@ -1,8 +1,6 @@
 ---
 name: collections-strategy
-description: |
-  Design collections strategies.
-  TRIGGERS - Use when user needs help with collections-strategy related tasks.
+description: Design collections strategies. TRIGGERS - Use when user needs help with collections-strategy related tasks.
 category: Finance
 version: 1.0
 ---

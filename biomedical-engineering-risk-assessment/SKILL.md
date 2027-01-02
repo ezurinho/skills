@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-risk-assessment
-description: |
-  Identify, score and control the risks in work for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
-  TRIGGERS - Use when a biomedical engineer needs a risk assessment for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Identify, score and control the risks in work for hospitals, device manufacturers and patients in hospital engineering departments and laboratories. TRIGGERS - Use when a biomedical engineer needs a risk assessment for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

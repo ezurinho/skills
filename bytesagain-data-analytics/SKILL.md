@@ -1,4 +1,5 @@
 ---
+name: bytesagain-data-analytics
 description: "Analyze CSV files with statistical summaries, correlations, and pivot tables. Use when exploring new datasets, checking data quality, finding column correlations, ranking top values, or charting trends."
 author: BytesAgain
 homepage: https://bytesagain.com

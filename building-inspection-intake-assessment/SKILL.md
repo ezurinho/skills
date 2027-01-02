@@ -1,8 +1,6 @@
 ---
 name: building-inspection-intake-assessment
-description: |
-  Run a structured intake and initial assessment for homeowners, buyers and local authorities in properties and construction sites.
-  TRIGGERS - Use when a building inspector and surveyor needs a intake & initial assessment for homeowners, buyers and local authorities in properties and construction sites.
+description: Run a structured intake and initial assessment for homeowners, buyers and local authorities in properties and construction sites. TRIGGERS - Use when a building inspector and surveyor needs a intake & initial assessment for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

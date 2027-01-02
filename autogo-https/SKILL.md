@@ -1,5 +1,5 @@
 ---
-name: "https - 网络请求"
+name: autogo-https
 description: "提供HTTP/HTTPS网络请求API，包括GET、POST、PUT、DELETE请求、文件上传下载、请求头设置、JSON数据处理、Cookie管理等。当用户需要发送网络请求、获取网页内容、上传文件或与Web服务交互时调用。"
 ---
 

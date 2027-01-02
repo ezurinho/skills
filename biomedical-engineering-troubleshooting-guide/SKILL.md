@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a biomedical engineer meets in hospital engineering departments and laboratories.
-  TRIGGERS - Use when a biomedical engineer needs a troubleshooting & problem solving for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Diagnose and resolve common problems a biomedical engineer meets in hospital engineering departments and laboratories. TRIGGERS - Use when a biomedical engineer needs a troubleshooting & problem solving for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

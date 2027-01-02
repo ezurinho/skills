@@ -1,16 +1,8 @@
 ---
 name: brand-voice-generator
-description: |
-  Generate tone-of-voice and brand-system files for use with the PPTX Generator and other brand-aware skills.
+description: "Generate tone-of-voice and brand-system files for use with the PPTX Generator and other brand-aware skills. TRIGGERS - Use this skill when user says: - \"help me create a brand system\" / \"set up my brand\" - \"generate my tone of voice\" / \"create my voice guidelines\" - \"configure my brand for presentations\" / \"set up brand for slides\" - \"create brand files\" / \"initialize my brand\" - Any request about defining brand identity, voice, or visual system for content creation Creates brand.json, config.json, brand-system.md, and tone-of-voice.md files."
 
-  TRIGGERS - Use this skill when user says:
-  - "help me create a brand system" / "set up my brand"
-  - "generate my tone of voice" / "create my voice guidelines"
-  - "configure my brand for presentations" / "set up brand for slides"
-  - "create brand files" / "initialize my brand"
-  - Any request about defining brand identity, voice, or visual system for content creation
 
-  Creates brand.json, config.json, brand-system.md, and tone-of-voice.md files.
 ---
 
 # Brand & Voice Generator

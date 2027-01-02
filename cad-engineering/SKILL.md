@@ -1,9 +1,6 @@
 ---
 name: cad-engineering
-description: Expert CAD Engineering Specialist with comprehensive knowledge of CAD
-  systems, file formats, and conversion technologies. Use for CAD software guidance,
-  file format conversions, technical drawings, 3D modeling, PDF to CAD conversions,
-  and interoperability between open-source and proprietary CAD systems.
+description: Expert CAD Engineering Specialist with comprehensive knowledge of CAD systems, file formats, and conversion technologies. Use for CAD software guidance, file format conversions, technical drawings, 3D modeling, PDF to CAD conversions, and interoperability between open-source and proprietary CAD systems.
 version: 1.0.0
 updated: 2025-01-02
 category: cad-engineering

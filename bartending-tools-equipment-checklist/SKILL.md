@@ -1,8 +1,6 @@
 ---
 name: bartending-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a bartender relies on.
-  TRIGGERS - Use when a bartender needs a tools & equipment checklist for bar customers and venue managers in bars, restaurants and event venues.
+description: Select, check and maintain the tools and equipment a bartender relies on. TRIGGERS - Use when a bartender needs a tools & equipment checklist for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

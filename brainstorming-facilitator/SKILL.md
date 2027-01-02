@@ -1,8 +1,6 @@
 ---
 name: brainstorming-facilitator
-description: |
-  Facilitate brainstorming sessions with techniques and rules.
-  TRIGGERS - Use when user needs help with brainstorming-facilitator related tasks.
+description: Facilitate brainstorming sessions with techniques and rules. TRIGGERS - Use when user needs help with brainstorming-facilitator related tasks.
 category: Consulting
 version: 1.0
 ---

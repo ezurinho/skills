@@ -1,9 +1,6 @@
 ---
 name: bid-evaluator
-description: >
-  Evaluate tabulated subcontractor bids against specs and drawings — scope
-  gap analysis, exclusion risk scoring, award recommendation. Triggers:
-  'evaluate bids', 'bid evaluation', 'lowest responsible bidder'.
+description: "Evaluate tabulated subcontractor bids against specs and drawings — scope gap analysis, exclusion risk scoring, award recommendation. Triggers: 'evaluate bids', 'bid evaluation', 'lowest responsible bidder'."
 argument-hint: "<tabulated_bids_dir> [scope_description]"
 disable-model-invocation: true
 ---

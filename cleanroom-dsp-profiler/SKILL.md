@@ -1,20 +1,7 @@
 ---
 name: cleanroom-dsp-profiler
 version: 3.5.0
-description: >-
-  Clean-room universal auto-detecting black-box audio DSP profiling, multi-stage SignalChain
-  manifest (`schema_version 2.0`), and cross-platform VST3/CLAP plugin workshop skill
-  (macOS/Windows/Linux). Automatically classifies any device (`auto-profile`: hybrid
-  TubeSpine+KONE & FiLM-Gain/Residual Dilated WaveNet tube amps with 17th-order 2x Polyphase
-  Halfband OS, hum-immune Schroeder multi-sine Bode, empirical 64-pt opto-bulb tremolo LUT,
-  overdrive/fuzz pedals, 3-Tier Gardner true-stereo 2x2 convolution rooms/plates with staggered
-  phases & constant-power M/S, 6-band nonlinear-taper console EQs with 64-tap dry FIR, dual-rotor
-  Leslie rotary speakers, FDN reverbs with sub-band EDC perceptual scoring, BBD delays,
-  chorus/flanger, phasers, implicit-feedback & split-band compressors, tape machines, and
-  polyphonic/monophonic MIDI synths), screens active rotary knobs & toggle switches acoustically,
-  sweeps multi-step taper/Bode/FIR/weight laws, exports `capture_manifest.json` + Pure-Rust
-  `CapturedDspEngine`, and scaffolds custom-skinned `nih-plug` VST3 + CLAP plugins
-  (`scaffold-plugin` / `starter-plugin/`).
+description: "Clean-room universal auto-detecting black-box audio DSP profiling, multi-stage SignalChain manifest (`schema_version 2.0`), and cross-platform VST3/CLAP plugin workshop skill (macOS/Windows/Linux). Automatically classifies any device (`auto-profile`: hybrid TubeSpine+KONE & FiLM-Gain/Residual Dilated WaveNet tube amps with 17th-order 2x Polyphase Halfband OS, hum-immune Schroeder multi-sine Bode, empirical 64-pt opto-bulb tremolo LUT, overdrive/fuzz pedals, 3-Tier Gardner true-stereo 2x2 convolution rooms/plates with staggered phases & constant-power M/S, 6-band nonlinear-taper console EQs with 64-tap dry FIR, dual-rotor Leslie rotary speakers, FDN reverbs with sub-band EDC perceptual scoring, BBD delays, chorus/flanger, phasers, implicit-feedback & split-band compressors, tape machines, and polyphonic/monophonic MIDI synths), screens active rotary knobs & toggle switches acoustically, sweeps multi-step taper/Bode/FIR/weight laws, exports `capture_manifest.json` + Pure-Rust `CapturedDspEngine`, and scaffolds custom-skinned `nih-plug` VST3 + CLAP plugins (`scaffold-plugin` / `starter-plugin/`)."
 ---
 
 # Clean-Room DSP Profiler (`cleanroom-dsp-profiler` v3.5.0)

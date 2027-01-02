@@ -1,8 +1,6 @@
 ---
 name: coaching-philosophy-doc
-description: |
-  Write coaching philosophy documents.
-  TRIGGERS - Use when user needs help with coaching-philosophy-doc related tasks.
+description: Write coaching philosophy documents. TRIGGERS - Use when user needs help with coaching-philosophy-doc related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

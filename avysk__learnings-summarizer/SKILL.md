@@ -1,5 +1,5 @@
 ---
-name: learnings-summarizer
+name: avysk__learnings-summarizer
 description: Extract and summarize learnings from completed tasks. **This skill should ONLY be used when explicitly instructed by the user to extract learnings.** It is not meant to be triggered automatically during task completion.
 ---
 

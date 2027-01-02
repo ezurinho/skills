@@ -1,9 +1,6 @@
 ---
-name: baserow
-description: |
-  Baserow API integration with managed API key authentication. Manage database rows, fields, and tables.
-  Use this skill when users want to read, create, update, or delete Baserow database rows, or query data with filters.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
+name: baserow-api
+description: Baserow API integration with managed API key authentication. Manage database rows, fields, and tables. Use this skill when users want to read, create, update, or delete Baserow database rows, or query data with filters. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
 compatibility: Requires network access and valid Maton API key
 metadata:
   author: maton

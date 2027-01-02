@@ -1,8 +1,6 @@
 ---
 name: batch-record-design
-description: |
-  Design batch record templates.
-  TRIGGERS - Use when user needs help with batch-record-design related tasks.
+description: Design batch record templates. TRIGGERS - Use when user needs help with batch-record-design related tasks.
 category: Biotech
 version: 1.0
 ---

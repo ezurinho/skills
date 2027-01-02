@@ -1,8 +1,6 @@
 ---
 name: climate-risk-modeling
-description: |
-  Model climate risks for businesses.
-  TRIGGERS - Use when user needs help with climate-risk-modeling related tasks.
+description: Model climate risks for businesses. TRIGGERS - Use when user needs help with climate-risk-modeling related tasks.
 category: Climate Tech
 version: 1.0
 ---

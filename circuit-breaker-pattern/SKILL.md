@@ -1,8 +1,6 @@
 ---
 name: circuit-breaker-pattern
-description: |
-  Implement circuit breaker patterns.
-  TRIGGERS - Use when user needs help with circuit-breaker-pattern related tasks.
+description: Implement circuit breaker patterns. TRIGGERS - Use when user needs help with circuit-breaker-pattern related tasks.
 category: Development
 version: 1.0
 ---

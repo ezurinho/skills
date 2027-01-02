@@ -1,15 +1,9 @@
 ---
 name: bottleneck-identifier
-description: 'Execute bottleneck identifier operations. Auto-activating skill for
-  Performance Testing.
+description: "'Execute bottleneck identifier operations. Auto-activating skill for Performance Testing. Triggers on: bottleneck identifier, bottleneck identifier Part of the Performance Testing skill category. Use when working with bottleneck identifier functionality. Trigger with phrases like \"bottleneck identifier\", \"bottleneck identifier\", \"bottleneck\". '"
 
-  Triggers on: bottleneck identifier, bottleneck identifier
 
-  Part of the Performance Testing skill category. Use when working with bottleneck
-  identifier functionality. Trigger with phrases like "bottleneck identifier", "bottleneck
-  identifier", "bottleneck".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

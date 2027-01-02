@@ -1,8 +1,6 @@
 ---
 name: career-services-program
-description: |
-  Design career services programs.
-  TRIGGERS - Use when user needs help with career-services-program related tasks.
+description: Design career services programs. TRIGGERS - Use when user needs help with career-services-program related tasks.
 category: Education
 version: 1.0
 ---

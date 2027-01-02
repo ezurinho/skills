@@ -1,8 +1,6 @@
 ---
 name: coaching-session-template
-description: |
-  Create coaching session templates.
-  TRIGGERS - Use when user needs help with coaching-session-template related tasks.
+description: Create coaching session templates. TRIGGERS - Use when user needs help with coaching-session-template related tasks.
 category: Coaching
 version: 1.0
 ---

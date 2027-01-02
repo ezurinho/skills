@@ -1,16 +1,11 @@
 ---
 name: clerk-install-auth
-description: 'Install and configure Clerk SDK/CLI authentication.
+description: "'Install and configure Clerk SDK/CLI authentication. Use when setting up a new Clerk integration, configuring API keys, or initializing Clerk in your project. Trigger with phrases like \"install clerk\", \"setup clerk\", \"clerk auth\", \"configure clerk API key\", \"add clerk to project\". '"
 
-  Use when setting up a new Clerk integration, configuring API keys,
 
-  or initializing Clerk in your project.
 
-  Trigger with phrases like "install clerk", "setup clerk",
 
-  "clerk auth", "configure clerk API key", "add clerk to project".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pnpm:*), Grep
 version: 1.15.0
 license: MIT

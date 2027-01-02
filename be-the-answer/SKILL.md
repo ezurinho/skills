@@ -1,9 +1,6 @@
 ---
 name: be-the-answer
-description: >
-  Turn any customer question into content that genuinely answers it, matched to the right stage of the
-  customer journey (Awareness, Acquisition, Adoption, Advocacy). Use when the user wants to create a
-  social post, email, or piece of content and wants it to be useful, on-strategy, and not sound like an ad.
+description: Turn any customer question into content that genuinely answers it, matched to the right stage of the customer journey (Awareness, Acquisition, Adoption, Advocacy). Use when the user wants to create a social post, email, or piece of content and wants it to be useful, on-strategy, and not sound like an ad.
 ---
 
 # Be the Answer

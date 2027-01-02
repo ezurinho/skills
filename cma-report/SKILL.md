@@ -1,8 +1,6 @@
 ---
 name: cma-report
-description: |
-  Create comparative market analysis reports.
-  TRIGGERS - Use when user needs help with cma-report related tasks.
+description: Create comparative market analysis reports. TRIGGERS - Use when user needs help with cma-report related tasks.
 category: Real Estate
 version: 1.0
 ---

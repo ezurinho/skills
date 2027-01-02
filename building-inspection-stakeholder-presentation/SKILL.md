@@ -1,8 +1,6 @@
 ---
 name: building-inspection-stakeholder-presentation
-description: |
-  Present building inspector and surveyor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a building inspector and surveyor needs a stakeholder presentation for homeowners, buyers and local authorities in properties and construction sites.
+description: Present building inspector and surveyor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a building inspector and surveyor needs a stakeholder presentation for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: childcare-quality-assessment
-description: |
-  Conduct quality assessments for childcare programs.
-  TRIGGERS - Use when user needs help with childcare-quality-assessment related tasks.
+description: Conduct quality assessments for childcare programs. TRIGGERS - Use when user needs help with childcare-quality-assessment related tasks.
 category: Childcare
 version: 1.0
 ---

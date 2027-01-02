@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-intake-assessment
-description: |
-  Run a structured intake and initial assessment for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
-  TRIGGERS - Use when a civil engineer needs a intake & initial assessment for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Run a structured intake and initial assessment for infrastructure clients, contractors and the public in engineering consultancies and construction sites. TRIGGERS - Use when a civil engineer needs a intake & initial assessment for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

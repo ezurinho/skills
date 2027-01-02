@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising biomedical engineer.
-  TRIGGERS - Use when a biomedical engineer needs a continuing professional development plan for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Plan and evidence continuing professional development for a practising biomedical engineer. TRIGGERS - Use when a biomedical engineer needs a continuing professional development plan for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

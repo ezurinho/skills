@@ -1,10 +1,6 @@
 ---
 name: clip-schneider
-description: >-
-  Der Clip-Schneider. Schneidet einen Moment mit ffmpeg auf 9:16, 15 bis 60 Sekunden, mit
-  Gesicht oben und Spiel unten oder Spiel im Vollbild. Nutze ihn, wenn der Nutzer sagt
-  "schneide den Clip", "mach ein Short daraus", "9:16", "Hochformat" oder einen Zeitstempel
-  aus der Momente-Liste nennt.
+description: Der Clip-Schneider. Schneidet einen Moment mit ffmpeg auf 9:16, 15 bis 60 Sekunden, mit Gesicht oben und Spiel unten oder Spiel im Vollbild. Nutze ihn, wenn der Nutzer sagt "schneide den Clip", "mach ein Short daraus", "9:16", "Hochformat" oder einen Zeitstempel aus der Momente-Liste nennt.
 argument-hint: "[Nr aus momente.md oder Zeitstempel]"
 ---
 

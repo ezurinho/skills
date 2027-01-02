@@ -1,8 +1,6 @@
 ---
 name: care-plan
-description: |
-  Create care plans with assessments and interventions.
-  TRIGGERS - Use when user needs help with care-plan related tasks.
+description: Create care plans with assessments and interventions. TRIGGERS - Use when user needs help with care-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

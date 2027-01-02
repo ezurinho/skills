@@ -1,8 +1,6 @@
 ---
 name: clean-energy-startup
-description: |
-  Plan clean energy startups.
-  TRIGGERS - Use when user needs help with clean-energy-startup related tasks.
+description: Plan clean energy startups. TRIGGERS - Use when user needs help with clean-energy-startup related tasks.
 category: Climate Tech
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: coderabbit-core-workflow-a
-description: >-
-  Run the primary CodeRabbit review loop from eligibility through finding disposition and verification. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "run a CodeRabbit PR review".
+description: Run the primary CodeRabbit review loop from eligibility through finding disposition and verification. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "run a CodeRabbit PR review".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

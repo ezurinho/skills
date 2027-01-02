@@ -1,10 +1,6 @@
 ---
 name: bamboohr-core-workflow-a
-description: >-
-  Build a permission-aware BambooHR employee and dataset synchronization
-  workflow with pagination, field minimization, and checkpoints. Use when
-  exporting employee changes or replacing deprecated report calls. Trigger with
-  "sync BambooHR employees", "BambooHR dataset", or "BambooHR HR pipeline".
+description: Build a permission-aware BambooHR employee and dataset synchronization workflow with pagination, field minimization, and checkpoints. Use when exporting employee changes or replacing deprecated report calls. Trigger with "sync BambooHR employees", "BambooHR dataset", or "BambooHR HR pipeline".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<dataset-or-employee-scope> <destination>"
 version: 1.5.0

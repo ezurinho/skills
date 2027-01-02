@@ -1,7 +1,6 @@
 ---
 name: availability-math
-description: >-
-  Use availability math tactically: nines tables, downtime budgets, and error-budget arithmetic for planning and communication. Use when converting SLOs to allowed downtime/failure counts.
+description: "Use availability math tactically: nines tables, downtime budgets, and error-budget arithmetic for planning and communication. Use when converting SLOs to allowed downtime/failure counts."
 ---
 
 # Availability Math

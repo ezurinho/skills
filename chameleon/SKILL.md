@@ -1,9 +1,6 @@
 ---
 name: chameleon
-description: >
-  Tailor the master resume for a specific job posting, persisting the job
-  analysis locally before updating the CV. Use when the user provides a job
-  URL or pasted job description and wants a tailored CV generated.
+description: Tailor the master resume for a specific job posting, persisting the job analysis locally before updating the CV. Use when the user provides a job URL or pasted job description and wants a tailored CV generated.
 disable-model-invocation: true
 ---
 

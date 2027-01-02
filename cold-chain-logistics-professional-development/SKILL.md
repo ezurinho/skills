@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising cold chain manager.
-  TRIGGERS - Use when a cold chain manager needs a continuing professional development plan for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Plan and evidence continuing professional development for a practising cold chain manager. TRIGGERS - Use when a cold chain manager needs a continuing professional development plan for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

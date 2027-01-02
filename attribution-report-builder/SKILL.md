@@ -1,5 +1,5 @@
 ---
-name: MAR-038-attribution-report-builder
+name: attribution-report-builder
 description: "Generated Agentic skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

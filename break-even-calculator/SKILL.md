@@ -1,5 +1,5 @@
 ---
-name: FIN-010-break-even-calculator
+name: break-even-calculator
 description: "Generated Transformative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

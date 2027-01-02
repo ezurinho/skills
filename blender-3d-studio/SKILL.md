@@ -1,5 +1,5 @@
 ---
-name: "Blender 3D Animation Studio"
+name: blender-3d-studio
 description: "Professional Blender automation for 2D-to-3D transformation and animation workflows. Use when converting images to 3D models, creating procedural animations, setting up render farms, or automating Blender pipelines with MCP integration."
 ---
 

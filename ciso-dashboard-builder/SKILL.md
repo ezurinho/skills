@@ -1,5 +1,5 @@
 ---
-name: SEC-090-ciso-dashboard-builder
+name: ciso-dashboard-builder
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

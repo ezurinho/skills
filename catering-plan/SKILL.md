@@ -1,8 +1,6 @@
 ---
 name: catering-plan
-description: |
-  Plan catering with menus, dietary needs, and logistics.
-  TRIGGERS - Use when user needs help with catering-plan related tasks.
+description: Plan catering with menus, dietary needs, and logistics. TRIGGERS - Use when user needs help with catering-plan related tasks.
 category: Hospitality
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: business-picker
-description: |
-  用户在分析股票或投资机会时，需要用"买企业"而非"买股票"的视角来评估。
-  语言信号："这只股票技术面怎么样"/"股价会涨吗"/"应该买什么股票"
-  不适用于：纯粹的企业经营管理问题（不涉及估值时）。
+description: 用户在分析股票或投资机会时，需要用"买企业"而非"买股票"的视角来评估。 语言信号："这只股票技术面怎么样"/"股价会涨吗"/"应该买什么股票" 不适用于：纯粹的企业经营管理问题（不涉及估值时）。
 source_book: 《巴菲特致股东的信》 沃伦·巴菲特
 source_chapter: 1987年信 / 2021年信
 tags: [investment-philosophy, business-analysis, fundamental]

@@ -1,8 +1,6 @@
 ---
 name: cardiology-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a cardiologist meets in a hospital cardiology department and outpatient clinic.
-  TRIGGERS - Use when a cardiologist needs a troubleshooting & problem solving for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Diagnose and resolve common problems a cardiologist meets in a hospital cardiology department and outpatient clinic. TRIGGERS - Use when a cardiologist needs a troubleshooting & problem solving for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: BadKebab
+name: bad-kebab
 description: Evaluate reusable sample skills when checking a complete rubric workflow.
 ---
 

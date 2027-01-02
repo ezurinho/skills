@@ -1,8 +1,6 @@
 ---
 name: car-buying-analysis
-description: |
-  Analyze car buying decisions.
-  TRIGGERS - Use when user needs help with car-buying-analysis related tasks.
+description: Analyze car buying decisions. TRIGGERS - Use when user needs help with car-buying-analysis related tasks.
 category: Personal Finance
 version: 1.0
 ---

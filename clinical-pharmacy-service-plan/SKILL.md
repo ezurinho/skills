@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-service-plan
-description: |
-  Design a realistic, measurable service plan for patients with complex medication needs and prescribing teams as a clinical pharmacist.
-  TRIGGERS - Use when a clinical pharmacist needs a service plan design for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Design a realistic, measurable service plan for patients with complex medication needs and prescribing teams as a clinical pharmacist. TRIGGERS - Use when a clinical pharmacist needs a service plan design for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

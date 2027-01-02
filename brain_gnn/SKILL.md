@@ -1,5 +1,5 @@
 ---
-name: braingnn
+name: brain_gnn
 description: "Use this model doc whenever the user wants to run BrainGNN for fMRI phenotype prediction, including graph construction, training, and evaluation. This document focuses on model-level usage and delegates upstream preprocessing to fmri-skill (and optionally hcpya-skill for HCP data)."
 license: MIT License (NeuroClaw custom skill - freely modifiable within the project)
 layer: base

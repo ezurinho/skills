@@ -1,8 +1,6 @@
 ---
 name: beauty-loyalty-program
-description: |
-  Design beauty loyalty programs.
-  TRIGGERS - Use when user needs help with beauty-loyalty-program related tasks.
+description: Design beauty loyalty programs. TRIGGERS - Use when user needs help with beauty-loyalty-program related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

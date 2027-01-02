@@ -1,8 +1,6 @@
 ---
 name: coderabbit-sdk-patterns
-description: >-
-  Build a least-privilege adapter for documented REST API operations without inventing endpoints or treating PR comments as an SDK. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "integrate with the CodeRabbit API".
+description: Build a least-privilege adapter for documented REST API operations without inventing endpoints or treating PR comments as an SDK. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "integrate with the CodeRabbit API".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

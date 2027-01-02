@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-intake-assessment
-description: |
-  Run a structured intake and initial assessment for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
-  TRIGGERS - Use when a biomedical engineer needs a intake & initial assessment for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Run a structured intake and initial assessment for hospitals, device manufacturers and patients in hospital engineering departments and laboratories. TRIGGERS - Use when a biomedical engineer needs a intake & initial assessment for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: DAT-008-clustering-engine
+name: clustering-engine
 description: "Generated Agentic skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

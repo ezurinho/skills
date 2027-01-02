@@ -1,8 +1,6 @@
 ---
 name: bundle-pricing-strategy
-description: |
-  Design product bundle pricing with value stacking and anchor pricing.
-  TRIGGERS - Use when user needs help with bundle-pricing-strategy related tasks.
+description: Design product bundle pricing with value stacking and anchor pricing. TRIGGERS - Use when user needs help with bundle-pricing-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

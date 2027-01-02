@@ -1,5 +1,5 @@
 ---
-name: aws-practice
+name: aws
 description: Use when configuring ECS blue/green traffic shifts, diagnosing IPv6 Service Connect failures on Fargate, scoping GitHub Actions OIDC roles for AWS, or troubleshooting MFA with aws-vault.
 ---
 

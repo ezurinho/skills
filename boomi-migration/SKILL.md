@@ -1,12 +1,6 @@
 ---
 name: boomi-migration
-description: >
-  This skill should be used when the user needs to analyze a Dell Boomi export,
-  parse Boomi Component XML files, migrate from Boomi to Prismatic, convert Boomi
-  processes to CNI flows, map Boomi shapes to Prismatic equivalents, or interpret
-  Boomi connector settings, transform maps, and process properties. Relevant when
-  the user says "analyze this Boomi export", "migrate from Boomi", "parse Boomi XML",
-  "convert Boomi process to Prismatic", or "what does this Boomi shape map to".
+description: This skill should be used when the user needs to analyze a Dell Boomi export, parse Boomi Component XML files, migrate from Boomi to Prismatic, convert Boomi processes to CNI flows, map Boomi shapes to Prismatic equivalents, or interpret Boomi connector settings, transform maps, and process properties. Relevant when the user says "analyze this Boomi export", "migrate from Boomi", "parse Boomi XML", "convert Boomi process to Prismatic", or "what does this Boomi shape map to".
 ---
 
 # Boomi Migration

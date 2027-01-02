@@ -1,4 +1,5 @@
 ---
+name: bytesagain-ci-cd-pipeline
 description: "Generate CI/CD pipeline configs for GitHub Actions, GitLab CI, and Jenkins. Use when setting up Node.js, Python, Go, or Docker pipelines, configuring rollback strategies, or adding deployment automation."
 author: BytesAgain
 homepage: https://bytesagain.com

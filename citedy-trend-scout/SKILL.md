@@ -1,10 +1,7 @@
 ---
 name: citedy-trend-scout
 title: "Trend & Intent Scout"
-description: >
-  Find what your audience is searching for right now — scout X/Twitter and Reddit
-  for trending topics, discover and deep-analyze competitors, and find content gaps.
-  Combine social signals with SEO intelligence. Powered by Citedy.
+description: Find what your audience is searching for right now — scout X/Twitter and Reddit for trending topics, discover and deep-analyze competitors, and find content gaps. Combine social signals with SEO intelligence. Powered by Citedy.
 version: "1.0.0"
 author: Citedy
 tags:

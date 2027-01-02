@@ -1,8 +1,6 @@
 ---
 name: bartending-handover-briefing
-description: |
-  Hand over bar customers and venue managers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a bartender needs a handover briefing for bar customers and venue managers in bars, restaurants and event venues.
+description: Hand over bar customers and venue managers or active work to another professional without losing critical detail. TRIGGERS - Use when a bartender needs a handover briefing for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

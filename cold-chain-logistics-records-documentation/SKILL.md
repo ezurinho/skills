@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with food, pharmaceutical and healthcare shippers.
-  TRIGGERS - Use when a cold chain manager needs a records & documentation for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Create and maintain accurate, auditable records for work with food, pharmaceutical and healthcare shippers. TRIGGERS - Use when a cold chain manager needs a records & documentation for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

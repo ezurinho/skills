@@ -1,8 +1,6 @@
 ---
 name: carbon-removal-strategy
-description: |
-  Design carbon removal strategies.
-  TRIGGERS - Use when user needs help with carbon-removal-strategy related tasks.
+description: Design carbon removal strategies. TRIGGERS - Use when user needs help with carbon-removal-strategy related tasks.
 category: Climate Tech
 version: 1.0
 ---

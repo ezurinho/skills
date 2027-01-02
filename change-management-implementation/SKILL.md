@@ -1,5 +1,5 @@
 ---
-name: 变革实施管理与问责机制
+name: change-management-implementation
 description: 当需要确保变革实施顺利进行且项目经理本人不是最佳实施监督者时使用。通过选拔具有威慑力的负责人和建立严格问责机制确保执行。
 ---
 

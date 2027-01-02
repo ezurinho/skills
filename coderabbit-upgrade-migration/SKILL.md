@@ -1,8 +1,6 @@
 ---
 name: coderabbit-upgrade-migration
-description: >-
-  Analyze and upgrade configuration, plan-enabled features, tools, or platform integration through schema validation and reversible rollout. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "upgrade CodeRabbit configuration".
+description: Analyze and upgrade configuration, plan-enabled features, tools, or platform integration through schema validation and reversible rollout. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "upgrade CodeRabbit configuration".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

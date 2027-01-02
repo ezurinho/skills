@@ -1,8 +1,6 @@
 ---
 name: brewery-business-plan
-description: |
-  Create brewery business plans with production.
-  TRIGGERS - Use when user needs help with brewery-business-plan related tasks.
+description: Create brewery business plans with production. TRIGGERS - Use when user needs help with brewery-business-plan related tasks.
 category: Food & Beverage
 version: 1.0
 ---

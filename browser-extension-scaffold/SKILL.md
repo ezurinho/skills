@@ -1,5 +1,5 @@
 ---
-name: WEB-056-browser-extension-scaffold
+name: browser-extension-scaffold
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

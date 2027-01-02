@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising claims adjuster.
-  TRIGGERS - Use when a claims adjuster needs a continuing professional development plan for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Plan and evidence continuing professional development for a practising claims adjuster. TRIGGERS - Use when a claims adjuster needs a continuing professional development plan for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

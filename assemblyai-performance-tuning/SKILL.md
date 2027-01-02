@@ -1,7 +1,6 @@
 ---
 name: assemblyai-performance-tuning
-description: >-
-  Analyze and tune AssemblyAI model choice, audio delivery, polling, Streaming v3 turns, concurrency, and downstream work. Use when pursuing measured latency or throughput goals. Trigger with "tune AssemblyAI" or "AssemblyAI latency".
+description: Analyze and tune AssemblyAI model choice, audio delivery, polling, Streaming v3 turns, concurrency, and downstream work. Use when pursuing measured latency or throughput goals. Trigger with "tune AssemblyAI" or "AssemblyAI latency".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workload-profile> <service-level-objective>"
 version: 1.12.0

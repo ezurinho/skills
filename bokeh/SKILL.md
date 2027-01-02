@@ -1,11 +1,7 @@
 ---
 name: bokeh
 version: 1.0.0
-description: >
-  Bokeh interactive visualization reference for Python. Covers
-  line/scatter/bar charts, ColumnDataSource, color mapping,
-  Bokeh Server applications with Python callbacks, widgets,
-  real-time streaming, and production deployment.
+description: Bokeh interactive visualization reference for Python. Covers line/scatter/bar charts, ColumnDataSource, color mapping, Bokeh Server applications with Python callbacks, widgets, real-time streaming, and production deployment.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

@@ -1,8 +1,6 @@
 ---
 name: clinical-research-new-client-onboarding
-description: |
-  Onboard trial participants, sponsors and investigators smoothly into a clinical research practitioner's service in hospitals and research sites.
-  TRIGGERS - Use when a clinical research practitioner needs a new client onboarding pack for trial participants, sponsors and investigators in hospitals and research sites.
+description: Onboard trial participants, sponsors and investigators smoothly into a clinical research practitioner's service in hospitals and research sites. TRIGGERS - Use when a clinical research practitioner needs a new client onboarding pack for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

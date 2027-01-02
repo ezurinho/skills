@@ -1,17 +1,6 @@
 ---
 name: bryntum-migrate
-description: >
-  Upgrade an existing Bryntum app (Gantt, Scheduler Pro, Scheduler, Calendar, Grid, TaskBoard)
-  to a newer Bryntum version — 6.x → 7.x, 7.x → 7.y, 7.x → 8.x, 8.x → 8.y (including the 8.0
-  tier package rename, such as `@bryntum/grid` → `@bryntum/grid-enterprise`, Scheduler Pro →
-  `@bryntum/scheduler-enterprise`, and the 8.0.1 Business → Core tier rename,
-  `@bryntum/grid-business` → `@bryntum/grid-core`). Gathers the upgrade guides and changelogs for every release
-  crossed, across the product and the products it inherits from, checks them against the app's
-  code, writes a migration plan for approval, then applies and verifies it. Use for "upgrade /
-  update / migrate Bryntum to a newer version", "bump @bryntum/*", "what changed between 6.x and 7.x",
-  "my Gantt/Scheduler broke after updating", or the error "CSS version X doesn't match bundle
-  version Y". Not for migrating from another vendor (DHTMLX, Syncfusion, FullCalendar, …) or
-  first-time installation (use the `bryntum` skill).
+description: Upgrade an existing Bryntum app (Gantt, Scheduler Pro, Scheduler, Calendar, Grid, TaskBoard) to a newer Bryntum version — 6.x → 7.x, 7.x → 7.y, 7.x → 8.x, 8.x → 8.y (including the 8.0 tier package rename, such as `@bryntum/grid` → `@bryntum/grid-enterprise`, Scheduler Pro → `@bryntum/scheduler-enterprise`, and the 8.0.1 Business → Core tier rename, `@bryntum/grid-business` → `@bryntum/grid-core`). Gathers the upgrade guides and changelogs for every release crossed, across the product and the products it inherits from, checks them against the app's code, writes a migration plan for approval, then applies and verifies it. Use for "upgrade / update / migrate Bryntum to a newer version", "bump @bryntum/*", "what changed between 6.x and 7.x", "my Gantt/Scheduler broke after updating", or the error "CSS version X doesn't match bundle version Y". Not for migrating from another vendor (DHTMLX, Syncfusion, FullCalendar, …) or first-time installation (use the `bryntum` skill).
 metadata:
   tags: bryntum, migrate, upgrade, update, changelog, breaking-changes, codemod, versions, schedulerpro, tier
 ---

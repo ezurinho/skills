@@ -1,8 +1,6 @@
 ---
 name: card-sorting-study
-description: |
-  Plan card sorting studies.
-  TRIGGERS - Use when user needs help with card-sorting-study related tasks.
+description: Plan card sorting studies. TRIGGERS - Use when user needs help with card-sorting-study related tasks.
 category: UX Design
 version: 1.0
 ---

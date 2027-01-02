@@ -1,8 +1,6 @@
 ---
 name: cardiology-service-plan
-description: |
-  Design a realistic, measurable service plan for patients with heart and circulation conditions as a cardiologist.
-  TRIGGERS - Use when a cardiologist needs a service plan design for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Design a realistic, measurable service plan for patients with heart and circulation conditions as a cardiologist. TRIGGERS - Use when a cardiologist needs a service plan design for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

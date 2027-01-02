@@ -1,8 +1,6 @@
 ---
 name: candidate-sourcing-strategy
-description: |
-  Design candidate sourcing strategies across channels.
-  TRIGGERS - Use when user needs help with candidate-sourcing-strategy related tasks.
+description: Design candidate sourcing strategies across channels. TRIGGERS - Use when user needs help with candidate-sourcing-strategy related tasks.
 category: HR & People
 version: 1.0
 ---

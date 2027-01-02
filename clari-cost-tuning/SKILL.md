@@ -1,7 +1,6 @@
 ---
 name: clari-cost-tuning
-description: >-
-  Analyze and optimize Clari integration consumption across export quota, Copilot requests, transfer, storage, and warehouse work. Use when reducing unnecessary runs. Trigger with: "reduce Clari cost", "budget Clari exports", "tune Clari retention".
+description: "Analyze and optimize Clari integration consumption across export quota, Copilot requests, transfer, storage, and warehouse work. Use when reducing unnecessary runs. Trigger with: \"reduce Clari cost\", \"budget Clari exports\", \"tune Clari retention\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[workload-retention-and-budget-objective]'

@@ -1,7 +1,6 @@
 ---
 name: clear-thinking
-description: >-
-  Critical thinking skills and decision-making frameworks. Use when someone needs to evaluate conflicting information, make a difficult decision, spot manipulation or misinformation, or wants to think more clearly about problems.
+description: Critical thinking skills and decision-making frameworks. Use when someone needs to evaluate conflicting information, make a difficult decision, spot manipulation or misinformation, or wants to think more clearly about problems.
 metadata:
   category: mind
   tagline: >-

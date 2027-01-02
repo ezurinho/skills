@@ -1,13 +1,6 @@
 ---
 name: canonical-intermediate-representation-llm-based
-description: >
-  Translate natural language optimization problems into executable solver code using
-  a Canonical Intermediate Representation (CIR) schema and multi-agent R2C pipeline.
-  Decomposes operational rules into constraint archetypes and modeling paradigms before
-  generating code. Triggers: "formulate this optimization problem", "write a solver for
-  this scheduling problem", "convert these business rules to constraints", "model this
-  linear program from the description", "generate Gurobi/PuLP code for this OR problem",
-  "help me formulate these operational constraints mathematically".
+description: "Translate natural language optimization problems into executable solver code using a Canonical Intermediate Representation (CIR) schema and multi-agent R2C pipeline. Decomposes operational rules into constraint archetypes and modeling paradigms before generating code. Triggers: \"formulate this optimization problem\", \"write a solver for this scheduling problem\", \"convert these business rules to constraints\", \"model this linear program from the description\", \"generate Gurobi/PuLP code for this OR problem\", \"help me formulate these operational constraints mathematically\"."
 ---
 
 # Canonical Intermediate Representation for Optimization Problem Formulation

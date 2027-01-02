@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a bookkeeper.
-  TRIGGERS - Use when a bookkeeper needs a metrics & outcomes review for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Track, interpret and act on the outcome metrics that matter for a bookkeeper. TRIGGERS - Use when a bookkeeper needs a metrics & outcomes review for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

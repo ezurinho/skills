@@ -1,5 +1,5 @@
 ---
-name: bioconductor-cbnplot
+name: cbnplot
 description: This package provides the visualization of bayesian network inferred from gene expression data. The networks are based on enrichment analysis results inferred from packages including clusterProfiler and ReactomePA. The networks between pathways and genes inside the pathways can be inferred and visualized.
 when_to_use: Use when: This package provides the visualization of bayesian network inferred from gene expression data; deg using mappedkeys, enrichKEGG; usecase using bngeneplot; usecase2 using bngeneplot; igraph using evcent; usecase3 using bnpathplot. Not for: Requires R ≥ 4.3.0 and Bioconductor ≥ 3.16
 user-invocable: false

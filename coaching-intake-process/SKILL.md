@@ -1,8 +1,6 @@
 ---
 name: coaching-intake-process
-description: |
-  Design coaching intake processes.
-  TRIGGERS - Use when user needs help with coaching-intake-process related tasks.
+description: Design coaching intake processes. TRIGGERS - Use when user needs help with coaching-intake-process related tasks.
 category: Coaching
 version: 1.0
 ---

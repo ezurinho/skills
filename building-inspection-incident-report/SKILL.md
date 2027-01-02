@@ -1,8 +1,6 @@
 ---
 name: building-inspection-incident-report
-description: |
-  Respond to, record and learn from incidents involving homeowners, buyers and local authorities in properties and construction sites.
-  TRIGGERS - Use when a building inspector and surveyor needs a incident reporting & response for homeowners, buyers and local authorities in properties and construction sites.
+description: Respond to, record and learn from incidents involving homeowners, buyers and local authorities in properties and construction sites. TRIGGERS - Use when a building inspector and surveyor needs a incident reporting & response for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

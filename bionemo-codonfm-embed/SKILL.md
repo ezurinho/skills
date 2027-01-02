@@ -1,5 +1,5 @@
 ---
-name: codonfm-embed
+name: bionemo-codonfm-embed
 description: Validate coding-sequence CSVs, extract public CodonFM/Encodon embeddings, and choose checkpoints for downstream property modeling.
 license: Apache-2.0
 metadata:

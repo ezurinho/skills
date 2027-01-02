@@ -1,8 +1,6 @@
 ---
 name: cap-rate-calculator
-description: |
-  Calculate capitalization rates for commercial properties.
-  TRIGGERS - Use when user needs help with cap-rate-calculator related tasks.
+description: Calculate capitalization rates for commercial properties. TRIGGERS - Use when user needs help with cap-rate-calculator related tasks.
 category: Real Estate
 version: 1.0
 ---

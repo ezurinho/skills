@@ -1,8 +1,6 @@
 ---
 name: claim-packet-checklist
-description: >-
-  Builds a claim packet checklist from codes, dates, and attachments the user
-  lists. Use when the user asks what is missing before a claim can be filed.
+description: Builds a claim packet checklist from codes, dates, and attachments the user lists. Use when the user asks what is missing before a claim can be filed.
 license: Apache-2.0
 metadata:
   category: healthcare-ops

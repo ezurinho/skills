@@ -1,5 +1,5 @@
 ---
-name: bitbucket_data_center
+name: bitbucket-data-center
 description: You have access to an environment variable, `BITBUCKET_DATA_CENTER_TOKEN`, which contains 
 category: Development & Code Tools
 source: openhands

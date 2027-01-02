@@ -1,8 +1,6 @@
 ---
 name: automotive-subscription-plan
-description: |
-  Design automotive subscription programs.
-  TRIGGERS - Use when user needs help with automotive-subscription-plan related tasks.
+description: Design automotive subscription programs. TRIGGERS - Use when user needs help with automotive-subscription-plan related tasks.
 category: Automotive
 version: 1.0
 ---

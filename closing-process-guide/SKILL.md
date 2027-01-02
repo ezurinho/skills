@@ -1,8 +1,6 @@
 ---
 name: closing-process-guide
-description: |
-  Guide real estate closing processes.
-  TRIGGERS - Use when user needs help with closing-process-guide related tasks.
+description: Guide real estate closing processes. TRIGGERS - Use when user needs help with closing-process-guide related tasks.
 category: Real Estate
 version: 1.0
 ---

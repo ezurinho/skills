@@ -1,8 +1,6 @@
 ---
 name: cell-therapy-plan
-description: |
-  Plan cell therapy development.
-  TRIGGERS - Use when user needs help with cell-therapy-plan related tasks.
+description: Plan cell therapy development. TRIGGERS - Use when user needs help with cell-therapy-plan related tasks.
 category: Biotech
 version: 1.0
 ---

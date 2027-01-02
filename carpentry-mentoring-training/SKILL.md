@@ -1,8 +1,6 @@
 ---
 name: carpentry-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe carpenter practice.
-  TRIGGERS - Use when a carpenter needs a mentoring & training junior staff for homeowners, builders and commercial clients in workshops and construction sites.
+description: Train and mentor junior colleagues toward competent, safe carpenter practice. TRIGGERS - Use when a carpenter needs a mentoring & training junior staff for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

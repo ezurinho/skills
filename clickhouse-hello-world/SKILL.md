@@ -1,11 +1,6 @@
 ---
 name: clickhouse-hello-world
-description: |
-  Create your first ClickHouse table, insert data, and run analytical queries.
-  Use when starting a new ClickHouse project, learning MergeTree basics,
-  or testing your ClickHouse connection with real operations.
-  Trigger with "clickhouse hello world", "first clickhouse table",
-  "clickhouse quick start", "create clickhouse table", "clickhouse example".
+description: Create your first ClickHouse table, insert data, and run analytical queries. Use when starting a new ClickHouse project, learning MergeTree basics, or testing your ClickHouse connection with real operations. Trigger with "clickhouse hello world", "first clickhouse table", "clickhouse quick start", "create clickhouse table", "clickhouse example".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*)
 version: 1.7.0
 license: MIT

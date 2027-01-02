@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for small businesses, sole traders and accountants are checked and sustained.
-  TRIGGERS - Use when a bookkeeper needs a follow-up & maintenance schedule for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Plan follow-up and maintenance so gains for small businesses, sole traders and accountants are checked and sustained. TRIGGERS - Use when a bookkeeper needs a follow-up & maintenance schedule for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

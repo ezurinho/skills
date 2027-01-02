@@ -1,8 +1,6 @@
 ---
 name: clerk-nuxt-patterns
-description: 'Nuxt 3 auth patterns with @clerk/nuxt - middleware, composables, server
-  API routes, SSR. Triggers on: Nuxt auth, useAuth composable, clerkMiddleware Nuxt,
-  server API Clerk, Nuxt route protection.'
+description: "'Nuxt 3 auth patterns with @clerk/nuxt - middleware, composables, server API routes, SSR. Triggers on: Nuxt auth, useAuth composable, clerkMiddleware Nuxt, server API Clerk, Nuxt route protection.'"
 license: MIT
 allowed-tools: WebFetch
 metadata:

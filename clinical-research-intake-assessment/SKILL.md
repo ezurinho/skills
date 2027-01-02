@@ -1,8 +1,6 @@
 ---
 name: clinical-research-intake-assessment
-description: |
-  Run a structured intake and initial assessment for trial participants, sponsors and investigators in hospitals and research sites.
-  TRIGGERS - Use when a clinical research practitioner needs a intake & initial assessment for trial participants, sponsors and investigators in hospitals and research sites.
+description: Run a structured intake and initial assessment for trial participants, sponsors and investigators in hospitals and research sites. TRIGGERS - Use when a clinical research practitioner needs a intake & initial assessment for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

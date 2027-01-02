@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-stakeholder-presentation
-description: |
-  Present bookkeeper findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a bookkeeper needs a stakeholder presentation for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Present bookkeeper findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a bookkeeper needs a stakeholder presentation for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

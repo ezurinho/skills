@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a cold chain manager.
-  TRIGGERS - Use when a cold chain manager needs a metrics & outcomes review for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Track, interpret and act on the outcome metrics that matter for a cold chain manager. TRIGGERS - Use when a cold chain manager needs a metrics & outcomes review for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

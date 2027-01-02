@@ -1,9 +1,6 @@
 ---
 name: campaign-performance-review
-description: >-
-  Use for campaign reviews, portfolio analyses, rankings, investment
-  recommendations, and comparisons involving profitability, scale, efficiency,
-  or data quality.
+description: Use for campaign reviews, portfolio analyses, rankings, investment recommendations, and comparisons involving profitability, scale, efficiency, or data quality.
 ---
 
 # Campaign performance review

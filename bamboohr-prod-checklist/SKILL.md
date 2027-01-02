@@ -1,11 +1,6 @@
 ---
 name: bamboohr-prod-checklist
-description: >-
-  Make a go/no-go decision for a BambooHR connector using exact evidence for
-  auth, tenant isolation, HR-data handling, reliability, reconciliation,
-  monitoring, and rollback. Use when reviewing a production launch or material expansion.
-  Trigger with "BambooHR go live", "BambooHR production checklist", or
-  "BambooHR launch review".
+description: Make a go/no-go decision for a BambooHR connector using exact evidence for auth, tenant isolation, HR-data handling, reliability, reconciliation, monitoring, and rollback. Use when reviewing a production launch or material expansion. Trigger with "BambooHR go live", "BambooHR production checklist", or "BambooHR launch review".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<release-id> <environment>"
 version: 1.5.0

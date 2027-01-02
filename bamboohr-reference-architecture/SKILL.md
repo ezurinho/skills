@@ -1,11 +1,6 @@
 ---
 name: bamboohr-reference-architecture
-description: >-
-  Design a multi-tenant BambooHR connector with explicit auth, ingestion,
-  webhook, queue, storage, destination, reconciliation, and audit boundaries.
-  Use when creating or reviewing production HR integration architecture.
-  Trigger with "BambooHR architecture", "BambooHR system design", or
-  "multi-tenant BambooHR connector".
+description: Design a multi-tenant BambooHR connector with explicit auth, ingestion, webhook, queue, storage, destination, reconciliation, and audit boundaries. Use when creating or reviewing production HR integration architecture. Trigger with "BambooHR architecture", "BambooHR system design", or "multi-tenant BambooHR connector".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<integration-scope> <single-tenant|multi-tenant>"
 version: 1.5.0

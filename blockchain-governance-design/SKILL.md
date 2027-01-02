@@ -1,8 +1,6 @@
 ---
 name: blockchain-governance-design
-description: |
-  Design blockchain governance.
-  TRIGGERS - Use when user needs help with blockchain-governance-design related tasks.
+description: Design blockchain governance. TRIGGERS - Use when user needs help with blockchain-governance-design related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

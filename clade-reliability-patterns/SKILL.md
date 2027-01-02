@@ -1,9 +1,6 @@
 ---
 name: clade-reliability-patterns
-description: "Build fault-tolerant Claude integrations \u2014 retries, circuit breakers,\n\
-  Use when working with reliability-patterns patterns.\nfallbacks, timeouts, and graceful\
-  \ degradation.\nTrigger with \"anthropic reliability\", \"claude fault tolerance\"\
-  ,\n\"anthropic circuit breaker\", \"claude fallback\".\n"
+description: "\"Build fault-tolerant Claude integrations \\u2014 retries, circuit breakers,\\n\\ Use when working with reliability-patterns patterns.\\nfallbacks, timeouts, and graceful\\ \\ degradation.\\nTrigger with \\\"anthropic reliability\\\", \\\"claude fault tolerance\\\"\\ ,\\n\\\"anthropic circuit breaker\\\", \\\"claude fallback\\\".\\n\""
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

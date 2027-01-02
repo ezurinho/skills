@@ -1,5 +1,5 @@
 ---
-name: cuequivariance-torch
+name: bionemo-cuequivariance-torch
 description: Use when building or debugging cuEquivariance PyTorch tensor products or equivariant GNNs, especially CPU references, layouts, indexing, and gradients.
 license: Apache-2.0
 metadata:

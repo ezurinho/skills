@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-stakeholder-presentation
-description: |
-  Present clinical pharmacist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a clinical pharmacist needs a stakeholder presentation for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Present clinical pharmacist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a clinical pharmacist needs a stakeholder presentation for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

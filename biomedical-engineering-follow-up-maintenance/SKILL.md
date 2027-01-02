@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for hospitals, device manufacturers and patients are checked and sustained.
-  TRIGGERS - Use when a biomedical engineer needs a follow-up & maintenance schedule for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Plan follow-up and maintenance so gains for hospitals, device manufacturers and patients are checked and sustained. TRIGGERS - Use when a biomedical engineer needs a follow-up & maintenance schedule for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

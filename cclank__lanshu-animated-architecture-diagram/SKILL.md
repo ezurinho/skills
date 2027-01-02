@@ -1,5 +1,5 @@
 ---
-name: lanshu-animated-architecture-diagram
+name: cclank__lanshu-animated-architecture-diagram
 version: 1.0.0
 display_name: 岚叔动态架构图
 display_name_en: Lanshu Animated Architecture Diagram

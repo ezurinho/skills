@@ -1,8 +1,6 @@
 ---
 name: catering-services-incident-report
-description: |
-  Respond to, record and learn from incidents involving event clients and their guests in venues, events and production kitchens.
-  TRIGGERS - Use when a caterer needs a incident reporting & response for event clients and their guests in venues, events and production kitchens.
+description: Respond to, record and learn from incidents involving event clients and their guests in venues, events and production kitchens. TRIGGERS - Use when a caterer needs a incident reporting & response for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

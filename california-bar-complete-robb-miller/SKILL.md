@@ -1,24 +1,10 @@
 ---
-name: california-bar-complete
+name: california-bar-complete-robb-miller
 license: MIT. Study aid only — not legal advice.
 metadata:
   version: 1.3.0
   author: Robb (@LegalHacks)
-description: >-
-  Complete prep for all three scored components of the California Bar Exam: the
-  five written ESSAYS (13 subjects — Business Associations, Civil Procedure,
-  Community Property, Constitutional Law, Contracts, Criminal Law & Procedure,
-  Evidence, Professional Responsibility, Real Property, Remedies, Torts, Trusts,
-  Wills & Succession), the PERFORMANCE TEST, and the multiple-choice MBE (7
-  subjects). Trigger whenever someone is studying for the California bar (or the
-  MBE) and says things like: "give me the rule for [issue]", "big issues in
-  [subject]", "drill/quiz me on [topic]", "MBE questions on [subject]", "teach me
-  [doctrine]", "build an attack outline", "grade my essay", "memorizable
-  paragraph for [issue]", "performance test approach", or "make a study plan" —
-  or names any tested essay/MBE subject in a study, memorization, drilling, or
-  practice-question context. Also trigger when a student uploads a practice
-  essay, PT, or question set to be graded or turned into rule blocks. When in
-  doubt during bar prep, trigger.
+description: "Complete prep for all three scored components of the California Bar Exam: the five written ESSAYS (13 subjects — Business Associations, Civil Procedure, Community Property, Constitutional Law, Contracts, Criminal Law & Procedure, Evidence, Professional Responsibility, Real Property, Remedies, Torts, Trusts, Wills & Succession), the PERFORMANCE TEST, and the multiple-choice MBE (7 subjects). Trigger whenever someone is studying for the California bar (or the MBE) and says things like: \"give me the rule for [issue]\", \"big issues in [subject]\", \"drill/quiz me on [topic]\", \"MBE questions on [subject]\", \"teach me [doctrine]\", \"build an attack outline\", \"grade my essay\", \"memorizable paragraph for [issue]\", \"performance test approach\", or \"make a study plan\" — or names any tested essay/MBE subject in a study, memorization, drilling, or practice-question context. Also trigger when a student uploads a practice essay, PT, or question set to be graded or turned into rule blocks. When in doubt during bar prep, trigger."
 ---
 
 # California Bar Complete

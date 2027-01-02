@@ -1,7 +1,6 @@
 ---
 name: assemblyai-hello-world
-description: >-
-  Run a bounded AssemblyAI pre-recorded smoke test with explicit model fallback and safe output. Use when proving a new integration. Trigger with "AssemblyAI hello world", "first AssemblyAI transcript", or "AssemblyAI smoke test".
+description: Run a bounded AssemblyAI pre-recorded smoke test with explicit model fallback and safe output. Use when proving a new integration. Trigger with "AssemblyAI hello world", "first AssemblyAI transcript", or "AssemblyAI smoke test".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<fixture-url-or-path> <region>"
 version: 1.12.0

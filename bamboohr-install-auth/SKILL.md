@@ -1,10 +1,6 @@
 ---
 name: bamboohr-install-auth
-description: >-
-  Choose and configure BambooHR OAuth 2.0 or API-key authentication without
-  leaking HR credentials. Use when registering a partner integration, wiring
-  token refresh, or repairing tenant authentication. Trigger with "BambooHR
-  auth", "BambooHR OAuth", "BambooHR API key", or "BambooHR token refresh".
+description: Choose and configure BambooHR OAuth 2.0 or API-key authentication without leaking HR credentials. Use when registering a partner integration, wiring token refresh, or repairing tenant authentication. Trigger with "BambooHR auth", "BambooHR OAuth", "BambooHR API key", or "BambooHR token refresh".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<oauth|api-key> <tenant-subdomain>"
 version: 1.5.0

@@ -1,8 +1,6 @@
 ---
 name: caching-strategy-dev
-description: |
-  Design caching strategies for applications.
-  TRIGGERS - Use when user needs help with caching-strategy-dev related tasks.
+description: Design caching strategies for applications. TRIGGERS - Use when user needs help with caching-strategy-dev related tasks.
 category: Development
 version: 1.0
 ---

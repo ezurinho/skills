@@ -1,8 +1,6 @@
 ---
 name: cease-desist
-description: |
-  Write cease and desist letters with legal basis.
-  TRIGGERS - Use when user needs help with cease-desist related tasks.
+description: Write cease and desist letters with legal basis. TRIGGERS - Use when user needs help with cease-desist related tasks.
 category: Legal
 version: 1.0
 ---

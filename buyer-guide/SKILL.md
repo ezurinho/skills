@@ -1,8 +1,6 @@
 ---
 name: buyer-guide
-description: |
-  Create home buyer guides with process steps.
-  TRIGGERS - Use when user needs help with buyer-guide related tasks.
+description: Create home buyer guides with process steps. TRIGGERS - Use when user needs help with buyer-guide related tasks.
 category: Real Estate
 version: 1.0
 ---

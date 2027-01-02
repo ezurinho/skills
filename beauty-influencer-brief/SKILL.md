@@ -1,8 +1,6 @@
 ---
 name: beauty-influencer-brief
-description: |
-  Write beauty influencer collaboration briefs.
-  TRIGGERS - Use when user needs help with beauty-influencer-brief related tasks.
+description: Write beauty influencer collaboration briefs. TRIGGERS - Use when user needs help with beauty-influencer-brief related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

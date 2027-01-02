@@ -1,9 +1,6 @@
 ---
 name: board-exam-prep
-description: >
-  USMLE/COMLEX board exam preparation tool with practice questions, spaced
-  repetition, and high-yield topic reviews. Tracks performance and identifies
-  weak areas.
+description: USMLE/COMLEX board exam preparation tool with practice questions, spaced repetition, and high-yield topic reviews. Tracks performance and identifies weak areas.
 ---
 
 # Medical Board Exam Preparation

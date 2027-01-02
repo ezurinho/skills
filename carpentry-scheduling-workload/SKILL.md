@@ -1,8 +1,6 @@
 ---
 name: carpentry-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a carpenter in workshops and construction sites.
-  TRIGGERS - Use when a carpenter needs a scheduling & workload management for homeowners, builders and commercial clients in workshops and construction sites.
+description: Plan schedules, caseloads and turnaround times for a carpenter in workshops and construction sites. TRIGGERS - Use when a carpenter needs a scheduling & workload management for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

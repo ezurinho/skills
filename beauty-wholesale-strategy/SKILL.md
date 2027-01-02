@@ -1,8 +1,6 @@
 ---
 name: beauty-wholesale-strategy
-description: |
-  Design beauty wholesale strategies.
-  TRIGGERS - Use when user needs help with beauty-wholesale-strategy related tasks.
+description: Design beauty wholesale strategies. TRIGGERS - Use when user needs help with beauty-wholesale-strategy related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

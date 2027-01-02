@@ -1,8 +1,6 @@
 ---
 name: charter-operations-plan
-description: |
-  Plan charter aviation operations.
-  TRIGGERS - Use when user needs help with charter-operations-plan related tasks.
+description: Plan charter aviation operations. TRIGGERS - Use when user needs help with charter-operations-plan related tasks.
 category: Aviation
 version: 1.0
 ---

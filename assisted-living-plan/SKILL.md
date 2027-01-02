@@ -1,8 +1,6 @@
 ---
 name: assisted-living-plan
-description: |
-  Plan assisted living facility operations.
-  TRIGGERS - Use when user needs help with assisted-living-plan related tasks.
+description: Plan assisted living facility operations. TRIGGERS - Use when user needs help with assisted-living-plan related tasks.
 category: Senior Care
 version: 1.0
 ---

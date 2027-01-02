@@ -1,7 +1,6 @@
 ---
 name: clari-ci-integration
-description: >-
-  Validate a Clari integration in CI with offline OpenAPI-derived contracts, synthetic job lifecycles, schema drift checks, and secret scanning. Use when adding release gates. Trigger with: "add Clari CI", "test the Clari contract", "gate a Clari release".
+description: "Validate a Clari integration in CI with offline OpenAPI-derived contracts, synthetic job lifecycles, schema drift checks, and secret scanning. Use when adding release gates. Trigger with: \"add Clari CI\", \"test the Clari contract\", \"gate a Clari release\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[client-package-and-contract-snapshot]'

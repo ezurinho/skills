@@ -1,13 +1,6 @@
 ---
 name: autoglm-image-recognition
-description: >
-  Use the AutoGLM Image Recognition API to analyze and describe image content. Use this skill when the
-  user needs image analysis, object or scene recognition, OCR-like text extraction, or a general image
-  description.
-  The token is fetched automatically from the local service at http://127.0.0.1:18432/get_token, so no
-  manual environment variable setup is required.
-  If the user provides a local image file, you must first run upload-mix.py to upload it and obtain a
-  public URL before using this skill.
+description: Use the AutoGLM Image Recognition API to analyze and describe image content. Use this skill when the user needs image analysis, object or scene recognition, OCR-like text extraction, or a general image description. The token is fetched automatically from the local service at http://127.0.0.1:18432/get_token, so no manual environment variable setup is required. If the user provides a local image file, you must first run upload-mix.py to upload it and obtain a public URL before using this skill.
 compatibility:
   requires:
     - Python 3, hashlib (built in)

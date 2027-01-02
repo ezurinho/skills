@@ -1,10 +1,6 @@
 ---
 name: bamboohr-common-errors
-description: >-
-  Triage BambooHR failures by typed status, request ID, operation, permissions,
-  retryability, and data risk. Use when an SDK or HTTP call returns an error or
-  an apparently successful response is incomplete. Trigger with "BambooHR 401",
-  "BambooHR 403", "BambooHR 429", or "debug BambooHR error".
+description: Triage BambooHR failures by typed status, request ID, operation, permissions, retryability, and data risk. Use when an SDK or HTTP call returns an error or an apparently successful response is incomplete. Trigger with "BambooHR 401", "BambooHR 403", "BambooHR 429", or "debug BambooHR error".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<status-or-exception> <operation>"
 version: 1.5.0

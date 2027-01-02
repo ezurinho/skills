@@ -1,12 +1,6 @@
 ---
 name: charls-reproduce
-description: >
-  CHARLS (China Health and Retirement Longitudinal Study) database-specific knowledge
-  for reproducing published papers. Use when reproducing or analyzing papers that use
-  CHARLS data, including variable mapping from harmonized to raw questionnaire items,
-  cognitive function scoring (episodic memory, mental status, TICS), CESD-10 depression
-  screening, social isolation index construction, and chronic disease coding.
-  Also use for any CHARLS data cleaning, variable construction, or cohort selection task.
+description: CHARLS (China Health and Retirement Longitudinal Study) database-specific knowledge for reproducing published papers. Use when reproducing or analyzing papers that use CHARLS data, including variable mapping from harmonized to raw questionnaire items, cognitive function scoring (episodic memory, mental status, TICS), CESD-10 depression screening, social isolation index construction, and chronic disease coding. Also use for any CHARLS data cleaning, variable construction, or cohort selection task.
 ---
 
 # CHARLS Reproduce — CHARLS 数据库复现指南

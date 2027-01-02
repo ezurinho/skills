@@ -1,23 +1,15 @@
 ---
 name: bank-statement-check-torlyai
 title: /bank-statement-check
-description: 'Reviews bank statements for Schengen visa application sufficiency
+description: "'Reviews bank statements for Schengen visa application sufficiency and format. Verifies the statements (1) cover the last 3 months, (2) show the applicant''s full name + address, (3) show a balance sufficient for the trip, (4) have no red flags (single large pre-application deposit, redactions, statements from accounts that just opened). Use when the user says \"check my bank statement\", \"is my balance enough\", \"is this format ok\", or has printed statements and wants validation before submission. (Schengen-master skills)'"
 
-  and format. Verifies the statements (1) cover the last 3 months,
 
-  (2) show the applicant''s full name + address, (3) show a balance
 
-  sufficient for the trip, (4) have no red flags (single large
 
-  pre-application deposit, redactions, statements from accounts
 
-  that just opened). Use when the user says "check my bank
 
-  statement", "is my balance enough", "is this format ok", or has
 
-  printed statements and wants validation before submission.
 
-  (Schengen-master skills)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/bank-statement-check
 license: MIT

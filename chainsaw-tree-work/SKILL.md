@@ -1,7 +1,6 @@
 ---
 name: chainsaw-tree-work
-description: >-
-  Safe chainsaw operation and basic tree felling techniques. Use when someone needs to fell a tree, cut firewood, clear storm damage, or is buying their first chainsaw and needs safety training.
+description: Safe chainsaw operation and basic tree felling techniques. Use when someone needs to fell a tree, cut firewood, clear storm damage, or is buying their first chainsaw and needs safety training.
 metadata:
   category: skills
   tagline: >-

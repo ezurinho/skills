@@ -1,8 +1,6 @@
 ---
 name: ceramic-studio-plan
-description: |
-  Plan ceramic studios.
-  TRIGGERS - Use when user needs help with ceramic-studio-plan related tasks.
+description: Plan ceramic studios. TRIGGERS - Use when user needs help with ceramic-studio-plan related tasks.
 category: Arts & Crafts
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: DAT-024-causal-inference-engine
+name: causal-inference-engine
 description: "Generated Conversational skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

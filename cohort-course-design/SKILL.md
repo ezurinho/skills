@@ -1,8 +1,6 @@
 ---
 name: cohort-course-design
-description: |
-  Design cohort-based courses with schedules and community.
-  TRIGGERS - Use when user needs help with cohort-course-design related tasks.
+description: Design cohort-based courses with schedules and community. TRIGGERS - Use when user needs help with cohort-course-design related tasks.
 category: Education
 version: 1.0
 ---

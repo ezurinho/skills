@@ -1,8 +1,6 @@
 ---
 name: bartending-stakeholder-presentation
-description: |
-  Present bartender findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a bartender needs a stakeholder presentation for bar customers and venue managers in bars, restaurants and event venues.
+description: Present bartender findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a bartender needs a stakeholder presentation for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

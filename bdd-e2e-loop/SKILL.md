@@ -1,11 +1,6 @@
 ---
 name: bdd-e2e-loop
-description: >-
-  Execute the BDD verification plan from behavior-validation-plan against implemented code in an
-  automated loop — runs curl/browser/script checks, dispatches a fixer for implementation bugs,
-  surfaces design issues to the user, and handles manual verification via an interactive HTML
-  checklist. Use after implementation completes (e.g., after subagent-driven-development or
-  code-review-loop) or whenever the user asks to run BDD/E2E verification.
+description: Execute the BDD verification plan from behavior-validation-plan against implemented code in an automated loop — runs curl/browser/script checks, dispatches a fixer for implementation bugs, surfaces design issues to the user, and handles manual verification via an interactive HTML checklist. Use after implementation completes (e.g., after subagent-driven-development or code-review-loop) or whenever the user asks to run BDD/E2E verification.
 ---
 
 # BDD End-to-End Verification Loop

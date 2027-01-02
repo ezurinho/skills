@@ -1,10 +1,6 @@
 ---
 name: bamboohr-sdk-patterns
-description: >-
-  Select and wrap BambooHR's official Python or PHP SDK, or a narrow direct HTTP
-  adapter, with tenant isolation and typed errors. Use when implementing a
-  reusable client or replacing an unverified community package. Trigger with
-  "BambooHR SDK", "BambooHR client", or "BambooHR integration patterns".
+description: Select and wrap BambooHR's official Python or PHP SDK, or a narrow direct HTTP adapter, with tenant isolation and typed errors. Use when implementing a reusable client or replacing an unverified community package. Trigger with "BambooHR SDK", "BambooHR client", or "BambooHR integration patterns".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<python|php|http> <integration-path>"
 version: 1.5.0

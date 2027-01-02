@@ -1,14 +1,9 @@
 ---
 name: cert-manager-setup
-description: 'Manage cert manager setup operations. Auto-activating skill for DevOps
-  Advanced.
+description: "'Manage cert manager setup operations. Auto-activating skill for DevOps Advanced. Triggers on: cert manager setup, cert manager setup Part of the DevOps Advanced skill category. Use when working with cert manager setup functionality. Trigger with phrases like \"cert manager setup\", \"cert setup\", \"cert\". '"
 
-  Triggers on: cert manager setup, cert manager setup
 
-  Part of the DevOps Advanced skill category. Use when working with cert manager setup
-  functionality. Trigger with phrases like "cert manager setup", "cert setup", "cert".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

@@ -1,9 +1,6 @@
 ---
 name: bench
-description: >-
-  Measure performance empirically before and after a change across Go, PHP,
-  SQL/DB queries, React/JS, or CLI commands. Use when optimizing code,
-  investigating slowness, or verifying performance claims.
+description: Measure performance empirically before and after a change across Go, PHP, SQL/DB queries, React/JS, or CLI commands. Use when optimizing code, investigating slowness, or verifying performance claims.
 ---
 
 # Empirical Benchmarking

@@ -1,8 +1,6 @@
 ---
 name: b2b-content-strategy
-description: |
-  Create B2B content strategies with thought leadership.
-  TRIGGERS - Use when user needs help with b2b-content-strategy related tasks.
+description: Create B2B content strategies with thought leadership. TRIGGERS - Use when user needs help with b2b-content-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

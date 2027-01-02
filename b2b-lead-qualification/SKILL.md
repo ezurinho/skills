@@ -1,10 +1,6 @@
 ---
 name: b2b-lead-qualification
-description: >-
-  Qualifies and scores B2B prospects against a supplied ideal customer
-  profile. Use when the user provides a lead list, company records,
-  prospect data, or qualification criteria and wants prioritization,
-  fit analysis, or disqualification reasons.
+description: Qualifies and scores B2B prospects against a supplied ideal customer profile. Use when the user provides a lead list, company records, prospect data, or qualification criteria and wants prioritization, fit analysis, or disqualification reasons.
 license: MIT
 metadata:
   author: ProfileSpider

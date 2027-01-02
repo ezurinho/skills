@@ -1,11 +1,6 @@
 ---
 name: clairic
-description: >
-  Build typed extraction with the unofficial VianneyMI/clairic Python SDK for
-  Cloudflare's Clairic model. Use for Clairic, AsyncClairic, Pydantic answer
-  models, annotated field specs, null/confidence handling, estimates, or
-  forecasts. Also trigger for Workers AI Clairic REST/bindings, SDK-versus-service
-  differences, and offline MockTransport tests.
+description: Build typed extraction with the unofficial VianneyMI/clairic Python SDK for Cloudflare's Clairic model. Use for Clairic, AsyncClairic, Pydantic answer models, annotated field specs, null/confidence handling, estimates, or forecasts. Also trigger for Workers AI Clairic REST/bindings, SDK-versus-service differences, and offline MockTransport tests.
 ---
 
 # Clairic — Unofficial Python SDK

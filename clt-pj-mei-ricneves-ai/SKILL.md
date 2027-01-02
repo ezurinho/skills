@@ -1,11 +1,9 @@
 ---
 name: clt-pj-mei-ricneves-ai
 title: CLT / PJ / MEI
-description: 'Orienta sobre os regimes de contratação brasileiros: CLT, PJ (Pessoa Jurídica),
+description: "'Orienta sobre os regimes de contratação brasileiros: CLT, PJ (Pessoa Jurídica), MEI, CLT Flex e estágio. Analisa riscos de vínculo empregatício, compara custos reais de cada modalidade e orienta na escolha adequada para cada situação.'"
 
-  MEI, CLT Flex e estágio. Analisa riscos de vínculo empregatício, compara custos
 
-  reais de cada modalidade e orienta na escolha adequada para cada situação.'
 author: ricneves-ai
 author_url: https://github.com/ricneves-ai/flowgrammers-skills/tree/main/operacoes-rh/clt-pj-mei
 license: MIT

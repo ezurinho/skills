@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a broadcast journalist needs a case conference & meeting notes for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a broadcast journalist needs a case conference & meeting notes for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

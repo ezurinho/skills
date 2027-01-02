@@ -1,8 +1,6 @@
 ---
 name: audience-development-media
-description: |
-  Design audience development for media.
-  TRIGGERS - Use when user needs help with audience-development-media related tasks.
+description: Design audience development for media. TRIGGERS - Use when user needs help with audience-development-media related tasks.
 category: Media
 version: 1.0
 ---

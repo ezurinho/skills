@@ -1,10 +1,6 @@
 ---
 name: change-discipline
-description: >-
-  Use when implementing a cleared brief, fixing a defect, or changing existing behavior. Preserve
-  agreed rules and working paths, check the actual impact, and verify in proportion to risk. Search
-  history only for recurring symptoms or unclear causes. Keep clear local fixes lightweight.
-  Part of the dev-loop skill pack (entry: dev-loop).
+description: "Use when implementing a cleared brief, fixing a defect, or changing existing behavior. Preserve agreed rules and working paths, check the actual impact, and verify in proportion to risk. Search history only for recurring symptoms or unclear causes. Keep clear local fixes lightweight. Part of the dev-loop skill pack (entry: dev-loop)."
 ---
 # Change discipline
 

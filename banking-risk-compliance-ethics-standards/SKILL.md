@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a risk and compliance officer.
-  TRIGGERS - Use when a risk and compliance officer needs a ethics & professional standards for banks, regulators and boards in bank risk and compliance departments.
+description: Apply the ethical codes and professional standards that govern a risk and compliance officer. TRIGGERS - Use when a risk and compliance officer needs a ethics & professional standards for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

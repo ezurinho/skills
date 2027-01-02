@@ -1,15 +1,10 @@
 ---
 name: building-cicd-pipelines
-description: 'Execute use when you need to work with deployment and CI/CD.
+description: "'Execute use when you need to work with deployment and CI/CD. This skill provides deployment automation and pipeline orchestration with comprehensive guidance and automation. Trigger with phrases like \"deploy application\", \"create pipeline\", or \"automate deployment\". '"
 
-  This skill provides deployment automation and pipeline orchestration with comprehensive
-  guidance and automation.
 
-  Trigger with phrases like "deploy application", "create pipeline",
 
-  or "automate deployment".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(git:*), Bash(docker:*), Bash(kubectl:*)
 version: 1.24.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

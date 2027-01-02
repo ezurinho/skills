@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-handover-briefing
-description: |
-  Hand over patients with complex medication needs and prescribing teams or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a clinical pharmacist needs a handover briefing for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Hand over patients with complex medication needs and prescribing teams or active work to another professional without losing critical detail. TRIGGERS - Use when a clinical pharmacist needs a handover briefing for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

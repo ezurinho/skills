@@ -1,8 +1,6 @@
 ---
 name: campus-recruiting-plan
-description: |
-  Plan campus recruiting programs.
-  TRIGGERS - Use when user needs help with campus-recruiting-plan related tasks.
+description: Plan campus recruiting programs. TRIGGERS - Use when user needs help with campus-recruiting-plan related tasks.
 category: HR & People
 version: 1.0
 ---

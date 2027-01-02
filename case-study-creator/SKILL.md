@@ -1,5 +1,5 @@
 ---
-name: EDU-021-case-study-creator
+name: case-study-creator
 description: "Generated Generative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

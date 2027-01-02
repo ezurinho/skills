@@ -1,12 +1,6 @@
 ---
 name: blender-skills
-description: >
-  Mandatory entry point for 3D product modeling, rendering, scene composition, and camera animations in Blender.
-  Acts as the composite skill router containing 14 specialized subskills in subskills/<name>.
-  Covers PolyHaven studio & PBR material setup, material variant swap, camera orbit & reveal animations
-  (turntable, slow-zoom, dolly-rotate, crane-shot, dynamic loop), product polish, interactive Three.js
-  web export, and Blender automation via MCP/WebSocket.
-  Directs agents to read subskills/<name>/SKILL.md on demand without cluttering the global skill namespace.
+description: Mandatory entry point for 3D product modeling, rendering, scene composition, and camera animations in Blender. Acts as the composite skill router containing 14 specialized subskills in subskills/<name>. Covers PolyHaven studio & PBR material setup, material variant swap, camera orbit & reveal animations (turntable, slow-zoom, dolly-rotate, crane-shot, dynamic loop), product polish, interactive Three.js web export, and Blender automation via MCP/WebSocket. Directs agents to read subskills/<name>/SKILL.md on demand without cluttering the global skill namespace.
 license: MIT
 author: https://github.com/kevinbadi/blender-skills
 depends_on_skill: []

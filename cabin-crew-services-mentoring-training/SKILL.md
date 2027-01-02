@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe cabin crew member practice.
-  TRIGGERS - Use when a cabin crew member needs a mentoring & training junior staff for airline passengers and flight crew in aircraft cabins.
+description: Train and mentor junior colleagues toward competent, safe cabin crew member practice. TRIGGERS - Use when a cabin crew member needs a mentoring & training junior staff for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

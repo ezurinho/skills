@@ -1,8 +1,6 @@
 ---
 name: cleaning-checklist-commercial
-description: |
-  Create commercial cleaning checklists.
-  TRIGGERS - Use when user needs help with cleaning-checklist-commercial related tasks.
+description: Create commercial cleaning checklists. TRIGGERS - Use when user needs help with cleaning-checklist-commercial related tasks.
 category: Cleaning
 version: 1.0
 ---

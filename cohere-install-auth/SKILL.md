@@ -1,7 +1,6 @@
 ---
 name: cohere-install-auth
-description: >-
-  Install current Cohere v2 SDKs, store an API key safely, and verify access without spending inference tokens. Use when connecting a repository or runtime to Cohere. Trigger with "Cohere auth", "install Cohere SDK", or "CO_API_KEY setup".
+description: Install current Cohere v2 SDKs, store an API key safely, and verify access without spending inference tokens. Use when connecting a repository or runtime to Cohere. Trigger with "Cohere auth", "install Cohere SDK", or "CO_API_KEY setup".
 argument-hint: "[repository-path] [typescript|python|rest]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.6.0

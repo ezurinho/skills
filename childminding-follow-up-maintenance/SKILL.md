@@ -1,8 +1,6 @@
 ---
 name: childminding-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for young children and their parents are checked and sustained.
-  TRIGGERS - Use when a registered childminder needs a follow-up & maintenance schedule for young children and their parents in the childminder's home.
+description: Plan follow-up and maintenance so gains for young children and their parents are checked and sustained. TRIGGERS - Use when a registered childminder needs a follow-up & maintenance schedule for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

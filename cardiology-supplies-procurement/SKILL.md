@@ -1,8 +1,6 @@
 ---
 name: cardiology-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a hospital cardiology department and outpatient clinic.
-  TRIGGERS - Use when a cardiologist needs a supplies & procurement for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Specify, source and manage the supplies and materials used in a hospital cardiology department and outpatient clinic. TRIGGERS - Use when a cardiologist needs a supplies & procurement for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

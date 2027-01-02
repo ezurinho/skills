@@ -1,8 +1,6 @@
 ---
 name: business-case-template
-description: |
-  Create business case templates.
-  TRIGGERS - Use when user needs help with business-case-template related tasks.
+description: Create business case templates. TRIGGERS - Use when user needs help with business-case-template related tasks.
 category: Consulting
 version: 1.0
 ---

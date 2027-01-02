@@ -1,8 +1,6 @@
 ---
 name: coaching-roi-measurement
-description: |
-  Measure coaching ROI.
-  TRIGGERS - Use when user needs help with coaching-roi-measurement related tasks.
+description: Measure coaching ROI. TRIGGERS - Use when user needs help with coaching-roi-measurement related tasks.
 category: Coaching
 version: 1.0
 ---

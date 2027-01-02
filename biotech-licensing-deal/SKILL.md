@@ -1,8 +1,6 @@
 ---
 name: biotech-licensing-deal
-description: |
-  Structure biotech licensing deals with terms.
-  TRIGGERS - Use when user needs help with biotech-licensing-deal related tasks.
+description: Structure biotech licensing deals with terms. TRIGGERS - Use when user needs help with biotech-licensing-deal related tasks.
 category: Biotech
 version: 1.0
 ---

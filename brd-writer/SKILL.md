@@ -1,10 +1,6 @@
 ---
 name: brd-writer
-description: >
-  Write a Business Requirements Document. Use when the user says "write a BRD",
-  "business requirements", "document the business need", "vision and scope document",
-  "business case for this feature", "what does the business need", "strategic requirements",
-  "document why we need this" - even if they don't explicitly say "BRD".
+description: Write a Business Requirements Document. Use when the user says "write a BRD", "business requirements", "document the business need", "vision and scope document", "business case for this feature", "what does the business need", "strategic requirements", "document why we need this" - even if they don't explicitly say "BRD".
 ---
 
 ## Overview

@@ -1,8 +1,6 @@
 ---
 name: cloud-cost-optimization
-description: |
-  Optimize cloud costs with rightsizing.
-  TRIGGERS - Use when user needs help with cloud-cost-optimization related tasks.
+description: Optimize cloud costs with rightsizing. TRIGGERS - Use when user needs help with cloud-cost-optimization related tasks.
 category: Development
 version: 1.0
 ---

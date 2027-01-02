@@ -1,10 +1,6 @@
 ---
 name: banana-ads
-description: >-
-  Generate advertising visuals — banners, social media ads, display ads, and
-  promotional graphics with auto-prompt building and format-aware aspect ratios.
-  Triggers on: ad, banner, advertisement, display ad, social ad, promo graphic,
-  campaign visual, marketing image, sponsored post image, ad creative.
+description: "Generate advertising visuals — banners, social media ads, display ads, and promotional graphics with auto-prompt building and format-aware aspect ratios. Triggers on: ad, banner, advertisement, display ad, social ad, promo graphic, campaign visual, marketing image, sponsored post image, ad creative."
 allowed-tools: Bash(uv:*), Bash(ls:*), Read
 ---
 

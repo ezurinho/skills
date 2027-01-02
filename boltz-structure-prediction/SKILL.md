@@ -1,16 +1,7 @@
 ---
 name: boltz-structure-prediction
-description: >
-  Boltz-1 / Boltz-2 structure prediction for proteins, complexes, and ligand-aware validation.
-  Use this skill when: (1) Predicting protein complex structures,
-  (2) Validating designed binders,
-  (3) Need open-source alternative to AF2,
-  (4) Predicting protein-ligand complexes,
-  (5) Using local GPU resources.
+description: "Boltz-1 / Boltz-2 structure prediction for proteins, complexes, and ligand-aware validation. Use this skill when: (1) Predicting protein complex structures, (2) Validating designed binders, (3) Need open-source alternative to AF2, (4) Predicting protein-ligand complexes, (5) Using local GPU resources. For QC thresholds, use protein-design-qc. For AlphaFold2 prediction, use alphafold2-multimer. For Chai prediction, use chai1-structure-prediction."
 
-  For QC thresholds, use protein-design-qc.
-  For AlphaFold2 prediction, use alphafold2-multimer.
-  For Chai prediction, use chai1-structure-prediction.
 license: MIT
 category: design-tools
 tags: [structure-prediction, validation, open-source]

@@ -1,8 +1,6 @@
 ---
 name: backlog-groomer
-description: |
-  Groom backlogs with estimation and prioritization.
-  TRIGGERS - Use when user needs help with backlog-groomer related tasks.
+description: Groom backlogs with estimation and prioritization. TRIGGERS - Use when user needs help with backlog-groomer related tasks.
 category: Operations
 version: 1.0
 ---

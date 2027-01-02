@@ -1,12 +1,6 @@
 ---
 name: ci-duty
-description: >
-  CI duty triage workflow for the OSAC project. Surveys failed CI runs,
-  classifies failures by root cause, checks for known issues, investigates
-  new ones, and produces a structured duty log and a Slack-ready handoff.
-  Does not fix bugs — that belongs to the owning team. USE WHEN the user
-  says "CI duty", "check failed runs", "triage failures", or "generate
-  handoff".
+description: CI duty triage workflow for the OSAC project. Surveys failed CI runs, classifies failures by root cause, checks for known issues, investigates new ones, and produces a structured duty log and a Slack-ready handoff. Does not fix bugs — that belongs to the owning team. USE WHEN the user says "CI duty", "check failed runs", "triage failures", or "generate handoff".
 metadata:
   version: "0.2.1"
 ---

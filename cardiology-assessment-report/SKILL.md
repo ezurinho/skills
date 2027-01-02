@@ -1,8 +1,6 @@
 ---
 name: cardiology-assessment-report
-description: |
-  Assess patients with heart and circulation conditions and write a defensible findings report as a cardiologist.
-  TRIGGERS - Use when a cardiologist needs a assessment & findings report for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Assess patients with heart and circulation conditions and write a defensible findings report as a cardiologist. TRIGGERS - Use when a cardiologist needs a assessment & findings report for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

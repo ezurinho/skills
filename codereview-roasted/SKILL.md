@@ -1,5 +1,5 @@
 ---
-name: Codereview Roasted
+name: codereview-roasted
 description: PERSONA: 
 category: Development & Code Tools
 source: openhands

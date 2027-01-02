@@ -1,7 +1,6 @@
 ---
 name: clari-performance-tuning
-description: >-
-  Optimize Clari integration latency without violating concurrency, quota, correctness, or duplicate-work controls. Use when exports or Copilot extraction miss an SLO. Trigger with: "speed up Clari exports", "tune Clari polling", "reduce Clari pipeline latency".
+description: "Optimize Clari integration latency without violating concurrency, quota, correctness, or duplicate-work controls. Use when exports or Copilot extraction miss an SLO. Trigger with: \"speed up Clari exports\", \"tune Clari polling\", \"reduce Clari pipeline latency\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[surface-workload-baseline-and-slo]'

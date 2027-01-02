@@ -1,9 +1,6 @@
 ---
 name: autonomous-task
-description: >-
-  Runs a repository change end to end without supervision: scope, stop gate, design, code, tests,
-  verification, commit, and a final report. Use for any task that changes code, config, docs, or
-  workflow files when the user wants the work done and reads only the result.
+description: "Runs a repository change end to end without supervision: scope, stop gate, design, code, tests, verification, commit, and a final report. Use for any task that changes code, config, docs, or workflow files when the user wants the work done and reads only the result."
 ---
 
 # Autonomous task

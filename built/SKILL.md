@@ -1,5 +1,5 @@
 ---
-name: Built Skill
+name: built
 description: Lives in dist/skills
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: notion-knowledge-capture
+name: awesome-llm-notion-knowledge-capture
 description: Transforms conversations and discussions into structured documentation pages in Notion. Captures insights, decisions, and knowledge from chat context, formats appropriately, and saves to wikis or data
 category: Productivity & Organization
 source: awesome-llm

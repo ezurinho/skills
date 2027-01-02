@@ -1,7 +1,6 @@
 ---
 name: bioconductor-bridge
-description: Bioconductor package discovery, workflow recommendation, setup inspection, and starter code generation grounded
-  in official Bioconductor containers and BiocManager.
+description: Bioconductor package discovery, workflow recommendation, setup inspection, and starter code generation grounded in official Bioconductor containers and BiocManager.
 license: MIT
 metadata:
   version: 0.1.0

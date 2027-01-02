@@ -1,8 +1,6 @@
 ---
 name: board-report-nonprofit
-description: |
-  Write nonprofit board reports with program updates.
-  TRIGGERS - Use when user needs help with board-report-nonprofit related tasks.
+description: Write nonprofit board reports with program updates. TRIGGERS - Use when user needs help with board-report-nonprofit related tasks.
 category: Nonprofit
 version: 1.0
 ---

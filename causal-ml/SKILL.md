@@ -1,18 +1,6 @@
 ---
 name: causal-ml
-description: >
-  ML-powered causal estimation with honest inference (Athey–Imbens–Wager + Chernozhukov
-  schools): heterogeneous treatment effects via honest causal forests/GRF and the
-  R-learner with RATE/Qini evaluation; double/debiased ML (Neyman orthogonality +
-  cross-fitting) with omitted-variable sensitivity bounds; policy learning from AIPW
-  scores under budget constraints with off-policy evaluation and adaptive-experiment
-  corrections; and panel methods (synthetic control, SDID, matrix completion,
-  staggered-DiD traps). Use whenever a treatment/program/policy EFFECT is estimated
-  with ML anywhere in the pipeline — "who benefits from training", "did the program
-  work, observationally", "assign treatments under a budget", "one site got the policy",
-  "staggered rollout", "our A/B was a bandit" — AFTER identification is settled. Owns
-  ESTIMATION only: NOT identification/DAGs/estimands/randomization (study-design), NOT
-  model fitting per se (bayesian-workflow), NOT sequential design (bayesian-optimal-design).
+description: "ML-powered causal estimation with honest inference (Athey–Imbens–Wager + Chernozhukov schools): heterogeneous treatment effects via honest causal forests/GRF and the R-learner with RATE/Qini evaluation; double/debiased ML (Neyman orthogonality + cross-fitting) with omitted-variable sensitivity bounds; policy learning from AIPW scores under budget constraints with off-policy evaluation and adaptive-experiment corrections; and panel methods (synthetic control, SDID, matrix completion, staggered-DiD traps). Use whenever a treatment/program/policy EFFECT is estimated with ML anywhere in the pipeline — \"who benefits from training\", \"did the program work, observationally\", \"assign treatments under a budget\", \"one site got the policy\", \"staggered rollout\", \"our A/B was a bandit\" — AFTER identification is settled. Owns ESTIMATION only: NOT identification/DAGs/estimands/randomization (study-design), NOT model fitting per se (bayesian-workflow), NOT sequential design (bayesian-optimal-design)."
 compatibility: "Bundled scripts/dml_demo.py (stdlib): confounded synthetic data where
   naive OLS and non-orthogonal residualization are provably biased, DML covers at
   nominal rate, and the orthogonality signature (quadratic bias in nuisance tilt) is

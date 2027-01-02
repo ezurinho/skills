@@ -1,5 +1,5 @@
 ---
-name: taste-brand-mark
+name: brand-mark
 description: Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity.
 ---
 

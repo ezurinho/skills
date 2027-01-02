@@ -1,8 +1,6 @@
 ---
 name: aviation-noise-management
-description: |
-  Design aviation noise management programs.
-  TRIGGERS - Use when user needs help with aviation-noise-management related tasks.
+description: Design aviation noise management programs. TRIGGERS - Use when user needs help with aviation-noise-management related tasks.
 category: Aviation
 version: 1.0
 ---

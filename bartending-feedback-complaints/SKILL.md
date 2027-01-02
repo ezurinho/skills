@@ -1,8 +1,6 @@
 ---
 name: bartending-feedback-complaints
-description: |
-  Collect feedback from bar customers and venue managers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a bartender needs a feedback & complaints handling for bar customers and venue managers in bars, restaurants and event venues.
+description: Collect feedback from bar customers and venue managers and handle complaints fairly and visibly. TRIGGERS - Use when a bartender needs a feedback & complaints handling for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

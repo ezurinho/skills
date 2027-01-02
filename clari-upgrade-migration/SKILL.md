@@ -1,7 +1,6 @@
 ---
 name: clari-upgrade-migration
-description: >-
-  Migrate a Clari integration across hosts, versions, endpoint contracts, or export schemas with dual-read comparison and rollback. Use when retiring legacy clients or mappings. Trigger with: "upgrade Clari API", "migrate a Clari client", "handle Clari schema drift".
+description: "Migrate a Clari integration across hosts, versions, endpoint contracts, or export schemas with dual-read comparison and rollback. Use when retiring legacy clients or mappings. Trigger with: \"upgrade Clari API\", \"migrate a Clari client\", \"handle Clari schema drift\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[current-contract-target-contract-and-dataset]'

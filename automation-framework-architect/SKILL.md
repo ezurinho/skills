@@ -1,12 +1,6 @@
 ---
 name: automation-framework-architect
-description: >-
-  Designs a test automation framework structure (layers, page objects or screenplay,
-  config, test data, reporting, CI) for a given stack. Use when an SDET says "design our
-  automation framework", "how should we structure our Playwright/Selenium project", "set
-  up a framework from scratch", or describes the app, language, and CI they have.
-  Produces a folder layout, layer rules, and key decisions with trade-offs, a draft the
-  engineer validates with a pilot.
+description: Designs a test automation framework structure (layers, page objects or screenplay, config, test data, reporting, CI) for a given stack. Use when an SDET says "design our automation framework", "how should we structure our Playwright/Selenium project", "set up a framework from scratch", or describes the app, language, and CI they have. Produces a folder layout, layer rules, and key decisions with trade-offs, a draft the engineer validates with a pilot.
 license: MIT
 metadata:
   author: TheTestingAcademy

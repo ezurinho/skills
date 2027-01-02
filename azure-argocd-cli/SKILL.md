@@ -1,10 +1,6 @@
 ---
 name: azure-argocd-cli
-description: >-
-  ArgoCD CLI operations manage GitOps installation, bootstrap, synchronization, drift detection,
-  rollback checks, and day-2 application workflows. Use this skill when working with argocd login,
-  app create, app sync, app health, ApplicationSet, ArgoCD troubleshooting, GitOps drift, or
-  repository credential configuration.
+description: ArgoCD CLI operations manage GitOps installation, bootstrap, synchronization, drift detection, rollback checks, and day-2 application workflows. Use this skill when working with argocd login, app create, app sync, app health, ApplicationSet, ArgoCD troubleshooting, GitOps drift, or repository credential configuration.
 ---
 
 <!-- Generated from harness/github-copilot/plugins/azure-kubernetes-development/skills/azure-argocd-cli/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

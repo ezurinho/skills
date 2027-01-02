@@ -1,7 +1,6 @@
 ---
 name: clari-webhooks-events
-description: >-
-  Detect Clari changes through supported paginated audit reads and asynchronous activity exports instead of assuming webhooks. Use when building an administrative or sales-activity feed. Trigger with: "monitor Clari changes", "stream Clari audit events", "replace Clari webhooks".
+description: "Detect Clari changes through supported paginated audit reads and asynchronous activity exports instead of assuming webhooks. Use when building an administrative or sales-activity feed. Trigger with: \"monitor Clari changes\", \"stream Clari audit events\", \"replace Clari webhooks\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[feed-audit-or-activity-and-window]'

@@ -1,8 +1,6 @@
 ---
 name: carpentry-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with homeowners, builders and commercial clients.
-  TRIGGERS - Use when a carpenter needs a records & documentation for homeowners, builders and commercial clients in workshops and construction sites.
+description: Create and maintain accurate, auditable records for work with homeowners, builders and commercial clients. TRIGGERS - Use when a carpenter needs a records & documentation for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

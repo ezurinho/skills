@@ -1,8 +1,6 @@
 ---
 name: clinical-integration-plan
-description: |
-  Plan clinical integration.
-  TRIGGERS - Use when user needs help with clinical-integration-plan related tasks.
+description: Plan clinical integration. TRIGGERS - Use when user needs help with clinical-integration-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

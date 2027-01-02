@@ -1,10 +1,6 @@
 ---
 name: clinical-differential-diagnosis
-description: >
-  AI-powered clinical decision support tool that helps generate comprehensive
-  differential diagnoses based on patient symptoms, lab results, and medical
-  history. Integrates evidence-based clinical reasoning and medical
-  literature.
+description: AI-powered clinical decision support tool that helps generate comprehensive differential diagnoses based on patient symptoms, lab results, and medical history. Integrates evidence-based clinical reasoning and medical literature.
 ---
 
 # Clinical Differential Diagnosis Assistant

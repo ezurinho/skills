@@ -1,8 +1,7 @@
 ---
-name: botlearn-healthcheck
+name: botlearn-doctor-1-0-2
 version: 0.2.0
-description: >
-  Autonomously inspects a live OpenClaw instance across 5 health domains (hardware, config, security, skills, autonomy) and delivers a quantified traffic-light report with actionable fix guidance.
+description: Autonomously inspects a live OpenClaw instance across 5 health domains (hardware, config, security, skills, autonomy) and delivers a quantified traffic-light report with actionable fix guidance.
 metadata:
   openclaw:
     emoji: "🏥"

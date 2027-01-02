@@ -1,8 +1,6 @@
 ---
 name: classroom-management
-description: |
-  Create classroom management plans and procedures.
-  TRIGGERS - Use when user needs help with classroom-management related tasks.
+description: Create classroom management plans and procedures. TRIGGERS - Use when user needs help with classroom-management related tasks.
 category: Education
 version: 1.0
 ---

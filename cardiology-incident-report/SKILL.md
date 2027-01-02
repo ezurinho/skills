@@ -1,8 +1,6 @@
 ---
 name: cardiology-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
-  TRIGGERS - Use when a cardiologist needs a incident reporting & response for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Respond to, record and learn from incidents involving patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic. TRIGGERS - Use when a cardiologist needs a incident reporting & response for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

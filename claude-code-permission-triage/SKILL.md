@@ -1,12 +1,6 @@
 ---
 name: claude-code-permission-triage
-description: >-
-  Diagnose unexpected, missing, delayed, parked, or misdelivered Claude Code
-  permission prompts and approval cards for subagents, background workers, and
-  Agent Team teammates, including Plan Mode interactions. Use for evidence
-  collection, known-issue matching, root-cause classification, and sanitized
-  upstream feedback. Not for editing allow/deny rules, writing hooks, MCP OAuth,
-  or reading conversation history.
+description: Diagnose unexpected, missing, delayed, parked, or misdelivered Claude Code permission prompts and approval cards for subagents, background workers, and Agent Team teammates, including Plan Mode interactions. Use for evidence collection, known-issue matching, root-cause classification, and sanitized upstream feedback. Not for editing allow/deny rules, writing hooks, MCP OAuth, or reading conversation history.
 disable-model-invocation: true
 ---
 

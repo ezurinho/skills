@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a chemical engineer.
-  TRIGGERS - Use when a chemical engineer needs a metrics & outcomes review for process plants and manufacturing clients in chemical plants and design offices.
+description: Track, interpret and act on the outcome metrics that matter for a chemical engineer. TRIGGERS - Use when a chemical engineer needs a metrics & outcomes review for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

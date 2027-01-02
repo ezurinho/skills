@@ -1,9 +1,6 @@
 ---
 name: clerk-react-router-patterns
-description: 'React Router v7/v8 patterns with Clerk — rootAuthLoader, getAuth in loaders,
-  clerkMiddleware, protected routes, SSR user data, org switching. Triggers on: react-router
-  auth, rootAuthLoader, getAuth loader, react-router protected route, loader authentication,
-  SSR auth react-router, useNavigate may be used only in the context of a Router.'
+description: "'React Router v7/v8 patterns with Clerk — rootAuthLoader, getAuth in loaders, clerkMiddleware, protected routes, SSR user data, org switching. Triggers on: react-router auth, rootAuthLoader, getAuth loader, react-router protected route, loader authentication, SSR auth react-router, useNavigate may be used only in the context of a Router.'"
 license: MIT
 allowed-tools: WebFetch
 metadata:

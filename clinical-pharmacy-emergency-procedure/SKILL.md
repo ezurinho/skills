@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-emergency-procedure
-description: |
-  Respond to emergencies in hospital wards and clinics calmly, in role and in the right order.
-  TRIGGERS - Use when a clinical pharmacist needs a emergency response procedure for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Respond to emergencies in hospital wards and clinics calmly, in role and in the right order. TRIGGERS - Use when a clinical pharmacist needs a emergency response procedure for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

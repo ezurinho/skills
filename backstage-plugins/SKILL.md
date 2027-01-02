@@ -1,8 +1,6 @@
 ---
 name: backstage-plugins
-description: >-
-  Apply Backstage plugin and module boundaries for frontend, backend, common, node, and
-  extension-point code. Use when editing plugin or Backstage package TypeScript.
+description: Apply Backstage plugin and module boundaries for frontend, backend, common, node, and extension-point code. Use when editing plugin or Backstage package TypeScript.
 paths:
   - "plugins/**/*.{ts,tsx,json}"
   - "packages/**/*.{ts,tsx,json}"

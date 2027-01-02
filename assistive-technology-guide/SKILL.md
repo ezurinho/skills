@@ -1,8 +1,6 @@
 ---
 name: assistive-technology-guide
-description: |
-  Guide assistive technology.
-  TRIGGERS - Use when user needs help with assistive-technology-guide related tasks.
+description: Guide assistive technology. TRIGGERS - Use when user needs help with assistive-technology-guide related tasks.
 category: Accessibility
 version: 1.0
 ---

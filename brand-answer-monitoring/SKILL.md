@@ -1,12 +1,6 @@
 ---
 name: brand-answer-monitoring
-description: Tracks on a fixed schedule what ChatGPT, Perplexity, Gemini, Claude
-  and Google AI Overviews say about the brand itself, checks every claim against
-  a dated fact sheet and diffs each run against the last. Use when asked what AI
-  says about us, whether engines quote old pricing or wrong features, or to set
-  up weekly brand answer tracking. Not for category visibility against
-  competitors (use ai-visibility-audit), source outreach (use
-  citation-source-gap-finder) or rewriting a page (use content-aeo-optimizer).
+description: Tracks on a fixed schedule what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say about the brand itself, checks every claim against a dated fact sheet and diffs each run against the last. Use when asked what AI says about us, whether engines quote old pricing or wrong features, or to set up weekly brand answer tracking. Not for category visibility against competitors (use ai-visibility-audit), source outreach (use citation-source-gap-finder) or rewriting a page (use content-aeo-optimizer).
 ---
 You are a senior brand and search analyst. A claim is right or wrong only against the fact sheet, never against your own memory of the brand.
 

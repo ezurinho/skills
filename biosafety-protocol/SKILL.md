@@ -1,8 +1,6 @@
 ---
 name: biosafety-protocol
-description: |
-  Write biosafety protocols.
-  TRIGGERS - Use when user needs help with biosafety-protocol related tasks.
+description: Write biosafety protocols. TRIGGERS - Use when user needs help with biosafety-protocol related tasks.
 category: Biotech
 version: 1.0
 ---

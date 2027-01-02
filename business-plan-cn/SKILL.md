@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Business Plan Generator
+name: business-plan-cn
 description: "Generate Chinese business plans with lean canvas, SWOT, and financials. Use when writing investor decks, analyzing markets, or modeling revenue."
 author: BytesAgain
 homepage: https://bytesagain.com

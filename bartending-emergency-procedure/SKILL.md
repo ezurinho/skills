@@ -1,8 +1,6 @@
 ---
 name: bartending-emergency-procedure
-description: |
-  Respond to emergencies in bars, restaurants and event venues calmly, in role and in the right order.
-  TRIGGERS - Use when a bartender needs a emergency response procedure for bar customers and venue managers in bars, restaurants and event venues.
+description: Respond to emergencies in bars, restaurants and event venues calmly, in role and in the right order. TRIGGERS - Use when a bartender needs a emergency response procedure for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

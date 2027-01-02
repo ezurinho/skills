@@ -1,22 +1,6 @@
 ---
 name: auditing-python-dependencies
-description: |
-  Audit a Python project's installed dependencies for known CVEs by
-  wrapping pip-audit (PyPA's official vulnerability auditor) and
-  emitting findings in the canonical penetration-tester schema.
-  Detects vulnerable direct AND transitive packages, normalizes
-  pip-audit's severity output via OSV severity bands, falls back to
-  pip list --outdated when pip-audit isn't installed, and supports
-  requirements.txt, pyproject.toml (PEP 621), Pipfile.lock, and
-  poetry.lock as input sources.
-  Use when: pre-merge gate on a Python project, post-incident sweep
-  after a PyPI compromise (e.g. ctx, request-toolbelt typosquats,
-  ultralytics 8.3.42 compromise), SOC2 evidence collection, or
-  inheriting an unfamiliar Python codebase.
-  Threshold: any HIGH or CRITICAL CVE in the resolved dependency
-  tree. MODERATE / LOW reported informationally.
-  Trigger with: "audit python deps", "pip vulnerability scan",
-  "check pypi packages for CVEs", "pip-audit run".
+description: "Audit a Python project's installed dependencies for known CVEs by wrapping pip-audit (PyPA's official vulnerability auditor) and emitting findings in the canonical penetration-tester schema. Detects vulnerable direct AND transitive packages, normalizes pip-audit's severity output via OSV severity bands, falls back to pip list --outdated when pip-audit isn't installed, and supports requirements.txt, pyproject.toml (PEP 621), Pipfile.lock, and poetry.lock as input sources. Use when: pre-merge gate on a Python project, post-incident sweep after a PyPI compromise (e.g. ctx, request-toolbelt typosquats, ultralytics 8.3.42 compromise), SOC2 evidence collection, or inheriting an unfamiliar Python codebase. Threshold: any HIGH or CRITICAL CVE in the resolved dependency tree. MODERATE / LOW reported informationally. Trigger with: \"audit python deps\", \"pip vulnerability scan\", \"check pypi packages for CVEs\", \"pip-audit run\"."
 allowed-tools:
   - Read
   - Bash(pip:*)

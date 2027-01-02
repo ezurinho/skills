@@ -1,10 +1,6 @@
 ---
 name: azure-agentic-architecture-patterns
-description: >-
-  Provides a decision framework for production multi-agent and AI-native systems on GitHub and
-  Azure AI Foundry. Use this skill when designing model routing, prompt caching, semantic caching,
-  memory, context curation, RAG, tools, MCP, identity, guardrails, evaluation, observability, or
-  cost controls.
+description: Provides a decision framework for production multi-agent and AI-native systems on GitHub and Azure AI Foundry. Use this skill when designing model routing, prompt caching, semantic caching, memory, context curation, RAG, tools, MCP, identity, guardrails, evaluation, observability, or cost controls.
 allowed-tools: >-
   mcp__com_microsoft_azure__cloudarchitect, mcp__com_microsoft_azure__documentation,
   mcp__com_microsoft_azure__foundry, mcp__com_microsoft_azure__get_azure_bestpractices

@@ -1,8 +1,6 @@
 ---
 name: bid-proposal-cleaning
-description: |
-  Write cleaning service bid proposals.
-  TRIGGERS - Use when user needs help with bid-proposal-cleaning related tasks.
+description: Write cleaning service bid proposals. TRIGGERS - Use when user needs help with bid-proposal-cleaning related tasks.
 category: Cleaning
 version: 1.0
 ---

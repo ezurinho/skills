@@ -1,5 +1,5 @@
 ---
-name: DAT-028-attribution-modeler
+name: attribution-modeler
 description: "Generated Agentic skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

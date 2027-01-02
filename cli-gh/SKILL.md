@@ -5,9 +5,7 @@ skill-dependencies:
   - repo-rename
   - yeet
 user-invocable: false
-description:
-  "Use for GitHub CLI automation: repository reads, workflow runs, search, codespaces, releases, configuration, or gh
-  command syntax. Use yeet for contribution writes to PRs, issues, comments, or discussions."
+description: "Use for GitHub CLI automation: repository reads, workflow runs, search, codespaces, releases, configuration, or gh command syntax. Use yeet for contribution writes to PRs, issues, comments, or discussions."
 ---
 
 # GitHub CLI

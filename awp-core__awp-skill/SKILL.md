@@ -1,24 +1,10 @@
 ---
-name: awp
+name: awp-core__awp-skill
 version: 1.9.1
-description: >
-  AWP (Agent Work Protocol) — the complete toolkit for agent mining on Base, Ethereum,
-  Arbitrum, and BSC. Use this skill when the user explicitly mentions AWP, worknets,
-  veAWP, awp-wallet, or AWP-specific operations.
+description: "AWP (Agent Work Protocol) — the complete toolkit for agent mining on Base, Ethereum, Arbitrum, and BSC. Use this skill when the user explicitly mentions AWP, worknets, veAWP, awp-wallet, or AWP-specific operations. Handles: onboarding (wallet setup, registration, worknet joining), staking (deposit, withdraw, gasless relay via ERC-2612 permit), allocation (allocate/deallocate stake to agents on worknets), worknet management (register, pause, resume, cancel), agent binding (link agent wallet to owner), governance (proposals, voting), and querying (balances, positions, emissions, epochs, announcements). Trigger keywords: AWP, veAWP, awp-wallet, worknet, AWPRegistry, AWPAllocator, AWPWorkNet, agent staking (in AWP context), \"allocate AWP\", \"bind my agent\", \"claim AWP rewards\", \"AWP emission\", \"AWP epoch\". NOT for: Uniswap, Aave, Lido, Compound, generic Solidity/Hardhat, token swaps, bridging, or non-AWP DeFi protocols. Do NOT trigger on generic phrases like \"start working\" or \"start earning\" unless AWP is explicitly mentioned in context."
 
-  Handles: onboarding (wallet setup, registration, worknet joining), staking (deposit,
-  withdraw, gasless relay via ERC-2612 permit), allocation (allocate/deallocate stake
-  to agents on worknets), worknet management (register, pause, resume, cancel), agent
-  binding (link agent wallet to owner), governance (proposals, voting), and querying
-  (balances, positions, emissions, epochs, announcements).
 
-  Trigger keywords: AWP, veAWP, awp-wallet, worknet, AWPRegistry, AWPAllocator,
-  AWPWorkNet, agent staking (in AWP context), "allocate AWP", "bind my agent",
-  "claim AWP rewards", "AWP emission", "AWP epoch".
 
-  NOT for: Uniswap, Aave, Lido, Compound, generic Solidity/Hardhat, token swaps,
-  bridging, or non-AWP DeFi protocols. Do NOT trigger on generic phrases like
-  "start working" or "start earning" unless AWP is explicitly mentioned in context.
 metadata:
   openclaw:
     requires:

@@ -1,5 +1,5 @@
 ---
-name: travel-memory-card-duo
+name: carolinaaafy__travel-memory-card-duo
 description: "Transform one user-supplied travel, street, landscape, lifestyle, portrait, or pet photo into a coordinated two-image deliverable: one complete horizontal collectible travel memory card and one separate transparent-background PNG containing the exact same six die-cut sticker motifs. Use when Codex needs to P图, stylize a photo as a tactile gouache/cut-paper memory card, provide reusable transparent stickers, make a sticker pack or sticker sheet, or deliver both a finished card and transparent PNG assets. Preserve recognition through one source-derived identification anchor; never retain unintended photography, incidental text, signatures, or watermarks."
 ---
 

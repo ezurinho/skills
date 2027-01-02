@@ -1,5 +1,5 @@
 ---
-name: best-practices
+name: best-practices-ecc
 description: Apply modern web development best practices for security, compatibility, code quality, and coding standards. Covers KISS/DRY/YAGNI principles, TypeScript/JavaScript standards, React patterns, write-time quality enforcement, and comprehensive code review checklists.
 license: MIT
 metadata:

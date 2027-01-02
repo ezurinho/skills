@@ -1,10 +1,6 @@
 ---
 name: bamboohr-rate-limits
-description: >-
-  Design bounded BambooHR retry, backpressure, and queue behavior from observed
-  responses without inventing numeric quotas. Use when handling 429 or transient
-  gateway failures, or preventing retry storms. Trigger with "BambooHR rate
-  limit", "BambooHR 429", "BambooHR retry", or "BambooHR backoff".
+description: Design bounded BambooHR retry, backpressure, and queue behavior from observed responses without inventing numeric quotas. Use when handling 429 or transient gateway failures, or preventing retry storms. Trigger with "BambooHR rate limit", "BambooHR 429", "BambooHR retry", or "BambooHR backoff".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<client-or-worker-path> [status-code]"
 version: 1.5.0

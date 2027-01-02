@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a chemical engineer.
-  TRIGGERS - Use when a chemical engineer needs a cost estimates & quotes for process plants and manufacturing clients in chemical plants and design offices.
+description: Build transparent, defensible cost estimates and quotes as a chemical engineer. TRIGGERS - Use when a chemical engineer needs a cost estimates & quotes for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

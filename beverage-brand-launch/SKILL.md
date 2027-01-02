@@ -1,8 +1,6 @@
 ---
 name: beverage-brand-launch
-description: |
-  Plan beverage brand launches.
-  TRIGGERS - Use when user needs help with beverage-brand-launch related tasks.
+description: Plan beverage brand launches. TRIGGERS - Use when user needs help with beverage-brand-launch related tasks.
 category: Food & Beverage
 version: 1.0
 ---

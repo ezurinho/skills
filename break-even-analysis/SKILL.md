@@ -1,8 +1,6 @@
 ---
 name: break-even-analysis
-description: |
-  Conduct break-even analyses.
-  TRIGGERS - Use when user needs help with break-even-analysis related tasks.
+description: Conduct break-even analyses. TRIGGERS - Use when user needs help with break-even-analysis related tasks.
 category: Finance
 version: 1.0
 ---

@@ -1,18 +1,6 @@
 ---
 name: clean-core-operations
-description: >
-  Use this skill when the user asks questions about SAP Clean Core Operations — including
-  what clean core operations is, the four cornerstones of clean operations, Conway's Law
-  and its impact on SAP transformations, the Customer Centre of Expertise (cCOE), Solution
-  Standardization Board (SSB), Operations Control Center (OCC), SAP Activate and RISE with
-  SAP Methodology, governance and operational practices (OPS-01 through OPS-08), the six
-  Operations KPI categories, software stack currency, test management, software delivery
-  efficiency, SAP Cloud ALM, SAP Focused Run, SAP Secure Operations Map, or the Autonomous
-  Enterprise vision. Also use when the user asks about the RISE with SAP Methodology
-  Dashboard Operations View — the Operations Score, Security score, System Health score,
-  or Operations Setup score and their metrics, SLAs, and calculation formulas. Also use
-  when the user asks about KPIs or governance maturity for the operations dimension. For
-  broad clean core questions, use `clean-core-general` first.
+description: Use this skill when the user asks questions about SAP Clean Core Operations — including what clean core operations is, the four cornerstones of clean operations, Conway's Law and its impact on SAP transformations, the Customer Centre of Expertise (cCOE), Solution Standardization Board (SSB), Operations Control Center (OCC), SAP Activate and RISE with SAP Methodology, governance and operational practices (OPS-01 through OPS-08), the six Operations KPI categories, software stack currency, test management, software delivery efficiency, SAP Cloud ALM, SAP Focused Run, SAP Secure Operations Map, or the Autonomous Enterprise vision. Also use when the user asks about the RISE with SAP Methodology Dashboard Operations View — the Operations Score, Security score, System Health score, or Operations Setup score and their metrics, SLAs, and calculation formulas. Also use when the user asks about KPIs or governance maturity for the operations dimension. For broad clean core questions, use `clean-core-general` first.
 metadata:
   version: "2.4.5"
   sap-clean-core-suite: "clean-core-assistant"

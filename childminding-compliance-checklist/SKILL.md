@@ -1,8 +1,6 @@
 ---
 name: childminding-compliance-checklist
-description: |
-  Check work in the childminder's home against the laws, standards and codes that govern a registered childminder.
-  TRIGGERS - Use when a registered childminder needs a compliance & standards checklist for young children and their parents in the childminder's home.
+description: Check work in the childminder's home against the laws, standards and codes that govern a registered childminder. TRIGGERS - Use when a registered childminder needs a compliance & standards checklist for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

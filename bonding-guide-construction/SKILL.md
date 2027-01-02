@@ -1,8 +1,6 @@
 ---
 name: bonding-guide-construction
-description: |
-  Guide construction bonding.
-  TRIGGERS - Use when user needs help with bonding-guide-construction related tasks.
+description: Guide construction bonding. TRIGGERS - Use when user needs help with bonding-guide-construction related tasks.
 category: Construction
 version: 1.0
 ---

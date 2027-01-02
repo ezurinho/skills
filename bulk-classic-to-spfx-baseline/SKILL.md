@@ -1,9 +1,6 @@
 ---
 name: bulk-classic-to-spfx-baseline
-description: >-
-  [MM] Classic ASPX စာမျက်နှာများစွာကို SPFx web parts သီးခြား scaffold —
-  wired/baseline သာ၊ parity နောက်မှ။ Trigger: all pages at once, bulk scaffold,
-  baseline wave, visual PASS မကြေညာဘဲ WPs တွဲ wire။ DBS-FFW သာ; hub pageKey router မသုံး။
+description: "[MM] Classic ASPX စာမျက်နှာများစွာကို SPFx web parts သီးခြား scaffold — wired/baseline သာ၊ parity နောက်မှ။ Trigger: all pages at once, bulk scaffold, baseline wave, visual PASS မကြေညာဘဲ WPs တွဲ wire။ DBS-FFW သာ; hub pageKey router မသုံး။"
 ---
 
 # Bulk Classic → SPFx Baseline (DBS-FFW)

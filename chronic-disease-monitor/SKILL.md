@@ -1,5 +1,5 @@
 ---
-name: HEA-023-chronic-disease-monitor
+name: chronic-disease-monitor
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

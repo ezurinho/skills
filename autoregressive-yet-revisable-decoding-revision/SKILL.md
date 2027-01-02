@@ -1,15 +1,6 @@
 ---
 name: "autoregressive-yet-revisable-decoding-revision"
-description: |
-  Generate secure code using Stream of Revision — an in-decoding self-correction technique
-  that backtracks and patches vulnerable code spans during generation rather than after it.
-  Trigger phrases:
-  - "generate secure code"
-  - "fix security vulnerabilities in this code"
-  - "write safe C/C++ code"
-  - "review and revise code for security"
-  - "backtrack and fix this vulnerability"
-  - "self-correcting code generation"
+description: "Generate secure code using Stream of Revision — an in-decoding self-correction technique that backtracks and patches vulnerable code spans during generation rather than after it. Trigger phrases: - \"generate secure code\" - \"fix security vulnerabilities in this code\" - \"write safe C/C++ code\" - \"review and revise code for security\" - \"backtrack and fix this vulnerability\" - \"self-correcting code generation\""
 ---
 
 # Stream of Revision: In-Decoding Revision for Secure Code Generation

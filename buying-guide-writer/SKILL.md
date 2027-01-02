@@ -1,8 +1,6 @@
 ---
 name: buying-guide-writer
-description: |
-  Write buying guides with comparison.
-  TRIGGERS - Use when user needs help with buying-guide-writer related tasks.
+description: Write buying guides with comparison. TRIGGERS - Use when user needs help with buying-guide-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

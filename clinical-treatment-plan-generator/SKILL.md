@@ -1,9 +1,6 @@
 ---
 name: clinical-treatment-plan-generator
-description: >
-  Generate comprehensive clinical treatment plans with SMART goal frameworks
-  and evidence-based interventions. Exports to LaTeX/PDF format for clinical
-  documentation.
+description: Generate comprehensive clinical treatment plans with SMART goal frameworks and evidence-based interventions. Exports to LaTeX/PDF format for clinical documentation.
 ---
 
 # Clinical Treatment Plan Generator

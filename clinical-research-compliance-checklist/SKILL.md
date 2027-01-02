@@ -1,8 +1,6 @@
 ---
 name: clinical-research-compliance-checklist
-description: |
-  Check work in hospitals and research sites against the laws, standards and codes that govern a clinical research practitioner.
-  TRIGGERS - Use when a clinical research practitioner needs a compliance & standards checklist for trial participants, sponsors and investigators in hospitals and research sites.
+description: Check work in hospitals and research sites against the laws, standards and codes that govern a clinical research practitioner. TRIGGERS - Use when a clinical research practitioner needs a compliance & standards checklist for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

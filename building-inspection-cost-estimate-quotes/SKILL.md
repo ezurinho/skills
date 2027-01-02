@@ -1,8 +1,6 @@
 ---
 name: building-inspection-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a building inspector and surveyor.
-  TRIGGERS - Use when a building inspector and surveyor needs a cost estimates & quotes for homeowners, buyers and local authorities in properties and construction sites.
+description: Build transparent, defensible cost estimates and quotes as a building inspector and surveyor. TRIGGERS - Use when a building inspector and surveyor needs a cost estimates & quotes for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

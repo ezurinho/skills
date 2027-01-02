@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-progress-review
-description: |
-  Review progress for companies, charities and public bodies requiring an audit against their plan and adjust it with evidence.
-  TRIGGERS - Use when a external auditor needs a progress review & adjustment for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Review progress for companies, charities and public bodies requiring an audit against their plan and adjust it with evidence. TRIGGERS - Use when a external auditor needs a progress review & adjustment for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: classroom-management-plan
-description: |
-  Design classroom management strategies.
-  TRIGGERS - Use when user needs help with classroom-management-plan related tasks.
+description: Design classroom management strategies. TRIGGERS - Use when user needs help with classroom-management-plan related tasks.
 category: Education
 version: 1.0
 ---

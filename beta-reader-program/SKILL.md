@@ -1,8 +1,6 @@
 ---
 name: beta-reader-program
-description: |
-  Design beta reader programs.
-  TRIGGERS - Use when user needs help with beta-reader-program related tasks.
+description: Design beta reader programs. TRIGGERS - Use when user needs help with beta-reader-program related tasks.
 category: Writing
 version: 1.0
 ---

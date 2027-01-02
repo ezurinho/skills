@@ -1,5 +1,5 @@
 ---
-name: canva-translate-design
+name: canva-canva-translate-design
 description: Translate the text in a Canva design into another language while preserving the original layout as much as possible. Use when the user wants a localized or translated version of an existing Canva design and expects the original file to remain unchanged.
 ---
 

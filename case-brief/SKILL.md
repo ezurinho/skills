@@ -1,8 +1,6 @@
 ---
 name: case-brief
-description: |
-  Write case briefs with facts, issues, and holdings.
-  TRIGGERS - Use when user needs help with case-brief related tasks.
+description: Write case briefs with facts, issues, and holdings. TRIGGERS - Use when user needs help with case-brief related tasks.
 category: Legal
 version: 1.0
 ---

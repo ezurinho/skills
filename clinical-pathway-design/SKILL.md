@@ -1,8 +1,6 @@
 ---
 name: clinical-pathway-design
-description: |
-  Design clinical pathways with evidence.
-  TRIGGERS - Use when user needs help with clinical-pathway-design related tasks.
+description: Design clinical pathways with evidence. TRIGGERS - Use when user needs help with clinical-pathway-design related tasks.
 category: Healthcare
 version: 1.0
 ---

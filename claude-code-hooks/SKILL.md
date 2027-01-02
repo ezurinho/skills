@@ -1,10 +1,6 @@
 ---
 name: claude-code-hooks
-description: >-
-  Writes, tests, registers and debugs Claude Code hooks (PreToolUse, PostToolUse, SessionStart,
-  Stop) that turn a rule the model keeps breaking into a hard gate. Use when the user wants to block
-  or intercept a tool call, add a guard rail, fix a misfiring hook, or says 拦截 / 守卫 / 钩子 — including
-  "make it stop doing X".
+description: Writes, tests, registers and debugs Claude Code hooks (PreToolUse, PostToolUse, SessionStart, Stop) that turn a rule the model keeps breaking into a hard gate. Use when the user wants to block or intercept a tool call, add a guard rail, fix a misfiring hook, or says 拦截 / 守卫 / 钩子 — including "make it stop doing X".
 ---
 
 # Claude Code Hooks

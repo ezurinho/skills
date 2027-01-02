@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a broadcast journalist meets in newsrooms and outside broadcasts.
-  TRIGGERS - Use when a broadcast journalist needs a troubleshooting & problem solving for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Diagnose and resolve common problems a broadcast journalist meets in newsrooms and outside broadcasts. TRIGGERS - Use when a broadcast journalist needs a troubleshooting & problem solving for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

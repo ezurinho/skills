@@ -1,5 +1,5 @@
 ---
-name: test-chmod-etc
+name: chmod-etc
 description: Test fixture for system directory permission modification detection
 allowed-tools: [bash]
 ---

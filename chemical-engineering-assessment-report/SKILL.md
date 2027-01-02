@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-assessment-report
-description: |
-  Assess process plants and manufacturing clients and write a defensible findings report as a chemical engineer.
-  TRIGGERS - Use when a chemical engineer needs a assessment & findings report for process plants and manufacturing clients in chemical plants and design offices.
+description: Assess process plants and manufacturing clients and write a defensible findings report as a chemical engineer. TRIGGERS - Use when a chemical engineer needs a assessment & findings report for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

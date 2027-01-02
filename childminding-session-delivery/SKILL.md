@@ -1,8 +1,6 @@
 ---
 name: childminding-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for young children and their parents in the childminder's home.
-  TRIGGERS - Use when a registered childminder needs a session delivery guide for young children and their parents in the childminder's home.
+description: Prepare for and deliver a professional session or appointment for young children and their parents in the childminder's home. TRIGGERS - Use when a registered childminder needs a session delivery guide for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

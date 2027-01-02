@@ -1,8 +1,6 @@
 ---
 name: attribution-model
-description: |
-  Design marketing attribution models for multi-touch customer journeys.
-  TRIGGERS - Use when user needs help with attribution-model related tasks.
+description: Design marketing attribution models for multi-touch customer journeys. TRIGGERS - Use when user needs help with attribution-model related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: breeding-business-plan
-description: |
-  Create responsible breeding business plans.
-  TRIGGERS - Use when user needs help with breeding-business-plan related tasks.
+description: Create responsible breeding business plans. TRIGGERS - Use when user needs help with breeding-business-plan related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

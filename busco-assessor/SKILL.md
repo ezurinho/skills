@@ -1,9 +1,6 @@
 ---
 name: busco-assessor
-description: >-
-  Genome, transcriptome, and protein completeness assessment via BUSCO v6.
-  Agentic lineage routing from organism description, all three BUSCO modes,
-  auto-lineage support, and full demo mode without the BUSCO binary.
+description: Genome, transcriptome, and protein completeness assessment via BUSCO v6. Agentic lineage routing from organism description, all three BUSCO modes, auto-lineage support, and full demo mode without the BUSCO binary.
 license: MIT
 metadata:
   version: "0.1.0"

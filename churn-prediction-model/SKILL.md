@@ -1,8 +1,6 @@
 ---
 name: churn-prediction-model
-description: |
-  Build churn prediction models.
-  TRIGGERS - Use when user needs help with churn-prediction-model related tasks.
+description: Build churn prediction models. TRIGGERS - Use when user needs help with churn-prediction-model related tasks.
 category: Data & Analytics
 version: 1.0
 ---

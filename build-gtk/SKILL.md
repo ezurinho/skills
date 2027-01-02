@@ -1,9 +1,6 @@
 ---
 name: build-gtk
-description: >-
-  Builds graph tools with Unity Graph Toolkit (GTK) on 6.6+, state machines on 6.7+, and importers for
-  runtime assets. Use this skill for graph, node or state machine editors, or GraphView migrations. Not
-  for Shader Graph, VFX Graph or Animator.
+description: Builds graph tools with Unity Graph Toolkit (GTK) on 6.6+, state machines on 6.7+, and importers for runtime assets. Use this skill for graph, node or state machine editors, or GraphView migrations. Not for Shader Graph, VFX Graph or Animator.
 required_editor_version: ">=6000.6"
 category: game-development
 author: SDF-01

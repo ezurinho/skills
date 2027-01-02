@@ -1,11 +1,6 @@
 ---
 name: claude-code-core
-description: >-
-  Shared Python foundation for the claude-code skill suite (inspector, exporter).
-  Provides cross-platform ~/.claude/ path detection, project directory discovery,
-  session JSONL file discovery (root + subagent), JSONL parsing, and session
-  metadata extraction. Other claude-code skills import from this module.
-  Not invoked directly.
+description: Shared Python foundation for the claude-code skill suite (inspector, exporter). Provides cross-platform ~/.claude/ path detection, project directory discovery, session JSONL file discovery (root + subagent), JSONL parsing, and session metadata extraction. Other claude-code skills import from this module. Not invoked directly.
 compatibility: "Requires Python 3.9+. Reads Claude Code session files from ~/.claude/."
 license: MIT
 ---

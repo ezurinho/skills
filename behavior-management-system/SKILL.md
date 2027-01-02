@@ -1,8 +1,6 @@
 ---
 name: behavior-management-system
-description: |
-  Design behavior management systems.
-  TRIGGERS - Use when user needs help with behavior-management-system related tasks.
+description: Design behavior management systems. TRIGGERS - Use when user needs help with behavior-management-system related tasks.
 category: Education
 version: 1.0
 ---

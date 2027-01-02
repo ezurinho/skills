@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a civil engineer.
-  TRIGGERS - Use when a civil engineer needs a metrics & outcomes review for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Track, interpret and act on the outcome metrics that matter for a civil engineer. TRIGGERS - Use when a civil engineer needs a metrics & outcomes review for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-stakeholder-presentation
-description: |
-  Present biomedical engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a biomedical engineer needs a stakeholder presentation for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Present biomedical engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a biomedical engineer needs a stakeholder presentation for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

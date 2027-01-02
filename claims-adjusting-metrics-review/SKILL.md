@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a claims adjuster.
-  TRIGGERS - Use when a claims adjuster needs a metrics & outcomes review for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Track, interpret and act on the outcome metrics that matter for a claims adjuster. TRIGGERS - Use when a claims adjuster needs a metrics & outcomes review for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

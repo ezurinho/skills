@@ -1,5 +1,5 @@
 ---
-name: BiDiWave Network Interception
+name: bidiwave-network-interception
 version: 1.0.0
 author: Mathias Paulenko Echeverz
 description: "Network interception with bidiwave. Block requests, modify requests, mock responses, auth handling, cache control, response body retrieval."

@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-stakeholder-presentation
-description: |
-  Present cold chain manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a cold chain manager needs a stakeholder presentation for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Present cold chain manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a cold chain manager needs a stakeholder presentation for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

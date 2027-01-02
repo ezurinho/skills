@@ -1,10 +1,6 @@
 ---
 name: brain-save
-description: |
-  Create and manage governed memories by capturing one fact, decision, pattern, or
-  convention, or by retiring an outdated memory. This is side-effecting and never
-  auto-fires. Use when preserving a durable fact without a full recompile or changing
-  a memory's lifecycle. Trigger with "/brain-save".
+description: Create and manage governed memories by capturing one fact, decision, pattern, or convention, or by retiring an outdated memory. This is side-effecting and never auto-fires. Use when preserving a durable fact without a full recompile or changing a memory's lifecycle. Trigger with "/brain-save".
 allowed-tools: "mcp__governed-brain__brain_search, mcp__governed-brain__brain_capture, mcp__governed-brain__brain_govern, mcp__governed-brain__brain_transition, mcp__governed-brain__brain_status, mcp__governed-brain__brain_audit_verify"
 version: 1.0.2
 author: Jeremy Longshore <jeremy@intentsolutions.io>

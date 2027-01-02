@@ -1,8 +1,6 @@
 ---
 name: clienteling-program
-description: |
-  Design clienteling programs for luxury retail.
-  TRIGGERS - Use when user needs help with clienteling-program related tasks.
+description: Design clienteling programs for luxury retail. TRIGGERS - Use when user needs help with clienteling-program related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

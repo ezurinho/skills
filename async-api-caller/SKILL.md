@@ -1,14 +1,9 @@
 ---
 name: async-api-caller
-description: 'Configure async api caller operations. Auto-activating skill for API
-  Integration.
+description: "'Configure async api caller operations. Auto-activating skill for API Integration. Triggers on: async api caller, async api caller Part of the API Integration skill category. Use when working with APIs or building integrations. Trigger with phrases like \"async api caller\", \"async caller\", \"async\". '"
 
-  Triggers on: async api caller, async api caller
 
-  Part of the API Integration skill category. Use when working with APIs or building
-  integrations. Trigger with phrases like "async api caller", "async caller", "async".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

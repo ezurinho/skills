@@ -1,8 +1,6 @@
 ---
 name: bylaws-writer
-description: |
-  Draft corporate bylaws outlines with governance.
-  TRIGGERS - Use when user needs help with bylaws-writer related tasks.
+description: Draft corporate bylaws outlines with governance. TRIGGERS - Use when user needs help with bylaws-writer related tasks.
 category: Legal
 version: 1.0
 ---

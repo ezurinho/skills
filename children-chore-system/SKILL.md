@@ -1,8 +1,6 @@
 ---
 name: children-chore-system
-description: |
-  Design children's chore systems.
-  TRIGGERS - Use when user needs help with children-chore-system related tasks.
+description: Design children's chore systems. TRIGGERS - Use when user needs help with children-chore-system related tasks.
 category: Parenting
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: business-error-line-errors
-description: >-
-  A/B/AB business error shapes: single-instance code, collection lineErrors, or mixed.
-  Mode is chosen by API business domain (not error count). Use for cart checkout validation,
-  lineErrors, BusinessError batch errors, mixed order+cart failures, and client i18n display.
+description: "A/B/AB business error shapes: single-instance code, collection lineErrors, or mixed. Mode is chosen by API business domain (not error count). Use for cart checkout validation, lineErrors, BusinessError batch errors, mixed order+cart failures, and client i18n display."
 ---
 
 # Business error lineErrors (A / B / AB)

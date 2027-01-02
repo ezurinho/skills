@@ -1,8 +1,6 @@
 ---
 name: case-interview
-description: |
-  Design case interview questions and evaluation criteria.
-  TRIGGERS - Use when user needs help with case-interview related tasks.
+description: Design case interview questions and evaluation criteria. TRIGGERS - Use when user needs help with case-interview related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: building-inspection-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising building inspector and surveyor.
-  TRIGGERS - Use when a building inspector and surveyor needs a continuing professional development plan for homeowners, buyers and local authorities in properties and construction sites.
+description: Plan and evidence continuing professional development for a practising building inspector and surveyor. TRIGGERS - Use when a building inspector and surveyor needs a continuing professional development plan for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

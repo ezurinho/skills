@@ -1,5 +1,5 @@
 ---
-name: WEB-072-canvas-drawing-tool
+name: canvas-drawing-tool
 description: "Generated Analytical skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

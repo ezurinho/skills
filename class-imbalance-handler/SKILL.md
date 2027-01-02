@@ -1,5 +1,5 @@
 ---
-name: DAT-070-class-imbalance-handler
+name: class-imbalance-handler
 description: "Generated Transformative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

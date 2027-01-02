@@ -1,15 +1,9 @@
 ---
 name: calculating-crypto-taxes
-description: 'Calculate cryptocurrency tax obligations with cost basis tracking, capital
-  gains computation, and Form 8949 generation.
+description: "'Calculate cryptocurrency tax obligations with cost basis tracking, capital gains computation, and Form 8949 generation. Use when calculating crypto taxes, generating tax reports, comparing cost basis methods, or identifying taxable events. Trigger with phrases like \"calculate crypto taxes\", \"generate tax report\", \"cost basis FIFO\", \"capital gains\", \"Form 8949\", or \"crypto taxable events\". '"
 
-  Use when calculating crypto taxes, generating tax reports, comparing cost basis
-  methods, or identifying taxable events.
 
-  Trigger with phrases like "calculate crypto taxes", "generate tax report", "cost
-  basis FIFO", "capital gains", "Form 8949", or "crypto taxable events".
 
-  '
 allowed-tools: Read, Write, Bash(crypto:tax-*)
 version: 1.28.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

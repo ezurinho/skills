@@ -1,5 +1,5 @@
 ---
-name: "Beer — Styles Encyclopedia, Food Pairing & Homebrew Guide"
+name: beer
 description: "Use when exploring beer styles, pairing beer with food, calculating ABV for homebrew, finding craft beer recommendations, or learning tasting techniques."
 version: "2.0.1"
 author: "BytesAgain"

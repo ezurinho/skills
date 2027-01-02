@@ -1,8 +1,6 @@
 ---
 name: clinical-research-safety-protocol
-description: |
-  Work safely in hospitals and research sites: a practical safety protocol for a clinical research practitioner and trial participants, sponsors and investigators.
-  TRIGGERS - Use when a clinical research practitioner needs a safety protocol for trial participants, sponsors and investigators in hospitals and research sites.
+description: "Work safely in hospitals and research sites: a practical safety protocol for a clinical research practitioner and trial participants, sponsors and investigators. TRIGGERS - Use when a clinical research practitioner needs a safety protocol for trial participants, sponsors and investigators in hospitals and research sites."
 category: Clinical Research
 license: MIT
 version: 1.0

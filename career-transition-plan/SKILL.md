@@ -1,8 +1,6 @@
 ---
 name: career-transition-plan
-description: |
-  Plan career transitions with strategy.
-  TRIGGERS - Use when user needs help with career-transition-plan related tasks.
+description: Plan career transitions with strategy. TRIGGERS - Use when user needs help with career-transition-plan related tasks.
 category: Personal Development
 version: 1.0
 ---

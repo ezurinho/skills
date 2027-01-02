@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe clinical pharmacist practice.
-  TRIGGERS - Use when a clinical pharmacist needs a mentoring & training junior staff for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Train and mentor junior colleagues toward competent, safe clinical pharmacist practice. TRIGGERS - Use when a clinical pharmacist needs a mentoring & training junior staff for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

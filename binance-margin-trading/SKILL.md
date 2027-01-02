@@ -1,5 +1,5 @@
 ---
-name: margin-trading
+name: binance-margin-trading
 description: Binance Margin-trading request using the Binance API. Authentication requires API key and secret key. 
 metadata:
   version: 1.0.0

@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-handover-briefing
-description: |
-  Hand over companies, charities and public bodies requiring an audit or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a external auditor needs a handover briefing for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Hand over companies, charities and public bodies requiring an audit or active work to another professional without losing critical detail. TRIGGERS - Use when a external auditor needs a handover briefing for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-safety-protocol
-description: |
-  Work safely in a bookkeeping practice and client premises: a practical safety protocol for a bookkeeper and small businesses, sole traders and accountants.
-  TRIGGERS - Use when a bookkeeper needs a safety protocol for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: "Work safely in a bookkeeping practice and client premises: a practical safety protocol for a bookkeeper and small businesses, sole traders and accountants. TRIGGERS - Use when a bookkeeper needs a safety protocol for small businesses, sole traders and accountants in a bookkeeping practice and client premises."
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

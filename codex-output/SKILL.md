@@ -1,5 +1,5 @@
 ---
-name: python-fastapi-todo-app
+name: codex-output
 description: "Creates a simple Todo REST API with FastAPI, SQLite, and basic CRUD operations. Use when the user asks to create a todo app, task manager API, or a simple Python REST API with create/read/update/delete endpoints."
 metadata:
   converted-from: claude-code

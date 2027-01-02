@@ -1,7 +1,15 @@
 ---
 name: churn-autopsy
 description: Post-mortem analysis when a client churns. Takes client history, engagement data, support tickets, usage logs, and exit feedback to produce a comprehensive churn autopsy with root cause classification, timeline of decline, and preventive measures.
-tools: Read, Write, Edit, Glob, Grep, Bash, WebFetch, WebSearch
+tools:
+- Read
+- Write
+- Edit
+- Glob
+- Grep
+- Bash
+- WebFetch
+- WebSearch
 model: inherit
 ---
 

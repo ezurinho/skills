@@ -2,7 +2,7 @@
 name: cart-abandonment-recovery
 description: "Win back shoppers who leave items in their cart by setting up timed email, SMS, and push sequences with escalating incentives to complete their purchase"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [cart-abandonment, email, sms, push-notifications, recovery, incentive, retargeting, conversion]

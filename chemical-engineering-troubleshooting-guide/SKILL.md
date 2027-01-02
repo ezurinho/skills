@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a chemical engineer meets in chemical plants and design offices.
-  TRIGGERS - Use when a chemical engineer needs a troubleshooting & problem solving for process plants and manufacturing clients in chemical plants and design offices.
+description: Diagnose and resolve common problems a chemical engineer meets in chemical plants and design offices. TRIGGERS - Use when a chemical engineer needs a troubleshooting & problem solving for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

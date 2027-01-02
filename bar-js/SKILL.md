@@ -1,12 +1,6 @@
 ---
 name: bar-js
-description: >-
-  Complete agent knowledge for @vorlaxen-labs/bar-js (BaR Build a Response): JSON
-  envelope schema, ResponseBuilder chain, .as presets, paginate, wrap, hooks,
-  normalizeValidationErrors, Express BarExpressAdapter, Fastify registerBarFastify,
-  IBaRDispatcher, request_id, security headers, NO_BODY statuses. Use for any
-  API handler, middleware, error mapping, pagination, or BaR migration. Pairs with
-  huk-js skill when apps use both Vorlaxen packages.
+description: "Complete agent knowledge for @vorlaxen-labs/bar-js (BaR Build a Response): JSON envelope schema, ResponseBuilder chain, .as presets, paginate, wrap, hooks, normalizeValidationErrors, Express BarExpressAdapter, Fastify registerBarFastify, IBaRDispatcher, request_id, security headers, NO_BODY statuses. Use for any API handler, middleware, error mapping, pagination, or BaR migration. Pairs with huk-js skill when apps use both Vorlaxen packages."
 ---
 # Core principle
 

@@ -1,8 +1,6 @@
 ---
 name: board-bringup-note
-description: >-
-  Writes a board bring-up note from power pins and peripherals the user names.
-  Use when the user asks how to approach first power on a named board.
+description: Writes a board bring-up note from power pins and peripherals the user names. Use when the user asks how to approach first power on a named board.
 license: Apache-2.0
 metadata:
   category: hardware-iot

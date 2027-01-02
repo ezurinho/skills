@@ -1,10 +1,6 @@
 ---
 name: channel-formats
-description: |
-  Transforms one piece of content into each marketing channel's native format —
-  length, structure, hooks, and conventions — across LinkedIn, X threads,
-  newsletters, Instagram, YouTube, short video, and blogs. Use when reformatting
-  content for a specific channel. Trigger with "channel format", "adapt for LinkedIn", or "/multiply".
+description: Transforms one piece of content into each marketing channel's native format — length, structure, hooks, and conventions — across LinkedIn, X threads, newsletters, Instagram, YouTube, short video, and blogs. Use when reformatting content for a specific channel. Trigger with "channel format", "adapt for LinkedIn", or "/multiply".
 allowed-tools: Read, Write, Glob
 argument-hint: '[--channels linkedin,x-thread,newsletter,...]'
 version: "0.2.1"

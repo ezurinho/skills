@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a bookkeeper meets in a bookkeeping practice and client premises.
-  TRIGGERS - Use when a bookkeeper needs a troubleshooting & problem solving for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Diagnose and resolve common problems a bookkeeper meets in a bookkeeping practice and client premises. TRIGGERS - Use when a bookkeeper needs a troubleshooting & problem solving for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

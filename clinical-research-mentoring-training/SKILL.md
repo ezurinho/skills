@@ -1,8 +1,6 @@
 ---
 name: clinical-research-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe clinical research practitioner practice.
-  TRIGGERS - Use when a clinical research practitioner needs a mentoring & training junior staff for trial participants, sponsors and investigators in hospitals and research sites.
+description: Train and mentor junior colleagues toward competent, safe clinical research practitioner practice. TRIGGERS - Use when a clinical research practitioner needs a mentoring & training junior staff for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

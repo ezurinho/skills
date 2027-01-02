@@ -1,8 +1,6 @@
 ---
 name: cleaning-safety-protocol
-description: |
-  Create safety protocols for cleaning operations.
-  TRIGGERS - Use when user needs help with cleaning-safety-protocol related tasks.
+description: Create safety protocols for cleaning operations. TRIGGERS - Use when user needs help with cleaning-safety-protocol related tasks.
 category: Cleaning
 version: 1.0
 ---

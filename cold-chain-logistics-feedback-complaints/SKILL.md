@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-feedback-complaints
-description: |
-  Collect feedback from food, pharmaceutical and healthcare shippers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a cold chain manager needs a feedback & complaints handling for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Collect feedback from food, pharmaceutical and healthcare shippers and handle complaints fairly and visibly. TRIGGERS - Use when a cold chain manager needs a feedback & complaints handling for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

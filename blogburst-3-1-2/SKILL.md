@@ -1,5 +1,5 @@
 ---
-name: BlogBurst - Virtual CMO Agent
+name: blogburst-3-1-2
 description: Your AI Chief Marketing Officer. Autonomous agent that runs your entire marketing — auto-posts to Twitter/X, Bluesky, Telegram, Discord, auto-engages with your audience (replies, likes, follows), runs SEO/GEO audits, tracks competitors, scans communities for opportunities, learns what works, and continuously optimizes. 50+ countries, 1000+ posts published. Free tier available.
 homepage: https://blogburst.ai
 metadata:

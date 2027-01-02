@@ -1,8 +1,6 @@
 ---
 name: childcare-staff-training
-description: |
-  Design childcare staff training.
-  TRIGGERS - Use when user needs help with childcare-staff-training related tasks.
+description: Design childcare staff training. TRIGGERS - Use when user needs help with childcare-staff-training related tasks.
 category: Childcare
 version: 1.0
 ---

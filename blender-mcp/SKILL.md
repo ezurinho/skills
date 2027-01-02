@@ -2,11 +2,8 @@
 name: blender-mcp
 category: design
 tags: [blender, mcp, 3d, modeling, bpy, scene-generation, polyhaven, sketchfab, meshy, hunyuan3d]
-risk: safe
-description: >-
-  Connect Blender 3D to any LLM via Model Context Protocol (MCP) for prompt-driven
-  3D modeling, scene creation, material application, lighting, rigging, retopology,
-  animation, and asset integration (Poly Haven, Sketchfab, Hyper3D Rodin, Meshy, Hunyuan3D).
+risk: low
+description: Connect Blender 3D to any LLM via Model Context Protocol (MCP) for prompt-driven 3D modeling, scene creation, material application, lighting, rigging, retopology, animation, and asset integration (Poly Haven, Sketchfab, Hyper3D Rodin, Meshy, Hunyuan3D).
 ---
 
 # MCP for Blender (BlenderMCP)

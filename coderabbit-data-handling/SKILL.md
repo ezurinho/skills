@@ -1,8 +1,6 @@
 ---
 name: coderabbit-data-handling
-description: >-
-  Define code, cache, retention, export, and sensitive-path controls for a repository or organization. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "audit CodeRabbit data handling".
+description: Define code, cache, retention, export, and sensitive-path controls for a repository or organization. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "audit CodeRabbit data handling".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

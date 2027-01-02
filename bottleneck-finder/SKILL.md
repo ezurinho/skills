@@ -1,8 +1,6 @@
 ---
 name: bottleneck-finder
-description: |
-  Identify process bottlenecks with analysis and solutions.
-  TRIGGERS - Use when user needs help with bottleneck-finder related tasks.
+description: Identify process bottlenecks with analysis and solutions. TRIGGERS - Use when user needs help with bottleneck-finder related tasks.
 category: AI & Automation
 version: 1.0
 ---

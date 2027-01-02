@@ -1,8 +1,6 @@
 ---
 name: aviation-emergency-response
-description: |
-  Design aviation emergency response procedures.
-  TRIGGERS - Use when user needs help with aviation-emergency-response related tasks.
+description: Design aviation emergency response procedures. TRIGGERS - Use when user needs help with aviation-emergency-response related tasks.
 category: Aviation
 version: 1.0
 ---

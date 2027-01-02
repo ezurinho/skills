@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-assessment-report
-description: |
-  Assess small businesses, sole traders and accountants and write a defensible findings report as a bookkeeper.
-  TRIGGERS - Use when a bookkeeper needs a assessment & findings report for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Assess small businesses, sole traders and accountants and write a defensible findings report as a bookkeeper. TRIGGERS - Use when a bookkeeper needs a assessment & findings report for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

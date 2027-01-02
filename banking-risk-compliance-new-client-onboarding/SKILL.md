@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-new-client-onboarding
-description: |
-  Onboard banks, regulators and boards smoothly into a risk and compliance officer's service in bank risk and compliance departments.
-  TRIGGERS - Use when a risk and compliance officer needs a new client onboarding pack for banks, regulators and boards in bank risk and compliance departments.
+description: Onboard banks, regulators and boards smoothly into a risk and compliance officer's service in bank risk and compliance departments. TRIGGERS - Use when a risk and compliance officer needs a new client onboarding pack for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

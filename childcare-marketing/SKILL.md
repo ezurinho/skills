@@ -1,8 +1,6 @@
 ---
 name: childcare-marketing
-description: |
-  Create marketing plans for childcare centers.
-  TRIGGERS - Use when user needs help with childcare-marketing related tasks.
+description: Create marketing plans for childcare centers. TRIGGERS - Use when user needs help with childcare-marketing related tasks.
 category: Childcare
 version: 1.0
 ---

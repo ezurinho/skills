@@ -1,9 +1,8 @@
 ---
 name: cfo-csrd-esg-ruddymoriarty
 title: cfo-csrd-esg, Reporting durabilité & ESG
-description: 'Skill de rapport durabilité pour entités in-scope CSRD. Wave CSRD applicable, mapping ESRS (E1-E5 environnement, S1-S4 social, G1 gouvernance), matrice double matérialité, émissions Scope 1/2/3 (GHG Protocol), rapport durabilité intégré au rapport de gestion (L. 225-102-1 C. com.), climate risk scenario TCFD, supply chain due diligence, coordination auditeur sustainability.
+description: "'Skill de rapport durabilité pour entités in-scope CSRD. Wave CSRD applicable, mapping ESRS (E1-E5 environnement, S1-S4 social, G1 gouvernance), matrice double matérialité, émissions Scope 1/2/3 (GHG Protocol), rapport durabilité intégré au rapport de gestion (L. 225-102-1 C. com.), climate risk scenario TCFD, supply chain due diligence, coordination auditeur sustainability. Triggers: CSRD corporate sustainability, ESRS standards durabilité, rapport durabilité CSRD, double matérialité financière impact, climate risk scenario analysis TCFD aligned, émissions scope GHG protocol carbone, EFRAG, taxonomie verte européenne, transition climatique 1.5°C 2°C, supply chain due diligence devoir vigilance, rapport intégré financier ESG, external assurance sustainability externe audit, ESG data governance gouvernance données, co-leadership CFO CSO CSRD, GRI SBTi, Net-Zero 2050, wave 2 2028 cotées'"
 
-  Triggers: CSRD corporate sustainability, ESRS standards durabilité, rapport durabilité CSRD, double matérialité financière impact, climate risk scenario analysis TCFD aligned, émissions scope GHG protocol carbone, EFRAG, taxonomie verte européenne, transition climatique 1.5°C 2°C, supply chain due diligence devoir vigilance, rapport intégré financier ESG, external assurance sustainability externe audit, ESG data governance gouvernance données, co-leadership CFO CSO CSRD, GRI SBTi, Net-Zero 2050, wave 2 2028 cotées'
 author: RuddyMoriarty
 author_url: https://github.com/RuddyMoriarty/moriarty-cfo/tree/main/cfo-csrd-esg
 license: MIT

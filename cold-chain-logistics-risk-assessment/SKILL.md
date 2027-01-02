@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-risk-assessment
-description: |
-  Identify, score and control the risks in work for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
-  TRIGGERS - Use when a cold chain manager needs a risk assessment for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Identify, score and control the risks in work for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs. TRIGGERS - Use when a cold chain manager needs a risk assessment for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

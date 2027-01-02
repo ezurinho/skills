@@ -1,11 +1,6 @@
 ---
 name: collection-backport-status-check
-description: >-
-  Use this skill when you need to check backport and patchback workflow blockers
-  for Ansible collection stable branches. Detects open backport PRs and patchback
-  failures that must be resolved before creating a release prep PR. Complements
-  version analysis skills by focusing on process blockers. By default, checks the
-  two most recent stable branches.
+description: Use this skill when you need to check backport and patchback workflow blockers for Ansible collection stable branches. Detects open backport PRs and patchback failures that must be resolved before creating a release prep PR. Complements version analysis skills by focusing on process blockers. By default, checks the two most recent stable branches.
 user-invocable: true
 allowed-tools: Read Bash(command:git *) Bash(command:gh *) Bash(command:jq *) Bash(command:md5sum *) Bash(command:sed *) Bash(command:awk *) Bash(command:grep *) Bash(command:sort *) Bash(command:xargs *) Bash(command:cut *)
 triggers:

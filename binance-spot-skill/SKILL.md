@@ -1,5 +1,5 @@
 ---
-name: spot
+name: binance-spot-skill
 description: Binance Spot request using the Binance API. Authentication requires API key and secret key. Supports testnet and mainnet.
 metadata:
   version: 1.0.1

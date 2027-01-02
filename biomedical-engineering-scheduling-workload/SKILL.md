@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a biomedical engineer in hospital engineering departments and laboratories.
-  TRIGGERS - Use when a biomedical engineer needs a scheduling & workload management for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Plan schedules, caseloads and turnaround times for a biomedical engineer in hospital engineering departments and laboratories. TRIGGERS - Use when a biomedical engineer needs a scheduling & workload management for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

@@ -1,16 +1,6 @@
 ---
 name: cmux-pr-qc-agent
-description: >-
-  Spin up an independent, autonomous Claude Code instance in a separate cmux pane
-  that watches a GitHub PR end-to-end: it polls for new review comments and CI
-  status, drives every check to green (fixing failures with tests, not just
-  waiting), fixes each review comment with a failing-test-first change, and replies
-  to each comment individually with the fixing commit — looping until the PR is
-  green and every thread is answered. Use this whenever you open or push a PR and
-  want it shepherded to mergeable, when the user says "watch this PR", "QC PR #N",
-  "handle the review comments", "make the checks pass and reply to CodeRabbit",
-  "babysit my PR", or wants a separate Claude / QC bot to own a PR. Reach for it
-  even if the user just says "I opened a PR, take it from here" — that's this skill.
+description: "Spin up an independent, autonomous Claude Code instance in a separate cmux pane that watches a GitHub PR end-to-end: it polls for new review comments and CI status, drives every check to green (fixing failures with tests, not just waiting), fixes each review comment with a failing-test-first change, and replies to each comment individually with the fixing commit — looping until the PR is green and every thread is answered. Use this whenever you open or push a PR and want it shepherded to mergeable, when the user says \"watch this PR\", \"QC PR #N\", \"handle the review comments\", \"make the checks pass and reply to CodeRabbit\", \"babysit my PR\", or wants a separate Claude / QC bot to own a PR. Reach for it even if the user just says \"I opened a PR, take it from here\" — that's this skill."
 compatibility: Requires cmux, the GitHub CLI (`gh`), and git.
 metadata:
   author: kellykampen

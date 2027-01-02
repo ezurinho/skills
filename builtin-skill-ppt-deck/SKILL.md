@@ -1,10 +1,6 @@
 ---
-name: ppt-deck
-description: >
-  Generate, edit, and read PowerPoint presentations. Create polished decks from
-  scratch with PptxGenJS, edit existing PPTX/POTX via XML workflows, or extract
-  text with markitdown. Triggers: PPT, PPTX, POTX, PowerPoint, presentation,
-  slide, deck, slides.
+name: builtin-skill-ppt-deck
+description: "Generate, edit, and read PowerPoint presentations. Create polished decks from scratch with PptxGenJS, edit existing PPTX/POTX via XML workflows, or extract text with markitdown. Triggers: PPT, PPTX, POTX, PowerPoint, presentation, slide, deck, slides."
 argument-hint: "[topic, audience, template, or instructions]"
 user-invocable: true
 disable-model-invocation: false

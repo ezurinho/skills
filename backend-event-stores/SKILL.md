@@ -1,5 +1,5 @@
 ---
-name: event-store
+name: backend-event-stores
 model: standard
 description: Design and implement event stores for event-sourced systems. Use when building event sourcing infrastructure, implementing event persistence, projections, snapshotting, or CQRS patterns.
 ---

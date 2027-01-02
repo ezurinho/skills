@@ -1,5 +1,5 @@
 ---
-name: bioconductor-bindingsitefinder
+name: bindingsitefinder
 description: Precise knowledge on the binding sites of an RNA-binding protein (RBP) is key to understand (post-) transcriptional regulatory processes. Here we present a workflow that describes how exact binding sites can be defined from iCLIP data. The package provides functions for binding site definition and result visualization. For details please see the vignette.
 when_to_use: Use when: Definition of binding sites from iCLIP signal. Not for: Requires R ≥ 4.2 and Bioconductor ≥ 3.16
 user-invocable: false

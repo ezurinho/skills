@@ -1,8 +1,6 @@
 ---
 name: catering-services-compliance-checklist
-description: |
-  Check work in venues, events and production kitchens against the laws, standards and codes that govern a caterer.
-  TRIGGERS - Use when a caterer needs a compliance & standards checklist for event clients and their guests in venues, events and production kitchens.
+description: Check work in venues, events and production kitchens against the laws, standards and codes that govern a caterer. TRIGGERS - Use when a caterer needs a compliance & standards checklist for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

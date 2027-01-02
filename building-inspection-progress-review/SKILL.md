@@ -1,8 +1,6 @@
 ---
 name: building-inspection-progress-review
-description: |
-  Review progress for homeowners, buyers and local authorities against their plan and adjust it with evidence.
-  TRIGGERS - Use when a building inspector and surveyor needs a progress review & adjustment for homeowners, buyers and local authorities in properties and construction sites.
+description: Review progress for homeowners, buyers and local authorities against their plan and adjust it with evidence. TRIGGERS - Use when a building inspector and surveyor needs a progress review & adjustment for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

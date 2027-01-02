@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients with complex medication needs and prescribing teams in hospital wards and clinics.
-  TRIGGERS - Use when a clinical pharmacist needs a incident reporting & response for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Respond to, record and learn from incidents involving patients with complex medication needs and prescribing teams in hospital wards and clinics. TRIGGERS - Use when a clinical pharmacist needs a incident reporting & response for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

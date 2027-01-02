@@ -1,7 +1,6 @@
 ---
 name: automation-tooling
-description: >-
-  Decide what to automate and how: levels of automation, incremental approach, pitfalls, and human factors from Google SRE. Use when building ops automation, Autopilot-style systems, or AI ops agents.
+description: "Decide what to automate and how: levels of automation, incremental approach, pitfalls, and human factors from Google SRE. Use when building ops automation, Autopilot-style systems, or AI ops agents."
 ---
 
 # Automation Tooling

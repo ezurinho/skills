@@ -1,3 +1,3 @@
 ---
-name: No Description
+name: bad-root-pkg
 ---

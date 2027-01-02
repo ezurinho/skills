@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: cooking-recipe
+name: chefpad
 description: "Manage recipes and grocery lists with ingredient tracking and meal plans. Use when adding recipes, searching by ingredient, or building shopping lists."
 author: BytesAgain
 homepage: https://bytesagain.com

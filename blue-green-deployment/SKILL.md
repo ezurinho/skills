@@ -1,8 +1,6 @@
 ---
 name: blue-green-deployment
-description: |
-  Implement blue-green deployment strategies.
-  TRIGGERS - Use when user needs help with blue-green-deployment related tasks.
+description: Implement blue-green deployment strategies. TRIGGERS - Use when user needs help with blue-green-deployment related tasks.
 category: Development
 version: 1.0
 ---

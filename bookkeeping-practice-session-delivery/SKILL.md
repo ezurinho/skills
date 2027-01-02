@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
-  TRIGGERS - Use when a bookkeeper needs a session delivery guide for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Prepare for and deliver a professional session or appointment for small businesses, sole traders and accountants in a bookkeeping practice and client premises. TRIGGERS - Use when a bookkeeper needs a session delivery guide for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

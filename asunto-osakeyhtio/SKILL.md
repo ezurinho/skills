@@ -1,17 +1,6 @@
 ---
 name: asunto-osakeyhtio
-description: >
-  Asunto-osakeyhtiön hallinto ja osakkaan asema Suomessa
-  asunto-osakeyhtiölain (1599/2009) mukaan. Käytä tätä skilliä, kun
-  käyttäjä selvittää kunnossapitovastuun jakoa yhtiön ja osakkaan
-  välillä, suunnittelee tai arvioi osakkaan muutostyötä, valmistelee
-  yhtiökokousta tai moittii sen päätöstä, arvioi vastikeperusteita tai
-  -rästejä, hallituksen tai isännöitsijän vastuuta, lunastuslauseketta
-  tai huoneiston ottamista yhtiön hallintaan. Triggeröi sanoista:
-  taloyhtiö, asunto-osakeyhtiö, kunnossapitovastuu, vastuunjakotaulukko,
-  muutostyöilmoitus, yhtiökokous, yhtiövastike, hoitovastike,
-  pääomavastike, putkiremontti, yhtiöjärjestys, lunastuslauseke,
-  hallintaanotto, isännöitsijä, päätöksen moite.
+description: "Asunto-osakeyhtiön hallinto ja osakkaan asema Suomessa asunto-osakeyhtiölain (1599/2009) mukaan. Käytä tätä skilliä, kun käyttäjä selvittää kunnossapitovastuun jakoa yhtiön ja osakkaan välillä, suunnittelee tai arvioi osakkaan muutostyötä, valmistelee yhtiökokousta tai moittii sen päätöstä, arvioi vastikeperusteita tai -rästejä, hallituksen tai isännöitsijän vastuuta, lunastuslauseketta tai huoneiston ottamista yhtiön hallintaan. Triggeröi sanoista: taloyhtiö, asunto-osakeyhtiö, kunnossapitovastuu, vastuunjakotaulukko, muutostyöilmoitus, yhtiökokous, yhtiövastike, hoitovastike, pääomavastike, putkiremontti, yhtiöjärjestys, lunastuslauseke, hallintaanotto, isännöitsijä, päätöksen moite."
 ---
 
 # Asunto-osakeyhtiö — kunnossapito, muutostyöt ja hallinto

@@ -1,8 +1,6 @@
 ---
 name: childminding-client-explanation
-description: |
-  Explain complex registered childminder matters to young children and their parents in plain, honest language.
-  TRIGGERS - Use when a registered childminder needs a client explanation & communication guide for young children and their parents in the childminder's home.
+description: Explain complex registered childminder matters to young children and their parents in plain, honest language. TRIGGERS - Use when a registered childminder needs a client explanation & communication guide for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

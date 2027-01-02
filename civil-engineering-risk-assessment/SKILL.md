@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-risk-assessment
-description: |
-  Identify, score and control the risks in work for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
-  TRIGGERS - Use when a civil engineer needs a risk assessment for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Identify, score and control the risks in work for infrastructure clients, contractors and the public in engineering consultancies and construction sites. TRIGGERS - Use when a civil engineer needs a risk assessment for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

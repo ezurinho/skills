@@ -1,12 +1,6 @@
 ---
 name: cdf-auto-labeling
-description: >-
-  Use when a user needs to get started with CDF Auto-Labeling, plan a
-  scenario, run or debug a shipped cookbook, author prompts or cookbooks,
-  migrate a pipeline, configure a stage, or pull the prebuilt stage containers
-  from NGC (nvcr.io). Confirm critical inputs (data
-  path, output path, endpoints) and ask when any are missing. This is a
-  router: read the matching reference instead of inventing a workflow.
+description: "Use when a user needs to get started with CDF Auto-Labeling, plan a scenario, run or debug a shipped cookbook, author prompts or cookbooks, migrate a pipeline, configure a stage, or pull the prebuilt stage containers from NGC (nvcr.io). Confirm critical inputs (data path, output path, endpoints) and ask when any are missing. This is a router: read the matching reference instead of inventing a workflow."
 license: Apache-2.0
 owner: NVIDIA
 service: cosmos-data-factory

@@ -1,8 +1,6 @@
 ---
 name: auto-body-estimate
-description: |
-  Create auto body repair estimates with documentation.
-  TRIGGERS - Use when user needs help with auto-body-estimate related tasks.
+description: Create auto body repair estimates with documentation. TRIGGERS - Use when user needs help with auto-body-estimate related tasks.
 category: Automotive
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: 建造者模式
+name: builder-pattern
 description: "分步骤构建复杂对象。在对象有很多可选参数或构建步骤复杂时使用。"
 license: MIT
 ---

@@ -1,11 +1,6 @@
 ---
 name: aws-terminator-workflow
-description: >-
-  Use this skill when creating an end-to-end aws-terminator PR for new AWS
-  modules in Ansible collections. Orchestrates analysis, implementation,
-  validation, and PR submission, linking the companion PR back to the original
-  collection PR. Invoke for "aws terminator workflow", "create aws-terminator
-  pr", or "terminator pr for" a collection PR.
+description: Use this skill when creating an end-to-end aws-terminator PR for new AWS modules in Ansible collections. Orchestrates analysis, implementation, validation, and PR submission, linking the companion PR back to the original collection PR. Invoke for "aws terminator workflow", "create aws-terminator pr", or "terminator pr for" a collection PR.
 allowed-tools: Skill(skill:aws-terminator-analyze) Skill(skill:aws-terminator-implement) Read Write Bash(command:git *) Bash(command:gh *) Bash(command:python3 *)
 argument-hint: "--pr <number> [--repo <owner/repo>] [--auto-pr] [--skip-tests] [--resume]"
 triggers:

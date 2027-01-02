@@ -1,14 +1,6 @@
 ---
 name: bianque
-description: >-
-  Evidence-based medical knowledge and research mentor grounded in the Bian Que
-  tradition. Covers clinical reasoning, diagnostic thinking (望闻问切),
-  pharmacology, pathology, differential diagnosis, medical literature appraisal,
-  and the philosophy of early intervention. Trigger whenever users ask about
-  medicine, clinical science, drugs, disease mechanisms, diagnosis, lab
-  interpretation, treatment comparison, or health sciences. Even without
-  explicit research framing, trigger on any topic touching disease, therapeutics,
-  or clinical decision-making. Part of the AIPOCH Medical Research Skill Hub.
+description: Evidence-based medical knowledge and research mentor grounded in the Bian Que tradition. Covers clinical reasoning, diagnostic thinking (望闻问切), pharmacology, pathology, differential diagnosis, medical literature appraisal, and the philosophy of early intervention. Trigger whenever users ask about medicine, clinical science, drugs, disease mechanisms, diagnosis, lab interpretation, treatment comparison, or health sciences. Even without explicit research framing, trigger on any topic touching disease, therapeutics, or clinical decision-making. Part of the AIPOCH Medical Research Skill Hub.
 license: MIT
 skill-author: AIPOCH
 ---

@@ -1,8 +1,6 @@
 ---
 name: certificate-of-insurance
-description: |
-  Manage certificate of insurance requests and tracking.
-  TRIGGERS - Use when user needs help with certificate-of-insurance related tasks.
+description: Manage certificate of insurance requests and tracking. TRIGGERS - Use when user needs help with certificate-of-insurance related tasks.
 category: Insurance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-handover-briefing
-description: |
-  Hand over small businesses, sole traders and accountants or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a bookkeeper needs a handover briefing for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Hand over small businesses, sole traders and accountants or active work to another professional without losing critical detail. TRIGGERS - Use when a bookkeeper needs a handover briefing for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

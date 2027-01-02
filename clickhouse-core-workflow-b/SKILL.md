@@ -1,11 +1,6 @@
 ---
 name: clickhouse-core-workflow-b
-description: |
-  Insert, query, and aggregate data in ClickHouse with real SQL patterns.
-  Use when writing analytical queries, inserting data at scale, building
-  dashboards, or implementing materialized views for pre-aggregation.
-  Trigger with "clickhouse query", "clickhouse insert", "clickhouse aggregate",
-  "clickhouse materialized view", "clickhouse SQL".
+description: Insert, query, and aggregate data in ClickHouse with real SQL patterns. Use when writing analytical queries, inserting data at scale, building dashboards, or implementing materialized views for pre-aggregation. Trigger with "clickhouse query", "clickhouse insert", "clickhouse aggregate", "clickhouse materialized view", "clickhouse SQL".
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 1.7.0
 license: MIT

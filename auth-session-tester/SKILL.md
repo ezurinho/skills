@@ -1,11 +1,6 @@
 ---
 name: auth-session-tester
-description: >-
-  Designs and drafts tests for authentication and session management: password policy,
-  lockout, MFA, session timeout, token expiry and refresh, logout, and cookie flags.
-  Use when a QA engineer says "test our login security", "check session timeout and
-  logout", "verify the cookie flags", or "test token refresh". Produces a case matrix
-  and Playwright drafts for authorized testing of your own app, run by the engineer.
+description: "Designs and drafts tests for authentication and session management: password policy, lockout, MFA, session timeout, token expiry and refresh, logout, and cookie flags. Use when a QA engineer says \"test our login security\", \"check session timeout and logout\", \"verify the cookie flags\", or \"test token refresh\". Produces a case matrix and Playwright drafts for authorized testing of your own app, run by the engineer."
 license: MIT
 metadata:
   author: TheTestingAcademy

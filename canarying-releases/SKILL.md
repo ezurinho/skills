@@ -1,7 +1,6 @@
 ---
 name: canarying-releases
-description: >-
-  Design and evaluate canaries: metrics, blast radius, abort criteria, and automation from the SRE Workbook. Use before risky prod changes and when building progressive delivery.
+description: "Design and evaluate canaries: metrics, blast radius, abort criteria, and automation from the SRE Workbook. Use before risky prod changes and when building progressive delivery."
 ---
 
 # Canarying Releases

@@ -1,10 +1,6 @@
 ---
 name: azure-entra-app-registration
-description: >-
-  Guide Microsoft Entra ID app registration, OAuth 2.0 authentication, and MSAL integration. Use
-  when the user wants to create or register an Entra ID application, configure OAuth, set up
-  authentication, add API permissions, generate a service principal, review an MSAL or console app
-  authentication example, or complete Entra ID tenant setup.
+description: Guide Microsoft Entra ID app registration, OAuth 2.0 authentication, and MSAL integration. Use when the user wants to create or register an Entra ID application, configure OAuth, set up authentication, add API permissions, generate a service principal, review an MSAL or console app authentication example, or complete Entra ID tenant setup.
 license: MIT
 metadata:
   author: Microsoft

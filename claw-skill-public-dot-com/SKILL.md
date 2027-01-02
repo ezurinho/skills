@@ -1,6 +1,6 @@
 ---
 id: public-dot-com
-name: public.com
+name: claw-skill-public-dot-com
 description: Interact with your Public.com brokerage account using the Public.com API. Able to view portfolio, get stock quotes, place trades, and get account updates. To create a Public.com account head to public.com/signup.
 env: ['PUBLIC_COM_SECRET', 'PUBLIC_COM_ACCOUNT_ID']
 license: Apache-2.0

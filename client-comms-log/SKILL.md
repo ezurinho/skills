@@ -1,11 +1,6 @@
 ---
 name: client-comms-log
-description: >
-  Log a client communication — call, email, text, letter, in-person, voicemail.
-  Append-only per-case record with dated entries, direction, medium, summary,
-  action items. Works alongside /client-letter and /status client. Use when
-  logging a call or client email, reviewing a communication log, or asking
-  "what did we tell [client] last time".
+description: Log a client communication — call, email, text, letter, in-person, voicemail. Append-only per-case record with dated entries, direction, medium, summary, action items. Works alongside /client-letter and /status client. Use when logging a call or client email, reviewing a communication log, or asking "what did we tell [client] last time".
 argument-hint: "[case-id] [--add (default) | --read | --summary | --patterns]"
 ---
 

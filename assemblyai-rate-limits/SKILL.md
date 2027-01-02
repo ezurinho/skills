@@ -1,7 +1,6 @@
 ---
 name: assemblyai-rate-limits
-description: >-
-  Analyze and control AssemblyAI account request limits, concurrency, backoff, and admission queues. Use when handling 429s or planning throughput. Trigger with "AssemblyAI rate limit", "AssemblyAI concurrency", or "AssemblyAI backoff".
+description: Analyze and control AssemblyAI account request limits, concurrency, backoff, and admission queues. Use when handling 429s or planning throughput. Trigger with "AssemblyAI rate limit", "AssemblyAI concurrency", or "AssemblyAI backoff".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workload-profile> <account-tier>"
 version: 1.12.0

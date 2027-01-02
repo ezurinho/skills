@@ -1,16 +1,11 @@
 ---
 name: clerk-incident-runbook
-description: 'Manage incident response for Clerk authentication issues.
+description: "'Manage incident response for Clerk authentication issues. Use when handling auth outages, security incidents, or production authentication problems. Trigger with phrases like \"clerk incident\", \"clerk outage\", \"clerk down\", \"auth not working\", \"clerk emergency\". '"
 
-  Use when handling auth outages, security incidents,
 
-  or production authentication problems.
 
-  Trigger with phrases like "clerk incident", "clerk outage",
 
-  "clerk down", "auth not working", "clerk emergency".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.15.0
 license: MIT

@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: CET Prep
+name: cet-prep
 description: "Prepare for CET-4/6 exams with vocab drills, reading tips, and mock tests. Use when memorizing words, practicing listening, or making study plans."
 author: BytesAgain
 homepage: https://bytesagain.com

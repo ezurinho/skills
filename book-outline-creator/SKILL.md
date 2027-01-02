@@ -1,8 +1,6 @@
 ---
 name: book-outline-creator
-description: |
-  Create detailed book outlines with chapter summaries and key themes.
-  TRIGGERS - Use when user needs help with book-outline-creator related tasks.
+description: Create detailed book outlines with chapter summaries and key themes. TRIGGERS - Use when user needs help with book-outline-creator related tasks.
 category: Content Creation
 version: 1.0
 ---

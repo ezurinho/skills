@@ -1,8 +1,6 @@
 ---
 name: building-inspection-referral-coordination
-description: |
-  Refer homeowners, buyers and local authorities onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a building inspector and surveyor needs a referral & coordination for homeowners, buyers and local authorities in properties and construction sites.
+description: Refer homeowners, buyers and local authorities onward and coordinate with other professionals and services. TRIGGERS - Use when a building inspector and surveyor needs a referral & coordination for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

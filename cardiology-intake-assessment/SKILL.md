@@ -1,8 +1,6 @@
 ---
 name: cardiology-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
-  TRIGGERS - Use when a cardiologist needs a intake & initial assessment for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Run a structured intake and initial assessment for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic. TRIGGERS - Use when a cardiologist needs a intake & initial assessment for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

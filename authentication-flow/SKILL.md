@@ -1,11 +1,6 @@
 ---
 name: authentication-flow
-description: >-
-  Implements authentication using Rails 8 built-in generator. Use when setting
-  up user authentication, login/logout, session management, password reset
-  flows, or securing controllers. WHEN NOT: Authorization and permissions (use
-  Pundit policies), API token authentication, OAuth/SSO integration, or
-  role-based access control.
+description: "Implements authentication using Rails 8 built-in generator. Use when setting up user authentication, login/logout, session management, password reset flows, or securing controllers. WHEN NOT: Authorization and permissions (use Pundit policies), API token authentication, OAuth/SSO integration, or role-based access control."
 paths: "app/controllers/sessions_controller.rb, app/models/user.rb, app/models/session.rb"
 ---
 

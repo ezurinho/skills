@@ -1,19 +1,6 @@
 ---
 name: cold-read
-description: >-
-  Cold-read user-facing words the way a first-time, lazy, hurried reader would, using
-  fresh-context reader subagents that never saw the conversation that produced them:
-  UI copy (a strings-file diff, screenshots, or a who/where/text list), landing pages,
-  profile bios, decks and charts, plans, emails, notifications, application answers,
-  and the options an agent is about to show a human. Finds text that should
-  not be on the page (implementation talk, design rationale, restated requirements,
-  placeholders) and text that will be misread (unclear who decides, buttons that hide the
-  consequence, raw codes, undefined groups, numbers without a unit, one thing with two
-  names). Returns numbered findings to triage by number. Trigger: "cold read
-  this", "冷读", "冷读一下", "would a new user get this", "read this as a CTO / an
-  investor / a busy owner", "压测一下文案", before handing back or merging any change to
-  user-visible text, and before sending a deck, bio or application. NOT for translation
-  accuracy, grammar, or visual layout.
+description: "Cold-read user-facing words the way a first-time, lazy, hurried reader would, using fresh-context reader subagents that never saw the conversation that produced them: UI copy (a strings-file diff, screenshots, or a who/where/text list), landing pages, profile bios, decks and charts, plans, emails, notifications, application answers, and the options an agent is about to show a human. Finds text that should not be on the page (implementation talk, design rationale, restated requirements, placeholders) and text that will be misread (unclear who decides, buttons that hide the consequence, raw codes, undefined groups, numbers without a unit, one thing with two names). Returns numbered findings to triage by number. Trigger: \"cold read this\", \"冷读\", \"冷读一下\", \"would a new user get this\", \"read this as a CTO / an investor / a busy owner\", \"压测一下文案\", before handing back or merging any change to user-visible text, and before sending a deck, bio or application. NOT for translation accuracy, grammar, or visual layout."
 license: MIT
 compatibility: Works best in agents that can start fresh-context subagents (Claude Code's Agent tool, Codex sub-sessions). Without them, open a new session per reader.
 ---

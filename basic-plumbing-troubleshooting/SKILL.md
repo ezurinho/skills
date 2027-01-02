@@ -1,7 +1,6 @@
 ---
 name: basic-plumbing-troubleshooting
-description: >-
-  Step-by-step plumbing fixes for common household problems without calling a plumber. Use when someone has a clogged sink or toilet, running toilet, dripping faucet, or minor leak and wants to fix it themselves.
+description: Step-by-step plumbing fixes for common household problems without calling a plumber. Use when someone has a clogged sink or toilet, running toilet, dripping faucet, or minor leak and wants to fix it themselves.
 metadata:
   category: skills
   tagline: >-

@@ -1,8 +1,6 @@
 ---
 name: budget-template
-description: |
-  Create budget templates for departments and projects.
-  TRIGGERS - Use when user needs help with budget-template related tasks.
+description: Create budget templates for departments and projects. TRIGGERS - Use when user needs help with budget-template related tasks.
 category: Finance
 version: 1.0
 ---

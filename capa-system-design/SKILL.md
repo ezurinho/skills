@@ -1,8 +1,6 @@
 ---
 name: capa-system-design
-description: |
-  Design CAPA systems.
-  TRIGGERS - Use when user needs help with capa-system-design related tasks.
+description: Design CAPA systems. TRIGGERS - Use when user needs help with capa-system-design related tasks.
 category: Biotech
 version: 1.0
 ---

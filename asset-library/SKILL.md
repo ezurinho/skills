@@ -1,10 +1,6 @@
 ---
 name: asset-library
-description: >-
-  Keep a persistent local library of reusable video-production assets across projects: footage,
-  images, music, sound effects, characters, animation code and 3D sets. Use when searching for an
-  existing asset before sourcing or building one, registering something another project is about
-  to reuse, recording which assets a cut used, or checking a project's catalog at delivery.
+description: "Keep a persistent local library of reusable video-production assets across projects: footage, images, music, sound effects, characters, animation code and 3D sets. Use when searching for an existing asset before sourcing or building one, registering something another project is about to reuse, recording which assets a cut used, or checking a project's catalog at delivery."
 ---
 
 # Asset library

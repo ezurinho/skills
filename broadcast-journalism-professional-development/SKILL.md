@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising broadcast journalist.
-  TRIGGERS - Use when a broadcast journalist needs a continuing professional development plan for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Plan and evidence continuing professional development for a practising broadcast journalist. TRIGGERS - Use when a broadcast journalist needs a continuing professional development plan for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

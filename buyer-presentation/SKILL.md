@@ -1,8 +1,6 @@
 ---
 name: buyer-presentation
-description: |
-  Create buyer consultation presentations.
-  TRIGGERS - Use when user needs help with buyer-presentation related tasks.
+description: Create buyer consultation presentations. TRIGGERS - Use when user needs help with buyer-presentation related tasks.
 category: Real Estate
 version: 1.0
 ---

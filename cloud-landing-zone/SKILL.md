@@ -1,8 +1,6 @@
 ---
 name: cloud-landing-zone
-description: |
-  Design cloud landing zones.
-  TRIGGERS - Use when user needs help with cloud-landing-zone related tasks.
+description: Design cloud landing zones. TRIGGERS - Use when user needs help with cloud-landing-zone related tasks.
 category: DevOps
 version: 1.0
 ---

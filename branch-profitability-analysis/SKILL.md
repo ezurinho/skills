@@ -1,8 +1,6 @@
 ---
 name: branch-profitability-analysis
-description: |
-  Analyze branch profitability.
-  TRIGGERS - Use when user needs help with branch-profitability-analysis related tasks.
+description: Analyze branch profitability. TRIGGERS - Use when user needs help with branch-profitability-analysis related tasks.
 category: Banking
 version: 1.0
 ---

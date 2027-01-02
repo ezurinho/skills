@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe claims adjuster practice.
-  TRIGGERS - Use when a claims adjuster needs a mentoring & training junior staff for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Train and mentor junior colleagues toward competent, safe claims adjuster practice. TRIGGERS - Use when a claims adjuster needs a mentoring & training junior staff for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

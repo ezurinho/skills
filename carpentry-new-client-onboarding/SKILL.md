@@ -1,8 +1,6 @@
 ---
 name: carpentry-new-client-onboarding
-description: |
-  Onboard homeowners, builders and commercial clients smoothly into a carpenter's service in workshops and construction sites.
-  TRIGGERS - Use when a carpenter needs a new client onboarding pack for homeowners, builders and commercial clients in workshops and construction sites.
+description: Onboard homeowners, builders and commercial clients smoothly into a carpenter's service in workshops and construction sites. TRIGGERS - Use when a carpenter needs a new client onboarding pack for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

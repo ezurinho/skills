@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in cold stores, vehicles and distribution hubs.
-  TRIGGERS - Use when a cold chain manager needs a supplies & procurement for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Specify, source and manage the supplies and materials used in cold stores, vehicles and distribution hubs. TRIGGERS - Use when a cold chain manager needs a supplies & procurement for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

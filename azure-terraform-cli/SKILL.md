@@ -1,11 +1,6 @@
 ---
 name: azure-terraform-cli
-description: >-
-  Terraform CLI operations manage Azure infrastructure as code through Terraform formatting,
-  validation, initialization, planning, apply workflows, destroy workflows, state inspection,
-  import workflows, module development, provider lock files, tfvars, and security scanning. Use
-  this skill when working with terraform init, plan, apply, destroy, validate, fmt, state, import,
-  or tfsec workflows.
+description: Terraform CLI operations manage Azure infrastructure as code through Terraform formatting, validation, initialization, planning, apply workflows, destroy workflows, state inspection, import workflows, module development, provider lock files, tfvars, and security scanning. Use this skill when working with terraform init, plan, apply, destroy, validate, fmt, state, import, or tfsec workflows.
 ---
 
 <!-- Generated from harness/github-copilot/plugins/azure-cloud-development/skills/azure-terraform-cli/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

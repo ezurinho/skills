@@ -1,12 +1,6 @@
 ---
 name: beamer-check
-description: >
-  Audit and fix Beamer slide decks for compilation errors, layout problems,
-  and visual issues. Use this skill whenever the user says "check my slides",
-  "fix my slides", "the slides don't compile", "text is running off the page",
-  "slides look wrong", or after generating a Beamer deck to verify it before
-  delivering. Also use when the user mentions overfull boxes, overlapping
-  content, broken images, or any Beamer formatting issue.
+description: Audit and fix Beamer slide decks for compilation errors, layout problems, and visual issues. Use this skill whenever the user says "check my slides", "fix my slides", "the slides don't compile", "text is running off the page", "slides look wrong", or after generating a Beamer deck to verify it before delivering. Also use when the user mentions overfull boxes, overlapping content, broken images, or any Beamer formatting issue.
 ---
 
 # Beamer Slide Deck Audit and Fix

@@ -1,8 +1,6 @@
 ---
 name: bartending-service-plan
-description: |
-  Design a realistic, measurable service plan for bar customers and venue managers as a bartender.
-  TRIGGERS - Use when a bartender needs a service plan design for bar customers and venue managers in bars, restaurants and event venues.
+description: Design a realistic, measurable service plan for bar customers and venue managers as a bartender. TRIGGERS - Use when a bartender needs a service plan design for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

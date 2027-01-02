@@ -1,12 +1,6 @@
 ---
 name: blender-syntax-addons
-description: >
-  Use when creating a Blender addon or extension, or migrating from legacy bl_info to
-  blender_manifest.toml (required in 5.0). Prevents the common mistake of using bl_info
-  in Blender 5.0+ where only the manifest format is supported. Covers register/unregister
-  lifecycle, multi-file addon structure, AddonPreferences, class naming, and extension
-  packaging for extensions.blender.org.
-  Keywords: addon, extension, bl_info, blender_manifest.toml, register, unregister, AddonPreferences, packaging, extensions.blender.org, addon boilerplate, how to register addon, addon preferences panel.
+description: "Use when creating a Blender addon or extension, or migrating from legacy bl_info to blender_manifest.toml (required in 5.0). Prevents the common mistake of using bl_info in Blender 5.0+ where only the manifest format is supported. Covers register/unregister lifecycle, multi-file addon structure, AddonPreferences, class naming, and extension packaging for extensions.blender.org. Keywords: addon, extension, bl_info, blender_manifest.toml, register, unregister, AddonPreferences, packaging, extensions.blender.org, addon boilerplate, how to register addon, addon preferences panel."
 license: MIT
 compatibility: "Designed for Claude Code. Requires Blender 3.x/4.x/5.x with Python."
 metadata:

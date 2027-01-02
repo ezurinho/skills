@@ -1,5 +1,5 @@
 ---
-name: "BytesAgain Charts — Professional Data Visualization & Plotting"
+name: bytesagain-charts
 description: "Generate beautiful ASCII and HTML charts from data (CSV/JSON). 支持数据可视化、自动生成条形图、折线图及饼图。Use when analyzing performance trends, creating terminal dashboards, or visualizing dataset distributions."
 version: "1.0.0"
 author: "BytesAgain"

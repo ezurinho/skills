@@ -1,7 +1,6 @@
 ---
 name: clari-deploy-integration
-description: >-
-  Deploy a single-writer Clari scheduler with durable job state, atomic publication, observability, and rollback. Use when productionizing recurring Revenue or Copilot extraction. Trigger with: "deploy a Clari pipeline", "schedule Clari exports", "ship Clari integration".
+description: "Deploy a single-writer Clari scheduler with durable job state, atomic publication, observability, and rollback. Use when productionizing recurring Revenue or Copilot extraction. Trigger with: \"deploy a Clari pipeline\", \"schedule Clari exports\", \"ship Clari integration\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[orchestrator-cadence-and-destination]'

@@ -1,8 +1,6 @@
 ---
 name: aviation-technology-plan
-description: |
-  Plan aviation technology adoption.
-  TRIGGERS - Use when user needs help with aviation-technology-plan related tasks.
+description: Plan aviation technology adoption. TRIGGERS - Use when user needs help with aviation-technology-plan related tasks.
 category: Aviation
 version: 1.0
 ---

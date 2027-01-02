@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-new-client-onboarding
-description: |
-  Onboard airline passengers and flight crew smoothly into a cabin crew member's service in aircraft cabins.
-  TRIGGERS - Use when a cabin crew member needs a new client onboarding pack for airline passengers and flight crew in aircraft cabins.
+description: Onboard airline passengers and flight crew smoothly into a cabin crew member's service in aircraft cabins. TRIGGERS - Use when a cabin crew member needs a new client onboarding pack for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

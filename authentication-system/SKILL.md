@@ -1,8 +1,6 @@
 ---
 name: authentication-system
-description: |
-  Design authentication systems with SSO and MFA.
-  TRIGGERS - Use when user needs help with authentication-system related tasks.
+description: Design authentication systems with SSO and MFA. TRIGGERS - Use when user needs help with authentication-system related tasks.
 category: Development
 version: 1.0
 ---

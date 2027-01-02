@@ -1,7 +1,6 @@
 ---
 name: beekeeping-basics
-description: >-
-  Introduction to backyard beekeeping including equipment, hive management, and honey harvesting. Use when someone wants to start beekeeping, improve garden pollination, produce honey, or is evaluating whether beekeeping fits their situation.
+description: Introduction to backyard beekeeping including equipment, hive management, and honey harvesting. Use when someone wants to start beekeeping, improve garden pollination, produce honey, or is evaluating whether beekeeping fits their situation.
 metadata:
   category: skills
   tagline: >-

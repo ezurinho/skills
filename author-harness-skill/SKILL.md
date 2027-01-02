@@ -1,9 +1,6 @@
 ---
 name: author-harness-skill
-description: >-
-  Create, validate, and refine Agent Skills (Open Skills Standard). Use when
-  writing a new SKILL.md, structuring a skill directory, reviewing skill
-  quality, or converting instructions into a portable skill package.
+description: Create, validate, and refine Agent Skills (Open Skills Standard). Use when writing a new SKILL.md, structuring a skill directory, reviewing skill quality, or converting instructions into a portable skill package.
 compatibility: Requires filesystem access to create directories and files
 metadata:
   author: personal

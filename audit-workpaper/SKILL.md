@@ -1,14 +1,6 @@
 ---
 name: audit-workpaper
-description: >
-  Write a clear, reviewable audit workpaper documenting procedures, evidence, and
-  conclusions. Use when an auditor says "write a workpaper", "document this audit
-  procedure", "tick and tie this", "I need to document my testing", "substantive
-  testing workpaper", "controls testing documentation", "audit evidence memo",
-  "prepare the workpaper for this balance", "document the audit steps I performed",
-  or needs to capture any audit work in a format that supports review and sign-off.
-  Also trigger when someone has completed audit testing and needs to write it up
-  even if they don't use the word "workpaper".
+description: Write a clear, reviewable audit workpaper documenting procedures, evidence, and conclusions. Use when an auditor says "write a workpaper", "document this audit procedure", "tick and tie this", "I need to document my testing", "substantive testing workpaper", "controls testing documentation", "audit evidence memo", "prepare the workpaper for this balance", "document the audit steps I performed", or needs to capture any audit work in a format that supports review and sign-off. Also trigger when someone has completed audit testing and needs to write it up even if they don't use the word "workpaper".
 ---
 
 ## Reference Files

@@ -1,8 +1,6 @@
 ---
 name: backpacking-itinerary
-description: |
-  Plan backpacking itineraries.
-  TRIGGERS - Use when user needs help with backpacking-itinerary related tasks.
+description: Plan backpacking itineraries. TRIGGERS - Use when user needs help with backpacking-itinerary related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

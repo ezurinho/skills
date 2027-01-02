@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-new-client-onboarding
-description: |
-  Onboard companies, charities and public bodies requiring an audit smoothly into a external auditor's service in an accountancy firm and client sites.
-  TRIGGERS - Use when a external auditor needs a new client onboarding pack for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Onboard companies, charities and public bodies requiring an audit smoothly into a external auditor's service in an accountancy firm and client sites. TRIGGERS - Use when a external auditor needs a new client onboarding pack for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

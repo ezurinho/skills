@@ -1,5 +1,5 @@
 ---
-name: "BytesAgain Crypto Toolkit — 200+ Technical Indicators, Real-Time Market Data"
+name: bytesagain-crypto-toolkit
 description: "Use when you need real-time crypto prices, technical indicators (RSI, MACD, Bollinger, 50+), market rankings, on-chain data, or trading signals. Zero API key required."
 version: "1.0.0"
 author: "BytesAgain"

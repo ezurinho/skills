@@ -1,5 +1,5 @@
 ---
-name: game
+name: builtin-skill-game
 description: Create and revise playable browser games (2D canvas arcade, three.js 3D, Rapier physics) as one offline HTML file with keyboard, touch and sound, and playtest it on desktop and phone before publishing. Use for "make me a game". Reports and pages stay with the html skill.
 ---
 

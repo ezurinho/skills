@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-service-plan
-description: |
-  Design a realistic, measurable service plan for hospitals, device manufacturers and patients as a biomedical engineer.
-  TRIGGERS - Use when a biomedical engineer needs a service plan design for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Design a realistic, measurable service plan for hospitals, device manufacturers and patients as a biomedical engineer. TRIGGERS - Use when a biomedical engineer needs a service plan design for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

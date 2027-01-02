@@ -1,8 +1,6 @@
 ---
-name: parabricks
-description: >-
-  Plan NVIDIA Parabricks pbrun commands, translate CPU options and check runtime
-  readiness. Use for individual tools, including planning-only questions.
+name: bionemo-parabricks
+description: Plan NVIDIA Parabricks pbrun commands, translate CPU options and check runtime readiness. Use for individual tools, including planning-only questions.
 license: CC-BY-4.0 AND Apache-2.0
 metadata:
   author: "Angel Pizarro <apizarro@nvidia.com>"

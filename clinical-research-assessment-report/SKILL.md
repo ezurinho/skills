@@ -1,8 +1,6 @@
 ---
 name: clinical-research-assessment-report
-description: |
-  Assess trial participants, sponsors and investigators and write a defensible findings report as a clinical research practitioner.
-  TRIGGERS - Use when a clinical research practitioner needs a assessment & findings report for trial participants, sponsors and investigators in hospitals and research sites.
+description: Assess trial participants, sponsors and investigators and write a defensible findings report as a clinical research practitioner. TRIGGERS - Use when a clinical research practitioner needs a assessment & findings report for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: backward-design-planner
-description: |
-  Plan lessons using backward design.
-  TRIGGERS - Use when user needs help with backward-design-planner related tasks.
+description: Plan lessons using backward design. TRIGGERS - Use when user needs help with backward-design-planner related tasks.
 category: Education
 version: 1.0
 ---

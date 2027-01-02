@@ -1,14 +1,9 @@
 ---
 name: azure-ml-deployer
-description: 'Deploy azure ml deployer operations. Auto-activating skill for ML Deployment.
+description: "'Deploy azure ml deployer operations. Auto-activating skill for ML Deployment. Triggers on: azure ml deployer, azure ml deployer Part of the ML Deployment skill category. Use when deploying applications or services. Trigger with phrases like \"azure ml deployer\", \"azure deployer\", \"deploy azure ml er\". '"
 
-  Triggers on: azure ml deployer, azure ml deployer
 
-  Part of the ML Deployment skill category. Use when deploying applications or services.
-  Trigger with phrases like "azure ml deployer", "azure deployer", "deploy azure ml
-  er".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

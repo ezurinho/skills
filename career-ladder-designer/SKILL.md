@@ -1,8 +1,6 @@
 ---
 name: career-ladder-designer
-description: |
-  Design career ladders with progression.
-  TRIGGERS - Use when user needs help with career-ladder-designer related tasks.
+description: Design career ladders with progression. TRIGGERS - Use when user needs help with career-ladder-designer related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: clari-install-auth
-description: >-
-  Configure a least-privilege Clari identity and validate Revenue API or Copilot credentials without exposing secrets. Use when starting an integration or rotating access. Trigger with: "set up Clari auth", "configure a Clari token", "test Copilot credentials".
+description: "Configure a least-privilege Clari identity and validate Revenue API or Copilot credentials without exposing secrets. Use when starting an integration or rotating access. Trigger with: \"set up Clari auth\", \"configure a Clari token\", \"test Copilot credentials\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[surface-revenue-or-copilot-and-environment]'

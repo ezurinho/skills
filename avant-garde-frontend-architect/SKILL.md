@@ -1,5 +1,5 @@
 ---
-name: "Avant-Garde Frontend Architect"
+name: avant-garde-frontend-architect
 description: "Expert frontend design and UI implementation with a focus on bespoke, visually striking, and minimalist interfaces. Trigger with 'ULTRATHINK' prefix for deep architectural analysis. Automatically detects and uses existing UI libraries (Shadcn UI, Radix, MUI) while applying unique styling. Includes a personalized component library system for reusable cross-project elements."
 ---
 

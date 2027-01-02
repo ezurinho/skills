@@ -1,8 +1,6 @@
 ---
-name: nvmolkit-usage
-description: >-
-  Use when writing or debugging nvMolKit Python code for GPU-accelerated RDKit
-  fingerprints, similarity, conformers, clustering, and molecular searches.
+name: bionemo-nvmolkit-usage
+description: Use when writing or debugging nvMolKit Python code for GPU-accelerated RDKit fingerprints, similarity, conformers, clustering, and molecular searches.
 license: Apache-2.0
 metadata:
   author: Kevin Boyd (@scal444)

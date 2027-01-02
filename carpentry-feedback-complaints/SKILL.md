@@ -1,8 +1,6 @@
 ---
 name: carpentry-feedback-complaints
-description: |
-  Collect feedback from homeowners, builders and commercial clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a carpenter needs a feedback & complaints handling for homeowners, builders and commercial clients in workshops and construction sites.
+description: Collect feedback from homeowners, builders and commercial clients and handle complaints fairly and visibly. TRIGGERS - Use when a carpenter needs a feedback & complaints handling for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

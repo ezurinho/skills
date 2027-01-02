@@ -1,8 +1,6 @@
 ---
 name: building-program
-description: |
-  Create building programs with space requirements and adjacencies.
-  TRIGGERS - Use when user needs help with building-program related tasks.
+description: Create building programs with space requirements and adjacencies. TRIGGERS - Use when user needs help with building-program related tasks.
 category: Architecture
 version: 1.0
 ---

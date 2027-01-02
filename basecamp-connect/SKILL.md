@@ -1,16 +1,6 @@
 ---
 name: basecamp-connect
-description: |
-  Drive your own Claude Code session from Basecamp: run the local connector,
-  acknowledge trusted requests, and delegate work to background subagents
-  that reply in Basecamp. Use when asked to connect an agent to this computer,
-  drive agents from Basecamp, watch for mentions, assignments, pings, comments,
-  or boosts, start or stop the connector, check its status or health, or change
-  who may give the agent work and which projects it serves. Covers credentials
-  (basecamp auth agent connect), permissions and projects (basecamp connect
-  setup), status, and doctor. Watching the connector from a session requires
-  Claude Code; from Codex or Pi, or to keep the agent working with no session
-  open, the connector runs the work itself on Claude Code, Codex or Pi.
+description: "Drive your own Claude Code session from Basecamp: run the local connector, acknowledge trusted requests, and delegate work to background subagents that reply in Basecamp. Use when asked to connect an agent to this computer, drive agents from Basecamp, watch for mentions, assignments, pings, comments, or boosts, start or stop the connector, check its status or health, or change who may give the agent work and which projects it serves. Covers credentials (basecamp auth agent connect), permissions and projects (basecamp connect setup), status, and doctor. Watching the connector from a session requires Claude Code; from Codex or Pi, or to keep the agent working with no session open, the connector runs the work itself on Claude Code, Codex or Pi."
 triggers:
   - /basecamp-connect
   - connect an agent

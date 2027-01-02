@@ -1,8 +1,6 @@
 ---
 name: cma-report-builder
-description: |
-  Build comparative market analyses.
-  TRIGGERS - Use when user needs help with cma-report-builder related tasks.
+description: Build comparative market analyses. TRIGGERS - Use when user needs help with cma-report-builder related tasks.
 category: Real Estate
 version: 1.0
 ---

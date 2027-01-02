@@ -1,15 +1,6 @@
 ---
 name: call-for-speakers-digest
-description: >-
-  Weekly digest of open conference Call for Speakers (CFP) opportunities
-  matching the person's topics of interest, delivered as an HTML email.
-  Use this skill when someone asks to be notified about speaking
-  opportunities, wants a recurring CFP digest, asks "what conferences are
-  taking submissions right now", or wants to set up a weekly speaker
-  opportunity search. Also use on the skill's own recurring weekly run to
-  refresh the digest, and when the person wants to update their topics,
-  location or format preferences, or exclude a conference they're already
-  committed elsewhere for.
+description: Weekly digest of open conference Call for Speakers (CFP) opportunities matching the person's topics of interest, delivered as an HTML email. Use this skill when someone asks to be notified about speaking opportunities, wants a recurring CFP digest, asks "what conferences are taking submissions right now", or wants to set up a weekly speaker opportunity search. Also use on the skill's own recurring weekly run to refresh the digest, and when the person wants to update their topics, location or format preferences, or exclude a conference they're already committed elsewhere for.
 ---
 
 # Call for Speakers Digest

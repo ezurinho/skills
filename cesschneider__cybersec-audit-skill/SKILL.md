@@ -1,10 +1,6 @@
 ---
-name: cybersecurity-audit
-description: >
-  Full-spectrum security audit for any project — SAST, DAST, SCA, secret scanning,
-  IaC security, container hardening, IAM/RBAC review, threat modeling, and API security.
-  Step-by-step investigation with context-gathering questions before scanning.
-  Produces triage findings, autofix patches, and a structured report.
+name: cesschneider__cybersec-audit-skill
+description: Full-spectrum security audit for any project — SAST, DAST, SCA, secret scanning, IaC security, container hardening, IAM/RBAC review, threat modeling, and API security. Step-by-step investigation with context-gathering questions before scanning. Produces triage findings, autofix patches, and a structured report.
 triggers:
   - "audit this app / codebase / repo"
   - "find security vulnerabilities"

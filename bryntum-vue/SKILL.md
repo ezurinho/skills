@@ -1,11 +1,6 @@
 ---
 name: bryntum-vue
-description: >
-  Vue 3-specific patterns for Bryntum components. Use this alongside the `bryntum` skill when
-  building or integrating any Bryntum product (Scheduler, Scheduler Pro, Gantt, Calendar, Grid,
-  TaskBoard) in a Vue 3 project, on the 8.0 tier packages (`@bryntum/<product>-vue-<tier>`) or on
-  7.x (`@bryntum/*-vue-3`). Trigger when the project has Vue in package.json or when the user asks
-  about Vue + Bryntum integration, v-bind, BryntumXxxProps, or @bryntum/*-vue packages.
+description: Vue 3-specific patterns for Bryntum components. Use this alongside the `bryntum` skill when building or integrating any Bryntum product (Scheduler, Scheduler Pro, Gantt, Calendar, Grid, TaskBoard) in a Vue 3 project, on the 8.0 tier packages (`@bryntum/<product>-vue-<tier>`) or on 7.x (`@bryntum/*-vue-3`). Trigger when the project has Vue in package.json or when the user asks about Vue + Bryntum integration, v-bind, BryntumXxxProps, or @bryntum/*-vue packages.
 metadata:
   tags: bryntum, vue, vue3, tier
 ---

@@ -1,12 +1,6 @@
 ---
 name: bryntum-angular
-description: >
-  Angular-specific patterns for Bryntum components. Use this alongside the `bryntum` skill when
-  building or integrating any Bryntum product (Scheduler, Scheduler Pro, Gantt, Calendar, Grid,
-  TaskBoard) in an Angular project, on the 8.0 tier packages (`@bryntum/<product>-angular-<tier>`)
-  or on 7.x. Trigger when the project has Angular in package.json or when the user asks about
-  Angular + Bryntum integration, template binding, standalone components, or @bryntum/*-angular
-  packages.
+description: Angular-specific patterns for Bryntum components. Use this alongside the `bryntum` skill when building or integrating any Bryntum product (Scheduler, Scheduler Pro, Gantt, Calendar, Grid, TaskBoard) in an Angular project, on the 8.0 tier packages (`@bryntum/<product>-angular-<tier>`) or on 7.x. Trigger when the project has Angular in package.json or when the user asks about Angular + Bryntum integration, template binding, standalone components, or @bryntum/*-angular packages.
 metadata:
   tags: bryntum, angular, standalone, tier
 ---

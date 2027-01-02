@@ -1,5 +1,5 @@
 ---
-name: LEG-017-case-law-researcher
+name: case-law-researcher
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

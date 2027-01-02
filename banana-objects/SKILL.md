@@ -1,10 +1,6 @@
 ---
 name: banana-objects
-description: >-
-  Generate product photography and object images — product shots, still life,
-  packaging mockups, food photography, and item compositions with studio lighting.
-  Triggers on: product photo, product shot, still life, object, packaging,
-  food photo, mockup, e-commerce photo, item photography.
+description: "Generate product photography and object images — product shots, still life, packaging mockups, food photography, and item compositions with studio lighting. Triggers on: product photo, product shot, still life, object, packaging, food photo, mockup, e-commerce photo, item photography."
 allowed-tools: Bash(uv:*), Bash(ls:*), Read
 ---
 

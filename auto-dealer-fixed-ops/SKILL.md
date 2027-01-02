@@ -1,8 +1,6 @@
 ---
 name: auto-dealer-fixed-ops
-description: |
-  Design fixed operations for dealers.
-  TRIGGERS - Use when user needs help with auto-dealer-fixed-ops related tasks.
+description: Design fixed operations for dealers. TRIGGERS - Use when user needs help with auto-dealer-fixed-ops related tasks.
 category: Automotive
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: linkedin-ads-audiences
+name: audiences
 description: Build and manage LinkedIn Ads audiences, targeting, exclusions, and ABM account lists. Use when the user asks about LinkedIn ad targeting, audience setup, ICP targeting on LinkedIn, exclusion lists, ABM targeting, company lists vs contact lists, audience sizes, remarketing audiences, or Audience Expansion. Triggers on "LinkedIn targeting", "LinkedIn audience", "exclusion list", "ABM targeting", "company list", "remarketing audience", "audience size", "Audience Expansion". Do NOT use for bidding/budget questions (use bidding) or creative (use creative/copy).
 ---
 

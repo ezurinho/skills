@@ -1,14 +1,6 @@
 ---
 name: clarify-requirements
-description: >-
-  Decide whether a request is clear enough to act on, find the ambiguities
-  that would actually change the result, ask a small number of high-leverage
-  questions, state working assumptions explicitly, and pin down acceptance
-  criteria before doing the work. Use when a request is vague, underspecified,
-  open to several readings, missing success criteria, or when you are tempted
-  to guess at what the user "probably" means — and also to decide when NOT to
-  ask and simply proceed. Not for writing formal specs or PRDs (see
-  product-requirements, requirements-analysis).
+description: Decide whether a request is clear enough to act on, find the ambiguities that would actually change the result, ask a small number of high-leverage questions, state working assumptions explicitly, and pin down acceptance criteria before doing the work. Use when a request is vague, underspecified, open to several readings, missing success criteria, or when you are tempted to guess at what the user "probably" means — and also to decide when NOT to ask and simply proceed. Not for writing formal specs or PRDs (see product-requirements, requirements-analysis).
 metadata:
   category: meta
   related: plan-and-decompose, requirements-analysis, product-requirements, user-stories, explore-codebase, report-results, using-skills

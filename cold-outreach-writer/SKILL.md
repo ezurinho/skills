@@ -1,13 +1,7 @@
 ---
 name: cold-outreach-writer
-description: |
-  Write personalized cold emails and DMs that get replies.
+description: "Write personalized cold emails and DMs that get replies. TRIGGERS - Use this skill when: - User wants to write cold emails or outreach messages - User mentions prospecting, lead generation, or outbound - User wants to reach out to potential clients/partners - User asks for email templates for sales outreach"
   
-  TRIGGERS - Use this skill when:
-  - User wants to write cold emails or outreach messages
-  - User mentions prospecting, lead generation, or outbound
-  - User wants to reach out to potential clients/partners
-  - User asks for email templates for sales outreach
 ---
 
 # Cold Outreach Writer

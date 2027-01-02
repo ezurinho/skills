@@ -1,8 +1,6 @@
 ---
 name: childminding-incident-report
-description: |
-  Respond to, record and learn from incidents involving young children and their parents in the childminder's home.
-  TRIGGERS - Use when a registered childminder needs a incident reporting & response for young children and their parents in the childminder's home.
+description: Respond to, record and learn from incidents involving young children and their parents in the childminder's home. TRIGGERS - Use when a registered childminder needs a incident reporting & response for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

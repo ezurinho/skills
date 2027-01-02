@@ -1,9 +1,6 @@
 ---
 name: cdf-anomalygen
-description: >-
-  Use when running the CDF AnomalyGen pipeline over a defect dataset — mask placement,
-  fine-tuning, synthetic defect-image generation (SDG), evaluation, quality refinement, and
-  pseudo-labeling — even when the user names only one stage.
+description: Use when running the CDF AnomalyGen pipeline over a defect dataset — mask placement, fine-tuning, synthetic defect-image generation (SDG), evaluation, quality refinement, and pseudo-labeling — even when the user names only one stage.
 license: Apache-2.0
 compatibility: >-
   Requires a CUDA GPU and the built env (native .venv or the Docker image); Hugging Face auth +

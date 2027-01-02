@@ -1,9 +1,6 @@
 ---
 name: brand-voice-builder
-description: >
-  Interview the user to build a reusable Brand Context (who they are, who they serve, their promise, and
-  their voice), then use it to keep every piece of content sounding like them. Use when the user is
-  starting out, when AI output sounds generic or off-brand, or when they want AI to "sound like me."
+description: Interview the user to build a reusable Brand Context (who they are, who they serve, their promise, and their voice), then use it to keep every piece of content sounding like them. Use when the user is starting out, when AI output sounds generic or off-brand, or when they want AI to "sound like me."
 ---
 
 # Brand Voice Builder

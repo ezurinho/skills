@@ -1,8 +1,5 @@
 ---
-description: |
-  Use this skill when building an Autoware workspace with colcon (for example "build Autoware", "build only this package").
-  Provides the default build command and guidance for choosing options (package selection, build type, parallelism).
-  Pass the target packages as the argument. If none is given, build the whole workspace.
+description: Use this skill when building an Autoware workspace with colcon (for example "build Autoware", "build only this package"). Provides the default build command and guidance for choosing options (package selection, build type, parallelism). Pass the target packages as the argument. If none is given, build the whole workspace.
 name: awh-build-colcon
 allowed-tools: Glob Grep Read Bash
 context: fork

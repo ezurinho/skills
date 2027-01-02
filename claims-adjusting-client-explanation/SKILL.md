@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-client-explanation
-description: |
-  Explain complex claims adjuster matters to policyholders, insurers and repairers in plain, honest language.
-  TRIGGERS - Use when a claims adjuster needs a client explanation & communication guide for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Explain complex claims adjuster matters to policyholders, insurers and repairers in plain, honest language. TRIGGERS - Use when a claims adjuster needs a client explanation & communication guide for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

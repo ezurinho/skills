@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for audiences, contributors and news editors in newsrooms and outside broadcasts.
-  TRIGGERS - Use when a broadcast journalist needs a session delivery guide for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Prepare for and deliver a professional session or appointment for audiences, contributors and news editors in newsrooms and outside broadcasts. TRIGGERS - Use when a broadcast journalist needs a session delivery guide for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

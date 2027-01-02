@@ -1,10 +1,6 @@
 ---
 name: change-verification
-description: >-
-  Pre/post change verification with baseline capture, diff analysis, and
-  rollback decision guidance across Cisco IOS-XE/NX-OS, Juniper JunOS, and
-  Arista EOS. Structured around a single change event lifecycle — before,
-  during, and after — with impact classification and rollback criteria.
+description: Pre/post change verification with baseline capture, diff analysis, and rollback decision guidance across Cisco IOS-XE/NX-OS, Juniper JunOS, and Arista EOS. Structured around a single change event lifecycle — before, during, and after — with impact classification and rollback criteria.
 license: Apache-2.0
 metadata:
   safety: read-write

@@ -1,8 +1,6 @@
 ---
 name: behavior-guidance
-description: |
-  Design positive behavior guidance strategies.
-  TRIGGERS - Use when user needs help with behavior-guidance related tasks.
+description: Design positive behavior guidance strategies. TRIGGERS - Use when user needs help with behavior-guidance related tasks.
 category: Childcare
 version: 1.0
 ---

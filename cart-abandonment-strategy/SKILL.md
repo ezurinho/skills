@@ -1,8 +1,6 @@
 ---
 name: cart-abandonment-strategy
-description: |
-  Design cart abandonment recovery strategies.
-  TRIGGERS - Use when user needs help with cart-abandonment-strategy related tasks.
+description: Design cart abandonment recovery strategies. TRIGGERS - Use when user needs help with cart-abandonment-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: climate-policy-analysis
-description: |
-  Analyze climate policies.
-  TRIGGERS - Use when user needs help with climate-policy-analysis related tasks.
+description: Analyze climate policies. TRIGGERS - Use when user needs help with climate-policy-analysis related tasks.
 category: Climate Tech
 version: 1.0
 ---

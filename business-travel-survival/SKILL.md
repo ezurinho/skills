@@ -1,5 +1,5 @@
 ---
-name: 商务出差生存策略
+name: business-travel-survival
 description: 当需要频繁长途出差、远离家庭和朋友时使用。通过积极心态、适当计划和工作外娱乐减轻出差负担。
 ---
 

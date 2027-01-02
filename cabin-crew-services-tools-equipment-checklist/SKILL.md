@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a cabin crew member relies on.
-  TRIGGERS - Use when a cabin crew member needs a tools & equipment checklist for airline passengers and flight crew in aircraft cabins.
+description: Select, check and maintain the tools and equipment a cabin crew member relies on. TRIGGERS - Use when a cabin crew member needs a tools & equipment checklist for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

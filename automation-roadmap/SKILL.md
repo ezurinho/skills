@@ -1,8 +1,6 @@
 ---
 name: automation-roadmap
-description: |
-  Create automation roadmaps with phased implementation and dependencies.
-  TRIGGERS - Use when user needs help with automation-roadmap related tasks.
+description: Create automation roadmaps with phased implementation and dependencies. TRIGGERS - Use when user needs help with automation-roadmap related tasks.
 category: AI & Automation
 version: 1.0
 ---

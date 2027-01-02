@@ -1,8 +1,6 @@
 ---
 name: cardiology-safety-protocol
-description: |
-  Work safely in a hospital cardiology department and outpatient clinic: a practical safety protocol for a cardiologist and patients with heart and circulation conditions.
-  TRIGGERS - Use when a cardiologist needs a safety protocol for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: "Work safely in a hospital cardiology department and outpatient clinic: a practical safety protocol for a cardiologist and patients with heart and circulation conditions. TRIGGERS - Use when a cardiologist needs a safety protocol for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic."
 category: Cardiology
 license: MIT
 version: 1.0

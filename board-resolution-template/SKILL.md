@@ -1,5 +1,5 @@
 ---
-name: LEG-042-board-resolution-template
+name: board-resolution-template
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

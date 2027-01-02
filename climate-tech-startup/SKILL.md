@@ -1,8 +1,6 @@
 ---
 name: climate-tech-startup
-description: |
-  Plan climate tech startups.
-  TRIGGERS - Use when user needs help with climate-tech-startup related tasks.
+description: Plan climate tech startups. TRIGGERS - Use when user needs help with climate-tech-startup related tasks.
 category: Climate Tech
 version: 1.0
 ---

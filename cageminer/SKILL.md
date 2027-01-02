@@ -1,5 +1,5 @@
 ---
-name: bioconductor-cageminer
+name: cageminer
 description: This package aims to integrate GWAS-derived SNPs and coexpression networks to mine candidate genes associated with a particular phenotype. For that, users must define a set of guide genes, which are known genes involved in the studied phenotype. Additionally, the mined candidates can be given a score that favor candidates that are hubs and/or transcription factors. The scores can then be used to rank and select the top n most promising genes for downstream experiments.
 when_to_use: Use when: Mining high-confidence candidate genes with cageminer. Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

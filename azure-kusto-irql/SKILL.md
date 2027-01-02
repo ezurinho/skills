@@ -1,11 +1,6 @@
 ---
 name: azure-kusto-irql
-description: >-
-  Compose Incident Response Query Language queries for Kusto cybersecurity investigations,
-  translating natural language hunting questions into composable IRQL pipelines built from Get_*,
-  Extract_*, and Enrich_* functions. Use when the user writes an IRQL query, runs a security or
-  threat hunt in KQL, builds an incident response query or hunting pipeline, or investigates
-  failed logins, phishing, lateral movement, process execution, or file creation events.
+description: Compose Incident Response Query Language queries for Kusto cybersecurity investigations, translating natural language hunting questions into composable IRQL pipelines built from Get_*, Extract_*, and Enrich_* functions. Use when the user writes an IRQL query, runs a security or threat hunt in KQL, builds an incident response query or hunting pipeline, or investigates failed logins, phishing, lateral movement, process execution, or file creation events.
 license: MIT
 metadata:
   author: Microsoft

@@ -1,8 +1,6 @@
 ---
 name: audio-branding-guide
-description: |
-  Design audio branding strategies with sonic identity.
-  TRIGGERS - Use when user needs help with audio-branding-guide related tasks.
+description: Design audio branding strategies with sonic identity. TRIGGERS - Use when user needs help with audio-branding-guide related tasks.
 category: Music & Audio
 version: 1.0
 ---

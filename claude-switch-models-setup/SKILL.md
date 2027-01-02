@@ -1,12 +1,7 @@
 ---
 name: claude-switch-models-setup
 disable-model-invocation: true
-description: >-
-  Isolates profiles for provider/model switching in separate terminal windows
-  (Kimi, MiniMax, DeepSeek, GLM, StepFun, Anthropic). Use for csk/csd/csg aliases,
-  CLAUDE_CONFIG_DIR, ~/.claude-profiles, profile drift (skills/hooks, symlinks,
-  settings, global CLAUDE.md imports), context windows ([1m],
-  CLAUDE_CODE_MAX_CONTEXT_TOKENS), or reducing startup MCP schema context.
+description: Isolates profiles for provider/model switching in separate terminal windows (Kimi, MiniMax, DeepSeek, GLM, StepFun, Anthropic). Use for csk/csd/csg aliases, CLAUDE_CONFIG_DIR, ~/.claude-profiles, profile drift (skills/hooks, symlinks, settings, global CLAUDE.md imports), context windows ([1m], CLAUDE_CODE_MAX_CONTEXT_TOKENS), or reducing startup MCP schema context.
 ---
 
 # Claude Code Profiles and Local Skill Activation

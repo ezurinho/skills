@@ -1,12 +1,6 @@
 ---
 name: clickhouse-cost-tuning
-description: |
-  Optimize ClickHouse Cloud costs — compute scaling, storage tiering, compression,
-  and query efficiency for lower bills.
-  Use when analyzing ClickHouse Cloud bills, reducing storage costs, or optimizing
-  compute utilization.
-  Trigger with "clickhouse cost", "clickhouse billing", "reduce clickhouse spend",
-  "clickhouse pricing", "clickhouse expensive", "clickhouse storage cost".
+description: Optimize ClickHouse Cloud costs — compute scaling, storage tiering, compression, and query efficiency for lower bills. Use when analyzing ClickHouse Cloud bills, reducing storage costs, or optimizing compute utilization. Trigger with "clickhouse cost", "clickhouse billing", "reduce clickhouse spend", "clickhouse pricing", "clickhouse expensive", "clickhouse storage cost".
 allowed-tools: Read
 version: 1.7.0
 license: MIT

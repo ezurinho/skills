@@ -1,8 +1,6 @@
 ---
 name: career-development-plan
-description: |
-  Create career development plans with goals and actions.
-  TRIGGERS - Use when user needs help with career-development-plan related tasks.
+description: Create career development plans with goals and actions. TRIGGERS - Use when user needs help with career-development-plan related tasks.
 category: HR & People
 version: 1.0
 ---

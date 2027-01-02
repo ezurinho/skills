@@ -1,11 +1,6 @@
 ---
 name: audio-video
-description: >
-  Load this skill whenever the project contains audio or video content,
-  media players, podcasts, video embeds, or any <audio>/<video> elements.
-  Under no circumstances publish audio or video without captions, transcripts,
-  and audio descriptions where required. Absolutely always apply WCAG 1.2
-  criteria for time-based media.
+description: Load this skill whenever the project contains audio or video content, media players, podcasts, video embeds, or any <audio>/<video> elements. Under no circumstances publish audio or video without captions, transcripts, and audio descriptions where required. Absolutely always apply WCAG 1.2 criteria for time-based media.
 ---
 
 # Audio/Video Accessibility Skill

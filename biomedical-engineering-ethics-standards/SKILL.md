@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a biomedical engineer.
-  TRIGGERS - Use when a biomedical engineer needs a ethics & professional standards for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Apply the ethical codes and professional standards that govern a biomedical engineer. TRIGGERS - Use when a biomedical engineer needs a ethics & professional standards for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

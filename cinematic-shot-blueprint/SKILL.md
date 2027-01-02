@@ -1,15 +1,6 @@
 ---
 name: cinematic-shot-blueprint
-description: >
-  Use this skill whenever NPR needs to create detailed AI film scenes or cinematic ads with
-  shot-level precision and continuity. Trigger when: "detailed film brief", "cinematic ads",
-  "shot-by-shot prompt", "film breakdown", "video brief with physics", "continuity locked",
-  "precise camera control", or when working on projects like ASPHALT, Genghis, or any production
-  requiring anatomical/physics/camera choreography specificity. This skill structures messy creative
-  briefs into 6-layer shot blueprints (SUBJECT | LOCATION | ACTION | CAMERA | STYLE | CONSTRAINTS)
-  with Higgsfield-level precision — anatomical exactness, physics rules, micro-behavioral specs,
-  and continuity guarantees. Use alongside ai-video-prompt-writer for detailed single-scene work;
-  use independently for fast shot-level iteration on existing storyboards or quick film briefs.
+description: "Use this skill whenever NPR needs to create detailed AI film scenes or cinematic ads with shot-level precision and continuity. Trigger when: \"detailed film brief\", \"cinematic ads\", \"shot-by-shot prompt\", \"film breakdown\", \"video brief with physics\", \"continuity locked\", \"precise camera control\", or when working on projects like ASPHALT, Genghis, or any production requiring anatomical/physics/camera choreography specificity. This skill structures messy creative briefs into 6-layer shot blueprints (SUBJECT | LOCATION | ACTION | CAMERA | STYLE | CONSTRAINTS) with Higgsfield-level precision — anatomical exactness, physics rules, micro-behavioral specs, and continuity guarantees. Use alongside ai-video-prompt-writer for detailed single-scene work; use independently for fast shot-level iteration on existing storyboards or quick film briefs."
 ---
 
 # Cinematic Shot Blueprint

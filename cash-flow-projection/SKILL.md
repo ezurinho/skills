@@ -1,8 +1,6 @@
 ---
 name: cash-flow-projection
-description: |
-  Project cash flows with timing and working capital.
-  TRIGGERS - Use when user needs help with cash-flow-projection related tasks.
+description: Project cash flows with timing and working capital. TRIGGERS - Use when user needs help with cash-flow-projection related tasks.
 category: Finance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: business-resilience-plan
-description: |
-  Design business resilience plans.
-  TRIGGERS - Use when user needs help with business-resilience-plan related tasks.
+description: Design business resilience plans. TRIGGERS - Use when user needs help with business-resilience-plan related tasks.
 category: Operations
 version: 1.0
 ---

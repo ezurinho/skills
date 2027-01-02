@@ -1,7 +1,7 @@
 ---
 name: build-webgl-liquid-glass
 description: Build production-ready GPU liquid-glass surfaces with liquid-gl for React or DOM UIs. Default for refractive cards, notifications, panels, GPU bevels, and WebGL glass.
-risk: safe
+risk: low
 source: https://github.com/woodfishhhh/glass-material-skills
 ---
 

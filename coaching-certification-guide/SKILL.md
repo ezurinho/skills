@@ -1,8 +1,6 @@
 ---
 name: coaching-certification-guide
-description: |
-  Guide coaching certifications.
-  TRIGGERS - Use when user needs help with coaching-certification-guide related tasks.
+description: Guide coaching certifications. TRIGGERS - Use when user needs help with coaching-certification-guide related tasks.
 category: Coaching
 version: 1.0
 ---

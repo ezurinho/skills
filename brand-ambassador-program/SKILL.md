@@ -1,8 +1,6 @@
 ---
 name: brand-ambassador-program
-description: |
-  Design brand ambassador programs with recruitment, training, and compensation.
-  TRIGGERS - Use when user needs help with brand-ambassador-program related tasks.
+description: Design brand ambassador programs with recruitment, training, and compensation. TRIGGERS - Use when user needs help with brand-ambassador-program related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

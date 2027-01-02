@@ -1,8 +1,6 @@
 ---
 name: backup-strategy-security
-description: |
-  Design secure backup strategies.
-  TRIGGERS - Use when user needs help with backup-strategy-security related tasks.
+description: Design secure backup strategies. TRIGGERS - Use when user needs help with backup-strategy-security related tasks.
 category: Cybersecurity
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a broadcast journalist.
-  TRIGGERS - Use when a broadcast journalist needs a ethics & professional standards for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Apply the ethical codes and professional standards that govern a broadcast journalist. TRIGGERS - Use when a broadcast journalist needs a ethics & professional standards for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: LEG-079-code-of-conduct-builder
+name: code-of-conduct-builder
 description: "Generated Conversational skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

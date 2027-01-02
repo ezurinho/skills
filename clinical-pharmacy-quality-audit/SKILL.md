@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-quality-audit
-description: |
-  Audit the quality of clinical pharmacist work in hospital wards and clinics and drive measurable improvement.
-  TRIGGERS - Use when a clinical pharmacist needs a quality audit for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Audit the quality of clinical pharmacist work in hospital wards and clinics and drive measurable improvement. TRIGGERS - Use when a clinical pharmacist needs a quality audit for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

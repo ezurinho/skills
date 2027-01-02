@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-risk-assessment
-description: |
-  Identify, score and control the risks in work for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
-  TRIGGERS - Use when a external auditor needs a risk assessment for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Identify, score and control the risks in work for companies, charities and public bodies requiring an audit in an accountancy firm and client sites. TRIGGERS - Use when a external auditor needs a risk assessment for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

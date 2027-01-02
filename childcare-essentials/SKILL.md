@@ -1,7 +1,6 @@
 ---
 name: childcare-essentials
-description: >-
-  Practical physical childcare skills for ages 0-5. Use when someone is a new parent, babysitter, grandparent, or anyone suddenly responsible for a young child and needs immediate practical guidance.
+description: Practical physical childcare skills for ages 0-5. Use when someone is a new parent, babysitter, grandparent, or anyone suddenly responsible for a young child and needs immediate practical guidance.
 metadata:
   category: life
   tagline: >-

@@ -1,8 +1,6 @@
 ---
 name: automotive-aftermarket
-description: |
-  Design aftermarket strategies.
-  TRIGGERS - Use when user needs help with automotive-aftermarket related tasks.
+description: Design aftermarket strategies. TRIGGERS - Use when user needs help with automotive-aftermarket related tasks.
 category: Automotive
 version: 1.0
 ---

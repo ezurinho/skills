@@ -1,21 +1,6 @@
 ---
 name: autoglm-generate-image-seedream
-description: >
-  Use the AutoGLM Seedream text-to-image / image-to-image (image editing) API
-  to generate images from a user's text description. If the user attaches a
-  reference image, pass it via the `image` parameter — image-to-image is
-  essentially image editing (e.g. changing style, replacing elements, local
-  edits, outpainting, colorization, watermark removal, character outfit swap,
-  background replacement, etc.).
-  Use this skill whenever the user wants to generate an image, convert text
-  to an image, do AI drawing, generate from a reference image, or edit /
-  modify / alter an existing image.
-  If the user provides a local image file, you MUST first run upload-mix.py
-  to upload it and obtain a public URL before passing it as the `image`
-  parameter.
-  The token is fetched automatically from the local service at
-  http://127.0.0.1:18432/get_token, so no manual environment variable is
-  required.
+description: Use the AutoGLM Seedream text-to-image / image-to-image (image editing) API to generate images from a user's text description. If the user attaches a reference image, pass it via the `image` parameter — image-to-image is essentially image editing (e.g. changing style, replacing elements, local edits, outpainting, colorization, watermark removal, character outfit swap, background replacement, etc.). Use this skill whenever the user wants to generate an image, convert text to an image, do AI drawing, generate from a reference image, or edit / modify / alter an existing image. If the user provides a local image file, you MUST first run upload-mix.py to upload it and obtain a public URL before passing it as the `image` parameter. The token is fetched automatically from the local service at http://127.0.0.1:18432/get_token, so no manual environment variable is required.
 compatibility:
   requires:
     - Python 3, hashlib (built-in)

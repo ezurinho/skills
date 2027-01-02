@@ -1,7 +1,6 @@
 ---
 name: clari-local-dev-loop
-description: >-
-  Build and test a Clari integration locally with redacted fixtures and a deterministic job simulator. Use when developing without spending quota or exposing customer data. Trigger with: "mock Clari locally", "build Clari fixtures", "test Clari offline".
+description: "Build and test a Clari integration locally with redacted fixtures and a deterministic job simulator. Use when developing without spending quota or exposing customer data. Trigger with: \"mock Clari locally\", \"build Clari fixtures\", \"test Clari offline\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[surface-contract-and-fixture-set]'

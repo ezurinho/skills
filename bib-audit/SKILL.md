@@ -1,7 +1,6 @@
 ---
 name: bib-audit
-description: >-
-  Use when the user asks to audit a bibliography or apply corrections identified by a bibliography audit. Do not use for general LaTeX citation editing.
+description: Use when the user asks to audit a bibliography or apply corrections identified by a bibliography audit. Do not use for general LaTeX citation editing.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

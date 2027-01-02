@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a chemical engineer in chemical plants and design offices.
-  TRIGGERS - Use when a chemical engineer needs a scheduling & workload management for process plants and manufacturing clients in chemical plants and design offices.
+description: Plan schedules, caseloads and turnaround times for a chemical engineer in chemical plants and design offices. TRIGGERS - Use when a chemical engineer needs a scheduling & workload management for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

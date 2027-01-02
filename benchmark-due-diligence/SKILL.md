@@ -1,11 +1,6 @@
 ---
 name: benchmark-due-diligence
-description: >-
-  Runs adversarial due-diligence on a benchmark the user envies — a founder, KOL, company, or
-  product whose success looks inflated — splitting marketing bubble from real signal, then mapping
-  the validated playbook onto the user's own resources. Use for 尽调/对标/拆解 a competitor, 抄/偷师 their
-  playbook, or suspecting 水分/泡沫 in claims. Prefer over deep-research when debunking inflated claims,
-  not a neutral briefing.
+description: Runs adversarial due-diligence on a benchmark the user envies — a founder, KOL, company, or product whose success looks inflated — splitting marketing bubble from real signal, then mapping the validated playbook onto the user's own resources. Use for 尽调/对标/拆解 a competitor, 抄/偷师 their playbook, or suspecting 水分/泡沫 in claims. Prefer over deep-research when debunking inflated claims, not a neutral briefing.
 ---
 
 # Benchmark Due Diligence

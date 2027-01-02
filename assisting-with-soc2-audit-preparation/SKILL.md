@@ -1,15 +1,9 @@
 ---
 name: assisting-with-soc2-audit-preparation
-description: 'Execute automate SOC 2 audit preparation including evidence gathering,
-  control assessment, and compliance gap identification.
+description: "'Execute automate SOC 2 audit preparation including evidence gathering, control assessment, and compliance gap identification. Use when you need to prepare for SOC 2 audits, assess Trust Service Criteria compliance, document security controls, or generate readiness reports. Trigger with phrases like \"SOC 2 audit preparation\", \"SOC 2 readiness assessment\", \"collect SOC 2 evidence\", or \"Trust Service Criteria compliance\". '"
 
-  Use when you need to prepare for SOC 2 audits, assess Trust Service Criteria compliance,
-  document security controls, or generate readiness reports.
 
-  Trigger with phrases like "SOC 2 audit preparation", "SOC 2 readiness assessment",
-  "collect SOC 2 evidence", or "Trust Service Criteria compliance".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(audit-collect:*), Bash(compliance-check:*)
 version: 1.31.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a clinical pharmacist.
-  TRIGGERS - Use when a clinical pharmacist needs a ethics & professional standards for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Apply the ethical codes and professional standards that govern a clinical pharmacist. TRIGGERS - Use when a clinical pharmacist needs a ethics & professional standards for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

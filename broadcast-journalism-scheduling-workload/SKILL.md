@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a broadcast journalist in newsrooms and outside broadcasts.
-  TRIGGERS - Use when a broadcast journalist needs a scheduling & workload management for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Plan schedules, caseloads and turnaround times for a broadcast journalist in newsrooms and outside broadcasts. TRIGGERS - Use when a broadcast journalist needs a scheduling & workload management for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

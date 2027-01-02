@@ -1,8 +1,6 @@
 ---
 name: automotive-warranty
-description: |
-  Design automotive warranty programs with coverage.
-  TRIGGERS - Use when user needs help with automotive-warranty related tasks.
+description: Design automotive warranty programs with coverage. TRIGGERS - Use when user needs help with automotive-warranty related tasks.
 category: Automotive
 version: 1.0
 ---

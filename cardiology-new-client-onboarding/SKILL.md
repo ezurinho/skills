@@ -1,8 +1,6 @@
 ---
 name: cardiology-new-client-onboarding
-description: |
-  Onboard patients with heart and circulation conditions smoothly into a cardiologist's service in a hospital cardiology department and outpatient clinic.
-  TRIGGERS - Use when a cardiologist needs a new client onboarding pack for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Onboard patients with heart and circulation conditions smoothly into a cardiologist's service in a hospital cardiology department and outpatient clinic. TRIGGERS - Use when a cardiologist needs a new client onboarding pack for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

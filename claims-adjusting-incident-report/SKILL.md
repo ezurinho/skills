@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-incident-report
-description: |
-  Respond to, record and learn from incidents involving policyholders, insurers and repairers in insurance offices and loss sites.
-  TRIGGERS - Use when a claims adjuster needs a incident reporting & response for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Respond to, record and learn from incidents involving policyholders, insurers and repairers in insurance offices and loss sites. TRIGGERS - Use when a claims adjuster needs a incident reporting & response for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

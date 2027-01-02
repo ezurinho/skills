@@ -1,12 +1,6 @@
 ---
 name: clickhouse-reference-architecture
-description: |
-  Production reference architecture for ClickHouse-backed applications —
-  project layout, data flow, multi-tenant patterns, and operational topology.
-  Use when designing a new ClickHouse system, reviewing an existing analytics
-  architecture, or establishing standards for ClickHouse integrations.
-  Trigger with "clickhouse architecture", "clickhouse project structure",
-  "clickhouse design", "clickhouse multi-tenant", "clickhouse reference".
+description: Production reference architecture for ClickHouse-backed applications — project layout, data flow, multi-tenant patterns, and operational topology. Use when designing a new ClickHouse system, reviewing an existing analytics architecture, or establishing standards for ClickHouse integrations. Trigger with "clickhouse architecture", "clickhouse project structure", "clickhouse design", "clickhouse multi-tenant", "clickhouse reference".
 allowed-tools: Read, Grep
 version: 1.7.0
 license: MIT

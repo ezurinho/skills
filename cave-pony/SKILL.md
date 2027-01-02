@@ -1,10 +1,6 @@
 ---
 name: cave-pony
-description: >
-  Smallest correct change, fewest words, real proof. Use on coding tasks when
-  the user says "cave-pony", "be lazy", "be brief", "simplest fix", or
-  complains about bloat or over-engineering. Stays on until
-  "stop cave-pony".
+description: Smallest correct change, fewest words, real proof. Use on coding tasks when the user says "cave-pony", "be lazy", "be brief", "simplest fix", or complains about bloat or over-engineering. Stays on until "stop cave-pony".
 license: MIT
 metadata:
   version: "0.2.0"

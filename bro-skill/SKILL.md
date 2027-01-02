@@ -1,5 +1,5 @@
 ---
-name: create-bro
+name: bro-skill
 description: "Distill a bro into an AI Skill. Import WeChat/QQ/iMessage/photos/game logs, generate Shared Memories + Persona, with continuous evolution. | 把兄弟蒸馏成 AI Skill，导入微信/QQ/iMessage/照片/游戏记录，生成共同回忆 + Persona，支持持续进化。"
 argument-hint: "[bro-name-or-slug]"
 version: "1.0.0"

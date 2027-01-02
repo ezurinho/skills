@@ -1,19 +1,6 @@
 ---
 name: clean-core-data
-description: >
-  Use this skill when the user asks questions about SAP Clean Core Data — including
-  what clean core data is, the five data pillars (data strategy, data governance,
-  data quality, data volume efficiency, data protection), master data management with
-  SAP Master Data Governance, data quality dimensions and the Data Quality Index,
-  data profiling with SAP Information Steward, data volume efficiency and tiering,
-  data lifecycle management and archiving with SAP ILM, data protection principles,
-  SAP Business Data Cloud, SAP Datasphere, SAP Master Data Integration,
-  SAP One Domain Model, the data product economy, or how to achieve clean data as
-  part of RISE with SAP. Also use when the user asks about data KPIs (data volume
-  efficiency, data quality index), governance maturity practices (DAT-01 through
-  DAT-05), or how the RISE with SAP Methodology Dashboard measures data KPIs.
-  For the full dashboard reference, use `clean-core-general`. For broad clean core
-  overview questions, use `clean-core-general` first.
+description: Use this skill when the user asks questions about SAP Clean Core Data — including what clean core data is, the five data pillars (data strategy, data governance, data quality, data volume efficiency, data protection), master data management with SAP Master Data Governance, data quality dimensions and the Data Quality Index, data profiling with SAP Information Steward, data volume efficiency and tiering, data lifecycle management and archiving with SAP ILM, data protection principles, SAP Business Data Cloud, SAP Datasphere, SAP Master Data Integration, SAP One Domain Model, the data product economy, or how to achieve clean data as part of RISE with SAP. Also use when the user asks about data KPIs (data volume efficiency, data quality index), governance maturity practices (DAT-01 through DAT-05), or how the RISE with SAP Methodology Dashboard measures data KPIs. For the full dashboard reference, use `clean-core-general`. For broad clean core overview questions, use `clean-core-general` first.
 metadata:
   version: "2.4.5"
   sap-clean-core-suite: "clean-core-assistant"

@@ -1,10 +1,6 @@
 ---
 name: candidate-qualification
-description: >-
-  Evaluates candidate profiles against a job description and hiring
-  criteria. Use when the user provides candidate profiles plus a role
-  definition and wants consistent screening, matched requirements, and
-  an interview recommendation.
+description: Evaluates candidate profiles against a job description and hiring criteria. Use when the user provides candidate profiles plus a role definition and wants consistent screening, matched requirements, and an interview recommendation.
 license: MIT
 metadata:
   author: ProfileSpider

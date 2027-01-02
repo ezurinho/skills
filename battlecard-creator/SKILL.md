@@ -1,8 +1,6 @@
 ---
 name: battlecard-creator
-description: |
-  Create competitive battlecards with positioning, objections, and win strategies.
-  TRIGGERS - Use when user needs help with battlecard-creator related tasks.
+description: Create competitive battlecards with positioning, objections, and win strategies. TRIGGERS - Use when user needs help with battlecard-creator related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

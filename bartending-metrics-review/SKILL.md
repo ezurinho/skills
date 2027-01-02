@@ -1,8 +1,6 @@
 ---
 name: bartending-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a bartender.
-  TRIGGERS - Use when a bartender needs a metrics & outcomes review for bar customers and venue managers in bars, restaurants and event venues.
+description: Track, interpret and act on the outcome metrics that matter for a bartender. TRIGGERS - Use when a bartender needs a metrics & outcomes review for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

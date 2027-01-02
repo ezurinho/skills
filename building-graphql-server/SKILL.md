@@ -1,14 +1,9 @@
 ---
 name: building-graphql-server
-description: 'Build production-ready GraphQL servers with schema design, resolvers,
-  and subscriptions.
+description: "'Build production-ready GraphQL servers with schema design, resolvers, and subscriptions. Use when building GraphQL APIs with schemas and resolvers. Trigger with phrases like \"build GraphQL API\", \"create GraphQL server\", or \"setup GraphQL\". '"
 
-  Use when building GraphQL APIs with schemas and resolvers.
 
-  Trigger with phrases like "build GraphQL API", "create GraphQL server", or "setup
-  GraphQL".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:graphql-*)
 version: 1.23.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

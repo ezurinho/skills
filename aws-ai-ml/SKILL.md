@@ -1,17 +1,6 @@
 ---
 name: aws-ai-ml
-description: >-
-  Selects, deploys, and customizes AI models on Amazon SageMaker. Training or Processing
-  jobs, fine-tuning (SFT/DPO/RLVR/RLAIF), model selection, dataset preparation, evaluation,
-  SageMaker or Bedrock deployment, inference optimization and endpoint diagnostics.
-  Covers the full lifecycle from planning through production. Use when fine-tuning
-  models on SageMaker, choosing which base model to customize, fine-tune, or deploy
-  from SageMaker JumpStart or Hub, SageMakerPublicHub, or the SageMaker public model
-  catalog, transforming or validating training data, evaluating model quality, deploying
-  or optimizing endpoints, configuring IAM/S3 for training, or managing SageMaker
-  Managed MLflow. Use for endpoint health, failures, latency, logs, metrics, errors.
-  Covers Serverless Model Customization, Nova and OSS deployment paths, and PySDK
-  v3. NOT for Ground Truth labeling, Feature Store, or general-purpose AWS infrastructure.
+description: Selects, deploys, and customizes AI models on Amazon SageMaker. Training or Processing jobs, fine-tuning (SFT/DPO/RLVR/RLAIF), model selection, dataset preparation, evaluation, SageMaker or Bedrock deployment, inference optimization and endpoint diagnostics. Covers the full lifecycle from planning through production. Use when fine-tuning models on SageMaker, choosing which base model to customize, fine-tune, or deploy from SageMaker JumpStart or Hub, SageMakerPublicHub, or the SageMaker public model catalog, transforming or validating training data, evaluating model quality, deploying or optimizing endpoints, configuring IAM/S3 for training, or managing SageMaker Managed MLflow. Use for endpoint health, failures, latency, logs, metrics, errors. Covers Serverless Model Customization, Nova and OSS deployment paths, and PySDK v3. NOT for Ground Truth labeling, Feature Store, or general-purpose AWS infrastructure.
 version: 6
 category: cloud
 author: SDF-01

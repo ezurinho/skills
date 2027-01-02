@@ -1,8 +1,6 @@
 ---
 name: checkout-optimization
-description: |
-  Optimize checkout flow for conversion.
-  TRIGGERS - Use when user needs help with checkout-optimization related tasks.
+description: Optimize checkout flow for conversion. TRIGGERS - Use when user needs help with checkout-optimization related tasks.
 category: Ecommerce
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: bootstrap-dispatcher-runtime
-description: >-
-  Use when the Famulus launcher cannot launch the `famulus_dispatcher` MCP
-  server because its dedicated Python runtime is missing, reported as:
-  `Famulus MCP startup's dedicated dispatcher runtime is missing at ...`. This
-  skill sets up the required dedicated Python environment using an available
-  supported Python and installs the packages needed by `famulus_dispatcher`.
+description: "Use when the Famulus launcher cannot launch the `famulus_dispatcher` MCP server because its dedicated Python runtime is missing, reported as: `Famulus MCP startup's dedicated dispatcher runtime is missing at ...`. This skill sets up the required dedicated Python environment using an available supported Python and installs the packages needed by `famulus_dispatcher`."
 tools:
   - python
 ---

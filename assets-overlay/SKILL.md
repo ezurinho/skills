@@ -1,5 +1,5 @@
 ---
-name: assets-overlay-api
+name: assets-overlay
 description: Overridden by a static asset to prove --assets takes precedence over generated files.
 ---
 

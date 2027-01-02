@@ -1,10 +1,6 @@
 ---
 name: bond-futures-basis
-description: >-
-  Computes a bond-futures gross basis from a futures price, a cash clean
-  price, and a conversion factor the user supplies. Use when the user asks for
-  a basis note from figures they already have. It does not place an order or
-  invent a price.
+description: Computes a bond-futures gross basis from a futures price, a cash clean price, and a conversion factor the user supplies. Use when the user asks for a basis note from figures they already have. It does not place an order or invent a price.
 license: Apache-2.0
 metadata:
   category: trading

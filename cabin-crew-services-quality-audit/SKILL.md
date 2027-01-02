@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-quality-audit
-description: |
-  Audit the quality of cabin crew member work in aircraft cabins and drive measurable improvement.
-  TRIGGERS - Use when a cabin crew member needs a quality audit for airline passengers and flight crew in aircraft cabins.
+description: Audit the quality of cabin crew member work in aircraft cabins and drive measurable improvement. TRIGGERS - Use when a cabin crew member needs a quality audit for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

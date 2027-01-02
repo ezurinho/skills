@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-new-client-onboarding
-description: |
-  Onboard food, pharmaceutical and healthcare shippers smoothly into a cold chain manager's service in cold stores, vehicles and distribution hubs.
-  TRIGGERS - Use when a cold chain manager needs a new client onboarding pack for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Onboard food, pharmaceutical and healthcare shippers smoothly into a cold chain manager's service in cold stores, vehicles and distribution hubs. TRIGGERS - Use when a cold chain manager needs a new client onboarding pack for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

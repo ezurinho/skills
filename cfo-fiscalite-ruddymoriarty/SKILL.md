@@ -1,9 +1,8 @@
 ---
 name: cfo-fiscalite-ruddymoriarty
 title: cfo-fiscalite, Fiscalité & optimisation
-description: 'Skill de fiscalité et optimisation fiscale. IS (acomptes trimestriels, solde, optimisation, résultat fiscal), TVA (CA3/CA12, intra-UE DEB/DES), CIR, CII, transfer pricing groupes multi-juridictions, déductibilité, liasse fiscale 2065 SAS et 2033 SARL, veille lois de finance, positions fiscales sécurisées auprès de la DGFiP. Renvoie à paperasse/controleur-fiscal pour le détail liasse et barème pénalités.
+description: "'Skill de fiscalité et optimisation fiscale. IS (acomptes trimestriels, solde, optimisation, résultat fiscal), TVA (CA3/CA12, intra-UE DEB/DES), CIR, CII, transfer pricing groupes multi-juridictions, déductibilité, liasse fiscale 2065 SAS et 2033 SARL, veille lois de finance, positions fiscales sécurisées auprès de la DGFiP. Renvoie à paperasse/controleur-fiscal pour le détail liasse et barème pénalités. Triggers: fiscalité, impôts, IS impôt société, acompte IS, solde IS, optimisation IS avant clôture fiscale, résultat fiscal, exercice fiscal, TVA CA3 CA12 déclaration, DEB DES intra-UE, CIR estimer crédit impôt recherche exercice, CII crédit impôt innovation, transfer pricing documentation groupe multi-juridictions, optimisation fiscale déductibilité, amortissement dérogatoire, liasse fiscale 2065 SAS, liasse 2033 SARL, BoFip CGI impots.gouv, DGFIP position fiscale sécurisée ruling, veille fiscale PLF projet loi finance'"
 
-  Triggers: fiscalité, impôts, IS impôt société, acompte IS, solde IS, optimisation IS avant clôture fiscale, résultat fiscal, exercice fiscal, TVA CA3 CA12 déclaration, DEB DES intra-UE, CIR estimer crédit impôt recherche exercice, CII crédit impôt innovation, transfer pricing documentation groupe multi-juridictions, optimisation fiscale déductibilité, amortissement dérogatoire, liasse fiscale 2065 SAS, liasse 2033 SARL, BoFip CGI impots.gouv, DGFIP position fiscale sécurisée ruling, veille fiscale PLF projet loi finance'
 author: RuddyMoriarty
 author_url: https://github.com/RuddyMoriarty/moriarty-cfo/tree/main/cfo-fiscalite
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-formal-report-writing
-description: |
-  Write formal reports as a risk and compliance officer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a risk and compliance officer needs a formal report writing for banks, regulators and boards in bank risk and compliance departments.
+description: Write formal reports as a risk and compliance officer that stand up to scrutiny from any reader. TRIGGERS - Use when a risk and compliance officer needs a formal report writing for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

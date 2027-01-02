@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-feedback-complaints
-description: |
-  Collect feedback from patients with complex medication needs and prescribing teams and handle complaints fairly and visibly.
-  TRIGGERS - Use when a clinical pharmacist needs a feedback & complaints handling for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Collect feedback from patients with complex medication needs and prescribing teams and handle complaints fairly and visibly. TRIGGERS - Use when a clinical pharmacist needs a feedback & complaints handling for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

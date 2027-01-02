@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-feedback-complaints
-description: |
-  Collect feedback from companies, charities and public bodies requiring an audit and handle complaints fairly and visibly.
-  TRIGGERS - Use when a external auditor needs a feedback & complaints handling for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Collect feedback from companies, charities and public bodies requiring an audit and handle complaints fairly and visibly. TRIGGERS - Use when a external auditor needs a feedback & complaints handling for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

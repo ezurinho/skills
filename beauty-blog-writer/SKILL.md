@@ -1,8 +1,6 @@
 ---
 name: beauty-blog-writer
-description: |
-  Write beauty blog content with product reviews and tips.
-  TRIGGERS - Use when user needs help with beauty-blog-writer related tasks.
+description: Write beauty blog content with product reviews and tips. TRIGGERS - Use when user needs help with beauty-blog-writer related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

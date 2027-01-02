@@ -1,9 +1,6 @@
 ---
 name: clicksend
-description: |
-  ClickSend API integration with managed authentication. Send SMS, MMS, and voice messages, manage contacts and lists.
-  Use this skill when users want to send text messages, make voice calls, manage contact lists, or track message delivery.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
+description: ClickSend API integration with managed authentication. Send SMS, MMS, and voice messages, manage contacts and lists. Use this skill when users want to send text messages, make voice calls, manage contact lists, or track message delivery. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
 compatibility: Requires network access and valid Maton API key
 metadata:
   author: maton

@@ -1,6 +1,6 @@
 ---
 id: coexpression-network
-name: Weighted Gene Co-expression Network Analysis (WGCNA)
+name: coexpression-network
 category: transcriptomics
 short-description: Build gene co-expression networks to identify modules and hub genes from RNA-seq data.
 detailed-description: |

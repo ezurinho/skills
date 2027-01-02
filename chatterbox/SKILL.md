@@ -2,7 +2,7 @@
 name: chatterbox
 description: "Open-source neural voiceover and voice cloning synthesis by Resemble AI. Covers Chatterbox local TTS pipelines, zero-shot voice cloning from reference audio clips, emotional expressiveness conditioning, phoneme timestamp alignment, audio chunk streaming, batch narration generation, and seamless audio track export for AI video creation pipelines (Remotion, FFmpeg)."
 category: voice-agents
-risk: safe
+risk: low
 source: community
 source_repo: "resemble-ai/chatterbox"
 author: "resemble-ai"

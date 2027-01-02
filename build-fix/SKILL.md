@@ -1,9 +1,6 @@
 ---
 name: build-fix
-description: >
-  TypeScript 및 빌드 에러를 점진적으로 수정하는 워크플로우.
-  트리거: "빌드 에러", "build error", "컴파일 에러", "tsc 에러", "타입 에러", "빌드 실패", "build fix"
-  안티-트리거: "런타임 에러", "테스트 실패", "lint 에러만", "배포 에러"
+description: "TypeScript 및 빌드 에러를 점진적으로 수정하는 워크플로우. 트리거: \"빌드 에러\", \"build error\", \"컴파일 에러\", \"tsc 에러\", \"타입 에러\", \"빌드 실패\", \"build fix\" 안티-트리거: \"런타임 에러\", \"테스트 실패\", \"lint 에러만\", \"배포 에러\""
 allowed-tools: Read, Edit, Bash, Grep
 ---
 

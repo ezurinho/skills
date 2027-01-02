@@ -1,8 +1,6 @@
 ---
 name: childminding-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a registered childminder.
-  TRIGGERS - Use when a registered childminder needs a ethics & professional standards for young children and their parents in the childminder's home.
+description: Apply the ethical codes and professional standards that govern a registered childminder. TRIGGERS - Use when a registered childminder needs a ethics & professional standards for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

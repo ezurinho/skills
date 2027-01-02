@@ -1,8 +1,6 @@
 ---
 name: catering-services-intake-assessment
-description: |
-  Run a structured intake and initial assessment for event clients and their guests in venues, events and production kitchens.
-  TRIGGERS - Use when a caterer needs a intake & initial assessment for event clients and their guests in venues, events and production kitchens.
+description: Run a structured intake and initial assessment for event clients and their guests in venues, events and production kitchens. TRIGGERS - Use when a caterer needs a intake & initial assessment for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

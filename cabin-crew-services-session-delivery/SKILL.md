@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for airline passengers and flight crew in aircraft cabins.
-  TRIGGERS - Use when a cabin crew member needs a session delivery guide for airline passengers and flight crew in aircraft cabins.
+description: Prepare for and deliver a professional session or appointment for airline passengers and flight crew in aircraft cabins. TRIGGERS - Use when a cabin crew member needs a session delivery guide for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

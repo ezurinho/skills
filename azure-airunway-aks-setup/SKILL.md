@@ -1,11 +1,6 @@
 ---
 name: azure-airunway-aks-setup
-description: >-
-  Set up AI Runway on AKS from a bare cluster to a running model, covering cluster verification,
-  controller install, GPU assessment, provider setup, and the first deployment. Use when the user
-  asks to set up or install AI Runway, onboard an AKS cluster, run AI Runway setup, deploy a model
-  to AKS, enable GPU inference on AKS, configure KAITO on AKS, run an LLM or vLLM on AKS, set up
-  model serving on AKS, or work with the AI Runway controller.
+description: Set up AI Runway on AKS from a bare cluster to a running model, covering cluster verification, controller install, GPU assessment, provider setup, and the first deployment. Use when the user asks to set up or install AI Runway, onboard an AKS cluster, run AI Runway setup, deploy a model to AKS, enable GPU inference on AKS, configure KAITO on AKS, run an LLM or vLLM on AKS, set up model serving on AKS, or work with the AI Runway controller.
 argument-hint: "[skip-to-step N]"
 license: MIT
 metadata:

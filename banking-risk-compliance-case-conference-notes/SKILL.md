@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a risk and compliance officer needs a case conference & meeting notes for banks, regulators and boards in bank risk and compliance departments.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a risk and compliance officer needs a case conference & meeting notes for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

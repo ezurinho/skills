@@ -1,8 +1,6 @@
 ---
 name: bartending-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a bartender.
-  TRIGGERS - Use when a bartender needs a ethics & professional standards for bar customers and venue managers in bars, restaurants and event venues.
+description: Apply the ethical codes and professional standards that govern a bartender. TRIGGERS - Use when a bartender needs a ethics & professional standards for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

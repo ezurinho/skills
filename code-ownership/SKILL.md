@@ -1,4 +1,5 @@
 ---
+name: code-ownership
 description: Code ownership and bus factor per repository area — identifies logical areas of the repo, measures each contributor's historical contribution and current surviving code (git blame) per area, and computes a bus factor with risk flags. Use for "who owns what", knowledge concentration, bus factor, and onboarding/review planning.
 ---
 

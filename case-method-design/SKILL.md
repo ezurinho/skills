@@ -1,8 +1,6 @@
 ---
 name: case-method-design
-description: |
-  Design case method learning materials.
-  TRIGGERS - Use when user needs help with case-method-design related tasks.
+description: Design case method learning materials. TRIGGERS - Use when user needs help with case-method-design related tasks.
 category: Education
 version: 1.0
 ---

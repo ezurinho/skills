@@ -1,13 +1,6 @@
 ---
 name: blog-calendar
-description: >
-  Generate editorial calendars for blogs with topic clusters, publishing
-  schedules, content decay detection, freshness update plans, seasonal
-  opportunities, content mix formula, template integration, and distribution
-  scheduling. Plans monthly or quarterly calendars optimized for SEO topic
-  authority and AI citation freshness requirements (30-day update cycles).
-  Use when user says "editorial calendar", "content calendar", "blog calendar",
-  "publishing schedule", "blog plan", "content plan", "what should I write".
+description: Generate editorial calendars for blogs with topic clusters, publishing schedules, content decay detection, freshness update plans, seasonal opportunities, content mix formula, template integration, and distribution scheduling. Plans monthly or quarterly calendars optimized for SEO topic authority and AI citation freshness requirements (30-day update cycles). Use when user says "editorial calendar", "content calendar", "blog calendar", "publishing schedule", "blog plan", "content plan", "what should I write".
 user-invokable: true
 argument-hint: "[<niche>]"
 ---

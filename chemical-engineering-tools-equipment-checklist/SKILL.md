@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a chemical engineer relies on.
-  TRIGGERS - Use when a chemical engineer needs a tools & equipment checklist for process plants and manufacturing clients in chemical plants and design offices.
+description: Select, check and maintain the tools and equipment a chemical engineer relies on. TRIGGERS - Use when a chemical engineer needs a tools & equipment checklist for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

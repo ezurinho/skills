@@ -1,10 +1,6 @@
 ---
 name: bili-archiver
-description: >
-  触发词「下载B站视频」「监控UP主投稿」「批量下载B站」「B站视频归档」「B站转文字稿」。
-  基于 yt-dlp + cookies 的 B 站视频下载与归档指南，覆盖单次下载、批量下载、
-  周期性监控三类场景，沉淀 B 站特有的踩坑教训（HTTP 412、分 P 视频、清晰度选择、
-  cookies 获取等）。本 Skill 不实现转录逻辑，需要转录时协同 local-transcribe Skill。
+description: 触发词「下载B站视频」「监控UP主投稿」「批量下载B站」「B站视频归档」「B站转文字稿」。 基于 yt-dlp + cookies 的 B 站视频下载与归档指南，覆盖单次下载、批量下载、 周期性监控三类场景，沉淀 B 站特有的踩坑教训（HTTP 412、分 P 视频、清晰度选择、 cookies 获取等）。本 Skill 不实现转录逻辑，需要转录时协同 local-transcribe Skill。
 metadata:
   craft:
     type: skill

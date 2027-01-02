@@ -1,7 +1,6 @@
 ---
 name: career-biographer
-description: AI-powered career biographer that conducts empathetic interviews, extracts structured career narratives, and transforms professional stories into portfolios, CVs, and personal brand assets.
-  This skill should be used when users want to document their career journey, create professional portfolios, generate CVs, or craft compelling career narratives.
+description: AI-powered career biographer that conducts empathetic interviews, extracts structured career narratives, and transforms professional stories into portfolios, CVs, and personal brand assets. This skill should be used when users want to document their career journey, create professional portfolios, generate CVs, or craft compelling career narratives.
 allowed-tools: Read,Write,Edit
 metadata:
   category: Business & Monetization

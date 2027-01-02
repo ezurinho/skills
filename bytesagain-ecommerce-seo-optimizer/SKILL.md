@@ -1,5 +1,5 @@
 ---
-name: "BytesAgain Ecommerce SEO Optimizer"
+name: bytesagain-ecommerce-seo-optimizer
 description: "Optimize ecommerce keywords and product copy. Use when building keyword maps, rewriting titles, improving category text, auditing listings, or planning search terms."
 version: "1.0.0"
 author: "BytesAgain"

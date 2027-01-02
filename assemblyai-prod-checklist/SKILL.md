@@ -1,7 +1,6 @@
 ---
 name: assemblyai-prod-checklist
-description: >-
-  Analyze and gate an AssemblyAI integration across contracts, security, reliability, cost, observability, retention, and rollback. Use when preparing a launch or material change. Trigger with "AssemblyAI production checklist" or "go live".
+description: Analyze and gate an AssemblyAI integration across contracts, security, reliability, cost, observability, retention, and rollback. Use when preparing a launch or material change. Trigger with "AssemblyAI production checklist" or "go live".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<service> <environment> <release-sha>"
 version: 1.12.0

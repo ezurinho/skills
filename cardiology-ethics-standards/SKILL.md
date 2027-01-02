@@ -1,8 +1,6 @@
 ---
 name: cardiology-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a cardiologist.
-  TRIGGERS - Use when a cardiologist needs a ethics & professional standards for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Apply the ethical codes and professional standards that govern a cardiologist. TRIGGERS - Use when a cardiologist needs a ethics & professional standards for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients with complex medication needs and prescribing teams.
-  TRIGGERS - Use when a clinical pharmacist needs a records & documentation for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Create and maintain accurate, auditable records for work with patients with complex medication needs and prescribing teams. TRIGGERS - Use when a clinical pharmacist needs a records & documentation for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

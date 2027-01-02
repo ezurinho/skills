@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-formal-report-writing
-description: |
-  Write formal reports as a chemical engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a chemical engineer needs a formal report writing for process plants and manufacturing clients in chemical plants and design offices.
+description: Write formal reports as a chemical engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a chemical engineer needs a formal report writing for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

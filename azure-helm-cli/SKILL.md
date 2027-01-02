@@ -1,10 +1,6 @@
 ---
 name: azure-helm-cli
-description: >-
-  Helm CLI operations manage Kubernetes packages, charts, releases, repositories, values,
-  upgrades, rollbacks, template rendering, release history, chart debugging, and package
-  validation. Use this skill when working with helm install, helm upgrade, helm rollback, helm
-  repo add, helm template, values.yaml, or chart validation.
+description: Helm CLI operations manage Kubernetes packages, charts, releases, repositories, values, upgrades, rollbacks, template rendering, release history, chart debugging, and package validation. Use this skill when working with helm install, helm upgrade, helm rollback, helm repo add, helm template, values.yaml, or chart validation.
 ---
 
 <!-- Generated from harness/github-copilot/plugins/azure-kubernetes-development/skills/azure-helm-cli/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

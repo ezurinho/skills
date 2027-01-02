@@ -1,8 +1,6 @@
 ---
 name: aviation-cargo
-description: |
-  Plan air cargo operations with documentation.
-  TRIGGERS - Use when user needs help with aviation-cargo related tasks.
+description: Plan air cargo operations with documentation. TRIGGERS - Use when user needs help with aviation-cargo related tasks.
 category: Transportation
 version: 1.0
 ---

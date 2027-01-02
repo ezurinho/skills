@@ -1,9 +1,6 @@
 ---
 name: chapter-marker-list
-description: >-
-  Checks a chapter list the user already timed and prints YouTube description
-  lines. Use when the user asks for video chapters from timestamps they marked.
-  It does not invent a start time.
+description: Checks a chapter list the user already timed and prints YouTube description lines. Use when the user asks for video chapters from timestamps they marked. It does not invent a start time.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/chapter_check.py. No network and no extra

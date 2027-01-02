@@ -1,8 +1,6 @@
 ---
 name: capital-improvement-plan
-description: |
-  Plan capital improvements with ROI.
-  TRIGGERS - Use when user needs help with capital-improvement-plan related tasks.
+description: Plan capital improvements with ROI. TRIGGERS - Use when user needs help with capital-improvement-plan related tasks.
 category: Real Estate
 version: 1.0
 ---

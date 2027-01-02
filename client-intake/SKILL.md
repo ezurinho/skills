@@ -1,11 +1,6 @@
 ---
 name: client-intake
-description: >
-  Structured intake — practice-area templates, cross-area issue spotting,
-  conflict flags, and triage classification. Produces a formatted case summary
-  the student analyzes and the professor reviews. Does NOT decide case
-  acceptance. Use when starting a new client intake, running an intake
-  interview, or writing up a new client's situation.
+description: Structured intake — practice-area templates, cross-area issue spotting, conflict flags, and triage classification. Produces a formatted case summary the student analyzes and the professor reviews. Does NOT decide case acceptance. Use when starting a new client intake, running an intake interview, or writing up a new client's situation.
 argument-hint: "[optional: practice area hint]"
 ---
 

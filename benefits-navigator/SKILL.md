@@ -1,7 +1,6 @@
 ---
 name: benefits-navigator
-description: >-
-  Comprehensive guide to every major US government assistance program: SNAP, Medicaid, unemployment, LIHEAP, TANF, WIC, Section 8, Lifeline, SSDI, SSI, and more. Covers eligibility, application process, processing times, and approval tips for each program.
+description: "Comprehensive guide to every major US government assistance program: SNAP, Medicaid, unemployment, LIHEAP, TANF, WIC, Section 8, Lifeline, SSDI, SSI, and more. Covers eligibility, application process, processing times, and approval tips for each program."
 metadata:
   category: money
   tagline: >-

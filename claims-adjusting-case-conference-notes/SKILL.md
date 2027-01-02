@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a claims adjuster needs a case conference & meeting notes for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a claims adjuster needs a case conference & meeting notes for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

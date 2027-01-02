@@ -1,8 +1,6 @@
 ---
 name: clinical-research-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for trial participants, sponsors and investigators are checked and sustained.
-  TRIGGERS - Use when a clinical research practitioner needs a follow-up & maintenance schedule for trial participants, sponsors and investigators in hospitals and research sites.
+description: Plan follow-up and maintenance so gains for trial participants, sponsors and investigators are checked and sustained. TRIGGERS - Use when a clinical research practitioner needs a follow-up & maintenance schedule for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

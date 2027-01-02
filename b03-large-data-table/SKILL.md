@@ -1,5 +1,5 @@
 ---
-name: http-status-reference
+name: b03-large-data-table
 description: Explains HTTP status codes and suggests the right one for an API response.
 ---
 

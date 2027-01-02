@@ -1,8 +1,6 @@
 ---
 name: capex-proposal
-description: |
-  Write capital expenditure proposals with ROI justification.
-  TRIGGERS - Use when user needs help with capex-proposal related tasks.
+description: Write capital expenditure proposals with ROI justification. TRIGGERS - Use when user needs help with capex-proposal related tasks.
 category: Finance
 version: 1.0
 ---

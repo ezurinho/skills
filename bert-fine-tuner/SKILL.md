@@ -1,5 +1,5 @@
 ---
-name: DAT-060-bert-fine-tuner
+name: bert-fine-tuner
 description: "Generated Transformative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

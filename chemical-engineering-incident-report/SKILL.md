@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-incident-report
-description: |
-  Respond to, record and learn from incidents involving process plants and manufacturing clients in chemical plants and design offices.
-  TRIGGERS - Use when a chemical engineer needs a incident reporting & response for process plants and manufacturing clients in chemical plants and design offices.
+description: Respond to, record and learn from incidents involving process plants and manufacturing clients in chemical plants and design offices. TRIGGERS - Use when a chemical engineer needs a incident reporting & response for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

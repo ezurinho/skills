@@ -1,11 +1,6 @@
 ---
 name: clickhouse-rate-limits
-description: |
-  Configure ClickHouse query concurrency, memory quotas, and connection limits.
-  Use when hitting "too many simultaneous queries", managing concurrent users,
-  or tuning server-side resource limits so an app never starves the cluster.
-  Trigger with "clickhouse rate limit", "clickhouse concurrency", "clickhouse quota",
-  "too many simultaneous queries", "clickhouse connection limit".
+description: Configure ClickHouse query concurrency, memory quotas, and connection limits. Use when hitting "too many simultaneous queries", managing concurrent users, or tuning server-side resource limits so an app never starves the cluster. Trigger with "clickhouse rate limit", "clickhouse concurrency", "clickhouse quota", "too many simultaneous queries", "clickhouse connection limit".
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

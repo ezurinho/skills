@@ -1,5 +1,5 @@
 ---
-name: Badge & Pill Components
+name: badge-pill-components
 description: Create status badges, category pills, and tag components
 ---
 

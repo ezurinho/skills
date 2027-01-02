@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with policyholders, insurers and repairers.
-  TRIGGERS - Use when a claims adjuster needs a records & documentation for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Create and maintain accurate, auditable records for work with policyholders, insurers and repairers. TRIGGERS - Use when a claims adjuster needs a records & documentation for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

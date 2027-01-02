@@ -1,9 +1,6 @@
 ---
 name: capture-cloud-skills-walkthrough
-description: >-
-  Captures the customer-facing Cloud Agents custom-skills screenshot walkthrough
-  for Granite using browser/computer tools. Use when producing screenshots
-  01–06, running docs/cloud-skills-walkthrough, or verifying cloud skill access.
+description: Captures the customer-facing Cloud Agents custom-skills screenshot walkthrough for Granite using browser/computer tools. Use when producing screenshots 01–06, running docs/cloud-skills-walkthrough, or verifying cloud skill access.
 ---
 
 # Capture cloud skills walkthrough

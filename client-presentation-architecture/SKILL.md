@@ -1,8 +1,6 @@
 ---
 name: client-presentation-architecture
-description: |
-  Design client presentations for architecture.
-  TRIGGERS - Use when user needs help with client-presentation-architecture related tasks.
+description: Design client presentations for architecture. TRIGGERS - Use when user needs help with client-presentation-architecture related tasks.
 category: Architecture
 version: 1.0
 ---

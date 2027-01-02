@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-new-client-onboarding
-description: |
-  Onboard audiences, contributors and news editors smoothly into a broadcast journalist's service in newsrooms and outside broadcasts.
-  TRIGGERS - Use when a broadcast journalist needs a new client onboarding pack for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Onboard audiences, contributors and news editors smoothly into a broadcast journalist's service in newsrooms and outside broadcasts. TRIGGERS - Use when a broadcast journalist needs a new client onboarding pack for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

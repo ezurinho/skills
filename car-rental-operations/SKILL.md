@@ -1,8 +1,6 @@
 ---
 name: car-rental-operations
-description: |
-  Design car rental operations with fleet management.
-  TRIGGERS - Use when user needs help with car-rental-operations related tasks.
+description: Design car rental operations with fleet management. TRIGGERS - Use when user needs help with car-rental-operations related tasks.
 category: Automotive
 version: 1.0
 ---

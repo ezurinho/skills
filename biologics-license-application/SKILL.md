@@ -1,8 +1,6 @@
 ---
 name: biologics-license-application
-description: |
-  Prepare BLA applications.
-  TRIGGERS - Use when user needs help with biologics-license-application related tasks.
+description: Prepare BLA applications. TRIGGERS - Use when user needs help with biologics-license-application related tasks.
 category: Biotech
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-emergency-procedure
-description: |
-  Respond to emergencies in hospital engineering departments and laboratories calmly, in role and in the right order.
-  TRIGGERS - Use when a biomedical engineer needs a emergency response procedure for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Respond to emergencies in hospital engineering departments and laboratories calmly, in role and in the right order. TRIGGERS - Use when a biomedical engineer needs a emergency response procedure for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

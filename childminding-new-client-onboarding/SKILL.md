@@ -1,8 +1,6 @@
 ---
 name: childminding-new-client-onboarding
-description: |
-  Onboard young children and their parents smoothly into a registered childminder's service in the childminder's home.
-  TRIGGERS - Use when a registered childminder needs a new client onboarding pack for young children and their parents in the childminder's home.
+description: Onboard young children and their parents smoothly into a registered childminder's service in the childminder's home. TRIGGERS - Use when a registered childminder needs a new client onboarding pack for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

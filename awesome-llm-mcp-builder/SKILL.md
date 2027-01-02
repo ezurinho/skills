@@ -1,5 +1,5 @@
 ---
-name: mcp-builder
+name: awesome-llm-mcp-builder
 description: Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate externa
 category: Development & Code Tools
 source: awesome-llm

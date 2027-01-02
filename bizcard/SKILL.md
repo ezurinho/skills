@@ -1,11 +1,6 @@
 ---
 name: bizcard
-description: |
-  Business card scanner + Google Contacts manager. Auto-detects business card images,
-  extracts contact info via OCR (imageModel),
-  confirms with user, saves to Google Contacts with configurable name format and card photo.
-  Trigger: image that looks like a business card, or keywords "명함", "bizcard", "연락처 저장".
-  Settings: /bizcard config
+description: "Business card scanner + Google Contacts manager. Auto-detects business card images, extracts contact info via OCR (imageModel), confirms with user, saves to Google Contacts with configurable name format and card photo. Trigger: image that looks like a business card, or keywords \"명함\", \"bizcard\", \"연락처 저장\". Settings: /bizcard config"
 metadata:
   clawdbot:
     emoji: 📇

@@ -1,8 +1,6 @@
 ---
 name: cocktail-menu-designer
-description: |
-  Design cocktail menus with recipes and pricing.
-  TRIGGERS - Use when user needs help with cocktail-menu-designer related tasks.
+description: Design cocktail menus with recipes and pricing. TRIGGERS - Use when user needs help with cocktail-menu-designer related tasks.
 category: Food & Beverage
 version: 1.0
 ---

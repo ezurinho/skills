@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Awesome Postgres
+name: awesome-postgres
 description: "A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-m awesome postgres, python, database, postgres."
 author: BytesAgain
 homepage: https://bytesagain.com

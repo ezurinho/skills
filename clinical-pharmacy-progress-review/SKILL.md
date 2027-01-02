@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-progress-review
-description: |
-  Review progress for patients with complex medication needs and prescribing teams against their plan and adjust it with evidence.
-  TRIGGERS - Use when a clinical pharmacist needs a progress review & adjustment for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Review progress for patients with complex medication needs and prescribing teams against their plan and adjust it with evidence. TRIGGERS - Use when a clinical pharmacist needs a progress review & adjustment for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

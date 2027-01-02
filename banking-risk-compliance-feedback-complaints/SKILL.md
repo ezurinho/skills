@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-feedback-complaints
-description: |
-  Collect feedback from banks, regulators and boards and handle complaints fairly and visibly.
-  TRIGGERS - Use when a risk and compliance officer needs a feedback & complaints handling for banks, regulators and boards in bank risk and compliance departments.
+description: Collect feedback from banks, regulators and boards and handle complaints fairly and visibly. TRIGGERS - Use when a risk and compliance officer needs a feedback & complaints handling for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

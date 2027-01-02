@@ -1,18 +1,7 @@
 ---
 name: "beyond-function-level-analysis-context-aware"
-description: |
-  Inter-procedural vulnerability detection using context-aware reasoning. Analyzes functions
-  alongside their callers, callees, and global state to find vulnerabilities that single-function
-  analysis misses. Uses code property graph traversal, security-focused context profiling,
-  relevance scoring, and structured reasoning traces.
+description: "Inter-procedural vulnerability detection using context-aware reasoning. Analyzes functions alongside their callers, callees, and global state to find vulnerabilities that single-function analysis misses. Uses code property graph traversal, security-focused context profiling, relevance scoring, and structured reasoning traces. Trigger phrases: - \"Check this code for vulnerabilities across function boundaries\" - \"Analyze this function with its callers and callees for security issues\" - \"Find inter-procedural vulnerabilities in this codebase\" - \"Review this code for vulnerabilities that depend on how it's called\" - \"Do a deep security audit with cross-function context\" - \"Analyze whether this function is safe given how callers use it\""
 
-  Trigger phrases:
-  - "Check this code for vulnerabilities across function boundaries"
-  - "Analyze this function with its callers and callees for security issues"
-  - "Find inter-procedural vulnerabilities in this codebase"
-  - "Review this code for vulnerabilities that depend on how it's called"
-  - "Do a deep security audit with cross-function context"
-  - "Analyze whether this function is safe given how callers use it"
 ---
 
 # Context-Aware Inter-Procedural Vulnerability Detection (CPRVul)

@@ -1,8 +1,6 @@
 ---
 name: catering-services-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with event clients and their guests.
-  TRIGGERS - Use when a caterer needs a records & documentation for event clients and their guests in venues, events and production kitchens.
+description: Create and maintain accurate, auditable records for work with event clients and their guests. TRIGGERS - Use when a caterer needs a records & documentation for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

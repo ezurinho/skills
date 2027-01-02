@@ -1,8 +1,6 @@
 ---
 name: bartending-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a bartender in bars, restaurants and event venues.
-  TRIGGERS - Use when a bartender needs a scheduling & workload management for bar customers and venue managers in bars, restaurants and event venues.
+description: Plan schedules, caseloads and turnaround times for a bartender in bars, restaurants and event venues. TRIGGERS - Use when a bartender needs a scheduling & workload management for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

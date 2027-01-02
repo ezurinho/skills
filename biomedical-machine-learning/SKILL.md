@@ -1,11 +1,6 @@
 ---
 name: biomedical-machine-learning
-description: >
-  Use when building, reviewing, or interpreting machine-learning or
-  deep-learning models on biomedical data: classifiers, prognostic or diagnostic
-  prediction, biomarker panels, omics-based models, imaging models, data
-  leakage, cross-validation, calibration, external validation, class
-  imbalance, interpretability, or model cards.
+description: "Use when building, reviewing, or interpreting machine-learning or deep-learning models on biomedical data: classifiers, prognostic or diagnostic prediction, biomarker panels, omics-based models, imaging models, data leakage, cross-validation, calibration, external validation, class imbalance, interpretability, or model cards."
 license: CC-BY-4.0
 ---
 

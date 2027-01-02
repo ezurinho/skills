@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-client-explanation
-description: |
-  Explain complex cabin crew member matters to airline passengers and flight crew in plain, honest language.
-  TRIGGERS - Use when a cabin crew member needs a client explanation & communication guide for airline passengers and flight crew in aircraft cabins.
+description: Explain complex cabin crew member matters to airline passengers and flight crew in plain, honest language. TRIGGERS - Use when a cabin crew member needs a client explanation & communication guide for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

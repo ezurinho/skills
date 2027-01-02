@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-service-plan
-description: |
-  Design a realistic, measurable service plan for food, pharmaceutical and healthcare shippers as a cold chain manager.
-  TRIGGERS - Use when a cold chain manager needs a service plan design for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Design a realistic, measurable service plan for food, pharmaceutical and healthcare shippers as a cold chain manager. TRIGGERS - Use when a cold chain manager needs a service plan design for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: directing-cinematic-ui
+name: cinematic-ui
 description: Art-direct a cinematic page, launch, app moment or interactive product story. Use for a memorable opening composition, visual concept, responsive framing, choreographed motion, scroll storytelling or a redesign that feels generic. Pair with Playwright for rendered review. Use the regular UI skill for routine layout cleanup.
 ---
 

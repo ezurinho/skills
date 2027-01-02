@@ -1,11 +1,6 @@
 ---
 name: client-prep
-description: |
-  Research a company or person before a meeting, call, or pitch.
-  Pulls Companies House data, LinkedIn context, sector background,
-  and recent news. Use when someone says "I have a meeting with X",
-  "research this company", "prep me for a call", or "what should I
-  know about X before we meet".
+description: Research a company or person before a meeting, call, or pitch. Pulls Companies House data, LinkedIn context, sector background, and recent news. Use when someone says "I have a meeting with X", "research this company", "prep me for a call", or "what should I know about X before we meet".
 ---
 
 # Client Prep

@@ -1,8 +1,6 @@
 ---
 name: catering-services-stakeholder-presentation
-description: |
-  Present caterer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a caterer needs a stakeholder presentation for event clients and their guests in venues, events and production kitchens.
+description: Present caterer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a caterer needs a stakeholder presentation for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: codeowners-match
-description: >-
-  Names the last CODEOWNERS pattern that matches each path the user lists, and
-  the owners on that line. Use when the user asks who owns a file or which
-  review rule would apply.
+description: Names the last CODEOWNERS pattern that matches each path the user lists, and the owners on that line. Use when the user asks who owns a file or which review rule would apply.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/match_owners.py. Reads two local files. No

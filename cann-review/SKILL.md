@@ -1,9 +1,6 @@
 ---
 name: cann-review
-description: |
-  CANN 代码审查技能。用于审查 GitCode 上的 CANN 项目 PR。
-  当用户提到"审查 PR"、"代码审查"、"cann review"或提供 GitCode PR 链接时触发。
-  自动分析代码变更，检查内存泄漏、安全漏洞和可读性，生成结构化报告并发布评论。
+description: CANN 代码审查技能。用于审查 GitCode 上的 CANN 项目 PR。 当用户提到"审查 PR"、"代码审查"、"cann review"或提供 GitCode PR 链接时触发。 自动分析代码变更，检查内存泄漏、安全漏洞和可读性，生成结构化报告并发布评论。
 ---
 
 # CANN 代码审查技能

@@ -1,7 +1,6 @@
 ---
 name: check-quality
-description: |
-  Run comprehensive code quality checks for CloudWeGo microservice projects — compilation, linting, test coverage analysis, and architecture compliance verification. Trigger this skill when the user mentions "quality check", "lint", "test coverage", "code review", "check code", "quality gate", "ci check", "architecture compliance", "coverage report", "golangci-lint", "go vet", "run tests", "check build", or any task involving validating code quality, enforcing coding standards, or verifying test coverage targets. Also trigger before merging code or submitting PRs.
+description: Run comprehensive code quality checks for CloudWeGo microservice projects — compilation, linting, test coverage analysis, and architecture compliance verification. Trigger this skill when the user mentions "quality check", "lint", "test coverage", "code review", "check code", "quality gate", "ci check", "architecture compliance", "coverage report", "golangci-lint", "go vet", "run tests", "check build", or any task involving validating code quality, enforcing coding standards, or verifying test coverage targets. Also trigger before merging code or submitting PRs.
 argument-hint: "[scope]"
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: childminding-formal-report-writing
-description: |
-  Write formal reports as a registered childminder that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a registered childminder needs a formal report writing for young children and their parents in the childminder's home.
+description: Write formal reports as a registered childminder that stand up to scrutiny from any reader. TRIGGERS - Use when a registered childminder needs a formal report writing for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

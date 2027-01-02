@@ -1,9 +1,6 @@
 ---
 name: cda-browser
-description: >-
-  Open a URL or local HTML in the human's Zen browser on neo-nix (niri).
-  Use when handing a prototype, DESIGN.md loop, local docs, or any page the
-  human should see — not for scraping (use fetch/curl).
+description: Open a URL or local HTML in the human's Zen browser on neo-nix (niri). Use when handing a prototype, DESIGN.md loop, local docs, or any page the human should see — not for scraping (use fetch/curl).
 ---
 
 # Open Zen

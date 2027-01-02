@@ -1,15 +1,6 @@
 ---
 name: cdh-metadata
-description: >
-  Generates a valid Climate Data Hub (CDH) YAML metadata record for a geospatial dataset.
-  Use this skill whenever the user wants to: create or write CDH metadata, document a raster,
-  vector, NetCDF, or Zarr file for the CDH catalog, produce a YAML metadata record following
-  the CDH standard, prepare a dataset for upload to the Climate Data Hub, or fill in metadata
-  fields. Trigger even when phrased informally: "write metadata for my file", "document this
-  dataset", "create a YAML for CDH", "how do I add my data to the hub", "I need to describe
-  my raster", "help me fill the metadata", or "generate the catalog record". This skill is the
-  go-to for any CDH metadata authoring task — invoke it whenever a dataset + a CDH context appear
-  together, even if the user does not use the word "metadata" explicitly.
+description: "Generates a valid Climate Data Hub (CDH) YAML metadata record for a geospatial dataset. Use this skill whenever the user wants to: create or write CDH metadata, document a raster, vector, NetCDF, or Zarr file for the CDH catalog, produce a YAML metadata record following the CDH standard, prepare a dataset for upload to the Climate Data Hub, or fill in metadata fields. Trigger even when phrased informally: \"write metadata for my file\", \"document this dataset\", \"create a YAML for CDH\", \"how do I add my data to the hub\", \"I need to describe my raster\", \"help me fill the metadata\", or \"generate the catalog record\". This skill is the go-to for any CDH metadata authoring task — invoke it whenever a dataset + a CDH context appear together, even if the user does not use the word \"metadata\" explicitly."
 ---
 
 # CDH Metadata Generator

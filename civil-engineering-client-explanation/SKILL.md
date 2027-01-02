@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-client-explanation
-description: |
-  Explain complex civil engineer matters to infrastructure clients, contractors and the public in plain, honest language.
-  TRIGGERS - Use when a civil engineer needs a client explanation & communication guide for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Explain complex civil engineer matters to infrastructure clients, contractors and the public in plain, honest language. TRIGGERS - Use when a civil engineer needs a client explanation & communication guide for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

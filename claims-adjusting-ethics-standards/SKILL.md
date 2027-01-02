@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a claims adjuster.
-  TRIGGERS - Use when a claims adjuster needs a ethics & professional standards for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Apply the ethical codes and professional standards that govern a claims adjuster. TRIGGERS - Use when a claims adjuster needs a ethics & professional standards for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

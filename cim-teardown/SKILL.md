@@ -1,16 +1,6 @@
 ---
 name: "cim-teardown"
-description: >-
-  Tears down a confidential information memorandum or management presentation:
-  extracts the financials into a usable model input, separates disclosed fact
-  from seller framing, identifies adjustments and add-backs that need
-  challenge, and produces a diligence question list. Use when the user asks to
-  "tear down this CIM", "extract the financials from this deck", "what should
-  we challenge in this memorandum", "review the management presentation", or
-  "build diligence questions from the CIM". Do NOT use for the investment
-  recommendation — use ic-memo instead; a multi-document data room review —
-  use document-diligence instead; a public company profile — use
-  company-profile-pack instead; or the returns model.
+description: "Tears down a confidential information memorandum or management presentation: extracts the financials into a usable model input, separates disclosed fact from seller framing, identifies adjustments and add-backs that need challenge, and produces a diligence question list. Use when the user asks to \"tear down this CIM\", \"extract the financials from this deck\", \"what should we challenge in this memorandum\", \"review the management presentation\", or \"build diligence questions from the CIM\". Do NOT use for the investment recommendation — use ic-memo instead; a multi-document data room review — use document-diligence instead; a public company profile — use company-profile-pack instead; or the returns model."
 metadata:
   icon: DocumentSearch
 license: MIT

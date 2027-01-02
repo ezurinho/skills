@@ -1,12 +1,6 @@
 ---
 name: clickhouse-webhooks-events
-description: |
-  Ingest data into ClickHouse from webhooks, Kafka, and streaming sources
-  with batching, dedup, and exactly-once patterns.
-  Use when building data ingestion pipelines, consuming webhook payloads,
-  or integrating Kafka topics into ClickHouse.
-  Trigger with "clickhouse ingestion", "clickhouse webhook", "clickhouse Kafka",
-  "stream data to clickhouse", "clickhouse data pipeline".
+description: Ingest data into ClickHouse from webhooks, Kafka, and streaming sources with batching, dedup, and exactly-once patterns. Use when building data ingestion pipelines, consuming webhook payloads, or integrating Kafka topics into ClickHouse. Trigger with "clickhouse ingestion", "clickhouse webhook", "clickhouse Kafka", "stream data to clickhouse", "clickhouse data pipeline".
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.7.0
 license: MIT

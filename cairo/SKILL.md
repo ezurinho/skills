@@ -1,5 +1,5 @@
 ---
-name: "Cairo — StarkNet Smart Contract Reference"
+name: cairo
 description: "Use when writing Cairo smart contracts for StarkNet, looking up syntax and types, defining storage and events, generating contract templates, or reviewing test patterns."
 version: "2.0.1"
 author: "BytesAgain"

@@ -1,8 +1,6 @@
 ---
 name: banking-crisis-plan
-description: |
-  Design banking crisis plans.
-  TRIGGERS - Use when user needs help with banking-crisis-plan related tasks.
+description: Design banking crisis plans. TRIGGERS - Use when user needs help with banking-crisis-plan related tasks.
 category: Banking
 version: 1.0
 ---

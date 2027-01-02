@@ -1,10 +1,6 @@
 ---
 name: automated-soap-note-generator
-description: Transform unstructured clinical input (dictation, transcripts, or rough 
-  notes) into standardized SOAP (Subjective, Objective, Assessment, Plan) medical 
-  documentation. Use ONLY for initial documentation draft generation; ALL output 
-  requires physician review before entering patient records. Not for complex cases 
-  requiring nuanced clinical reasoning.
+description: Transform unstructured clinical input (dictation, transcripts, or rough notes) into standardized SOAP (Subjective, Objective, Assessment, Plan) medical documentation. Use ONLY for initial documentation draft generation; ALL output requires physician review before entering patient records. Not for complex cases requiring nuanced clinical reasoning.
 allowed-tools: [Read, Write, Bash, Edit]
 license: MIT
 metadata:

@@ -1,16 +1,6 @@
 ---
 name: cmmc
-description: >
-  Expert CMMC 2.0 (Cybersecurity Maturity Model Certification) advisor for US
-  defense contractors and subcontractors in the Defense Industrial Base (DIB).
-  Use this skill whenever a user asks about CMMC 2.0, CMMC Level 1, Level 2, or
-  Level 3, DoD cybersecurity compliance, NIST SP 800-171, CUI (Controlled
-  Unclassified Information) protection, System Security Plan (SSP), Plan of
-  Action & Milestones (POA&M), C3PAO assessments, DIBCAC audits, self-assessment,
-  SPRS score, or any requirement under DFARS 252.204-7012 or 7021. Also trigger
-  for: "CMMC gap analysis", "CMMC readiness", "FCI protection", "CUI scoping",
-  "CMMC practices", "DoD contract cybersecurity", "defense supply chain security",
-  "prime contractor flow-down requirements", the July 2026 CMMC Phase 2 suspension, or the CMMC Reform Task Force.
+description: "Expert CMMC 2.0 (Cybersecurity Maturity Model Certification) advisor for US defense contractors and subcontractors in the Defense Industrial Base (DIB). Use this skill whenever a user asks about CMMC 2.0, CMMC Level 1, Level 2, or Level 3, DoD cybersecurity compliance, NIST SP 800-171, CUI (Controlled Unclassified Information) protection, System Security Plan (SSP), Plan of Action & Milestones (POA&M), C3PAO assessments, DIBCAC audits, self-assessment, SPRS score, or any requirement under DFARS 252.204-7012 or 7021. Also trigger for: \"CMMC gap analysis\", \"CMMC readiness\", \"FCI protection\", \"CUI scoping\", \"CMMC practices\", \"DoD contract cybersecurity\", \"defense supply chain security\", \"prime contractor flow-down requirements\", the July 2026 CMMC Phase 2 suspension, or the CMMC Reform Task Force."
 ---
 
 # CMMC 2.0 Compliance Skill

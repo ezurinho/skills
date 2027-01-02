@@ -1,5 +1,5 @@
 ---
-name: "cps-rca-central-african-republic-jeanne-sulzer"
+name: central-african-special-criminal-court-jeanne-sulzer
 description: "Méthodologie « verification-first » pour la Cour Pénale Spéciale de Centrafrique (cour hybride, siège à Bangui). Toute citation est vérifiée (JusticeInfo, FIDH, HRW, legal-tools.org ; les sites officiels renvoient souvent une erreur 403). Couvre l'affaire Paoua, le « notamment » de l'article 3, et la complémentarité avec la CPI. Aide à la recherche, pas un conseil juridique. Fait partie de la bibliothèque open source « Skills for International Justice » — méthodologie : github.com/jeannesulzer/international-criminal-tribunals-skills"
 metadata:
   author: "Jeanne Sulzer"

@@ -1,10 +1,6 @@
 ---
 name: cda-doc-hygiene
-description: >-
-  Verify and clean foam/PRD/plan/doc layout per cda-foam conventions: forbidden
-  paths (docs/superpowers), misplaced artifacts, broken plan links, optional GitHub
-  archive of closed-issue plans. Use before doc cleanup, after Superpowers sessions,
-  or when onboarding project memory on a repo.
+description: "Verify and clean foam/PRD/plan/doc layout per cda-foam conventions: forbidden paths (docs/superpowers), misplaced artifacts, broken plan links, optional GitHub archive of closed-issue plans. Use before doc cleanup, after Superpowers sessions, or when onboarding project memory on a repo."
 ---
 
 # Doc hygiene (foam layout)

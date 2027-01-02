@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-progress-review
-description: |
-  Review progress for airline passengers and flight crew against their plan and adjust it with evidence.
-  TRIGGERS - Use when a cabin crew member needs a progress review & adjustment for airline passengers and flight crew in aircraft cabins.
+description: Review progress for airline passengers and flight crew against their plan and adjust it with evidence. TRIGGERS - Use when a cabin crew member needs a progress review & adjustment for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

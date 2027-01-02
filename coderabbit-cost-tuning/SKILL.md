@@ -1,8 +1,6 @@
 ---
 name: coderabbit-cost-tuning
-description: >-
-  Review plan, seat, limit, and pay-as-you-go usage from current billing evidence without hard-coded prices. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "reduce CodeRabbit cost".
+description: Review plan, seat, limit, and pay-as-you-go usage from current billing evidence without hard-coded prices. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "reduce CodeRabbit cost".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

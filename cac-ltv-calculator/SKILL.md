@@ -1,5 +1,5 @@
 ---
-name: MAR-039-cac-ltv-calculator
+name: cac-ltv-calculator
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Bookkeeping
+name: bookkeeping-pro
 description: "Record income and expenses, generate monthly reports, and manage budgets. Use when logging transactions, comparing periods, or tracking savings."
 author: BytesAgain
 homepage: https://bytesagain.com

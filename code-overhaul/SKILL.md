@@ -1,12 +1,7 @@
 ---
-name: code-overhaul-review
+name: code-overhaul
 version: 1.0.0
-description: |
-  Audit a codebase for maintenance and modernization. Challenges scope,
-  reviews architecture/quality/tests/performance/dependencies, files
-  deferred work via bd. Language-specific addendums for iOS/Swift, Go,
-  and Web/JS/CSS activate automatically based on what's in the repo.
-  Supports monorepos with mixed stacks.
+description: Audit a codebase for maintenance and modernization. Challenges scope, reviews architecture/quality/tests/performance/dependencies, files deferred work via bd. Language-specific addendums for iOS/Swift, Go, and Web/JS/CSS activate automatically based on what's in the repo. Supports monorepos with mixed stacks.
 allowed-tools:
   - Read
   - Grep

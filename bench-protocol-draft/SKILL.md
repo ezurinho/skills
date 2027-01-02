@@ -1,8 +1,6 @@
 ---
 name: bench-protocol-draft
-description: >-
-  Turns stated reagents, steps, and stop points into a bench protocol a person
-  can run. Use when the user asks for a protocol from facts they already have.
+description: Turns stated reagents, steps, and stop points into a bench protocol a person can run. Use when the user asks for a protocol from facts they already have.
 license: Apache-2.0
 metadata:
   category: lab-methods

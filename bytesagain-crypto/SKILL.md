@@ -1,5 +1,5 @@
 ---
-name: "BytesAgain Crypto — Professional Market Data & Indicators"
+name: bytesagain-crypto
 description: "Real-time crypto prices and 100+ technical indicators (RSI, MACD, etc.) using Binance API. 支持实时行情监控、指标计算及全网资产扫描。Pure technical reference, zero external ads."
 version: "1.0.0"
 author: "BytesAgain"

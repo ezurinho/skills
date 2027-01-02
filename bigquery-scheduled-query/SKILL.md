@@ -1,15 +1,9 @@
 ---
 name: bigquery-scheduled-query
-description: 'Manage bigquery scheduled query operations. Auto-activating skill for
-  GCP Skills.
+description: "'Manage bigquery scheduled query operations. Auto-activating skill for GCP Skills. Triggers on: bigquery scheduled query, bigquery scheduled query Part of the GCP Skills skill category. Use when working with bigquery scheduled query functionality. Trigger with phrases like \"bigquery scheduled query\", \"bigquery query\", \"bigquery\". '"
 
-  Triggers on: bigquery scheduled query, bigquery scheduled query
 
-  Part of the GCP Skills skill category. Use when working with bigquery scheduled
-  query functionality. Trigger with phrases like "bigquery scheduled query", "bigquery
-  query", "bigquery".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gcloud:*)
 version: 1.0.0
 license: MIT

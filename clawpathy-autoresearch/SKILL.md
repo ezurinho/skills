@@ -1,7 +1,6 @@
 ---
 name: clawpathy-autoresearch
-description: 'Eval-driven skill tuning. Given a task and an LLM-judge rubric, iteratively rewrites a SKILL.md until a downstream executor agent performs well against the judge. Low-code: all evaluation
-  is LLM-as-judge, not deterministic Python.'
+description: "'Eval-driven skill tuning. Given a task and an LLM-judge rubric, iteratively rewrites a SKILL.md until a downstream executor agent performs well against the judge. Low-code: all evaluation is LLM-as-judge, not deterministic Python.'"
 license: MIT
 metadata:
   openclaw:

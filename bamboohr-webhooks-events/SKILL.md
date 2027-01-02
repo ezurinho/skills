@@ -1,10 +1,6 @@
 ---
 name: bamboohr-webhooks-events
-description: >-
-  Create and operate BambooHR event- or field-based webhooks with one-time key
-  custody, HMAC-SHA256 verification, idempotency, and replay controls. Use when
-  building employee-change delivery or diagnosing webhook failures. Trigger
-  with "BambooHR webhook", "BambooHR events", or "BambooHR webhook signature".
+description: Create and operate BambooHR event- or field-based webhooks with one-time key custody, HMAC-SHA256 verification, idempotency, and replay controls. Use when building employee-change delivery or diagnosing webhook failures. Trigger with "BambooHR webhook", "BambooHR events", or "BambooHR webhook signature".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<create|receive|audit> <event-or-field-scope>"
 version: 1.5.0

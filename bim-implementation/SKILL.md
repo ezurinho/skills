@@ -1,8 +1,6 @@
 ---
 name: bim-implementation
-description: |
-  Guide BIM implementation for architecture firms.
-  TRIGGERS - Use when user needs help with bim-implementation related tasks.
+description: Guide BIM implementation for architecture firms. TRIGGERS - Use when user needs help with bim-implementation related tasks.
 category: Architecture
 version: 1.0
 ---

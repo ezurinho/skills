@@ -1,8 +1,6 @@
 ---
 name: clinical-research-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a clinical research practitioner in hospitals and research sites.
-  TRIGGERS - Use when a clinical research practitioner needs a scheduling & workload management for trial participants, sponsors and investigators in hospitals and research sites.
+description: Plan schedules, caseloads and turnaround times for a clinical research practitioner in hospitals and research sites. TRIGGERS - Use when a clinical research practitioner needs a scheduling & workload management for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

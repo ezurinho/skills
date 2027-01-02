@@ -1,7 +1,6 @@
 ---
 name: assemblyai-sdk-patterns
-description: >-
-  Analyze and design a typed AssemblyAI adapter that isolates SDK drift, regional routing, polling, and streaming lifecycles. Use when integrating an official SDK. Trigger with "AssemblyAI SDK pattern", "AssemblyAI adapter", or "wrap AssemblyAI".
+description: Analyze and design a typed AssemblyAI adapter that isolates SDK drift, regional routing, polling, and streaming lifecycles. Use when integrating an official SDK. Trigger with "AssemblyAI SDK pattern", "AssemblyAI adapter", or "wrap AssemblyAI".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <language> <runtime>"
 version: 1.12.0

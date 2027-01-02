@@ -1,11 +1,6 @@
 ---
 name: bug-triage-assistant
-description: >-
-  Triage a batch of defects instead of grinding through them one by one. Use when a lead
-  says "triage these bugs", "prioritize the defect backlog", or pastes a list of open
-  issues that need sorting. Groups likely duplicates, proposes severity/priority, routes
-  each to a component or owner, and flags reports missing information. Every duplicate and
-  routing is a suggestion for a human to confirm — it never auto-closes or reassigns silently.
+description: Triage a batch of defects instead of grinding through them one by one. Use when a lead says "triage these bugs", "prioritize the defect backlog", or pastes a list of open issues that need sorting. Groups likely duplicates, proposes severity/priority, routes each to a component or owner, and flags reports missing information. Every duplicate and routing is a suggestion for a human to confirm — it never auto-closes or reassigns silently.
 license: MIT
 metadata:
   author: TheTestingAcademy

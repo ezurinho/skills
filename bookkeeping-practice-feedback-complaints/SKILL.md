@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-feedback-complaints
-description: |
-  Collect feedback from small businesses, sole traders and accountants and handle complaints fairly and visibly.
-  TRIGGERS - Use when a bookkeeper needs a feedback & complaints handling for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Collect feedback from small businesses, sole traders and accountants and handle complaints fairly and visibly. TRIGGERS - Use when a bookkeeper needs a feedback & complaints handling for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

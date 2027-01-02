@@ -1,13 +1,6 @@
 ---
 name: azure-scaffold-wizard
-description: >-
-  Scaffold a complete, production-ready Azure project from scratch for any use case, including RAG
-  chatbots, multi-agent systems, API backends, data pipelines, Azure Functions, full-stack web
-  apps, ML training and inference, and event-driven microservices. Use when the user wants to
-  gather requirements through adaptive questioning and generate a full project structure with
-  source files, Bicep infrastructure, azure.yaml for azd, Docker configuration, CI/CD workflows, a
-  README with architecture diagrams, and Responsible AI documentation targeting Azure Container
-  Apps, Microsoft Foundry, Azure Functions, or Azure ML.
+description: Scaffold a complete, production-ready Azure project from scratch for any use case, including RAG chatbots, multi-agent systems, API backends, data pipelines, Azure Functions, full-stack web apps, ML training and inference, and event-driven microservices. Use when the user wants to gather requirements through adaptive questioning and generate a full project structure with source files, Bicep infrastructure, azure.yaml for azd, Docker configuration, CI/CD workflows, a README with architecture diagrams, and Responsible AI documentation targeting Azure Container Apps, Microsoft Foundry, Azure Functions, or Azure ML.
 ---
 
 <!-- Generated from harness/github-copilot/plugins/azure-app-lifecycle/skills/azure-scaffold-wizard/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

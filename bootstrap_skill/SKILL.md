@@ -1,5 +1,5 @@
 ---
-name: graph-skills-retriever
+name: bootstrap_skill
 description: Retrieve a bounded bundle of relevant external skills from the local Graph Skills library instead of manually browsing hundreds of skills.
 inputs:
   - task description or subproblem summary

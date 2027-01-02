@@ -1,8 +1,6 @@
 ---
 name: case-based-learning
-description: |
-  Design case-based learning methods.
-  TRIGGERS - Use when user needs help with case-based-learning related tasks.
+description: Design case-based learning methods. TRIGGERS - Use when user needs help with case-based-learning related tasks.
 category: Education
 version: 1.0
 ---

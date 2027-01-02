@@ -1,7 +1,6 @@
 ---
 name: cleanup-html-report
-description: >-
-  Clean up visual clutter in editorial HTML reports: remove right-aligned secondary labels and middle dots (·), replace dense text walls with unordered lists and clean paragraph breaks, merge floating detail folds seamlessly, prune redundant sections, and run a final consistency and scope audit.
+description: "Clean up visual clutter in editorial HTML reports: remove right-aligned secondary labels and middle dots (·), replace dense text walls with unordered lists and clean paragraph breaks, merge floating detail folds seamlessly, prune redundant sections, and run a final consistency and scope audit."
 ---
 
 # 清理 HTML 报告的杂乱部分

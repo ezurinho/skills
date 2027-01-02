@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-progress-review
-description: |
-  Review progress for small businesses, sole traders and accountants against their plan and adjust it with evidence.
-  TRIGGERS - Use when a bookkeeper needs a progress review & adjustment for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Review progress for small businesses, sole traders and accountants against their plan and adjust it with evidence. TRIGGERS - Use when a bookkeeper needs a progress review & adjustment for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

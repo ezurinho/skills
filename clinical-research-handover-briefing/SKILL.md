@@ -1,8 +1,6 @@
 ---
 name: clinical-research-handover-briefing
-description: |
-  Hand over trial participants, sponsors and investigators or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a clinical research practitioner needs a handover briefing for trial participants, sponsors and investigators in hospitals and research sites.
+description: Hand over trial participants, sponsors and investigators or active work to another professional without losing critical detail. TRIGGERS - Use when a clinical research practitioner needs a handover briefing for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

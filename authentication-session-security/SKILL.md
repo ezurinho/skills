@@ -1,13 +1,6 @@
 ---
 name: authentication-session-security
-description: >
-  Use when code logs users in or out, sets or clears auth cookies, manages
-  session tokens, throttles failed logins, or builds a custom login form in
-  WordPress. Enforces wp_signon() and core session primitives over hand-rolled
-  credential checks, adds brute-force throttling via the wp_authenticate_user
-  filter keyed on username + IP, destroys sessions after password or role
-  changes, makes login error messages uniform to stop user enumeration, and
-  validates redirect_to with wp_safe_redirect() to close open redirects.
+description: Use when code logs users in or out, sets or clears auth cookies, manages session tokens, throttles failed logins, or builds a custom login form in WordPress. Enforces wp_signon() and core session primitives over hand-rolled credential checks, adds brute-force throttling via the wp_authenticate_user filter keyed on username + IP, destroys sessions after password or role changes, makes login error messages uniform to stop user enumeration, and validates redirect_to with wp_safe_redirect() to close open redirects.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

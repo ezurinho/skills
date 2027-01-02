@@ -1,8 +1,6 @@
 ---
 name: business-transformation-plan
-description: |
-  Plan business transformations with phases.
-  TRIGGERS - Use when user needs help with business-transformation-plan related tasks.
+description: Plan business transformations with phases. TRIGGERS - Use when user needs help with business-transformation-plan related tasks.
 category: Consulting
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: callput-lite-trader
+name: callput
 description: Spread-only on-chain options trading skill for Base, Robinhood Chain and GIWA Sepolia testnet. MCP builds unsigned direct-wallet transactions and coordinates separately signed account-session actions on Robinhood and GIWA. The public Bankr App is scan/prepare/reconcile only because Bankr chat execution is currently unavailable.
 version: 1.2.0
 homepage: https://callput.app

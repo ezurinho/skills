@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-safety-protocol
-description: |
-  Work safely in aircraft cabins: a practical safety protocol for a cabin crew member and airline passengers and flight crew.
-  TRIGGERS - Use when a cabin crew member needs a safety protocol for airline passengers and flight crew in aircraft cabins.
+description: "Work safely in aircraft cabins: a practical safety protocol for a cabin crew member and airline passengers and flight crew. TRIGGERS - Use when a cabin crew member needs a safety protocol for airline passengers and flight crew in aircraft cabins."
 category: Cabin Crew Services
 license: MIT
 version: 1.0

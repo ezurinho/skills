@@ -1,8 +1,6 @@
 ---
 name: beauty-tech-strategy
-description: |
-  Design beauty technology strategies.
-  TRIGGERS - Use when user needs help with beauty-tech-strategy related tasks.
+description: Design beauty technology strategies. TRIGGERS - Use when user needs help with beauty-tech-strategy related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

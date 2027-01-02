@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-new-client-onboarding
-description: |
-  Onboard patients with complex medication needs and prescribing teams smoothly into a clinical pharmacist's service in hospital wards and clinics.
-  TRIGGERS - Use when a clinical pharmacist needs a new client onboarding pack for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Onboard patients with complex medication needs and prescribing teams smoothly into a clinical pharmacist's service in hospital wards and clinics. TRIGGERS - Use when a clinical pharmacist needs a new client onboarding pack for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

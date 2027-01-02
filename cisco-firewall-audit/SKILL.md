@@ -1,10 +1,6 @@
 ---
 name: cisco-firewall-audit
-description: >-
-  Dual-platform Cisco ASA and Firepower Threat Defense (FTD) firewall audit
-  with ACL analysis, NAT policy validation, Modular Policy Framework / Access
-  Control Policy evaluation, Snort IPS assessment, VPN configuration review,
-  and logging completeness verification.
+description: Dual-platform Cisco ASA and Firepower Threat Defense (FTD) firewall audit with ACL analysis, NAT policy validation, Modular Policy Framework / Access Control Policy evaluation, Snort IPS assessment, VPN configuration review, and logging completeness verification.
 license: Apache-2.0
 metadata:
   safety: read-only

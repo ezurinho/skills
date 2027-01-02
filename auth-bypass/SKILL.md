@@ -1,10 +1,6 @@
 ---
 name: auth-bypass
-description: >
-  Bypass authentication via forced browsing to protected URLs, parameter tampering
-  (authenticated=yes, debug=true, fromtrustIP=true), session ID prediction from linear/incremental
-  cookies, SQL injection on login forms, PHP unserialize() boolean type juggling (b:1 payload),
-  and credential transport over HTTP. Detectable with Burp Suite, OWASP ZAP, WebGoat.
+description: Bypass authentication via forced browsing to protected URLs, parameter tampering (authenticated=yes, debug=true, fromtrustIP=true), session ID prediction from linear/incremental cookies, SQL injection on login forms, PHP unserialize() boolean type juggling (b:1 payload), and credential transport over HTTP. Detectable with Burp Suite, OWASP ZAP, WebGoat.
 license: MIT
 compatibility: Designed for Claude Code. Requires Burp Suite or OWASP ZAP.
 metadata:

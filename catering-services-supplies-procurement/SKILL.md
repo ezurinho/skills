@@ -1,8 +1,6 @@
 ---
 name: catering-services-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in venues, events and production kitchens.
-  TRIGGERS - Use when a caterer needs a supplies & procurement for event clients and their guests in venues, events and production kitchens.
+description: Specify, source and manage the supplies and materials used in venues, events and production kitchens. TRIGGERS - Use when a caterer needs a supplies & procurement for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

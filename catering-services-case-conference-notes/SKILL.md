@@ -1,8 +1,6 @@
 ---
 name: catering-services-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a caterer needs a case conference & meeting notes for event clients and their guests in venues, events and production kitchens.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a caterer needs a case conference & meeting notes for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

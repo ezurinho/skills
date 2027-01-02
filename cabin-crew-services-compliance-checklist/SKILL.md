@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-compliance-checklist
-description: |
-  Check work in aircraft cabins against the laws, standards and codes that govern a cabin crew member.
-  TRIGGERS - Use when a cabin crew member needs a compliance & standards checklist for airline passengers and flight crew in aircraft cabins.
+description: Check work in aircraft cabins against the laws, standards and codes that govern a cabin crew member. TRIGGERS - Use when a cabin crew member needs a compliance & standards checklist for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

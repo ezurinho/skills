@@ -1,8 +1,6 @@
 ---
 name: aviation-training-records
-description: |
-  Design aviation training record management systems.
-  TRIGGERS - Use when user needs help with aviation-training-records related tasks.
+description: Design aviation training record management systems. TRIGGERS - Use when user needs help with aviation-training-records related tasks.
 category: Aviation
 version: 1.0
 ---

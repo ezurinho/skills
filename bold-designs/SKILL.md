@@ -1,12 +1,6 @@
 ---
 name: bold-designs
-description: >-
-  Make AI-generated frontends distinctive instead of generic: bold-over-safe
-  choices, intentional spacing rhythm, anti-uniform card grids, personality with
-  clarity, and accessibility/performance non-negotiables. Use when redesigning
-  boring UI, avoiding the "AI look," or reviewing interfaces for sameness.
-  Reconstructed for Agent Dev Ops from the public Bold Designs principles
-  (nielskaspers/bold-designs; upstream repo unavailable at ingest time).
+description: "Make AI-generated frontends distinctive instead of generic: bold-over-safe choices, intentional spacing rhythm, anti-uniform card grids, personality with clarity, and accessibility/performance non-negotiables. Use when redesigning boring UI, avoiding the \"AI look,\" or reviewing interfaces for sameness. Reconstructed for Agent Dev Ops from the public Bold Designs principles (nielskaspers/bold-designs; upstream repo unavailable at ingest time)."
 category: design
 author: SDF-01
 license: MIT

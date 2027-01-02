@@ -1,7 +1,6 @@
 ---
 name: audience-connector
-description: >-
-  Guides the installation, configuration, implementation, security hardening, and conformance verification of the Askdepth Audience Connector (`@askdepth/audience-connector` and `@askdepth/audience-contract`). Use this skill whenever the user asks to set up, debug, or modify an Askdepth Audience Connector endpoint (`/askdepth/v1`), configure `createConnector`, `postgresAdapter`, or `restAdapter`, mount framework shims (`expressHandler`, `fastifyPlugin`, `lambdaHandler`, Next.js App Router, Cloudflare Workers), implement HMAC request signing (`x-askdepth-signature`, `x-askdepth-timestamp`), map canonical fields and filterable/returnable attributes, or run the 15-case `audience-connector conformance` CLI suite.
+description: Guides the installation, configuration, implementation, security hardening, and conformance verification of the Askdepth Audience Connector (`@askdepth/audience-connector` and `@askdepth/audience-contract`). Use this skill whenever the user asks to set up, debug, or modify an Askdepth Audience Connector endpoint (`/askdepth/v1`), configure `createConnector`, `postgresAdapter`, or `restAdapter`, mount framework shims (`expressHandler`, `fastifyPlugin`, `lambdaHandler`, Next.js App Router, Cloudflare Workers), implement HMAC request signing (`x-askdepth-signature`, `x-askdepth-timestamp`), map canonical fields and filterable/returnable attributes, or run the 15-case `audience-connector conformance` CLI suite.
 ---
 
 # Askdepth Audience Connector Skill

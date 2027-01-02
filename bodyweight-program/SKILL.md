@@ -1,8 +1,6 @@
 ---
 name: bodyweight-program
-description: |
-  Design bodyweight programs.
-  TRIGGERS - Use when user needs help with bodyweight-program related tasks.
+description: Design bodyweight programs. TRIGGERS - Use when user needs help with bodyweight-program related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

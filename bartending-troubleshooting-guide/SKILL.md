@@ -1,8 +1,6 @@
 ---
 name: bartending-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a bartender meets in bars, restaurants and event venues.
-  TRIGGERS - Use when a bartender needs a troubleshooting & problem solving for bar customers and venue managers in bars, restaurants and event venues.
+description: Diagnose and resolve common problems a bartender meets in bars, restaurants and event venues. TRIGGERS - Use when a bartender needs a troubleshooting & problem solving for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

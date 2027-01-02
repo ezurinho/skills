@@ -1,8 +1,6 @@
 ---
 name: clinical-research-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a clinical research practitioner.
-  TRIGGERS - Use when a clinical research practitioner needs a metrics & outcomes review for trial participants, sponsors and investigators in hospitals and research sites.
+description: Track, interpret and act on the outcome metrics that matter for a clinical research practitioner. TRIGGERS - Use when a clinical research practitioner needs a metrics & outcomes review for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

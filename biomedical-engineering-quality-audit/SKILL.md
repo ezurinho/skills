@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-quality-audit
-description: |
-  Audit the quality of biomedical engineer work in hospital engineering departments and laboratories and drive measurable improvement.
-  TRIGGERS - Use when a biomedical engineer needs a quality audit for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Audit the quality of biomedical engineer work in hospital engineering departments and laboratories and drive measurable improvement. TRIGGERS - Use when a biomedical engineer needs a quality audit for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

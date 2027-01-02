@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe broadcast journalist practice.
-  TRIGGERS - Use when a broadcast journalist needs a mentoring & training junior staff for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Train and mentor junior colleagues toward competent, safe broadcast journalist practice. TRIGGERS - Use when a broadcast journalist needs a mentoring & training junior staff for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

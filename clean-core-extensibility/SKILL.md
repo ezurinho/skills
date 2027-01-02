@@ -1,18 +1,6 @@
 ---
 name: clean-core-extensibility
-description: >
-  Use this skill when the user asks questions about SAP Clean Core Extensibility — including
-  extension levels (A–D), on-stack vs. side-by-side extensibility, ABAP Cloud development model,
-  ATC setup, KPI measurement (clean core share, technical debt score, unused code share, business
-  modifications), Governance & Maturity Assessment practices (EXT-GOV-01 through EXT-SYS-05),
-  RISE with SAP Methodology, Project Kernseife, the SAP API Policy, SAP Build and Joule Studio,
-  or Get Clean / Stay Clean patterns. Also use when the user asks about the RISE with SAP
-  Methodology Dashboard Extensibility section — Technical Debt Score, Clean Core Level
-  distribution (A/B/C/D), Execution of Customer Objects, Business Modifications, Unused
-  Customer Objects, ATC level mapping, the Customer Objects deep-dive, the Business
-  Modifications deep-dive, Object Type Harmonization, or the ATC changelog for SAP objects
-  (SAP Note 3758771). For the full dashboard reference or broad overview questions, use
-  `clean-core-general`.
+description: Use this skill when the user asks questions about SAP Clean Core Extensibility — including extension levels (A–D), on-stack vs. side-by-side extensibility, ABAP Cloud development model, ATC setup, KPI measurement (clean core share, technical debt score, unused code share, business modifications), Governance & Maturity Assessment practices (EXT-GOV-01 through EXT-SYS-05), RISE with SAP Methodology, Project Kernseife, the SAP API Policy, SAP Build and Joule Studio, or Get Clean / Stay Clean patterns. Also use when the user asks about the RISE with SAP Methodology Dashboard Extensibility section — Technical Debt Score, Clean Core Level distribution (A/B/C/D), Execution of Customer Objects, Business Modifications, Unused Customer Objects, ATC level mapping, the Customer Objects deep-dive, the Business Modifications deep-dive, Object Type Harmonization, or the ATC changelog for SAP objects (SAP Note 3758771). For the full dashboard reference or broad overview questions, use `clean-core-general`.
 metadata:
   version: "2.4.5"
   sap-clean-core-suite: "clean-core-assistant"

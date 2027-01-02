@@ -1,13 +1,6 @@
 ---
 name: cicd-bot-command-injection
-description: >
-  Use when hunting CI/CD bot comment command vulnerabilities where issue_comment or
-  pull_request_review_comment triggers invoke privileged workflows without verifying
-  the commenter's identity or authorization. Trigger on: "bot command injection",
-  "issue_comment trigger", "@github-actions", "slash command CI", "CI bot command",
-  "comment triggered workflow", "unauthenticated bot", "github-actions publish",
-  "comment dispatch", no authorization check on workflow_dispatch from comment,
-  chatops CI/CD, supply chain via PR comment.
+description: "Use when hunting CI/CD bot comment command vulnerabilities where issue_comment or pull_request_review_comment triggers invoke privileged workflows without verifying the commenter's identity or authorization. Trigger on: \"bot command injection\", \"issue_comment trigger\", \"@github-actions\", \"slash command CI\", \"CI bot command\", \"comment triggered workflow\", \"unauthenticated bot\", \"github-actions publish\", \"comment dispatch\", no authorization check on workflow_dispatch from comment, chatops CI/CD, supply chain via PR comment."
 license: MIT
 compatibility: Designed for Claude Code. Requires read access to .github/workflows/.
 metadata:

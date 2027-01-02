@@ -1,8 +1,6 @@
 ---
 name: cleaning-pricing-guide
-description: |
-  Design pricing strategies for cleaning services.
-  TRIGGERS - Use when user needs help with cleaning-pricing-guide related tasks.
+description: Design pricing strategies for cleaning services. TRIGGERS - Use when user needs help with cleaning-pricing-guide related tasks.
 category: Cleaning
 version: 1.0
 ---

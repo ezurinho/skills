@@ -1,8 +1,6 @@
 ---
 name: beauty-pop-up-plan
-description: |
-  Plan beauty pop-up events with experiences.
-  TRIGGERS - Use when user needs help with beauty-pop-up-plan related tasks.
+description: Plan beauty pop-up events with experiences. TRIGGERS - Use when user needs help with beauty-pop-up-plan related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

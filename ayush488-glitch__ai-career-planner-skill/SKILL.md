@@ -1,13 +1,7 @@
 ---
-name: ai-career-planner
+name: ayush488-glitch__ai-career-planner-skill
 version: 1.0.0
-description: |
-  Personalized 6-month action plan to land a $100K AI job or equivalent
-  income. Runs a 3-round intake (15 questions), then generates a fully
-  personalized plan covering: architecture learning roadmap, skill value
-  audit, 10 LinkedIn post drafts, outreach templates, research paper
-  reading list, and a week-by-week 6-month timeline. Built by Ayush Singh
-  / Second Brain Labs.
+description: "Personalized 6-month action plan to land a $100K AI job or equivalent income. Runs a 3-round intake (15 questions), then generates a fully personalized plan covering: architecture learning roadmap, skill value audit, 10 LinkedIn post drafts, outreach templates, research paper reading list, and a week-by-week 6-month timeline. Built by Ayush Singh / Second Brain Labs."
 allowed-tools:
   - AskUserQuestion
 ---

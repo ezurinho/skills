@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-formal-report-writing
-description: |
-  Write formal reports as a biomedical engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a biomedical engineer needs a formal report writing for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Write formal reports as a biomedical engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a biomedical engineer needs a formal report writing for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: bind-mcp
+name: bind-protocol-mcp
 description: Bind Protocol MCP server for credential verification, policy authoring, and zero-knowledge proof generation.
 version: 2.0.0
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: cloud-migration-telecom
-description: |
-  Plan cloud migration strategies for businesses.
-  TRIGGERS - Use when user needs help with cloud-migration-telecom related tasks.
+description: Plan cloud migration strategies for businesses. TRIGGERS - Use when user needs help with cloud-migration-telecom related tasks.
 category: Telecom
 version: 1.0
 ---

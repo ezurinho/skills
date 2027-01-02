@@ -1,8 +1,6 @@
 ---
 name: coding-curriculum
-description: |
-  Design coding and computer science curriculum.
-  TRIGGERS - Use when user needs help with coding-curriculum related tasks.
+description: Design coding and computer science curriculum. TRIGGERS - Use when user needs help with coding-curriculum related tasks.
 category: Education
 version: 1.0
 ---

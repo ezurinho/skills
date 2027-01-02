@@ -1,5 +1,5 @@
 ---
-name: HEA-053-bed-management-optimizer
+name: bed-management-optimizer
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

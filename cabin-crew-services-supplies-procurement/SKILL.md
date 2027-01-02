@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in aircraft cabins.
-  TRIGGERS - Use when a cabin crew member needs a supplies & procurement for airline passengers and flight crew in aircraft cabins.
+description: Specify, source and manage the supplies and materials used in aircraft cabins. TRIGGERS - Use when a cabin crew member needs a supplies & procurement for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

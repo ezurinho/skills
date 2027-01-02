@@ -1,8 +1,6 @@
 ---
 name: childminding-safety-protocol
-description: |
-  Work safely in the childminder's home: a practical safety protocol for a registered childminder and young children and their parents.
-  TRIGGERS - Use when a registered childminder needs a safety protocol for young children and their parents in the childminder's home.
+description: "Work safely in the childminder's home: a practical safety protocol for a registered childminder and young children and their parents. TRIGGERS - Use when a registered childminder needs a safety protocol for young children and their parents in the childminder's home."
 category: Childminding
 license: MIT
 version: 1.0

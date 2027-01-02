@@ -1,8 +1,6 @@
 ---
 name: carpentry-service-plan
-description: |
-  Design a realistic, measurable service plan for homeowners, builders and commercial clients as a carpenter.
-  TRIGGERS - Use when a carpenter needs a service plan design for homeowners, builders and commercial clients in workshops and construction sites.
+description: Design a realistic, measurable service plan for homeowners, builders and commercial clients as a carpenter. TRIGGERS - Use when a carpenter needs a service plan design for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

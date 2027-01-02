@@ -1,5 +1,5 @@
 ---
-name: lead-research-assistant
+name: awesome-llm-lead-research-assistant
 description: Identifies high-quality leads for your product or service by analyzing your business, searching for target companies, and providing actionable contact strategies. Perfect for sales, business developme
 category: Business & Marketing
 source: awesome-llm

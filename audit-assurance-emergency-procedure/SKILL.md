@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-emergency-procedure
-description: |
-  Respond to emergencies in an accountancy firm and client sites calmly, in role and in the right order.
-  TRIGGERS - Use when a external auditor needs a emergency response procedure for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Respond to emergencies in an accountancy firm and client sites calmly, in role and in the right order. TRIGGERS - Use when a external auditor needs a emergency response procedure for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

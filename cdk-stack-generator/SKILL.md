@@ -1,15 +1,9 @@
 ---
 name: cdk-stack-generator
-description: 'Generate cdk stack generator operations. Auto-activating skill for AWS
-  Skills.
+description: "'Generate cdk stack generator operations. Auto-activating skill for AWS Skills. Triggers on: cdk stack generator, cdk stack generator Part of the AWS Skills skill category. Use when working with cdk stack generator functionality. Trigger with phrases like \"cdk stack generator\", \"cdk generator\", \"cdk\". '"
 
-  Triggers on: cdk stack generator, cdk stack generator
 
-  Part of the AWS Skills skill category. Use when working with cdk stack generator
-  functionality. Trigger with phrases like "cdk stack generator", "cdk generator",
-  "cdk".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*)
 version: 1.0.0
 license: MIT

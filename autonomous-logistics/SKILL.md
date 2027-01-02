@@ -1,8 +1,6 @@
 ---
 name: autonomous-logistics
-description: |
-  Plan autonomous logistics.
-  TRIGGERS - Use when user needs help with autonomous-logistics related tasks.
+description: Plan autonomous logistics. TRIGGERS - Use when user needs help with autonomous-logistics related tasks.
 category: Transportation
 version: 1.0
 ---

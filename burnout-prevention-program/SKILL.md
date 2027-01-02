@@ -1,8 +1,6 @@
 ---
 name: burnout-prevention-program
-description: |
-  Design burnout prevention programs.
-  TRIGGERS - Use when user needs help with burnout-prevention-program related tasks.
+description: Design burnout prevention programs. TRIGGERS - Use when user needs help with burnout-prevention-program related tasks.
 category: Wellness
 version: 1.0
 ---

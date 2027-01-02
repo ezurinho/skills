@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-handover-briefing
-description: |
-  Hand over infrastructure clients, contractors and the public or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a civil engineer needs a handover briefing for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Hand over infrastructure clients, contractors and the public or active work to another professional without losing critical detail. TRIGGERS - Use when a civil engineer needs a handover briefing for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

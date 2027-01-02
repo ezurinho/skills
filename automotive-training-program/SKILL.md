@@ -1,8 +1,6 @@
 ---
 name: automotive-training-program
-description: |
-  Design automotive technician training programs.
-  TRIGGERS - Use when user needs help with automotive-training-program related tasks.
+description: Design automotive technician training programs. TRIGGERS - Use when user needs help with automotive-training-program related tasks.
 category: Automotive
 version: 1.0
 ---

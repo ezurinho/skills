@@ -1,8 +1,6 @@
 ---
 name: backstage-integrations
-description: >-
-  Apply Backstage external integration conventions for GitHub, Azure DevOps, and ServiceNow. Use
-  when editing provider credentials, discovery, events, scaffolder modules, or entity annotations.
+description: Apply Backstage external integration conventions for GitHub, Azure DevOps, and ServiceNow. Use when editing provider credentials, discovery, events, scaffolder modules, or entity annotations.
 paths:
   - app-config*.yaml
   - "**/catalog-info.yaml"

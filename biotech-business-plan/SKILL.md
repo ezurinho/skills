@@ -1,8 +1,6 @@
 ---
 name: biotech-business-plan
-description: |
-  Create biotech business plans with R&D roadmap.
-  TRIGGERS - Use when user needs help with biotech-business-plan related tasks.
+description: Create biotech business plans with R&D roadmap. TRIGGERS - Use when user needs help with biotech-business-plan related tasks.
 category: Biotech
 version: 1.0
 ---

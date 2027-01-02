@@ -1,13 +1,7 @@
 ---
 name: claude-migrate-memory-to-doc
 disable-model-invocation: true
-description: >-
-  Migrates Claude Code personal memory (the per-project memory/ directory) into tool-agnostic
-  reference docs so other AI CLIs that auto-load AGENTS.md (Codex primarily) can read the same user
-  profile and preferences. Use when the user says "migrate my memory", "my memory is locked to
-  Claude Code", "make Codex/Cursor read my profile", or reports memory has grown bloated with
-  content that should be shared across tools. Also use it to retire a project's auto memory
-  entirely (turn it off, move everything into documents, archive the directory).
+description: Migrates Claude Code personal memory (the per-project memory/ directory) into tool-agnostic reference docs so other AI CLIs that auto-load AGENTS.md (Codex primarily) can read the same user profile and preferences. Use when the user says "migrate my memory", "my memory is locked to Claude Code", "make Codex/Cursor read my profile", or reports memory has grown bloated with content that should be shared across tools. Also use it to retire a project's auto memory entirely (turn it off, move everything into documents, archive the directory).
 ---
 
 # Migrate Claude Code Memory to Tool-Agnostic Docs

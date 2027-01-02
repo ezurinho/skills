@@ -1,15 +1,6 @@
 ---
 name: avioliitto-ja-ositus
-description: >
-  Avioliiton varallisuussuhteet ja niiden purkautuminen Suomessa
-  (avioliittolaki 234/1929). Käytä tätä skilliä, kun laaditaan tai
-  arvioidaan avioehtosopimusta, valmistaudutaan ositukseen tai
-  omaisuuden erotteluun avioeron tai kuoleman johdosta, lasketaan
-  avio-osaa ja tasinkoa, tai puretaan avopuolisoiden yhteistaloutta
-  (laki avopuolisoiden yhteistalouden purkamisesta 26/2011).
-  Triggeröi sanoista: avioehto, avioehtosopimus, ositus, tasinko,
-  avio-oikeus, avio-osa, omaisuuden erottelu, osituksen sovittelu,
-  avoero, avopuoliso, hyvitys, ositussopimus, avioero.
+description: "Avioliiton varallisuussuhteet ja niiden purkautuminen Suomessa (avioliittolaki 234/1929). Käytä tätä skilliä, kun laaditaan tai arvioidaan avioehtosopimusta, valmistaudutaan ositukseen tai omaisuuden erotteluun avioeron tai kuoleman johdosta, lasketaan avio-osaa ja tasinkoa, tai puretaan avopuolisoiden yhteistaloutta (laki avopuolisoiden yhteistalouden purkamisesta 26/2011). Triggeröi sanoista: avioehto, avioehtosopimus, ositus, tasinko, avio-oikeus, avio-osa, omaisuuden erottelu, osituksen sovittelu, avoero, avopuoliso, hyvitys, ositussopimus, avioero."
 ---
 
 # Avioliitto ja ositus — avioehto, ositus ja avopuolison asema

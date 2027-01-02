@@ -1,15 +1,6 @@
 ---
 name: "clustering-driven-memory-compression-on-device"
-description: |
-  Compress user-specific memories for LLM personalization by clustering semantically similar memories
-  and merging within clusters, reducing token count while preserving generation quality. Based on
-  Bohdal et al. (ICASSP 2026). Use this skill when the user mentions:
-  - "compress memories for context window"
-  - "reduce memory tokens for on-device LLM"
-  - "cluster and merge user memories"
-  - "personalization with limited context budget"
-  - "memory-efficient prompt construction"
-  - "on-device LLM memory management"
+description: "Compress user-specific memories for LLM personalization by clustering semantically similar memories and merging within clusters, reducing token count while preserving generation quality. Based on Bohdal et al. (ICASSP 2026). Use this skill when the user mentions: - \"compress memories for context window\" - \"reduce memory tokens for on-device LLM\" - \"cluster and merge user memories\" - \"personalization with limited context budget\" - \"memory-efficient prompt construction\" - \"on-device LLM memory management\""
 ---
 
 # Clustering-Driven Memory Compression for On-Device LLMs

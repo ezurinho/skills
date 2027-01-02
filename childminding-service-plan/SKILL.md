@@ -1,8 +1,6 @@
 ---
 name: childminding-service-plan
-description: |
-  Design a realistic, measurable service plan for young children and their parents as a registered childminder.
-  TRIGGERS - Use when a registered childminder needs a service plan design for young children and their parents in the childminder's home.
+description: Design a realistic, measurable service plan for young children and their parents as a registered childminder. TRIGGERS - Use when a registered childminder needs a service plan design for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: code-formatter
+name: code-formatter-converted
 description: Formats code files using prettier and eslint. Use when the user wants to format code, fix linting issues, or clean up code style.
 allowed-tools:
   - Read

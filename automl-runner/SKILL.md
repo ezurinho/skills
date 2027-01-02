@@ -1,5 +1,5 @@
 ---
-name: DAT-068-automl-runner
+name: automl-runner
 description: "Generated Agentic skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

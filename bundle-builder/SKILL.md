@@ -1,8 +1,6 @@
 ---
 name: bundle-builder
-description: Render accumulated workflow state from memory into a valid Agent Skills
-  bundle directory for workflow-architect, with sub-skills, manifest, decision map,
-  and optional kanban board. Loaded after the interviewer or observer achieves convergence.
+description: Render accumulated workflow state from memory into a valid Agent Skills bundle directory for workflow-architect, with sub-skills, manifest, decision map, and optional kanban board. Loaded after the interviewer or observer achieves convergence.
 license: MIT
 compatibility: Hermes Agent — uses write_file for bundle output, shell_quote
 metadata:

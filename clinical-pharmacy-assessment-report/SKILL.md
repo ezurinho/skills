@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-assessment-report
-description: |
-  Assess patients with complex medication needs and prescribing teams and write a defensible findings report as a clinical pharmacist.
-  TRIGGERS - Use when a clinical pharmacist needs a assessment & findings report for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Assess patients with complex medication needs and prescribing teams and write a defensible findings report as a clinical pharmacist. TRIGGERS - Use when a clinical pharmacist needs a assessment & findings report for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

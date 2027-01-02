@@ -1,8 +1,6 @@
 ---
 name: bank-audit-checklist
-description: |
-  Create bank audit checklists with regulatory requirements.
-  TRIGGERS - Use when user needs help with bank-audit-checklist related tasks.
+description: Create bank audit checklists with regulatory requirements. TRIGGERS - Use when user needs help with bank-audit-checklist related tasks.
 category: Banking
 version: 1.0
 ---

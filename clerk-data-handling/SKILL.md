@@ -1,16 +1,11 @@
 ---
 name: clerk-data-handling
-description: 'Handle user data, privacy, and GDPR compliance with Clerk.
+description: "'Handle user data, privacy, and GDPR compliance with Clerk. Use when implementing data export, user deletion, or privacy compliance features. Trigger with phrases like \"clerk user data\", \"clerk GDPR\", \"clerk privacy\", \"clerk data export\", \"clerk delete user\". '"
 
-  Use when implementing data export, user deletion,
 
-  or privacy compliance features.
 
-  Trigger with phrases like "clerk user data", "clerk GDPR",
 
-  "clerk privacy", "clerk data export", "clerk delete user".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.15.0
 license: MIT

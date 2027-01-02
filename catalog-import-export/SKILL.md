@@ -2,7 +2,7 @@
 name: catalog-import-export
 description: "Import and export your entire product catalog in bulk using your platform's native tools or dedicated apps, with validation and scheduled sync support"
 category: catalog-inventory
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [import, export, csv, json, xml, bulk, validation, etl, catalog]

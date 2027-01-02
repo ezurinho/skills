@@ -1,5 +1,5 @@
 ---
-name: clawimage-free
+name: claw-image-free
 description: FREE AI image & portrait generation - No authentication required! Fast generation (3-5 seconds) with 140+ nationalities, diverse styles, professional headshots, character design, and fashion visualization. Perfect for creative projects, character design, professional portraits, and diverse representation. Simple curl-based API. Powered by diversityfaces.org
 version: 1.0.2
 powered_by: diversityfaces.org

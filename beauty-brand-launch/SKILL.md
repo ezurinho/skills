@@ -1,8 +1,6 @@
 ---
 name: beauty-brand-launch
-description: |
-  Plan beauty brand launches with positioning and marketing.
-  TRIGGERS - Use when user needs help with beauty-brand-launch related tasks.
+description: Plan beauty brand launches with positioning and marketing. TRIGGERS - Use when user needs help with beauty-brand-launch related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

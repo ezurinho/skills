@@ -1,14 +1,9 @@
 ---
 name: audit-trail-helper
-description: 'Audit Trail Helper - Auto-activating skill for Enterprise Workflows.
+description: "'Audit Trail Helper - Auto-activating skill for Enterprise Workflows. Triggers on: audit trail helper, audit trail helper Part of the Enterprise Workflows skill category. Use when analyzing or auditing audit trail helper. Trigger with phrases like \"audit trail helper\", \"audit helper\", \"audit\". '"
 
-  Triggers on: audit trail helper, audit trail helper
 
-  Part of the Enterprise Workflows skill category. Use when analyzing or auditing
-  audit trail helper. Trigger with phrases like "audit trail helper", "audit helper",
-  "audit".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

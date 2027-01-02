@@ -1,7 +1,6 @@
 ---
 name: careers
-description: |
-  Find jobs with MrScraper: openings by role and place that still take applications, their requirements, published pay, and the employer's background. Use when the user looks for work, asks whether a company is hiring, or wants to know what a role asks for or pays.
+description: "Find jobs with MrScraper: openings by role and place that still take applications, their requirements, published pay, and the employer's background. Use when the user looks for work, asks whether a company is hiring, or wants to know what a role asks for or pays."
 ---
 
 # Job Research with MrScraper

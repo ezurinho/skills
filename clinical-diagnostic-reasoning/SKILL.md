@@ -1,7 +1,6 @@
 ---
 name: clinical-diagnostic-reasoning
-description: Identify and counteract cognitive biases in medical decision-making through systematic error analysis and contextual algorithm application. For diagnostic reasoning, treatment decisions, and
-  clinical judgment improvement. NOT for basic medical knowledge, technical procedures, or non-clinical healthcare domains.
+description: Identify and counteract cognitive biases in medical decision-making through systematic error analysis and contextual algorithm application. For diagnostic reasoning, treatment decisions, and clinical judgment improvement. NOT for basic medical knowledge, technical procedures, or non-clinical healthcare domains.
 allowed-tools: Read
 metadata:
   tags:

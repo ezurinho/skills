@@ -1,8 +1,6 @@
 ---
 name: cleaning-checklist-residential
-description: |
-  Create residential cleaning checklists.
-  TRIGGERS - Use when user needs help with cleaning-checklist-residential related tasks.
+description: Create residential cleaning checklists. TRIGGERS - Use when user needs help with cleaning-checklist-residential related tasks.
 category: Cleaning
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-emergency-procedure
-description: |
-  Respond to emergencies in insurance offices and loss sites calmly, in role and in the right order.
-  TRIGGERS - Use when a claims adjuster needs a emergency response procedure for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Respond to emergencies in insurance offices and loss sites calmly, in role and in the right order. TRIGGERS - Use when a claims adjuster needs a emergency response procedure for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

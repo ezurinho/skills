@@ -1,7 +1,6 @@
 ---
 name: cascading-failures
-description: >-
-  Detect and break cascading failures: latency death spirals, retry storms, shared fate, and recovery strategies from Google SRE. Use during incidents with amplifying failure or design reviews for cascade risk.
+description: "Detect and break cascading failures: latency death spirals, retry storms, shared fate, and recovery strategies from Google SRE. Use during incidents with amplifying failure or design reviews for cascade risk."
 ---
 
 # Cascading Failures

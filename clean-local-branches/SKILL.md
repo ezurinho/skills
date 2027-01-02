@@ -1,15 +1,6 @@
 ---
 name: clean-local-branches
-description: >
-  Delete local git branches that have no counterpart on any remote. Prunes
-  stale remote-tracking refs first, never touches the current branch, the
-  default branch, or branches checked out in other worktrees, records every
-  deleted tip SHA for recovery, and reports what it kept and why. Use when the
-  user says "clean up local branches", "delete branches without a remote",
-  "prune local branches", "почисти локальные ветки", "удали ветки без remote",
-  or asks to tidy the branch list after merged or abandoned work. Do NOT use
-  to delete one specific branch the user names, and do NOT delete remote
-  branches — this skill only removes local refs.
+description: Delete local git branches that have no counterpart on any remote. Prunes stale remote-tracking refs first, never touches the current branch, the default branch, or branches checked out in other worktrees, records every deleted tip SHA for recovery, and reports what it kept and why. Use when the user says "clean up local branches", "delete branches without a remote", "prune local branches", "почисти локальные ветки", "удали ветки без remote", or asks to tidy the branch list after merged or abandoned work. Do NOT use to delete one specific branch the user names, and do NOT delete remote branches — this skill only removes local refs.
 modeSlugs:
   - orchestrator
   - code

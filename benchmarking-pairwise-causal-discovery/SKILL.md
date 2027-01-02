@@ -1,14 +1,6 @@
 ---
 name: "benchmarking-pairwise-causal-discovery"
-description: >
-  Detect and extract pairwise causal relationships from text using structured
-  prompting strategies (zero-shot, CoT, few-shot ICL, Least-to-Most, ReAct).
-  Built on the unified evaluation framework from Anuyah et al. (2026) covering
-  12 datasets across biomedical and multi-domain contexts. Use when the user
-  asks to "find causal relationships in text", "extract cause and effect from
-  sentences", "detect causation vs correlation", "build a causal extraction
-  pipeline", "benchmark causal reasoning", or "annotate causal links in a
-  corpus".
+description: Detect and extract pairwise causal relationships from text using structured prompting strategies (zero-shot, CoT, few-shot ICL, Least-to-Most, ReAct). Built on the unified evaluation framework from Anuyah et al. (2026) covering 12 datasets across biomedical and multi-domain contexts. Use when the user asks to "find causal relationships in text", "extract cause and effect from sentences", "detect causation vs correlation", "build a causal extraction pipeline", "benchmark causal reasoning", or "annotate causal links in a corpus".
 ---
 
 # Pairwise Causal Discovery from Text

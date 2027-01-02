@@ -1,13 +1,6 @@
 ---
 name: clean-old-branches
-description: >-
-  Finds local branches and worktrees that are merged (PR MERGED, tip SHA of a
-  merged PR, or ancestor of default) or whose upstream remote is gone, classifies
-  each as merged (safe to drop) or closed/unmerged (ask first), then removes
-  approved worktrees and branches across workspace repos — and deletes the
-  remote branch for merged items when it still exists. Use when the user asks to
-  prune gone branches, clean up merged worktrees, drop stale local branches, or
-  tidy .worktrees after PRs merge or close.
+description: Finds local branches and worktrees that are merged (PR MERGED, tip SHA of a merged PR, or ancestor of default) or whose upstream remote is gone, classifies each as merged (safe to drop) or closed/unmerged (ask first), then removes approved worktrees and branches across workspace repos — and deletes the remote branch for merged items when it still exists. Use when the user asks to prune gone branches, clean up merged worktrees, drop stale local branches, or tidy .worktrees after PRs merge or close.
 ---
 
 # Clean Old Branches

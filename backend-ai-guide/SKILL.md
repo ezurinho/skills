@@ -1,20 +1,6 @@
 ---
 name: backend-ai-guide
-description: |
-  Expert guide for Backend.AI distributed computing platform. Automatically
-  activates when users ask about:
-  - Backend.AI architecture, components (Manager, Agent, Storage Proxy, Webserver, App Proxy)
-  - Features (session scheduling, Sokovan orchestrator, multi-tenancy, resource allocation)
-  - APIs (REST, GraphQL), authentication, RBAC authorization
-  - Container runtime (kernels, jail sandbox, hook library, virtual folders)
-  - Accelerator support (CUDA, ROCm, TPU, NPU, Graphcore IPU)
-  - Client SDKs (Python, Java, JavaScript, PHP)
-  - Setup, requirements (Python 3.13+, Docker, PostgreSQL, Redis, etcd)
-  - How WebUI connects to/interacts with Backend.AI backend
-  - Plugin interfaces, development setup, infrastructure
-  Use when user mentions "Backend.AI", "backend.ai", "Sokovan", component names,
-  or asks about the backend platform this WebUI connects to.
- allowed-tools: WebFetch, Read
+description: "Expert guide for Backend.AI distributed computing platform. Automatically activates when users ask about: - Backend.AI architecture, components (Manager, Agent, Storage Proxy, Webserver, App Proxy) - Features (session scheduling, Sokovan orchestrator, multi-tenancy, resource allocation) - APIs (REST, GraphQL), authentication, RBAC authorization - Container runtime (kernels, jail sandbox, hook library, virtual folders) - Accelerator support (CUDA, ROCm, TPU, NPU, Graphcore IPU) - Client SDKs (Python, Java, JavaScript, PHP) - Setup, requirements (Python 3.13+, Docker, PostgreSQL, Redis, etcd) - How WebUI connects to/interacts with Backend.AI backend - Plugin interfaces, development setup, infrastructure Use when user mentions \"Backend.AI\", \"backend.ai\", \"Sokovan\", component names, or asks about the backend platform this WebUI connects to. allowed-tools: WebFetch, Read"
 ---
 
 # Backend.AI Guide Skill

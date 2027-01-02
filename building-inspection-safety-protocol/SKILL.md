@@ -1,8 +1,6 @@
 ---
 name: building-inspection-safety-protocol
-description: |
-  Work safely in properties and construction sites: a practical safety protocol for a building inspector and surveyor and homeowners, buyers and local authorities.
-  TRIGGERS - Use when a building inspector and surveyor needs a safety protocol for homeowners, buyers and local authorities in properties and construction sites.
+description: "Work safely in properties and construction sites: a practical safety protocol for a building inspector and surveyor and homeowners, buyers and local authorities. TRIGGERS - Use when a building inspector and surveyor needs a safety protocol for homeowners, buyers and local authorities in properties and construction sites."
 category: Building Inspection
 license: MIT
 version: 1.0

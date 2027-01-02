@@ -1,8 +1,6 @@
 ---
 name: carbon-accounting
-description: |
-  Design carbon accounting systems.
-  TRIGGERS - Use when user needs help with carbon-accounting related tasks.
+description: Design carbon accounting systems. TRIGGERS - Use when user needs help with carbon-accounting related tasks.
 category: Environmental
 version: 1.0
 ---

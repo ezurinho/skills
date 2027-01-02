@@ -1,9 +1,6 @@
 ---
 name: catenary-riser
-description: Analyze catenary and lazy wave riser configurations for static shape,
-  forces, and OrcaFlex model generation. Use for riser static configuration analysis,
-  catenary force calculations, lazy wave design, and generating OrcaFlex models from
-  catenary parameters.
+description: Analyze catenary and lazy wave riser configurations for static shape, forces, and OrcaFlex model generation. Use for riser static configuration analysis, catenary force calculations, lazy wave design, and generating OrcaFlex models from catenary parameters.
 updated: '2026-01-07'
 ---
 # Catenary Riser Analysis Skill

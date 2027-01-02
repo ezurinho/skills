@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-risk-assessment
-description: |
-  Identify, score and control the risks in work for banks, regulators and boards in bank risk and compliance departments.
-  TRIGGERS - Use when a risk and compliance officer needs a risk assessment for banks, regulators and boards in bank risk and compliance departments.
+description: Identify, score and control the risks in work for banks, regulators and boards in bank risk and compliance departments. TRIGGERS - Use when a risk and compliance officer needs a risk assessment for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

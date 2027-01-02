@@ -1,8 +1,6 @@
 ---
 name: beauty-training-program
-description: |
-  Design beauty professional training programs.
-  TRIGGERS - Use when user needs help with beauty-training-program related tasks.
+description: Design beauty professional training programs. TRIGGERS - Use when user needs help with beauty-training-program related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

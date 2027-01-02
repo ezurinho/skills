@@ -1,10 +1,6 @@
 ---
-name: napkin
-description: |
-  Maintain a per-repo napkin as a continuously curated runbook (not a session
-  log). Activates EVERY session. Read and curate it before work, keep only
-  recurring high-value guidance, organize by priority-sorted categories, and
-  cap each category at top 10 items. The napkin lives at `.claude/napkin.md`.
+name: blader__napkin
+description: Maintain a per-repo napkin as a continuously curated runbook (not a session log). Activates EVERY session. Read and curate it before work, keep only recurring high-value guidance, organize by priority-sorted categories, and cap each category at top 10 items. The napkin lives at `.claude/napkin.md`.
 author: Codex
 version: 6.0.0
 date: 2026-02-21

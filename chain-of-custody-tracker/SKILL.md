@@ -1,5 +1,5 @@
 ---
-name: SEC-020-chain-of-custody-tracker
+name: chain-of-custody-tracker
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

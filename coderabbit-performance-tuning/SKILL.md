@@ -1,8 +1,6 @@
 ---
 name: coderabbit-performance-tuning
-description: >-
-  Improve review speed and signal using measured scope, config, cache, and review behavior without timing bands. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "tune CodeRabbit performance".
+description: Improve review speed and signal using measured scope, config, cache, and review behavior without timing bands. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "tune CodeRabbit performance".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

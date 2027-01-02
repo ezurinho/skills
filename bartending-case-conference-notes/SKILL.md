@@ -1,8 +1,6 @@
 ---
 name: bartending-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a bartender needs a case conference & meeting notes for bar customers and venue managers in bars, restaurants and event venues.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a bartender needs a case conference & meeting notes for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

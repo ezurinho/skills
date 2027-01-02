@@ -1,31 +1,6 @@
 ---
 name: avg-privacy
-description: >-
-  Helpt bij het bouwen van privacy-conforme systemen volgens de AVG (Algemene
-  Verordening Gegevensbescherming / GDPR), Privacy by Design, Privacy by Default
-  en DPIA-vereisten voor Nederlandse overheidsorganisaties. Biedt richtlijnen
-  voor gegevensverwerking, rechten van betrokkenen, bewaartermijnen en
-  technische privacy-maatregelen. Gebruik deze skill wanneer de gebruiker vraagt
-  over 'AVG', 'GDPR', 'privacy', 'persoonsgegevens', 'personal data',
-  'gegevensbescherming', 'data protection', 'Privacy by Design',
-  'Privacy by Default', 'DPIA', 'gegevensbeschermingseffectbeoordeling',
-  'data protection impact assessment', 'verwerkingsregister',
-  'register of processing activities', 'verwerkersovereenkomst',
-  'data processing agreement', 'Autoriteit Persoonsgegevens',
-  'AP', 'functionaris gegevensbescherming', 'FG', 'DPO',
-  'data protection officer', 'rechten betrokkenen', 'data subject rights',
-  'recht op inzage', 'right of access', 'recht op vergetelheid',
-  'right to erasure', 'dataportabiliteit', 'data portability',
-  'dataminimalisatie', 'data minimization', 'doelbinding',
-  'purpose limitation', 'bewaartermijnen', 'retention periods',
-  'toestemming', 'consent', 'grondslag verwerking', 'lawful basis',
-  'pseudonimisering', 'pseudonymization', 'anonimisering', 'anonymization',
-  'datalek', 'data breach', 'datalekmelding', 'breach notification',
-  'BSN', 'burgerservicenummer', 'bijzondere persoonsgegevens',
-  'special categories of data', 'profilering', 'profiling',
-  'geautomatiseerde besluitvorming', 'automated decision-making',
-  of wanneer de gebruiker een systeem privacy-conform wil ontwerpen
-  of bouwen volgens de AVG en Nederlandse privacywetgeving.
+description: Helpt bij het bouwen van privacy-conforme systemen volgens de AVG (Algemene Verordening Gegevensbescherming / GDPR), Privacy by Design, Privacy by Default en DPIA-vereisten voor Nederlandse overheidsorganisaties. Biedt richtlijnen voor gegevensverwerking, rechten van betrokkenen, bewaartermijnen en technische privacy-maatregelen. Gebruik deze skill wanneer de gebruiker vraagt over 'AVG', 'GDPR', 'privacy', 'persoonsgegevens', 'personal data', 'gegevensbescherming', 'data protection', 'Privacy by Design', 'Privacy by Default', 'DPIA', 'gegevensbeschermingseffectbeoordeling', 'data protection impact assessment', 'verwerkingsregister', 'register of processing activities', 'verwerkersovereenkomst', 'data processing agreement', 'Autoriteit Persoonsgegevens', 'AP', 'functionaris gegevensbescherming', 'FG', 'DPO', 'data protection officer', 'rechten betrokkenen', 'data subject rights', 'recht op inzage', 'right of access', 'recht op vergetelheid', 'right to erasure', 'dataportabiliteit', 'data portability', 'dataminimalisatie', 'data minimization', 'doelbinding', 'purpose limitation', 'bewaartermijnen', 'retention periods', 'toestemming', 'consent', 'grondslag verwerking', 'lawful basis', 'pseudonimisering', 'pseudonymization', 'anonimisering', 'anonymization', 'datalek', 'data breach', 'datalekmelding', 'breach notification', 'BSN', 'burgerservicenummer', 'bijzondere persoonsgegevens', 'special categories of data', 'profilering', 'profiling', 'geautomatiseerde besluitvorming', 'automated decision-making', of wanneer de gebruiker een systeem privacy-conform wil ontwerpen of bouwen volgens de AVG en Nederlandse privacywetgeving.
 model: sonnet
 allowed-tools:
   - WebFetch(*)

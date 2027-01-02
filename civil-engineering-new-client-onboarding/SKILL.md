@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-new-client-onboarding
-description: |
-  Onboard infrastructure clients, contractors and the public smoothly into a civil engineer's service in engineering consultancies and construction sites.
-  TRIGGERS - Use when a civil engineer needs a new client onboarding pack for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Onboard infrastructure clients, contractors and the public smoothly into a civil engineer's service in engineering consultancies and construction sites. TRIGGERS - Use when a civil engineer needs a new client onboarding pack for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

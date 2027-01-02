@@ -1,8 +1,6 @@
 ---
 name: business-continuity-cyber
-description: |
-  Create cyber-focused business continuity plans.
-  TRIGGERS - Use when user needs help with business-continuity-cyber related tasks.
+description: Create cyber-focused business continuity plans. TRIGGERS - Use when user needs help with business-continuity-cyber related tasks.
 category: Cybersecurity
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: MAR-065-battle-card-creator
+name: battle-card-creator
 description: "Generated Transformative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

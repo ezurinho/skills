@@ -1,14 +1,7 @@
 ---
 name: broker-integration
-description: |
-  Connect Claude to Indian brokers and use them safely: official MCP servers for Groww, Zerodha
-  Kite, Dhan, Upstox, Fyers and Kotak Neo (endpoints, auth, read vs order capabilities as of Oct 2026),
-  tool discovery and capability mapping, saving candles for the analysis scripts, a mandatory
-  order-confirmation protocol, SEBI retail-algo/static-IP rules, and data fallbacks (yfinance, CSV).
+description: "Connect Claude to Indian brokers and use them safely: official MCP servers for Groww, Zerodha Kite, Dhan, Upstox, Fyers and Kotak Neo (endpoints, auth, read vs order capabilities as of Oct 2026), tool discovery and capability mapping, saving candles for the analysis scripts, a mandatory order-confirmation protocol, SEBI retail-algo/static-IP rules, and data fallbacks (yfinance, CSV). Use when the user asks to connect or set up Groww/Zerodha/Kite/Dhan/Upstox/Fyers/Angel One, \"fetch my holdings/positions\", \"get live price\", \"place/modify/cancel an order\", \"set a GTT\", \"why was my order rejected\", or when another skill needs live data."
 
-  Use when the user asks to connect or set up Groww/Zerodha/Kite/Dhan/Upstox/Fyers/Angel One, "fetch my
-  holdings/positions", "get live price", "place/modify/cancel an order", "set a GTT", "why was my order
-  rejected", or when another skill needs live data.
 ---
 
 # Broker Integration (India)

@@ -1,8 +1,6 @@
 ---
 name: author-bio-writer
-description: |
-  Write author bios for books, articles, and speaking engagements.
-  TRIGGERS - Use when user needs help with author-bio-writer related tasks.
+description: Write author bios for books, articles, and speaking engagements. TRIGGERS - Use when user needs help with author-bio-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

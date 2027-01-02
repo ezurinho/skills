@@ -1,5 +1,5 @@
 ---
-name: sample-workflow
+name: basic-source
 description: Run the sample workflow when the user asks for a sample transformation.
 ---
 

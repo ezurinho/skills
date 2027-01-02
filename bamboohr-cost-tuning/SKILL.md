@@ -1,11 +1,6 @@
 ---
 name: bamboohr-cost-tuning
-description: >-
-  Reduce the operational cost of a BambooHR connector by removing redundant
-  traffic, oversized data retention, retry waste, and support toil without
-  claiming undocumented API prices. Use when budgeting or right-sizing an HR
-  integration. Trigger with "BambooHR cost", "BambooHR request waste", or
-  "BambooHR integration budget".
+description: Reduce the operational cost of a BambooHR connector by removing redundant traffic, oversized data retention, retry waste, and support toil without claiming undocumented API prices. Use when budgeting or right-sizing an HR integration. Trigger with "BambooHR cost", "BambooHR request waste", or "BambooHR integration budget".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<pipeline-path> <measurement-window>"
 version: 1.5.0

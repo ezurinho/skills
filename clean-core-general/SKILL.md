@@ -1,17 +1,6 @@
 ---
 name: clean-core-general
-description: >
-  Use this skill when the user asks broad or introductory questions about SAP Clean Core —
-  including what clean core is, why it matters, the five principles (Extensibility,
-  Integration, Data, Business Processes, Operations), the Autonomous Enterprise vision,
-  RISE with SAP Methodology, general KPI measurement across all principles, the
-  cross-principle Governance & Maturity Assessment, how to start a clean core journey,
-  or how to explain clean core to stakeholders. Also use when the user asks about the
-  RISE with SAP Methodology Dashboard in SAP Cloud ALM — what it is, what it measures,
-  how to set it up, the System View, the Operations View, the deep-dive views, data
-  collection tools, or dashboard FAQ topics. Also use when the question spans multiple
-  principles. For deep questions on a single principle, use the principle-specific
-  expert skill.
+description: Use this skill when the user asks broad or introductory questions about SAP Clean Core — including what clean core is, why it matters, the five principles (Extensibility, Integration, Data, Business Processes, Operations), the Autonomous Enterprise vision, RISE with SAP Methodology, general KPI measurement across all principles, the cross-principle Governance & Maturity Assessment, how to start a clean core journey, or how to explain clean core to stakeholders. Also use when the user asks about the RISE with SAP Methodology Dashboard in SAP Cloud ALM — what it is, what it measures, how to set it up, the System View, the Operations View, the deep-dive views, data collection tools, or dashboard FAQ topics. Also use when the question spans multiple principles. For deep questions on a single principle, use the principle-specific expert skill.
 metadata:
   version: "2.4.5"
   sap-clean-core-suite: "clean-core-assistant"

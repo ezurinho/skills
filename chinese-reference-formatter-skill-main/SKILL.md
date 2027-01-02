@@ -1,5 +1,5 @@
 ---
-name: chinese-reference-formatter-skill
+name: chinese-reference-formatter-skill-main
 description: Use when a user needs通用中文参考文献、GB/T 7714-style bibliography entries, Chinese academic reference formatting, or BibTeX completion from Chinese or English literature titles, including 根据文献名补全参考文献、生成中文论文参考文献格式、format Chinese academic references.
 license: MIT
 compatibility: Requires internet access for public metadata verification. Bundled formatter uses Python 3 standard library only.

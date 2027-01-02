@@ -1,11 +1,6 @@
 ---
 name: audit-control-designer
-description: >
-  Generate audit-ready internal control design documents from As-Is business process
-  inventories. Produces control IDs, assertion mappings, procedures, SoD analysis,
-  KPIs, materiality thresholds, and implementation roadmaps. Use when building
-  internal controls for new audit engagements, SOX/J-SOX compliance, or process
-  improvement initiatives.
+description: Generate audit-ready internal control design documents from As-Is business process inventories. Produces control IDs, assertion mappings, procedures, SoD analysis, KPIs, materiality thresholds, and implementation roadmaps. Use when building internal controls for new audit engagements, SOX/J-SOX compliance, or process improvement initiatives.
 ---
 
 # Audit Control Designer

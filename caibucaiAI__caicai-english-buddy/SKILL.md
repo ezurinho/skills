@@ -1,5 +1,5 @@
 ---
-name: caicai-english-buddy
+name: caibucaiAI__caicai-english-buddy
 description: Practice spoken English or learn from English videos, especially AI videos, with contextual vocabulary explanations, brief quizzes, and linked Obsidian records and weekly reviews.
 ---
 

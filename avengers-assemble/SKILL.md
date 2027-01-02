@@ -1,11 +1,7 @@
 ---
 name: avengers-assemble
 version: 1.0.0
-description: >
-  Avengers-themed multi-agent coordination system. Nick Fury orchestrates 6 specialized heroes
-  (Captain America, Iron Man, Hulk, Black Widow, Hawkeye, Thor) through sessions_spawn delegation.
-  Round-robin dispatch, reply-first protocol, sessionKey reuse. Perfect for complex tasks requiring
-  diverse expertise and coordinated team execution.
+description: Avengers-themed multi-agent coordination system. Nick Fury orchestrates 6 specialized heroes (Captain America, Iron Man, Hulk, Black Widow, Hawkeye, Thor) through sessions_spawn delegation. Round-robin dispatch, reply-first protocol, sessionKey reuse. Perfect for complex tasks requiring diverse expertise and coordinated team execution.
 author: avengers-initiative
 keywords: [multi-agent, avengers, superhero, coordination, sessions_spawn, team-collaboration, task-delegation, marvel]
 ---

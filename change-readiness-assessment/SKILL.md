@@ -1,8 +1,6 @@
 ---
 name: change-readiness-assessment
-description: |
-  Assess organizational change readiness.
-  TRIGGERS - Use when user needs help with change-readiness-assessment related tasks.
+description: Assess organizational change readiness. TRIGGERS - Use when user needs help with change-readiness-assessment related tasks.
 category: Consulting
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: bug-report-template-game
-description: |
-  Create bug report templates for game testing.
-  TRIGGERS - Use when user needs help with bug-report-template-game related tasks.
+description: Create bug report templates for game testing. TRIGGERS - Use when user needs help with bug-report-template-game related tasks.
 category: Gaming
 version: 1.0
 ---

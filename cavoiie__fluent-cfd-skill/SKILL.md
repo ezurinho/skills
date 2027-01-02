@@ -1,5 +1,5 @@
 ---
-name: fluent-cfd
+name: cavoiie__fluent-cfd-skill
 description: Diagnose, calculate, set up and verify Ansys Fluent and PyFluent cases, including meshes, boundary conditions, transients, UDFs, convergence and automation. 适用于 Fluent 算例、y+ 与近壁网格、转捩、回流、时间步、传热、动网格、多相流、守恒与 GCI。
 ---
 

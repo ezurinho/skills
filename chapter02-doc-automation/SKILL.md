@@ -1,5 +1,5 @@
 ---
-name: doc-automation
+name: chapter02-doc-automation
 description: 다양한 형식의 파일(CSV, 엑셀, PDF, Word, PPT, HTML, Markdown 등)을 분석하여 주간 보고 PPT와 요약 이메일을 자동 생성합니다. 보고서 작성, PPT 생성, 데이터 분석, 문서 요약이 필요할 때 사용하세요.
 ---
 

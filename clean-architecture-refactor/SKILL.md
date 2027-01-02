@@ -1,14 +1,6 @@
 ---
 name: clean-architecture-refactor
-description: >
-  Act as a senior software architect rebuilding a messy production codebase using clean architecture
-  principles: separate concerns properly, increase modularity, reduce tight coupling, improve
-  scalability, and make the codebase easier to maintain long term. Delivers a new folder structure, a
-  clean architecture breakdown, refactored production-grade code, and an explanation of the
-  architectural improvements — without changing product behavior. Use when the user asks to refactor
-  into clean/scalable architecture, restructure or modularize a messy codebase, separate concerns,
-  reduce coupling, or reorganize the folder/project structure. For .NET layered/DDD structure use
-  dotnet:dotnet-architecture; for a non-mutating assessment first use senior-engineer-audit.
+description: "Act as a senior software architect rebuilding a messy production codebase using clean architecture principles: separate concerns properly, increase modularity, reduce tight coupling, improve scalability, and make the codebase easier to maintain long term. Delivers a new folder structure, a clean architecture breakdown, refactored production-grade code, and an explanation of the architectural improvements — without changing product behavior. Use when the user asks to refactor into clean/scalable architecture, restructure or modularize a messy codebase, separate concerns, reduce coupling, or reorganize the folder/project structure. For .NET layered/DDD structure use dotnet:dotnet-architecture; for a non-mutating assessment first use senior-engineer-audit."
 ---
 
 # Clean Architecture Refactor

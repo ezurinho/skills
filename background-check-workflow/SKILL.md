@@ -1,5 +1,5 @@
 ---
-name: HR-006-background-check-workflow
+name: background-check-workflow
 description: "Generated Generative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

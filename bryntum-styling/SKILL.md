@@ -1,13 +1,6 @@
 ---
 name: bryntum-styling
-description: >
-  Custom styling of Bryntum Scheduler event bars, any tier incl. the former Scheduler Pro (eventRenderer layouts, event bar
-  DOM structure, padding CSS variables, sticky content) and widget `rendition` (built-in visual
-  variants of buttons, text fields and tooltips, plus the form look). Use alongside the `bryntum`
-  skill. Trigger on "eventRenderer", "style the event bars", "customize event content", "two-line
-  events", "event bar padding", content not filling / overflowing the bar, "button style",
-  "primary button", "filled button", "rendition", "outlined field", "form layout".
-  For picking themes or dark mode use `bryntum-theming` instead.
+description: Custom styling of Bryntum Scheduler event bars, any tier incl. the former Scheduler Pro (eventRenderer layouts, event bar DOM structure, padding CSS variables, sticky content) and widget `rendition` (built-in visual variants of buttons, text fields and tooltips, plus the form look). Use alongside the `bryntum` skill. Trigger on "eventRenderer", "style the event bars", "customize event content", "two-line events", "event bar padding", content not filling / overflowing the bar, "button style", "primary button", "filled button", "rendition", "outlined field", "form layout". For picking themes or dark mode use `bryntum-theming` instead.
 metadata:
   tags: bryntum, styling, eventrenderer, event-bar, scheduler, schedulerpro, css, rendition, button, form
 ---

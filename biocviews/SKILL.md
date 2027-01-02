@@ -1,5 +1,5 @@
 ---
-name: bioconductor-biocviews
+name: biocviews
 description: Infrastructure to support 'views' used to classify Bioconductor packages. 'biocViews' are directed acyclic graphs of terms from a controlled vocabulary. There are three major classifications, corresponding to 'software', 'annotation', and '
 when_to_use: "Use when: Generating repository HTML and control files (PACKAGES, VIEWS) for a CRAN-style layout using genReposControlFiles and writeRepositoryHtml.; Extracting package vignettes from source packages to a local directory using extractVignettes.; Querying a repository to generate a list of BiocViews objects for specific top-level terms (e.g., \"Software\") using getBiocSubViews.; Querying available vocabulary . Not for: For general package development tasks like linting or unit testing; use BiocCheck or devtools instead because biocViews focuses on repository HTML and vocabulary generation.; For searching Bioconductor packages interactively in a user-friendly GUI; u"
 user-invocable: false

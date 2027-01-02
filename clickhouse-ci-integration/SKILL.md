@@ -1,11 +1,6 @@
 ---
 name: clickhouse-ci-integration
-description: |
-  Run ClickHouse integration tests in CI with GitHub Actions and Docker
-  containers. Use when setting up automated testing against a real ClickHouse
-  instance, configuring CI pipelines, or implementing schema validation in CI.
-  Trigger with "clickhouse CI", "clickhouse GitHub Actions", "clickhouse
-  integration tests", "test clickhouse in CI", "clickhouse automated testing".
+description: Run ClickHouse integration tests in CI with GitHub Actions and Docker containers. Use when setting up automated testing against a real ClickHouse instance, configuring CI pipelines, or implementing schema validation in CI. Trigger with "clickhouse CI", "clickhouse GitHub Actions", "clickhouse integration tests", "test clickhouse in CI", "clickhouse automated testing".
 allowed-tools: Read, Write, Edit, Bash(gh:*)
 version: 1.7.0
 license: MIT

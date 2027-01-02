@@ -1,8 +1,6 @@
 ---
 name: asset-management-ops
-description: |
-  Design asset management systems.
-  TRIGGERS - Use when user needs help with asset-management-ops related tasks.
+description: Design asset management systems. TRIGGERS - Use when user needs help with asset-management-ops related tasks.
 category: Operations
 version: 1.0
 ---

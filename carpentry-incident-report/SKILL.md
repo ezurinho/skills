@@ -1,8 +1,6 @@
 ---
 name: carpentry-incident-report
-description: |
-  Respond to, record and learn from incidents involving homeowners, builders and commercial clients in workshops and construction sites.
-  TRIGGERS - Use when a carpenter needs a incident reporting & response for homeowners, builders and commercial clients in workshops and construction sites.
+description: Respond to, record and learn from incidents involving homeowners, builders and commercial clients in workshops and construction sites. TRIGGERS - Use when a carpenter needs a incident reporting & response for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: cupotential-custom-potentials
+name: bionemo-cupotential-custom-potentials
 description: Build and validate cuPotential custom pair potentials through its OpenMM expression API, including WCA, LJ fusion, soft-core interactions and live globals. Review path-specific support for alchemical estimators and analytic energy-parameter derivatives.
 license: Apache-2.0
 metadata:

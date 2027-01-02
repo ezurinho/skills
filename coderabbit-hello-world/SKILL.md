@@ -1,8 +1,6 @@
 ---
 name: coderabbit-hello-world
-description: >-
-  Run a bounded first pull-request review with minimal supported configuration and explicit cleanup. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "smoke test CodeRabbit".
+description: Run a bounded first pull-request review with minimal supported configuration and explicit cleanup. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "smoke test CodeRabbit".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-handover-briefing
-description: |
-  Hand over banks, regulators and boards or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a risk and compliance officer needs a handover briefing for banks, regulators and boards in bank risk and compliance departments.
+description: Hand over banks, regulators and boards or active work to another professional without losing critical detail. TRIGGERS - Use when a risk and compliance officer needs a handover briefing for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

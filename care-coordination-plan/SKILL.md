@@ -1,8 +1,6 @@
 ---
 name: care-coordination-plan
-description: |
-  Design care coordination programs.
-  TRIGGERS - Use when user needs help with care-coordination-plan related tasks.
+description: Design care coordination programs. TRIGGERS - Use when user needs help with care-coordination-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

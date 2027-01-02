@@ -1,5 +1,5 @@
 ---
-name: 缓存失效策略
+name: cache-invalidation
 description: "当设计缓存失效时，分析失效模式，优化数据一致性，解决缓存雪崩。验证缓存架构，设计失效策略，和最佳实践。"
 license: MIT
 ---

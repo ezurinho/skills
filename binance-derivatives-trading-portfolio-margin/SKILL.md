@@ -1,5 +1,5 @@
 ---
-name: derivatives-trading-portfolio-margin
+name: binance-derivatives-trading-portfolio-margin
 description: Binance Derivatives-trading-portfolio-margin request using the Binance API. Authentication requires API key and secret key. Supports testnet and mainnet.
 metadata:
   version: 1.0.0

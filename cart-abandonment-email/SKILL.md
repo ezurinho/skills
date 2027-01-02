@@ -1,8 +1,6 @@
 ---
 name: cart-abandonment-email
-description: |
-  Write cart abandonment email sequences with timing, subject lines, and incentives.
-  TRIGGERS - Use when user needs help with cart-abandonment-email related tasks.
+description: Write cart abandonment email sequences with timing, subject lines, and incentives. TRIGGERS - Use when user needs help with cart-abandonment-email related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: camera-lighting
-description: >-
-  Designs lighting for a scene or shot: motivated sources, key/fill/back,
-  contrast ratio, colour temperature, time of day and mood, written as a
-  lighting plan for a crew or a lighting block for AI image/video prompts.
-  Use when the user says "lighting", "how to light this scene", "low key",
-  "high key", "film noir light", "golden hour", "Rembrandt lighting",
-  "motivated light", "night interior", or "make it look cinematic".
+description: "Designs lighting for a scene or shot: motivated sources, key/fill/back, contrast ratio, colour temperature, time of day and mood, written as a lighting plan for a crew or a lighting block for AI image/video prompts. Use when the user says \"lighting\", \"how to light this scene\", \"low key\", \"high key\", \"film noir light\", \"golden hour\", \"Rembrandt lighting\", \"motivated light\", \"night interior\", or \"make it look cinematic\"."
 license: MIT
 metadata:
   discipline: cinematography

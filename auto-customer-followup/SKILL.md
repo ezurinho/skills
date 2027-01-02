@@ -1,8 +1,6 @@
 ---
 name: auto-customer-followup
-description: |
-  Create automotive customer follow-up sequences.
-  TRIGGERS - Use when user needs help with auto-customer-followup related tasks.
+description: Create automotive customer follow-up sequences. TRIGGERS - Use when user needs help with auto-customer-followup related tasks.
 category: Automotive
 version: 1.0
 ---

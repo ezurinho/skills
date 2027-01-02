@@ -1,14 +1,6 @@
 ---
 name: beamer
-description: |
-  Beamer LaTeX slide workflow: create, compile, review, and polish academic presentations.
-  Use this skill whenever the user works on Beamer .tex slide decks, or asks to create slides,
-  make a presentation, prepare a lecture, build a talk, or generate Beamer slides from a paper PDF or Markdown.
-  Covers: creation, editing, compilation, proofreading, visual audit, pedagogical review,
-  TikZ diagrams, figure extraction, and comprehensive quality checks.
-  Trigger on: beamer, slides, lecture, presentation, seminar talk, conference talk, defense slides,
-  tikz, compile latex, proofread slides, slide review, 讨论班, 论文讲解.
-  Do NOT trigger on: powerpoint, pptx, PPT, 做PPT — use the powerpoint-slides skill instead.
+description: "Beamer LaTeX slide workflow: create, compile, review, and polish academic presentations. Use this skill whenever the user works on Beamer .tex slide decks, or asks to create slides, make a presentation, prepare a lecture, build a talk, or generate Beamer slides from a paper PDF or Markdown. Covers: creation, editing, compilation, proofreading, visual audit, pedagogical review, TikZ diagrams, figure extraction, and comprehensive quality checks. Trigger on: beamer, slides, lecture, presentation, seminar talk, conference talk, defense slides, tikz, compile latex, proofread slides, slide review, 讨论班, 论文讲解. Do NOT trigger on: powerpoint, pptx, PPT, 做PPT — use the powerpoint-slides skill instead."
 argument-hint: "[action] [file] — actions: create, compile, review, audit, pedagogy, tikz, excellence, devils-advocate, visual-check, validate, extract-figures"
 allowed-tools: ["Read", "Write", "Edit", "Bash", "Grep", "Glob", "Agent", "AskUserQuestion", "TaskCreate", "TaskUpdate", "TaskList", "TaskGet"]
 ---

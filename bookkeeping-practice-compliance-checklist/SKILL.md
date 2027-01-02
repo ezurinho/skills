@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-compliance-checklist
-description: |
-  Check work in a bookkeeping practice and client premises against the laws, standards and codes that govern a bookkeeper.
-  TRIGGERS - Use when a bookkeeper needs a compliance & standards checklist for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Check work in a bookkeeping practice and client premises against the laws, standards and codes that govern a bookkeeper. TRIGGERS - Use when a bookkeeper needs a compliance & standards checklist for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

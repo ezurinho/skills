@@ -1,8 +1,6 @@
 ---
 name: clinical-research-quality-audit
-description: |
-  Audit the quality of clinical research practitioner work in hospitals and research sites and drive measurable improvement.
-  TRIGGERS - Use when a clinical research practitioner needs a quality audit for trial participants, sponsors and investigators in hospitals and research sites.
+description: Audit the quality of clinical research practitioner work in hospitals and research sites and drive measurable improvement. TRIGGERS - Use when a clinical research practitioner needs a quality audit for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

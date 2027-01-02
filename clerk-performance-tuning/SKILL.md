@@ -1,16 +1,11 @@
 ---
 name: clerk-performance-tuning
-description: 'Optimize Clerk authentication performance.
+description: "'Optimize Clerk authentication performance. Use when improving auth response times, reducing latency, or optimizing Clerk SDK usage. Trigger with phrases like \"clerk performance\", \"clerk optimization\", \"clerk slow\", \"clerk latency\", \"optimize clerk\". '"
 
-  Use when improving auth response times, reducing latency,
 
-  or optimizing Clerk SDK usage.
 
-  Trigger with phrases like "clerk performance", "clerk optimization",
 
-  "clerk slow", "clerk latency", "optimize clerk".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.15.0
 license: MIT

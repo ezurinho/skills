@@ -1,8 +1,6 @@
 ---
 name: clinical-research-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a clinical research practitioner relies on.
-  TRIGGERS - Use when a clinical research practitioner needs a tools & equipment checklist for trial participants, sponsors and investigators in hospitals and research sites.
+description: Select, check and maintain the tools and equipment a clinical research practitioner relies on. TRIGGERS - Use when a clinical research practitioner needs a tools & equipment checklist for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

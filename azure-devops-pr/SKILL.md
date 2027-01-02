@@ -1,13 +1,6 @@
 ---
 name: azure-devops-pr
-description: >
-  USE THIS SKILL for any Azure DevOps pull-request interaction: create a PR; fetch, read, address, or
-  reply to PR review comments and threads; resolve a thread; turn review feedback into a
-  tracked follow-up work item; or set auto-complete on a PR. Triggers on "fetch pr
-  comments", "address pr comments", "reply to review comments", "address review feedback",
-  "follow up on that comment", "set auto-complete", "enable auto-complete", "create a PR",
-  "open a pull request".
-  Azure DevOps only — see the platform note for GitHub and GitLab.
+description: "USE THIS SKILL for any Azure DevOps pull-request interaction: create a PR; fetch, read, address, or reply to PR review comments and threads; resolve a thread; turn review feedback into a tracked follow-up work item; or set auto-complete on a PR. Triggers on \"fetch pr comments\", \"address pr comments\", \"reply to review comments\", \"address review feedback\", \"follow up on that comment\", \"set auto-complete\", \"enable auto-complete\", \"create a PR\", \"open a pull request\". Azure DevOps only — see the platform note for GitHub and GitLab."
 args:
   - name: pr_id
     description: The PR number. If omitted, resolved from the active PR for the current branch.

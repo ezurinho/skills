@@ -1,5 +1,5 @@
 ---
-name: bio-imaging-mass-cytometry-cell-segmentation
+name: cell-segmentation
 description: Cell segmentation from multiplexed tissue images. Covers deep learning (Cellpose, Mesmer) and classical approaches for nuclear and whole-cell segmentation. Use when extracting single-cell data from IMC or MIBI images after preprocessing.
 tool_type: python
 primary_tool: cellpose

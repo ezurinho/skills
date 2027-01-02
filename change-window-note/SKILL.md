@@ -1,9 +1,6 @@
 ---
 name: change-window-note
-description: >-
-  Writes who changes production, when the window opens and closes, and how to
-  stop. Use when the user asks for a change window before a deploy or a config
-  edit on Vercel, AWS, or Docker.
+description: Writes who changes production, when the window opens and closes, and how to stop. Use when the user asks for a change window before a deploy or a config edit on Vercel, AWS, or Docker.
 license: Apache-2.0
 metadata:
   category: devops-cloud

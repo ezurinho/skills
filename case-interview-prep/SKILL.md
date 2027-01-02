@@ -1,8 +1,6 @@
 ---
 name: case-interview-prep
-description: |
-  Prepare for consulting case interviews.
-  TRIGGERS - Use when user needs help with case-interview-prep related tasks.
+description: Prepare for consulting case interviews. TRIGGERS - Use when user needs help with case-interview-prep related tasks.
 category: Consulting
 version: 1.0
 ---

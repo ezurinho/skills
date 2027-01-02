@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-handover-briefing
-description: |
-  Hand over food, pharmaceutical and healthcare shippers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a cold chain manager needs a handover briefing for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Hand over food, pharmaceutical and healthcare shippers or active work to another professional without losing critical detail. TRIGGERS - Use when a cold chain manager needs a handover briefing for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: chase
+name: chase-sui-trace-analysis
 description: "Dynamic analysis of Sui Move transactions. Fetches a transaction's real execution trace over gRPC, runs eleven deterministic invariant checks on what actually executed, scores findings into tiers P0 to P3 or NOISE with a recommended action, reads named transactions the way an investigator reads one, and can run a budget-bounded scout agent that watches a package across checkpoints. Complements static analysis by reasoning about behaviour after deployment instead of source before it. Triggers on 'chase', 'dynamic analysis', 'what did this transaction do', 'Sui trace', 'Sui Move audit', 'monitor this package', 'post-exploit analysis', 'analyze this digest', 'read these transactions', 'is this protocol being exploited'."
 ---
 

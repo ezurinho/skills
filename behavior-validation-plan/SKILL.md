@@ -1,11 +1,6 @@
 ---
 name: behavior-validation-plan
-description: >-
-  Generate behavior test scenarios and verification plans from design documents using Three
-  Amigos multi-perspective discovery — illustrative per-rule scenarios plus end-to-end journey
-  scenarios, each with concrete verification steps. Use after design-brainstorming produces a
-  design.md, or whenever the user wants acceptance-test scenarios, an E2E test/QA plan, or
-  verification criteria before coding.
+description: Generate behavior test scenarios and verification plans from design documents using Three Amigos multi-perspective discovery — illustrative per-rule scenarios plus end-to-end journey scenarios, each with concrete verification steps. Use after design-brainstorming produces a design.md, or whenever the user wants acceptance-test scenarios, an E2E test/QA plan, or verification criteria before coding.
 ---
 
 # Behavior Test Scenario Generation

@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-referral-coordination
-description: |
-  Refer audiences, contributors and news editors onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a broadcast journalist needs a referral & coordination for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Refer audiences, contributors and news editors onward and coordinate with other professionals and services. TRIGGERS - Use when a broadcast journalist needs a referral & coordination for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

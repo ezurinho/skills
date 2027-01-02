@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-formal-report-writing
-description: |
-  Write formal reports as a cold chain manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a cold chain manager needs a formal report writing for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Write formal reports as a cold chain manager that stand up to scrutiny from any reader. TRIGGERS - Use when a cold chain manager needs a formal report writing for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

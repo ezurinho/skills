@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-intake-assessment
-description: |
-  Run a structured intake and initial assessment for banks, regulators and boards in bank risk and compliance departments.
-  TRIGGERS - Use when a risk and compliance officer needs a intake & initial assessment for banks, regulators and boards in bank risk and compliance departments.
+description: Run a structured intake and initial assessment for banks, regulators and boards in bank risk and compliance departments. TRIGGERS - Use when a risk and compliance officer needs a intake & initial assessment for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

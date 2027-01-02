@@ -1,8 +1,6 @@
 ---
-name: video-presentation
-description: >
-  Author, validate, render, edit, and publish trusted MP4 video presentations
-  as an autonomous root Agent studio.
+name: builtin-skill-video-presentation
+description: Author, validate, render, edit, and publish trusted MP4 video presentations as an autonomous root Agent studio.
 ---
 
 # Video Presentation Studio

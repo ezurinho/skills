@@ -4,9 +4,7 @@ name: cli-cast
 skill-dependencies:
   - evm-atlas
 user-invocable: false
-description:
-  "Use for Foundry cast transaction actions: prepare, trace, simulate, sign, or broadcast. Also use to sign messages or
-  encode/decode ABI/calldata. Delegate every standalone RPC read to evm-atlas."
+description: "Use for Foundry cast transaction actions: prepare, trace, simulate, sign, or broadcast. Also use to sign messages or encode/decode ABI/calldata. Delegate every standalone RPC read to evm-atlas."
 ---
 
 # Foundry Cast CLI

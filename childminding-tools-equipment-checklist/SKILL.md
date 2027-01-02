@@ -1,8 +1,6 @@
 ---
 name: childminding-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a registered childminder relies on.
-  TRIGGERS - Use when a registered childminder needs a tools & equipment checklist for young children and their parents in the childminder's home.
+description: Select, check and maintain the tools and equipment a registered childminder relies on. TRIGGERS - Use when a registered childminder needs a tools & equipment checklist for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: battery-storage-plan
-description: |
-  Plan battery storage systems with sizing and economics.
-  TRIGGERS - Use when user needs help with battery-storage-plan related tasks.
+description: Plan battery storage systems with sizing and economics. TRIGGERS - Use when user needs help with battery-storage-plan related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

@@ -1,8 +1,5 @@
 ---
-description: |
-  Use this skill when a `colcon build` has failed and the cause needs to be identified and fixed (for example "colcon build failed", "fix the build error", "package X does not build").
-  Provides the steps to find the error in the build logs or in the summary from the `/awh-build-colcon` skill, classify it, and apply known fixes.
-  Pass the failed package names or the error log path as the argument. If none is given, inspect `log/latest`.
+description: Use this skill when a `colcon build` has failed and the cause needs to be identified and fixed (for example "colcon build failed", "fix the build error", "package X does not build"). Provides the steps to find the error in the build logs or in the summary from the `/awh-build-colcon` skill, classify it, and apply known fixes. Pass the failed package names or the error log path as the argument. If none is given, inspect `log/latest`.
 name: awh-build-fix-colcon
 allowed-tools: Glob Grep Read Edit Bash
 ---

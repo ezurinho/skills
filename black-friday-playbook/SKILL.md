@@ -1,8 +1,6 @@
 ---
 name: black-friday-playbook
-description: |
-  Create Black Friday/Cyber Monday playbooks.
-  TRIGGERS - Use when user needs help with black-friday-playbook related tasks.
+description: Create Black Friday/Cyber Monday playbooks. TRIGGERS - Use when user needs help with black-friday-playbook related tasks.
 category: Ecommerce
 version: 1.0
 ---

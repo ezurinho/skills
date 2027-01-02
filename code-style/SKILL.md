@@ -1,20 +1,6 @@
 ---
 name: code-style
-description: >-
-  Align recently written or changed code so it matches the surrounding project's
-  established conventions — formatting, naming, imports, comments, and idioms —
-  learned from the codebase itself, then apply the fixes. Use this whenever the
-  user wants their changes to "match the codebase / our conventions / the rest of
-  the app", asks to make a diff or PR style-consistent, wants a style pass or
-  style review before opening a PR, says code "feels off" or inconsistent with the
-  project, or invokes /code-style. Works in any language or framework — it
-  discovers the rules from the repo rather than assuming them. Reach for this
-  even when the user doesn't say the word "style" but clearly wants new code to
-  blend in with existing code. Also covers de-slopping AI-generated artifacts
-  from the diff — over-commenting, defensive checks or try/catch abnormal for
-  the code path, casts to any / type-ignore escape hatches, needless nesting —
-  so use it when the user says "remove AI slop", "de-slop", "this looks
-  AI-written", or wants AI artifacts cleaned from a branch.
+description: Align recently written or changed code so it matches the surrounding project's established conventions — formatting, naming, imports, comments, and idioms — learned from the codebase itself, then apply the fixes. Use this whenever the user wants their changes to "match the codebase / our conventions / the rest of the app", asks to make a diff or PR style-consistent, wants a style pass or style review before opening a PR, says code "feels off" or inconsistent with the project, or invokes /code-style. Works in any language or framework — it discovers the rules from the repo rather than assuming them. Reach for this even when the user doesn't say the word "style" but clearly wants new code to blend in with existing code. Also covers de-slopping AI-generated artifacts from the diff — over-commenting, defensive checks or try/catch abnormal for the code path, casts to any / type-ignore escape hatches, needless nesting — so use it when the user says "remove AI slop", "de-slop", "this looks AI-written", or wants AI artifacts cleaned from a branch.
 ---
 
 # Code Style

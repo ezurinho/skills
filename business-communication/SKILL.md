@@ -1,18 +1,6 @@
 ---
 name: business-communication
-description: >-
-  Write workplace messages that get read and acted on: emails, chat messages,
-  status updates, announcements, requests, escalations, difficult or
-  bad-news messages, apologies, and executive summaries. Put the bottom line
-  first, adapt to the audience and channel, make the ask explicit, and match
-  tone to the sender's own voice and the organization's norms rather than a
-  house style. Draft for the sender's review and never send on anyone's behalf
-  without explicit confirmation. Use when someone asks to "write an email",
-  "draft a message to my manager", "announce this change", "escalate this",
-  "deliver bad news", "summarize this for leadership", "reply to this", or
-  "make this clearer / shorter / more diplomatic". Not for long-form docs
-  (technical-writing), marketing copy (copywriting), or slide decks
-  (presentations).
+description: "Write workplace messages that get read and acted on: emails, chat messages, status updates, announcements, requests, escalations, difficult or bad-news messages, apologies, and executive summaries. Put the bottom line first, adapt to the audience and channel, make the ask explicit, and match tone to the sender's own voice and the organization's norms rather than a house style. Draft for the sender's review and never send on anyone's behalf without explicit confirmation. Use when someone asks to \"write an email\", \"draft a message to my manager\", \"announce this change\", \"escalate this\", \"deliver bad news\", \"summarize this for leadership\", \"reply to this\", or \"make this clearer / shorter / more diplomatic\". Not for long-form docs (technical-writing), marketing copy (copywriting), or slide decks (presentations)."
 metadata:
   category: product-and-communication
   related: writing-review-and-editing, technical-writing, presentations, copywriting, project-management, report-results, ux-writing, fact-checking

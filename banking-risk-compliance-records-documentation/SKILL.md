@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with banks, regulators and boards.
-  TRIGGERS - Use when a risk and compliance officer needs a records & documentation for banks, regulators and boards in bank risk and compliance departments.
+description: Create and maintain accurate, auditable records for work with banks, regulators and boards. TRIGGERS - Use when a risk and compliance officer needs a records & documentation for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

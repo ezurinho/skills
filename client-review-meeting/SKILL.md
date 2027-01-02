@@ -1,8 +1,6 @@
 ---
 name: client-review-meeting
-description: |
-  Structure annual client review meetings for insurance.
-  TRIGGERS - Use when user needs help with client-review-meeting related tasks.
+description: Structure annual client review meetings for insurance. TRIGGERS - Use when user needs help with client-review-meeting related tasks.
 category: Insurance
 version: 1.0
 ---

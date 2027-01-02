@@ -1,16 +1,11 @@
 ---
 name: clerk-local-dev-loop
-description: 'Set up local development workflow with Clerk.
+description: "'Set up local development workflow with Clerk. Use when configuring development environment, testing auth locally, or setting up hot reload with Clerk. Trigger with phrases like \"clerk local dev\", \"clerk development\", \"test clerk locally\", \"clerk dev environment\". '"
 
-  Use when configuring development environment, testing auth locally,
 
-  or setting up hot reload with Clerk.
 
-  Trigger with phrases like "clerk local dev", "clerk development",
 
-  "test clerk locally", "clerk dev environment".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pnpm:*), Grep
 version: 1.15.0
 license: MIT

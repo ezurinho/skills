@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising bookkeeper.
-  TRIGGERS - Use when a bookkeeper needs a continuing professional development plan for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Plan and evidence continuing professional development for a practising bookkeeper. TRIGGERS - Use when a bookkeeper needs a continuing professional development plan for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

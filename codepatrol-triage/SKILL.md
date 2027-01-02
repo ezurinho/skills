@@ -1,8 +1,6 @@
 ---
 name: codepatrol-triage
-description: >-
-  セキュリティ調査のレポートの問題を、どのtierの開発者なら修正できるかで分類し、トリアージページを作る。
-  codepatrol skillが起動したsubagentが実行する。ユーザーが直接呼び出す事は想定していない。
+description: セキュリティ調査のレポートの問題を、どのtierの開発者なら修正できるかで分類し、トリアージページを作る。 codepatrol skillが起動したsubagentが実行する。ユーザーが直接呼び出す事は想定していない。
 ---
 
 # 問題のトリアージ

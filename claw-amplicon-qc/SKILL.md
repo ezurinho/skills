@@ -1,10 +1,6 @@
 ---
 name: claw-amplicon-qc
-description: >-
-  16S/18S rRNA amplicon preprocessing — from raw paired-end FASTQ files
-  through N removal and primer trimming, producing outputs ready for DADA2
-  quality filtering and denoising. Deliberately stops before quality-filtering
-  decisions that require researcher judgment.
+description: 16S/18S rRNA amplicon preprocessing — from raw paired-end FASTQ files through N removal and primer trimming, producing outputs ready for DADA2 quality filtering and denoising. Deliberately stops before quality-filtering decisions that require researcher judgment.
 license: MIT
 metadata:
   version: "0.2.2"

@@ -1,11 +1,6 @@
 ---
 name: claude-code-exporter
-description: >-
-  Full-fidelity export of Claude Code sessions to portable formats. Copies raw
-  JSONL verbatim (lossless), converts to AgentLog v0.2.0 events, and generates
-  ASI v1 normalized messages with typed parts. Includes subagent session export.
-  Trigger: "export claude session", "claude code export", "agentlog from claude",
-  "archive claude session", "claude chat history".
+description: "Full-fidelity export of Claude Code sessions to portable formats. Copies raw JSONL verbatim (lossless), converts to AgentLog v0.2.0 events, and generates ASI v1 normalized messages with typed parts. Includes subagent session export. Trigger: \"export claude session\", \"claude code export\", \"agentlog from claude\", \"archive claude session\", \"claude chat history\"."
 compatibility: "Requires Python 3.9+. Reads Claude Code data from ~/.claude/."
 license: MIT
 ---

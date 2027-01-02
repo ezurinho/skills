@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-emergency-procedure
-description: |
-  Respond to emergencies in cold stores, vehicles and distribution hubs calmly, in role and in the right order.
-  TRIGGERS - Use when a cold chain manager needs a emergency response procedure for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Respond to emergencies in cold stores, vehicles and distribution hubs calmly, in role and in the right order. TRIGGERS - Use when a cold chain manager needs a emergency response procedure for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: blue-collar-mental-health
-description: >-
-  Mental health support designed for workers in trades, service, and physical occupations. Use when someone in a physical job is struggling with stress, substance use, anger, isolation, or burnout and traditional mental health resources feel inaccessible.
+description: Mental health support designed for workers in trades, service, and physical occupations. Use when someone in a physical job is struggling with stress, substance use, anger, isolation, or burnout and traditional mental health resources feel inaccessible.
 metadata:
   category: mind
   tagline: >-

@@ -1,10 +1,6 @@
 ---
 name: bc-posting-setup-troubleshooter
-description: >-
-  Use when a user asks to diagnose a Business Central sales or purchase posting
-  error involving general, customer/vendor, inventory, or VAT posting setup.
-  Trace supplied document and setup evidence before recommending a correction.
-  Do not use for posting transactions, changing setup, or general reconciliation.
+description: Use when a user asks to diagnose a Business Central sales or purchase posting error involving general, customer/vendor, inventory, or VAT posting setup. Trace supplied document and setup evidence before recommending a correction. Do not use for posting transactions, changing setup, or general reconciliation.
 ---
 
 ## 1. Establish the failed operation

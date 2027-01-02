@@ -1,8 +1,6 @@
 ---
 name: client-accounting-services
-description: |
-  Design client accounting services packages.
-  TRIGGERS - Use when user needs help with client-accounting-services related tasks.
+description: Design client accounting services packages. TRIGGERS - Use when user needs help with client-accounting-services related tasks.
 category: Accounting
 version: 1.0
 ---

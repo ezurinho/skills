@@ -1,8 +1,6 @@
 ---
 name: bill-of-materials
-description: |
-  Create bills of materials with components and quantities.
-  TRIGGERS - Use when user needs help with bill-of-materials related tasks.
+description: Create bills of materials with components and quantities. TRIGGERS - Use when user needs help with bill-of-materials related tasks.
 category: Manufacturing
 version: 1.0
 ---

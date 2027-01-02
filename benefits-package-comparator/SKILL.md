@@ -1,5 +1,5 @@
 ---
-name: HR-047-benefits-package-comparator
+name: benefits-package-comparator
 description: "Generated Analytical skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

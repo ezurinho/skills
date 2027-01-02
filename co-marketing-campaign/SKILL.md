@@ -1,8 +1,6 @@
 ---
 name: co-marketing-campaign
-description: |
-  Design co-marketing campaigns.
-  TRIGGERS - Use when user needs help with co-marketing-campaign related tasks.
+description: Design co-marketing campaigns. TRIGGERS - Use when user needs help with co-marketing-campaign related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

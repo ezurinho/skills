@@ -1,5 +1,5 @@
 ---
-name: claw-browser-automation
+name: claw-browser-automation-skill
 version: 2.0.0
 description: Complete browser automation with agent-browser CLI. Supports navigation, forms, screenshots, data extraction, and parallel sessions.
 category: automation

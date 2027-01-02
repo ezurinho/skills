@@ -1,10 +1,6 @@
 ---
 name: clade-data-handling
-description: "Handle sensitive data with Claude \u2014 PII redaction, conversation\
-  \ management,\nUse when working with data-handling patterns.\ncontext window optimization,\
-  \ and data retention policies.\nTrigger with \"anthropic data privacy\", \"claude\
-  \ pii\", \"anthropic context window\",\n\"manage claude conversations\", \"anthropic\
-  \ data retention\".\n"
+description: "\"Handle sensitive data with Claude \\u2014 PII redaction, conversation\\ \\ management,\\nUse when working with data-handling patterns.\\ncontext window optimization,\\ \\ and data retention policies.\\nTrigger with \\\"anthropic data privacy\\\", \\\"claude\\ \\ pii\\\", \\\"anthropic context window\\\",\\n\\\"manage claude conversations\\\", \\\"anthropic\\ \\ data retention\\\".\\n\""
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

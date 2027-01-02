@@ -1,8 +1,6 @@
 ---
 name: bank-marketing-plan
-description: |
-  Design bank marketing plans.
-  TRIGGERS - Use when user needs help with bank-marketing-plan related tasks.
+description: Design bank marketing plans. TRIGGERS - Use when user needs help with bank-marketing-plan related tasks.
 category: Banking
 version: 1.0
 ---

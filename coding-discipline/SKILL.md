@@ -1,11 +1,6 @@
 ---
 name: coding-discipline
-description: >
-  Behavioral guardrails that reduce common AI coding mistakes: understand before implementing, write the
-  minimum that solves the problem, change only what the task requires, and define verifiable success
-  criteria. Apply this skill whenever writing, reviewing, refactoring, editing, or debugging code in any
-  language -- even when the user does not explicitly ask for "discipline" or "best practices." Bias
-  toward caution over speed; use judgment on trivial tasks.
+description: "Behavioral guardrails that reduce common AI coding mistakes: understand before implementing, write the minimum that solves the problem, change only what the task requires, and define verifiable success criteria. Apply this skill whenever writing, reviewing, refactoring, editing, or debugging code in any language -- even when the user does not explicitly ask for \"discipline\" or \"best practices.\" Bias toward caution over speed; use judgment on trivial tasks."
 user-invocable: false
 ---
 

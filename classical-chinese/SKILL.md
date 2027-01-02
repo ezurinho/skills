@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Classical Chinese
+name: classical-chinese
 description: "Translate and annotate classical Chinese texts with poetry analysis. Use when reading ancient prose, analyzing poems, or comparing classical usage."
 author: BytesAgain
 homepage: https://bytesagain.com

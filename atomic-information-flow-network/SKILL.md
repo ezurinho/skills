@@ -1,11 +1,6 @@
 ---
 name: "atomic-information-flow-network"
-description: >
-  Trace and attribute RAG system responses back to specific tools and sources using Atomic Information Flow (AIF) --
-  a network flow model that decomposes outputs into atoms and computes precise attribution scores.
-  Use when: "trace which tools contributed to this RAG response", "attribute this answer to its sources",
-  "debug why my RAG pipeline returned wrong information", "compress RAG context without losing accuracy",
-  "build attribution into my multi-agent system", "score tool contribution in my retrieval pipeline".
+description: "Trace and attribute RAG system responses back to specific tools and sources using Atomic Information Flow (AIF) -- a network flow model that decomposes outputs into atoms and computes precise attribution scores. Use when: \"trace which tools contributed to this RAG response\", \"attribute this answer to its sources\", \"debug why my RAG pipeline returned wrong information\", \"compress RAG context without losing accuracy\", \"build attribution into my multi-agent system\", \"score tool contribution in my retrieval pipeline\"."
 ---
 
 # Atomic Information Flow: Network Flow Attribution for RAG Systems

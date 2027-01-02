@@ -1,11 +1,6 @@
 ---
-name: genomics-workflow-acceleration
-description: >-
-  Use when accelerating existing genomics workflows with NVIDIA Parabricks,
-  improving runtime or price/performance, converting pipeline steps to GPUs, or
-  comparing CPU and GPU workflow outputs. Adds optional GPU steps in-place with
-  runtime toggles (default off). Do NOT use for individual pbrun command routing
-  — use parabricks.
+name: bionemo-genomics-workflow-acceleration
+description: Use when accelerating existing genomics workflows with NVIDIA Parabricks, improving runtime or price/performance, converting pipeline steps to GPUs, or comparing CPU and GPU workflow outputs. Adds optional GPU steps in-place with runtime toggles (default off). Do NOT use for individual pbrun command routing — use parabricks.
 license: CC-BY-4.0 AND Apache-2.0
 metadata:
   tags:

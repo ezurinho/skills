@@ -1,8 +1,6 @@
 ---
 name: backward-design-unit
-description: |
-  Design units with backward design principles.
-  TRIGGERS - Use when user needs help with backward-design-unit related tasks.
+description: Design units with backward design principles. TRIGGERS - Use when user needs help with backward-design-unit related tasks.
 category: Education
 version: 1.0
 ---

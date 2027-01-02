@@ -1,12 +1,6 @@
 ---
 name: azcli
-description: >-
-  Azure CLI (az). Use when: managing Azure resources, deploying to App Service/Functions/Container Apps/AKS,
-  working with Storage, SQL Database, Cosmos DB, VMs, VNets, NSGs, Key Vault,
-  Entra ID (Azure AD), RBAC, Service Bus, Event Hubs, Container Registry,
-  Azure Monitor, DNS, or any Azure service.
-  Also covers: authentication, subscription management, CI/CD integration (GitHub Actions/Azure DevOps),
-  Bicep/ARM templates, managed identities, and infrastructure automation.
+description: "Azure CLI (az). Use when: managing Azure resources, deploying to App Service/Functions/Container Apps/AKS, working with Storage, SQL Database, Cosmos DB, VMs, VNets, NSGs, Key Vault, Entra ID (Azure AD), RBAC, Service Bus, Event Hubs, Container Registry, Azure Monitor, DNS, or any Azure service. Also covers: authentication, subscription management, CI/CD integration (GitHub Actions/Azure DevOps), Bicep/ARM templates, managed identities, and infrastructure automation."
 ---
 
 # azcli — Azure Command-Line Interface

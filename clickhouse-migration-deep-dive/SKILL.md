@@ -1,13 +1,6 @@
 ---
 name: clickhouse-migration-deep-dive
-description: |
-  Execute ClickHouse schema migrations — ALTER TABLE operations, data migration
-  between engines, versioned migration runners, and zero-downtime schema changes.
-  Use when modifying ClickHouse schemas, migrating data between tables, or
-  implementing versioned migration workflows.
-  Trigger with "clickhouse migration", "clickhouse ALTER TABLE",
-  "clickhouse schema change", "migrate clickhouse", "clickhouse add column",
-  or "clickhouse schema migration".
+description: Execute ClickHouse schema migrations — ALTER TABLE operations, data migration between engines, versioned migration runners, and zero-downtime schema changes. Use when modifying ClickHouse schemas, migrating data between tables, or implementing versioned migration workflows. Trigger with "clickhouse migration", "clickhouse ALTER TABLE", "clickhouse schema change", "migrate clickhouse", "clickhouse add column", or "clickhouse schema migration".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*), Bash(kubectl:*)
 version: 1.7.0
 license: MIT

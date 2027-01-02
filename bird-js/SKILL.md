@@ -1,5 +1,5 @@
 ---
-name: bird
+name: bird-js
 description: X/Twitter CLI for reading, searching, and posting via cookies or Sweetistics.
 homepage: https://bird.fast
 ---

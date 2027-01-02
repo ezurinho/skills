@@ -1,8 +1,6 @@
 ---
 name: call-data-service-api
-description: |
-  使用附带的零依赖 Python 脚本调用 Dataphin 已发布的数据服务 API。脚本内置 HMAC-SHA256 签名，仅用标准库，无需安装 SDK。
-  触发场景：调用数据服务 API / SDK 调用 / Python 调用 / AppKey 调用 / 异步调用 API。
+description: 使用附带的零依赖 Python 脚本调用 Dataphin 已发布的数据服务 API。脚本内置 HMAC-SHA256 签名，仅用标准库，无需安装 SDK。 触发场景：调用数据服务 API / SDK 调用 / Python 调用 / AppKey 调用 / 异步调用 API。
 ---
 
 # 数据服务 API 调用

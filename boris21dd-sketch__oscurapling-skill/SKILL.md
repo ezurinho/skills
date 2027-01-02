@@ -1,5 +1,5 @@
 ---
-name: oscurapling
+name: boris21dd-sketch__oscurapling-skill
 description: Production web scraping through the oscurapling engine — deterministic multi-engine routing (httpx http2 persistent → curl_cffi Chrome-TLS → obscura CDP anti-bot with warm daemon pool → invisible-framework → scrapling-stealth → headless JS), SSRF-safe by default, with machine-readable error codes and a doctor command. Use this skill ALWAYS when the user asks to scrape, fetch, crawl, or extract web content — especially when sites return 403/bot-blocked pages, need JS rendering, batch fetching of many URLs, speed-critical scraping (median 93-221 ms per fetch), or resilient extraction with status/HTTP codes. Also use whenever a plain `curl` or simple HTTP request gets blocked by Cloudflare/anti-bot protection, or the user wants benchmarked scraping. Do NOT use for plain open REST/JSON APIs where a single `curl` suffices, or for fetching local/intranet files.
 license: MIT
 metadata:

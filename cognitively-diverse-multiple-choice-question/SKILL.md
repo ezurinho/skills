@@ -1,12 +1,6 @@
 ---
 name: cognitively-diverse-multiple-choice-question
-description: >
-  Generate high-quality multiple-choice questions at controlled cognitive levels using the ReQUESTA multi-agent framework.
-  Decomposes MCQ authoring into planning, generation, evaluation, and post-processing stages with specialized agents
-  targeting text-based (recall), inferential (synthesis), and main idea (abstraction) comprehension.
-  Trigger phrases: "generate MCQs from this text", "create quiz questions at different difficulty levels",
-  "make multiple choice questions for this reading", "build an assessment from this passage",
-  "create comprehension questions", "generate exam items from this content"
+description: "Generate high-quality multiple-choice questions at controlled cognitive levels using the ReQUESTA multi-agent framework. Decomposes MCQ authoring into planning, generation, evaluation, and post-processing stages with specialized agents targeting text-based (recall), inferential (synthesis), and main idea (abstraction) comprehension. Trigger phrases: \"generate MCQs from this text\", \"create quiz questions at different difficulty levels\", \"make multiple choice questions for this reading\", \"build an assessment from this passage\", \"create comprehension questions\", \"generate exam items from this content\""
 ---
 
 # Cognitively Diverse Multiple-Choice Question Generation (ReQUESTA)

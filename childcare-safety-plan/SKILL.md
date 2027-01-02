@@ -1,8 +1,6 @@
 ---
 name: childcare-safety-plan
-description: |
-  Design childcare safety plans.
-  TRIGGERS - Use when user needs help with childcare-safety-plan related tasks.
+description: Design childcare safety plans. TRIGGERS - Use when user needs help with childcare-safety-plan related tasks.
 category: Childcare
 version: 1.0
 ---

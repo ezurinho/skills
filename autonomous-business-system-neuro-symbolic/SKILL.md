@@ -1,16 +1,6 @@
 ---
 name: "autonomous-business-system-neuro-symbolic"
-description: |
-  Design and implement neuro-symbolic business automation systems that combine LLM agents with predicate-logic programming and knowledge graphs.
-  Applies the AUTOBUS architecture: tasks modeled as networks with pre/post conditions, enterprise data as logic facts, and AI agents that generate
-  executable logic programs from natural-language instructions.
-  Trigger phrases:
-  - "Build a business process automation system"
-  - "Create a neuro-symbolic workflow engine"
-  - "Design a task orchestration system with logic constraints"
-  - "Model business processes as knowledge graphs with AI agents"
-  - "Implement an enterprise system that combines LLMs with rule engines"
-  - "Build a system where AI agents generate executable business logic"
+description: "Design and implement neuro-symbolic business automation systems that combine LLM agents with predicate-logic programming and knowledge graphs. Applies the AUTOBUS architecture: tasks modeled as networks with pre/post conditions, enterprise data as logic facts, and AI agents that generate executable logic programs from natural-language instructions. Trigger phrases: - \"Build a business process automation system\" - \"Create a neuro-symbolic workflow engine\" - \"Design a task orchestration system with logic constraints\" - \"Model business processes as knowledge graphs with AI agents\" - \"Implement an enterprise system that combines LLMs with rule engines\" - \"Build a system where AI agents generate executable business logic\""
 ---
 
 # Autonomous Business System via Neuro-Symbolic AI (AUTOBUS Pattern)

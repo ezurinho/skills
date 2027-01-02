@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a clinical pharmacist meets in hospital wards and clinics.
-  TRIGGERS - Use when a clinical pharmacist needs a troubleshooting & problem solving for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Diagnose and resolve common problems a clinical pharmacist meets in hospital wards and clinics. TRIGGERS - Use when a clinical pharmacist needs a troubleshooting & problem solving for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

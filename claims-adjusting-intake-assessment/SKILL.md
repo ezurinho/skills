@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-intake-assessment
-description: |
-  Run a structured intake and initial assessment for policyholders, insurers and repairers in insurance offices and loss sites.
-  TRIGGERS - Use when a claims adjuster needs a intake & initial assessment for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Run a structured intake and initial assessment for policyholders, insurers and repairers in insurance offices and loss sites. TRIGGERS - Use when a claims adjuster needs a intake & initial assessment for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

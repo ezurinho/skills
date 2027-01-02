@@ -1,12 +1,6 @@
 ---
 name: climate-data-hub
-description: >
-  Finds, inspects, and loads datasets from the CGIAR Climate Action Data Hub
-  (cgiar-climate-data-hub.github.io), a catalog of openly licensed climate and
-  agriculture data. Use when the user mentions the Climate Action Data Hub or
-  the Hub, pastes a Hub URL, or asks what data exists for a topic ("is there
-  rainfall data for Kenya?", "load SoilGrids clay for Malawi"). Needs only web
-  fetch; Python is optional.
+description: Finds, inspects, and loads datasets from the CGIAR Climate Action Data Hub (cgiar-climate-data-hub.github.io), a catalog of openly licensed climate and agriculture data. Use when the user mentions the Climate Action Data Hub or the Hub, pastes a Hub URL, or asks what data exists for a topic ("is there rainfall data for Kenya?", "load SoilGrids clay for Malawi"). Needs only web fetch; Python is optional.
 license: "MIT"
 ---
 

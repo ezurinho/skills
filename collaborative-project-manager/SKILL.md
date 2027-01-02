@@ -1,5 +1,5 @@
 ---
-name: EDU-039-collaborative-project-manager
+name: collaborative-project-manager
 description: "Generated Conversational skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

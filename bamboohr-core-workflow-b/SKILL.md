@@ -1,10 +1,6 @@
 ---
 name: bamboohr-core-workflow-b
-description: >-
-  Govern BambooHR time-off, benefit, and employee-file operations with explicit
-  read/write separation and HR approval. Use when integrating leave balances,
-  benefit membership, or protected employee documents. Trigger with "BambooHR
-  time off", "BambooHR benefits", "BambooHR files", or "BambooHR PTO".
+description: Govern BambooHR time-off, benefit, and employee-file operations with explicit read/write separation and HR approval. Use when integrating leave balances, benefit membership, or protected employee documents. Trigger with "BambooHR time off", "BambooHR benefits", "BambooHR files", or "BambooHR PTO".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<time-off|benefits|files> <read|propose-write>"
 version: 1.5.0

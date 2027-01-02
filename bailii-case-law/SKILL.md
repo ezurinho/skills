@@ -1,11 +1,6 @@
 ---
 name: bailii-case-law
-description: |
-  Search BAILII for UK case law and retrieve full judgment text. Use when
-  someone asks to find a case, search for case law on a topic, read a
-  judgment, or check how courts have ruled on an issue. Covers UKSC, EWCA,
-  EWHC, Upper Tribunal, EAT, and more. Requires the BAILII MCP server
-  running locally (BAILII blocks cloud IPs).
+description: Search BAILII for UK case law and retrieve full judgment text. Use when someone asks to find a case, search for case law on a topic, read a judgment, or check how courts have ruled on an issue. Covers UKSC, EWCA, EWHC, Upper Tribunal, EAT, and more. Requires the BAILII MCP server running locally (BAILII blocks cloud IPs).
 ---
 
 # BAILII Case Law Research

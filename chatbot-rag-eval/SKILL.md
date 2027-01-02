@@ -1,18 +1,6 @@
 ---
 name: chatbot-rag-eval
-description: >-
-  Evaluate, audit, QA, or continuously monitor a RAG chatbot's quality, safety,
-  and brand alignment. Maps the retrieval pipeline + knowledge base, builds a
-  versioned golden-set test suite (in-knowledge Q&A, anti-hallucination,
-  lead/booking guidance, out-of-scope, edge cases, prompt-injection safety, brand
-  voice) across the product's languages, runs it against the live chat API with a
-  throttled dependency-free harness, scores each answer against expected behavior,
-  and produces a plain-language HTML+PDF health report with prioritized fixes plus
-  a machine-readable scorecard for trend tracking. Can run itself on an adaptive
-  schedule and auto-publish the report to a folder, Telegram, or email. Use when
-  asked to test/evaluate/"sanjesh" a chatbot or set up ongoing chatbot monitoring.
-  NOT for building the chatbot, one-off manual chatting, or replacing real
-  post-launch analytics (say so when that live data isn't available yet).
+description: Evaluate, audit, QA, or continuously monitor a RAG chatbot's quality, safety, and brand alignment. Maps the retrieval pipeline + knowledge base, builds a versioned golden-set test suite (in-knowledge Q&A, anti-hallucination, lead/booking guidance, out-of-scope, edge cases, prompt-injection safety, brand voice) across the product's languages, runs it against the live chat API with a throttled dependency-free harness, scores each answer against expected behavior, and produces a plain-language HTML+PDF health report with prioritized fixes plus a machine-readable scorecard for trend tracking. Can run itself on an adaptive schedule and auto-publish the report to a folder, Telegram, or email. Use when asked to test/evaluate/"sanjesh" a chatbot or set up ongoing chatbot monitoring. NOT for building the chatbot, one-off manual chatting, or replacing real post-launch analytics (say so when that live data isn't available yet).
 license: MIT
 metadata:
   author: Ahmad Azizi

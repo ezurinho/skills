@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-quality-audit
-description: |
-  Audit the quality of risk and compliance officer work in bank risk and compliance departments and drive measurable improvement.
-  TRIGGERS - Use when a risk and compliance officer needs a quality audit for banks, regulators and boards in bank risk and compliance departments.
+description: Audit the quality of risk and compliance officer work in bank risk and compliance departments and drive measurable improvement. TRIGGERS - Use when a risk and compliance officer needs a quality audit for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

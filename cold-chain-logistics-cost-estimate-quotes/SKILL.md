@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a cold chain manager.
-  TRIGGERS - Use when a cold chain manager needs a cost estimates & quotes for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Build transparent, defensible cost estimates and quotes as a cold chain manager. TRIGGERS - Use when a cold chain manager needs a cost estimates & quotes for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

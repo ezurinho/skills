@@ -1,11 +1,6 @@
 ---
 name: cda-graph
-description: >-
-  Reference for `cdamux run` graph features: intra-issue tasks (--graph-plan),
-  the foam-grounded verifier, the task graph (`cdamux proj tasks`) and the live run
-  JSON ($CDAMUX_HOME/runs/<run_id>.json). Use when writing or validating a graph plan,
-  reading a run's graph, or debugging a verifier step. To run issues,
-  use cda-dev; to drive interactive workers, use cda-orchestrator.
+description: "Reference for `cdamux run` graph features: intra-issue tasks (--graph-plan), the foam-grounded verifier, the task graph (`cdamux proj tasks`) and the live run JSON ($CDAMUX_HOME/runs/<run_id>.json). Use when writing or validating a graph plan, reading a run's graph, or debugging a verifier step. To run issues, use cda-dev; to drive interactive workers, use cda-orchestrator."
 ---
 
 # CDA graph orchestration

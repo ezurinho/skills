@@ -1,8 +1,6 @@
 ---
 name: campus-safety-plan
-description: |
-  Design campus safety plans.
-  TRIGGERS - Use when user needs help with campus-safety-plan related tasks.
+description: Design campus safety plans. TRIGGERS - Use when user needs help with campus-safety-plan related tasks.
 category: Education
 version: 1.0
 ---

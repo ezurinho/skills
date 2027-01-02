@@ -1,5 +1,5 @@
 ---
-name: socialpost
+name: chatgpt-socialpost
 description: 在 ChatGPT 聊天中規劃、撰寫與修改 Facebook、Instagram、Threads、YouTube、X 貼文；處理 Mode C、黑底白字、作者語氣、版型與成效證據。使用者說「發文」「寫文」「文案」「用我的口氣／格式」「Mode C」「黑底白字」「分析貼文」時啟用。
 ---
 

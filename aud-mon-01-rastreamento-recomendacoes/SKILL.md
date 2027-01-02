@@ -1,4 +1,5 @@
 ---
+name: aud-mon-01-rastreamento-recomendacoes
 type: Skill
 nome: aud-mon-01-rastreamento-recomendacoes
 rotulo: Rastreamento de recomendações

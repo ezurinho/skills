@@ -1,5 +1,5 @@
 ---
-name: SEC-027-casb-policy-builder
+name: casb-policy-builder
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,9 +1,6 @@
 ---
-name: "r00-BehiSecc-awesome-claude-skills--seo"
-description: >
-  📈 SEO & Content Marketing skill suite derived from BehiSecc/awesome-claude-skills.
-  Keyword research, content audits, SERP analysis, technical SEO and content strategy.
-  Provides 10 specialised commands for seo, content, marketing workflows.
+name: bansheegiraffecode__r17-behisecc-awesome-claude-skills-seo
+description: 📈 SEO & Content Marketing skill suite derived from BehiSecc/awesome-claude-skills. Keyword research, content audits, SERP analysis, technical SEO and content strategy. Provides 10 specialised commands for seo, content, marketing workflows.
 version: "1.0.0"
 domain: seo
 tags: ["seo", "content", "marketing", "serp", "keywords"]

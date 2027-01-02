@@ -1,8 +1,6 @@
 ---
 name: bartending-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a bartender.
-  TRIGGERS - Use when a bartender needs a cost estimates & quotes for bar customers and venue managers in bars, restaurants and event venues.
+description: Build transparent, defensible cost estimates and quotes as a bartender. TRIGGERS - Use when a bartender needs a cost estimates & quotes for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

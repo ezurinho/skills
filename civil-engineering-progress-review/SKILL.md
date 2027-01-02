@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-progress-review
-description: |
-  Review progress for infrastructure clients, contractors and the public against their plan and adjust it with evidence.
-  TRIGGERS - Use when a civil engineer needs a progress review & adjustment for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Review progress for infrastructure clients, contractors and the public against their plan and adjust it with evidence. TRIGGERS - Use when a civil engineer needs a progress review & adjustment for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

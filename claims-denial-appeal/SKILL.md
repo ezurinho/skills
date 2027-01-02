@@ -1,8 +1,6 @@
 ---
 name: claims-denial-appeal
-description: |
-  Write claims denial appeal letters with documentation.
-  TRIGGERS - Use when user needs help with claims-denial-appeal related tasks.
+description: Write claims denial appeal letters with documentation. TRIGGERS - Use when user needs help with claims-denial-appeal related tasks.
 category: Insurance
 version: 1.0
 ---

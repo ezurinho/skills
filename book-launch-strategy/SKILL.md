@@ -1,8 +1,6 @@
 ---
 name: book-launch-strategy
-description: |
-  Design book launch strategies.
-  TRIGGERS - Use when user needs help with book-launch-strategy related tasks.
+description: Design book launch strategies. TRIGGERS - Use when user needs help with book-launch-strategy related tasks.
 category: Writing
 version: 1.0
 ---

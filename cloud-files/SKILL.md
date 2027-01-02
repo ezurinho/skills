@@ -1,7 +1,6 @@
 ---
 name: cloud-files
-description: >-
-  Use when the user or another skill needs to read from or write to the configured LLM root of a remote. Do not use for local files or remote paths outside that LLM root.
+description: Use when the user or another skill needs to read from or write to the configured LLM root of a remote. Do not use for local files or remote paths outside that LLM root.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

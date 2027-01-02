@@ -1,8 +1,6 @@
 ---
 name: cash-on-cash-calculator
-description: |
-  Calculate cash-on-cash returns for investments.
-  TRIGGERS - Use when user needs help with cash-on-cash-calculator related tasks.
+description: Calculate cash-on-cash returns for investments. TRIGGERS - Use when user needs help with cash-on-cash-calculator related tasks.
 category: Real Estate
 version: 1.0
 ---

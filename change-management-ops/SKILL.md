@@ -1,8 +1,6 @@
 ---
 name: change-management-ops
-description: |
-  Design change management processes for IT.
-  TRIGGERS - Use when user needs help with change-management-ops related tasks.
+description: Design change management processes for IT. TRIGGERS - Use when user needs help with change-management-ops related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,14 +1,6 @@
 ---
 name: bucle
-description: >-
-  Bucle de mejora para cualquier proyecto. Junta todos los errores (fallas, pruebas, registros, malos resultados y
-  correcciones del usuario), los muestra por tipo en un tablero, arregla el más caro, comprueba que de verdad quedó,
-  guarda la lección para no repetirlo, y busca o pregunta lo que falte saber. Recuerda las lecciones entre sesiones y
-  avisa si un error ya arreglado volvió. Úsala cuando el usuario diga "bucle", "aprende de tus errores", "en qué estamos
-  fallando", "dónde está el error", "retroalimenta", "qué salió mal", "revisa el bot", "mejóralo solo", "sigue mejorando",
-  "no me estás entendiendo", "otra vez falló", "tapa los huecos", "learn from mistakes", "improvement loop", "retro" o
-  "post-mortem". Úsala también, sin que la pidan, al empezar a trabajar en un proyecto que ya tiene bucle y cuando el
-  usuario corrija el rumbo.
+description: Bucle de mejora para cualquier proyecto. Junta todos los errores (fallas, pruebas, registros, malos resultados y correcciones del usuario), los muestra por tipo en un tablero, arregla el más caro, comprueba que de verdad quedó, guarda la lección para no repetirlo, y busca o pregunta lo que falte saber. Recuerda las lecciones entre sesiones y avisa si un error ya arreglado volvió. Úsala cuando el usuario diga "bucle", "aprende de tus errores", "en qué estamos fallando", "dónde está el error", "retroalimenta", "qué salió mal", "revisa el bot", "mejóralo solo", "sigue mejorando", "no me estás entendiendo", "otra vez falló", "tapa los huecos", "learn from mistakes", "improvement loop", "retro" o "post-mortem". Úsala también, sin que la pidan, al empezar a trabajar en un proyecto que ya tiene bucle y cuando el usuario corrija el rumbo.
 ---
 
 # bucle

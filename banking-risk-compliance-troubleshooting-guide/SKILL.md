@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a risk and compliance officer meets in bank risk and compliance departments.
-  TRIGGERS - Use when a risk and compliance officer needs a troubleshooting & problem solving for banks, regulators and boards in bank risk and compliance departments.
+description: Diagnose and resolve common problems a risk and compliance officer meets in bank risk and compliance departments. TRIGGERS - Use when a risk and compliance officer needs a troubleshooting & problem solving for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

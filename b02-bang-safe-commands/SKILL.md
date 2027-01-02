@@ -1,5 +1,5 @@
 ---
-name: commit-message-helper
+name: b02-bang-safe-commands
 description: Drafts a commit message from the staged changes in the current repository.
 allowed-tools: Bash(git status:*), Bash(git diff:*), Bash(date)
 ---

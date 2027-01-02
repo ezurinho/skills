@@ -1,5 +1,5 @@
 ---
-name: callput-lite-trader
+name: ayggdrasil__callput-option-agent
 description: Spread-only Callput trading skill for external agents on Base, Robinhood Chain and GIWA Sepolia testnet. Supports BTC/ETH plus synthetic stock/ETF options. Direct-wallet and bounded account-session workflows; an external signer holds the keys.
 license: MIT
 ---

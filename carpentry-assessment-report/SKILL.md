@@ -1,8 +1,6 @@
 ---
 name: carpentry-assessment-report
-description: |
-  Assess homeowners, builders and commercial clients and write a defensible findings report as a carpenter.
-  TRIGGERS - Use when a carpenter needs a assessment & findings report for homeowners, builders and commercial clients in workshops and construction sites.
+description: Assess homeowners, builders and commercial clients and write a defensible findings report as a carpenter. TRIGGERS - Use when a carpenter needs a assessment & findings report for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

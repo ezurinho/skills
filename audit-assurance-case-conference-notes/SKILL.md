@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a external auditor needs a case conference & meeting notes for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a external auditor needs a case conference & meeting notes for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

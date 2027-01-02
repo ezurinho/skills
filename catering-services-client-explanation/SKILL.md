@@ -1,8 +1,6 @@
 ---
 name: catering-services-client-explanation
-description: |
-  Explain complex caterer matters to event clients and their guests in plain, honest language.
-  TRIGGERS - Use when a caterer needs a client explanation & communication guide for event clients and their guests in venues, events and production kitchens.
+description: Explain complex caterer matters to event clients and their guests in plain, honest language. TRIGGERS - Use when a caterer needs a client explanation & communication guide for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: seo-09-categories
+name: categories
 description: Categories (SEO). Use when the request involves: woocommerce category, shop page. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

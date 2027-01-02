@@ -1,7 +1,6 @@
 ---
 name: chatbot-analytics
-description: Implement AI chatbot analytics and conversation monitoring. Use when adding conversation metrics, tracking AI usage, measuring user engagement with chat, or building conversation dashboards.
-  Activates for AI analytics, token tracking, conversation categorization, and chat performance.
+description: Implement AI chatbot analytics and conversation monitoring. Use when adding conversation metrics, tracking AI usage, measuring user engagement with chat, or building conversation dashboards. Activates for AI analytics, token tracking, conversation categorization, and chat performance.
 allowed-tools: Read,Write,Edit,Bash(npm:*,npx:*)
 metadata:
   category: Data & Analytics

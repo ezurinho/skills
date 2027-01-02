@@ -1,5 +1,5 @@
 ---
-name: bansat
+name: bewithkhan__bansat
 description: "Use when starting a new app or project, or auditing an existing one: lay a full blueprint (product, architecture, security, GDPR/NDPA, UI states, delivery method) before code. Bansat (بنسټ) by Muhammad Tufail Khan."
 license: "CC-BY-4.0 (text and templates); MIT (code samples). See LICENSE and LICENSE-CODE."
 metadata:

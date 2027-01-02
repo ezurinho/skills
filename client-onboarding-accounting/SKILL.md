@@ -1,8 +1,6 @@
 ---
 name: client-onboarding-accounting
-description: |
-  Design client onboarding for accounting firms.
-  TRIGGERS - Use when user needs help with client-onboarding-accounting related tasks.
+description: Design client onboarding for accounting firms. TRIGGERS - Use when user needs help with client-onboarding-accounting related tasks.
 category: Accounting
 version: 1.0
 ---

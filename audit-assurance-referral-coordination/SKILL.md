@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-referral-coordination
-description: |
-  Refer companies, charities and public bodies requiring an audit onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a external auditor needs a referral & coordination for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Refer companies, charities and public bodies requiring an audit onward and coordinate with other professionals and services. TRIGGERS - Use when a external auditor needs a referral & coordination for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

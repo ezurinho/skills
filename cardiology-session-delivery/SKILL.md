@@ -1,8 +1,6 @@
 ---
 name: cardiology-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
-  TRIGGERS - Use when a cardiologist needs a session delivery guide for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Prepare for and deliver a professional session or appointment for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic. TRIGGERS - Use when a cardiologist needs a session delivery guide for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

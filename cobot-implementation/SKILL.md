@@ -1,8 +1,6 @@
 ---
 name: cobot-implementation
-description: |
-  Implement collaborative robots.
-  TRIGGERS - Use when user needs help with cobot-implementation related tasks.
+description: Implement collaborative robots. TRIGGERS - Use when user needs help with cobot-implementation related tasks.
 category: Robotics
 version: 1.0
 ---

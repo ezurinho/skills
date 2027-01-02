@@ -1,8 +1,6 @@
 ---
 name: automotive-cybersecurity
-description: |
-  Design automotive cybersecurity.
-  TRIGGERS - Use when user needs help with automotive-cybersecurity related tasks.
+description: Design automotive cybersecurity. TRIGGERS - Use when user needs help with automotive-cybersecurity related tasks.
 category: Automotive
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: creator-vibe
+name: bish-x__creator-vibe
 description: "Use first for creative work—technical or everyday—when a brief is incomplete or intent is implicit and success depends on taste, voice, feeling, or human experience. Also trigger when literal compliance may lose the point. Do not wait for explicit creative wording. Skip factual lookup, mechanical or exact tasks, and fully specified work."
 ---
 

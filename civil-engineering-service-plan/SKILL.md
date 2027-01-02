@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-service-plan
-description: |
-  Design a realistic, measurable service plan for infrastructure clients, contractors and the public as a civil engineer.
-  TRIGGERS - Use when a civil engineer needs a service plan design for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Design a realistic, measurable service plan for infrastructure clients, contractors and the public as a civil engineer. TRIGGERS - Use when a civil engineer needs a service plan design for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

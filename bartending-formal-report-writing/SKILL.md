@@ -1,8 +1,6 @@
 ---
 name: bartending-formal-report-writing
-description: |
-  Write formal reports as a bartender that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a bartender needs a formal report writing for bar customers and venue managers in bars, restaurants and event venues.
+description: Write formal reports as a bartender that stand up to scrutiny from any reader. TRIGGERS - Use when a bartender needs a formal report writing for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

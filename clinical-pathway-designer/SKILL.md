@@ -1,5 +1,5 @@
 ---
-name: HEA-101-clinical-pathway-designer
+name: clinical-pathway-designer
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

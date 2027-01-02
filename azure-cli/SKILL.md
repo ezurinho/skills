@@ -1,10 +1,6 @@
 ---
 name: azure-cli
-description: >-
-  Azure CLI operations run az commands for cloud resource discovery, subscription context,
-  identity, AKS, ACR, Key Vault, RBAC, managed identity, and federated credential workflows. Use
-  this skill when working with az login, az account, az aks, az acr, az keyvault, resource group
-  checks, or Azure day-2 operations.
+description: Azure CLI operations run az commands for cloud resource discovery, subscription context, identity, AKS, ACR, Key Vault, RBAC, managed identity, and federated credential workflows. Use this skill when working with az login, az account, az aks, az acr, az keyvault, resource group checks, or Azure day-2 operations.
 ---
 
 <!-- Generated from harness/github-copilot/plugins/azure-cloud-development/skills/azure-cli/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

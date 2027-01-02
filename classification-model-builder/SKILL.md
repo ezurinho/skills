@@ -1,5 +1,5 @@
 ---
-name: DAT-009-classification-model-builder
+name: classification-model-builder
 description: "Generated Conversational skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

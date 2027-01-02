@@ -1,5 +1,5 @@
 ---
-name: bingx-broker
+name: broker
 description: BingX API Broker Program guide and integration reference — program overview, eligibility criteria, commission rebate tiers, official online application workflow, Fast API (OAuth 2.0 quick-connect user API Key authorization), X-SOURCE-KEY order attribution and echo verification, Partner Center reporting, and programmatic commission query APIs. Use when the user asks about becoming a BingX API Broker, broker eligibility, broker rebate rates, how to apply or check application status, Fast API OAuth 2.0 integration, how to pass and verify X-SOURCE-KEY on broker orders, or how to reconcile broker commissions.
 ---
 

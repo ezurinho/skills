@@ -1,5 +1,5 @@
 ---
-name: daily-tech-digest
+name: ccj20181-lab__daily-tech-digest
 description: 每日财经简报生成系统。整合全球财经媒体 RSS 源（华尔街日报、金融时报、CNBC 等），使用 Claude API 生成精炼的中文财经简报。当用户需要生成财经简报、抓取财经新闻、或自动化生成每日财经摘要时使用此 Skill。
 ---
 

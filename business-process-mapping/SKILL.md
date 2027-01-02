@@ -1,8 +1,6 @@
 ---
 name: business-process-mapping
-description: |
-  Map business processes with BPMN notation.
-  TRIGGERS - Use when user needs help with business-process-mapping related tasks.
+description: Map business processes with BPMN notation. TRIGGERS - Use when user needs help with business-process-mapping related tasks.
 category: Operations
 version: 1.0
 ---

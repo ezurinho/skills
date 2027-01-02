@@ -1,8 +1,6 @@
 ---
 name: childminding-assessment-report
-description: |
-  Assess young children and their parents and write a defensible findings report as a registered childminder.
-  TRIGGERS - Use when a registered childminder needs a assessment & findings report for young children and their parents in the childminder's home.
+description: Assess young children and their parents and write a defensible findings report as a registered childminder. TRIGGERS - Use when a registered childminder needs a assessment & findings report for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

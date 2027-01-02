@@ -1,8 +1,6 @@
 ---
 name: breakeven-analysis
-description: |
-  Calculate breakeven points for products, projects, and business models.
-  TRIGGERS - Use when user needs help with breakeven-analysis related tasks.
+description: Calculate breakeven points for products, projects, and business models. TRIGGERS - Use when user needs help with breakeven-analysis related tasks.
 category: Data & Analytics
 version: 1.0
 ---

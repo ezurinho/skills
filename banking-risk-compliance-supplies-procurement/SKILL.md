@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in bank risk and compliance departments.
-  TRIGGERS - Use when a risk and compliance officer needs a supplies & procurement for banks, regulators and boards in bank risk and compliance departments.
+description: Specify, source and manage the supplies and materials used in bank risk and compliance departments. TRIGGERS - Use when a risk and compliance officer needs a supplies & procurement for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

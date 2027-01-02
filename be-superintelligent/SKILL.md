@@ -1,13 +1,6 @@
 ---
 name: be-superintelligent
-description: >
-  Break dual conservatism on any project, task, roadmap, or backlog by modeling
-  your agent as a superintelligence with a 4-layer anti-slop harness. Runs Addy
-  Osmani's ÷30 constraint triage, picks a 10x–100x play with kill criteria,
-  emits an unscripted prompt, and logs/reruns ceilings in IMPOSSIBLE.md. USE
-  WHEN: /be-superintelligent, "divide by 30", "move the machines", "why not
-  tomorrow", "log/rerun IMPOSSIBLE.md". NOT FOR: tiny edits, craft depth
-  (/be-ambitious), or reframing (/move-37).
+description: "Break dual conservatism on any project, task, roadmap, or backlog by modeling your agent as a superintelligence with a 4-layer anti-slop harness. Runs Addy Osmani's ÷30 constraint triage, picks a 10x–100x play with kill criteria, emits an unscripted prompt, and logs/reruns ceilings in IMPOSSIBLE.md. USE WHEN: /be-superintelligent, \"divide by 30\", \"move the machines\", \"why not tomorrow\", \"log/rerun IMPOSSIBLE.md\". NOT FOR: tiny edits, craft depth (/be-ambitious), or reframing (/move-37)."
 ---
 
 # Be superintelligent

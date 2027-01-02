@@ -1,8 +1,6 @@
 ---
 name: care-coordination-model
-description: |
-  Design care coordination models.
-  TRIGGERS - Use when user needs help with care-coordination-model related tasks.
+description: Design care coordination models. TRIGGERS - Use when user needs help with care-coordination-model related tasks.
 category: Healthcare
 version: 1.0
 ---

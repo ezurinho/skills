@@ -1,5 +1,5 @@
 ---
-name: image-generate
+name: builtin-skill-image-generate
 description: Generate persisted image artifacts from text prompts. Use when the user asks to create, render, draw, illustrate, design, or generate a bitmap image, poster visual, product mockup, concept art, or other standalone raster visual artifact through SourceWeft image generation.
 ---
 

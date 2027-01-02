@@ -1,8 +1,6 @@
 ---
 name: bathroom-design-plan
-description: |
-  Design bathroom layouts with fixtures and finishes.
-  TRIGGERS - Use when user needs help with bathroom-design-plan related tasks.
+description: Design bathroom layouts with fixtures and finishes. TRIGGERS - Use when user needs help with bathroom-design-plan related tasks.
 category: Interior Design
 version: 1.0
 ---

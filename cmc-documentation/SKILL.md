@@ -1,8 +1,6 @@
 ---
 name: cmc-documentation
-description: |
-  Write CMC documentation for regulatory.
-  TRIGGERS - Use when user needs help with cmc-documentation related tasks.
+description: Write CMC documentation for regulatory. TRIGGERS - Use when user needs help with cmc-documentation related tasks.
 category: Biotech
 version: 1.0
 ---

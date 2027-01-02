@@ -1,5 +1,5 @@
 ---
-name: "awesome-gpt-image-2-local"
+name: awesome-gpt-image-2
 description: "Local prompt skill adapted from YouMind-OpenLab/awesome-gpt-image-2 for GPT Image 2 generation workflows."
 source: "https://github.com/YouMind-OpenLab/awesome-gpt-image-2"
 license: "CC BY 4.0"

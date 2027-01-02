@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-referral-coordination
-description: |
-  Refer airline passengers and flight crew onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a cabin crew member needs a referral & coordination for airline passengers and flight crew in aircraft cabins.
+description: Refer airline passengers and flight crew onward and coordinate with other professionals and services. TRIGGERS - Use when a cabin crew member needs a referral & coordination for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

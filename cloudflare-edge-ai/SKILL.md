@@ -1,5 +1,5 @@
 ---
-name: Cloudflare Workers & Edge AI Development
+name: cloudflare-edge-ai
 skill_id: cloudflare-edge-ai
 version: 1.0.0
 description: Build ultra-low-latency edge computing applications with Cloudflare Workers, Workers AI for LLM inference, V8 isolates, Durable Objects, and serverless patterns deployed across 330+ data centers worldwide

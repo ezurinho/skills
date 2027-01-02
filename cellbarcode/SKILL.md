@@ -1,5 +1,5 @@
 ---
-name: bioconductor-cellbarcode
+name: cellbarcode
 description: The package CellBarcode performs Cellular DNA Barcode analysis. It can handle all kinds of DNA barcodes, as long as the barcode is within a single sequencing read and has a pattern that can be matched by a regular expression. \code{CellBarcode} can handle barcodes with flexible lengths, with or without UMI (unique molecular identifier). This tool also can be used for pre-processing some amplicon data such as CRISPR gRNA screening, immune repertoire sequencing, and metagenome data.
 when_to_use: Use when: 10X_Barcode; UMI_Barcode; Quality control and preprocessing (CellBarcode). Not for: Requires R ≥ 4.1.0 and Bioconductor ≥ 3.16
 user-invocable: false

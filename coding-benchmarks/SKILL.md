@@ -1,8 +1,6 @@
 ---
 name: coding-benchmarks
-description: >
-  Compare coding models and reasoning efforts with Slopalytics when choosing
-  a model for a programming task or weighing coding quality against speed and cost.
+description: Compare coding models and reasoning efforts with Slopalytics when choosing a model for a programming task or weighing coding quality against speed and cost.
 ---
 
 # Coding benchmarks

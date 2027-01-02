@@ -1,8 +1,6 @@
 ---
 name: clinical-research-progress-review
-description: |
-  Review progress for trial participants, sponsors and investigators against their plan and adjust it with evidence.
-  TRIGGERS - Use when a clinical research practitioner needs a progress review & adjustment for trial participants, sponsors and investigators in hospitals and research sites.
+description: Review progress for trial participants, sponsors and investigators against their plan and adjust it with evidence. TRIGGERS - Use when a clinical research practitioner needs a progress review & adjustment for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

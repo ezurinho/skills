@@ -1,8 +1,6 @@
 ---
 name: aviation-safety-plan
-description: |
-  Design aviation safety management systems.
-  TRIGGERS - Use when user needs help with aviation-safety-plan related tasks.
+description: Design aviation safety management systems. TRIGGERS - Use when user needs help with aviation-safety-plan related tasks.
 category: Aviation
 version: 1.0
 ---

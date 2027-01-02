@@ -1,14 +1,6 @@
 ---
 name: browser-extension-development
-description: >-
-  Design, build, test and publish browser extensions (Chrome, Edge, Firefox,
-  Safari and other WebExtensions-based browsers): manifest and permissions,
-  background service workers, content scripts, popups, side panels and options
-  pages, message passing, storage, cross-browser differences, store review and
-  extension security. Use when someone asks to make a browser extension, add-on
-  or plugin, a Chrome/Firefox extension, a content script that modifies pages,
-  a toolbar popup, migrate to Manifest V3, fix an extension that stopped working,
-  or get an extension through store review.
+description: "Design, build, test and publish browser extensions (Chrome, Edge, Firefox, Safari and other WebExtensions-based browsers): manifest and permissions, background service workers, content scripts, popups, side panels and options pages, message passing, storage, cross-browser differences, store review and extension security. Use when someone asks to make a browser extension, add-on or plugin, a Chrome/Firefox extension, a content script that modifies pages, a toolbar popup, migrate to Manifest V3, fix an extension that stopped working, or get an extension through store review."
 metadata:
   category: app-generation
   related: frontend-development, secure-coding, interaction-design, end-to-end-testing, release-management, web-scraping, browser-automation, project-scaffolding

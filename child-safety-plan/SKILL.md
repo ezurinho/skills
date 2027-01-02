@@ -1,8 +1,6 @@
 ---
 name: child-safety-plan
-description: |
-  Create child safety plans with procedures.
-  TRIGGERS - Use when user needs help with child-safety-plan related tasks.
+description: Create child safety plans with procedures. TRIGGERS - Use when user needs help with child-safety-plan related tasks.
 category: Childcare
 version: 1.0
 ---

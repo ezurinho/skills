@@ -1,8 +1,6 @@
 ---
 name: buyer-persona-builder
-description: |
-  Build detailed buyer personas with research.
-  TRIGGERS - Use when user needs help with buyer-persona-builder related tasks.
+description: Build detailed buyer personas with research. TRIGGERS - Use when user needs help with buyer-persona-builder related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

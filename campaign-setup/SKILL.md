@@ -1,5 +1,5 @@
 ---
-name: linkedin-ads-campaign-setup
+name: campaign-setup
 description: Set up LinkedIn Ads campaign architecture with proper funnel layers, retargeting segments, and pre-launch checklists. Use when the user asks about LinkedIn campaign structure, funnel architecture, retargeting setup, campaign organization, LinkedIn Ads launch checklist, or how to structure LinkedIn ad campaigns. Triggers on "campaign setup", "campaign structure", "funnel architecture", "retargeting setup", "launch checklist", "campaign organization", "LinkedIn campaign". Do NOT use for bidding (use bidding), targeting (use audiences), or creative (use creative/copy).
 ---
 

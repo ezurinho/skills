@@ -1,5 +1,5 @@
 ---
-name: DEV-029-backup-strategy-planner
+name: backup-strategy-planner
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

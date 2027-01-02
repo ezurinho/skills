@@ -1,12 +1,6 @@
 ---
 name: camera-framing
-description: >-
-  Chooses shot sizes, angles and composition for each shot so the frame tells
-  the story: what the audience sees, how close, from whose point of view, and
-  where the eye goes. Use when the user says "how should I frame this",
-  "shot sizes", "composition", "rule of thirds", "close-up or wide",
-  "camera angle", "aspect ratio", "180-degree rule", "eyeline", or writes
-  camera specs for a shot list or an AI image/video prompt.
+description: "Chooses shot sizes, angles and composition for each shot so the frame tells the story: what the audience sees, how close, from whose point of view, and where the eye goes. Use when the user says \"how should I frame this\", \"shot sizes\", \"composition\", \"rule of thirds\", \"close-up or wide\", \"camera angle\", \"aspect ratio\", \"180-degree rule\", \"eyeline\", or writes camera specs for a shot list or an AI image/video prompt."
 license: MIT
 metadata:
   discipline: cinematography

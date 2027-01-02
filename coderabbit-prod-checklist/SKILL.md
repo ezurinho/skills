@@ -1,8 +1,6 @@
 ---
 name: coderabbit-prod-checklist
-description: >-
-  Make an evidence-backed go-live decision for installation, configuration, governance, security, continuity, and operations. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "review CodeRabbit go-live".
+description: Make an evidence-backed go-live decision for installation, configuration, governance, security, continuity, and operations. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "review CodeRabbit go-live".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

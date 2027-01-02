@@ -1,11 +1,6 @@
 ---
 name: bolt-demo-reset
-description: >-
-  Reset the Bolt demo to its starting state after a demo run merged its
-  feature into mi-bolt: revert PR, wait for stable, empty the stable database,
-  restart commerce, retire the run's leftovers, check. Use when asked to reset,
-  roll back or undo a Bolt demo run (MIM-74 step 8). Developers only (Greg or
-  Gábor), in their own local session; Pixi never runs it.
+description: "Reset the Bolt demo to its starting state after a demo run merged its feature into mi-bolt: revert PR, wait for stable, empty the stable database, restart commerce, retire the run's leftovers, check. Use when asked to reset, roll back or undo a Bolt demo run (MIM-74 step 8). Developers only (Greg or Gábor), in their own local session; Pixi never runs it."
 ---
 
 # Bolt demo reset

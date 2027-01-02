@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a bookkeeper in a bookkeeping practice and client premises.
-  TRIGGERS - Use when a bookkeeper needs a scheduling & workload management for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Plan schedules, caseloads and turnaround times for a bookkeeper in a bookkeeping practice and client premises. TRIGGERS - Use when a bookkeeper needs a scheduling & workload management for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

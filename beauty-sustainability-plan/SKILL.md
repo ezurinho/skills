@@ -1,8 +1,6 @@
 ---
 name: beauty-sustainability-plan
-description: |
-  Design beauty sustainability.
-  TRIGGERS - Use when user needs help with beauty-sustainability-plan related tasks.
+description: Design beauty sustainability. TRIGGERS - Use when user needs help with beauty-sustainability-plan related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

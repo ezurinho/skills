@@ -1,8 +1,6 @@
 ---
 name: carbon-capture-plan
-description: |
-  Plan carbon capture projects.
-  TRIGGERS - Use when user needs help with carbon-capture-plan related tasks.
+description: Plan carbon capture projects. TRIGGERS - Use when user needs help with carbon-capture-plan related tasks.
 category: Energy
 version: 1.0
 ---

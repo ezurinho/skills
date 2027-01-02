@@ -1,5 +1,5 @@
 ---
-name: csv-column-profiler
+name: b01-python-helper-on-request
 description: Profiles the columns of a CSV file (types, empty cells, distinct values) when the user asks for a data overview.
 ---
 

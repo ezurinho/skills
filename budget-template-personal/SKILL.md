@@ -1,8 +1,6 @@
 ---
 name: budget-template-personal
-description: |
-  Create personal budgets.
-  TRIGGERS - Use when user needs help with budget-template-personal related tasks.
+description: Create personal budgets. TRIGGERS - Use when user needs help with budget-template-personal related tasks.
 category: Personal Finance
 version: 1.0
 ---

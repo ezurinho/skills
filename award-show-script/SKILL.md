@@ -1,8 +1,6 @@
 ---
 name: award-show-script
-description: |
-  Write award show scripts with presentations and transitions.
-  TRIGGERS - Use when user needs help with award-show-script related tasks.
+description: Write award show scripts with presentations and transitions. TRIGGERS - Use when user needs help with award-show-script related tasks.
 category: Media
 version: 1.0
 ---

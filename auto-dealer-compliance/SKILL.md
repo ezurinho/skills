@@ -1,8 +1,6 @@
 ---
 name: auto-dealer-compliance
-description: |
-  Create compliance checklists for auto dealer regulations.
-  TRIGGERS - Use when user needs help with auto-dealer-compliance related tasks.
+description: Create compliance checklists for auto dealer regulations. TRIGGERS - Use when user needs help with auto-dealer-compliance related tasks.
 category: Automotive
 version: 1.0
 ---

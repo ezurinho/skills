@@ -1,4 +1,5 @@
 ---
+name: bytesagain-meeting-minutes
 description: "Record, manage, and export meeting minutes in your terminal. Use when capturing action items, logging decisions, tracking attendees, or generating formatted meeting reports from the command line."
 author: BytesAgain
 homepage: https://bytesagain.com

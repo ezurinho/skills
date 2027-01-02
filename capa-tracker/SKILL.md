@@ -1,5 +1,5 @@
 ---
-name: HEA-045-capa-tracker
+name: capa-tracker
 description: "Generated Transformative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

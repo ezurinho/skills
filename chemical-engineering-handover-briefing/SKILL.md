@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-handover-briefing
-description: |
-  Hand over process plants and manufacturing clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a chemical engineer needs a handover briefing for process plants and manufacturing clients in chemical plants and design offices.
+description: Hand over process plants and manufacturing clients or active work to another professional without losing critical detail. TRIGGERS - Use when a chemical engineer needs a handover briefing for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

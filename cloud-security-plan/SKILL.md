@@ -1,8 +1,6 @@
 ---
 name: cloud-security-plan
-description: |
-  Design cloud security strategies and controls.
-  TRIGGERS - Use when user needs help with cloud-security-plan related tasks.
+description: Design cloud security strategies and controls. TRIGGERS - Use when user needs help with cloud-security-plan related tasks.
 category: Cybersecurity
 version: 1.0
 ---

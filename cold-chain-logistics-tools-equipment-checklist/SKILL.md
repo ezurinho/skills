@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a cold chain manager relies on.
-  TRIGGERS - Use when a cold chain manager needs a tools & equipment checklist for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Select, check and maintain the tools and equipment a cold chain manager relies on. TRIGGERS - Use when a cold chain manager needs a tools & equipment checklist for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

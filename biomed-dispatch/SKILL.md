@@ -1,12 +1,6 @@
 ---
 name: biomed-dispatch
-description: >
-  Dispatch biomedical research and data analysis tasks to Claude Code with
-  K-Dense Scientific Skills. Use this skill when the user asks to run any
-  bioinformatics, genomics, drug discovery, clinical data analysis,
-  proteomics, multi-omics, medical imaging, or scientific computation task.
-  Also use for literature search (PubMed, bioRxiv), pathway analysis,
-  protein structure prediction, or scientific writing tasks.
+description: Dispatch biomedical research and data analysis tasks to Claude Code with K-Dense Scientific Skills. Use this skill when the user asks to run any bioinformatics, genomics, drug discovery, clinical data analysis, proteomics, multi-omics, medical imaging, or scientific computation task. Also use for literature search (PubMed, bioRxiv), pathway analysis, protein structure prediction, or scientific writing tasks.
 version: 1.0.0
 metadata:
   openclaw:

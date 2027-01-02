@@ -1,10 +1,7 @@
 ---
 name: citedy-lead-magnets
 title: "Lead Magnet Generator"
-description: >
-  Generate AI-powered lead magnets — checklists, swipe files, and frameworks
-  that convert visitors into subscribers. PDF generation with optional AI
-  illustrations. No competitors in any MCP/skill store. Powered by Citedy.
+description: Generate AI-powered lead magnets — checklists, swipe files, and frameworks that convert visitors into subscribers. PDF generation with optional AI illustrations. No competitors in any MCP/skill store. Powered by Citedy.
 version: "1.0.0"
 author: Citedy
 tags:

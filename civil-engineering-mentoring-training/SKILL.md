@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe civil engineer practice.
-  TRIGGERS - Use when a civil engineer needs a mentoring & training junior staff for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Train and mentor junior colleagues toward competent, safe civil engineer practice. TRIGGERS - Use when a civil engineer needs a mentoring & training junior staff for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

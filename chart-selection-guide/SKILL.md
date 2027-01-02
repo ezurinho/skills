@@ -1,8 +1,6 @@
 ---
 name: chart-selection-guide
-description: |
-  Guide chart type selection for data.
-  TRIGGERS - Use when user needs help with chart-selection-guide related tasks.
+description: Guide chart type selection for data. TRIGGERS - Use when user needs help with chart-selection-guide related tasks.
 category: Data & Analytics
 version: 1.0
 ---

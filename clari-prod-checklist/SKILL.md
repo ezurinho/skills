@@ -1,7 +1,6 @@
 ---
 name: clari-prod-checklist
-description: >-
-  Analyze and gate a Clari integration for production with evidence for access, correctness, resilience, privacy, rollback, and ownership. Use when approving a launch or material change. Trigger with: "review Clari readiness", "approve Clari production", "run the Clari launch checklist".
+description: "Analyze and gate a Clari integration for production with evidence for access, correctness, resilience, privacy, rollback, and ownership. Use when approving a launch or material change. Trigger with: \"review Clari readiness\", \"approve Clari production\", \"run the Clari launch checklist\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[integration-release-and-environment]'

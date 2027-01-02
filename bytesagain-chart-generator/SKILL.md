@@ -1,4 +1,5 @@
 ---
+name: bytesagain-chart-generator
 description: "Generate ASCII bar, line, pie, and scatter charts from CSV or inline data in your terminal. Use when visualizing datasets, plotting trends, comparing values, or exploring data distributions without opening a spreadsheet."
 author: BytesAgain
 homepage: https://bytesagain.com

@@ -1,8 +1,6 @@
 ---
 name: change-management-coaching
-description: |
-  Design change management coaching.
-  TRIGGERS - Use when user needs help with change-management-coaching related tasks.
+description: Design change management coaching. TRIGGERS - Use when user needs help with change-management-coaching related tasks.
 category: Coaching
 version: 1.0
 ---

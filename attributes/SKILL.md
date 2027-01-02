@@ -1,5 +1,5 @@
 ---
-name: seo-09-attributes
+name: attributes
 description: Attributes (SEO). Use when the request involves: product attributes, tags. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-compliance-checklist
-description: |
-  Check work in bank risk and compliance departments against the laws, standards and codes that govern a risk and compliance officer.
-  TRIGGERS - Use when a risk and compliance officer needs a compliance & standards checklist for banks, regulators and boards in bank risk and compliance departments.
+description: Check work in bank risk and compliance departments against the laws, standards and codes that govern a risk and compliance officer. TRIGGERS - Use when a risk and compliance officer needs a compliance & standards checklist for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

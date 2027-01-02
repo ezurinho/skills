@@ -1,11 +1,6 @@
 ---
 name: cell-free-protein-expression
-description: >
-  Cell-free protein synthesis (CFPS) planning and optimization guidance. Use when:
-  (1) Planning CFPS experiments,
-  (2) Troubleshooting low yield or aggregation,
-  (3) Optimizing DNA template design for CFPS,
-  (4) Expressing difficult proteins (disulfide-rich, toxic, membrane).
+description: "Cell-free protein synthesis (CFPS) planning and optimization guidance. Use when: (1) Planning CFPS experiments, (2) Troubleshooting low yield or aggregation, (3) Optimizing DNA template design for CFPS, (4) Expressing difficult proteins (disulfide-rich, toxic, membrane)."
 license: MIT
 category: experimental
 tags: [expression, cfps, validation]

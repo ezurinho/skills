@@ -1,10 +1,6 @@
 ---
 name: buffer
-description: |
-  Schedule, queue, edit, and delete social-media posts on LinkedIn and other
-  platforms via the Buffer MCP server. Use when the user mentions buffer,
-  schedule, queue, linkedin, publish, reschedule, drafts, or ideas that need
-  a publishing date.
+description: Schedule, queue, edit, and delete social-media posts on LinkedIn and other platforms via the Buffer MCP server. Use when the user mentions buffer, schedule, queue, linkedin, publish, reschedule, drafts, or ideas that need a publishing date.
 compatibility: Requires the Buffer MCP server at https://mcp.buffer.com/mcp with BUFFER_API_KEY configured.
 ---
 

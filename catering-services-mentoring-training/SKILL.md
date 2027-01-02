@@ -1,8 +1,6 @@
 ---
 name: catering-services-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe caterer practice.
-  TRIGGERS - Use when a caterer needs a mentoring & training junior staff for event clients and their guests in venues, events and production kitchens.
+description: Train and mentor junior colleagues toward competent, safe caterer practice. TRIGGERS - Use when a caterer needs a mentoring & training junior staff for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

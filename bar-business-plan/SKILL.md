@@ -1,8 +1,6 @@
 ---
 name: bar-business-plan
-description: |
-  Create bar and nightclub business plans.
-  TRIGGERS - Use when user needs help with bar-business-plan related tasks.
+description: Create bar and nightclub business plans. TRIGGERS - Use when user needs help with bar-business-plan related tasks.
 category: Food & Beverage
 version: 1.0
 ---

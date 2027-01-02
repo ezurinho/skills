@@ -1,8 +1,6 @@
 ---
 name: charity-event-plan
-description: |
-  Plan charity events.
-  TRIGGERS - Use when user needs help with charity-event-plan related tasks.
+description: Plan charity events. TRIGGERS - Use when user needs help with charity-event-plan related tasks.
 category: Event Management
 version: 1.0
 ---

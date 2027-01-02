@@ -1,8 +1,6 @@
 ---
 name: catering-services-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a caterer meets in venues, events and production kitchens.
-  TRIGGERS - Use when a caterer needs a troubleshooting & problem solving for event clients and their guests in venues, events and production kitchens.
+description: Diagnose and resolve common problems a caterer meets in venues, events and production kitchens. TRIGGERS - Use when a caterer needs a troubleshooting & problem solving for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: blog-repurpose
-description: >
-  Repurpose blog posts for social media, email, YouTube, Reddit, and LinkedIn.
-  Generates Twitter/X threads, LinkedIn articles, YouTube scripts, Reddit
-  discussion posts, email newsletter excerpts. Adapts tone for each platform.
-  Use when user says "repurpose", "blog repurpose", "share blog", "social media",
-  "twitter thread", "linkedin post", "youtube script", "reddit post".
+description: Repurpose blog posts for social media, email, YouTube, Reddit, and LinkedIn. Generates Twitter/X threads, LinkedIn articles, YouTube scripts, Reddit discussion posts, email newsletter excerpts. Adapts tone for each platform. Use when user says "repurpose", "blog repurpose", "share blog", "social media", "twitter thread", "linkedin post", "youtube script", "reddit post".
 user-invokable: true
 argument-hint: "<file-path>"
 ---

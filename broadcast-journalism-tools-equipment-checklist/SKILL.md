@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a broadcast journalist relies on.
-  TRIGGERS - Use when a broadcast journalist needs a tools & equipment checklist for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Select, check and maintain the tools and equipment a broadcast journalist relies on. TRIGGERS - Use when a broadcast journalist needs a tools & equipment checklist for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

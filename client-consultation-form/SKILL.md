@@ -1,8 +1,6 @@
 ---
 name: client-consultation-form
-description: |
-  Design client consultation forms for beauty services.
-  TRIGGERS - Use when user needs help with client-consultation-form related tasks.
+description: Design client consultation forms for beauty services. TRIGGERS - Use when user needs help with client-consultation-form related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

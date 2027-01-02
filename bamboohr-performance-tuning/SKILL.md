@@ -1,10 +1,6 @@
 ---
 name: bamboohr-performance-tuning
-description: >-
-  Improve BambooHR sync throughput with dataset v2 projection, pagination,
-  deterministic ordering, bounded concurrency, and measured caching. Use when
-  an HR pipeline is slow or creates N+1 traffic. Trigger with "BambooHR
-  performance", "BambooHR slow sync", or "optimize BambooHR pipeline".
+description: Improve BambooHR sync throughput with dataset v2 projection, pagination, deterministic ordering, bounded concurrency, and measured caching. Use when an HR pipeline is slow or creates N+1 traffic. Trigger with "BambooHR performance", "BambooHR slow sync", or "optimize BambooHR pipeline".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<pipeline-path> <latency-or-volume-goal>"
 version: 1.5.0

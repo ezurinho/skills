@@ -1,14 +1,8 @@
 ---
 name: clickhouse-core-workflow-a
-description: |
-  Design ClickHouse schemas with MergeTree engines, ORDER BY keys, and
-  partitioning.
+description: Design ClickHouse schemas with MergeTree engines, ORDER BY keys, and partitioning. Use when creating new tables, choosing an engine, designing sort keys, or modeling data for analytical workloads on ClickHouse or ClickHouse Cloud. Trigger with "clickhouse schema design", "clickhouse table design", "clickhouse ORDER BY", "clickhouse partitioning", "MergeTree table".
 
-  Use when creating new tables, choosing an engine, designing sort keys, or
-  modeling data for analytical workloads on ClickHouse or ClickHouse Cloud.
 
-  Trigger with "clickhouse schema design", "clickhouse table design",
-  "clickhouse ORDER BY", "clickhouse partitioning", "MergeTree table".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.7.0
 license: MIT

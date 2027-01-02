@@ -1,10 +1,6 @@
 ---
 name: cda-agents
-description: >-
-  Bootstrap or update a repository AGENTS.md with mandatory foam + kanban
-  workflow, project-type overlays (web, api, infra, fullstack), and skill
-  references. Use when starting a project, onboarding agents, refreshing agent
-  instructions after stack changes, or when the user asks to set up AGENTS.md.
+description: Bootstrap or update a repository AGENTS.md with mandatory foam + kanban workflow, project-type overlays (web, api, infra, fullstack), and skill references. Use when starting a project, onboarding agents, refreshing agent instructions after stack changes, or when the user asks to set up AGENTS.md.
 ---
 
 # Project agents setup

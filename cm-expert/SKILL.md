@@ -1,5 +1,5 @@
 ---
-name: audience-analyst
+name: cm-expert
 description: Analyze an audience list and generate a personalized event brief with insights, icebreakers, and networking recommendations. Use when given a list of attendees, a CSV of participants, or when asked to analyze an audience.
 ---
 

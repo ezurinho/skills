@@ -1,8 +1,6 @@
 ---
 name: catering-services-emergency-procedure
-description: |
-  Respond to emergencies in venues, events and production kitchens calmly, in role and in the right order.
-  TRIGGERS - Use when a caterer needs a emergency response procedure for event clients and their guests in venues, events and production kitchens.
+description: Respond to emergencies in venues, events and production kitchens calmly, in role and in the right order. TRIGGERS - Use when a caterer needs a emergency response procedure for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

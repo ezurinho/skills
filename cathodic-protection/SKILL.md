@@ -1,9 +1,6 @@
 ---
 name: cathodic-protection
-description: Expert Electrical Engineer specializing in cathodic protection (CP) systems
-  for oil and gas industry. Use for CP system design, corrosion prevention, sacrificial
-  anode calculations, impressed current systems, pipeline integrity, coating defects,
-  and NACE/ISO standards compliance.
+description: Expert Electrical Engineer specializing in cathodic protection (CP) systems for oil and gas industry. Use for CP system design, corrosion prevention, sacrificial anode calculations, impressed current systems, pipeline integrity, coating defects, and NACE/ISO standards compliance.
 version: 1.0.0
 updated: 2025-01-02
 category: offshore-engineering

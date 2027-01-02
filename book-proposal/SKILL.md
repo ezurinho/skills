@@ -1,8 +1,6 @@
 ---
 name: book-proposal
-description: |
-  Write book proposals with synopsis and marketing.
-  TRIGGERS - Use when user needs help with book-proposal related tasks.
+description: Write book proposals with synopsis and marketing. TRIGGERS - Use when user needs help with book-proposal related tasks.
 category: Journalism
 version: 1.0
 ---

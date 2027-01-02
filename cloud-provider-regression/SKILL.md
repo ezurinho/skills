@@ -1,5 +1,5 @@
 ---
-name: Cloud Provider Regression Test
+name: cloud-provider-regression
 description: Connectivity, chat, JSON & streaming regression tests for all enabled cloud LLM providers
 version: 1.0.0
 category: analysis

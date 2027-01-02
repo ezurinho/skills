@@ -1,8 +1,6 @@
 ---
 name: citizen-engagement-platform
-description: |
-  Design citizen engagement platforms.
-  TRIGGERS - Use when user needs help with citizen-engagement-platform related tasks.
+description: Design citizen engagement platforms. TRIGGERS - Use when user needs help with citizen-engagement-platform related tasks.
 category: Government
 version: 1.0
 ---

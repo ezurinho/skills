@@ -1,8 +1,6 @@
 ---
 name: autonomous-vehicle-testing
-description: |
-  Plan autonomous vehicle testing.
-  TRIGGERS - Use when user needs help with autonomous-vehicle-testing related tasks.
+description: Plan autonomous vehicle testing. TRIGGERS - Use when user needs help with autonomous-vehicle-testing related tasks.
 category: Automotive
 version: 1.0
 ---

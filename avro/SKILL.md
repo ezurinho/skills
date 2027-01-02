@@ -1,11 +1,7 @@
 ---
 name: avro
 version: 1.0.0
-description: >
-  Apache Avro data serialization reference. Covers schema definition,
-  primitive and complex types, logical types, schema evolution and
-  compatibility rules, Confluent Schema Registry, Python/fastavro
-  usage, Kafka integration, and Spark/Flink connectors.
+description: Apache Avro data serialization reference. Covers schema definition, primitive and complex types, logical types, schema evolution and compatibility rules, Confluent Schema Registry, Python/fastavro usage, Kafka integration, and Spark/Flink connectors.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

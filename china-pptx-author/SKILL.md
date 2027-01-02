@@ -1,12 +1,6 @@
 ---
 name: china-pptx-author
-description: >
-  Generic PowerPoint authoring skill for A-share investment analysis and pitch decks.
-  Creates professional 路演PPT / 投资分析PPT for any A-share company using live data
-  from iFind MCP (Tier-1) and AkShare MCP (Tier-2 fallback) tools. All company-specific values are parameterized — never hardcoded.
-  Triggers on "A股PPT制作", "投资PPT", "制作PPT", "路演PPT", "pitch deck",
-  "PowerPoint [company/ticker]", or any request to create slides for a Chinese stock.
-  When invoked, use the `generate_a_share_ppt` script with --company and --ticker args.
+description: Generic PowerPoint authoring skill for A-share investment analysis and pitch decks. Creates professional 路演PPT / 投资分析PPT for any A-share company using live data from iFind MCP (Tier-1) and AkShare MCP (Tier-2 fallback) tools. All company-specific values are parameterized — never hardcoded. Triggers on "A股PPT制作", "投资PPT", "制作PPT", "路演PPT", "pitch deck", "PowerPoint [company/ticker]", or any request to create slides for a Chinese stock. When invoked, use the `generate_a_share_ppt` script with --company and --ticker args.
 ---
 
 # china-pptx-author

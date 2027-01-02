@@ -1,8 +1,6 @@
 ---
 name: childminding-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a registered childminder meets in the childminder's home.
-  TRIGGERS - Use when a registered childminder needs a troubleshooting & problem solving for young children and their parents in the childminder's home.
+description: Diagnose and resolve common problems a registered childminder meets in the childminder's home. TRIGGERS - Use when a registered childminder needs a troubleshooting & problem solving for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

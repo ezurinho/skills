@@ -1,5 +1,5 @@
 ---
-name: bio-phylo-bayesian-inference
+name: bayesian-inference
 description: Run Bayesian phylogenetic analysis with MrBayes, BEAST2, RevBayes, and PhyloBayes including MCMC convergence diagnostics and model comparison. Use when needing posterior probability support, Bayesian model averaging, site-heterogeneous models for deep phylogenies, or formal model comparison via stepping-stone sampling.
 tool_type: mixed
 primary_tool: MrBayes

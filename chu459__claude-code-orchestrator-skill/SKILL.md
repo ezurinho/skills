@@ -1,5 +1,5 @@
 ---
-name: claude-code-orchestrator
+name: chu459__claude-code-orchestrator-skill
 description: Control Claude Code as an external sub-agent through the local cc-orchestrator MCP/CLI and CCSwitch profiles, with .agent-workspace governance for logs, reports, dashboards, archives, rollback notes, templates, policies, and MCP path repair. Use when the user asks Codex to use Claude Code, CCSwitch, external model routing, visible Claude Code windows, ClaudeCode as subagents, MCP control of Claude Code, configurable multi-agent workflows, workspace/status/cleanup/migration/archive of Claude Code run artifacts, repair .mcp.json paths, or folder policies where Codex is the controller and Claude Code agents are workers.
 ---
 

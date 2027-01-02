@@ -1,15 +1,14 @@
 ---
 name: c4-architecture
-description: >
-  This skill should be used when the user asks to "create a C4 model",
-  "generate architecture diagrams", "create a Structurizr workspace",
-  "analyse the architecture", "model the system architecture",
-  "create a system context diagram", "create a container diagram",
-  "create a component diagram", "generate C4 diagrams",
-  mentions C4, Structurizr, or architecture modelling,
-  or needs to visualise software architecture.
+description: This skill should be used when the user asks to "create a C4 model", "generate architecture diagrams", "create a Structurizr workspace", "analyse the architecture", "model the system architecture", "create a system context diagram", "create a container diagram", "create a component diagram", "generate C4 diagrams", mentions C4, Structurizr, or architecture modelling, or needs to visualise software architecture.
 version: 0.1.0
-tools: Read, Glob, Grep, Bash, Write, Edit
+tools:
+- Read
+- Glob
+- Grep
+- Bash
+- Write
+- Edit
 ---
 
 # C4 Architecture Modelling with Structurizr DSL

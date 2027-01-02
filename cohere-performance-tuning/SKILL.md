@@ -1,7 +1,6 @@
 ---
 name: cohere-performance-tuning
-description: >-
-  Measure and improve Cohere latency, throughput, retrieval quality, streaming, batching, and vector representation without fabricated benchmarks. Use when optimizing a Cohere workload. Trigger with "Cohere performance", "Cohere latency", or "optimize Cohere".
+description: Measure and improve Cohere latency, throughput, retrieval quality, streaming, batching, and vector representation without fabricated benchmarks. Use when optimizing a Cohere workload. Trigger with "Cohere performance", "Cohere latency", or "optimize Cohere".
 argument-hint: "[endpoint] [latency|throughput|quality]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.6.0

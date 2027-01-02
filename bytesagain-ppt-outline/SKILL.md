@@ -1,4 +1,5 @@
 ---
+name: bytesagain-ppt-outline
 description: "Generate structured presentation outlines for any topic or product. Use when planning slides, building pitch decks, creating training materials, or outlining technical talks."
 author: BytesAgain
 homepage: https://bytesagain.com

@@ -1,10 +1,6 @@
 ---
 name: azure-infrastructure
-description: >-
-  Azure infrastructure patterns guide landing-zone, networking, identity, naming, tagging, and
-  private connectivity decisions. Use this skill when designing hub-spoke networks, private
-  endpoint patterns, Workload Identity, naming conventions, tag strategies, AKS architecture, Key
-  Vault access, or secure PaaS topology.
+description: Azure infrastructure patterns guide landing-zone, networking, identity, naming, tagging, and private connectivity decisions. Use this skill when designing hub-spoke networks, private endpoint patterns, Workload Identity, naming conventions, tag strategies, AKS architecture, Key Vault access, or secure PaaS topology.
 ---
 
 <!-- Generated from harness/github-copilot/plugins/azure-cloud-development/skills/azure-infrastructure/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

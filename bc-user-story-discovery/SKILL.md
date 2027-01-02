@@ -1,14 +1,6 @@
 ---
 name: bc-user-story-discovery
-description: >-
-  Use this skill whenever the user wants to capture, draft or refine a Business
-  Central functional requirement as a user story: workshop notes, a stakeholder
-  request, or a one-line idea such as "we want every sales invoice line to carry
-  a department before posting". Interviews the process owner, separates confirmed
-  standard Business Central behavior from the customer's requested behavior,
-  and returns a reviewable draft with testable acceptance criteria, exclusions,
-  open questions and a pending approval status. Do not use for technical
-  specifications, AL code, effort estimates or architecture decisions.
+description: "Use this skill whenever the user wants to capture, draft or refine a Business Central functional requirement as a user story: workshop notes, a stakeholder request, or a one-line idea such as \"we want every sales invoice line to carry a department before posting\". Interviews the process owner, separates confirmed standard Business Central behavior from the customer's requested behavior, and returns a reviewable draft with testable acceptance criteria, exclusions, open questions and a pending approval status. Do not use for technical specifications, AL code, effort estimates or architecture decisions."
 ---
 
 Produce one reviewable Business Central user story per request, as Markdown in the conversation. Use `assets/user-story-template.md` as the skeleton. Work only from what the user supplies and from verifiable documentation. Never claim to have inspected a tenant, its setup or its data.

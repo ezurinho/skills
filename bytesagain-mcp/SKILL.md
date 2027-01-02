@@ -1,5 +1,5 @@
 ---
-name: "BytesAgain MCP"
+name: bytesagain-mcp
 description: "Connect AI agents to BytesAgain skill search via MCP SSE. Shows setup commands for OpenClaw, Claude Desktop, and curl. No files modified."
 version: "1.1.0"
 author: "bytesagain-lab"

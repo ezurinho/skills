@@ -1,10 +1,6 @@
 ---
 name: clade-reference-architecture
-description: "Build Claude Code plugins \u2014 skills, agents, MCP servers, hooks,\
-  \ and slash commands.\nUse when working with reference-architecture patterns.\n\
-  The complete guide to extending Claude Code with the Anthropic plugin system.\n\
-  Trigger with \"claude code plugin\", \"build a skill\", \"create mcp server\",\n\
-  \"anthropic plugin architecture\", \"claude code hooks\".\n"
+description: "\"Build Claude Code plugins \\u2014 skills, agents, MCP servers, hooks,\\ \\ and slash commands.\\nUse when working with reference-architecture patterns.\\n\\ The complete guide to extending Claude Code with the Anthropic plugin system.\\n\\ Trigger with \\\"claude code plugin\\\", \\\"build a skill\\\", \\\"create mcp server\\\",\\n\\ \\\"anthropic plugin architecture\\\", \\\"claude code hooks\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 1.1.0
 license: MIT

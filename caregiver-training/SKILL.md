@@ -1,8 +1,6 @@
 ---
 name: caregiver-training
-description: |
-  Design training programs for caregivers.
-  TRIGGERS - Use when user needs help with caregiver-training related tasks.
+description: Design training programs for caregivers. TRIGGERS - Use when user needs help with caregiver-training related tasks.
 category: Senior Care
 version: 1.0
 ---

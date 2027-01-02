@@ -1,10 +1,6 @@
 ---
 name: banana
-description: >-
-  Generate or edit images via Google Gemini (Nano Banana Ultimate).
-  Text-to-image generation and multi-image editing with up to 14 input references.
-  Triggers on: generate image, create image, edit image, make a picture,
-  draw, render, visualize, banana, create visual.
+description: "Generate or edit images via Google Gemini (Nano Banana Ultimate). Text-to-image generation and multi-image editing with up to 14 input references. Triggers on: generate image, create image, edit image, make a picture, draw, render, visualize, banana, create visual."
 allowed-tools: Bash(uv:*), Bash(ls:*), Read
 ---
 

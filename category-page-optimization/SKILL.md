@@ -1,8 +1,6 @@
 ---
 name: category-page-optimization
-description: |
-  Optimize category pages for SEO and conversion.
-  TRIGGERS - Use when user needs help with category-page-optimization related tasks.
+description: Optimize category pages for SEO and conversion. TRIGGERS - Use when user needs help with category-page-optimization related tasks.
 category: Ecommerce
 version: 1.0
 ---

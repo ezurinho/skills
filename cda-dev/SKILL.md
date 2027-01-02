@@ -1,11 +1,6 @@
 ---
 name: cda-dev
-description: >-
-  Unified meta-orchestrator: intake, Ready pickup, or PR-fix through foam/kanban,
-  git worktrees, verify loops, and CI-green PRs (ADR-016 meta auto-merge). Portable across
-  Cursor, Claude Code, and opencode via `cdamux run` or skill-only fallback.
-  Use for any feature or fix requested in chat (one subject or many), parallel
-  features, or unblocking red CI.
+description: "Unified meta-orchestrator: intake, Ready pickup, or PR-fix through foam/kanban, git worktrees, verify loops, and CI-green PRs (ADR-016 meta auto-merge). Portable across Cursor, Claude Code, and opencode via `cdamux run` or skill-only fallback. Use for any feature or fix requested in chat (one subject or many), parallel features, or unblocking red CI."
 ---
 
 # Dev orchestrator

@@ -1,7 +1,6 @@
 ---
 name: "code-agent-patterns"
-description: >-
-  Use when building autonomous code editing, bug fixing, or software engineering agents. Keywords: SWE-agent, code agent, bug localization, patch generation, AST, diff, TDD loop, repository indexing.
+description: "Use when building autonomous code editing, bug fixing, or software engineering agents. Keywords: SWE-agent, code agent, bug localization, patch generation, AST, diff, TDD loop, repository indexing."
 ---
 # Autonomous Code Agent Patterns
 

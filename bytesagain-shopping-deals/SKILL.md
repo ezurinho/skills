@@ -1,5 +1,5 @@
 ---
-name: "BytesAgain Shopping Deals — 全能购物比价与隐藏优惠券助手"
+name: bytesagain-shopping-deals
 description: "Use when searching for deals on JD.com, Taobao, Amazon JP, AliExpress, or Pinduoduo. 支持京东、淘宝、拼多多、亚马逊、速卖通全网搜券与比价，自动生成佣金链接。"
 version: "1.3.0"
 author: "BytesAgain"

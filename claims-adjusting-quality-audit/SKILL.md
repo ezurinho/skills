@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-quality-audit
-description: |
-  Audit the quality of claims adjuster work in insurance offices and loss sites and drive measurable improvement.
-  TRIGGERS - Use when a claims adjuster needs a quality audit for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Audit the quality of claims adjuster work in insurance offices and loss sites and drive measurable improvement. TRIGGERS - Use when a claims adjuster needs a quality audit for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

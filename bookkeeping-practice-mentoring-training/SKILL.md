@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe bookkeeper practice.
-  TRIGGERS - Use when a bookkeeper needs a mentoring & training junior staff for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Train and mentor junior colleagues toward competent, safe bookkeeper practice. TRIGGERS - Use when a bookkeeper needs a mentoring & training junior staff for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

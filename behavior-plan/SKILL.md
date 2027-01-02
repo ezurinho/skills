@@ -1,8 +1,6 @@
 ---
 name: behavior-plan
-description: |
-  Create behavior intervention plans with strategies.
-  TRIGGERS - Use when user needs help with behavior-plan related tasks.
+description: Create behavior intervention plans with strategies. TRIGGERS - Use when user needs help with behavior-plan related tasks.
 category: Education
 version: 1.0
 ---

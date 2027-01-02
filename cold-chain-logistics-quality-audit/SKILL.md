@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-quality-audit
-description: |
-  Audit the quality of cold chain manager work in cold stores, vehicles and distribution hubs and drive measurable improvement.
-  TRIGGERS - Use when a cold chain manager needs a quality audit for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Audit the quality of cold chain manager work in cold stores, vehicles and distribution hubs and drive measurable improvement. TRIGGERS - Use when a cold chain manager needs a quality audit for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

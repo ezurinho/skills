@@ -1,8 +1,6 @@
 ---
 name: aviation-insurance-review
-description: |
-  Review aviation insurance coverage and requirements.
-  TRIGGERS - Use when user needs help with aviation-insurance-review related tasks.
+description: Review aviation insurance coverage and requirements. TRIGGERS - Use when user needs help with aviation-insurance-review related tasks.
 category: Aviation
 version: 1.0
 ---

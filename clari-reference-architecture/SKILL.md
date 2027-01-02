@@ -1,7 +1,6 @@
 ---
 name: clari-reference-architecture
-description: >-
-  Design a Clari architecture that separates Revenue exports, v2 ingestion, Copilot, control state, landing, validation, and publication. Use when defining or reviewing a platform boundary. Trigger with: "design Clari architecture", "review a Clari topology", "map Clari data flow".
+description: "Design a Clari architecture that separates Revenue exports, v2 ingestion, Copilot, control state, landing, validation, and publication. Use when defining or reviewing a platform boundary. Trigger with: \"design Clari architecture\", \"review a Clari topology\", \"map Clari data flow\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[surfaces-destinations-and-recovery-objectives]'

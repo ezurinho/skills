@@ -1,5 +1,5 @@
 ---
-name: 可用性原则
+name: availability-principle
 description: "设计系统使其在各种条件下都能持续提供服务，最大化正常运行时间和服务质量。"
 license: MIT
 ---

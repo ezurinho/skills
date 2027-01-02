@@ -1,10 +1,6 @@
 ---
 name: bouch-voice
-description: |
-  Apply BOUCH voice rules to any UK business copy: websites, emails,
-  proposals, case studies, or LinkedIn. Covers language to use and avoid,
-  tone, British spelling, and formatting. Use when writing, rewriting,
-  reviewing, or generating copy for a UK SMB audience.
+description: "Apply BOUCH voice rules to any UK business copy: websites, emails, proposals, case studies, or LinkedIn. Covers language to use and avoid, tone, British spelling, and formatting. Use when writing, rewriting, reviewing, or generating copy for a UK SMB audience."
 license: Apache-2.0
 compatibility: "No MCP required — standalone copywriting skill."
 metadata:

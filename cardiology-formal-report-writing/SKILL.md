@@ -1,8 +1,6 @@
 ---
 name: cardiology-formal-report-writing
-description: |
-  Write formal reports as a cardiologist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a cardiologist needs a formal report writing for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Write formal reports as a cardiologist that stand up to scrutiny from any reader. TRIGGERS - Use when a cardiologist needs a formal report writing for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

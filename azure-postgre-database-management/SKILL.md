@@ -1,10 +1,6 @@
 ---
 name: azure-postgre-database-management
-description: >-
-  Performs database operations and health monitoring for Open Horizons platform data services. Use
-  this skill when checking PostgreSQL health, validating connections, reviewing backup settings,
-  monitoring database size or active sessions, checking migrations, or troubleshooting database
-  behavior.
+description: Performs database operations and health monitoring for Open Horizons platform data services. Use this skill when checking PostgreSQL health, validating connections, reviewing backup settings, monitoring database size or active sessions, checking migrations, or troubleshooting database behavior.
 ---
 
 <!-- Generated from harness/github-copilot/plugins/azure-data-development/skills/azure-postgre-database-management/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

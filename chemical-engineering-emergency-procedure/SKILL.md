@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-emergency-procedure
-description: |
-  Respond to emergencies in chemical plants and design offices calmly, in role and in the right order.
-  TRIGGERS - Use when a chemical engineer needs a emergency response procedure for process plants and manufacturing clients in chemical plants and design offices.
+description: Respond to emergencies in chemical plants and design offices calmly, in role and in the right order. TRIGGERS - Use when a chemical engineer needs a emergency response procedure for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

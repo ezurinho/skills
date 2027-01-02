@@ -1,5 +1,5 @@
 ---
-name: WEB-069-audio-player-component
+name: audio-player-component
 description: "Generated Conversational skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

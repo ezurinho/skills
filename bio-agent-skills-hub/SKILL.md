@@ -1,9 +1,6 @@
 ---
 name: bio-agent-skills-hub
-description: >-
-  Search the BioTender directory for biomedical research skills by topic, keyword
-  or source. Compare entries, identify aliases and explain whether a resource is
-  bundled, requires upstream files or is available only as a link.
+description: Search the BioTender directory for biomedical research skills by topic, keyword or source. Compare entries, identify aliases and explain whether a resource is bundled, requires upstream files or is available only as a link.
 tags: [bioinformatics, research, catalog, discovery, index]
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: chart-generator
+name: chart-maker
 description: Data visualization chart generator. Use when user needs to create charts from data for reports, presentations, or documents. Supports bar, line, pie, scatter, radar charts with PNG/SVG output. 数据可视化、图表生成、数据报告。
 version: 1.0.2
 license: MIT-0

@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-feedback-complaints
-description: |
-  Collect feedback from policyholders, insurers and repairers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a claims adjuster needs a feedback & complaints handling for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Collect feedback from policyholders, insurers and repairers and handle complaints fairly and visibly. TRIGGERS - Use when a claims adjuster needs a feedback & complaints handling for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

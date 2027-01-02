@@ -1,5 +1,5 @@
 ---
-name: "claim-value-capper"
+name: claim-value-capper-elijah-stone
 description: "Finds the legal ceiling on a Texas claim: every statutory damages cap, governmental and federal immunity limit, exemplary-damages cap and fee restriction that bounds recovery, with a calculator for the CPI-indexed medical-liability cap. Use when asked what a case could be worth at most, whether caps apply, or before a demand or valuation. States what is impossible, not what is likely: it does not value the case."
 license: "cc-by-4.0"
 metadata:

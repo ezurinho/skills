@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients with complex medication needs and prescribing teams in hospital wards and clinics.
-  TRIGGERS - Use when a clinical pharmacist needs a session delivery guide for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Prepare for and deliver a professional session or appointment for patients with complex medication needs and prescribing teams in hospital wards and clinics. TRIGGERS - Use when a clinical pharmacist needs a session delivery guide for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

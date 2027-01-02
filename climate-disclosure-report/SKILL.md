@@ -1,8 +1,6 @@
 ---
 name: climate-disclosure-report
-description: |
-  Write climate disclosure reports.
-  TRIGGERS - Use when user needs help with climate-disclosure-report related tasks.
+description: Write climate disclosure reports. TRIGGERS - Use when user needs help with climate-disclosure-report related tasks.
 category: Sustainability
 version: 1.0
 ---

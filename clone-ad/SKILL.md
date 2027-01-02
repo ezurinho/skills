@@ -1,12 +1,6 @@
 ---
 name: clone-ad
-description: >
-  Clone an existing video ad for a different product or offer. Analyzes the source
-  video's style, pacing, camera work, dialogue, and tone, then adapts and generates
-  a new Seedance 2.0 video customized for the user's product. End-to-end workflow:
-  input video → analysis → adapted prompt → generation → delivery. Use when someone
-  says "clone this ad", "make this ad but for my product", "recreate this video for
-  my brand", or provides a video ad and a product image asking for a similar video.
+description: "Clone an existing video ad for a different product or offer. Analyzes the source video's style, pacing, camera work, dialogue, and tone, then adapts and generates a new Seedance 2.0 video customized for the user's product. End-to-end workflow: input video → analysis → adapted prompt → generation → delivery. Use when someone says \"clone this ad\", \"make this ad but for my product\", \"recreate this video for my brand\", or provides a video ad and a product image asking for a similar video."
 ---
 
 # Clone ad — Seedance 2.0

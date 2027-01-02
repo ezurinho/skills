@@ -1,8 +1,6 @@
 ---
 name: clinical-research-stakeholder-presentation
-description: |
-  Present clinical research practitioner findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a clinical research practitioner needs a stakeholder presentation for trial participants, sponsors and investigators in hospitals and research sites.
+description: Present clinical research practitioner findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a clinical research practitioner needs a stakeholder presentation for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

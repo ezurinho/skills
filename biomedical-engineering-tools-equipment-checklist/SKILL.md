@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a biomedical engineer relies on.
-  TRIGGERS - Use when a biomedical engineer needs a tools & equipment checklist for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Select, check and maintain the tools and equipment a biomedical engineer relies on. TRIGGERS - Use when a biomedical engineer needs a tools & equipment checklist for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

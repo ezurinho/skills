@@ -1,5 +1,5 @@
 ---
-name: MAR-002-audience-segmentation-engine
+name: audience-segmentation-engine
 description: "Generated Analytical skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

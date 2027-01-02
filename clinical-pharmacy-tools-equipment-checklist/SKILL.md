@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a clinical pharmacist relies on.
-  TRIGGERS - Use when a clinical pharmacist needs a tools & equipment checklist for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Select, check and maintain the tools and equipment a clinical pharmacist relies on. TRIGGERS - Use when a clinical pharmacist needs a tools & equipment checklist for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

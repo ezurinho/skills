@@ -1,5 +1,5 @@
 ---
-name: "BytesAgain Marketplace Listing Lab"
+name: bytesagain-marketplace-listing-lab
 description: "Generate marketplace listings and SEO copy. Use when writing Amazon, Taobao, Pinduoduo, Shopee, or marketplace product titles, bullets, attributes, and QA checks."
 version: "1.0.0"
 author: "BytesAgain"

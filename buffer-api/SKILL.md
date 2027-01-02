@@ -1,9 +1,6 @@
 ---
-name: buffer
-description: |
-  Buffer API integration with managed authentication. Schedule and manage social media posts across multiple platforms.
-  Use this skill when users want to schedule posts, manage channels, view organizations, or create content ideas in Buffer.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
+name: buffer-api
+description: Buffer API integration with managed authentication. Schedule and manage social media posts across multiple platforms. Use this skill when users want to schedule posts, manage channels, view organizations, or create content ideas in Buffer. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
 compatibility: Requires network access and valid Maton API key
 metadata:
   author: maton

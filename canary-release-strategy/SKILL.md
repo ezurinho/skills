@@ -1,8 +1,6 @@
 ---
 name: canary-release-strategy
-description: |
-  Design canary release strategies.
-  TRIGGERS - Use when user needs help with canary-release-strategy related tasks.
+description: Design canary release strategies. TRIGGERS - Use when user needs help with canary-release-strategy related tasks.
 category: Development
 version: 1.0
 ---

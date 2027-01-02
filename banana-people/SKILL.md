@@ -1,9 +1,6 @@
 ---
 name: banana-people
-description: >-
-  People & portrait photography via Google Gemini (Nano Banana Ultimate).
-  Triggers on: portrait, headshot, lifestyle photo, people, person,
-  editorial photo, team photo, professional photo, face, human.
+description: "People & portrait photography via Google Gemini (Nano Banana Ultimate). Triggers on: portrait, headshot, lifestyle photo, people, person, editorial photo, team photo, professional photo, face, human."
 allowed-tools: Bash(uv:*), Bash(ls:*), Read
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: clinical-research-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a clinical research practitioner meets in hospitals and research sites.
-  TRIGGERS - Use when a clinical research practitioner needs a troubleshooting & problem solving for trial participants, sponsors and investigators in hospitals and research sites.
+description: Diagnose and resolve common problems a clinical research practitioner meets in hospitals and research sites. TRIGGERS - Use when a clinical research practitioner needs a troubleshooting & problem solving for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

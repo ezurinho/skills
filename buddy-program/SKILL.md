@@ -1,8 +1,6 @@
 ---
 name: buddy-program
-description: |
-  Design buddy programs for new employees.
-  TRIGGERS - Use when user needs help with buddy-program related tasks.
+description: Design buddy programs for new employees. TRIGGERS - Use when user needs help with buddy-program related tasks.
 category: HR & People
 version: 1.0
 ---

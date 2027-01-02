@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in an accountancy firm and client sites.
-  TRIGGERS - Use when a external auditor needs a supplies & procurement for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Specify, source and manage the supplies and materials used in an accountancy firm and client sites. TRIGGERS - Use when a external auditor needs a supplies & procurement for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

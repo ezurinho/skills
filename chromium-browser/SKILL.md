@@ -3,9 +3,7 @@ compatibility:
   Requires PRB's attach-only Chrome DevTools MCP wrapper, bundled as scripts/chrome-devtools-mcp.sh, and a
   remote-debugging Chromium browser. On macOS, scripts/ensure-chromium.sh launches that browser when it is closed.
 name: chromium-browser
-description:
-  Use Chrome DevTools through PRB's shared attach-only Chromium browser for browsing, debugging, automation, visual
-  inspection, console or network analysis, performance or memory profiling, screencasts, and Wayback Machine research.
+description: Use Chrome DevTools through PRB's shared attach-only Chromium browser for browsing, debugging, automation, visual inspection, console or network analysis, performance or memory profiling, screencasts, and Wayback Machine research.
 ---
 
 # Chromium Browser

@@ -1,12 +1,6 @@
 ---
 name: bryntum-vanilla
-description: >
-  Vanilla JS patterns for Bryntum components. Use this alongside the `bryntum` skill when
-  building or integrating any Bryntum product (Scheduler, Scheduler Pro, Gantt, Calendar, Grid,
-  TaskBoard) without a framework — plain JavaScript or TypeScript with no React/Angular/Vue, on
-  the 8.0 tier packages (`@bryntum/<product>-<tier>`) or on 7.x. Trigger when there is no
-  framework in package.json or when the user asks about vanilla JS Bryntum integration or direct
-  class instantiation.
+description: Vanilla JS patterns for Bryntum components. Use this alongside the `bryntum` skill when building or integrating any Bryntum product (Scheduler, Scheduler Pro, Gantt, Calendar, Grid, TaskBoard) without a framework — plain JavaScript or TypeScript with no React/Angular/Vue, on the 8.0 tier packages (`@bryntum/<product>-<tier>`) or on 7.x. Trigger when there is no framework in package.json or when the user asks about vanilla JS Bryntum integration or direct class instantiation.
 metadata:
   tags: bryntum, vanilla, javascript, tier
 ---

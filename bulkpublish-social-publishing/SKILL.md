@@ -1,5 +1,5 @@
 ---
-name: BulkPublish Social Publishing
+name: bulkpublish-social-publishing
 description: Create, review, schedule, and publish approval-gated social media content through BulkPublish.
 author: azeemkafridi
 source: https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills

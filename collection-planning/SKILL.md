@@ -1,8 +1,6 @@
 ---
 name: collection-planning
-description: |
-  Plan fashion collections with themes, pieces, and timeline.
-  TRIGGERS - Use when user needs help with collection-planning related tasks.
+description: Plan fashion collections with themes, pieces, and timeline. TRIGGERS - Use when user needs help with collection-planning related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

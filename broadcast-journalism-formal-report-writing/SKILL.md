@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-formal-report-writing
-description: |
-  Write formal reports as a broadcast journalist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a broadcast journalist needs a formal report writing for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Write formal reports as a broadcast journalist that stand up to scrutiny from any reader. TRIGGERS - Use when a broadcast journalist needs a formal report writing for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

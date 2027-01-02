@@ -1,10 +1,6 @@
 ---
 name: bar-prep-questions
-description: >
-  Bar prep questions — MBE or essay, targeted at your weak subjects and bar
-  jurisdiction. Tracks misses and comes back to patterns. Use when the user
-  says "bar prep", "MBE questions", "practice essay", or "test me for the
-  bar".
+description: Bar prep questions — MBE or essay, targeted at your weak subjects and bar jurisdiction. Tracks misses and comes back to patterns. Use when the user says "bar prep", "MBE questions", "practice essay", or "test me for the bar".
 argument-hint: "[subject, or --mbe / --essay / --session <n>]"
 ---
 

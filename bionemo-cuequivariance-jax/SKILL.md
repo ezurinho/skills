@@ -1,5 +1,5 @@
 ---
-name: cuequivariance-jax
+name: bionemo-cuequivariance-jax
 description: Use when writing or debugging cuEquivariance JAX polynomials, irrep dictionaries, Flax NNX layers, or CPU/CUDA execution and layouts.
 license: Apache-2.0
 metadata:

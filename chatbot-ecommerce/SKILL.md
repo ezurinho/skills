@@ -1,8 +1,6 @@
 ---
 name: chatbot-ecommerce
-description: |
-  Design ecommerce chatbots for support and upsell.
-  TRIGGERS - Use when user needs help with chatbot-ecommerce related tasks.
+description: Design ecommerce chatbots for support and upsell. TRIGGERS - Use when user needs help with chatbot-ecommerce related tasks.
 category: Ecommerce
 version: 1.0
 ---

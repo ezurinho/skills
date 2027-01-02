@@ -1,11 +1,6 @@
 ---
 name: client-letter
-description: >
-  Routine client correspondence from templates — appointment confirmations,
-  document requests, brief "we filed it" updates. Plain language, required
-  elements, supervision routing. NOT substantive advice. Use when a student
-  needs to send routine correspondence, an appointment confirmation, a
-  document request letter, or a brief status note to a client.
+description: Routine client correspondence from templates — appointment confirmations, document requests, brief "we filed it" updates. Plain language, required elements, supervision routing. NOT substantive advice. Use when a student needs to send routine correspondence, an appointment confirmation, a document request letter, or a brief status note to a client.
 argument-hint: "[appointment | doc-request | update]"
 ---
 

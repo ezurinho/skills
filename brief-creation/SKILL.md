@@ -1,18 +1,6 @@
 ---
 name: brief-creation
-description: >
-  Generate a creator brief for a product and wire it into the automation that reaches
-  creators. Covers both mechanisms Reacher offers — the image brief (a poster built from
-  the product catalogue, the default) and the creative brief (a document derived from the
-  product's own analyzed winning videos) — renders a preview the user can actually look at
-  before anything ships, and attaches it at the Sample Approved stage. Use when the user
-  asks to "make a brief", "create an image brief", "build a creator brief", "replace the
-  content guide", "send creators a brief", "brief per product", or wants creators to get
-  guidance on what to film. Do NOT use for sourcing (creator-sourcing), for building the
-  automation itself from scratch (automation-creation), or for formatting an analysis as a
-  document (html-report). Distinct from `creative-angle-brief`, which works from a
-  manually supplied UVI CSV to produce an internal angle summary plus an outreach
-  message; this skill is API-driven and ends with a brief attached to an automation.
+description: Generate a creator brief for a product and wire it into the automation that reaches creators. Covers both mechanisms Reacher offers — the image brief (a poster built from the product catalogue, the default) and the creative brief (a document derived from the product's own analyzed winning videos) — renders a preview the user can actually look at before anything ships, and attaches it at the Sample Approved stage. Use when the user asks to "make a brief", "create an image brief", "build a creator brief", "replace the content guide", "send creators a brief", "brief per product", or wants creators to get guidance on what to film. Do NOT use for sourcing (creator-sourcing), for building the automation itself from scratch (automation-creation), or for formatting an analysis as a document (html-report). Distinct from `creative-angle-brief`, which works from a manually supplied UVI CSV to produce an internal angle summary plus an outreach message; this skill is API-driven and ends with a brief attached to an automation.
 ---
 
 # Brief Creation

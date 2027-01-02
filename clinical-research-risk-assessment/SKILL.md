@@ -1,8 +1,6 @@
 ---
 name: clinical-research-risk-assessment
-description: |
-  Identify, score and control the risks in work for trial participants, sponsors and investigators in hospitals and research sites.
-  TRIGGERS - Use when a clinical research practitioner needs a risk assessment for trial participants, sponsors and investigators in hospitals and research sites.
+description: Identify, score and control the risks in work for trial participants, sponsors and investigators in hospitals and research sites. TRIGGERS - Use when a clinical research practitioner needs a risk assessment for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

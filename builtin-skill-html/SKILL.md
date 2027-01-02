@@ -1,5 +1,5 @@
 ---
-name: html
+name: builtin-skill-html
 description: Create and revise polished self-contained HTML reports, landing pages, infographics and local interactive visualizations with responsive layout and final-file QA. Use the separate html-slides skill for paginated browser presentations.
 ---
 

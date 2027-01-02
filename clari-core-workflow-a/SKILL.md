@@ -1,7 +1,6 @@
 ---
 name: clari-core-workflow-a
-description: >-
-  Build a Clari forecast-export pipeline with reconciliation, schema controls, and warehouse lineage. Use when loading forecasts, quotas, adjustments, or CRM totals. Trigger with: "export Clari forecasts", "load Clari into the warehouse", "build a forecast pipeline".
+description: "Build a Clari forecast-export pipeline with reconciliation, schema controls, and warehouse lineage. Use when loading forecasts, quotas, adjustments, or CRM totals. Trigger with: \"export Clari forecasts\", \"load Clari into the warehouse\", \"build a forecast pipeline\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[forecast-id-period-scope-and-warehouse]'

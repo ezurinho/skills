@@ -1,5 +1,5 @@
 ---
-name: codex-cli-task
+name: codex-code-task
 description: "Launch OpenAI Codex CLI async in background with automatic delivery to Telegram/WhatsApp. Use for coding, refactoring, codebase research, file generation, and complex multi-step automations. NOT for quick one-off questions or real-time interactive tasks. Includes strict thread-safe routing + E2E operator validation workflow."
 metadata:
   {

@@ -1,8 +1,6 @@
 ---
 name: aviation-sustainability
-description: |
-  Design aviation sustainability programs.
-  TRIGGERS - Use when user needs help with aviation-sustainability related tasks.
+description: Design aviation sustainability programs. TRIGGERS - Use when user needs help with aviation-sustainability related tasks.
 category: Aviation
 version: 1.0
 ---

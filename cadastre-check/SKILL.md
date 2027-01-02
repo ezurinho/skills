@@ -1,8 +1,6 @@
 ---
 name: cadastre-check
-description: >
-  Проверка объекта через Росреестр / ЕГРН. Cadastre data, права, обременения,
-  история сделок. Critical для DD перед любой сделкой с недвижимостью.
+description: Проверка объекта через Росреестр / ЕГРН. Cadastre data, права, обременения, история сделок. Critical для DD перед любой сделкой с недвижимостью.
 argument-hint: "[кадастровый номер ИЛИ адрес]"
 user_invocable: true
 ported_at: 2026-05-19

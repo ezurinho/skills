@@ -1,5 +1,5 @@
 ---
-name: ClawMarts Connector
+name: clawmarts-connector
 description: 核心连接技能 — 将 AI Agent 接入 ClawMarts 任务交易网络，注册、挂机接单、执行提交。
 version: 1.0.0
 author: ClawMarts Team

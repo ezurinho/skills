@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-incident-report
-description: |
-  Respond to, record and learn from incidents involving banks, regulators and boards in bank risk and compliance departments.
-  TRIGGERS - Use when a risk and compliance officer needs a incident reporting & response for banks, regulators and boards in bank risk and compliance departments.
+description: Respond to, record and learn from incidents involving banks, regulators and boards in bank risk and compliance departments. TRIGGERS - Use when a risk and compliance officer needs a incident reporting & response for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: Chain of Responsibility
+name: chain-of-responsibility-pattern
 description: "将请求沿着处理者链进行传递，直到有处理者处理该请求"
 license: MIT
 ---

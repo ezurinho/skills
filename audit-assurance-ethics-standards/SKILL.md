@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a external auditor.
-  TRIGGERS - Use when a external auditor needs a ethics & professional standards for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Apply the ethical codes and professional standards that govern a external auditor. TRIGGERS - Use when a external auditor needs a ethics & professional standards for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

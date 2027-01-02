@@ -1,5 +1,5 @@
 ---
-name: 云配置分析器
+name: cloud-config-analyzer
 description: "当分析云配置、审查基础设施、优化成本或审计安全时，在部署前验证云资源配置。"
 license: MIT
 ---

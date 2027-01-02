@@ -1,15 +1,9 @@
 ---
 name: bigquery-view-generator
-description: 'Generate bigquery view generator operations. Auto-activating skill for
-  GCP Skills.
+description: "'Generate bigquery view generator operations. Auto-activating skill for GCP Skills. Triggers on: bigquery view generator, bigquery view generator Part of the GCP Skills skill category. Use when working with bigquery view generator functionality. Trigger with phrases like \"bigquery view generator\", \"bigquery generator\", \"bigquery\". '"
 
-  Triggers on: bigquery view generator, bigquery view generator
 
-  Part of the GCP Skills skill category. Use when working with bigquery view generator
-  functionality. Trigger with phrases like "bigquery view generator", "bigquery generator",
-  "bigquery".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gcloud:*)
 version: 1.0.0
 license: MIT

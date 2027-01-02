@@ -1,8 +1,6 @@
 ---
 name: bartending-compliance-checklist
-description: |
-  Check work in bars, restaurants and event venues against the laws, standards and codes that govern a bartender.
-  TRIGGERS - Use when a bartender needs a compliance & standards checklist for bar customers and venue managers in bars, restaurants and event venues.
+description: Check work in bars, restaurants and event venues against the laws, standards and codes that govern a bartender. TRIGGERS - Use when a bartender needs a compliance & standards checklist for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

@@ -1,15 +1,6 @@
 ---
 name: cansub-knowledge
-description: >
-  Authoritative reference for the CSS Electronics CANsub product family (CANsub.2
-  and CANsub.4 CAN / CAN FD streaming interfaces). Use whenever a task needs
-  accurate CANsub facts: hardware specs, the REST / WebSocket API, bit-timing,
-  hardware filters, transmit sequences, connectors / pin-outs, firmware,
-  certificate install; higher-layer protocols (OBD2, UDS, J1939, NMEA 2000,
-  CANopen, CCP/XCP); the software tools (webCAN, SavvyCAN, PlotJuggler); or the
-  python-can-cansub Python integration. Also consult it when another skill (e.g.
-  cansub-reverse-engineering) needs CANsub context. Bundled doc snapshots live in
-  assets/.
+description: "Authoritative reference for the CSS Electronics CANsub product family (CANsub.2 and CANsub.4 CAN / CAN FD streaming interfaces). Use whenever a task needs accurate CANsub facts: hardware specs, the REST / WebSocket API, bit-timing, hardware filters, transmit sequences, connectors / pin-outs, firmware, certificate install; higher-layer protocols (OBD2, UDS, J1939, NMEA 2000, CANopen, CCP/XCP); the software tools (webCAN, SavvyCAN, PlotJuggler); or the python-can-cansub Python integration. Also consult it when another skill (e.g. cansub-reverse-engineering) needs CANsub context. Bundled doc snapshots live in assets/."
 allowed-tools:
   - Read
   - Grep

@@ -1,7 +1,6 @@
 ---
 name: clari-rate-limits
-description: >-
-  Analyze and schedule Clari exports, ingestion jobs, and Copilot reads within provider concurrency and quota controls. Use when preventing 429 responses or coordinating workers. Trigger with: "handle Clari rate limits", "schedule Clari jobs", "recover from Clari 429".
+description: "Analyze and schedule Clari exports, ingestion jobs, and Copilot reads within provider concurrency and quota controls. Use when preventing 429 responses or coordinating workers. Trigger with: \"handle Clari rate limits\", \"schedule Clari jobs\", \"recover from Clari 429\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[surface-workload-and-service-level-objective]'

@@ -1,13 +1,6 @@
 ---
 name: bryntum-features
-description: >
-  Find the built-in Bryntum feature for what the user is describing before writing a custom
-  renderer, custom CSS, or a hand-drawn overlay, and the tier it needs. Use alongside the
-  `bryntum` skill whenever a request is phrased as an outcome rather than an API — "shade
-  11:00-13:00 as lunch", "grey out weekends", "working hours are 9 to 5", "mark today", "draw
-  arrows between tasks", "group by city", "a totals row", "a search box", "export to Excel",
-  "print", "undo", "swimlanes", "baselines", "critical path", "recurring events", "split a task",
-  "WIP limit", "highlight that row". Most of these are one config.
+description: Find the built-in Bryntum feature for what the user is describing before writing a custom renderer, custom CSS, or a hand-drawn overlay, and the tier it needs. Use alongside the `bryntum` skill whenever a request is phrased as an outcome rather than an API — "shade 11:00-13:00 as lunch", "grey out weekends", "working hours are 9 to 5", "mark today", "draw arrows between tasks", "group by city", "a totals row", "a search box", "export to Excel", "print", "undo", "swimlanes", "baselines", "critical path", "recurring events", "split a task", "WIP limit", "highlight that row". Most of these are one config.
 metadata:
   tags: bryntum, features, scheduler, schedulerpro, gantt, grid, calendar, taskboard, timeranges, nonworkingtime, export, undo, tier
 ---

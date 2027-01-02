@@ -1,9 +1,6 @@
 ---
 name: cartographer-tuning
-description: >-
-  Produces a Cartographer or SLAM tuning checklist from stated map quality
-  issues. Use when the user reports bad loop closures, drifted maps, or noisy
-  submaps and wants a tuning plan before changing live SLAM.
+description: Produces a Cartographer or SLAM tuning checklist from stated map quality issues. Use when the user reports bad loop closures, drifted maps, or noisy submaps and wants a tuning plan before changing live SLAM.
 license: Apache-2.0
 metadata:
   category: robotics

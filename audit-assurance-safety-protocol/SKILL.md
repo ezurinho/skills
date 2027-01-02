@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-safety-protocol
-description: |
-  Work safely in an accountancy firm and client sites: a practical safety protocol for a external auditor and companies, charities and public bodies requiring an audit.
-  TRIGGERS - Use when a external auditor needs a safety protocol for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: "Work safely in an accountancy firm and client sites: a practical safety protocol for a external auditor and companies, charities and public bodies requiring an audit. TRIGGERS - Use when a external auditor needs a safety protocol for companies, charities and public bodies requiring an audit in an accountancy firm and client sites."
 category: Audit & Assurance
 license: MIT
 version: 1.0

@@ -1,16 +1,6 @@
 ---
 name: check-defined-terms
-description: >-
-  Audits the defined term machinery of a supplied legal document — terms used but not
-  defined, defined but not used, defined twice, used inconsistently, or resting on an
-  undefined term — reporting each defect with a quoted citation to its clause, then
-  suggested wording the user applies. Read-only. Use when the user asks to "check the
-  defined terms in this NDA", "any duplicate definitions?", "is Confidential Information
-  used consistently?", "find any terms used but not defined in this agreement", or "is
-  anything defined but never used?". Do NOT use for broken clause, schedule or annex
-  references — use check-cross-references instead; for blanks and open tracked changes
-  before signing use check-execution-readiness, and for what a clause means use
-  legal-reasoning.
+description: Audits the defined term machinery of a supplied legal document — terms used but not defined, defined but not used, defined twice, used inconsistently, or resting on an undefined term — reporting each defect with a quoted citation to its clause, then suggested wording the user applies. Read-only. Use when the user asks to "check the defined terms in this NDA", "any duplicate definitions?", "is Confidential Information used consistently?", "find any terms used but not defined in this agreement", or "is anything defined but never used?". Do NOT use for broken clause, schedule or annex references — use check-cross-references instead; for blanks and open tracked changes before signing use check-execution-readiness, and for what a clause means use legal-reasoning.
 metadata:
   displayName: Check defined terms
   category: analysis

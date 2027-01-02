@@ -1,5 +1,5 @@
 ---
-name: "BytesAgain Social Commerce Video Kit"
+name: bytesagain-social-commerce-video-kit
 description: "Draft TikTok Shop and short-video commerce scripts. Use when creating hooks, UGC scripts, product demos, livestream cues, captions, or creator briefs."
 version: "1.0.0"
 author: "BytesAgain"

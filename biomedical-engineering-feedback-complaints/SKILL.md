@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-feedback-complaints
-description: |
-  Collect feedback from hospitals, device manufacturers and patients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a biomedical engineer needs a feedback & complaints handling for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Collect feedback from hospitals, device manufacturers and patients and handle complaints fairly and visibly. TRIGGERS - Use when a biomedical engineer needs a feedback & complaints handling for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

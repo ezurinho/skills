@@ -1,8 +1,6 @@
 ---
 name: climate-data-platform
-description: |
-  Design climate data platforms.
-  TRIGGERS - Use when user needs help with climate-data-platform related tasks.
+description: Design climate data platforms. TRIGGERS - Use when user needs help with climate-data-platform related tasks.
 category: Climate Tech
 version: 1.0
 ---

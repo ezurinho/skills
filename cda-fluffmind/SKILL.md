@@ -1,11 +1,6 @@
 ---
 name: cda-fluffmind
-description: >-
-  Project memory (foam PRDs, plans, ADRs, board cards) through the `fluffmind note`
-  CLI when the repo root holds `.fluffmind.toml`. Read with note query/search/read,
-  create from a template, edit over the read contentHash, move cards with note
-  patch. Use instead of editing files under the mapped folder whenever
-  `.fluffmind.toml` exists; cda-foam, cda-kanban, cda-prd and cda-plan switch here.
+description: Project memory (foam PRDs, plans, ADRs, board cards) through the `fluffmind note` CLI when the repo root holds `.fluffmind.toml`. Read with note query/search/read, create from a template, edit over the read contentHash, move cards with note patch. Use instead of editing files under the mapped folder whenever `.fluffmind.toml` exists; cda-foam, cda-kanban, cda-prd and cda-plan switch here.
 ---
 
 # Project memory through Fluffmind

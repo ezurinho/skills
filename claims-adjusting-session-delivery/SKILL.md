@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for policyholders, insurers and repairers in insurance offices and loss sites.
-  TRIGGERS - Use when a claims adjuster needs a session delivery guide for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Prepare for and deliver a professional session or appointment for policyholders, insurers and repairers in insurance offices and loss sites. TRIGGERS - Use when a claims adjuster needs a session delivery guide for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

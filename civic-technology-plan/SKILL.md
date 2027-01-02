@@ -1,8 +1,6 @@
 ---
 name: civic-technology-plan
-description: |
-  Plan civic technology implementations.
-  TRIGGERS - Use when user needs help with civic-technology-plan related tasks.
+description: Plan civic technology implementations. TRIGGERS - Use when user needs help with civic-technology-plan related tasks.
 category: Government
 version: 1.0
 ---

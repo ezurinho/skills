@@ -1,5 +1,5 @@
 ---
-name: chart-selection
+name: chart_selection
 version: "1.0"
 description: Decision matrix for choosing the right visualization type
 activation_conditions: [analyst]

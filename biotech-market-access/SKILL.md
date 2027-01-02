@@ -1,8 +1,6 @@
 ---
 name: biotech-market-access
-description: |
-  Plan biotech market access strategies.
-  TRIGGERS - Use when user needs help with biotech-market-access related tasks.
+description: Plan biotech market access strategies. TRIGGERS - Use when user needs help with biotech-market-access related tasks.
 category: Biotech
 version: 1.0
 ---

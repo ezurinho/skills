@@ -1,8 +1,6 @@
 ---
 name: benchmarking-study
-description: |
-  Design benchmarking studies comparing performance to peers.
-  TRIGGERS - Use when user needs help with benchmarking-study related tasks.
+description: Design benchmarking studies comparing performance to peers. TRIGGERS - Use when user needs help with benchmarking-study related tasks.
 category: Consulting
 version: 1.0
 ---

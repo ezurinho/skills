@@ -1,7 +1,6 @@
 ---
 name: clari-core-workflow-b
-description: >-
-  Extract Clari Copilot calls, details, users, topics, and scorecards into a governed analytics flow. Use when building conversation or coaching datasets. Trigger with: "export Clari Copilot calls", "build conversation analytics", "load Copilot scorecards".
+description: "Extract Clari Copilot calls, details, users, topics, and scorecards into a governed analytics flow. Use when building conversation or coaching datasets. Trigger with: \"export Clari Copilot calls\", \"build conversation analytics\", \"load Copilot scorecards\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[workspace-time-window-and-dataset]'

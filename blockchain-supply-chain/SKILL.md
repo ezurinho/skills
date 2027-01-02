@@ -1,8 +1,6 @@
 ---
 name: blockchain-supply-chain
-description: |
-  Apply blockchain in supply chain.
-  TRIGGERS - Use when user needs help with blockchain-supply-chain related tasks.
+description: Apply blockchain in supply chain. TRIGGERS - Use when user needs help with blockchain-supply-chain related tasks.
 category: Supply Chain
 version: 1.0
 ---

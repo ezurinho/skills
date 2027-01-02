@@ -1,5 +1,5 @@
 ---
-name: navigating-hotwire-apps
+name: carloskvasir__navigating-hotwire-apps
 description: Use when driving a Turbo/Stimulus (Hotwire) web app through firefox-devtools MCP tools — custom JS-rendered widgets (SlimSelect-style selects), Turbo Frame/Stream modals, data-turbo-confirm delete buttons, a click that seems to hang, or evaluate_script/selector-based scoping producing wrong or flaky results.
 license: MPL-2.0
 author: Carlos Kvasir

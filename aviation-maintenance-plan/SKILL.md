@@ -1,8 +1,6 @@
 ---
 name: aviation-maintenance-plan
-description: |
-  Plan aviation maintenance programs.
-  TRIGGERS - Use when user needs help with aviation-maintenance-plan related tasks.
+description: Plan aviation maintenance programs. TRIGGERS - Use when user needs help with aviation-maintenance-plan related tasks.
 category: Aviation
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
 name: biased-tender-detection
-description: >
-  Detection "заточенных" тендеров под конкретного поставщика. РФ practice 2024-2025:
-  крупная доля гос.тендеров содержит признаки заточенности. Output: probability
-  score + список конкретных indicators + рекомендация (участвовать / жалоба в
-  ФАС / skip).
+description: "Detection \"заточенных\" тендеров под конкретного поставщика. РФ practice 2024-2025: крупная доля гос.тендеров содержит признаки заточенности. Output: probability score + список конкретных indicators + рекомендация (участвовать / жалоба в ФАС / skip)."
 argument-hint: "[номер закупки или path к документации]"
 user_invocable: true
 ported_at: 2026-05-19

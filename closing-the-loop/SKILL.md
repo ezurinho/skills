@@ -1,4 +1,5 @@
 ---
+name: closing-the-loop
 description: 'How work enters the agentic-coding loop without a person starting it: deterministic control-band monitoring with tiered responses (log, diagnose, propose), tickets and chat mentions triaged into either a small bounded PR or an intent.md, and the lessons file that keeps incident knowledge in the repo. Use when wiring monitoring, on-call or channel triggers into the loop.'
 ---
 

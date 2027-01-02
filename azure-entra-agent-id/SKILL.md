@@ -1,12 +1,6 @@
 ---
 name: azure-entra-agent-id
-description: >-
-  Provision Microsoft Entra Agent Identity Blueprints, BlueprintPrincipals, and per-instance Agent
-  Identities through Microsoft Graph, and configure OAuth 2.0 token exchange including fmi_path,
-  on-behalf-of, and cross-tenant flows with the Microsoft Entra SDK for AgentID sidecar. Use when
-  the user works on an Agent Identity Blueprint, BlueprintPrincipal, agent OAuth, fmi_path token
-  exchange, agent on-behalf-of flows, workload identity federation for agents, polyglot agent
-  authentication, or Microsoft.Identity.Web.AgentIdentities.
+description: Provision Microsoft Entra Agent Identity Blueprints, BlueprintPrincipals, and per-instance Agent Identities through Microsoft Graph, and configure OAuth 2.0 token exchange including fmi_path, on-behalf-of, and cross-tenant flows with the Microsoft Entra SDK for AgentID sidecar. Use when the user works on an Agent Identity Blueprint, BlueprintPrincipal, agent OAuth, fmi_path token exchange, agent on-behalf-of flows, workload identity federation for agents, polyglot agent authentication, or Microsoft.Identity.Web.AgentIdentities.
 license: MIT
 metadata:
   author: Microsoft

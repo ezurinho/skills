@@ -1,8 +1,6 @@
 ---
 name: catering-services-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a caterer relies on.
-  TRIGGERS - Use when a caterer needs a tools & equipment checklist for event clients and their guests in venues, events and production kitchens.
+description: Select, check and maintain the tools and equipment a caterer relies on. TRIGGERS - Use when a caterer needs a tools & equipment checklist for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

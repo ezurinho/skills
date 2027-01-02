@@ -1,12 +1,6 @@
 ---
 name: cloning-project
-description: >-
-  Exports a Claude.ai Project — its custom instructions and its uploaded
-  knowledge files — into a bundle that can be re-imported elsewhere. Use for
-  "back up my project instructions", "export my project knowledge", "copy
-  this workspace to a new one", "migrate my project to another account", or
-  "recreate this setup somewhere else". Operates on the Project you are
-  talking in, never a git checkout.
+description: Exports a Claude.ai Project — its custom instructions and its uploaded knowledge files — into a bundle that can be re-imported elsewhere. Use for "back up my project instructions", "export my project knowledge", "copy this workspace to a new one", "migrate my project to another account", or "recreate this setup somewhere else". Operates on the Project you are talking in, never a git checkout.
 metadata:
   version: 1.3.2
 ---

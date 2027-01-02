@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a cold chain manager.
-  TRIGGERS - Use when a cold chain manager needs a ethics & professional standards for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Apply the ethical codes and professional standards that govern a cold chain manager. TRIGGERS - Use when a cold chain manager needs a ethics & professional standards for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

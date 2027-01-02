@@ -1,4 +1,5 @@
 ---
+name: bytesagain-code-reviewer-cn
 description: "Review code files for bugs, security issues, and style problems. Use when auditing Python, JavaScript, Go, or Bash code, checking for injection risks, measuring complexity, or generating review checklists."
 author: BytesAgain
 homepage: https://bytesagain.com

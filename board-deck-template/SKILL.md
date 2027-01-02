@@ -1,8 +1,6 @@
 ---
 name: board-deck-template
-description: |
-  Create board meeting deck templates.
-  TRIGGERS - Use when user needs help with board-deck-template related tasks.
+description: Create board meeting deck templates. TRIGGERS - Use when user needs help with board-deck-template related tasks.
 category: Finance
 version: 1.0
 ---

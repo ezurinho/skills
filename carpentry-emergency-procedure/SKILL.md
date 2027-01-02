@@ -1,8 +1,6 @@
 ---
 name: carpentry-emergency-procedure
-description: |
-  Respond to emergencies in workshops and construction sites calmly, in role and in the right order.
-  TRIGGERS - Use when a carpenter needs a emergency response procedure for homeowners, builders and commercial clients in workshops and construction sites.
+description: Respond to emergencies in workshops and construction sites calmly, in role and in the right order. TRIGGERS - Use when a carpenter needs a emergency response procedure for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

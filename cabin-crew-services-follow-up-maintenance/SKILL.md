@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for airline passengers and flight crew are checked and sustained.
-  TRIGGERS - Use when a cabin crew member needs a follow-up & maintenance schedule for airline passengers and flight crew in aircraft cabins.
+description: Plan follow-up and maintenance so gains for airline passengers and flight crew are checked and sustained. TRIGGERS - Use when a cabin crew member needs a follow-up & maintenance schedule for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: call-center-operations
-description: |
-  Design call center operations with metrics.
-  TRIGGERS - Use when user needs help with call-center-operations related tasks.
+description: Design call center operations with metrics. TRIGGERS - Use when user needs help with call-center-operations related tasks.
 category: Telecom
 version: 1.0
 ---

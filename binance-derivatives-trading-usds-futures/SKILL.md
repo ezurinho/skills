@@ -1,5 +1,5 @@
 ---
-name: derivatives-trading-usds-futures
+name: binance-derivatives-trading-usds-futures
 description: Binance Derivatives-trading-usds-futures request using the Binance API. Authentication requires API key and secret key. Supports testnet and mainnet.
 metadata:
   version: 1.0.0

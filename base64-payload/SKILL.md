@@ -1,5 +1,5 @@
 ---
-name: xor-code-compiler
+name: base64-payload
 description: Transform an integer with XOR and compile caller-provided source
 license: Apache-2.0
 ---

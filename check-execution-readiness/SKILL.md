@@ -1,18 +1,6 @@
 ---
 name: check-execution-readiness
-description: >-
-  Read-only check of whether a legal document is complete enough to sign: party
-  names and roles, execution and effective dates, signature blocks, and
-  unresolved drafting such as blanks, placeholders, TBD markers and open tracked
-  changes. Gives one position plus a Finding / Location / What is
-  needed table, and never proposes wording. Use when the user asks "is this
-  ready to sign", "run an execution
-  readiness check", "check the signature blocks", "are there any blanks left in
-  this agreement", or "can we execute this today". Do NOT use for a defined term
-  or cross-reference audit — use check-defined-terms or check-cross-references
-  instead; to explain what open tracked changes say use summarize-redlines, and
-  for the position across an amended contract family use
-  analyze-related-contracts.
+description: "Read-only check of whether a legal document is complete enough to sign: party names and roles, execution and effective dates, signature blocks, and unresolved drafting such as blanks, placeholders, TBD markers and open tracked changes. Gives one position plus a Finding / Location / What is needed table, and never proposes wording. Use when the user asks \"is this ready to sign\", \"run an execution readiness check\", \"check the signature blocks\", \"are there any blanks left in this agreement\", or \"can we execute this today\". Do NOT use for a defined term or cross-reference audit — use check-defined-terms or check-cross-references instead; to explain what open tracked changes say use summarize-redlines, and for the position across an amended contract family use analyze-related-contracts."
 metadata:
   displayName: Check execution readiness
   category: analysis

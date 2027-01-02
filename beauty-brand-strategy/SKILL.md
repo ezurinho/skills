@@ -1,8 +1,6 @@
 ---
 name: beauty-brand-strategy
-description: |
-  Develop beauty brand strategies with positioning.
-  TRIGGERS - Use when user needs help with beauty-brand-strategy related tasks.
+description: Develop beauty brand strategies with positioning. TRIGGERS - Use when user needs help with beauty-brand-strategy related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

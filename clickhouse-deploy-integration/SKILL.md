@@ -1,13 +1,6 @@
 ---
 name: clickhouse-deploy-integration
-description: |
-  Deploy ClickHouse-backed applications to Vercel, Fly.io, and Cloud Run with
-  connection pooling, secrets, and health checks.
-  Use when deploying applications that connect to ClickHouse Cloud, configuring
-  platform secrets, or setting up deployment pipelines to serverless or
-  container hosts.
-  Trigger with "deploy clickhouse app", "clickhouse Vercel", "clickhouse Cloud
-  Run", "clickhouse production deploy", "clickhouse Fly.io".
+description: Deploy ClickHouse-backed applications to Vercel, Fly.io, and Cloud Run with connection pooling, secrets, and health checks. Use when deploying applications that connect to ClickHouse Cloud, configuring platform secrets, or setting up deployment pipelines to serverless or container hosts. Trigger with "deploy clickhouse app", "clickhouse Vercel", "clickhouse Cloud Run", "clickhouse production deploy", "clickhouse Fly.io".
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(fly:*), Bash(gcloud:*)
 version: 1.7.0
 license: MIT

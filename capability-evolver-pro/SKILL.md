@@ -1,11 +1,6 @@
 ---
-name: Capability Evolver
-description: >
-  Meta-skill for AI agent self-improvement. Analyzes runtime
-  logs to detect error patterns, regressions, and inefficiencies, then generates
-  structured improvement proposals. Use when the user or agent asks to analyze
-  logs, diagnose failures, improve agent reliability, generate evolution proposals,
-  or assess system health. Supports analyze, evolve, and status actions.
+name: capability-evolver-pro
+description: Meta-skill for AI agent self-improvement. Analyzes runtime logs to detect error patterns, regressions, and inefficiencies, then generates structured improvement proposals. Use when the user or agent asks to analyze logs, diagnose failures, improve agent reliability, generate evolution proposals, or assess system health. Supports analyze, evolve, and status actions.
 ---
 
 # Capability Evolver

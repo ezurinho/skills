@@ -1,8 +1,6 @@
 ---
 name: autonomous-vehicle-plan
-description: |
-  Plan autonomous vehicle deployment strategies.
-  TRIGGERS - Use when user needs help with autonomous-vehicle-plan related tasks.
+description: Plan autonomous vehicle deployment strategies. TRIGGERS - Use when user needs help with autonomous-vehicle-plan related tasks.
 category: Transportation
 version: 1.0
 ---

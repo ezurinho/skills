@@ -1,13 +1,6 @@
 ---
-name: biomedical-paper
-description: |
-  AI-powered biomedical manuscript generation with docx output.
-  Activates when user provides Chinese draft/outline and requests full English research paper.
-  Includes: Abstract, Introduction, Methods, Results, Discussion, References.
-  Specialized for: GBD epidemiology, cohort studies (CHARLS/NHANES), cross-sectional mediation analyses, pharmacovigilance (FAERS).
-  Also supports: Chinese graduate/doctoral thesis (学位论文) formatting.
-  Features: python-docx generation, Vancouver numbered references, journal-specific formatting.
-  Confidence: High (validated workflow with 30+ successful papers)
+name: biomedical-paper-billing
+description: "AI-powered biomedical manuscript generation with docx output. Activates when user provides Chinese draft/outline and requests full English research paper. Includes: Abstract, Introduction, Methods, Results, Discussion, References. Specialized for: GBD epidemiology, cohort studies (CHARLS/NHANES), cross-sectional mediation analyses, pharmacovigilance (FAERS). Also supports: Chinese graduate/doctoral thesis (学位论文) formatting. Features: python-docx generation, Vancouver numbered references, journal-specific formatting. Confidence: High (validated workflow with 30+ successful papers)"
 ---
 
 # Biomedical Paper Writing Skill

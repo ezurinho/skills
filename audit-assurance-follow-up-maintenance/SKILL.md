@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for companies, charities and public bodies requiring an audit are checked and sustained.
-  TRIGGERS - Use when a external auditor needs a follow-up & maintenance schedule for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Plan follow-up and maintenance so gains for companies, charities and public bodies requiring an audit are checked and sustained. TRIGGERS - Use when a external auditor needs a follow-up & maintenance schedule for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

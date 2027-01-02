@@ -1,4 +1,5 @@
 ---
+name: bytesagain-email-writer
 description: "Generate professional email templates for outreach, follow-ups, and apologies. Use when writing cold emails, drafting follow-up messages, creating apology emails, or generating subject line variants."
 author: BytesAgain
 homepage: https://bytesagain.com

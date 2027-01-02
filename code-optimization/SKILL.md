@@ -1,5 +1,5 @@
 ---
-name: 代码优化技巧
+name: code-optimization
 description: "当优化代码性能时，分析算法复杂度，优化数据结构，解决性能瓶颈。验证优化效果，设计高效代码，和最佳实践。"
 license: MIT
 ---

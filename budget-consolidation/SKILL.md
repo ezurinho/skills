@@ -1,15 +1,6 @@
 ---
 name: "budget-consolidation"
-description: >-
-  Runs a budget or planning cycle: tracks which cost centers have submitted,
-  drafts chase messages for the ones outstanding, consolidates returned
-  templates into one view, flags variance against target or prior year, and
-  assembles a decision packet. Use when the user asks "who hasn't submitted
-  their budget", "chase the outstanding cost centers", "consolidate the budget
-  submissions", "roll up the plan templates", or "build the budget decision
-  packet". Do NOT use for building one cost center's budget model (use xlsx),
-  explaining actuals against plan (use variance-commentary), or valuation
-  modeling.
+description: "Runs a budget or planning cycle: tracks which cost centers have submitted, drafts chase messages for the ones outstanding, consolidates returned templates into one view, flags variance against target or prior year, and assembles a decision packet. Use when the user asks \"who hasn't submitted their budget\", \"chase the outstanding cost centers\", \"consolidate the budget submissions\", \"roll up the plan templates\", or \"build the budget decision packet\". Do NOT use for building one cost center's budget model (use xlsx), explaining actuals against plan (use variance-commentary), or valuation modeling."
 metadata:
   icon: MoneyCalculator
 license: MIT

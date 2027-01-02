@@ -1,8 +1,6 @@
 ---
 name: client-gallery-delivery
-description: |
-  Design client gallery delivery processes.
-  TRIGGERS - Use when user needs help with client-gallery-delivery related tasks.
+description: Design client gallery delivery processes. TRIGGERS - Use when user needs help with client-gallery-delivery related tasks.
 category: Photography
 version: 1.0
 ---

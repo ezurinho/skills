@@ -1,15 +1,9 @@
 ---
 name: bigquery-ml-model-creator
-description: 'Create bigquery ml model creator operations. Auto-activating skill for
-  GCP Skills.
+description: "'Create bigquery ml model creator operations. Auto-activating skill for GCP Skills. Triggers on: bigquery ml model creator, bigquery ml model creator Part of the GCP Skills skill category. Use when working with bigquery ml model creator functionality. Trigger with phrases like \"bigquery ml model creator\", \"bigquery creator\", \"bigquery\". '"
 
-  Triggers on: bigquery ml model creator, bigquery ml model creator
 
-  Part of the GCP Skills skill category. Use when working with bigquery ml model creator
-  functionality. Trigger with phrases like "bigquery ml model creator", "bigquery
-  creator", "bigquery".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gcloud:*)
 version: 1.0.0
 license: MIT

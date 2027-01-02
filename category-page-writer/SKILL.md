@@ -1,8 +1,6 @@
 ---
 name: category-page-writer
-description: |
-  Write category page content for SEO.
-  TRIGGERS - Use when user needs help with category-page-writer related tasks.
+description: Write category page content for SEO. TRIGGERS - Use when user needs help with category-page-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

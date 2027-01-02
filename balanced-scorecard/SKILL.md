@@ -1,8 +1,6 @@
 ---
 name: balanced-scorecard
-description: |
-  Design balanced scorecards.
-  TRIGGERS - Use when user needs help with balanced-scorecard related tasks.
+description: Design balanced scorecards. TRIGGERS - Use when user needs help with balanced-scorecard related tasks.
 category: Operations
 version: 1.0
 ---

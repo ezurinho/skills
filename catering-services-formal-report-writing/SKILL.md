@@ -1,8 +1,6 @@
 ---
 name: catering-services-formal-report-writing
-description: |
-  Write formal reports as a caterer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a caterer needs a formal report writing for event clients and their guests in venues, events and production kitchens.
+description: Write formal reports as a caterer that stand up to scrutiny from any reader. TRIGGERS - Use when a caterer needs a formal report writing for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

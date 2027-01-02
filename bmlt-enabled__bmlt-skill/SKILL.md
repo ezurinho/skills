@@ -1,5 +1,5 @@
 ---
-name: bmlt
+name: bmlt-enabled__bmlt-skill
 description: Query BMLT root servers for Narcotics Anonymous meeting data. Use for NA meeting lookup, service bodies, formats, NAWS exports, or any `*/main_server/client_interface/*` URL.
 ---
 

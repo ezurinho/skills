@@ -1,14 +1,6 @@
 ---
-name: theorist
-description: |
-  Maintain a per-repo THEORY.MD as a continuously updated narrative of the
-  operating theory behind the current work. Activates EVERY session and stays
-  active throughout the session. Requires frequent in-session
-  rewrites as new learnings land (major result, verification outcome, or
-  strategy pivot). Not a log, not a plan, not a todo list —
-  a cohesive document describing the higher-level thinking, systematic
-  strategy, and motivation behind the work as it evolves. Updated end-to-end
-  (rewritten, not appended) as understanding deepens.
+name: blader__theorist
+description: Maintain a per-repo THEORY.MD as a continuously updated narrative of the operating theory behind the current work. Activates EVERY session and stays active throughout the session. Requires frequent in-session rewrites as new learnings land (major result, verification outcome, or strategy pivot). Not a log, not a plan, not a todo list — a cohesive document describing the higher-level thinking, systematic strategy, and motivation behind the work as it evolves. Updated end-to-end (rewritten, not appended) as understanding deepens.
 author: blader
 version: 1.3.0
 date: 2026-02-28

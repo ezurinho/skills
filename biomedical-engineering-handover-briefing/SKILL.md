@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-handover-briefing
-description: |
-  Hand over hospitals, device manufacturers and patients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a biomedical engineer needs a handover briefing for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Hand over hospitals, device manufacturers and patients or active work to another professional without losing critical detail. TRIGGERS - Use when a biomedical engineer needs a handover briefing for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

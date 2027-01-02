@@ -1,8 +1,6 @@
 ---
 name: clinical-research-formal-report-writing
-description: |
-  Write formal reports as a clinical research practitioner that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a clinical research practitioner needs a formal report writing for trial participants, sponsors and investigators in hospitals and research sites.
+description: Write formal reports as a clinical research practitioner that stand up to scrutiny from any reader. TRIGGERS - Use when a clinical research practitioner needs a formal report writing for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

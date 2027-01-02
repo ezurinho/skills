@@ -1,9 +1,6 @@
 ---
 name: clade-debug-bundle
-description: "Collect debug evidence for Anthropic API issues \u2014 request IDs,\
-  \ headers,\nUse when working with debug-bundle patterns.\nerror payloads, and reproduction\
-  \ steps for support tickets.\nTrigger with \"anthropic debug\", \"claude support\
-  \ ticket\", \"anthropic request id\",\n\"debug claude api call\".\n"
+description: "\"Collect debug evidence for Anthropic API issues \\u2014 request IDs,\\ \\ headers,\\nUse when working with debug-bundle patterns.\\nerror payloads, and reproduction\\ \\ steps for support tickets.\\nTrigger with \\\"anthropic debug\\\", \\\"claude support\\ \\ ticket\\\", \\\"anthropic request id\\\",\\n\\\"debug claude api call\\\".\\n\""
 allowed-tools: Read, Grep, Bash(curl:*)
 version: 1.1.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: cardiology-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
-  TRIGGERS - Use when a cardiologist needs a risk assessment for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Identify, score and control the risks in work for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic. TRIGGERS - Use when a cardiologist needs a risk assessment for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

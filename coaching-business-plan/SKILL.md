@@ -1,8 +1,6 @@
 ---
 name: coaching-business-plan
-description: |
-  Create coaching business plans with programs.
-  TRIGGERS - Use when user needs help with coaching-business-plan related tasks.
+description: Create coaching business plans with programs. TRIGGERS - Use when user needs help with coaching-business-plan related tasks.
 category: Freelance
 version: 1.0
 ---

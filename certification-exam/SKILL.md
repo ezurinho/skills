@@ -1,8 +1,6 @@
 ---
 name: certification-exam
-description: |
-  Create certification exams with assessment criteria.
-  TRIGGERS - Use when user needs help with certification-exam related tasks.
+description: Create certification exams with assessment criteria. TRIGGERS - Use when user needs help with certification-exam related tasks.
 category: Education
 version: 1.0
 ---

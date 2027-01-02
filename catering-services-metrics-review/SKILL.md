@@ -1,8 +1,6 @@
 ---
 name: catering-services-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a caterer.
-  TRIGGERS - Use when a caterer needs a metrics & outcomes review for event clients and their guests in venues, events and production kitchens.
+description: Track, interpret and act on the outcome metrics that matter for a caterer. TRIGGERS - Use when a caterer needs a metrics & outcomes review for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

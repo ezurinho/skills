@@ -1,11 +1,6 @@
 ---
 name: banana-web
-description: >-
-  Generate web design assets — hero backgrounds, landing page visuals, card images,
-  section dividers, and motion design keyframes with dark/light mode support.
-  Triggers on: web design, hero image, hero background, landing page background,
-  website asset, section graphic, UI mockup, web banner, motion design asset,
-  web illustration.
+description: "Generate web design assets — hero backgrounds, landing page visuals, card images, section dividers, and motion design keyframes with dark/light mode support. Triggers on: web design, hero image, hero background, landing page background, website asset, section graphic, UI mockup, web banner, motion design asset, web illustration."
 allowed-tools: Bash(uv:*), Bash(ls:*), Read
 ---
 

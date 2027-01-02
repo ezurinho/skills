@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with hospitals, device manufacturers and patients.
-  TRIGGERS - Use when a biomedical engineer needs a records & documentation for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Create and maintain accurate, auditable records for work with hospitals, device manufacturers and patients. TRIGGERS - Use when a biomedical engineer needs a records & documentation for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

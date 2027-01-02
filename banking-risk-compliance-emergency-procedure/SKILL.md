@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-emergency-procedure
-description: |
-  Respond to emergencies in bank risk and compliance departments calmly, in role and in the right order.
-  TRIGGERS - Use when a risk and compliance officer needs a emergency response procedure for banks, regulators and boards in bank risk and compliance departments.
+description: Respond to emergencies in bank risk and compliance departments calmly, in role and in the right order. TRIGGERS - Use when a risk and compliance officer needs a emergency response procedure for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

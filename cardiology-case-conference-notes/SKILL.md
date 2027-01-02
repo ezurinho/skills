@@ -1,8 +1,6 @@
 ---
 name: cardiology-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a cardiologist needs a case conference & meeting notes for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a cardiologist needs a case conference & meeting notes for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

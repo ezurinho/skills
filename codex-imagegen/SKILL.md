@@ -1,12 +1,6 @@
 ---
 name: codex-imagegen
-description: >-
-  Generate or edit images by delegating to the Codex CLI's built-in imagegen
-  ($imagegen) skill. Use whenever the user wants to create, draw, generate, or
-  edit an image / picture / icon / logo / banner / poster / illustration /
-  sprite / mockup / placeholder art, including "draw me", "make an image",
-  "画像を作って", "イラスト", "アイコン", "ロゴ", "ポスター", "画像を編集/修正".
-  Runs through Codex (billed against the ChatGPT plan) and needs no OPENAI_API_KEY.
+description: Generate or edit images by delegating to the Codex CLI's built-in imagegen ($imagegen) skill. Use whenever the user wants to create, draw, generate, or edit an image / picture / icon / logo / banner / poster / illustration / sprite / mockup / placeholder art, including "draw me", "make an image", "画像を作って", "イラスト", "アイコン", "ロゴ", "ポスター", "画像を編集/修正". Runs through Codex (billed against the ChatGPT plan) and needs no OPENAI_API_KEY.
 ---
 
 # codex-imagegen

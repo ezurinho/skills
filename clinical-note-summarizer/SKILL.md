@@ -1,5 +1,5 @@
 ---
-name: HEA-003-clinical-note-summarizer
+name: clinical-note-summarizer
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

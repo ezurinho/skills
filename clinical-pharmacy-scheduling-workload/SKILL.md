@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a clinical pharmacist in hospital wards and clinics.
-  TRIGGERS - Use when a clinical pharmacist needs a scheduling & workload management for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Plan schedules, caseloads and turnaround times for a clinical pharmacist in hospital wards and clinics. TRIGGERS - Use when a clinical pharmacist needs a scheduling & workload management for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

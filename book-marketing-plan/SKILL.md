@@ -1,8 +1,6 @@
 ---
 name: book-marketing-plan
-description: |
-  Plan book marketing.
-  TRIGGERS - Use when user needs help with book-marketing-plan related tasks.
+description: Plan book marketing. TRIGGERS - Use when user needs help with book-marketing-plan related tasks.
 category: Writing
 version: 1.0
 ---

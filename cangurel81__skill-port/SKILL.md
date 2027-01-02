@@ -1,5 +1,5 @@
 ---
-name: skill-port
+name: cangurel81__skill-port
 description: Audit, convert, verify and install SKILL.md skills across Claude Code, OpenCode and OpenClaw with one deterministic stdlib CLI.
 ---
 

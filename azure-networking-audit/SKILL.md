@@ -1,10 +1,6 @@
 ---
 name: azure-networking-audit
-description: >-
-  Azure VNet networking audit covering address space design, NSG rule
-  evaluation, Azure Firewall policy analysis, ExpressRoute and VPN Gateway
-  connectivity, VNet Peering topology, and UDR validation using read-only
-  Azure CLI commands.
+description: Azure VNet networking audit covering address space design, NSG rule evaluation, Azure Firewall policy analysis, ExpressRoute and VPN Gateway connectivity, VNet Peering topology, and UDR validation using read-only Azure CLI commands.
 license: Apache-2.0
 metadata:
   safety: read-only

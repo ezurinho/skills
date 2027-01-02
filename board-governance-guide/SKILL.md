@@ -1,8 +1,6 @@
 ---
 name: board-governance-guide
-description: |
-  Guide board governance.
-  TRIGGERS - Use when user needs help with board-governance-guide related tasks.
+description: Guide board governance. TRIGGERS - Use when user needs help with board-governance-guide related tasks.
 category: Legal
 version: 1.0
 ---

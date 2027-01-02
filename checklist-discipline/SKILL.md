@@ -1,7 +1,6 @@
 ---
 name: checklist-discipline
-description: Design and implement systematic checklists that reduce errors by 30-50% in complex, high-stakes domains (medicine, aviation, construction, finance). NOT for simple tasks or when comprehensive
-  instruction is needed.
+description: Design and implement systematic checklists that reduce errors by 30-50% in complex, high-stakes domains (medicine, aviation, construction, finance). NOT for simple tasks or when comprehensive instruction is needed.
 allowed-tools: Read
 metadata:
   tags:

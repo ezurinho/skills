@@ -1,5 +1,5 @@
 ---
-name: king-hu-shaw-wuxia-mj
+name: cloudhanfeng92-arch__king-hu-shaw-wuxia-mj
 description: Generate wuxia text-to-image prompts and immediately render them with the Youchuan Midjourney V7 model, without a confirmation step. Use when users request Hu Jinquan wuxia aesthetics, Shaw Brothers classic-film imagery, jianghu martial-arts scenes, vintage Chinese wuxia cinema, or prompts that must include the fixed seven Chinese style phrases.
 ---
 

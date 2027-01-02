@@ -1,14 +1,6 @@
 ---
 name: auditoria-integral
-description: >-
-  Use when the user asks for a review that is too big for review-mr or craft-review: auditing a
-  whole project or repo, "auditoría integral", "revisión exhaustiva", "audita todo el repo",
-  "revisa el proyecto entero", a very large PR/MR (many components, thousands of lines, or several
-  repos at once). Works on any stack and on GitHub PRs or GitLab MRs. Builds an inventory, reviews
-  each component, audits how they fit together, runs the checks, documents findings with stable
-  IDs and writes a final report; publishes line-anchored threads on the PR/MR only after the
-  user's OK. Read-only: it never fixes anything. Not for a normal PR/MR (that is review-mr), not
-  for the user's own work before pushing (craft-review).
+description: "Use when the user asks for a review that is too big for review-mr or craft-review: auditing a whole project or repo, \"auditoría integral\", \"revisión exhaustiva\", \"audita todo el repo\", \"revisa el proyecto entero\", a very large PR/MR (many components, thousands of lines, or several repos at once). Works on any stack and on GitHub PRs or GitLab MRs. Builds an inventory, reviews each component, audits how they fit together, runs the checks, documents findings with stable IDs and writes a final report; publishes line-anchored threads on the PR/MR only after the user's OK. Read-only: it never fixes anything. Not for a normal PR/MR (that is review-mr), not for the user's own work before pushing (craft-review)."
 ---
 
 # Auditoría integral

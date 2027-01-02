@@ -1,5 +1,5 @@
 ---
-name: WEB-101-clipboard-manager
+name: clipboard-manager
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

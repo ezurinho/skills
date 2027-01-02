@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a cold chain manager in cold stores, vehicles and distribution hubs.
-  TRIGGERS - Use when a cold chain manager needs a scheduling & workload management for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Plan schedules, caseloads and turnaround times for a cold chain manager in cold stores, vehicles and distribution hubs. TRIGGERS - Use when a cold chain manager needs a scheduling & workload management for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

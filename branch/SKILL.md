@@ -1,11 +1,6 @@
 ---
 name: branch
-description: >
-  Create an isolated git worktree for a task and log it to a shared work journal, so
-  multiple Claude Code sessions run in parallel without racing on HEAD, uncommitted edits,
-  or the index. Subcommands: `list`, `done <slug>`, `update` (heartbeat), `coord <message>`
-  / `coord clear <slug>` (cross-session constraints). Triggers on `/branch`, "start in a
-  worktree", "isolate this work", "parallel session", "heartbeat the journal".
+description: "Create an isolated git worktree for a task and log it to a shared work journal, so multiple Claude Code sessions run in parallel without racing on HEAD, uncommitted edits, or the index. Subcommands: `list`, `done <slug>`, `update` (heartbeat), `coord <message>` / `coord clear <slug>` (cross-session constraints). Triggers on `/branch`, \"start in a worktree\", \"isolate this work\", \"parallel session\", \"heartbeat the journal\"."
 model: sonnet
 ---
 

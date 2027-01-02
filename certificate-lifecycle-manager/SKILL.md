@@ -1,15 +1,9 @@
 ---
 name: certificate-lifecycle-manager
-description: 'Manage certificate lifecycle manager operations. Auto-activating skill
-  for Security Advanced.
+description: "'Manage certificate lifecycle manager operations. Auto-activating skill for Security Advanced. Triggers on: certificate lifecycle manager, certificate lifecycle manager Part of the Security Advanced skill category. Use when working with certificate lifecycle manager functionality. Trigger with phrases like \"certificate lifecycle manager\", \"certificate manager\", \"certificate\". '"
 
-  Triggers on: certificate lifecycle manager, certificate lifecycle manager
 
-  Part of the Security Advanced skill category. Use when working with certificate
-  lifecycle manager functionality. Trigger with phrases like "certificate lifecycle
-  manager", "certificate manager", "certificate".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

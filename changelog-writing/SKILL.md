@@ -1,8 +1,6 @@
 ---
 name: changelog-writing
-description: |
-  Shared workflow for writing Langfuse changelog entries after a feature is complete.
-  Use when a branch is ready for merge and a changelog entry or changelog draft is needed.
+description: Shared workflow for writing Langfuse changelog entries after a feature is complete. Use when a branch is ready for merge and a changelog entry or changelog draft is needed.
 ---
 
 # Changelog Writing

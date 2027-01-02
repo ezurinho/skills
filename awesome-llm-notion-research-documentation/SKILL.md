@@ -1,5 +1,5 @@
 ---
-name: notion-research-documentation
+name: awesome-llm-notion-research-documentation
 description: Searches across your Notion workspace, synthesizes findings from multiple pages, and creates comprehensive research documentation saved as new Notion pages. Turns scattered information into structured
 category: Productivity & Organization
 source: awesome-llm

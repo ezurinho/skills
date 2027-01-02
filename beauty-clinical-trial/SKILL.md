@@ -1,8 +1,6 @@
 ---
 name: beauty-clinical-trial
-description: |
-  Plan beauty clinical trials.
-  TRIGGERS - Use when user needs help with beauty-clinical-trial related tasks.
+description: Plan beauty clinical trials. TRIGGERS - Use when user needs help with beauty-clinical-trial related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

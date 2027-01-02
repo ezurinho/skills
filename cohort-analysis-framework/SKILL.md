@@ -1,8 +1,6 @@
 ---
 name: cohort-analysis-framework
-description: |
-  Design cohort analysis frameworks.
-  TRIGGERS - Use when user needs help with cohort-analysis-framework related tasks.
+description: Design cohort analysis frameworks. TRIGGERS - Use when user needs help with cohort-analysis-framework related tasks.
 category: Data & Analytics
 version: 1.0
 ---

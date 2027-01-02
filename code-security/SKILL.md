@@ -1,15 +1,6 @@
 ---
 name: code-security
-description: >
-  Automatically triggered when running security scans, auditing code for vulnerabilities,
-  checking dependencies for CVEs, reviewing code for security issues, or hardening Python
-  applications. Applies when discussing: security audit, vulnerability scan, bandit,
-  pip-audit, dependency vulnerabilities, OWASP, injection, path traversal, secrets detection,
-  insecure deserialization, auth bypass, or "is this code secure?".
-  Also triggers on: "run security checks", "find vulnerabilities", "security review",
-  "check for CVEs", "audit dependencies", "security lint", "pen test this code",
-  "harden this application", "check for secrets", "SAST scan", "code security scan",
-  "security pipeline", "supply chain security".
+description: "Automatically triggered when running security scans, auditing code for vulnerabilities, checking dependencies for CVEs, reviewing code for security issues, or hardening Python applications. Applies when discussing: security audit, vulnerability scan, bandit, pip-audit, dependency vulnerabilities, OWASP, injection, path traversal, secrets detection, insecure deserialization, auth bypass, or \"is this code secure?\". Also triggers on: \"run security checks\", \"find vulnerabilities\", \"security review\", \"check for CVEs\", \"audit dependencies\", \"security lint\", \"pen test this code\", \"harden this application\", \"check for secrets\", \"SAST scan\", \"code security scan\", \"security pipeline\", \"supply chain security\"."
 ---
 
 # Python Code Security Skill

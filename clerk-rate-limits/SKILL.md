@@ -1,16 +1,11 @@
 ---
 name: clerk-rate-limits
-description: 'Understand and manage Clerk rate limits and quotas.
+description: "'Understand and manage Clerk rate limits and quotas. Use when hitting rate limits, optimizing API usage, or planning for high-traffic scenarios. Trigger with phrases like \"clerk rate limit\", \"clerk quota\", \"clerk API limits\", \"clerk throttling\". '"
 
-  Use when hitting rate limits, optimizing API usage,
 
-  or planning for high-traffic scenarios.
 
-  Trigger with phrases like "clerk rate limit", "clerk quota",
 
-  "clerk API limits", "clerk throttling".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.15.0
 license: MIT

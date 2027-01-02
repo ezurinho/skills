@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-intake-assessment
-description: |
-  Run a structured intake and initial assessment for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
-  TRIGGERS - Use when a cold chain manager needs a intake & initial assessment for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Run a structured intake and initial assessment for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs. TRIGGERS - Use when a cold chain manager needs a intake & initial assessment for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

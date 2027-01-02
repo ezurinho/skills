@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Business Plan Generator
+name: bizplanner
 description: "Create business plans, lean canvases, and financial projections. Use when pitching investors, planning startups, or modeling revenue scenarios."
 ---
 

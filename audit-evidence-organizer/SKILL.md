@@ -1,5 +1,5 @@
 ---
-name: SEC-086-audit-evidence-organizer
+name: audit-evidence-organizer
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

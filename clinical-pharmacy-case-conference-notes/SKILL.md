@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a clinical pharmacist needs a case conference & meeting notes for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a clinical pharmacist needs a case conference & meeting notes for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

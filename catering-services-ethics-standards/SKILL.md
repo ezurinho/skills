@@ -1,8 +1,6 @@
 ---
 name: catering-services-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a caterer.
-  TRIGGERS - Use when a caterer needs a ethics & professional standards for event clients and their guests in venues, events and production kitchens.
+description: Apply the ethical codes and professional standards that govern a caterer. TRIGGERS - Use when a caterer needs a ethics & professional standards for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

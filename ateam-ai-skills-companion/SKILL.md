@@ -1,5 +1,5 @@
 ---
-name: ai-skills-companion
+name: ateam-ai-skills-companion
 description: Reviews Codex skill ZIP packages for safe extraction, file analysis, score, issues, security findings, fixes, prompts, and readiness.
 ---
 ## Copyright (c) 2026, Oracle and/or its affiliates.

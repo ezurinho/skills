@@ -1,5 +1,5 @@
 ---
-name: cupotential-validate
+name: bionemo-cupotential-validate
 description: Investigate cuPotential energy or force differences, validate a converted simulation, and assess numerical or physical simulation failures. Use for comparison with OpenMM, custom-force finite differences, cutoff artifacts, energy drift, or questionable simulation results.
 license: Apache-2.0
 metadata:

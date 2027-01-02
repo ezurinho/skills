@@ -1,5 +1,5 @@
 ---
-name: blog-cover-generator
+name: blog-cover-image-cli
 description: Use when the user asks to generate a blog cover image, thumbnail, or article header. Automatically uses modern typography, brand logos, and Google Search grounding to create beautiful 16:9 images with Gemini 3.1 Flash Image Preview.
 ---
 

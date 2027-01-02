@@ -1,11 +1,6 @@
 ---
 name: auspost-mpb-api-service
-description: >-
-  AusPost MyPost Business (MPB) Partner API service standard for Xituan:
-  extractable ShippingCore, subject-based connections, platform vs merchant
-  credentials. Use when implementing or reviewing MPB connect, labels,
-  OAuth, env/platform settings, dispatch API adapters, or future external
-  partner-access shipping APIs—in-app or stand-alone service.
+description: "AusPost MyPost Business (MPB) Partner API service standard for Xituan: extractable ShippingCore, subject-based connections, platform vs merchant credentials. Use when implementing or reviewing MPB connect, labels, OAuth, env/platform settings, dispatch API adapters, or future external partner-access shipping APIs—in-app or stand-alone service."
 ---
 
 # AusPost MPB API Service Standard

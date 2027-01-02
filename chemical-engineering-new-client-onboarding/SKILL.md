@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-new-client-onboarding
-description: |
-  Onboard process plants and manufacturing clients smoothly into a chemical engineer's service in chemical plants and design offices.
-  TRIGGERS - Use when a chemical engineer needs a new client onboarding pack for process plants and manufacturing clients in chemical plants and design offices.
+description: Onboard process plants and manufacturing clients smoothly into a chemical engineer's service in chemical plants and design offices. TRIGGERS - Use when a chemical engineer needs a new client onboarding pack for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

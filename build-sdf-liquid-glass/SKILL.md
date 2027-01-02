@@ -1,7 +1,7 @@
 ---
 name: build-sdf-liquid-glass
 description: Build lightweight SDF/canvas displacement glass with Vaso. Use for responsive refractive cards, no-WebGL fallbacks, many compact surfaces, or explicit SDF requests.
-risk: safe
+risk: low
 source: https://github.com/woodfishhhh/glass-material-skills
 ---
 

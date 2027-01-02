@@ -1,8 +1,6 @@
 ---
 name: automotive-parts-inventory
-description: |
-  Design automotive parts inventory management systems.
-  TRIGGERS - Use when user needs help with automotive-parts-inventory related tasks.
+description: Design automotive parts inventory management systems. TRIGGERS - Use when user needs help with automotive-parts-inventory related tasks.
 category: Automotive
 version: 1.0
 ---

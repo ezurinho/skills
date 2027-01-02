@@ -1,8 +1,6 @@
 ---
 name: cac-calculator
-description: |
-  Calculate customer acquisition cost across channels with optimization recommendations.
-  TRIGGERS - Use when user needs help with cac-calculator related tasks.
+description: Calculate customer acquisition cost across channels with optimization recommendations. TRIGGERS - Use when user needs help with cac-calculator related tasks.
 category: Data & Analytics
 version: 1.0
 ---

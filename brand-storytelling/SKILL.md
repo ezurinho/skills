@@ -1,8 +1,6 @@
 ---
 name: brand-storytelling
-description: |
-  Design brand storytelling frameworks.
-  TRIGGERS - Use when user needs help with brand-storytelling related tasks.
+description: Design brand storytelling frameworks. TRIGGERS - Use when user needs help with brand-storytelling related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

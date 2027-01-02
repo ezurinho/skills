@@ -1,8 +1,6 @@
 ---
 name: car-detailing-checklist
-description: |
-  Create car detailing checklists with procedures.
-  TRIGGERS - Use when user needs help with car-detailing-checklist related tasks.
+description: Create car detailing checklists with procedures. TRIGGERS - Use when user needs help with car-detailing-checklist related tasks.
 category: Automotive
 version: 1.0
 ---

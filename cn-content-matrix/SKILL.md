@@ -1,10 +1,6 @@
 ---
 name: cn-content-matrix
-description: |
-  Chinese multi-platform content matrix generator — given a topic, auto-generate content adapted for
-  Xiaohongshu, WeChat Official Account, Douyin, and Bilibili with true style transfer (not just reformatting).
-  Supports single-platform generation, full-matrix generation, and compliance review.
-  (中文) 中文多平台内容矩阵：小红书、微信公众号、抖音、B站，真正的风格迁移而非简单格式转换。
+description: Chinese multi-platform content matrix generator — given a topic, auto-generate content adapted for Xiaohongshu, WeChat Official Account, Douyin, and Bilibili with true style transfer (not just reformatting). Supports single-platform generation, full-matrix generation, and compliance review. (中文) 中文多平台内容矩阵：小红书、微信公众号、抖音、B站，真正的风格迁移而非简单格式转换。
 user_invocable: true
 argument-hint: "<command> <args> — 命令: content-gen [主题] [平台] | content-matrix [主题] | content-review [平台] [文件路径]"
 allowed-tools:

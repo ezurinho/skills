@@ -1,8 +1,6 @@
 ---
 name: auto-repair-business-plan
-description: |
-  Plan auto repair businesses.
-  TRIGGERS - Use when user needs help with auto-repair-business-plan related tasks.
+description: Plan auto repair businesses. TRIGGERS - Use when user needs help with auto-repair-business-plan related tasks.
 category: Skilled Trades
 version: 1.0
 ---

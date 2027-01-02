@@ -1,11 +1,6 @@
 ---
 name: ci-cd
-description: >
-  Load this skill when configuring or reviewing CI/CD pipelines, GitHub Actions
-  workflows, or automated testing setups. Ensures accessibility regressions are
-  caught before code reaches production by enforcing quality gates, structured
-  reporting, and layered automated + manual testing across all pages and user
-  preferences.
+description: Load this skill when configuring or reviewing CI/CD pipelines, GitHub Actions workflows, or automated testing setups. Ensures accessibility regressions are caught before code reaches production by enforcing quality gates, structured reporting, and layered automated + manual testing across all pages and user preferences.
 ---
 
 # CI/CD Accessibility Skill

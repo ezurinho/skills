@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in hospital engineering departments and laboratories.
-  TRIGGERS - Use when a biomedical engineer needs a supplies & procurement for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Specify, source and manage the supplies and materials used in hospital engineering departments and laboratories. TRIGGERS - Use when a biomedical engineer needs a supplies & procurement for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: aiogram-dialog-menus
+name: brianmok888__aiogram-dialog-menus-skill
 description: Use when building interactive Telegram bot menus using aiogram_dialog library - creating dialogs with windows, buttons, selectors, and state management for Telegram bots
 ---
 

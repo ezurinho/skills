@@ -1,5 +1,5 @@
 ---
-name: create-bestie
+name: bestie-skill
 description: "Distill a bestie into an AI Skill. Import WeChat/iMessage/SMS/photos, generate Memories + Persona, with continuous evolution. | 把闺蜜蒸馏成 AI Skill，导入微信/iMessage/短信/照片/朋友圈，生成共同记忆 + Persona，支持持续进化。"
 argument-hint: "[bestie-name-or-slug]"
 version: "1.0.0"

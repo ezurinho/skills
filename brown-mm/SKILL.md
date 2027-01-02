@@ -1,18 +1,6 @@
 ---
 name: brown-mm
-description: >
-  Triggered when the user spots an error in Claude's output and wants a thorough
-  audit to find all other errors. Use this skill whenever: a user points out a
-  mistake (wrong timezone, misspelled name, incorrect number, broken link, wrong
-  variable, bad reference, etc.) and wants confidence that no other errors remain;
-  a user says "brown M&M", "canary", "what else is wrong", "audit this", "check
-  everything", "I found a mistake — what else did you get wrong", "this timezone
-  is wrong, what other details are off"; a user expresses distrust of an output's
-  accuracy after finding one flaw; a user asks you to do a careful review or
-  double-check of something you produced. This skill applies to ANY output type:
-  emails, code, documents, research, slide decks, data, plans, or anything else.
-  Even if the user only mentions one small error, treat it as a signal that a full
-  audit is warranted.
+description: "Triggered when the user spots an error in Claude's output and wants a thorough audit to find all other errors. Use this skill whenever: a user points out a mistake (wrong timezone, misspelled name, incorrect number, broken link, wrong variable, bad reference, etc.) and wants confidence that no other errors remain; a user says \"brown M&M\", \"canary\", \"what else is wrong\", \"audit this\", \"check everything\", \"I found a mistake — what else did you get wrong\", \"this timezone is wrong, what other details are off\"; a user expresses distrust of an output's accuracy after finding one flaw; a user asks you to do a careful review or double-check of something you produced. This skill applies to ANY output type: emails, code, documents, research, slide decks, data, plans, or anything else. Even if the user only mentions one small error, treat it as a signal that a full audit is warranted."
 ---
 
 # Brown M&M

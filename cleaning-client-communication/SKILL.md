@@ -1,8 +1,6 @@
 ---
 name: cleaning-client-communication
-description: |
-  Design client communication for cleaning businesses.
-  TRIGGERS - Use when user needs help with cleaning-client-communication related tasks.
+description: Design client communication for cleaning businesses. TRIGGERS - Use when user needs help with cleaning-client-communication related tasks.
 category: Cleaning
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for process plants and manufacturing clients are checked and sustained.
-  TRIGGERS - Use when a chemical engineer needs a follow-up & maintenance schedule for process plants and manufacturing clients in chemical plants and design offices.
+description: Plan follow-up and maintenance so gains for process plants and manufacturing clients are checked and sustained. TRIGGERS - Use when a chemical engineer needs a follow-up & maintenance schedule for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

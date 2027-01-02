@@ -1,15 +1,10 @@
 ---
 name: checking-infrastructure-compliance
-description: 'Execute use when you need to work with compliance checking.
+description: "'Execute use when you need to work with compliance checking. This skill provides compliance monitoring and validation with comprehensive guidance and automation. Trigger with phrases like \"check compliance\", \"validate policies\", or \"audit compliance\". '"
 
-  This skill provides compliance monitoring and validation with comprehensive guidance
-  and automation.
 
-  Trigger with phrases like "check compliance", "validate policies",
 
-  or "audit compliance".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.26.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

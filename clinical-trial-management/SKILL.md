@@ -1,8 +1,6 @@
 ---
 name: clinical-trial-management
-description: |
-  Design clinical trial management systems.
-  TRIGGERS - Use when user needs help with clinical-trial-management related tasks.
+description: Design clinical trial management systems. TRIGGERS - Use when user needs help with clinical-trial-management related tasks.
 category: Healthcare
 version: 1.0
 ---

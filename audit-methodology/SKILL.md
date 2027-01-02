@@ -1,8 +1,6 @@
 ---
 name: audit-methodology
-description: |
-  Design audit methodologies with procedures.
-  TRIGGERS - Use when user needs help with audit-methodology related tasks.
+description: Design audit methodologies with procedures. TRIGGERS - Use when user needs help with audit-methodology related tasks.
 category: Accounting
 version: 1.0
 ---

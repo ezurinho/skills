@@ -1,5 +1,5 @@
 ---
-name: invoice-organizer
+name: awesome-llm-invoice-organizer
 description: Automatically organizes invoices and receipts for tax preparation by reading messy files, extracting key information, renaming them consistently, and sorting them into logical folders. Turns hours of 
 category: Productivity & Organization
 source: awesome-llm

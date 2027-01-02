@@ -1,8 +1,6 @@
 ---
 name: churn-reduction-telecom
-description: |
-  Design churn reduction strategies for telecom.
-  TRIGGERS - Use when user needs help with churn-reduction-telecom related tasks.
+description: Design churn reduction strategies for telecom. TRIGGERS - Use when user needs help with churn-reduction-telecom related tasks.
 category: Telecom
 version: 1.0
 ---

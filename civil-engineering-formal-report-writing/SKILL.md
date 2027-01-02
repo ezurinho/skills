@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-formal-report-writing
-description: |
-  Write formal reports as a civil engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a civil engineer needs a formal report writing for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Write formal reports as a civil engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a civil engineer needs a formal report writing for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

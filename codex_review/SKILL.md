@@ -1,5 +1,5 @@
 ---
-name: codex-review
+name: codex_review
 description: Run OpenAI Codex CLI to review code changes and iterate until clean. Use this skill whenever the user says "codex review", "have codex check", "run codex on that", "codex loop", "review with codex", or asks you to get a second opinion on your commit from Codex/OpenAI. Also use when the user mentions wanting an automated review loop, cross-model review, or peer review from another AI on committed code.
 ---
 

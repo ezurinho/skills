@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for banks, regulators and boards are checked and sustained.
-  TRIGGERS - Use when a risk and compliance officer needs a follow-up & maintenance schedule for banks, regulators and boards in bank risk and compliance departments.
+description: Plan follow-up and maintenance so gains for banks, regulators and boards are checked and sustained. TRIGGERS - Use when a risk and compliance officer needs a follow-up & maintenance schedule for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

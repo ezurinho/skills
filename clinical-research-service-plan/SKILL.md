@@ -1,8 +1,6 @@
 ---
 name: clinical-research-service-plan
-description: |
-  Design a realistic, measurable service plan for trial participants, sponsors and investigators as a clinical research practitioner.
-  TRIGGERS - Use when a clinical research practitioner needs a service plan design for trial participants, sponsors and investigators in hospitals and research sites.
+description: Design a realistic, measurable service plan for trial participants, sponsors and investigators as a clinical research practitioner. TRIGGERS - Use when a clinical research practitioner needs a service plan design for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

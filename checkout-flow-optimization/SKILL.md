@@ -2,7 +2,7 @@
 name: checkout-flow-optimization
 description: "Design a high-converting checkout with address autocomplete, smart field ordering, progress indicators, and minimal friction to reduce abandonment"
 category: payments-checkout
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [checkout, conversion, ux, funnel, single-page-checkout, multi-step, abandonment]

@@ -1,11 +1,6 @@
 ---
 name: cis-benchmark-audit
-description: >-
-  CIS benchmark compliance assessment for network infrastructure devices.
-  Maps device configuration against CIS benchmark controls organized by
-  Management Plane, Control Plane, and Data Plane categories across Cisco IOS,
-  PAN-OS, JunOS, and Check Point platforms. References control IDs for
-  traceability without reproducing copyrighted benchmark content.
+description: CIS benchmark compliance assessment for network infrastructure devices. Maps device configuration against CIS benchmark controls organized by Management Plane, Control Plane, and Data Plane categories across Cisco IOS, PAN-OS, JunOS, and Check Point platforms. References control IDs for traceability without reproducing copyrighted benchmark content.
 license: Apache-2.0
 metadata:
   safety: read-only

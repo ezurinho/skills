@@ -1,14 +1,6 @@
 ---
 name: "benchmarking-uncertainty-calibration-long-form"
-description: |
-  Implement uncertainty quantification and calibration assessment for LLM-generated long-form answers. Apply answer-frequency consistency, verbalized confidence elicitation, token-level analysis, and multi-metric calibration benchmarking based on the UQ framework from Müller et al. (2026).
-  Trigger phrases:
-  - "measure how confident the model is in this answer"
-  - "calibrate uncertainty on these QA results"
-  - "benchmark uncertainty quantification for my LLM pipeline"
-  - "which uncertainty method should I use for scientific QA"
-  - "detect unreliable LLM answers"
-  - "evaluate calibration of model confidence scores"
+description: "Implement uncertainty quantification and calibration assessment for LLM-generated long-form answers. Apply answer-frequency consistency, verbalized confidence elicitation, token-level analysis, and multi-metric calibration benchmarking based on the UQ framework from Müller et al. (2026). Trigger phrases: - \"measure how confident the model is in this answer\" - \"calibrate uncertainty on these QA results\" - \"benchmark uncertainty quantification for my LLM pipeline\" - \"which uncertainty method should I use for scientific QA\" - \"detect unreliable LLM answers\" - \"evaluate calibration of model confidence scores\""
 ---
 
 # Benchmarking Uncertainty Calibration for LLM Long-Form QA

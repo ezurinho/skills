@@ -1,8 +1,6 @@
 ---
 name: capstone-project-design
-description: |
-  Design capstone projects with assessment.
-  TRIGGERS - Use when user needs help with capstone-project-design related tasks.
+description: Design capstone projects with assessment. TRIGGERS - Use when user needs help with capstone-project-design related tasks.
 category: Education
 version: 1.0
 ---

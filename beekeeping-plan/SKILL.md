@@ -1,8 +1,6 @@
 ---
 name: beekeeping-plan
-description: |
-  Plan beekeeping operations with hive management and harvest.
-  TRIGGERS - Use when user needs help with beekeeping-plan related tasks.
+description: Plan beekeeping operations with hive management and harvest. TRIGGERS - Use when user needs help with beekeeping-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

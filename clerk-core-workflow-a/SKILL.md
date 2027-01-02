@@ -1,16 +1,11 @@
 ---
 name: clerk-core-workflow-a
-description: 'Implement user sign-up and sign-in flows with Clerk.
+description: "'Implement user sign-up and sign-in flows with Clerk. Use when building authentication UI, customizing sign-in experience, or implementing OAuth social login. Trigger with phrases like \"clerk sign-in\", \"clerk sign-up\", \"clerk login flow\", \"clerk OAuth\", \"clerk social login\". '"
 
-  Use when building authentication UI, customizing sign-in experience,
 
-  or implementing OAuth social login.
 
-  Trigger with phrases like "clerk sign-in", "clerk sign-up",
 
-  "clerk login flow", "clerk OAuth", "clerk social login".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.15.0
 license: MIT

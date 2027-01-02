@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-handover-briefing
-description: |
-  Hand over airline passengers and flight crew or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a cabin crew member needs a handover briefing for airline passengers and flight crew in aircraft cabins.
+description: Hand over airline passengers and flight crew or active work to another professional without losing critical detail. TRIGGERS - Use when a cabin crew member needs a handover briefing for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

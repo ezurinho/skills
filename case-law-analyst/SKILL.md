@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: case-law-analyst
-description: >-
-  Turn judgments into source-verified case notes covering procedural posture,
-  material facts, issues, holdings, ratio, obiter, separate opinions, treatment,
-  and application. Use when researching, citing, comparing, distinguishing, or
-  updating judicial authorities.
+description: Turn judgments into source-verified case notes covering procedural posture, material facts, issues, holdings, ratio, obiter, separate opinions, treatment, and application. Use when researching, citing, comparing, distinguishing, or updating judicial authorities.
 ---
 
 # Case Law Analyst

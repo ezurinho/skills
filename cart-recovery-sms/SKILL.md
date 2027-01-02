@@ -2,7 +2,7 @@
 name: cart-recovery-sms
 description: "Recover abandoned carts with targeted SMS sequences including urgency messaging, product reminders, discount incentives, and TCPA-compliant opt-in flows"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [sms, cart-recovery, abandonment]

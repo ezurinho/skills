@@ -1,8 +1,6 @@
 ---
 name: b2b-ecommerce-strategy
-description: |
-  Design B2B ecommerce strategies with self-serve.
-  TRIGGERS - Use when user needs help with b2b-ecommerce-strategy related tasks.
+description: Design B2B ecommerce strategies with self-serve. TRIGGERS - Use when user needs help with b2b-ecommerce-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

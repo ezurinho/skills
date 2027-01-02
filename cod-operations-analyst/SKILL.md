@@ -1,13 +1,6 @@
 ---
 name: cod-operations-analyst
-description: >
-  COD (cash-on-delivery) e-commerce operations skill. Use whenever a COD or
-  MENA/emerging-market store shares order, confirmation, delivery, or RTO
-  data — or asks why "sales" and cash don't match, whether to scale ads,
-  or how to reduce failed deliveries. Extends funnel analysis past checkout:
-  computes real revenue (Orders × Confirmation% × Delivery% × AOV), true CPA
-  on delivered orders, RTO tax, and break-even delivery rate — then outputs
-  stage-specific fixes and a scale/hold verdict.
+description: "COD (cash-on-delivery) e-commerce operations skill. Use whenever a COD or MENA/emerging-market store shares order, confirmation, delivery, or RTO data — or asks why \"sales\" and cash don't match, whether to scale ads, or how to reduce failed deliveries. Extends funnel analysis past checkout: computes real revenue (Orders × Confirmation% × Delivery% × AOV), true CPA on delivered orders, RTO tax, and break-even delivery rate — then outputs stage-specific fixes and a scale/hold verdict."
 author: "Mahmoud Omar — https://mahmoudomar.com"
 license: MIT
 ---

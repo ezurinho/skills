@@ -1,8 +1,6 @@
 ---
 name: clinical-documentation-improvement
-description: |
-  Design CDI programs.
-  TRIGGERS - Use when user needs help with clinical-documentation-improvement related tasks.
+description: Design CDI programs. TRIGGERS - Use when user needs help with clinical-documentation-improvement related tasks.
 category: Healthcare
 version: 1.0
 ---

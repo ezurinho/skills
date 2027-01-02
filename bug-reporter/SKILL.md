@@ -1,12 +1,6 @@
 ---
 name: bug-reporter
-description: >-
-  Turn a failure into a clean, reproducible bug report. Use when a tester says "file a bug
-  for this", "write up this defect", or describes something broken and wants it documented
-  properly. Produces a structured report — title, environment, steps to reproduce, expected
-  vs actual, severity/priority, evidence, and suspected area — ready to paste into the
-  tracker after a human confirms it. Reports only observed facts; never invents a repro step
-  or a log line.
+description: Turn a failure into a clean, reproducible bug report. Use when a tester says "file a bug for this", "write up this defect", or describes something broken and wants it documented properly. Produces a structured report — title, environment, steps to reproduce, expected vs actual, severity/priority, evidence, and suspected area — ready to paste into the tracker after a human confirms it. Reports only observed facts; never invents a repro step or a log line.
 license: MIT
 metadata:
   author: TheTestingAcademy

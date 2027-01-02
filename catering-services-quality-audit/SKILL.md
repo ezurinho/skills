@@ -1,8 +1,6 @@
 ---
 name: catering-services-quality-audit
-description: |
-  Audit the quality of caterer work in venues, events and production kitchens and drive measurable improvement.
-  TRIGGERS - Use when a caterer needs a quality audit for event clients and their guests in venues, events and production kitchens.
+description: Audit the quality of caterer work in venues, events and production kitchens and drive measurable improvement. TRIGGERS - Use when a caterer needs a quality audit for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

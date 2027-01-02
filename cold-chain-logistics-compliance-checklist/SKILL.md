@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-compliance-checklist
-description: |
-  Check work in cold stores, vehicles and distribution hubs against the laws, standards and codes that govern a cold chain manager.
-  TRIGGERS - Use when a cold chain manager needs a compliance & standards checklist for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Check work in cold stores, vehicles and distribution hubs against the laws, standards and codes that govern a cold chain manager. TRIGGERS - Use when a cold chain manager needs a compliance & standards checklist for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

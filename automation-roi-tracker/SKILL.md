@@ -1,8 +1,6 @@
 ---
 name: automation-roi-tracker
-description: |
-  Track ROI from automation initiatives with before/after metrics.
-  TRIGGERS - Use when user needs help with automation-roi-tracker related tasks.
+description: Track ROI from automation initiatives with before/after metrics. TRIGGERS - Use when user needs help with automation-roi-tracker related tasks.
 category: AI & Automation
 version: 1.0
 ---

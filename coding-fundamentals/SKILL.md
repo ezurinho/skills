@@ -1,13 +1,6 @@
 ---
 name: coding-fundamentals
-description: >-
-  Distills software-fundamentals-for-AI-coding principles (design concept before
-  assets, ubiquitous language, feedback loops/TDD, deep modules, interface-first
-  design, token-efficient context use) and orchestrates creating a coherent
-  family of child Agent Skills that embody them. Use when the user wants to build
-  or refresh skills aligned with sustainable AI-assisted development, combat
-  specs-to-code entropy, reduce context waste, or explicitly references the
-  v4F1gFy-hqg transcript or “fundamentals matter more” AI coding philosophy.
+description: Distills software-fundamentals-for-AI-coding principles (design concept before assets, ubiquitous language, feedback loops/TDD, deep modules, interface-first design, token-efficient context use) and orchestrates creating a coherent family of child Agent Skills that embody them. Use when the user wants to build or refresh skills aligned with sustainable AI-assisted development, combat specs-to-code entropy, reduce context waste, or explicitly references the v4F1gFy-hqg transcript or “fundamentals matter more” AI coding philosophy.
 ---
 
 # Coding fundamentals

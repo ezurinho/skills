@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-client-explanation
-description: |
-  Explain complex biomedical engineer matters to hospitals, device manufacturers and patients in plain, honest language.
-  TRIGGERS - Use when a biomedical engineer needs a client explanation & communication guide for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Explain complex biomedical engineer matters to hospitals, device manufacturers and patients in plain, honest language. TRIGGERS - Use when a biomedical engineer needs a client explanation & communication guide for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

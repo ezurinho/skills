@@ -1,7 +1,6 @@
 ---
 name: book-bukupedia
-description: >
-  Bukupedia publisher LaTeX book template: page size and margins, fonts and paragraphs, headings, figures, tables and references in the template's style, compilation with Tectonic, and a template checklist. Use when a book uses the Bukupedia template. Kata kunci: template Bukupedia, LaTeX buku, penerbit.
+description: "Bukupedia publisher LaTeX book template: page size and margins, fonts and paragraphs, headings, figures, tables and references in the template's style, compilation with Tectonic, and a template checklist. Use when a book uses the Bukupedia template. Kata kunci: template Bukupedia, LaTeX buku, penerbit."
 license: GPL-3.0
 ---
 

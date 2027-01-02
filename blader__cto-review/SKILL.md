@@ -1,5 +1,5 @@
 ---
-name: cto-review
+name: blader__cto-review
 description: "Brutally honest architectural review of a branch's current state, embodying a world-class CTO who hates unnecessary complexity. Use when asked to review, critique, or simplify an implementation. Analyzes merge-base vs current working tree (including uncommitted changes), quantifies every smell (duplication, indirection, god functions, dead code), and produces a ranked simplification plan with a lines-eliminated scorecard. Triggers: 'review this code like a CTO', 'simplify this implementation', 'what would Jeff Dean say', 'cto review', 'architectural review'."
 author: Codex
 version: 1.3.0

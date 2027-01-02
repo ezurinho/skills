@@ -1,8 +1,6 @@
 ---
 name: auto-loan-calculator
-description: |
-  Build auto loan calculators with payment scenarios.
-  TRIGGERS - Use when user needs help with auto-loan-calculator related tasks.
+description: Build auto loan calculators with payment scenarios. TRIGGERS - Use when user needs help with auto-loan-calculator related tasks.
 category: Automotive
 version: 1.0
 ---

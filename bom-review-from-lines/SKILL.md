@@ -1,8 +1,6 @@
 ---
 name: bom-review-from-lines
-description: >-
-  Reviews a bill of materials from lines the user pastes. Use when the user asks
-  whether a BOM is complete before ordering.
+description: Reviews a bill of materials from lines the user pastes. Use when the user asks whether a BOM is complete before ordering.
 license: Apache-2.0
 metadata:
   category: manufacturing

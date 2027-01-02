@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-stakeholder-presentation
-description: |
-  Present risk and compliance officer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a risk and compliance officer needs a stakeholder presentation for banks, regulators and boards in bank risk and compliance departments.
+description: Present risk and compliance officer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a risk and compliance officer needs a stakeholder presentation for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

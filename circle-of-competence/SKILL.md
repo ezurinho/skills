@@ -1,8 +1,6 @@
 ---
 name: circle-of-competence
-description: |
-  Apply circle of competence.
-  TRIGGERS - Use when user needs help with circle-of-competence related tasks.
+description: Apply circle of competence. TRIGGERS - Use when user needs help with circle-of-competence related tasks.
 category: Mental Models
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: clinical-research-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising clinical research practitioner.
-  TRIGGERS - Use when a clinical research practitioner needs a continuing professional development plan for trial participants, sponsors and investigators in hospitals and research sites.
+description: Plan and evidence continuing professional development for a practising clinical research practitioner. TRIGGERS - Use when a clinical research practitioner needs a continuing professional development plan for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

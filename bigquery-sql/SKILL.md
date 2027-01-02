@@ -2,9 +2,7 @@
 name: bigquery-sql
 category: cloud
 license: Apache-2.0
-description: Provides BigQuery SQL query optimization techniques, execution best practices,
-  and performance tuning rules for high-efficiency querying. Use when optimizing BigQuery
-  SQL queries, reducing query costs, or designing performant SQL transformations.
+description: Provides BigQuery SQL query optimization techniques, execution best practices, and performance tuning rules for high-efficiency querying. Use when optimizing BigQuery SQL queries, reducing query costs, or designing performant SQL transformations.
 metadata:
   version: v2
   publisher: google

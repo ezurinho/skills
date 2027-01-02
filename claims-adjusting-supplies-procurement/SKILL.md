@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in insurance offices and loss sites.
-  TRIGGERS - Use when a claims adjuster needs a supplies & procurement for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Specify, source and manage the supplies and materials used in insurance offices and loss sites. TRIGGERS - Use when a claims adjuster needs a supplies & procurement for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

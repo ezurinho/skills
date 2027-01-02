@@ -1,16 +1,11 @@
 ---
 name: clade-model-inference
-description: 'Stream Claude responses, use system prompts, handle multi-turn conversations,
+description: "'Stream Claude responses, use system prompts, handle multi-turn conversations, Use when working with model-inference patterns. and process structured output with the Messages API. Trigger with \"anthropic streaming\", \"claude messages api\", \"claude inference\", \"stream claude response\". '"
 
-  Use when working with model-inference patterns.
 
-  and process structured output with the Messages API.
 
-  Trigger with "anthropic streaming", "claude messages api", "claude inference",
 
-  "stream claude response".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.1.0
 license: MIT

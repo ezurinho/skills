@@ -1,8 +1,6 @@
 ---
 name: cardiology-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe cardiologist practice.
-  TRIGGERS - Use when a cardiologist needs a mentoring & training junior staff for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Train and mentor junior colleagues toward competent, safe cardiologist practice. TRIGGERS - Use when a cardiologist needs a mentoring & training junior staff for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

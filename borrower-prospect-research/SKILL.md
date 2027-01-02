@@ -1,7 +1,6 @@
 ---
 name: borrower-prospect-research
-description: |
-  Build a sourced public-record background brief on a commercial borrower or prospect, with entity identity, jurisdiction, retrieval date, and search limits. Use when the user says "what do we know about this company", "run background on this borrower", "pull public records on Acme", "who owns this business", or "any liens or litigation on this prospect". Do NOT use for financial spreads — use financial-statement-spread instead. Do NOT use for relationship-history call prep — use rm-call-prep-followup instead. Do NOT use for standalone covenant tests — use covenant-compliance-check instead. Do NOT use for document formatting — use docx instead.
+description: Build a sourced public-record background brief on a commercial borrower or prospect, with entity identity, jurisdiction, retrieval date, and search limits. Use when the user says "what do we know about this company", "run background on this borrower", "pull public records on Acme", "who owns this business", or "any liens or litigation on this prospect". Do NOT use for financial spreads — use financial-statement-spread instead. Do NOT use for relationship-history call prep — use rm-call-prep-followup instead. Do NOT use for standalone covenant tests — use covenant-compliance-check instead. Do NOT use for document formatting — use docx instead.
 license: MIT
 metadata:
   plugin: fsi-commercial-banking

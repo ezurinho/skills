@@ -1,8 +1,6 @@
 ---
 name: brand-refresh-plan
-description: |
-  Plan brand refresh initiatives with rollout.
-  TRIGGERS - Use when user needs help with brand-refresh-plan related tasks.
+description: Plan brand refresh initiatives with rollout. TRIGGERS - Use when user needs help with brand-refresh-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: carpentry-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a carpenter.
-  TRIGGERS - Use when a carpenter needs a metrics & outcomes review for homeowners, builders and commercial clients in workshops and construction sites.
+description: Track, interpret and act on the outcome metrics that matter for a carpenter. TRIGGERS - Use when a carpenter needs a metrics & outcomes review for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

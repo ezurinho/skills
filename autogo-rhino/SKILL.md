@@ -1,5 +1,5 @@
 ---
-name: "rhino - JS脚本引擎"
+name: autogo-rhino
 description: "提供 JavaScript 脚本执行能力,基于 Rhino 引擎实现。当用户需要执行 JavaScript 代码或集成 JavaScript 功能时调用。"
 ---
 

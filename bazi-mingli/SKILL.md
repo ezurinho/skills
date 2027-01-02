@@ -1,12 +1,6 @@
 ---
 name: bazi-mingli
-description: |
-  子平八字顾问。排盘、历法、查表由内置脚本确定性完成（夏令时、真太阳时、子时换日、农历与海外出生），
-  给出藏干十神、通根透干、合冲刑害、《三命通会》查表神煞、《穷通宝鉴》调候原文与大运流年，并生成可交互的命盘；
-  模型负责问询与解读，论旺衰用神须写明依据与流派。
-  触发词：「八字」「生辰八字」「四柱」「命盘」「排盘」「五行缺什么」「喜用神」「用神」「日主」「大运」「流年运势」
-         「桃花」「驿马」「贵人」「命理」等。不用于看房、择日（见 fengshui-master）。
-  English: Bazi (Four Pillars of Destiny) advisor — scripts compute the pillars, Ten Gods, Luck Pillars and an interactive chart; answers in plain English first. Triggers: "bazi", "four pillars", "Chinese astrology birth chart", "day master", "useful god", "luck pillars", "which element am I missing".
+description: "子平八字顾问。排盘、历法、查表由内置脚本确定性完成（夏令时、真太阳时、子时换日、农历与海外出生）， 给出藏干十神、通根透干、合冲刑害、《三命通会》查表神煞、《穷通宝鉴》调候原文与大运流年，并生成可交互的命盘； 模型负责问询与解读，论旺衰用神须写明依据与流派。 触发词：「八字」「生辰八字」「四柱」「命盘」「排盘」「五行缺什么」「喜用神」「用神」「日主」「大运」「流年运势」 「桃花」「驿马」「贵人」「命理」等。不用于看房、择日（见 fengshui-master）。 English: Bazi (Four Pillars of Destiny) advisor — scripts compute the pillars, Ten Gods, Luck Pillars and an interactive chart; answers in plain English first. Triggers: \"bazi\", \"four pillars\", \"Chinese astrology birth chart\", \"day master\", \"useful god\", \"luck pillars\", \"which element am I missing\"."
 license: MIT
 metadata:
   version: "3.2.1"

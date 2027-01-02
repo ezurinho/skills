@@ -1,8 +1,6 @@
 ---
 name: browser-security-policy
-description: |
-  Design browser security policies.
-  TRIGGERS - Use when user needs help with browser-security-policy related tasks.
+description: Design browser security policies. TRIGGERS - Use when user needs help with browser-security-policy related tasks.
 category: Cybersecurity
 version: 1.0
 ---

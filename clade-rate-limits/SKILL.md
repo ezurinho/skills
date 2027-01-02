@@ -1,9 +1,6 @@
 ---
 name: clade-rate-limits
-description: "Handle Anthropic rate limits \u2014 understand tiers, implement backoff,\n\
-  Use when working with rate-limits patterns.\noptimize throughput, and monitor usage.\n\
-  Trigger with \"anthropic rate limit\", \"claude 429\", \"anthropic throttling\"\
-  ,\n\"anthropic usage limits\", \"claude tokens per minute\".\n"
+description: "\"Handle Anthropic rate limits \\u2014 understand tiers, implement backoff,\\n\\ Use when working with rate-limits patterns.\\noptimize throughput, and monitor usage.\\n\\ Trigger with \\\"anthropic rate limit\\\", \\\"claude 429\\\", \\\"anthropic throttling\\\"\\ ,\\n\\\"anthropic usage limits\\\", \\\"claude tokens per minute\\\".\\n\""
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

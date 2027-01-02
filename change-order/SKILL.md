@@ -1,8 +1,6 @@
 ---
 name: change-order
-description: |
-  Create change order templates for scope modifications.
-  TRIGGERS - Use when user needs help with change-order related tasks.
+description: Create change order templates for scope modifications. TRIGGERS - Use when user needs help with change-order related tasks.
 category: Consulting
 version: 1.0
 ---

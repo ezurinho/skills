@@ -1,5 +1,5 @@
 ---
-name: LEG-068-benefits-compliance-checker
+name: benefits-compliance-checker
 description: "Generated Agentic skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

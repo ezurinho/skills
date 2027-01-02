@@ -1,8 +1,6 @@
 ---
 name: athlete-monitoring-system
-description: |
-  Design athlete monitoring systems.
-  TRIGGERS - Use when user needs help with athlete-monitoring-system related tasks.
+description: Design athlete monitoring systems. TRIGGERS - Use when user needs help with athlete-monitoring-system related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

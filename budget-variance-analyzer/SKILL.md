@@ -1,8 +1,6 @@
 ---
 name: budget-variance-analyzer
-description: |
-  Analyze budget variances and provide explanation and remediation plans.
-  TRIGGERS - Use when user needs help with budget-variance-analyzer related tasks.
+description: Analyze budget variances and provide explanation and remediation plans. TRIGGERS - Use when user needs help with budget-variance-analyzer related tasks.
 category: Data & Analytics
 version: 1.0
 ---

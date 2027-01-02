@@ -1,8 +1,6 @@
 ---
 name: churn-prevention-playbook
-description: |
-  Create churn prevention playbooks with triggers.
-  TRIGGERS - Use when user needs help with churn-prevention-playbook related tasks.
+description: Create churn prevention playbooks with triggers. TRIGGERS - Use when user needs help with churn-prevention-playbook related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

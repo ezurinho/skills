@@ -1,10 +1,6 @@
 ---
 name: clickfunnels
-description: |
-  ClickFunnels API integration with managed OAuth. Manage contacts, products, orders, courses, forms, and webhooks.
-  Use this skill when users want to create sales funnels, manage contacts, process orders, or build marketing automation.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
-  Requires network access and valid Maton API key.
+description: ClickFunnels API integration with managed OAuth. Manage contacts, products, orders, courses, forms, and webhooks. Use this skill when users want to create sales funnels, manage contacts, process orders, or build marketing automation. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway). Requires network access and valid Maton API key.
 metadata:
   author: maton
   version: "1.0"

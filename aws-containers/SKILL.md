@@ -1,15 +1,6 @@
 ---
 name: aws-containers
-description: >-
-  Builds, deploys, debugs, and optimizes containerized workloads on Amazon EKS, ECS,
-  Fargate, ECR, and Elastic Beanstalk. Covers EKS operations and add-ons; ECS task
-  definitions, services, Exec, Express Mode, Managed Instances, and Action Logs; ECR
-  repositories and lifecycle policies; and Elastic Beanstalk platforms plus Beanstalk
-  Cluster Mode for running containerized applications on service-managed EKS compute.
-  Use for container deployment, service selection, configuration, scaling, health,
-  troubleshooting, image workflows, or deciding between Beanstalk-managed Cluster
-  Mode and direct EKS. Should be used instead of relying on internal knowledge for
-  these services.
+description: Builds, deploys, debugs, and optimizes containerized workloads on Amazon EKS, ECS, Fargate, ECR, and Elastic Beanstalk. Covers EKS operations and add-ons; ECS task definitions, services, Exec, Express Mode, Managed Instances, and Action Logs; ECR repositories and lifecycle policies; and Elastic Beanstalk platforms plus Beanstalk Cluster Mode for running containerized applications on service-managed EKS compute. Use for container deployment, service selection, configuration, scaling, health, troubleshooting, image workflows, or deciding between Beanstalk-managed Cluster Mode and direct EKS. Should be used instead of relying on internal knowledge for these services.
 version: 4
 category: cloud
 author: SDF-01

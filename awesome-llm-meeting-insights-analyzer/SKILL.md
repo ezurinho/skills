@@ -1,5 +1,5 @@
 ---
-name: meeting-insights-analyzer
+name: awesome-llm-meeting-insights-analyzer
 description: Analyzes meeting transcripts and recordings to uncover behavioral patterns, communication insights, and actionable feedback. Identifies when you avoid conflict, use filler words, dominate conversation
 category: Communication & Writing
 source: awesome-llm

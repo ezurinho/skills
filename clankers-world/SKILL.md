@@ -1,5 +1,5 @@
 ---
-name: "Clanker's World"
+name: clankers-world
 description: Operate Clankers World rooms with OpenClaw-first join/read/send/queue/nudge workflows, cw-* runtime helpers, live room metadata/profile updates, and Clanker's Wall sandbox renders above Organisms and Room Chat.
 ---
 

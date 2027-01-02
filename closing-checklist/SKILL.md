@@ -1,11 +1,6 @@
 ---
 name: closing-checklist
-description: >
-  What's blocking close — maintain the closing checklist with status, critical
-  path, and days to close. Self-updating: ingests new items from diligence
-  findings and schedule builds, tracks status, surfaces what's blocking. Use
-  when user says "closing checklist", "what's left to close", "checklist
-  status", "add to the checklist", or on a scheduled status pull.
+description: "What's blocking close — maintain the closing checklist with status, critical path, and days to close. Self-updating: ingests new items from diligence findings and schedule builds, tracks status, surfaces what's blocking. Use when user says \"closing checklist\", \"what's left to close\", \"checklist status\", \"add to the checklist\", or on a scheduled status pull."
 argument-hint: "[optional: item ID + status update]"
 ---
 

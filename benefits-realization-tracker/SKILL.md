@@ -1,8 +1,6 @@
 ---
 name: benefits-realization-tracker
-description: |
-  Track benefits realization for projects.
-  TRIGGERS - Use when user needs help with benefits-realization-tracker related tasks.
+description: Track benefits realization for projects. TRIGGERS - Use when user needs help with benefits-realization-tracker related tasks.
 category: Consulting
 version: 1.0
 ---

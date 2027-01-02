@@ -1,17 +1,6 @@
 ---
 name: cmux-agent-orchestrator
-description: >-
-  Use when running a hierarchy of Claude Code orchestrators across multiple cmux workspaces — a
-  single lead orchestrator that reads and drives several per-project sub-orchestrators over the
-  cmux control plane, relays the human operator's decisions down, runs a continuous-digest or
-  overnight-autonomous watch loop, propagates the standing cost/quality/context directives,
-  resets a sub-orchestrator's context, spins up cmux agents, onboards a NEW project into the
-  fleet, rebuilds the fleet after a cmux crash or machine restart, and enforces evidence-based
-  QC. Trigger whenever the user wants to orchestrate multi-agent work, check on / manage /
-  direct their orchestrators, get a rolling digest, harden or audit quality control across the
-  fleet, hand a task to a specific project's sub-orchestrator, spin up a new cmux agent or fleet
-  seat, reset a sub-orchestrator that's low on context, set up orchestration for a new project,
-  or "orchestrate the orchestrators" — even if they never say the words "cmux agent orchestrator."
+description: Use when running a hierarchy of Claude Code orchestrators across multiple cmux workspaces — a single lead orchestrator that reads and drives several per-project sub-orchestrators over the cmux control plane, relays the human operator's decisions down, runs a continuous-digest or overnight-autonomous watch loop, propagates the standing cost/quality/context directives, resets a sub-orchestrator's context, spins up cmux agents, onboards a NEW project into the fleet, rebuilds the fleet after a cmux crash or machine restart, and enforces evidence-based QC. Trigger whenever the user wants to orchestrate multi-agent work, check on / manage / direct their orchestrators, get a rolling digest, harden or audit quality control across the fleet, hand a task to a specific project's sub-orchestrator, spin up a new cmux agent or fleet seat, reset a sub-orchestrator that's low on context, set up orchestration for a new project, or "orchestrate the orchestrators" — even if they never say the words "cmux agent orchestrator."
 compatibility: Requires cmux (the multi-pane control plane driven over its CLI/socket).
 metadata:
   author: kellykampen

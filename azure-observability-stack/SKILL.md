@@ -1,10 +1,6 @@
 ---
 name: azure-observability-stack
-description: >-
-  Deploys and operates Prometheus, Grafana, Loki, and Alertmanager for Open Horizons
-  observability. Use this skill when deploying the monitoring stack, configuring dashboards,
-  validating alert rules, checking metrics, reviewing SLO signals, or troubleshooting
-  observability behavior.
+description: Deploys and operates Prometheus, Grafana, Loki, and Alertmanager for Open Horizons observability. Use this skill when deploying the monitoring stack, configuring dashboards, validating alert rules, checking metrics, reviewing SLO signals, or troubleshooting observability behavior.
 ---
 
 <!-- Generated from harness/github-copilot/plugins/azure-observability-operations/skills/azure-observability-stack/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

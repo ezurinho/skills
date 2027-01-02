@@ -1,9 +1,6 @@
 ---
 name: coding-worksheet-admin
-description: >-
-  Lays out an admin coding worksheet from visit facts the user already
-  documented. Use when the user wants a coding worksheet without clinical
-  decisions.
+description: Lays out an admin coding worksheet from visit facts the user already documented. Use when the user wants a coding worksheet without clinical decisions.
 license: Apache-2.0
 metadata:
   category: healthcare-ops

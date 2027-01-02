@@ -1,8 +1,6 @@
 ---
 name: battery-storage-analysis
-description: |
-  Analyze battery storage solutions with economics.
-  TRIGGERS - Use when user needs help with battery-storage-analysis related tasks.
+description: Analyze battery storage solutions with economics. TRIGGERS - Use when user needs help with battery-storage-analysis related tasks.
 category: Energy
 version: 1.0
 ---

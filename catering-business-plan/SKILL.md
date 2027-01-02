@@ -1,8 +1,6 @@
 ---
 name: catering-business-plan
-description: |
-  Create catering business plans with operations.
-  TRIGGERS - Use when user needs help with catering-business-plan related tasks.
+description: Create catering business plans with operations. TRIGGERS - Use when user needs help with catering-business-plan related tasks.
 category: Food & Beverage
 version: 1.0
 ---

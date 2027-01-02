@@ -1,8 +1,6 @@
 ---
 name: coderabbit-install-auth
-description: >-
-  Analyze and implement platform installation plus interactive or headless CLI authentication with least privilege. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "install CodeRabbit".
+description: Analyze and implement platform installation plus interactive or headless CLI authentication with least privilege. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "install CodeRabbit".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

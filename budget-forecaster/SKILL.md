@@ -1,5 +1,5 @@
 ---
-name: FIN-005-budget-forecaster
+name: budget-forecaster
 description: "Generated Transformative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

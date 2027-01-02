@@ -1,14 +1,6 @@
 ---
-name: gantt-planner
-description: >
-  Use this skill whenever the user wants to create a project timeline, Gantt chart, schedule, 
-  roadmap, or milestone plan — and output it as a PowerPoint slide. This includes requests like
-  "make a project plan", "create a timeline PPT", "show me the schedule as a Gantt chart",
-  "I need a roadmap slide", "help me plan out this project", or any time the user describes 
-  a set of tasks with dates and wants a visual output. Also triggers when the user pastes a list 
-  of tasks or milestones and wants them organized into a plan. Use this skill proactively — 
-  if the user is planning any project and mentions deliverables, deadlines, or phases, 
-  offer to build a Gantt chart for them.
+name: cinderzhan__gantt-planner
+description: Use this skill whenever the user wants to create a project timeline, Gantt chart, schedule, roadmap, or milestone plan — and output it as a PowerPoint slide. This includes requests like "make a project plan", "create a timeline PPT", "show me the schedule as a Gantt chart", "I need a roadmap slide", "help me plan out this project", or any time the user describes a set of tasks with dates and wants a visual output. Also triggers when the user pastes a list of tasks or milestones and wants them organized into a plan. Use this skill proactively — if the user is planning any project and mentions deliverables, deadlines, or phases, offer to build a Gantt chart for them.
 ---
 
 # Gantt Planner Skill

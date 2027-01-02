@@ -1,15 +1,6 @@
 ---
 name: chargeback-fraud-finder
-description: >
-  Find the accounts, cards and rings behind fraud disputes and early fraud warnings in a card merchant's
-  own payment export, the way a careful analyst would: leakage-safe features, measured lift with Wilson
-  intervals, a transparent additive score fitted on a time split, every candidate rule replayed charge by
-  charge in money, graph-based ring discovery, and a human-approved action ladder (watch, 3-D Secure
-  step-up, hold, refund as fraud before the dispute, contest with evidence) plus network monitoring
-  ratios. Stripe-first, processor-agnostic, standard-library Python. Use for "who is behind our
-  chargebacks", "find the dispute ring", "fraud disputes spiked", "early fraud warnings", "card testing",
-  "VAMP / dispute ratio too high", "score accounts for fraud risk", "which accounts to refund or lock",
-  "prepaid balance top-up fraud", "chargeback post-mortem".
+description: "Find the accounts, cards and rings behind fraud disputes and early fraud warnings in a card merchant's own payment export, the way a careful analyst would: leakage-safe features, measured lift with Wilson intervals, a transparent additive score fitted on a time split, every candidate rule replayed charge by charge in money, graph-based ring discovery, and a human-approved action ladder (watch, 3-D Secure step-up, hold, refund as fraud before the dispute, contest with evidence) plus network monitoring ratios. Stripe-first, processor-agnostic, standard-library Python. Use for \"who is behind our chargebacks\", \"find the dispute ring\", \"fraud disputes spiked\", \"early fraud warnings\", \"card testing\", \"VAMP / dispute ratio too high\", \"score accounts for fraud risk\", \"which accounts to refund or lock\", \"prepaid balance top-up fraud\", \"chargeback post-mortem\"."
 ---
 
 # Dispute ring detector: who is behind the fraud disputes, what would have stopped them, what to do now

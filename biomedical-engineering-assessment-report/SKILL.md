@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-assessment-report
-description: |
-  Assess hospitals, device manufacturers and patients and write a defensible findings report as a biomedical engineer.
-  TRIGGERS - Use when a biomedical engineer needs a assessment & findings report for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Assess hospitals, device manufacturers and patients and write a defensible findings report as a biomedical engineer. TRIGGERS - Use when a biomedical engineer needs a assessment & findings report for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

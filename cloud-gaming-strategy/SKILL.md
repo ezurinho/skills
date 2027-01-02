@@ -1,8 +1,6 @@
 ---
 name: cloud-gaming-strategy
-description: |
-  Design cloud gaming strategies.
-  TRIGGERS - Use when user needs help with cloud-gaming-strategy related tasks.
+description: Design cloud gaming strategies. TRIGGERS - Use when user needs help with cloud-gaming-strategy related tasks.
 category: Gaming
 version: 1.0
 ---

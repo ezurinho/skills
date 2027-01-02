@@ -1,8 +1,6 @@
 ---
 name: autoscaling-strategy
-description: |
-  Design autoscaling strategies.
-  TRIGGERS - Use when user needs help with autoscaling-strategy related tasks.
+description: Design autoscaling strategies. TRIGGERS - Use when user needs help with autoscaling-strategy related tasks.
 category: DevOps
 version: 1.0
 ---

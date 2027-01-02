@@ -1,8 +1,6 @@
 ---
 name: childcare-marketing-plan
-description: |
-  Design childcare marketing.
-  TRIGGERS - Use when user needs help with childcare-marketing-plan related tasks.
+description: Design childcare marketing. TRIGGERS - Use when user needs help with childcare-marketing-plan related tasks.
 category: Childcare
 version: 1.0
 ---

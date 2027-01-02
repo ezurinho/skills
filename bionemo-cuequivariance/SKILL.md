@@ -1,5 +1,5 @@
 ---
-name: cuequivariance
+name: bionemo-cuequivariance
 description: Use when defining cuEquivariance groups and irreps, building equivariant tensor products, or validating segmented polynomials with NumPy.
 license: Apache-2.0
 metadata:

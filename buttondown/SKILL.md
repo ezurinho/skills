@@ -1,5 +1,5 @@
 ---
-name: Buttondown Newsletter
+name: buttondown
 description: This skill should be used when the user asks to "manage newsletters", "create an email draft", "list my drafts", "schedule a newsletter", "get email analytics", "check newsletter stats", "send a newsletter", "create buttondown draft", or mentions Buttondown newsletter management. Provides tools for creating, scheduling, and analyzing newsletter emails via the Buttondown API.
 version: 1.0.0
 ---

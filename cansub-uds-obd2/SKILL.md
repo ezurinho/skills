@@ -1,13 +1,6 @@
 ---
 name: cansub-uds-obd2
-description: >
-  Request data from a car with a CANsub: Send standard OBD2 (PIDs, VIN) and UDS / ISO-TP requests (ReadDataByIdentifier,
-  DIDs), show which ones the car answers, decode the values and record a raw log. Read-only, via python-can and
-  can-isotp, incl. multi-frame answers, 29-bit IDs and ISO-TP extended addressing (BMW, MINI, Toyota, Lexus). Use when
-  the user has a CANsub connected to a car and wants to read, poll, scan or log OBD2 / UDS data (speed, RPM, EV battery
-  SoC / SoH, cell voltages, temperatures, tire pressures), test the request list of the vehicle DBC database, try own
-  DIDs, find out if a silent OBD2 connector answers, or record a reference for reverse engineering. This skill
-  TRANSMITS on the CAN bus. NOT for clearing fault codes, coding, actuator tests, flashing or security access.
+description: "Request data from a car with a CANsub: Send standard OBD2 (PIDs, VIN) and UDS / ISO-TP requests (ReadDataByIdentifier, DIDs), show which ones the car answers, decode the values and record a raw log. Read-only, via python-can and can-isotp, incl. multi-frame answers, 29-bit IDs and ISO-TP extended addressing (BMW, MINI, Toyota, Lexus). Use when the user has a CANsub connected to a car and wants to read, poll, scan or log OBD2 / UDS data (speed, RPM, EV battery SoC / SoH, cell voltages, temperatures, tire pressures), test the request list of the vehicle DBC database, try own DIDs, find out if a silent OBD2 connector answers, or record a reference for reverse engineering. This skill TRANSMITS on the CAN bus. NOT for clearing fault codes, coding, actuator tests, flashing or security access."
 ---
 
 # CANsub UDS / OBD2

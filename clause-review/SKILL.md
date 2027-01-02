@@ -1,8 +1,6 @@
 ---
 name: clause-review
-description: >-
-  Restates one contract clause in plain language and lists the obligations it
-  names. Use when the user asks what a clause says. This is not legal advice.
+description: Restates one contract clause in plain language and lists the obligations it names. Use when the user asks what a clause says. This is not legal advice.
 license: Apache-2.0
 metadata:
   category: legal-contracts

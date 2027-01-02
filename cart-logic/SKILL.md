@@ -2,7 +2,7 @@
 name: cart-logic
 description: "Build a robust shopping cart with add/remove/update operations, session persistence across devices, and cart merge for returning logged-in users"
 category: payments-checkout
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [cart, state-management, persistence, session, merge, add-to-cart, line-items]

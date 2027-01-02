@@ -1,11 +1,6 @@
 ---
 name: beyond-aa
-description: >
-  Load this skill when planning, implementing, or reviewing accessibility
-  beyond the WCAG 2.2 Level AA baseline, or when deciding whether an
-  individual Level AAA criterion should be implemented, deferred, or elevated.
-  Use it with the topic skill for implementation detail. It does not require
-  or claim full Level AAA conformance.
+description: Load this skill when planning, implementing, or reviewing accessibility beyond the WCAG 2.2 Level AA baseline, or when deciding whether an individual Level AAA criterion should be implemented, deferred, or elevated. Use it with the topic skill for implementation detail. It does not require or claim full Level AAA conformance.
 ---
 
 # Beyond AA Agent Skill

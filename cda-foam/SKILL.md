@@ -1,11 +1,6 @@
 ---
 name: cda-foam
-description: >-
-  Bootstrap and maintain a Foam-style project memory graph (ADR, PRD, plans,
-  foam/board) at repo-root foam/. Execution status is foam/board (ADR-016), not
-  GitHub Projects. Use when starting project memory, recording architecture
-  decisions, drafting PRDs/plans, one-shot mapping GH issues to board cards, or
-  before product/architecture changes so the agent can challenge accepted ADRs.
+description: Bootstrap and maintain a Foam-style project memory graph (ADR, PRD, plans, foam/board) at repo-root foam/. Execution status is foam/board (ADR-016), not GitHub Projects. Use when starting project memory, recording architecture decisions, drafting PRDs/plans, one-shot mapping GH issues to board cards, or before product/architecture changes so the agent can challenge accepted ADRs.
 ---
 
 # Foam project memory

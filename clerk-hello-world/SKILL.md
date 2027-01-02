@@ -1,16 +1,11 @@
 ---
 name: clerk-hello-world
-description: 'Create your first authenticated request with Clerk.
+description: "'Create your first authenticated request with Clerk. Use when making initial API calls, testing authentication, or verifying Clerk integration works correctly. Trigger with phrases like \"clerk hello world\", \"first clerk request\", \"test clerk auth\", \"verify clerk setup\". '"
 
-  Use when making initial API calls, testing authentication,
 
-  or verifying Clerk integration works correctly.
 
-  Trigger with phrases like "clerk hello world", "first clerk request",
 
-  "test clerk auth", "verify clerk setup".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.15.0
 license: MIT

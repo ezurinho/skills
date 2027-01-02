@@ -1,13 +1,6 @@
 ---
 name: clarity-concreteness
-description: |
-  Use on a survey question that the writer thinks is clear but could be ambiguous.
-  Triggers: "make this clearer" / "this question feels vague" / "respondents may misread" /
-  "fix the wording" / "rewrite this survey item to be unambiguous" / "what do you mean by 'the market'?" /
-  "respondents are answering something else".
-  Source mechanism: Kahneman & Frederick's attribute substitution. When respondents don't understand,
-  they don't say "I don't know" — they answer the clearest *related* question they can find.
-  Not for: yes/no leading questions (use avoid-leading-questions); pilot-stage fixes (use pilot-protocol).
+description: "Use on a survey question that the writer thinks is clear but could be ambiguous. Triggers: \"make this clearer\" / \"this question feels vague\" / \"respondents may misread\" / \"fix the wording\" / \"rewrite this survey item to be unambiguous\" / \"what do you mean by 'the market'?\" / \"respondents are answering something else\". Source mechanism: Kahneman & Frederick's attribute substitution. When respondents don't understand, they don't say \"I don't know\" — they answer the clearest *related* question they can find. Not for: yes/no leading questions (use avoid-leading-questions); pilot-stage fixes (use pilot-protocol)."
 source_book: "Survey Curious? Start-Up Guide" — Bergman, Chinco, Hartzmark, Sussman (2020)
 source_chapter: §2.4
 tags: [survey, question-wording, concreteness, attribute-substitution]

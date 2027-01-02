@@ -1,8 +1,6 @@
 ---
 name: biotech-investor-pitch
-description: |
-  Create biotech investor pitch materials.
-  TRIGGERS - Use when user needs help with biotech-investor-pitch related tasks.
+description: Create biotech investor pitch materials. TRIGGERS - Use when user needs help with biotech-investor-pitch related tasks.
 category: Biotech
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: car-buying-guide
-description: |
-  Create car buying guides for consumer education.
-  TRIGGERS - Use when user needs help with car-buying-guide related tasks.
+description: Create car buying guides for consumer education. TRIGGERS - Use when user needs help with car-buying-guide related tasks.
 category: Automotive
 version: 1.0
 ---

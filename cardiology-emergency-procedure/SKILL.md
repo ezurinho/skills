@@ -1,8 +1,6 @@
 ---
 name: cardiology-emergency-procedure
-description: |
-  Respond to emergencies in a hospital cardiology department and outpatient clinic calmly, in role and in the right order.
-  TRIGGERS - Use when a cardiologist needs a emergency response procedure for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Respond to emergencies in a hospital cardiology department and outpatient clinic calmly, in role and in the right order. TRIGGERS - Use when a cardiologist needs a emergency response procedure for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

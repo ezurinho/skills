@@ -1,15 +1,6 @@
 ---
 name: automation-creation
-description: >
-  Create one Target Collab outreach automation on a Reacher shop from a creator-sourcing
-  manifest, reliably and without failing quietly. Use this skill WHENEVER the user asks to
-  "create the automation", "launch outreach from this list", "make the Target Collab
-  automation", "turn this list into an automation", "set up the outreach", or hands over a
-  sourced batch of creators to be turned into a running automation. It fills a frozen
-  known-good template, validates with a preflight check and a dry run, creates the
-  automation in a stopped state, returns the automation ID, and then always asks whether
-  to start it. It NEVER starts an automation itself. Do NOT use this to source creators
-  (that is creator-sourcing) or to build reports.
+description: Create one Target Collab outreach automation on a Reacher shop from a creator-sourcing manifest, reliably and without failing quietly. Use this skill WHENEVER the user asks to "create the automation", "launch outreach from this list", "make the Target Collab automation", "turn this list into an automation", "set up the outreach", or hands over a sourced batch of creators to be turned into a running automation. It fills a frozen known-good template, validates with a preflight check and a dry run, creates the automation in a stopped state, returns the automation ID, and then always asks whether to start it. It NEVER starts an automation itself. Do NOT use this to source creators (that is creator-sourcing) or to build reports.
 ---
 
 # Reacher Automation Creation

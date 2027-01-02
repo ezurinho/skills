@@ -1,5 +1,5 @@
 ---
-name: CDPWave Testing
+name: cdpwave-testing
 version: 1.0.0
 author: Mathias Paulenko Echeverz
 description: "Write browser automation tests with cdpwave at the CDP level. Async test patterns, multi-tab sessions, event handling, screenshots in CI, escape hatch for uncovered CDP methods."

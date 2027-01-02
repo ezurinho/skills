@@ -1,9 +1,6 @@
 ---
-name: "r00-BehiSecc-awesome-claude-skills--devops"
-description: >
-  ☁️ DevOps & Cloud Infrastructure skill suite derived from BehiSecc/awesome-claude-skills.
-  CI/CD pipelines, container orchestration, IaC, monitoring and incident response.
-  Provides 10 specialised commands for devops, cloud, docker workflows.
+name: centiofficermultiply__r17-behisecc-awesome-claude-skills-devops
+description: ☁️ DevOps & Cloud Infrastructure skill suite derived from BehiSecc/awesome-claude-skills. CI/CD pipelines, container orchestration, IaC, monitoring and incident response. Provides 10 specialised commands for devops, cloud, docker workflows.
 version: "1.0.0"
 domain: devops
 tags: ["devops", "cloud", "docker", "kubernetes", "ci-cd", "terraform"]

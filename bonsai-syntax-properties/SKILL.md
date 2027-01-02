@@ -1,11 +1,6 @@
 ---
 name: bonsai-syntax-properties
-description: >
-  Use when creating, reading, or editing IFC property sets (Pset) and quantity sets (Qto)
-  in Bonsai. Prevents the common mistake of creating property sets without associating them
-  to elements via IfcRelDefinesByProperties. Covers IfcPropertySingleValue, IfcPropertyEnumeratedValue,
-  IfcQuantityArea/Length/Volume, predefined pset templates, and bulk property management.
-  Keywords: property set, Pset, Qto, IfcPropertySingleValue, IfcPropertyEnumeratedValue, IfcRelDefinesByProperties, custom properties, bulk property, pset template, add property, read pset values.
+description: "Use when creating, reading, or editing IFC property sets (Pset) and quantity sets (Qto) in Bonsai. Prevents the common mistake of creating property sets without associating them to elements via IfcRelDefinesByProperties. Covers IfcPropertySingleValue, IfcPropertyEnumeratedValue, IfcQuantityArea/Length/Volume, predefined pset templates, and bulk property management. Keywords: property set, Pset, Qto, IfcPropertySingleValue, IfcPropertyEnumeratedValue, IfcRelDefinesByProperties, custom properties, bulk property, pset template, add property, read pset values."
 license: MIT
 compatibility: Designed for Claude Code. Requires Python 3.x.
 metadata:

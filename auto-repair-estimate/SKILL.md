@@ -1,8 +1,6 @@
 ---
 name: auto-repair-estimate
-description: |
-  Create auto repair estimates with parts and labor.
-  TRIGGERS - Use when user needs help with auto-repair-estimate related tasks.
+description: Create auto repair estimates with parts and labor. TRIGGERS - Use when user needs help with auto-repair-estimate related tasks.
 category: Automotive
 version: 1.0
 ---

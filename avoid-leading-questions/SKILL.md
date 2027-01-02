@@ -1,15 +1,6 @@
 ---
 name: avoid-leading-questions
-description: |
-  Use when the user is reviewing or drafting a survey question that may induce demand bias or social desirability.
-  Triggers: "is this a leading question?" / "I'm worried about social desirability" /
-  "respondents answer what they think I want" / "this question is sensitive" /
-  "how do I ask about insider trading / drug use / cheating without people lying?" /
-  "I have an evaluative framing in my question".
-  Two distinct mechanisms: experimenter demand (strip the framing sentence) and social desirability
-  (use list experiments, randomized response, or skip self-report).
-  Not for: clarity/abstract-noun issues (use clarity-concreteness); recall problems
-  (use survey-design-checklist's "ability" check).
+description: "Use when the user is reviewing or drafting a survey question that may induce demand bias or social desirability. Triggers: \"is this a leading question?\" / \"I'm worried about social desirability\" / \"respondents answer what they think I want\" / \"this question is sensitive\" / \"how do I ask about insider trading / drug use / cheating without people lying?\" / \"I have an evaluative framing in my question\". Two distinct mechanisms: experimenter demand (strip the framing sentence) and social desirability (use list experiments, randomized response, or skip self-report). Not for: clarity/abstract-noun issues (use clarity-concreteness); recall problems (use survey-design-checklist's \"ability\" check)."
 source_book: "Survey Curious? Start-Up Guide" — Bergman, Chinco, Hartzmark, Sussman (2020)
 source_chapter: §2.5
 tags: [survey, leading-questions, demand-bias, social-desirability]

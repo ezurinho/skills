@@ -1,8 +1,6 @@
 ---
 name: batch-processing-system
-description: |
-  Design batch processing systems.
-  TRIGGERS - Use when user needs help with batch-processing-system related tasks.
+description: Design batch processing systems. TRIGGERS - Use when user needs help with batch-processing-system related tasks.
 category: Development
 version: 1.0
 ---

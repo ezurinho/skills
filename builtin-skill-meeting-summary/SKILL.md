@@ -1,5 +1,5 @@
 ---
-name: meeting-summary
+name: builtin-skill-meeting-summary
 description: Use this skill when summarizing meeting notes, extracting decisions, and preparing action items.
 ---
 

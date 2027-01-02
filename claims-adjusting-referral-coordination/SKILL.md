@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-referral-coordination
-description: |
-  Refer policyholders, insurers and repairers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a claims adjuster needs a referral & coordination for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Refer policyholders, insurers and repairers onward and coordinate with other professionals and services. TRIGGERS - Use when a claims adjuster needs a referral & coordination for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

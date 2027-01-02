@@ -1,12 +1,6 @@
 ---
 name: aws-terminator-implement
-description: >-
-  Use this skill when implementing terminator classes and IAM permissions in
-  the mattclay/aws-terminator repository after analysis. Creates terminator
-  class code following Terminator/DbTerminator patterns, generates IAM
-  permission blocks, and validates changes for PR submission. Invoke for
-  "implement terminator", "create terminator classes", or "add terminator
-  permissions".
+description: Use this skill when implementing terminator classes and IAM permissions in the mattclay/aws-terminator repository after analysis. Creates terminator class code following Terminator/DbTerminator patterns, generates IAM permission blocks, and validates changes for PR submission. Invoke for "implement terminator", "create terminator classes", or "add terminator permissions".
 allowed-tools: Read Edit Write Bash(command:git *) Bash(command:gh *) Bash(command:grep *)
 argument-hint: "[--analysis <file>] [--interactive]"
 triggers:

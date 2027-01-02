@@ -1,16 +1,6 @@
 ---
 name: ccar-f-examprep-coach
-description: >
-  A personalized study-coach skill for the Claude Certified Architect – Foundations
-  (CCAR-F) certification. Every study plan, diagnostic, and practice item is grounded in
-  the learner's own official CCAR-F Exam Guide PDF — this skill will not generate exam
-  facts or questions without one. Trigger this skill whenever a user mentions "CCAR-F",
-  "Claude Certified Architect", "Architect Foundations exam", "exam prep", "practice test",
-  "study plan", "mock exam", or uploads a CCAR-F Exam Guide PDF. Also trigger on the
-  registered commands below. Use it even if the user just says "help me pass the Claude
-  Architect exam" without naming a command.
-  Commands: /ccarf-load-pdf, /ccarf-profile, /ccarf-diagnostic, /ccarf-prep-plan,
-  /ccarf-weekly-plan, /ccarf-drill, /ccarf-mock, /ccarf-resources, /ccarf-score-check.
+description: "A personalized study-coach skill for the Claude Certified Architect – Foundations (CCAR-F) certification. Every study plan, diagnostic, and practice item is grounded in the learner's own official CCAR-F Exam Guide PDF — this skill will not generate exam facts or questions without one. Trigger this skill whenever a user mentions \"CCAR-F\", \"Claude Certified Architect\", \"Architect Foundations exam\", \"exam prep\", \"practice test\", \"study plan\", \"mock exam\", or uploads a CCAR-F Exam Guide PDF. Also trigger on the registered commands below. Use it even if the user just says \"help me pass the Claude Architect exam\" without naming a command. Commands: /ccarf-load-pdf, /ccarf-profile, /ccarf-diagnostic, /ccarf-prep-plan, /ccarf-weekly-plan, /ccarf-drill, /ccarf-mock, /ccarf-resources, /ccarf-score-check."
 ---
 
 # Claude Certified Architect – Foundations (CCAR-F) — Exam Prep Coach

@@ -1,8 +1,6 @@
 ---
 name: aviation-security-plan
-description: |
-  Design aviation security plans with TSA compliance.
-  TRIGGERS - Use when user needs help with aviation-security-plan related tasks.
+description: Design aviation security plans with TSA compliance. TRIGGERS - Use when user needs help with aviation-security-plan related tasks.
 category: Aviation
 version: 1.0
 ---

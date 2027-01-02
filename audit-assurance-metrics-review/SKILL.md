@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a external auditor.
-  TRIGGERS - Use when a external auditor needs a metrics & outcomes review for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Track, interpret and act on the outcome metrics that matter for a external auditor. TRIGGERS - Use when a external auditor needs a metrics & outcomes review for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

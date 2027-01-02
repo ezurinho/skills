@@ -1,5 +1,5 @@
 ---
-name: cartographer
+name: blader__cartographer
 description: Analyze a pull request diff and group code churn into semantically meaningful major features based on code intent. Prioritize why the changes exist, how they are implemented, and what they change. Use when asked to break a PR into components, explain major change boundaries, quantify churn with line counts, and describe motivation/implementation/impact of each major PR component.
 ---
 

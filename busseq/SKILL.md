@@ -1,5 +1,5 @@
 ---
-name: bioconductor-busseq
+name: busseq
 description: BUSseq R package fits an interpretable Bayesian hierarchical model---the Batch Effects Correction with Unknown Subtypes for scRNA seq Data (BUSseq)---to correct batch effects in the presence of unknown cell types. BUSseq is able to simultaneously correct batch effects, clusters cell types, and takes care of the count data nature, the overdispersion, the dropout events, and the cell-specific sequencing depth of scRNA-seq data. After correcting the batch effects with BUSseq, the corrected value ca
 when_to_use: Use when: BUSseq R package fits an interpretable Bayesian hierarchical model---the Batch Effects Correction with Unknown Subtypes; data preparation1 using assay, unlist; BUSgibbs using BUSseq_MCMC; Output extract using assay; Celltypes using celltypes; BatchEffects using location_batch_effects, overdispersions. Not for: Requires raw count data (not normalized values); Requires R ≥ 3.6 and Bioconductor ≥ 3.16
 user-invocable: false

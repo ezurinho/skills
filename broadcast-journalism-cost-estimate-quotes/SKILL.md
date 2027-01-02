@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a broadcast journalist.
-  TRIGGERS - Use when a broadcast journalist needs a cost estimates & quotes for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Build transparent, defensible cost estimates and quotes as a broadcast journalist. TRIGGERS - Use when a broadcast journalist needs a cost estimates & quotes for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

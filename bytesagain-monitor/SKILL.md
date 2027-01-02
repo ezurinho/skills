@@ -1,5 +1,5 @@
 ---
-name: "BytesAgain Monitor — Advanced Uptime & Performance Auditor"
+name: bytesagain-monitor
 description: "Monitor website uptime, HTTP response codes, and latency performance. Supports batch checking. 支持网站在线状态检测、HTTP响应码监控及延迟分析。Use when checking server health or troubleshooting connection issues."
 version: "1.0.0"
 author: "BytesAgain"

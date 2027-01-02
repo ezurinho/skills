@@ -1,12 +1,6 @@
 ---
 name: automation-script-generator
-description: >-
-  Turn an approved test case into a framework-neutral automation handoff when the
-  target stack is not yet selected. Use when an engineer says
-  "automate TC-5", wants an approved manual case mapped to automation, or needs help
-  choosing Playwright versus Selenium. Route an explicitly Playwright or Selenium case
-  to its framework-pack generator after confirming approval. Produces a traceable mapping
-  and stack decision, not executable code, and never assumes selectors or environments exist.
+description: Turn an approved test case into a framework-neutral automation handoff when the target stack is not yet selected. Use when an engineer says "automate TC-5", wants an approved manual case mapped to automation, or needs help choosing Playwright versus Selenium. Route an explicitly Playwright or Selenium case to its framework-pack generator after confirming approval. Produces a traceable mapping and stack decision, not executable code, and never assumes selectors or environments exist.
 license: MIT
 metadata:
   author: TheTestingAcademy

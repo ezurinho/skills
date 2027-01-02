@@ -1,8 +1,6 @@
 ---
 name: bridge-protocol-design
-description: |
-  Design bridge protocol systems.
-  TRIGGERS - Use when user needs help with bridge-protocol-design related tasks.
+description: Design bridge protocol systems. TRIGGERS - Use when user needs help with bridge-protocol-design related tasks.
 category: Web3
 version: 1.0
 ---

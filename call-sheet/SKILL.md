@@ -1,8 +1,6 @@
 ---
 name: call-sheet
-description: |
-  Create production call sheets with logistics.
-  TRIGGERS - Use when user needs help with call-sheet related tasks.
+description: Create production call sheets with logistics. TRIGGERS - Use when user needs help with call-sheet related tasks.
 category: Media
 version: 1.0
 ---

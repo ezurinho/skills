@@ -1,11 +1,6 @@
 ---
 name: blog-audit
-description: >
-  Full-site blog health assessment scanning all blog files for quality scores,
-  orphan pages, topic cannibalization, stale content, and AI citation readiness.
-  Spawns parallel subagents for comprehensive analysis. Produces per-post scores
-  and a prioritized action queue. Use when user says "audit blog", "blog audit",
-  "site audit", "blog health", "audit all posts", "check all blogs".
+description: Full-site blog health assessment scanning all blog files for quality scores, orphan pages, topic cannibalization, stale content, and AI citation readiness. Spawns parallel subagents for comprehensive analysis. Produces per-post scores and a prioritized action queue. Use when user says "audit blog", "blog audit", "site audit", "blog health", "audit all posts", "check all blogs".
 user-invokable: true
 argument-hint: "[directory]"
 ---

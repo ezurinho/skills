@@ -1,8 +1,6 @@
 ---
 name: childminding-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising registered childminder.
-  TRIGGERS - Use when a registered childminder needs a continuing professional development plan for young children and their parents in the childminder's home.
+description: Plan and evidence continuing professional development for a practising registered childminder. TRIGGERS - Use when a registered childminder needs a continuing professional development plan for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

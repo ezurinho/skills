@@ -1,10 +1,6 @@
 ---
-name: code-audit-report
-description: >
-  Scan the current codebase for bugs and enhancement opportunities, then generate
-  a self-contained HTML audit report with all findings, severity badges, and
-  proposed solutions. Invoke when the user asks to audit the project, find bugs,
-  review code quality, or generate a code report.
+name: audit-and-ticket
+description: Scan the current codebase for bugs and enhancement opportunities, then generate a self-contained HTML audit report with all findings, severity badges, and proposed solutions. Invoke when the user asks to audit the project, find bugs, review code quality, or generate a code report.
 argument-hint: "[scope] e.g. src/  or  --bugs-only  or  --enhancements-only"
 disable-model-invocation: true
 allowed-tools: Read, Grep, Glob, Bash, Write

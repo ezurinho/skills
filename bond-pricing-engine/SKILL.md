@@ -1,5 +1,5 @@
 ---
-name: FIN-025-bond-pricing-engine
+name: bond-pricing-engine
 description: "Generated Transformative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

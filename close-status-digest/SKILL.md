@@ -1,15 +1,6 @@
 ---
 name: "close-status-digest"
-description: >-
-  Builds a situational-awareness digest for a financial close cycle by
-  aggregating email and chat signal into what has landed, what is in flight,
-  what is blocked, and what is at risk, then calling a top-line status of
-  on-track, at-risk, or slipping with owners and unblock paths. Use when the
-  user asks "where are we on close", "what's blocking month-end", "give me the
-  close status", "are we on track for close", or "what's at risk this close". Do
-  NOT use for preparing journal entries, accruals or reconciliations, post-close
-  variance narrative (use variance-commentary), or ordinary non-close daily
-  status.
+description: Builds a situational-awareness digest for a financial close cycle by aggregating email and chat signal into what has landed, what is in flight, what is blocked, and what is at risk, then calling a top-line status of on-track, at-risk, or slipping with owners and unblock paths. Use when the user asks "where are we on close", "what's blocking month-end", "give me the close status", "are we on track for close", or "what's at risk this close". Do NOT use for preparing journal entries, accruals or reconciliations, post-close variance narrative (use variance-commentary), or ordinary non-close daily status.
 metadata:
   icon: TaskListLtr
 license: MIT

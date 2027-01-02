@@ -1,11 +1,6 @@
 ---
 name: bryntum-report-issue
-description: >
-  Prepare a Bryntum bug report, regression or feature request per Bryntum's GitHub issue templates
-  and, after the user's OK, file it in bryntum/bryntum with gh (vulnerabilities go privately to
-  security@bryntum.com). Use when the user says "report this to Bryntum", "file an issue",
-  "is this a Bryntum bug?", "feature request", "broke after upgrading", "write a repro" or
-  "security issue", or when a problem looks like a Bryntum defect (offer first).
+description: Prepare a Bryntum bug report, regression or feature request per Bryntum's GitHub issue templates and, after the user's OK, file it in bryntum/bryntum with gh (vulnerabilities go privately to security@bryntum.com). Use when the user says "report this to Bryntum", "file an issue", "is this a Bryntum bug?", "feature request", "broke after upgrading", "write a repro" or "security issue", or when a problem looks like a Bryntum defect (offer first).
 metadata:
   tags: bryntum, bug-report, issue, feature-request, github, regression, security, repro
 ---

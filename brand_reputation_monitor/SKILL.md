@@ -1,5 +1,5 @@
 ---
-name: brand-reputation-monitor
+name: brand_reputation_monitor
 version: "1.0.0"
 description: "Monitors brand and keyword mentions on social platforms, runs sentiment analysis, and prepares response drafts."
 use_cases:

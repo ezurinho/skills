@@ -1,8 +1,6 @@
 ---
 name: career-change-plan
-description: |
-  Plan career changes.
-  TRIGGERS - Use when user needs help with career-change-plan related tasks.
+description: Plan career changes. TRIGGERS - Use when user needs help with career-change-plan related tasks.
 category: Life Transitions
 version: 1.0
 ---

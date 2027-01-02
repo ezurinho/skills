@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients with complex medication needs and prescribing teams in hospital wards and clinics.
-  TRIGGERS - Use when a clinical pharmacist needs a risk assessment for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Identify, score and control the risks in work for patients with complex medication needs and prescribing teams in hospital wards and clinics. TRIGGERS - Use when a clinical pharmacist needs a risk assessment for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

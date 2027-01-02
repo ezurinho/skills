@@ -1,4 +1,5 @@
 ---
+name: banner-generate
 description: Generate project banner image using banners-cli. Auto-detects project type (CLI, starter kit, Laravel/Filament package) and captures metadata from composer.json.
 ---
 

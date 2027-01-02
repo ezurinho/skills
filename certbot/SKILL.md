@@ -1,11 +1,7 @@
 ---
 name: certbot
 version: 1.0.0
-description: >
-  Certbot and Let's Encrypt reference for free TLS certificates.
-  Covers ACME challenges (HTTP-01, DNS-01), certificate issuance
-  for Nginx/Apache/standalone, wildcard certs, auto-renewal with
-  hooks, rate limits, and web server SSL configuration.
+description: Certbot and Let's Encrypt reference for free TLS certificates. Covers ACME challenges (HTTP-01, DNS-01), certificate issuance for Nginx/Apache/standalone, wildcard certs, auto-renewal with hooks, rate limits, and web server SSL configuration.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

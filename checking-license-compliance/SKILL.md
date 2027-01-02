@@ -1,10 +1,6 @@
 ---
 name: checking-license-compliance
-description: >-
-  Audit installed npm and Python packages against a license policy to detect copyleft, custom or
-  unknown licenses, and generate a notice file. Use when preparing a release, legal review or
-  acquisition audit. Trigger with "check licenses", "license compliance audit", "find gpl
-  dependencies".
+description: Audit installed npm and Python packages against a license policy to detect copyleft, custom or unknown licenses, and generate a notice file. Use when preparing a release, legal review or acquisition audit. Trigger with "check licenses", "license compliance audit", "find gpl dependencies".
 allowed-tools:
   - Read
   - Bash(python3:*)

@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-progress-review
-description: |
-  Review progress for process plants and manufacturing clients against their plan and adjust it with evidence.
-  TRIGGERS - Use when a chemical engineer needs a progress review & adjustment for process plants and manufacturing clients in chemical plants and design offices.
+description: Review progress for process plants and manufacturing clients against their plan and adjust it with evidence. TRIGGERS - Use when a chemical engineer needs a progress review & adjustment for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

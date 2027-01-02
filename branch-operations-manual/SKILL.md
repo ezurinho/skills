@@ -1,8 +1,6 @@
 ---
 name: branch-operations-manual
-description: |
-  Create bank branch operations manuals.
-  TRIGGERS - Use when user needs help with branch-operations-manual related tasks.
+description: Create bank branch operations manuals. TRIGGERS - Use when user needs help with branch-operations-manual related tasks.
 category: Banking
 version: 1.0
 ---

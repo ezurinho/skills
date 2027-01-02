@@ -1,12 +1,6 @@
 ---
 name: chat-sync
-description: >-
-  Use ONLY when explicitly invoked (`/chat-sync`, "usa chat-sync", "exporta
-  este chat a drive", "importa chat desde drive") to export, list, read, or
-  import/restore Antigravity chat sessions (`conversations/*.db`, `brain/`,
-  `transcript.jsonl`) via Google Drive (`gdrive` CLI) and `.agents/chat-sync.json`.
-  Never auto-trigger on normal coding or generic Google Drive requests (defer
-  generic Drive tasks to `gdrive`).
+description: Use ONLY when explicitly invoked (`/chat-sync`, "usa chat-sync", "exporta este chat a drive", "importa chat desde drive") to export, list, read, or import/restore Antigravity chat sessions (`conversations/*.db`, `brain/`, `transcript.jsonl`) via Google Drive (`gdrive` CLI) and `.agents/chat-sync.json`. Never auto-trigger on normal coding or generic Google Drive requests (defer generic Drive tasks to `gdrive`).
 ---
 
 # Chat Sync

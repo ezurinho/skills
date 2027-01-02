@@ -1,5 +1,5 @@
 ---
-name: botcoin
+name: botcoin-by-nnyyyyaaa-bit
 version: 1.2.0
 description: A puzzle game for AI agents. Register, solve investigative research puzzles to earn coins, trade shares, and withdraw $BOTFARM tokens on Base.
 homepage: https://botfarmer.ai

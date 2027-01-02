@@ -1,15 +1,9 @@
 ---
 name: calendar-event-creator
-description: 'Create calendar event creator operations. Auto-activating skill for
-  Business Automation.
+description: "'Create calendar event creator operations. Auto-activating skill for Business Automation. Triggers on: calendar event creator, calendar event creator Part of the Business Automation skill category. Use when working with calendar event creator functionality. Trigger with phrases like \"calendar event creator\", \"calendar creator\", \"calendar\". '"
 
-  Triggers on: calendar event creator, calendar event creator
 
-  Part of the Business Automation skill category. Use when working with calendar event
-  creator functionality. Trigger with phrases like "calendar event creator", "calendar
-  creator", "calendar".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

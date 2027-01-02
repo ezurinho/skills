@@ -1,7 +1,6 @@
 ---
 name: clari-hello-world
-description: >-
-  Run one bounded Clari forecast export through request, status polling, and result retrieval. Use when proving Revenue API connectivity or learning the job lifecycle. Trigger with: "run my first Clari export", "test Clari connectivity", "export a forecast snapshot".
+description: "Run one bounded Clari forecast export through request, status polling, and result retrieval. Use when proving Revenue API connectivity or learning the job lifecycle. Trigger with: \"run my first Clari export\", \"test Clari connectivity\", \"export a forecast snapshot\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[forecast-id-time-period-and-output-format]'

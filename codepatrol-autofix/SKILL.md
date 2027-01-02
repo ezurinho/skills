@@ -1,8 +1,6 @@
 ---
 name: codepatrol-autofix
-description: >-
-  セキュリティ調査で検出された問題を1つ修正し、pull requestをready for reviewまで仕上げる。
-  codepatrol skillが起動したsubagentが実行する。ユーザーが直接呼び出す事は想定していない。
+description: セキュリティ調査で検出された問題を1つ修正し、pull requestをready for reviewまで仕上げる。 codepatrol skillが起動したsubagentが実行する。ユーザーが直接呼び出す事は想定していない。
 ---
 
 # 1つの問題の自動修正

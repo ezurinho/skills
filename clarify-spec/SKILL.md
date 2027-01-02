@@ -1,20 +1,9 @@
 ---
 name: clarify-spec
-description: |
-  Klaert einen Auftrag NUR wenn er echt mehrdeutig ist und eigenes Recherchieren
-  (Grep/Glob/Read der Projektdateien) die Unklarheit nicht aufloest.
+description: "Klaert einen Auftrag NUR wenn er echt mehrdeutig ist und eigenes Recherchieren (Grep/Glob/Read der Projektdateien) die Unklarheit nicht aufloest. NICHT triggern bei: kurzen Auftraegen, vagen Verben allein (\"fix X\", \"mach Y besser\"), fehlenden Dateinamen. Das sind normale Alltagsauftraege — die werden durch Eigenrecherche + Senior-Entscheidung erledigt, nicht durch Rueckfragen. Triggern NUR bei echter Mehrdeutigkeit: das Ziel selbst ist unklar oder widerspruechlich, mehrere grundlegend verschiedene Interpretationen sind moeglich, oder es fehlt Information die nirgends im Repo steht. Wenn er triggert: ALLE Fragen EINMAL gebuendelt (ein AskUserQuestion-Aufruf, bis 4 Fragen) — danach autonom durcharbeiten, kein Stopp pro Schritt. Escape: \"mach einfach\" / \"keine Rueckfragen\" / \"entscheide selbst\" ueberspringt komplett."
 
-  NICHT triggern bei: kurzen Auftraegen, vagen Verben allein ("fix X", "mach Y besser"),
-  fehlenden Dateinamen. Das sind normale Alltagsauftraege — die werden durch
-  Eigenrecherche + Senior-Entscheidung erledigt, nicht durch Rueckfragen.
 
-  Triggern NUR bei echter Mehrdeutigkeit: das Ziel selbst ist unklar oder
-  widerspruechlich, mehrere grundlegend verschiedene Interpretationen sind moeglich,
-  oder es fehlt Information die nirgends im Repo steht.
 
-  Wenn er triggert: ALLE Fragen EINMAL gebuendelt (ein AskUserQuestion-Aufruf,
-  bis 4 Fragen) — danach autonom durcharbeiten, kein Stopp pro Schritt.
-  Escape: "mach einfach" / "keine Rueckfragen" / "entscheide selbst" ueberspringt komplett.
 triggers:
   - /clarify
   - /spec

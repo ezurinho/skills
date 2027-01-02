@@ -1,8 +1,6 @@
 ---
 name: catering-services-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for event clients and their guests are checked and sustained.
-  TRIGGERS - Use when a caterer needs a follow-up & maintenance schedule for event clients and their guests in venues, events and production kitchens.
+description: Plan follow-up and maintenance so gains for event clients and their guests are checked and sustained. TRIGGERS - Use when a caterer needs a follow-up & maintenance schedule for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

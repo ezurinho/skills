@@ -1,5 +1,5 @@
 ---
-name: Bento Grid Layouts
+name: bento-grid-layouts
 description: Create premium asymmetric card-based grid layouts inspired by Apple and modern SaaS design
 ---
 

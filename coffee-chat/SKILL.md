@@ -1,18 +1,8 @@
 ---
 name: coffee-chat
-description: |
-  Generate a personalized coffee chat playbook for networking conversations. Use when:
-  - User wants to prepare for a coffee chat with someone they met on LinkedIn
-  - Need to gather intelligence on a professional contact before meeting
-  - Creating conversation guides for networking meetings
+description: "Generate a personalized coffee chat playbook for networking conversations. Use when: - User wants to prepare for a coffee chat with someone they met on LinkedIn - Need to gather intelligence on a professional contact before meeting - Creating conversation guides for networking meetings Triggers: \"coffee chat\", \"networking prep\", \"coffee chat prep\", \"chat playbook\", \"meeting prep\" This skill: 1. Collects target person's name and LinkedIn URL 2. Researches company and industry 3. Finds founder/employee backgrounds 4. Generates a comprehensive coffee chat playbook with detailed research"
 
-  Triggers: "coffee chat", "networking prep", "coffee chat prep", "chat playbook", "meeting prep"
 
-  This skill:
-  1. Collects target person's name and LinkedIn URL
-  2. Researches company and industry
-  3. Finds founder/employee backgrounds
-  4. Generates a comprehensive coffee chat playbook with detailed research
 ---
 
 # Coffee Chat Playbook Generator

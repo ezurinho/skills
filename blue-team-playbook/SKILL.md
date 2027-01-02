@@ -1,8 +1,6 @@
 ---
 name: blue-team-playbook
-description: |
-  Create blue team defensive playbooks.
-  TRIGGERS - Use when user needs help with blue-team-playbook related tasks.
+description: Create blue team defensive playbooks. TRIGGERS - Use when user needs help with blue-team-playbook related tasks.
 category: Cybersecurity
 version: 1.0
 ---

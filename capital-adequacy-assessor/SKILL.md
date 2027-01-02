@@ -1,5 +1,5 @@
 ---
-name: FIN-069-capital-adequacy-assessor
+name: capital-adequacy-assessor
 description: "Generated Conversational skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

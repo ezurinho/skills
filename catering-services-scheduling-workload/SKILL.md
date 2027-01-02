@@ -1,8 +1,6 @@
 ---
 name: catering-services-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a caterer in venues, events and production kitchens.
-  TRIGGERS - Use when a caterer needs a scheduling & workload management for event clients and their guests in venues, events and production kitchens.
+description: Plan schedules, caseloads and turnaround times for a caterer in venues, events and production kitchens. TRIGGERS - Use when a caterer needs a scheduling & workload management for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

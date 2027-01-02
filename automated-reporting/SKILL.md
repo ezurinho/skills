@@ -1,5 +1,5 @@
 ---
-name: seo-33-automated-reporting
+name: automated-reporting
 description: Automated reporting (SEO). Use when the request involves: automated seo report. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

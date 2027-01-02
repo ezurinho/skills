@@ -1,8 +1,6 @@
 ---
 name: cell-therapy-protocol
-description: |
-  Write cell therapy manufacturing protocols.
-  TRIGGERS - Use when user needs help with cell-therapy-protocol related tasks.
+description: Write cell therapy manufacturing protocols. TRIGGERS - Use when user needs help with cell-therapy-protocol related tasks.
 category: Biotech
 version: 1.0
 ---

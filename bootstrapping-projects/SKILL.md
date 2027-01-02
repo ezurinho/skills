@@ -1,9 +1,6 @@
 ---
 name: bootstrapping-projects
-description: >-
-  Bootstraps a new project or initializes an existing directory with standard structures, documentation, planning files, version control setups, and framework-agnostic AI agent rules.
-  Use when starting a new codebase or adding initial structure (git, docs, planning) to an existing project.
-  Don't use if the project is already fully initialized with git, planning, and documentation frameworks.
+description: Bootstraps a new project or initializes an existing directory with standard structures, documentation, planning files, version control setups, and framework-agnostic AI agent rules. Use when starting a new codebase or adding initial structure (git, docs, planning) to an existing project. Don't use if the project is already fully initialized with git, planning, and documentation frameworks.
 ---
 
 # Bootstrapping Projects

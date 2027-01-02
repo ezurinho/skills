@@ -1,5 +1,5 @@
 ---
-name: codonfm-score
+name: bionemo-codonfm-score
 description: Validate, prepare, or run public CodonFM Encodon masked-codon variant scoring and review compatibility of its scoring workflows. Use only when the user explicitly requests CodonFM or Encodon, or that context is already established in the conversation. Do not select this skill for a generic variant-scoring request without that context; ask for the variant and intended analysis first.
 metadata:
   author: "NVIDIA BioNeMo <bionemofeedback@nvidia.com>"

@@ -1,5 +1,5 @@
 ---
-name: linkedin-ads-bidding
+name: bidding
 description: Configure LinkedIn Ads bidding strategies, budget allocation, and cost optimization. Use when the user asks about LinkedIn bidding, manual vs automated bidding, LinkedIn CPM, CPC, CPV, ad budget allocation, daily budget, bid adjustments, cost per lead, or LinkedIn ad spend optimization. Triggers on "LinkedIn bidding", "manual bidding", "automated bidding", "CPM", "CPC", "CPV", "ad budget", "bid adjustment", "cost per lead", "LinkedIn spend". Do NOT use for campaign structure (use campaign-setup) or creative questions (use creative/copy).
 ---
 

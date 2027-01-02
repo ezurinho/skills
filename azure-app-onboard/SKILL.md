@@ -1,12 +1,6 @@
 ---
 name: azure-app-onboard
-description: >-
-  Orchestrate an app end to end from a business idea, app idea, or existing codebase to a running
-  Azure deployment with cost estimates and a pre-deploy approval gate, auto-detecting Azure
-  services, scaffolding infrastructure code, and deploying without a generic template. Use when
-  the user wants to bring an app to Azure, plan an Azure deployment, learn what Azure services an
-  app needs, check the cost to run it, deploy an app or all its services to the cloud, migrate an
-  existing app to Azure, or start a new app from no code.
+description: Orchestrate an app end to end from a business idea, app idea, or existing codebase to a running Azure deployment with cost estimates and a pre-deploy approval gate, auto-detecting Azure services, scaffolding infrastructure code, and deploying without a generic template. Use when the user wants to bring an app to Azure, plan an Azure deployment, learn what Azure services an app needs, check the cost to run it, deploy an app or all its services to the cloud, migrate an existing app to Azure, or start a new app from no code.
 license: MIT
 metadata:
   author: Microsoft

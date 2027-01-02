@@ -1,8 +1,6 @@
 ---
 name: best-time-to-post
-description: |
-  Determine optimal posting times based on audience activity data.
-  TRIGGERS - Use when user needs help with best-time-to-post related tasks.
+description: Determine optimal posting times based on audience activity data. TRIGGERS - Use when user needs help with best-time-to-post related tasks.
 category: Data & Analytics
 version: 1.0
 ---

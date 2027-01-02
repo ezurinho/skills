@@ -1,14 +1,9 @@
 ---
 name: chart-js-config-creator
-description: 'Create chart js config creator operations. Auto-activating skill for
-  Visual Content.
+description: "'Create chart js config creator operations. Auto-activating skill for Visual Content. Triggers on: chart js config creator, chart js config creator Part of the Visual Content skill category. Use when configuring systems or services. Trigger with phrases like \"chart js config creator\", \"chart creator\", \"chart\". '"
 
-  Triggers on: chart js config creator, chart js config creator
 
-  Part of the Visual Content skill category. Use when configuring systems or services.
-  Trigger with phrases like "chart js config creator", "chart creator", "chart".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

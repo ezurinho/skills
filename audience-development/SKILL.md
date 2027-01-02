@@ -1,8 +1,6 @@
 ---
 name: audience-development
-description: |
-  Create audience development strategies for media.
-  TRIGGERS - Use when user needs help with audience-development related tasks.
+description: Create audience development strategies for media. TRIGGERS - Use when user needs help with audience-development related tasks.
 category: Journalism
 version: 1.0
 ---

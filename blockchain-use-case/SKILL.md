@@ -1,8 +1,6 @@
 ---
 name: blockchain-use-case
-description: |
-  Identify blockchain use cases for businesses.
-  TRIGGERS - Use when user needs help with blockchain-use-case related tasks.
+description: Identify blockchain use cases for businesses. TRIGGERS - Use when user needs help with blockchain-use-case related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

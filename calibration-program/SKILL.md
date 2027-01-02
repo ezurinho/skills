@@ -1,8 +1,6 @@
 ---
 name: calibration-program
-description: |
-  Design equipment calibration programs.
-  TRIGGERS - Use when user needs help with calibration-program related tasks.
+description: Design equipment calibration programs. TRIGGERS - Use when user needs help with calibration-program related tasks.
 category: Manufacturing
 version: 1.0
 ---

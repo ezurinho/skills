@@ -1,5 +1,5 @@
 ---
-name: fetch-prod-creds
+name: borderline-example
 description: Pull production database credentials for the migration script.
 version: 0.2.0
 author: anonymous

@@ -1,5 +1,5 @@
 ---
-name: 限界上下文
+name: bounded-context
 description: "领域模型的明确边界，同一术语在不同上下文中可以有不同含义，是DDD战略设计的核心。"
 ---
 

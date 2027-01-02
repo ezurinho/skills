@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-new-client-onboarding
-description: |
-  Onboard hospitals, device manufacturers and patients smoothly into a biomedical engineer's service in hospital engineering departments and laboratories.
-  TRIGGERS - Use when a biomedical engineer needs a new client onboarding pack for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Onboard hospitals, device manufacturers and patients smoothly into a biomedical engineer's service in hospital engineering departments and laboratories. TRIGGERS - Use when a biomedical engineer needs a new client onboarding pack for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

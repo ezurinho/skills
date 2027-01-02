@@ -1,12 +1,6 @@
 ---
 name: broll-capture
-description: >
-  Capture website B-roll and screenshots for a video edit: full-page screenshots of
-  real pages (for shot-cards and "proof" beats), smooth scripted-scroll screen
-  recordings, and high-fidelity Screen Studio recordings of the user's real browser
-  for sites that block automation. Use whenever an edit needs real screenshots,
-  a screen recording of a website/app, "capture the site", or B-roll of a product.
-  NOT for generating graphics (branded-ad-edit cards) or editing footage.
+description: "Capture website B-roll and screenshots for a video edit: full-page screenshots of real pages (for shot-cards and \"proof\" beats), smooth scripted-scroll screen recordings, and high-fidelity Screen Studio recordings of the user's real browser for sites that block automation. Use whenever an edit needs real screenshots, a screen recording of a website/app, \"capture the site\", or B-roll of a product. NOT for generating graphics (branded-ad-edit cards) or editing footage."
 ---
 
 # B-roll & Screenshot Capture

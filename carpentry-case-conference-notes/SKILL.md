@@ -1,8 +1,6 @@
 ---
 name: carpentry-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a carpenter needs a case conference & meeting notes for homeowners, builders and commercial clients in workshops and construction sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a carpenter needs a case conference & meeting notes for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

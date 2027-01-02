@@ -1,9 +1,6 @@
 ---
 name: autoglm-remove-bg
-description: >
-  去除图片的纯色/近纯色背景，输出透明底 PNG。当需要把 AI 生成的 logo / 图标 / 主视觉
-  从白底、卡片底或纯色底抠成透明，以便放到任意背景上时使用。用本地 Python（Pillow）
-  处理，不重新调用文生图模型（文生图不产透明图且常带边框/水印）。
+description: 去除图片的纯色/近纯色背景，输出透明底 PNG。当需要把 AI 生成的 logo / 图标 / 主视觉 从白底、卡片底或纯色底抠成透明，以便放到任意背景上时使用。用本地 Python（Pillow） 处理，不重新调用文生图模型（文生图不产透明图且常带边框/水印）。
 compatibility:
   requires:
     - Python 3、Pillow（PIL）

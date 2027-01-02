@@ -1,8 +1,6 @@
 ---
 name: bonus-structure
-description: |
-  Design bonus structures with criteria and calculations.
-  TRIGGERS - Use when user needs help with bonus-structure related tasks.
+description: Design bonus structures with criteria and calculations. TRIGGERS - Use when user needs help with bonus-structure related tasks.
 category: HR & People
 version: 1.0
 ---

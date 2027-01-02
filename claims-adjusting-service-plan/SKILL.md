@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-service-plan
-description: |
-  Design a realistic, measurable service plan for policyholders, insurers and repairers as a claims adjuster.
-  TRIGGERS - Use when a claims adjuster needs a service plan design for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Design a realistic, measurable service plan for policyholders, insurers and repairers as a claims adjuster. TRIGGERS - Use when a claims adjuster needs a service plan design for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

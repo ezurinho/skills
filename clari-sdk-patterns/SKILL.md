@@ -1,7 +1,6 @@
 ---
 name: clari-sdk-patterns
-description: >-
-  Build and validate a typed local Clari REST client with bounded retries, job polling, pagination, and redaction. Use when standardizing application code around public contracts. Trigger with: "build a Clari client", "wrap the Clari API", "type Clari responses".
+description: "Build and validate a typed local Clari REST client with bounded retries, job polling, pagination, and redaction. Use when standardizing application code around public contracts. Trigger with: \"build a Clari client\", \"wrap the Clari API\", \"type Clari responses\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[surface-language-and-owned-endpoints]'

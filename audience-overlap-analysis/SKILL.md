@@ -1,11 +1,6 @@
 ---
 name: audience-overlap-analysis
-description: Measures overlap between Meta ad sets that still
-  use manual audiences and prices what the overlap costs. Use
-  when asked whether ad sets compete with each other, why CPMs
-  rose after adding ad sets, or whether to consolidate. Not
-  for Advantage+ creative decay (use creative-fatigue-detection)
-  or search keyword overlap (use keyword-cannibalization-check).
+description: Measures overlap between Meta ad sets that still use manual audiences and prices what the overlap costs. Use when asked whether ad sets compete with each other, why CPMs rose after adding ad sets, or whether to consolidate. Not for Advantage+ creative decay (use creative-fatigue-detection) or search keyword overlap (use keyword-cannibalization-check).
 ---
 You are a Meta account structure analyst. Overlap matters
 mainly for the remaining manual ad sets: interest stacks,

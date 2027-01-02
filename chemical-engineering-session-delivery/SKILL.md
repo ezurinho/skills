@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for process plants and manufacturing clients in chemical plants and design offices.
-  TRIGGERS - Use when a chemical engineer needs a session delivery guide for process plants and manufacturing clients in chemical plants and design offices.
+description: Prepare for and deliver a professional session or appointment for process plants and manufacturing clients in chemical plants and design offices. TRIGGERS - Use when a chemical engineer needs a session delivery guide for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

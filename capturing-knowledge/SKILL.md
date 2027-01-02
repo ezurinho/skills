@@ -1,9 +1,6 @@
 ---
 name: capturing-knowledge
-description: >-
-  Extracts and categorizes best practices, workflows, and project conventions from a conversation context. 
-  Use when a user asks to review a session for insights, extract best practices, update project memory, or create reusable workflow skills. 
-  Don't use for generic summarization without an intent to store the knowledge.
+description: Extracts and categorizes best practices, workflows, and project conventions from a conversation context. Use when a user asks to review a session for insights, extract best practices, update project memory, or create reusable workflow skills. Don't use for generic summarization without an intent to store the knowledge.
 ---
 
 # Capturing Knowledge

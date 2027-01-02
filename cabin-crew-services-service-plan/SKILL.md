@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-service-plan
-description: |
-  Design a realistic, measurable service plan for airline passengers and flight crew as a cabin crew member.
-  TRIGGERS - Use when a cabin crew member needs a service plan design for airline passengers and flight crew in aircraft cabins.
+description: Design a realistic, measurable service plan for airline passengers and flight crew as a cabin crew member. TRIGGERS - Use when a cabin crew member needs a service plan design for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

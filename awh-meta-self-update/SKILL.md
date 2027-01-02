@@ -1,8 +1,5 @@
 ---
-description: |
-  Use this skill when the user asks to update, upgrade, or check for a new version of the autoware-harness plugin itself
-  (for example "update the harness", "is there a newer version of this plugin?").
-  It gives the in-session command for the coding agent hosting the session.
+description: Use this skill when the user asks to update, upgrade, or check for a new version of the autoware-harness plugin itself (for example "update the harness", "is there a newer version of this plugin?"). It gives the in-session command for the coding agent hosting the session.
 name: awh-meta-self-update
 allowed-tools: ""
 ---

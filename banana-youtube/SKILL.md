@@ -1,10 +1,6 @@
 ---
 name: banana-youtube
-description: >-
-  Generate bold, high-contrast YouTube thumbnail images with dramatic framing,
-  exaggerated expressions, and click-optimized compositions via Gemini.
-  Triggers on: youtube thumbnail, thumbnail, youtube, video thumbnail,
-  yt thumbnail, video cover image, click-worthy thumbnail.
+description: "Generate bold, high-contrast YouTube thumbnail images with dramatic framing, exaggerated expressions, and click-optimized compositions via Gemini. Triggers on: youtube thumbnail, thumbnail, youtube, video thumbnail, yt thumbnail, video cover image, click-worthy thumbnail."
 allowed-tools: Bash(uv:*), Bash(ls:*), Read
 ---
 

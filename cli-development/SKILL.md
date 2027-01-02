@@ -1,5 +1,5 @@
 ---
-name: building-python-clis
+name: cli-development
 description: Builds command-line interfaces for Python libraries using Click or Typer. Includes command groups, argument handling, progress bars, shell completion, and CLI testing with CliRunner. Use when adding CLI functionality to a library or building standalone command-line tools.
 ---
 

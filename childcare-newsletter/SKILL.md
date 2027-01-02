@@ -1,8 +1,6 @@
 ---
 name: childcare-newsletter
-description: |
-  Write newsletters for childcare centers.
-  TRIGGERS - Use when user needs help with childcare-newsletter related tasks.
+description: Write newsletters for childcare centers. TRIGGERS - Use when user needs help with childcare-newsletter related tasks.
 category: Childcare
 version: 1.0
 ---

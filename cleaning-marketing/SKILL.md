@@ -1,8 +1,6 @@
 ---
 name: cleaning-marketing
-description: |
-  Create marketing plans for cleaning businesses.
-  TRIGGERS - Use when user needs help with cleaning-marketing related tasks.
+description: Create marketing plans for cleaning businesses. TRIGGERS - Use when user needs help with cleaning-marketing related tasks.
 category: Cleaning
 version: 1.0
 ---

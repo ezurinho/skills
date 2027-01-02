@@ -2,7 +2,7 @@
 name: chargeback-management-prevention
 description: "Prevent and manage chargebacks with fraud scoring, compelling evidence automation, Visa CE 3.0 / Mastercom integration, and win-rate optimization"
 category: payments-checkout
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [chargebacks, disputes, fraud-prevention]

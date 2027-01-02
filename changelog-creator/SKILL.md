@@ -1,15 +1,9 @@
 ---
 name: changelog-creator
-description: 'Create changelog creator operations. Auto-activating skill for DevOps
-  Basics.
+description: "'Create changelog creator operations. Auto-activating skill for DevOps Basics. Triggers on: changelog creator, changelog creator Part of the DevOps Basics skill category. Use when working with changelog creator functionality. Trigger with phrases like \"changelog creator\", \"changelog creator\", \"changelog\". '"
 
-  Triggers on: changelog creator, changelog creator
 
-  Part of the DevOps Basics skill category. Use when working with changelog creator
-  functionality. Trigger with phrases like "changelog creator", "changelog creator",
-  "changelog".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

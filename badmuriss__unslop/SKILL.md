@@ -1,5 +1,5 @@
 ---
-name: unslop
+name: badmuriss__unslop
 description: "Sistema de escrita em 5 modos (WRITE, EDIT, DETECT, SCORE, CLEAN), com camada pt-br e gate determinístico (scripts/unslop_gate.py). Use para escrever, revisar, humanizar, detectar marcas de IA, avaliar texto ou limpar Unicode invisível de conteúdo próprio. Para imagens, documentos e metadados, use remove-ai-marks."
 metadata:
   version: 3.0.0

@@ -1,5 +1,5 @@
 ---
-name: coding-team
+name: chauvbm__coding-team
 description: "Use for complex coding work that needs a Spec, Plan, coordinated delegation or independent review. Route to role-scoped subagents and handle /coding-team status, help and CLI worker controls. Routine explanations and small edits can stay with the Leader."
 ---
 

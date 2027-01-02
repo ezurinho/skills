@@ -1,14 +1,6 @@
 ---
 name: cdf-curation-and-retrieval
-description: >-
-  NVIDIA CDF curation and retrieval. Cosmos Curator video and image
-  pipelines (split, dedup, shard, annotate) with filtering, captioning, and
-  embedding. Cosmos Dataset Search ingest, search, and capability
-  qualification. TAO data mining embeddings and neighbor matching. Ships
-  domain event catalogs, including workplace employee conduct monitoring,
-  which requires legal review before use. Use when a request names Cosmos
-  Curator, Cosmos Dataset Search, CDF, or their Make and CLI surfaces.
-  Not for model training, orchestration, or unrelated dataset questions.
+description: NVIDIA CDF curation and retrieval. Cosmos Curator video and image pipelines (split, dedup, shard, annotate) with filtering, captioning, and embedding. Cosmos Dataset Search ingest, search, and capability qualification. TAO data mining embeddings and neighbor matching. Ships domain event catalogs, including workplace employee conduct monitoring, which requires legal review before use. Use when a request names Cosmos Curator, Cosmos Dataset Search, CDF, or their Make and CLI surfaces. Not for model training, orchestration, or unrelated dataset questions.
 license: CC-BY-4.0 AND Apache-2.0
 owner: NVIDIA
 service: cosmos-data-factory

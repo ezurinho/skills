@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a bookkeeping practice and client premises.
-  TRIGGERS - Use when a bookkeeper needs a supplies & procurement for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Specify, source and manage the supplies and materials used in a bookkeeping practice and client premises. TRIGGERS - Use when a bookkeeper needs a supplies & procurement for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

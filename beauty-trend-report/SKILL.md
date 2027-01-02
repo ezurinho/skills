@@ -1,8 +1,6 @@
 ---
 name: beauty-trend-report
-description: |
-  Write beauty trend reports with market insights.
-  TRIGGERS - Use when user needs help with beauty-trend-report related tasks.
+description: Write beauty trend reports with market insights. TRIGGERS - Use when user needs help with beauty-trend-report related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

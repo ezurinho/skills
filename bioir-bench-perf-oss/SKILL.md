@@ -13,11 +13,8 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-name: bench-perf-oss
-description: >-
-  Compare BioIR vs OSS folding performance: model.forward() latency,
-  GPU use, lDDT and DockQ with matched inputs. Use for benchmark setup,
-  execution or audits; excludes affinity heads and Ray throughput.
+name: bioir-bench-perf-oss
+description: "Compare BioIR vs OSS folding performance: model.forward() latency, GPU use, lDDT and DockQ with matched inputs. Use for benchmark setup, execution or audits; excludes affinity heads and Ray throughput."
 license: Apache-2.0
 metadata:
   author: NVIDIA Corporation

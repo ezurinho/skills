@@ -1,5 +1,5 @@
 ---
-name: SEC-070-bug-bounty-triage-helper
+name: bug-bounty-triage-helper
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

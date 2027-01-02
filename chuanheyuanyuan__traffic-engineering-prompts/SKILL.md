@@ -1,5 +1,5 @@
 ---
-name: traffic-engineering-prompts
+name: chuanheyuanyuan__traffic-engineering-prompts
 description: Generate and refine Chinese prompts for traffic engineering design work. Use when the user needs copy-paste-ready prompts or system prompts for urban roads, intersections, channelization, signal control, traffic organization, work zone staging, transport impact assessment, or design-report writing.
 ---
 

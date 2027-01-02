@@ -1,8 +1,6 @@
 ---
 name: audit-preparation-guide
-description: |
-  Guide audit preparation with documentation.
-  TRIGGERS - Use when user needs help with audit-preparation-guide related tasks.
+description: Guide audit preparation with documentation. TRIGGERS - Use when user needs help with audit-preparation-guide related tasks.
 category: Finance
 version: 1.0
 ---

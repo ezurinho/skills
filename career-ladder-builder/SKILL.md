@@ -1,5 +1,5 @@
 ---
-name: HR-017-career-ladder-builder
+name: career-ladder-builder
 description: "Generated Analytical skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

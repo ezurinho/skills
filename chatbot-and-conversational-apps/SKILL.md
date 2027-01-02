@@ -1,16 +1,6 @@
 ---
 name: chatbot-and-conversational-apps
-description: >-
-  Design and build chatbots, virtual assistants and voice or messaging
-  applications end to end: conversation design, choosing between scripted
-  flows, intent classification and LLM-driven dialogue, conversation state and
-  memory, turn-taking, clarification, fallback and escalation to humans,
-  channel constraints (web chat widgets, SMS, WhatsApp and chat platforms like
-  Slack/Teams/Discord, voice/IVR), safety, analytics and evaluation. Use when
-  someone wants to build a chatbot, support bot, assistant, conversational
-  interface, Slack/Discord/Teams bot, SMS or WhatsApp bot, voice assistant or
-  phone bot, or to fix a bot that misunderstands users, loops, or hands off
-  badly.
+description: "Design and build chatbots, virtual assistants and voice or messaging applications end to end: conversation design, choosing between scripted flows, intent classification and LLM-driven dialogue, conversation state and memory, turn-taking, clarification, fallback and escalation to humans, channel constraints (web chat widgets, SMS, WhatsApp and chat platforms like Slack/Teams/Discord, voice/IVR), safety, analytics and evaluation. Use when someone wants to build a chatbot, support bot, assistant, conversational interface, Slack/Discord/Teams bot, SMS or WhatsApp bot, voice assistant or phone bot, or to fix a bot that misunderstands users, loops, or hands off badly."
 metadata:
   category: app-generation
   related: llm-application-development, prompt-engineering, rag-systems, ai-agents-and-tool-use, llm-evaluation, ai-safety-and-guardrails, ux-writing, interaction-design, api-integrations-and-webhooks, observability

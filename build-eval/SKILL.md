@@ -1,7 +1,6 @@
 ---
 name: build-eval
-description: >-
-  Interview-driven workflow to build a runnable, trustworthy evaluation suite for an LLM application, including input sourcing, grading method sign-off, runner scaffolding, cost estimation, and baseline reporting.
+description: Interview-driven workflow to build a runnable, trustworthy evaluation suite for an LLM application, including input sourcing, grading method sign-off, runner scaffolding, cost estimation, and baseline reporting.
 ---
 
 > **Local scope note:** Migrated from `anthropics/skills` (`skills/claude-api/shared/evals/build-eval.md`, commit `c82f95b`). All `subskills/`, `references/`, and `scripts/` paths below are relative to the `llm-eval` skill root. Only `scripts/build-report-lite.mjs` is shipped (the full `build-report.mjs` viewer is not in the public upstream repo). Where this guide mentions `AskUserQuestion`, use your host agent's user-question mechanism. For non-Claude models, substitute your provider's SDK, pricing table, and cache multipliers.

@@ -1,8 +1,6 @@
 ---
 name: cleaning-equipment-guide
-description: |
-  Guide cleaning equipment selection and maintenance.
-  TRIGGERS - Use when user needs help with cleaning-equipment-guide related tasks.
+description: Guide cleaning equipment selection and maintenance. TRIGGERS - Use when user needs help with cleaning-equipment-guide related tasks.
 category: Cleaning
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: bakery-business-plan
-description: |
-  Create bakery business plans with production planning.
-  TRIGGERS - Use when user needs help with bakery-business-plan related tasks.
+description: Create bakery business plans with production planning. TRIGGERS - Use when user needs help with bakery-business-plan related tasks.
 category: Food & Beverage
 version: 1.0
 ---

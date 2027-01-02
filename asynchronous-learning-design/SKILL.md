@@ -1,8 +1,6 @@
 ---
 name: asynchronous-learning-design
-description: |
-  Design asynchronous learning experiences.
-  TRIGGERS - Use when user needs help with asynchronous-learning-design related tasks.
+description: Design asynchronous learning experiences. TRIGGERS - Use when user needs help with asynchronous-learning-design related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: bohe-session-log
-description: >-
-  Writes the session log at session end so the next session can pick up where this one left off. Use on requests like "end session", "save session", "wrap up", "session off", "세션 종료", "세션 저장", "세션 마무리", "세션오프". Commit stubs are appended to the draft automatically by the git post-commit hook; this skill writes the formal session log when the user asks to end the session.
+description: Writes the session log at session end so the next session can pick up where this one left off. Use on requests like "end session", "save session", "wrap up", "session off", "세션 종료", "세션 저장", "세션 마무리", "세션오프". Commit stubs are appended to the draft automatically by the git post-commit hook; this skill writes the formal session log when the user asks to end the session.
 ---
 
 # bohe-session-log: Writing the session log

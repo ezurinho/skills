@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-emergency-procedure
-description: |
-  Respond to emergencies in engineering consultancies and construction sites calmly, in role and in the right order.
-  TRIGGERS - Use when a civil engineer needs a emergency response procedure for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Respond to emergencies in engineering consultancies and construction sites calmly, in role and in the right order. TRIGGERS - Use when a civil engineer needs a emergency response procedure for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

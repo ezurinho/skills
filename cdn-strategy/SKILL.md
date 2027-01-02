@@ -1,8 +1,6 @@
 ---
 name: cdn-strategy
-description: |
-  Design CDN strategies for content delivery.
-  TRIGGERS - Use when user needs help with cdn-strategy related tasks.
+description: Design CDN strategies for content delivery. TRIGGERS - Use when user needs help with cdn-strategy related tasks.
 category: Development
 version: 1.0
 ---

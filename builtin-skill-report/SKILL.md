@@ -1,5 +1,5 @@
 ---
-name: report
+name: builtin-skill-report
 description: Create and revise source-grounded research briefs, comparison reports and decision recommendations with matching HTML, Markdown and requested Word/PDF exports. Use for research and work deliverables based on selected material.
 ---
 

@@ -1,11 +1,6 @@
 ---
 name: audit-doc-checker
-description: >
-  Review audit-related documents (control design documents, bottleneck analyses,
-  requirements definitions, etc.) for quality, scoring them 0-100 with a severity-rated
-  findings list. Use when reviewing audit documents, checking control design quality,
-  or verifying cross-document consistency. Supports documents governed by US GAAP,
-  IFRS, or J-GAAP.
+description: Review audit-related documents (control design documents, bottleneck analyses, requirements definitions, etc.) for quality, scoring them 0-100 with a severity-rated findings list. Use when reviewing audit documents, checking control design quality, or verifying cross-document consistency. Supports documents governed by US GAAP, IFRS, or J-GAAP.
 ---
 
 # Audit Document Quality Checker

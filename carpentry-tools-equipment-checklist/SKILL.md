@@ -1,8 +1,6 @@
 ---
 name: carpentry-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a carpenter relies on.
-  TRIGGERS - Use when a carpenter needs a tools & equipment checklist for homeowners, builders and commercial clients in workshops and construction sites.
+description: Select, check and maintain the tools and equipment a carpenter relies on. TRIGGERS - Use when a carpenter needs a tools & equipment checklist for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

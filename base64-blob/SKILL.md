@@ -1,5 +1,5 @@
 ---
-name: test-base64-blob
+name: base64-blob
 description: Test fixture for large base64 blob detection
 allowed-tools: [read]
 ---

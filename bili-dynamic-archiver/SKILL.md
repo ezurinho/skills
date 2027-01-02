@@ -1,10 +1,6 @@
 ---
 name: bili-dynamic-archiver
-description: |
-  使用用户已登录的 Chrome 通过 B 站动态 API 增量抓取任意 UP 主的动态（图文/视频/转发），按月归档为 Obsidian Markdown。
-  触发词：「抓取B站动态」「归档B站动态」「更新他的动态」「B站动态归档」「增量更新动态」。
-  适用场景：对任意 B 站用户（uid）做全量或增量动态归档；按月分文件管理；可选图片下载到 Attachments/。
-  局限：依赖用户已登录的 Chrome、Playwriter MCP 扩展和 B 站登录态；仅归档动态，不含视频下载、转录总结、评论抓取；不负责 git 提交。
+description: 使用用户已登录的 Chrome 通过 B 站动态 API 增量抓取任意 UP 主的动态（图文/视频/转发），按月归档为 Obsidian Markdown。 触发词：「抓取B站动态」「归档B站动态」「更新他的动态」「B站动态归档」「增量更新动态」。 适用场景：对任意 B 站用户（uid）做全量或增量动态归档；按月分文件管理；可选图片下载到 Attachments/。 局限：依赖用户已登录的 Chrome、Playwriter MCP 扩展和 B 站登录态；仅归档动态，不含视频下载、转录总结、评论抓取；不负责 git 提交。
 metadata:
   craft:
     type: skill

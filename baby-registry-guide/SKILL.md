@@ -1,8 +1,6 @@
 ---
 name: baby-registry-guide
-description: |
-  Guide baby registry planning.
-  TRIGGERS - Use when user needs help with baby-registry-guide related tasks.
+description: Guide baby registry planning. TRIGGERS - Use when user needs help with baby-registry-guide related tasks.
 category: Parenting
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-incident-report
-description: |
-  Respond to, record and learn from incidents involving hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
-  TRIGGERS - Use when a biomedical engineer needs a incident reporting & response for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Respond to, record and learn from incidents involving hospitals, device manufacturers and patients in hospital engineering departments and laboratories. TRIGGERS - Use when a biomedical engineer needs a incident reporting & response for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

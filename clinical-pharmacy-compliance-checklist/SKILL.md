@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-compliance-checklist
-description: |
-  Check work in hospital wards and clinics against the laws, standards and codes that govern a clinical pharmacist.
-  TRIGGERS - Use when a clinical pharmacist needs a compliance & standards checklist for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Check work in hospital wards and clinics against the laws, standards and codes that govern a clinical pharmacist. TRIGGERS - Use when a clinical pharmacist needs a compliance & standards checklist for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

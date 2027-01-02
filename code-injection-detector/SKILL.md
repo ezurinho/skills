@@ -1,15 +1,9 @@
 ---
 name: code-injection-detector
-description: 'Detect code injection detector operations. Auto-activating skill for
-  Security Fundamentals.
+description: "'Detect code injection detector operations. Auto-activating skill for Security Fundamentals. Triggers on: code injection detector, code injection detector Part of the Security Fundamentals skill category. Use when working with code injection detector functionality. Trigger with phrases like \"code injection detector\", \"code detector\", \"code\". '"
 
-  Triggers on: code injection detector, code injection detector
 
-  Part of the Security Fundamentals skill category. Use when working with code injection
-  detector functionality. Trigger with phrases like "code injection detector", "code
-  detector", "code".
 
-  '
 allowed-tools: Read, Write, Grep, Bash(npm:*)
 version: 1.0.0
 license: MIT

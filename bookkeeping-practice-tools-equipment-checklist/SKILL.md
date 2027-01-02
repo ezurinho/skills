@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a bookkeeper relies on.
-  TRIGGERS - Use when a bookkeeper needs a tools & equipment checklist for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Select, check and maintain the tools and equipment a bookkeeper relies on. TRIGGERS - Use when a bookkeeper needs a tools & equipment checklist for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: assemblyai-webhooks-events
-description: >-
-  Analyze and process AssemblyAI pre-recorded and streaming webhooks with authentication, fast acknowledgment, deduplication, and safe retrieval. Use when implementing event-driven completion. Trigger with "AssemblyAI webhook" or "AssemblyAI callback".
+description: Analyze and process AssemblyAI pre-recorded and streaming webhooks with authentication, fast acknowledgment, deduplication, and safe retrieval. Use when implementing event-driven completion. Trigger with "AssemblyAI webhook" or "AssemblyAI callback".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<callback-route> <event-family>"
 version: 1.12.0

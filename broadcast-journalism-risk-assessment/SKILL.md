@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-risk-assessment
-description: |
-  Identify, score and control the risks in work for audiences, contributors and news editors in newsrooms and outside broadcasts.
-  TRIGGERS - Use when a broadcast journalist needs a risk assessment for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Identify, score and control the risks in work for audiences, contributors and news editors in newsrooms and outside broadcasts. TRIGGERS - Use when a broadcast journalist needs a risk assessment for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

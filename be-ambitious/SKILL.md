@@ -1,12 +1,6 @@
 ---
 name: be-ambitious
-description: >
-  Turn a task or prompt into a deeper version of itself, not a bigger one.
-  Before rewriting, names what a top pro would add, the rawest source material,
-  specific methods/tools, and an external check proving it's right, then
-  rewrites the prompt and stops. USE WHEN: /be-ambitious, "be ambitious", "make
-  this prompt deeper", "what would an expert do here", "raise the bar". NOT FOR:
-  expanding scope, adding features, or tone/length polishing.
+description: "Turn a task or prompt into a deeper version of itself, not a bigger one. Before rewriting, names what a top pro would add, the rawest source material, specific methods/tools, and an external check proving it's right, then rewrites the prompt and stops. USE WHEN: /be-ambitious, \"be ambitious\", \"make this prompt deeper\", \"what would an expert do here\", \"raise the bar\". NOT FOR: expanding scope, adding features, or tone/length polishing."
 ---
 
 # Be ambitious

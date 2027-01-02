@@ -1,11 +1,6 @@
 ---
 name: checkpoint-firewall-audit
-description: >-
-  Check Point R80+/R81.x rulebase layer analysis with blade activation audit,
-  SmartConsole management plane validation, NAT policy review, identity
-  awareness assessment, and compliance verification. Systematic layer-by-layer
-  evaluation for Check Point Security Gateways managed via Management Server
-  or Multi-Domain Server (MDS).
+description: Check Point R80+/R81.x rulebase layer analysis with blade activation audit, SmartConsole management plane validation, NAT policy review, identity awareness assessment, and compliance verification. Systematic layer-by-layer evaluation for Check Point Security Gateways managed via Management Server or Multi-Domain Server (MDS).
 license: Apache-2.0
 metadata:
   safety: read-only

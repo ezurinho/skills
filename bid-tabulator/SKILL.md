@@ -1,9 +1,6 @@
 ---
 name: bid-tabulator
-description: >
-  Extract data from subcontractor bid PDFs and produce a comparison
-  spreadsheet. Feeds into /bid-evaluator. Triggers: 'tabulate bids',
-  'bid comparison', 'compare bids', 'buyout analysis', 'bid tab'.
+description: "Extract data from subcontractor bid PDFs and produce a comparison spreadsheet. Feeds into /bid-evaluator. Triggers: 'tabulate bids', 'bid comparison', 'compare bids', 'buyout analysis', 'bid tab'."
 argument-hint: "<bid_folder_or_files>"
 disable-model-invocation: true
 ---

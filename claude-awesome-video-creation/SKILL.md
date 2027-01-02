@@ -3,7 +3,7 @@ name: claude-awesome-video-creation
 description: "Make a complete, follow-along tutorial or explainer video from code with Claude Code. Use it whenever someone wants a demo video, tool walkthrough, course or assignment video, 'how to use X' explainer, launch film or feature showcase built with Remotion (React). The skill covers script and voiceover (draft TTS or a cloned voice, with word timings), a beat-locked timeline that drives picture, captions and an original code-made soundtrack, macOS-style glass terminals with syntax colour, an animated mascot presenter with lip-sync, segmented rendering that avoids headless-Chrome hangs, and measured QA (frozen-frame scan, contact sheets, loudness)."
 category: media
 tags: ["video", "remotion", "react", "tutorial", "video-creation", "voiceover", "motion-graphics", "claude-code"]
-risk: safe
+risk: low
 author: "SHI Haochen (HaochenSHI66)"
 license: "MIT"
 source_repo: "HaochenSHI66/claude-awesome-video-creation"

@@ -1,8 +1,6 @@
 ---
 name: capability-statement
-description: |
-  Create capability statements for government contracting.
-  TRIGGERS - Use when user needs help with capability-statement related tasks.
+description: Create capability statements for government contracting. TRIGGERS - Use when user needs help with capability-statement related tasks.
 category: Government
 version: 1.0
 ---

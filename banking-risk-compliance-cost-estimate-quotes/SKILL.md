@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a risk and compliance officer.
-  TRIGGERS - Use when a risk and compliance officer needs a cost estimates & quotes for banks, regulators and boards in bank risk and compliance departments.
+description: Build transparent, defensible cost estimates and quotes as a risk and compliance officer. TRIGGERS - Use when a risk and compliance officer needs a cost estimates & quotes for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

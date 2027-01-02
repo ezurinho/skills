@@ -1,8 +1,6 @@
 ---
 name: carpentry-intake-assessment
-description: |
-  Run a structured intake and initial assessment for homeowners, builders and commercial clients in workshops and construction sites.
-  TRIGGERS - Use when a carpenter needs a intake & initial assessment for homeowners, builders and commercial clients in workshops and construction sites.
+description: Run a structured intake and initial assessment for homeowners, builders and commercial clients in workshops and construction sites. TRIGGERS - Use when a carpenter needs a intake & initial assessment for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

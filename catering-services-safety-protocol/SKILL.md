@@ -1,8 +1,6 @@
 ---
 name: catering-services-safety-protocol
-description: |
-  Work safely in venues, events and production kitchens: a practical safety protocol for a caterer and event clients and their guests.
-  TRIGGERS - Use when a caterer needs a safety protocol for event clients and their guests in venues, events and production kitchens.
+description: "Work safely in venues, events and production kitchens: a practical safety protocol for a caterer and event clients and their guests. TRIGGERS - Use when a caterer needs a safety protocol for event clients and their guests in venues, events and production kitchens."
 category: Catering Services
 license: MIT
 version: 1.0

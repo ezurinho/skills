@@ -1,5 +1,5 @@
 ---
-name: better-auth-security-best-practices
+name: better-auth-security
 description: 'Better Auth security hardening: rate limits, secrets, CSRF, trusted origins, cookies, sessions, OAuth tokens, and audit logging. Use when reviewing auth security, brute-force protection, token handling, or deployment safety.'
 metadata:
   author: epicenter

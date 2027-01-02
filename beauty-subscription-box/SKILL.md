@@ -1,8 +1,6 @@
 ---
 name: beauty-subscription-box
-description: |
-  Design beauty subscription box businesses.
-  TRIGGERS - Use when user needs help with beauty-subscription-box related tasks.
+description: Design beauty subscription box businesses. TRIGGERS - Use when user needs help with beauty-subscription-box related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

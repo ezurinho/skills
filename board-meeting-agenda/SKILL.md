@@ -1,8 +1,6 @@
 ---
 name: board-meeting-agenda
-description: |
-  Create board meeting agendas with governance items.
-  TRIGGERS - Use when user needs help with board-meeting-agenda related tasks.
+description: Create board meeting agendas with governance items. TRIGGERS - Use when user needs help with board-meeting-agenda related tasks.
 category: Nonprofit
 version: 1.0
 ---

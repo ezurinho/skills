@@ -1,10 +1,6 @@
 ---
 name: bilibili-cc-to-notion
-description: |
-  将B站视频字幕转换为带截图的Notion学习笔记。
-  当用户需要从B站视频提取字幕、分析内容并创建Notion学习笔记时，必须使用此技能。
-  支持BV号、完整URL输入，自动下载CC字幕，智能处理内容，生成带截图标记的结构化学习笔记。
-  适用于学习、研究、知识整理等场景。
+description: 将B站视频字幕转换为带截图的Notion学习笔记。 当用户需要从B站视频提取字幕、分析内容并创建Notion学习笔记时，必须使用此技能。 支持BV号、完整URL输入，自动下载CC字幕，智能处理内容，生成带截图标记的结构化学习笔记。 适用于学习、研究、知识整理等场景。
 ---
 
 # Bilibili CC to Notion Skill

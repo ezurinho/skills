@@ -1,8 +1,6 @@
 ---
 name: cardiology-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a cardiologist relies on.
-  TRIGGERS - Use when a cardiologist needs a tools & equipment checklist for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Select, check and maintain the tools and equipment a cardiologist relies on. TRIGGERS - Use when a cardiologist needs a tools & equipment checklist for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

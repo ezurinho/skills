@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: brief-to-counsel-drafter
-description: >-
-  Prepare focused, confidential briefs or instructions to counsel covering the
-  mandate, procedural position, material facts, issues, record, authorities,
-  questions, hearing logistics, and deliverables. Use when instructing external,
-  specialist, appellate, trial, or opinion counsel.
+description: Prepare focused, confidential briefs or instructions to counsel covering the mandate, procedural position, material facts, issues, record, authorities, questions, hearing logistics, and deliverables. Use when instructing external, specialist, appellate, trial, or opinion counsel.
 ---
 
 # Brief to Counsel Drafter

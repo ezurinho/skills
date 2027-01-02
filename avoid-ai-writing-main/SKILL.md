@@ -1,5 +1,5 @@
 ---
-name: avoid-ai-writing
+name: avoid-ai-writing-main
 description: Audit and rewrite content to remove AI writing patterns ("AI-isms"). Use this skill when asked to "remove AI-isms," "clean up AI writing," "edit writing for AI patterns," "audit writing for AI tells," or "make this sound less like AI." Supports a detection-only mode that flags patterns without rewriting.
 version: 3.3.1
 license: MIT

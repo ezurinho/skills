@@ -1,9 +1,6 @@
 ---
 name: colcon-workspace
-description: >-
-  Documents a ROS 2 colcon workspace layout and build flags from facts the user
-  supplies. Use when the user asks how to lay out or build a colcon workspace
-  before changing packages.
+description: Documents a ROS 2 colcon workspace layout and build flags from facts the user supplies. Use when the user asks how to lay out or build a colcon workspace before changing packages.
 license: Apache-2.0
 metadata:
   category: robotics

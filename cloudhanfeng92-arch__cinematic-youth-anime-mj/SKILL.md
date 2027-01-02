@@ -1,5 +1,5 @@
 ---
-name: cinematic-youth-anime-mj
+name: cloudhanfeng92-arch__cinematic-youth-anime-mj
 description: Generate and, only after explicit user confirmation, render cinematic youth-animation image concepts with the Youchuan Midjourney V7 model. Use when users request luminous city twilight anime scenes, blue-and-gold coming-of-age imagery, rain-lit youth memories, animated-film visual storytelling, or this fixed MJ V7 prompt aesthetic.
 ---
 

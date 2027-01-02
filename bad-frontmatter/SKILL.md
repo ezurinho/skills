@@ -1,4 +1,5 @@
 ---
+name: bad-frontmatter
 name bad-frontmatter
 description: Evaluate reusable sample skills when checking a complete rubric workflow.
 ---

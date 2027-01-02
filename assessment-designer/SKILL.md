@@ -1,8 +1,6 @@
 ---
 name: assessment-designer
-description: |
-  Design assessments aligned with learning objectives.
-  TRIGGERS - Use when user needs help with assessment-designer related tasks.
+description: Design assessments aligned with learning objectives. TRIGGERS - Use when user needs help with assessment-designer related tasks.
 category: Education
 version: 1.0
 ---

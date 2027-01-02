@@ -1,8 +1,6 @@
 ---
 name: auto-dealer-finance
-description: |
-  Design automotive dealer finance programs.
-  TRIGGERS - Use when user needs help with auto-dealer-finance related tasks.
+description: Design automotive dealer finance programs. TRIGGERS - Use when user needs help with auto-dealer-finance related tasks.
 category: Automotive
 version: 1.0
 ---

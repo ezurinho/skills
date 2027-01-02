@@ -1,9 +1,6 @@
 ---
-name: 27_ATC_DDD
-description: >
-  Query the WHO ATC/DDD Classification System. Use whenever the user asks about
-  ATC codes, drug classification hierarchy, Defined Daily Doses (DDD), or wants
-  to look up drugs by ATC class or find the ATC code for a drug name.
+name: atc
+description: Query the WHO ATC/DDD Classification System. Use whenever the user asks about ATC codes, drug classification hierarchy, Defined Daily Doses (DDD), or wants to look up drugs by ATC class or find the ATC code for a drug name.
 ---
 
 # ATC/DDD Query Skill

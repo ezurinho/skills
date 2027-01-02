@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a civil engineer needs a case conference & meeting notes for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a civil engineer needs a case conference & meeting notes for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

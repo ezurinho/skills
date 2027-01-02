@@ -1,8 +1,6 @@
 ---
 name: auto-dealer-digital-marketing
-description: |
-  Design dealer digital marketing.
-  TRIGGERS - Use when user needs help with auto-dealer-digital-marketing related tasks.
+description: Design dealer digital marketing. TRIGGERS - Use when user needs help with auto-dealer-digital-marketing related tasks.
 category: Automotive
 version: 1.0
 ---

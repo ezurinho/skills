@@ -1,10 +1,6 @@
 ---
 name: authorized-server-root-discovery
-description: >
-  Use when user grants access to cPanel/SSH/hosting file manager/authenticated
-  server env and asks to find site root, WordPress install, or deploy/edit files
-  directly. Auto-discovers doc root, domain, WP install, then edits/deploys.
-  Never bypasses auth, never guesses credentials.
+description: Use when user grants access to cPanel/SSH/hosting file manager/authenticated server env and asks to find site root, WordPress install, or deploy/edit files directly. Auto-discovers doc root, domain, WP install, then edits/deploys. Never bypasses auth, never guesses credentials.
 license: MIT + Commons Clause
 metadata:
   version: 1.0.0

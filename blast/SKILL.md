@@ -1,5 +1,5 @@
 ---
-name: "Blast L2 — Ethereum L2 Chain Reference"
+name: blast
 description: "Use when exploring Blast L2 chain features, understanding native yield mechanics, comparing gas costs, bridging assets, or discovering Blast ecosystem projects and DApps."
 version: "2.0.1"
 author: "BytesAgain"

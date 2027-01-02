@@ -1,7 +1,6 @@
 ---
 name: backend-infra-spec
-description: >-
-  【被动触发·后端接口与数据库CI规范】设计 REST/GraphQL/RPC 接口、执行数据库无锁改表迁移或编写 GitHub Actions / GitLab CI 流水线时激活。
+description: 【被动触发·后端接口与数据库CI规范】设计 REST/GraphQL/RPC 接口、执行数据库无锁改表迁移或编写 GitHub Actions / GitLab CI 流水线时激活。
 ---
 
 # Backend & Infra Spec — 接口设计、数据库无锁改表与 CI/CD 流水线（被动触发）

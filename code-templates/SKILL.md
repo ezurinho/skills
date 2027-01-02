@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Claude Code Templates
+name: code-templates
 description: "Configure and manage Claude Code templates, presets, and monitoring. Use when standardizing project setups, sharing configs, or initializing repos."
 author: BytesAgain
 homepage: https://bytesagain.com

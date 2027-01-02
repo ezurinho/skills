@@ -1,8 +1,6 @@
 ---
 name: brand-voice-guide
-description: |
-  Create comprehensive brand voice and messaging guidelines.
-  TRIGGERS - Use when user wants brand guidelines, voice documentation, messaging framework, or tone of voice guide.
+description: Create comprehensive brand voice and messaging guidelines. TRIGGERS - Use when user wants brand guidelines, voice documentation, messaging framework, or tone of voice guide.
 ---
 
 # Brand Voice Guide

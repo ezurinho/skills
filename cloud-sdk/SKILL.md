@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Go Cloud
+name: cloud-sdk
 description: "The Go Cloud Development Kit (Go CDK): A library and tools for open cloud development in Go. go cloud, go, aws, azure, cloud, gcp."
 author: BytesAgain
 homepage: https://bytesagain.com

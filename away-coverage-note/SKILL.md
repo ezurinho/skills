@@ -1,9 +1,6 @@
 ---
 name: away-coverage-note
-description: >-
-  Checks a house-coverage list against the dates the user will be away. Use
-  when the user asks for a note for the person watching the home. It does not
-  book the trip and it does not store a code or a password.
+description: Checks a house-coverage list against the dates the user will be away. Use when the user asks for a note for the person watching the home. It does not book the trip and it does not store a code or a password.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/coverage_check.py. No network and no extra

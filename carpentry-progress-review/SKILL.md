@@ -1,8 +1,6 @@
 ---
 name: carpentry-progress-review
-description: |
-  Review progress for homeowners, builders and commercial clients against their plan and adjust it with evidence.
-  TRIGGERS - Use when a carpenter needs a progress review & adjustment for homeowners, builders and commercial clients in workshops and construction sites.
+description: Review progress for homeowners, builders and commercial clients against their plan and adjust it with evidence. TRIGGERS - Use when a carpenter needs a progress review & adjustment for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

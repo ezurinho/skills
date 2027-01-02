@@ -1,5 +1,5 @@
 ---
-name: seo-03-core-web-vitals-cls
+name: cls
 description: CLS (SEO). Use when the request involves: cls, layout shift. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

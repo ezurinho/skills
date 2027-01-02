@@ -1,8 +1,6 @@
 ---
 name: beauty-product-formulation
-description: |
-  Guide beauty product formulation with ingredients.
-  TRIGGERS - Use when user needs help with beauty-product-formulation related tasks.
+description: Guide beauty product formulation with ingredients. TRIGGERS - Use when user needs help with beauty-product-formulation related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

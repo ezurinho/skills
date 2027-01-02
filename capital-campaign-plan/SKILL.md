@@ -1,8 +1,6 @@
 ---
 name: capital-campaign-plan
-description: |
-  Plan capital campaigns with phases.
-  TRIGGERS - Use when user needs help with capital-campaign-plan related tasks.
+description: Plan capital campaigns with phases. TRIGGERS - Use when user needs help with capital-campaign-plan related tasks.
 category: Nonprofit
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: catering-services-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for event clients and their guests in venues, events and production kitchens.
-  TRIGGERS - Use when a caterer needs a session delivery guide for event clients and their guests in venues, events and production kitchens.
+description: Prepare for and deliver a professional session or appointment for event clients and their guests in venues, events and production kitchens. TRIGGERS - Use when a caterer needs a session delivery guide for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

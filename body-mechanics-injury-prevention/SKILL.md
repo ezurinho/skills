@@ -1,7 +1,6 @@
 ---
 name: body-mechanics-injury-prevention
-description: >-
-  Injury prevention through proper body mechanics for physical work. Use when someone has a physically demanding job, needs to lift heavy objects safely, stands all day, or wants to prevent repetitive strain injuries.
+description: Injury prevention through proper body mechanics for physical work. Use when someone has a physically demanding job, needs to lift heavy objects safely, stands all day, or wants to prevent repetitive strain injuries.
 metadata:
   category: skills
   tagline: >-

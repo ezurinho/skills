@@ -1,7 +1,6 @@
 ---
 name: assemblyai-upgrade-migration
-description: >-
-  Migrate legacy AssemblyAI Streaming v2 and LeMUR integrations to Streaming v3 and LLM Gateway with parity evidence. Use when removing deprecated contracts. Trigger with "migrate AssemblyAI", "LeMUR migration", or "Streaming v3 upgrade".
+description: Migrate legacy AssemblyAI Streaming v2 and LeMUR integrations to Streaming v3 and LLM Gateway with parity evidence. Use when removing deprecated contracts. Trigger with "migrate AssemblyAI", "LeMUR migration", or "Streaming v3 upgrade".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <legacy-surface>"
 version: 1.12.0

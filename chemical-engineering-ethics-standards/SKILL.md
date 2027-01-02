@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a chemical engineer.
-  TRIGGERS - Use when a chemical engineer needs a ethics & professional standards for process plants and manufacturing clients in chemical plants and design offices.
+description: Apply the ethical codes and professional standards that govern a chemical engineer. TRIGGERS - Use when a chemical engineer needs a ethics & professional standards for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

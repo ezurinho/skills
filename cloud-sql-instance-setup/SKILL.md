@@ -1,15 +1,9 @@
 ---
 name: cloud-sql-instance-setup
-description: 'Configure cloud sql instance setup operations. Auto-activating skill
-  for GCP Skills.
+description: "'Configure cloud sql instance setup operations. Auto-activating skill for GCP Skills. Triggers on: cloud sql instance setup, cloud sql instance setup Part of the GCP Skills skill category. Use when working with cloud sql instance setup functionality. Trigger with phrases like \"cloud sql instance setup\", \"cloud setup\", \"cloud\". '"
 
-  Triggers on: cloud sql instance setup, cloud sql instance setup
 
-  Part of the GCP Skills skill category. Use when working with cloud sql instance
-  setup functionality. Trigger with phrases like "cloud sql instance setup", "cloud
-  setup", "cloud".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gcloud:*)
 version: 1.0.0
 license: MIT

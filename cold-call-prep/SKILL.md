@@ -1,10 +1,6 @@
 ---
 name: cold-call-prep
-description: >
-  Prep for a cold-call — predict the professor's likely questions and drill
-  them Socratically, flagging where you're shaky so you know what to re-read
-  before class. Use when the user says "prep for class tomorrow", "cold call
-  [case]", "what might [professor] ask on", or points at assigned reading.
+description: Prep for a cold-call — predict the professor's likely questions and drill them Socratically, flagging where you're shaky so you know what to re-read before class. Use when the user says "prep for class tomorrow", "cold call [case]", "what might [professor] ask on", or points at assigned reading.
 argument-hint: "[case name, or paste case text, or path to reading]"
 ---
 

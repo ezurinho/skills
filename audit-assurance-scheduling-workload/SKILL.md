@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a external auditor in an accountancy firm and client sites.
-  TRIGGERS - Use when a external auditor needs a scheduling & workload management for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Plan schedules, caseloads and turnaround times for a external auditor in an accountancy firm and client sites. TRIGGERS - Use when a external auditor needs a scheduling & workload management for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

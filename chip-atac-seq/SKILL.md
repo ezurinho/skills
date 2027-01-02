@@ -1,10 +1,6 @@
 ---
 name: chip-atac-seq
-description: >
-  Use for ChIP-seq, CUT&RUN, CUT&Tag, and ATAC-seq analysis: read QC, FRiP,
-  fragment size, TSS enrichment, peak calling, replicate reproducibility, blacklist
-  regions, consensus peaks, differential binding or accessibility, motif
-  analysis, and peak-to-gene assignment.
+description: "Use for ChIP-seq, CUT&RUN, CUT&Tag, and ATAC-seq analysis: read QC, FRiP, fragment size, TSS enrichment, peak calling, replicate reproducibility, blacklist regions, consensus peaks, differential binding or accessibility, motif analysis, and peak-to-gene assignment."
 license: CC-BY-4.0
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: checklist-creator
-description: |
-  Create checklists for download and engagement.
-  TRIGGERS - Use when user needs help with checklist-creator related tasks.
+description: Create checklists for download and engagement. TRIGGERS - Use when user needs help with checklist-creator related tasks.
 category: Content Creation
 version: 1.0
 ---

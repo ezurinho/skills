@@ -1,17 +1,6 @@
 ---
 name: brainstorm-coach
-description: >-
-  Coach structured brainstorming sessions on any topic: diverge on ideas
-  together, then converge on priorities and next steps in a session document.
-  Use whenever the user wants ideas or wants to think out loud, in any language
-  ("brainstorm with me", "give me ideas for…", "help me come up with…", "let's
-  explore options for…", "I'm stuck on the name / the features"; Vietnamese
-  "brainstorm cùng tôi", "cho tôi ý tưởng", "nghĩ cùng tôi xem"), even when they
-  never say "brainstorm". Also use when the user wants multiple perspectives or
-  a devil's-advocate pass on their ideas ("give me different angles", "phản biện
-  mấy ý tưởng này", "party mode"). Not for diagnosing why something is failing
-  (problem-solver), user research (design-thinking), or company-level strategic
-  bets (strategy-board).
+description: "Coach structured brainstorming sessions on any topic: diverge on ideas together, then converge on priorities and next steps in a session document. Use whenever the user wants ideas or wants to think out loud, in any language (\"brainstorm with me\", \"give me ideas for…\", \"help me come up with…\", \"let's explore options for…\", \"I'm stuck on the name / the features\"; Vietnamese \"brainstorm cùng tôi\", \"cho tôi ý tưởng\", \"nghĩ cùng tôi xem\"), even when they never say \"brainstorm\". Also use when the user wants multiple perspectives or a devil's-advocate pass on their ideas (\"give me different angles\", \"phản biện mấy ý tưởng này\", \"party mode\"). Not for diagnosing why something is failing (problem-solver), user research (design-thinking), or company-level strategic bets (strategy-board)."
 metadata:
   version: "1.0.0"
 ---

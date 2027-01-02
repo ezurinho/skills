@@ -1,8 +1,6 @@
 ---
 name: career-coaching-framework
-description: |
-  Design career coaching frameworks.
-  TRIGGERS - Use when user needs help with career-coaching-framework related tasks.
+description: Design career coaching frameworks. TRIGGERS - Use when user needs help with career-coaching-framework related tasks.
 category: Coaching
 version: 1.0
 ---

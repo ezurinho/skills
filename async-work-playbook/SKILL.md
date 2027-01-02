@@ -1,8 +1,6 @@
 ---
 name: async-work-playbook
-description: |
-  Create async work playbooks for teams.
-  TRIGGERS - Use when user needs help with async-work-playbook related tasks.
+description: Create async work playbooks for teams. TRIGGERS - Use when user needs help with async-work-playbook related tasks.
 category: Operations
 version: 1.0
 ---

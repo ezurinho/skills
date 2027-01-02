@@ -1,8 +1,6 @@
 ---
 name: building-inspection-emergency-procedure
-description: |
-  Respond to emergencies in properties and construction sites calmly, in role and in the right order.
-  TRIGGERS - Use when a building inspector and surveyor needs a emergency response procedure for homeowners, buyers and local authorities in properties and construction sites.
+description: Respond to emergencies in properties and construction sites calmly, in role and in the right order. TRIGGERS - Use when a building inspector and surveyor needs a emergency response procedure for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

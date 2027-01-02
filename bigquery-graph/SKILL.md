@@ -1,8 +1,6 @@
 ---
 name: bigquery-graph
-description: Provides guidelines and best practices for querying and defining property
-  graphs and semantic graphs in BigQuery using GQL (Graph Query Language). Use when
-  creating property graphs or querying graph topologies in BigQuery.
+description: Provides guidelines and best practices for querying and defining property graphs and semantic graphs in BigQuery using GQL (Graph Query Language). Use when creating property graphs or querying graph topologies in BigQuery.
 license: Apache-2.0
 metadata:
   version: v1

@@ -1,5 +1,5 @@
 ---
-name: DEV-055-cdn-invalidation-handler
+name: cdn-invalidation-handler
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

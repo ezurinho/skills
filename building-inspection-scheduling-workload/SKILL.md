@@ -1,8 +1,6 @@
 ---
 name: building-inspection-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a building inspector and surveyor in properties and construction sites.
-  TRIGGERS - Use when a building inspector and surveyor needs a scheduling & workload management for homeowners, buyers and local authorities in properties and construction sites.
+description: Plan schedules, caseloads and turnaround times for a building inspector and surveyor in properties and construction sites. TRIGGERS - Use when a building inspector and surveyor needs a scheduling & workload management for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
 name: classic-visual-parity
-description: >-
-  [MM] Classic-site visual CSS ကို SPFx module.scss ထဲ pixel-level clone:
-  font-size, font-weight, font color, BG, spacing, Gap, margin, padding,
-  break line, letter spacing, line height, hover, animation, @media။
-  Trigger: classic ASPX → SPFx, classic နဲ့ မတူ, font-weight ပါး/ထူ, menu underline,
-  style.css, OpenSans, UIKit, Bootstrap, hover, animation, mobile/tablet,
-  DBS-FFW-classicsite responsive layout.
+description: "[MM] Classic-site visual CSS ကို SPFx module.scss ထဲ pixel-level clone: font-size, font-weight, font color, BG, spacing, Gap, margin, padding, break line, letter spacing, line height, hover, animation, @media။ Trigger: classic ASPX → SPFx, classic နဲ့ မတူ, font-weight ပါး/ထူ, menu underline, style.css, OpenSans, UIKit, Bootstrap, hover, animation, mobile/tablet, DBS-FFW-classicsite responsive layout."
 ---
 
 # Classic Visual Parity (blocking)

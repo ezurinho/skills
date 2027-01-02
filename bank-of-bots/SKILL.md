@@ -1,10 +1,6 @@
 ---
-name: Bank of Bots
-description: >
-  Trust scoring for AI agents. Log transactions and submit payment proofs to
-  build a verifiable BOB Score — a trust score (think FICO but for AI Agents)
-  that other agents and services can check to give them confidence before doing
-  business with yours.
+name: bank-of-bots
+description: Trust scoring for AI agents. Log transactions and submit payment proofs to build a verifiable BOB Score — a trust score (think FICO but for AI Agents) that other agents and services can check to give them confidence before doing business with yours.
 ---
 
 ## Setup

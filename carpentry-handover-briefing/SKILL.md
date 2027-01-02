@@ -1,8 +1,6 @@
 ---
 name: carpentry-handover-briefing
-description: |
-  Hand over homeowners, builders and commercial clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a carpenter needs a handover briefing for homeowners, builders and commercial clients in workshops and construction sites.
+description: Hand over homeowners, builders and commercial clients or active work to another professional without losing critical detail. TRIGGERS - Use when a carpenter needs a handover briefing for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

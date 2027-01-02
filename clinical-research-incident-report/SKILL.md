@@ -1,8 +1,6 @@
 ---
 name: clinical-research-incident-report
-description: |
-  Respond to, record and learn from incidents involving trial participants, sponsors and investigators in hospitals and research sites.
-  TRIGGERS - Use when a clinical research practitioner needs a incident reporting & response for trial participants, sponsors and investigators in hospitals and research sites.
+description: Respond to, record and learn from incidents involving trial participants, sponsors and investigators in hospitals and research sites. TRIGGERS - Use when a clinical research practitioner needs a incident reporting & response for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

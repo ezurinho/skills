@@ -1,7 +1,6 @@
 ---
 name: client-brief
-description: >
-  Build a pre-meeting brief on a prospect before a call. Use this skill whenever the user invokes /client-brief, or asks to "prep me for my call with [company/person]", "what do I need to know before this meeting", "build a brief on [prospect]", "research this client before we talk", or anything about getting ready for a sales or pitch conversation. Pull from connected tools (CRM, Notion, email, calendar), web research on the company and person, and anything the user pastes. Always run the anti-AI writing rules on the prose.
+description: Build a pre-meeting brief on a prospect before a call. Use this skill whenever the user invokes /client-brief, or asks to "prep me for my call with [company/person]", "what do I need to know before this meeting", "build a brief on [prospect]", "research this client before we talk", or anything about getting ready for a sales or pitch conversation. Pull from connected tools (CRM, Notion, email, calendar), web research on the company and person, and anything the user pastes. Always run the anti-AI writing rules on the prose.
 ---
 
 # Client brief

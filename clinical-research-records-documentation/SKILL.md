@@ -1,8 +1,6 @@
 ---
 name: clinical-research-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with trial participants, sponsors and investigators.
-  TRIGGERS - Use when a clinical research practitioner needs a records & documentation for trial participants, sponsors and investigators in hospitals and research sites.
+description: Create and maintain accurate, auditable records for work with trial participants, sponsors and investigators. TRIGGERS - Use when a clinical research practitioner needs a records & documentation for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

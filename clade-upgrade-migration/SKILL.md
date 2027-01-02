@@ -1,14 +1,10 @@
 ---
 name: clade-upgrade-migration
-description: 'Upgrade Anthropic SDK versions and migrate between Claude model generations.
+description: "'Upgrade Anthropic SDK versions and migrate between Claude model generations. Use when working with upgrade-migration patterns. Trigger with \"upgrade anthropic sdk\", \"migrate claude model\", \"anthropic breaking changes\", \"new claude model\". '"
 
-  Use when working with upgrade-migration patterns.
 
-  Trigger with "upgrade anthropic sdk", "migrate claude model",
 
-  "anthropic breaking changes", "new claude model".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
 version: 1.1.0
 license: MIT

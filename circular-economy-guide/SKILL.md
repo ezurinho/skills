@@ -1,8 +1,6 @@
 ---
 name: circular-economy-guide
-description: |
-  Guide circular economy implementation for businesses.
-  TRIGGERS - Use when user needs help with circular-economy-guide related tasks.
+description: Guide circular economy implementation for businesses. TRIGGERS - Use when user needs help with circular-economy-guide related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

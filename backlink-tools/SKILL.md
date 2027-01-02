@@ -1,5 +1,5 @@
 ---
-name: seo-29-backlink-tools
+name: backlink-tools
 description: Backlink tools (SEO). Use when the request involves: ahrefs backlinks, semrush backlinks. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

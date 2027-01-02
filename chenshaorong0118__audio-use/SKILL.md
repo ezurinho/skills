@@ -1,5 +1,5 @@
 ---
-name: audio-use
+name: chenshaorong0118__audio-use
 description: Use the cross-platform Audio Runtime and Agent Control Plane to capture desktop process audio, inject speech, manage live sessions, read transcripts, and redirect the AI.
 ---
 

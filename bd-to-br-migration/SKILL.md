@@ -1,8 +1,6 @@
 ---
 name: bd-to-br-migration
-description: >-
-  Migrate docs from bd (beads) to br (beads_rust). Use when updating AGENTS.md,
-  converting bd commands, "bd sync" → "br sync --flush-only", or beads migration.
+description: Migrate docs from bd (beads) to br (beads_rust). Use when updating AGENTS.md, converting bd commands, "bd sync" → "br sync --flush-only", or beads migration.
 ---
 
 <!-- TOC: Philosophy | THE EXACT PROMPT | Decision Tree | Command Map | Transform Patterns | Validation Loop | Risk Tiers | References -->

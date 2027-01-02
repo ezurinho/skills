@@ -1,8 +1,6 @@
 ---
 name: bootcamp-curriculum
-description: |
-  Design bootcamp curricula with intensive learning paths.
-  TRIGGERS - Use when user needs help with bootcamp-curriculum related tasks.
+description: Design bootcamp curricula with intensive learning paths. TRIGGERS - Use when user needs help with bootcamp-curriculum related tasks.
 category: Education
 version: 1.0
 ---

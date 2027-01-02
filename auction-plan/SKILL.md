@@ -1,8 +1,6 @@
 ---
 name: auction-plan
-description: |
-  Plan auction events with items and bidding.
-  TRIGGERS - Use when user needs help with auction-plan related tasks.
+description: Plan auction events with items and bidding. TRIGGERS - Use when user needs help with auction-plan related tasks.
 category: Hospitality
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: cupotential-openmm
+name: bionemo-cupotential-openmm
 description: Adapt an OpenMM simulation to cuPotential, run NVT or NPT, and save or resume checkpoints while preserving the supplied force field and simulation settings. Use for nv_openmm_plugin force replacement, simulation setup, parameter changes, and restart problems.
 license: Apache-2.0
 metadata:

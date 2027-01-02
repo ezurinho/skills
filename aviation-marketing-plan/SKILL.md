@@ -1,8 +1,6 @@
 ---
 name: aviation-marketing-plan
-description: |
-  Design aviation marketing plans.
-  TRIGGERS - Use when user needs help with aviation-marketing-plan related tasks.
+description: Design aviation marketing plans. TRIGGERS - Use when user needs help with aviation-marketing-plan related tasks.
 category: Aviation
 version: 1.0
 ---

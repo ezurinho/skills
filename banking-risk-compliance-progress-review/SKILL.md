@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-progress-review
-description: |
-  Review progress for banks, regulators and boards against their plan and adjust it with evidence.
-  TRIGGERS - Use when a risk and compliance officer needs a progress review & adjustment for banks, regulators and boards in bank risk and compliance departments.
+description: Review progress for banks, regulators and boards against their plan and adjust it with evidence. TRIGGERS - Use when a risk and compliance officer needs a progress review & adjustment for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

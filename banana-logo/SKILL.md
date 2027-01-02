@@ -1,10 +1,6 @@
 ---
 name: banana-logo
-description: >-
-  Generate logo concepts and brand identity marks — abstract marks, lettermarks,
-  mascot emblems, and geometric icons with minimal clean aesthetics.
-  Triggers on: logo, brand mark, wordmark, lettermark, icon logo, brand identity,
-  monogram, emblem, logo design, logo concept.
+description: "Generate logo concepts and brand identity marks — abstract marks, lettermarks, mascot emblems, and geometric icons with minimal clean aesthetics. Triggers on: logo, brand mark, wordmark, lettermark, icon logo, brand identity, monogram, emblem, logo design, logo concept."
 allowed-tools: Bash(uv:*), Bash(ls:*), Read
 ---
 

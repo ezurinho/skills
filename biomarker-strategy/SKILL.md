@@ -1,8 +1,6 @@
 ---
 name: biomarker-strategy
-description: |
-  Develop biomarker strategies for drug development.
-  TRIGGERS - Use when user needs help with biomarker-strategy related tasks.
+description: Develop biomarker strategies for drug development. TRIGGERS - Use when user needs help with biomarker-strategy related tasks.
 category: Biotech
 version: 1.0
 ---

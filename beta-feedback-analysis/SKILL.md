@@ -1,8 +1,6 @@
 ---
 name: beta-feedback-analysis
-description: |
-  Analyze beta feedback data.
-  TRIGGERS - Use when user needs help with beta-feedback-analysis related tasks.
+description: Analyze beta feedback data. TRIGGERS - Use when user needs help with beta-feedback-analysis related tasks.
 category: Product Management
 version: 1.0
 ---

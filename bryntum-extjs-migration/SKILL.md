@@ -1,16 +1,6 @@
 ---
 name: bryntum-extjs-migration
-description: >
-  Port an Ext JS application fully off Ext JS to Bryntum 8 (or 7.x), removing Ext altogether — legacy Ext
-  Scheduler / Gantt (`Sch.*`, `Gnt.*`), existing Bryntum widgets in an Ext JS shell whose shell is to be removed, or
-  plain Ext grids and tree grids (`Ext.grid.Panel`, `Ext.tree.Panel`), Ext calendars (`Extensible.calendar.*`) and
-  hand-built Ext boards (kanban) — targeting vanilla JS, React, Angular, or Vue. To keep the Ext JS app and embed a
-  Bryntum widget in it, use `bryntum-extjs-wrapper` instead. Use alongside the `bryntum` skill. Trigger on phrases
-  like "migrate off Ext JS", "migrate from Ext JS", "remove Ext JS", "port our Ext app to React", "replace Sencha",
-  "Ext JS end of life", "Sch.panel", "Gnt.panel", or any Ext JS codebase being moved off Ext to Bryntum. Also use it whenever Ext JS
-  habits appear in Bryntum code (`store.first()`, `component.down()`, `store.get(id)`, `Ext.getCmp`, `Ext.create`, `xtype`,
-  `dataIndex`, `renderTo`, `Ext.Msg`, `Ext.Ajax`, `Ext.define`, `grid.getStore()`, `getSelectionModel()`, `store.sync()`) or the
-  user mentions an Ext JS / Sencha background.
+description: Port an Ext JS application fully off Ext JS to Bryntum 8 (or 7.x), removing Ext altogether — legacy Ext Scheduler / Gantt (`Sch.*`, `Gnt.*`), existing Bryntum widgets in an Ext JS shell whose shell is to be removed, or plain Ext grids and tree grids (`Ext.grid.Panel`, `Ext.tree.Panel`), Ext calendars (`Extensible.calendar.*`) and hand-built Ext boards (kanban) — targeting vanilla JS, React, Angular, or Vue. To keep the Ext JS app and embed a Bryntum widget in it, use `bryntum-extjs-wrapper` instead. Use alongside the `bryntum` skill. Trigger on phrases like "migrate off Ext JS", "migrate from Ext JS", "remove Ext JS", "port our Ext app to React", "replace Sencha", "Ext JS end of life", "Sch.panel", "Gnt.panel", or any Ext JS codebase being moved off Ext to Bryntum. Also use it whenever Ext JS habits appear in Bryntum code (`store.first()`, `component.down()`, `store.get(id)`, `Ext.getCmp`, `Ext.create`, `xtype`, `dataIndex`, `renderTo`, `Ext.Msg`, `Ext.Ajax`, `Ext.define`, `grid.getStore()`, `getSelectionModel()`, `store.sync()`) or the user mentions an Ext JS / Sencha background.
 metadata:
   tags: bryntum, extjs, sencha, migration, scheduler, gantt, grid, schedulerpro, calendar, taskboard
 ---

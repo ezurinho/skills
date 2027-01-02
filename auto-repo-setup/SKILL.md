@@ -1,11 +1,6 @@
 ---
 name: auto-repo-setup
-description: >-
-  Diagnoses and repairs repository setup and guarded Git workflows for Claude Code or Codex —
-  environment repair, startup sync, hook auditing, collaborator handoff. Use when a repo won't run,
-  a teammate onboards, hook output duplicates, or commit/push/conflict needs guarding. Not for
-  lost-commit recovery (use git-safety-net), GitHub ops (use github-ops), or history scrubbing (use
-  github-sensitive-data-cleanup).
+description: Diagnoses and repairs repository setup and guarded Git workflows for Claude Code or Codex — environment repair, startup sync, hook auditing, collaborator handoff. Use when a repo won't run, a teammate onboards, hook output duplicates, or commit/push/conflict needs guarding. Not for lost-commit recovery (use git-safety-net), GitHub ops (use github-ops), or history scrubbing (use github-sensitive-data-cleanup).
 argument-hint: "[repository path]"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: code-review
+name: code-review-low
 description: Lightweight code review for diffs/PRs focusing on high-signal simplifications, code smells, security, performance, and whether new tests are needed; focus on recently modified code unless instructed otherwise.
 ---
 

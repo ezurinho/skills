@@ -1,11 +1,6 @@
 ---
 name: bryntum-crud
-description: >
-  Backend, CrudManager, and AjaxStore patterns for Bryntum components. Use this alongside the
-  `bryntum` skill when the user needs to connect a Bryntum product to a backend — loading data
-  from an API, persisting changes, or setting up sync. Trigger on phrases like "connect to a
-  backend", "save data", "load from server", "CrudManager", "project transport", "AjaxStore",
-  "sync", "REST API", or "database" in a Bryntum project context.
+description: Backend, CrudManager, and AjaxStore patterns for Bryntum components. Use this alongside the `bryntum` skill when the user needs to connect a Bryntum product to a backend — loading data from an API, persisting changes, or setting up sync. Trigger on phrases like "connect to a backend", "save data", "load from server", "CrudManager", "project transport", "AjaxStore", "sync", "REST API", or "database" in a Bryntum project context.
 metadata:
   tags: bryntum, crud, crudmanager, project, transport, ajaxstore, backend, sync
 ---

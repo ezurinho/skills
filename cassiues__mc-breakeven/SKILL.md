@@ -1,5 +1,5 @@
 ---
-name: mc-breakeven
+name: cassiues__mc-breakeven
 description: 麦回本 - 用你自己的麦当劳点餐记录，算清楚【麦金卡】(随单购月卡) 值不值得买、多久回本。只读，不下单。Triggers 触发词：麦金卡 值不值得买 回本 随单购 麦当劳 省钱 麦当劳MCP；English - McDonald's China MCP, McGold card, break-even, is the monthly card worth it, savings calculator.
 ---
 

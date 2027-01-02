@@ -1,5 +1,5 @@
 ---
-name: atl-browser
+name: atl-mobile
 description: Mobile browser and native app automation via ATL (iOS Simulator). Navigate, click, screenshot, and automate web and native app tasks on iPhone/iPad simulators.
 metadata:
   openclaw:

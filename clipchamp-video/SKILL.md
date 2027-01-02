@@ -1,15 +1,6 @@
 ---
 name: "clipchamp-video"
-description: >-
-  Create narrated demo/explainer videos of a live web app or agent, with real
-  screen-flow footage under an AI (Ava neural) voiceover. Use whenever the user
-  wants to "make a video", "record a demo", "create a walkthrough", "screen
-  record an agent/app and narrate it", "build a Clipchamp video", "produce a
-  product demo", or turn a Copilot Studio / web-app flow into a narrated MP4.
-  FIRST ask the user which assembly method to use: (A) headless ffmpeg +
-  edge-tts Ava — fast, scripted, produces a finished MP4 directly — or (B) the
-  Clipchamp web UI — slower, but leaves an editable Clipchamp project for
-  hand-tweaking later.
+description: "Create narrated demo/explainer videos of a live web app or agent, with real screen-flow footage under an AI (Ava neural) voiceover. Use whenever the user wants to \"make a video\", \"record a demo\", \"create a walkthrough\", \"screen record an agent/app and narrate it\", \"build a Clipchamp video\", \"produce a product demo\", or turn a Copilot Studio / web-app flow into a narrated MP4. FIRST ask the user which assembly method to use: (A) headless ffmpeg + edge-tts Ava — fast, scripted, produces a finished MP4 directly — or (B) the Clipchamp web UI — slower, but leaves an editable Clipchamp project for hand-tweaking later."
 ---
 
 # Clipchamp Narrated Demo Video Skill

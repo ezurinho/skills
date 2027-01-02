@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-safety-protocol
-description: |
-  Work safely in hospital engineering departments and laboratories: a practical safety protocol for a biomedical engineer and hospitals, device manufacturers and patients.
-  TRIGGERS - Use when a biomedical engineer needs a safety protocol for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: "Work safely in hospital engineering departments and laboratories: a practical safety protocol for a biomedical engineer and hospitals, device manufacturers and patients. TRIGGERS - Use when a biomedical engineer needs a safety protocol for hospitals, device manufacturers and patients in hospital engineering departments and laboratories."
 category: Biomedical Engineering
 license: MIT
 version: 1.0

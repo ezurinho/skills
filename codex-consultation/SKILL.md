@@ -1,10 +1,6 @@
 ---
 name: codex-consultation
-description: >-
-  Codex CLIと相談するスキル。
-  ユーザーが「codexと相談して」「codexに聞いて」「codexにレビューしてもらって」と言った時に使用する。
-  現在の会話コンテキストに基づいてCodex CLIにプロンプトを送り、結果を要約して報告する。
-  「codexはAstraで」「effortはhighで」「Daybreak Blueを有効化」「fast modeで」のようにCodexのmodel・reasoning effort・Daybreak・fast modeを指定された場合は、その指定で実行する。
+description: Codex CLIと相談するスキル。 ユーザーが「codexと相談して」「codexに聞いて」「codexにレビューしてもらって」と言った時に使用する。 現在の会話コンテキストに基づいてCodex CLIにプロンプトを送り、結果を要約して報告する。 「codexはAstraで」「effortはhighで」「Daybreak Blueを有効化」「fast modeで」のようにCodexのmodel・reasoning effort・Daybreak・fast modeを指定された場合は、その指定で実行する。
 ---
 
 # Codex CLI 相談手順書

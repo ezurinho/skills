@@ -1,9 +1,6 @@
 ---
 name: canva-cli
-description: Use the Canva CLI (`canva api`) for Canva REST API workflows with
-  local files, scripts, and coding agents. Use when the request needs direct,
-  programmatic work with Canva designs, folders, assets, exports, or other REST
-  API resources.
+description: Use the Canva CLI (`canva api`) for Canva REST API workflows with local files, scripts, and coding agents. Use when the request needs direct, programmatic work with Canva designs, folders, assets, exports, or other REST API resources.
 ---
 
 # Canva CLI

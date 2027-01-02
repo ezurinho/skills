@@ -1,8 +1,6 @@
 ---
 name: clinical-research-referral-coordination
-description: |
-  Refer trial participants, sponsors and investigators onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a clinical research practitioner needs a referral & coordination for trial participants, sponsors and investigators in hospitals and research sites.
+description: Refer trial participants, sponsors and investigators onward and coordinate with other professionals and services. TRIGGERS - Use when a clinical research practitioner needs a referral & coordination for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

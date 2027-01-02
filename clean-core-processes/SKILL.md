@@ -1,18 +1,6 @@
 ---
 name: clean-core-processes
-description: >
-  Use this skill when the user asks questions about SAP Clean Core Business Processes —
-  including what the business processes principle is, business process management (BPM),
-  the fit-to-standard concept, SAP Activate methodology phases
-  (Discover/Prepare/Explore/Realize/Deploy/Run), delta requirements, fit/gap classification
-  (F-SC, F-VS, F-EC, G-EC, G-RP, G-EP, G-EN, G-ET, G-AN), the Solution Standardization
-  Board (SSB), Key Decision Documents (KDDs), standard process archetypes, SAP content for
-  fit to standard, the recommended tools (SAP LeanIX, SAP Signavio Process Transformation
-  Suite, SAP Cloud ALM), the 4 process KPIs (Fit-to-Standard Alignment, FTS Alignment –
-  Gaps, Alignment to Clean Core, Alignment to S/4HANA Target Architecture), or Governance
-  & Maturity Assessment practices for Business Processes (PRO-01 through PRO-05). For
-  broad clean core overview questions, use `clean-core-general` first. For the RISE
-  Dashboard reference, use `clean-core-general`.
+description: Use this skill when the user asks questions about SAP Clean Core Business Processes — including what the business processes principle is, business process management (BPM), the fit-to-standard concept, SAP Activate methodology phases (Discover/Prepare/Explore/Realize/Deploy/Run), delta requirements, fit/gap classification (F-SC, F-VS, F-EC, G-EC, G-RP, G-EP, G-EN, G-ET, G-AN), the Solution Standardization Board (SSB), Key Decision Documents (KDDs), standard process archetypes, SAP content for fit to standard, the recommended tools (SAP LeanIX, SAP Signavio Process Transformation Suite, SAP Cloud ALM), the 4 process KPIs (Fit-to-Standard Alignment, FTS Alignment – Gaps, Alignment to Clean Core, Alignment to S/4HANA Target Architecture), or Governance & Maturity Assessment practices for Business Processes (PRO-01 through PRO-05). For broad clean core overview questions, use `clean-core-general` first. For the RISE Dashboard reference, use `clean-core-general`.
 metadata:
   version: "2.4.5"
   sap-clean-core-suite: "clean-core-assistant"

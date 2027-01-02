@@ -1,8 +1,6 @@
 ---
 name: bartending-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in bars, restaurants and event venues.
-  TRIGGERS - Use when a bartender needs a supplies & procurement for bar customers and venue managers in bars, restaurants and event venues.
+description: Specify, source and manage the supplies and materials used in bars, restaurants and event venues. TRIGGERS - Use when a bartender needs a supplies & procurement for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

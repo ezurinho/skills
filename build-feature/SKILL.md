@@ -1,8 +1,6 @@
 ---
 name: build-feature
-description: >
-  Build an iOS feature using ShipSwift components. Use when the user says
-  "build", "create", "add a feature", or describes an iOS feature they want to implement.
+description: Build an iOS feature using ShipSwift components. Use when the user says "build", "create", "add a feature", or describes an iOS feature they want to implement.
 ---
 
 # Build Feature with ShipSwift

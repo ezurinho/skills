@@ -1,11 +1,6 @@
 ---
 name: bryntum-editor
-description: >
-  Customize Bryntum's built-in event/task editor popup (all products except Grid). Use alongside the
-  `bryntum` skill to add, remove, or reorder editor fields and tabs, tweak validation, react
-  to the editor opening/saving, or swap in a fully custom dialog. Trigger on phrases like
-  "edit event popup", "task editor", "remove the % Complete field", "custom event editor",
-  "eventEdit"/"taskEdit"/"basicTaskEdit" config, or "beforeEventEdit"/"beforeTaskEdit".
+description: Customize Bryntum's built-in event/task editor popup (all products except Grid). Use alongside the `bryntum` skill to add, remove, or reorder editor fields and tabs, tweak validation, react to the editor opening/saving, or swap in a fully custom dialog. Trigger on phrases like "edit event popup", "task editor", "remove the % Complete field", "custom event editor", "eventEdit"/"taskEdit"/"basicTaskEdit" config, or "beforeEventEdit"/"beforeTaskEdit".
 metadata:
   tags: bryntum, editor, eventedit, taskedit, popup, scheduler, gantt
 ---

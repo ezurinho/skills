@@ -1,7 +1,6 @@
 ---
 name: bigquery-public
-description: Run read-only SQL against BigQuery public datasets with local result capture, cost safeguards, and reproducibility
-  outputs.
+description: Run read-only SQL against BigQuery public datasets with local result capture, cost safeguards, and reproducibility outputs.
 license: MIT
 metadata:
   version: 0.2.1

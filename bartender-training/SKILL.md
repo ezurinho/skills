@@ -1,8 +1,6 @@
 ---
 name: bartender-training
-description: |
-  Design bartender training programs with cocktails.
-  TRIGGERS - Use when user needs help with bartender-training related tasks.
+description: Design bartender training programs with cocktails. TRIGGERS - Use when user needs help with bartender-training related tasks.
 category: Food & Beverage
 version: 1.0
 ---

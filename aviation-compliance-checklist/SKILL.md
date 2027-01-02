@@ -1,8 +1,6 @@
 ---
 name: aviation-compliance-checklist
-description: |
-  Create aviation regulatory compliance checklists.
-  TRIGGERS - Use when user needs help with aviation-compliance-checklist related tasks.
+description: Create aviation regulatory compliance checklists. TRIGGERS - Use when user needs help with aviation-compliance-checklist related tasks.
 category: Aviation
 version: 1.0
 ---

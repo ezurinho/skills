@@ -1,5 +1,5 @@
 ---
-name: video-downloader
+name: awesome-llm-video-downloader
 description: Downloads videos from YouTube and other platforms for offline viewing, editing, or archival. Handles various formats and quality options. 
 category: Creative & Media
 source: awesome-llm

@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Awesome Cheatsheets
+name: awesome-cheatsheets
 description: "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They awesome cheatsheets, javascript, backend, bash."
 author: BytesAgain
 homepage: https://bytesagain.com

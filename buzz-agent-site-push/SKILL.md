@@ -1,9 +1,6 @@
 ---
 name: buzz-agent-site-push
-description: >-
-  Lets Buzz agents ship AI Studio Dash changes to production by pushing to
-  GitHub main, which Vercel deploys. Use when a Buzz agent should update the
-  live site, deploy dash changes, or push completed work to aistudiodash.
+description: Lets Buzz agents ship AI Studio Dash changes to production by pushing to GitHub main, which Vercel deploys. Use when a Buzz agent should update the live site, deploy dash changes, or push completed work to aistudiodash.
 category: cloud
 author: SDF-01
 license: MIT

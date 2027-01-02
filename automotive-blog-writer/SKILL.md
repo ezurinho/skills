@@ -1,8 +1,6 @@
 ---
 name: automotive-blog-writer
-description: |
-  Write automotive blog content for SEO and engagement.
-  TRIGGERS - Use when user needs help with automotive-blog-writer related tasks.
+description: Write automotive blog content for SEO and engagement. TRIGGERS - Use when user needs help with automotive-blog-writer related tasks.
 category: Automotive
 version: 1.0
 ---

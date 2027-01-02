@@ -1,8 +1,6 @@
 ---
 name: bartending-incident-report
-description: |
-  Respond to, record and learn from incidents involving bar customers and venue managers in bars, restaurants and event venues.
-  TRIGGERS - Use when a bartender needs a incident reporting & response for bar customers and venue managers in bars, restaurants and event venues.
+description: Respond to, record and learn from incidents involving bar customers and venue managers in bars, restaurants and event venues. TRIGGERS - Use when a bartender needs a incident reporting & response for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

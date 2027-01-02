@@ -1,5 +1,5 @@
 ---
-name: MAR-059-black-friday-strategy-builder
+name: black-friday-strategy-builder
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

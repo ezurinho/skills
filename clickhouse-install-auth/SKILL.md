@@ -1,11 +1,6 @@
 ---
 name: clickhouse-install-auth
-description: |
-  Install @clickhouse/client and configure authentication to ClickHouse Cloud
-  or self-hosted. Use when setting up a new ClickHouse project, configuring
-  connection strings, or initializing the official Node.js or Python client.
-  Trigger with "install clickhouse", "setup clickhouse client", "clickhouse
-  auth", "connect to clickhouse", "clickhouse credentials".
+description: Install @clickhouse/client and configure authentication to ClickHouse Cloud or self-hosted. Use when setting up a new ClickHouse project, configuring connection strings, or initializing the official Node.js or Python client. Trigger with "install clickhouse", "setup clickhouse client", "clickhouse auth", "connect to clickhouse", "clickhouse credentials".
 allowed-tools: Read, Write, Bash(npm:*), Bash(pnpm:*), Bash(pip:*)
 version: 1.7.0
 license: MIT

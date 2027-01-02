@@ -1,8 +1,6 @@
 ---
 name: banking-compliance-training
-description: |
-  Design banking compliance training.
-  TRIGGERS - Use when user needs help with banking-compliance-training related tasks.
+description: Design banking compliance training. TRIGGERS - Use when user needs help with banking-compliance-training related tasks.
 category: Banking
 version: 1.0
 ---

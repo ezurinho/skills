@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for policyholders, insurers and repairers are checked and sustained.
-  TRIGGERS - Use when a claims adjuster needs a follow-up & maintenance schedule for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Plan follow-up and maintenance so gains for policyholders, insurers and repairers are checked and sustained. TRIGGERS - Use when a claims adjuster needs a follow-up & maintenance schedule for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

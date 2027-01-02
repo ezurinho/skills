@@ -1,10 +1,6 @@
 ---
 name: cda-orchestrator
-description: >-
-  Drive interactive cdamux workers from one long-lived orchestrator session:
-  spawn/track, relay messages, answer or escalate asks, read reports by ref.
-  Use when you are a cdamux orchestrator (`cdamux orch new`, `--global`, or
-  Fleet role orchestrator), or when the user asks you to orchestrate via cdamux.
+description: "Drive interactive cdamux workers from one long-lived orchestrator session: spawn/track, relay messages, answer or escalate asks, read reports by ref. Use when you are a cdamux orchestrator (`cdamux orch new`, `--global`, or Fleet role orchestrator), or when the user asks you to orchestrate via cdamux."
 ---
 
 # cdamux orchestrator

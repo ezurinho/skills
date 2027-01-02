@@ -1,17 +1,6 @@
 ---
 name: build-case-chronology
-description: >-
-  Builds a dated, source-cited chronology of factual and procedural events from
-  supplied case papers, with date flags, evidence pinpoints and mandatory
-  Assumptions & Discrepancies and Coverage sections. Read-only on sources; it
-  never assesses merits, liability or limitation. Use when the user asks to
-  "build a case chronology", "create a litigation timeline", "prepare a
-  chronology for this dispute", "list the procedural deadlines in this matter",
-  or "work out who did what and when across these papers". Do NOT use for
-  contractual obligations and deadlines taken from an agreement — use
-  extract-obligations-and-deadlines instead; for matter activity drawn from
-  email, Teams and calendar use summarize-legal-matters, and for a reasoned view
-  on a legal question use legal-reasoning.
+description: Builds a dated, source-cited chronology of factual and procedural events from supplied case papers, with date flags, evidence pinpoints and mandatory Assumptions & Discrepancies and Coverage sections. Read-only on sources; it never assesses merits, liability or limitation. Use when the user asks to "build a case chronology", "create a litigation timeline", "prepare a chronology for this dispute", "list the procedural deadlines in this matter", or "work out who did what and when across these papers". Do NOT use for contractual obligations and deadlines taken from an agreement — use extract-obligations-and-deadlines instead; for matter activity drawn from email, Teams and calendar use summarize-legal-matters, and for a reasoned view on a legal question use legal-reasoning.
 metadata:
   displayName: Build case chronology
   category: analysis

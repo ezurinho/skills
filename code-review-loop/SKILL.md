@@ -1,12 +1,6 @@
 ---
 name: code-review-loop
-description: >-
-  Run a comprehensive post-implementation review/fix loop for a completed changeset or PR:
-  isolated reviewer and fixer subagents, two review axes (code quality/standards and spec
-  conformance against the implementation plan or issue), pragmatism and documentation-gap
-  checks, external library usage verified against official docs via Context7, final
-  verification, and a written Code Review Improvement Report. Use only when the user explicitly requests a broad review or
-  quality gate; not for single-file, quick, or mid-implementation reviews.
+description: "Run a comprehensive post-implementation review/fix loop for a completed changeset or PR: isolated reviewer and fixer subagents, two review axes (code quality/standards and spec conformance against the implementation plan or issue), pragmatism and documentation-gap checks, external library usage verified against official docs via Context7, final verification, and a written Code Review Improvement Report. Use only when the user explicitly requests a broad review or quality gate; not for single-file, quick, or mid-implementation reviews."
 ---
 
 # Code Review Loop

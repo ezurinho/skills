@@ -1,8 +1,6 @@
 ---
 name: coaching-plan
-description: |
-  Create coaching plans with goals and session frameworks.
-  TRIGGERS - Use when user needs help with coaching-plan related tasks.
+description: Create coaching plans with goals and session frameworks. TRIGGERS - Use when user needs help with coaching-plan related tasks.
 category: HR & People
 version: 1.0
 ---

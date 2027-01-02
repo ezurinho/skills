@@ -1,11 +1,7 @@
 ---
 name: bundler
 version: 1.0.0
-description: >
-  JavaScript module bundlers reference. Covers Vite config and
-  dev server, esbuild CLI and API, Webpack 5 with loaders and
-  plugins, Rollup for libraries, Rspack, code splitting, tree
-  shaking, HMR, and source maps.
+description: JavaScript module bundlers reference. Covers Vite config and dev server, esbuild CLI and API, Webpack 5 with loaders and plugins, Rollup for libraries, Rspack, code splitting, tree shaking, HMR, and source maps.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

@@ -1,15 +1,9 @@
 ---
 name: bigquery-table-creator
-description: 'Create bigquery table creator operations. Auto-activating skill for
-  GCP Skills.
+description: "'Create bigquery table creator operations. Auto-activating skill for GCP Skills. Triggers on: bigquery table creator, bigquery table creator Part of the GCP Skills skill category. Use when working with bigquery table creator functionality. Trigger with phrases like \"bigquery table creator\", \"bigquery creator\", \"bigquery\". '"
 
-  Triggers on: bigquery table creator, bigquery table creator
 
-  Part of the GCP Skills skill category. Use when working with bigquery table creator
-  functionality. Trigger with phrases like "bigquery table creator", "bigquery creator",
-  "bigquery".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gcloud:*)
 version: 1.0.0
 license: MIT

@@ -1,7 +1,6 @@
 ---
 name: book-isbn
-description: >
-  Writing an ISBN book (textbook, monograph, reference, general, literature): ISBN eligibility, front/main/back matter structure, book narrative, production-readiness audit (no template leftovers), and a self-review verdict. Use when preparing a book manuscript or checking whether it can get an ISBN. Kata kunci: buku ber-ISBN, buku ajar, monograf, naskah buku.
+description: "Writing an ISBN book (textbook, monograph, reference, general, literature): ISBN eligibility, front/main/back matter structure, book narrative, production-readiness audit (no template leftovers), and a self-review verdict. Use when preparing a book manuscript or checking whether it can get an ISBN. Kata kunci: buku ber-ISBN, buku ajar, monograf, naskah buku."
 license: GPL-3.0
 ---
 

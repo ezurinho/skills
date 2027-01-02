@@ -1,8 +1,6 @@
 ---
 name: cohort-revenue-analysis
-description: |
-  Analyze revenue by cohort.
-  TRIGGERS - Use when user needs help with cohort-revenue-analysis related tasks.
+description: Analyze revenue by cohort. TRIGGERS - Use when user needs help with cohort-revenue-analysis related tasks.
 category: Finance
 version: 1.0
 ---

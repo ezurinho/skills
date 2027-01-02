@@ -1,8 +1,6 @@
 ---
 name: auto-finance-compliance
-description: |
-  Design auto finance compliance.
-  TRIGGERS - Use when user needs help with auto-finance-compliance related tasks.
+description: Design auto finance compliance. TRIGGERS - Use when user needs help with auto-finance-compliance related tasks.
 category: Automotive
 version: 1.0
 ---

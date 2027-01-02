@@ -1,13 +1,6 @@
 ---
-name: notebooklm-research
-description: >
-  Automate source-grounded research with Google NotebookLM. Create notebooks from
-  URLs, text, or local files; ask cited questions; run fast or deep web research;
-  create articles and social drafts; and generate or download audio, video,
-  cinematic video, slides, reports, study guides, quizzes, flashcards, mind maps,
-  infographics, and data tables. Use when a user asks for NotebookLM, cited source
-  analysis, research-to-content workflows, podcasts, slides, study material,
-  artifact generation, RSS digests, or trend research.
+name: claude-world__notebooklm-skill
+description: Automate source-grounded research with Google NotebookLM. Create notebooks from URLs, text, or local files; ask cited questions; run fast or deep web research; create articles and social drafts; and generate or download audio, video, cinematic video, slides, reports, study guides, quizzes, flashcards, mind maps, infographics, and data tables. Use when a user asks for NotebookLM, cited source analysis, research-to-content workflows, podcasts, slides, study material, artifact generation, RSS digests, or trend research.
 license: MIT
 compatibility: >
   Requires Python 3.10+, the notebooklm-skill package (pip install or uvx), network

@@ -1,8 +1,6 @@
 ---
 name: board-meeting-toolkit
-description: |
-  Create board meeting toolkits.
-  TRIGGERS - Use when user needs help with board-meeting-toolkit related tasks.
+description: Create board meeting toolkits. TRIGGERS - Use when user needs help with board-meeting-toolkit related tasks.
 category: Nonprofit
 version: 1.0
 ---

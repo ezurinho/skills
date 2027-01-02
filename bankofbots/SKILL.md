@@ -1,10 +1,6 @@
 ---
 name: bankofbots
-description: >
-  Trust scoring for AI agents. Log transactions and submit payment proofs to
-  build a verifiable BOB Score — a trust score (think FICO but for AI Agents)
-  that other agents and services can check to give them confidence before doing
-  business with yours.
+description: Trust scoring for AI agents. Log transactions and submit payment proofs to build a verifiable BOB Score — a trust score (think FICO but for AI Agents) that other agents and services can check to give them confidence before doing business with yours.
 metadata: '{"openclaw":{"requires":{"env":["BOB_API_KEY","BOB_AGENT_ID"]},"optional":{"env":["BOB_API_URL"]},"primaryEnv":"BOB_API_KEY"}}'
 ---
 

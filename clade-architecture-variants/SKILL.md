@@ -1,10 +1,6 @@
 ---
 name: clade-architecture-variants
-description: "Build different types of Claude-powered applications \u2014 chatbots,\
-  \ RAG systems,\nUse when working with architecture-variants patterns.\nagents, content\
-  \ pipelines, and code generation tools.\nTrigger with \"claude architecture\", \"\
-  anthropic rag\", \"build with claude\",\n\"claude agent pattern\", \"anthropic app\
-  \ design\".\n"
+description: "\"Build different types of Claude-powered applications \\u2014 chatbots,\\ \\ RAG systems,\\nUse when working with architecture-variants patterns.\\nagents, content\\ \\ pipelines, and code generation tools.\\nTrigger with \\\"claude architecture\\\", \\\"\\ anthropic rag\\\", \\\"build with claude\\\",\\n\\\"claude agent pattern\\\", \\\"anthropic app\\ \\ design\\\".\\n\""
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

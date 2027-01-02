@@ -1,5 +1,5 @@
 ---
-name: bad-example-skill
+name: bad-interdependent-skill
 description: ANTI-PATTERN - Example showing violations of self-containment (DO NOT COPY)
 user-invocable: false
 disable-model-invocation: true

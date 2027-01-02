@@ -1,5 +1,5 @@
 ---
-name: taste-style-character
+name: character
 description: Use with character directions in Taste Skill for original figures that teach an interaction or react to state.
 ---
 

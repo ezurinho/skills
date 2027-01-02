@@ -1,8 +1,6 @@
 ---
 name: bike-sharing-plan
-description: |
-  Plan bike sharing programs.
-  TRIGGERS - Use when user needs help with bike-sharing-plan related tasks.
+description: Plan bike sharing programs. TRIGGERS - Use when user needs help with bike-sharing-plan related tasks.
 category: Transportation
 version: 1.0
 ---

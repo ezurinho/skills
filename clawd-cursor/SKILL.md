@@ -1,11 +1,7 @@
 ---
-name: clawdcursor
+name: clawd-cursor
 version: 0.6.3
-description: >
-  AI desktop agent — control any app on Windows/macOS from your OpenClaw agent.
-  Send natural language tasks to the Clawd Cursor API and it handles everything:
-  opening apps, clicking buttons, typing text, navigating browsers, filling forms.
-  If you can click it, your agent can too.
+description: "AI desktop agent — control any app on Windows/macOS from your OpenClaw agent. Send natural language tasks to the Clawd Cursor API and it handles everything: opening apps, clicking buttons, typing text, navigating browsers, filling forms. If you can click it, your agent can too."
 homepage: https://clawdcursor.com
 source: https://github.com/AmrDab/clawd-cursor
 privacy: >

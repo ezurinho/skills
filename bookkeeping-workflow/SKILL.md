@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-workflow
-description: |
-  Design bookkeeping workflows with procedures.
-  TRIGGERS - Use when user needs help with bookkeeping-workflow related tasks.
+description: Design bookkeeping workflows with procedures. TRIGGERS - Use when user needs help with bookkeeping-workflow related tasks.
 category: Accounting
 version: 1.0
 ---

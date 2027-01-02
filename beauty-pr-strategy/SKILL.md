@@ -1,8 +1,6 @@
 ---
 name: beauty-pr-strategy
-description: |
-  Design beauty PR strategies.
-  TRIGGERS - Use when user needs help with beauty-pr-strategy related tasks.
+description: Design beauty PR strategies. TRIGGERS - Use when user needs help with beauty-pr-strategy related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

@@ -1,16 +1,6 @@
 ---
 name: automated-simplifier
-description: >
-  Scans code, commits, or diffs and refactors for simplicity: strips verbose,
-  redundant, or narrating comments; flattens needless indirection; reduces
-  nesting; removes dead code and speculative abstraction — while provably
-  preserving behavior. Trigger when the user asks to "simplify," "clean up,"
-  "declutter," "reduce noise in," or "refactor for readability" code, asks to
-  remove unnecessary/AI-generated/obvious comments, asks to make code "more
-  readable" or "less verbose," or wants recent commits tidied before merge.
-  Also appropriate as a final pass over large AI-generated code the user is
-  about to keep. Do NOT trigger for performance optimization, feature changes,
-  bug fixing, or when the user wants comments/docs ADDED.
+description: "Scans code, commits, or diffs and refactors for simplicity: strips verbose, redundant, or narrating comments; flattens needless indirection; reduces nesting; removes dead code and speculative abstraction — while provably preserving behavior. Trigger when the user asks to \"simplify,\" \"clean up,\" \"declutter,\" \"reduce noise in,\" or \"refactor for readability\" code, asks to remove unnecessary/AI-generated/obvious comments, asks to make code \"more readable\" or \"less verbose,\" or wants recent commits tidied before merge. Also appropriate as a final pass over large AI-generated code the user is about to keep. Do NOT trigger for performance optimization, feature changes, bug fixing, or when the user wants comments/docs ADDED."
 ---
 
 # Automated Simplifier

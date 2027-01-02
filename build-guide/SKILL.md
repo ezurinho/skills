@@ -1,12 +1,6 @@
 ---
 name: build-guide
-description: >
-  Help a clinic supervisor author a practice-area guide that configures how
-  student-facing skills behave — intake questions, pedagogy posture (assist /
-  guide / teach), review gates, cross-plugin checks, and local rules. Use when
-  a supervising attorney wants to build or revise a per-practice-area guide,
-  tune how the clinic skills behave for their clinic type, or set their
-  teaching philosophy as plugin configuration.
+description: Help a clinic supervisor author a practice-area guide that configures how student-facing skills behave — intake questions, pedagogy posture (assist / guide / teach), review gates, cross-plugin checks, and local rules. Use when a supervising attorney wants to build or revise a per-practice-area guide, tune how the clinic skills behave for their clinic type, or set their teaching philosophy as plugin configuration.
 argument-hint: "[optional: practice area — e.g., 'immigration', 'housing']"
 ---
 

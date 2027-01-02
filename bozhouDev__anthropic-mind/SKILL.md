@@ -1,5 +1,5 @@
 ---
-name: anthropic-mind
+name: bozhouDev__anthropic-mind
 description: 用 Anthropic 的判断框架给出一个决策建议——回答「按 Anthropic 会怎么做这个取舍」。基于 428 篇一手材料（Claude's Constitution、工程博客、alignment 研究、两份 postmortem、Dario Amodei / Jack Clark / Amanda Askell / Chris Olah / Boris Cherny 的长文与访谈）蒸馏出的 8 条世界观模型、18 条领域模型和 21 条决策先例。触发场景：(1) 问「Anthropic 会怎么判断这个」「按他们的思路」「Dario / Jack Clark / Amanda 怎么看」；(2) 在做 agent 工程、产品、研究或内容决策时想要一个有出处的判断，而不是通用建议；(3) 要写关于 Anthropic 立场的内容，需要准确观点、英文原文引用和内部分歧。不要用于：Claude API 的用法、定价与模型 ID（用 claude-api）、Claude Code 的功能操作（用 claude-code-guide）、纯事实查询（发布时间、参数、榜单数字）。
 ---
 

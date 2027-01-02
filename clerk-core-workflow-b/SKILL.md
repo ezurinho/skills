@@ -1,16 +1,11 @@
 ---
 name: clerk-core-workflow-b
-description: 'Implement session management and middleware with Clerk.
+description: "'Implement session management and middleware with Clerk. Use when managing user sessions, configuring route protection, or implementing token refresh and custom JWT templates. Trigger with phrases like \"clerk session\", \"clerk middleware\", \"clerk route protection\", \"clerk token\", \"clerk JWT\". '"
 
-  Use when managing user sessions, configuring route protection,
 
-  or implementing token refresh and custom JWT templates.
 
-  Trigger with phrases like "clerk session", "clerk middleware",
 
-  "clerk route protection", "clerk token", "clerk JWT".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.15.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: codex-exec
+name: codex_exec
 description: Run OpenAI Codex CLI non-interactively to execute tasks, generate code, or get a second opinion. Use this skill whenever the user says "run codex", "ask codex", "codex exec", "have codex do", "send to codex", "pipe to codex", or wants to delegate a task to Codex for a second implementation, cross-model validation, or parallel AI execution. Also use when the user wants structured output from Codex, to resume a Codex session headlessly, or to run Codex with specific sandbox permissions.
 ---
 

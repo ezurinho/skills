@@ -1,5 +1,5 @@
 ---
-name: baoyu-slide-deck
+name: baoyu-slide-deck-2
 description: Generates professional slide deck images from content. Creates outlines with style instructions, then generates individual slide images. Use when user asks to "create slides", "make a presentation", "generate deck", "slide deck", or "PPT".
 version: 1.56.1
 metadata:

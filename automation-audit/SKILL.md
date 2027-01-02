@@ -1,8 +1,6 @@
 ---
 name: automation-audit
-description: |
-  Audit business processes for automation opportunities with ROI analysis.
-  TRIGGERS - Use when user needs help with automation-audit related tasks.
+description: Audit business processes for automation opportunities with ROI analysis. TRIGGERS - Use when user needs help with automation-audit related tasks.
 category: AI & Automation
 version: 1.0
 ---

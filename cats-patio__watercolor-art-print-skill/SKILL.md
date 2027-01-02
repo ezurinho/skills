@@ -1,5 +1,5 @@
 ---
-name: Photo to Watercolor Art Print
+name: cats-patio__watercolor-art-print-skill
 description: Converts photos into clean, minimalist hand-painted watercolor art prints with a subtle natural border, matching the original photo's aspect ratio and orientation.
 ---
 

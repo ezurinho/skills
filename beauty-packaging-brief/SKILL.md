@@ -1,8 +1,6 @@
 ---
 name: beauty-packaging-brief
-description: |
-  Write beauty product packaging design briefs.
-  TRIGGERS - Use when user needs help with beauty-packaging-brief related tasks.
+description: Write beauty product packaging design briefs. TRIGGERS - Use when user needs help with beauty-packaging-brief related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

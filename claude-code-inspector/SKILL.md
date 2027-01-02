@@ -1,13 +1,6 @@
 ---
 name: claude-code-inspector
-description: >-
-  Inspect, list, query, and navigate Claude Code sessions from ~/.claude/.
-  Read-only operations against session JSONL files, subagent metadata, prompt
-  history, and job state. Use when asked to find Claude Code sessions, count
-  messages, list subagents, check tool usage, view prompt history, or understand
-  the Claude Code data model.
-  Trigger: "inspect claude code", "claude sessions", "claude history",
-  "list claude sessions", "claude subagents", "claude tools".
+description: "Inspect, list, query, and navigate Claude Code sessions from ~/.claude/. Read-only operations against session JSONL files, subagent metadata, prompt history, and job state. Use when asked to find Claude Code sessions, count messages, list subagents, check tool usage, view prompt history, or understand the Claude Code data model. Trigger: \"inspect claude code\", \"claude sessions\", \"claude history\", \"list claude sessions\", \"claude subagents\", \"claude tools\"."
 compatibility: "Requires Python 3.9+. Reads Claude Code data from ~/.claude/."
 license: MIT
 ---

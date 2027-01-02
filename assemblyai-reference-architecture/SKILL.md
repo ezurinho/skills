@@ -1,7 +1,6 @@
 ---
 name: assemblyai-reference-architecture
-description: >-
-  Analyze and design an AssemblyAI architecture spanning pre-recorded jobs, Streaming v3, LLM Gateway, callbacks, queues, retention, and audit evidence. Use when performing system design or review. Trigger with "AssemblyAI architecture" or "design AssemblyAI pipeline".
+description: Analyze and design an AssemblyAI architecture spanning pre-recorded jobs, Streaming v3, LLM Gateway, callbacks, queues, retention, and audit evidence. Use when performing system design or review. Trigger with "AssemblyAI architecture" or "design AssemblyAI pipeline".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<use-case> <region> <data-class>"
 version: 1.12.0

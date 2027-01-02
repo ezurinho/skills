@@ -1,8 +1,6 @@
 ---
 name: ccpa-compliance
-description: |
-  Create CCPA compliance checklists and procedures.
-  TRIGGERS - Use when user needs help with ccpa-compliance related tasks.
+description: Create CCPA compliance checklists and procedures. TRIGGERS - Use when user needs help with ccpa-compliance related tasks.
 category: Finance
 version: 1.0
 ---

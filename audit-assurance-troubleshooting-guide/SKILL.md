@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a external auditor meets in an accountancy firm and client sites.
-  TRIGGERS - Use when a external auditor needs a troubleshooting & problem solving for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Diagnose and resolve common problems a external auditor meets in an accountancy firm and client sites. TRIGGERS - Use when a external auditor needs a troubleshooting & problem solving for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

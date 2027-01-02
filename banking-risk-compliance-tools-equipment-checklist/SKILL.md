@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a risk and compliance officer relies on.
-  TRIGGERS - Use when a risk and compliance officer needs a tools & equipment checklist for banks, regulators and boards in bank risk and compliance departments.
+description: Select, check and maintain the tools and equipment a risk and compliance officer relies on. TRIGGERS - Use when a risk and compliance officer needs a tools & equipment checklist for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

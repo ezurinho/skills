@@ -1,8 +1,6 @@
 ---
 name: coderabbit-observability
-description: >-
-  Measure review adoption, latency, findings, usage, and outcomes from documented dashboards, exports, reports, or API data. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "measure CodeRabbit reviews".
+description: Measure review adoption, latency, findings, usage, and outcomes from documented dashboards, exports, reports, or API data. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "measure CodeRabbit reviews".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe risk and compliance officer practice.
-  TRIGGERS - Use when a risk and compliance officer needs a mentoring & training junior staff for banks, regulators and boards in bank risk and compliance departments.
+description: Train and mentor junior colleagues toward competent, safe risk and compliance officer practice. TRIGGERS - Use when a risk and compliance officer needs a mentoring & training junior staff for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

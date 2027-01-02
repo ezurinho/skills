@@ -1,8 +1,6 @@
 ---
 name: ci-cd-pipeline
-description: |
-  Design CI/CD pipelines with build, test, and deploy stages.
-  TRIGGERS - Use when user needs help with ci-cd-pipeline related tasks.
+description: Design CI/CD pipelines with build, test, and deploy stages. TRIGGERS - Use when user needs help with ci-cd-pipeline related tasks.
 category: Development
 version: 1.0
 ---

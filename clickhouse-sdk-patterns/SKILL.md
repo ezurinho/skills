@@ -1,12 +1,6 @@
 ---
 name: clickhouse-sdk-patterns
-description: |
-  Production-ready patterns for @clickhouse/client — streaming inserts, typed
-  queries, error handling, and connection management.
-  Use when building robust ClickHouse integrations, implementing streaming
-  inserts or low-memory streaming reads, or establishing team coding standards.
-  Trigger with "clickhouse SDK patterns", "clickhouse client patterns",
-  "clickhouse best practices", "clickhouse streaming insert".
+description: Production-ready patterns for @clickhouse/client — streaming inserts, typed queries, error handling, and connection management. Use when building robust ClickHouse integrations, implementing streaming inserts or low-memory streaming reads, or establishing team coding standards. Trigger with "clickhouse SDK patterns", "clickhouse client patterns", "clickhouse best practices", "clickhouse streaming insert".
 allowed-tools: Read
 version: 1.7.0
 license: MIT

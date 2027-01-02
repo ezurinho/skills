@@ -1,5 +1,5 @@
 ---
-name: bioconductor-cardelino
+name: cardelino
 description: Methods to infer clonal tree configuration for a population of cells using single-cell RNA-seq data (scRNA-seq), and possibly other data modalities. Methods are also provided to assign cells to inferred clones and explore differences in gene expression between clones. These methods can flexibly integrate information from imperfect clonal trees inferred based on bulk exome-seq data, and sparse variant alleles expressed in scRNA-seq data. A flexible beta-binomial error model that accounts for stoc
 when_to_use: Use when: Clone ID with cardelino; Single-cell RNA-seq analysis (cardelino). Not for: Requires R ≥ 4.2 and Bioconductor ≥ 3.16
 user-invocable: false

@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a biomedical engineer.
-  TRIGGERS - Use when a biomedical engineer needs a cost estimates & quotes for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Build transparent, defensible cost estimates and quotes as a biomedical engineer. TRIGGERS - Use when a biomedical engineer needs a cost estimates & quotes for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

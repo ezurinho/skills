@@ -1,13 +1,6 @@
 ---
 name: clickhouse-prod-checklist
-description: |
-  Production readiness checklist for ClickHouse — server tuning, backup,
-  monitoring, and deployment verification.
-  Use when launching a ClickHouse deployment, doing a go-live review,
-  or auditing production readiness before flipping traffic.
-  Trigger with "clickhouse production", "clickhouse go-live",
-  "clickhouse launch checklist", "production clickhouse",
-  "clickhouse prod ready".
+description: Production readiness checklist for ClickHouse — server tuning, backup, monitoring, and deployment verification. Use when launching a ClickHouse deployment, doing a go-live review, or auditing production readiness before flipping traffic. Trigger with "clickhouse production", "clickhouse go-live", "clickhouse launch checklist", "production clickhouse", "clickhouse prod ready".
 allowed-tools: Read, Bash(clickhouse-client:*), Bash(curl:*)
 version: 1.7.0
 license: MIT

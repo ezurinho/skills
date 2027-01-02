@@ -1,5 +1,5 @@
 ---
-name: content-research
+name: chapter07-content-research
 description: Use when the user wants content ideas, topic suggestions, trend research, or news collection. 트렌드 찾기, 콘텐츠 리서치, 유튜브 주제 선정, 유튜브 영상 주제 추천, 유튜브 컨텐츠 뭐 만들지, 어떤 컨텐츠가 좋을지, 영상 주제 뽑아줘, 블로그 기획, 블로그 글감, 뉴스레터 발행, 뉴스레터 소재, 뉴스 자동 수집, 뉴스 정리, 관심 분야 뉴스, 트렌드 분석, 요즘 뜨는, 이번 주 트렌드, 콘텐츠 아이디어, 콘텐츠 캘린더, 컨텐츠 추천, 컨텐츠 기획, 요약 브리핑, 식품 트렌드, 시장 브리핑, 핫한 여행지, 주목할 제품, RSS 수집, YouTube topics, content research, trending topics, content calendar, what content to make, blog planning, newsletter.
 allowed-tools: Bash(python *) Bash(pip *) Bash(mkdir *) Bash(cp *) Bash(cat *)
 argument-hint: "[분야: tech/cooking/finance/travel 등]"

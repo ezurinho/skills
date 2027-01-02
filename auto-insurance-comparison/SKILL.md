@@ -1,8 +1,6 @@
 ---
 name: auto-insurance-comparison
-description: |
-  Compare auto insurance options with coverage analysis.
-  TRIGGERS - Use when user needs help with auto-insurance-comparison related tasks.
+description: Compare auto insurance options with coverage analysis. TRIGGERS - Use when user needs help with auto-insurance-comparison related tasks.
 category: Automotive
 version: 1.0
 ---

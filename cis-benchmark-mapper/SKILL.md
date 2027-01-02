@@ -1,5 +1,5 @@
 ---
-name: SEC-065-cis-benchmark-mapper
+name: cis-benchmark-mapper
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

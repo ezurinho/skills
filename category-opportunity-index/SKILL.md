@@ -1,20 +1,6 @@
 ---
 name: category-opportunity-index
-description: >
-  Reports the JoomPulse opportunity level (low, medium, high) for one category on
-  Mercado Livre (Brasil) or Shopee Brasil, with that month's snapshot — estimated
-  revenue and sales, sellers, listings, average ticket — plus concentration and
-  month-over-month growth, and a plain-language verdict on entering it. Use for a
-  one-shot snapshot of a category the seller names. Triggers: "is this category
-  worth entering", "opportunity index for this category", "how big is this
-  market", "category opportunity on Shopee"; pt-BR "qual o índice de
-  oportunidade", "vale a pena entrar nessa categoria", "tamanho de mercado da
-  categoria", "índice de oportunidade na Shopee", "vale a pena vender nessa
-  categoria da Shopee". Ask which marketplace when unclear; never mix the two.
-  Sales and revenue are JoomPulse estimates, not real transactions. To rank the
-  sellers in a category use the top-sellers skill; for trending search terms the
-  top-keywords skill; to compare against a user-supplied previous snapshot the
-  category-monitor skill.
+description: "Reports the JoomPulse opportunity level (low, medium, high) for one category on Mercado Livre (Brasil) or Shopee Brasil, with that month's snapshot — estimated revenue and sales, sellers, listings, average ticket — plus concentration and month-over-month growth, and a plain-language verdict on entering it. Use for a one-shot snapshot of a category the seller names. Triggers: \"is this category worth entering\", \"opportunity index for this category\", \"how big is this market\", \"category opportunity on Shopee\"; pt-BR \"qual o índice de oportunidade\", \"vale a pena entrar nessa categoria\", \"tamanho de mercado da categoria\", \"índice de oportunidade na Shopee\", \"vale a pena vender nessa categoria da Shopee\". Ask which marketplace when unclear; never mix the two. Sales and revenue are JoomPulse estimates, not real transactions. To rank the sellers in a category use the top-sellers skill; for trending search terms the top-keywords skill; to compare against a user-supplied previous snapshot the category-monitor skill."
 ---
 
 # Category Opportunity Index

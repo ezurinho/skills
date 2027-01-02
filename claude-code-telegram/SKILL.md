@@ -1,15 +1,7 @@
 ---
 name: claude-code-telegram
-description: |
-  管理 Claude Code Telegram Bot 的運行狀態。
-  使用 cct 將 Claude Code 接入 Telegram，
-  讓用戶能透過 Telegram 與 Claude Code 進行互動式對話（串流回應、session 持續）。
+description: 管理 Claude Code Telegram Bot 的運行狀態。 使用 cct 將 Claude Code 接入 Telegram， 讓用戶能透過 Telegram 與 Claude Code 進行互動式對話（串流回應、session 持續）。 適用場景： - 用戶問「cct 有沒有在跑」、「Telegram bot 狀態」 - 需要重啟、停止、查看 log - 需要修改 ALLOWED_PATHS 或其他 cct 設定 - 重新安裝或部署新環境
 
-  適用場景：
-  - 用戶問「cct 有沒有在跑」、「Telegram bot 狀態」
-  - 需要重啟、停止、查看 log
-  - 需要修改 ALLOWED_PATHS 或其他 cct 設定
-  - 重新安裝或部署新環境
 ---
 
 # Claude Code Telegram（cct）

@@ -1,8 +1,6 @@
 ---
 name: back-in-stock-email
-description: |
-  Write back-in-stock notification emails.
-  TRIGGERS - Use when user needs help with back-in-stock-email related tasks.
+description: Write back-in-stock notification emails. TRIGGERS - Use when user needs help with back-in-stock-email related tasks.
 category: Ecommerce
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: feynman
+name: builtin-skill-feynman
 description: Use the Feynman technique to deeply learn a concept by explaining it simply, identifying gaps, filling them, and refining the explanation.
 argument-hint: "[concept or question to understand]"
 user-invocable: true

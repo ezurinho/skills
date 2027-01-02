@@ -1,7 +1,6 @@
 ---
 name: clari-debug-bundle
-description: >-
-  Analyze a Clari incident and collect a minimal support bundle with job timelines, contract fingerprints, and secret-safe evidence. Use when escalating a provider or pipeline failure. Trigger with: "collect Clari diagnostics", "build a Clari support bundle", "redact a Clari incident".
+description: "Analyze a Clari incident and collect a minimal support bundle with job timelines, contract fingerprints, and secret-safe evidence. Use when escalating a provider or pipeline failure. Trigger with: \"collect Clari diagnostics\", \"build a Clari support bundle\", \"redact a Clari incident\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[surface-incident-id-and-time-window]'

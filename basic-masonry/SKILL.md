@@ -1,7 +1,6 @@
 ---
 name: basic-masonry
-description: >-
-  Foundational masonry and concrete skills for home and property projects. Use when someone needs to pour a concrete slab, build a retaining wall, lay bricks or blocks, repair cracked concrete, or build outdoor structures.
+description: Foundational masonry and concrete skills for home and property projects. Use when someone needs to pour a concrete slab, build a retaining wall, lay bricks or blocks, repair cracked concrete, or build outdoor structures.
 metadata:
   category: skills
   tagline: >-

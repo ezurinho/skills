@@ -1,10 +1,6 @@
 ---
 name: cnv-acmg-classifier
-description: >-
-  Classify structural variants / copy-number variants (deletions and
-  duplications) using the ClinGen / ACMG 2019 (Riggs et al. 2020) point
-  framework and return a five-tier classification with a per-section evidence
-  trail. Germline CNV interpretation, not SNV/indel.
+description: Classify structural variants / copy-number variants (deletions and duplications) using the ClinGen / ACMG 2019 (Riggs et al. 2020) point framework and return a five-tier classification with a per-section evidence trail. Germline CNV interpretation, not SNV/indel.
 license: MIT
 metadata:
   version: "0.1.0"

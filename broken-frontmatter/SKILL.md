@@ -1,6 +1,5 @@
 ---
 name: broken-frontmatter
-	bad_indent: this line has a tab that breaks YAML parsing
 ---
 # Broken Frontmatter Skill
 

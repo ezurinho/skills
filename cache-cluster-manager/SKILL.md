@@ -1,5 +1,5 @@
 ---
-name: DEV-054-cache-cluster-manager
+name: cache-cluster-manager
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,5 +1,5 @@
 ---
-name: spot
+name: binance-spot
 description: Binance Spot request using the Binance API. Authentication requires API key and secret key. Supports testnet, mainnet, and demo.
 metadata:
   version: 1.1.0

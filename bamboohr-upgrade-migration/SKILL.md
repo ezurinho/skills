@@ -1,10 +1,6 @@
 ---
 name: bamboohr-upgrade-migration
-description: >-
-  Migrate a BambooHR integration across SDK, OpenAPI, auth, dataset, or endpoint
-  changes with pinned evidence, dual-read comparison, and rollback. Use when
-  replacing legacy report/dataset calls or upgrading an official SDK. Trigger
-  with "upgrade BambooHR", "BambooHR migration", or "BambooHR deprecated API".
+description: Migrate a BambooHR integration across SDK, OpenAPI, auth, dataset, or endpoint changes with pinned evidence, dual-read comparison, and rollback. Use when replacing legacy report/dataset calls or upgrading an official SDK. Trigger with "upgrade BambooHR", "BambooHR migration", or "BambooHR deprecated API".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<current-contract> <target-contract>"
 version: 1.5.0

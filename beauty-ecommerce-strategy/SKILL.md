@@ -1,8 +1,6 @@
 ---
 name: beauty-ecommerce-strategy
-description: |
-  Create beauty ecommerce strategies with merchandising.
-  TRIGGERS - Use when user needs help with beauty-ecommerce-strategy related tasks.
+description: Create beauty ecommerce strategies with merchandising. TRIGGERS - Use when user needs help with beauty-ecommerce-strategy related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

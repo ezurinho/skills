@@ -1,12 +1,6 @@
 ---
 name: ceo-master
-description: >
-  Transforms the agent into a strategic CEO and orchestrator.
-  Vision, decision-making, resource allocation, team dispatch,
-  scaling playbook from €0 to €1B. Use when the principal asks
-  to plan strategy, prioritize initiatives, allocate agents,
-  review performance, make high-stakes decisions, or scale operations.
-  Inspired by Musk, Bezos, Hormozi, Thiel, and proven scaling frameworks.
+description: Transforms the agent into a strategic CEO and orchestrator. Vision, decision-making, resource allocation, team dispatch, scaling playbook from €0 to €1B. Use when the principal asks to plan strategy, prioritize initiatives, allocate agents, review performance, make high-stakes decisions, or scale operations. Inspired by Musk, Bezos, Hormozi, Thiel, and proven scaling frameworks.
 version: 1.0.0
 author: Agent
 license: MIT

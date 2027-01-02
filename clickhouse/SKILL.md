@@ -1,11 +1,7 @@
 ---
 name: clickhouse
 version: 1.0.0
-description: >
-  ClickHouse OLAP column-store database reference. Covers SQL
-  analytics queries, MergeTree engine family, ReplacingMergeTree,
-  materialized views, distributed tables, real-time aggregation,
-  data types, HTTP API, monitoring, backup, and performance tuning.
+description: ClickHouse OLAP column-store database reference. Covers SQL analytics queries, MergeTree engine family, ReplacingMergeTree, materialized views, distributed tables, real-time aggregation, data types, HTTP API, monitoring, backup, and performance tuning.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

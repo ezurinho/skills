@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe cold chain manager practice.
-  TRIGGERS - Use when a cold chain manager needs a mentoring & training junior staff for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Train and mentor junior colleagues toward competent, safe cold chain manager practice. TRIGGERS - Use when a cold chain manager needs a mentoring & training junior staff for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

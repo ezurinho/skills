@@ -1,9 +1,6 @@
 ---
 name: clade-performance-tuning
-description: "Optimize Anthropic API latency \u2014 streaming, prompt caching, model\
-  \ selection,\nUse when working with performance-tuning patterns.\nconnection reuse,\
-  \ and parallel requests.\nTrigger with \"anthropic slow\", \"claude latency\", \"\
-  speed up anthropic\",\n\"anthropic performance\", \"claude response time\".\n"
+description: "\"Optimize Anthropic API latency \\u2014 streaming, prompt caching, model\\ \\ selection,\\nUse when working with performance-tuning patterns.\\nconnection reuse,\\ \\ and parallel requests.\\nTrigger with \\\"anthropic slow\\\", \\\"claude latency\\\", \\\"\\ speed up anthropic\\\",\\n\\\"anthropic performance\\\", \\\"claude response time\\\".\\n\""
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

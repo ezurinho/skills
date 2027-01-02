@@ -1,18 +1,6 @@
 ---
 name: audiolab
-description: |
-  AudioLab.tools: audio analysis for AI agents. Loudness (EBU R128 / BS.1770-4),
-  true-peak, dynamics, voice-quality QA, content-type indexing, delivery-target
-  checks, loudness over time, speech segments, FFT spectrum, A/B compare and named
-  profiles. Runs through the AudioLab MCP server or the hosted API, which measure at
-  audiolab.tools (a local file is uploaded there). Each measure has a published
-  trust status. Use when the user mentions: loudness, LUFS, true-peak, dBTP, Spotify
-  -14 LUFS, podcast -16, broadcast -23, mastering or delivery target check, A/B
-  master compare, loudness chart, voice quality, speech QA, sibilance, clipping,
-  speech segments, silence trim, spectrum, tonal balance, audio tagging, content
-  type, upsampled audio, telephone-band audio, room reverberation from a clap or
-  sweep, lost packets, or how to analyze audio from code or an AI agent. Also for an
-  audio QA gate before publish or replacing ffmpeg loudnorm's measurement pass.
+description: "AudioLab.tools: audio analysis for AI agents. Loudness (EBU R128 / BS.1770-4), true-peak, dynamics, voice-quality QA, content-type indexing, delivery-target checks, loudness over time, speech segments, FFT spectrum, A/B compare and named profiles. Runs through the AudioLab MCP server or the hosted API, which measure at audiolab.tools (a local file is uploaded there). Each measure has a published trust status. Use when the user mentions: loudness, LUFS, true-peak, dBTP, Spotify -14 LUFS, podcast -16, broadcast -23, mastering or delivery target check, A/B master compare, loudness chart, voice quality, speech QA, sibilance, clipping, speech segments, silence trim, spectrum, tonal balance, audio tagging, content type, upsampled audio, telephone-band audio, room reverberation from a clap or sweep, lost packets, or how to analyze audio from code or an AI agent. Also for an audio QA gate before publish or replacing ffmpeg loudnorm's measurement pass."
 version: 0.4.2
 ---
 

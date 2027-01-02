@@ -1,4 +1,5 @@
 ---
+name: bytesagain-workflow-builder
 description: "Create and run multi-step shell workflows with status tracking. Use when automating deployment sequences, chaining build steps, running CI pipelines locally, or tracking multi-stage task execution."
 author: BytesAgain
 homepage: https://bytesagain.com

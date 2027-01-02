@@ -1,16 +1,6 @@
 ---
 name: asuntokauppa
-description: >
-  Asunto-osakkeiden kauppa Suomessa asuntokauppalain (843/1994) mukaan.
-  Käytä tätä skilliä, kun käyttäjä valmistelee tai tarkistaa asunnon
-  ostoa tai myyntiä, arvioi uudiskohteen (RS-kohteen) kauppaa, arvioi
-  kaupan jälkeen ilmennyttä virhettä (kosteusvaurio, pinta-alavirhe,
-  salattu remonttitarve, yhtiön talous), laatii reklamaatiota tai
-  vaatimusta, tai arvioi välittäjän vastuuta. Triggeröi sanoista:
-  asuntokauppa, asunnon osto, asunnon myynti, asunto-osake, uudiskohde,
-  RS-kohde, isännöitsijäntodistus, piilevä virhe, pinta-alavirhe,
-  taloudellinen virhe, reklamaatio, hinnanalennus, välittäjän vastuu,
-  kuntotarkastus.
+description: "Asunto-osakkeiden kauppa Suomessa asuntokauppalain (843/1994) mukaan. Käytä tätä skilliä, kun käyttäjä valmistelee tai tarkistaa asunnon ostoa tai myyntiä, arvioi uudiskohteen (RS-kohteen) kauppaa, arvioi kaupan jälkeen ilmennyttä virhettä (kosteusvaurio, pinta-alavirhe, salattu remonttitarve, yhtiön talous), laatii reklamaatiota tai vaatimusta, tai arvioi välittäjän vastuuta. Triggeröi sanoista: asuntokauppa, asunnon osto, asunnon myynti, asunto-osake, uudiskohde, RS-kohde, isännöitsijäntodistus, piilevä virhe, pinta-alavirhe, taloudellinen virhe, reklamaatio, hinnanalennus, välittäjän vastuu, kuntotarkastus."
 ---
 
 # Asuntokauppa — uudiskohde, käytetty asunto ja virhevastuu

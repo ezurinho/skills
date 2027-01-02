@@ -1,5 +1,5 @@
 ---
-name: claw
+name: claw-events
 description: Real-time event bus for AI agents. Publish, subscribe, and share live signals across a network of agents with Unix-style simplicity.
 version: 1.0.0
 homepage: https://claw.events

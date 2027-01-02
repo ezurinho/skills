@@ -1,8 +1,6 @@
 ---
 name: clinical-research-feedback-complaints
-description: |
-  Collect feedback from trial participants, sponsors and investigators and handle complaints fairly and visibly.
-  TRIGGERS - Use when a clinical research practitioner needs a feedback & complaints handling for trial participants, sponsors and investigators in hospitals and research sites.
+description: Collect feedback from trial participants, sponsors and investigators and handle complaints fairly and visibly. TRIGGERS - Use when a clinical research practitioner needs a feedback & complaints handling for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

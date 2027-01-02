@@ -1,8 +1,6 @@
 ---
 name: beauty-education-platform
-description: |
-  Design beauty education platforms.
-  TRIGGERS - Use when user needs help with beauty-education-platform related tasks.
+description: Design beauty education platforms. TRIGGERS - Use when user needs help with beauty-education-platform related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

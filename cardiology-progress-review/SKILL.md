@@ -1,8 +1,6 @@
 ---
 name: cardiology-progress-review
-description: |
-  Review progress for patients with heart and circulation conditions against their plan and adjust it with evidence.
-  TRIGGERS - Use when a cardiologist needs a progress review & adjustment for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Review progress for patients with heart and circulation conditions against their plan and adjust it with evidence. TRIGGERS - Use when a cardiologist needs a progress review & adjustment for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

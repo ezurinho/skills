@@ -1,8 +1,6 @@
 ---
 name: clinical-research-program
-description: |
-  Design clinical research programs.
-  TRIGGERS - Use when user needs help with clinical-research-program related tasks.
+description: Design clinical research programs. TRIGGERS - Use when user needs help with clinical-research-program related tasks.
 category: Healthcare
 version: 1.0
 ---

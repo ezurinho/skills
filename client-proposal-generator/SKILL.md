@@ -1,7 +1,12 @@
 ---
 name: client-proposal-generator
 description: Generates full consulting proposals from a brief. Input client name, problem description, and rough scope. Outputs proposal.md with executive summary, problem statement, proposed approach, timeline, team, pricing tiers, and terms. Researches client company for personalization. Multiple pricing models. Professional formatting matching consulting standards.
-tools: Read, Write, Bash, WebSearch, Glob
+tools:
+- Read
+- Write
+- Bash
+- WebSearch
+- Glob
 user_invocable: true
 ---
 

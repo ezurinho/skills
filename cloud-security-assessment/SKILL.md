@@ -1,8 +1,6 @@
 ---
 name: cloud-security-assessment
-description: |
-  Assess cloud security posture with frameworks.
-  TRIGGERS - Use when user needs help with cloud-security-assessment related tasks.
+description: Assess cloud security posture with frameworks. TRIGGERS - Use when user needs help with cloud-security-assessment related tasks.
 category: Cybersecurity
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: catering-services-new-client-onboarding
-description: |
-  Onboard event clients and their guests smoothly into a caterer's service in venues, events and production kitchens.
-  TRIGGERS - Use when a caterer needs a new client onboarding pack for event clients and their guests in venues, events and production kitchens.
+description: Onboard event clients and their guests smoothly into a caterer's service in venues, events and production kitchens. TRIGGERS - Use when a caterer needs a new client onboarding pack for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

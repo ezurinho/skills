@@ -1,11 +1,6 @@
 ---
 name: cda-design-loop
-description: >-
-  Closed visual design loop for rendered UI: reach the running app, screenshot
-  key routes at 375/768/1440 when eyes exist, score against DESIGN.md, fix
-  Blocker/High findings up to 3 times. Use after building or redesigning pages,
-  on "design pass", "looks wrong", "review the page visually", or when a web
-  worker finishes UI work and a project DESIGN.md exists.
+description: "Closed visual design loop for rendered UI: reach the running app, screenshot key routes at 375/768/1440 when eyes exist, score against DESIGN.md, fix Blocker/High findings up to 3 times. Use after building or redesigning pages, on \"design pass\", \"looks wrong\", \"review the page visually\", or when a web worker finishes UI work and a project DESIGN.md exists."
 ---
 
 # CDA design loop (visual)

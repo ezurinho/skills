@@ -1,8 +1,6 @@
 ---
 name: category-management-plan
-description: |
-  Design procurement category management.
-  TRIGGERS - Use when user needs help with category-management-plan related tasks.
+description: Design procurement category management. TRIGGERS - Use when user needs help with category-management-plan related tasks.
 category: Supply Chain
 version: 1.0
 ---

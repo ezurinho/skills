@@ -1,5 +1,5 @@
 ---
-name: DEV-041-cis-benchmark-checker
+name: cis-benchmark-checker
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

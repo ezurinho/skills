@@ -1,8 +1,6 @@
 ---
 name: claims-handler
-description: |
-  Design claims handling workflows with documentation and timelines.
-  TRIGGERS - Use when user needs help with claims-handler related tasks.
+description: Design claims handling workflows with documentation and timelines. TRIGGERS - Use when user needs help with claims-handler related tasks.
 category: Insurance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: catering-services-handover-briefing
-description: |
-  Hand over event clients and their guests or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a caterer needs a handover briefing for event clients and their guests in venues, events and production kitchens.
+description: Hand over event clients and their guests or active work to another professional without losing critical detail. TRIGGERS - Use when a caterer needs a handover briefing for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
 name: brand-safety-compliance
-description: >-
-  Scans outbound copy or creator-submitted content for 6 compliance red lines —
-  medical/efficacy, exaggeration/absolute, beauty-permanence, financial/income,
-  fake-scarcity, fake-rapport — and returns a block/warn verdict with fix suggestions.
-  Use when the user asks to check, scan, review, or vet copy before sending, or to
-  re-scan already-published content; also called by outreach-message-composer and
-  reply-triage. Affiliate (分销) context.
-  Chinese triggers: 审文案 / 合规扫描 / 这段话能不能发 / 复盘已发内容是否违规.
+description: "Scans outbound copy or creator-submitted content for 6 compliance red lines — medical/efficacy, exaggeration/absolute, beauty-permanence, financial/income, fake-scarcity, fake-rapport — and returns a block/warn verdict with fix suggestions. Use when the user asks to check, scan, review, or vet copy before sending, or to re-scan already-published content; also called by outreach-message-composer and reply-triage. Affiliate (分销) context. Chinese triggers: 审文案 / 合规扫描 / 这段话能不能发 / 复盘已发内容是否违规."
 ---
 
 # Brand Safety & Compliance · 品牌安全合规

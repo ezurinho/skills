@@ -1,15 +1,10 @@
 ---
 name: clade-known-pitfalls
-description: 'Common mistakes when building with the Anthropic API and how to avoid
-  them.
+description: "'Common mistakes when building with the Anthropic API and how to avoid them. Use when working with known-pitfalls patterns. Trigger with \"anthropic mistakes\", \"claude pitfalls\", \"anthropic gotchas\", \"common claude errors\", \"anthropic anti-patterns\". '"
 
-  Use when working with known-pitfalls patterns.
 
-  Trigger with "anthropic mistakes", "claude pitfalls", "anthropic gotchas",
 
-  "common claude errors", "anthropic anti-patterns".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

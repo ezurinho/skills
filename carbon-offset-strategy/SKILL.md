@@ -1,8 +1,6 @@
 ---
 name: carbon-offset-strategy
-description: |
-  Design carbon offset strategies with verification.
-  TRIGGERS - Use when user needs help with carbon-offset-strategy related tasks.
+description: Design carbon offset strategies with verification. TRIGGERS - Use when user needs help with carbon-offset-strategy related tasks.
 category: Sustainability
 version: 1.0
 ---

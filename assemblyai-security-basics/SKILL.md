@@ -1,7 +1,6 @@
 ---
 name: assemblyai-security-basics
-description: >-
-  Analyze and apply AssemblyAI secret, region, consent, retention, deletion, and model-training controls. Use when reviewing security or regulated speech workflows. Trigger with "AssemblyAI security", "AssemblyAI privacy", or "data retention".
+description: Analyze and apply AssemblyAI secret, region, consent, retention, deletion, and model-training controls. Use when reviewing security or regulated speech workflows. Trigger with "AssemblyAI security", "AssemblyAI privacy", or "data retention".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<data-class> <region> <retention-policy>"
 version: 1.12.0

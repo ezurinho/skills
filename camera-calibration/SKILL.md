@@ -1,9 +1,6 @@
 ---
 name: camera-calibration
-description: >-
-  Produces a camera calibration checklist and plan from stated camera and target
-  facts. Use when the user asks how to calibrate a camera or what capture set to
-  collect before intrinsic calibration.
+description: Produces a camera calibration checklist and plan from stated camera and target facts. Use when the user asks how to calibrate a camera or what capture set to collect before intrinsic calibration.
 license: Apache-2.0
 metadata:
   category: robotics

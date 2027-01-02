@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a civil engineer relies on.
-  TRIGGERS - Use when a civil engineer needs a tools & equipment checklist for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Select, check and maintain the tools and equipment a civil engineer relies on. TRIGGERS - Use when a civil engineer needs a tools & equipment checklist for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

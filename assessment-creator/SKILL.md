@@ -1,5 +1,5 @@
 ---
-name: EDU-004-assessment-creator
+name: assessment-creator
 description: "Generated Conversational skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

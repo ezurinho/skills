@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe external auditor practice.
-  TRIGGERS - Use when a external auditor needs a mentoring & training junior staff for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Train and mentor junior colleagues toward competent, safe external auditor practice. TRIGGERS - Use when a external auditor needs a mentoring & training junior staff for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

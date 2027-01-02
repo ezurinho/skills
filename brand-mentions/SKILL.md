@@ -1,5 +1,5 @@
 ---
-name: seo-05-brand-mentions
+name: brand-mentions
 description: Brand mentions and citations (SEO). Use when the request involves: brand mention, unlinked mention, citation. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

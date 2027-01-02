@@ -1,16 +1,11 @@
 ---
 name: clerk-sdk-patterns
-description: 'Common Clerk SDK patterns and best practices.
+description: "'Common Clerk SDK patterns and best practices. Use when implementing authentication flows, accessing user data, or integrating Clerk SDK methods in your application. Trigger with phrases like \"clerk SDK\", \"clerk patterns\", \"clerk best practices\", \"clerk API usage\". '"
 
-  Use when implementing authentication flows, accessing user data,
 
-  or integrating Clerk SDK methods in your application.
 
-  Trigger with phrases like "clerk SDK", "clerk patterns",
 
-  "clerk best practices", "clerk API usage".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.15.0
 license: MIT

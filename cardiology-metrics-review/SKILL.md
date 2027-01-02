@@ -1,8 +1,6 @@
 ---
 name: cardiology-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a cardiologist.
-  TRIGGERS - Use when a cardiologist needs a metrics & outcomes review for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Track, interpret and act on the outcome metrics that matter for a cardiologist. TRIGGERS - Use when a cardiologist needs a metrics & outcomes review for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

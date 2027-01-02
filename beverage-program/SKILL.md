@@ -1,8 +1,6 @@
 ---
 name: beverage-program
-description: |
-  Design beverage programs with sourcing and margins.
-  TRIGGERS - Use when user needs help with beverage-program related tasks.
+description: Design beverage programs with sourcing and margins. TRIGGERS - Use when user needs help with beverage-program related tasks.
 category: Food & Beverage
 version: 1.0
 ---

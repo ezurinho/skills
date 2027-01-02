@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-client-explanation
-description: |
-  Explain complex broadcast journalist matters to audiences, contributors and news editors in plain, honest language.
-  TRIGGERS - Use when a broadcast journalist needs a client explanation & communication guide for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Explain complex broadcast journalist matters to audiences, contributors and news editors in plain, honest language. TRIGGERS - Use when a broadcast journalist needs a client explanation & communication guide for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

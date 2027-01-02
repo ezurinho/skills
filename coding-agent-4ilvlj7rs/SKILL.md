@@ -1,5 +1,5 @@
 ---
-name: coding-agent
+name: coding-agent-4ilvlj7rs
 description: Run Codex CLI, Claude Code, OpenCode, or Pi Coding Agent via background process for programmatic control.
 metadata:
   clawdbot:

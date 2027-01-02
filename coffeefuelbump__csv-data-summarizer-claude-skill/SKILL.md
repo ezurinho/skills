@@ -1,5 +1,5 @@
 ---
-name: csv-data-summarizer
+name: coffeefuelbump__csv-data-summarizer-claude-skill
 description: Analyzes CSV files, generates summary stats, and plots quick visualizations using Python and pandas.
 metadata:
   version: 2.1.0

@@ -1,8 +1,6 @@
 ---
 name: change-impact-assessment
-description: |
-  Assess change impacts on organizations.
-  TRIGGERS - Use when user needs help with change-impact-assessment related tasks.
+description: Assess change impacts on organizations. TRIGGERS - Use when user needs help with change-impact-assessment related tasks.
 category: Consulting
 version: 1.0
 ---

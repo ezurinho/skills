@@ -1,7 +1,6 @@
 ---
 name: caregiving-physical-skills
-description: >-
-  Physical caregiving techniques for assisting elderly, disabled, or recovering family members. Use when someone is caring for an aging parent, disabled family member, or recovering patient and needs hands-on physical care skills.
+description: Physical caregiving techniques for assisting elderly, disabled, or recovering family members. Use when someone is caring for an aging parent, disabled family member, or recovering patient and needs hands-on physical care skills.
 metadata:
   category: life
   tagline: >-

@@ -1,12 +1,6 @@
 ---
 name: clickhouse-common-errors
-description: |
-  Diagnose and fix the top 15 ClickHouse errors — query failures, insert problems,
-  memory limits, and merge issues.
-  Use when a ClickHouse query or insert throws an exception, a server-side error
-  appears in logs, or a failed query needs root-cause analysis.
-  Trigger with "clickhouse error", "fix clickhouse", "clickhouse not working",
-  "debug clickhouse", "clickhouse exception", "clickhouse syntax error".
+description: Diagnose and fix the top 15 ClickHouse errors — query failures, insert problems, memory limits, and merge issues. Use when a ClickHouse query or insert throws an exception, a server-side error appears in logs, or a failed query needs root-cause analysis. Trigger with "clickhouse error", "fix clickhouse", "clickhouse not working", "debug clickhouse", "clickhouse exception", "clickhouse syntax error".
 allowed-tools: Read, Grep, Bash(curl:*)
 version: 1.7.0
 license: MIT

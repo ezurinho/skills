@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising external auditor.
-  TRIGGERS - Use when a external auditor needs a continuing professional development plan for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Plan and evidence continuing professional development for a practising external auditor. TRIGGERS - Use when a external auditor needs a continuing professional development plan for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

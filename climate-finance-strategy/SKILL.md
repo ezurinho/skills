@@ -1,8 +1,6 @@
 ---
 name: climate-finance-strategy
-description: |
-  Design climate finance strategies.
-  TRIGGERS - Use when user needs help with climate-finance-strategy related tasks.
+description: Design climate finance strategies. TRIGGERS - Use when user needs help with climate-finance-strategy related tasks.
 category: Climate Tech
 version: 1.0
 ---

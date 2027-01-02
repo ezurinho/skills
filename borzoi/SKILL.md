@@ -1,11 +1,6 @@
 ---
 name: borzoi
-description: >
-  Predict genome-wide functional tracks (RNA-seq, CAGE, DNase, ChIP) from DNA
-  sequence with Borzoi. Use this skill when:
-  (1) Scoring the regulatory effect of a variant on expression/accessibility,
-  (2) Generating predicted coverage tracks for a locus,
-  (3) Prioritising non-coding variants by predicted track delta.
+description: "Predict genome-wide functional tracks (RNA-seq, CAGE, DNase, ChIP) from DNA sequence with Borzoi. Use this skill when: (1) Scoring the regulatory effect of a variant on expression/accessibility, (2) Generating predicted coverage tracks for a locus, (3) Prioritising non-coding variants by predicted track delta."
 license: Apache-2.0
 category: biomodels
 requirements: [gpu]

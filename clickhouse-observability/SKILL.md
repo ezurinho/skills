@@ -1,12 +1,6 @@
 ---
 name: clickhouse-observability
-description: |
-  Monitor ClickHouse with Prometheus metrics, Grafana dashboards, system table
-  queries, and alerting for query performance, merge health, and resource usage.
-  Use when setting up ClickHouse monitoring, building Grafana dashboards, or
-  configuring alerts for production ClickHouse deployments.
-  Trigger with "clickhouse monitoring", "clickhouse metrics", "clickhouse Grafana",
-  "clickhouse observability", "monitor clickhouse", "clickhouse Prometheus".
+description: Monitor ClickHouse with Prometheus metrics, Grafana dashboards, system table queries, and alerting for query performance, merge health, and resource usage. Use when setting up ClickHouse monitoring, building Grafana dashboards, or configuring alerts for production ClickHouse deployments. Trigger with "clickhouse monitoring", "clickhouse metrics", "clickhouse Grafana", "clickhouse observability", "monitor clickhouse", "clickhouse Prometheus".
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

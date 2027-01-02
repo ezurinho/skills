@@ -1,10 +1,6 @@
 ---
 name: cicd-pipeline-setup
-description: |
-  Create production-grade CI/CD pipelines with automated testing, multi-stage builds, and
-  environment-specific deployments. Supports GitHub Actions, GitLab CI, Jenkins, and CircleCI.
-  Use when setting up build pipelines, configuring automated deployments, implementing continuous
-  integration or deployment, or adding release automation.
+description: Create production-grade CI/CD pipelines with automated testing, multi-stage builds, and environment-specific deployments. Supports GitHub Actions, GitLab CI, Jenkins, and CircleCI. Use when setting up build pipelines, configuring automated deployments, implementing continuous integration or deployment, or adding release automation.
 ---
 
 # CI/CD Pipeline Setup

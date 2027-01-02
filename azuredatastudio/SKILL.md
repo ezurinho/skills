@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Azuredatastudio
+name: azuredatastudio
 description: "Azure Data Studio is a data management and development tool with connectivity to popular cloud and o azuredatastudio, typescript, azure, azure-data-studio."
 author: BytesAgain
 homepage: https://bytesagain.com

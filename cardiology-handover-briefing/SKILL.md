@@ -1,8 +1,6 @@
 ---
 name: cardiology-handover-briefing
-description: |
-  Hand over patients with heart and circulation conditions or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a cardiologist needs a handover briefing for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Hand over patients with heart and circulation conditions or active work to another professional without losing critical detail. TRIGGERS - Use when a cardiologist needs a handover briefing for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

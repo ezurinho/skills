@@ -1,29 +1,8 @@
 ---
 name: auto-pr-pipeline
-description: |
-  Fuehrt einen repo- und policy-bewussten Delivery-Workflow fuer bestehende Code-Aenderungen aus: Zustand erfassen, passende lokale Checks auswaehlen, selektiv committen, pushen, Draft-PR oder Ready-PR erstellen/aktualisieren, CI und Reviews verarbeiten, Auto-Merge oder Merge Queue nutzen und nur bei echten Hochrisiko-Blockern anhalten.
+description: "Fuehrt einen repo- und policy-bewussten Delivery-Workflow fuer bestehende Code-Aenderungen aus: Zustand erfassen, passende lokale Checks auswaehlen, selektiv committen, pushen, Draft-PR oder Ready-PR erstellen/aktualisieren, CI und Reviews verarbeiten, Auto-Merge oder Merge Queue nutzen und nur bei echten Hochrisiko-Blockern anhalten. Aktivieren bei: - /auto-pr - /ship-it - /pr-pipeline - \"mach einen PR\" - \"push und merge\" - \"bring das auf main\" - \"mach das fertig\" - \"arbeite die review kommentare ein und mach fertig\" - \"aktualisiere den bestehenden PR\" - \"aktiviere auto-merge\" - \"stell den PR in die merge queue\" - Wenn Code bereits geaendert ist und der Rest des Wegs bis zum Merge professionell abgearbeitet werden soll - Wenn bestehende Commits, offener PR oder halb fertiger Zustand intelligent fortgesetzt statt stumpf neu begonnen werden sollen Arbeitsstil: - state-driven statt starrer Phasen - repo-native Checks statt generischer Befehle - pragmatische Commit-Strategie statt Dogmatismus - Auto-Merge oder Merge Queue wenn moeglich - stoppt nur bei schwerwiegenden Problemen und liefert dann Optionen"
 
-  Aktivieren bei:
-  - /auto-pr
-  - /ship-it
-  - /pr-pipeline
-  - "mach einen PR"
-  - "push und merge"
-  - "bring das auf main"
-  - "mach das fertig"
-  - "arbeite die review kommentare ein und mach fertig"
-  - "aktualisiere den bestehenden PR"
-  - "aktiviere auto-merge"
-  - "stell den PR in die merge queue"
-  - Wenn Code bereits geaendert ist und der Rest des Wegs bis zum Merge professionell abgearbeitet werden soll
-  - Wenn bestehende Commits, offener PR oder halb fertiger Zustand intelligent fortgesetzt statt stumpf neu begonnen werden sollen
 
-  Arbeitsstil:
-  - state-driven statt starrer Phasen
-  - repo-native Checks statt generischer Befehle
-  - pragmatische Commit-Strategie statt Dogmatismus
-  - Auto-Merge oder Merge Queue wenn moeglich
-  - stoppt nur bei schwerwiegenden Problemen und liefert dann Optionen
 triggers:
   - /auto-pr
   - /ship-it

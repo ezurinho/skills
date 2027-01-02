@@ -1,8 +1,6 @@
 ---
 name: change-communications-plan
-description: |
-  Design change communications.
-  TRIGGERS - Use when user needs help with change-communications-plan related tasks.
+description: Design change communications. TRIGGERS - Use when user needs help with change-communications-plan related tasks.
 category: Communications
 version: 1.0
 ---

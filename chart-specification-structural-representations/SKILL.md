@@ -1,16 +1,6 @@
 ---
 name: "chart-specification-structural-representations"
-description: |
-  Generate high-fidelity plotting code from chart images or descriptions using structured intermediate
-  specifications. Decomposes charts into semantic topology (type, coordinates, domains, series) and
-  runtime numerical facts before producing code, preventing hallucinated data and structural errors.
-  Trigger phrases:
-  - "convert this chart image to code"
-  - "recreate this plot in matplotlib"
-  - "generate plotting code from this chart"
-  - "reproduce this visualization programmatically"
-  - "write code that matches this chart exactly"
-  - "chart to code"
+description: "Generate high-fidelity plotting code from chart images or descriptions using structured intermediate specifications. Decomposes charts into semantic topology (type, coordinates, domains, series) and runtime numerical facts before producing code, preventing hallucinated data and structural errors. Trigger phrases: - \"convert this chart image to code\" - \"recreate this plot in matplotlib\" - \"generate plotting code from this chart\" - \"reproduce this visualization programmatically\" - \"write code that matches this chart exactly\" - \"chart to code\""
 ---
 
 # Chart Specification: Structural Representations for Chart-to-Code Generation

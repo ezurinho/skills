@@ -1,8 +1,6 @@
 ---
 name: climate-education-program
-description: |
-  Design climate education programs.
-  TRIGGERS - Use when user needs help with climate-education-program related tasks.
+description: Design climate education programs. TRIGGERS - Use when user needs help with climate-education-program related tasks.
 category: Climate Tech
 version: 1.0
 ---

@@ -1,14 +1,6 @@
 ---
 name: client-onboarding-proposal
-description: >
-  Build a data-backed client onboarding proposal for an agency starting a new engagement, combining an
-  SE Ranking SEO + AI-search audit with a Planable analysis of the client's current social performance.
-  Use this skill whenever an agency wants to show a new (or about-to-sign) client where they stand and
-  what the plan is, or says things like "build an onboarding proposal for [client]", "we're starting with
-  [client], put together the SEO + social analysis", "create a client proposal with audit and social
-  baseline", "scope a SEO + AI + social engagement", or "show the client their opportunities and our plan".
-  Assumes the client's social accounts are already connected in Planable. Always activate for new-engagement
-  proposals that pair SE Ranking analysis with Planable social data.
+description: Build a data-backed client onboarding proposal for an agency starting a new engagement, combining an SE Ranking SEO + AI-search audit with a Planable analysis of the client's current social performance. Use this skill whenever an agency wants to show a new (or about-to-sign) client where they stand and what the plan is, or says things like "build an onboarding proposal for [client]", "we're starting with [client], put together the SEO + social analysis", "create a client proposal with audit and social baseline", "scope a SEO + AI + social engagement", or "show the client their opportunities and our plan". Assumes the client's social accounts are already connected in Planable. Always activate for new-engagement proposals that pair SE Ranking analysis with Planable social data.
 ---
 
 # Client onboarding proposal

@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-intake-assessment
-description: |
-  Run a structured intake and initial assessment for audiences, contributors and news editors in newsrooms and outside broadcasts.
-  TRIGGERS - Use when a broadcast journalist needs a intake & initial assessment for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Run a structured intake and initial assessment for audiences, contributors and news editors in newsrooms and outside broadcasts. TRIGGERS - Use when a broadcast journalist needs a intake & initial assessment for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

@@ -1,11 +1,7 @@
 ---
 name: boilerplate
 version: 1.0.0
-description: >
-  Project scaffolding and boilerplate tools reference. Covers
-  create-next-app, Vite, Astro, T3 stack, Django, Turborepo
-  monorepo, Cookiecutter templates, Plop micro-generators,
-  Hygen, Degit, and essential project files checklist.
+description: Project scaffolding and boilerplate tools reference. Covers create-next-app, Vite, Astro, T3 stack, Django, Turborepo monorepo, Cookiecutter templates, Plop micro-generators, Hygen, Degit, and essential project files checklist.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

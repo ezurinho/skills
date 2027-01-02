@@ -1,10 +1,6 @@
 ---
 name: claude-code-ops-router
-description: >-
-  plugin/Skill repair,marketplace,permission-triage,statusline,model sync,1M/[1m],
-  usage/quota ping,memory→docs,.txt repair,MCP startup context. Routes to one
-  bundled Claude Code specialist, including auto-memory off. History, hooks,
-  and Lark keep their own entries.
+description: plugin/Skill repair,marketplace,permission-triage,statusline,model sync,1M/[1m], usage/quota ping,memory→docs,.txt repair,MCP startup context. Routes to one bundled Claude Code specialist, including auto-memory off. History, hooks, and Lark keep their own entries.
 ---
 
 # Claude Code operations router

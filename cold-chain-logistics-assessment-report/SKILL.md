@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-assessment-report
-description: |
-  Assess food, pharmaceutical and healthcare shippers and write a defensible findings report as a cold chain manager.
-  TRIGGERS - Use when a cold chain manager needs a assessment & findings report for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Assess food, pharmaceutical and healthcare shippers and write a defensible findings report as a cold chain manager. TRIGGERS - Use when a cold chain manager needs a assessment & findings report for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

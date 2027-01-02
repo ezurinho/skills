@@ -1,10 +1,6 @@
 ---
 name: coding-documentation
-description: |
-  Generate professional documentation from code diffs and changes: PR descriptions, changelog entries,
-  README updates, API docs, migration notes, ADRs, and runbooks. Use when documenting code changes,
-  creating PR descriptions, generating changelogs, writing migration guides, updating API docs, or
-  creating operational runbooks from code diffs.
+description: "Generate professional documentation from code diffs and changes: PR descriptions, changelog entries, README updates, API docs, migration notes, ADRs, and runbooks. Use when documenting code changes, creating PR descriptions, generating changelogs, writing migration guides, updating API docs, or creating operational runbooks from code diffs."
 ---
 
 # Coding Documentation

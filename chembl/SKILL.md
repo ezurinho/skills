@@ -1,11 +1,6 @@
 ---
-name: chembl-query
-description: >
-  Query the ChEMBL database for drug molecules, bioactivity data, and drug targets
-  via the ChEMBL REST API. Use whenever the user asks about drug properties
-  (molecular weight, logP, Lipinski violations), drug-target interactions,
-  bioactivity assay results, or wants to look up any entity by ChEMBL ID or
-  drug/gene name in ChEMBL. Supports single entity or batch queries. No API key required.
+name: chembl
+description: Query the ChEMBL database for drug molecules, bioactivity data, and drug targets via the ChEMBL REST API. Use whenever the user asks about drug properties (molecular weight, logP, Lipinski violations), drug-target interactions, bioactivity assay results, or wants to look up any entity by ChEMBL ID or drug/gene name in ChEMBL. Supports single entity or batch queries. No API key required.
 ---
 
 # ChEMBL Query Skill

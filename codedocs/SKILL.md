@@ -1,13 +1,7 @@
 ---
 name: codedocs
 version: 0.2.0
-description: >
-  Use this skill when generating AI-agent-friendly documentation for a git repo or
-  directory, answering questions about a codebase from existing docs, or incrementally
-  updating documentation after code changes. Triggers on codedocs:generate, codedocs:ask,
-  codedocs:update, "document this codebase", "generate docs for this repo", "what does
-  this project do", "update the docs after my changes", or any task requiring structured
-  codebase documentation that serves AI agents, developers, and new team members.
+description: Use this skill when generating AI-agent-friendly documentation for a git repo or directory, answering questions about a codebase from existing docs, or incrementally updating documentation after code changes. Triggers on codedocs:generate, codedocs:ask, codedocs:update, "document this codebase", "generate docs for this repo", "what does this project do", "update the docs after my changes", or any task requiring structured codebase documentation that serves AI agents, developers, and new team members.
 category: engineering
 tags: [documentation, codebase, onboarding, architecture, ai-agent, code-understanding]
 license: MIT

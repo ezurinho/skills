@@ -1,9 +1,7 @@
 ---
 name: cli-just
 user-invocable: false
-description:
-  "Use for just/justfile task automation: create justfiles, write recipes, configure settings, add modules/attributes,
-  or set up command-runner workflows."
+description: "Use for just/justfile task automation: create justfiles, write recipes, configure settings, add modules/attributes, or set up command-runner workflows."
 ---
 
 # Just Command Runner

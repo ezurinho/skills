@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-quality-audit
-description: |
-  Audit the quality of external auditor work in an accountancy firm and client sites and drive measurable improvement.
-  TRIGGERS - Use when a external auditor needs a quality audit for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Audit the quality of external auditor work in an accountancy firm and client sites and drive measurable improvement. TRIGGERS - Use when a external auditor needs a quality audit for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

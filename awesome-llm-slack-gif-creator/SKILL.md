@@ -1,5 +1,5 @@
 ---
-name: slack-gif-creator
+name: awesome-llm-slack-gif-creator
 description: Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and composable animation primitives. This skill applies when users request animated GIFs or emoji animation
 category: Creative & Media
 source: awesome-llm

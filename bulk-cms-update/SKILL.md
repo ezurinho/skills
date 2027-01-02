@@ -1,5 +1,5 @@
 ---
-name: webflow-mcp:bulk-cms-update
+name: bulk-cms-update
 description: Create or update multiple CMS items in a Webflow collection with validation and diff preview. Use when adding multiple blog posts, products, or updating fields across many items.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: "dotocr - 点阵 OCR"
+name: autogo-dotocr
 description: "提供基于模板匹配的点阵OCR文字识别API，包括文字检测、文字位置查找、字符识别等。当用户需要进行点阵字体识别、验证码识别、查找文字位置时调用。"
 ---
 

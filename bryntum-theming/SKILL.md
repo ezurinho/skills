@@ -1,13 +1,6 @@
 ---
 name: bryntum-theming
-description: >
-  Bryntum themes and dark mode. Use alongside the `bryntum` skill whenever the user picks or
-  switches a Bryntum theme, wants light/dark mode or a runtime theme toggle, asks the component
-  to match a design system (Material / Fluent), or customizes colors via CSS variables. Covers
-  all products — Scheduler (incl. the former Scheduler Pro), Gantt, Calendar, Grid, TaskBoard.
-  Trigger on phrases like "dark mode", "theme switch", "toggle theme", "color-scheme",
-  "DomHelper.setTheme", "DomHelper.colorScheme", "which theme", "match Material UI", or
-  "Bryntum theme".
+description: Bryntum themes and dark mode. Use alongside the `bryntum` skill whenever the user picks or switches a Bryntum theme, wants light/dark mode or a runtime theme toggle, asks the component to match a design system (Material / Fluent), or customizes colors via CSS variables. Covers all products — Scheduler (incl. the former Scheduler Pro), Gantt, Calendar, Grid, TaskBoard. Trigger on phrases like "dark mode", "theme switch", "toggle theme", "color-scheme", "DomHelper.setTheme", "DomHelper.colorScheme", "which theme", "match Material UI", or "Bryntum theme".
 metadata:
   tags: bryntum, theme, theming, dark-mode, color-scheme, domhelper, settheme, css-variables
 ---

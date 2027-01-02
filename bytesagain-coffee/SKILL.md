@@ -1,5 +1,5 @@
 ---
-name: "BytesAgain Coffee — Professional Brewing Guide & Encyclopedia"
+name: bytesagain-coffee
 description: "Professional reference for specialty coffee brewing, bean origins, and ratios. 支持专业咖啡冲泡指南、粉水比计算及产地风味百科。100% technical documentation, no external dependencies."
 version: "1.0.0"
 author: "BytesAgain"

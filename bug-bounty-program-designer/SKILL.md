@@ -1,5 +1,5 @@
 ---
-name: SEC-007-bug-bounty-program-designer
+name: bug-bounty-program-designer
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

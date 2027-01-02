@@ -1,8 +1,6 @@
 ---
 name: child-screen-time-plan
-description: |
-  Design screen time management.
-  TRIGGERS - Use when user needs help with child-screen-time-plan related tasks.
+description: Design screen time management. TRIGGERS - Use when user needs help with child-screen-time-plan related tasks.
 category: Parenting
 version: 1.0
 ---

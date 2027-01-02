@@ -1,14 +1,6 @@
 ---
 name: blog-write
-description: >
-  Write new blog articles from scratch optimized for Google rankings and AI
-  citations. Generates full articles with template selection, answer-first
-  formatting, Key Takeaways summary box, information gain markers, citation capsules, sourced
-  statistics, Pixabay/Unsplash images, built-in SVG chart generation, FAQ schema,
-  internal linking zones, and proper heading hierarchy. Supports MDX, markdown,
-  and HTML output.
-  Use when user says "write blog", "new blog post", "create article",
-  "write about", "draft blog", "generate blog post".
+description: Write new blog articles from scratch optimized for Google rankings and AI citations. Generates full articles with template selection, answer-first formatting, Key Takeaways summary box, information gain markers, citation capsules, sourced statistics, Pixabay/Unsplash images, built-in SVG chart generation, FAQ schema, internal linking zones, and proper heading hierarchy. Supports MDX, markdown, and HTML output. Use when user says "write blog", "new blog post", "create article", "write about", "draft blog", "generate blog post".
 user-invokable: true
 argument-hint: "<topic>"
 ---

@@ -1,8 +1,6 @@
 ---
 name: carpentry-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a carpenter.
-  TRIGGERS - Use when a carpenter needs a ethics & professional standards for homeowners, builders and commercial clients in workshops and construction sites.
+description: Apply the ethical codes and professional standards that govern a carpenter. TRIGGERS - Use when a carpenter needs a ethics & professional standards for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

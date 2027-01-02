@@ -1,5 +1,5 @@
 ---
-name: bioconductor-biomformat
+name: biomformat
 description: This is an R package for interfacing with the BIOM format. This package includes basic tools for reading biom-format files, accessing and subsetting data tables from a biom object (which is more complex than a single table), as well as limi
 when_to_use: "Use when: Reading BIOM format files (JSON or HDF5) into R using read_biom().; Extracting core observation data (OTU tables) as sparse matrices using biom_data().; Converting BIOM objects to SummarizedExperiment objects using biom_to_SummarizedExperiment().; Constructing a BIOM object from standard R matrices and data frames using make_biom().; Converting BIOM data into a tidy long-format data frame for down. Not for: For statistical analysis of microbiome data, use phyloseq or DESeq2 because biomformat is strictly an I/O and utility package.; For raw sequence processing, use dada2 because biomformat operates on already-constructed contingency tables."
 user-invocable: false

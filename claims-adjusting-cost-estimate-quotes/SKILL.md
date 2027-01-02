@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a claims adjuster.
-  TRIGGERS - Use when a claims adjuster needs a cost estimates & quotes for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Build transparent, defensible cost estimates and quotes as a claims adjuster. TRIGGERS - Use when a claims adjuster needs a cost estimates & quotes for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

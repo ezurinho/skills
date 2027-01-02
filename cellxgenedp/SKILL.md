@@ -1,5 +1,5 @@
 ---
-name: bioconductor-cellxgenedp
+name: cellxgenedp
 description: The cellxgene data portal (https://cellxgene.cziscience.com/) provides a graphical user interface to collections of single-cell sequence data processed in standard ways to 'count matrix' summaries. The cellxgenedp package provides an alternative, R-based inteface, allowind data discovery, viewing, and downloading.
 when_to_use: Use when: Discovery and retrieval; Case studies; Single-cell RNA-seq analysis (cellxgenedp). Not for: Requires raw count data (not normalized values); Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

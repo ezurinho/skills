@@ -1,5 +1,5 @@
 ---
-name: "BytesAgain BI Dashboard Builder"
+name: bytesagain-bi-dashboard-builder
 description: "Build BI dashboard specs, chart plans, SQL queries, and Apache Superset chart JSON. Use when creating dashboards, BI reports, KPI charts, or visualization layouts."
 version: "1.1.0"
 author: "BytesAgain"

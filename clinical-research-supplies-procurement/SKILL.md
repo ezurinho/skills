@@ -1,8 +1,6 @@
 ---
 name: clinical-research-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in hospitals and research sites.
-  TRIGGERS - Use when a clinical research practitioner needs a supplies & procurement for trial participants, sponsors and investigators in hospitals and research sites.
+description: Specify, source and manage the supplies and materials used in hospitals and research sites. TRIGGERS - Use when a clinical research practitioner needs a supplies & procurement for trial participants, sponsors and investigators in hospitals and research sites.
 category: Clinical Research
 license: MIT
 version: 1.0

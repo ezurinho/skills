@@ -1,7 +1,6 @@
 ---
 name: bgpt-mcp
-description: Search scientific papers via the BGPT MCP server and retrieve structured experimental data — methods, results,
-  conclusions, quality scores, and 25+ metadata fields per paper.
+description: Search scientific papers via the BGPT MCP server and retrieve structured experimental data — methods, results, conclusions, quality scores, and 25+ metadata fields per paper.
 license: MIT
 metadata:
   version: 0.1.0

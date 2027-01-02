@@ -1,8 +1,6 @@
 ---
 name: claims-management
-description: |
-  Design claims management systems with workflows.
-  TRIGGERS - Use when user needs help with claims-management related tasks.
+description: Design claims management systems with workflows. TRIGGERS - Use when user needs help with claims-management related tasks.
 category: Banking
 version: 1.0
 ---

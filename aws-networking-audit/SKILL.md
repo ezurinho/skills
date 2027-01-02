@@ -1,10 +1,6 @@
 ---
 name: aws-networking-audit
-description: >-
-  AWS VPC networking audit covering CIDR architecture, Security Group and
-  NACL rule analysis, Transit Gateway connectivity, VPC Flow Log forensics,
-  Route Table validation, and ENI/EIP resource optimization using read-only
-  AWS CLI commands.
+description: AWS VPC networking audit covering CIDR architecture, Security Group and NACL rule analysis, Transit Gateway connectivity, VPC Flow Log forensics, Route Table validation, and ENI/EIP resource optimization using read-only AWS CLI commands.
 license: Apache-2.0
 metadata:
   safety: read-only

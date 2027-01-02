@@ -1,8 +1,6 @@
 ---
 name: carpentry-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a carpenter.
-  TRIGGERS - Use when a carpenter needs a cost estimates & quotes for homeowners, builders and commercial clients in workshops and construction sites.
+description: Build transparent, defensible cost estimates and quotes as a carpenter. TRIGGERS - Use when a carpenter needs a cost estimates & quotes for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

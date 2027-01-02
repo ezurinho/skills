@@ -1,5 +1,5 @@
 ---
-name: MAR-072-churn-prediction-marketer
+name: churn-prediction-marketer
 description: "Generated Analytical skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

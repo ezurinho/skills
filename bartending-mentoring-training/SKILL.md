@@ -1,8 +1,6 @@
 ---
 name: bartending-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe bartender practice.
-  TRIGGERS - Use when a bartender needs a mentoring & training junior staff for bar customers and venue managers in bars, restaurants and event venues.
+description: Train and mentor junior colleagues toward competent, safe bartender practice. TRIGGERS - Use when a bartender needs a mentoring & training junior staff for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

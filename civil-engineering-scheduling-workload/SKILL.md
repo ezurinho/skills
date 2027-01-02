@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a civil engineer in engineering consultancies and construction sites.
-  TRIGGERS - Use when a civil engineer needs a scheduling & workload management for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Plan schedules, caseloads and turnaround times for a civil engineer in engineering consultancies and construction sites. TRIGGERS - Use when a civil engineer needs a scheduling & workload management for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

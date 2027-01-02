@@ -1,5 +1,5 @@
 ---
-name: BiDiWave Cross-Browser
+name: bidiwave-cross-browser
 version: 1.0.0
 author: Mathias Paulenko Echeverz
 description: "Cross-browser testing with bidiwave using the W3C WebDriver BiDi protocol. Works with Chrome, Firefox, and Edge. RemoteValue pattern matching, preload scripts, web extensions, CDP bridge."

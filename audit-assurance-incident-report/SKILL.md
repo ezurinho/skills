@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-incident-report
-description: |
-  Respond to, record and learn from incidents involving companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
-  TRIGGERS - Use when a external auditor needs a incident reporting & response for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Respond to, record and learn from incidents involving companies, charities and public bodies requiring an audit in an accountancy firm and client sites. TRIGGERS - Use when a external auditor needs a incident reporting & response for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

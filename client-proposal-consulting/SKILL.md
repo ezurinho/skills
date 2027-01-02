@@ -1,8 +1,6 @@
 ---
 name: client-proposal-consulting
-description: |
-  Write consulting client proposals.
-  TRIGGERS - Use when user needs help with client-proposal-consulting related tasks.
+description: Write consulting client proposals. TRIGGERS - Use when user needs help with client-proposal-consulting related tasks.
 category: Consulting
 version: 1.0
 ---

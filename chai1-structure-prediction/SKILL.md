@@ -1,16 +1,7 @@
 ---
 name: chai1-structure-prediction
-description: >
-  Chai-1 structure prediction for protein complexes and design validation.
-  Use this skill when: (1) Predicting protein-protein complex structures,
-  (2) Validating designed binders,
-  (3) Predicting protein-ligand complexes,
-  (4) Using the Chai API for high-throughput prediction,
-  (5) Need an alternative to AlphaFold2.
+description: "Chai-1 structure prediction for protein complexes and design validation. Use this skill when: (1) Predicting protein-protein complex structures, (2) Validating designed binders, (3) Predicting protein-ligand complexes, (4) Using the Chai API for high-throughput prediction, (5) Need an alternative to AlphaFold2. For QC thresholds, use protein-design-qc. For AlphaFold2 prediction, use alphafold2-multimer. For ESM-based analysis, use esm2-sequence-scoring."
 
-  For QC thresholds, use protein-design-qc.
-  For AlphaFold2 prediction, use alphafold2-multimer.
-  For ESM-based analysis, use esm2-sequence-scoring.
 license: MIT
 category: design-tools
 tags: [structure-prediction, validation, foundation-model]

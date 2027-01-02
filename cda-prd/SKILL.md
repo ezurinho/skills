@@ -1,9 +1,6 @@
 ---
 name: cda-prd
-description: >-
-  Draft or update Product Requirements Documents (PRD) under foam/prd/, linked to a
-  GitHub Kanban issue and foam ADRs. Use when scoping work that spans several PRs
-  or decides architecture, or when the user asks for a PRD.
+description: Draft or update Product Requirements Documents (PRD) under foam/prd/, linked to a GitHub Kanban issue and foam ADRs. Use when scoping work that spans several PRs or decides architecture, or when the user asks for a PRD.
 ---
 
 # Foam PRD authoring

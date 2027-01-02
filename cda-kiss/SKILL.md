@@ -1,11 +1,6 @@
 ---
 name: cda-kiss
-description: >
-  Keep It Simple: the smallest change that fully solves the task, reuse before
-  writing, and a reply a busy human reads in one pass. Use on any coding task
-  (writing, fixing, refactoring, choosing a dependency) and when the user says
-  "kiss", "keep it simple", "simplest solution", "yagni", or complains about
-  over-engineering or bloat. Levels: lite, full (default), ultra.
+description: "Keep It Simple: the smallest change that fully solves the task, reuse before writing, and a reply a busy human reads in one pass. Use on any coding task (writing, fixing, refactoring, choosing a dependency) and when the user says \"kiss\", \"keep it simple\", \"simplest solution\", \"yagni\", or complains about over-engineering or bloat. Levels: lite, full (default), ultra."
 argument-hint: "[lite|full|ultra]"
 license: MIT
 ---

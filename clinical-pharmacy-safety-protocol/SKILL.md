@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-safety-protocol
-description: |
-  Work safely in hospital wards and clinics: a practical safety protocol for a clinical pharmacist and patients with complex medication needs and prescribing teams.
-  TRIGGERS - Use when a clinical pharmacist needs a safety protocol for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: "Work safely in hospital wards and clinics: a practical safety protocol for a clinical pharmacist and patients with complex medication needs and prescribing teams. TRIGGERS - Use when a clinical pharmacist needs a safety protocol for patients with complex medication needs and prescribing teams in hospital wards and clinics."
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

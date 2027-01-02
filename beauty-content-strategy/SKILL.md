@@ -1,8 +1,6 @@
 ---
 name: beauty-content-strategy
-description: |
-  Create beauty content strategies for social media.
-  TRIGGERS - Use when user needs help with beauty-content-strategy related tasks.
+description: Create beauty content strategies for social media. TRIGGERS - Use when user needs help with beauty-content-strategy related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

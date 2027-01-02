@@ -1,10 +1,6 @@
 ---
-name: bindingdb-query
-description: >
-  Query the BindingDB drug-target binding affinity database. Use whenever the
-  user asks about protein-ligand binding data, affinity measurements (Ki, IC50,
-  Kd, EC50), or wants to look up binding partners for a UniProt ID, PDB ID,
-  or compound SMILES string.
+name: bindingdb
+description: Query the BindingDB drug-target binding affinity database. Use whenever the user asks about protein-ligand binding data, affinity measurements (Ki, IC50, Kd, EC50), or wants to look up binding partners for a UniProt ID, PDB ID, or compound SMILES string.
 ---
 
 # BindingDB Query Skill

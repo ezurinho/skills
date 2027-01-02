@@ -1,8 +1,6 @@
 ---
 name: bartending-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising bartender.
-  TRIGGERS - Use when a bartender needs a continuing professional development plan for bar customers and venue managers in bars, restaurants and event venues.
+description: Plan and evidence continuing professional development for a practising bartender. TRIGGERS - Use when a bartender needs a continuing professional development plan for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

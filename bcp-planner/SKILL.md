@@ -1,10 +1,6 @@
 ---
 name: bcp-planner
-description: |
-  事業継続計画（BCP）と災害復旧計画（DRP）の策定支援スキル。ビジネスインパクト分析、リスク評価、復旧戦略策定、
-  BCP/DRP文書作成、テスト・訓練計画を提供。ISO 22301準拠。
-  Use when developing business continuity plans, disaster recovery strategies, or conducting business impact analysis.
-  Triggers: "BCP", "business continuity", "disaster recovery", "DRP", "business impact analysis", "BIA", "contingency planning".
+description: "事業継続計画（BCP）と災害復旧計画（DRP）の策定支援スキル。ビジネスインパクト分析、リスク評価、復旧戦略策定、 BCP/DRP文書作成、テスト・訓練計画を提供。ISO 22301準拠。 Use when developing business continuity plans, disaster recovery strategies, or conducting business impact analysis. Triggers: \"BCP\", \"business continuity\", \"disaster recovery\", \"DRP\", \"business impact analysis\", \"BIA\", \"contingency planning\"."
 ---
 
 # BCP Planner（事業継続計画策定支援）

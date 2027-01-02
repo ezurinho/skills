@@ -1,10 +1,6 @@
 ---
 name: codebase-recon
-description: >
-  Use when entering an unfamiliar codebase, onboarding to a new project,
-  or wanting to assess codebase health before reading code — analyzes git
-  history to reveal hotspots, risk areas, team structure, and development
-  momentum
+description: Use when entering an unfamiliar codebase, onboarding to a new project, or wanting to assess codebase health before reading code — analyzes git history to reveal hotspots, risk areas, team structure, and development momentum
 compatibility: Requires git. Works in any terminal-based coding agent.
 metadata:
   author: yujiachen-y

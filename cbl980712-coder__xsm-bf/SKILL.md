@@ -1,5 +1,5 @@
 ---
-name: xsm-bf
+name: cbl980712-coder__xsm-bf
 description: Use when a user wants to create, audit, restore, or cloud-upload a privacy-safe backup of their AI workbench, local agent skills, automations, project tools, and continuity memory. Supports configurable paths, cloud providers, personal memory templates, and self-audited replacement backups without exposing secrets.
 ---
 

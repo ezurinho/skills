@@ -1,8 +1,6 @@
 ---
 name: coding-guide
-description: |
-  Create medical coding guides for billing accuracy.
-  TRIGGERS - Use when user needs help with coding-guide related tasks.
+description: Create medical coding guides for billing accuracy. TRIGGERS - Use when user needs help with coding-guide related tasks.
 category: Healthcare
 version: 1.0
 ---

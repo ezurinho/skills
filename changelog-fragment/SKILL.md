@@ -1,10 +1,6 @@
 ---
 name: changelog-fragment
-description: >-
-  Creates or updates changelog fragments for documenting changes in Ansible
-  collections. Use when asked to create a changelog fragment, add a fragment,
-  or update fragments with PR URLs. Automatically detects repository context
-  from git.
+description: Creates or updates changelog fragments for documenting changes in Ansible collections. Use when asked to create a changelog fragment, add a fragment, or update fragments with PR URLs. Automatically detects repository context from git.
 user-invocable: true
 ---
 

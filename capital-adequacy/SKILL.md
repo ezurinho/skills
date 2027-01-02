@@ -1,8 +1,6 @@
 ---
 name: capital-adequacy
-description: |
-  Assess capital adequacy with regulatory requirements.
-  TRIGGERS - Use when user needs help with capital-adequacy related tasks.
+description: Assess capital adequacy with regulatory requirements. TRIGGERS - Use when user needs help with capital-adequacy related tasks.
 category: Banking
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: athlete-brand-management
-description: |
-  Manage athlete brands.
-  TRIGGERS - Use when user needs help with athlete-brand-management related tasks.
+description: Manage athlete brands. TRIGGERS - Use when user needs help with athlete-brand-management related tasks.
 category: Sports Business
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: citizen-science-program
-description: |
-  Design citizen science programs.
-  TRIGGERS - Use when user needs help with citizen-science-program related tasks.
+description: Design citizen science programs. TRIGGERS - Use when user needs help with citizen-science-program related tasks.
 category: Science & Research
 version: 1.0
 ---

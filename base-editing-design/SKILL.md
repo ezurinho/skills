@@ -1,5 +1,5 @@
 ---
-name: bio-genome-engineering-base-editing-design
+name: base-editing-design
 description: Design guides for cytosine and adenine base editing using editing window optimization and BE-Hive outcome prediction. Select optimal positions for C-to-T or A-to-G conversions without double-strand breaks. Use when designing base editor experiments for precise nucleotide changes.
 tool_type: python
 primary_tool: BE-Hive

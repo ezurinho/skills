@@ -1,10 +1,6 @@
 ---
 name: candidate-icp-builder
-description: >-
-  Builds structured Ideal Candidate Profiles with weighted scoring rubrics from
-  job descriptions or requirement analyses. Extracts must-haves, important, and
-  nice-to-have criteria with weights (3/2/1). Use when the user pastes a job
-  description, says "I need to hire", or wants to create a scoring rubric.
+description: Builds structured Ideal Candidate Profiles with weighted scoring rubrics from job descriptions or requirement analyses. Extracts must-haves, important, and nice-to-have criteria with weights (3/2/1). Use when the user pastes a job description, says "I need to hire", or wants to create a scoring rubric.
 ---
 
 # Ideal Candidate Profile Builder

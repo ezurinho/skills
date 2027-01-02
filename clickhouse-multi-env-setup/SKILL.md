@@ -1,13 +1,6 @@
 ---
 name: clickhouse-multi-env-setup
-description: |
-  Configure ClickHouse across dev, staging, and production with
-  environment-specific settings, secrets management, and infrastructure-as-code
-  patterns. Use when setting up per-environment ClickHouse instances, managing
-  connection configs, wiring secrets per environment, or deploying to multiple
-  environments. Trigger with "clickhouse environments", "clickhouse dev staging
-  prod", "clickhouse multi-env", "clickhouse environment config", "clickhouse
-  staging setup".
+description: Configure ClickHouse across dev, staging, and production with environment-specific settings, secrets management, and infrastructure-as-code patterns. Use when setting up per-environment ClickHouse instances, managing connection configs, wiring secrets per environment, or deploying to multiple environments. Trigger with "clickhouse environments", "clickhouse dev staging prod", "clickhouse multi-env", "clickhouse environment config", "clickhouse staging setup".
 allowed-tools: Read, Write, Edit, Bash(aws:*), Bash(gcloud:*), Bash(vault:*)
 version: 1.7.0
 license: MIT

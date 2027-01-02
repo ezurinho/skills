@@ -1,5 +1,5 @@
 ---
-name: Claudeisms Operational Guidelines
+name: claudeisms
 description: Apply strict operational protocols for AI task execution including sequential processing, minimal responses, no destructive operations without confirmation
 ---
 

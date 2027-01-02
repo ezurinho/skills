@@ -1,8 +1,6 @@
 ---
 name: biotech-partnership-deal
-description: |
-  Structure biotech partnership deals.
-  TRIGGERS - Use when user needs help with biotech-partnership-deal related tasks.
+description: Structure biotech partnership deals. TRIGGERS - Use when user needs help with biotech-partnership-deal related tasks.
 category: Biotech
 version: 1.0
 ---

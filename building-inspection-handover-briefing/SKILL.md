@@ -1,8 +1,6 @@
 ---
 name: building-inspection-handover-briefing
-description: |
-  Hand over homeowners, buyers and local authorities or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a building inspector and surveyor needs a handover briefing for homeowners, buyers and local authorities in properties and construction sites.
+description: Hand over homeowners, buyers and local authorities or active work to another professional without losing critical detail. TRIGGERS - Use when a building inspector and surveyor needs a handover briefing for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

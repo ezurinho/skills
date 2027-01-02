@@ -1,8 +1,6 @@
 ---
 name: cardiology-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising cardiologist.
-  TRIGGERS - Use when a cardiologist needs a continuing professional development plan for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Plan and evidence continuing professional development for a practising cardiologist. TRIGGERS - Use when a cardiologist needs a continuing professional development plan for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: charitable-giving-plan
-description: |
-  Plan charitable giving.
-  TRIGGERS - Use when user needs help with charitable-giving-plan related tasks.
+description: Plan charitable giving. TRIGGERS - Use when user needs help with charitable-giving-plan related tasks.
 category: Personal Finance
 version: 1.0
 ---

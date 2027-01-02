@@ -1,8 +1,6 @@
 ---
 name: childminding-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a registered childminder.
-  TRIGGERS - Use when a registered childminder needs a cost estimates & quotes for young children and their parents in the childminder's home.
+description: Build transparent, defensible cost estimates and quotes as a registered childminder. TRIGGERS - Use when a registered childminder needs a cost estimates & quotes for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

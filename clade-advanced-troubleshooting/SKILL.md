@@ -1,9 +1,6 @@
 ---
 name: clade-advanced-troubleshooting
-description: "Debug complex Claude issues \u2014 inconsistent outputs, tool use failures,\n\
-  Use when working with advanced-troubleshooting patterns.\nstreaming problems, and\
-  \ edge cases.\nTrigger with \"claude inconsistent\", \"anthropic advanced debug\"\
-  ,\n\"claude tool use broken\", \"anthropic streaming issues\".\n"
+description: "\"Debug complex Claude issues \\u2014 inconsistent outputs, tool use failures,\\n\\ Use when working with advanced-troubleshooting patterns.\\nstreaming problems, and\\ \\ edge cases.\\nTrigger with \\\"claude inconsistent\\\", \\\"anthropic advanced debug\\\"\\ ,\\n\\\"claude tool use broken\\\", \\\"anthropic streaming issues\\\".\\n\""
 allowed-tools: Read, Write, Edit, Grep, Bash(curl:*)
 version: 1.1.0
 license: MIT

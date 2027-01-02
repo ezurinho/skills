@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-new-client-onboarding
-description: |
-  Onboard small businesses, sole traders and accountants smoothly into a bookkeeper's service in a bookkeeping practice and client premises.
-  TRIGGERS - Use when a bookkeeper needs a new client onboarding pack for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Onboard small businesses, sole traders and accountants smoothly into a bookkeeper's service in a bookkeeping practice and client premises. TRIGGERS - Use when a bookkeeper needs a new client onboarding pack for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

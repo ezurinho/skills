@@ -1,8 +1,6 @@
 ---
 name: coaching-assessment-tool
-description: |
-  Design coaching assessments.
-  TRIGGERS - Use when user needs help with coaching-assessment-tool related tasks.
+description: Design coaching assessments. TRIGGERS - Use when user needs help with coaching-assessment-tool related tasks.
 category: Coaching
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: burn-rate-calculator
-description: |
-  Calculate burn rate with runway analysis.
-  TRIGGERS - Use when user needs help with burn-rate-calculator related tasks.
+description: Calculate burn rate with runway analysis. TRIGGERS - Use when user needs help with burn-rate-calculator related tasks.
 category: Finance
 version: 1.0
 ---

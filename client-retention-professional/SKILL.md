@@ -1,8 +1,6 @@
 ---
 name: client-retention-professional
-description: |
-  Design client retention.
-  TRIGGERS - Use when user needs help with client-retention-professional related tasks.
+description: Design client retention. TRIGGERS - Use when user needs help with client-retention-professional related tasks.
 category: Professional Services
 version: 1.0
 ---

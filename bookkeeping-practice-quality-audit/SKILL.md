@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-quality-audit
-description: |
-  Audit the quality of bookkeeper work in a bookkeeping practice and client premises and drive measurable improvement.
-  TRIGGERS - Use when a bookkeeper needs a quality audit for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Audit the quality of bookkeeper work in a bookkeeping practice and client premises and drive measurable improvement. TRIGGERS - Use when a bookkeeper needs a quality audit for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

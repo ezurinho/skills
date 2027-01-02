@@ -1,8 +1,6 @@
 ---
 name: clinical-documentation
-description: |
-  Write clinical documentation with proper formatting.
-  TRIGGERS - Use when user needs help with clinical-documentation related tasks.
+description: Write clinical documentation with proper formatting. TRIGGERS - Use when user needs help with clinical-documentation related tasks.
 category: Healthcare
 version: 1.0
 ---

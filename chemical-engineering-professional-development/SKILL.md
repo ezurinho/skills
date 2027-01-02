@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising chemical engineer.
-  TRIGGERS - Use when a chemical engineer needs a continuing professional development plan for process plants and manufacturing clients in chemical plants and design offices.
+description: Plan and evidence continuing professional development for a practising chemical engineer. TRIGGERS - Use when a chemical engineer needs a continuing professional development plan for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

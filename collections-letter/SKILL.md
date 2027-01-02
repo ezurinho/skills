@@ -1,8 +1,6 @@
 ---
 name: collections-letter
-description: |
-  Write collections letters with escalating urgency.
-  TRIGGERS - Use when user needs help with collections-letter related tasks.
+description: Write collections letters with escalating urgency. TRIGGERS - Use when user needs help with collections-letter related tasks.
 category: Finance
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: azure-app-onboard-prereq
-description: >-
-  Assess whether source code is ready to deploy to Azure before any infrastructure work,
-  evaluating build health, app completeness, dependencies and local services, stack compatibility,
-  and deployment feasibility. Use when the user asks to evaluate a repository, check whether an
-  app is ready or deployable to Azure, find deployment blockers, confirm dependency compatibility,
-  ask whether Azure supports a framework, check whether a Dockerfile is needed, or determine what
-  must change before deploying.
+description: Assess whether source code is ready to deploy to Azure before any infrastructure work, evaluating build health, app completeness, dependencies and local services, stack compatibility, and deployment feasibility. Use when the user asks to evaluate a repository, check whether an app is ready or deployable to Azure, find deployment blockers, confirm dependency compatibility, ask whether Azure supports a framework, check whether a Dockerfile is needed, or determine what must change before deploying.
 license: MIT
 metadata:
   author: Microsoft

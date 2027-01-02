@@ -1,5 +1,5 @@
 ---
-name: filesystem
+name: clawdbot-filesystem
 description: Advanced filesystem operations - listing, searching, batch processing, and directory analysis for Clawdbot
 homepage: https://github.com/gtrusler/clawdbot-filesystem
 metadata: {"clawdbot":{"emoji":"📁","requires":{"bins":["node"]}}}

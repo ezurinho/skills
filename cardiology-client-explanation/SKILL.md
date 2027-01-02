@@ -1,8 +1,6 @@
 ---
 name: cardiology-client-explanation
-description: |
-  Explain complex cardiologist matters to patients with heart and circulation conditions in plain, honest language.
-  TRIGGERS - Use when a cardiologist needs a client explanation & communication guide for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Explain complex cardiologist matters to patients with heart and circulation conditions in plain, honest language. TRIGGERS - Use when a cardiologist needs a client explanation & communication guide for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

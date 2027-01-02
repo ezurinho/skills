@@ -1,9 +1,6 @@
 ---  
-name: cobol-to-java-refactor  
-description: >  
-  Transforms legacy COBOL source code into an equivalent Java implementation.  
-  Use when the user supplies COBOL modules and asks for Java refactoring, migration, or “convert this COBOL to Java”.  
-  Do **NOT** use for simple syntax highlighting, for generating only pseudocode, or when the user explicitly wants to keep the code in COBOL.  
+name: cobol-to-java
+description: Transforms legacy COBOL source code into an equivalent Java implementation. Use when the user supplies COBOL modules and asks for Java refactoring, migration, or “convert this COBOL to Java”. Do **NOT** use for simple syntax highlighting, for generating only pseudocode, or when the user explicitly wants to keep the code in COBOL.
 version: "1.0.0"  
 tags: [cobol, java, migration, legacy‑code, refactor]  
 context_priority: high  

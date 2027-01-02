@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a claims adjuster relies on.
-  TRIGGERS - Use when a claims adjuster needs a tools & equipment checklist for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Select, check and maintain the tools and equipment a claims adjuster relies on. TRIGGERS - Use when a claims adjuster needs a tools & equipment checklist for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

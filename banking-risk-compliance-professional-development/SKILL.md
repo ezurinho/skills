@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising risk and compliance officer.
-  TRIGGERS - Use when a risk and compliance officer needs a continuing professional development plan for banks, regulators and boards in bank risk and compliance departments.
+description: Plan and evidence continuing professional development for a practising risk and compliance officer. TRIGGERS - Use when a risk and compliance officer needs a continuing professional development plan for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

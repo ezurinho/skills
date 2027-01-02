@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising civil engineer.
-  TRIGGERS - Use when a civil engineer needs a continuing professional development plan for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Plan and evidence continuing professional development for a practising civil engineer. TRIGGERS - Use when a civil engineer needs a continuing professional development plan for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

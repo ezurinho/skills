@@ -1,8 +1,6 @@
 ---
 name: business-case
-description: |
-  Build business cases with analysis and recommendations.
-  TRIGGERS - Use when user needs help with business-case related tasks.
+description: Build business cases with analysis and recommendations. TRIGGERS - Use when user needs help with business-case related tasks.
 category: Consulting
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: change-management-hr
-description: |
-  Design change management programs.
-  TRIGGERS - Use when user needs help with change-management-hr related tasks.
+description: Design change management programs. TRIGGERS - Use when user needs help with change-management-hr related tasks.
 category: HR & People
 version: 1.0
 ---

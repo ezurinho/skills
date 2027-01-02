@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Baby Guide
+name: baby-guide
 description: "Track infant milestones, plan feeding schedules, and manage vaccines. Use when checking development, planning meals, or scheduling immunizations."
 author: BytesAgain
 homepage: https://bytesagain.com

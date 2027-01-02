@@ -1,8 +1,6 @@
 ---
 name: aviation-workforce-plan
-description: |
-  Plan aviation workforce development.
-  TRIGGERS - Use when user needs help with aviation-workforce-plan related tasks.
+description: Plan aviation workforce development. TRIGGERS - Use when user needs help with aviation-workforce-plan related tasks.
 category: Aviation
 version: 1.0
 ---

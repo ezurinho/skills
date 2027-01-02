@@ -1,8 +1,6 @@
 ---
 name: character-bible
-description: |
-  Create character bibles with backgrounds and arcs.
-  TRIGGERS - Use when user needs help with character-bible related tasks.
+description: Create character bibles with backgrounds and arcs. TRIGGERS - Use when user needs help with character-bible related tasks.
 category: Media
 version: 1.0
 ---

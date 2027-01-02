@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-formal-report-writing
-description: |
-  Write formal reports as a clinical pharmacist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a clinical pharmacist needs a formal report writing for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Write formal reports as a clinical pharmacist that stand up to scrutiny from any reader. TRIGGERS - Use when a clinical pharmacist needs a formal report writing for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

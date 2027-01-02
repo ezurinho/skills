@@ -1,8 +1,6 @@
 ---
 name: case-study-framework
-description: |
-  Design case study frameworks with templates.
-  TRIGGERS - Use when user needs help with case-study-framework related tasks.
+description: Design case study frameworks with templates. TRIGGERS - Use when user needs help with case-study-framework related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: codebase-understanding
-description: >-
-  Unified codebase understanding suite: build and query persistent knowledge
-  graphs of code, docs, papers, and media, with architecture dashboards,
-  guided tours, community detection, and incremental updates. Use for codebase
-  architecture questions, onboarding, impact analysis, or when graphify-out/ or
-  .ua/ knowledge graphs exist and should answer before raw file search. 中文：
-  代码库理解、架构知识图谱、代码导览、依赖/影响分析、增量更新图谱时使用。
+description: "Unified codebase understanding suite: build and query persistent knowledge graphs of code, docs, papers, and media, with architecture dashboards, guided tours, community detection, and incremental updates. Use for codebase architecture questions, onboarding, impact analysis, or when graphify-out/ or .ua/ knowledge graphs exist and should answer before raw file search. 中文： 代码库理解、架构知识图谱、代码导览、依赖/影响分析、增量更新图谱时使用。"
 version: "2.0.0"
 metadata:
   domain: "codebase-understanding"

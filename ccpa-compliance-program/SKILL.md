@@ -1,8 +1,6 @@
 ---
 name: ccpa-compliance-program
-description: |
-  Design CCPA compliance programs.
-  TRIGGERS - Use when user needs help with ccpa-compliance-program related tasks.
+description: Design CCPA compliance programs. TRIGGERS - Use when user needs help with ccpa-compliance-program related tasks.
 category: Legal
 version: 1.0
 ---

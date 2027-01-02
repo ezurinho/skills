@@ -1,12 +1,6 @@
 ---
 name: cinematic-scroll-web-design
-description: >
-  A reusable motion and interaction blueprint for building premium,
-  editorial-style websites with smooth scrolling, scroll-driven storytelling,
-  controlled reveals, parallax depth, sticky scenes, responsive motion,
-  and polished micro-interactions. Use this skill when a website should feel
-  modern, deliberate, cinematic, premium, and highly interactive without
-  becoming distracting or "AI-generated" looking.
+description: A reusable motion and interaction blueprint for building premium, editorial-style websites with smooth scrolling, scroll-driven storytelling, controlled reveals, parallax depth, sticky scenes, responsive motion, and polished micro-interactions. Use this skill when a website should feel modern, deliberate, cinematic, premium, and highly interactive without becoming distracting or "AI-generated" looking.
 ---
 
 # Cinematic Scroll Web Design

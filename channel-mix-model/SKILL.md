@@ -1,8 +1,6 @@
 ---
 name: channel-mix-model
-description: |
-  Build channel mix models to optimize marketing spend allocation.
-  TRIGGERS - Use when user needs help with channel-mix-model related tasks.
+description: Build channel mix models to optimize marketing spend allocation. TRIGGERS - Use when user needs help with channel-mix-model related tasks.
 category: Data & Analytics
 version: 1.0
 ---

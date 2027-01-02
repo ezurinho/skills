@@ -1,4 +1,5 @@
 ---
+name: authoring-adept-skills
 id: authoring-adept-skills
 description: "Write a good, portable adept skill: pick the right activation, craft a triggering description, keep it scan-safe and within harness byte budgets. Apply when creating or editing a SKILL.md or running `adept skill add`."
 activation: agent

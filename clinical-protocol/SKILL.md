@@ -1,8 +1,6 @@
 ---
 name: clinical-protocol
-description: |
-  Design clinical protocols with evidence-based guidelines.
-  TRIGGERS - Use when user needs help with clinical-protocol related tasks.
+description: Design clinical protocols with evidence-based guidelines. TRIGGERS - Use when user needs help with clinical-protocol related tasks.
 category: Healthcare
 version: 1.0
 ---

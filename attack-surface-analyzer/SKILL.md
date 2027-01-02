@@ -1,15 +1,9 @@
 ---
 name: attack-surface-analyzer
-description: 'Analyze attack surface analyzer operations. Auto-activating skill for
-  Security Advanced.
+description: "'Analyze attack surface analyzer operations. Auto-activating skill for Security Advanced. Triggers on: attack surface analyzer, attack surface analyzer Part of the Security Advanced skill category. Use when analyzing or auditing attack surface analyzer. Trigger with phrases like \"attack surface analyzer\", \"attack analyzer\", \"analyze attack surface r\". '"
 
-  Triggers on: attack surface analyzer, attack surface analyzer
 
-  Part of the Security Advanced skill category. Use when analyzing or auditing attack
-  surface analyzer. Trigger with phrases like "attack surface analyzer", "attack analyzer",
-  "analyze attack surface r".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

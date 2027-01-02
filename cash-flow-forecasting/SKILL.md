@@ -1,8 +1,6 @@
 ---
 name: cash-flow-forecasting
-description: |
-  Build cash flow forecasting models.
-  TRIGGERS - Use when user needs help with cash-flow-forecasting related tasks.
+description: Build cash flow forecasting models. TRIGGERS - Use when user needs help with cash-flow-forecasting related tasks.
 category: Finance
 version: 1.0
 ---

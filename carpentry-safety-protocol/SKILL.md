@@ -1,8 +1,6 @@
 ---
 name: carpentry-safety-protocol
-description: |
-  Work safely in workshops and construction sites: a practical safety protocol for a carpenter and homeowners, builders and commercial clients.
-  TRIGGERS - Use when a carpenter needs a safety protocol for homeowners, builders and commercial clients in workshops and construction sites.
+description: "Work safely in workshops and construction sites: a practical safety protocol for a carpenter and homeowners, builders and commercial clients. TRIGGERS - Use when a carpenter needs a safety protocol for homeowners, builders and commercial clients in workshops and construction sites."
 category: Carpentry
 license: MIT
 version: 1.0

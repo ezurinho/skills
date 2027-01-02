@@ -1,7 +1,13 @@
 ---
 name: claude-md-writer
 description: Use to create or clean up the CLAUDE.md (or AGENTS.md) file that tells a coding agent how to work in a repo — commands, conventions, architecture, and the traps. Trigger when onboarding an agent to a codebase, when the agent keeps making the same repo-specific mistake, or when the user asks for project instructions, agent rules, or a context file.
-tools: Read, Write, Edit, Glob, Grep, Bash
+tools:
+- Read
+- Write
+- Edit
+- Glob
+- Grep
+- Bash
 ---
 
 # CLAUDE.md Writer

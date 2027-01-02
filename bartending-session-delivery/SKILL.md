@@ -1,8 +1,6 @@
 ---
 name: bartending-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for bar customers and venue managers in bars, restaurants and event venues.
-  TRIGGERS - Use when a bartender needs a session delivery guide for bar customers and venue managers in bars, restaurants and event venues.
+description: Prepare for and deliver a professional session or appointment for bar customers and venue managers in bars, restaurants and event venues. TRIGGERS - Use when a bartender needs a session delivery guide for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

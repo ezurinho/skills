@@ -1,8 +1,6 @@
 ---
 name: closing-gift-guide
-description: |
-  Curate closing gift ideas with personalization.
-  TRIGGERS - Use when user needs help with closing-gift-guide related tasks.
+description: Curate closing gift ideas with personalization. TRIGGERS - Use when user needs help with closing-gift-guide related tasks.
 category: Real Estate
 version: 1.0
 ---

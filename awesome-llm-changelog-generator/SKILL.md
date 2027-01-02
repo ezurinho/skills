@@ -1,5 +1,5 @@
 ---
-name: changelog-generator
+name: awesome-llm-changelog-generator
 description: Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits into clear, customer-friendly release notes. Turns h
 category: Development & Code Tools
 source: awesome-llm

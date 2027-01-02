@@ -1,5 +1,5 @@
 ---
-name: SEC-067-board-cybersecurity-briefer
+name: board-cybersecurity-briefer
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

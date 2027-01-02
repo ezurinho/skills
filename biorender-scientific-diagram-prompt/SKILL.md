@@ -1,5 +1,5 @@
 ---
-name: biorender_scientific_diagram_prompt
+name: biorender-scientific-diagram-prompt
 description: Generate Image-2 prompts for BioRender-style scientific mechanism diagrams, medical AI workflows, and publication-style research figures.
 ---
 

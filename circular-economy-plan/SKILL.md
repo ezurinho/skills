@@ -1,8 +1,6 @@
 ---
 name: circular-economy-plan
-description: |
-  Design circular economy business models.
-  TRIGGERS - Use when user needs help with circular-economy-plan related tasks.
+description: Design circular economy business models. TRIGGERS - Use when user needs help with circular-economy-plan related tasks.
 category: Sustainability
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: Bridge
+name: bridge-pattern
 description: "将抽象与实现分离，使二者可独立变化"
 license: MIT
 ---

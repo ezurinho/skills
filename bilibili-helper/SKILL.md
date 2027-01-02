@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Bilibili Helper
+name: bilibili-helper
 description: "Optimize Bilibili video titles, tags, and descriptions for engagement. Use when planning uploads, writing intros, or managing video comments."
 author: BytesAgain
 homepage: https://bytesagain.com

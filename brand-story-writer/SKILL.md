@@ -1,8 +1,6 @@
 ---
 name: brand-story-writer
-description: |
-  Write brand origin stories that connect emotionally with audiences.
-  TRIGGERS - Use when user needs help with brand-story-writer related tasks.
+description: Write brand origin stories that connect emotionally with audiences. TRIGGERS - Use when user needs help with brand-story-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,4 +1,5 @@
 ---
+name: bytesagain-video-script-creator
 description: "Generate platform-optimized video scripts with hooks and timed segments. Use when scripting YouTube tutorials, creating TikTok content, planning Douyin videos, or structuring Bilibili educational videos."
 author: BytesAgain
 homepage: https://bytesagain.com

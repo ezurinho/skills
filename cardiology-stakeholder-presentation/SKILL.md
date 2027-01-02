@@ -1,8 +1,6 @@
 ---
 name: cardiology-stakeholder-presentation
-description: |
-  Present cardiologist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a cardiologist needs a stakeholder presentation for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Present cardiologist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a cardiologist needs a stakeholder presentation for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

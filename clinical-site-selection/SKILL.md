@@ -1,8 +1,6 @@
 ---
 name: clinical-site-selection
-description: |
-  Design clinical trial site selection criteria.
-  TRIGGERS - Use when user needs help with clinical-site-selection related tasks.
+description: Design clinical trial site selection criteria. TRIGGERS - Use when user needs help with clinical-site-selection related tasks.
 category: Biotech
 version: 1.0
 ---

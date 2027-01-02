@@ -1,10 +1,6 @@
 ---
 name: cda-kanban
-description: >-
-  Orchestrates the repo foam/board kanban (ADR-016). Ready listing and status
-  moves use foam cards, not GitHub Projects. GitHub Issues are optional
-  (`github_issue` on a card) for comments and `Closes`. Use when listing Ready,
-  claiming work, moving cards, or linking an opt-in GitHub issue.
+description: Orchestrates the repo foam/board kanban (ADR-016). Ready listing and status moves use foam cards, not GitHub Projects. GitHub Issues are optional (`github_issue` on a card) for comments and `Closes`. Use when listing Ready, claiming work, moving cards, or linking an opt-in GitHub issue.
 ---
 
 # Foam kanban orchestrator

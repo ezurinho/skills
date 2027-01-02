@@ -1,11 +1,6 @@
 ---
-name: complexa-target
-description: >
-  Add, edit, inspect, or validate Proteina-Complexa target definitions for protein
-  binders, ligand binders, and AME motif scaffolding. Use for target registries,
-  chain/residue selectors, hotspots, ligand fields, and incomplete motif inputs.
-  Covers direct YAML edits and complexa target/validate target commands; running
-  a campaign with an already registered target belongs to complexa-design.
+name: bionemo-complexa-target
+description: Add, edit, inspect, or validate Proteina-Complexa target definitions for protein binders, ligand binders, and AME motif scaffolding. Use for target registries, chain/residue selectors, hotspots, ligand fields, and incomplete motif inputs. Covers direct YAML edits and complexa target/validate target commands; running a campaign with an already registered target belongs to complexa-design.
 allowed-tools: Bash, Read, Write, AskUserQuestion
 metadata:
   author: Ohad Mosafi <omosafi@nvidia.com>

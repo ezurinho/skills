@@ -1,8 +1,6 @@
 ---
 name: biomass-energy-plan
-description: |
-  Plan biomass energy projects.
-  TRIGGERS - Use when user needs help with biomass-energy-plan related tasks.
+description: Plan biomass energy projects. TRIGGERS - Use when user needs help with biomass-energy-plan related tasks.
 category: Energy
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: clinical-trial-budget
-description: |
-  Build clinical trial budgets.
-  TRIGGERS - Use when user needs help with clinical-trial-budget related tasks.
+description: Build clinical trial budgets. TRIGGERS - Use when user needs help with clinical-trial-budget related tasks.
 category: Biotech
 version: 1.0
 ---

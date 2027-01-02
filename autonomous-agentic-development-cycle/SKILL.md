@@ -1,10 +1,6 @@
 ---
 name: autonomous-agentic-development-cycle
-description: >-
-  Standardized end-to-end autonomous engineering pipeline for building, verifying,
-  and releasing distributed applications with zero user interruption. Use when tasked
-  with autonomous delivery, direct specification authoring, Quality Gates with clean-context AI courts,
-  or multi-model routing (Architect, Implementer, Clean-Context Reviewers).
+description: Standardized end-to-end autonomous engineering pipeline for building, verifying, and releasing distributed applications with zero user interruption. Use when tasked with autonomous delivery, direct specification authoring, Quality Gates with clean-context AI courts, or multi-model routing (Architect, Implementer, Clean-Context Reviewers).
 ---
 
 # Autonomous Agentic Development Cycle (Quality-Gated Pipeline)

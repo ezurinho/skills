@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a cabin crew member.
-  TRIGGERS - Use when a cabin crew member needs a cost estimates & quotes for airline passengers and flight crew in aircraft cabins.
+description: Build transparent, defensible cost estimates and quotes as a cabin crew member. TRIGGERS - Use when a cabin crew member needs a cost estimates & quotes for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: business-impact-analysis
-description: |
-  Conduct business impact analyses.
-  TRIGGERS - Use when user needs help with business-impact-analysis related tasks.
+description: Conduct business impact analyses. TRIGGERS - Use when user needs help with business-impact-analysis related tasks.
 category: Operations
 version: 1.0
 ---

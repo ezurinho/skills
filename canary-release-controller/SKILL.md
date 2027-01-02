@@ -1,5 +1,5 @@
 ---
-name: DEV-019-canary-release-controller
+name: canary-release-controller
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,18 +1,6 @@
 ---
 name: code-sweep
-description: >
-  End-of-milestone audit of a research project's `Code/` folder against
-  the paper and outputs. Surfaces drift between scripts, YAML headers,
-  the script registry, outputs, raw data, and the paper. Categorises
-  findings as MUST-FIX or SUGGESTED and proposes fixes one at a time
-  for the user to confirm. Use this skill when the user says "code
-  sweep", "sweep the code", "run a code sweep", "audit my code folder",
-  "check code freshness", "is everything up to date", "any stale
-  outputs", "audit code consistency", or similar — typically before a
-  paper submission, milestone, or share. Extends `script-registry`;
-  reuses its `registry:` YAML block and `Code/_Claude Scripts/build_registry.R`
-  builder rather than redefining either. For whether the code does what the
-  paper's text says, claim by claim, use `paper-code-check` instead.
+description: End-of-milestone audit of a research project's `Code/` folder against the paper and outputs. Surfaces drift between scripts, YAML headers, the script registry, outputs, raw data, and the paper. Categorises findings as MUST-FIX or SUGGESTED and proposes fixes one at a time for the user to confirm. Use this skill when the user says "code sweep", "sweep the code", "run a code sweep", "audit my code folder", "check code freshness", "is everything up to date", "any stale outputs", "audit code consistency", or similar — typically before a paper submission, milestone, or share. Extends `script-registry`; reuses its `registry:` YAML block and `Code/_Claude Scripts/build_registry.R` builder rather than redefining either. For whether the code does what the paper's text says, claim by claim, use `paper-code-check` instead.
 ---
 
 # Code Sweep

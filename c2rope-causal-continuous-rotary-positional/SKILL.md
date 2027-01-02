@@ -1,18 +1,7 @@
 ---
 name: "c2rope-causal-continuous-rotary-positional"
-description: |
-  Implement C²RoPE (Causal Continuous Rotary Positional Encoding) for multimodal transformers
-  that process 2D/3D visual data alongside text. Replaces standard 1D RoPE with a triplet
-  (m, x, y) positional index and Chebyshev causal masking to preserve spatial locality in
-  vision-language models.
+description: "Implement C²RoPE (Causal Continuous Rotary Positional Encoding) for multimodal transformers that process 2D/3D visual data alongside text. Replaces standard 1D RoPE with a triplet (m, x, y) positional index and Chebyshev causal masking to preserve spatial locality in vision-language models. Trigger phrases: - \"implement C2RoPE positional encoding\" - \"fix spatial locality loss in vision-language RoPE\" - \"add 2D-aware rotary embeddings for image tokens\" - \"implement Chebyshev causal masking for visual attention\" - \"modify RoPE for multimodal 3D reasoning\" - \"spatially-aware positional encoding for multi-view images\""
 
-  Trigger phrases:
-  - "implement C2RoPE positional encoding"
-  - "fix spatial locality loss in vision-language RoPE"
-  - "add 2D-aware rotary embeddings for image tokens"
-  - "implement Chebyshev causal masking for visual attention"
-  - "modify RoPE for multimodal 3D reasoning"
-  - "spatially-aware positional encoding for multi-view images"
 ---
 
 # C²RoPE: Causal Continuous Rotary Positional Encoding for Multimodal Transformers

@@ -1,8 +1,6 @@
 ---
 name: child-development-tracker
-description: |
-  Design child development tracking systems.
-  TRIGGERS - Use when user needs help with child-development-tracker related tasks.
+description: Design child development tracking systems. TRIGGERS - Use when user needs help with child-development-tracker related tasks.
 category: Childcare
 version: 1.0
 ---

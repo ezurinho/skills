@@ -1,5 +1,5 @@
 ---
-name: Canonical Skill
+name: canonical
 description: Lives in .agents/skills
 ---
 

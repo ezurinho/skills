@@ -1,5 +1,5 @@
 ---
-name: HEA-042-ce-marking-checklist
+name: ce-marking-checklist
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

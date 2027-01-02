@@ -1,8 +1,6 @@
 ---
 name: coderabbit-migration-deep-dive
-description: >-
-  Migrate from another review process through measured coexistence, control mapping, and reversible cohorts. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "migrate to CodeRabbit".
+description: Migrate from another review process through measured coexistence, control mapping, and reversible cohorts. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "migrate to CodeRabbit".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

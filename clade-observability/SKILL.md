@@ -1,9 +1,6 @@
 ---
 name: clade-observability
-description: "Monitor Claude API calls \u2014 log tokens, latency, costs, errors,\
-  \ and\nUse when working with observability patterns.\nset up alerts for production\
-  \ Claude integrations.\nTrigger with \"anthropic monitoring\", \"claude observability\"\
-  ,\n\"track claude usage\", \"anthropic logging\".\n"
+description: "\"Monitor Claude API calls \\u2014 log tokens, latency, costs, errors,\\ \\ and\\nUse when working with observability patterns.\\nset up alerts for production\\ \\ Claude integrations.\\nTrigger with \\\"anthropic monitoring\\\", \\\"claude observability\\\"\\ ,\\n\\\"track claude usage\\\", \\\"anthropic logging\\\".\\n\""
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

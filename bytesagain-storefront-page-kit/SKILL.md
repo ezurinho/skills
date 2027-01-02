@@ -1,5 +1,5 @@
 ---
-name: "BytesAgain Storefront Page Kit"
+name: bytesagain-storefront-page-kit
 description: "Build product pages for Shopify-style stores and independent sites. Use when drafting PDP sections, SEO metadata, FAQ blocks, trust badges, and conversion copy."
 version: "1.0.0"
 author: "BytesAgain"

@@ -1,8 +1,6 @@
 ---
 name: budget-travel-guide
-description: |
-  Create budget travel guides with cost-saving tips.
-  TRIGGERS - Use when user needs help with budget-travel-guide related tasks.
+description: Create budget travel guides with cost-saving tips. TRIGGERS - Use when user needs help with budget-travel-guide related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

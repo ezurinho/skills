@@ -1,9 +1,6 @@
 ---
-name: clinvar-database
-description: >
-  Use when needing clinical significance, pathogenicity classifications (e.g.,
-  Pathogenic, Benign, VUS), clinical evidence rationales, or finding "hard
-  positive" benchmark controls for human genomic variants.
+name: clinvar_database
+description: Use when needing clinical significance, pathogenicity classifications (e.g., Pathogenic, Benign, VUS), clinical evidence rationales, or finding "hard positive" benchmark controls for human genomic variants.
 ---
 
 # ClinVar Database

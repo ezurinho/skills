@@ -1,5 +1,5 @@
 ---
-name: create-bargain
+name: bargain-skill
 description: "Create AI-powered bargain/haggle activities. Configure products, algorithms, and strategies, generate complete bargain campaigns with realistic price decay. | 创建 AI 驱动的砍价活动。配置商品、算法和策略，生成带真实价格衰减的完整砍价活动方案。"
 argument-hint: "[product-name-or-slug]"
 version: "1.0.0"

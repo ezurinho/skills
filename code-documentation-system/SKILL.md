@@ -1,8 +1,6 @@
 ---
 name: code-documentation-system
-description: |
-  Design code documentation systems with generation.
-  TRIGGERS - Use when user needs help with code-documentation-system related tasks.
+description: Design code documentation systems with generation. TRIGGERS - Use when user needs help with code-documentation-system related tasks.
 category: Development
 version: 1.0
 ---

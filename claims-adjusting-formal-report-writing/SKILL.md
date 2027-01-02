@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-formal-report-writing
-description: |
-  Write formal reports as a claims adjuster that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a claims adjuster needs a formal report writing for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Write formal reports as a claims adjuster that stand up to scrutiny from any reader. TRIGGERS - Use when a claims adjuster needs a formal report writing for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

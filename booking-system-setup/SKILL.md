@@ -1,8 +1,6 @@
 ---
 name: booking-system-setup
-description: |
-  Guide booking system setup for beauty businesses.
-  TRIGGERS - Use when user needs help with booking-system-setup related tasks.
+description: Guide booking system setup for beauty businesses. TRIGGERS - Use when user needs help with booking-system-setup related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

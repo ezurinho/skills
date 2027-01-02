@@ -1,10 +1,6 @@
 ---
 name: axe-rules
-description: >
-  Load this skill when configuring axe-core scans, reviewing automated
-  accessibility test results, or writing tests that use @axe-core/playwright,
-  @axe-core/react, or similar integrations. Provides a quick reference to
-  axe 4.x rule IDs, their WCAG mapping, and default severity levels.
+description: Load this skill when configuring axe-core scans, reviewing automated accessibility test results, or writing tests that use @axe-core/playwright, @axe-core/react, or similar integrations. Provides a quick reference to axe 4.x rule IDs, their WCAG mapping, and default severity levels.
 ---
 
 # Axe-Core Rules Reference Skill

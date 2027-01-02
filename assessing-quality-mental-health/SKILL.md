@@ -1,12 +1,6 @@
 ---
 name: "assessing-quality-mental-health"
-description: >
-  Evaluate LLM-generated mental health responses using a 6-attribute clinical rubric
-  spanning Cognitive Support (Guidance, Informativeness, Safety) and Affective Resonance
-  (Empathy, Helpfulness, Interpretation). Based on Badawi et al. 2026.
-  Trigger phrases: "evaluate mental health response", "assess therapeutic quality",
-  "score counseling output", "rate empathy of LLM response",
-  "audit mental health chatbot", "cognitive-affective gap analysis"
+description: "Evaluate LLM-generated mental health responses using a 6-attribute clinical rubric spanning Cognitive Support (Guidance, Informativeness, Safety) and Affective Resonance (Empathy, Helpfulness, Interpretation). Based on Badawi et al. 2026. Trigger phrases: \"evaluate mental health response\", \"assess therapeutic quality\", \"score counseling output\", \"rate empathy of LLM response\", \"audit mental health chatbot\", \"cognitive-affective gap analysis\""
 ---
 
 # Assessing Quality of Mental Health Support in LLM Responses

@@ -1,12 +1,6 @@
 ---
 name: bola-idor
-description: >
-  Use when hunting Broken Object Level Authorization (BOLA) or Insecure Direct Object
-  Reference (IDOR) vulnerabilities in APIs or web applications. Trigger on: "BOLA",
-  "IDOR", "broken object level", "access other users", "object reference", numeric or
-  UUID IDs in URLs or request bodies, user-scoped resources, horizontal privilege
-  escalation, "change the ID in the request", second-order IDOR, blind IDOR,
-  indirect reference, encoded ID, deprecated API version, JSON globbing.
+description: "Use when hunting Broken Object Level Authorization (BOLA) or Insecure Direct Object Reference (IDOR) vulnerabilities in APIs or web applications. Trigger on: \"BOLA\", \"IDOR\", \"broken object level\", \"access other users\", \"object reference\", numeric or UUID IDs in URLs or request bodies, user-scoped resources, horizontal privilege escalation, \"change the ID in the request\", second-order IDOR, blind IDOR, indirect reference, encoded ID, deprecated API version, JSON globbing."
 license: MIT
 compatibility: Designed for Claude Code. Burp Suite (Autorize extension) or curl recommended.
 metadata:

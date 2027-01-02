@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-new-client-onboarding
-description: |
-  Onboard policyholders, insurers and repairers smoothly into a claims adjuster's service in insurance offices and loss sites.
-  TRIGGERS - Use when a claims adjuster needs a new client onboarding pack for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Onboard policyholders, insurers and repairers smoothly into a claims adjuster's service in insurance offices and loss sites. TRIGGERS - Use when a claims adjuster needs a new client onboarding pack for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

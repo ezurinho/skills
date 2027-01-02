@@ -1,8 +1,6 @@
 ---
 name: asset-purchase-agreement
-description: |
-  Draft asset purchase agreement outlines.
-  TRIGGERS - Use when user needs help with asset-purchase-agreement related tasks.
+description: Draft asset purchase agreement outlines. TRIGGERS - Use when user needs help with asset-purchase-agreement related tasks.
 category: Legal
 version: 1.0
 ---

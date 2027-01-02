@@ -1,8 +1,6 @@
 ---
 name: aviation-fuel-management
-description: |
-  Create aviation fuel management and optimization plans.
-  TRIGGERS - Use when user needs help with aviation-fuel-management related tasks.
+description: Create aviation fuel management and optimization plans. TRIGGERS - Use when user needs help with aviation-fuel-management related tasks.
 category: Aviation
 version: 1.0
 ---

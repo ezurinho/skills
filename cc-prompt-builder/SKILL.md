@@ -1,13 +1,6 @@
 ---
 name: cc-prompt-builder
-description: >
-  Erstellt detaillierte, autonome Claude Code (CC) Prompts mit Self-Fix-Protokoll.
-  Nutze diesen Skill IMMER wenn der User einen CC-Prompt, Claude Code Prompt oder
-  Delegations-Prompt für eine mehrstufige Implementierung braucht. Trigger auch bei:
-  "Prompt für CC", "lass CC das machen", "mach einen Prompt draus", "CC soll das autonom
-  abarbeiten", "delegate an Claude Code", "Sonnet-Prompt", "autonomer Prompt".
-  Der Skill erzeugt token-effiziente Prompts die mit günstigeren Modellen (Sonnet)
-  funktionieren, weil sie präzise genug sind um Rückfrage-Schleifen zu vermeiden.
+description: "Erstellt detaillierte, autonome Claude Code (CC) Prompts mit Self-Fix-Protokoll. Nutze diesen Skill IMMER wenn der User einen CC-Prompt, Claude Code Prompt oder Delegations-Prompt für eine mehrstufige Implementierung braucht. Trigger auch bei: \"Prompt für CC\", \"lass CC das machen\", \"mach einen Prompt draus\", \"CC soll das autonom abarbeiten\", \"delegate an Claude Code\", \"Sonnet-Prompt\", \"autonomer Prompt\". Der Skill erzeugt token-effiziente Prompts die mit günstigeren Modellen (Sonnet) funktionieren, weil sie präzise genug sind um Rückfrage-Schleifen zu vermeiden."
 ---
 
 # CC Prompt Builder

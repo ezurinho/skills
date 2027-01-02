@@ -1,13 +1,6 @@
 ---
 name: blazor-conventions
-description: >
-  Best practices and conventions for Blazor application development including Razor component structure,
-  component lifecycle methods (OnInitializedAsync, OnParametersSetAsync), data binding, state management
-  patterns, Server vs WebAssembly optimization, caching strategies, and error handling with ErrorBoundary.
-  Use this skill whenever writing, reviewing, or refactoring Blazor components or pages — including when
-  the user mentions Razor components, Blazor Server, Blazor WebAssembly (WASM), render optimization,
-  cascading parameters, component parameters, or Blazor forms and validation, even if they do not
-  explicitly say "Blazor best practices."
+description: Best practices and conventions for Blazor application development including Razor component structure, component lifecycle methods (OnInitializedAsync, OnParametersSetAsync), data binding, state management patterns, Server vs WebAssembly optimization, caching strategies, and error handling with ErrorBoundary. Use this skill whenever writing, reviewing, or refactoring Blazor components or pages — including when the user mentions Razor components, Blazor Server, Blazor WebAssembly (WASM), render optimization, cascading parameters, component parameters, or Blazor forms and validation, even if they do not explicitly say "Blazor best practices."
 user-invocable: false
 ---
 

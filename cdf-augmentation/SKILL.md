@@ -1,9 +1,6 @@
 ---
 name: cdf-augmentation
-description: >-
-  Use when authoring or validating Cosmos Data Factory (CDF) augmentation YAML
-  configs, or running remote Cosmos Transfer (including Cosmos3 WSM controls),
-  Cosmos Predict, image-edit, or image-to-video inference.
+description: Use when authoring or validating Cosmos Data Factory (CDF) augmentation YAML configs, or running remote Cosmos Transfer (including Cosmos3 WSM controls), Cosmos Predict, image-edit, or image-to-video inference.
 license: Apache-2.0
 metadata:
   owner: NVIDIA

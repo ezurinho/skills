@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-safety-protocol
-description: |
-  Work safely in cold stores, vehicles and distribution hubs: a practical safety protocol for a cold chain manager and food, pharmaceutical and healthcare shippers.
-  TRIGGERS - Use when a cold chain manager needs a safety protocol for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: "Work safely in cold stores, vehicles and distribution hubs: a practical safety protocol for a cold chain manager and food, pharmaceutical and healthcare shippers. TRIGGERS - Use when a cold chain manager needs a safety protocol for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs."
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

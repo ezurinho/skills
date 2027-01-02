@@ -1,12 +1,6 @@
 ---
 name: claude-code-best-practices
-description: Use when asked about Claude Code workflow, prompt caching cost,
-  session economics, CLAUDE.md hygiene, context-window management, plan mode,
-  permission modes, hooks, skills, subagents, checkpointing/rewind, parallel
-  sessions, worktrees, headless/CI usage, the Agent SDK, slash commands, MCP
-  configuration, or "what's the right way to use Claude Code for X". Also use
-  proactively BEFORE suggesting /model, /compact, fast-mode toggle, or editing
-  CLAUDE.md mid-session, since those bust the system cache.
+description: Use when asked about Claude Code workflow, prompt caching cost, session economics, CLAUDE.md hygiene, context-window management, plan mode, permission modes, hooks, skills, subagents, checkpointing/rewind, parallel sessions, worktrees, headless/CI usage, the Agent SDK, slash commands, MCP configuration, or "what's the right way to use Claude Code for X". Also use proactively BEFORE suggesting /model, /compact, fast-mode toggle, or editing CLAUDE.md mid-session, since those bust the system cache.
 ---
 
 # Claude Code best practices reference

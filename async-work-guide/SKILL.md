@@ -1,8 +1,6 @@
 ---
 name: async-work-guide
-description: |
-  Design async-first work practices.
-  TRIGGERS - Use when user needs help with async-work-guide related tasks.
+description: Design async-first work practices. TRIGGERS - Use when user needs help with async-work-guide related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: children-book-guide
-description: |
-  Guide children's book writing.
-  TRIGGERS - Use when user needs help with children-book-guide related tasks.
+description: Guide children's book writing. TRIGGERS - Use when user needs help with children-book-guide related tasks.
 category: Writing
 version: 1.0
 ---

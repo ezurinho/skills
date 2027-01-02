@@ -1,5 +1,5 @@
 ---
-name: EDU-043-citation-generator
+name: citation-generator
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

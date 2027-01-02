@@ -1,8 +1,6 @@
 ---
 name: childminding-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a registered childminder needs a case conference & meeting notes for young children and their parents in the childminder's home.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a registered childminder needs a case conference & meeting notes for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

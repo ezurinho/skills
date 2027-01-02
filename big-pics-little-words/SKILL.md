@@ -1,8 +1,6 @@
 ---
 name: big-pics-little-words
-description: >-
-  Explain the current subject in HTML with large visuals and minimal text
-  while preserving key details. 
+description: Explain the current subject in HTML with large visuals and minimal text while preserving key details.
 disable-model-invocation: true
 ---
 

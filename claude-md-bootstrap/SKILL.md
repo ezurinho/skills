@@ -1,15 +1,6 @@
 ---
 name: claude-md-bootstrap
-description: >
-  Use when the user wants to create or bootstrap a project-local CLAUDE.md - the auto-loading
-  project context file for the agent. Russian triggers: "сделай/создай проектный CLAUDE.md",
-  "настрой контекст проекта для агента", "забутстрапь CLAUDE.md", "CLAUDE.md для проекта".
-  English triggers: "bootstrap project CLAUDE.md", "set up project agent context".
-  Generates an opinionated CLAUDE.md adapted to project type (code/ops/agent/content): iron
-  rules and gotchas as IF-THEN with primacy+recency placement, a work protocol including a
-  keep-docs-live rule, and progressive-disclosure pointers to docs/ and project memory.
-  Extends an existing CLAUDE.md instead of overwriting. Do NOT use for editing arbitrary files,
-  the generic codebase summary that built-in /init produces, or non-CLAUDE.md docs.
+description: "Use when the user wants to create or bootstrap a project-local CLAUDE.md - the auto-loading project context file for the agent. Russian triggers: \"сделай/создай проектный CLAUDE.md\", \"настрой контекст проекта для агента\", \"забутстрапь CLAUDE.md\", \"CLAUDE.md для проекта\". English triggers: \"bootstrap project CLAUDE.md\", \"set up project agent context\". Generates an opinionated CLAUDE.md adapted to project type (code/ops/agent/content): iron rules and gotchas as IF-THEN with primacy+recency placement, a work protocol including a keep-docs-live rule, and progressive-disclosure pointers to docs/ and project memory. Extends an existing CLAUDE.md instead of overwriting. Do NOT use for editing arbitrary files, the generic codebase summary that built-in /init produces, or non-CLAUDE.md docs."
 ---
 
 # claude-md-bootstrap

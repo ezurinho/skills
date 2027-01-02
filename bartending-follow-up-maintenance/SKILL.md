@@ -1,8 +1,6 @@
 ---
 name: bartending-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for bar customers and venue managers are checked and sustained.
-  TRIGGERS - Use when a bartender needs a follow-up & maintenance schedule for bar customers and venue managers in bars, restaurants and event venues.
+description: Plan follow-up and maintenance so gains for bar customers and venue managers are checked and sustained. TRIGGERS - Use when a bartender needs a follow-up & maintenance schedule for bar customers and venue managers in bars, restaurants and event venues.
 category: Bartending
 license: MIT
 version: 1.0

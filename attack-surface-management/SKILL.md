@@ -1,8 +1,6 @@
 ---
 name: attack-surface-management
-description: |
-  Design attack surface management programs.
-  TRIGGERS - Use when user needs help with attack-surface-management related tasks.
+description: Design attack surface management programs. TRIGGERS - Use when user needs help with attack-surface-management related tasks.
 category: Cybersecurity
 version: 1.0
 ---

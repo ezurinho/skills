@@ -1,16 +1,11 @@
 ---
 name: clerk-debug-bundle
-description: 'Collect comprehensive debug information for Clerk issues.
+description: "'Collect comprehensive debug information for Clerk issues. Use when troubleshooting complex problems, preparing support tickets, or diagnosing intermittent issues. Trigger with phrases like \"clerk debug\", \"clerk diagnostics\", \"clerk support ticket\", \"clerk troubleshooting\". '"
 
-  Use when troubleshooting complex problems, preparing support tickets,
 
-  or diagnosing intermittent issues.
 
-  Trigger with phrases like "clerk debug", "clerk diagnostics",
 
-  "clerk support ticket", "clerk troubleshooting".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*), Grep
 version: 1.15.0
 license: MIT

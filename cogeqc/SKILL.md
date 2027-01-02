@@ -1,5 +1,5 @@
 ---
-name: bioconductor-cogeqc
+name: cogeqc
 description: cogeqc aims to facilitate systematic quality checks on standard comparative genomics analyses to help researchers detect issues and select the most suitable parameters for each data set. cogeqc can be used to asses: i. genome assembly and annotation quality with BUSCOs and comparisons of statistics with publicly available genomes on the NCBI; ii. orthogroup inference using a protein domain-based approach and; iii. synteny detection using synteny network properties. There are also data visualizat
 when_to_use: Use when: Assessing genome assembly and annotation quality; Assessing orthogroup inference; Assessing synteny identification; Quality control and preprocessing (cogeqc). Not for: Requires R ≥ 4.2.0 and Bioconductor ≥ 3.16
 user-invocable: false

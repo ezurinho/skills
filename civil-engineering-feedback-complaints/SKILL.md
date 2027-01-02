@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-feedback-complaints
-description: |
-  Collect feedback from infrastructure clients, contractors and the public and handle complaints fairly and visibly.
-  TRIGGERS - Use when a civil engineer needs a feedback & complaints handling for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Collect feedback from infrastructure clients, contractors and the public and handle complaints fairly and visibly. TRIGGERS - Use when a civil engineer needs a feedback & complaints handling for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

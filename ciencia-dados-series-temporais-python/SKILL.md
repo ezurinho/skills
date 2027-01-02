@@ -1,11 +1,6 @@
 ---
 name: ciencia-dados-series-temporais-python
-description: >-
-  Orienta projetos de ciência de dados e forecasting de séries temporais em
-  Python, da ingestão e validação dos dados à avaliação reprodutível de ARIMA,
-  SARIMA, MLP, SVR e modelos híbridos residuais. Use para previsão de consumo
-  industrial de água, replicação de artigos, pipelines temporais e escrita
-  acadêmica sobre esses experimentos.
+description: Orienta projetos de ciência de dados e forecasting de séries temporais em Python, da ingestão e validação dos dados à avaliação reprodutível de ARIMA, SARIMA, MLP, SVR e modelos híbridos residuais. Use para previsão de consumo industrial de água, replicação de artigos, pipelines temporais e escrita acadêmica sobre esses experimentos.
 ---
 
 # Ciência de dados para séries temporais em Python

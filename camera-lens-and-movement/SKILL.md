@@ -1,12 +1,6 @@
 ---
 name: camera-lens-and-movement
-description: >-
-  Picks focal length, depth of field and camera movement for each shot, each
-  with a story motivation, and writes them as specs for a crew or prompt
-  blocks for AI video. Use when the user says "which lens", "focal length",
-  "shallow depth of field", "dolly in", "tracking shot", "handheld or
-  steadicam", "camera movement", "zoom vs dolly", "crane shot", or
-  "make the camera move cinematic".
+description: Picks focal length, depth of field and camera movement for each shot, each with a story motivation, and writes them as specs for a crew or prompt blocks for AI video. Use when the user says "which lens", "focal length", "shallow depth of field", "dolly in", "tracking shot", "handheld or steadicam", "camera movement", "zoom vs dolly", "crane shot", or "make the camera move cinematic".
 license: MIT
 metadata:
   discipline: cinematography

@@ -1,13 +1,9 @@
 ---
 name: building-websocket-server
-description: 'Build scalable WebSocket servers for real-time bidirectional communication.
+description: "'Build scalable WebSocket servers for real-time bidirectional communication. Use when enabling real-time bidirectional communication. Trigger with phrases like \"build WebSocket server\", \"add real-time API\", or \"implement WebSocket\". '"
 
-  Use when enabling real-time bidirectional communication.
 
-  Trigger with phrases like "build WebSocket server", "add real-time API", or "implement
-  WebSocket".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:websocket-*)
 version: 1.26.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

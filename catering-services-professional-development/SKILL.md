@@ -1,8 +1,6 @@
 ---
 name: catering-services-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising caterer.
-  TRIGGERS - Use when a caterer needs a continuing professional development plan for event clients and their guests in venues, events and production kitchens.
+description: Plan and evidence continuing professional development for a practising caterer. TRIGGERS - Use when a caterer needs a continuing professional development plan for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

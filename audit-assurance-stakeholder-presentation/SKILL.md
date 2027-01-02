@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-stakeholder-presentation
-description: |
-  Present external auditor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a external auditor needs a stakeholder presentation for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Present external auditor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a external auditor needs a stakeholder presentation for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: cardiac-protocol
-description: |
-  Design cardiac emergency protocols.
-  TRIGGERS - Use when user needs help with cardiac-protocol related tasks.
+description: Design cardiac emergency protocols. TRIGGERS - Use when user needs help with cardiac-protocol related tasks.
 category: Healthcare
 version: 1.0
 ---

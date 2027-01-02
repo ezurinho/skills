@@ -1,14 +1,10 @@
 ---
 name: clade-core-workflow-b
-description: 'Redirect to claude-embeddings-search for tool use (function calling)
+description: "'Redirect to claude-embeddings-search for tool use (function calling) and agentic loop patterns with Claude. Use when looking for the secondary Anthropic workflow. Trigger with \"anthropic tools\", \"claude function calling\". '"
 
-  and agentic loop patterns with Claude.
 
-  Use when looking for the secondary Anthropic workflow.
 
-  Trigger with "anthropic tools", "claude function calling".
 
-  '
 allowed-tools: Read
 version: 1.1.0
 license: MIT

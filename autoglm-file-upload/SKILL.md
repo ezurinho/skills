@@ -1,10 +1,6 @@
 ---
 name: autoglm-file-upload
-description: >
-  Use the AutoGLM Upload Mix API to upload local files such as images and documents, then obtain a file URL
-  or resource ID for downstream API calls.
-  The token is fetched automatically from the local service at http://127.0.0.1:18432/get_token, so no
-  manual environment variable setup is required.
+description: Use the AutoGLM Upload Mix API to upload local files such as images and documents, then obtain a file URL or resource ID for downstream API calls. The token is fetched automatically from the local service at http://127.0.0.1:18432/get_token, so no manual environment variable setup is required.
 compatibility:
   requires:
     - Python 3, hashlib, mimetypes, uuid (all built in)

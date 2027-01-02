@@ -1,8 +1,6 @@
 ---
 name: badge-system
-description: |
-  Design badge and achievement systems for learning.
-  TRIGGERS - Use when user needs help with badge-system related tasks.
+description: Design badge and achievement systems for learning. TRIGGERS - Use when user needs help with badge-system related tasks.
 category: Education
 version: 1.0
 ---

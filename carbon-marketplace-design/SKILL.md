@@ -1,8 +1,6 @@
 ---
 name: carbon-marketplace-design
-description: |
-  Design carbon marketplace platforms.
-  TRIGGERS - Use when user needs help with carbon-marketplace-design related tasks.
+description: Design carbon marketplace platforms. TRIGGERS - Use when user needs help with carbon-marketplace-design related tasks.
 category: Climate Tech
 version: 1.0
 ---

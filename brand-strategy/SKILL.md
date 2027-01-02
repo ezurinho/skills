@@ -1,10 +1,6 @@
 ---
 name: brand-strategy
-description: >
-  Build or review a seven-part brand strategy covering identity, audience,
-  positioning, messaging, visual principles, channels and measurement. Use when
-  creating a brand brief, defining positioning or revising brand messaging.
-  Trigger with "create brand strategy", "build brand brief" or "brand messaging".
+description: Build or review a seven-part brand strategy covering identity, audience, positioning, messaging, visual principles, channels and measurement. Use when creating a brand brief, defining positioning or revising brand messaging. Trigger with "create brand strategy", "build brand brief" or "brand messaging".
 version: 1.8.0
 author: Rowan Brooks <rowanbrooks100@github.com>
 license: MIT

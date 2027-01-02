@@ -1,8 +1,6 @@
 ---
 name: carbon-footprint-calculator
-description: |
-  Calculate organizational carbon footprints with reduction plans.
-  TRIGGERS - Use when user needs help with carbon-footprint-calculator related tasks.
+description: Calculate organizational carbon footprints with reduction plans. TRIGGERS - Use when user needs help with carbon-footprint-calculator related tasks.
 category: Energy
 version: 1.0
 ---

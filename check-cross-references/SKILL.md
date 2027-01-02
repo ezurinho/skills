@@ -1,16 +1,6 @@
 ---
 name: check-cross-references
-description: >-
-  Checks every internal cross-reference in a supplied legal document against an index of
-  its actual clause, schedule, annex and exhibit numbering, and reports each outdated,
-  missing, mislabelled, ambiguous or unverifiable reference with a quoted citation plus
-  suggested wording for the mechanical fixes. Use when the user asks to "check the
-  cross-references in this agreement", "are the clause references in this contract still
-  correct?", "find broken or outdated internal references in this document", or "which
-  references can't be verified without the other agreements?". Do NOT use for undefined,
-  duplicated or inconsistently used defined terms — use check-defined-terms instead; for
-  blanks and open tracked changes before signing use check-execution-readiness, and for
-  what a referenced clause means use legal-reasoning.
+description: Checks every internal cross-reference in a supplied legal document against an index of its actual clause, schedule, annex and exhibit numbering, and reports each outdated, missing, mislabelled, ambiguous or unverifiable reference with a quoted citation plus suggested wording for the mechanical fixes. Use when the user asks to "check the cross-references in this agreement", "are the clause references in this contract still correct?", "find broken or outdated internal references in this document", or "which references can't be verified without the other agreements?". Do NOT use for undefined, duplicated or inconsistently used defined terms — use check-defined-terms instead; for blanks and open tracked changes before signing use check-execution-readiness, and for what a referenced clause means use legal-reasoning.
 metadata:
   displayName: Check cross-references
   category: analysis

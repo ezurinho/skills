@@ -1,11 +1,6 @@
 ---
 name: code-commenting
-description: >
-  Rules for writing (and not writing) code comments when editing, fixing, or refactoring code.
-  Use this skill whenever a coding agent is about to add, modify, or review comments alongside
-  code changes. Trigger on: bug fixes, refactors, new functions, edits to existing code, or
-  any task where inline comments might be added. This skill governs comment quality only —
-  it does not affect reasoning, code logic, or structure.
+description: "Rules for writing (and not writing) code comments when editing, fixing, or refactoring code. Use this skill whenever a coding agent is about to add, modify, or review comments alongside code changes. Trigger on: bug fixes, refactors, new functions, edits to existing code, or any task where inline comments might be added. This skill governs comment quality only — it does not affect reasoning, code logic, or structure."
 ---
 
 # Code Commenting Skill

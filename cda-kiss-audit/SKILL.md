@@ -1,13 +1,7 @@
 ---
 name: cda-kiss-audit
 disable-model-invocation: true
-description: >
-  Whole-repo quality audit, ranked: bugs, security holes, what breaks under real
-  load, risky code with no test, slow paths, and what to delete / merge / split.
-  Each finding explained plainly with a concrete case. One-shot report, changes
-  nothing. Use for "audit this codebase", "review the whole repo", "find bloat",
-  "what can I delete", /cda-kiss-audit. `/cda-kiss-audit debt` lists the
-  `shortcut:` markers as a ranked debt ledger.
+description: "Whole-repo quality audit, ranked: bugs, security holes, what breaks under real load, risky code with no test, slow paths, and what to delete / merge / split. Each finding explained plainly with a concrete case. One-shot report, changes nothing. Use for \"audit this codebase\", \"review the whole repo\", \"find bloat\", \"what can I delete\", /cda-kiss-audit. `/cda-kiss-audit debt` lists the `shortcut:` markers as a ranked debt ledger."
 license: MIT
 ---
 

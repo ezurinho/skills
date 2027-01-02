@@ -1,8 +1,6 @@
 ---
 name: building-inspection-quality-audit
-description: |
-  Audit the quality of building inspector and surveyor work in properties and construction sites and drive measurable improvement.
-  TRIGGERS - Use when a building inspector and surveyor needs a quality audit for homeowners, buyers and local authorities in properties and construction sites.
+description: Audit the quality of building inspector and surveyor work in properties and construction sites and drive measurable improvement. TRIGGERS - Use when a building inspector and surveyor needs a quality audit for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

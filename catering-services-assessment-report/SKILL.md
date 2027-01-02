@@ -1,8 +1,6 @@
 ---
 name: catering-services-assessment-report
-description: |
-  Assess event clients and their guests and write a defensible findings report as a caterer.
-  TRIGGERS - Use when a caterer needs a assessment & findings report for event clients and their guests in venues, events and production kitchens.
+description: Assess event clients and their guests and write a defensible findings report as a caterer. TRIGGERS - Use when a caterer needs a assessment & findings report for event clients and their guests in venues, events and production kitchens.
 category: Catering Services
 license: MIT
 version: 1.0

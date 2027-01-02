@@ -1,8 +1,6 @@
 ---
 name: automotive-compliance
-description: |
-  Create automotive regulatory compliance programs.
-  TRIGGERS - Use when user needs help with automotive-compliance related tasks.
+description: Create automotive regulatory compliance programs. TRIGGERS - Use when user needs help with automotive-compliance related tasks.
 category: Automotive
 version: 1.0
 ---

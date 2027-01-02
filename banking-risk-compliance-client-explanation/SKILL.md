@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-client-explanation
-description: |
-  Explain complex risk and compliance officer matters to banks, regulators and boards in plain, honest language.
-  TRIGGERS - Use when a risk and compliance officer needs a client explanation & communication guide for banks, regulators and boards in bank risk and compliance departments.
+description: Explain complex risk and compliance officer matters to banks, regulators and boards in plain, honest language. TRIGGERS - Use when a risk and compliance officer needs a client explanation & communication guide for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

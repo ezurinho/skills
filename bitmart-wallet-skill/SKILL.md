@@ -1,5 +1,5 @@
 ---
-name: bitmart-wallet-ai
+name: bitmart-wallet-skill
 description: "BitMart Web3 Wallet Skills (12 endpoints): Token Search, Chain Details, Token Info, K-Line Chart, Hot Token Ranking, xStock Ranking, Smart Money P&L Ranking, Smart Money Address Analysis/Holdings/Transaction History, Address Balance, Address Recent Transactions, Swap Quote, Batch Price. All APIs do not require API Key. Use when users ask about token prices, market data, smart money tracking, asset queries, recent transactions, or token swap quotes."
 homepage: "https://www.bitmart.com"
 metadata: {"author":"bitmart","version":"2026.3.17","updated":"2026-03-17"}

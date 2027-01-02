@@ -1,5 +1,5 @@
 ---
-name: cupotential-benchmark
+name: bionemo-cupotential-benchmark
 description: Benchmark cuPotential against stock OpenMM on a user's molecular system while checking accuracy and matching simulation settings. Use for speedup measurements, startup overhead, performance regressions, or diagnosing unexpectedly slow cuPotential simulations.
 license: Apache-2.0
 metadata:

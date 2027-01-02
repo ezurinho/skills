@@ -1,12 +1,6 @@
 ---
 name: azure-managed-redis-cache
-description: >-
-  Use when designing or provisioning Azure Managed Redis for cache, semantic cache, vector memory,
-  session store, or agent memory in AI-native systems; produces SKU guidance, network and identity
-  controls, Bicep deployment steps, and integration recommendations. DO NOT USE FOR: general agent
-  architecture (use agentic-architecture-patterns), Foundry agent runtime design (use
-  foundry-agent-blueprint), or general Azure infrastructure (use azure-infrastructure). Triggers
-  include "design Redis semantic cache", "provision Azure Managed Redis", "add vector memory".
+description: "Use when designing or provisioning Azure Managed Redis for cache, semantic cache, vector memory, session store, or agent memory in AI-native systems; produces SKU guidance, network and identity controls, Bicep deployment steps, and integration recommendations. DO NOT USE FOR: general agent architecture (use agentic-architecture-patterns), Foundry agent runtime design (use foundry-agent-blueprint), or general Azure infrastructure (use azure-infrastructure). Triggers include \"design Redis semantic cache\", \"provision Azure Managed Redis\", \"add vector memory\"."
 ---
 
 <!-- Generated from harness/github-copilot/plugins/azure-ai-foundry/skills/azure-managed-redis-cache/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

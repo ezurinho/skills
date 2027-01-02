@@ -1,8 +1,6 @@
 ---
 name: camping-trip-planner
-description: |
-  Plan camping trips.
-  TRIGGERS - Use when user needs help with camping-trip-planner related tasks.
+description: Plan camping trips. TRIGGERS - Use when user needs help with camping-trip-planner related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

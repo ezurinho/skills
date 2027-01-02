@@ -1,8 +1,6 @@
 ---
 name: behavioral-interview
-description: |
-  Design behavioral interview questions with STAR framework.
-  TRIGGERS - Use when user needs help with behavioral-interview related tasks.
+description: Design behavioral interview questions with STAR framework. TRIGGERS - Use when user needs help with behavioral-interview related tasks.
 category: HR & People
 version: 1.0
 ---

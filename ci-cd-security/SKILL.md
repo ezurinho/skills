@@ -1,8 +1,6 @@
 ---
 name: ci-cd-security
-description: |
-  Secure CI/CD pipelines.
-  TRIGGERS - Use when user needs help with ci-cd-security related tasks.
+description: Secure CI/CD pipelines. TRIGGERS - Use when user needs help with ci-cd-security related tasks.
 category: Cybersecurity
 version: 1.0
 ---

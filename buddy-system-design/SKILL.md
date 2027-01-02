@@ -1,8 +1,6 @@
 ---
 name: buddy-system-design
-description: |
-  Design new hire buddy systems.
-  TRIGGERS - Use when user needs help with buddy-system-design related tasks.
+description: Design new hire buddy systems. TRIGGERS - Use when user needs help with buddy-system-design related tasks.
 category: HR & People
 version: 1.0
 ---

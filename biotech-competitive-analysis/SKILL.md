@@ -1,8 +1,6 @@
 ---
 name: biotech-competitive-analysis
-description: |
-  Conduct biotech competitive landscape analyses.
-  TRIGGERS - Use when user needs help with biotech-competitive-analysis related tasks.
+description: Conduct biotech competitive landscape analyses. TRIGGERS - Use when user needs help with biotech-competitive-analysis related tasks.
 category: Biotech
 version: 1.0
 ---

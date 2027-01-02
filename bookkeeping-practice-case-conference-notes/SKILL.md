@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a bookkeeper needs a case conference & meeting notes for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a bookkeeper needs a case conference & meeting notes for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

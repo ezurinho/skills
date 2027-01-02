@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a claims adjuster meets in insurance offices and loss sites.
-  TRIGGERS - Use when a claims adjuster needs a troubleshooting & problem solving for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Diagnose and resolve common problems a claims adjuster meets in insurance offices and loss sites. TRIGGERS - Use when a claims adjuster needs a troubleshooting & problem solving for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

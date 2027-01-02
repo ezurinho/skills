@@ -1,16 +1,11 @@
 ---
 name: clade-deploy-integration
-description: 'Deploy Claude-powered applications to Vercel, Fly.io, and Cloud Run
+description: "'Deploy Claude-powered applications to Vercel, Fly.io, and Cloud Run Use when working with deploy-integration patterns. with proper secrets management and streaming support. Trigger with \"deploy anthropic\", \"claude production deploy\", \"anthropic vercel\", \"deploy claude app\". '"
 
-  Use when working with deploy-integration patterns.
 
-  with proper secrets management and streaming support.
 
-  Trigger with "deploy anthropic", "claude production deploy",
 
-  "anthropic vercel", "deploy claude app".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(fly:*), Bash(gcloud:*)
 version: 1.1.0
 license: MIT

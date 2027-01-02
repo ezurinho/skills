@@ -1,8 +1,6 @@
 ---
 name: bpo-evaluation
-description: |
-  Evaluate BPO providers.
-  TRIGGERS - Use when user needs help with bpo-evaluation related tasks.
+description: Evaluate BPO providers. TRIGGERS - Use when user needs help with bpo-evaluation related tasks.
 category: Operations
 version: 1.0
 ---

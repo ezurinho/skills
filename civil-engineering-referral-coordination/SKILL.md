@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-referral-coordination
-description: |
-  Refer infrastructure clients, contractors and the public onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a civil engineer needs a referral & coordination for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Refer infrastructure clients, contractors and the public onward and coordinate with other professionals and services. TRIGGERS - Use when a civil engineer needs a referral & coordination for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: changelog-strategy
-description: |
-  Design changelog strategies with communication.
-  TRIGGERS - Use when user needs help with changelog-strategy related tasks.
+description: Design changelog strategies with communication. TRIGGERS - Use when user needs help with changelog-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

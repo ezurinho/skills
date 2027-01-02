@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for infrastructure clients, contractors and the public are checked and sustained.
-  TRIGGERS - Use when a civil engineer needs a follow-up & maintenance schedule for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Plan follow-up and maintenance so gains for infrastructure clients, contractors and the public are checked and sustained. TRIGGERS - Use when a civil engineer needs a follow-up & maintenance schedule for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

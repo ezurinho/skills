@@ -1,14 +1,6 @@
 ---
 name: code-overview-to-confluence
-description: >
-  Produces a progressive-disclosure overview of unfamiliar code or a pull request's changes with code-overview and
-  publishes the resulting overview to a user-specified Confluence location. Use when the user wants code or a PR
-  explained, oriented, or made sense of AND the overview posted to a Confluence space or page. Requires a configured
-  Atlassian MCP server. Does not produce the overview to a local file only — use code-overview. Does not publish an
-  arbitrary existing markdown file — use markdown-to-confluence. Does not document an already-understood feature to
-  Confluence — use project-documentation-to-confluence. Does not root-cause a bug to Confluence — use
-  investigate-to-confluence. Does not plan or specify a new feature to Confluence — use plan-a-feature-to-confluence.
-  Does not publish to Jira — use work-items-to-jira.
+description: Produces a progressive-disclosure overview of unfamiliar code or a pull request's changes with code-overview and publishes the resulting overview to a user-specified Confluence location. Use when the user wants code or a PR explained, oriented, or made sense of AND the overview posted to a Confluence space or page. Requires a configured Atlassian MCP server. Does not produce the overview to a local file only — use code-overview. Does not publish an arbitrary existing markdown file — use markdown-to-confluence. Does not document an already-understood feature to Confluence — use project-documentation-to-confluence. Does not root-cause a bug to Confluence — use investigate-to-confluence. Does not plan or specify a new feature to Confluence — use plan-a-feature-to-confluence. Does not publish to Jira — use work-items-to-jira.
 argument-hint:
   "[size: small | medium | large] [target: file, directory, symbol, or PR reference — defaults to the current branch's
   changes] [confluence location: page URL or space + parent] [--mode draft|live (default draft)]"

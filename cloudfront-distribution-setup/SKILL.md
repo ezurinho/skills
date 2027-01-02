@@ -1,15 +1,9 @@
 ---
 name: cloudfront-distribution-setup
-description: 'Configure cloudfront distribution setup operations. Auto-activating
-  skill for AWS Skills.
+description: "'Configure cloudfront distribution setup operations. Auto-activating skill for AWS Skills. Triggers on: cloudfront distribution setup, cloudfront distribution setup Part of the AWS Skills skill category. Use when working with cloudfront distribution setup functionality. Trigger with phrases like \"cloudfront distribution setup\", \"cloudfront setup\", \"cloudfront\". '"
 
-  Triggers on: cloudfront distribution setup, cloudfront distribution setup
 
-  Part of the AWS Skills skill category. Use when working with cloudfront distribution
-  setup functionality. Trigger with phrases like "cloudfront distribution setup",
-  "cloudfront setup", "cloudfront".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*)
 version: 1.0.0
 license: MIT

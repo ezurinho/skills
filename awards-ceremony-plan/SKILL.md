@@ -1,8 +1,6 @@
 ---
 name: awards-ceremony-plan
-description: |
-  Plan awards ceremonies.
-  TRIGGERS - Use when user needs help with awards-ceremony-plan related tasks.
+description: Plan awards ceremonies. TRIGGERS - Use when user needs help with awards-ceremony-plan related tasks.
 category: Event Management
 version: 1.0
 ---

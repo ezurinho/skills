@@ -1,8 +1,6 @@
 ---
 name: coderabbit-core-workflow-b
-description: >-
-  Tune review signal with current learnings, detected guideline files, path instructions, and measured feedback. Use when this operator task needs a current, evidence-backed
-  CodeRabbit workflow. Trigger with "tune CodeRabbit reviews".
+description: Tune review signal with current learnings, detected guideline files, path instructions, and measured feedback. Use when this operator task needs a current, evidence-backed CodeRabbit workflow. Trigger with "tune CodeRabbit reviews".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[target] [evidence-or-scope]"

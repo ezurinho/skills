@@ -1,7 +1,6 @@
 ---
 name: build-multiplayer-game
-description: >-
-  Builds Unity online multiplayer, from matchmaking to gameplay sync. Make sure to use this skill when the user asks to add online play, host or join games, or fix lag, desync or connection failures. Not for voice chat or backend features.
+description: Builds Unity online multiplayer, from matchmaking to gameplay sync. Make sure to use this skill when the user asks to add online play, host or join games, or fix lag, desync or connection failures. Not for voice chat or backend features.
 allowed-tools:
   - WebFetch
   - WebSearch

@@ -1,12 +1,6 @@
 ---
 name: code-model-router
-description: >-
-  Use ONLY when explicitly invoked by name (`/code-model-router`, "usa
-  code-model-router") or when the user explicitly asks to split architecture
-  skeleton vs. implementation across model tiers. Routes T1 heavy skeleton
-  design, T2 fast bounded implementation/tests, and T3 lite boilerplate/triage
-  across model tiers. Never auto-trigger on ordinary coding, debugging, or
-  refactoring requests.
+description: Use ONLY when explicitly invoked by name (`/code-model-router`, "usa code-model-router") or when the user explicitly asks to split architecture skeleton vs. implementation across model tiers. Routes T1 heavy skeleton design, T2 fast bounded implementation/tests, and T3 lite boilerplate/triage across model tiers. Never auto-trigger on ordinary coding, debugging, or refactoring requests.
 ---
 
 # Code Model Router

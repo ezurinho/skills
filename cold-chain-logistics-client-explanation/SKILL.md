@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-client-explanation
-description: |
-  Explain complex cold chain manager matters to food, pharmaceutical and healthcare shippers in plain, honest language.
-  TRIGGERS - Use when a cold chain manager needs a client explanation & communication guide for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Explain complex cold chain manager matters to food, pharmaceutical and healthcare shippers in plain, honest language. TRIGGERS - Use when a cold chain manager needs a client explanation & communication guide for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

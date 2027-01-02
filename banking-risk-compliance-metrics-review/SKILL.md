@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a risk and compliance officer.
-  TRIGGERS - Use when a risk and compliance officer needs a metrics & outcomes review for banks, regulators and boards in bank risk and compliance departments.
+description: Track, interpret and act on the outcome metrics that matter for a risk and compliance officer. TRIGGERS - Use when a risk and compliance officer needs a metrics & outcomes review for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

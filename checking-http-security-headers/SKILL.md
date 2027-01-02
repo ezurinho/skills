@@ -1,19 +1,6 @@
 ---
 name: checking-http-security-headers
-description: |
-  Audit a target's HTTP security headers — CSP, HSTS, X-Frame-Options,
-  X-Content-Type-Options, Referrer-Policy, Permissions-Policy, and the
-  Cross-Origin trio (COOP, COEP, CORP).
-  Use when: SOC2 / PCI auditor flagged "missing security headers" or a
-  Mozilla Observatory grade is below B, OR you need HSTS preload
-  eligibility for chrome://net-internals.
-  Threshold: any missing required header on production HTML response,
-  HSTS max-age below 31536000s (preload requirement), CSP with
-  'unsafe-inline' or 'unsafe-eval', X-Frame-Options absent AND CSP
-  frame-ancestors absent (clickjacking), Cache-Control allowing public
-  cache on authenticated endpoint.
-  Trigger with: "audit security headers", "check csp", "hsts check",
-  "header posture".
+description: "Audit a target's HTTP security headers — CSP, HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, and the Cross-Origin trio (COOP, COEP, CORP). Use when: SOC2 / PCI auditor flagged \"missing security headers\" or a Mozilla Observatory grade is below B, OR you need HSTS preload eligibility for chrome://net-internals. Threshold: any missing required header on production HTML response, HSTS max-age below 31536000s (preload requirement), CSP with 'unsafe-inline' or 'unsafe-eval', X-Frame-Options absent AND CSP frame-ancestors absent (clickjacking), Cache-Control allowing public cache on authenticated endpoint. Trigger with: \"audit security headers\", \"check csp\", \"hsts check\", \"header posture\"."
 allowed-tools:
   - Read
   - Bash(python3:*)

@@ -1,5 +1,5 @@
 ---
-name: enforcing-branch-protection
+name: branch-protection
 description: Audits and enforces GitHub branch protection across repos with Rampart — define your policy once in rampart.yaml, audit every repo against it, and apply fixes with a dry-run-first, fail-closed workflow. Covers the config format (approvals, status checks, force-push and deletion protection, push allowlists), per-repo overrides, scheduled audits in CI with baselines, and the audit/apply exit contract. Use when setting up branch protection on a new repo, checking whether an org's repos are actually protected, remediating drift, or wiring a scheduled compliance audit.
 ---
 

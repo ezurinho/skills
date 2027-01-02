@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-assessment-report
-description: |
-  Assess airline passengers and flight crew and write a defensible findings report as a cabin crew member.
-  TRIGGERS - Use when a cabin crew member needs a assessment & findings report for airline passengers and flight crew in aircraft cabins.
+description: Assess airline passengers and flight crew and write a defensible findings report as a cabin crew member. TRIGGERS - Use when a cabin crew member needs a assessment & findings report for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

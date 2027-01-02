@@ -1,8 +1,6 @@
 ---
 name: childminding-stakeholder-presentation
-description: |
-  Present registered childminder findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a registered childminder needs a stakeholder presentation for young children and their parents in the childminder's home.
+description: Present registered childminder findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a registered childminder needs a stakeholder presentation for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

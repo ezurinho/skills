@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-stakeholder-presentation
-description: |
-  Present claims adjuster findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a claims adjuster needs a stakeholder presentation for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Present claims adjuster findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a claims adjuster needs a stakeholder presentation for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

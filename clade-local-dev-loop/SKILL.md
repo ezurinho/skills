@@ -1,9 +1,6 @@
 ---
 name: clade-local-dev-loop
-description: "Set up a fast local development loop for building with the Anthropic\
-  \ API \u2014\nUse when working with local-dev-loop patterns.\nhot reload, cost-saving\
-  \ tips, and test patterns.\nTrigger with \"anthropic dev setup\", \"claude local\
-  \ development\",\n\"anthropic test locally\", \"claude dev workflow\".\n"
+description: "\"Set up a fast local development loop for building with the Anthropic\\ \\ API \\u2014\\nUse when working with local-dev-loop patterns.\\nhot reload, cost-saving\\ \\ tips, and test patterns.\\nTrigger with \\\"anthropic dev setup\\\", \\\"claude local\\ \\ development\\\",\\n\\\"anthropic test locally\\\", \\\"claude dev workflow\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*)
 version: 1.1.0
 license: MIT

@@ -1,9 +1,6 @@
 ---
 name: clade-security-basics
-description: "Secure your Anthropic integration \u2014 API key management, input validation,\n\
-  Use when working with security-basics patterns.\nprompt injection defense, and data\
-  \ privacy.\nTrigger with \"anthropic security\", \"claude api key security\",\n\"\
-  anthropic prompt injection\", \"secure claude integration\".\n"
+description: "\"Secure your Anthropic integration \\u2014 API key management, input validation,\\n\\ Use when working with security-basics patterns.\\nprompt injection defense, and data\\ \\ privacy.\\nTrigger with \\\"anthropic security\\\", \\\"claude api key security\\\",\\n\\\"\\ anthropic prompt injection\\\", \\\"secure claude integration\\\".\\n\""
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: bsa-compliance-plan
-description: |
-  Design BSA compliance plans.
-  TRIGGERS - Use when user needs help with bsa-compliance-plan related tasks.
+description: Design BSA compliance plans. TRIGGERS - Use when user needs help with bsa-compliance-plan related tasks.
 category: Banking
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: carbon-offset-guide
-description: |
-  Guide carbon offset selection and verification.
-  TRIGGERS - Use when user needs help with carbon-offset-guide related tasks.
+description: Guide carbon offset selection and verification. TRIGGERS - Use when user needs help with carbon-offset-guide related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

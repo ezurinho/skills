@@ -1,5 +1,5 @@
 ---
-name: seo-33-automated-audits
+name: automated-audits
 description: Automated audits (SEO). Use when the request involves: scheduled audit. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

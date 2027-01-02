@@ -1,8 +1,6 @@
 ---
 name: clinical-data-management
-description: |
-  Design clinical data management systems and processes.
-  TRIGGERS - Use when user needs help with clinical-data-management related tasks.
+description: Design clinical data management systems and processes. TRIGGERS - Use when user needs help with clinical-data-management related tasks.
 category: Biotech
 version: 1.0
 ---

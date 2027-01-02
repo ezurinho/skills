@@ -1,8 +1,6 @@
 ---
 name: chemical-engineering-referral-coordination
-description: |
-  Refer process plants and manufacturing clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a chemical engineer needs a referral & coordination for process plants and manufacturing clients in chemical plants and design offices.
+description: Refer process plants and manufacturing clients onward and coordinate with other professionals and services. TRIGGERS - Use when a chemical engineer needs a referral & coordination for process plants and manufacturing clients in chemical plants and design offices.
 category: Chemical Engineering
 license: MIT
 version: 1.0

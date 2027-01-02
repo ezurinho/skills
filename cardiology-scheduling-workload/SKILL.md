@@ -1,8 +1,6 @@
 ---
 name: cardiology-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a cardiologist in a hospital cardiology department and outpatient clinic.
-  TRIGGERS - Use when a cardiologist needs a scheduling & workload management for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Plan schedules, caseloads and turnaround times for a cardiologist in a hospital cardiology department and outpatient clinic. TRIGGERS - Use when a cardiologist needs a scheduling & workload management for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

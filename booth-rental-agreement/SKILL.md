@@ -1,8 +1,6 @@
 ---
 name: booth-rental-agreement
-description: |
-  Draft booth rental agreement outlines for salons.
-  TRIGGERS - Use when user needs help with booth-rental-agreement related tasks.
+description: Draft booth rental agreement outlines for salons. TRIGGERS - Use when user needs help with booth-rental-agreement related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

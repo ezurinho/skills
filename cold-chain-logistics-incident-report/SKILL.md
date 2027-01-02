@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-incident-report
-description: |
-  Respond to, record and learn from incidents involving food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
-  TRIGGERS - Use when a cold chain manager needs a incident reporting & response for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Respond to, record and learn from incidents involving food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs. TRIGGERS - Use when a cold chain manager needs a incident reporting & response for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

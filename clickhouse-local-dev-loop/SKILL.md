@@ -1,11 +1,6 @@
 ---
 name: clickhouse-local-dev-loop
-description: |
-  Run ClickHouse locally with Docker, configure test fixtures, and iterate fast.
-  Use when setting up a local ClickHouse dev environment, writing integration
-  tests against ClickHouse, or running ClickHouse in Docker Compose for local work.
-  Trigger with "clickhouse local dev", "clickhouse docker", "clickhouse dev
-  environment", "run clickhouse locally", "clickhouse docker compose".
+description: Run ClickHouse locally with Docker, configure test fixtures, and iterate fast. Use when setting up a local ClickHouse dev environment, writing integration tests against ClickHouse, or running ClickHouse in Docker Compose for local work. Trigger with "clickhouse local dev", "clickhouse docker", "clickhouse dev environment", "run clickhouse locally", "clickhouse docker compose".
 allowed-tools: Read, Write, Edit, Bash(docker:*), Bash(docker-compose:*)
 version: 1.7.0
 license: MIT

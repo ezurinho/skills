@@ -1,8 +1,6 @@
 ---
 name: bar-program-design
-description: |
-  Design bar programs with cocktail menus and inventory.
-  TRIGGERS - Use when user needs help with bar-program-design related tasks.
+description: Design bar programs with cocktail menus and inventory. TRIGGERS - Use when user needs help with bar-program-design related tasks.
 category: Food & Beverage
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: carpentry-risk-assessment
-description: |
-  Identify, score and control the risks in work for homeowners, builders and commercial clients in workshops and construction sites.
-  TRIGGERS - Use when a carpenter needs a risk assessment for homeowners, builders and commercial clients in workshops and construction sites.
+description: Identify, score and control the risks in work for homeowners, builders and commercial clients in workshops and construction sites. TRIGGERS - Use when a carpenter needs a risk assessment for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

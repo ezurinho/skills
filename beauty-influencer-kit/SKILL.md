@@ -1,8 +1,6 @@
 ---
 name: beauty-influencer-kit
-description: |
-  Create media kits for beauty influencers.
-  TRIGGERS - Use when user needs help with beauty-influencer-kit related tasks.
+description: Create media kits for beauty influencers. TRIGGERS - Use when user needs help with beauty-influencer-kit related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

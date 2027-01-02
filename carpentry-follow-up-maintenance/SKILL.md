@@ -1,8 +1,6 @@
 ---
 name: carpentry-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for homeowners, builders and commercial clients are checked and sustained.
-  TRIGGERS - Use when a carpenter needs a follow-up & maintenance schedule for homeowners, builders and commercial clients in workshops and construction sites.
+description: Plan follow-up and maintenance so gains for homeowners, builders and commercial clients are checked and sustained. TRIGGERS - Use when a carpenter needs a follow-up & maintenance schedule for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

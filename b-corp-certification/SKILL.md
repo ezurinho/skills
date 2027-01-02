@@ -1,8 +1,6 @@
 ---
 name: b-corp-certification
-description: |
-  Guide B Corp certification.
-  TRIGGERS - Use when user needs help with b-corp-certification related tasks.
+description: Guide B Corp certification. TRIGGERS - Use when user needs help with b-corp-certification related tasks.
 category: Social Impact
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a risk and compliance officer in bank risk and compliance departments.
-  TRIGGERS - Use when a risk and compliance officer needs a scheduling & workload management for banks, regulators and boards in bank risk and compliance departments.
+description: Plan schedules, caseloads and turnaround times for a risk and compliance officer in bank risk and compliance departments. TRIGGERS - Use when a risk and compliance officer needs a scheduling & workload management for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

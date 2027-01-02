@@ -1,5 +1,5 @@
 ---
-name: zues
+name: builtbyvish-lab__ZUES
 description: Write and critique text-only video generation prompts, shot plans and storyboards with physical realism, distinctive creative direction and reference fidelity. Never generate or render media as part of this skill.
 metadata:
   version: 2.4.0

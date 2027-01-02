@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a broadcast journalist.
-  TRIGGERS - Use when a broadcast journalist needs a metrics & outcomes review for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Track, interpret and act on the outcome metrics that matter for a broadcast journalist. TRIGGERS - Use when a broadcast journalist needs a metrics & outcomes review for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

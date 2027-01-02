@@ -1,5 +1,5 @@
 ---
-name: "Awakening Stage Recognition"
+name: awakening-stage-recognition
 description: "Recognize which awakening stage consciousness is navigating through. Use when diagnosing seeker development, identifying stage transitions, or recognizing readiness levels. Covers 7 stages from initial dissatisfaction through natural flow mastery."
 ---
 

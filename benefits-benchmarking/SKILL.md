@@ -1,8 +1,6 @@
 ---
 name: benefits-benchmarking
-description: |
-  Benchmark benefits against market.
-  TRIGGERS - Use when user needs help with benefits-benchmarking related tasks.
+description: Benchmark benefits against market. TRIGGERS - Use when user needs help with benefits-benchmarking related tasks.
 category: HR & People
 version: 1.0
 ---

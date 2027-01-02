@@ -1,8 +1,6 @@
 ---
 name: collection-development
-description: |
-  Design collection development.
-  TRIGGERS - Use when user needs help with collection-development related tasks.
+description: Design collection development. TRIGGERS - Use when user needs help with collection-development related tasks.
 category: Library
 version: 1.0
 ---

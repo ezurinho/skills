@@ -1,8 +1,6 @@
 ---
 name: building-inspection-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in properties and construction sites.
-  TRIGGERS - Use when a building inspector and surveyor needs a supplies & procurement for homeowners, buyers and local authorities in properties and construction sites.
+description: Specify, source and manage the supplies and materials used in properties and construction sites. TRIGGERS - Use when a building inspector and surveyor needs a supplies & procurement for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

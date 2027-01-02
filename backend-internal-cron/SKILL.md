@@ -1,11 +1,6 @@
 ---
 name: backend-internal-cron
-description: >-
-  Xituan Backend unified internal cron: EventBridge (prod) or in-process HTTP
-  self-call (dev/demo) → POST /api/internal/cron/:jobName with INTERNAL_CRON_API_KEY,
-  single-flight DB lock, fast 202, domain services for work. Use when adding or
-  migrating scheduled jobs, AusPost track poll ticks, ECS multi-task cron, or
-  EventBridge API Destinations to Backend.
+description: "Xituan Backend unified internal cron: EventBridge (prod) or in-process HTTP self-call (dev/demo) → POST /api/internal/cron/:jobName with INTERNAL_CRON_API_KEY, single-flight DB lock, fast 202, domain services for work. Use when adding or migrating scheduled jobs, AusPost track poll ticks, ECS multi-task cron, or EventBridge API Destinations to Backend."
 ---
 
 # Backend Internal Cron

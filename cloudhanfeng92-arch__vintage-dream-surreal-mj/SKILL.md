@@ -1,5 +1,5 @@
 ---
-name: vintage-dream-surreal-mj
+name: cloudhanfeng92-arch__vintage-dream-surreal-mj
 description: Generate and, only after explicit user confirmation, render vintage dream-surreal image concepts with the Youchuan Midjourney V7 model. Use when users request dreamy retro surrealism, liminal dreamcore, nostalgic 90s CGI/3D scenes, or a fixed MJ V7 prompt style featuring ordinary objects in impossible peaceful settings.
 ---
 

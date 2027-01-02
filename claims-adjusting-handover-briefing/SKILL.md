@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-handover-briefing
-description: |
-  Hand over policyholders, insurers and repairers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a claims adjuster needs a handover briefing for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Hand over policyholders, insurers and repairers or active work to another professional without losing critical detail. TRIGGERS - Use when a claims adjuster needs a handover briefing for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

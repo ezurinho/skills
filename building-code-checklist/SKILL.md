@@ -1,8 +1,6 @@
 ---
 name: building-code-checklist
-description: |
-  Create building code compliance checklists.
-  TRIGGERS - Use when user needs help with building-code-checklist related tasks.
+description: Create building code compliance checklists. TRIGGERS - Use when user needs help with building-code-checklist related tasks.
 category: Architecture
 version: 1.0
 ---

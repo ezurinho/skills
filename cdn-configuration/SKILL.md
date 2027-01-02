@@ -1,8 +1,6 @@
 ---
 name: cdn-configuration
-description: |
-  Configure CDNs for performance and reliability.
-  TRIGGERS - Use when user needs help with cdn-configuration related tasks.
+description: Configure CDNs for performance and reliability. TRIGGERS - Use when user needs help with cdn-configuration related tasks.
 category: Development
 version: 1.0
 ---

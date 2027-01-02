@@ -1,8 +1,6 @@
 ---
 name: chronic-care-management
-description: |
-  Design chronic care management programs.
-  TRIGGERS - Use when user needs help with chronic-care-management related tasks.
+description: Design chronic care management programs. TRIGGERS - Use when user needs help with chronic-care-management related tasks.
 category: Healthcare
 version: 1.0
 ---

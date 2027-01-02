@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Blog Writer
+name: blog-writer-cn
 description: "Write Chinese blog articles with SEO diagnostics and style rewriting. Use when drafting Mandarin content, planning series, or generating CTAs."
 author: BytesAgain
 homepage: https://bytesagain.com

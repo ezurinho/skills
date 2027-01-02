@@ -1,8 +1,6 @@
 ---
 name: board-development-plan
-description: |
-  Design board development plans.
-  TRIGGERS - Use when user needs help with board-development-plan related tasks.
+description: Design board development plans. TRIGGERS - Use when user needs help with board-development-plan related tasks.
 category: Nonprofit
 version: 1.0
 ---

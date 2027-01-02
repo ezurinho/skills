@@ -1,10 +1,6 @@
 ---
 name: berek-delivery
-description: >-
-  Deliver a change to any mimukodik repository from a berek sandbox or local
-  checkout: verify the task and setup, read the repository's guide, make one
-  conventional commit, open one PR per repository with pr-open, report in the
-  thread. Use whenever a task asks to change any mimukodik repository.
+description: "Deliver a change to any mimukodik repository from a berek sandbox or local checkout: verify the task and setup, read the repository's guide, make one conventional commit, open one PR per repository with pr-open, report in the thread. Use whenever a task asks to change any mimukodik repository."
 ---
 
 # Berek delivery

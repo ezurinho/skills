@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-feedback-complaints
-description: |
-  Collect feedback from airline passengers and flight crew and handle complaints fairly and visibly.
-  TRIGGERS - Use when a cabin crew member needs a feedback & complaints handling for airline passengers and flight crew in aircraft cabins.
+description: Collect feedback from airline passengers and flight crew and handle complaints fairly and visibly. TRIGGERS - Use when a cabin crew member needs a feedback & complaints handling for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

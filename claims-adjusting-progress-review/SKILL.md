@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-progress-review
-description: |
-  Review progress for policyholders, insurers and repairers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a claims adjuster needs a progress review & adjustment for policyholders, insurers and repairers in insurance offices and loss sites.
+description: Review progress for policyholders, insurers and repairers against their plan and adjust it with evidence. TRIGGERS - Use when a claims adjuster needs a progress review & adjustment for policyholders, insurers and repairers in insurance offices and loss sites.
 category: Claims Adjusting
 license: MIT
 version: 1.0

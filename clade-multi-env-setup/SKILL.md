@@ -1,16 +1,11 @@
 ---
 name: clade-multi-env-setup
-description: 'Configure Claude across dev, staging, and production with different
+description: "'Configure Claude across dev, staging, and production with different Use when working with multi-env-setup patterns. models, keys, and rate limits per environment. Trigger with \"anthropic environments\", \"claude staging\", \"anthropic dev vs prod\", \"claude multi-environment\". '"
 
-  Use when working with multi-env-setup patterns.
 
-  models, keys, and rate limits per environment.
 
-  Trigger with "anthropic environments", "claude staging",
 
-  "anthropic dev vs prod", "claude multi-environment".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

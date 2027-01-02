@@ -1,11 +1,6 @@
 ---
 name: biostudies-fetch
-description: >-
-  Query metadata and download data from EMBL-EBI BioStudies, the database that
-  describes biological studies and links their data across collections
-  (ArrayExpress, BioImages, BioModels, EGA-linked studies and standalone
-  submissions). Fetch study metadata by accession, list and download attached
-  files, search across collections, and write a harmonised metadata.tsv.
+description: Query metadata and download data from EMBL-EBI BioStudies, the database that describes biological studies and links their data across collections (ArrayExpress, BioImages, BioModels, EGA-linked studies and standalone submissions). Fetch study metadata by accession, list and download attached files, search across collections, and write a harmonised metadata.tsv.
 license: MIT
 compatibility: "Needs network access to www.ebi.ac.uk, ftp.ebi.ac.uk"
 metadata:

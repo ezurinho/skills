@@ -1,18 +1,6 @@
 ---
 name: bayesian-optimal-design
-description: >
-  Bayesian optimal experimental design via expected information gain (EIG): the estimator
-  ladder (Laplace single-loop, double-loop MC, Laplace-based importance sampling,
-  multilevel/multi-index and rQMC variants), nuisance-parameter collapse, stochastic-
-  gradient design optimization, and closed-form linear-Gaussian verification anchors. Use
-  whenever the user chooses WHAT to measure or WHERE to place experiments/sensors/items
-  before data exists — "which design maximizes information", "optimal sensor placement",
-  "estimate the EIG", "my nested MC estimate drifts with inner samples", "utility of this
-  experiment", "D-optimal vs information gain" — and for adaptive-testing item selection
-  as max-information design, including SEQUENTIAL design ("what should the next
-  experiment be, given results so far"). Owns DESIGN-CRITERION machinery only: NOT randomization/
-  power/estimands (study-design), NOT fitting the posterior afterward
-  (bayesian-workflow), NOT item calibration (psychometric-calibration).
+description: "Bayesian optimal experimental design via expected information gain (EIG): the estimator ladder (Laplace single-loop, double-loop MC, Laplace-based importance sampling, multilevel/multi-index and rQMC variants), nuisance-parameter collapse, stochastic- gradient design optimization, and closed-form linear-Gaussian verification anchors. Use whenever the user chooses WHAT to measure or WHERE to place experiments/sensors/items before data exists — \"which design maximizes information\", \"optimal sensor placement\", \"estimate the EIG\", \"my nested MC estimate drifts with inner samples\", \"utility of this experiment\", \"D-optimal vs information gain\" — and for adaptive-testing item selection as max-information design, including SEQUENTIAL design (\"what should the next experiment be, given results so far\"). Owns DESIGN-CRITERION machinery only: NOT randomization/ power/estimands (study-design), NOT fitting the posterior afterward (bayesian-workflow), NOT item calibration (psychometric-calibration)."
 compatibility: "Bundled scripts/eig_estimators.py (stdlib): DLMC + Laplace estimators
   with a self-verifying linear-Gaussian benchmark (closed-form EIG; O(1/M) inner-bias
   check). Imports numerical-vv for convergence-rate gates; feeds study-design (design

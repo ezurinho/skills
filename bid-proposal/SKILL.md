@@ -1,8 +1,6 @@
 ---
 name: bid-proposal
-description: |
-  Write construction bid proposals with scope and pricing.
-  TRIGGERS - Use when user needs help with bid-proposal related tasks.
+description: Write construction bid proposals with scope and pricing. TRIGGERS - Use when user needs help with bid-proposal related tasks.
 category: Construction
 version: 1.0
 ---

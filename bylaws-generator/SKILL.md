@@ -1,5 +1,5 @@
 ---
-name: LEG-043-bylaws-generator
+name: bylaws-generator
 description: "Generated Agentic skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

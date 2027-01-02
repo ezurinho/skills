@@ -1,8 +1,6 @@
 ---
 name: aws-well-architected
-description: |
-  Apply AWS Well-Architected Framework principles.
-  TRIGGERS - Use when user needs help with aws-well-architected related tasks.
+description: Apply AWS Well-Architected Framework principles. TRIGGERS - Use when user needs help with aws-well-architected related tasks.
 category: Development
 version: 1.0
 ---

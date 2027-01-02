@@ -1,8 +1,6 @@
 ---
 name: cardiology-compliance-checklist
-description: |
-  Check work in a hospital cardiology department and outpatient clinic against the laws, standards and codes that govern a cardiologist.
-  TRIGGERS - Use when a cardiologist needs a compliance & standards checklist for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Check work in a hospital cardiology department and outpatient clinic against the laws, standards and codes that govern a cardiologist. TRIGGERS - Use when a cardiologist needs a compliance & standards checklist for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

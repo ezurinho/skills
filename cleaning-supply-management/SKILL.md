@@ -1,8 +1,6 @@
 ---
 name: cleaning-supply-management
-description: |
-  Design cleaning supply management systems.
-  TRIGGERS - Use when user needs help with cleaning-supply-management related tasks.
+description: Design cleaning supply management systems. TRIGGERS - Use when user needs help with cleaning-supply-management related tasks.
 category: Cleaning
 version: 1.0
 ---

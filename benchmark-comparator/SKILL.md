@@ -1,5 +1,5 @@
 ---
-name: DAT-049-benchmark-comparator
+name: benchmark-comparator
 description: "Generated Conversational skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

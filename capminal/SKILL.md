@@ -4,26 +4,25 @@ description: CAP Skills can help agents to interact with Cap Wallet, deploy toke
 version: 0.44.0
 author: AndreaPN
 tags:
-  [
-    capminal,
-    cap-wallet,
-    crypto,
-    wallet,
-    trading,
-    clanker,
-    liquid,
-    launcher,
-    limit-order,
-    stop-loss,
-    twap,
-    dca,
-    orb,
-    x402,
-    slippage,
-    transfer-owner,
-    verify-orb,
-    bridge,
-  ]
+- "[ capminal"
+- cap-wallet
+- crypto
+- wallet
+- trading
+- clanker
+- liquid
+- launcher
+- limit-order
+- stop-loss
+- twap
+- dca
+- orb
+- x402
+- slippage
+- transfer-owner
+- verify-orb
+- bridge
+- "]"
 allowed-actions: [http_request]
 memory-keys: [last-trade, last-deploy]
 metadata:

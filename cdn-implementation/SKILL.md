@@ -1,8 +1,6 @@
 ---
 name: cdn-implementation
-description: |
-  Implement CDN solutions.
-  TRIGGERS - Use when user needs help with cdn-implementation related tasks.
+description: Implement CDN solutions. TRIGGERS - Use when user needs help with cdn-implementation related tasks.
 category: DevOps
 version: 1.0
 ---

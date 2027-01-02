@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-stakeholder-presentation
-description: |
-  Present broadcast journalist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a broadcast journalist needs a stakeholder presentation for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Present broadcast journalist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a broadcast journalist needs a stakeholder presentation for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

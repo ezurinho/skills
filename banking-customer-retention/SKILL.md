@@ -1,8 +1,6 @@
 ---
 name: banking-customer-retention
-description: |
-  Design banking customer retention programs.
-  TRIGGERS - Use when user needs help with banking-customer-retention related tasks.
+description: Design banking customer retention programs. TRIGGERS - Use when user needs help with banking-customer-retention related tasks.
 category: Banking
 version: 1.0
 ---

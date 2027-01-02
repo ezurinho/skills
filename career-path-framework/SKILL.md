@@ -1,8 +1,6 @@
 ---
 name: career-path-framework
-description: |
-  Design career path frameworks with levels.
-  TRIGGERS - Use when user needs help with career-path-framework related tasks.
+description: Design career path frameworks with levels. TRIGGERS - Use when user needs help with career-path-framework related tasks.
 category: HR & People
 version: 1.0
 ---

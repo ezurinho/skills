@@ -1,5 +1,5 @@
 ---
-name: seo-33-automated-monitoring
+name: automated-monitoring
 description: Automated monitoring (SEO). Use when the request involves: automated monitoring. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

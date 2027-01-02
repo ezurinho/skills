@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in newsrooms and outside broadcasts.
-  TRIGGERS - Use when a broadcast journalist needs a supplies & procurement for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Specify, source and manage the supplies and materials used in newsrooms and outside broadcasts. TRIGGERS - Use when a broadcast journalist needs a supplies & procurement for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

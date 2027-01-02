@@ -1,8 +1,6 @@
 ---
 name: cardiology-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients with heart and circulation conditions are checked and sustained.
-  TRIGGERS - Use when a cardiologist needs a follow-up & maintenance schedule for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Plan follow-up and maintenance so gains for patients with heart and circulation conditions are checked and sustained. TRIGGERS - Use when a cardiologist needs a follow-up & maintenance schedule for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

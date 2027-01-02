@@ -1,8 +1,6 @@
 ---
 name: assignment-agreement
-description: |
-  Draft assignment agreement outlines for transfers.
-  TRIGGERS - Use when user needs help with assignment-agreement related tasks.
+description: Draft assignment agreement outlines for transfers. TRIGGERS - Use when user needs help with assignment-agreement related tasks.
 category: Legal
 version: 1.0
 ---

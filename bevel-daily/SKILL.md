@@ -1,13 +1,6 @@
 ---
 name: bevel-daily
-description: >
-  Health tracker screenshot analysis skill. Use ALWAYS when the user sends a
-  screenshot from a health tracking app (with metrics like Recovery, Sleep,
-  Strain, Stress, Energy). Reads the metrics, comments on them, and proposes
-  a schedule for the rest of the day combining: (1) calendar events, (2) the
-  current training program day, (3) current study/work priorities.
-  Trigger: any health tracker screenshot, or when the user says "recovery",
-  "strain", "sleep score", or "how are my metrics".
+description: "Health tracker screenshot analysis skill. Use ALWAYS when the user sends a screenshot from a health tracking app (with metrics like Recovery, Sleep, Strain, Stress, Energy). Reads the metrics, comments on them, and proposes a schedule for the rest of the day combining: (1) calendar events, (2) the current training program day, (3) current study/work priorities. Trigger: any health tracker screenshot, or when the user says \"recovery\", \"strain\", \"sleep score\", or \"how are my metrics\"."
 ---
 # Daily Health Coach Skill
 

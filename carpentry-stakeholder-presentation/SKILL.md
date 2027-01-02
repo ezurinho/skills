@@ -1,8 +1,6 @@
 ---
 name: carpentry-stakeholder-presentation
-description: |
-  Present carpenter findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a carpenter needs a stakeholder presentation for homeowners, builders and commercial clients in workshops and construction sites.
+description: Present carpenter findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a carpenter needs a stakeholder presentation for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

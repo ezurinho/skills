@@ -1,10 +1,6 @@
 ---
 name: bamboohr-local-dev-loop
-description: >-
-  Create a fast BambooHR development loop with synthetic fixtures, a recording-
-  free fake transport, contract tests, and opt-in test-tenant reads. Use when
-  developing safely without copying employee data onto laptops. Trigger with
-  "BambooHR local dev", "mock BambooHR", or "BambooHR test fixtures".
+description: Create a fast BambooHR development loop with synthetic fixtures, a recording- free fake transport, contract tests, and opt-in test-tenant reads. Use when developing safely without copying employee data onto laptops. Trigger with "BambooHR local dev", "mock BambooHR", or "BambooHR test fixtures".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <runtime>"
 version: 1.5.0

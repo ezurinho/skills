@@ -1,8 +1,6 @@
 ---
 name: billing-template
-description: |
-  Create healthcare billing templates and processes.
-  TRIGGERS - Use when user needs help with billing-template related tasks.
+description: Create healthcare billing templates and processes. TRIGGERS - Use when user needs help with billing-template related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: carbon-accounting-system
-description: |
-  Build carbon accounting systems.
-  TRIGGERS - Use when user needs help with carbon-accounting-system related tasks.
+description: Build carbon accounting systems. TRIGGERS - Use when user needs help with carbon-accounting-system related tasks.
 category: Climate Tech
 version: 1.0
 ---

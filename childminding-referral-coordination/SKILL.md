@@ -1,8 +1,6 @@
 ---
 name: childminding-referral-coordination
-description: |
-  Refer young children and their parents onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a registered childminder needs a referral & coordination for young children and their parents in the childminder's home.
+description: Refer young children and their parents onward and coordinate with other professionals and services. TRIGGERS - Use when a registered childminder needs a referral & coordination for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

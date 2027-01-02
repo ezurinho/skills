@@ -1,9 +1,6 @@
 ---
-name: cloud-infrastructure-architect
-description: >
-  Design cloud architectures and generate Terraform/HCL blueprints. Use when 
-  users need to scaffold AWS/Azure/GCP environments, VPCs, or Kubernetes 
-  clusters with security best practices.
+name: cloud-infra-architect
+description: Design cloud architectures and generate Terraform/HCL blueprints. Use when users need to scaffold AWS/Azure/GCP environments, VPCs, or Kubernetes clusters with security best practices.
 version: "1.1"
 tags: [devops, terraform, cloud, aws, iac]
 context_priority: high

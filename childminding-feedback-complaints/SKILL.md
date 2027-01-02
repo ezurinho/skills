@@ -1,8 +1,6 @@
 ---
 name: childminding-feedback-complaints
-description: |
-  Collect feedback from young children and their parents and handle complaints fairly and visibly.
-  TRIGGERS - Use when a registered childminder needs a feedback & complaints handling for young children and their parents in the childminder's home.
+description: Collect feedback from young children and their parents and handle complaints fairly and visibly. TRIGGERS - Use when a registered childminder needs a feedback & complaints handling for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

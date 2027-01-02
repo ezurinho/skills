@@ -1,8 +1,6 @@
 ---
 name: biomedical-engineering-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
-  TRIGGERS - Use when a biomedical engineer needs a session delivery guide for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
+description: Prepare for and deliver a professional session or appointment for hospitals, device manufacturers and patients in hospital engineering departments and laboratories. TRIGGERS - Use when a biomedical engineer needs a session delivery guide for hospitals, device manufacturers and patients in hospital engineering departments and laboratories.
 category: Biomedical Engineering
 license: MIT
 version: 1.0

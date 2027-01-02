@@ -1,8 +1,6 @@
 ---
 name: chart-of-accounts
-description: |
-  Design chart of accounts for proper financial tracking.
-  TRIGGERS - Use when user needs help with chart-of-accounts related tasks.
+description: Design chart of accounts for proper financial tracking. TRIGGERS - Use when user needs help with chart-of-accounts related tasks.
 category: Finance
 version: 1.0
 ---

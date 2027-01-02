@@ -1,10 +1,7 @@
 ---
 name: citedy-content-ingestion
 title: "Content Ingestion"
-description: >
-  Turn any URL into structured content — YouTube videos (via Gemini Video API),
-  web articles, PDFs, and audio files. Extract transcripts, summaries, and metadata
-  for use in any LLM pipeline. Powered by Citedy.
+description: Turn any URL into structured content — YouTube videos (via Gemini Video API), web articles, PDFs, and audio files. Extract transcripts, summaries, and metadata for use in any LLM pipeline. Powered by Citedy.
 version: "1.0.0"
 author: Citedy
 tags:

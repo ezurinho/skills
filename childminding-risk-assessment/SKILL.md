@@ -1,8 +1,6 @@
 ---
 name: childminding-risk-assessment
-description: |
-  Identify, score and control the risks in work for young children and their parents in the childminder's home.
-  TRIGGERS - Use when a registered childminder needs a risk assessment for young children and their parents in the childminder's home.
+description: Identify, score and control the risks in work for young children and their parents in the childminder's home. TRIGGERS - Use when a registered childminder needs a risk assessment for young children and their parents in the childminder's home.
 category: Childminding
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: browse-abandonment
-description: |
-  Design browse abandonment email campaigns.
-  TRIGGERS - Use when user needs help with browse-abandonment related tasks.
+description: Design browse abandonment email campaigns. TRIGGERS - Use when user needs help with browse-abandonment related tasks.
 category: Ecommerce
 version: 1.0
 ---

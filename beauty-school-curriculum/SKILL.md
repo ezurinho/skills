@@ -1,8 +1,6 @@
 ---
 name: beauty-school-curriculum
-description: |
-  Design beauty school training curricula.
-  TRIGGERS - Use when user needs help with beauty-school-curriculum related tasks.
+description: Design beauty school training curricula. TRIGGERS - Use when user needs help with beauty-school-curriculum related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

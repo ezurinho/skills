@@ -1,15 +1,9 @@
 ---
 name: cloud-logging-sink-setup
-description: 'Configure cloud logging sink setup operations. Auto-activating skill
-  for GCP Skills.
+description: "'Configure cloud logging sink setup operations. Auto-activating skill for GCP Skills. Triggers on: cloud logging sink setup, cloud logging sink setup Part of the GCP Skills skill category. Use when working with cloud logging sink setup functionality. Trigger with phrases like \"cloud logging sink setup\", \"cloud setup\", \"cloud\". '"
 
-  Triggers on: cloud logging sink setup, cloud logging sink setup
 
-  Part of the GCP Skills skill category. Use when working with cloud logging sink
-  setup functionality. Trigger with phrases like "cloud logging sink setup", "cloud
-  setup", "cloud".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gcloud:*)
 version: 1.0.0
 license: MIT

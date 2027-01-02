@@ -1,10 +1,6 @@
 ---
 name: code-slop-trawl
-description: >-
-  Szuka powtarzalnych problemów stylistycznych i semantycznych w kodzie projektu,
-  mierzy ich skalę i proponuje sposób usunięcia przyczyny. Użyj, gdy użytkownik
-  zleca rundę trałowania kodu lub przeszukanie repozytorium pod kątem wskazanego
-  ryzyka.
+description: Szuka powtarzalnych problemów stylistycznych i semantycznych w kodzie projektu, mierzy ich skalę i proponuje sposób usunięcia przyczyny. Użyj, gdy użytkownik zleca rundę trałowania kodu lub przeszukanie repozytorium pod kątem wskazanego ryzyka.
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

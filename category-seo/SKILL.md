@@ -1,5 +1,5 @@
 ---
-name: seo-08-category-seo
+name: category-seo
 description: Category SEO (SEO). Use when the request involves: category page, collection page. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

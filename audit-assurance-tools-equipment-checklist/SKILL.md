@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a external auditor relies on.
-  TRIGGERS - Use when a external auditor needs a tools & equipment checklist for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Select, check and maintain the tools and equipment a external auditor relies on. TRIGGERS - Use when a external auditor needs a tools & equipment checklist for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

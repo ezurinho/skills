@@ -1,9 +1,6 @@
 ---
 name: clade-load-scale
-description: "Scale Claude usage for high-throughput applications \u2014 batches,\
-  \ queues,\nUse when working with load-scale patterns.\nconcurrency control, and\
-  \ tier upgrades.\nTrigger with \"anthropic scale\", \"claude high volume\", \"anthropic\
-  \ throughput\",\n\"scale claude api\", \"anthropic concurrent requests\".\n"
+description: "\"Scale Claude usage for high-throughput applications \\u2014 batches,\\ \\ queues,\\nUse when working with load-scale patterns.\\nconcurrency control, and\\ \\ tier upgrades.\\nTrigger with \\\"anthropic scale\\\", \\\"claude high volume\\\", \\\"anthropic\\ \\ throughput\\\",\\n\\\"scale claude api\\\", \\\"anthropic concurrent requests\\\".\\n\""
 allowed-tools: Read, Write, Edit
 version: 1.1.0
 license: MIT

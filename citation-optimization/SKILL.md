@@ -1,5 +1,5 @@
 ---
-name: seo-20-citation-optimization
+name: citation-optimization
 description: Citation optimization (SEO). Use when the request involves: citation optimization. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

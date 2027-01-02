@@ -1,12 +1,6 @@
 ---
 name: biver-builder
-description: |
-  Integration skill for Biver Landing Page Builder API. Use when:
-  (1) Creating, updating, or deleting landing pages
-  (2) Managing subdomains (.lp.biver.id) or custom domains
-  (3) Generating pages/sections with AI
-  (4) Managing products, forms, or gallery assets
-  (5) Configuring workspace settings and branding
+description: "Integration skill for Biver Landing Page Builder API. Use when: (1) Creating, updating, or deleting landing pages (2) Managing subdomains (.lp.biver.id) or custom domains (3) Generating pages/sections with AI (4) Managing products, forms, or gallery assets (5) Configuring workspace settings and branding"
 metadata:
   version: 1.0.4
   primaryEnv: BIVER_API_KEY

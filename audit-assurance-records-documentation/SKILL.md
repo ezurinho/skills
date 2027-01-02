@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with companies, charities and public bodies requiring an audit.
-  TRIGGERS - Use when a external auditor needs a records & documentation for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Create and maintain accurate, auditable records for work with companies, charities and public bodies requiring an audit. TRIGGERS - Use when a external auditor needs a records & documentation for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0

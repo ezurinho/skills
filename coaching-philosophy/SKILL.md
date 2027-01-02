@@ -1,8 +1,6 @@
 ---
 name: coaching-philosophy
-description: |
-  Develop coaching philosophies with values and methods.
-  TRIGGERS - Use when user needs help with coaching-philosophy related tasks.
+description: Develop coaching philosophies with values and methods. TRIGGERS - Use when user needs help with coaching-philosophy related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

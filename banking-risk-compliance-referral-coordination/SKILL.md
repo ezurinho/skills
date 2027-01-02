@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-referral-coordination
-description: |
-  Refer banks, regulators and boards onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a risk and compliance officer needs a referral & coordination for banks, regulators and boards in bank risk and compliance departments.
+description: Refer banks, regulators and boards onward and coordinate with other professionals and services. TRIGGERS - Use when a risk and compliance officer needs a referral & coordination for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

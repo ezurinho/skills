@@ -1,8 +1,6 @@
 ---
 name: broadcast-journalism-quality-audit
-description: |
-  Audit the quality of broadcast journalist work in newsrooms and outside broadcasts and drive measurable improvement.
-  TRIGGERS - Use when a broadcast journalist needs a quality audit for audiences, contributors and news editors in newsrooms and outside broadcasts.
+description: Audit the quality of broadcast journalist work in newsrooms and outside broadcasts and drive measurable improvement. TRIGGERS - Use when a broadcast journalist needs a quality audit for audiences, contributors and news editors in newsrooms and outside broadcasts.
 category: Broadcast Journalism
 license: MIT
 version: 1.0

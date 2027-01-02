@@ -1,8 +1,6 @@
 ---
 name: business-travel-optimizer
-description: |
-  Optimize business travel for cost and productivity.
-  TRIGGERS - Use when user needs help with business-travel-optimizer related tasks.
+description: Optimize business travel for cost and productivity. TRIGGERS - Use when user needs help with business-travel-optimizer related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

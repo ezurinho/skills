@@ -1,8 +1,6 @@
 ---
 name: carpentry-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising carpenter.
-  TRIGGERS - Use when a carpenter needs a continuing professional development plan for homeowners, builders and commercial clients in workshops and construction sites.
+description: Plan and evidence continuing professional development for a practising carpenter. TRIGGERS - Use when a carpenter needs a continuing professional development plan for homeowners, builders and commercial clients in workshops and construction sites.
 category: Carpentry
 license: MIT
 version: 1.0

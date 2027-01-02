@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Oh My Bash
+name: bash-themes
 description: "A delightful community-driven framework for managing your bash configuration, and an auto-update too oh my bash, shell, bash-configuration, bash-themes."
 author: BytesAgain
 homepage: https://bytesagain.com

@@ -1,21 +1,6 @@
 ---
 name: claude-rules
-description: >
-  Port a user's coding conventions from one project (or from
-  `~/.claude/CLAUDE.md`) into correct, stack-adapted rules for another
-  project — translating build, test, lint, and framework commands to the
-  target's language and tooling. Handles polyglot repos by path-scoping
-  stack-specific rules. Use when the user says "port my rules", "set up
-  rules for this project from my other one", "adapt my conventions for
-  Rust/Python/Go/TypeScript/React/Next.js/Svelte/iOS/Kotlin/Java/Terraform/OpenTofu",
-  "bootstrap CLAUDE.md from my existing stuff", "I want the same
-  conventions as project X but for stack Y", or is bootstrapping a fresh
-  project and wants sensible rules for its detected stack. Also covers the
-  foundations — where rules go, how `.claude/rules/` loads, when to split
-  a bloated CLAUDE.md — so the output is structurally correct. Prefer this
-  skill over ad-hoc "write me a CLAUDE.md" requests: it's the authoritative
-  workflow for producing clean, stack-aware, load-time-correct rule files
-  for any target project.
+description: "Port a user's coding conventions from one project (or from `~/.claude/CLAUDE.md`) into correct, stack-adapted rules for another project — translating build, test, lint, and framework commands to the target's language and tooling. Handles polyglot repos by path-scoping stack-specific rules. Use when the user says \"port my rules\", \"set up rules for this project from my other one\", \"adapt my conventions for Rust/Python/Go/TypeScript/React/Next.js/Svelte/iOS/Kotlin/Java/Terraform/OpenTofu\", \"bootstrap CLAUDE.md from my existing stuff\", \"I want the same conventions as project X but for stack Y\", or is bootstrapping a fresh project and wants sensible rules for its detected stack. Also covers the foundations — where rules go, how `.claude/rules/` loads, when to split a bloated CLAUDE.md — so the output is structurally correct. Prefer this skill over ad-hoc \"write me a CLAUDE.md\" requests: it's the authoritative workflow for producing clean, stack-aware, load-time-correct rule files for any target project."
 ---
 
 # Claude Rules

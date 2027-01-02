@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-client-explanation
-description: |
-  Explain complex clinical pharmacist matters to patients with complex medication needs and prescribing teams in plain, honest language.
-  TRIGGERS - Use when a clinical pharmacist needs a client explanation & communication guide for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Explain complex clinical pharmacist matters to patients with complex medication needs and prescribing teams in plain, honest language. TRIGGERS - Use when a clinical pharmacist needs a client explanation & communication guide for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

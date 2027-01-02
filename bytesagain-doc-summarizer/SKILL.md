@@ -1,4 +1,5 @@
 ---
+name: bytesagain-doc-summarizer
 description: "Summarize and analyze text documents without external APIs. Use when extracting key points from reports, ranking bullet points, identifying keywords, checking document quality, or comparing two versions."
 author: BytesAgain
 homepage: https://bytesagain.com

@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-intake-assessment
-description: |
-  Run a structured intake and initial assessment for airline passengers and flight crew in aircraft cabins.
-  TRIGGERS - Use when a cabin crew member needs a intake & initial assessment for airline passengers and flight crew in aircraft cabins.
+description: Run a structured intake and initial assessment for airline passengers and flight crew in aircraft cabins. TRIGGERS - Use when a cabin crew member needs a intake & initial assessment for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

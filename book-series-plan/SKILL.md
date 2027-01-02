@@ -1,8 +1,6 @@
 ---
 name: book-series-plan
-description: |
-  Plan book series.
-  TRIGGERS - Use when user needs help with book-series-plan related tasks.
+description: Plan book series. TRIGGERS - Use when user needs help with book-series-plan related tasks.
 category: Publishing
 version: 1.0
 ---

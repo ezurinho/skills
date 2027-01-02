@@ -1,13 +1,6 @@
 ---
 name: azure-kusto-graph
-description: >-
-  Build and query Kusto graphs from natural language, covering transient graphs with make-graph,
-  persistent graph models and snapshots, pattern matching with graph-match, shortest paths,
-  connected components, and graph-to-table export using edges-first construction. Use when the
-  user works with make-graph, graph-match, graph-shortest-paths, graph-to-table, or
-  graph-mark-components, builds a persistent graph model or snapshot, constructs a graph from
-  data, finds paths between nodes, matches patterns in a graph, or analyzes connected components
-  in KQL.
+description: Build and query Kusto graphs from natural language, covering transient graphs with make-graph, persistent graph models and snapshots, pattern matching with graph-match, shortest paths, connected components, and graph-to-table export using edges-first construction. Use when the user works with make-graph, graph-match, graph-shortest-paths, graph-to-table, or graph-mark-components, builds a persistent graph model or snapshot, constructs a graph from data, finds paths between nodes, matches patterns in a graph, or analyzes connected components in KQL.
 license: MIT
 metadata:
   author: Microsoft

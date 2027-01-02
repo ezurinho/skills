@@ -1,25 +1,6 @@
 ---
-name: azureml-to-zenml-migration
-description: >-
-  Migrate Azure Machine Learning SDK v2 pipelines, components, environments,
-  and schedules to idiomatic ZenML pipelines. Handles concept mapping
-  (`@pipeline` -> `@pipeline`, `@command_component` -> `@step`,
-  `Environment(...)` -> `DockerSettings(...)`,
-  AzureML compute -> `AzureMLOrchestratorSettings`), code translation,
-  Azure-aware "keep AzureML" migration paths, and flags unsupported or unsafe
-  patterns (sweep jobs, parallel jobs, managed endpoints, AzureML Registry,
-  Responsible AI dashboard, and unverified control-flow helpers like
-  `if_else` and `do_while`) for human review. Use this skill whenever the user
-  mentions AzureML migration, Azure Machine Learning SDK v2 migration,
-  converting AzureML pipelines or components, porting workflows from AzureML,
-  replacing AzureML authoring with ZenML, or asks how AzureML concepts map to
-  ZenML -- even if they don't explicitly say "migrate". Also use when they
-  paste AzureML SDK v2 code, `mldesigner` components, YAML components,
-  `load_component()` usage, MLTable/data asset definitions, or AzureML
-  scheduling/deployment code and ask to make it work with ZenML. If the user
-  just asks a quick conceptual question ("what's the ZenML equivalent of an
-  AzureML Environment?"), answer it directly from the concept map -- no need
-  to run the full migration workflow.
+name: azureml-migration
+description: Migrate Azure Machine Learning SDK v2 pipelines, components, environments, and schedules to idiomatic ZenML pipelines. Handles concept mapping (`@pipeline` -> `@pipeline`, `@command_component` -> `@step`, `Environment(...)` -> `DockerSettings(...)`, AzureML compute -> `AzureMLOrchestratorSettings`), code translation, Azure-aware "keep AzureML" migration paths, and flags unsupported or unsafe patterns (sweep jobs, parallel jobs, managed endpoints, AzureML Registry, Responsible AI dashboard, and unverified control-flow helpers like `if_else` and `do_while`) for human review. Use this skill whenever the user mentions AzureML migration, Azure Machine Learning SDK v2 migration, converting AzureML pipelines or components, porting workflows from AzureML, replacing AzureML authoring with ZenML, or asks how AzureML concepts map to ZenML -- even if they don't explicitly say "migrate". Also use when they paste AzureML SDK v2 code, `mldesigner` components, YAML components, `load_component()` usage, MLTable/data asset definitions, or AzureML scheduling/deployment code and ask to make it work with ZenML. If the user just asks a quick conceptual question ("what's the ZenML equivalent of an AzureML Environment?"), answer it directly from the concept map -- no need to run the full migration workflow.
 ---
 
 # Migrate AzureML SDK v2 Pipelines to ZenML

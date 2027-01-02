@@ -1,5 +1,5 @@
 ---
-name: html-slides
+name: builtin-skill-html-slides
 description: Create and revise offline HTML presentations with Reveal, polished themes, layouts, fragment animation and visual effects. Use for browser-native slides and shareable interactive presentations. PowerPoint files remain the ppt-deck skill's responsibility.
 ---
 

@@ -1,10 +1,6 @@
 ---
 name: bamboohr-deploy-integration
-description: >-
-  Deploy a BambooHR connector with tenant-isolated secrets, OAuth callback
-  controls, durable token refresh, health probes, and staged rollback. Use when
-  promoting an integration across environments. Trigger with "deploy BambooHR",
-  "BambooHR production deployment", or "BambooHR environment promotion".
+description: Deploy a BambooHR connector with tenant-isolated secrets, OAuth callback controls, durable token refresh, health probes, and staged rollback. Use when promoting an integration across environments. Trigger with "deploy BambooHR", "BambooHR production deployment", or "BambooHR environment promotion".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<environment> <deployment-target>"
 version: 1.5.0

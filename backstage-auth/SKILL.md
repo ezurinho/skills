@@ -1,8 +1,6 @@
 ---
 name: backstage-auth
-description: >-
-  Apply Backstage sign-in, identity resolver, delegated access, service auth, and
-  permission-boundary conventions. Use when editing auth configuration or provider modules.
+description: Apply Backstage sign-in, identity resolver, delegated access, service auth, and permission-boundary conventions. Use when editing auth configuration or provider modules.
 paths:
   - app-config*.yaml
   - "packages/app/**/*.{ts,tsx}"

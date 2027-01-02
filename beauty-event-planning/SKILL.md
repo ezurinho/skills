@@ -1,8 +1,6 @@
 ---
 name: beauty-event-planning
-description: |
-  Plan beauty events.
-  TRIGGERS - Use when user needs help with beauty-event-planning related tasks.
+description: Plan beauty events. TRIGGERS - Use when user needs help with beauty-event-planning related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: aut-sci-ppt
+name: aut_sci_ppt
 description: Use when converting academic paper PDFs or structured text into professional, high-standard PowerPoint (PPTX) presentations for defense or seminars.
 ---
 

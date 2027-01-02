@@ -1,10 +1,6 @@
 ---
 name: bug-clustering
-description: |
-    Normalize supplied X post objects, redact common sensitive strings, score
-    heuristic signals, deduplicate similar text, and persist deterministic bug
-    clusters with the repository's Bun libraries. Use when developing or testing
-    the local clustering stage. Trigger with "cluster these supplied bug posts".
+description: Normalize supplied X post objects, redact common sensitive strings, score heuristic signals, deduplicate similar text, and persist deterministic bug clusters with the repository's Bun libraries. Use when developing or testing the local clustering stage. Trigger with "cluster these supplied bug posts".
 allowed-tools: "Read, Bash(bun:*)"
 version: 0.2.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

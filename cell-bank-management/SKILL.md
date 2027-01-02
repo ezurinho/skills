@@ -1,8 +1,6 @@
 ---
 name: cell-bank-management
-description: |
-  Design cell bank management systems.
-  TRIGGERS - Use when user needs help with cell-bank-management related tasks.
+description: Design cell bank management systems. TRIGGERS - Use when user needs help with cell-bank-management related tasks.
 category: Biotech
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: civil-engineering-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with infrastructure clients, contractors and the public.
-  TRIGGERS - Use when a civil engineer needs a records & documentation for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
+description: Create and maintain accurate, auditable records for work with infrastructure clients, contractors and the public. TRIGGERS - Use when a civil engineer needs a records & documentation for infrastructure clients, contractors and the public in engineering consultancies and construction sites.
 category: Civil Engineering
 license: MIT
 version: 1.0

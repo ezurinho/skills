@@ -1,17 +1,6 @@
 ---
 name: climate-dashboard
-description: >
-  Builds a standalone interactive HTML climate dashboard from a CSV or NetCDF file —
-  no Jupyter, no server, opens directly in any browser. Use this skill whenever the
-  user wants to visualize climate data as a browser-viewable dashboard, especially
-  when they say "dashboard", "HTML", "open in browser", "show results", "visualize
-  the CSV", or when gcf-pipeline needs an HTML output. Works with CSV files from
-  summarize_by_admin (columns: variable, time, value, optionally admin_unit) and
-  NetCDF rasters. Auto-detects plot type from data shape. Produces KPI cards
-  (mean, max, min), interactive Chart.js charts with filters, and a sortable data
-  table — all in one self-contained HTML file. Always invoke this skill when the
-  user has climate data and wants a dashboard or HTML visualization, even if they
-  don't say "climate" explicitly.
+description: "Builds a standalone interactive HTML climate dashboard from a CSV or NetCDF file — no Jupyter, no server, opens directly in any browser. Use this skill whenever the user wants to visualize climate data as a browser-viewable dashboard, especially when they say \"dashboard\", \"HTML\", \"open in browser\", \"show results\", \"visualize the CSV\", or when gcf-pipeline needs an HTML output. Works with CSV files from summarize_by_admin (columns: variable, time, value, optionally admin_unit) and NetCDF rasters. Auto-detects plot type from data shape. Produces KPI cards (mean, max, min), interactive Chart.js charts with filters, and a sortable data table — all in one self-contained HTML file. Always invoke this skill when the user has climate data and wants a dashboard or HTML visualization, even if they don't say \"climate\" explicitly."
 ---
 
 # climate-dashboard

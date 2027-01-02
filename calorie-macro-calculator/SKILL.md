@@ -1,5 +1,5 @@
 ---
-name: HEA-068-calorie-macro-calculator
+name: calorie-macro-calculator
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: cardiology-referral-coordination
-description: |
-  Refer patients with heart and circulation conditions onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a cardiologist needs a referral & coordination for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
+description: Refer patients with heart and circulation conditions onward and coordinate with other professionals and services. TRIGGERS - Use when a cardiologist needs a referral & coordination for patients with heart and circulation conditions in a hospital cardiology department and outpatient clinic.
 category: Cardiology
 license: MIT
 version: 1.0

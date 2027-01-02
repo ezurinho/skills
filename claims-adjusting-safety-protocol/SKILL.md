@@ -1,8 +1,6 @@
 ---
 name: claims-adjusting-safety-protocol
-description: |
-  Work safely in insurance offices and loss sites: a practical safety protocol for a claims adjuster and policyholders, insurers and repairers.
-  TRIGGERS - Use when a claims adjuster needs a safety protocol for policyholders, insurers and repairers in insurance offices and loss sites.
+description: "Work safely in insurance offices and loss sites: a practical safety protocol for a claims adjuster and policyholders, insurers and repairers. TRIGGERS - Use when a claims adjuster needs a safety protocol for policyholders, insurers and repairers in insurance offices and loss sites."
 category: Claims Adjusting
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: cda-design-principles
-description: >-
-  Principle-backed UI/UX critique with cited sources, per-element protocol,
-  severity and a findings template. Use when a design finding needs a named
-  principle behind it, on "UX review", "why does this feel off", or copy/label
-  critique.
+description: Principle-backed UI/UX critique with cited sources, per-element protocol, severity and a findings template. Use when a design finding needs a named principle behind it, on "UX review", "why does this feel off", or copy/label critique.
 ---
 
 # CDA design principles

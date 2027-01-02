@@ -1,8 +1,6 @@
 ---
 name: banking-risk-compliance-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for banks, regulators and boards in bank risk and compliance departments.
-  TRIGGERS - Use when a risk and compliance officer needs a session delivery guide for banks, regulators and boards in bank risk and compliance departments.
+description: Prepare for and deliver a professional session or appointment for banks, regulators and boards in bank risk and compliance departments. TRIGGERS - Use when a risk and compliance officer needs a session delivery guide for banks, regulators and boards in bank risk and compliance departments.
 category: Banking Risk & Compliance
 license: MIT
 version: 1.0

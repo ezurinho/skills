@@ -1,4 +1,5 @@
 ---
+name: behavioral-psychology
 description: Persuasion principles applied to product and marketing — social proof, scarcity, reciprocity, authority, commitment, loss aversion, anchoring, defaults and nudging, framing, the peak-end rule and cognitive ease — with the explicit line between legitimate persuasion and manipulation, the dark patterns that are now illegal in the EU, and how to test persuasion ethically. Use when applying persuasion in product or marketing, or judging whether a tactic is a dark pattern.
 ---
 

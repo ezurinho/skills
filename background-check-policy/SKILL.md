@@ -1,8 +1,6 @@
 ---
 name: background-check-policy
-description: |
-  Create background check policies.
-  TRIGGERS - Use when user needs help with background-check-policy related tasks.
+description: Create background check policies. TRIGGERS - Use when user needs help with background-check-policy related tasks.
 category: HR & People
 version: 1.0
 ---

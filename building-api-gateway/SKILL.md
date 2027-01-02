@@ -1,14 +1,9 @@
 ---
 name: building-api-gateway
-description: 'Create API gateways with routing, load balancing, rate limiting, and
-  authentication.
+description: "'Create API gateways with routing, load balancing, rate limiting, and authentication. Use when routing and managing multiple API services. Trigger with phrases like \"build API gateway\", \"create API router\", or \"setup API gateway\". '"
 
-  Use when routing and managing multiple API services.
 
-  Trigger with phrases like "build API gateway", "create API router", or "setup API
-  gateway".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:gateway-*)
 version: 1.25.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

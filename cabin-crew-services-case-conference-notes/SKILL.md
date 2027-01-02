@@ -1,8 +1,6 @@
 ---
 name: cabin-crew-services-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a cabin crew member needs a case conference & meeting notes for airline passengers and flight crew in aircraft cabins.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a cabin crew member needs a case conference & meeting notes for airline passengers and flight crew in aircraft cabins.
 category: Cabin Crew Services
 license: MIT
 version: 1.0

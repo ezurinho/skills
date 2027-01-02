@@ -1,8 +1,6 @@
 ---
 name: carpentry-business-plan
-description: |
-  Plan carpentry businesses.
-  TRIGGERS - Use when user needs help with carpentry-business-plan related tasks.
+description: Plan carpentry businesses. TRIGGERS - Use when user needs help with carpentry-business-plan related tasks.
 category: Skilled Trades
 version: 1.0
 ---

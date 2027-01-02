@@ -1,8 +1,6 @@
 ---
 name: childcare-licensing-guide
-description: |
-  Guide childcare licensing requirements.
-  TRIGGERS - Use when user needs help with childcare-licensing-guide related tasks.
+description: Guide childcare licensing requirements. TRIGGERS - Use when user needs help with childcare-licensing-guide related tasks.
 category: Childcare
 version: 1.0
 ---

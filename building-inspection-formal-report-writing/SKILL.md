@@ -1,8 +1,6 @@
 ---
 name: building-inspection-formal-report-writing
-description: |
-  Write formal reports as a building inspector and surveyor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a building inspector and surveyor needs a formal report writing for homeowners, buyers and local authorities in properties and construction sites.
+description: Write formal reports as a building inspector and surveyor that stand up to scrutiny from any reader. TRIGGERS - Use when a building inspector and surveyor needs a formal report writing for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

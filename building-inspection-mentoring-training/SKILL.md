@@ -1,8 +1,6 @@
 ---
 name: building-inspection-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe building inspector and surveyor practice.
-  TRIGGERS - Use when a building inspector and surveyor needs a mentoring & training junior staff for homeowners, buyers and local authorities in properties and construction sites.
+description: Train and mentor junior colleagues toward competent, safe building inspector and surveyor practice. TRIGGERS - Use when a building inspector and surveyor needs a mentoring & training junior staff for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

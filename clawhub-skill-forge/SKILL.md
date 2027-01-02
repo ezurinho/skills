@@ -1,5 +1,5 @@
 ---
-name: clawhub-skill-creator
+name: clawhub-skill-forge
 description: "Create ClawhHub-ready OpenClaw skills with correct structure, scanner criteria, security rules & publish checklist. No credentials or binaries required."
 metadata: {"openclaw":{"emoji":"🛠️"}}
 ---

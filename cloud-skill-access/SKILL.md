@@ -1,9 +1,6 @@
 ---
 name: cloud-skill-access
-description: >-
-  Demo skill proving Cursor Cloud Agents can load repository skills from
-  .cursor/skills. Use when verifying skill discovery, answering which SKILL.md
-  was loaded, or running the cloud-skills walkthrough verification step.
+description: Demo skill proving Cursor Cloud Agents can load repository skills from .cursor/skills. Use when verifying skill discovery, answering which SKILL.md was loaded, or running the cloud-skills walkthrough verification step.
 ---
 
 # Cloud skill access

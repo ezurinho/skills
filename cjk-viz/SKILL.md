@@ -1,9 +1,6 @@
 ---
 name: cjk-viz
-description: >
-  CJK (中日韩) 字体检测与 matplotlib 配置。任何涉及中文标签、标题、图例的
-  可视化任务启动前必须先执行本 skill 的字体检测流程，确保不会出现方块乱码。
-  适用于 matplotlib / seaborn / plotly 静态导出等场景。
+description: CJK (中日韩) 字体检测与 matplotlib 配置。任何涉及中文标签、标题、图例的 可视化任务启动前必须先执行本 skill 的字体检测流程，确保不会出现方块乱码。 适用于 matplotlib / seaborn / plotly 静态导出等场景。
 version: 1.0.0
 metadata:
   openclaw:

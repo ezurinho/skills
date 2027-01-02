@@ -1,15 +1,11 @@
 ---
 name: bank-statement-check-zh-cn-torlyai
 title: /bank-statement-check
-description: '审查银行流水的申根签证申请充足性和格式。核实流水：(1) 覆盖最近
+description: "'审查银行流水的申根签证申请充足性和格式。核实流水：(1) 覆盖最近 3 个月，(2) 显示申请人全名+地址，(3) 显示足够出行的余额， (4) 无红旗（申请前单笔大额存款、涂抹、刚开户的账户）。当用户说 \"检查我的银行流水\"、\"我的余额够吗\"、\"格式可以吗\"，或打印了流水 想在提交前验证时使用。(Schengen-master 技能)'"
 
-  3 个月，(2) 显示申请人全名+地址，(3) 显示足够出行的余额，
 
-  (4) 无红旗（申请前单笔大额存款、涂抹、刚开户的账户）。当用户说
 
-  "检查我的银行流水"、"我的余额够吗"、"格式可以吗"，或打印了流水
 
-  想在提交前验证时使用。(Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/bank-statement-check
 license: MIT

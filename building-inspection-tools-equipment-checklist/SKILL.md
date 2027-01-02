@@ -1,8 +1,6 @@
 ---
 name: building-inspection-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a building inspector and surveyor relies on.
-  TRIGGERS - Use when a building inspector and surveyor needs a tools & equipment checklist for homeowners, buyers and local authorities in properties and construction sites.
+description: Select, check and maintain the tools and equipment a building inspector and surveyor relies on. TRIGGERS - Use when a building inspector and surveyor needs a tools & equipment checklist for homeowners, buyers and local authorities in properties and construction sites.
 category: Building Inspection
 license: MIT
 version: 1.0

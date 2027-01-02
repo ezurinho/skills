@@ -1,5 +1,5 @@
 ---
-name: Claude Code CLI for OpenClaw
+name: claude-code-cli-openclaw
 version: 1.0.2
 author: Matrix Zion (ProSkillsMD)
 description: Install, authenticate, and use Claude Code CLI as a native coding tool for any OpenClaw agent system.

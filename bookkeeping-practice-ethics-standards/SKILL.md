@@ -1,8 +1,6 @@
 ---
 name: bookkeeping-practice-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a bookkeeper.
-  TRIGGERS - Use when a bookkeeper needs a ethics & professional standards for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
+description: Apply the ethical codes and professional standards that govern a bookkeeper. TRIGGERS - Use when a bookkeeper needs a ethics & professional standards for small businesses, sole traders and accountants in a bookkeeping practice and client premises.
 category: Bookkeeping Practice
 license: MIT
 version: 1.0

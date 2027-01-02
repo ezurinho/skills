@@ -1,8 +1,6 @@
 ---
 name: book-club-guide
-description: |
-  Design book club guides.
-  TRIGGERS - Use when user needs help with book-club-guide related tasks.
+description: Design book club guides. TRIGGERS - Use when user needs help with book-club-guide related tasks.
 category: Publishing
 version: 1.0
 ---

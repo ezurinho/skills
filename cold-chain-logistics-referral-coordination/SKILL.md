@@ -1,8 +1,6 @@
 ---
 name: cold-chain-logistics-referral-coordination
-description: |
-  Refer food, pharmaceutical and healthcare shippers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a cold chain manager needs a referral & coordination for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
+description: Refer food, pharmaceutical and healthcare shippers onward and coordinate with other professionals and services. TRIGGERS - Use when a cold chain manager needs a referral & coordination for food, pharmaceutical and healthcare shippers in cold stores, vehicles and distribution hubs.
 category: Cold Chain Logistics
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: clinical-pharmacy-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a clinical pharmacist.
-  TRIGGERS - Use when a clinical pharmacist needs a metrics & outcomes review for patients with complex medication needs and prescribing teams in hospital wards and clinics.
+description: Track, interpret and act on the outcome metrics that matter for a clinical pharmacist. TRIGGERS - Use when a clinical pharmacist needs a metrics & outcomes review for patients with complex medication needs and prescribing teams in hospital wards and clinics.
 category: Clinical Pharmacy
 license: MIT
 version: 1.0

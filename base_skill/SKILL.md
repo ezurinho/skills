@@ -1,5 +1,5 @@
 ---
-name: argparse-cli
+name: base_skill
 description: Build a command-line tool with subcommands.
 ---
 # Building a CLI

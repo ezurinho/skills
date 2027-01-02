@@ -1,16 +1,6 @@
 ---
 name: backstage-api-changes
-description: >-
-  Names the breaking and notable changes between the early Backstage New
-  Frontend System alpha and the current GA surface, for Red Hat Developer Hub
-  plugins: NavItemBlueprint removed in favour of nav auto-discovery from
-  PageBlueprint, config.schema replaced by top-level configSchema with direct
-  zod/v4 imports, AppRootWrapperBlueprint Component renamed to component and
-  moved to @backstage/plugin-app-react, defaultPath/defaultTitle/defaultGroup
-  renamed, SubPageBlueprint added, useRouteRef returning undefined, and
-  AppDrawerContentBlueprint taking element rather than loader. Use when NFS
-  code that used to compile now fails, a Blueprint param produces a TypeScript
-  error, or a plugin migrated against an older alpha needs bringing forward.
+description: "Names the breaking and notable changes between the early Backstage New Frontend System alpha and the current GA surface, for Red Hat Developer Hub plugins: NavItemBlueprint removed in favour of nav auto-discovery from PageBlueprint, config.schema replaced by top-level configSchema with direct zod/v4 imports, AppRootWrapperBlueprint Component renamed to component and moved to @backstage/plugin-app-react, defaultPath/defaultTitle/defaultGroup renamed, SubPageBlueprint added, useRouteRef returning undefined, and AppDrawerContentBlueprint taking element rather than loader. Use when NFS code that used to compile now fails, a Blueprint param produces a TypeScript error, or a plugin migrated against an older alpha needs bringing forward."
 compatibility: "None; this skill is prose that other RHDH skills invoke by name."
 ---
 

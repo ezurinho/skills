@@ -1,16 +1,11 @@
 ---
 name: clerk-multi-env-setup
-description: 'Configure Clerk for multiple environments (dev, staging, production).
+description: "'Configure Clerk for multiple environments (dev, staging, production). Use when setting up environment-specific configurations, managing multiple Clerk instances, or implementing environment promotion. Trigger with phrases like \"clerk environments\", \"clerk staging\", \"clerk dev prod\", \"clerk multi-environment\". '"
 
-  Use when setting up environment-specific configurations,
 
-  managing multiple Clerk instances, or implementing environment promotion.
 
-  Trigger with phrases like "clerk environments", "clerk staging",
 
-  "clerk dev prod", "clerk multi-environment".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.15.0
 license: MIT

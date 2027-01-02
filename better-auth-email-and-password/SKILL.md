@@ -1,5 +1,5 @@
 ---
-name: email-and-password-best-practices
+name: better-auth-email-and-password
 description: 'Better Auth email/password setup: verification emails, password reset, policies, hashing, and credential sign-in. Use when adding or hardening email/password login, sign-up, reset, or verification flows.'
 metadata:
   author: epicenter

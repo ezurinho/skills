@@ -1,5 +1,5 @@
 ---
-name: Auto-Update Systems Expert
+name: auto-update-systems
 risk_level: HIGH
 description: Expert in Tauri auto-update implementation with focus on signature verification, rollback mechanisms, staged rollouts, and secure update distribution
 version: 1.0.0

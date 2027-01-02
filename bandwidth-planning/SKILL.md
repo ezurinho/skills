@@ -1,8 +1,6 @@
 ---
 name: bandwidth-planning
-description: |
-  Plan bandwidth capacity for network growth.
-  TRIGGERS - Use when user needs help with bandwidth-planning related tasks.
+description: Plan bandwidth capacity for network growth. TRIGGERS - Use when user needs help with bandwidth-planning related tasks.
 category: Telecom
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: board-recruitment
-description: |
-  Design board member recruitment processes.
-  TRIGGERS - Use when user needs help with board-recruitment related tasks.
+description: Design board member recruitment processes. TRIGGERS - Use when user needs help with board-recruitment related tasks.
 category: Nonprofit
 version: 1.0
 ---

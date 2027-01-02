@@ -1,14 +1,6 @@
 ---
-name: silk-design
-description: >-
-  Build websites and web UI with smooth, polished, high-end motion by default —
-  the buttery feel of premium sites, not static slop. Use when building or
-  restyling any website, landing page, hero, marketing page, portfolio, or web
-  UI; when adding scroll animations, reveals, parallax, marquees, hover effects,
-  page transitions, smooth scrolling, or micro-interactions; or when a page feels
-  flat, generic, or unrefined and needs to feel alive. A capability catalog of
-  proven motion + smoothness + design-token techniques (Lenis, Framer Motion,
-  GSAP, Tailwind v4) for interfaces that feel crafted rather than assembled.
+name: bendrape1-byte__silk-design
+description: Build websites and web UI with smooth, polished, high-end motion by default — the buttery feel of premium sites, not static slop. Use when building or restyling any website, landing page, hero, marketing page, portfolio, or web UI; when adding scroll animations, reveals, parallax, marquees, hover effects, page transitions, smooth scrolling, or micro-interactions; or when a page feels flat, generic, or unrefined and needs to feel alive. A capability catalog of proven motion + smoothness + design-token techniques (Lenis, Framer Motion, GSAP, Tailwind v4) for interfaces that feel crafted rather than assembled.
 ---
 
 # silk — your web-craft toolbox

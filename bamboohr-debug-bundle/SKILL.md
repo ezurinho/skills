@@ -1,10 +1,6 @@
 ---
 name: bamboohr-debug-bundle
-description: >-
-  Assemble a PII-minimized BambooHR diagnostic receipt using request IDs,
-  statuses, timing, version facts, and redacted configuration. Use when
-  escalating an API incident or preparing a support case. Trigger with
-  "BambooHR debug bundle", "BambooHR support evidence", or "BambooHR request ID".
+description: Assemble a PII-minimized BambooHR diagnostic receipt using request IDs, statuses, timing, version facts, and redacted configuration. Use when escalating an API incident or preparing a support case. Trigger with "BambooHR debug bundle", "BambooHR support evidence", or "BambooHR request ID".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<incident-id> <time-window>"
 version: 1.5.0

@@ -1,8 +1,6 @@
 ---
 name: atlas-multi-agent-trading-system
-description: >-
-  4-layer progressive filtering multi-agent system for trading signal generation,
-  validation, and execution.
+description: 4-layer progressive filtering multi-agent system for trading signal generation, validation, and execution.
 title: ATLAS Multi-Agent Trading System
 category: finance-legal
 author: NeuroCluster

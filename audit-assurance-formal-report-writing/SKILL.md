@@ -1,8 +1,6 @@
 ---
 name: audit-assurance-formal-report-writing
-description: |
-  Write formal reports as a external auditor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a external auditor needs a formal report writing for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
+description: Write formal reports as a external auditor that stand up to scrutiny from any reader. TRIGGERS - Use when a external auditor needs a formal report writing for companies, charities and public bodies requiring an audit in an accountancy firm and client sites.
 category: Audit & Assurance
 license: MIT
 version: 1.0
