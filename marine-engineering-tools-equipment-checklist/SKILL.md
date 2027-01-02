@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a marine engineer relies on.
-  TRIGGERS - Use when a marine engineer needs a tools & equipment checklist for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Select, check and maintain the tools and equipment a marine engineer relies on. TRIGGERS - Use when a marine engineer needs a tools & equipment checklist for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

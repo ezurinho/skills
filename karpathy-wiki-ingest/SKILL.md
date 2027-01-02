@@ -1,7 +1,6 @@
 ---
 name: karpathy-wiki-ingest
-description: |
-  Detached ingester only. One capture: orient, augment the object page when the index already clusters it, complete. Main agent never loads this.
+description: "Detached ingester only. One capture: orient, augment the object page when the index already clusters it, complete. Main agent never loads this."
 ---
 
 # karpathy-wiki ingest (for detached runtime ingester only)

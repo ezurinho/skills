@@ -1,8 +1,6 @@
 ---
 name: mine-operations-intake-assessment
-description: |
-  Run a structured intake and initial assessment for mining companies and mineral buyers in mines and processing plants.
-  TRIGGERS - Use when a mine operations manager needs a intake & initial assessment for mining companies and mineral buyers in mines and processing plants.
+description: Run a structured intake and initial assessment for mining companies and mineral buyers in mines and processing plants. TRIGGERS - Use when a mine operations manager needs a intake & initial assessment for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

@@ -1,17 +1,6 @@
 ---
 name: mempot-defending-against-memory
-description: >
-  Defend LLM agent memory systems against extraction attacks using optimized honeypot injection
-  and sequential detection. Implements the MemPot framework: generates trap documents that lure
-  attackers while staying invisible to legitimate users, then detects extraction attempts via
-  Wald's Sequential Probability Ratio Test (SPRT).
-  Trigger phrases:
-  - "protect agent memory from extraction"
-  - "add honeypots to my RAG memory"
-  - "detect memory extraction attacks on my LLM agent"
-  - "defend my vector database against adversarial queries"
-  - "implement SPRT-based attack detection for my agent"
-  - "harden my LLM agent's retrieval system"
+description: "Defend LLM agent memory systems against extraction attacks using optimized honeypot injection and sequential detection. Implements the MemPot framework: generates trap documents that lure attackers while staying invisible to legitimate users, then detects extraction attempts via Wald's Sequential Probability Ratio Test (SPRT). Trigger phrases: - \"protect agent memory from extraction\" - \"add honeypots to my RAG memory\" - \"detect memory extraction attacks on my LLM agent\" - \"defend my vector database against adversarial queries\" - \"implement SPRT-based attack detection for my agent\" - \"harden my LLM agent's retrieval system\""
 ---
 
 # MemPot: Defending Agent Memory with Optimized Honeypots

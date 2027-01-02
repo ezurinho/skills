@@ -1,12 +1,6 @@
 ---
 name: langfuse-experiment-guardian
-description: |
-  Compare Langfuse experiment baseline and candidate results at case level using
-  reviewed dataset, content and evaluator identities. Detect missing cases,
-  evaluator errors and critical regressions before proposing a release. Use when
-  reviewing whether a candidate experiment can replace a reviewed baseline. Trigger with
-  "Langfuse experiment passed on average", "candidate lost evaluation cases" or
-  "can this experiment replace our reviewed baseline?".
+description: Compare Langfuse experiment baseline and candidate results at case level using reviewed dataset, content and evaluator identities. Detect missing cases, evaluator errors and critical regressions before proposing a release. Use when reviewing whether a candidate experiment can replace a reviewed baseline. Trigger with "Langfuse experiment passed on average", "candidate lost evaluation cases" or "can this experiment replace our reviewed baseline?".
 allowed-tools: Read, Bash(python3:*)
 version: 2.3.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

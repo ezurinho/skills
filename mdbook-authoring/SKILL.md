@@ -1,20 +1,6 @@
 ---
 name: mdbook-authoring
-description: >-
-  The shared mdBook mechanics skill: author, scaffold, build, convert, and
-  debug mdBook course books — toolchain pinning, book.toml + preprocessor
-  wiring, Route A (create from scratch), Route B (convert a Quarto/qmd
-  course), the per-content-type style table, and every hard-won gotcha
-  (dollar-pairing cascades, "unclosed <span>" warnings, KaTeX \tag
-  overlap, \tilde strikethrough, offline math, SUMMARY completeness).
-  Use when creating or building an mdbook, when `mdbook build` warns,
-  when math/callouts/diagrams render wrong in the book, when converting
-  qmd lessons to mdBook, or when a course skill (teach, video-teach,
-  slides-teach) defers to "the mdbook-authoring skill" for book
-  mechanics. Bundles assets/book.toml (pre-wired admonish + katex +
-  text-fix) and assets/scripts/{katex_text_fix.py,check_links.py}.
-  Teaching rules and workspace conventions stay with the owning course
-  skill; this guide is only the authoring format and the build.
+description: "The shared mdBook mechanics skill: author, scaffold, build, convert, and debug mdBook course books — toolchain pinning, book.toml + preprocessor wiring, Route A (create from scratch), Route B (convert a Quarto/qmd course), the per-content-type style table, and every hard-won gotcha (dollar-pairing cascades, \"unclosed <span>\" warnings, KaTeX \\tag overlap, \\tilde strikethrough, offline math, SUMMARY completeness). Use when creating or building an mdbook, when `mdbook build` warns, when math/callouts/diagrams render wrong in the book, when converting qmd lessons to mdBook, or when a course skill (teach, video-teach, slides-teach) defers to \"the mdbook-authoring skill\" for book mechanics. Bundles assets/book.toml (pre-wired admonish + katex + text-fix) and assets/scripts/{katex_text_fix.py,check_links.py}. Teaching rules and workspace conventions stay with the owning course skill; this guide is only the authoring format and the build."
 ---
 
 # mdBook authoring — shared mechanics

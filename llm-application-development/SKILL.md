@@ -1,17 +1,6 @@
 ---
 name: llm-application-development
-description: >-
-  Design and build production software on top of large language model APIs
-  from any vendor or self-hosted runtime: application architecture, model
-  selection and routing, streaming, structured output and validation, tool
-  calling, context-window management, prompt and response caching, cost and
-  latency budgets, retries, timeouts, fallbacks between providers, logging,
-  tracing, and data handling. Use when building or reviewing a feature, API,
-  or product that calls an LLM, choosing a model or provider, wiring an SDK,
-  fixing slow or expensive LLM calls, handling rate limits, or adding
-  observability to an AI feature. For the prompt text itself use
-  prompt-engineering; for retrieval use rag-systems; for autonomous loops use
-  ai-agents-and-tool-use.
+description: "Design and build production software on top of large language model APIs from any vendor or self-hosted runtime: application architecture, model selection and routing, streaming, structured output and validation, tool calling, context-window management, prompt and response caching, cost and latency budgets, retries, timeouts, fallbacks between providers, logging, tracing, and data handling. Use when building or reviewing a feature, API, or product that calls an LLM, choosing a model or provider, wiring an SDK, fixing slow or expensive LLM calls, handling rate limits, or adding observability to an AI feature. For the prompt text itself use prompt-engineering; for retrieval use rag-systems; for autonomous loops use ai-agents-and-tool-use."
 metadata:
   category: ai-ml
   related: prompt-engineering, rag-systems, ai-agents-and-tool-use, llm-evaluation, ai-safety-and-guardrails, chatbot-and-conversational-apps, backend-development, error-handling, observability, api-integrations-and-webhooks

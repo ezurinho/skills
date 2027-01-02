@@ -1,5 +1,5 @@
 ---
-name: DEV-063-network-policy-creator
+name: network-policy-creator
 description: "Generated Agentic skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,17 +1,6 @@
 ---
 name: lead-linkedin-topic-research
-description: >
-  Use when LinkedIn topic research, LinkedIn content ideas, topic
-  list, 话题研究, 内容选题, LinkedIn 选题, 领英话题,
-  what to post on LinkedIn, trending B2B topics, angle research, or
-  planning what to write before drafting, including phase 8 LinkedIn
-  of this repo's lead run. Rank ICP-first high-engagement topic
-  angles from a 1-2 year window; output is a ranked topic list with
-  rationale, not a finished post. Read the fact-source entry docs/fact-sources.md and approved ICP; verify
-  trends with web search; invent no engagement rates. Distinct from
-  all lead-linkedin-* post-writing skills. Not for writing post
-  copy, multi-platform calendars, publishing, email outreach, or
-  phase navigation.
+description: Use when LinkedIn topic research, LinkedIn content ideas, topic list, 话题研究, 内容选题, LinkedIn 选题, 领英话题, what to post on LinkedIn, trending B2B topics, angle research, or planning what to write before drafting, including phase 8 LinkedIn of this repo's lead run. Rank ICP-first high-engagement topic angles from a 1-2 year window; output is a ranked topic list with rationale, not a finished post. Read the fact-source entry docs/fact-sources.md and approved ICP; verify trends with web search; invent no engagement rates. Distinct from all lead-linkedin-* post-writing skills. Not for writing post copy, multi-platform calendars, publishing, email outreach, or phase navigation.
 ---
 
 # LinkedIn 选题调研（ICP 优先）

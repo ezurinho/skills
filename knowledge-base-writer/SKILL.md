@@ -1,8 +1,6 @@
 ---
 name: knowledge-base-writer
-description: |
-  Write knowledge base articles for support.
-  TRIGGERS - Use when user needs help with knowledge-base-writer related tasks.
+description: Write knowledge base articles for support. TRIGGERS - Use when user needs help with knowledge-base-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

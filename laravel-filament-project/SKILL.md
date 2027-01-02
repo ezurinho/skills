@@ -1,4 +1,5 @@
 ---
+name: laravel-filament-project
 description: Setup and configure Laravel projects with Filament. Includes composer scripts, dev tools (ide-helper, debugbar), and project conventions.
 ---
 

@@ -1,18 +1,6 @@
 ---
 name: marketing-content
-description: >
-  Use when the user wants to plan and create content, run Phase 3
-  Content, 内容策略, 帮我制定内容策略, 我要写网站文案, 需要广告视频脚本,
-  content strategy, editorial calendar, 内容日历, 配图方案, 视频脚本,
-  先跑一遍 content 阶段, or a full content pass that needs content
-  strategy, copywriting, and visual content together. Coordinate
-  marketing-content-strategy, marketing-copywriting, and
-  marketing-visual-content from the product context named in the
-  ledger; enforce hard dependencies before copywriting and visual
-  content; write strategy docs and matching tables under
-  deliverables/marketing/03-content/. Not for copy polish only, one
-  landing-page rewrite, paid-ad media planning, product-profile
-  setup, or phase navigation.
+description: Use when the user wants to plan and create content, run Phase 3 Content, 内容策略, 帮我制定内容策略, 我要写网站文案, 需要广告视频脚本, content strategy, editorial calendar, 内容日历, 配图方案, 视频脚本, 先跑一遍 content 阶段, or a full content pass that needs content strategy, copywriting, and visual content together. Coordinate marketing-content-strategy, marketing-copywriting, and marketing-visual-content from the product context named in the ledger; enforce hard dependencies before copywriting and visual content; write strategy docs and matching tables under deliverables/marketing/03-content/. Not for copy polish only, one landing-page rewrite, paid-ad media planning, product-profile setup, or phase navigation.
 ---
 
 # 营销内容阶段

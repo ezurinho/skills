@@ -1,8 +1,6 @@
 ---
 name: learning-analytics-plan
-description: |
-  Design learning analytics systems.
-  TRIGGERS - Use when user needs help with learning-analytics-plan related tasks.
+description: Design learning analytics systems. TRIGGERS - Use when user needs help with learning-analytics-plan related tasks.
 category: Education
 version: 1.0
 ---

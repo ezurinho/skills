@@ -1,9 +1,6 @@
 ---
 name: mify-image-gen
-description: |
-  Generate images using SiliconFlow API. Use when the user asks to create,
-  generate, or draw images. Supports FLUX, Stable Diffusion, and other
-  models via SiliconFlow's image generation API.
+description: Generate images using SiliconFlow API. Use when the user asks to create, generate, or draw images. Supports FLUX, Stable Diffusion, and other models via SiliconFlow's image generation API.
 license: MIT
 metadata:
   author: "542518553w-arch"

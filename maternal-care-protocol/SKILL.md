@@ -1,8 +1,6 @@
 ---
 name: maternal-care-protocol
-description: |
-  Design maternal care protocols.
-  TRIGGERS - Use when user needs help with maternal-care-protocol related tasks.
+description: Design maternal care protocols. TRIGGERS - Use when user needs help with maternal-care-protocol related tasks.
 category: Healthcare
 version: 1.0
 ---

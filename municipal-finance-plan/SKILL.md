@@ -1,8 +1,6 @@
 ---
 name: municipal-finance-plan
-description: |
-  Plan municipal finances.
-  TRIGGERS - Use when user needs help with municipal-finance-plan related tasks.
+description: Plan municipal finances. TRIGGERS - Use when user needs help with municipal-finance-plan related tasks.
 category: Government
 version: 1.0
 ---

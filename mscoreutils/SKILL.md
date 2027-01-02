@@ -1,5 +1,5 @@
 ---
-name: bioconductor-mscoreutils
+name: mscoreutils
 description: MsCoreUtils defines low-level functions for mass spectrometry data and is independent of any high-level data structures. These functions include mass spectra processing functions (noise estimation, smoothing, binning, baseline estimation),
 when_to_use: "Use when: Quantitative Aggregation: Calculating the robust summary of matrix columns (e.g., summarizing peptide quantitation values into protein intensities) using robustSummary().; Spectra Processing: Performing low-level mass spectra processing such as noise estimation, smoothing, and binning using functions like noise(), smooth(), and bin().; Missing Data Imputation: Imputing missing data in quantitative. Not for: For high-level, formal data structure manipulation of MS data, use Spectra or MSnbase instead because MsCoreUtils only provides low-level functions independent of high-level data structures.; For complete end-to-end LC-MS preprocessing workflows, use"
 user-invocable: false

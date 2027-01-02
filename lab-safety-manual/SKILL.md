@@ -1,8 +1,6 @@
 ---
 name: lab-safety-manual
-description: |
-  Create laboratory safety manuals with protocols.
-  TRIGGERS - Use when user needs help with lab-safety-manual related tasks.
+description: Create laboratory safety manuals with protocols. TRIGGERS - Use when user needs help with lab-safety-manual related tasks.
 category: Biotech
 version: 1.0
 ---

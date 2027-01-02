@@ -1,5 +1,5 @@
 ---
-name: artifact_markdown
+name: markdown
 metadata: { "includeInPrompt": false }
 description: Build or revise a plain markdown file (md) deliverable such as notes, a README, meeting minutes, documentation, or text the user will edit or paste elsewhere. Use whenever a build task's artifact kind is markdown. Covers markdown formatting conventions and read-back verification.
 ---

@@ -1,8 +1,6 @@
 ---
 name: multi-currency-accounting
-description: |
-  Design multi-currency accounting systems.
-  TRIGGERS - Use when user needs help with multi-currency-accounting related tasks.
+description: Design multi-currency accounting systems. TRIGGERS - Use when user needs help with multi-currency-accounting related tasks.
 category: Finance
 version: 1.0
 ---

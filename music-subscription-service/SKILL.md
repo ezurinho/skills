@@ -1,8 +1,6 @@
 ---
 name: music-subscription-service
-description: |
-  Design music subscription services.
-  TRIGGERS - Use when user needs help with music-subscription-service related tasks.
+description: Design music subscription services. TRIGGERS - Use when user needs help with music-subscription-service related tasks.
 category: Music Industry
 version: 1.0
 ---

@@ -1,17 +1,6 @@
 ---
 name: lead-linkedin-behind-scenes
-description: >
-  Use when behind-the-scenes, BTS, factory tour post, production
-  process showcase, manufacturing transparency, quality check post,
-  packaging process, 幕后, 幕后花絮, 工艺流程帖子, 工厂展示帖子,
-  产线展示, or Structure 3 LinkedIn process posts, including phase 8
-  LinkedIn of this repo's lead run. Read ledger product_context and
-  any approved ICP; write one English Structure 3 post plus shot notes
-  under deliverables/lead/08-linkedin/. Visual is required to publish;
-  this skill drafts copy only, and the user publishes or uses a
-  configured tool. Invent no processes, QC steps, or defect rates.
-  Distinct from expertise and personal-story posts. Not for topic
-  research, other LinkedIn post types, or phase navigation.
+description: Use when behind-the-scenes, BTS, factory tour post, production process showcase, manufacturing transparency, quality check post, packaging process, 幕后, 幕后花絮, 工艺流程帖子, 工厂展示帖子, 产线展示, or Structure 3 LinkedIn process posts, including phase 8 LinkedIn of this repo's lead run. Read ledger product_context and any approved ICP; write one English Structure 3 post plus shot notes under deliverables/lead/08-linkedin/. Visual is required to publish; this skill drafts copy only, and the user publishes or uses a configured tool. Invent no processes, QC steps, or defect rates. Distinct from expertise and personal-story posts. Not for topic research, other LinkedIn post types, or phase navigation.
 ---
 
 # LinkedIn 幕后流程帖（Structure 3）

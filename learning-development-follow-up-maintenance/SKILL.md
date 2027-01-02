@@ -1,8 +1,6 @@
 ---
 name: learning-development-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for employees and organisational leaders are checked and sustained.
-  TRIGGERS - Use when a learning and development specialist needs a follow-up & maintenance schedule for employees and organisational leaders in organisations across all sectors.
+description: Plan follow-up and maintenance so gains for employees and organisational leaders are checked and sustained. TRIGGERS - Use when a learning and development specialist needs a follow-up & maintenance schedule for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

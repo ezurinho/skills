@@ -1,5 +1,5 @@
 ---
-name: theoretical-economics-claude-skill
+name: maxwell2732__pAI-Econ-claude
 description: "Human-in-the-loop theoretical economics research pipeline: from economic intuition to manuscript skeleton in 10 structured stages with quality gates. Two modes: open-ended theory-development (default) and empirical-companion for building a minimal model around finished empirical results."
 user-invocable: true
 ---

@@ -1,11 +1,6 @@
 ---
 name: mobile-insecure-storage
-description: >
-  Detects sensitive data stored insecurely on mobile devices (Android/iOS). Trigger on: SharedPreferences,
-  NSUserDefaults, SQLite, Room DB, DataStore, Core Data, Keychain misconfiguration, external storage,
-  backup exposure, plaintext files, unencrypted databases, adb backup, iCloud backup, NSFileProtection,
-  EncryptedSharedPreferences, SQLCipher, allowBackup, FLAG_SECURE, keyboard cache, sensitive logs.
-  Covers MASVS-STORAGE-1 (local storage) and MASVS-STORAGE-2 (exposure to unauthorized actors).
+description: "Detects sensitive data stored insecurely on mobile devices (Android/iOS). Trigger on: SharedPreferences, NSUserDefaults, SQLite, Room DB, DataStore, Core Data, Keychain misconfiguration, external storage, backup exposure, plaintext files, unencrypted databases, adb backup, iCloud backup, NSFileProtection, EncryptedSharedPreferences, SQLCipher, allowBackup, FLAG_SECURE, keyboard cache, sensitive logs. Covers MASVS-STORAGE-1 (local storage) and MASVS-STORAGE-2 (exposure to unauthorized actors)."
 license: MIT
 compatibility: Designed for Claude Code. Android Studio, adb, apktool, jadx, objection, Frida, iMazing, idb recommended.
 metadata:

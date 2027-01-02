@@ -1,8 +1,6 @@
 ---
 name: literary-agent-query
-description: |
-  Write literary agent query letters with pitches.
-  TRIGGERS - Use when user needs help with literary-agent-query related tasks.
+description: Write literary agent query letters with pitches. TRIGGERS - Use when user needs help with literary-agent-query related tasks.
 category: Journalism
 version: 1.0
 ---

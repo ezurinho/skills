@@ -1,14 +1,9 @@
 ---
 name: klingai-install-auth
-description: 'Set up Kling AI API authentication with JWT tokens. Use when starting
-  a new Kling AI
+description: "'Set up Kling AI API authentication with JWT tokens. Use when starting a new Kling AI integration or troubleshooting auth issues. Trigger with phrases like ''kling ai setup'', ''klingai api key'', ''kling ai authentication'', ''configure klingai''. '"
 
-  integration or troubleshooting auth issues. Trigger with phrases like ''kling ai
-  setup'',
 
-  ''klingai api key'', ''kling ai authentication'', ''configure klingai''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

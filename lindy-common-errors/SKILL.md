@@ -1,16 +1,11 @@
 ---
 name: lindy-common-errors
-description: 'Troubleshoot common Lindy AI agent errors and workflow failures.
+description: "'Troubleshoot common Lindy AI agent errors and workflow failures. Use when encountering errors, debugging agent failures, or resolving integration problems. Trigger with phrases like \"lindy error\", \"lindy not working\", \"debug lindy\", \"lindy troubleshoot\", \"lindy agent failed\". '"
 
-  Use when encountering errors, debugging agent failures,
 
-  or resolving integration problems.
 
-  Trigger with phrases like "lindy error", "lindy not working",
 
-  "debug lindy", "lindy troubleshoot", "lindy agent failed".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Grep
 version: 1.20.0
 license: MIT

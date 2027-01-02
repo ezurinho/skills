@@ -1,5 +1,5 @@
 ---
-name: linkedin
+name: linkedin-skill
 description: LinkedIn automation skill — search people and companies, fetch profiles, send messages and InMails, manage connections, create posts, react, comment. Supports Sales Navigator.
 ---
 

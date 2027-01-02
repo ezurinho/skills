@@ -1,5 +1,5 @@
 ---
-name: bio-epitranscriptomics-m6anet-analysis
+name: m6anet-analysis
 description: Detect m6A modifications from Oxford Nanopore direct RNA sequencing using m6Anet. Use when analyzing epitranscriptomic modifications from long-read RNA data without immunoprecipitation.
 tool_type: python
 primary_tool: m6Anet

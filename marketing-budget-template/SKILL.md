@@ -1,8 +1,6 @@
 ---
 name: marketing-budget-template
-description: |
-  Create marketing budget templates with allocation.
-  TRIGGERS - Use when user needs help with marketing-budget-template related tasks.
+description: Create marketing budget templates with allocation. TRIGGERS - Use when user needs help with marketing-budget-template related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

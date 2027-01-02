@@ -1,8 +1,6 @@
 ---
 name: midwifery-feedback-complaints
-description: |
-  Collect feedback from pregnant and postnatal women and newborn babies and handle complaints fairly and visibly.
-  TRIGGERS - Use when a midwife needs a feedback & complaints handling for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Collect feedback from pregnant and postnatal women and newborn babies and handle complaints fairly and visibly. TRIGGERS - Use when a midwife needs a feedback & complaints handling for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

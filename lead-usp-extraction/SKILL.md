@@ -1,16 +1,6 @@
 ---
 name: lead-usp-extraction
-description: >
-  Use when extracting USPs, unique selling points, differentiation, competitive
-  advantage, gap analysis, value proposition, proof kit, 卖点提炼,
-  差异化, 竞争优势, or 外发定位短句. Run a seven-step competitive differentiation
-  pipeline: niche and persona, competitor map, UVP mining on seven axes, gap
-  matrix, capability overlay, differentiator options, then an outreach
-  positioning line plus proof kit. Match each USP to an ICP for outreach.
-  Read the ledger product_context and upstream ICP, positioning, or competitor
-  files when present; invent no competitor claims. Not for writing full email
-  sequences, SEO pages, ICP research itself, or the Kotler product-positioning
-  document.
+description: "Use when extracting USPs, unique selling points, differentiation, competitive advantage, gap analysis, value proposition, proof kit, 卖点提炼, 差异化, 竞争优势, or 外发定位短句. Run a seven-step competitive differentiation pipeline: niche and persona, competitor map, UVP mining on seven axes, gap matrix, capability overlay, differentiator options, then an outreach positioning line plus proof kit. Match each USP to an ICP for outreach. Read the ledger product_context and upstream ICP, positioning, or competitor files when present; invent no competitor claims. Not for writing full email sequences, SEO pages, ICP research itself, or the Kotler product-positioning document."
 ---
 
 # USP 提炼（竞品差异化）

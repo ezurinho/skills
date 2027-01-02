@@ -1,5 +1,5 @@
 ---
-name: bioconductor-lisaclust
+name: lisaclust
 description: lisaClust provides a series of functions to identify and visualise regions of tissue where spatial associations between cell-types is similar. This package can be used to provide a high-level summary of cell-type colocalization in multiplexed imaging data that has been segmented at a single-cell resolution.
 when_to_use: Use when: "Inroduction to lisaClust"; Single-cell RNA-seq analysis (lisaClust). Not for: Requires R ≥ 4.0 and Bioconductor ≥ 3.16
 user-invocable: false

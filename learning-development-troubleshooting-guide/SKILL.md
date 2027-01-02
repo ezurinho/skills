@@ -1,8 +1,6 @@
 ---
 name: learning-development-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a learning and development specialist meets in organisations across all sectors.
-  TRIGGERS - Use when a learning and development specialist needs a troubleshooting & problem solving for employees and organisational leaders in organisations across all sectors.
+description: Diagnose and resolve common problems a learning and development specialist meets in organisations across all sectors. TRIGGERS - Use when a learning and development specialist needs a troubleshooting & problem solving for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

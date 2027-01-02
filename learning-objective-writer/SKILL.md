@@ -1,8 +1,6 @@
 ---
 name: learning-objective-writer
-description: |
-  Write measurable learning objectives using Bloom's taxonomy.
-  TRIGGERS - Use when user needs help with learning-objective-writer related tasks.
+description: Write measurable learning objectives using Bloom's taxonomy. TRIGGERS - Use when user needs help with learning-objective-writer related tasks.
 category: Education
 version: 1.0
 ---

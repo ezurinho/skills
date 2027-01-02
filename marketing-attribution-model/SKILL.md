@@ -1,8 +1,6 @@
 ---
 name: marketing-attribution-model
-description: |
-  Build marketing attribution models for ROI.
-  TRIGGERS - Use when user needs help with marketing-attribution-model related tasks.
+description: Build marketing attribution models for ROI. TRIGGERS - Use when user needs help with marketing-attribution-model related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-new-client-onboarding
-description: |
-  Onboard developers, councils and private clients smoothly into a landscape architect's service in design studios and outdoor sites.
-  TRIGGERS - Use when a landscape architect needs a new client onboarding pack for developers, councils and private clients in design studios and outdoor sites.
+description: Onboard developers, councils and private clients smoothly into a landscape architect's service in design studios and outdoor sites. TRIGGERS - Use when a landscape architect needs a new client onboarding pack for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

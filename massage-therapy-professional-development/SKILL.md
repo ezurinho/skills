@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising massage therapist.
-  TRIGGERS - Use when a massage therapist needs a continuing professional development plan for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Plan and evidence continuing professional development for a practising massage therapist. TRIGGERS - Use when a massage therapist needs a continuing professional development plan for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

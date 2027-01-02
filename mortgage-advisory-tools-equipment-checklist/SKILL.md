@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a mortgage adviser relies on.
-  TRIGGERS - Use when a mortgage adviser needs a tools & equipment checklist for home buyers and homeowners in advice firms, branches and online.
+description: Select, check and maintain the tools and equipment a mortgage adviser relies on. TRIGGERS - Use when a mortgage adviser needs a tools & equipment checklist for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

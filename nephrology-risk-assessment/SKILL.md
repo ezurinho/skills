@@ -1,8 +1,6 @@
 ---
 name: nephrology-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
-  TRIGGERS - Use when a nephrologist needs a risk assessment for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Identify, score and control the risks in work for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre. TRIGGERS - Use when a nephrologist needs a risk assessment for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: meeting-cadence
-description: |
-  Design meeting cadences that balance alignment and productivity.
-  TRIGGERS - Use when user needs help with meeting-cadence related tasks.
+description: Design meeting cadences that balance alignment and productivity. TRIGGERS - Use when user needs help with meeting-cadence related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: lead-research-workflow-planner
-description: >-
-  Designs an end-to-end process for finding, extracting, enriching,
-  qualifying, and exporting leads. Use when the user wants a
-  repeatable lead workflow plan rather than a single source plan.
+description: Designs an end-to-end process for finding, extracting, enriching, qualifying, and exporting leads. Use when the user wants a repeatable lead workflow plan rather than a single source plan.
 license: MIT
 metadata:
   author: ProfileSpider

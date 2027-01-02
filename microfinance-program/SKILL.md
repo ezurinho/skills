@@ -1,8 +1,6 @@
 ---
 name: microfinance-program
-description: |
-  Design microfinance lending programs.
-  TRIGGERS - Use when user needs help with microfinance-program related tasks.
+description: Design microfinance lending programs. TRIGGERS - Use when user needs help with microfinance-program related tasks.
 category: Finance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: multi-cloud-strategy
-description: |
-  Design multi-cloud strategies.
-  TRIGGERS - Use when user needs help with multi-cloud-strategy related tasks.
+description: Design multi-cloud strategies. TRIGGERS - Use when user needs help with multi-cloud-strategy related tasks.
 category: DevOps
 version: 1.0
 ---

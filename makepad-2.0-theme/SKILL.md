@@ -1,11 +1,6 @@
 ---
 name: makepad-2.0-theme
-description: |
-  CRITICAL: Use for Makepad 2.0 theme system. Triggers on:
-  makepad theme, theme variable, theme color, theme font, theme spacing,
-  dark mode, light mode, theme switching, mod.themes, theme_mod,
-  theme.color_, theme.font_, theme.space_, theme.mspace_,
-  主题, 颜色, 字体, 暗色模式, 亮色模式, 主题切换, 样式
+description: "CRITICAL: Use for Makepad 2.0 theme system. Triggers on: makepad theme, theme variable, theme color, theme font, theme spacing, dark mode, light mode, theme switching, mod.themes, theme_mod, theme.color_, theme.font_, theme.space_, theme.mspace_, 主题, 颜色, 字体, 暗色模式, 亮色模式, 主题切换, 样式"
 ---
 
 # Makepad 2.0 Theme System

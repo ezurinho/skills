@@ -1,8 +1,6 @@
 ---
 name: mine-safety-program
-description: |
-  Design mine safety programs.
-  TRIGGERS - Use when user needs help with mine-safety-program related tasks.
+description: Design mine safety programs. TRIGGERS - Use when user needs help with mine-safety-program related tasks.
 category: Mining
 version: 1.0
 ---

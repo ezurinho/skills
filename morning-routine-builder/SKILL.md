@@ -1,8 +1,6 @@
 ---
 name: morning-routine-builder
-description: |
-  Build morning routines with optimization.
-  TRIGGERS - Use when user needs help with morning-routine-builder related tasks.
+description: Build morning routines with optimization. TRIGGERS - Use when user needs help with morning-routine-builder related tasks.
 category: Personal Development
 version: 1.0
 ---

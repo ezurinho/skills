@@ -1,17 +1,6 @@
 ---
 name: kilpailu-compliance
-description: >
-  Kilpailuoikeudellinen compliance ja viranomaistarkastuksiin
-  varautuminen Suomessa. Käytä tätä skilliä, kun organisaatio rakentaa
-  tai päivittää kilpailu-compliance-ohjelmaa, laatii pelisääntöjä
-  kilpailijakontakteille, toimialajärjestötoiminnalle tai
-  tietojenvaihdolle, varautuu KKV:n tai komission yllätystarkastukseen
-  (dawn raid) tai on tarkastuksen kohteena, kouluttaa henkilöstöä
-  kilpailusäännöistä tai arvioi julkisyhteisön elinkeinotoiminnan
-  kilpailuneutraliteettia. Triggeröi sanoista: kilpailu-compliance,
-  compliance-ohjelma, dawn raid, yllätystarkastus, KKV:n tarkastus,
-  toimialajärjestö, kilpailijatapaaminen, tietojenvaihto-ohje,
-  kilpailuneutraliteetti, kuntayhtiö, sisäinen tutkinta.
+description: "Kilpailuoikeudellinen compliance ja viranomaistarkastuksiin varautuminen Suomessa. Käytä tätä skilliä, kun organisaatio rakentaa tai päivittää kilpailu-compliance-ohjelmaa, laatii pelisääntöjä kilpailijakontakteille, toimialajärjestötoiminnalle tai tietojenvaihdolle, varautuu KKV:n tai komission yllätystarkastukseen (dawn raid) tai on tarkastuksen kohteena, kouluttaa henkilöstöä kilpailusäännöistä tai arvioi julkisyhteisön elinkeinotoiminnan kilpailuneutraliteettia. Triggeröi sanoista: kilpailu-compliance, compliance-ohjelma, dawn raid, yllätystarkastus, KKV:n tarkastus, toimialajärjestö, kilpailijatapaaminen, tietojenvaihto-ohje, kilpailuneutraliteetti, kuntayhtiö, sisäinen tutkinta."
 ---
 
 # Kilpailu-compliance ja tarkastusvalmius

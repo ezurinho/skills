@@ -1,10 +1,6 @@
 ---
 name: nature-social-science
-description: >-
-  Turns a social-science interest into a research question, evidence route, and
-  claim ceiling from notes the user supplies. Use when the user asks for a
-  thesis topic, a research question, a literature gap, or a check that a claim
-  stays inside the evidence.
+description: Turns a social-science interest into a research question, evidence route, and claim ceiling from notes the user supplies. Use when the user asks for a thesis topic, a research question, a literature gap, or a check that a claim stays inside the evidence.
 license: Apache-2.0
 metadata:
   category: education

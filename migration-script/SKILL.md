@@ -1,8 +1,6 @@
 ---
 name: migration-script
-description: |
-  Write database migration scripts with rollback support.
-  TRIGGERS - Use when user needs help with migration-script related tasks.
+description: Write database migration scripts with rollback support. TRIGGERS - Use when user needs help with migration-script related tasks.
 category: Development
 version: 1.0
 ---

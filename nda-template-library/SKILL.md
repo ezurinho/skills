@@ -1,8 +1,6 @@
 ---
 name: nda-template-library
-description: |
-  Build NDA template libraries with variations.
-  TRIGGERS - Use when user needs help with nda-template-library related tasks.
+description: Build NDA template libraries with variations. TRIGGERS - Use when user needs help with nda-template-library related tasks.
 category: Legal
 version: 1.0
 ---

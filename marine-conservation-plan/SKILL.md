@@ -1,8 +1,6 @@
 ---
 name: marine-conservation-plan
-description: |
-  Plan marine conservation.
-  TRIGGERS - Use when user needs help with marine-conservation-plan related tasks.
+description: Plan marine conservation. TRIGGERS - Use when user needs help with marine-conservation-plan related tasks.
 category: Marine
 version: 1.0
 ---

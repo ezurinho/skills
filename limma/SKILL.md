@@ -1,5 +1,5 @@
 ---
-name: bioconductor-limma
+name: limma
 description: Given a matrix of counts (e.g. from featureCounts) and optional information about the genes, this tool performs differential expression (DE) using the limma Bioconductor package and produces plots and tables useful in DE analysis. Interacti
 when_to_use: "Use when: Microarray differential expression; RNA-seq (via voom transformation); Complex designs: factorial, time-course, blocking; Batch effect correction with duplicateCorrelation; Rotation test for gene set testing (ROAST/MROAST)"
 user-invocable: false

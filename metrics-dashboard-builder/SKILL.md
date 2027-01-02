@@ -1,5 +1,5 @@
 ---
-name: DEV-010-metrics-dashboard-builder
+name: metrics-dashboard-builder
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: learning-development-compliance-checklist
-description: |
-  Check work in organisations across all sectors against the laws, standards and codes that govern a learning and development specialist.
-  TRIGGERS - Use when a learning and development specialist needs a compliance & standards checklist for employees and organisational leaders in organisations across all sectors.
+description: Check work in organisations across all sectors against the laws, standards and codes that govern a learning and development specialist. TRIGGERS - Use when a learning and development specialist needs a compliance & standards checklist for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

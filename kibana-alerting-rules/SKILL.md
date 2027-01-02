@@ -1,12 +1,6 @@
 ---
 name: kibana-alerting-rules
-description: >
-  Create and manage Kibana alerting rules and the action policies that notify on their
-  alerts, for both Universal Alerting and classic alerting. Use when the user wants
-  to be alerted or notified about conditions in their data, change where or how often
-  alerts notify (including snoozing notifications), edit, enable, disable, or delete
-  existing rules or action policies, or list existing alerting, including managing
-  rules with Terraform. Not for Security detection rules.
+description: Create and manage Kibana alerting rules and the action policies that notify on their alerts, for both Universal Alerting and classic alerting. Use when the user wants to be alerted or notified about conditions in their data, change where or how often alerts notify (including snoozing notifications), edit, enable, disable, or delete existing rules or action policies, or list existing alerting, including managing rules with Terraform. Not for Security detection rules.
 metadata:
   author: elastic
   version: 0.4.2

@@ -1,16 +1,6 @@
 ---
 name: lead-distributor-research
-description: >
-  Use when researching distributors, finding wholesalers, 分销商, 经销商,
-  批发商, 渠道合作伙伴, channel partner, distribution network, wholesale
-  partner, find distributors, 简研, or wholesale research. Profile
-  channel partners: detailed mode fills eleven dimensions including
-  partnership potential; brief mode is this skill's second table, not
-  a separate entry. Read the fact-source entry docs/fact-sources.md. Discover with web search; fetch each
-  domain. Aim for about ten verified names; report the real count.
-  Default headcount cap 200 unless user or context sets another.
-  Invent no headcount or emails. Not for end-customer lists, retailer
-  lists, or contact harvesting.
+description: "Use when researching distributors, finding wholesalers, 分销商, 经销商, 批发商, 渠道合作伙伴, channel partner, distribution network, wholesale partner, find distributors, 简研, or wholesale research. Profile channel partners: detailed mode fills eleven dimensions including partnership potential; brief mode is this skill's second table, not a separate entry. Read the fact-source entry docs/fact-sources.md. Discover with web search; fetch each domain. Aim for about ten verified names; report the real count. Default headcount cap 200 unless user or context sets another. Invent no headcount or emails. Not for end-customer lists, retailer lists, or contact harvesting."
 ---
 
 # 分销商调研

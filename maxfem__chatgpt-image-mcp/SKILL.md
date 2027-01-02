@@ -1,5 +1,5 @@
 ---
-name: chatgpt-image
+name: maxfem__chatgpt-image-mcp
 description: Gera e edita imagens no ChatGPT (gerador de imagens da conta logada, sem API da OpenAI e sem custo por imagem) direto do chat, pelo MCP `chatgpt-image`. Fila Central Única (porta 9364) compartilhada entre projetos, Chrome isolado fora da tela (porta 9363, perfil ~/.chatgpt-image-profile), imagens de referência anexadas, ajuste na mesma conversa, proporção, fundo transparente, comandos de visibilidade (/showbrowser, /hidebrowser, /loginbrowser) e protocolo de Auto-Healing. Use quando pedirem imagem "no ChatGPT", "pelo GPT", "GPT Image", "/chatgpt-image", ou quando quiserem gerar imagem sem gastar crédito de API.
 ---
 

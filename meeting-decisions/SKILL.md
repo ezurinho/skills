@@ -1,8 +1,6 @@
 ---
 name: meeting-decisions
-description: >-
-  Extracts decisions, owners, and open questions from meeting notes. Use when
-  the user asks for meeting notes, action items, or a decision log.
+description: Extracts decisions, owners, and open questions from meeting notes. Use when the user asks for meeting notes, action items, or a decision log.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/extract_decisions.py. No network and no extra packages.

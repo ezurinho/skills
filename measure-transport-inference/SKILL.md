@@ -1,18 +1,6 @@
 ---
 name: measure-transport-inference
-description: >
-  Measure transport for inference and simulation (Marzouk school): monotone triangular
-  (Knothe–Rosenblatt) maps in two learning regimes — map-from-density (variational, KL
-  against an unnormalized target; includes transport-preconditioned MCMC) and
-  map-from-samples (maximum likelihood, per-component convex objectives, ATM greedy
-  feature selection) — plus block-triangular conditional maps for likelihood-free /
-  simulation-based inference and amortized posteriors. Use to sample an awkward
-  density, estimate joint/conditional densities from samples, build a generative
-  conditional ("sample θ given y without a likelihood"), precondition a badly mixing
-  MCMC chain, or on "normalizing flow", "transport map", "push the prior to the
-  posterior", "simulation-based inference". Owns COUPLING machinery only: NOT MCMC
-  diagnostics/model checking (bayesian-workflow), NOT what to measure
-  (bayesian-optimal-design), NOT rare-event tilting (rare-event-is).
+description: "Measure transport for inference and simulation (Marzouk school): monotone triangular (Knothe–Rosenblatt) maps in two learning regimes — map-from-density (variational, KL against an unnormalized target; includes transport-preconditioned MCMC) and map-from-samples (maximum likelihood, per-component convex objectives, ATM greedy feature selection) — plus block-triangular conditional maps for likelihood-free / simulation-based inference and amortized posteriors. Use to sample an awkward density, estimate joint/conditional densities from samples, build a generative conditional (\"sample θ given y without a likelihood\"), precondition a badly mixing MCMC chain, or on \"normalizing flow\", \"transport map\", \"push the prior to the posterior\", \"simulation-based inference\". Owns COUPLING machinery only: NOT MCMC diagnostics/model checking (bayesian-workflow), NOT what to measure (bayesian-optimal-design), NOT rare-event tilting (rare-event-is)."
 compatibility: "Bundled scripts/kr_map.py (stdlib): linear KR map from samples with the
   Gaussian verification anchor (Cholesky recovery, pushforward, Jacobian identity, KR
   conditional = Gaussian conditional). Real work: Python + baptistar/ATM or MParT, or

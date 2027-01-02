@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-stakeholder-presentation
-description: |
-  Present locksmith findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a locksmith needs a stakeholder presentation for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Present locksmith findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a locksmith needs a stakeholder presentation for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

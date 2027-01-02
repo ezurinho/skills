@@ -1,12 +1,6 @@
 ---
 name: "lps-bench-benchmarking-safety-awareness"
-description: >
-  Audit MCP-based agent workflows for planning-time safety risks using the LPS-Bench
-  framework's 9 risk taxonomy (false assumptions, prompt injection, environment backdoors,
-  race conditions, etc.). Applies safety-aware planning analysis to long-horizon, multi-step
-  agent tasks. Triggers: "audit agent safety", "check my MCP tools for risks",
-  "safety review this agent workflow", "find planning-time risks in my agent",
-  "benchmark agent safety awareness", "test my computer-use agent for vulnerabilities"
+description: "Audit MCP-based agent workflows for planning-time safety risks using the LPS-Bench framework's 9 risk taxonomy (false assumptions, prompt injection, environment backdoors, race conditions, etc.). Applies safety-aware planning analysis to long-horizon, multi-step agent tasks. Triggers: \"audit agent safety\", \"check my MCP tools for risks\", \"safety review this agent workflow\", \"find planning-time risks in my agent\", \"benchmark agent safety awareness\", \"test my computer-use agent for vulnerabilities\""
 ---
 
 # LPS-Bench: Safety-Aware Planning Audit for MCP-Based Agents

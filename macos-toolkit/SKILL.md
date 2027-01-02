@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Mac Cli
+name: macos-toolkit
 description: " macOS command line tool for developers – The ultimate tool to manage your Mac. It provides a huge mac cli, shell, bash, cli, command-line-tool, linux."
 ---
 

@@ -1,13 +1,6 @@
 ---
 name: langchain-webhooks-events
-description: "Dispatch LangChain 1.0 chain/agent events to external systems \u2014\
-  \ webhooks, Kafka,\nRedis Streams, SNS \u2014 via async fire-and-forget callbacks,\
-  \ subgraph-aware wiring,\nand HMAC-signed delivery with idempotency keys. Use when\
-  \ firing webhooks on tool\ncalls, pushing telemetry to Kafka / Redis Streams, or\
-  \ fanning progress to multiple\nsubscribers without blocking the chain.\nTrigger\
-  \ with \"langchain webhook\", \"langchain event dispatch\", \"langchain callback\
-  \ kafka\",\n\"langchain pubsub\", \"langchain per-tool webhook\", \"BaseCallbackHandler\
-  \ webhook\",\n\"on_tool_end webhook\", \"langchain analytics event\".\n"
+description: "\"Dispatch LangChain 1.0 chain/agent events to external systems \\u2014\\ \\ webhooks, Kafka,\\nRedis Streams, SNS \\u2014 via async fire-and-forget callbacks,\\ \\ subgraph-aware wiring,\\nand HMAC-signed delivery with idempotency keys. Use when\\ \\ firing webhooks on tool\\ncalls, pushing telemetry to Kafka / Redis Streams, or\\ \\ fanning progress to multiple\\nsubscribers without blocking the chain.\\nTrigger\\ \\ with \\\"langchain webhook\\\", \\\"langchain event dispatch\\\", \\\"langchain callback\\ \\ kafka\\\",\\n\\\"langchain pubsub\\\", \\\"langchain per-tool webhook\\\", \\\"BaseCallbackHandler\\ \\ webhook\\\",\\n\\\"on_tool_end webhook\\\", \\\"langchain analytics event\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(python:*)
 version: 2.7.0
 license: MIT

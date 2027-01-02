@@ -1,11 +1,6 @@
 ---
 name: makepad-2.0-migration
-description: |
-  CRITICAL: Use for migrating from Makepad 1.x to 2.0. Triggers on:
-  makepad migration, live_design to script_mod, makepad upgrade, makepad 1.x,
-  old syntax, new syntax, makepad breaking changes, makepad 迁移, 旧语法,
-  LiveHook to ScriptHook, apply_over to script_apply_eval,
-  Live to Script, live_design!, angle brackets to curly braces
+description: "CRITICAL: Use for migrating from Makepad 1.x to 2.0. Triggers on: makepad migration, live_design to script_mod, makepad upgrade, makepad 1.x, old syntax, new syntax, makepad breaking changes, makepad 迁移, 旧语法, LiveHook to ScriptHook, apply_over to script_apply_eval, Live to Script, live_design!, angle brackets to curly braces"
 ---
 
 # Makepad 1.x to 2.0 Migration Skill

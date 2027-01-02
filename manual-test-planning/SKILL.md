@@ -1,15 +1,6 @@
 ---
 name: manual-test-planning
-description: >
-  Produce a plain-language manual test plan from the context supplied to it — an executive summary, a high-level list
-  of named tests, and a detail section per test with the steps a person follows by hand and the outcomes they should
-  expect. Use when you want to create, draft, generate, or outline a manual test plan, manual QA steps, hands-on
-  verification steps, or an acceptance walkthrough for a feature, change, branch, plan, or PR. When the plan holds
-  more than five tests and at least two natural categories emerge, both the test list and the detail sections are
-  organized under plain-language categories. When nothing in the
-  supplied context can be manually tested, it says so and asks for more context instead of producing a document. Does
-  not analyze code for automated test coverage gaps — use automated-test-planning. Does not write test code — use tdd. Does not
-  review code quality — use code-review. Does not stress-test an existing plan — use iterative-plan-review.
+description: Produce a plain-language manual test plan from the context supplied to it — an executive summary, a high-level list of named tests, and a detail section per test with the steps a person follows by hand and the outcomes they should expect. Use when you want to create, draft, generate, or outline a manual test plan, manual QA steps, hands-on verification steps, or an acceptance walkthrough for a feature, change, branch, plan, or PR. When the plan holds more than five tests and at least two natural categories emerge, both the test list and the detail sections are organized under plain-language categories. When nothing in the supplied context can be manually tested, it says so and asks for more context instead of producing a document. Does not analyze code for automated test coverage gaps — use automated-test-planning. Does not write test code — use tdd. Does not review code quality — use code-review. Does not stress-test an existing plan — use iterative-plan-review.
 argument-hint: "[optional: files, a branch, a plan, a PR, or a description of what to manually test]"
 allowed-tools: Bash(git *), Read, Grep, Glob, Write, Agent, Bash(bash "${CLAUDE_PLUGIN_ROOT}/scripts/han-config-dir.sh")
 ---

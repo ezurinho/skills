@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a biomedical scientist relies on.
-  TRIGGERS - Use when a biomedical scientist needs a tools & equipment checklist for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Select, check and maintain the tools and equipment a biomedical scientist relies on. TRIGGERS - Use when a biomedical scientist needs a tools & equipment checklist for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

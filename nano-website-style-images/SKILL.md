@@ -1,12 +1,6 @@
 ---
-name: website-style-images
-description: >
-  Generate images matching a website's visual style. Use this skill when the user wants to:
-  create images in the style of a website, match a website's aesthetic, generate branded images
-  from a URL, create banners/social posts/hero images matching a site's design, extract a
-  website's visual identity and produce images in that style, or replicate a website's look and feel
-  in new images. Also trigger when the user mentions 网站风格图片, 匹配网站风格, 品牌风格图片,
-  网站设计风格生成, 根据网站生成图片, or 仿站风格.
+name: nano-website-style-images
+description: "Generate images matching a website's visual style. Use this skill when the user wants to: create images in the style of a website, match a website's aesthetic, generate branded images from a URL, create banners/social posts/hero images matching a site's design, extract a website's visual identity and produce images in that style, or replicate a website's look and feel in new images. Also trigger when the user mentions 网站风格图片, 匹配网站风格, 品牌风格图片, 网站设计风格生成, 根据网站生成图片, or 仿站风格."
 emoji: "🌐"
 metadata:
   openclaw:

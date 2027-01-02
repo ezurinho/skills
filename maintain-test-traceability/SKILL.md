@@ -1,12 +1,6 @@
 ---
 name: maintain-test-traceability
-description: >-
-  Build or update a versioned test traceability register linking requirements and
-  acceptance criteria to scenarios, cases, automation, executions, defects, and
-  evidence. Use when asked to maintain an RTM, connect test artifacts, validate
-  lineage after a requirement or test change, or find broken and stale trace links.
-  Records only evidenced relationships and does not assess coverage sufficiency,
-  infer pass status, or modify source systems without review.
+description: Build or update a versioned test traceability register linking requirements and acceptance criteria to scenarios, cases, automation, executions, defects, and evidence. Use when asked to maintain an RTM, connect test artifacts, validate lineage after a requirement or test change, or find broken and stale trace links. Records only evidenced relationships and does not assess coverage sufficiency, infer pass status, or modify source systems without review.
 license: MIT
 metadata:
   author: TheTestingAcademy

@@ -1,8 +1,6 @@
 ---
 name: luxury-real-estate-marketing
-description: |
-  Design luxury real estate marketing.
-  TRIGGERS - Use when user needs help with luxury-real-estate-marketing related tasks.
+description: Design luxury real estate marketing. TRIGGERS - Use when user needs help with luxury-real-estate-marketing related tasks.
 category: Luxury
 version: 1.0
 ---

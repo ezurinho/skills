@@ -1,14 +1,6 @@
 ---
 name: monthly-performance-summary
-description: >
-  Generate a clear, client-ready social media performance summary from Planable analytics
-  or a user-uploaded CSV export. Use this skill when the user asks for a social media monthly
-  report, performance recap, analytics summary, or results overview for a client, or says things
-  like "summarize last month's performance", "give me a report for [client]", "how did we do this
-  month", "pull the analytics for [workspace]", or uploads a CSV with social media data and asks
-  for a summary. Works with or without a Planable account. To compare several clients, use
-  cross-client-metrics-overview, and for one report that also covers SEO and AI search, use
-  seo-ai-social-report.
+description: Generate a clear, client-ready social media performance summary from Planable analytics or a user-uploaded CSV export. Use this skill when the user asks for a social media monthly report, performance recap, analytics summary, or results overview for a client, or says things like "summarize last month's performance", "give me a report for [client]", "how did we do this month", "pull the analytics for [workspace]", or uploads a CSV with social media data and asks for a summary. Works with or without a Planable account. To compare several clients, use cross-client-metrics-overview, and for one report that also covers SEO and AI search, use seo-ai-social-report.
 ---
 
 # Monthly performance summary

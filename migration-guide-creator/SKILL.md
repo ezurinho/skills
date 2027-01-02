@@ -1,15 +1,9 @@
 ---
 name: migration-guide-creator
-description: 'Create migration guide creator operations. Auto-activating skill for
-  Technical Documentation.
+description: "'Create migration guide creator operations. Auto-activating skill for Technical Documentation. Triggers on: migration guide creator, migration guide creator Part of the Technical Documentation skill category. Use when working with migration guide creator functionality. Trigger with phrases like \"migration guide creator\", \"migration creator\", \"migration\". '"
 
-  Triggers on: migration guide creator, migration guide creator
 
-  Part of the Technical Documentation skill category. Use when working with migration
-  guide creator functionality. Trigger with phrases like "migration guide creator",
-  "migration creator", "migration".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

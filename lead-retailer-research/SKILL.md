@@ -1,16 +1,6 @@
 ---
 name: lead-retailer-research
-description: >
-  Use when researching retail brands, finding niche retailers, building a
-  retail prospect list, 零售商, 品牌零售, 零售市场, 零售品牌调研, or retail
-  research, or when the user mentions retailer, niche retail, retail
-  prospect, or retail profiling. Identify and profile retail brands in a
-  target market for a product niche; default size cap is under 200
-  employees. Classify each as market leader, emerging player, niche focus,
-  or regional specialist, with a specific observable niche focus. Write to
-  deliverables/lead/02-companies/. Read the ledger product_context; invent
-  no companies or headcount. Not for distributor lists, end-customer
-  company research, or contact scraping.
+description: Use when researching retail brands, finding niche retailers, building a retail prospect list, 零售商, 品牌零售, 零售市场, 零售品牌调研, or retail research, or when the user mentions retailer, niche retail, retail prospect, or retail profiling. Identify and profile retail brands in a target market for a product niche; default size cap is under 200 employees. Classify each as market leader, emerging player, niche focus, or regional specialist, with a specific observable niche focus. Write to deliverables/lead/02-companies/. Read the ledger product_context; invent no companies or headcount. Not for distributor lists, end-customer company research, or contact scraping.
 ---
 
 # 零售商调研（品牌画像）

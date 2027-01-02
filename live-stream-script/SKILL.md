@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Live Stream Script
+name: live-stream-script
 description: "Generate live-stream scripts for product pitches, hooks, and closing CTAs. Use when preparing sales scripts, writing product intros, crafting hooks."
 author: BytesAgain
 homepage: https://bytesagain.com

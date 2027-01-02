@@ -1,9 +1,6 @@
 ---
 name: kb-import
-description: |
-  Import knowledge from existing documents into structured KB entries.
-  Reads source documents (Markdown, PDF, DOCX, plain text), extracts key information,
-  and creates properly formatted KB entries with YAML frontmatter.
+description: Import knowledge from existing documents into structured KB entries. Reads source documents (Markdown, PDF, DOCX, plain text), extracts key information, and creates properly formatted KB entries with YAML frontmatter.
 ---
 
 # KB Import Workflow

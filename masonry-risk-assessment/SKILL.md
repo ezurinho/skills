@@ -1,8 +1,6 @@
 ---
 name: masonry-risk-assessment
-description: |
-  Identify, score and control the risks in work for builders, homeowners and heritage organisations in construction sites and historic buildings.
-  TRIGGERS - Use when a mason and bricklayer needs a risk assessment for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Identify, score and control the risks in work for builders, homeowners and heritage organisations in construction sites and historic buildings. TRIGGERS - Use when a mason and bricklayer needs a risk assessment for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

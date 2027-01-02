@@ -1,8 +1,6 @@
 ---
 name: needs-assessment-community
-description: |
-  Conduct community needs assessments with data.
-  TRIGGERS - Use when user needs help with needs-assessment-community related tasks.
+description: Conduct community needs assessments with data. TRIGGERS - Use when user needs help with needs-assessment-community related tasks.
 category: Nonprofit
 version: 1.0
 ---

@@ -1,15 +1,6 @@
 ---
 name: msp-brand
-description: >
-  Use this skill whenever generating ANY document, marketing material, email, proposal, slide deck,
-  or other customer- or internal-facing content for your MSP, so that naming, visual style, and
-  voice stay consistent. Triggers include any request to create, write, design, or format content
-  "for us", "for my MSP", "on brand", "branded", or anything that will carry the company's name,
-  logo, colors, or voice: flyers, one-pagers, case studies, cold emails, sales scripts, proposals,
-  decks, social posts, letterhead, email signatures, or web copy (content and voice only; site
-  build and hosting is msp-website-setup). Always load this skill before
-  producing branded output, and apply it alongside content skills like msp-sales, msp-pricing,
-  docx, and pptx.
+description: "Use this skill whenever generating ANY document, marketing material, email, proposal, slide deck, or other customer- or internal-facing content for your MSP, so that naming, visual style, and voice stay consistent. Triggers include any request to create, write, design, or format content \"for us\", \"for my MSP\", \"on brand\", \"branded\", or anything that will carry the company's name, logo, colors, or voice: flyers, one-pagers, case studies, cold emails, sales scripts, proposals, decks, social posts, letterhead, email signatures, or web copy (content and voice only; site build and hosting is msp-website-setup). Always load this skill before producing branded output, and apply it alongside content skills like msp-sales, msp-pricing, docx, and pptx."
 ---
 
 # MSP Brand Details

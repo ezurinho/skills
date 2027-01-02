@@ -1,10 +1,6 @@
 ---
 name: missing-protections
-description: >
-  Review supplied contract terms for relevant protection gaps, with applicability,
-  coverage limits, source evidence and scoped drafting options when requested.
-  Use when checking what protections a contract may be missing. Trigger with
-  "missing-protections" or "what protections is this contract missing".
+description: Review supplied contract terms for relevant protection gaps, with applicability, coverage limits, source evidence and scoped drafting options when requested. Use when checking what protections a contract may be missing. Trigger with "missing-protections" or "what protections is this contract missing".
 allowed-tools: Read, Glob, Grep, Write
 version: 1.2.0
 author: Intent Solutions <jeremy@intentsolutions.io>

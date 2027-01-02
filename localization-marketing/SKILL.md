@@ -1,8 +1,6 @@
 ---
 name: localization-marketing
-description: |
-  Design marketing localization strategies.
-  TRIGGERS - Use when user needs help with localization-marketing related tasks.
+description: Design marketing localization strategies. TRIGGERS - Use when user needs help with localization-marketing related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

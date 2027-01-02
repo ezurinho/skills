@@ -1,5 +1,5 @@
 ---
-name: code-formatter
+name: mcp_clean_skill
 description: Formats Python code using the black formatter
 triggers:
   - when user wants to format Python code

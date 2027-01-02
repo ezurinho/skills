@@ -1,17 +1,12 @@
 ---
 name: legal-subsumption-sigmacodeat
 title: Legal Subsumption Skill
-description: 'Performs legal subsumption: maps a concrete fact pattern (Sachverhalt) to the
+description: "'Performs legal subsumption: maps a concrete fact pattern (Sachverhalt) to the applicable legal norm (Tatbestand → Rechtsfolge). Works for DE/AT/CH law. Steps: extract facts → identify applicable norms → subsume facts under norms → state the legal consequence. Cites exact §§ and controlling case law from the brain. NEVER issues binding legal advice; flags every conclusion as an AI-assisted legal analysis requiring attorney review.'"
 
-  applicable legal norm (Tatbestand → Rechtsfolge). Works for DE/AT/CH law.
 
-  Steps: extract facts → identify applicable norms → subsume facts under norms →
 
-  state the legal consequence. Cites exact §§ and controlling case law from the
 
-  brain. NEVER issues binding legal advice; flags every conclusion as an
 
-  AI-assisted legal analysis requiring attorney review.'
 author: Sigmacodeat
 author_url: https://github.com/Sigmacodeat/Sigmabrain/tree/main/server/skills/legal-subsumption
 license: MIT

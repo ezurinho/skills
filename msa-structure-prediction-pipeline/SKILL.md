@@ -1,10 +1,6 @@
 ---
 name: msa-structure-prediction-pipeline
-description: >
-  Plan or run MSA-Search → OpenFold3 structure prediction, including sequence
-  validation and A3M-to-folding handoff checks without service execution.
-  Use for the combined homology-search and folding workflow; use an individual
-  NIM skill for a request involving only that service.
+description: Plan or run MSA-Search → OpenFold3 structure prediction, including sequence validation and A3M-to-folding handoff checks without service execution. Use for the combined homology-search and folding workflow; use an individual NIM skill for a request involving only that service.
 license: Apache-2.0 AND CC-BY-4.0
 allowed-tools: Read, Write, AskUserQuestion
 ---

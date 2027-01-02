@@ -1,8 +1,6 @@
 ---
 name: model-casting-guide
-description: |
-  Guide model casting for fashion projects.
-  TRIGGERS - Use when user needs help with model-casting-guide related tasks.
+description: Guide model casting for fashion projects. TRIGGERS - Use when user needs help with model-casting-guide related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

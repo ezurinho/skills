@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-client-explanation
-description: |
-  Explain complex mediator and arbitrator matters to parties in dispute and their representatives in plain, honest language.
-  TRIGGERS - Use when a mediator and arbitrator needs a client explanation & communication guide for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Explain complex mediator and arbitrator matters to parties in dispute and their representatives in plain, honest language. TRIGGERS - Use when a mediator and arbitrator needs a client explanation & communication guide for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

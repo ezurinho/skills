@@ -1,10 +1,6 @@
 ---
 name: manuscript-revision
-description: >
-  Use when responding to reviewer comments or editing a manuscript after peer
-  review: point-by-point response letters, triaging comments, planning new
-  analyses, tracking changes, rebutting respectfully, handling disagreement,
-  and keeping the revised text, figures, and response consistent.
+description: "Use when responding to reviewer comments or editing a manuscript after peer review: point-by-point response letters, triaging comments, planning new analyses, tracking changes, rebutting respectfully, handling disagreement, and keeping the revised text, figures, and response consistent."
 license: CC-BY-4.0
 ---
 

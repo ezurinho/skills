@@ -1,5 +1,5 @@
 ---
-name: minimax-h3-colab
+name: killkli__minimax-h3-colab-skill
 description: Create short MiniMax H3 first-frame or reference-to-video clips from local images through Google Colab CLI. Use when a user asks for image-guided H3 video generation or a sequential batch of clips.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: bioconductor-mast
+name: mast
 description: Methods and models for handling zero-inflated single cell assay data.
 when_to_use: "Use when: Zero-Inflated scRNA-seq DE: Performing differential expression analysis on single-cell RNA-seq data using a Hurdle model (zlm) to account for bimodal expression patterns.; Data Filtering: Filtering outlier cells and wells where discrete and continuous parts of the signal deviate significantly, visualized via plotSCAConcordance and applied via mast_filter.; Two-Sample Testing: Conducting combined n. Not for: Raw Integer Counts: For un-normalized, raw integer counts; use zinbwave instead because MAST expects log-transformed, approximately scale-normalized data.; Basic QC and Visualization: For simple quality control metric calculation without differential"
 user-invocable: false

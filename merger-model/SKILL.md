@@ -1,16 +1,6 @@
 ---
 name: "merger-model"
-description: >-
-  Models what an acquisition does to pro forma EPS: offer terms and premium,
-  sources and uses, purchase price allocation, the five-part adjustment stack,
-  accretion or dilution by year with its attribution, and the breakeven
-  synergy level tested as a share of the acquired company's cost base. Use
-  when the user asks "is this deal accretive", "run the accretion dilution",
-  "what does this do to EPS", "model the acquisition", "build the merger
-  model", or "merger consequences for the pitch". Do NOT use for pitch book
-  slides — use pitch-deck-skeleton instead; peer multiples — use
-  comps-analysis instead; or sponsor returns, leverage, or intrinsic cash-flow
-  valuation.
+description: "Models what an acquisition does to pro forma EPS: offer terms and premium, sources and uses, purchase price allocation, the five-part adjustment stack, accretion or dilution by year with its attribution, and the breakeven synergy level tested as a share of the acquired company's cost base. Use when the user asks \"is this deal accretive\", \"run the accretion dilution\", \"what does this do to EPS\", \"model the acquisition\", \"build the merger model\", or \"merger consequences for the pitch\". Do NOT use for pitch book slides — use pitch-deck-skeleton instead; peer multiples — use comps-analysis instead; or sponsor returns, leverage, or intrinsic cash-flow valuation."
 metadata:
   icon: ArrowJoin
 license: MIT

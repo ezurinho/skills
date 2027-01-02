@@ -1,5 +1,5 @@
 ---
-name: reddit-managed-vote
+name: managed-vote
 description: A test fixture that composes reddit with the packages it calls.
 ---
 

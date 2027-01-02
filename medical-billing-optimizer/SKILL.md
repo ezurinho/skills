@@ -1,5 +1,5 @@
 ---
-name: HEA-010-medical-billing-optimizer
+name: medical-billing-optimizer
 description: "Generated Transformative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

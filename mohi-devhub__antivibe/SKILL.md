@@ -1,5 +1,5 @@
 ---
-name: antivibe
+name: mohi-devhub__antivibe
 description: Code learning and audit framework. Analyze any codebase — new, legacy, or AI-generated — and produce educational explanations or architectural audits. Use when the user wants to understand WHAT and WHY behind any code, not just accept it.
 triggers:
   - phrase: "/antivibe"

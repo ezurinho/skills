@@ -1,8 +1,6 @@
 ---
 name: lab-protocol-writer
-description: |
-  Write laboratory protocols with procedures and safety.
-  TRIGGERS - Use when user needs help with lab-protocol-writer related tasks.
+description: Write laboratory protocols with procedures and safety. TRIGGERS - Use when user needs help with lab-protocol-writer related tasks.
 category: Biotech
 version: 1.0
 ---

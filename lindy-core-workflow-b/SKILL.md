@@ -1,16 +1,11 @@
 ---
 name: lindy-core-workflow-b
-description: 'Configure Lindy triggers, scheduling, multi-agent delegation, and automation.
+description: "'Configure Lindy triggers, scheduling, multi-agent delegation, and automation. Use when setting up trigger-based workflows, scheduling agents, building multi-agent societies, or configuring agent delegation. Trigger with phrases like \"lindy automation\", \"schedule lindy agent\", \"lindy workflow automation\", \"lindy delegation\", \"lindy multi-agent\". '"
 
-  Use when setting up trigger-based workflows, scheduling agents,
 
-  building multi-agent societies, or configuring agent delegation.
 
-  Trigger with phrases like "lindy automation", "schedule lindy agent",
 
-  "lindy workflow automation", "lindy delegation", "lindy multi-agent".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.20.0
 license: MIT

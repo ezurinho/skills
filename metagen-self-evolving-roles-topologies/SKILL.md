@@ -1,16 +1,6 @@
 ---
 name: "metagen-self-evolving-roles-topologies"
-description: |
-  Self-evolving multi-agent orchestration that dynamically generates specialized roles and collaboration
-  topologies at inference time. Instead of fixed agent roles, MetaGen creates query-conditioned role
-  specifications, builds a minimal execution DAG, and iteratively refines both roles and structure using
-  lightweight feedback signals. Use when:
-  - "Set up a multi-agent pipeline to solve this problem"
-  - "Use self-evolving agents to generate and debug this code"
-  - "Orchestrate multiple specialized agents for this reasoning task"
-  - "Dynamically create roles to handle this complex task"
-  - "Build an adaptive agent topology for this multi-step problem"
-  - "Use MetaGen-style agent collaboration"
+description: "Self-evolving multi-agent orchestration that dynamically generates specialized roles and collaboration topologies at inference time. Instead of fixed agent roles, MetaGen creates query-conditioned role specifications, builds a minimal execution DAG, and iteratively refines both roles and structure using lightweight feedback signals. Use when: - \"Set up a multi-agent pipeline to solve this problem\" - \"Use self-evolving agents to generate and debug this code\" - \"Orchestrate multiple specialized agents for this reasoning task\" - \"Dynamically create roles to handle this complex task\" - \"Build an adaptive agent topology for this multi-step problem\" - \"Use MetaGen-style agent collaboration\""
 ---
 
 # MetaGen: Self-Evolving Roles and Topologies for Multi-Agent Reasoning

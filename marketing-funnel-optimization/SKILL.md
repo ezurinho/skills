@@ -1,17 +1,6 @@
 ---
 name: marketing-funnel-optimization
-description: >
-  Use when the user asks for full-funnel optimization, stage drop-off,
-  cross-stage priority, Visit-to-Referral mapping, 全链路漏斗, 阶段流失,
-  跨阶段优先级, or 漏斗优化 across Visit through Inquiry, Quote/Sample,
-  Order, Repeat, and Referral. Read approved 05-cro page and inquiry
-  deliverables; crawl the live site only to flag contradictions and
-  gaps; write a sourced cross-stage plan under
-  deliverables/marketing/05-cro/. Read the ledger product_context first;
-  invent no conversion rates or competitor URLs. Never paste skill
-  examples into the output. Not for a single-page layout pass, post-submit
-  reply scripts, standalone launch/referral/retention playbooks,
-  paid-media plans, or phase navigation.
+description: Use when the user asks for full-funnel optimization, stage drop-off, cross-stage priority, Visit-to-Referral mapping, 全链路漏斗, 阶段流失, 跨阶段优先级, or 漏斗优化 across Visit through Inquiry, Quote/Sample, Order, Repeat, and Referral. Read approved 05-cro page and inquiry deliverables; crawl the live site only to flag contradictions and gaps; write a sourced cross-stage plan under deliverables/marketing/05-cro/. Read the ledger product_context first; invent no conversion rates or competitor URLs. Never paste skill examples into the output. Not for a single-page layout pass, post-submit reply scripts, standalone launch/referral/retention playbooks, paid-media plans, or phase navigation.
 ---
 
 # 漏斗优化

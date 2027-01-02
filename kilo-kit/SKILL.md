@@ -1,9 +1,6 @@
 ---
-name: kilo-kit-core
-description: >-
-  Core Kilo-Kit skill enforcing Hard-Gate and Iron Law principles.
-  Ensures AI agents scan the system and codebase before proposing solutions.
-  Keywords: hard-gate, iron-law, evidence, scan, verify, system-check, codebase
+name: kilo-kit
+description: "Core Kilo-Kit skill enforcing Hard-Gate and Iron Law principles. Ensures AI agents scan the system and codebase before proposing solutions. Keywords: hard-gate, iron-law, evidence, scan, verify, system-check, codebase"
 version: 1.0.0
 behaviors: [search_code, read_file, run_command, reason, validate_data]
 dependencies: []

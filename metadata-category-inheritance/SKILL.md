@@ -1,12 +1,6 @@
 ---
 name: metadata-category-inheritance
-description: >-
-  Merchant category ownership versus platform binding, and metadata inheritance
-  from the binding root only. Use when changing categories, binding_status,
-  platform_domain_id, platform_category_id, parent cascade, metadata scope
-  MERCHANT_PARENT_CATEGORY or MERCHANT_SUB_CATEGORY, migration tasks that touch
-  binding status, unbind schema copy, or effective metadata merge. Also use when
-  the user mentions 分类归属, 平台绑定, 商户父分类, 绑定状态, or metadata 继承.
+description: Merchant category ownership versus platform binding, and metadata inheritance from the binding root only. Use when changing categories, binding_status, platform_domain_id, platform_category_id, parent cascade, metadata scope MERCHANT_PARENT_CATEGORY or MERCHANT_SUB_CATEGORY, migration tasks that touch binding status, unbind schema copy, or effective metadata merge. Also use when the user mentions 分类归属, 平台绑定, 商户父分类, 绑定状态, or metadata 继承.
 ---
 
 # Metadata category inheritance

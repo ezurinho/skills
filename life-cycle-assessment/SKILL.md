@@ -1,8 +1,6 @@
 ---
 name: life-cycle-assessment
-description: |
-  Conduct product life cycle assessments.
-  TRIGGERS - Use when user needs help with life-cycle-assessment related tasks.
+description: Conduct product life cycle assessments. TRIGGERS - Use when user needs help with life-cycle-assessment related tasks.
 category: Sustainability
 version: 1.0
 ---

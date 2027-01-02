@@ -1,8 +1,6 @@
 ---
 name: music-education-safety-protocol
-description: |
-  Work safely in music services, schools and private studios: a practical safety protocol for a music teacher and music students of all ages and their parents.
-  TRIGGERS - Use when a music teacher needs a safety protocol for music students of all ages and their parents in music services, schools and private studios.
+description: "Work safely in music services, schools and private studios: a practical safety protocol for a music teacher and music students of all ages and their parents. TRIGGERS - Use when a music teacher needs a safety protocol for music students of all ages and their parents in music services, schools and private studios."
 category: Music Education
 license: MIT
 version: 1.0

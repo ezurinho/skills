@@ -1,9 +1,6 @@
 ---
 name: mkprompt-redesign
-description: >-
-  پرامپت‌ساز بازطراحی چندراندی که نمی‌گذارد راندها به رنگ و فاصله تنزل کند. Triggers: «پرامپت
-  بازطراحی», «این طراحی رو بهتر کن», "redesign prompt", "iterate on this design". برای پرامپت
-  معمولی از mkprompt-goal استفاده کن.
+description: "پرامپت‌ساز بازطراحی چندراندی که نمی‌گذارد راندها به رنگ و فاصله تنزل کند. Triggers: «پرامپت بازطراحی», «این طراحی رو بهتر کن», \"redesign prompt\", \"iterate on this design\". برای پرامپت معمولی از mkprompt-goal استفاده کن."
 ---
 
 # mkprompt-redesign: هر راند از صفحهٔ سفید شروع می‌شود

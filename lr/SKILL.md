@@ -1,5 +1,5 @@
 ---
-name: LR
+name: lr
 description: "Use this skill whenever the user wants to write a literature review, conduct an academic survey, draft a systematic review section, or compile and synthesize scholarly sources on a research topic. Triggers include: 'literature review', 'write a LR', '文献综述', '写综述', '帮我综述', '综述这个领域', 'survey the literature', 'review the papers on', 'synthesize the literature', 'academic survey', or any request to collect, organize, and critically synthesize multiple academic sources. This skill coordinates with Deep Research mode and enforces two non-negotiable rules: (1) every cited paper must have a real, verified DOI — fabricated DOIs are strictly forbidden; (2) all references must follow APA 7th edition format. Use this skill even when the user's request is informal or partial, such as 'help me find papers on X and write something up' — the structured approach here improves output quality significantly."
 ---
 

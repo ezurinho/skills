@@ -1,16 +1,6 @@
 ---
 name: lead-service-retention
-description: >
-  Use when post-delivery buyer retention, loyalty program, reorder strategy,
-  customer loyalty, long-term partnership, retention plan, loyalty ladder,
-  reorder incentive, buyer loyalty, soft lock-in, 单买家交付后留存, 出货后复购, 长期合作,
-  买家留存, 忠诚阶梯, 复购激励, or 出货后关系经营, including phase 10 sales
-  of this repo's lead run. After delivery, write a 3-phase retention plan,
-  loyalty ladder, reorder lock-in tools, one surprise moment, and an ROI
-  boost under deliverables/lead/10-sales/. Read the ledger product_context
-  first; invent no savings, repeat rates, or commercial terms. Never paste
-  skill examples into the output. Not for delivery logistics, first-order
-  onboarding, marketing-tree churn playbooks, or phase navigation.
+description: Use when post-delivery buyer retention, loyalty program, reorder strategy, customer loyalty, long-term partnership, retention plan, loyalty ladder, reorder incentive, buyer loyalty, soft lock-in, 单买家交付后留存, 出货后复购, 长期合作, 买家留存, 忠诚阶梯, 复购激励, or 出货后关系经营, including phase 10 sales of this repo's lead run. After delivery, write a 3-phase retention plan, loyalty ladder, reorder lock-in tools, one surprise moment, and an ROI boost under deliverables/lead/10-sales/. Read the ledger product_context first; invent no savings, repeat rates, or commercial terms. Never paste skill examples into the output. Not for delivery logistics, first-order onboarding, marketing-tree churn playbooks, or phase navigation.
 ---
 
 # 买家留存（3-Phase + Loyalty Ladder）

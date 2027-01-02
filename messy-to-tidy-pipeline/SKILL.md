@@ -1,9 +1,6 @@
 ---
 name: messy-to-tidy-pipeline
-description: |
-  当用户已经知道数据集结构不规范(或经 tidy-data-diagnosis 诊断后),需要端到端执行从杂乱到整洁的转换时激活。典型场景:用户说"帮我把这个宽表变成长表"、"把这几列拆开"、"数据需要reshape/pivot/melt"。
-  语言信号: "帮我 melt/reshape/pivot 这个表"、"把宽表变长表"、"列头里有变量信息需要提取"、"这个表需要分拆"。
-  不适用于: 纯数据质量问题(缺失值/异常值)、数据库设计、可视化。
+description: "当用户已经知道数据集结构不规范(或经 tidy-data-diagnosis 诊断后),需要端到端执行从杂乱到整洁的转换时激活。典型场景:用户说\"帮我把这个宽表变成长表\"、\"把这几列拆开\"、\"数据需要reshape/pivot/melt\"。 语言信号: \"帮我 melt/reshape/pivot 这个表\"、\"把宽表变长表\"、\"列头里有变量信息需要提取\"、\"这个表需要分拆\"。 不适用于: 纯数据质量问题(缺失值/异常值)、数据库设计、可视化。"
 source_book: "Tidy Data — Hadley Wickham"
 source_chapter: Section 3–4
 tags: [data-transformation, tidy-data, pipeline, melt, cast, split]

@@ -1,8 +1,6 @@
 ---
 name: nephrology-referral-coordination
-description: |
-  Refer patients with kidney disease, including dialysis patients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a nephrologist needs a referral & coordination for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Refer patients with kidney disease, including dialysis patients onward and coordinate with other professionals and services. TRIGGERS - Use when a nephrologist needs a referral & coordination for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

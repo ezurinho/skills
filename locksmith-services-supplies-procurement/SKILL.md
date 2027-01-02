@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in clients' premises and vehicles.
-  TRIGGERS - Use when a locksmith needs a supplies & procurement for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Specify, source and manage the supplies and materials used in clients' premises and vehicles. TRIGGERS - Use when a locksmith needs a supplies & procurement for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

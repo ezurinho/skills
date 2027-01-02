@@ -1,13 +1,6 @@
 ---
 name: meeting-transcriber
-description: >
-  Transform raw meeting transcripts, voice-to-text outputs, or conversation notes
-  into structured summaries with action items, decisions, and key discussion points.
-  Use when the user provides a transcript dump, Zoom/Teams export, or rough notes
-  and requests "summarize this meeting", "extract action items", or "what did we decide?".
-  Do NOT use for generating meeting agendas from scratch, scheduling meetings,
-  transcribing audio files directly, or analyzing non-meeting conversations
-  (e.g., customer support chats, interviews, depositions).
+description: Transform raw meeting transcripts, voice-to-text outputs, or conversation notes into structured summaries with action items, decisions, and key discussion points. Use when the user provides a transcript dump, Zoom/Teams export, or rough notes and requests "summarize this meeting", "extract action items", or "what did we decide?". Do NOT use for generating meeting agendas from scratch, scheduling meetings, transcribing audio files directly, or analyzing non-meeting conversations (e.g., customer support chats, interviews, depositions).
 version: "1.0"
 tags: [meetings, transcription, summarization, action-items, productivity]
 context_priority: high

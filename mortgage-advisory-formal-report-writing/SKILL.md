@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-formal-report-writing
-description: |
-  Write formal reports as a mortgage adviser that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a mortgage adviser needs a formal report writing for home buyers and homeowners in advice firms, branches and online.
+description: Write formal reports as a mortgage adviser that stand up to scrutiny from any reader. TRIGGERS - Use when a mortgage adviser needs a formal report writing for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
-name: mbedtls-skill
-description: >-
-  AI Skill for Mbed TLS (Espressif fork, 4.x) SSL/TLS/DTLS library development. Use when
-  users need to create TLS/DTLS clients or servers, parse/write X.509 certificates and CSRs,
-  configure ciphersuites/protocols, use PSK or session resumption, or migrate code from
-  Mbed TLS 3.x to 4.x (PSA Crypto).
-  Trigger words: "mbedTLS", "Mbed TLS", "mbedtls", "TLS", "DTLS", "SSL", "X.509", "证书",
-  "PSK", "session ticket", "PSA Crypto", "psa_crypto_init", "加密套件", "ciphersuite",
-  "HTTPS", "CSR", "CRL"
+name: mbedtls
+description: "AI Skill for Mbed TLS (Espressif fork, 4.x) SSL/TLS/DTLS library development. Use when users need to create TLS/DTLS clients or servers, parse/write X.509 certificates and CSRs, configure ciphersuites/protocols, use PSK or session resumption, or migrate code from Mbed TLS 3.x to 4.x (PSA Crypto). Trigger words: \"mbedTLS\", \"Mbed TLS\", \"mbedtls\", \"TLS\", \"DTLS\", \"SSL\", \"X.509\", \"证书\", \"PSK\", \"session ticket\", \"PSA Crypto\", \"psa_crypto_init\", \"加密套件\", \"ciphersuite\", \"HTTPS\", \"CSR\", \"CRL\""
 license: Apache-2.0 OR GPL-2.0-or-later
 metadata:
   author: Community

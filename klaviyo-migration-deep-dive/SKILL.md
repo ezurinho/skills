@@ -1,17 +1,10 @@
 ---
 name: klaviyo-migration-deep-dive
-description: 'Use when you are moving an email/CDP stack onto Klaviyo — off the
-  deprecated v1/v2 APIs, off a competitor ESP (Mailchimp, SendGrid), or re-platforming
-  gradually with the strangler fig pattern — and need field mapping, batch import,
-  and post-migration validation.
+description: "'Use when you are moving an email/CDP stack onto Klaviyo — off the deprecated v1/v2 APIs, off a competitor ESP (Mailchimp, SendGrid), or re-platforming gradually with the strangler fig pattern — and need field mapping, batch import, and post-migration validation. Trigger with phrases like \"migrate to klaviyo\", \"klaviyo migration\", \"switch to klaviyo\", \"klaviyo replatform\", \"mailchimp to klaviyo\", \"legacy to klaviyo\", \"v1 to v2 klaviyo\". '"
 
-  Trigger with phrases like "migrate to klaviyo", "klaviyo migration",
 
-  "switch to klaviyo", "klaviyo replatform", "mailchimp to klaviyo",
 
-  "legacy to klaviyo", "v1 to v2 klaviyo".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*)
 version: 1.7.0
 license: MIT

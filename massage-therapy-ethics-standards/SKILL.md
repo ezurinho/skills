@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a massage therapist.
-  TRIGGERS - Use when a massage therapist needs a ethics & professional standards for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Apply the ethical codes and professional standards that govern a massage therapist. TRIGGERS - Use when a massage therapist needs a ethics & professional standards for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

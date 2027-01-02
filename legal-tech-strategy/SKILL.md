@@ -1,8 +1,6 @@
 ---
 name: legal-tech-strategy
-description: |
-  Design legal technology strategies.
-  TRIGGERS - Use when user needs help with legal-tech-strategy related tasks.
+description: Design legal technology strategies. TRIGGERS - Use when user needs help with legal-tech-strategy related tasks.
 category: Legal
 version: 1.0
 ---

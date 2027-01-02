@@ -1,8 +1,6 @@
 ---
 name: net-zero-plan
-description: |
-  Create net-zero emissions plans for organizations.
-  TRIGGERS - Use when user needs help with net-zero-plan related tasks.
+description: Create net-zero emissions plans for organizations. TRIGGERS - Use when user needs help with net-zero-plan related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

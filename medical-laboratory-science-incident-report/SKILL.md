@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
-  TRIGGERS - Use when a biomedical scientist needs a incident reporting & response for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Respond to, record and learn from incidents involving patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory. TRIGGERS - Use when a biomedical scientist needs a incident reporting & response for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

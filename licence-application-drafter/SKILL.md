@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: licence-application-drafter
-description: >-
-  Prepare regulator-facing licence, permit, authorisation, approval, registration,
-  renewal, variation, and change-of-control applications. Use to map eligibility,
-  forms, ownership, fitness, capital, governance, systems, policies, evidence,
-  fees, conditions, and post-approval obligations.
+description: Prepare regulator-facing licence, permit, authorisation, approval, registration, renewal, variation, and change-of-control applications. Use to map eligibility, forms, ownership, fitness, capital, governance, systems, policies, evidence, fees, conditions, and post-approval obligations.
 ---
 
 # Licence Application Drafter

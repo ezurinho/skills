@@ -1,8 +1,6 @@
 ---
 name: nephrology-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients with kidney disease, including dialysis patients.
-  TRIGGERS - Use when a nephrologist needs a records & documentation for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Create and maintain accurate, auditable records for work with patients with kidney disease, including dialysis patients. TRIGGERS - Use when a nephrologist needs a records & documentation for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

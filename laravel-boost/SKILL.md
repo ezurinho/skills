@@ -1,4 +1,5 @@
 ---
+name: laravel-boost
 description: Setup and manage Laravel Boost for AI-assisted development with guidelines, skills, MCP server, and documentation API.
 ---
 

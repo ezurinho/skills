@@ -1,8 +1,6 @@
 ---
 name: music-distribution-guide
-description: |
-  Guide digital music distribution and platforms.
-  TRIGGERS - Use when user needs help with music-distribution-guide related tasks.
+description: Guide digital music distribution and platforms. TRIGGERS - Use when user needs help with music-distribution-guide related tasks.
 category: Music & Audio
 version: 1.0
 ---

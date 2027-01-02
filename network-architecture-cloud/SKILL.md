@@ -1,8 +1,6 @@
 ---
 name: network-architecture-cloud
-description: |
-  Design cloud network architectures.
-  TRIGGERS - Use when user needs help with network-architecture-cloud related tasks.
+description: Design cloud network architectures. TRIGGERS - Use when user needs help with network-architecture-cloud related tasks.
 category: DevOps
 version: 1.0
 ---

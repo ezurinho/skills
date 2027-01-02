@@ -1,7 +1,6 @@
 ---
 name: navan-webhooks-events
-description: >-
-  Validate and operate the event or change-delivery mechanism actually enabled for a Navan tenant. Use when evaluating callbacks, API polling, files, or direct integrations. Trigger with "Navan events", "Navan webhook", or "real-time Navan sync".
+description: Validate and operate the event or change-delivery mechanism actually enabled for a Navan tenant. Use when evaluating callbacks, API polling, files, or direct integrations. Trigger with "Navan events", "Navan webhook", or "real-time Navan sync".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surface> <delivery-mode> <reconciliation-window>"
 version: 1.9.0

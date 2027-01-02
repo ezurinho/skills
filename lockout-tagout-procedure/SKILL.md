@@ -1,8 +1,6 @@
 ---
 name: lockout-tagout-procedure
-description: |
-  Write LOTO procedures for safety.
-  TRIGGERS - Use when user needs help with lockout-tagout-procedure related tasks.
+description: Write LOTO procedures for safety. TRIGGERS - Use when user needs help with lockout-tagout-procedure related tasks.
 category: Manufacturing
 version: 1.0
 ---

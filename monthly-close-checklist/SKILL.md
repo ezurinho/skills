@@ -1,8 +1,6 @@
 ---
 name: monthly-close-checklist
-description: |
-  Create monthly close checklists with procedures.
-  TRIGGERS - Use when user needs help with monthly-close-checklist related tasks.
+description: Create monthly close checklists with procedures. TRIGGERS - Use when user needs help with monthly-close-checklist related tasks.
 category: Finance
 version: 1.0
 ---

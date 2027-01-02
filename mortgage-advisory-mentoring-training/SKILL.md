@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe mortgage adviser practice.
-  TRIGGERS - Use when a mortgage adviser needs a mentoring & training junior staff for home buyers and homeowners in advice firms, branches and online.
+description: Train and mentor junior colleagues toward competent, safe mortgage adviser practice. TRIGGERS - Use when a mortgage adviser needs a mentoring & training junior staff for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

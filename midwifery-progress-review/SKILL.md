@@ -1,8 +1,6 @@
 ---
 name: midwifery-progress-review
-description: |
-  Review progress for pregnant and postnatal women and newborn babies against their plan and adjust it with evidence.
-  TRIGGERS - Use when a midwife needs a progress review & adjustment for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Review progress for pregnant and postnatal women and newborn babies against their plan and adjust it with evidence. TRIGGERS - Use when a midwife needs a progress review & adjustment for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

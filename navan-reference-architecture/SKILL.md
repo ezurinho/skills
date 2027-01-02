@@ -1,7 +1,6 @@
 ---
 name: navan-reference-architecture
-description: >-
-  Design a Navan integration architecture with explicit trust, data, identity, and accounting boundaries. Use when building a multi-system travel or expense flow. Trigger with "design Navan architecture", "Navan integration diagram", or "Navan data platform".
+description: Design a Navan integration architecture with explicit trust, data, identity, and accounting boundaries. Use when building a multi-system travel or expense flow. Trigger with "design Navan architecture", "Navan integration diagram", or "Navan data platform".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surfaces> <destinations> <risk-tier>"
 version: 1.9.0

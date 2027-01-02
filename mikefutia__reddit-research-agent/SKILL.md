@@ -1,15 +1,6 @@
 ---
-name: reddit-voc
-description: >-
-  Reddit voice-of-customer research for DTC brands and creative agencies. Give
-  it a product/category plus 1-2 subreddits and it searches Reddit for the
-  threads where people actually discuss the problem, pulls the posts and
-  comments, and synthesizes everything into one polished dark HTML dashboard:
-  ranked pain points, desires, objections, a swipe file of liftable phrases,
-  and a hero section of 8-10 ready-to-test ad angles. Use when the user wants
-  customer language, ad angles, VOC research, or "what are people saying on
-  Reddit about X" for ad copy. Triggers: reddit voc, voice of customer, ad
-  angles from reddit, mine reddit for <product>.
+name: mikefutia__reddit-research-agent
+description: "Reddit voice-of-customer research for DTC brands and creative agencies. Give it a product/category plus 1-2 subreddits and it searches Reddit for the threads where people actually discuss the problem, pulls the posts and comments, and synthesizes everything into one polished dark HTML dashboard: ranked pain points, desires, objections, a swipe file of liftable phrases, and a hero section of 8-10 ready-to-test ad angles. Use when the user wants customer language, ad angles, VOC research, or \"what are people saying on Reddit about X\" for ad copy. Triggers: reddit voc, voice of customer, ad angles from reddit, mine reddit for <product>."
 allowed-tools: Bash, Read, Write
 ---
 

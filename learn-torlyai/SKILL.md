@@ -1,17 +1,12 @@
 ---
 name: learn-torlyai
 title: /learn
-description: 'vstack 工具集的选择性跨会话记忆。把用户的基本申请上下文（姓名、行程
+description: "'vstack 工具集的选择性跨会话记忆。把用户的基本申请上下文（姓名、行程 日期、同行组成、担保、雇主、TLS 中心、当前申请阶段）存到本地笔记文件， 以便未来 Claude Code 会话能从上次结束的地方继续 — 不用重新问同样 6 个问题。隐私优先：任何东西不离用户机器；用户控制存什么+可随时删除。 当用户说\"记住这\"、\"存我的申请状态\"、\"明天回来\"或想与家人共享状态时 使用。(Schengen-master 技能)'"
 
-  日期、同行组成、担保、雇主、TLS 中心、当前申请阶段）存到本地笔记文件，
 
-  以便未来 Claude Code 会话能从上次结束的地方继续 — 不用重新问同样 6
 
-  个问题。隐私优先：任何东西不离用户机器；用户控制存什么+可随时删除。
 
-  当用户说"记住这"、"存我的申请状态"、"明天回来"或想与家人共享状态时
 
-  使用。(Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/learn
 license: MIT

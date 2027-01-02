@@ -1,14 +1,9 @@
 ---
 name: load-test-scenario-planner
-description: 'Plan load test scenario planner operations. Auto-activating skill for
-  Performance Testing.
+description: "'Plan load test scenario planner operations. Auto-activating skill for Performance Testing. Triggers on: load test scenario planner, load test scenario planner Part of the Performance Testing skill category. Use when writing or running tests. Trigger with phrases like \"load test scenario planner\", \"load planner\", \"load\". '"
 
-  Triggers on: load test scenario planner, load test scenario planner
 
-  Part of the Performance Testing skill category. Use when writing or running tests.
-  Trigger with phrases like "load test scenario planner", "load planner", "load".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

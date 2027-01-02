@@ -1,8 +1,6 @@
 ---
 name: learning-development-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a learning and development specialist.
-  TRIGGERS - Use when a learning and development specialist needs a cost estimates & quotes for employees and organisational leaders in organisations across all sectors.
+description: Build transparent, defensible cost estimates and quotes as a learning and development specialist. TRIGGERS - Use when a learning and development specialist needs a cost estimates & quotes for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

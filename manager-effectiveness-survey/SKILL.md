@@ -1,5 +1,5 @@
 ---
-name: HR-032-manager-effectiveness-survey
+name: manager-effectiveness-survey
 description: "Generated Analytical skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

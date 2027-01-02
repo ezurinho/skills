@@ -1,14 +1,6 @@
 ---
 name: mental-models
-description: |
-  This skill should be used when the user asks about "mental models",
-  "fs.blog mental models", "thinking frameworks", "decision-making tools",
-  "latticework of mental models", "how to think better", "cognitive toolbox",
-  "mental model for [topic]", "teach mental models", "write about mental models",
-  "apply mental model[s]", "Farnam Street models", "Charlie Munger models",
-  "decision frameworks", "models from [discipline]", or wants to improve
-  critical thinking, decision-making, writing, or teaching using proven
-  cross-disciplinary frameworks.
+description: This skill should be used when the user asks about "mental models", "fs.blog mental models", "thinking frameworks", "decision-making tools", "latticework of mental models", "how to think better", "cognitive toolbox", "mental model for [topic]", "teach mental models", "write about mental models", "apply mental model[s]", "Farnam Street models", "Charlie Munger models", "decision frameworks", "models from [discipline]", or wants to improve critical thinking, decision-making, writing, or teaching using proven cross-disciplinary frameworks.
 version: 1.0.0
 ---
 

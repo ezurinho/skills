@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-new-client-onboarding
-description: |
-  Onboard ship owners, operators and crews smoothly into a marine engineer's service in ships' engine rooms and shipyards.
-  TRIGGERS - Use when a marine engineer needs a new client onboarding pack for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Onboard ship owners, operators and crews smoothly into a marine engineer's service in ships' engine rooms and shipyards. TRIGGERS - Use when a marine engineer needs a new client onboarding pack for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

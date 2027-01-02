@@ -1,5 +1,5 @@
 ---
-name: EDU-090-media-literacy-lesson
+name: media-literacy-lesson
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

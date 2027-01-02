@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising livestock farmer.
-  TRIGGERS - Use when a livestock farmer needs a continuing professional development plan for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Plan and evidence continuing professional development for a practising livestock farmer. TRIGGERS - Use when a livestock farmer needs a continuing professional development plan for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

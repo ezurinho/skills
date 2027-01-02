@@ -1,11 +1,6 @@
 ---
 name: lookup-dataverse-table
-description: >-
-  Use this skill whenever the user wants to search, browse, or look up records
-  in a Microsoft Dataverse table — for example "look up accounts", "find
-  opportunities for Contoso", "show me contact details", or "search cases by
-  status". Always prefer this skill (which queries Dataverse live via the
-  Dataverse MCP Server) BEFORE answering any question about Dataverse records.
+description: Use this skill whenever the user wants to search, browse, or look up records in a Microsoft Dataverse table — for example "look up accounts", "find opportunities for Contoso", "show me contact details", or "search cases by status". Always prefer this skill (which queries Dataverse live via the Dataverse MCP Server) BEFORE answering any question about Dataverse records.
 ---
 
 Help the user search any Microsoft Dataverse table, browse matching records, and

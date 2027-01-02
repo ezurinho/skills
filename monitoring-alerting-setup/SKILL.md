@@ -1,8 +1,6 @@
 ---
 name: monitoring-alerting-setup
-description: |
-  Set up monitoring and alerting systems.
-  TRIGGERS - Use when user needs help with monitoring-alerting-setup related tasks.
+description: Set up monitoring and alerting systems. TRIGGERS - Use when user needs help with monitoring-alerting-setup related tasks.
 category: Development
 version: 1.0
 ---

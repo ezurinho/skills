@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a livestock farmer meets in farms and livestock units.
-  TRIGGERS - Use when a livestock farmer needs a troubleshooting & problem solving for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Diagnose and resolve common problems a livestock farmer meets in farms and livestock units. TRIGGERS - Use when a livestock farmer needs a troubleshooting & problem solving for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

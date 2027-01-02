@@ -1,5 +1,5 @@
 ---
-name: log-fetcher
+name: logs-fetcher
 description: The log fetcher skills allow to fetch logs via a SSH connection. Before using the skill, we assume a SSH profile to the server is already setup. Use the skill to either to fetch by Time/Mode (fetch_logs_ssh.py) or fetch by Job Number (fetch_logs_by_job.py).
 allowed-tools:
   - Bash

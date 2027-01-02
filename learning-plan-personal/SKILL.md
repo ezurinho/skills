@@ -1,8 +1,6 @@
 ---
 name: learning-plan-personal
-description: |
-  Design personal learning plans.
-  TRIGGERS - Use when user needs help with learning-plan-personal related tasks.
+description: Design personal learning plans. TRIGGERS - Use when user needs help with learning-plan-personal related tasks.
 category: Personal Development
 version: 1.0
 ---

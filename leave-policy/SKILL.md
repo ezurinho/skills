@@ -1,8 +1,6 @@
 ---
 name: leave-policy
-description: |
-  Write leave policies covering PTO, sick, and family leave.
-  TRIGGERS - Use when user needs help with leave-policy related tasks.
+description: Write leave policies covering PTO, sick, and family leave. TRIGGERS - Use when user needs help with leave-policy related tasks.
 category: HR & People
 version: 1.0
 ---

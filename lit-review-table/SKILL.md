@@ -1,14 +1,6 @@
 ---
 name: lit-review-table
-description: >
-  Build an Excel literature table on a topic. Searches economics journals and working
-  papers (via OpenAlex) and compiles a formatted .xlsx with columns: authors, year, title,
-  journal, full citation (AEA), keywords, abstract, citation count, paper type, OA status,
-  link - plus any custom columns the user asks for in that run. Optionally downloads the
-  papers' PDFs to a folder (open-access/working-paper version, else marks "not available").
-  Use when the user asks to make a literature table or spreadsheet of papers, do a lit
-  search into Excel, build a bibliography table, or collect/download papers on a topic.
-  Complements (does not replace) lit-review-assistant, which is for synthesis prose.
+description: "Build an Excel literature table on a topic. Searches economics journals and working papers (via OpenAlex) and compiles a formatted .xlsx with columns: authors, year, title, journal, full citation (AEA), keywords, abstract, citation count, paper type, OA status, link - plus any custom columns the user asks for in that run. Optionally downloads the papers' PDFs to a folder (open-access/working-paper version, else marks \"not available\"). Use when the user asks to make a literature table or spreadsheet of papers, do a lit search into Excel, build a bibliography table, or collect/download papers on a topic. Complements (does not replace) lit-review-assistant, which is for synthesis prose."
 version: 1.1.0
 ---
 

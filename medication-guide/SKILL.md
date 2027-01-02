@@ -1,8 +1,6 @@
 ---
 name: medication-guide
-description: |
-  Create medication guides with dosing and side effects.
-  TRIGGERS - Use when user needs help with medication-guide related tasks.
+description: Create medication guides with dosing and side effects. TRIGGERS - Use when user needs help with medication-guide related tasks.
 category: Healthcare
 version: 1.0
 ---

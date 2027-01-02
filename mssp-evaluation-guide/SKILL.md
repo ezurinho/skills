@@ -1,8 +1,6 @@
 ---
 name: mssp-evaluation-guide
-description: |
-  Evaluate MSSP providers.
-  TRIGGERS - Use when user needs help with mssp-evaluation-guide related tasks.
+description: Evaluate MSSP providers. TRIGGERS - Use when user needs help with mssp-evaluation-guide related tasks.
 category: Cybersecurity
 version: 1.0
 ---

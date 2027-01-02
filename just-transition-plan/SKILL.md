@@ -1,8 +1,6 @@
 ---
 name: just-transition-plan
-description: |
-  Design just transition plans.
-  TRIGGERS - Use when user needs help with just-transition-plan related tasks.
+description: Design just transition plans. TRIGGERS - Use when user needs help with just-transition-plan related tasks.
 category: Sustainability
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: layout-critique
-description: >-
-  Critiques a layout from structure and hierarchy the user describes. Use when
-  the user asks whether a page composition holds together.
+description: Critiques a layout from structure and hierarchy the user describes. Use when the user asks whether a page composition holds together.
 license: Apache-2.0
 metadata:
   category: visual-design

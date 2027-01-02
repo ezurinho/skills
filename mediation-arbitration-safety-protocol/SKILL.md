@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-safety-protocol
-description: |
-  Work safely in mediation venues and hearing rooms: a practical safety protocol for a mediator and arbitrator and parties in dispute and their representatives.
-  TRIGGERS - Use when a mediator and arbitrator needs a safety protocol for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: "Work safely in mediation venues and hearing rooms: a practical safety protocol for a mediator and arbitrator and parties in dispute and their representatives. TRIGGERS - Use when a mediator and arbitrator needs a safety protocol for parties in dispute and their representatives in mediation venues and hearing rooms."
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: mining-investment-analysis
-description: |
-  Analyze mining investments.
-  TRIGGERS - Use when user needs help with mining-investment-analysis related tasks.
+description: Analyze mining investments. TRIGGERS - Use when user needs help with mining-investment-analysis related tasks.
 category: Mining
 version: 1.0
 ---

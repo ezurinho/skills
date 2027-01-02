@@ -1,14 +1,9 @@
 ---
 name: klingai-performance-tuning
-description: 'Optimize Kling AI for speed, quality, and cost efficiency. Use when
-  improving generation times
+description: "'Optimize Kling AI for speed, quality, and cost efficiency. Use when improving generation times or finding optimal settings. Trigger with phrases like ''klingai performance'', ''kling ai optimize'', ''faster klingai'', ''klingai quality settings''. '"
 
-  or finding optimal settings. Trigger with phrases like ''klingai performance'',
-  ''kling ai optimize'',
 
-  ''faster klingai'', ''klingai quality settings''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

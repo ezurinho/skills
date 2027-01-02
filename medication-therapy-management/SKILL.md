@@ -1,8 +1,6 @@
 ---
 name: medication-therapy-management
-description: |
-  Design medication therapy management programs.
-  TRIGGERS - Use when user needs help with medication-therapy-management related tasks.
+description: Design medication therapy management programs. TRIGGERS - Use when user needs help with medication-therapy-management related tasks.
 category: Pharmacy
 version: 1.0
 ---

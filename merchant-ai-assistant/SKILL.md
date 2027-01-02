@@ -1,10 +1,6 @@
 ---
 name: merchant-ai-assistant
-description: >-
-  Merchant AI assistant read tools, chat parse, and MCP. Use when changing
-  assistant prompts, the action parser, the runner, CMS assistant UI, or
-  merchant customer and order queries. Never match request text with keywords
-  from one language.
+description: Merchant AI assistant read tools, chat parse, and MCP. Use when changing assistant prompts, the action parser, the runner, CMS assistant UI, or merchant customer and order queries. Never match request text with keywords from one language.
 ---
 
 # 商户 AI 助理

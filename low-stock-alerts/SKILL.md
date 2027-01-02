@@ -2,7 +2,7 @@
 name: low-stock-alerts
 description: "Set up automated alerts when products fall below custom thresholds so you can reorder before running out of stock"
 category: catalog-inventory
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [low-stock, alerts, reorder, notifications, demand-forecasting, replenishment, procurement]

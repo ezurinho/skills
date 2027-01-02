@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-quality-audit
-description: |
-  Audit the quality of marine engineer work in ships' engine rooms and shipyards and drive measurable improvement.
-  TRIGGERS - Use when a marine engineer needs a quality audit for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Audit the quality of marine engineer work in ships' engine rooms and shipyards and drive measurable improvement. TRIGGERS - Use when a marine engineer needs a quality audit for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

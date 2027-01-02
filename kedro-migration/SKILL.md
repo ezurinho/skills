@@ -1,22 +1,6 @@
 ---
-name: kedro-to-zenml-migration
-description: >-
-  Migrate Kedro pipelines and projects to idiomatic ZenML pipelines. Handles
-  concept mapping (node->step, Pipeline->pipeline, Data Catalog->explicit
-  boundary steps plus artifacts, params:->typed parameters), catalog analysis,
-  code translation, hooks/runners/deployment mapping, and flags unsupported
-  patterns (transcoding, dataset lifecycle hooks, namespace remapping,
-  SharedMemoryDataset, slicing semantics) for human review. Use this skill
-  whenever the user mentions Kedro migration, converting a Kedro project to
-  ZenML, porting Kedro pipelines, replacing Kedro orchestration or deployment
-  plugins with ZenML, or asks how a Kedro concept maps to ZenML -- even if they
-  do not explicitly say "migrate". Also use when the user pastes `catalog.yml`,
-  `parameters.yml`, `pipeline_registry.py`, node code, hook code, or describes
-  a workflow using Kedro terminology such as node, pipeline, Data Catalog,
-  `params:`, namespace, modular pipeline, runner, `MemoryDataset`, or
-  transcoding in a ZenML context. If the user just asks a quick conceptual
-  question ("what is the ZenML equivalent of `MemoryDataset`?"), answer it
-  directly from the concept map -- no need to run the full migration workflow.
+name: kedro-migration
+description: Migrate Kedro pipelines and projects to idiomatic ZenML pipelines. Handles concept mapping (node->step, Pipeline->pipeline, Data Catalog->explicit boundary steps plus artifacts, params:->typed parameters), catalog analysis, code translation, hooks/runners/deployment mapping, and flags unsupported patterns (transcoding, dataset lifecycle hooks, namespace remapping, SharedMemoryDataset, slicing semantics) for human review. Use this skill whenever the user mentions Kedro migration, converting a Kedro project to ZenML, porting Kedro pipelines, replacing Kedro orchestration or deployment plugins with ZenML, or asks how a Kedro concept maps to ZenML -- even if they do not explicitly say "migrate". Also use when the user pastes `catalog.yml`, `parameters.yml`, `pipeline_registry.py`, node code, hook code, or describes a workflow using Kedro terminology such as node, pipeline, Data Catalog, `params:`, namespace, modular pipeline, runner, `MemoryDataset`, or transcoding in a ZenML context. If the user just asks a quick conceptual question ("what is the ZenML equivalent of `MemoryDataset`?"), answer it directly from the concept map -- no need to run the full migration workflow.
 ---
 
 # Migrate Kedro to ZenML

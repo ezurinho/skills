@@ -1,10 +1,6 @@
 ---
 name: multi-agent-router
-description: >-
-  Route tasks to specialized sub-agents based on intent classification.
-  Classifies incoming tasks and dispatches them to the most appropriate agent.
-  Use when the user has a task that needs to be analyzed and routed to the
-  right specialist agent.
+description: Route tasks to specialized sub-agents based on intent classification. Classifies incoming tasks and dispatches them to the most appropriate agent. Use when the user has a task that needs to be analyzed and routed to the right specialist agent.
 version: "0.2.1"
 author: zeroclaw-labs
 license: MIT

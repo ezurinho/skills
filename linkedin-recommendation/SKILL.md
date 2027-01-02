@@ -1,8 +1,6 @@
 ---
 name: linkedin-recommendation
-description: |
-  Write LinkedIn recommendations that highlight specific contributions and skills.
-  TRIGGERS - Use when user needs help with linkedin-recommendation related tasks.
+description: Write LinkedIn recommendations that highlight specific contributions and skills. TRIGGERS - Use when user needs help with linkedin-recommendation related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: nephrology-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a nephrologist relies on.
-  TRIGGERS - Use when a nephrologist needs a tools & equipment checklist for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Select, check and maintain the tools and equipment a nephrologist relies on. TRIGGERS - Use when a nephrologist needs a tools & equipment checklist for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

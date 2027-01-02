@@ -3,7 +3,7 @@ name: moltflow-outreach
 description: "Bulk messaging, scheduled messages, scheduled reports, and custom groups for WhatsApp outreach. Use when: bulk send, broadcast, schedule message, schedule report, cron, custom group, contact list, ban-safe messaging."
 source: "MoltFlow Team"
 version: "2.16.1"
-risk: safe
+risk: low
 requiredEnv:
   - MOLTFLOW_API_KEY
 primaryEnv: MOLTFLOW_API_KEY

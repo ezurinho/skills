@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with developers, councils and private clients.
-  TRIGGERS - Use when a landscape architect needs a records & documentation for developers, councils and private clients in design studios and outdoor sites.
+description: Create and maintain accurate, auditable records for work with developers, councils and private clients. TRIGGERS - Use when a landscape architect needs a records & documentation for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

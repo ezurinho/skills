@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a biomedical scientist.
-  TRIGGERS - Use when a biomedical scientist needs a metrics & outcomes review for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Track, interpret and act on the outcome metrics that matter for a biomedical scientist. TRIGGERS - Use when a biomedical scientist needs a metrics & outcomes review for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

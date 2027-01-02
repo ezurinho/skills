@@ -3,7 +3,7 @@ name: motion-prompt
 description: "Vocabulary of 192 named visual effects (#001-#192) across motion graphics, camera work & transitions, UI components, landing-page & web effects, and photo looks/lighting/styles, each with a runnable dependency-free Canvas 2D reference implementation and timing/easing spec. Use whenever the user names motion-prompt or any element/pack, asks to browse/pick/list visual effects, or asks to make, animate, edit, or style a video, motion graphic, title card, caption, camera move, transition, UI animation, landing page, hero section, scroll/hover effect, or photo look."
 category: design
 tags: ["motion-prompt", "motion-graphics", "animation", "canvas-2d", "camera-moves", "ui-components", "landing-page", "photo-effects", "remotion", "design"]
-risk: safe
+risk: low
 author: "Shohei Ohtaki (showheyohtaki)"
 author_url: "https://github.com/showheyohtaki"
 source: "https://github.com/showheyohtaki/motion-prompt/tree/7819d3879eb7d5a1475c11c001bedffb5cab64af/skills/motion-prompt"

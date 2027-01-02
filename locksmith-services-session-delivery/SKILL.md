@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for homeowners, businesses and vehicle owners in clients' premises and vehicles.
-  TRIGGERS - Use when a locksmith needs a session delivery guide for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Prepare for and deliver a professional session or appointment for homeowners, businesses and vehicle owners in clients' premises and vehicles. TRIGGERS - Use when a locksmith needs a session delivery guide for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

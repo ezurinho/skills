@@ -1,11 +1,7 @@
 ---
 id: live_view_index
-name: LiveView Skills Index
-description: |
-  Skills for opening and driving agent-controllable visualization
-  components in the Pantheon UI sidebar — interactive viewers the agent
-  can open, control, and read back. Viewers: Vitessce (spatial / single-
-  cell omics), Viv (bioimage / microscopy), plus agent-generated apps.
+name: live_view
+description: "Skills for opening and driving agent-controllable visualization components in the Pantheon UI sidebar — interactive viewers the agent can open, control, and read back. Viewers: Vitessce (spatial / single- cell omics), Viv (bioimage / microscopy), plus agent-generated apps."
 tags: [live-view, visualization, vitessce, viv, bioimage, spatial, single-cell, interactive]
 ---
 

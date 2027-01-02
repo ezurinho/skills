@@ -1,8 +1,6 @@
 ---
 name: management-accounting-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a finance department.
-  TRIGGERS - Use when a management accountant needs a supplies & procurement for business managers and leadership teams in a finance department.
+description: Specify, source and manage the supplies and materials used in a finance department. TRIGGERS - Use when a management accountant needs a supplies & procurement for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-emergency-procedure
-description: |
-  Respond to emergencies in mediation venues and hearing rooms calmly, in role and in the right order.
-  TRIGGERS - Use when a mediator and arbitrator needs a emergency response procedure for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Respond to emergencies in mediation venues and hearing rooms calmly, in role and in the right order. TRIGGERS - Use when a mediator and arbitrator needs a emergency response procedure for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

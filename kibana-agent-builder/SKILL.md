@@ -1,9 +1,6 @@
 ---
 name: kibana-agent-builder
-description: >
-  Create and manage Kibana Agent Builder agents and custom tools. Use when asked to
-  create, update, delete, test, or inspect agents or tools in Agent Builder, or when
-  the user wants to understand what agents or tools already exist.
+description: Create and manage Kibana Agent Builder agents and custom tools. Use when asked to create, update, delete, test, or inspect agents or tools in Agent Builder, or when the user wants to understand what agents or tools already exist.
 metadata:
   author: elastic
   version: 0.3.1

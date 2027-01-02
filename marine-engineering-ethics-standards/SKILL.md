@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a marine engineer.
-  TRIGGERS - Use when a marine engineer needs a ethics & professional standards for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Apply the ethical codes and professional standards that govern a marine engineer. TRIGGERS - Use when a marine engineer needs a ethics & professional standards for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

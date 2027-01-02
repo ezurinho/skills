@@ -1,8 +1,6 @@
 ---
 name: lean-audit
-description: |
-  Conduct lean audits to identify waste reduction opportunities.
-  TRIGGERS - Use when user needs help with lean-audit related tasks.
+description: Conduct lean audits to identify waste reduction opportunities. TRIGGERS - Use when user needs help with lean-audit related tasks.
 category: Operations
 version: 1.0
 ---

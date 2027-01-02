@@ -1,8 +1,6 @@
 ---
 name: music-education-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a music teacher.
-  TRIGGERS - Use when a music teacher needs a ethics & professional standards for music students of all ages and their parents in music services, schools and private studios.
+description: Apply the ethical codes and professional standards that govern a music teacher. TRIGGERS - Use when a music teacher needs a ethics & professional standards for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

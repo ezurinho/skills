@@ -1,11 +1,6 @@
 ---
-name: observability-llm-obs
-description: >
-  Answer questions about LLM and agentic-application behavior from data already ingested
-  into Elastic: latency and error rate, token and cost utilization, response quality
-  and guardrail events, and agentic call-chain orchestration. Use when the user asks
-  about LLM monitoring, GenAI observability, token spend or AI cost, model latency,
-  prompt or guardrail failures, or how an agent's tool-call chain executed.
+name: llm-obs
+description: "Answer questions about LLM and agentic-application behavior from data already ingested into Elastic: latency and error rate, token and cost utilization, response quality and guardrail events, and agentic call-chain orchestration. Use when the user asks about LLM monitoring, GenAI observability, token spend or AI cost, model latency, prompt or guardrail failures, or how an agent's tool-call chain executed."
 compatibility: >
   Requires the `elastic` CLI (>= 0.2) with `es` and `kb` support, and an Elasticsearch
   deployment holding LLM telemetry from APM/OTLP traces or an Elastic LLM integration.

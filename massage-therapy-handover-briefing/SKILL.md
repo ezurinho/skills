@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-handover-briefing
-description: |
-  Hand over clients seeking treatment for tension, pain or relaxation or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a massage therapist needs a handover briefing for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Hand over clients seeking treatment for tension, pain or relaxation or active work to another professional without losing critical detail. TRIGGERS - Use when a massage therapist needs a handover briefing for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

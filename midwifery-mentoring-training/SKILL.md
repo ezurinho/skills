@@ -1,8 +1,6 @@
 ---
 name: midwifery-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe midwife practice.
-  TRIGGERS - Use when a midwife needs a mentoring & training junior staff for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Train and mentor junior colleagues toward competent, safe midwife practice. TRIGGERS - Use when a midwife needs a mentoring & training junior staff for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

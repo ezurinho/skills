@@ -1,5 +1,5 @@
 ---
-name: codex-skin-builder
+name: kongxcer555__codex-skin-builder
 description: Build distributable macOS Codex desktop skins from a character image, screenshot, website, moodboard, or visual brief. Use when Codex needs to create or update a Codex theme with a custom static hero or animated GIF, native interactive cards/composer/sidebar preserved, loopback-only CDP injection, install/activate/verify/restore scripts, reduced-motion fallback, and a shareable ZIP without modifying app.asar.
 ---
 

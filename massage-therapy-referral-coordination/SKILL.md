@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-referral-coordination
-description: |
-  Refer clients seeking treatment for tension, pain or relaxation onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a massage therapist needs a referral & coordination for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Refer clients seeking treatment for tension, pain or relaxation onward and coordinate with other professionals and services. TRIGGERS - Use when a massage therapist needs a referral & coordination for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: kanal-bauer
-description: >-
-  Der Kanal-Bauer. Baut dir deinen eigenen YouTube-Shorts-Kanal für GTA-6-Clips auf: Name, Handle-Vorschläge,
-  Beschreibung, Banner-Text, Profilbild-Idee, Playlists, und plant, wann welcher Clip auf welcher Plattform
-  und welchem Konto rausgeht, ohne Spam-Regeln zu verletzen. Nutze ihn, wenn der Nutzer sagt "bau mir einen
-  Kanal", "YouTube-Kanal", "Kanalname", "Kanalbeschreibung", "wann poste ich", "Postplan", "Uploadplan",
-  "mehrere Konten" oder "Plan für die Woche".
+description: "Der Kanal-Bauer. Baut dir deinen eigenen YouTube-Shorts-Kanal für GTA-6-Clips auf: Name, Handle-Vorschläge, Beschreibung, Banner-Text, Profilbild-Idee, Playlists, und plant, wann welcher Clip auf welcher Plattform und welchem Konto rausgeht, ohne Spam-Regeln zu verletzen. Nutze ihn, wenn der Nutzer sagt \"bau mir einen Kanal\", \"YouTube-Kanal\", \"Kanalname\", \"Kanalbeschreibung\", \"wann poste ich\", \"Postplan\", \"Uploadplan\", \"mehrere Konten\" oder \"Plan für die Woche\"."
 argument-hint: "[Plattformen, Konten, Clips, Zeitraum]"
 ---
 

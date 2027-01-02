@@ -1,7 +1,6 @@
 ---
 name: navan-data-sync
-description: >-
-  Synchronize Navan booking, expense, identity, and file-delivered data according to each documented source contract. Use when building durable ETL or correcting sync drift. Trigger with "Navan data sync", "Navan ETL", or "reconcile Navan feeds".
+description: Synchronize Navan booking, expense, identity, and file-delivered data according to each documented source contract. Use when building durable ETL or correcting sync drift. Trigger with "Navan data sync", "Navan ETL", or "reconcile Navan feeds".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surfaces> <destination> <freshness-objective>"
 version: 1.9.0

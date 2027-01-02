@@ -1,8 +1,6 @@
 ---
 name: liability-assessment
-description: |
-  Assess liability exposure for businesses and individuals.
-  TRIGGERS - Use when user needs help with liability-assessment related tasks.
+description: Assess liability exposure for businesses and individuals. TRIGGERS - Use when user needs help with liability-assessment related tasks.
 category: Insurance
 version: 1.0
 ---

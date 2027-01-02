@@ -1,5 +1,5 @@
 ---
-name: lightrag-explore
+name: lighrag-explore
 description: Explore entities and relationships in a LightRAG knowledge graph. Use this skill whenever the user wants to know what their knowledge base contains about a topic, explore connections in their knowledge graph, see what entities exist, or understand how concepts relate to each other. Triggers on phrases like "what does my KB know about", "explore the graph for", "show me connections to", "what entities relate to", or any request to browse or inspect the knowledge graph.
 ---
 

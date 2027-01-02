@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a mechanical engineer.
-  TRIGGERS - Use when a mechanical engineer needs a ethics & professional standards for manufacturing and product clients in design offices, factories and test facilities.
+description: Apply the ethical codes and professional standards that govern a mechanical engineer. TRIGGERS - Use when a mechanical engineer needs a ethics & professional standards for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

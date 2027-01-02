@@ -1,13 +1,9 @@
 ---
 name: klingai-camera-control
-description: 'Control camera movements in Kling AI video generation. Use when creating
-  cinematic shots,
+description: "'Control camera movements in Kling AI video generation. Use when creating cinematic shots, pans, tilts, zooms, or dolly moves. Trigger with phrases like ''klingai camera'', ''kling ai camera motion'', ''klingai cinematic'', ''klingai pan zoom''. '"
 
-  pans, tilts, zooms, or dolly moves. Trigger with phrases like ''klingai camera'',
 
-  ''kling ai camera motion'', ''klingai cinematic'', ''klingai pan zoom''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

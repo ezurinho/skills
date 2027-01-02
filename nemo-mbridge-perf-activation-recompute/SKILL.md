@@ -1,11 +1,6 @@
 ---
 name: nemo-mbridge-perf-activation-recompute
-description: >-
-  Validate and use selective and full activation recompute in Megatron Bridge
-  to reduce GPU memory usage at the cost of extra compute. Use for activation
-  memory OOMs or regressions involving recompute_granularity,
-  recompute_num_layers, recompute_modules, recompute_method, selective
-  recompute, full recompute, or activation checkpointing.
+description: Validate and use selective and full activation recompute in Megatron Bridge to reduce GPU memory usage at the cost of extra compute. Use for activation memory OOMs or regressions involving recompute_granularity, recompute_num_layers, recompute_modules, recompute_method, selective recompute, full recompute, or activation checkpointing.
 license: Apache-2.0
 ---
 

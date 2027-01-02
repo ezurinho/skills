@@ -1,8 +1,6 @@
 ---
 name: music-education-referral-coordination
-description: |
-  Refer music students of all ages and their parents onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a music teacher needs a referral & coordination for music students of all ages and their parents in music services, schools and private studios.
+description: Refer music students of all ages and their parents onward and coordinate with other professionals and services. TRIGGERS - Use when a music teacher needs a referral & coordination for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

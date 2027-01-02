@@ -1,5 +1,5 @@
 ---
-name: mimo-search
+name: mimo-websearch
 description: 通过小米MiMo API进行实时联网搜索，获取最新公开信息（新闻、天气、股价、技术文档等）。
 argument-hint: [查询内容] [--model NAME] [--max-keyword N] [--limit N] [--max-tokens N] [--json] [--no-sources] [--sources-only] [--help]
 disable-model-invocation: true

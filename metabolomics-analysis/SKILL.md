@@ -1,10 +1,6 @@
 ---
 name: metabolomics-analysis
-description: >
-  Use for metabolomics and lipidomics data: untargeted or targeted LC-MS, GC-MS,
-  or NMR, feature detection, QC samples, drift correction, normalization,
-  metabolite identification confidence, missing values, PCA, PLS-DA, and
-  pathway interpretation.
+description: "Use for metabolomics and lipidomics data: untargeted or targeted LC-MS, GC-MS, or NMR, feature detection, QC samples, drift correction, normalization, metabolite identification confidence, missing values, PCA, PLS-DA, and pathway interpretation."
 license: CC-BY-4.0
 ---
 

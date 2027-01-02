@@ -1,9 +1,6 @@
 ---
 name: lokalise-deploy-integration
-description: |
-  Build deploys that pull fresh Lokalise translations through GitHub Actions, Vercel or Netlify, check locale files, and ship iOS and Android updates over the air.
-  Use when releases ship stale strings.
-  Trigger with "Lokalise Vercel build", "Lokalise OTA updates".
+description: Build deploys that pull fresh Lokalise translations through GitHub Actions, Vercel or Netlify, check locale files, and ship iOS and Android updates over the air. Use when releases ship stale strings. Trigger with "Lokalise Vercel build", "Lokalise OTA updates".
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(netlify:*), Bash(gcloud:*)
 version: 1.16.0
 license: MIT

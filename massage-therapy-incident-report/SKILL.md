@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-incident-report
-description: |
-  Respond to, record and learn from incidents involving clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
-  TRIGGERS - Use when a massage therapist needs a incident reporting & response for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Respond to, record and learn from incidents involving clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings. TRIGGERS - Use when a massage therapist needs a incident reporting & response for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

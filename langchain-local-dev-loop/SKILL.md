@@ -1,11 +1,6 @@
 ---
 name: langchain-local-dev-loop
-description: "Build a fast, deterministic local test loop for LangChain 1.0 / LangGraph\
-  \ 1.0\n\u2014 FakeListChatModel fixtures, pytest config, VCR cassettes with key\
-  \ redaction,\nwarning-filter policy. Use when adding tests to a new chain, fixing\
-  \ a flaky\ntest, or making integration tests reproducible.\nTrigger with \"langchain\
-  \ pytest\", \"FakeListChatModel\", \"VCR langchain\",\n\"langchain test fixtures\"\
-  , \"langchain integration test\".\n"
+description: "\"Build a fast, deterministic local test loop for LangChain 1.0 / LangGraph\\ \\ 1.0\\n\\u2014 FakeListChatModel fixtures, pytest config, VCR cassettes with key\\ \\ redaction,\\nwarning-filter policy. Use when adding tests to a new chain, fixing\\ \\ a flaky\\ntest, or making integration tests reproducible.\\nTrigger with \\\"langchain\\ \\ pytest\\\", \\\"FakeListChatModel\\\", \\\"VCR langchain\\\",\\n\\\"langchain test fixtures\\\"\\ , \\\"langchain integration test\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(pytest:*), Bash(python:*), Bash(pip:*)
 version: 2.7.0
 license: MIT

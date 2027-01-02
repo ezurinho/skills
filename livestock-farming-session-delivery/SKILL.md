@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for meat, milk and egg buyers and the food chain in farms and livestock units.
-  TRIGGERS - Use when a livestock farmer needs a session delivery guide for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Prepare for and deliver a professional session or appointment for meat, milk and egg buyers and the food chain in farms and livestock units. TRIGGERS - Use when a livestock farmer needs a session delivery guide for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: media-interview-prep
-description: |
-  Prepare for media interviews with key messages, bridging, and Q&A prep.
-  TRIGGERS - Use when user needs help with media-interview-prep related tasks.
+description: Prepare for media interviews with key messages, bridging, and Q&A prep. TRIGGERS - Use when user needs help with media-interview-prep related tasks.
 category: Content Creation
 version: 1.0
 ---

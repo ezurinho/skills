@@ -1,8 +1,6 @@
 ---
 name: lifetime-value-model
-description: |
-  Build customer lifetime value models.
-  TRIGGERS - Use when user needs help with lifetime-value-model related tasks.
+description: Build customer lifetime value models. TRIGGERS - Use when user needs help with lifetime-value-model related tasks.
 category: Data & Analytics
 version: 1.0
 ---

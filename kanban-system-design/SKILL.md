@@ -1,8 +1,6 @@
 ---
 name: kanban-system-design
-description: |
-  Design kanban systems for workflow.
-  TRIGGERS - Use when user needs help with kanban-system-design related tasks.
+description: Design kanban systems for workflow. TRIGGERS - Use when user needs help with kanban-system-design related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,4 +1,5 @@
 ---
+name: meta-tags
 description: Complete reference for HTML meta tags that maximize SEO, social sharing, and AI/LLM discoverability — title, description, canonical, robots, Open Graph, Twitter Card, hreflang, viewport, theme-color, favicons, verification, and AI-crawler controls. Includes per-page-type templates, framework patterns (Astro, Nuxt, Next), an anti-pattern list, and a validation checklist. Use when writing or auditing the head of a page.
 ---
 

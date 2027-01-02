@@ -1,4 +1,5 @@
 ---
+name: laravel-package
 description: Create Laravel packages/plugins with proper structure, Service Provider, Facade, and testing setup.
 ---
 

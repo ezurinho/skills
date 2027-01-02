@@ -1,5 +1,5 @@
 ---
-name: tyc-merger-screening
+name: merger-screening
 description: 并购筛查 — 潜在标的批量筛选 + 匹配度打分 + 交易可行性分析，M&A / 战略投资场景
 category: invest
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
-  TRIGGERS - Use when a biomedical scientist needs a risk assessment for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Identify, score and control the risks in work for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory. TRIGGERS - Use when a biomedical scientist needs a risk assessment for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

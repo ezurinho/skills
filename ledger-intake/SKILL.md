@@ -1,10 +1,6 @@
 ---
 name: ledger-intake
-description: >-
-  Xituan CMS ledger intake (流水入账): analysis blocks, save modes, S3 source/processed
-  files, classify rules, auto books on 计入, and tax overlay. Use when changing
-  ledger-intake page/API, ledger_analysis_blocks, 保存流水, 数据块, CBA/Alipay/standard
-  CSV, processed CSV, 仅保存统计, block delete, or row classify vs block 计入账目汇总.
+description: "Xituan CMS ledger intake (流水入账): analysis blocks, save modes, S3 source/processed files, classify rules, auto books on 计入, and tax overlay. Use when changing ledger-intake page/API, ledger_analysis_blocks, 保存流水, 数据块, CBA/Alipay/standard CSV, processed CSV, 仅保存统计, block delete, or row classify vs block 计入账目汇总."
 ---
 
 # Ledger intake (流水入账)

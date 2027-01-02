@@ -1,10 +1,6 @@
 ---
-name: mestrado-forecasting-artigo-python
-description: >-
-  Tutor para preparação de mestrado e escrita científica em Python e forecasting
-  de séries temporais, do pipeline de dados à comparação reprodutível de ARIMA,
-  SARIMA, MLP, SVR, ensembles e híbridos residuais. Prioriza exemplos práticos,
-  evidências verificáveis e autoria do candidato.
+name: mestrado-forecasting-artigo
+description: Tutor para preparação de mestrado e escrita científica em Python e forecasting de séries temporais, do pipeline de dados à comparação reprodutível de ARIMA, SARIMA, MLP, SVR, ensembles e híbridos residuais. Prioriza exemplos práticos, evidências verificáveis e autoria do candidato.
 ---
 
 # Mestrado, artigo e forecasting em Python

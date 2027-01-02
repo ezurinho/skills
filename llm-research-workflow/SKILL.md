@@ -1,18 +1,6 @@
 ---
 name: llm-research-workflow
-description: >-
-  Iterative workflow for developing LLM-based data pipelines and LLM-generated
-  measures in empirical economics and finance research, based on Ferrara (2026,
-  NBER WP 35374). Use this skill whenever the user wants to use an LLM (or asks
-  whether they can) to extract, classify, score, link, harmonize, or transcribe
-  research data — e.g., tone/sentiment of earnings calls or filings, classifying
-  news or analyst text, extracting structured data from PDFs/scans/tables,
-  matching entities without unique identifiers, scoring images or audio, or
-  building any variable that will later enter a regression. Also trigger when
-  the user says "help me set up a pipeline", "can an LLM do X with my data",
-  "classify these documents", or proposes sending a research corpus to a model.
-  Trigger even if the user does not say "workflow" — the point of the skill is
-  to impose the workflow they didn't ask for.
+description: Iterative workflow for developing LLM-based data pipelines and LLM-generated measures in empirical economics and finance research, based on Ferrara (2026, NBER WP 35374). Use this skill whenever the user wants to use an LLM (or asks whether they can) to extract, classify, score, link, harmonize, or transcribe research data — e.g., tone/sentiment of earnings calls or filings, classifying news or analyst text, extracting structured data from PDFs/scans/tables, matching entities without unique identifiers, scoring images or audio, or building any variable that will later enter a regression. Also trigger when the user says "help me set up a pipeline", "can an LLM do X with my data", "classify these documents", or proposes sending a research corpus to a model. Trigger even if the user does not say "workflow" — the point of the skill is to impose the workflow they didn't ask for.
 ---
 
 # Iterative LLM Research Workflow (Ferrara 2026, Table 1)

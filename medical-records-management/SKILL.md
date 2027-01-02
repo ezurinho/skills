@@ -1,8 +1,6 @@
 ---
 name: medical-records-management
-description: |
-  Design medical records management.
-  TRIGGERS - Use when user needs help with medical-records-management related tasks.
+description: Design medical records management. TRIGGERS - Use when user needs help with medical-records-management related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: "monte-carlo-tree-search"
-description: >
-  Apply Monte Carlo Tree Search (MCTS) to systematically explore and evaluate
-  multiple fix candidates when debugging complex bugs or resolving GitHub issues.
-  Combines hierarchical fault localization, tree-structured patch exploration,
-  and execution feedback to find correct repairs. Use when: "fix this failing test",
-  "debug this issue across multiple files", "find and fix the root cause",
-  "resolve this GitHub issue", "repair this broken function", "MCTS debug".
+description: "Apply Monte Carlo Tree Search (MCTS) to systematically explore and evaluate multiple fix candidates when debugging complex bugs or resolving GitHub issues. Combines hierarchical fault localization, tree-structured patch exploration, and execution feedback to find correct repairs. Use when: \"fix this failing test\", \"debug this issue across multiple files\", \"find and fix the root cause\", \"resolve this GitHub issue\", \"repair this broken function\", \"MCTS debug\"."
 ---
 
 # Monte Carlo Tree Search for Execution-Guided Program Repair

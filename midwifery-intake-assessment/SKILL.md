@@ -1,8 +1,6 @@
 ---
 name: midwifery-intake-assessment
-description: |
-  Run a structured intake and initial assessment for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
-  TRIGGERS - Use when a midwife needs a intake & initial assessment for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Run a structured intake and initial assessment for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics. TRIGGERS - Use when a midwife needs a intake & initial assessment for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

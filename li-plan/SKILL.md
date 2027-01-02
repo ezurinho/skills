@@ -1,10 +1,6 @@
 ---
 name: li-plan
-description: >-
-  Build the week on LinkedIn - what to post, when to post it, and who to engage
-  with. Use when the user says "plan my week", "what should I post", "content
-  calendar", "I have nothing to post about", or wants a posting schedule and an
-  engagement list.
+description: Build the week on LinkedIn - what to post, when to post it, and who to engage with. Use when the user says "plan my week", "what should I post", "content calendar", "I have nothing to post about", or wants a posting schedule and an engagement list.
 ---
 
 # li-plan

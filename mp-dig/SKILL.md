@@ -1,11 +1,6 @@
 ---
 name: mp-dig
-description: |
-  Investigate a UK Member of Parliament. Pulls financial interests, voting
-  record, Hansard contributions, and cross-references with Companies House.
-  Use when someone asks "dig into my MP", "what are their interests",
-  "how did they vote on X", "who funds them", or names a specific MP.
-  Requires UK Legal MCP and UK Due Diligence MCP servers.
+description: Investigate a UK Member of Parliament. Pulls financial interests, voting record, Hansard contributions, and cross-references with Companies House. Use when someone asks "dig into my MP", "what are their interests", "how did they vote on X", "who funds them", or names a specific MP. Requires UK Legal MCP and UK Due Diligence MCP servers.
 license: Apache-2.0
 compatibility: "Requires UK Legal MCP and UK Due Diligence MCP servers."
 metadata:

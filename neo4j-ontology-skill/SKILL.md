@@ -1,14 +1,6 @@
 ---
 name: neo4j-ontology-skill
-description: Author, upgrade, and validate Neo4j Ontology Graph Specification v2.0.0
-  (ontology graph spec) documents in YAML or JSON. Use when writing or editing an
-  ontology, defining nodes, relationships, properties, Neo4jType data types, constraints
-  (key/unique/must_exist), labels, endpoint cardinality, extensions (indexes, display,
-  tools with CANONICAL_READ_QUERY/CANONICAL_WRITE_QUERY, data_source_tables,
-  data_source_mappings), upgrading 1.x documents to 2.0.0, or validating against the
-  live-resolved spec schema and format rules. Does NOT handle Cypher authoring or
-  loading an ontology into a database — use neo4j-cypher-skill. Does NOT cover generic
-  graph data modeling advice — use neo4j-modeling-skill.
+description: Author, upgrade, and validate Neo4j Ontology Graph Specification v2.0.0 (ontology graph spec) documents in YAML or JSON. Use when writing or editing an ontology, defining nodes, relationships, properties, Neo4jType data types, constraints (key/unique/must_exist), labels, endpoint cardinality, extensions (indexes, display, tools with CANONICAL_READ_QUERY/CANONICAL_WRITE_QUERY, data_source_tables, data_source_mappings), upgrading 1.x documents to 2.0.0, or validating against the live-resolved spec schema and format rules. Does NOT handle Cypher authoring or loading an ontology into a database — use neo4j-cypher-skill. Does NOT cover generic graph data modeling advice — use neo4j-modeling-skill.
 compatibility: uv required to run scripts/validate.py (PEP 723 inline deps)
 version: 2.0.0
 ---

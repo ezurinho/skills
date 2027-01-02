@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-handover-briefing
-description: |
-  Hand over patients whose diagnosis depends on laboratory results, via clinical teams or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a biomedical scientist needs a handover briefing for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Hand over patients whose diagnosis depends on laboratory results, via clinical teams or active work to another professional without losing critical detail. TRIGGERS - Use when a biomedical scientist needs a handover briefing for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

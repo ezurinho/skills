@@ -1,8 +1,6 @@
 ---
 name: microlearning-module
-description: |
-  Design microlearning modules under 10 minutes.
-  TRIGGERS - Use when user needs help with microlearning-module related tasks.
+description: Design microlearning modules under 10 minutes. TRIGGERS - Use when user needs help with microlearning-module related tasks.
 category: Education
 version: 1.0
 ---

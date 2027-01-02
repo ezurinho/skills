@@ -1,15 +1,6 @@
 ---
-name: curating-readme
-description: >-
-  Audits a repository's existing information (manifests, code, scripts, config,
-  git history, existing docs) and updates the README plus related documentation
-  (CONTRIBUTING, CHANGELOG, docs/, SECURITY) into a standardized, well-structured
-  form modeled on conventions used by large, reputable open-source projects. Use
-  whenever the user wants to write, update, refresh, standardize, audit, or fix a
-  README or project documentation; mentions "README", "readme", "docs", "文档",
-  "说明文档", "整理文档", "更新 readme"; asks to "document the project", "clean up
-  the docs", or bring documentation in line with conventions. Grounds every
-  statement in the actual repository and never fabricates.
+name: liang-senbei__curating-readme
+description: Audits a repository's existing information (manifests, code, scripts, config, git history, existing docs) and updates the README plus related documentation (CONTRIBUTING, CHANGELOG, docs/, SECURITY) into a standardized, well-structured form modeled on conventions used by large, reputable open-source projects. Use whenever the user wants to write, update, refresh, standardize, audit, or fix a README or project documentation; mentions "README", "readme", "docs", "文档", "说明文档", "整理文档", "更新 readme"; asks to "document the project", "clean up the docs", or bring documentation in line with conventions. Grounds every statement in the actual repository and never fabricates.
 ---
 
 # Curating README & Project Docs

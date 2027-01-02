@@ -1,11 +1,6 @@
 ---
 name: langfuse-trace-ingestion-medic
-description: |
-  Detect and analyze missing, partial or incorrectly nested Langfuse observations by
-  reconciling a captured OTLP batch with Observations API v2 readbacks. Use when
-  traces disappear after a serverless exit, exported spans are absent, or parent
-  context differs. Trigger with "Langfuse spans missing", "flush succeeded but no
-  observations" or "why is this Langfuse child at the root?".
+description: Detect and analyze missing, partial or incorrectly nested Langfuse observations by reconciling a captured OTLP batch with Observations API v2 readbacks. Use when traces disappear after a serverless exit, exported spans are absent, or parent context differs. Trigger with "Langfuse spans missing", "flush succeeded but no observations" or "why is this Langfuse child at the root?".
 allowed-tools: Read, Bash(python3:*)
 version: 2.3.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

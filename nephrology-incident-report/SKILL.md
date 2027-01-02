@@ -1,8 +1,6 @@
 ---
 name: nephrology-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
-  TRIGGERS - Use when a nephrologist needs a incident reporting & response for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Respond to, record and learn from incidents involving patients with kidney disease, including dialysis patients in a renal unit and dialysis centre. TRIGGERS - Use when a nephrologist needs a incident reporting & response for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

@@ -1,12 +1,7 @@
 ---
 name: metavr-cli
 license: Apache-2.0
-description: >-
-  Installs and uses metavr, the Meta VR CLI and MCP server for Meta VR and
-  Horizon OS: device setup, app install, logs, screenshots, UI dumps/taps, perf
-  capture, and docs search. Use when looking up a metavr command, flag, or
-  capability, when scripting taps on a device, or when a device is not found,
-  unauthorized, offline, or USB permissions fail.
+description: "Installs and uses metavr, the Meta VR CLI and MCP server for Meta VR and Horizon OS: device setup, app install, logs, screenshots, UI dumps/taps, perf capture, and docs search. Use when looking up a metavr command, flag, or capability, when scripting taps on a device, or when a device is not found, unauthorized, offline, or USB permissions fail."
 allowed-tools: Bash(metavr:*), Bash(npx:*)
 ---
 

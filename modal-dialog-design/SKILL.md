@@ -1,8 +1,6 @@
 ---
 name: modal-dialog-design
-description: |
-  Design modal and dialog patterns.
-  TRIGGERS - Use when user needs help with modal-dialog-design related tasks.
+description: Design modal and dialog patterns. TRIGGERS - Use when user needs help with modal-dialog-design related tasks.
 category: UX Design
 version: 1.0
 ---

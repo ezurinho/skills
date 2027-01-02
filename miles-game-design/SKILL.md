@@ -1,6 +1,6 @@
 ---
 schema: "1.0"
-name: game-design
+name: miles-game-design
 version: "1.0.0"
 description: 遊戲設計理論、機制設計與玩家體驗
 domain: creative

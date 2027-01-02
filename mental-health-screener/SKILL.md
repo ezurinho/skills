@@ -1,5 +1,5 @@
 ---
-name: HEA-061-mental-health-screener
+name: mental-health-screener
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

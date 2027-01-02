@@ -1,10 +1,6 @@
 ---
-name: medlineplus-drug-info
-description: >
-  Query MedlinePlus for consumer-oriented drug and health-topic information.
-  Accepts drug names, RxCUI codes, NDC codes, or ICD-10-CM diagnosis codes.
-  Uses two free, keyless NLM APIs: the Web Service (keyword search) and
-  MedlinePlus Connect (code-based lookup).
+name: medlineplus
+description: "Query MedlinePlus for consumer-oriented drug and health-topic information. Accepts drug names, RxCUI codes, NDC codes, or ICD-10-CM diagnosis codes. Uses two free, keyless NLM APIs: the Web Service (keyword search) and MedlinePlus Connect (code-based lookup)."
 ---
 
 # MedlinePlus Drug Info Skill

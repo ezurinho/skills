@@ -1,8 +1,6 @@
 ---
 name: management-accounting-new-client-onboarding
-description: |
-  Onboard business managers and leadership teams smoothly into a management accountant's service in a finance department.
-  TRIGGERS - Use when a management accountant needs a new client onboarding pack for business managers and leadership teams in a finance department.
+description: Onboard business managers and leadership teams smoothly into a management accountant's service in a finance department. TRIGGERS - Use when a management accountant needs a new client onboarding pack for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

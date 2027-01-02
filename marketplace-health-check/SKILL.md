@@ -1,11 +1,6 @@
 ---
 name: marketplace-health-check
-description: >-
-  Runs an evidence-based health audit of this skills marketplace repo — code safety,
-  docs/SSOT, security/PII, PR/issue triage, manifest integrity — via a parallel workflow, then
-  verifies findings by priority. Use for 全面体检 / 检查仓库状态 / 审计一下仓库, a pre-release sweep, or "is this
-  repo OK" even without saying "workflow". Not for building marketplace.json (use marketplace-dev)
-  or cache drift (use skill-governance).
+description: Runs an evidence-based health audit of this skills marketplace repo — code safety, docs/SSOT, security/PII, PR/issue triage, manifest integrity — via a parallel workflow, then verifies findings by priority. Use for 全面体检 / 检查仓库状态 / 审计一下仓库, a pre-release sweep, or "is this repo OK" even without saying "workflow". Not for building marketplace.json (use marketplace-dev) or cache drift (use skill-governance).
 ---
 
 # Marketplace Health Check

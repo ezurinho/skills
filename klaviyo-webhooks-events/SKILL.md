@@ -1,17 +1,11 @@
 ---
 name: klaviyo-webhooks-events
-description: 'Implement Klaviyo webhooks with HMAC-SHA256 signature verification and
-  event handling.
+description: "'Implement Klaviyo webhooks with HMAC-SHA256 signature verification and event handling. Use when setting up webhook endpoints, handling Klaviyo event notifications, or creating event-driven integrations with Klaviyo. Trigger with phrases like \"klaviyo webhook\", \"klaviyo events\", \"klaviyo webhook signature\", \"handle klaviyo events\", \"klaviyo notifications\". '"
 
-  Use when setting up webhook endpoints, handling Klaviyo event notifications,
 
-  or creating event-driven integrations with Klaviyo.
 
-  Trigger with phrases like "klaviyo webhook", "klaviyo events",
 
-  "klaviyo webhook signature", "handle klaviyo events", "klaviyo notifications".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(npm:*)
 version: 1.7.0
 license: MIT

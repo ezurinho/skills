@@ -1,12 +1,6 @@
 ---
 name: langchain-langgraph-agents
-description: >-
-  Build a correct LangGraph 1.0 ReAct agent with create_react_agent — typed tools,
-  error propagation, recursion caps, and stop conditions that actually stop. Use
-  when writing a first tool-calling agent, migrating from AgentExecutor or
-  initialize_agent, or diagnosing an agent that loops on vague prompts. Trigger
-  with "langgraph agent", "create_react_agent", "langgraph tool calling",
-  "AgentExecutor migration", or "agent loop cost".
+description: Build a correct LangGraph 1.0 ReAct agent with create_react_agent — typed tools, error propagation, recursion caps, and stop conditions that actually stop. Use when writing a first tool-calling agent, migrating from AgentExecutor or initialize_agent, or diagnosing an agent that loops on vague prompts. Trigger with "langgraph agent", "create_react_agent", "langgraph tool calling", "AgentExecutor migration", or "agent loop cost".
 allowed-tools: Read, Write, Edit, Bash(python:*)
 version: 2.7.0
 license: MIT

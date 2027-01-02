@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a locksmith in clients' premises and vehicles.
-  TRIGGERS - Use when a locksmith needs a scheduling & workload management for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Plan schedules, caseloads and turnaround times for a locksmith in clients' premises and vehicles. TRIGGERS - Use when a locksmith needs a scheduling & workload management for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

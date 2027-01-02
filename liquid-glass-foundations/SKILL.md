@@ -1,16 +1,6 @@
 ---
 name: liquid-glass-foundations
-description: >
-  The starting point for building with iOS 26 Liquid Glass in SwiftUI. Covers the core mental
-  model (glass is the navigation layer, never content), the three material variants
-  (.regular / .clear / .identity), the .glassEffect() modifier, tinting and .interactive(),
-  custom shapes, glass on text and icons, and automatic accessibility adaptation. Use this skill
-  whenever the user wants to add a "liquid glass", "glassmorphism", "frosted glass", or
-  "translucent" effect to a SwiftUI view for iOS 26 / iPadOS 26 / macOS Tahoe 26, mentions
-  ".glassEffect", "Glass.regular", "Glass.clear", asks "how do I make this glassy", "how do I
-  tint glass", "what glass variant should I use", or is starting any Liquid Glass work and needs
-  the fundamentals. Load this proactively on any iOS 26 SwiftUI project that uses glass so the
-  correct variant, shape, and layering rules are applied from the start.
+description: The starting point for building with iOS 26 Liquid Glass in SwiftUI. Covers the core mental model (glass is the navigation layer, never content), the three material variants (.regular / .clear / .identity), the .glassEffect() modifier, tinting and .interactive(), custom shapes, glass on text and icons, and automatic accessibility adaptation. Use this skill whenever the user wants to add a "liquid glass", "glassmorphism", "frosted glass", or "translucent" effect to a SwiftUI view for iOS 26 / iPadOS 26 / macOS Tahoe 26, mentions ".glassEffect", "Glass.regular", "Glass.clear", asks "how do I make this glassy", "how do I tint glass", "what glass variant should I use", or is starting any Liquid Glass work and needs the fundamentals. Load this proactively on any iOS 26 SwiftUI project that uses glass so the correct variant, shape, and layering rules are applied from the start.
 ---
 
 # Liquid Glass Foundations (iOS 26 / SwiftUI)

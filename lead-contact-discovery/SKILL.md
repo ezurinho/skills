@@ -1,16 +1,6 @@
 ---
 name: lead-contact-discovery
-description: >
-  Use when finding buyer contacts, collecting decision-maker emails,
-  building contact lists, 联系人采集, 采购邮箱, 找联系方式, 邮箱采集,
-  contact discovery, find contacts, buyer email, procurement manager
-  email, sourcing manager, decision-maker contacts, email finder,
-  contact list, Snov.io, Apollo, or Hunter, including phase 3 of this
-  repo's lead run. Read approved ICP and at least one company list;
-  verify with web search then fetch contact-page URLs; use a contact
-  or email finder service only if already configured, else mark
-  联系人待补. Tag every row by ICP, company type, and job title. Not
-  for outreach copy or company research itself.
+description: Use when finding buyer contacts, collecting decision-maker emails, building contact lists, 联系人采集, 采购邮箱, 找联系方式, 邮箱采集, contact discovery, find contacts, buyer email, procurement manager email, sourcing manager, decision-maker contacts, email finder, contact list, Snov.io, Apollo, or Hunter, including phase 3 of this repo's lead run. Read approved ICP and at least one company list; verify with web search then fetch contact-page URLs; use a contact or email finder service only if already configured, else mark 联系人待补. Tag every row by ICP, company type, and job title. Not for outreach copy or company research itself.
 ---
 
 # 联系人采集

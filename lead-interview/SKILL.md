@@ -1,15 +1,6 @@
 ---
 name: lead-interview
-description: >
-  Use when the user asks for a pre-execution interview, 执行前访谈,
-  开始前确认, 问清楚再做, 苏格拉底, Socratic, 清晰度, 歧义, 访谈,
-  or to clarify a lead skill before it runs. Adaptive one-question-per-round
-  interview that scores product-market fit, scope, success criteria, and
-  upstream context, then gates the method skill at 80 percent clarity. Read
-  the fact-source entry docs/fact-sources.md and approved
-  files under deliverables/lead/ before asking; never re-ask known facts.
-  Compile to deliverables/lead/00-system/. Keep the interview inline. Not
-  for outreach copy, contact discovery, SEO pages, or phase navigation.
+description: Use when the user asks for a pre-execution interview, 执行前访谈, 开始前确认, 问清楚再做, 苏格拉底, Socratic, 清晰度, 歧义, 访谈, or to clarify a lead skill before it runs. Adaptive one-question-per-round interview that scores product-market fit, scope, success criteria, and upstream context, then gates the method skill at 80 percent clarity. Read the fact-source entry docs/fact-sources.md and approved files under deliverables/lead/ before asking; never re-ask known facts. Compile to deliverables/lead/00-system/. Keep the interview inline. Not for outreach copy, contact discovery, SEO pages, or phase navigation.
 ---
 
 # 获客执行前访谈

@@ -1,5 +1,5 @@
 ---
-name: codex-hygiene
+name: mgrillo75__codex-hygiene
 description: Audit and tune Codex Desktop context/tool surfaces so apps, MCPs, skills, project stanzas, subagents, and long-running goals stay intentionally scoped. Use when Codex usage increases unexpectedly, `codex_apps` has a large tool count, MCP tool snapshots appear repeatedly uncached, old project paths accumulate, multi-day or multi-week `/goal` threads are repeatedly resumed, or the user wants a safe hygiene plan for Codex config and context surfaces.
 ---
 

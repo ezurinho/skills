@@ -1,9 +1,6 @@
 ---
 name: morning-note
-description: >-
-  Drafts a one-page morning note from overnight headlines, prints, and events
-  the user already supplied. Use when the user asks for a morning note, a
-  morning meeting brief, or a note on what happened overnight.
+description: Drafts a one-page morning note from overnight headlines, prints, and events the user already supplied. Use when the user asks for a morning note, a morning meeting brief, or a note on what happened overnight.
 license: Apache-2.0
 metadata:
   category: trading

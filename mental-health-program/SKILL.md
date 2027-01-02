@@ -1,8 +1,6 @@
 ---
 name: mental-health-program
-description: |
-  Design mental health programs.
-  TRIGGERS - Use when user needs help with mental-health-program related tasks.
+description: Design mental health programs. TRIGGERS - Use when user needs help with mental-health-program related tasks.
 category: Healthcare
 version: 1.0
 ---

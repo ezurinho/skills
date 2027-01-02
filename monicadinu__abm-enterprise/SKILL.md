@@ -1,5 +1,5 @@
 ---
-name: abm-enterprise
+name: monicadinu__abm-enterprise
 description: Design and pressure-test account-based marketing (ABM) programs for mid-market and enterprise B2B SaaS — qualifying whether ABM fits, account selection and tiering, coverage-model design (strategic / cluster / programmatic), buying-group engagement with explicit sales/marketing alignment, and a revenue/relationships/reputation measurement model. Grounded in the canonical ABM practitioners (Burgess/ITSMA, Vajre, 1:1/1:few/1:many tiering, FIRE). Use whenever someone is building, auditing, or advising on an ABM or account-based GTM motion. Trigger on "build an ABM program", "should we do ABM", "target enterprise accounts", "tier our account list", "design a 1:1 / 1:few program", "ABM for [company]", "account-based GTM", "how do we land [named logo]", "build a target account list", or any request to win named high-value accounts rather than run volume demand gen. Do NOT use for pure volume/inbound demand gen with no named-account focus, or SMB/PLG self-serve motions.
 license: MIT
 metadata:

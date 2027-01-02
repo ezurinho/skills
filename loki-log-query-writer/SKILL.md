@@ -1,5 +1,5 @@
 ---
-name: DEV-094-loki-log-query-writer
+name: loki-log-query-writer
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

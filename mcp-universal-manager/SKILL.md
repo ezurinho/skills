@@ -1,5 +1,5 @@
 ---
-name: "MCP Universal Manager"
+name: mcp-universal-manager
 description: "Auto-discovery and health monitoring for MCP servers across Claude Code, Factory Droid, Antigravity, Gemini, and other AI platforms. Use when managing MCP servers, monitoring tool integration, or debugging MCP connectivity issues."
 ---
 

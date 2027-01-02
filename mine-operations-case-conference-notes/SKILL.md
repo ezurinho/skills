@@ -1,8 +1,6 @@
 ---
 name: mine-operations-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a mine operations manager needs a case conference & meeting notes for mining companies and mineral buyers in mines and processing plants.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a mine operations manager needs a case conference & meeting notes for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: mooc-design
-description: |
-  Design MOOCs with scalable engagement.
-  TRIGGERS - Use when user needs help with mooc-design related tasks.
+description: Design MOOCs with scalable engagement. TRIGGERS - Use when user needs help with mooc-design related tasks.
 category: Education
 version: 1.0
 ---

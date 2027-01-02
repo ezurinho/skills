@@ -1,8 +1,6 @@
 ---
 name: maritime-law-compliance-checklist
-description: |
-  Check work in a shipping law firm and admiralty courts against the laws, standards and codes that govern a maritime solicitor.
-  TRIGGERS - Use when a maritime solicitor needs a compliance & standards checklist for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Check work in a shipping law firm and admiralty courts against the laws, standards and codes that govern a maritime solicitor. TRIGGERS - Use when a maritime solicitor needs a compliance & standards checklist for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

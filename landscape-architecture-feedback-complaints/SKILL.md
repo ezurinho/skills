@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-feedback-complaints
-description: |
-  Collect feedback from developers, councils and private clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a landscape architect needs a feedback & complaints handling for developers, councils and private clients in design studios and outdoor sites.
+description: Collect feedback from developers, councils and private clients and handle complaints fairly and visibly. TRIGGERS - Use when a landscape architect needs a feedback & complaints handling for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

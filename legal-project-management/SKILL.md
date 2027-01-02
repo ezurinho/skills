@@ -1,8 +1,6 @@
 ---
 name: legal-project-management
-description: |
-  Manage legal projects.
-  TRIGGERS - Use when user needs help with legal-project-management related tasks.
+description: Manage legal projects. TRIGGERS - Use when user needs help with legal-project-management related tasks.
 category: Legal
 version: 1.0
 ---

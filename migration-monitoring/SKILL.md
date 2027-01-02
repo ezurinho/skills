@@ -1,5 +1,5 @@
 ---
-name: seo-31-migration-monitoring
+name: migration-monitoring
 description: Migration monitoring (SEO). Use when the request involves: post migration, ranking recovery. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

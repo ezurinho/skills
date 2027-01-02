@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-quality-audit
-description: |
-  Audit the quality of landscape architect work in design studios and outdoor sites and drive measurable improvement.
-  TRIGGERS - Use when a landscape architect needs a quality audit for developers, councils and private clients in design studios and outdoor sites.
+description: Audit the quality of landscape architect work in design studios and outdoor sites and drive measurable improvement. TRIGGERS - Use when a landscape architect needs a quality audit for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: multi-module-maven
-description: >
-  Use when working in a multi-module Maven project. Covers parent POM conventions,
-  shared dependency management, inter-module rules, and build ordering.
+description: Use when working in a multi-module Maven project. Covers parent POM conventions, shared dependency management, inter-module rules, and build ordering.
 ---
 
 # Multi-Module Maven

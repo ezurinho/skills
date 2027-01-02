@@ -1,5 +1,5 @@
 ---
-name: HR-031-mentorship-program-designer
+name: mentorship-program-designer
 description: "Generated Generative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

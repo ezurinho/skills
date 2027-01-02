@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-client-explanation
-description: |
-  Explain complex massage therapist matters to clients seeking treatment for tension, pain or relaxation in plain, honest language.
-  TRIGGERS - Use when a massage therapist needs a client explanation & communication guide for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Explain complex massage therapist matters to clients seeking treatment for tension, pain or relaxation in plain, honest language. TRIGGERS - Use when a massage therapist needs a client explanation & communication guide for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: mps-web-app
-description: >
-  Scaffold or build a MATLAB Production Server (MPS) web app that serves static
-  files via web request handler functions. Use this skill whenever the user mentions
-  MPS, MATLAB Production Server, MPS web app, scaffolding an MPS project, building
-  a CTF archive, static file serving on MPS, URL routing with redirects/rewrites/error
-  pages, or packaging a web app for MATLAB Production Server deployment.
+description: Scaffold or build a MATLAB Production Server (MPS) web app that serves static files via web request handler functions. Use this skill whenever the user mentions MPS, MATLAB Production Server, MPS web app, scaffolding an MPS project, building a CTF archive, static file serving on MPS, URL routing with redirects/rewrites/error pages, or packaging a web app for MATLAB Production Server deployment.
 disable-model-invocation: true
 argument-hint: "[scaffold|build]"
 allowed-tools: Read Write Edit Bash(buildtool *) Glob Grep

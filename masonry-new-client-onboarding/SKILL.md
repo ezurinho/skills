@@ -1,8 +1,6 @@
 ---
 name: masonry-new-client-onboarding
-description: |
-  Onboard builders, homeowners and heritage organisations smoothly into a mason and bricklayer's service in construction sites and historic buildings.
-  TRIGGERS - Use when a mason and bricklayer needs a new client onboarding pack for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Onboard builders, homeowners and heritage organisations smoothly into a mason and bricklayer's service in construction sites and historic buildings. TRIGGERS - Use when a mason and bricklayer needs a new client onboarding pack for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

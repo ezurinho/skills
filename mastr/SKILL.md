@@ -1,5 +1,5 @@
 ---
-name: bioconductor-mastr
+name: mastr
 description: mastR is an R package designed for automated screening of signatures of interest for specific research questions. The package is developed for generating refined lists of signature genes from multiple group comparisons based on the results from edgeR and limma differential expression (DE) analysis workflow. It also takes into account the background noise of tissue-specificity, which is often ignored by other marker generation tools. This package is particularly useful for the identification of g
 when_to_use: Use when: mastR_Demo with mastR; Differential expression analysis (mastR). Not for: Requires R ≥ 4.3.0
 user-invocable: false

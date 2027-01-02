@@ -1,8 +1,6 @@
 ---
 name: lighting-design-plan
-description: |
-  Design lighting plans with fixtures and placement.
-  TRIGGERS - Use when user needs help with lighting-design-plan related tasks.
+description: Design lighting plans with fixtures and placement. TRIGGERS - Use when user needs help with lighting-design-plan related tasks.
 category: Interior Design
 version: 1.0
 ---

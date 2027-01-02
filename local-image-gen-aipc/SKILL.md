@@ -1,15 +1,7 @@
 ---
-name: local-image-generation
+name: local-image-gen-aipc
 # Local Text-to-Image (Windows · Z-Image-Turbo · OpenVINO)
-description: >
-  generate an image, create a picture, draw something, make an image of, text to image,
-  paint a picture, illustrate, visualize, local image generation, AI art, image synthesis,
-  offline image generation, no API key, local inference, generate art, create artwork,
-  produce an image, render an image, AI drawing, image from text.
-  Runs Z-Image-Turbo on-device on Windows via Intel OpenVINO. Prioritizes Intel iGPU
-  (Xe / Arc), falls back to CPU. Bilingual prompts (English + Chinese) supported.
-  SETUP requires network: downloads pip dependencies from GitHub and the model (~10 GB)
-  from modelscope.cn. INFERENCE is fully offline after setup — no cloud API calls.
+description: "generate an image, create a picture, draw something, make an image of, text to image, paint a picture, illustrate, visualize, local image generation, AI art, image synthesis, offline image generation, no API key, local inference, generate art, create artwork, produce an image, render an image, AI drawing, image from text. Runs Z-Image-Turbo on-device on Windows via Intel OpenVINO. Prioritizes Intel iGPU (Xe / Arc), falls back to CPU. Bilingual prompts (English + Chinese) supported. SETUP requires network: downloads pip dependencies from GitHub and the model (~10 GB) from modelscope.cn. INFERENCE is fully offline after setup — no cloud API calls."
 os: windows
 requires:
   - python>=3.10

@@ -1,8 +1,6 @@
 ---
 name: midwifery-emergency-procedure
-description: |
-  Respond to emergencies in a maternity unit, birth centre and community clinics calmly, in role and in the right order.
-  TRIGGERS - Use when a midwife needs a emergency response procedure for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Respond to emergencies in a maternity unit, birth centre and community clinics calmly, in role and in the right order. TRIGGERS - Use when a midwife needs a emergency response procedure for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

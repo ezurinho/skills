@@ -1,8 +1,6 @@
 ---
 name: n8n-workflow-builder
-description: |
-  Design n8n workflows with nodes, credentials, and error handling.
-  TRIGGERS - Use when user needs help with n8n-workflow-builder related tasks.
+description: Design n8n workflows with nodes, credentials, and error handling. TRIGGERS - Use when user needs help with n8n-workflow-builder related tasks.
 category: AI & Automation
 version: 1.0
 ---

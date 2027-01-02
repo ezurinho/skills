@@ -1,9 +1,6 @@
 ---
 name: lokalise-enterprise-rbac
-description: |
-  Manage Lokalise access with language-scoped contributors, groups, team roles and dashboard SSO setup, and audit projects for excess admins.
-  Use when onboarding translators or tightening permissions.
-  Trigger with "Lokalise SSO setup", "audit Lokalise permissions".
+description: Manage Lokalise access with language-scoped contributors, groups, team roles and dashboard SSO setup, and audit projects for excess admins. Use when onboarding translators or tightening permissions. Trigger with "Lokalise SSO setup", "audit Lokalise permissions".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(node:*), Bash(npm:*),
   Grep
 version: 1.16.0

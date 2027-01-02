@@ -1,8 +1,6 @@
 ---
 name: network-monitoring-plan
-description: |
-  Plan network monitoring with alerts and dashboards.
-  TRIGGERS - Use when user needs help with network-monitoring-plan related tasks.
+description: Plan network monitoring with alerts and dashboards. TRIGGERS - Use when user needs help with network-monitoring-plan related tasks.
 category: Telecom
 version: 1.0
 ---

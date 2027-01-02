@@ -1,16 +1,11 @@
 ---
 name: klaviyo-hello-world
-description: 'Create a minimal working Klaviyo example with real API calls.
+description: "'Create a minimal working Klaviyo example with real API calls. Use when starting a new Klaviyo integration, testing your setup, or learning basic profile creation and event tracking patterns. Trigger with phrases like \"klaviyo hello world\", \"klaviyo example\", \"klaviyo quick start\", \"simple klaviyo code\", \"first klaviyo call\". '"
 
-  Use when starting a new Klaviyo integration, testing your setup,
 
-  or learning basic profile creation and event tracking patterns.
 
-  Trigger with phrases like "klaviyo hello world", "klaviyo example",
 
-  "klaviyo quick start", "simple klaviyo code", "first klaviyo call".
 
-  '
 allowed-tools: Write, Bash(npm:*), Bash(npx:*)
 version: 1.7.0
 license: MIT

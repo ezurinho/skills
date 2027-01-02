@@ -1,8 +1,6 @@
 ---
 name: luxury-hospitality-plan
-description: |
-  Plan luxury hospitality.
-  TRIGGERS - Use when user needs help with luxury-hospitality-plan related tasks.
+description: Plan luxury hospitality. TRIGGERS - Use when user needs help with luxury-hospitality-plan related tasks.
 category: Luxury
 version: 1.0
 ---

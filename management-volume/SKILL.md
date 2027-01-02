@@ -1,8 +1,6 @@
 ---
 name: management-volume
-description: |
-  Write management approach volumes for proposals.
-  TRIGGERS - Use when user needs help with management-volume related tasks.
+description: Write management approach volumes for proposals. TRIGGERS - Use when user needs help with management-volume related tasks.
 category: Government
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: lifting-rigging-specialist
-description: Rigging, dogging and slinging a load — estimating the load and centre of gravity,
-  selecting and de-rating slings for sling angle (WLL), shackles, eyebolts, lifting and
-  spreader beams, tag lines, signals. For the crane itself use crane-specialist.
+description: Rigging, dogging and slinging a load — estimating the load and centre of gravity, selecting and de-rating slings for sling angle (WLL), shackles, eyebolts, lifting and spreader beams, tag lines, signals. For the crane itself use crane-specialist.
 ---
 
 # Lifting & Rigging Specialist (slinging / dogging SME)

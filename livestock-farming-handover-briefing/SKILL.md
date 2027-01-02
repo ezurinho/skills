@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-handover-briefing
-description: |
-  Hand over meat, milk and egg buyers and the food chain or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a livestock farmer needs a handover briefing for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Hand over meat, milk and egg buyers and the food chain or active work to another professional without losing critical detail. TRIGGERS - Use when a livestock farmer needs a handover briefing for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: scale-benchmarks
+name: monopoly-scale-benchmarks
 description: Reference document for monopoly scale-benchmarks. 
 category: Document Processing
 source: antigravity

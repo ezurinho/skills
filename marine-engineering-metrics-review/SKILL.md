@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a marine engineer.
-  TRIGGERS - Use when a marine engineer needs a metrics & outcomes review for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Track, interpret and act on the outcome metrics that matter for a marine engineer. TRIGGERS - Use when a marine engineer needs a metrics & outcomes review for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

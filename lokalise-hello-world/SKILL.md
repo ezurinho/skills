@@ -1,16 +1,11 @@
 ---
 name: lokalise-hello-world
-description: 'Create a minimal working Lokalise example.
+description: "'Create a minimal working Lokalise example. Use when starting a new Lokalise integration, testing your setup, or learning basic Lokalise API patterns. Trigger with phrases like \"lokalise hello world\", \"lokalise example\", \"lokalise quick start\", \"simple lokalise code\". '"
 
-  Use when starting a new Lokalise integration, testing your setup,
 
-  or learning basic Lokalise API patterns.
 
-  Trigger with phrases like "lokalise hello world", "lokalise example",
 
-  "lokalise quick start", "simple lokalise code".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.16.0
 license: MIT

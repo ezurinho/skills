@@ -1,8 +1,6 @@
 ---
 name: managed-services-plan
-description: |
-  Design managed IT services plans.
-  TRIGGERS - Use when user needs help with managed-services-plan related tasks.
+description: Design managed IT services plans. TRIGGERS - Use when user needs help with managed-services-plan related tasks.
 category: Telecom
 version: 1.0
 ---

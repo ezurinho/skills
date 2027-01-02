@@ -1,17 +1,11 @@
 ---
 name: maintainx-sdk-patterns
-description: 'Learn MaintainX REST API patterns, pagination, filtering, and client
-  architecture.
+description: "'Learn MaintainX REST API patterns, pagination, filtering, and client architecture. Use when building robust API integrations, implementing pagination, or creating reusable SDK patterns for MaintainX. Trigger with phrases like \"maintainx sdk\", \"maintainx api patterns\", \"maintainx pagination\", \"maintainx filtering\", \"maintainx client design\". '"
 
-  Use when building robust API integrations, implementing pagination,
 
-  or creating reusable SDK patterns for MaintainX.
 
-  Trigger with phrases like "maintainx sdk", "maintainx api patterns",
 
-  "maintainx pagination", "maintainx filtering", "maintainx client design".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.12.0
 license: MIT

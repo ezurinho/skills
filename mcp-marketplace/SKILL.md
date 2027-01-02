@@ -1,14 +1,6 @@
 ---
 name: mcp-marketplace
-description: >
-  Install, configure, and manage MCP servers. Search 50+ verified servers plus
-  npm and Smithery registries. Auto-generate configs for OpenClaw, Claude Desktop,
-  Claude Code, and Cursor. Health check servers, troubleshoot issues. Use for:
-  "install GitHub MCP", "add Postgres MCP server", "find database servers",
-  "show my MCP servers", "remove Slack MCP", "set up Notion MCP", "what MCP
-  servers are available", "is my server working", "test the GitHub MCP".
-  Covers: MCP install, setup, configure, discover, search, remove, uninstall,
-  list, status, update, add server, connect server, health check, troubleshoot.
+description: "Install, configure, and manage MCP servers. Search 50+ verified servers plus npm and Smithery registries. Auto-generate configs for OpenClaw, Claude Desktop, Claude Code, and Cursor. Health check servers, troubleshoot issues. Use for: \"install GitHub MCP\", \"add Postgres MCP server\", \"find database servers\", \"show my MCP servers\", \"remove Slack MCP\", \"set up Notion MCP\", \"what MCP servers are available\", \"is my server working\", \"test the GitHub MCP\". Covers: MCP install, setup, configure, discover, search, remove, uninstall, list, status, update, add server, connect server, health check, troubleshoot."
 ---
 
 # MCP Server Marketplace

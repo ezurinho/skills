@@ -1,8 +1,6 @@
 ---
 name: midwifery-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a midwife.
-  TRIGGERS - Use when a midwife needs a metrics & outcomes review for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Track, interpret and act on the outcome metrics that matter for a midwife. TRIGGERS - Use when a midwife needs a metrics & outcomes review for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

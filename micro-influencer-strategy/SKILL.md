@@ -1,8 +1,6 @@
 ---
 name: micro-influencer-strategy
-description: |
-  Create micro-influencer marketing strategies with outreach templates and tracking.
-  TRIGGERS - Use when user needs help with micro-influencer-strategy related tasks.
+description: Create micro-influencer marketing strategies with outreach templates and tracking. TRIGGERS - Use when user needs help with micro-influencer-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-emergency-procedure
-description: |
-  Respond to emergencies in design offices, factories and test facilities calmly, in role and in the right order.
-  TRIGGERS - Use when a mechanical engineer needs a emergency response procedure for manufacturing and product clients in design offices, factories and test facilities.
+description: Respond to emergencies in design offices, factories and test facilities calmly, in role and in the right order. TRIGGERS - Use when a mechanical engineer needs a emergency response procedure for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

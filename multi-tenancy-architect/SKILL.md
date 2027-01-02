@@ -1,5 +1,5 @@
 ---
-name: WEB-042-multi-tenancy-architect
+name: multi-tenancy-architect
 description: "Generated Analytical skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,15 +1,6 @@
 ---
 name: kuluttajakaupan-virhevastuu
-description: >
-  Kuluttajan oikeudet tavaran tai palvelun virhetilanteessa
-  (kuluttajansuojalaki 38/1978). Käytä tätä skilliä, kun kuluttaja
-  reklamoi viallisesta tuotteesta tai palvelusta, arvioidaan onko
-  kyseessä virhe, valitaan oikaisukeino (korjaus, vaihto, hinnanalennus,
-  kaupan purku, vahingonkorvaus), laaditaan reklamaatio tai siihen
-  vastataan, tai arvioidaan takuun ja virhevastuun suhdetta. Triggeröi
-  sanoista: reklamaatio, tavaran virhe, palvelun virhe, viallinen tuote,
-  takuu, hinnanalennus, kaupan purku, virhevastuu, oikaisu, kuluttajan
-  oikeudet, hyvitys, vaihto, korjaus.
+description: "Kuluttajan oikeudet tavaran tai palvelun virhetilanteessa (kuluttajansuojalaki 38/1978). Käytä tätä skilliä, kun kuluttaja reklamoi viallisesta tuotteesta tai palvelusta, arvioidaan onko kyseessä virhe, valitaan oikaisukeino (korjaus, vaihto, hinnanalennus, kaupan purku, vahingonkorvaus), laaditaan reklamaatio tai siihen vastataan, tai arvioidaan takuun ja virhevastuun suhdetta. Triggeröi sanoista: reklamaatio, tavaran virhe, palvelun virhe, viallinen tuote, takuu, hinnanalennus, kaupan purku, virhevastuu, oikaisu, kuluttajan oikeudet, hyvitys, vaihto, korjaus."
 ---
 
 # Kuluttajakaupan virhevastuu — virhe, oikaisu ja reklamaatio

@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-feedback-complaints
-description: |
-  Collect feedback from ship owners, operators and crews and handle complaints fairly and visibly.
-  TRIGGERS - Use when a marine engineer needs a feedback & complaints handling for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Collect feedback from ship owners, operators and crews and handle complaints fairly and visibly. TRIGGERS - Use when a marine engineer needs a feedback & complaints handling for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

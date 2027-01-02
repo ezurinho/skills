@@ -1,5 +1,5 @@
 ---
-name: seo-10-liquid-seo
+name: liquid-seo
 description: Liquid / theme SEO (SEO). Use when the request involves: liquid, theme seo. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

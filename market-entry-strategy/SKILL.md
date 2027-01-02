@@ -1,8 +1,6 @@
 ---
 name: market-entry-strategy
-description: |
-  Plan market entry strategies for new geographies or segments.
-  TRIGGERS - Use when user needs help with market-entry-strategy related tasks.
+description: Plan market entry strategies for new geographies or segments. TRIGGERS - Use when user needs help with market-entry-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

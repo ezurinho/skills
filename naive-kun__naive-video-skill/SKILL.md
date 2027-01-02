@@ -1,5 +1,5 @@
 ---
-name: talking-head-video-pipeline
+name: naive-kun__naive-video-skill
 description: 口播剪辑、视频包装与口播课堂。支持动效画廊、选镜清单、新电脑安装检查、10 秒动画自测、前 20 秒试片、字幕、截图、图标掉落、人物蒙版、字在人后、镜头推拉、整版预览和成片验收。Use for stateful talking-head editing, classroom onboarding, local motion graphics, revision or export.
 ---
 

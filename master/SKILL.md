@@ -1,5 +1,5 @@
 ---
-name: Animation Principles - Master
+name: master
 description: Use when someone seeks the philosophical foundation of animation principles, wants to understand why they work, or is at a teaching/mentorship level
 ---
 

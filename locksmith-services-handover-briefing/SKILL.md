@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-handover-briefing
-description: |
-  Hand over homeowners, businesses and vehicle owners or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a locksmith needs a handover briefing for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Hand over homeowners, businesses and vehicle owners or active work to another professional without losing critical detail. TRIGGERS - Use when a locksmith needs a handover briefing for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

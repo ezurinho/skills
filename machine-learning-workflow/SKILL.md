@@ -1,18 +1,6 @@
 ---
 name: machine-learning-workflow
-description: >-
-  Run a classic machine learning project end to end on tabular, text, image,
-  or time-series data: framing the business problem as a prediction task,
-  establishing baselines, splitting data correctly and preventing leakage,
-  feature engineering, choosing model families, picking metrics that match the
-  decision, validation and hyperparameter tuning, error analysis, experiment
-  tracking and reproducibility, deployment for batch or real-time inference,
-  and monitoring for data and concept drift. Use when building a classifier,
-  regressor, forecaster, ranker, or anomaly detector; when a model scores well
-  offline but fails in production; when choosing metrics or validation
-  schemes; or when productionising a notebook model. For LLM-based features
-  use llm-application-development; for training or adapting LLMs use
-  fine-tuning-models.
+description: "Run a classic machine learning project end to end on tabular, text, image, or time-series data: framing the business problem as a prediction task, establishing baselines, splitting data correctly and preventing leakage, feature engineering, choosing model families, picking metrics that match the decision, validation and hyperparameter tuning, error analysis, experiment tracking and reproducibility, deployment for batch or real-time inference, and monitoring for data and concept drift. Use when building a classifier, regressor, forecaster, ranker, or anomaly detector; when a model scores well offline but fails in production; when choosing metrics or validation schemes; or when productionising a notebook model. For LLM-based features use llm-application-development; for training or adapting LLMs use fine-tuning-models."
 metadata:
   category: ai-ml
   related: data-analysis, data-cleaning-and-validation, statistical-analysis, experiment-design, fine-tuning-models, llm-evaluation, etl-pipelines, observability, data-visualization

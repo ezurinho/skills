@@ -1,8 +1,6 @@
 ---
 name: masonry-formal-report-writing
-description: |
-  Write formal reports as a mason and bricklayer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a mason and bricklayer needs a formal report writing for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Write formal reports as a mason and bricklayer that stand up to scrutiny from any reader. TRIGGERS - Use when a mason and bricklayer needs a formal report writing for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

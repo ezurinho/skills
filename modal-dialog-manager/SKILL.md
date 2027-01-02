@@ -1,5 +1,5 @@
 ---
-name: WEB-077-modal-dialog-manager
+name: modal-dialog-manager
 description: "Generated Analytical skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,7 +1,6 @@
 ---
 name: navan-multi-env-setup
-description: >-
-  Separate Navan development, test, staging, and production identities, data, and destinations. Use when configuring multiple environments or tenants. Trigger with "Navan environments", "separate Navan tenants", or "Navan staging setup".
+description: Separate Navan development, test, staging, and production identities, data, and destinations. Use when configuring multiple environments or tenants. Trigger with "Navan environments", "separate Navan tenants", or "Navan staging setup".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<tenant-set> <environment-set> <promotion-policy>"
 version: 1.9.0

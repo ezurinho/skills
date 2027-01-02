@@ -1,16 +1,6 @@
 ---
 name: manage-context
-description: >-
-  Keep long or complex work coherent when it outgrows what can be held in
-  view at once: maintain working notes, decide what to keep in context versus
-  write down, summarize without losing decisions, checkpoint at stable points,
-  resume cleanly after an interruption or context reset, delegate to
-  sub-agents without losing the thread, and use persistent memory across
-  sessions responsibly. Use for multi-hour or multi-session tasks, large
-  codebases or document sets, work that will be handed off, when context is
-  filling up or being compacted, or when resuming something started earlier.
-  Not for designing context handling inside an LLM application (see
-  llm-application-development, rag-systems).
+description: "Keep long or complex work coherent when it outgrows what can be held in view at once: maintain working notes, decide what to keep in context versus write down, summarize without losing decisions, checkpoint at stable points, resume cleanly after an interruption or context reset, delegate to sub-agents without losing the thread, and use persistent memory across sessions responsibly. Use for multi-hour or multi-session tasks, large codebases or document sets, work that will be handed off, when context is filling up or being compacted, or when resuming something started earlier. Not for designing context handling inside an LLM application (see llm-application-development, rag-systems)."
 metadata:
   category: meta
   related: plan-and-decompose, report-results, explore-codebase, verify-before-done, using-skills, ai-agents-and-tool-use

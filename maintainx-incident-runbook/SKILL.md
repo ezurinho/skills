@@ -1,16 +1,11 @@
 ---
 name: maintainx-incident-runbook
-description: 'Manage incident response for MaintainX integration failures.
+description: "'Manage incident response for MaintainX integration failures. Use when experiencing outages, investigating issues, or responding to MaintainX integration incidents. Trigger with phrases like \"maintainx incident\", \"maintainx outage\", \"maintainx down\", \"maintainx emergency\", \"maintainx runbook\". '"
 
-  Use when experiencing outages, investigating issues,
 
-  or responding to MaintainX integration incidents.
 
-  Trigger with phrases like "maintainx incident", "maintainx outage",
 
-  "maintainx down", "maintainx emergency", "maintainx runbook".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(npm:*)
 version: 1.12.0
 license: MIT

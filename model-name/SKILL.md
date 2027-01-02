@@ -2,8 +2,7 @@
 compatibility: The Codex fallback uses jq and local session storage.
 coordination: exempt
 name: model-name
-description:
-  Resolve the current model's display name for a credit, co-signature or direct question about model identity.
+description: Resolve the current model's display name for a credit, co-signature or direct question about model identity.
 ---
 
 # Model Name

@@ -1,8 +1,6 @@
 ---
 name: mine-operations-emergency-procedure
-description: |
-  Respond to emergencies in mines and processing plants calmly, in role and in the right order.
-  TRIGGERS - Use when a mine operations manager needs a emergency response procedure for mining companies and mineral buyers in mines and processing plants.
+description: Respond to emergencies in mines and processing plants calmly, in role and in the right order. TRIGGERS - Use when a mine operations manager needs a emergency response procedure for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

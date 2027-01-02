@@ -1,8 +1,6 @@
 ---
 name: maritime-law-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
-  TRIGGERS - Use when a maritime solicitor needs a session delivery guide for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Prepare for and deliver a professional session or appointment for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts. TRIGGERS - Use when a maritime solicitor needs a session delivery guide for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

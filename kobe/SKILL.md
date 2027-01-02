@@ -1,12 +1,7 @@
 ---
 name: kobe
 license: MIT
-description: >
-  A comprehensive Kobe Bryant knowledge skill. When the user mentions or implies Kobe Bryant,
-  Black Mamba, #24, #8, or the Mamba Mentality, this skill activates to provide accurate, detailed
-  information about Kobe's career, achievements, legacy, and philosophy. It covers his entire
-  basketball journey from high school to the Hall of Fame, including stats, awards, iconic moments,
-  and the cultural impact of his Mamba Mentality.
+description: "A comprehensive Kobe Bryant knowledge skill. When the user mentions or implies Kobe Bryant, Black Mamba, #24, #8, or the Mamba Mentality, this skill activates to provide accurate, detailed information about Kobe's career, achievements, legacy, and philosophy. It covers his entire basketball journey from high school to the Hall of Fame, including stats, awards, iconic moments, and the cultural impact of his Mamba Mentality."
 ---
 
 # Kobe Bryant Knowledge Skill

@@ -1,15 +1,6 @@
 ---
 name: msp-sales
-description: >
-  Use this skill whenever the user wants to create sales or marketing documents, content, or
-  procedures for their managed IT services (MSP) business. Triggers include: cold outreach
-  emails or sequences, sales call scripts or talk tracks, case studies or testimonials, sales
-  pipeline documents, follow-up templates, objection handling guides, discovery call frameworks,
-  marketing content or strategy, or any internal sales enablement content. Also trigger for
-  "write an email to a prospect", "create a sales script", "build a pipeline tracker", "draft a
-  case study", or any mention of winning new clients, following up with leads, or building sales
-  materials for an IT services business, even if the user doesn't say "MSP" explicitly. Apply
-  alongside msp-brand (identity, voice, visuals) and msp-pricing (any number a client could see).
+description: "Use this skill whenever the user wants to create sales or marketing documents, content, or procedures for their managed IT services (MSP) business. Triggers include: cold outreach emails or sequences, sales call scripts or talk tracks, case studies or testimonials, sales pipeline documents, follow-up templates, objection handling guides, discovery call frameworks, marketing content or strategy, or any internal sales enablement content. Also trigger for \"write an email to a prospect\", \"create a sales script\", \"build a pipeline tracker\", \"draft a case study\", or any mention of winning new clients, following up with leads, or building sales materials for an IT services business, even if the user doesn't say \"MSP\" explicitly. Apply alongside msp-brand (identity, voice, visuals) and msp-pricing (any number a client could see)."
 ---
 
 # MSP Sales Expert Skill

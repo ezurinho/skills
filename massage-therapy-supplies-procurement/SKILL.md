@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in clinics, spas and sports settings.
-  TRIGGERS - Use when a massage therapist needs a supplies & procurement for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Specify, source and manage the supplies and materials used in clinics, spas and sports settings. TRIGGERS - Use when a massage therapist needs a supplies & procurement for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

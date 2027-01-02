@@ -1,8 +1,6 @@
 ---
 name: margin-analysis-tool
-description: |
-  Analyze margins by product and segment.
-  TRIGGERS - Use when user needs help with margin-analysis-tool related tasks.
+description: Analyze margins by product and segment. TRIGGERS - Use when user needs help with margin-analysis-tool related tasks.
 category: Finance
 version: 1.0
 ---

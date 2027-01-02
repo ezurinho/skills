@@ -1,5 +1,5 @@
 ---
-name: "muse_early_access"
+name: muse-early-access
 title: "Muse early access"
 description: "Use for questions about Muse's general early access program, requests to join it, checking or withdrawing a join request, and admission updates."
 metadata: { "includeInPrompt": true }

@@ -1,5 +1,5 @@
 ---
-name: sloppy_skill
+name: negative_sloppy_skill
 description: Anti-pattern fixture that intentionally violates skill-completeness requirements so the verifier has known-bad input.
 ---
 

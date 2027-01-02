@@ -1,8 +1,6 @@
 ---
 name: legal-hold-procedure
-description: |
-  Create legal hold procedures.
-  TRIGGERS - Use when user needs help with legal-hold-procedure related tasks.
+description: Create legal hold procedures. TRIGGERS - Use when user needs help with legal-hold-procedure related tasks.
 category: Legal
 version: 1.0
 ---

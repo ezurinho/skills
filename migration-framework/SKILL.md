@@ -1,11 +1,7 @@
 ---
 name: migration-framework
 version: 1.0.0
-description: >
-  Core knowledge for migrating integrations from other platforms (Boomi, Cyclr)
-  to Prismatic Code Native Integrations. Provides the standard integration schema,
-  schema-to-spec mapping, confidence scoring, and migration-aware code generation patterns.
-  Use when the user says "migrate", "convert from Boomi/Cyclr", "parse this export".
+description: Core knowledge for migrating integrations from other platforms (Boomi, Cyclr) to Prismatic Code Native Integrations. Provides the standard integration schema, schema-to-spec mapping, confidence scoring, and migration-aware code generation patterns. Use when the user says "migrate", "convert from Boomi/Cyclr", "parse this export".
 user-invocable: false
 ---
 

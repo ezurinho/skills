@@ -1,13 +1,6 @@
 ---
 name: migration-engineering
-description: >-
-  Plan and execute safe cross-system migrations, including service extraction
-  from monoliths. Use when moving data, schemas, interfaces, infrastructure, or
-  service ownership through compatibility windows, dual-running, reconciliation,
-  cutover, recovery, or deprecation. Do not use for deciding whether
-  decomposition is justified, designing a target architecture, or implementing
-  one named technology; route those to the relevant architecture or specialist
-  skill.
+description: Plan and execute safe cross-system migrations, including service extraction from monoliths. Use when moving data, schemas, interfaces, infrastructure, or service ownership through compatibility windows, dual-running, reconciliation, cutover, recovery, or deprecation. Do not use for deciding whether decomposition is justified, designing a target architecture, or implementing one named technology; route those to the relevant architecture or specialist skill.
 license: MIT
 compatibility: Platform-agnostic methodology. No runtime dependencies, API keys, or external services required.
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: nephrology-assessment-report
-description: |
-  Assess patients with kidney disease, including dialysis patients and write a defensible findings report as a nephrologist.
-  TRIGGERS - Use when a nephrologist needs a assessment & findings report for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Assess patients with kidney disease, including dialysis patients and write a defensible findings report as a nephrologist. TRIGGERS - Use when a nephrologist needs a assessment & findings report for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

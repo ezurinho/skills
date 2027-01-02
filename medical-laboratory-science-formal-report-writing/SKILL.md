@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-formal-report-writing
-description: |
-  Write formal reports as a biomedical scientist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a biomedical scientist needs a formal report writing for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Write formal reports as a biomedical scientist that stand up to scrutiny from any reader. TRIGGERS - Use when a biomedical scientist needs a formal report writing for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

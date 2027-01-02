@@ -1,15 +1,6 @@
 ---
 name: marketing-visual-content
-description: >
-  Use when the user asks for image prompts, AI images, video script, product
-  video, social video, visual strategy, 配图方案, 视频脚本, 短视频, Midjourney
-  prompt, Runway prompt, factory tour, product demo, visual content calendar,
-  AI 生图, 视觉策略, or 视觉内容. Collect platform visual trends and competitor
-  galleries, then write a visual strategy, prompt library, and shot-by-shot
-  video scripts under deliverables/marketing/03-content/. Read the ledger
-  product_context first; invent no view counts, engagement rates, or
-  reference URLs. Not for drafting conversion copy, SEO audits, paid-media
-  buying, caption calendars without visuals, or phase navigation.
+description: Use when the user asks for image prompts, AI images, video script, product video, social video, visual strategy, 配图方案, 视频脚本, 短视频, Midjourney prompt, Runway prompt, factory tour, product demo, visual content calendar, AI 生图, 视觉策略, or 视觉内容. Collect platform visual trends and competitor galleries, then write a visual strategy, prompt library, and shot-by-shot video scripts under deliverables/marketing/03-content/. Read the ledger product_context first; invent no view counts, engagement rates, or reference URLs. Not for drafting conversion copy, SEO audits, paid-media buying, caption calendars without visuals, or phase navigation.
 ---
 
 # 视觉内容

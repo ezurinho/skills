@@ -1,8 +1,6 @@
 ---
 name: kitchen-design-plan
-description: |
-  Design kitchen layouts with workflow and storage.
-  TRIGGERS - Use when user needs help with kitchen-design-plan related tasks.
+description: Design kitchen layouts with workflow and storage. TRIGGERS - Use when user needs help with kitchen-design-plan related tasks.
 category: Interior Design
 version: 1.0
 ---

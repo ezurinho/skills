@@ -1,19 +1,13 @@
 ---
 name: minor-school-letter-torlyai
 title: /minor-school-letter
-description: 'Drafts a UK school absence letter for a minor''s France Schengen visa
+description: "'Drafts a UK school absence letter for a minor''s France Schengen visa application. Letter must come from the school on school letterhead, signed by head teacher or authorised staff, confirm enrolment, list authorised absence dates matching trip, and demonstrate the child is expected back at school. Use when the user has a school-age child travelling during term-time, or asks \"do I need a school letter\". (Schengen-master skills)'"
 
-  application. Letter must come from the school on school letterhead,
 
-  signed by head teacher or authorised staff, confirm enrolment, list
 
-  authorised absence dates matching trip, and demonstrate the child is
 
-  expected back at school. Use when the user has a school-age child
 
-  travelling during term-time, or asks "do I need a school letter".
 
-  (Schengen-master skills)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/minor-school-letter
 license: MIT

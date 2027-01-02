@@ -1,8 +1,6 @@
 ---
 name: letter-of-intent
-description: |
-  Write letters of intent for business transactions.
-  TRIGGERS - Use when user needs help with letter-of-intent related tasks.
+description: Write letters of intent for business transactions. TRIGGERS - Use when user needs help with letter-of-intent related tasks.
 category: Legal
 version: 1.0
 ---

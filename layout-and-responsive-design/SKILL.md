@@ -1,16 +1,6 @@
 ---
 name: layout-and-responsive-design
-description: >-
-  Plan and build layouts that adapt to any viewport, container, input method
-  and zoom level: grid systems, CSS Flexbox vs. Grid thinking (and their
-  equivalents in native toolkits), intrinsic and fluid layouts, content-driven
-  breakpoints, fluid type and spacing with clamp(), reflow at 320 px and 400%
-  zoom, container queries, touch target sizing, safe areas, large and
-  ultra-wide screens, print styles, and RTL/localisation. Use when making a
-  page or app "responsive", "mobile-friendly" or "work on tablets", fixing
-  overflow, horizontal scroll or layout breaking at certain widths, choosing
-  breakpoints, designing a grid, or adapting a desktop design to mobile (or
-  the reverse). For screen content and hierarchy use ui-design-fundamentals.
+description: "Plan and build layouts that adapt to any viewport, container, input method and zoom level: grid systems, CSS Flexbox vs. Grid thinking (and their equivalents in native toolkits), intrinsic and fluid layouts, content-driven breakpoints, fluid type and spacing with clamp(), reflow at 320 px and 400% zoom, container queries, touch target sizing, safe areas, large and ultra-wide screens, print styles, and RTL/localisation. Use when making a page or app \"responsive\", \"mobile-friendly\" or \"work on tablets\", fixing overflow, horizontal scroll or layout breaking at certain widths, choosing breakpoints, designing a grid, or adapting a desktop design to mobile (or the reverse). For screen content and hierarchy use ui-design-fundamentals."
 metadata:
   category: design
   related: ui-design-fundamentals, visual-design, frontend-development, accessible-design, design-systems, mobile-app-development, website-and-landing-pages, web-performance-audit, design-to-code-handoff

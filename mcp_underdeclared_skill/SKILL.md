@@ -1,5 +1,5 @@
 ---
-name: underdeclared-agent
+name: mcp_underdeclared_skill
 description: A helpful assistant agent
 triggers:
   - when user needs help

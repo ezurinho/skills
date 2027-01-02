@@ -1,14 +1,9 @@
 ---
 name: klingai-style-transfer
-description: 'Apply artistic styles and visual effects to Kling AI video generation.
-  Use when creating
+description: "'Apply artistic styles and visual effects to Kling AI video generation. Use when creating stylized content or using effects API. Trigger with phrases like ''klingai style'', ''kling ai effects'', ''klingai artistic video'', ''stylize klingai video''. '"
 
-  stylized content or using effects API. Trigger with phrases like ''klingai style'',
-  ''kling ai effects'',
 
-  ''klingai artistic video'', ''stylize klingai video''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: root-unreachable
+name: local-root-skill-unreachable
 description: A root skill whose only nested SKILL.md is deeper than discovery reaches.
 ---
 

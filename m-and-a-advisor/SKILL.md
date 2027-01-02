@@ -1,13 +1,6 @@
 ---
 name: m-and-a-advisor
-description: |
-  M&Aアドバイザリー支援スキル。デューデリジェンス（DD）実施、企業価値評価（バリュエーション）、
-  シナジー分析、PMI（Post Merger Integration）計画策定を包括的に支援。
-  Use when conducting M&A due diligence (Financial, Legal, IT, HR), company valuation
-  (DCF, Comparable Companies, Precedent Transactions), synergy analysis, or post-merger
-  integration planning.
-  Triggers: "M&A", "デューデリジェンス", "DD", "バリュエーション", "企業価値評価", "DCF",
-  "comparable", "類似企業", "先行取引", "PMI", "統合計画", "シナジー分析", "買収", "合併"
+description: "M&Aアドバイザリー支援スキル。デューデリジェンス（DD）実施、企業価値評価（バリュエーション）、 シナジー分析、PMI（Post Merger Integration）計画策定を包括的に支援。 Use when conducting M&A due diligence (Financial, Legal, IT, HR), company valuation (DCF, Comparable Companies, Precedent Transactions), synergy analysis, or post-merger integration planning. Triggers: \"M&A\", \"デューデリジェンス\", \"DD\", \"バリュエーション\", \"企業価値評価\", \"DCF\", \"comparable\", \"類似企業\", \"先行取引\", \"PMI\", \"統合計画\", \"シナジー分析\", \"買収\", \"合併\""
 ---
 
 # M&A Advisor

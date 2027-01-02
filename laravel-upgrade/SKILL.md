@@ -1,16 +1,6 @@
 ---
 name: laravel-upgrade
-description: >
-  Checks to run around a Laravel major-version upgrade, especially a Laravel
-  Shift pull request, for the breakage that the upgrade guide and a green test
-  suite both miss - Shift leaving the app half-slimmed or unresolvable, renamed
-  and re-defaulted .env variables, cached objects that stop unserialising,
-  tests that silently stop running, deprecations hidden during tests, guests
-  shown a blank page instead of the login page - plus walking the app as each
-  kind of user and what to put in the go-live notes. Use when upgrading
-  Laravel (11 to 12, 12 to 13, or older), reviewing or fixing a Shift PR,
-  moving an app to a newer PHP version, or walking through an upgraded app's
-  user journeys before deploying it.
+description: Checks to run around a Laravel major-version upgrade, especially a Laravel Shift pull request, for the breakage that the upgrade guide and a green test suite both miss - Shift leaving the app half-slimmed or unresolvable, renamed and re-defaulted .env variables, cached objects that stop unserialising, tests that silently stop running, deprecations hidden during tests, guests shown a blank page instead of the login page - plus walking the app as each kind of user and what to put in the go-live notes. Use when upgrading Laravel (11 to 12, 12 to 13, or older), reviewing or fixing a Shift PR, moving an app to a newer PHP version, or walking through an upgraded app's user journeys before deploying it.
 allowed-tools: "Read,Bash,Glob,Grep"
 version: "0.1.0"
 author: "ohnotnow <https://github.com/ohnotnow>"

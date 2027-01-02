@@ -1,8 +1,6 @@
 ---
 name: load-test-plan
-description: |
-  Plan load tests with scenarios and performance targets.
-  TRIGGERS - Use when user needs help with load-test-plan related tasks.
+description: Plan load tests with scenarios and performance targets. TRIGGERS - Use when user needs help with load-test-plan related tasks.
 category: Development
 version: 1.0
 ---

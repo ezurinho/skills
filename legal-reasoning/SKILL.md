@@ -1,16 +1,6 @@
 ---
 name: legal-reasoning
-description: >-
-  Reasons over the user's legal documents and answers inline for a lawyer: what a clause
-  says, how provisions interact, and what a contractual stack says after its amendments.
-  Works on contracts and on policies, board minutes and resolutions, term sheets, deeds,
-  leases, court documents, notices and legislation. The neutral fallback when no
-  specialist skill fits; every finding cites its clause. Use when the user asks "what
-  does clause 7 say", "summarize this agreement", "is this term sheet binding", "what
-  was resolved at the board meeting", or "what sits outside our liability cap". Do NOT
-  use to build a key terms table — use compare-key-terms instead; for a memorandum use
-  draft-legal-memo, for a non-legal audience use explain-legal-concepts, and for
-  related contract sets use analyze-related-contracts.
+description: "Reasons over the user's legal documents and answers inline for a lawyer: what a clause says, how provisions interact, and what a contractual stack says after its amendments. Works on contracts and on policies, board minutes and resolutions, term sheets, deeds, leases, court documents, notices and legislation. The neutral fallback when no specialist skill fits; every finding cites its clause. Use when the user asks \"what does clause 7 say\", \"summarize this agreement\", \"is this term sheet binding\", \"what was resolved at the board meeting\", or \"what sits outside our liability cap\". Do NOT use to build a key terms table — use compare-key-terms instead; for a memorandum use draft-legal-memo, for a non-legal audience use explain-legal-concepts, and for related contract sets use analyze-related-contracts."
 metadata:
   displayName: Legal reasoning
   category: analysis

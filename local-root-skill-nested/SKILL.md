@@ -1,5 +1,5 @@
 ---
-name: root-nested
+name: local-root-skill-nested
 description: A root skill that ships an example skill below it.
 ---
 

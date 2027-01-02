@@ -1,7 +1,6 @@
 ---
 name: minor-injury-first-response
-description: >-
-  First aid protocols for sprains, strains, minor wounds, and common injuries. Use when someone is hurt and wants to know if they need emergency care or can treat at home, and how to do it correctly.
+description: First aid protocols for sprains, strains, minor wounds, and common injuries. Use when someone is hurt and wants to know if they need emergency care or can treat at home, and how to do it correctly.
 metadata:
   category: skills
   tagline: >-

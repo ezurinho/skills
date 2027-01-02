@@ -1,7 +1,6 @@
 ---
 name: navan-prod-checklist
-description: >-
-  Audit whether a Navan integration is ready for production using evidence and rollback criteria. Use when preparing to enable a live API, transfer, identity, or finance workflow. Trigger with "ship Navan integration", "Navan go-live", or "Navan production checklist".
+description: Audit whether a Navan integration is ready for production using evidence and rollback criteria. Use when preparing to enable a live API, transfer, identity, or finance workflow. Trigger with "ship Navan integration", "Navan go-live", or "Navan production checklist".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surface> <environment> <change-window>"
 version: 1.9.0

@@ -1,5 +1,5 @@
 ---
-name: SEC-097-mobile-app-security-tester
+name: mobile-app-security-tester
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

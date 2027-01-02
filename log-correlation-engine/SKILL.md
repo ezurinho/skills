@@ -1,5 +1,5 @@
 ---
-name: SEC-081-log-correlation-engine
+name: log-correlation-engine
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

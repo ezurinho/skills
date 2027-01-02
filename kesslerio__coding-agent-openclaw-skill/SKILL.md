@@ -1,5 +1,5 @@
 ---
-name: coding-router
+name: kesslerio__coding-agent-openclaw-skill
 description: "Compatibility entry skill for plan-first coding work in OpenClaw."
 metadata: {"openclaw":{"emoji":"💻","requires":{"bins":["gh"],"anyBins":["codex","claude"],"env":[]}}}
 ---

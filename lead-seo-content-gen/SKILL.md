@@ -1,17 +1,6 @@
 ---
 name: lead-seo-content-gen
-description: >
-  Use when expanding outline sections into prose, writing article body text,
-  SEO 成稿, write article, content generation, expand outline,
-  section-by-section writing, SEO content writing, generate article body,
-  write sections, 内容生成, 文章撰写, 逐章节写作, or draft article
-  content, including phase 9 SEO of this repo's lead run. Expand each
-  approved outline heading into full paragraphs under
-  deliverables/lead/09-seo/; never dump the whole article in one shot.
-  Hard dependency: an approved lead-seo-outline-gen outline. Soft
-  dependency: editorial guidelines. Read ledger product_context first;
-  invent no statistics. Not for creating outlines,
-  polishing existing drafts, or phase navigation.
+description: "Use when expanding outline sections into prose, writing article body text, SEO 成稿, write article, content generation, expand outline, section-by-section writing, SEO content writing, generate article body, write sections, 内容生成, 文章撰写, 逐章节写作, or draft article content, including phase 9 SEO of this repo's lead run. Expand each approved outline heading into full paragraphs under deliverables/lead/09-seo/; never dump the whole article in one shot. Hard dependency: an approved lead-seo-outline-gen outline. Soft dependency: editorial guidelines. Read ledger product_context first; invent no statistics. Not for creating outlines, polishing existing drafts, or phase navigation."
 ---
 
 # SEO 成稿（逐节展开）

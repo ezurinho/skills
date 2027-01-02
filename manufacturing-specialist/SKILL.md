@@ -1,8 +1,6 @@
 ---
 name: manufacturing-specialist
-description: Manufacturing and processing safety — the factory production system, process
-  safety and major hazard facilities (MHF, safety case), combustible dust and explosion,
-  occupational noise and hearing loss, hazardous manual tasks and ergonomics.
+description: Manufacturing and processing safety — the factory production system, process safety and major hazard facilities (MHF, safety case), combustible dust and explosion, occupational noise and hearing loss, hazardous manual tasks and ergonomics.
 ---
 
 # Manufacturing Specialist (factory & processing SME)

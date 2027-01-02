@@ -1,8 +1,6 @@
 ---
 name: medical-office-operations
-description: |
-  Design medical office operations.
-  TRIGGERS - Use when user needs help with medical-office-operations related tasks.
+description: Design medical office operations. TRIGGERS - Use when user needs help with medical-office-operations related tasks.
 category: Healthcare
 version: 1.0
 ---

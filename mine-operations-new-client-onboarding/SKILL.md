@@ -1,8 +1,6 @@
 ---
 name: mine-operations-new-client-onboarding
-description: |
-  Onboard mining companies and mineral buyers smoothly into a mine operations manager's service in mines and processing plants.
-  TRIGGERS - Use when a mine operations manager needs a new client onboarding pack for mining companies and mineral buyers in mines and processing plants.
+description: Onboard mining companies and mineral buyers smoothly into a mine operations manager's service in mines and processing plants. TRIGGERS - Use when a mine operations manager needs a new client onboarding pack for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-service-plan
-description: |
-  Design a realistic, measurable service plan for ship owners, operators and crews as a marine engineer.
-  TRIGGERS - Use when a marine engineer needs a service plan design for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Design a realistic, measurable service plan for ship owners, operators and crews as a marine engineer. TRIGGERS - Use when a marine engineer needs a service plan design for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

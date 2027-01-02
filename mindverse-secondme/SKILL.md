@@ -1,5 +1,5 @@
 ---
-name: secondme
+name: mindverse-secondme
 description: Use when the user wants to log in to SecondMe from OpenClaw, re-login, logout, get the auth URL, manage their SecondMe profile, use Plaza, redeem an invitation code, browse discover users, use SecondMe Key Memory, create or search SecondMe notes, or view SecondMe activity and day overview
 user-invocable: true
 ---

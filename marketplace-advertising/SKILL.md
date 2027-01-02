@@ -2,7 +2,7 @@
 name: marketplace-advertising
 description: "Manage sponsored product ads across Amazon, eBay, and Walmart marketplace platforms with bid optimization, keyword targeting, and ACOS tracking"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [marketplace-ads, amazon-ads, sponsored-products]

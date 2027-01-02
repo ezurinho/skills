@@ -1,9 +1,6 @@
 ---
 name: macro-dashboard
-description: >-
-  Macro-economic dashboard — GDP, CPI, unemployment, interest rates, Treasury
-  yields, trade balance, and economic events calendar. Use when the user asks
-  about the economy, macro trends, interest rates, or economic indicators.
+description: Macro-economic dashboard — GDP, CPI, unemployment, interest rates, Treasury yields, trade balance, and economic events calendar. Use when the user asks about the economy, macro trends, interest rates, or economic indicators.
 version: 0.4.0
 ---
 

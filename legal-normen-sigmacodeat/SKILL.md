@@ -1,11 +1,9 @@
 ---
 name: legal-normen-sigmacodeat
 title: Legal-Normen Skill
-description: 'Searches and interprets legal norms (statutes, regulations, ordinances)
+description: "'Searches and interprets legal norms (statutes, regulations, ordinances) for a given legal question. Finds relevant provisions, interprets them in context, and cross-references with case law. Supports DE, AT, CH, EU.'"
 
-  for a given legal question. Finds relevant provisions, interprets them
 
-  in context, and cross-references with case law. Supports DE, AT, CH, EU.'
 author: Sigmacodeat
 author_url: https://github.com/Sigmacodeat/Sigmabrain/tree/main/server/skills/legal-normen
 license: MIT

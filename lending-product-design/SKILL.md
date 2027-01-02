@@ -1,8 +1,6 @@
 ---
 name: lending-product-design
-description: |
-  Design lending products with terms and pricing.
-  TRIGGERS - Use when user needs help with lending-product-design related tasks.
+description: Design lending products with terms and pricing. TRIGGERS - Use when user needs help with lending-product-design related tasks.
 category: Banking
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: memstack-marketing-marketplace-submit
+name: marketplace-submit
 description: "Use when the user says 'submit to marketplace', 'publish my skill', 'share this skill', 'list on marketplace', 'submit plugin', 'publish to community', or needs to submit a skill or plugin to a community marketplace via PR. Do NOT use for building skills or writing plugin code."
 version: 1.0.0
 ---

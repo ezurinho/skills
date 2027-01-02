@@ -1,29 +1,18 @@
 ---
 name: marketing-compliance-canhada-labs
 title: Healthcare Marketing Compliance
-description: 'Healthcare marketing compliance discipline covering the full pre-publication
+description: "'Healthcare marketing compliance discipline covering the full pre-publication review lifecycle: claim substantiation against clinical-evidence hierarchy, FDA / FTC / Anvisa RDC 96 / EMA / EFPIA promotional rules, off-label use prohibition, fair-balance obligations (efficacy and safety in proportion), testimonial and HCP-engagement restrictions under Sunshine Act / Open Payments / EFPIA Disclosure Code, and PII / PHI handling in campaign analytics (HIPAA marketing authorisation, tracking-pixel case-law, LGPD Art. 11). Use when reviewing a promotional asset before publication; when authoring claim-substantiation packages; when assessing multi-jurisdiction promotional compliance for a new market entry; when evaluating testimonial or influencer contracts for regulatory exposure; or when preparing for an OCR / Anvisa / regulatory audit of promotional materials.'"
 
-  review lifecycle: claim substantiation against clinical-evidence hierarchy,
 
-  FDA / FTC / Anvisa RDC 96 / EMA / EFPIA promotional rules, off-label use
 
-  prohibition, fair-balance obligations (efficacy and safety in proportion),
 
-  testimonial and HCP-engagement restrictions under Sunshine Act / Open
 
-  Payments / EFPIA Disclosure Code, and PII / PHI handling in campaign
 
-  analytics (HIPAA marketing authorisation, tracking-pixel case-law, LGPD
 
-  Art. 11). Use when reviewing a promotional asset before publication; when
 
-  authoring claim-substantiation packages; when assessing multi-jurisdiction
 
-  promotional compliance for a new market entry; when evaluating testimonial
 
-  or influencer contracts for regulatory exposure; or when preparing for an
 
-  OCR / Anvisa / regulatory audit of promotional materials.'
 author: Canhada-Labs
 author_url: https://github.com/Canhada-Labs/ceo-orchestration/tree/main/.claude/skills/domains/healthcare/skills/marketing-compliance
 license: MIT

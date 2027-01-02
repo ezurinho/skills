@@ -1,5 +1,5 @@
 ---
-name: SEC-088-llm-red-team-planner
+name: llm-red-team-planner
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

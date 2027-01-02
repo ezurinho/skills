@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with manufacturing and product clients.
-  TRIGGERS - Use when a mechanical engineer needs a records & documentation for manufacturing and product clients in design offices, factories and test facilities.
+description: Create and maintain accurate, auditable records for work with manufacturing and product clients. TRIGGERS - Use when a mechanical engineer needs a records & documentation for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

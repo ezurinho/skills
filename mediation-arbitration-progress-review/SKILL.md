@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-progress-review
-description: |
-  Review progress for parties in dispute and their representatives against their plan and adjust it with evidence.
-  TRIGGERS - Use when a mediator and arbitrator needs a progress review & adjustment for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Review progress for parties in dispute and their representatives against their plan and adjust it with evidence. TRIGGERS - Use when a mediator and arbitrator needs a progress review & adjustment for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

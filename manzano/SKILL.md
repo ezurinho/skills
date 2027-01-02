@@ -1,18 +1,6 @@
 ---
 name: manzano
-description: >-
-  Getting started building applications on Manzano — the platform around the Grove DSL
-  (Grove is the data + behavior core: records, events, actions, queries, workflows; the
-  `manzano` CLI gives you local dev, scaffolding, and deploy). Use this whenever the user
-  is starting, scaffolding, running, or building a Manzano or Grove app: installing the
-  manzano CLI, running `manzano dev` / `manzano init`, structuring a grove project
-  (grove.toml, modules, records/actions/routes), or building the front end for a manzano
-  app. ALSO use it whenever choosing UI components or a frontend framework for a
-  manzano/grove app — Manzano has firm defaults (the @manzanohq/components web-component
-  library; Svelte, not React; Unpoly for SEO) and you should apply them rather than guess.
-  Trigger even if the user doesn't say "manzano" explicitly but is clearly working in a
-  grove/manzano project (a grove.toml, .grove files, `manzano dev`, an apps/ + modules/
-  layout).
+description: "Getting started building applications on Manzano — the platform around the Grove DSL (Grove is the data + behavior core: records, events, actions, queries, workflows; the `manzano` CLI gives you local dev, scaffolding, and deploy). Use this whenever the user is starting, scaffolding, running, or building a Manzano or Grove app: installing the manzano CLI, running `manzano dev` / `manzano init`, structuring a grove project (grove.toml, modules, records/actions/routes), or building the front end for a manzano app. ALSO use it whenever choosing UI components or a frontend framework for a manzano/grove app — Manzano has firm defaults (the @manzanohq/components web-component library; Svelte, not React; Unpoly for SEO) and you should apply them rather than guess. Trigger even if the user doesn't say \"manzano\" explicitly but is clearly working in a grove/manzano project (a grove.toml, .grove files, `manzano dev`, an apps/ + modules/ layout)."
 ---
 
 # Getting started with Manzano

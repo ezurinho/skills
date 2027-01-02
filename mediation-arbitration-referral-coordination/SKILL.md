@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-referral-coordination
-description: |
-  Refer parties in dispute and their representatives onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a mediator and arbitrator needs a referral & coordination for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Refer parties in dispute and their representatives onward and coordinate with other professionals and services. TRIGGERS - Use when a mediator and arbitrator needs a referral & coordination for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

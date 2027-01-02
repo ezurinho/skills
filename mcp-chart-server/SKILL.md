@@ -1,5 +1,5 @@
 ---
-name:explain-code
+name: mcp-chart-server
 description:用可视化图表和类比来解释代码。用于说明代码如何工作，教授代码库知识。或者当用户问“这是怎么工作的”时使用。
 ---
 

@@ -1,15 +1,9 @@
 ---
 name: kpi-dashboard-template
-description: 'Manage kpi dashboard template operations. Auto-activating skill for
-  Enterprise Workflows.
+description: "'Manage kpi dashboard template operations. Auto-activating skill for Enterprise Workflows. Triggers on: kpi dashboard template, kpi dashboard template Part of the Enterprise Workflows skill category. Use when working with kpi dashboard template functionality. Trigger with phrases like \"kpi dashboard template\", \"kpi template\", \"kpi\". '"
 
-  Triggers on: kpi dashboard template, kpi dashboard template
 
-  Part of the Enterprise Workflows skill category. Use when working with kpi dashboard
-  template functionality. Trigger with phrases like "kpi dashboard template", "kpi
-  template", "kpi".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: loop-operator-context
+name: loop-operator
 description: Advisory operating context for the loop-orchestration example.
 ---
 

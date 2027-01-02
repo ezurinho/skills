@@ -1,8 +1,6 @@
 ---
 name: mystery-shopper-report
-description: |
-  Design mystery shopper programs with evaluation criteria.
-  TRIGGERS - Use when user needs help with mystery-shopper-report related tasks.
+description: Design mystery shopper programs with evaluation criteria. TRIGGERS - Use when user needs help with mystery-shopper-report related tasks.
 category: Consulting
 version: 1.0
 ---

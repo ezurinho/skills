@@ -1,23 +1,6 @@
 ---
-name: metaflow-to-zenml-migration
-description: >-
-  Migrate Metaflow flows and Outerbounds-flavored Metaflow projects to
-  idiomatic ZenML pipelines. Handles concept mapping (FlowSpec->pipeline,
-  @step->@step, self.* artifacts->explicit returns and inputs), code
-  translation for Parameters, IncludeFile, Config, self.next transitions,
-  branch/join, foreach, scheduling, retry/resource/dependency decorators, and
-  flags unsupported or high-risk patterns (@catch, merge_artifacts, resume and
-  checkpoint semantics, recursion, event triggers, @batch) for human review.
-  Use this skill whenever the user mentions Metaflow migration, converting
-  FlowSpec code, porting flows from Metaflow or Outerbounds, replacing
-  Metaflow orchestration with ZenML, or asks how a Metaflow concept maps to
-  ZenML -- even if they don't explicitly say "migrate". Also use when they
-  paste FlowSpec code or describe workflows using Metaflow terminology
-  (self.next, foreach, current, Parameter, IncludeFile, Config, @catch,
-  @kubernetes, @batch, Runner, Deployer) in a ZenML context. If the user just
-  asks a quick conceptual question ("what's the ZenML equivalent of
-  merge_artifacts?"), answer it directly from the concept map -- no need to run
-  the full migration workflow.
+name: metaflow-migration
+description: Migrate Metaflow flows and Outerbounds-flavored Metaflow projects to idiomatic ZenML pipelines. Handles concept mapping (FlowSpec->pipeline, @step->@step, self.* artifacts->explicit returns and inputs), code translation for Parameters, IncludeFile, Config, self.next transitions, branch/join, foreach, scheduling, retry/resource/dependency decorators, and flags unsupported or high-risk patterns (@catch, merge_artifacts, resume and checkpoint semantics, recursion, event triggers, @batch) for human review. Use this skill whenever the user mentions Metaflow migration, converting FlowSpec code, porting flows from Metaflow or Outerbounds, replacing Metaflow orchestration with ZenML, or asks how a Metaflow concept maps to ZenML -- even if they don't explicitly say "migrate". Also use when they paste FlowSpec code or describe workflows using Metaflow terminology (self.next, foreach, current, Parameter, IncludeFile, Config, @catch, @kubernetes, @batch, Runner, Deployer) in a ZenML context. If the user just asks a quick conceptual question ("what's the ZenML equivalent of merge_artifacts?"), answer it directly from the concept map -- no need to run the full migration workflow.
 ---
 
 # Migrate Metaflow to ZenML

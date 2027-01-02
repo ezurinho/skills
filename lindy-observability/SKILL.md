@@ -1,16 +1,11 @@
 ---
 name: lindy-observability
-description: 'Monitor Lindy AI agent health, task success rates, and credit consumption.
+description: "'Monitor Lindy AI agent health, task success rates, and credit consumption. Use when setting up monitoring, building dashboards, configuring alerts, or tracking agent performance over time. Trigger with phrases like \"lindy monitoring\", \"lindy observability\", \"lindy metrics\", \"lindy logging\", \"lindy dashboard\". '"
 
-  Use when setting up monitoring, building dashboards, configuring alerts,
 
-  or tracking agent performance over time.
 
-  Trigger with phrases like "lindy monitoring", "lindy observability",
 
-  "lindy metrics", "lindy logging", "lindy dashboard".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.20.0
 license: MIT

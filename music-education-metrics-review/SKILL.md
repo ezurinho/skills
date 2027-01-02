@@ -1,8 +1,6 @@
 ---
 name: music-education-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a music teacher.
-  TRIGGERS - Use when a music teacher needs a metrics & outcomes review for music students of all ages and their parents in music services, schools and private studios.
+description: Track, interpret and act on the outcome metrics that matter for a music teacher. TRIGGERS - Use when a music teacher needs a metrics & outcomes review for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: DEV-031-multi-region-failover
+name: multi-region-failover
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

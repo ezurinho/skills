@@ -1,5 +1,5 @@
 ---
-name: knowledge
+name: knowledge-brain
 description: Capture, summarize, and organize knowledge from URLs, YouTube videos, documents, and files. Proactively recall stored knowledge when relevant.
 ---
 

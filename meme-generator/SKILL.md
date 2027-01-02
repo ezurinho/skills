@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: bytesagain-meme-generator
+name: meme-generator
 description: "Generate meme captions using trending templates and viral reaction formats. Use when creating meme text, picking templates, crafting reaction captions."
 author: BytesAgain
 homepage: https://bytesagain.com

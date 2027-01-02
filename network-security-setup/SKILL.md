@@ -1,7 +1,6 @@
 ---
 name: network-security-setup
-description: Configure Claude Code sandbox network isolation with trusted domains,
-  custom access policies, and environment variables
+description: Configure Claude Code sandbox network isolation with trusted domains, custom access policies, and environment variables
 tags:
 - security
 - network

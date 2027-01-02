@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-new-client-onboarding
-description: |
-  Onboard homeowners, businesses and vehicle owners smoothly into a locksmith's service in clients' premises and vehicles.
-  TRIGGERS - Use when a locksmith needs a new client onboarding pack for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Onboard homeowners, businesses and vehicle owners smoothly into a locksmith's service in clients' premises and vehicles. TRIGGERS - Use when a locksmith needs a new client onboarding pack for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

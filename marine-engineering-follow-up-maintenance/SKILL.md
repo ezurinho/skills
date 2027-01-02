@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for ship owners, operators and crews are checked and sustained.
-  TRIGGERS - Use when a marine engineer needs a follow-up & maintenance schedule for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Plan follow-up and maintenance so gains for ship owners, operators and crews are checked and sustained. TRIGGERS - Use when a marine engineer needs a follow-up & maintenance schedule for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

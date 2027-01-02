@@ -2,7 +2,7 @@
 name: music-and-sound
 description: Scores a vlog with Epidemic Sound - one music cue per section edited to exact length, a ducking envelope baked into one bed (quiet under speech, up on B-roll), and tasteful transition sound instead of cheesy literal foley. Use for "add music", "background music", "sound effects", "SFX", or when the creator says the music or SFX feel wrong.
 category: media
-risk: safe
+risk: low
 author: appariciojunior
 license: CC-BY-NC-4.0
 source_repo: appariciojunior/video-editor-skills

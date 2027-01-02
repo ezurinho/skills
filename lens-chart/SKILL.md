@@ -1,9 +1,6 @@
 ---
 name: lens-chart
-description: |
-  Use when asked to select chart types for analytics dashboards, choose BI
-  visualizations, or design data displays. Examples: "best chart for sales data",
-  "dashboard visualization for metrics", "analytics chart selection"
+description: "Use when asked to select chart types for analytics dashboards, choose BI visualizations, or design data displays. Examples: \"best chart for sales data\", \"dashboard visualization for metrics\", \"analytics chart selection\""
 allowed-tools: Read, Bash, Glob, Grep
 version: 0.6.6
 author: tonone-ai <hello@tonone.ai>

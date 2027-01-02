@@ -1,12 +1,6 @@
 ---
 name: knowledge-absorber
-description: |
-  深度解析链接/文档/代码，生成导师级教学笔记 + Wan 2.7 知识海报。
-  Use when user asks to: 学习、分析、解读、整理、吸收、读懂 任何文档或代码
-  Trigger keywords: 学习、分析、知识卡片、知识海报、解读文档、整理笔记、知识库、存入知识库
-  支持 PDF/Word/Markdown/代码/图片，自动真理锚定验证，国学内容自动水墨风格。
-  When user provides: URL链接、文件路径、代码文件、图片 → 生成知识卡片
-  When user says: "生成海报"、"知识海报" → 额外生成 Wan 2.7 信息图
+description: "深度解析链接/文档/代码，生成导师级教学笔记 + Wan 2.7 知识海报。 Use when user asks to: 学习、分析、解读、整理、吸收、读懂 任何文档或代码 Trigger keywords: 学习、分析、知识卡片、知识海报、解读文档、整理笔记、知识库、存入知识库 支持 PDF/Word/Markdown/代码/图片，自动真理锚定验证，国学内容自动水墨风格。 When user provides: URL链接、文件路径、代码文件、图片 → 生成知识卡片 When user says: \"生成海报\"、\"知识海报\" → 额外生成 Wan 2.7 信息图"
 tags: ["learning","学习","analysis","分析","documentation","文档","knowledge-base","知识库","知识吸收","知识卡片","知识海报","verification","国学","wan-poster"]
 version: 0.0.1
 ---

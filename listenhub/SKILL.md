@@ -1,10 +1,6 @@
 ---
 name: listenhub
-description: |
-  Explain anything — turn ideas into podcasts, explainer videos, or voice narration.
-  Use when the user wants to "make a podcast", "create an explainer video",
-  "read this aloud", "generate an image", or share knowledge in audio/visual form.
-  Supports: topic descriptions, YouTube links, article URLs, plain text, and image prompts.
+description: "Explain anything — turn ideas into podcasts, explainer videos, or voice narration. Use when the user wants to \"make a podcast\", \"create an explainer video\", \"read this aloud\", \"generate an image\", or share knowledge in audio/visual form. Supports: topic descriptions, YouTube links, article URLs, plain text, and image prompts."
 ---
 
 <purpose>

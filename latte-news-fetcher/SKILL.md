@@ -1,10 +1,7 @@
 ---
-name: Latte-news-fetcher
+name: latte-news-fetcher
 version: 3.2.2
-description: |
-  新闻获取工具。支持获取新闻列表、绕过付费墙获取全文。
-  使用 archive.today、smry.ai、12ft.io 等公开服务访问付费内容。
-  触发词：新闻、今日新闻、付费墙、文章、阅读。
+description: 新闻获取工具。支持获取新闻列表、绕过付费墙获取全文。 使用 archive.today、smry.ai、12ft.io 等公开服务访问付费内容。 触发词：新闻、今日新闻、付费墙、文章、阅读。
 metadata:
   openclaw:
     requires:

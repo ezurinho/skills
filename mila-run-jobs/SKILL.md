@@ -1,15 +1,6 @@
 ---
 name: mila-run-jobs
-description: >-
-  Use this skill when the user asks about running jobs or code on the Mila
-  cluster. Trigger phrases include: "How do I run a job", "How do I run my
-  first job", "How do I train a model", "mila code", "sbatch", "salloc",
-  "VSCode on the cluster", "How do I use a GPU", "How do I request a GPU",
-  "check available GPUs", "nvidia-smi", "How do I submit a batch job",
-  "How do I run Python on the cluster", "How do I open VSCode on a compute
-  node", "SLURM job", "squeue", "job queue", "slurm output file",
-  "How do I stage data", "SLURM_TMPDIR", "How do I run PyTorch on the
-  cluster", "interactive job".
+description: "Use this skill when the user asks about running jobs or code on the Mila cluster. Trigger phrases include: \"How do I run a job\", \"How do I run my first job\", \"How do I train a model\", \"mila code\", \"sbatch\", \"salloc\", \"VSCode on the cluster\", \"How do I use a GPU\", \"How do I request a GPU\", \"check available GPUs\", \"nvidia-smi\", \"How do I submit a batch job\", \"How do I run Python on the cluster\", \"How do I open VSCode on a compute node\", \"SLURM job\", \"squeue\", \"job queue\", \"slurm output file\", \"How do I stage data\", \"SLURM_TMPDIR\", \"How do I run PyTorch on the cluster\", \"interactive job\"."
 version: 1.0.0
 argument-hint: <interactive|batch>
 ---

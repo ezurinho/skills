@@ -1,13 +1,6 @@
 ---
 name: mistral-model-sdk-drift-auditor
-description: |
-  Audit an application's Mistral model IDs, SDK pins and SDK calls against live
-  GET /v1/models deprecation fields and a dated retirement and advisory table.
-  Reports retiring and retired models with days left, alias risk, SDK breaking
-  changes and MAI-2026-002 compromised versions, all computed by scripts.
-  Use when a model retires, an SDK major ships or an advisory lands. Trigger with
-  "Codestral is retiring, what breaks", "audit our Mistral SDK upgrade" or
-  "are we affected by MAI-2026-002?".
+description: Audit an application's Mistral model IDs, SDK pins and SDK calls against live GET /v1/models deprecation fields and a dated retirement and advisory table. Reports retiring and retired models with days left, alias risk, SDK breaking changes and MAI-2026-002 compromised versions, all computed by scripts. Use when a model retires, an SDK major ships or an advisory lands. Trigger with "Codestral is retiring, what breaks", "audit our Mistral SDK upgrade" or "are we affected by MAI-2026-002?".
 allowed-tools: Read, Bash(python3:*), Bash(rg:*)
 version: 2.1.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

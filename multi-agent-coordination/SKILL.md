@@ -1,15 +1,6 @@
 ---
 name: multi-agent-coordination
-description: >-
-  Design, diagnose, and evaluate coordination across multiple AI agents and
-  heterogeneous harnesses: decomposition, topology, ownership, communication,
-  distributed context, shared memory, integration, recovery, and collective
-  failure patterns. Use for persistent agent teams, fleets, swarms, agent handoffs,
-  coordination loops, or extracting portable lessons from OpenRig, HERDR and
-  Block/Buzz. Do not use for a single agent's runtime, a named tool's installation
-  or command manual, debate alone, or operating an evaluated production agent;
-  route those to harness-engineering, the tool's documentation, agent-council,
-  or agent-production-operations.
+description: "Design, diagnose, and evaluate coordination across multiple AI agents and heterogeneous harnesses: decomposition, topology, ownership, communication, distributed context, shared memory, integration, recovery, and collective failure patterns. Use for persistent agent teams, fleets, swarms, agent handoffs, coordination loops, or extracting portable lessons from OpenRig, HERDR and Block/Buzz. Do not use for a single agent's runtime, a named tool's installation or command manual, debate alone, or operating an evaluated production agent; route those to harness-engineering, the tool's documentation, agent-council, or agent-production-operations."
 license: MIT
 compatibility: Framework-neutral methodology. Optional read-only helper requires Python 3.10+ standard library; no credentials or network access.
 metadata:

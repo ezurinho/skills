@@ -1,16 +1,11 @@
 ---
 name: lindy-performance-tuning
-description: 'Optimize Lindy AI agent execution speed, reliability, and cost efficiency.
+description: "'Optimize Lindy AI agent execution speed, reliability, and cost efficiency. Use when agents are slow, consuming too many credits, or producing inconsistent results. Trigger with phrases like \"lindy performance\", \"lindy slow\", \"optimize lindy\", \"lindy latency\", \"lindy speed\". '"
 
-  Use when agents are slow, consuming too many credits,
 
-  or producing inconsistent results.
 
-  Trigger with phrases like "lindy performance", "lindy slow",
 
-  "optimize lindy", "lindy latency", "lindy speed".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.20.0
 license: MIT

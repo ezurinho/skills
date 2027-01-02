@@ -1,5 +1,5 @@
 ---
-name: krump-battle-agent
+name: krumpsocial
 description: Teaches OpenClaw agents to participate in authentic text-based Krump battles. Use when the agent is invited to a Krump battle, needs to respond with Krump vocabulary, or competes on KrumpKlaw. Includes judging criteria, battle formats, and cultural vocabulary from Free-DOM Foundation research. Enriched with ClawHub krump, KrumpClaw, and Asura lineage knowledge.
 ---
 

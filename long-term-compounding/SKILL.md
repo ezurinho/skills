@@ -1,10 +1,6 @@
 ---
 name: long-term-compounding
-description: |
-  当用户在选择合作者/生意模式/人生策略、问「要不要长期投入这段关系/这个项目」「如何积累声誉」时调用。
-  核心理念: 财富、知识、声誉、关系都遵循复利; 只玩长期正和游戏, 与能想象共事一辈子的人合作, 拒绝短期思维交易。
-  不适用于: 紧急止损、短期现金周转等必须立即决策的场景。
-  Triggers: 长期/复利/声誉/合作/信任/compounding/long-term/trust
+description: "当用户在选择合作者/生意模式/人生策略、问「要不要长期投入这段关系/这个项目」「如何积累声誉」时调用。 核心理念: 财富、知识、声誉、关系都遵循复利; 只玩长期正和游戏, 与能想象共事一辈子的人合作, 拒绝短期思维交易。 不适用于: 紧急止损、短期现金周转等必须立即决策的场景。 Triggers: 长期/复利/声誉/合作/信任/compounding/long-term/trust"
 source_book: 《纳瓦尔宝典：财富与幸福指南》 纳瓦尔·拉维坎特
 source_chapter: 第一章·财富 / 第一节 创造财富 / 认识如何创造财富
 tags: [long-term, compounding, relationship, trust, reputation]

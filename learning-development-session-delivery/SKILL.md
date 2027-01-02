@@ -1,8 +1,6 @@
 ---
 name: learning-development-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for employees and organisational leaders in organisations across all sectors.
-  TRIGGERS - Use when a learning and development specialist needs a session delivery guide for employees and organisational leaders in organisations across all sectors.
+description: Prepare for and deliver a professional session or appointment for employees and organisational leaders in organisations across all sectors. TRIGGERS - Use when a learning and development specialist needs a session delivery guide for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

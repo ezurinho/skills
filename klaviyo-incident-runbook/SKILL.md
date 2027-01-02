@@ -1,13 +1,8 @@
 ---
 name: klaviyo-incident-runbook
-description: |
-  Execute Klaviyo incident response procedures with triage, mitigation, and postmortem.
+description: Execute Klaviyo incident response procedures with triage, mitigation, and postmortem. Use when responding to Klaviyo-related outages, investigating API errors (401/403/429/5xx), or running post-incident reviews for Klaviyo integration failures on an on-call rotation. Trigger with phrases like "klaviyo incident", "klaviyo outage", "klaviyo down", "klaviyo on-call", "klaviyo emergency", "klaviyo broken".
 
-  Use when responding to Klaviyo-related outages, investigating API errors (401/403/429/5xx),
-  or running post-incident reviews for Klaviyo integration failures on an on-call rotation.
 
-  Trigger with phrases like "klaviyo incident", "klaviyo outage", "klaviyo down",
-  "klaviyo on-call", "klaviyo emergency", "klaviyo broken".
 allowed-tools: Read, Bash(curl:*), Bash(kubectl:*), Bash(npm:*)
 version: 1.7.0
 license: MIT

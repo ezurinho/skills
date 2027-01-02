@@ -1,8 +1,6 @@
 ---
 name: management-accounting-assessment-report
-description: |
-  Assess business managers and leadership teams and write a defensible findings report as a management accountant.
-  TRIGGERS - Use when a management accountant needs a assessment & findings report for business managers and leadership teams in a finance department.
+description: Assess business managers and leadership teams and write a defensible findings report as a management accountant. TRIGGERS - Use when a management accountant needs a assessment & findings report for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

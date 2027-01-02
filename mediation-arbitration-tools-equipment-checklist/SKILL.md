@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a mediator and arbitrator relies on.
-  TRIGGERS - Use when a mediator and arbitrator needs a tools & equipment checklist for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Select, check and maintain the tools and equipment a mediator and arbitrator relies on. TRIGGERS - Use when a mediator and arbitrator needs a tools & equipment checklist for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

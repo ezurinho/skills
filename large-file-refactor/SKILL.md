@@ -3,9 +3,7 @@ argument-hint: "[path] [--include-generated]"
 coordination: exempt
 disable-model-invocation: true
 name: large-file-refactor
-description:
-  Discover large source-file refactor candidates and propose split plans based on cohesion and risk, using available
-  semantic tooling.
+description: Discover large source-file refactor candidates and propose split plans based on cohesion and risk, using available semantic tooling.
 ---
 
 # Large File Refactor

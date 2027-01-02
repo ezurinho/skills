@@ -1,7 +1,6 @@
 ---
 name: latex-workshop
-description: >-
-  Use when compiling or troubleshooting a LaTeX document inside a VS Code project whose build is governed by LaTeX Workshop. Do not use for LaTeX compilation outside a VS Code project.
+description: Use when compiling or troubleshooting a LaTeX document inside a VS Code project whose build is governed by LaTeX Workshop. Do not use for LaTeX compilation outside a VS Code project.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

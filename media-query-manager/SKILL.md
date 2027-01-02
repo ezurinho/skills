@@ -1,5 +1,5 @@
 ---
-name: WEB-106-media-query-manager
+name: media-query-manager
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

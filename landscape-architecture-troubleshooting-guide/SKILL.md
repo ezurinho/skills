@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a landscape architect meets in design studios and outdoor sites.
-  TRIGGERS - Use when a landscape architect needs a troubleshooting & problem solving for developers, councils and private clients in design studios and outdoor sites.
+description: Diagnose and resolve common problems a landscape architect meets in design studios and outdoor sites. TRIGGERS - Use when a landscape architect needs a troubleshooting & problem solving for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

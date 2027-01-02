@@ -1,10 +1,6 @@
 ---
 name: k12-lesson-differentiation
-description: >-
-  Adapts a lesson the teacher already has so students below, at, and above
-  the stated level can do the same objective. Use when the user asks to
-  differentiate, tier, or scaffold that lesson. It does not write a new lesson
-  and it does not grade a student.
+description: Adapts a lesson the teacher already has so students below, at, and above the stated level can do the same objective. Use when the user asks to differentiate, tier, or scaffold that lesson. It does not write a new lesson and it does not grade a student.
 license: Apache-2.0
 metadata:
   category: education

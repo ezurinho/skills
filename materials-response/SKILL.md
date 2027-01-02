@@ -2,12 +2,7 @@
 name: materials-response
 version: "1.2.0"
 stability: stable
-description: >-
-  Use when drafting, auditing, or strengthening point-by-point reviewer
-  response letters for materials science and engineering manuscripts. Trigger
-  for rebuttal letters, cover letters for revised manuscripts, revision
-  change-lists, and strategy for hostile or conflicting reviewer comments.
-  Chinese triggers 中文触发：审稿回复、回复信、逐条回复审稿人、修改说明.
+description: Use when drafting, auditing, or strengthening point-by-point reviewer response letters for materials science and engineering manuscripts. Trigger for rebuttal letters, cover letters for revised manuscripts, revision change-lists, and strategy for hostile or conflicting reviewer comments. Chinese triggers 中文触发：审稿回复、回复信、逐条回复审稿人、修改说明.
 
 ---
 

@@ -1,21 +1,8 @@
 ---
 name: launchfast-full-research-loop
-description: |
-  Complete Amazon FBA product research pipeline using the LaunchFast MCP.
-  Runs product research, IP checks, supplier sourcing, and PPC keyword research
-  in sequence, then compiles everything into a clean downloadable HTML report.
+description: "Complete Amazon FBA product research pipeline using the LaunchFast MCP. Runs product research, IP checks, supplier sourcing, and PPC keyword research in sequence, then compiles everything into a clean downloadable HTML report. USE THIS SKILL FOR: - \"full research on [keyword]\" - \"research everything about [product]\" - \"give me a complete FBA opportunity report\" - \"run the full loop on [keyword]\" Requirements: - mcp__launchfast__research_products - mcp__launchfast__ip_check_manage - mcp__launchfast__supplier_research - mcp__launchfast__amazon_keyword_research"
 
-  USE THIS SKILL FOR:
-  - "full research on [keyword]"
-  - "research everything about [product]"
-  - "give me a complete FBA opportunity report"
-  - "run the full loop on [keyword]"
 
-  Requirements:
-  - mcp__launchfast__research_products
-  - mcp__launchfast__ip_check_manage
-  - mcp__launchfast__supplier_research
-  - mcp__launchfast__amazon_keyword_research
 
 argument-hint: [product keyword]
 ---

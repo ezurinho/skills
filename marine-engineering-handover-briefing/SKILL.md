@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-handover-briefing
-description: |
-  Hand over ship owners, operators and crews or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a marine engineer needs a handover briefing for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Hand over ship owners, operators and crews or active work to another professional without losing critical detail. TRIGGERS - Use when a marine engineer needs a handover briefing for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: marimo-pair
-description: >-
-  Drive a live marimo notebook as a workspace: run Python in the same kernel
-  the user does, inspect live notebook state, and commit durable notebook
-  changes. Use when the user wants to start a marimo notebook or pair on an
-  active marimo session.
+description: "Drive a live marimo notebook as a workspace: run Python in the same kernel the user does, inspect live notebook state, and commit durable notebook changes. Use when the user wants to start a marimo notebook or pair on an active marimo session."
 allowed-tools: Bash(bash **/scripts/discover-servers.sh *), Bash(bash **/scripts/execute-code.sh *), Read
 ---
 

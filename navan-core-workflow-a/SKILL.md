@@ -1,7 +1,6 @@
 ---
 name: navan-core-workflow-a
-description: >-
-  Implement a governed downstream booking-data workflow from Navan into an approved system. Use when consuming the Booking API or booking-data integration. Trigger with "sync Navan bookings", "ingest travel data", or "reconcile booking export".
+description: Implement a governed downstream booking-data workflow from Navan into an approved system. Use when consuming the Booking API or booking-data integration. Trigger with "sync Navan bookings", "ingest travel data", or "reconcile booking export".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<tenant> <destination> <sync-window>"
 version: 1.9.0

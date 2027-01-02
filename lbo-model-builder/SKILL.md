@@ -1,8 +1,6 @@
 ---
 name: lbo-model-builder
-description: |
-  Build LBO models for PE transactions.
-  TRIGGERS - Use when user needs help with lbo-model-builder related tasks.
+description: Build LBO models for PE transactions. TRIGGERS - Use when user needs help with lbo-model-builder related tasks.
 category: Finance
 version: 1.0
 ---

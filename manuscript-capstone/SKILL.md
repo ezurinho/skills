@@ -1,7 +1,6 @@
 ---
 name: manuscript-capstone
-description: >
-  Vocational capstone project report rules on top of manuscript-integrity: partner requirements, staged three-project model and profiles, engineering evidence (repository, CI, testing, acceptance tests), team contribution, honest limitations. Use when writing or checking a capstone report (D3/D4/applied bachelor). Kata kunci: capstone, laporan proyek vokasi, D4, sarjana terapan.
+description: "Vocational capstone project report rules on top of manuscript-integrity: partner requirements, staged three-project model and profiles, engineering evidence (repository, CI, testing, acceptance tests), team contribution, honest limitations. Use when writing or checking a capstone report (D3/D4/applied bachelor). Kata kunci: capstone, laporan proyek vokasi, D4, sarjana terapan."
 license: GPL-3.0
 ---
 

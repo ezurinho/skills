@@ -1,5 +1,5 @@
 ---
-name: container-index
+name: local-root-skill-container-index
 description: Index of a catalog.
 ---
 

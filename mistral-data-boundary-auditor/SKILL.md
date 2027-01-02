@@ -1,13 +1,6 @@
 ---
 name: mistral-data-boundary-auditor
-description: |
-  Map every code path that sends data to Mistral, classify each as ZDR-eligible,
-  ZDR-excluded or excluded because the model is Public Preview, check the host
-  region against the required one, and list stored files with no expiry or
-  Workspace-wide visibility, using read-only GET calls. Use when a security or
-  privacy review, a ZDR request, a region requirement or a new integration
-  sends user data to Mistral. Trigger with "is our Mistral usage covered by ZDR?",
-  "audit our Mistral data boundary" or "do we keep data in the EU with Mistral?".
+description: Map every code path that sends data to Mistral, classify each as ZDR-eligible, ZDR-excluded or excluded because the model is Public Preview, check the host region against the required one, and list stored files with no expiry or Workspace-wide visibility, using read-only GET calls. Use when a security or privacy review, a ZDR request, a region requirement or a new integration sends user data to Mistral. Trigger with "is our Mistral usage covered by ZDR?", "audit our Mistral data boundary" or "do we keep data in the EU with Mistral?".
 allowed-tools: Read, Bash(python3:*), Bash(rg:*)
 version: 2.1.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

@@ -2,7 +2,7 @@
 name: merchandising-rules
 description: "Control which products appear first in collections using automated ranking rules, manual overrides, and performance-based sorting algorithms"
 category: business-operations
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [merchandising, product-ranking, collections, sorting, curation, search-relevance, boosting]

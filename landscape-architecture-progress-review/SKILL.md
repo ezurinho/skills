@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-progress-review
-description: |
-  Review progress for developers, councils and private clients against their plan and adjust it with evidence.
-  TRIGGERS - Use when a landscape architect needs a progress review & adjustment for developers, councils and private clients in design studios and outdoor sites.
+description: Review progress for developers, councils and private clients against their plan and adjust it with evidence. TRIGGERS - Use when a landscape architect needs a progress review & adjustment for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

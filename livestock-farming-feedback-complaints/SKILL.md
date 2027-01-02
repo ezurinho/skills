@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-feedback-complaints
-description: |
-  Collect feedback from meat, milk and egg buyers and the food chain and handle complaints fairly and visibly.
-  TRIGGERS - Use when a livestock farmer needs a feedback & complaints handling for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Collect feedback from meat, milk and egg buyers and the food chain and handle complaints fairly and visibly. TRIGGERS - Use when a livestock farmer needs a feedback & complaints handling for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

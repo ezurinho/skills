@@ -1,15 +1,9 @@
 ---
 name: kafka-stream-processor
-description: 'Process kafka stream processor operations. Auto-activating skill for
-  Data Pipelines.
+description: "'Process kafka stream processor operations. Auto-activating skill for Data Pipelines. Triggers on: kafka stream processor, kafka stream processor Part of the Data Pipelines skill category. Use when working with kafka stream processor functionality. Trigger with phrases like \"kafka stream processor\", \"kafka processor\", \"kafka\". '"
 
-  Triggers on: kafka stream processor, kafka stream processor
 
-  Part of the Data Pipelines skill category. Use when working with kafka stream processor
-  functionality. Trigger with phrases like "kafka stream processor", "kafka processor",
-  "kafka".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

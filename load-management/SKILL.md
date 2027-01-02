@@ -1,7 +1,6 @@
 ---
 name: load-management
-description: >-
-  Apply load balancing and load management practices from Google SRE: frontend and datacenter LB concepts, healthy traffic shaping, and Workbook load guidance. Use when designing traffic systems or fixing imbalanced load.
+description: "Apply load balancing and load management practices from Google SRE: frontend and datacenter LB concepts, healthy traffic shaping, and Workbook load guidance. Use when designing traffic systems or fixing imbalanced load."
 ---
 
 # Load Management

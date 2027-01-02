@@ -1,8 +1,6 @@
 ---
 name: management-discussion-analysis
-description: |
-  Write MD&A sections.
-  TRIGGERS - Use when user needs help with management-discussion-analysis related tasks.
+description: Write MD&A sections. TRIGGERS - Use when user needs help with management-discussion-analysis related tasks.
 category: Finance
 version: 1.0
 ---

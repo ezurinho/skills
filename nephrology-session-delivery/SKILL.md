@@ -1,8 +1,6 @@
 ---
 name: nephrology-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
-  TRIGGERS - Use when a nephrologist needs a session delivery guide for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Prepare for and deliver a professional session or appointment for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre. TRIGGERS - Use when a nephrologist needs a session delivery guide for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

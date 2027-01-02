@@ -1,7 +1,6 @@
 ---
 name: navan-rate-limits
-description: >-
-  Configure Navan integration concurrency and retry controls from the tenant contract and observed responses. Use when controlling throughput or throttling. Trigger with "Navan rate limit", "throttle Navan sync", or "Navan backpressure".
+description: Configure Navan integration concurrency and retry controls from the tenant contract and observed responses. Use when controlling throughput or throttling. Trigger with "Navan rate limit", "throttle Navan sync", or "Navan backpressure".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surface> <workload> <deadline>"
 version: 1.9.0

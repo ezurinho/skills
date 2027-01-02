@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-compliance-checklist
-description: |
-  Check work in farms and livestock units against the laws, standards and codes that govern a livestock farmer.
-  TRIGGERS - Use when a livestock farmer needs a compliance & standards checklist for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Check work in farms and livestock units against the laws, standards and codes that govern a livestock farmer. TRIGGERS - Use when a livestock farmer needs a compliance & standards checklist for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

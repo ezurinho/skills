@@ -1,5 +1,5 @@
 ---
-name: minimax-h3-lora-colab
+name: killkli__minimax-h3-lora-colab-skill
 description: Help curate, caption, and pair image datasets, then train a MiniMax H3 Ref2VA LoRA with the bundled Google Colab workflow. Use for H3 character or visual-style LoRA training, not Qwen Image training or ordinary H3 video generation.
 ---
 

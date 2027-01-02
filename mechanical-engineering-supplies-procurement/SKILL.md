@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in design offices, factories and test facilities.
-  TRIGGERS - Use when a mechanical engineer needs a supplies & procurement for manufacturing and product clients in design offices, factories and test facilities.
+description: Specify, source and manage the supplies and materials used in design offices, factories and test facilities. TRIGGERS - Use when a mechanical engineer needs a supplies & procurement for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

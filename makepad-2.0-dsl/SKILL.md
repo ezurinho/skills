@@ -1,10 +1,6 @@
 ---
 name: makepad-2.0-dsl
-description: |
-  CRITICAL: Use for Makepad 2.0 DSL syntax and property system. Triggers on:
-  makepad dsl, script_mod!, makepad syntax, makepad property, makepad 2.0 syntax,
-  colon syntax, merge operator, named instance, let binding, mod.widgets,
-  register_widget, script_component, type_default, widgets_internal
+description: "CRITICAL: Use for Makepad 2.0 DSL syntax and property system. Triggers on: makepad dsl, script_mod!, makepad syntax, makepad property, makepad 2.0 syntax, colon syntax, merge operator, named instance, let binding, mod.widgets, register_widget, script_component, type_default, widgets_internal"
 ---
 
 # Makepad 2.0 DSL Syntax Skill

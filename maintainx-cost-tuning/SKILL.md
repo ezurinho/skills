@@ -1,16 +1,11 @@
 ---
 name: maintainx-cost-tuning
-description: 'Optimize MaintainX API usage for cost efficiency.
+description: "'Optimize MaintainX API usage for cost efficiency. Use when managing API costs, optimizing request volume, or implementing cost-effective integration patterns with MaintainX. Trigger with phrases like \"maintainx cost\", \"maintainx billing\", \"reduce maintainx usage\", \"maintainx api costs\", \"maintainx optimization\". '"
 
-  Use when managing API costs, optimizing request volume,
 
-  or implementing cost-effective integration patterns with MaintainX.
 
-  Trigger with phrases like "maintainx cost", "maintainx billing",
 
-  "reduce maintainx usage", "maintainx api costs", "maintainx optimization".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 1.12.0
 license: MIT

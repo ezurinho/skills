@@ -1,8 +1,6 @@
 ---
 name: logistics-optimization
-description: |
-  Optimize logistics for cost and delivery speed.
-  TRIGGERS - Use when user needs help with logistics-optimization related tasks.
+description: Optimize logistics for cost and delivery speed. TRIGGERS - Use when user needs help with logistics-optimization related tasks.
 category: Manufacturing
 version: 1.0
 ---

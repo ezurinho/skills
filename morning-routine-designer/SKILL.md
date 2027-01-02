@@ -1,8 +1,6 @@
 ---
 name: morning-routine-designer
-description: |
-  Design morning routines for productivity.
-  TRIGGERS - Use when user needs help with morning-routine-designer related tasks.
+description: Design morning routines for productivity. TRIGGERS - Use when user needs help with morning-routine-designer related tasks.
 category: Personal Development
 version: 1.0
 ---

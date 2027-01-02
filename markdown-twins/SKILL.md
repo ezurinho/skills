@@ -1,4 +1,5 @@
 ---
+name: markdown-twins
 description: "Markdown twins for content pages: the build writes <page>.md next to every indexable page, converted from the final HTML so it matches what readers see, with navigation, ads, images and buttons removed, links absolute, tables and lists kept, served as text/markdown with UTF-8 and linked from llms.txt, search hits and an alternate link. Use when agents should read pages without HTML noise, when adding a get_<item> tool, or when Markdown output drifts from the rendered page."
 ---
 

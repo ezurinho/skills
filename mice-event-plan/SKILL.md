@@ -1,8 +1,6 @@
 ---
 name: mice-event-plan
-description: |
-  Plan MICE events with venue and logistics.
-  TRIGGERS - Use when user needs help with mice-event-plan related tasks.
+description: Plan MICE events with venue and logistics. TRIGGERS - Use when user needs help with mice-event-plan related tasks.
 category: Travel
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: navan-install-auth
-description: >-
-  Establish a Navan integration access contract without guessing endpoints, grants, or scopes. Use when onboarding a Booking API, Expense API, SFTP, SCIM, SSO, or direct integration. Trigger with "set up Navan access", "authenticate Navan", or "review Navan credentials".
+description: Establish a Navan integration access contract without guessing endpoints, grants, or scopes. Use when onboarding a Booking API, Expense API, SFTP, SCIM, SSO, or direct integration. Trigger with "set up Navan access", "authenticate Navan", or "review Navan credentials".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<tenant> <integration-surface> <environment>"
 version: 1.9.0

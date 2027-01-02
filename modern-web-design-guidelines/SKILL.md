@@ -1,13 +1,6 @@
 ---
 name: modern-web-design-guidelines
-description: >-
-  Use when implementing, refactoring, or auditing modern web platform APIs and
-  CSS/HTML/DOM patterns (such as popover, <dialog>, CSS anchor positioning,
-  container queries, view transitions, light-dark(), oklch(), :user-invalid, or
-  Core Web Vitals / INP), checking Baseline browser compatibility and fallbacks,
-  or modernizing legacy web code in HTML, CSS, JS, TS, JSX, TSX, Vue, or
-  Svelte files. Do not use for general visual aesthetic direction (use
-  frontend-design) or general UI/UX and WCAG audits (use web-design-guidelines).
+description: Use when implementing, refactoring, or auditing modern web platform APIs and CSS/HTML/DOM patterns (such as popover, <dialog>, CSS anchor positioning, container queries, view transitions, light-dark(), oklch(), :user-invalid, or Core Web Vitals / INP), checking Baseline browser compatibility and fallbacks, or modernizing legacy web code in HTML, CSS, JS, TS, JSX, TSX, Vue, or Svelte files. Do not use for general visual aesthetic direction (use frontend-design) or general UI/UX and WCAG audits (use web-design-guidelines).
 ---
 
 # Modern Web Design Guidelines

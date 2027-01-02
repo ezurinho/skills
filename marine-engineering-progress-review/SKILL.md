@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-progress-review
-description: |
-  Review progress for ship owners, operators and crews against their plan and adjust it with evidence.
-  TRIGGERS - Use when a marine engineer needs a progress review & adjustment for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Review progress for ship owners, operators and crews against their plan and adjust it with evidence. TRIGGERS - Use when a marine engineer needs a progress review & adjustment for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

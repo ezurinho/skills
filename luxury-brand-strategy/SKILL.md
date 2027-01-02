@@ -1,8 +1,6 @@
 ---
 name: luxury-brand-strategy
-description: |
-  Design luxury brand strategies.
-  TRIGGERS - Use when user needs help with luxury-brand-strategy related tasks.
+description: Design luxury brand strategies. TRIGGERS - Use when user needs help with luxury-brand-strategy related tasks.
 category: Luxury
 version: 1.0
 ---

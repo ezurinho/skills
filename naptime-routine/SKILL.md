@@ -1,8 +1,6 @@
 ---
 name: naptime-routine
-description: |
-  Create naptime routines for childcare centers.
-  TRIGGERS - Use when user needs help with naptime-routine related tasks.
+description: Create naptime routines for childcare centers. TRIGGERS - Use when user needs help with naptime-routine related tasks.
 category: Childcare
 version: 1.0
 ---

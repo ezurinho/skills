@@ -1,9 +1,6 @@
 ---
 name: medical-imaging-analysis
-description: >
-  Analyze medical imaging data from DICOM servers and PACS systems. Extract
-  metadata, query imaging studies by patient or modality, and process
-  diagnostic imaging reports for clinical decision support.
+description: Analyze medical imaging data from DICOM servers and PACS systems. Extract metadata, query imaging studies by patient or modality, and process diagnostic imaging reports for clinical decision support.
 ---
 
 # Medical Imaging & DICOM Analysis

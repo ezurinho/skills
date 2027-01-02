@@ -1,8 +1,6 @@
 ---
 name: luxury-travel-plan
-description: |
-  Design luxury travel experiences with concierge.
-  TRIGGERS - Use when user needs help with luxury-travel-plan related tasks.
+description: Design luxury travel experiences with concierge. TRIGGERS - Use when user needs help with luxury-travel-plan related tasks.
 category: Travel
 version: 1.0
 ---

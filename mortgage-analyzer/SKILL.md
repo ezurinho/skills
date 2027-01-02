@@ -1,5 +1,5 @@
 ---
-name: FIN-024-mortgage-analyzer
+name: mortgage-analyzer
 description: "Generated Conversational skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

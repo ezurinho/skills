@@ -2,12 +2,7 @@
 name: materials-citation
 version: "1.2.0"
 stability: stable
-description: >-
-  Use when searching, screening, verifying, or mapping literature and citations
-  for materials science and engineering manuscripts. Trigger for literature
-  search, DOI and reference verification, citation gap audits, claim-citation
-  mapping, and journal-specific reference formatting or export requests.
-  Chinese triggers 中文触发：文献检索、引文矩阵、参考文献筛查、文献引用分析.
+description: Use when searching, screening, verifying, or mapping literature and citations for materials science and engineering manuscripts. Trigger for literature search, DOI and reference verification, citation gap audits, claim-citation mapping, and journal-specific reference formatting or export requests. Chinese triggers 中文触发：文献检索、引文矩阵、参考文献筛查、文献引用分析.
 
 ---
 

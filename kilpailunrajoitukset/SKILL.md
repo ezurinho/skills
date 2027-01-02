@@ -1,18 +1,6 @@
 ---
 name: kilpailunrajoitukset
-description: >
-  Kiellettyjen kilpailunrajoitusten ja määräävän markkina-aseman
-  väärinkäytön arviointi Suomen ja EU:n kilpailuoikeuden mukaan
-  (kilpailulaki 948/2011, SEUT 101 ja 102 artikla). Käytä tätä skilliä,
-  kun käyttäjä arvioi sopimuksen, yhteistyön tai menettelytavan
-  kilpailuoikeudellista sallittavuutta: jakelusopimus, hinnoitteluehto,
-  kilpailijayhteistyö, tietojenvaihto, toimialajärjestön toiminta,
-  yksinoikeudet, alennusjärjestelmät tai määräävän aseman kysymykset –
-  tai kun epäillään kartellia tai harkitaan leniencyä tai
-  vahingonkorvauskannetta. Triggeröi sanoista: kartelli,
-  kilpailunrajoitus, määrähinnoittelu, RPM, tietojenvaihto, määräävä
-  markkina-asema, ryhmäpoikkeus, leniency, seuraamusmaksu, KKV,
-  kilpailuoikeudellinen vahingonkorvaus.
+description: "Kiellettyjen kilpailunrajoitusten ja määräävän markkina-aseman väärinkäytön arviointi Suomen ja EU:n kilpailuoikeuden mukaan (kilpailulaki 948/2011, SEUT 101 ja 102 artikla). Käytä tätä skilliä, kun käyttäjä arvioi sopimuksen, yhteistyön tai menettelytavan kilpailuoikeudellista sallittavuutta: jakelusopimus, hinnoitteluehto, kilpailijayhteistyö, tietojenvaihto, toimialajärjestön toiminta, yksinoikeudet, alennusjärjestelmät tai määräävän aseman kysymykset – tai kun epäillään kartellia tai harkitaan leniencyä tai vahingonkorvauskannetta. Triggeröi sanoista: kartelli, kilpailunrajoitus, määrähinnoittelu, RPM, tietojenvaihto, määräävä markkina-asema, ryhmäpoikkeus, leniency, seuraamusmaksu, KKV, kilpailuoikeudellinen vahingonkorvaus."
 ---
 
 # Kilpailunrajoitukset — kiellot, itsearviointi ja seuraamukset

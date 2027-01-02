@@ -1,8 +1,6 @@
 ---
 name: layer2-strategy
-description: |
-  Design Layer 2 scaling strategies.
-  TRIGGERS - Use when user needs help with layer2-strategy related tasks.
+description: Design Layer 2 scaling strategies. TRIGGERS - Use when user needs help with layer2-strategy related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

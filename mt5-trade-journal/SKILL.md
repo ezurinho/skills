@@ -1,9 +1,6 @@
 ---
 name: mt5-trade-journal
-description: >-
-  Records an MT5 trade with the setup, the risk taken, the result, and whether
-  the plan held. Use when the user asks to journal a trade, review a closed
-  position, or write up an MT5 deal.
+description: Records an MT5 trade with the setup, the risk taken, the result, and whether the plan held. Use when the user asks to journal a trade, review a closed position, or write up an MT5 deal.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/journal_summary.py. No network and no extra packages.

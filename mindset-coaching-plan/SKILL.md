@@ -1,8 +1,6 @@
 ---
 name: mindset-coaching-plan
-description: |
-  Design mindset coaching plans.
-  TRIGGERS - Use when user needs help with mindset-coaching-plan related tasks.
+description: Design mindset coaching plans. TRIGGERS - Use when user needs help with mindset-coaching-plan related tasks.
 category: Coaching
 version: 1.0
 ---

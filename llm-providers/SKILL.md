@@ -1,4 +1,5 @@
 ---
+name: llm-providers
 description: The five providers in practice — OpenAI, Anthropic, Google Gemini, xAI Grok, and Mistral. SDK and client setup for each, how model IDs should be resolved and pinned rather than hardcoded from memory, the capability matrix (streaming, tools, structured output, vision, caching, batch), which providers expose OpenAI-compatible endpoints and where that compatibility ends, token and cost accounting, and per-provider error surfaces. Use when calling a provider SDK directly or migrating to a new model.
 ---
 

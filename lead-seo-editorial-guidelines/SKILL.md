@@ -1,17 +1,6 @@
 ---
 name: lead-seo-editorial-guidelines
-description: >
-  Use when editorial guidelines, tone guide, readability standards,
-  content style guide, brand voice, writing rules, EEAT guidelines,
-  编辑规范, 文章风格, 内容标准, SEO writing standards, 语气规范,
-  可读性标准, or when setting SEO tone, reading level, formatting,
-  and avoidance rules before any outline or draft. Write a
-  five-dimension editorial standard (tone, reading level, avoid,
-  text format, tips) under deliverables/lead/09-seo/. Foundation of
-  this repo's lead SEO run: guidelines then outline then draft then
-  edit. Read the ledger product_context first; invent no conversion
-  statistics. Not for article outlines, body copy, editing an
-  existing draft, editorial calendars, SEO audits, or phase navigation.
+description: "Use when editorial guidelines, tone guide, readability standards, content style guide, brand voice, writing rules, EEAT guidelines, 编辑规范, 文章风格, 内容标准, SEO writing standards, 语气规范, 可读性标准, or when setting SEO tone, reading level, formatting, and avoidance rules before any outline or draft. Write a five-dimension editorial standard (tone, reading level, avoid, text format, tips) under deliverables/lead/09-seo/. Foundation of this repo's lead SEO run: guidelines then outline then draft then edit. Read the ledger product_context first; invent no conversion statistics. Not for article outlines, body copy, editing an existing draft, editorial calendars, SEO audits, or phase navigation."
 ---
 
 # SEO 编辑规范

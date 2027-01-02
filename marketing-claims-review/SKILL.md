@@ -1,10 +1,6 @@
 ---
 name: marketing-claims-review
-description: >
-  Review marketing copy for claims that need substantiation, reframing, or cutting.
-  Use when the user says "review this marketing copy", "check these claims",
-  "can we say this", "is this puffery or a problem", or pastes marketing content
-  (landing pages, emails, ads, taglines).
+description: Review marketing copy for claims that need substantiation, reframing, or cutting. Use when the user says "review this marketing copy", "check these claims", "can we say this", "is this puffery or a problem", or pastes marketing content (landing pages, emails, ads, taglines).
 argument-hint: "[paste copy, or file path]"
 ---
 

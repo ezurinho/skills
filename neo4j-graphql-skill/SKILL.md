@@ -1,12 +1,6 @@
 ---
 name: neo4j-graphql-skill
-description: Build and configure a GraphQL API backed by Neo4j using @neo4j/graphql v7 (current) or v5 (LTS).
-  Covers Neo4jGraphQL constructor, getSchema(), assertIndexesAndConstraints(), type definitions with @node,
-  @relationship (IN/OUT, queryDirection), @cypher for custom resolvers, @authorization/@authentication for JWT/JWKS
-  security, auto-generated queries/mutations, OGM programmatic access, subscriptions via CDC, and Apollo
-  Federation. Use when writing typeDefs, securing fields, or wiring Neo4j to Apollo Server.
-  Does NOT handle raw Cypher outside resolvers — use neo4j-cypher-skill.
-  Does NOT cover Spring Data Neo4j entity mapping — use neo4j-spring-data-skill.
+description: Build and configure a GraphQL API backed by Neo4j using @neo4j/graphql v7 (current) or v5 (LTS). Covers Neo4jGraphQL constructor, getSchema(), assertIndexesAndConstraints(), type definitions with @node, @relationship (IN/OUT, queryDirection), @cypher for custom resolvers, @authorization/@authentication for JWT/JWKS security, auto-generated queries/mutations, OGM programmatic access, subscriptions via CDC, and Apollo Federation. Use when writing typeDefs, securing fields, or wiring Neo4j to Apollo Server. Does NOT handle raw Cypher outside resolvers — use neo4j-cypher-skill. Does NOT cover Spring Data Neo4j entity mapping — use neo4j-spring-data-skill.
 version: 1.0.6
 allowed-tools: Bash WebFetch
 ---

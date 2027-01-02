@@ -1,8 +1,6 @@
 ---
 name: level-design-document
-description: |
-  Write level design documents with layout and flow.
-  TRIGGERS - Use when user needs help with level-design-document related tasks.
+description: Write level design documents with layout and flow. TRIGGERS - Use when user needs help with level-design-document related tasks.
 category: Gaming
 version: 1.0
 ---

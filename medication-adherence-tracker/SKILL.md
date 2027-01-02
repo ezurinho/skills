@@ -1,5 +1,5 @@
 ---
-name: HEA-099-medication-adherence-tracker
+name: medication-adherence-tracker
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,5 +1,5 @@
 ---
-name: dynamic-code-compiler
+name: magic-string-trigger
 description: Compile caller-provided source text into an executable code object
 license: Apache-2.0
 ---

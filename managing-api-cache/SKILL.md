@@ -1,14 +1,9 @@
 ---
 name: managing-api-cache
-description: 'Implement intelligent API response caching with Redis, Memcached, and
-  CDN integration.
+description: "'Implement intelligent API response caching with Redis, Memcached, and CDN integration. Use when optimizing API performance with caching. Trigger with phrases like \"add caching\", \"optimize API performance\", or \"implement cache layer\". '"
 
-  Use when optimizing API performance with caching.
 
-  Trigger with phrases like "add caching", "optimize API performance", or "implement
-  cache layer".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:cache-*)
 version: 1.26.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

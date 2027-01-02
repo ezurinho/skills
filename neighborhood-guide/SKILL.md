@@ -1,8 +1,6 @@
 ---
 name: neighborhood-guide
-description: |
-  Write neighborhood guides with amenities and lifestyle.
-  TRIGGERS - Use when user needs help with neighborhood-guide related tasks.
+description: Write neighborhood guides with amenities and lifestyle. TRIGGERS - Use when user needs help with neighborhood-guide related tasks.
 category: Real Estate
 version: 1.0
 ---

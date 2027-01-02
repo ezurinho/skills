@@ -1,16 +1,7 @@
 ---
 name: know-before-you-go-perla-lobera
-description: >
-  Pre-call intelligence skill that auto-assembles a role-specific brief from multiple data sources
-  so no one walks into a customer call cold. Generates a polished HTML document with company context,
-  stakeholder profiles, pain points, competitive intel, and gap analysis.
+description: "Pre-call intelligence skill that auto-assembles a role-specific brief from multiple data sources so no one walks into a customer call cold. Generates a polished HTML document with company context, stakeholder profiles, pain points, competitive intel, and gap analysis. ALWAYS use this skill when the user mentions: preparing for a call, pre-call prep, call brief, know before you go, customer brief, meeting prep for a prospect or customer, \"what do we know about [company]\", \"brief me on [account]\", \"get me ready for my call with [company]\", deal intel, account intelligence, or show up already knowing. Also trigger when the user asks to generate a demo script and wants account context pulled in first, or when prepping for a QBR, executive briefing, or renewal conversation. Works for both SEs and AEs with role-specific output."
 
-  ALWAYS use this skill when the user mentions: preparing for a call, pre-call prep, call brief,
-  know before you go, customer brief, meeting prep for a prospect or customer, "what do we know about
-  [company]", "brief me on [account]", "get me ready for my call with [company]", deal intel,
-  account intelligence, or show up already knowing. Also trigger when the user asks to generate a
-  demo script and wants account context pulled in first, or when prepping for a QBR, executive
-  briefing, or renewal conversation. Works for both SEs and AEs with role-specific output.
 ---
 
 # Know Before You Go — Pre-Call Intelligence Skill

@@ -1,8 +1,6 @@
 ---
 name: midwifery-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising midwife.
-  TRIGGERS - Use when a midwife needs a continuing professional development plan for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Plan and evidence continuing professional development for a practising midwife. TRIGGERS - Use when a midwife needs a continuing professional development plan for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

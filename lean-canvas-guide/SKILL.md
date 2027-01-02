@@ -1,8 +1,6 @@
 ---
 name: lean-canvas-guide
-description: |
-  Guide lean canvas creation for startups.
-  TRIGGERS - Use when user needs help with lean-canvas-guide related tasks.
+description: Guide lean canvas creation for startups. TRIGGERS - Use when user needs help with lean-canvas-guide related tasks.
 category: Consulting
 version: 1.0
 ---

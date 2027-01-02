@@ -1,8 +1,6 @@
 ---
 name: mine-operations-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with mining companies and mineral buyers.
-  TRIGGERS - Use when a mine operations manager needs a records & documentation for mining companies and mineral buyers in mines and processing plants.
+description: Create and maintain accurate, auditable records for work with mining companies and mineral buyers. TRIGGERS - Use when a mine operations manager needs a records & documentation for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

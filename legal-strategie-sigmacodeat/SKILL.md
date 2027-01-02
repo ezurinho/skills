@@ -1,13 +1,10 @@
 ---
 name: legal-strategie-sigmacodeat
 title: Legal-Strategie Skill
-description: 'Generates legal strategy recommendations for a case, including procedural
+description: "'Generates legal strategy recommendations for a case, including procedural tactics, risk assessment, and recommended next steps. Uses the case''s facts, claims, defenses, evidence, and opponent profile to produce actionable strategy advice in structured format.'"
 
-  tactics, risk assessment, and recommended next steps. Uses the case''s facts,
 
-  claims, defenses, evidence, and opponent profile to produce actionable
 
-  strategy advice in structured format.'
 author: Sigmacodeat
 author_url: https://github.com/Sigmacodeat/Sigmabrain/tree/main/server/skills/legal-strategie
 license: MIT

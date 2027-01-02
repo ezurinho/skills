@@ -1,12 +1,6 @@
 ---
 name: lndhub-pay
-description: >-
-  Pay a Lightning invoice (BOLT11) and check a Lightning wallet's balance and
-  history through an LNbits-LNDHub wallet. Use when the user wants to pay a
-  Lightning/BOLT11 invoice, settle an LN payment, check their Lightning wallet
-  balance, or review recent Lightning transactions — e.g. paying a VPS renewal
-  invoice, a service invoice, or a lnurl-pay-minted invoice. Paying spends real
-  money and is guarded behind an explicit confirmation.
+description: Pay a Lightning invoice (BOLT11) and check a Lightning wallet's balance and history through an LNbits-LNDHub wallet. Use when the user wants to pay a Lightning/BOLT11 invoice, settle an LN payment, check their Lightning wallet balance, or review recent Lightning transactions — e.g. paying a VPS renewal invoice, a service invoice, or a lnurl-pay-minted invoice. Paying spends real money and is guarded behind an explicit confirmation.
 ---
 
 # lndhub-pay — pay & inspect a Lightning wallet over LNDHub

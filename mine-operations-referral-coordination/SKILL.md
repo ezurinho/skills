@@ -1,8 +1,6 @@
 ---
 name: mine-operations-referral-coordination
-description: |
-  Refer mining companies and mineral buyers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a mine operations manager needs a referral & coordination for mining companies and mineral buyers in mines and processing plants.
+description: Refer mining companies and mineral buyers onward and coordinate with other professionals and services. TRIGGERS - Use when a mine operations manager needs a referral & coordination for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

@@ -1,4 +1,5 @@
 ---
+name: laravel-cashier
 description: laravel-cashier
 ---
 

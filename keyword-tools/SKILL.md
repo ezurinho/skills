@@ -1,5 +1,5 @@
 ---
-name: seo-29-keyword-tools
+name: keyword-tools
 description: Keyword tools (SEO). Use when the request involves: keyword planner, google trends, ahrefs keywords. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

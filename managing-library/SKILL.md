@@ -1,4 +1,5 @@
 ---
+name: managing-library
 id: managing-library
 description: "Maintain an adept skill library (repo from `adept init --as-library`): published vs private skills, add --publish, syncing dev helpers to your harness. Apply in a library-layout project or when `adept skill list` shows a published/private source."
 activation: agent

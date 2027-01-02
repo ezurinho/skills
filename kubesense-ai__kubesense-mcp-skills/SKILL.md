@@ -1,5 +1,5 @@
 ---
-name: kubesense-skills
+name: kubesense-ai__kubesense-mcp-skills
 description: KubeSense observability skills for AI agents — query logs, traces, metrics and real user monitoring (RUM) data from Kubernetes clusters and the apps on them, inspect cluster inventory, manage service level objectives, and generate alert and dashboard configuration.
 metadata:
   version: "2.0.0"

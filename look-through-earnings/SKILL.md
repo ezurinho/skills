@@ -1,9 +1,6 @@
 ---
 name: look-through-earnings
-description: |
-  用户需要看穿会计数字，理解一个企业或投资组合的真实经济收益。特别适用于评估盈利质量、资本支出真实性、EBITDA误导。
-  语言信号:"这家公司利润很高"/"EBITDA是多少"/"折旧算不算成本"/"自由现金流和利润为什么不一样"
-  不适用于:不需要财务分析的纯定性决策。
+description: 用户需要看穿会计数字，理解一个企业或投资组合的真实经济收益。特别适用于评估盈利质量、资本支出真实性、EBITDA误导。 语言信号:"这家公司利润很高"/"EBITDA是多少"/"折旧算不算成本"/"自由现金流和利润为什么不一样" 不适用于:不需要财务分析的纯定性决策。
 source_book: 《巴菲特致股东的信》 沃伦·巴菲特
 source_chapter: 1978年信 / 1985年信 / 2000年信
 tags: [accounting, earnings, EBITDA, owner-earnings, financial-analysis]

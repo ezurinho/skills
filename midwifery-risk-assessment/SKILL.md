@@ -1,8 +1,6 @@
 ---
 name: midwifery-risk-assessment
-description: |
-  Identify, score and control the risks in work for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
-  TRIGGERS - Use when a midwife needs a risk assessment for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Identify, score and control the risks in work for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics. TRIGGERS - Use when a midwife needs a risk assessment for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

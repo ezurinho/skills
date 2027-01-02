@@ -1,7 +1,6 @@
 ---
 name: linkup-workflow
-description: >
-  Use Linkup Workflow to turn a business goal into a bounded multi-step web-evidence workflow. Trigger for linkup-workflow, Linkup workflow recipes, enrichment, monitoring, and search-then-fetch plans. Also trigger for routing Search, Fetch, Research, and Extract with evidence, budgets, and stop conditions.
+description: Use Linkup Workflow to turn a business goal into a bounded multi-step web-evidence workflow. Trigger for linkup-workflow, Linkup workflow recipes, enrichment, monitoring, and search-then-fetch plans. Also trigger for routing Search, Fetch, Research, and Extract with evidence, budgets, and stop conditions.
 ---
 
 # Linkup Workflow

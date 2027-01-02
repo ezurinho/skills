@@ -1,8 +1,6 @@
 ---
 name: lighting-setup-guide
-description: |
-  Guide lighting setups for different scenarios.
-  TRIGGERS - Use when user needs help with lighting-setup-guide related tasks.
+description: Guide lighting setups for different scenarios. TRIGGERS - Use when user needs help with lighting-setup-guide related tasks.
 category: Photography
 version: 1.0
 ---

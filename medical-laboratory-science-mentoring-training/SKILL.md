@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe biomedical scientist practice.
-  TRIGGERS - Use when a biomedical scientist needs a mentoring & training junior staff for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Train and mentor junior colleagues toward competent, safe biomedical scientist practice. TRIGGERS - Use when a biomedical scientist needs a mentoring & training junior staff for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

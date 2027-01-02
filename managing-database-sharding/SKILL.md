@@ -1,15 +1,10 @@
 ---
 name: managing-database-sharding
-description: 'Process use when you need to work with database sharding.
+description: "'Process use when you need to work with database sharding. This skill provides horizontal sharding strategies with comprehensive guidance and automation. Trigger with phrases like \"implement sharding\", \"shard database\", or \"distribute data\". '"
 
-  This skill provides horizontal sharding strategies with comprehensive guidance and
-  automation.
 
-  Trigger with phrases like "implement sharding", "shard database",
 
-  or "distribute data".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(psql:*), Bash(mysql:*), Bash(mongosh:*)
 version: 1.27.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

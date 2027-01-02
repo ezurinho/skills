@@ -1,8 +1,6 @@
 ---
 name: management-accounting-handover-briefing
-description: |
-  Hand over business managers and leadership teams or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a management accountant needs a handover briefing for business managers and leadership teams in a finance department.
+description: Hand over business managers and leadership teams or active work to another professional without losing critical detail. TRIGGERS - Use when a management accountant needs a handover briefing for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

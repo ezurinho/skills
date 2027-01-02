@@ -1,8 +1,6 @@
 ---
 name: launch-service-plan
-description: |
-  Plan launch services.
-  TRIGGERS - Use when user needs help with launch-service-plan related tasks.
+description: Plan launch services. TRIGGERS - Use when user needs help with launch-service-plan related tasks.
 category: Space
 version: 1.0
 ---

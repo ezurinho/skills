@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a mediator and arbitrator.
-  TRIGGERS - Use when a mediator and arbitrator needs a metrics & outcomes review for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Track, interpret and act on the outcome metrics that matter for a mediator and arbitrator. TRIGGERS - Use when a mediator and arbitrator needs a metrics & outcomes review for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

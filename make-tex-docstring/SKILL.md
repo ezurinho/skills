@@ -1,7 +1,6 @@
 ---
 name: make-tex-docstring
-description: >-
-  Use when the user asks to create or standardize a TeX document-profile comment, or when a selected TeX task requires profile information that the document does not state clearly. Do not use merely because the target is a `.tex` file.
+description: Use when the user asks to create or standardize a TeX document-profile comment, or when a selected TeX task requires profile information that the document does not state clearly. Do not use merely because the target is a `.tex` file.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

@@ -1,9 +1,6 @@
 ---
 name: medical-paper-humanizer
-description: >
-  Removes signs of AI-generated writing from medical papers and makes them
-  sound more natural. Based on Wikipedia's AI writing guide, adapted for
-  medical literature.
+description: Removes signs of AI-generated writing from medical papers and makes them sound more natural. Based on Wikipedia's AI writing guide, adapted for medical literature.
 ---
 
 # Medical Academic Writing Humanizer

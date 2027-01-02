@@ -1,9 +1,6 @@
 ---
 name: lokalise-cost-tuning
-description: |
-  Audit Lokalise seats, keys and languages, then optimize spend with translation memory, machine-translation triage and orphaned-key cleanup.
-  Use when Lokalise bills grow or seats sit idle.
-  Trigger with "reduce Lokalise costs", "find unused Lokalise keys".
+description: Audit Lokalise seats, keys and languages, then optimize spend with translation memory, machine-translation triage and orphaned-key cleanup. Use when Lokalise bills grow or seats sit idle. Trigger with "reduce Lokalise costs", "find unused Lokalise keys".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Grep
 version: 1.16.0
 license: MIT

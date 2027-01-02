@@ -1,5 +1,5 @@
 ---
-name: DAT-039-model-performance-tracker
+name: model-performance-tracker
 description: "Generated Conversational skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

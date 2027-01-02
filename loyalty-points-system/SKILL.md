@@ -2,7 +2,7 @@
 name: loyalty-points-system
 description: "Reward repeat customers with points they earn on every purchase, redeem for discounts, and accumulate to unlock higher-tier benefits"
 category: pricing-promotions
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [loyalty, points, rewards, tiers, redemption, expiration, customer-retention]

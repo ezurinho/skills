@@ -1,8 +1,6 @@
 ---
 name: marketing-dashboard
-description: |
-  Design marketing analytics dashboards.
-  TRIGGERS - Use when user needs help with marketing-dashboard related tasks.
+description: Design marketing analytics dashboards. TRIGGERS - Use when user needs help with marketing-dashboard related tasks.
 category: Data & Analytics
 version: 1.0
 ---

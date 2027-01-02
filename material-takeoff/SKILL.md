@@ -1,8 +1,6 @@
 ---
 name: material-takeoff
-description: |
-  Create material takeoffs from construction plans.
-  TRIGGERS - Use when user needs help with material-takeoff related tasks.
+description: Create material takeoffs from construction plans. TRIGGERS - Use when user needs help with material-takeoff related tasks.
 category: Construction
 version: 1.0
 ---

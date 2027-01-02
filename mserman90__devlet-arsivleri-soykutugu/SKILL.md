@@ -1,16 +1,6 @@
 ---
-name: devlet-arsivleri-soykutugu
-description: >-
-  e-Devlet Alt-Üst Soy Bilgisi belgesi, Chrome DevTools MCP ve/veya indirilmiş
-  filigransız arşiv görüntüleri (.zip/.jpg) kullanarak T.C. Cumhurbaşkanlığı
-  Devlet Arşivleri Başkanlığı Kataloğu (katalog.devletarsivleri.gov.tr) üzerinde
-  anne ve baba tarafı soy kütüğünü 1500'lere kadar indirme; Osmanlı Nüfus
-  (NFS.d), Temettuat (ML.VRD.TMT.d), Şer'iyye Sicilleri (MŞH.ŞSC.d), İmam-Muhtar
-  (A.{RSK.d), Avârız (MAD.d), Tapu Tahrir (TT.d / TK.GM.d) ve Göçmen/Mübadil
-  (BCA 130.16.13.2, DH.SN.THR) fonlarından 1:1 belge kesitiyle kanıtlı soy ağacı
-  ve köy/mahalle tarihi çıkarma becerisi. Kullanıcı soy ağacı, soy kütüğü, ata
-  kaydı, eski köy adı, mübadil/muhacir kaydı veya Osmanlıca arşiv okuması
-  istediğinde etkinleştirin.
+name: mserman90__devlet-arsivleri-soykutugu
+description: e-Devlet Alt-Üst Soy Bilgisi belgesi, Chrome DevTools MCP ve/veya indirilmiş filigransız arşiv görüntüleri (.zip/.jpg) kullanarak T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Kataloğu (katalog.devletarsivleri.gov.tr) üzerinde anne ve baba tarafı soy kütüğünü 1500'lere kadar indirme; Osmanlı Nüfus (NFS.d), Temettuat (ML.VRD.TMT.d), Şer'iyye Sicilleri (MŞH.ŞSC.d), İmam-Muhtar (A.{RSK.d), Avârız (MAD.d), Tapu Tahrir (TT.d / TK.GM.d) ve Göçmen/Mübadil (BCA 130.16.13.2, DH.SN.THR) fonlarından 1:1 belge kesitiyle kanıtlı soy ağacı ve köy/mahalle tarihi çıkarma becerisi. Kullanıcı soy ağacı, soy kütüğü, ata kaydı, eski köy adı, mübadil/muhacir kaydı veya Osmanlıca arşiv okuması istediğinde etkinleştirin.
 ---
 
 # Devlet Arşivleri Soy Kütüğü ve Köy Tarihi Araştırma Becerisi

@@ -1,9 +1,6 @@
 ---
 name: medical-anatomy-tutor
-description: >
-  Interactive anatomy education tool with 3D anatomical references, clinical
-  correlations, and self-assessment questions. Covers all major organ
-  systems.
+description: Interactive anatomy education tool with 3D anatomical references, clinical correlations, and self-assessment questions. Covers all major organ systems.
 ---
 
 # Interactive Anatomy Learning Assistant

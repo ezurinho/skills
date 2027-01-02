@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a mortgage adviser needs a case conference & meeting notes for home buyers and homeowners in advice firms, branches and online.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a mortgage adviser needs a case conference & meeting notes for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

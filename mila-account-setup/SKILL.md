@@ -1,14 +1,6 @@
 ---
 name: mila-account-setup
-description: >-
-  Use this skill when the user asks about obtaining a Mila account, enabling
-  cluster access, or setting up Multi-Factor Authentication (MFA). Trigger
-  phrases include: "How do I get a Mila account", "I need a Mila account",
-  "How do I get cluster access", "How do I set up MFA", "How do I enable MFA",
-  "I received a registration token", "registration email", "registrationcode",
-  "I got an email from IT", "MFA setup", "I can't log in to the MFA portal",
-  "How do I add a TOTP", "What is my cluster username", "How long does
-  cluster access take", "IT onboarding quiz", "mfa.mila.quebec".
+description: "Use this skill when the user asks about obtaining a Mila account, enabling cluster access, or setting up Multi-Factor Authentication (MFA). Trigger phrases include: \"How do I get a Mila account\", \"I need a Mila account\", \"How do I get cluster access\", \"How do I set up MFA\", \"How do I enable MFA\", \"I received a registration token\", \"registration email\", \"registrationcode\", \"I got an email from IT\", \"MFA setup\", \"I can't log in to the MFA portal\", \"How do I add a TOTP\", \"What is my cluster username\", \"How long does cluster access take\", \"IT onboarding quiz\", \"mfa.mila.quebec\"."
 version: 1.0.0
 argument-hint: <account|access|mfa>
 ---

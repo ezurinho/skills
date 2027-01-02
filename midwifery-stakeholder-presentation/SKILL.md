@@ -1,8 +1,6 @@
 ---
 name: midwifery-stakeholder-presentation
-description: |
-  Present midwife findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a midwife needs a stakeholder presentation for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Present midwife findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a midwife needs a stakeholder presentation for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

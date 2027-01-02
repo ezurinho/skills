@@ -1,12 +1,6 @@
 ---
 name: modsmith
-description: >
-  Patterns, templates, prompt-cache/token-cost review, vetting, and composition
-  rules for Claude Mods (function-hook plugins): quiz-after, assumption ledger,
-  supervisor, mode registry, effort modes, and shared Kanban state. USE WHEN:
-  build/vet a Claude mod, mod templates, per-turn cache cost of a mod, mods that
-  compose. NOT FOR: shell hooks in settings.json, plain skills, MCP servers, or
-  hooks API lookup.
+description: "Patterns, templates, prompt-cache/token-cost review, vetting, and composition rules for Claude Mods (function-hook plugins): quiz-after, assumption ledger, supervisor, mode registry, effort modes, and shared Kanban state. USE WHEN: build/vet a Claude mod, mod templates, per-turn cache cost of a mod, mods that compose. NOT FOR: shell hooks in settings.json, plain skills, MCP servers, or hooks API lookup."
 ---
 
 # ModSmith

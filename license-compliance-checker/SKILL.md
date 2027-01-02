@@ -1,5 +1,5 @@
 ---
-name: DEV-036-license-compliance-checker
+name: license-compliance-checker
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

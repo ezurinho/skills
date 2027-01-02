@@ -1,8 +1,6 @@
 ---
 name: nephrology-client-explanation
-description: |
-  Explain complex nephrologist matters to patients with kidney disease, including dialysis patients in plain, honest language.
-  TRIGGERS - Use when a nephrologist needs a client explanation & communication guide for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Explain complex nephrologist matters to patients with kidney disease, including dialysis patients in plain, honest language. TRIGGERS - Use when a nephrologist needs a client explanation & communication guide for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

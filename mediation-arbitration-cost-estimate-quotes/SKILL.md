@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a mediator and arbitrator.
-  TRIGGERS - Use when a mediator and arbitrator needs a cost estimates & quotes for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Build transparent, defensible cost estimates and quotes as a mediator and arbitrator. TRIGGERS - Use when a mediator and arbitrator needs a cost estimates & quotes for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

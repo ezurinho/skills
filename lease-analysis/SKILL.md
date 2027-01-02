@@ -1,8 +1,6 @@
 ---
 name: lease-analysis
-description: |
-  Analyze commercial leases with comparison.
-  TRIGGERS - Use when user needs help with lease-analysis related tasks.
+description: Analyze commercial leases with comparison. TRIGGERS - Use when user needs help with lease-analysis related tasks.
 category: Real Estate
 version: 1.0
 ---

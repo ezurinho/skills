@@ -1,8 +1,6 @@
 ---
 name: mentorship-program-design
-description: |
-  Design mentorship programs with matching.
-  TRIGGERS - Use when user needs help with mentorship-program-design related tasks.
+description: Design mentorship programs with matching. TRIGGERS - Use when user needs help with mentorship-program-design related tasks.
 category: HR & People
 version: 1.0
 ---

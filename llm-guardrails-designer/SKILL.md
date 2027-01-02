@@ -1,8 +1,6 @@
 ---
 name: llm-guardrails-designer
-description: |
-  Design guardrails for LLM applications with input/output filtering.
-  TRIGGERS - Use when user needs help with llm-guardrails-designer related tasks.
+description: Design guardrails for LLM applications with input/output filtering. TRIGGERS - Use when user needs help with llm-guardrails-designer related tasks.
 category: AI & Automation
 version: 1.0
 ---

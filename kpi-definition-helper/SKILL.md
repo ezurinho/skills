@@ -1,15 +1,9 @@
 ---
 name: kpi-definition-helper
-description: 'Configure with kpi definition helper operations. Auto-activating skill
-  for Data Analytics.
+description: "'Configure with kpi definition helper operations. Auto-activating skill for Data Analytics. Triggers on: kpi definition helper, kpi definition helper Part of the Data Analytics skill category. Use when working with kpi definition helper functionality. Trigger with phrases like \"kpi definition helper\", \"kpi helper\", \"kpi\". '"
 
-  Triggers on: kpi definition helper, kpi definition helper
 
-  Part of the Data Analytics skill category. Use when working with kpi definition
-  helper functionality. Trigger with phrases like "kpi definition helper", "kpi helper",
-  "kpi".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

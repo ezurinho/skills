@@ -1,13 +1,9 @@
 ---
 name: managing-snapshot-tests
-description: 'Create and validate component snapshots for UI regression testing.
+description: "'Create and validate component snapshots for UI regression testing. Use when performing specialized testing. Trigger with phrases like \"update snapshots\", \"test UI snapshots\", or \"validate component snapshots\". '"
 
-  Use when performing specialized testing.
 
-  Trigger with phrases like "update snapshots", "test UI snapshots", or "validate
-  component snapshots".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(test:snapshot-*)
 version: 1.21.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

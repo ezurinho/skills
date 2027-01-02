@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe marine engineer practice.
-  TRIGGERS - Use when a marine engineer needs a mentoring & training junior staff for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Train and mentor junior colleagues toward competent, safe marine engineer practice. TRIGGERS - Use when a marine engineer needs a mentoring & training junior staff for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

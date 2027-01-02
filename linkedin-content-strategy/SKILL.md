@@ -1,8 +1,6 @@
 ---
 name: linkedin-content-strategy
-description: |
-  Design LinkedIn content strategies for B2B.
-  TRIGGERS - Use when user needs help with linkedin-content-strategy related tasks.
+description: Design LinkedIn content strategies for B2B. TRIGGERS - Use when user needs help with linkedin-content-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

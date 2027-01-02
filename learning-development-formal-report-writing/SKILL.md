@@ -1,8 +1,6 @@
 ---
 name: learning-development-formal-report-writing
-description: |
-  Write formal reports as a learning and development specialist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a learning and development specialist needs a formal report writing for employees and organisational leaders in organisations across all sectors.
+description: Write formal reports as a learning and development specialist that stand up to scrutiny from any reader. TRIGGERS - Use when a learning and development specialist needs a formal report writing for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

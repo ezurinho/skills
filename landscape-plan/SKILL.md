@@ -1,8 +1,6 @@
 ---
 name: landscape-plan
-description: |
-  Plan landscaping projects.
-  TRIGGERS - Use when user needs help with landscape-plan related tasks.
+description: Plan landscaping projects. TRIGGERS - Use when user needs help with landscape-plan related tasks.
 category: Home & DIY
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: WEB-084-markdown-renderer
+name: markdown-renderer
 description: "Generated Conversational skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

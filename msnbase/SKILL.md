@@ -1,5 +1,5 @@
 ---
-name: bioconductor-msnbase
+name: msnbase
 description: MSnbase provides infrastructure for manipulation, processing and visualisation of mass spectrometry and proteomics data, ranging from raw to quantitative and annotated data.
 when_to_use: "Use when: Read mzML/mzXML files into R for proteomics or metabolomics workflows; Process MS2 spectra: deisotoping, centroiding, filtering; TMT/iTRAQ isobaric quantification; Feature quantification from LC-MS data"
 user-invocable: false

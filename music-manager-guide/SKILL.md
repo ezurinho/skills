@@ -1,8 +1,6 @@
 ---
 name: music-manager-guide
-description: |
-  Guide music management with artist development.
-  TRIGGERS - Use when user needs help with music-manager-guide related tasks.
+description: Guide music management with artist development. TRIGGERS - Use when user needs help with music-manager-guide related tasks.
 category: Music & Audio
 version: 1.0
 ---

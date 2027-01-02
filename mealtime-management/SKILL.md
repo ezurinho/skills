@@ -1,8 +1,6 @@
 ---
 name: mealtime-management
-description: |
-  Design mealtime management for childcare.
-  TRIGGERS - Use when user needs help with mealtime-management related tasks.
+description: Design mealtime management for childcare. TRIGGERS - Use when user needs help with mealtime-management related tasks.
 category: Childcare
 version: 1.0
 ---

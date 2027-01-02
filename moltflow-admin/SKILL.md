@@ -3,7 +3,7 @@ name: moltflow-admin
 description: "Manage MoltFlow authentication, billing, API keys, usage tracking, and tenant settings."
 source: "MoltFlow Team"
 version: "2.16.1"
-risk: safe
+risk: low
 requiredEnv:
   - MOLTFLOW_API_KEY
 primaryEnv: MOLTFLOW_API_KEY

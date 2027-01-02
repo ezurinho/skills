@@ -1,17 +1,6 @@
 ---
 name: marketing-foundation
-description: >
-  Use when the user wants to establish positioning, pricing, and a
-  competitive baseline, run Phase 1 Foundation, 定位, 竞品分析,
-  定价策略, 帮我做定位和竞品分析, 我要制定定价策略, 先跑一遍
-  foundation 阶段, or a full foundation pass that needs those three
-  together. Coordinate marketing-positioning,
-  marketing-competitor-intelligence, and marketing-pricing-strategy
-  from the product context named in the ledger; enforce hard
-  dependencies before pricing; write strategy docs and matching tables
-  under deliverables/marketing/01-foundation/. Not for a single
-  competitor list, pricing-only work, product-profile setup, SEO
-  audits, copy drafts, or phase navigation.
+description: Use when the user wants to establish positioning, pricing, and a competitive baseline, run Phase 1 Foundation, 定位, 竞品分析, 定价策略, 帮我做定位和竞品分析, 我要制定定价策略, 先跑一遍 foundation 阶段, or a full foundation pass that needs those three together. Coordinate marketing-positioning, marketing-competitor-intelligence, and marketing-pricing-strategy from the product context named in the ledger; enforce hard dependencies before pricing; write strategy docs and matching tables under deliverables/marketing/01-foundation/. Not for a single competitor list, pricing-only work, product-profile setup, SEO audits, copy drafts, or phase navigation.
 ---
 
 # 营销基础阶段

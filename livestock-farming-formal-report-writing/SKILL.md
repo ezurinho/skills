@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-formal-report-writing
-description: |
-  Write formal reports as a livestock farmer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a livestock farmer needs a formal report writing for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Write formal reports as a livestock farmer that stand up to scrutiny from any reader. TRIGGERS - Use when a livestock farmer needs a formal report writing for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

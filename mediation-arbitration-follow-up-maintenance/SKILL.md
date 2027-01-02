@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for parties in dispute and their representatives are checked and sustained.
-  TRIGGERS - Use when a mediator and arbitrator needs a follow-up & maintenance schedule for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Plan follow-up and maintenance so gains for parties in dispute and their representatives are checked and sustained. TRIGGERS - Use when a mediator and arbitrator needs a follow-up & maintenance schedule for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

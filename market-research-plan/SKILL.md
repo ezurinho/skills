@@ -1,8 +1,6 @@
 ---
 name: market-research-plan
-description: |
-  Design market research plans.
-  TRIGGERS - Use when user needs help with market-research-plan related tasks.
+description: Design market research plans. TRIGGERS - Use when user needs help with market-research-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

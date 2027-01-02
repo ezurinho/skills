@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for homeowners, businesses and vehicle owners are checked and sustained.
-  TRIGGERS - Use when a locksmith needs a follow-up & maintenance schedule for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Plan follow-up and maintenance so gains for homeowners, businesses and vehicle owners are checked and sustained. TRIGGERS - Use when a locksmith needs a follow-up & maintenance schedule for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

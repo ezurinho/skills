@@ -1,8 +1,6 @@
 ---
 name: marketing-tech-stack
-description: |
-  Design marketing technology stacks.
-  TRIGGERS - Use when user needs help with marketing-tech-stack related tasks.
+description: Design marketing technology stacks. TRIGGERS - Use when user needs help with marketing-tech-stack related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

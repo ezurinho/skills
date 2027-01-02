@@ -1,5 +1,5 @@
 ---
-name: civil-engineer
+name: muhamedshabani__civil-engineer-skill
 description: Senior civil/structural engineering, reinforcement (rebar) planning and detailing, drawing interpretation, and BIM coordination for European projects (Eurocode, DIN, ÖNORM, SIA, NBN, National Annexes). Use when the task involves reinforced concrete design or detailing, rebar placement/spacing/laps/anchorage/cover, reinforcement mesh layout, seismic and fire detailing, crack control and serviceability, precast/semi-precast and post-tensioning, reviewing structural or reinforcement drawings, formwork and reinforcement plans, bar bending schedules, constructability on site, building a 3D or IFC model from 2D plan PDFs (Grundriss / Schnitt), or Allplan / Revit / AutoCAD / Navisworks / IFC structural workflows.
 ---
 

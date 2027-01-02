@@ -1,5 +1,5 @@
 ---
-name: "muse_mail"
+name: muse-mail
 description: "Manage Muse Mail. Use this skill for Muse Mail, mail forwarded to the mailbox, or the main agent's name plus mail. Route the user's inbox and generic sends to the user's account. Check connected accounts for broad mail questions."
 metadata: { "includeInPrompt": true }
 ---

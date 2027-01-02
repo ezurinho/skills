@@ -1,8 +1,6 @@
 ---
 name: limitation-of-liability
-description: |
-  Design limitation of liability clauses.
-  TRIGGERS - Use when user needs help with limitation-of-liability related tasks.
+description: Design limitation of liability clauses. TRIGGERS - Use when user needs help with limitation-of-liability related tasks.
 category: Legal
 version: 1.0
 ---

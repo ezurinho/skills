@@ -1,8 +1,6 @@
 ---
 name: mortgage-comparison
-description: |
-  Compare mortgage options with rate and term analysis.
-  TRIGGERS - Use when user needs help with mortgage-comparison related tasks.
+description: Compare mortgage options with rate and term analysis. TRIGGERS - Use when user needs help with mortgage-comparison related tasks.
 category: Banking
 version: 1.0
 ---

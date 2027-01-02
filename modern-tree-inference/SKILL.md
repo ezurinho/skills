@@ -1,5 +1,5 @@
 ---
-name: bio-phylo-modern-tree-inference
+name: modern-tree-inference
 description: Build maximum likelihood phylogenetic trees using IQ-TREE2 and RAxML-NG with expert model selection, branch support assessment, and topology testing. Use when inferring publication-quality ML trees, selecting substitution models, interpreting bootstrap and concordance factor support, or running partitioned phylogenomic analyses.
 tool_type: cli
 primary_tool: IQ-TREE2

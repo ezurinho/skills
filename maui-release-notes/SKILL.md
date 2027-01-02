@@ -1,15 +1,6 @@
 ---
 name: maui-release-notes
-description: >-
-  Generate or update .NET MAUI workload release notes markdown from live
-  workload and manifest data. USE FOR: MAUI workload release notes, version
-  rollup docs, custom NuGet feeds, prerelease or unpublished workload packages,
-  pinned workload set or manifest versions, and release-note index updates. DO
-  NOT USE FOR: simple workload/version questions without documentation output
-  (use dotnet-workload-info), app release notes, or non-MAUI release summaries.
-  FOR SINGLE OPERATIONS: if the user only needs version/package data, use
-  dotnet-workload-info and do not edit the notes. INVOKES: dotnet-workload-info
-  skill.
+description: "Generate or update .NET MAUI workload release notes markdown from live workload and manifest data. USE FOR: MAUI workload release notes, version rollup docs, custom NuGet feeds, prerelease or unpublished workload packages, pinned workload set or manifest versions, and release-note index updates. DO NOT USE FOR: simple workload/version questions without documentation output (use dotnet-workload-info), app release notes, or non-MAUI release summaries. FOR SINGLE OPERATIONS: if the user only needs version/package data, use dotnet-workload-info and do not edit the notes. INVOKES: dotnet-workload-info skill."
 ---
 
 # MAUI Release Notes Generator

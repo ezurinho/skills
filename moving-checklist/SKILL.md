@@ -1,8 +1,6 @@
 ---
 name: moving-checklist
-description: |
-  Create moving checklists.
-  TRIGGERS - Use when user needs help with moving-checklist related tasks.
+description: Create moving checklists. TRIGGERS - Use when user needs help with moving-checklist related tasks.
 category: Home & DIY
 version: 1.0
 ---

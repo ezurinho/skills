@@ -1,5 +1,5 @@
 ---
-name: seo-27-local-business
+name: local-business
 description: LocalBusiness (SEO). Use when the request involves: localbusiness schema. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

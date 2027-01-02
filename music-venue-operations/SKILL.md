@@ -1,8 +1,6 @@
 ---
 name: music-venue-operations
-description: |
-  Design music venue operations.
-  TRIGGERS - Use when user needs help with music-venue-operations related tasks.
+description: Design music venue operations. TRIGGERS - Use when user needs help with music-venue-operations related tasks.
 category: Music Industry
 version: 1.0
 ---

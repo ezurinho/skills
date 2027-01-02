@@ -1,8 +1,6 @@
 ---
 name: lean-canvas-builder
-description: |
-  Build lean canvas models.
-  TRIGGERS - Use when user needs help with lean-canvas-builder related tasks.
+description: Build lean canvas models. TRIGGERS - Use when user needs help with lean-canvas-builder related tasks.
 category: Startup
 version: 1.0
 ---

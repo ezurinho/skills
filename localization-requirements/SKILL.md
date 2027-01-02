@@ -1,8 +1,6 @@
 ---
 name: localization-requirements
-description: |
-  Write localization requirements.
-  TRIGGERS - Use when user needs help with localization-requirements related tasks.
+description: Write localization requirements. TRIGGERS - Use when user needs help with localization-requirements related tasks.
 category: Product Management
 version: 1.0
 ---

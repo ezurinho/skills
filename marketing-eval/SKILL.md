@@ -1,16 +1,6 @@
 ---
 name: marketing-eval
-description: >
-  Use when 验收, 夹具, 抽取规格第 8 节十条, pass-fail, marketing-eval,
-  extraction-spec acceptance, or checking whether a named skill
-  under skills/ meets the ten checklist commands. Read evals
-  fixtures if any exist, run the section-8 commands on that
-  directory, and write a pass or fail report to
-  deliverables/marketing/00-system/. Every finding must cite
-  command output or a file line. Do not rewrite the target here
-  (open marketing-evolve) and do not invent a second rubric. Not
-  for eight-dimension scoring, composite 0-100, or naming a
-  weakest dimension (open marketing-skill-eval).
+description: Use when 验收, 夹具, 抽取规格第 8 节十条, pass-fail, marketing-eval, extraction-spec acceptance, or checking whether a named skill under skills/ meets the ten checklist commands. Read evals fixtures if any exist, run the section-8 commands on that directory, and write a pass or fail report to deliverables/marketing/00-system/. Every finding must cite command output or a file line. Do not rewrite the target here (open marketing-evolve) and do not invent a second rubric. Not for eight-dimension scoring, composite 0-100, or naming a weakest dimension (open marketing-skill-eval).
 ---
 
 # 营销评测

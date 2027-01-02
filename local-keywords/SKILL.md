@@ -1,5 +1,5 @@
 ---
-name: seo-07-local-keywords
+name: local-keywords
 description: Local keywords and pages (SEO). Use when the request involves: local keywords, location page, service area page. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

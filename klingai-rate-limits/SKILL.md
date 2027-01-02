@@ -1,14 +1,9 @@
 ---
 name: klingai-rate-limits
-description: 'Handle Kling AI API rate limits with backoff and queuing strategies.
-  Use when hitting 429 errors
+description: "'Handle Kling AI API rate limits with backoff and queuing strategies. Use when hitting 429 errors or planning high-volume workflows. Trigger with phrases like ''klingai rate limit'', ''kling ai 429'', ''klingai throttle'', ''kling api limits''. '"
 
-  or planning high-volume workflows. Trigger with phrases like ''klingai rate limit'',
-  ''kling ai 429'',
 
-  ''klingai throttle'', ''kling api limits''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

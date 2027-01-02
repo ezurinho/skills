@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-stakeholder-presentation
-description: |
-  Present landscape architect findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a landscape architect needs a stakeholder presentation for developers, councils and private clients in design studios and outdoor sites.
+description: Present landscape architect findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a landscape architect needs a stakeholder presentation for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

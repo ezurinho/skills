@@ -1,8 +1,6 @@
 ---
 name: mine-operations-incident-report
-description: |
-  Respond to, record and learn from incidents involving mining companies and mineral buyers in mines and processing plants.
-  TRIGGERS - Use when a mine operations manager needs a incident reporting & response for mining companies and mineral buyers in mines and processing plants.
+description: Respond to, record and learn from incidents involving mining companies and mineral buyers in mines and processing plants. TRIGGERS - Use when a mine operations manager needs a incident reporting & response for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

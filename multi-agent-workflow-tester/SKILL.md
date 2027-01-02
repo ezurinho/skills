@@ -1,11 +1,6 @@
 ---
 name: multi-agent-workflow-tester
-description: >-
-  Tests multi-agent workflows (CrewAI or LangGraph style) for correct handoffs, shared
-  state, role adherence, termination, and single-agent failure. Use when an SDET says
-  "test our multi-agent workflow", "check the agents hand off correctly", "make sure the
-  review loop ends", or pastes a crew or graph definition. Produces a draft test plan and
-  pytest suite that traces node order and state, for the engineer to run and verify.
+description: Tests multi-agent workflows (CrewAI or LangGraph style) for correct handoffs, shared state, role adherence, termination, and single-agent failure. Use when an SDET says "test our multi-agent workflow", "check the agents hand off correctly", "make sure the review loop ends", or pastes a crew or graph definition. Produces a draft test plan and pytest suite that traces node order and state, for the engineer to run and verify.
 license: MIT
 metadata:
   author: TheTestingAcademy

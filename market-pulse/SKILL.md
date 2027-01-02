@@ -1,14 +1,7 @@
 ---
 name: market-pulse
-description: |
-  Daily Indian market brief and regime check: pre-market (GIFT Nifty, global cues, crude, USD/INR,
-  US yields), previous session's FII/DII cash flows and F&O participant positioning, India VIX,
-  NIFTY/BANKNIFTY levels, sector rotation via NSE sectoral indices, breadth, F&O ban list, results
-  and macro calendar (RBI MPC, CPI, Budget, US Fed), and post-market wrap.
+description: "Daily Indian market brief and regime check: pre-market (GIFT Nifty, global cues, crude, USD/INR, US yields), previous session's FII/DII cash flows and F&O participant positioning, India VIX, NIFTY/BANKNIFTY levels, sector rotation via NSE sectoral indices, breadth, F&O ban list, results and macro calendar (RBI MPC, CPI, Budget, US Fed), and post-market wrap. Use when the user asks: \"how is the market today\", \"pre-market report\", \"what's GIFT Nifty saying\", \"FII DII data\", \"market breadth\", \"which sectors are strong\", \"is it a good time to buy\", \"end of day summary\", or wants context before individual stock analysis."
 
-  Use when the user asks: "how is the market today", "pre-market report", "what's GIFT Nifty saying",
-  "FII DII data", "market breadth", "which sectors are strong", "is it a good time to buy", "end of
-  day summary", or wants context before individual stock analysis.
 ---
 
 # Market Pulse (India)

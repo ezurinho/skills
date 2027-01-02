@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in farms and livestock units.
-  TRIGGERS - Use when a livestock farmer needs a supplies & procurement for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Specify, source and manage the supplies and materials used in farms and livestock units. TRIGGERS - Use when a livestock farmer needs a supplies & procurement for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

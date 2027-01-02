@@ -1,8 +1,6 @@
 ---
 name: maintenance-schedule
-description: |
-  Create equipment maintenance schedules.
-  TRIGGERS - Use when user needs help with maintenance-schedule related tasks.
+description: Create equipment maintenance schedules. TRIGGERS - Use when user needs help with maintenance-schedule related tasks.
 category: Manufacturing
 version: 1.0
 ---

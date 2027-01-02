@@ -1,8 +1,6 @@
 ---
 name: luxury-retail-experience
-description: |
-  Design luxury retail experiences.
-  TRIGGERS - Use when user needs help with luxury-retail-experience related tasks.
+description: Design luxury retail experiences. TRIGGERS - Use when user needs help with luxury-retail-experience related tasks.
 category: Luxury
 version: 1.0
 ---

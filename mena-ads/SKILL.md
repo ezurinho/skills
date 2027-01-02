@@ -1,18 +1,6 @@
 ---
 name: mena-ads
-description: >
-  MENA Ads Command Center — a complete paid-ads operating system for the Arab world
-  (Egypt, KSA, UAE, GCC, Levant, North Africa) and global accounts. Use for ANY paid
-  advertising task on Meta (Facebook/Instagram), Google (Search, PMax, Shopping,
-  YouTube), TikTok, Snapchat, LinkedIn, X, or Click-to-WhatsApp: account audits with a
-  scored health check, media plans and budgets, campaign builds, scale/stop decisions on delivered orders, platform-vs-store reconciliation,
-  "why did my ROAS/CPA drop" diagnosis, creative strategy and Arabic ad copy in the
-  right dialect, tracking (Pixel/CAPI/Enhanced Conversions), COD real-ROAS maths,
-  Ramadan/White Friday planning, compliance, and client reports. Triggers: ads, ad
-  account, campaign, ROAS, CPA, CPM, media buying, Meta ads, Google ads, TikTok ads,
-  Snapchat ads, ad audit, ad creative, budget, scaling, اعلانات, إعلانات, حملة, حملات,
-  ميديا باينج, ميتا, فيسبوك ادز, جوجل ادز, تيك توك, سناب شات, روآس, تكلفة الطلب,
-  راجع حسابي, ميزانية الإعلانات.
+description: "MENA Ads Command Center — a complete paid-ads operating system for the Arab world (Egypt, KSA, UAE, GCC, Levant, North Africa) and global accounts. Use for ANY paid advertising task on Meta (Facebook/Instagram), Google (Search, PMax, Shopping, YouTube), TikTok, Snapchat, LinkedIn, X, or Click-to-WhatsApp: account audits with a scored health check, media plans and budgets, campaign builds, scale/stop decisions on delivered orders, platform-vs-store reconciliation, \"why did my ROAS/CPA drop\" diagnosis, creative strategy and Arabic ad copy in the right dialect, tracking (Pixel/CAPI/Enhanced Conversions), COD real-ROAS maths, Ramadan/White Friday planning, compliance, and client reports. Triggers: ads, ad account, campaign, ROAS, CPA, CPM, media buying, Meta ads, Google ads, TikTok ads, Snapchat ads, ad audit, ad creative, budget, scaling, اعلانات, إعلانات, حملة, حملات, ميديا باينج, ميتا, فيسبوك ادز, جوجل ادز, تيك توك, سناب شات, روآس, تكلفة الطلب, راجع حسابي, ميزانية الإعلانات."
 license: MIT
 metadata:
   author: "Mahmoud Omar — https://mahmoudomar.com"

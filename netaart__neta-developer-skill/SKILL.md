@@ -1,5 +1,5 @@
 ---
-name: neta-developer
+name: netaart__neta-developer-skill
 description: Help developers build single-page applications on the Neta Open Platform. Covers OAuth2 PKCE, API integration, and SPA architecture.
 when_to_use: Use when the user registers a developer app, implements Neta authentication, calls platform APIs, or extends the demo SPA.
 allowed-tools: Read

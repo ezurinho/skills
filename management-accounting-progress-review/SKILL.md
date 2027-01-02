@@ -1,8 +1,6 @@
 ---
 name: management-accounting-progress-review
-description: |
-  Review progress for business managers and leadership teams against their plan and adjust it with evidence.
-  TRIGGERS - Use when a management accountant needs a progress review & adjustment for business managers and leadership teams in a finance department.
+description: Review progress for business managers and leadership teams against their plan and adjust it with evidence. TRIGGERS - Use when a management accountant needs a progress review & adjustment for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

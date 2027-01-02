@@ -1,10 +1,6 @@
 ---
 name: my-yosys
-description: >-
-  Use Yosys for ASIC synthesis with Liberty libraries, generate Yosys and shell
-  build scripts, reproduce project synthesis runs, and run temporary synthesis
-  experiments. Excludes FPGA flows, writing RTL, and troubleshooting or repairing
-  design errors.
+description: Use Yosys for ASIC synthesis with Liberty libraries, generate Yosys and shell build scripts, reproduce project synthesis runs, and run temporary synthesis experiments. Excludes FPGA flows, writing RTL, and troubleshooting or repairing design errors.
 ---
 
 # Yosys for ASIC synthesis

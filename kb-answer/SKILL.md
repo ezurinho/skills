@@ -1,9 +1,6 @@
 ---
 name: kb-answer
-description: |
-  Answer questions using your project's knowledge base with evidence-backed citations.
-  Every answer must cite literal quotes from KB files to prevent hallucinations.
-  Use this for any question that should be answered from documented knowledge rather than general knowledge.
+description: Answer questions using your project's knowledge base with evidence-backed citations. Every answer must cite literal quotes from KB files to prevent hallucinations. Use this for any question that should be answered from documented knowledge rather than general knowledge.
 ---
 
 # KB Answer Workflow

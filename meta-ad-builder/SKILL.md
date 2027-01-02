@@ -1,15 +1,6 @@
 ---
 name: meta-ad-builder
-description: >-
-  Publish finished creatives as live Meta (Facebook/Instagram) ads via the Meta
-  Marketing API, plus research and ad-copy support. Uploads an image or video,
-  builds a multi-variant TEXT_LIQUIDITY creative, and creates a PAUSED ad in an
-  existing ad set. Also pulls top-performing ads (ranked by ROAS) and competitor
-  ads from the Ad Library to inform copy. Use when the user asks to deploy /
-  publish / launch a creative as a Meta or Facebook ad, build a Meta ad, push a
-  video or image into an ad set, pull their top ads, or research competitor ads.
-  Not for generating creative (use the image/video skills) and not for writing
-  AdTable/Airtable rows (use adtable-light).
+description: Publish finished creatives as live Meta (Facebook/Instagram) ads via the Meta Marketing API, plus research and ad-copy support. Uploads an image or video, builds a multi-variant TEXT_LIQUIDITY creative, and creates a PAUSED ad in an existing ad set. Also pulls top-performing ads (ranked by ROAS) and competitor ads from the Ad Library to inform copy. Use when the user asks to deploy / publish / launch a creative as a Meta or Facebook ad, build a Meta ad, push a video or image into an ad set, pull their top ads, or research competitor ads. Not for generating creative (use the image/video skills) and not for writing AdTable/Airtable rows (use adtable-light).
 ---
 
 # Meta ad builder

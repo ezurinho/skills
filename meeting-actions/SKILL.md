@@ -1,10 +1,6 @@
 ---
 name: meeting-actions
-description: |
-  Turn meeting notes, transcripts, or voice memos into structured actions
-  with owners and deadlines. Use when someone pastes meeting notes, shares
-  a transcript, says "what came out of that meeting", or asks to extract
-  actions from any unstructured text about a conversation or discussion.
+description: Turn meeting notes, transcripts, or voice memos into structured actions with owners and deadlines. Use when someone pastes meeting notes, shares a transcript, says "what came out of that meeting", or asks to extract actions from any unstructured text about a conversation or discussion.
 ---
 
 # Meeting Notes to Actions

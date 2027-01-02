@@ -1,16 +1,11 @@
 ---
 name: klaviyo-ci-integration
-description: 'Configure CI/CD pipelines for Klaviyo integrations with GitHub Actions.
+description: "'Configure CI/CD pipelines for Klaviyo integrations with GitHub Actions. Use when setting up automated testing, configuring CI secrets, or integrating Klaviyo SDK tests into your build pipeline. Trigger with phrases like \"klaviyo CI\", \"klaviyo GitHub Actions\", \"klaviyo automated tests\", \"CI klaviyo\", \"klaviyo pipeline\". '"
 
-  Use when setting up automated testing, configuring CI secrets,
 
-  or integrating Klaviyo SDK tests into your build pipeline.
 
-  Trigger with phrases like "klaviyo CI", "klaviyo GitHub Actions",
 
-  "klaviyo automated tests", "CI klaviyo", "klaviyo pipeline".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gh:*), Bash(npm:*)
 version: 1.7.0
 license: MIT

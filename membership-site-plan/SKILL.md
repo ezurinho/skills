@@ -1,8 +1,6 @@
 ---
 name: membership-site-plan
-description: |
-  Plan membership sites with content strategy, pricing tiers, and retention mechanics.
-  TRIGGERS - Use when user needs help with membership-site-plan related tasks.
+description: Plan membership sites with content strategy, pricing tiers, and retention mechanics. TRIGGERS - Use when user needs help with membership-site-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

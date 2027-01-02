@@ -1,12 +1,6 @@
 ---
 name: mcp-tool-selection-evaluator
-description: >-
-  Builds a golden question set and scoring harness that checks whether an LLM picks the
-  right MCP tool with the right arguments, and reports tool-selection accuracy. Use when
-  an engineer says "is the model calling the right tool", "evaluate tool selection for my
-  MCP server", "build a golden set for these tools", or shares tools/list output with bad
-  transcripts. Produces golden cases, a scorer, and an accuracy report draft the engineer
-  runs against the real model.
+description: Builds a golden question set and scoring harness that checks whether an LLM picks the right MCP tool with the right arguments, and reports tool-selection accuracy. Use when an engineer says "is the model calling the right tool", "evaluate tool selection for my MCP server", "build a golden set for these tools", or shares tools/list output with bad transcripts. Produces golden cases, a scorer, and an accuracy report draft the engineer runs against the real model.
 license: MIT
 metadata:
   author: TheTestingAcademy

@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-intake-assessment
-description: |
-  Run a structured intake and initial assessment for home buyers and homeowners in advice firms, branches and online.
-  TRIGGERS - Use when a mortgage adviser needs a intake & initial assessment for home buyers and homeowners in advice firms, branches and online.
+description: Run a structured intake and initial assessment for home buyers and homeowners in advice firms, branches and online. TRIGGERS - Use when a mortgage adviser needs a intake & initial assessment for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

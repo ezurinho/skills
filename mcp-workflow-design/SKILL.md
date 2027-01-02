@@ -1,11 +1,6 @@
 ---
 name: mcp-workflow-design
-description: >-
-  Design AI-native workflow tools for MCP servers by analyzing API surfaces,
-  identifying common user flows, and composing multi-step operations into single
-  outcome-oriented tools. Use when evolving a 1:1 API-wrapper MCP server into
-  one with composite workflow tools, or when deciding which new tools to add to
-  an existing MCP server.
+description: Design AI-native workflow tools for MCP servers by analyzing API surfaces, identifying common user flows, and composing multi-step operations into single outcome-oriented tools. Use when evolving a 1:1 API-wrapper MCP server into one with composite workflow tools, or when deciding which new tools to add to an existing MCP server.
 ---
 
 # MCP Workflow Tool Design

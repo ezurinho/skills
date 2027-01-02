@@ -1,9 +1,6 @@
 ---
 name: karpathy-wiki-doctor
-description: |
-  Detached doctor only. Whole-wiki census: tests, schema, tags, frontmatter,
-  related, rewrite jobs. Does not rewrite page bodies. Launched by wiki doctor
-  or when doctor cadence is due. Main agent never loads this.
+description: "Detached doctor only. Whole-wiki census: tests, schema, tags, frontmatter, related, rewrite jobs. Does not rewrite page bodies. Launched by wiki doctor or when doctor cadence is due. Main agent never loads this."
 ---
 
 # karpathy-wiki doctor (detached census)

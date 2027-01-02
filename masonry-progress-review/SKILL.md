@@ -1,8 +1,6 @@
 ---
 name: masonry-progress-review
-description: |
-  Review progress for builders, homeowners and heritage organisations against their plan and adjust it with evidence.
-  TRIGGERS - Use when a mason and bricklayer needs a progress review & adjustment for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Review progress for builders, homeowners and heritage organisations against their plan and adjust it with evidence. TRIGGERS - Use when a mason and bricklayer needs a progress review & adjustment for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

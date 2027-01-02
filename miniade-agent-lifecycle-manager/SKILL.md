@@ -1,5 +1,5 @@
 ---
-name: agent-lifecycle-manager
+name: miniade-agent-lifecycle-manager
 description: "Manage full OpenClaw agent lifecycle operations on a node: create/register agents, configure channel bindings, inherit credentials, approve pairing, archive and delete agents, refresh status dashboards, and write lifecycle change logs. Use when a user asks to onboard a new agent, reconfigure an existing agent, retire/archive/delete agents, or maintain agent status boards and lifecycle audit records."
 ---
 

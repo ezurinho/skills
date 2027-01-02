@@ -1,8 +1,6 @@
 ---
 name: listing-presentation
-description: |
-  Create listing presentations.
-  TRIGGERS - Use when user needs help with listing-presentation related tasks.
+description: Create listing presentations. TRIGGERS - Use when user needs help with listing-presentation related tasks.
 category: Real Estate
 version: 1.0
 ---

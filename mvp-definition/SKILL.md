@@ -1,8 +1,6 @@
 ---
 name: mvp-definition
-description: |
-  Define MVPs with scope.
-  TRIGGERS - Use when user needs help with mvp-definition related tasks.
+description: Define MVPs with scope. TRIGGERS - Use when user needs help with mvp-definition related tasks.
 category: Startup
 version: 1.0
 ---

@@ -1,17 +1,6 @@
 ---
 name: meeting-moments-library-builder-cowork
-description: >
-  Discovers the user's authorized Microsoft 365 meetings and transcripts, then builds a
-  reviewable library of verified moments in Microsoft 365 Copilot Cowork. Use whenever
-  the user wants a how-to library, decision log, customer-voice library, demo highlights,
-  lessons-learned archive, onboarding library, or another searchable collection of
-  timestamped meeting moments. Search the date range and meeting series the user chooses
-  using native Microsoft 365 meeting/transcript capabilities; fall back to attached
-  transcripts only when discovery or transcript access is unavailable. Verify every
-  proposed entry against transcript evidence, require
-  approval before publication, then deliver portable HTML, CSV, and JSON library files.
-  Never invent a timestamp, presenter, recording link, or quote. Never publish transcript
-  content, upload files, or write to SharePoint without explicit confirmation.
+description: Discovers the user's authorized Microsoft 365 meetings and transcripts, then builds a reviewable library of verified moments in Microsoft 365 Copilot Cowork. Use whenever the user wants a how-to library, decision log, customer-voice library, demo highlights, lessons-learned archive, onboarding library, or another searchable collection of timestamped meeting moments. Search the date range and meeting series the user chooses using native Microsoft 365 meeting/transcript capabilities; fall back to attached transcripts only when discovery or transcript access is unavailable. Verify every proposed entry against transcript evidence, require approval before publication, then deliver portable HTML, CSV, and JSON library files. Never invent a timestamp, presenter, recording link, or quote. Never publish transcript content, upload files, or write to SharePoint without explicit confirmation.
 cowork:
   category: productivity
   icon: Library

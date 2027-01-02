@@ -1,16 +1,11 @@
 ---
 name: lindy-data-handling
-description: 'Data handling best practices for Lindy AI agents.
+description: "'Data handling best practices for Lindy AI agents. Use when managing sensitive data in agent workflows, implementing data privacy controls, or ensuring compliance. Trigger with phrases like \"lindy data\", \"lindy privacy\", \"lindy PII\", \"lindy data handling\", \"lindy GDPR\", \"lindy HIPAA\". '"
 
-  Use when managing sensitive data in agent workflows,
 
-  implementing data privacy controls, or ensuring compliance.
 
-  Trigger with phrases like "lindy data", "lindy privacy",
 
-  "lindy PII", "lindy data handling", "lindy GDPR", "lindy HIPAA".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.20.0
 license: MIT

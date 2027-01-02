@@ -1,16 +1,11 @@
 ---
 name: lindy-security-basics
-description: 'Implement security best practices for Lindy agents and integrations.
+description: "'Implement security best practices for Lindy agents and integrations. Use when securing webhook secrets, scoping connected accounts, controlling side effects, or auditing agent access. Trigger with phrases like \"lindy security\", \"secure lindy\", \"lindy webhook security\", \"lindy permissions\", \"lindy audit\". '"
 
-  Use when securing webhook secrets, scoping connected accounts,
 
-  controlling side effects, or auditing agent access.
 
-  Trigger with phrases like "lindy security", "secure lindy",
 
-  "lindy webhook security", "lindy permissions", "lindy audit".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.20.0
 license: MIT

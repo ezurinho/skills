@@ -1,8 +1,6 @@
 ---
 name: maker-space-design
-description: |
-  Design maker spaces for education.
-  TRIGGERS - Use when user needs help with maker-space-design related tasks.
+description: Design maker spaces for education. TRIGGERS - Use when user needs help with maker-space-design related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: music-education-assessment-report
-description: |
-  Assess music students of all ages and their parents and write a defensible findings report as a music teacher.
-  TRIGGERS - Use when a music teacher needs a assessment & findings report for music students of all ages and their parents in music services, schools and private studios.
+description: Assess music students of all ages and their parents and write a defensible findings report as a music teacher. TRIGGERS - Use when a music teacher needs a assessment & findings report for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

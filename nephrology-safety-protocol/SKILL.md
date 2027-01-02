@@ -1,8 +1,6 @@
 ---
 name: nephrology-safety-protocol
-description: |
-  Work safely in a renal unit and dialysis centre: a practical safety protocol for a nephrologist and patients with kidney disease, including dialysis patients.
-  TRIGGERS - Use when a nephrologist needs a safety protocol for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: "Work safely in a renal unit and dialysis centre: a practical safety protocol for a nephrologist and patients with kidney disease, including dialysis patients. TRIGGERS - Use when a nephrologist needs a safety protocol for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre."
 category: Nephrology
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: tech-debt-audit
+name: ksimback__tech-debt-skill
 description: Audits a whole codebase, or one directory of it, for tech debt and writes TECH_DEBT_AUDIT.md with file-cited findings, severity, effort estimates, and a "looks bad but is actually fine" section. For debt audits, codebase health checks, and architecture reviews of a repo rather than a diff.
 argument-hint: "[path]"
 disable-model-invocation: true

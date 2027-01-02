@@ -1,10 +1,6 @@
 ---
 name: log-leave
-description: >
-  Add a new leave to the leave register with the minimum information needed to
-  start tracking deadlines. Use when an employee goes on leave and you want the
-  tracker to watch designation, certification, and exhaustion clocks from day
-  one.
+description: Add a new leave to the leave register with the minimum information needed to start tracking deadlines. Use when an employee goes on leave and you want the tracker to watch designation, certification, and exhaustion clocks from day one.
 argument-hint: "[describe the leave — employee/role, type, jurisdiction, start date]"
 ---
 

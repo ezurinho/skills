@@ -1,8 +1,6 @@
 ---
 name: lead-routing-system
-description: |
-  Design lead routing systems with rules.
-  TRIGGERS - Use when user needs help with lead-routing-system related tasks.
+description: Design lead routing systems with rules. TRIGGERS - Use when user needs help with lead-routing-system related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

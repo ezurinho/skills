@@ -1,8 +1,6 @@
 ---
 name: metrics-layer-design
-description: |
-  Design metrics layers with definitions.
-  TRIGGERS - Use when user needs help with metrics-layer-design related tasks.
+description: Design metrics layers with definitions. TRIGGERS - Use when user needs help with metrics-layer-design related tasks.
 category: Data & Analytics
 version: 1.0
 ---

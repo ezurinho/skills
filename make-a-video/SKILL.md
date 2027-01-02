@@ -1,11 +1,6 @@
 ---
 name: make-a-video
-description: >
-  Make a complete video from a simple idea with Pexo. Describe what you want in plain words and
-  Pexo handles everything — script, shots, model selection, music, subtitles, and final editing —
-  and returns a publish-ready video. Use when the user just wants to make a video: "make a video",
-  "make me a video about X", "create a video", "I need a video for ...". NOT for editing a video
-  they already have.
+description: "Make a complete video from a simple idea with Pexo. Describe what you want in plain words and Pexo handles everything — script, shots, model selection, music, subtitles, and final editing — and returns a publish-ready video. Use when the user just wants to make a video: \"make a video\", \"make me a video about X\", \"create a video\", \"I need a video for ...\". NOT for editing a video they already have."
 homepage: https://pexo.ai
 repository: https://github.com/pexoai/pexo-skills
 version: "0.1.0"

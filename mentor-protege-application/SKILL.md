@@ -1,8 +1,6 @@
 ---
 name: mentor-protege-application
-description: |
-  Write mentor-protege program applications.
-  TRIGGERS - Use when user needs help with mentor-protege-application related tasks.
+description: Write mentor-protege program applications. TRIGGERS - Use when user needs help with mentor-protege-application related tasks.
 category: Government
 version: 1.0
 ---

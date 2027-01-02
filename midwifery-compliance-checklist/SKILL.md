@@ -1,8 +1,6 @@
 ---
 name: midwifery-compliance-checklist
-description: |
-  Check work in a maternity unit, birth centre and community clinics against the laws, standards and codes that govern a midwife.
-  TRIGGERS - Use when a midwife needs a compliance & standards checklist for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Check work in a maternity unit, birth centre and community clinics against the laws, standards and codes that govern a midwife. TRIGGERS - Use when a midwife needs a compliance & standards checklist for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

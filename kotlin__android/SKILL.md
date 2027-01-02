@@ -1,5 +1,5 @@
 ---
-name: "android"
+name: kotlin__android
 description: "Build Android applications with Kotlin, Jetpack Compose, and modern Android architecture"
 ---
 

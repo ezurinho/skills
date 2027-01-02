@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-intake-assessment
-description: |
-  Run a structured intake and initial assessment for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
-  TRIGGERS - Use when a massage therapist needs a intake & initial assessment for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Run a structured intake and initial assessment for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings. TRIGGERS - Use when a massage therapist needs a intake & initial assessment for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

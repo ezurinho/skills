@@ -1,5 +1,5 @@
 ---
-name: geo-claw
+name: moments-geo-claw
 description: Top-tier GEO (Generative Engine Optimization) expert agent for managing daily AI visibility operations. Use this skill whenever someone wants to optimize brand visibility in AI search engines (ChatGPT, Perplexity, 豆包, Kimi, DeepSeek, 文心一言, Claude), run AIEO diagnostics, create AI-optimized content, monitor AI mention rates, build question libraries, or execute any GEO/AEO/AIEO workflow. Also trigger when users mention GEO-claw, AI搜索优化, 生成引擎优化, AI可见性, brand AI visibility, AI recommendation optimization, AI平台测试, FAQ optimization for AI, Schema markup for AI, or any work related to how brands appear in AI-generated answers — even if they don't say "GEO" or "agent" explicitly. Any AI visibility or generative search optimization work qualifies.
 ---
 

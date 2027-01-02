@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a landscape architect.
-  TRIGGERS - Use when a landscape architect needs a cost estimates & quotes for developers, councils and private clients in design studios and outdoor sites.
+description: Build transparent, defensible cost estimates and quotes as a landscape architect. TRIGGERS - Use when a landscape architect needs a cost estimates & quotes for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

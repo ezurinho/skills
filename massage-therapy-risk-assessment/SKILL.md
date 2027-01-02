@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-risk-assessment
-description: |
-  Identify, score and control the risks in work for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
-  TRIGGERS - Use when a massage therapist needs a risk assessment for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Identify, score and control the risks in work for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings. TRIGGERS - Use when a massage therapist needs a risk assessment for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

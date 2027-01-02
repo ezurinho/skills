@@ -1,7 +1,6 @@
 ---
 name: navan-core-workflow-b
-description: >-
-  Implement reconciliation of contracted Navan expense data with an ERP or finance control plane. Use when operating the Expense API or a direct accounting integration. Trigger with "sync Navan expenses", "reconcile Navan spend", or "export Navan transactions".
+description: Implement reconciliation of contracted Navan expense data with an ERP or finance control plane. Use when operating the Expense API or a direct accounting integration. Trigger with "sync Navan expenses", "reconcile Navan spend", or "export Navan transactions".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<tenant> <ledger> <accounting-period>"
 version: 1.9.0

@@ -1,5 +1,5 @@
 ---
-name: metric-definitions
+name: metric_definitions
 version: "1.0"
 description: Canonical metric definitions for the e-commerce analytics domain
 activation_conditions: [planner, sql_builder, analyst]

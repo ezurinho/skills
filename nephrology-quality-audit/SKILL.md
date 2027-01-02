@@ -1,8 +1,6 @@
 ---
 name: nephrology-quality-audit
-description: |
-  Audit the quality of nephrologist work in a renal unit and dialysis centre and drive measurable improvement.
-  TRIGGERS - Use when a nephrologist needs a quality audit for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Audit the quality of nephrologist work in a renal unit and dialysis centre and drive measurable improvement. TRIGGERS - Use when a nephrologist needs a quality audit for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

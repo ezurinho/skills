@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-emergency-procedure
-description: |
-  Respond to emergencies in a hospital pathology laboratory calmly, in role and in the right order.
-  TRIGGERS - Use when a biomedical scientist needs a emergency response procedure for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Respond to emergencies in a hospital pathology laboratory calmly, in role and in the right order. TRIGGERS - Use when a biomedical scientist needs a emergency response procedure for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

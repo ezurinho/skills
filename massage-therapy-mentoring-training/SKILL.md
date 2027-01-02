@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe massage therapist practice.
-  TRIGGERS - Use when a massage therapist needs a mentoring & training junior staff for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Train and mentor junior colleagues toward competent, safe massage therapist practice. TRIGGERS - Use when a massage therapist needs a mentoring & training junior staff for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: multiqc-reporter
-description: Aggregates QC reports from any bioinformatics tool outputs (FastQC, fastp, STAR, Picard, samtools, etc.) into
-  a single MultiQC HTML report plus a ClawBio markdown summary with per-sample QC metrics.
+description: Aggregates QC reports from any bioinformatics tool outputs (FastQC, fastp, STAR, Picard, samtools, etc.) into a single MultiQC HTML report plus a ClawBio markdown summary with per-sample QC metrics.
 license: MIT
 metadata:
   version: 0.1.0

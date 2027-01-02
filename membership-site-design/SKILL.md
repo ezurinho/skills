@@ -1,8 +1,6 @@
 ---
 name: membership-site-design
-description: |
-  Design membership site businesses.
-  TRIGGERS - Use when user needs help with membership-site-design related tasks.
+description: Design membership site businesses. TRIGGERS - Use when user needs help with membership-site-design related tasks.
 category: Creator Economy
 version: 1.0
 ---

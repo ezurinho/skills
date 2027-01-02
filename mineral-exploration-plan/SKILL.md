@@ -1,8 +1,6 @@
 ---
 name: mineral-exploration-plan
-description: |
-  Plan mineral exploration.
-  TRIGGERS - Use when user needs help with mineral-exploration-plan related tasks.
+description: Plan mineral exploration. TRIGGERS - Use when user needs help with mineral-exploration-plan related tasks.
 category: Mining
 version: 1.0
 ---

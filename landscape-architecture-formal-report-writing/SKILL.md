@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-formal-report-writing
-description: |
-  Write formal reports as a landscape architect that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a landscape architect needs a formal report writing for developers, councils and private clients in design studios and outdoor sites.
+description: Write formal reports as a landscape architect that stand up to scrutiny from any reader. TRIGGERS - Use when a landscape architect needs a formal report writing for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: loyalty-program-ecommerce
-description: |
-  Design ecommerce loyalty programs.
-  TRIGGERS - Use when user needs help with loyalty-program-ecommerce related tasks.
+description: Design ecommerce loyalty programs. TRIGGERS - Use when user needs help with loyalty-program-ecommerce related tasks.
 category: Ecommerce
 version: 1.0
 ---

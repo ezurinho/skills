@@ -1,5 +1,5 @@
 ---
-name: EDU-083-math-problem-set-builder
+name: math-problem-set-builder
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

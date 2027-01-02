@@ -1,17 +1,6 @@
 ---
 name: marketing-email-outreach
-description: >
-  Use when the user asks for marketing-phase prospect list research,
-  role-based email template library, lifecycle nurture sequence, drip
-  campaign, 营销获客邮件, 潜客名单研究, 角色模板库, 生命周期培育,
-  培育序列, or phase 4 acquisition work. Research real prospects,
-  write sourced role templates and nurture sequences under
-  deliverables/marketing/04-acquisition/. Read the ledger product_context
-  first; invent no open rates or prospect URLs. Contact or email finder
-  only if configured, else mark 联系人待补. Send only with a
-  user-configured outbound tool; otherwise produce copy and do not send.
-  Not for one-off cold emails, follow-up drafts, social posts, paid ads,
-  转化文案库/首页成稿 (`marketing-copywriting`), or phase navigation.
+description: Use when the user asks for marketing-phase prospect list research, role-based email template library, lifecycle nurture sequence, drip campaign, 营销获客邮件, 潜客名单研究, 角色模板库, 生命周期培育, 培育序列, or phase 4 acquisition work. Research real prospects, write sourced role templates and nurture sequences under deliverables/marketing/04-acquisition/. Read the ledger product_context first; invent no open rates or prospect URLs. Contact or email finder only if configured, else mark 联系人待补. Send only with a user-configured outbound tool; otherwise produce copy and do not send. Not for one-off cold emails, follow-up drafts, social posts, paid ads, 转化文案库/首页成稿 (`marketing-copywriting`), or phase navigation.
 ---
 
 # 邮件外展

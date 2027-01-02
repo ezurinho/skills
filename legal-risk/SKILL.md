@@ -1,5 +1,5 @@
 ---
-name: tyc-legal-risk
+name: legal-risk
 description: 立案前的对手方风险排查工具 V2.0，三层穿透扫描（企业当前 × 企业历史 × 核心人员）
 category: legal
 version: 2.0

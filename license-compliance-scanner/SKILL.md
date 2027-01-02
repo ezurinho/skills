@@ -1,15 +1,9 @@
 ---
 name: license-compliance-scanner
-description: 'Scan license compliance scanner operations. Auto-activating skill for
-  Security Fundamentals.
+description: "'Scan license compliance scanner operations. Auto-activating skill for Security Fundamentals. Triggers on: license compliance scanner, license compliance scanner Part of the Security Fundamentals skill category. Use when working with license compliance scanner functionality. Trigger with phrases like \"license compliance scanner\", \"license scanner\", \"license\". '"
 
-  Triggers on: license compliance scanner, license compliance scanner
 
-  Part of the Security Fundamentals skill category. Use when working with license
-  compliance scanner functionality. Trigger with phrases like "license compliance
-  scanner", "license scanner", "license".
 
-  '
 allowed-tools: Read, Write, Grep, Bash(npm:*)
 version: 1.0.0
 license: MIT

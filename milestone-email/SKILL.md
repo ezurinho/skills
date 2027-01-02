@@ -1,8 +1,6 @@
 ---
 name: milestone-email
-description: |
-  Write milestone celebration emails.
-  TRIGGERS - Use when user needs help with milestone-email related tasks.
+description: Write milestone celebration emails. TRIGGERS - Use when user needs help with milestone-email related tasks.
 category: Content Creation
 version: 1.0
 ---

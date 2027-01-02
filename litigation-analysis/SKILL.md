@@ -1,5 +1,5 @@
 ---
-name: tyc-litigation-analysis
+name: litigation-analysis
 description: 诉讼风险分析 — 涉诉全景扫描 + 案件性质与执行风险深度分析，投资 / 法务 / 审计场景
 category: invest
 version: 1.0

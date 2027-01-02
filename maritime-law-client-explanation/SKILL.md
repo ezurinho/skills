@@ -1,8 +1,6 @@
 ---
 name: maritime-law-client-explanation
-description: |
-  Explain complex maritime solicitor matters to ship owners, insurers and cargo interests in plain, honest language.
-  TRIGGERS - Use when a maritime solicitor needs a client explanation & communication guide for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Explain complex maritime solicitor matters to ship owners, insurers and cargo interests in plain, honest language. TRIGGERS - Use when a maritime solicitor needs a client explanation & communication guide for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

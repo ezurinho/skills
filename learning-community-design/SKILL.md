@@ -1,8 +1,6 @@
 ---
 name: learning-community-design
-description: |
-  Design learning communities with engagement.
-  TRIGGERS - Use when user needs help with learning-community-design related tasks.
+description: Design learning communities with engagement. TRIGGERS - Use when user needs help with learning-community-design related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: makepad-2.0-layout
-description: |
-  CRITICAL: Use for Makepad 2.0 layout system. Triggers on:
-  makepad layout, makepad width, makepad height, makepad flex, makepad flow,
-  makepad padding, makepad margin, makepad spacing, makepad align, makepad sizing,
-  Fill, Fit, Inset, Flow.Down, Flow.Right, ScrollXView, ScrollYView,
-  布局, 对齐, 间距, 填充, 排版, 滚动视图, 尺寸, 宽度, 高度
+description: "CRITICAL: Use for Makepad 2.0 layout system. Triggers on: makepad layout, makepad width, makepad height, makepad flex, makepad flow, makepad padding, makepad margin, makepad spacing, makepad align, makepad sizing, Fill, Fit, Inset, Flow.Down, Flow.Right, ScrollXView, ScrollYView, 布局, 对齐, 间距, 填充, 排版, 滚动视图, 尺寸, 宽度, 高度"
 ---
 
 # Makepad 2.0 Layout System

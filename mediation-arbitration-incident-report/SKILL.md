@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-incident-report
-description: |
-  Respond to, record and learn from incidents involving parties in dispute and their representatives in mediation venues and hearing rooms.
-  TRIGGERS - Use when a mediator and arbitrator needs a incident reporting & response for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Respond to, record and learn from incidents involving parties in dispute and their representatives in mediation venues and hearing rooms. TRIGGERS - Use when a mediator and arbitrator needs a incident reporting & response for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

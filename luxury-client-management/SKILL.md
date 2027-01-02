@@ -1,8 +1,6 @@
 ---
 name: luxury-client-management
-description: |
-  Design luxury client management.
-  TRIGGERS - Use when user needs help with luxury-client-management related tasks.
+description: Design luxury client management. TRIGGERS - Use when user needs help with luxury-client-management related tasks.
 category: Luxury
 version: 1.0
 ---

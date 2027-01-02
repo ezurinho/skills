@@ -1,8 +1,6 @@
 ---
 name: management-accounting-risk-assessment
-description: |
-  Identify, score and control the risks in work for business managers and leadership teams in a finance department.
-  TRIGGERS - Use when a management accountant needs a risk assessment for business managers and leadership teams in a finance department.
+description: Identify, score and control the risks in work for business managers and leadership teams in a finance department. TRIGGERS - Use when a management accountant needs a risk assessment for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

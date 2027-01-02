@@ -1,20 +1,6 @@
 ---
 name: model-dictionary
-description: >
-  A registry of econometric modelling approaches extracted from the
-  literature, as structured specifications checked against the source papers,
-  with verification provenance recorded per entry. Each entry documents the
-  key specification decisions (variables, prior, identification, sample) in
-  structured fields
-  that the agent can search without reading or interpreting original papers.
-  Use this skill before model selection and specification: the agent browses
-  the dictionary to find the most relevant approach for the user's research
-  question, then proposes it. Indexed lookup reduces repeated extraction
-  from papers at runtime; entries remain subject to error and review.
-  Triggers when any skill needs literature-based guidance, or when the user
-  asks "what does the literature suggest", "which paper should I follow",
-  "what specification has been used for this question", or provides a new
-  paper to add to the dictionary.
+description: "A registry of econometric modelling approaches extracted from the literature, as structured specifications checked against the source papers, with verification provenance recorded per entry. Each entry documents the key specification decisions (variables, prior, identification, sample) in structured fields that the agent can search without reading or interpreting original papers. Use this skill before model selection and specification: the agent browses the dictionary to find the most relevant approach for the user's research question, then proposes it. Indexed lookup reduces repeated extraction from papers at runtime; entries remain subject to error and review. Triggers when any skill needs literature-based guidance, or when the user asks \"what does the literature suggest\", \"which paper should I follow\", \"what specification has been used for this question\", or provides a new paper to add to the dictionary."
 ---
 
 # Model dictionary

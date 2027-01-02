@@ -1,8 +1,6 @@
 ---
 name: methods-protocol-draft
-description: >-
-  Drafts a methods protocol from steps and measures the user states. Use when
-  the user asks for a reproducible methods section outline.
+description: Drafts a methods protocol from steps and measures the user states. Use when the user asks for a reproducible methods section outline.
 license: Apache-2.0
 metadata:
   category: research-methods

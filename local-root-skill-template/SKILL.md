@@ -1,5 +1,5 @@
 ---
-name: root-template
+name: local-root-skill-template
 description: A root skill that ships a hidden scaffold under `skills/`.
 ---
 

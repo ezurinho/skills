@@ -1,8 +1,6 @@
 ---
 name: metrics-definition-framework
-description: |
-  Define metrics with clear ownership.
-  TRIGGERS - Use when user needs help with metrics-definition-framework related tasks.
+description: Define metrics with clear ownership. TRIGGERS - Use when user needs help with metrics-definition-framework related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: legal-knowledge-management
-description: |
-  Design legal knowledge management.
-  TRIGGERS - Use when user needs help with legal-knowledge-management related tasks.
+description: Design legal knowledge management. TRIGGERS - Use when user needs help with legal-knowledge-management related tasks.
 category: Legal
 version: 1.0
 ---

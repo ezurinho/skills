@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-new-client-onboarding
-description: |
-  Onboard patients whose diagnosis depends on laboratory results, via clinical teams smoothly into a biomedical scientist's service in a hospital pathology laboratory.
-  TRIGGERS - Use when a biomedical scientist needs a new client onboarding pack for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Onboard patients whose diagnosis depends on laboratory results, via clinical teams smoothly into a biomedical scientist's service in a hospital pathology laboratory. TRIGGERS - Use when a biomedical scientist needs a new client onboarding pack for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

@@ -1,4 +1,5 @@
 ---
+name: livewire-upgrade
 description: Upgrade Livewire versions (v2→v3 or v3→v4). Handles breaking changes, wire:model, events, Alpine.js, and new features.
 ---
 

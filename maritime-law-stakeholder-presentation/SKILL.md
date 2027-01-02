@@ -1,8 +1,6 @@
 ---
 name: maritime-law-stakeholder-presentation
-description: |
-  Present maritime solicitor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a maritime solicitor needs a stakeholder presentation for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Present maritime solicitor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a maritime solicitor needs a stakeholder presentation for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

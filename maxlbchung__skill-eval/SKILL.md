@@ -1,5 +1,5 @@
 ---
-name: skill-eval
+name: maxlbchung__skill-eval
 description: Evaluate a skill by running various models with and without a skill, then grading output with a set list of deterministic graders, token usage, and tool call count. Track agent progress with a live dashboard and visualize test results in a final HTML report.
 ---
 

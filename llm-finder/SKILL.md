@@ -6,10 +6,7 @@ disable-model-invocation: true
 name: llm-finder
 skill-dependencies:
   - chromium-browser
-description:
-  Research and compare current language models for a task or use case. Covers hosted APIs, model gateways, open weights,
-  and local inference, with source evidence, deployment fit, quality uncertainty, and equal-workload cost comparisons.
-  Use only when explicitly invoked by the user or loaded by an authorized parent workflow.
+description: Research and compare current language models for a task or use case. Covers hosted APIs, model gateways, open weights, and local inference, with source evidence, deployment fit, quality uncertainty, and equal-workload cost comparisons. Use only when explicitly invoked by the user or loaded by an authorized parent workflow.
 ---
 
 # LLM Finder

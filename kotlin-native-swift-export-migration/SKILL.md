@@ -1,10 +1,6 @@
 ---
 name: kotlin-native-swift-export-migration
-description: >
-  Load when migrating a Kotlin Multiplatform iOS app from the Objective-C
-  framework export (SKIE, KMP-NativeCoroutines) to Kotlin Swift Export, or
-  fixing embedSwiftExportForXcode or generated-Swift errors after the switch.
-  Not for Kotlin upgrades that stay on Objective-C export.
+description: Load when migrating a Kotlin Multiplatform iOS app from the Objective-C framework export (SKIE, KMP-NativeCoroutines) to Kotlin Swift Export, or fixing embedSwiftExportForXcode or generated-Swift errors after the switch. Not for Kotlin upgrades that stay on Objective-C export.
 license: Apache-2.0
 metadata:
   author: github:@mMaxy

@@ -1,8 +1,6 @@
 ---
 name: media-pitch-writer
-description: |
-  Write media pitches that get journalist attention and coverage.
-  TRIGGERS - Use when user needs help with media-pitch-writer related tasks.
+description: Write media pitches that get journalist attention and coverage. TRIGGERS - Use when user needs help with media-pitch-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

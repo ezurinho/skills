@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in ships' engine rooms and shipyards.
-  TRIGGERS - Use when a marine engineer needs a supplies & procurement for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Specify, source and manage the supplies and materials used in ships' engine rooms and shipyards. TRIGGERS - Use when a marine engineer needs a supplies & procurement for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

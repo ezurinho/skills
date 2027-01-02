@@ -1,5 +1,5 @@
 ---
-name: LEG-061-lease-agreement-reviewer
+name: lease-agreement-reviewer
 description: "Generated Generative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

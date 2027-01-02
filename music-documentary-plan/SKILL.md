@@ -1,8 +1,6 @@
 ---
 name: music-documentary-plan
-description: |
-  Plan music documentaries.
-  TRIGGERS - Use when user needs help with music-documentary-plan related tasks.
+description: Plan music documentaries. TRIGGERS - Use when user needs help with music-documentary-plan related tasks.
 category: Music Industry
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: mobile-ux-patterns
-description: |
-  Design mobile UX patterns.
-  TRIGGERS - Use when user needs help with mobile-ux-patterns related tasks.
+description: Design mobile UX patterns. TRIGGERS - Use when user needs help with mobile-ux-patterns related tasks.
 category: UX Design
 version: 1.0
 ---

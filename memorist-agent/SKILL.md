@@ -1,5 +1,5 @@
 ---
-name: memorist_agent
+name: memorist-agent
 description: "Memorist Agent — helps you capture your parents' and family members' life stories through adaptive interviews via WhatsApp, WeChat, or direct conversation. Organizes stories into memoir chapters. Local-first, privacy-protected. Bilingual: English + Chinese (普通话). Commands: /memorist_agent setup, interview, stories, compile, export, share."
 version: 0.1.0
 license: MIT

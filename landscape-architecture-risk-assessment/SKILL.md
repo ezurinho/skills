@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-risk-assessment
-description: |
-  Identify, score and control the risks in work for developers, councils and private clients in design studios and outdoor sites.
-  TRIGGERS - Use when a landscape architect needs a risk assessment for developers, councils and private clients in design studios and outdoor sites.
+description: Identify, score and control the risks in work for developers, councils and private clients in design studios and outdoor sites. TRIGGERS - Use when a landscape architect needs a risk assessment for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

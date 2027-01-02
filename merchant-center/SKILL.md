@@ -1,5 +1,5 @@
 ---
-name: seo-08-merchant-center
+name: merchant-center
 description: Merchant Center and Shopping (SEO). Use when the request involves: merchant center, google shopping, product feed. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

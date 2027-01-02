@@ -1,9 +1,6 @@
 ---
 name: llamaindex
-description: >-
-  Build LLM applications with the LlamaIndex framework. Use when working with LlamaIndex
-  or comparing RAG and agent orchestration frameworks. Do not use this skill for unrelated
-  requests; route to the nearest named specialist.
+description: Build LLM applications with the LlamaIndex framework. Use when working with LlamaIndex or comparing RAG and agent orchestration frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist.
 license: MIT
 metadata:
   author: Magnus Hedemark

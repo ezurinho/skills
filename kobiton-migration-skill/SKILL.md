@@ -1,16 +1,6 @@
 ---
 name: kobiton-migration-skill
-description: >
-  Migrate test automation from Kobiton to TestMu AI (formerly LambdaTest) in
-  any language or framework. Covers Kobiton real-device Appium cloud
-  (api.kobiton.com/wd/hub), kobiton: capabilities, Kobiton App Repository
-  (kobiton-store:), NOVA Scriptless exports. Use this whenever someone wants
-  to move, switch, port, migrate or point tests from Kobiton to TestMu AI or
-  LambdaTest, asks what the TestMu or LT:Options equivalent is for a
-  capability, config, CLI flag or API from Kobiton, mentions api.kobiton.com,
-  kobiton:, kobiton-store:, deviceGroup, sessionName, captureScreenshots,
-  KOBITON_USERNAME, KOBITON_API_KEY, or wants a migration plan, estimate, PR
-  or checklist for a repo currently on Kobiton, even without the word migrate.
+description: "Migrate test automation from Kobiton to TestMu AI (formerly LambdaTest) in any language or framework. Covers Kobiton real-device Appium cloud (api.kobiton.com/wd/hub), kobiton: capabilities, Kobiton App Repository (kobiton-store:), NOVA Scriptless exports. Use this whenever someone wants to move, switch, port, migrate or point tests from Kobiton to TestMu AI or LambdaTest, asks what the TestMu or LT:Options equivalent is for a capability, config, CLI flag or API from Kobiton, mentions api.kobiton.com, kobiton:, kobiton-store:, deviceGroup, sessionName, captureScreenshots, KOBITON_USERNAME, KOBITON_API_KEY, or wants a migration plan, estimate, PR or checklist for a repo currently on Kobiton, even without the word migrate."
 license: MIT
 metadata:
   author: TestMu AI

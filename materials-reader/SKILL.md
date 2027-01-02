@@ -1,15 +1,7 @@
 ---
 name: materials-reader
 version: "1.4.0"
-description: >-
-  Use when reading, translating, extracting, or organizing full papers for
-  materials science and engineering research. Trigger for figure-aware
-  Chinese-English paper readers, deep-reading notes, method and data
-  extraction, paper cards, and reader-package handoffs from PDFs. Also produces
-  a Chinese-first interactive bilingual HTML reading page (sentence-level
-  hover/focus to reveal the English source) for full-paper translation requests.
-  Chinese triggers 中文触发：论文精读、文献阅读、读文献、论文笔记、证据链整理、
-  生成中文版、全文翻译、可交互双语网页、悬停看原文.
+description: Use when reading, translating, extracting, or organizing full papers for materials science and engineering research. Trigger for figure-aware Chinese-English paper readers, deep-reading notes, method and data extraction, paper cards, and reader-package handoffs from PDFs. Also produces a Chinese-first interactive bilingual HTML reading page (sentence-level hover/focus to reveal the English source) for full-paper translation requests. Chinese triggers 中文触发：论文精读、文献阅读、读文献、论文笔记、证据链整理、 生成中文版、全文翻译、可交互双语网页、悬停看原文.
 
 ---
 

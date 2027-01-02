@@ -1,8 +1,6 @@
 ---
 name: marketplace-seller-guide
-description: |
-  Create marketplace seller optimization guides.
-  TRIGGERS - Use when user needs help with marketplace-seller-guide related tasks.
+description: Create marketplace seller optimization guides. TRIGGERS - Use when user needs help with marketplace-seller-guide related tasks.
 category: Ecommerce
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: live-test
-description: >
-  Live browser testing for web applications using Playwright CLI.
-  Covers visual review, functional testing, console/network debugging,
-  auto-fix UI issues, and responsive testing at 3 breakpoints.
+description: Live browser testing for web applications using Playwright CLI. Covers visual review, functional testing, console/network debugging, auto-fix UI issues, and responsive testing at 3 breakpoints.
 triggers:
   - "test this page"
   - "check the UI"

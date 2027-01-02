@@ -1,12 +1,6 @@
 ---
-name: neurosift-datasets
-description: >-
-  Explore and query neuroscience datasets in the DANDI Archive, OpenNeuro, and
-  EBRAINS by writing small JavaScript queries that run against a hosted index.
-  Covers dataset metadata, NWB files and their subjects, neurodata object types
-  (e.g. Units, ElectricalSeries), and semantic (natural-language) search. Use
-  when the user wants to find, filter, count, rank, or characterize dandisets /
-  OpenNeuro datasets / EBRAINS datasets, or inspect what is inside NWB files.
+name: magland__neurosift-datasets-skill
+description: Explore and query neuroscience datasets in the DANDI Archive, OpenNeuro, and EBRAINS by writing small JavaScript queries that run against a hosted index. Covers dataset metadata, NWB files and their subjects, neurodata object types (e.g. Units, ElectricalSeries), and semantic (natural-language) search. Use when the user wants to find, filter, count, rank, or characterize dandisets / OpenNeuro datasets / EBRAINS datasets, or inspect what is inside NWB files.
 ---
 
 # Neurosift dataset queries

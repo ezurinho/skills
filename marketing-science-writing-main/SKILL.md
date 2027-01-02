@@ -1,5 +1,5 @@
 ---
-name: marketing-science-writing
+name: marketing-science-writing-main
 description: Use when writing or revising marketing science papers targeting Marketing Science, JMR, JM, JCR, JAMS, IJRM, QME, Marketing Letters. Covers the full pipeline: substantive problem framing, consumer utility modeling, identification strategy design, structural estimation (BLP, GMM), field/lab experiments, conjoint analysis, counterfactual simulations, and marketing implications with actionable managerial recommendations.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: medical-report
-description: |
-  Write medical reports with findings and recommendations.
-  TRIGGERS - Use when user needs help with medical-report related tasks.
+description: Write medical reports with findings and recommendations. TRIGGERS - Use when user needs help with medical-report related tasks.
 category: Healthcare
 version: 1.0
 ---

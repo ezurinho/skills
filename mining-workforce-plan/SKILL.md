@@ -1,8 +1,6 @@
 ---
 name: mining-workforce-plan
-description: |
-  Plan mining workforce development.
-  TRIGGERS - Use when user needs help with mining-workforce-plan related tasks.
+description: Plan mining workforce development. TRIGGERS - Use when user needs help with mining-workforce-plan related tasks.
 category: Mining
 version: 1.0
 ---

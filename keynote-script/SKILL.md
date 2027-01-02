@@ -1,8 +1,6 @@
 ---
 name: keynote-script
-description: |
-  Write keynote scripts with storytelling.
-  TRIGGERS - Use when user needs help with keynote-script related tasks.
+description: Write keynote scripts with storytelling. TRIGGERS - Use when user needs help with keynote-script related tasks.
 category: Content Creation
 version: 1.0
 ---

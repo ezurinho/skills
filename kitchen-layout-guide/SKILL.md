@@ -1,8 +1,6 @@
 ---
 name: kitchen-layout-guide
-description: |
-  Guide commercial kitchen layout design.
-  TRIGGERS - Use when user needs help with kitchen-layout-guide related tasks.
+description: Guide commercial kitchen layout design. TRIGGERS - Use when user needs help with kitchen-layout-guide related tasks.
 category: Food & Beverage
 version: 1.0
 ---

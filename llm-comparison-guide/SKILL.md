@@ -1,8 +1,6 @@
 ---
 name: llm-comparison-guide
-description: |
-  Compare LLMs across capabilities, pricing, speed, and use cases.
-  TRIGGERS - Use when user needs help with llm-comparison-guide related tasks.
+description: Compare LLMs across capabilities, pricing, speed, and use cases. TRIGGERS - Use when user needs help with llm-comparison-guide related tasks.
 category: AI & Automation
 version: 1.0
 ---

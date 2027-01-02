@@ -1,7 +1,6 @@
 ---
 name: nalsd-system-design
-description: >-
-  Practice Non-Abstract Large System Design (NALSD): quantitative design with back-of-envelope capacity, bottlenecks, and iterative refinement from the SRE Workbook. Use for design interviews, RFCs, and capacity-aware design.
+description: "Practice Non-Abstract Large System Design (NALSD): quantitative design with back-of-envelope capacity, bottlenecks, and iterative refinement from the SRE Workbook. Use for design interviews, RFCs, and capacity-aware design."
 ---
 
 # NALSD — Non-Abstract Large System Design

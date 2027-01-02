@@ -1,5 +1,5 @@
 ---
-name: "nda-review"
+name: nda-review-mikeoss
 description: "Review the uploaded non-disclosure agreement and produce a comprehensive table-based legal review from the perspective of the party represented by the user/client."
 license: "CC-BY-4.0"
 metadata:

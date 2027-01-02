@@ -1,8 +1,6 @@
 ---
 name: microservices-architecture
-description: |
-  Design microservices architectures with patterns.
-  TRIGGERS - Use when user needs help with microservices-architecture related tasks.
+description: Design microservices architectures with patterns. TRIGGERS - Use when user needs help with microservices-architecture related tasks.
 category: Development
 version: 1.0
 ---

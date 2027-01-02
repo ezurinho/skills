@@ -1,8 +1,6 @@
 ---
 name: learning-development-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising learning and development specialist.
-  TRIGGERS - Use when a learning and development specialist needs a continuing professional development plan for employees and organisational leaders in organisations across all sectors.
+description: Plan and evidence continuing professional development for a practising learning and development specialist. TRIGGERS - Use when a learning and development specialist needs a continuing professional development plan for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

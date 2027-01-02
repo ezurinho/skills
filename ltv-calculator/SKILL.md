@@ -1,8 +1,6 @@
 ---
 name: ltv-calculator
-description: |
-  Calculate customer lifetime value with segmentation and projection models.
-  TRIGGERS - Use when user needs help with ltv-calculator related tasks.
+description: Calculate customer lifetime value with segmentation and projection models. TRIGGERS - Use when user needs help with ltv-calculator related tasks.
 category: Data & Analytics
 version: 1.0
 ---

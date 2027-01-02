@@ -1,8 +1,6 @@
 ---
 name: music-education-feedback-complaints
-description: |
-  Collect feedback from music students of all ages and their parents and handle complaints fairly and visibly.
-  TRIGGERS - Use when a music teacher needs a feedback & complaints handling for music students of all ages and their parents in music services, schools and private studios.
+description: Collect feedback from music students of all ages and their parents and handle complaints fairly and visibly. TRIGGERS - Use when a music teacher needs a feedback & complaints handling for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

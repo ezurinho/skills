@@ -1,7 +1,6 @@
 ---
 name: learning-from-incidents
-description: >-
-  Run blameless postmortems and learning systems: action items that fix systems not people, CAST/systems thinking awareness, and follow-through. Use after incidents and when improving learning culture.
+description: "Run blameless postmortems and learning systems: action items that fix systems not people, CAST/systems thinking awareness, and follow-through. Use after incidents and when improving learning culture."
 ---
 
 # Learning From Incidents

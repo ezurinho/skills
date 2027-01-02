@@ -1,8 +1,6 @@
 ---
 name: multimodal-ai-pipeline
-description: |
-  Build multimodal AI pipelines with text, image, audio.
-  TRIGGERS - Use when user needs help with multimodal-ai-pipeline related tasks.
+description: Build multimodal AI pipelines with text, image, audio. TRIGGERS - Use when user needs help with multimodal-ai-pipeline related tasks.
 category: AI & Automation
 version: 1.0
 ---

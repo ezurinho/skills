@@ -1,4 +1,5 @@
 ---
+name: mila-base
 type: shared-policy
 version: 1.0.0
 ---

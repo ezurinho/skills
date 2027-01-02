@@ -1,17 +1,6 @@
 ---
 name: kielelliset-oikeudet-ja-velvoitteet
-description: >
-  Kielelliset oikeudet ja viranomaisen kielelliset velvoitteet Suomessa
-  (kielilaki 423/2003 ja perustuslaki 731/1999 17 §). Käytä tätä skilliä,
-  kun arvioidaan millä kielellä viranomaisessa saa asioida, mitä
-  käännös-, tiedoksianto- ja palveluvelvoitteita kaksikielisellä tai
-  yksikielisellä viranomaisella on, millä kielellä päätös tai asiakirja
-  annetaan, mitä kielitaitoa henkilöstöltä vaaditaan (424/2003), tai kun
-  esillä ovat saamen kielen oikeudet (saamen kielilaki 1086/2003).
-  Triggeröi sanoista: kielilaki, kielelliset oikeudet, asiointikieli,
-  kaksikielinen viranomainen, käännösvelvollisuus, ruotsinkielinen
-  palvelu, päätöksen kieli, kielitaitovaatimus, saamen kieli, äidinkieli,
-  kielivähemmistö.
+description: "Kielelliset oikeudet ja viranomaisen kielelliset velvoitteet Suomessa (kielilaki 423/2003 ja perustuslaki 731/1999 17 §). Käytä tätä skilliä, kun arvioidaan millä kielellä viranomaisessa saa asioida, mitä käännös-, tiedoksianto- ja palveluvelvoitteita kaksikielisellä tai yksikielisellä viranomaisella on, millä kielellä päätös tai asiakirja annetaan, mitä kielitaitoa henkilöstöltä vaaditaan (424/2003), tai kun esillä ovat saamen kielen oikeudet (saamen kielilaki 1086/2003). Triggeröi sanoista: kielilaki, kielelliset oikeudet, asiointikieli, kaksikielinen viranomainen, käännösvelvollisuus, ruotsinkielinen palvelu, päätöksen kieli, kielitaitovaatimus, saamen kieli, äidinkieli, kielivähemmistö."
 ---
 
 # Kielelliset oikeudet ja velvoitteet — asiointikieli ja viranomaisen velvoitteet

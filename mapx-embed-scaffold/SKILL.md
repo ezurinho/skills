@@ -1,11 +1,7 @@
 ---
 name: mapx-embed-scaffold
 disable-model-invocation: true
-description: >
-  Generate a complete MapX embed project scaffold. Creates HTML, CSS, and
-  modular JavaScript files for embedding a MapX map with view management,
-  SDK wrappers, and optional features (filtering, custom data, analysis).
-  Invoke with a project ID and optional view IDs.
+description: Generate a complete MapX embed project scaffold. Creates HTML, CSS, and modular JavaScript files for embedding a MapX map with view management, SDK wrappers, and optional features (filtering, custom data, analysis). Invoke with a project ID and optional view IDs.
 argument-hint: <project-id> [view-ids...]
 allowed-tools:
   - Read

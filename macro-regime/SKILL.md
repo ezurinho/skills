@@ -1,18 +1,7 @@
 ---
 name: macro-regime
-description: |
-  Structural (6–24 month) macro regime for Indian equities from monthly cross-asset lines: equal
-  weight or smallcap vs NIFTY (broadening), size, NIFTY Bank leadership, cyclicals vs defensives,
-  NIFTY vs gold in rupees, India 10-year G-sec and the yield curve (10y minus T-bill or repo),
-  USD/INR, Brent, the US 10-year and India VIX. Each line gets a 6- vs 12-month crossover state
-  and its last turn. Output: a regime label (Broadening, Narrow, Inflationary squeeze, Easing,
-  Risk-off, Transitional) with evidence, an "N of M turned" count, tilts and what would flip it.
-  macro.py works offline from CSVs.
+description: "Structural (6–24 month) macro regime for Indian equities from monthly cross-asset lines: equal weight or smallcap vs NIFTY (broadening), size, NIFTY Bank leadership, cyclicals vs defensives, NIFTY vs gold in rupees, India 10-year G-sec and the yield curve (10y minus T-bill or repo), USD/INR, Brent, the US 10-year and India VIX. Each line gets a 6- vs 12-month crossover state and its last turn. Output: a regime label (Broadening, Narrow, Inflationary squeeze, Easing, Risk-off, Transitional) with evidence, an \"N of M turned\" count, tilts and what would flip it. macro.py works offline from CSVs. Use when the user asks: \"what is the macro regime\", \"is the market broadening or narrowing\", \"are smallcaps leading\", \"is the yield curve inverted in India\", \"how do crude and the rupee affect the market\", \"is RBI easing helping stocks\", \"equity vs gold\", \"should I tilt to defensives this year\", \"big-picture positioning\", or before a quarterly allocation review."
 
-  Use when the user asks: "what is the macro regime", "is the market broadening or narrowing",
-  "are smallcaps leading", "is the yield curve inverted in India", "how do crude and the rupee
-  affect the market", "is RBI easing helping stocks", "equity vs gold", "should I tilt to
-  defensives this year", "big-picture positioning", or before a quarterly allocation review.
 ---
 
 # Macro Regime (India)

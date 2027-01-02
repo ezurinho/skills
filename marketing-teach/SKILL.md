@@ -1,16 +1,6 @@
 ---
 name: marketing-teach
-description: >
-  Use when the user asks to learn marketing, marketing training,
-  understand the playbook, 教我营销, 营销培训, 营销方法论, or how
-  a marketing-* skill works. Run an interactive four-stage cycle
-  (Teach, User Does, System Does, Compare) on one marketing-*
-  method skill: explain the framework from that skill, coach a
-  practice task without giving answers, independently produce
-  the same deliverable, then compare. Ground examples in the ledger
-  product context and cited URLs. Write learning notes to
-  deliverables/marketing/00-system/. Not for campaign execution, SEO
-  audits, phase navigation, or teaching lead-generation methods.
+description: "Use when the user asks to learn marketing, marketing training, understand the playbook, 教我营销, 营销培训, 营销方法论, or how a marketing-* skill works. Run an interactive four-stage cycle (Teach, User Does, System Does, Compare) on one marketing-* method skill: explain the framework from that skill, coach a practice task without giving answers, independently produce the same deliverable, then compare. Ground examples in the ledger product context and cited URLs. Write learning notes to deliverables/marketing/00-system/. Not for campaign execution, SEO audits, phase navigation, or teaching lead-generation methods."
 ---
 
 # 营销教学

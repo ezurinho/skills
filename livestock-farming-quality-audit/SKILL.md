@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-quality-audit
-description: |
-  Audit the quality of livestock farmer work in farms and livestock units and drive measurable improvement.
-  TRIGGERS - Use when a livestock farmer needs a quality audit for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Audit the quality of livestock farmer work in farms and livestock units and drive measurable improvement. TRIGGERS - Use when a livestock farmer needs a quality audit for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

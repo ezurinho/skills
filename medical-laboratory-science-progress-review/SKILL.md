@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-progress-review
-description: |
-  Review progress for patients whose diagnosis depends on laboratory results, via clinical teams against their plan and adjust it with evidence.
-  TRIGGERS - Use when a biomedical scientist needs a progress review & adjustment for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Review progress for patients whose diagnosis depends on laboratory results, via clinical teams against their plan and adjust it with evidence. TRIGGERS - Use when a biomedical scientist needs a progress review & adjustment for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

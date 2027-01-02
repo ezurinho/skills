@@ -1,8 +1,6 @@
 ---
 name: mobile-game-plan
-description: |
-  Create mobile game development and launch plans.
-  TRIGGERS - Use when user needs help with mobile-game-plan related tasks.
+description: Create mobile game development and launch plans. TRIGGERS - Use when user needs help with mobile-game-plan related tasks.
 category: Gaming
 version: 1.0
 ---

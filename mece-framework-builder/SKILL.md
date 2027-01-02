@@ -1,8 +1,6 @@
 ---
 name: mece-framework-builder
-description: |
-  Build MECE frameworks for analysis.
-  TRIGGERS - Use when user needs help with mece-framework-builder related tasks.
+description: Build MECE frameworks for analysis. TRIGGERS - Use when user needs help with mece-framework-builder related tasks.
 category: Consulting
 version: 1.0
 ---

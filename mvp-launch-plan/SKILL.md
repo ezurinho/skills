@@ -1,8 +1,6 @@
 ---
 name: mvp-launch-plan
-description: |
-  Plan MVP launches with metrics.
-  TRIGGERS - Use when user needs help with mvp-launch-plan related tasks.
+description: Plan MVP launches with metrics. TRIGGERS - Use when user needs help with mvp-launch-plan related tasks.
 category: Startup
 version: 1.0
 ---

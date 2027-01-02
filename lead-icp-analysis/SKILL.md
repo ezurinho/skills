@@ -1,16 +1,6 @@
 ---
 name: lead-icp-analysis
-description: >
-  Use when analyzing ICP, customer profile, buyer persona, target customer,
-  ideal customer, customer segmentation, 客户画像, 目标客户, 理想客户,
-  采购痛点, 销售策略, full-chain social listening, 全链路研究,
-  or B2B customer analysis, including phase 1 of this
-  repo's lead run; or when the user asks for per-segment sales strategies
-  pre-outreach. Segment buyers by industry vertical, trace buyer and
-  sourcing-manager pain points to sources, and write a customized outreach,
-  relationship, objection, and value strategy per profile. Read the fact-source entry docs/fact-sources.md. Invent no market
-  sizes or pain statistics. Not for company lists, contact scraping, cold
-  emails, product positioning documents, or phase navigation.
+description: Use when analyzing ICP, customer profile, buyer persona, target customer, ideal customer, customer segmentation, 客户画像, 目标客户, 理想客户, 采购痛点, 销售策略, full-chain social listening, 全链路研究, or B2B customer analysis, including phase 1 of this repo's lead run; or when the user asks for per-segment sales strategies pre-outreach. Segment buyers by industry vertical, trace buyer and sourcing-manager pain points to sources, and write a customized outreach, relationship, objection, and value strategy per profile. Read the fact-source entry docs/fact-sources.md. Invent no market sizes or pain statistics. Not for company lists, contact scraping, cold emails, product positioning documents, or phase navigation.
 ---
 
 # 客户画像分析（ICP）

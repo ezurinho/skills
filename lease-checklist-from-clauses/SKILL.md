@@ -1,8 +1,6 @@
 ---
 name: lease-checklist-from-clauses
-description: >-
-  Builds a lease review checklist from clauses the user pastes. Use when the
-  user asks what to verify before signing discussion.
+description: Builds a lease review checklist from clauses the user pastes. Use when the user asks what to verify before signing discussion.
 license: Apache-2.0
 metadata:
   category: real-estate

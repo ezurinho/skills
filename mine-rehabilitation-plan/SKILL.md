@@ -1,8 +1,6 @@
 ---
 name: mine-rehabilitation-plan
-description: |
-  Plan mine rehabilitation.
-  TRIGGERS - Use when user needs help with mine-rehabilitation-plan related tasks.
+description: Plan mine rehabilitation. TRIGGERS - Use when user needs help with mine-rehabilitation-plan related tasks.
 category: Mining
 version: 1.0
 ---

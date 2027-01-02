@@ -1,8 +1,6 @@
 ---
 name: make-workflow-builder
-description: |
-  Design Make scenarios with modules and data routing.
-  TRIGGERS - Use when user needs help with make-workflow-builder related tasks.
+description: Design Make scenarios with modules and data routing. TRIGGERS - Use when user needs help with make-workflow-builder related tasks.
 category: AI & Automation
 version: 1.0
 ---

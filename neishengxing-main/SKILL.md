@@ -1,5 +1,5 @@
 ---
-name: neishengxing
+name: neishengxing-main
 description: Use when designing, diagnosing, coding, running, or writing an endogeneity section for empirical economics papers, including IV/2SLS/IV-Tobit, leave-one-out peer instruments, weak-IV tests, Oster (2019), Heckman selection, WIT many-IV screening, TSCI/STCI invalid-IV methods, LIML/Fuller fallbacks, and manuscript-ready Chinese or English reporting.
 ---
 

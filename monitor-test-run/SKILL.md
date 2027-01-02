@@ -1,19 +1,6 @@
 ---
 name: monitor-test-run
-description: >-
-  Watch a running Kobiton test run and narrate it to the user: read the org's
-  live-remediation flag up front, poll the run until every execution is
-  terminal, surface the live-remediation URL the moment an execution is blocked,
-  and give a correct post-mortem so a COMPLETED-with-BLOCKER_ENCOUNTERED
-  execution is never reported as passed. Quiet on passes, loud on blockers and
-  the final summary; suite runs are grouped by test case. When live remediation
-  is enabled, it asks up front whether to auto-open the live-remediation browser
-  window when a blocker hits. Use when the user asks to "watch", "monitor",
-  "track", or "follow" a test run, or as the natural follow-up right after
-  createTestRun returns a testRunId. The watch runs a bundled poller that emits
-  only on real state changes (no per-poll chatter); uses getOrgSettings up front
-  and terminateTestRun on request, plus the shared chromeless launcher — it does
-  not drive or resolve the blocker itself.
+description: "Watch a running Kobiton test run and narrate it to the user: read the org's live-remediation flag up front, poll the run until every execution is terminal, surface the live-remediation URL the moment an execution is blocked, and give a correct post-mortem so a COMPLETED-with-BLOCKER_ENCOUNTERED execution is never reported as passed. Quiet on passes, loud on blockers and the final summary; suite runs are grouped by test case. When live remediation is enabled, it asks up front whether to auto-open the live-remediation browser window when a blocker hits. Use when the user asks to \"watch\", \"monitor\", \"track\", or \"follow\" a test run, or as the natural follow-up right after createTestRun returns a testRunId. The watch runs a bundled poller that emits only on real state changes (no per-poll chatter); uses getOrgSettings up front and terminateTestRun on request, plus the shared chromeless launcher — it does not drive or resolve the blocker itself."
 allowed-tools: >-
   Read,
   Monitor, TaskStop,

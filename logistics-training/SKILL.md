@@ -1,8 +1,6 @@
 ---
 name: logistics-training
-description: |
-  Design training for logistics operations.
-  TRIGGERS - Use when user needs help with logistics-training related tasks.
+description: Design training for logistics operations. TRIGGERS - Use when user needs help with logistics-training related tasks.
 category: Logistics
 version: 1.0
 ---

@@ -1,16 +1,6 @@
 ---
 name: managed-ingestion-service
-description: >
-  Ingest documents at scale into Amazon OpenSearch using OpenSearch Ingestion
-  Service (OSIS) pipelines. Upload pre-generated JSONL chunks to S3 and OSIS
-  indexes them — optionally using semantic_enrichment in the sink to create the
-  index with ASE automatically. Cloud ingestion — uploading raw PDF/DOCX and
-  letting document_extractor parse them in the cloud — is available via private
-  beta. Use this skill when the user wants to ingest documents into a cloud
-  OpenSearch domain or collection, process documents at full volume beyond local
-  limits, or set up an OSIS pipeline. Activate even if the user says OSIS,
-  ingestion pipeline, document extraction, S3 ingestion, managed ingestion,
-  or cloud processing.
+description: Ingest documents at scale into Amazon OpenSearch using OpenSearch Ingestion Service (OSIS) pipelines. Upload pre-generated JSONL chunks to S3 and OSIS indexes them — optionally using semantic_enrichment in the sink to create the index with ASE automatically. Cloud ingestion — uploading raw PDF/DOCX and letting document_extractor parse them in the cloud — is available via private beta. Use this skill when the user wants to ingest documents into a cloud OpenSearch domain or collection, process documents at full volume beyond local limits, or set up an OSIS pipeline. Activate even if the user says OSIS, ingestion pipeline, document extraction, S3 ingestion, managed ingestion, or cloud processing.
 compatibility: >
   Requires AWS credentials, an ACTIVE Amazon OpenSearch Service domain (v2.19+)
   or Serverless collection endpoint, and an S3 bucket for source documents or chunks.

@@ -2,7 +2,7 @@
 name: load-testing-commerce
 description: "Simulate realistic shopper traffic on your checkout and catalog pages using k6 or Artillery to find performance bottlenecks before launch"
 category: infrastructure-performance
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [load-testing, artillery, k6, performance-testing, checkout-testing, stress-testing, capacity-planning]

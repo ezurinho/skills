@@ -1,22 +1,8 @@
 ---
-name: litigation-deadline-calendar
-description: >
-  Calendar litigation and arbitration deadlines from a scheduling order.
-  Parses a PDF scheduling order, identifies key dates, computes backward
-  deadlines using the applicable rules (Colorado CRCP, Federal FRCP, or
-  arbitration forum rules for AAA/JAMS), and generates an .ics calendar file
-  for Outlook or Google Calendar import.
+name: litigation-deadline-calendar-dave-marcus
+description: "Calendar litigation and arbitration deadlines from a scheduling order. Parses a PDF scheduling order, identifies key dates, computes backward deadlines using the applicable rules (Colorado CRCP, Federal FRCP, or arbitration forum rules for AAA/JAMS), and generates an .ics calendar file for Outlook or Google Calendar import. Use whenever the user mentions litigation deadlines, scheduling order, case management order, deadline calendaring, discovery or trial preparation deadlines, arbitration scheduling, or uploads a court or arbitration scheduling order PDF. Do NOT use for: legal advice on which deadlines apply or whether to seek an extension, statute-of-limitations or pre-suit deadlines, appellate deadlines, drafting or filing motions, or general calendar or task management. It calendars dates from an existing order and does not replace attorney verification."
 
-  Use whenever the user mentions litigation deadlines, scheduling order, case
-  management order, deadline calendaring, discovery or trial preparation
-  deadlines, arbitration scheduling, or uploads a court or arbitration
-  scheduling order PDF.
 
-  Do NOT use for: legal advice on which deadlines apply or whether to seek an
-  extension, statute-of-limitations or pre-suit deadlines, appellate deadlines,
-  drafting or filing motions, or general calendar or task management. It
-  calendars dates from an existing order and does not replace attorney
-  verification.
 ---
 
 # Litigation Deadline Calendar

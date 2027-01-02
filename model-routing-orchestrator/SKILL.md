@@ -1,5 +1,5 @@
 ---
-name: production-model-router
+name: model-routing-orchestrator
 description: Route each user request to the most cost-effective model or multi-model workflow based on task type, complexity, risk, latency, budget, tool needs, and verification requirements.
 version: 2026.3.27
 ---

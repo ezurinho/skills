@@ -1,9 +1,6 @@
 ---
 name: learning-rubric
-description: >-
-  Writes a three-level rubric from a learning objective and a task the user
-  states. Use when the user asks for a rubric or a way to check a learner's
-  work. It does not assign a grade the work did not earn.
+description: Writes a three-level rubric from a learning objective and a task the user states. Use when the user asks for a rubric or a way to check a learner's work. It does not assign a grade the work did not earn.
 license: Apache-2.0
 metadata:
   category: education

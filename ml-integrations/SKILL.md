@@ -1,12 +1,6 @@
 ---
-name: security-ml-integrations
-description: >
-  Install and manage Elastic security ML integration packages (beaconing, ded, dga,
-  lmd, pad, problemchild, security_ai). Handles the full lifecycle: pre-flight checks,
-  Fleet package install, component templates, ingest pipelines, transforms, data views,
-  ML anomaly detection jobs, and detection rules. Use when a user asks to install,
-  set up, check the status of, or troubleshoot a security ML integration package,
-  including the technical preview Security for AI package.
+name: ml-integrations
+description: "Install and manage Elastic security ML integration packages (beaconing, ded, dga, lmd, pad, problemchild, security_ai). Handles the full lifecycle: pre-flight checks, Fleet package install, component templates, ingest pipelines, transforms, data views, ML anomaly detection jobs, and detection rules. Use when a user asks to install, set up, check the status of, or troubleshoot a security ML integration package, including the technical preview Security for AI package."
 metadata:
   author: elastic
   version: 0.2.2

@@ -1,4 +1,5 @@
 ---
+name: laravel-socialite
 description: Configure Laravel Socialite for OAuth authentication. Supports GitHub, Google, Facebook, X, LinkedIn, Slack, GitLab, Bitbucket, and 100+ community providers.
 ---
 

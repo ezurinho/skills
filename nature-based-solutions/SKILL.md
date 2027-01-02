@@ -1,8 +1,6 @@
 ---
 name: nature-based-solutions
-description: |
-  Design nature-based solutions.
-  TRIGGERS - Use when user needs help with nature-based-solutions related tasks.
+description: Design nature-based solutions. TRIGGERS - Use when user needs help with nature-based-solutions related tasks.
 category: Sustainability
 version: 1.0
 ---

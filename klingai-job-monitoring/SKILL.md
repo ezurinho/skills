@@ -1,14 +1,9 @@
 ---
 name: klingai-job-monitoring
-description: 'Track and monitor Kling AI video generation task status. Use when building
-  dashboards,
+description: "'Track and monitor Kling AI video generation task status. Use when building dashboards, tracking batch jobs, or debugging stuck tasks. Trigger with phrases like ''klingai job status'', ''kling ai monitor'', ''track klingai task'', ''klingai progress''. '"
 
-  tracking batch jobs, or debugging stuck tasks. Trigger with phrases like ''klingai
-  job status'',
 
-  ''kling ai monitor'', ''track klingai task'', ''klingai progress''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

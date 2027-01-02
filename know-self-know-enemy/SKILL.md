@@ -1,7 +1,6 @@
 ---
 name: know-self-know-enemy
-description: |
-  用于用户在竞争、谈判、项目、市场或组织决策中信息不足，需要建立合法情报、竞品分析、内部能力盘点和不确定性清单时。触发信号包括“知彼知己”“我还缺哪些信息”“怎么做合法竞品情报”“用间现代怎么安全使用”。不用于窃密、侵入系统、侵犯隐私或社会工程攻击。
+description: 用于用户在竞争、谈判、项目、市场或组织决策中信息不足，需要建立合法情报、竞品分析、内部能力盘点和不确定性清单时。触发信号包括“知彼知己”“我还缺哪些信息”“怎么做合法竞品情报”“用间现代怎么安全使用”。不用于窃密、侵入系统、侵犯隐私或社会工程攻击。
 source_book: 《孙子兵法》
 source_scope: 十三篇原文，规范底稿见 source/sunzi-original.txt
 tags: [sunzi, intelligence, research, uncertainty, competition]

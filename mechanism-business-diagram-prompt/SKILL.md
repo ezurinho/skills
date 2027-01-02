@@ -1,5 +1,5 @@
 ---
-name: mechanism_business_diagram_prompt
+name: mechanism-business-diagram-prompt
 description: Generate Image-2 prompts for mechanism diagrams, business model diagrams, value loops, flywheels, and platform ecosystem maps.
 ---
 

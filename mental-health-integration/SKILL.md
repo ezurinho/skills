@@ -1,8 +1,6 @@
 ---
 name: mental-health-integration
-description: |
-  Design behavioral health integration.
-  TRIGGERS - Use when user needs help with mental-health-integration related tasks.
+description: Design behavioral health integration. TRIGGERS - Use when user needs help with mental-health-integration related tasks.
 category: Healthcare
 version: 1.0
 ---

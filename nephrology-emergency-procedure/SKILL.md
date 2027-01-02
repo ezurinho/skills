@@ -1,8 +1,6 @@
 ---
 name: nephrology-emergency-procedure
-description: |
-  Respond to emergencies in a renal unit and dialysis centre calmly, in role and in the right order.
-  TRIGGERS - Use when a nephrologist needs a emergency response procedure for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Respond to emergencies in a renal unit and dialysis centre calmly, in role and in the right order. TRIGGERS - Use when a nephrologist needs a emergency response procedure for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

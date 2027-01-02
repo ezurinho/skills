@@ -1,16 +1,6 @@
 ---
 name: marketing-programmatic-seo
-description: >
-  Use when the user asks for programmatic SEO, pSEO, scalable landing
-  pages, page matrix, template pages, batch pages, 批量页面, 程序化SEO,
-  程序化落地页, or a template-driven matrix of product, application,
-  location, or comparison pages. Collect SERP and catalog evidence,
-  design unique page types with URL patterns, hub-and-spoke links, and
-  indexation rules, and write the strategy plus page matrix under
-  deliverables/marketing/02-seo/. Read the ledger product_context first;
-  invent no keyword volumes or hypothetical catalog combinations. Not
-  for a one-off SEO audit, AI citation reports, schema markup alone,
-  copy drafts, or phase navigation.
+description: Use when the user asks for programmatic SEO, pSEO, scalable landing pages, page matrix, template pages, batch pages, 批量页面, 程序化SEO, 程序化落地页, or a template-driven matrix of product, application, location, or comparison pages. Collect SERP and catalog evidence, design unique page types with URL patterns, hub-and-spoke links, and indexation rules, and write the strategy plus page matrix under deliverables/marketing/02-seo/. Read the ledger product_context first; invent no keyword volumes or hypothetical catalog combinations. Not for a one-off SEO audit, AI citation reports, schema markup alone, copy drafts, or phase navigation.
 ---
 
 # 程序化 SEO

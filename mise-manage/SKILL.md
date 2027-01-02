@@ -1,7 +1,6 @@
 ---
 name: mise-manage
-description: >
-  Manage mise tools and runtimes, project or global configuration, environments, tasks and lockfiles, and diagnose installation or supply-chain warnings.
+description: Manage mise tools and runtimes, project or global configuration, environments, tasks and lockfiles, and diagnose installation or supply-chain warnings.
 ---
 
 # mise

@@ -1,8 +1,6 @@
 ---
 name: music-education-plan
-description: |
-  Design music education programs with curriculum.
-  TRIGGERS - Use when user needs help with music-education-plan related tasks.
+description: Design music education programs with curriculum. TRIGGERS - Use when user needs help with music-education-plan related tasks.
 category: Music & Audio
 version: 1.0
 ---

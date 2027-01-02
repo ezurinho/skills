@@ -1,5 +1,5 @@
 ---
-name: Matrix Quadrant Decision Strategy
+name: matrix-quadrant-decision-strategy
 description: A decision framework for delegation and outsourcing based on skill level vs. task importance. Use when making delegation decisions, managing task priorities, or avoiding bottlenecks by properly allocating tasks between internal team and external partners.
 ---
 

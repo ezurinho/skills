@@ -1,8 +1,6 @@
 ---
 name: mediation-brief
-description: |
-  Write mediation briefs with positions and interests.
-  TRIGGERS - Use when user needs help with mediation-brief related tasks.
+description: Write mediation briefs with positions and interests. TRIGGERS - Use when user needs help with mediation-brief related tasks.
 category: Legal
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: root-hello
+name: local-root-skill
 description: A repository whose root is the skill itself.
 ---
 

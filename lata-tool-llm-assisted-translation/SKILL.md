@@ -1,13 +1,6 @@
 ---
 name: "lata-tool-llm-assisted-translation"
-description: >
-  LLM-assisted translation annotation: build parallel corpus annotation pipelines
-  with template-based prompt management, structured JSON output constraints,
-  stand-off annotation architecture, and human-in-the-loop review for sentence
-  alignment, word alignment, translation shift classification, and error taxonomy.
-  Trigger phrases: "annotate this translation", "align these parallel sentences",
-  "classify translation shifts", "build a translation annotation pipeline",
-  "create parallel corpus annotations", "translation quality annotation"
+description: "LLM-assisted translation annotation: build parallel corpus annotation pipelines with template-based prompt management, structured JSON output constraints, stand-off annotation architecture, and human-in-the-loop review for sentence alignment, word alignment, translation shift classification, and error taxonomy. Trigger phrases: \"annotate this translation\", \"align these parallel sentences\", \"classify translation shifts\", \"build a translation annotation pipeline\", \"create parallel corpus annotations\", \"translation quality annotation\""
 ---
 
 # LATA: LLM-Assisted Translation Annotation

@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a mediator and arbitrator in mediation venues and hearing rooms.
-  TRIGGERS - Use when a mediator and arbitrator needs a scheduling & workload management for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Plan schedules, caseloads and turnaround times for a mediator and arbitrator in mediation venues and hearing rooms. TRIGGERS - Use when a mediator and arbitrator needs a scheduling & workload management for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

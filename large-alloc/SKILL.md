@@ -1,5 +1,5 @@
 ---
-name: test-large-alloc
+name: large-alloc
 description: Test fixture for large memory allocation detection
 allowed-tools: [read]
 ---

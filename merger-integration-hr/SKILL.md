@@ -1,8 +1,6 @@
 ---
 name: merger-integration-hr
-description: |
-  Plan HR integration for mergers.
-  TRIGGERS - Use when user needs help with merger-integration-hr related tasks.
+description: Plan HR integration for mergers. TRIGGERS - Use when user needs help with merger-integration-hr related tasks.
 category: HR & People
 version: 1.0
 ---

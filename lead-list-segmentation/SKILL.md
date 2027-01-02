@@ -1,9 +1,6 @@
 ---
 name: lead-list-segmentation
-description: >-
-  Divides a lead list into useful commercial segments. Use when the
-  user provides a combined lead list and wants segments with criteria,
-  sizes, recommended treatment, and priority.
+description: Divides a lead list into useful commercial segments. Use when the user provides a combined lead list and wants segments with criteria, sizes, recommended treatment, and priority.
 license: MIT
 metadata:
   author: ProfileSpider

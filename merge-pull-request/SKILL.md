@@ -1,13 +1,6 @@
 ---
 name: merge-pull-request
-description: >-
-  Merge a GitHub pull request by rebase or squash, never with a merge commit.
-  Squash when there is more than one commit and at least one subject starts
-  with `WIP - `. One commit is a rebase, even when that subject starts with
-  `WIP - `. Use the first commit's message. Remove root PLAN.md and REVIEW.md
-  before merging when they exist. Then switch to main, update it with a
-  fast-forward-only pull, and delete the pull request's local and remote
-  branches. Use when the user asks to merge a pull request.
+description: Merge a GitHub pull request by rebase or squash, never with a merge commit. Squash when there is more than one commit and at least one subject starts with `WIP - `. One commit is a rebase, even when that subject starts with `WIP - `. Use the first commit's message. Remove root PLAN.md and REVIEW.md before merging when they exist. Then switch to main, update it with a fast-forward-only pull, and delete the pull request's local and remote branches. Use when the user asks to merge a pull request.
 ---
 
 # Merge pull request

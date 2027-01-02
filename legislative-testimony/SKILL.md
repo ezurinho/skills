@@ -1,8 +1,6 @@
 ---
 name: legislative-testimony
-description: |
-  Write legislative testimony with evidence and positions.
-  TRIGGERS - Use when user needs help with legislative-testimony related tasks.
+description: Write legislative testimony with evidence and positions. TRIGGERS - Use when user needs help with legislative-testimony related tasks.
 category: Nonprofit
 version: 1.0
 ---

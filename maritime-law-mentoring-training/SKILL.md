@@ -1,8 +1,6 @@
 ---
 name: maritime-law-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe maritime solicitor practice.
-  TRIGGERS - Use when a maritime solicitor needs a mentoring & training junior staff for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Train and mentor junior colleagues toward competent, safe maritime solicitor practice. TRIGGERS - Use when a maritime solicitor needs a mentoring & training junior staff for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

@@ -1,4 +1,5 @@
 ---
+name: list
 description: "List all installed AgentBrew packages, MCP servers, and skills."
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: kaizen-event-plan
-description: |
-  Plan kaizen improvement events.
-  TRIGGERS - Use when user needs help with kaizen-event-plan related tasks.
+description: Plan kaizen improvement events. TRIGGERS - Use when user needs help with kaizen-event-plan related tasks.
 category: Operations
 version: 1.0
 ---

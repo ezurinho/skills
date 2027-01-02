@@ -1,16 +1,11 @@
 ---
 name: maintainx-debug-bundle
-description: 'Comprehensive debugging toolkit for MaintainX integrations.
+description: "'Comprehensive debugging toolkit for MaintainX integrations. Use when experiencing complex issues, need detailed logging, or troubleshooting integration problems with MaintainX. Trigger with phrases like \"debug maintainx\", \"maintainx troubleshoot\", \"maintainx detailed logs\", \"diagnose maintainx\", \"maintainx issue\". '"
 
-  Use when experiencing complex issues, need detailed logging,
 
-  or troubleshooting integration problems with MaintainX.
 
-  Trigger with phrases like "debug maintainx", "maintainx troubleshoot",
 
-  "maintainx detailed logs", "diagnose maintainx", "maintainx issue".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Bash(node:*), Grep
 version: 1.12.0
 license: MIT

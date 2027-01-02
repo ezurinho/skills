@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a mortgage adviser.
-  TRIGGERS - Use when a mortgage adviser needs a cost estimates & quotes for home buyers and homeowners in advice firms, branches and online.
+description: Build transparent, defensible cost estimates and quotes as a mortgage adviser. TRIGGERS - Use when a mortgage adviser needs a cost estimates & quotes for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

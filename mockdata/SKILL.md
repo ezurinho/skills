@@ -1,5 +1,5 @@
 ---
-name: MockData
+name: mockdata
 description: "Generate realistic fake data — names, emails, addresses — for testing and dev. Use when seeding databases, mocking API responses, creating sample records."
 version: "3.0.0"
 author: "BytesAgain"

@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a mortgage adviser.
-  TRIGGERS - Use when a mortgage adviser needs a ethics & professional standards for home buyers and homeowners in advice firms, branches and online.
+description: Apply the ethical codes and professional standards that govern a mortgage adviser. TRIGGERS - Use when a mortgage adviser needs a ethics & professional standards for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

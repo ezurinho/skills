@@ -1,15 +1,6 @@
 ---
 name: marketing-seo-audit
-description: >
-  Use when the user needs SEO audit, keyword research, technical SEO, site
-  analysis, on-page audit, schema audit, AI SEO audit, AI-search visibility,
-  competitor SEO gap analysis, programmatic SEO planning, B2B manufacturing
-  SEO, B2B manufacturing search strategy, 关键词研究, or SEO审计. Read the fact-source entry docs/fact-sources.md; collect crawl,
-  SERP, schema, and AI-visibility evidence; prioritize technical, content,
-  and schema actions; write them to deliverables/marketing/02-seo/. Invent no
-  volumes or ranks; never paste skill examples into the output. Not for
-  site-architecture-only work, post-audit content calendars, or phase
-  navigation.
+description: Use when the user needs SEO audit, keyword research, technical SEO, site analysis, on-page audit, schema audit, AI SEO audit, AI-search visibility, competitor SEO gap analysis, programmatic SEO planning, B2B manufacturing SEO, B2B manufacturing search strategy, 关键词研究, or SEO审计. Read the fact-source entry docs/fact-sources.md; collect crawl, SERP, schema, and AI-visibility evidence; prioritize technical, content, and schema actions; write them to deliverables/marketing/02-seo/. Invent no volumes or ranks; never paste skill examples into the output. Not for site-architecture-only work, post-audit content calendars, or phase navigation.
 ---
 
 # SEO 审计

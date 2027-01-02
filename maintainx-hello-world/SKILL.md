@@ -1,16 +1,11 @@
 ---
 name: maintainx-hello-world
-description: 'Create a minimal working MaintainX example - your first work order.
+description: "'Create a minimal working MaintainX example - your first work order. Use when starting a new MaintainX integration, testing your setup, or learning basic MaintainX API patterns. Trigger with phrases like \"maintainx hello world\", \"maintainx example\", \"maintainx quick start\", \"create first work order\", \"simple maintainx code\". '"
 
-  Use when starting a new MaintainX integration, testing your setup,
 
-  or learning basic MaintainX API patterns.
 
-  Trigger with phrases like "maintainx hello world", "maintainx example",
 
-  "maintainx quick start", "create first work order", "simple maintainx code".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(node:*), Bash(npx:*)
 version: 1.12.0
 license: MIT

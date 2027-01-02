@@ -1,14 +1,6 @@
 ---
 name: langchain-security-basics
-description: "Harden a LangChain 1.0 chain or LangGraph agent against prompt injection,\
-  \ tool\nabuse, PII leakage in traces, and secrets exfiltration \u2014 wrap user\
-  \ content in\nXML tags, enforce the tool allowlist via provider-native tool calling,\
-  \ redact\nPII in middleware upstream of cache and tracing, validate outputs with\
-  \ Pydantic,\nand lock down secrets behind a secret manager. Use when prepping for\
-  \ a security\nreview, responding to an incident, building a multi-tenant SaaS, or\
-  \ writing a\nthreat model.\nTrigger with \"langchain security\", \"prompt injection\
-  \ defense\",\n\"langchain tool allowlist\", \"langchain PII redaction\",\n\"langchain\
-  \ secrets management\".\n"
+description: "\"Harden a LangChain 1.0 chain or LangGraph agent against prompt injection,\\ \\ tool\\nabuse, PII leakage in traces, and secrets exfiltration \\u2014 wrap user\\ \\ content in\\nXML tags, enforce the tool allowlist via provider-native tool calling,\\ \\ redact\\nPII in middleware upstream of cache and tracing, validate outputs with\\ \\ Pydantic,\\nand lock down secrets behind a secret manager. Use when prepping for\\ \\ a security\\nreview, responding to an incident, building a multi-tenant SaaS, or\\ \\ writing a\\nthreat model.\\nTrigger with \\\"langchain security\\\", \\\"prompt injection\\ \\ defense\\\",\\n\\\"langchain tool allowlist\\\", \\\"langchain PII redaction\\\",\\n\\\"langchain\\ \\ secrets management\\\".\\n\""
 allowed-tools: Read, Write, Edit, Grep, Bash(grep:*)
 model: inherit
 argument-hint: <chain-or-agent-path>

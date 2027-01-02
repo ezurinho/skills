@@ -1,8 +1,6 @@
 ---
 name: learning-experience-design
-description: |
-  Design learning experiences with UX principles.
-  TRIGGERS - Use when user needs help with learning-experience-design related tasks.
+description: Design learning experiences with UX principles. TRIGGERS - Use when user needs help with learning-experience-design related tasks.
 category: Education
 version: 1.0
 ---

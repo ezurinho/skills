@@ -1,5 +1,5 @@
 ---
-name: hidden-category-index
+name: local-root-skill-hidden-category
 description: Index of a catalog whose only category is hidden.
 ---
 

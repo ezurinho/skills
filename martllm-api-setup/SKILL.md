@@ -1,10 +1,6 @@
 ---
 name: martllm-api-setup
-description: >-
-  Points an OpenAI-compatible or Anthropic-compatible client at the MartLLM API,
-  keeps the key in the environment, and checks the setup with a model list and
-  one small chat call. Use when the user asks to connect a script, SDK, or
-  coding tool to MartLLM.
+description: Points an OpenAI-compatible or Anthropic-compatible client at the MartLLM API, keeps the key in the environment, and checks the setup with a model list and one small chat call. Use when the user asks to connect a script, SDK, or coding tool to MartLLM.
 license: Apache-2.0
 metadata:
   category: dev-tools

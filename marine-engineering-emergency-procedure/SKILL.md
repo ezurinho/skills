@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-emergency-procedure
-description: |
-  Respond to emergencies in ships' engine rooms and shipyards calmly, in role and in the right order.
-  TRIGGERS - Use when a marine engineer needs a emergency response procedure for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Respond to emergencies in ships' engine rooms and shipyards calmly, in role and in the right order. TRIGGERS - Use when a marine engineer needs a emergency response procedure for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

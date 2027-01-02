@@ -2,7 +2,7 @@
 name: loyalty-program-optimization
 description: "Design and optimize tiered loyalty programs with points, rewards, exclusive perks, and member-only benefits that increase repeat purchase rates and CLV"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [loyalty, rewards, retention, smile-io, yotpo, loyaltylion, points]

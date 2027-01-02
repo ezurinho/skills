@@ -1,8 +1,6 @@
 ---
 name: maritime-law-incident-report
-description: |
-  Respond to, record and learn from incidents involving ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
-  TRIGGERS - Use when a maritime solicitor needs a incident reporting & response for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Respond to, record and learn from incidents involving ship owners, insurers and cargo interests in a shipping law firm and admiralty courts. TRIGGERS - Use when a maritime solicitor needs a incident reporting & response for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

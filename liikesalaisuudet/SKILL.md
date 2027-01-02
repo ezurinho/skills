@@ -1,16 +1,6 @@
 ---
 name: liikesalaisuudet
-description: >
-  Liikesalaisuuksien suoja Suomen oikeuden mukaan (liikesalaisuuslaki
-  595/2018). Käytä tätä skilliä, kun käyttäjä suojaa yrityksen
-  luottamuksellista tietoa (asiakastiedot, hinnoittelu, reseptit,
-  algoritmit, prosessit), arvioi täyttyykö liikesalaisuuden määritelmä,
-  suunnittelee suojatoimenpiteitä tai NDA-käytäntöjä, epäilee
-  liikesalaisuuden oikeudetonta hankkimista, käyttöä tai ilmaisemista
-  (esim. lähtevä työntekijä, kumppani), tai vertailee salassapitoa ja
-  patentointia. Triggeröi sanoista: liikesalaisuus, yrityssalaisuus,
-  salassapito, NDA, luottamuksellinen tieto, tietovuoto, lähtevä
-  työntekijä vei tiedot, know-how, kilpailija sai tiedot.
+description: "Liikesalaisuuksien suoja Suomen oikeuden mukaan (liikesalaisuuslaki 595/2018). Käytä tätä skilliä, kun käyttäjä suojaa yrityksen luottamuksellista tietoa (asiakastiedot, hinnoittelu, reseptit, algoritmit, prosessit), arvioi täyttyykö liikesalaisuuden määritelmä, suunnittelee suojatoimenpiteitä tai NDA-käytäntöjä, epäilee liikesalaisuuden oikeudetonta hankkimista, käyttöä tai ilmaisemista (esim. lähtevä työntekijä, kumppani), tai vertailee salassapitoa ja patentointia. Triggeröi sanoista: liikesalaisuus, yrityssalaisuus, salassapito, NDA, luottamuksellinen tieto, tietovuoto, lähtevä työntekijä vei tiedot, know-how, kilpailija sai tiedot."
 ---
 
 # Liikesalaisuudet — suoja, loukkaukset ja oikeuskeinot

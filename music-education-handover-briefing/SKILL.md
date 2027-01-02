@@ -1,8 +1,6 @@
 ---
 name: music-education-handover-briefing
-description: |
-  Hand over music students of all ages and their parents or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a music teacher needs a handover briefing for music students of all ages and their parents in music services, schools and private studios.
+description: Hand over music students of all ages and their parents or active work to another professional without losing critical detail. TRIGGERS - Use when a music teacher needs a handover briefing for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

@@ -1,15 +1,6 @@
 ---
 name: kiinteistokauppa
-description: >
-  Kiinteistön kauppa Suomessa maakaaren (540/1995) mukaan. Käytä tätä
-  skilliä, kun käyttäjä valmistelee tai tarkistaa kiinteistön, määräalan
-  tai määräosan kauppaa tai esisopimusta, laatii kauppakirjaa, selvittää
-  lainhuutoa, kiinnityksiä tai rasituksia, arvioi kaupan jälkeen
-  ilmennyttä virhettä (kosteusvaurio, kaavapoikkeama, rasitus) tai laatii
-  reklamaatiota tai vaatimuskirjettä. Triggeröi sanoista: kiinteistökauppa,
-  kauppakirja, määräala, kaupanvahvistaja, lainhuuto, kiinnitys,
-  panttikirja, rasitustodistus, esisopimus, käsiraha, salainen virhe,
-  hinnanalennus, kaupan purku, kuntotarkastus, omakotitalo.
+description: "Kiinteistön kauppa Suomessa maakaaren (540/1995) mukaan. Käytä tätä skilliä, kun käyttäjä valmistelee tai tarkistaa kiinteistön, määräalan tai määräosan kauppaa tai esisopimusta, laatii kauppakirjaa, selvittää lainhuutoa, kiinnityksiä tai rasituksia, arvioi kaupan jälkeen ilmennyttä virhettä (kosteusvaurio, kaavapoikkeama, rasitus) tai laatii reklamaatiota tai vaatimuskirjettä. Triggeröi sanoista: kiinteistökauppa, kauppakirja, määräala, kaupanvahvistaja, lainhuuto, kiinnitys, panttikirja, rasitustodistus, esisopimus, käsiraha, salainen virhe, hinnanalennus, kaupan purku, kuntotarkastus, omakotitalo."
 ---
 
 # Kiinteistökauppa — määrämuoto, kirjaukset ja virhevastuu

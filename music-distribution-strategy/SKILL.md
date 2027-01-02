@@ -1,8 +1,6 @@
 ---
 name: music-distribution-strategy
-description: |
-  Design music distribution strategies with platforms.
-  TRIGGERS - Use when user needs help with music-distribution-strategy related tasks.
+description: Design music distribution strategies with platforms. TRIGGERS - Use when user needs help with music-distribution-strategy related tasks.
 category: Music Industry
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: masonry-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a mason and bricklayer relies on.
-  TRIGGERS - Use when a mason and bricklayer needs a tools & equipment checklist for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Select, check and maintain the tools and equipment a mason and bricklayer relies on. TRIGGERS - Use when a mason and bricklayer needs a tools & equipment checklist for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

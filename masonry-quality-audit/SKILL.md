@@ -1,8 +1,6 @@
 ---
 name: masonry-quality-audit
-description: |
-  Audit the quality of mason and bricklayer work in construction sites and historic buildings and drive measurable improvement.
-  TRIGGERS - Use when a mason and bricklayer needs a quality audit for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Audit the quality of mason and bricklayer work in construction sites and historic buildings and drive measurable improvement. TRIGGERS - Use when a mason and bricklayer needs a quality audit for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

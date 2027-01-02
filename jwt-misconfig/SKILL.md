@@ -1,13 +1,6 @@
 ---
 name: jwt-misconfig
-description: >
-  Use when testing JWT-based authentication for algorithm confusion, alg:none bypass,
-  weak HMAC secrets, missing expiration, kid parameter injection, and token storage in
-  localStorage. Trigger on: Authorization: Bearer tokens, JWTs in cookies, any base64url
-  encoded header.payload.signature pattern, OAuth2 access tokens, API authentication
-  tokens, SSO tokens, JWKS endpoints. Detects RS256→HS256 confusion, public key as
-  HMAC secret, unverified kid values used in file reads or SQL queries, and JWT cracking
-  with short secrets.
+description: "Use when testing JWT-based authentication for algorithm confusion, alg:none bypass, weak HMAC secrets, missing expiration, kid parameter injection, and token storage in localStorage. Trigger on: Authorization: Bearer tokens, JWTs in cookies, any base64url encoded header.payload.signature pattern, OAuth2 access tokens, API authentication tokens, SSO tokens, JWKS endpoints. Detects RS256→HS256 confusion, public key as HMAC secret, unverified kid values used in file reads or SQL queries, and JWT cracking with short secrets."
 license: Apache-2.0
 compatibility: Designed for Claude Code. Tools: Burp Suite JWT Editor, jwt_tool, hashcat.
 metadata:

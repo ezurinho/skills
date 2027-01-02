@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe mediator and arbitrator practice.
-  TRIGGERS - Use when a mediator and arbitrator needs a mentoring & training junior staff for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Train and mentor junior colleagues toward competent, safe mediator and arbitrator practice. TRIGGERS - Use when a mediator and arbitrator needs a mentoring & training junior staff for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

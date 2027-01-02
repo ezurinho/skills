@@ -1,7 +1,6 @@
 ---
 name: mendelian-randomisation
-description: Two-sample Mendelian Randomisation from GWAS summary statistics with IVW, MR-Egger, weighted median/mode, and
-  full sensitivity analysis (Cochran Q, Egger intercept, Steiger, F-statistic, leave-one-out).
+description: Two-sample Mendelian Randomisation from GWAS summary statistics with IVW, MR-Egger, weighted median/mode, and full sensitivity analysis (Cochran Q, Egger intercept, Steiger, F-statistic, leave-one-out).
 license: MIT
 metadata:
   version: 0.1.0

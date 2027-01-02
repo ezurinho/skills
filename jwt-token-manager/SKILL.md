@@ -1,5 +1,5 @@
 ---
-name: WEB-016-jwt-token-manager
+name: jwt-token-manager
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

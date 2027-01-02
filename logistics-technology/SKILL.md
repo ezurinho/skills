@@ -1,8 +1,6 @@
 ---
 name: logistics-technology
-description: |
-  Guide logistics technology selection.
-  TRIGGERS - Use when user needs help with logistics-technology related tasks.
+description: Guide logistics technology selection. TRIGGERS - Use when user needs help with logistics-technology related tasks.
 category: Logistics
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: logic-model-builder
-description: |
-  Build logic models for programs.
-  TRIGGERS - Use when user needs help with logic-model-builder related tasks.
+description: Build logic models for programs. TRIGGERS - Use when user needs help with logic-model-builder related tasks.
 category: Nonprofit
 version: 1.0
 ---

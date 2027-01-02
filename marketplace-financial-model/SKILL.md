@@ -1,8 +1,6 @@
 ---
 name: marketplace-financial-model
-description: |
-  Build marketplace financial models.
-  TRIGGERS - Use when user needs help with marketplace-financial-model related tasks.
+description: Build marketplace financial models. TRIGGERS - Use when user needs help with marketplace-financial-model related tasks.
 category: Finance
 version: 1.0
 ---

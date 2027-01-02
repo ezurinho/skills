@@ -1,8 +1,6 @@
 ---
 name: masonry-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe mason and bricklayer practice.
-  TRIGGERS - Use when a mason and bricklayer needs a mentoring & training junior staff for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Train and mentor junior colleagues toward competent, safe mason and bricklayer practice. TRIGGERS - Use when a mason and bricklayer needs a mentoring & training junior staff for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

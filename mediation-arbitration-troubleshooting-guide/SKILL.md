@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a mediator and arbitrator meets in mediation venues and hearing rooms.
-  TRIGGERS - Use when a mediator and arbitrator needs a troubleshooting & problem solving for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Diagnose and resolve common problems a mediator and arbitrator meets in mediation venues and hearing rooms. TRIGGERS - Use when a mediator and arbitrator needs a troubleshooting & problem solving for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

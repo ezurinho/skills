@@ -1,5 +1,5 @@
 ---
-name: mqtt-automation
+name: mqtt
 description: "Publish Aegis events to MQTT broker"
 version: 1.0.0
 

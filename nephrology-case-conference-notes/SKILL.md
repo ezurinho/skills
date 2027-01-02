@@ -1,8 +1,6 @@
 ---
 name: nephrology-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a nephrologist needs a case conference & meeting notes for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a nephrologist needs a case conference & meeting notes for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

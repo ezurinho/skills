@@ -1,5 +1,5 @@
 ---
-name: security-checklist
+name: monopoly-security-checklist
 description: Reference document for monopoly security-checklist. 
 category: Security & Systems
 source: antigravity

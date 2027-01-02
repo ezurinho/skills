@@ -1,9 +1,6 @@
 ---
 name: mailerlite
-description: |
-  MailerLite API integration with managed OAuth. Manage email subscribers, groups, campaigns, automations, and forms.
-  Use this skill when users want to add subscribers, create email campaigns, manage groups, or work with MailerLite automations.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
+description: MailerLite API integration with managed OAuth. Manage email subscribers, groups, campaigns, automations, and forms. Use this skill when users want to add subscribers, create email campaigns, manage groups, or work with MailerLite automations. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
 compatibility: Requires network access and valid Maton API key
 metadata:
   author: maton

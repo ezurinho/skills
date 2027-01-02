@@ -3,7 +3,7 @@ name: moltflow
 description: "WhatsApp Business automation API for sessions, messaging, groups, labels, and webhooks. Use when: whatsapp, send message, create session, qr code, monitor group, label contacts, webhook."
 source: "MoltFlow Team"
 version: "2.16.1"
-risk: safe
+risk: low
 requiredEnv:
   - MOLTFLOW_API_KEY
 primaryEnv: MOLTFLOW_API_KEY

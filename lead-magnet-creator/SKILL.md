@@ -1,8 +1,6 @@
 ---
 name: lead-magnet-creator
-description: |
-  Design and create high-converting lead magnets (checklists, guides, templates, quizzes).
-  TRIGGERS - Use when user wants to create a freebie, opt-in, lead magnet, or downloadable resource.
+description: Design and create high-converting lead magnets (checklists, guides, templates, quizzes). TRIGGERS - Use when user wants to create a freebie, opt-in, lead magnet, or downloadable resource.
 ---
 
 # Lead Magnet Creator

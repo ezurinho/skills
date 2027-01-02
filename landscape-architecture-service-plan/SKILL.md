@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-service-plan
-description: |
-  Design a realistic, measurable service plan for developers, councils and private clients as a landscape architect.
-  TRIGGERS - Use when a landscape architect needs a service plan design for developers, councils and private clients in design studios and outdoor sites.
+description: Design a realistic, measurable service plan for developers, councils and private clients as a landscape architect. TRIGGERS - Use when a landscape architect needs a service plan design for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

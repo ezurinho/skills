@@ -1,14 +1,9 @@
 ---
 name: klingai-text-to-video
-description: 'Generate videos from text prompts with Kling AI. Use when creating videos
-  from descriptions,
+description: "'Generate videos from text prompts with Kling AI. Use when creating videos from descriptions, learning prompt techniques, or building T2V pipelines. Trigger with phrases like ''kling ai text to video'', ''klingai prompt'', ''generate video from text'', ''text2video kling''. '"
 
-  learning prompt techniques, or building T2V pipelines. Trigger with phrases like
-  ''kling ai text to video'',
 
-  ''klingai prompt'', ''generate video from text'', ''text2video kling''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

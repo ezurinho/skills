@@ -1,8 +1,6 @@
 ---
 name: learning-development-incident-report
-description: |
-  Respond to, record and learn from incidents involving employees and organisational leaders in organisations across all sectors.
-  TRIGGERS - Use when a learning and development specialist needs a incident reporting & response for employees and organisational leaders in organisations across all sectors.
+description: Respond to, record and learn from incidents involving employees and organisational leaders in organisations across all sectors. TRIGGERS - Use when a learning and development specialist needs a incident reporting & response for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

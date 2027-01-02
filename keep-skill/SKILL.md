@@ -1,8 +1,6 @@
 ---
 name: keep-skill
-description: |+
-  Line one.
-  Line two.
+description: Line one. Line two.
 
 ---
 # Keep Skill

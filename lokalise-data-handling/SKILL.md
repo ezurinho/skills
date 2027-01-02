@@ -1,9 +1,6 @@
 ---
 name: lokalise-data-handling
-description: |
-  Manage Lokalise translation data: create keys with tags and screenshots, snapshot projects, merge branches, handle plurals, and export JSON, XLIFF or PO.
-  Use when organizing keys or export formats.
-  Trigger with "export Lokalise as XLIFF", "snapshot a Lokalise project".
+description: "Manage Lokalise translation data: create keys with tags and screenshots, snapshot projects, merge branches, handle plurals, and export JSON, XLIFF or PO. Use when organizing keys or export formats. Trigger with \"export Lokalise as XLIFF\", \"snapshot a Lokalise project\"."
 allowed-tools: Read, Write, Edit
 version: 1.16.0
 license: MIT

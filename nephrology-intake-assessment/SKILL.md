@@ -1,8 +1,6 @@
 ---
 name: nephrology-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
-  TRIGGERS - Use when a nephrologist needs a intake & initial assessment for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Run a structured intake and initial assessment for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre. TRIGGERS - Use when a nephrologist needs a intake & initial assessment for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

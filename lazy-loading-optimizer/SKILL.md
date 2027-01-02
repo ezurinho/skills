@@ -1,5 +1,5 @@
 ---
-name: WEB-022-lazy-loading-optimizer
+name: lazy-loading-optimizer
 description: "Generated Analytical skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

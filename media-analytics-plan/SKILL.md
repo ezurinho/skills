@@ -1,8 +1,6 @@
 ---
 name: media-analytics-plan
-description: |
-  Design media analytics frameworks.
-  TRIGGERS - Use when user needs help with media-analytics-plan related tasks.
+description: Design media analytics frameworks. TRIGGERS - Use when user needs help with media-analytics-plan related tasks.
 category: Media
 version: 1.0
 ---

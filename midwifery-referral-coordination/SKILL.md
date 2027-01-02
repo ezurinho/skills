@@ -1,8 +1,6 @@
 ---
 name: midwifery-referral-coordination
-description: |
-  Refer pregnant and postnatal women and newborn babies onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a midwife needs a referral & coordination for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Refer pregnant and postnatal women and newborn babies onward and coordinate with other professionals and services. TRIGGERS - Use when a midwife needs a referral & coordination for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: chat-handoff
+name: kaktech__chat-handoff
 description: Compresses a long conversation into one compact handoff brief the user can paste into a fresh chat, so they keep full context and save usage limits. Use when the user says "new chat", "this chat is getting long", "hand off", "handoff", "summarize so I can continue", "wrap up this conversation", "continue in a fresh chat", "save my progress", or "context is getting full". Offers Mini, Standard and Full lengths, templates for general, coding, writing, research, business and study chats, automatic redaction of secrets, and an optional Lean Mode that trims preambles and recaps.
 license: MIT
 metadata:

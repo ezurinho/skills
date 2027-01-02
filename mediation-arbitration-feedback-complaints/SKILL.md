@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-feedback-complaints
-description: |
-  Collect feedback from parties in dispute and their representatives and handle complaints fairly and visibly.
-  TRIGGERS - Use when a mediator and arbitrator needs a feedback & complaints handling for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Collect feedback from parties in dispute and their representatives and handle complaints fairly and visibly. TRIGGERS - Use when a mediator and arbitrator needs a feedback & complaints handling for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

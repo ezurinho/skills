@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a locksmith meets in clients' premises and vehicles.
-  TRIGGERS - Use when a locksmith needs a troubleshooting & problem solving for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Diagnose and resolve common problems a locksmith meets in clients' premises and vehicles. TRIGGERS - Use when a locksmith needs a troubleshooting & problem solving for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

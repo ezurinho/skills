@@ -1,8 +1,6 @@
 ---
 name: landscape-maintenance-plan
-description: |
-  Plan landscape maintenance.
-  TRIGGERS - Use when user needs help with landscape-maintenance-plan related tasks.
+description: Plan landscape maintenance. TRIGGERS - Use when user needs help with landscape-maintenance-plan related tasks.
 category: Home & Garden
 version: 1.0
 ---

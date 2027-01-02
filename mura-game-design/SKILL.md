@@ -1,5 +1,5 @@
 ---
-name: game-design
+name: mura-game-design
 description: Create and develop a game concept, reconcile interacting game decisions, or adapt an existing game across language, platform or medium. Use for an unresolved whole, a cross-system change, a requested game-asset glTF/GLB check, or importing game observations. Skip isolated action, clue, scene, price, participation or content tasks with an established purpose, and unrelated technical changes.
 license: MIT
 metadata:

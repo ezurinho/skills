@@ -1,8 +1,6 @@
 ---
 name: music-pr-campaign
-description: |
-  Create music PR campaigns with media outreach.
-  TRIGGERS - Use when user needs help with music-pr-campaign related tasks.
+description: Create music PR campaigns with media outreach. TRIGGERS - Use when user needs help with music-pr-campaign related tasks.
 category: Music Industry
 version: 1.0
 ---

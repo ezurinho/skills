@@ -1,8 +1,6 @@
 ---
 name: music-education-stakeholder-presentation
-description: |
-  Present music teacher findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a music teacher needs a stakeholder presentation for music students of all ages and their parents in music services, schools and private studios.
+description: Present music teacher findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a music teacher needs a stakeholder presentation for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

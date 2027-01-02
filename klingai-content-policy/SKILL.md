@@ -1,14 +1,9 @@
 ---
 name: klingai-content-policy
-description: 'Implement content policy compliance for Kling AI prompts and outputs.
-  Use when filtering
+description: "'Implement content policy compliance for Kling AI prompts and outputs. Use when filtering user prompts or handling moderation. Trigger with phrases like ''klingai content policy'', ''kling ai moderation'', ''safe video generation'', ''klingai content filter''. '"
 
-  user prompts or handling moderation. Trigger with phrases like ''klingai content
-  policy'',
 
-  ''kling ai moderation'', ''safe video generation'', ''klingai content filter''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

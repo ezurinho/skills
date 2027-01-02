@@ -1,8 +1,6 @@
 ---
 name: learning-development-handover-briefing
-description: |
-  Hand over employees and organisational leaders or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a learning and development specialist needs a handover briefing for employees and organisational leaders in organisations across all sectors.
+description: Hand over employees and organisational leaders or active work to another professional without losing critical detail. TRIGGERS - Use when a learning and development specialist needs a handover briefing for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

@@ -1,4 +1,5 @@
 ---
+name: mindex-setup
 description: Install or reconnect MIndex as the user's cross-project Claude Code memory. Use when the user asks to set up, install, initialize, or repair MIndex.
 argument-hint: "[optional installation directory]"
 disable-model-invocation: true

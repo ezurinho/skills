@@ -1,7 +1,6 @@
 ---
 name: linkup-research
-description: >
-  Use Linkup Research for long-running multi-source investigations. Trigger for linkup-research, /v1/research, research job IDs, polling, and source-backed reports. Also trigger for bounded research submission, terminal job states, partial results, and avoiding duplicate paid research jobs.
+description: Use Linkup Research for long-running multi-source investigations. Trigger for linkup-research, /v1/research, research job IDs, polling, and source-backed reports. Also trigger for bounded research submission, terminal job states, partial results, and avoiding duplicate paid research jobs.
 ---
 
 # Linkup Research

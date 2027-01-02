@@ -1,10 +1,6 @@
 ---
 name: log-decision
-description: >-
-  Log a non-trivial engineering decision or implementation to the Obsidian vault.
-  Trigger on: "log this", "add to vault", "document this". Also trigger when
-  completing a non-trivial implementation (new abstraction, service, pattern,
-  data model change) if the user hasn't explicitly asked to skip logging.
+description: "Log a non-trivial engineering decision or implementation to the Obsidian vault. Trigger on: \"log this\", \"add to vault\", \"document this\". Also trigger when completing a non-trivial implementation (new abstraction, service, pattern, data model change) if the user hasn't explicitly asked to skip logging."
 ---
 
 # Log Decision

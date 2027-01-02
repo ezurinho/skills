@@ -1,8 +1,6 @@
 ---
 name: leading-indicator-tracker
-description: |
-  Track leading indicators for business health.
-  TRIGGERS - Use when user needs help with leading-indicator-tracker related tasks.
+description: Track leading indicators for business health. TRIGGERS - Use when user needs help with leading-indicator-tracker related tasks.
 category: Data & Analytics
 version: 1.0
 ---

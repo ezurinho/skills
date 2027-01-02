@@ -1,15 +1,6 @@
 ---
 name: lead-service-quotation
-description: >
-  Use when quotation strategy, pricing structure, quote preparation,
-  value-based pricing, MOQ pricing, price proposal, 报价, 报价策略,
-  定价方案, quote design, pricing plan, formal quote, Smart Pricing,
-  or Outcome Framing, including phase 10 sales of this repo's lead run.
-  Design a bilingual B2B export quotation: Smart Pricing Structure,
-  Embedded Value Offers, Trust Clause, Outcome Framing, and Reorder
-  Logic with soft lock-in. Read the fact-source entry docs/fact-sources.md; write under deliverables/lead/10-sales/.
-  Invent no prices, margins, or QC promises. Not for first-contact
-  copy, post-quote objections, or foundation list pricing.
+description: "Use when quotation strategy, pricing structure, quote preparation, value-based pricing, MOQ pricing, price proposal, 报价, 报价策略, 定价方案, quote design, pricing plan, formal quote, Smart Pricing, or Outcome Framing, including phase 10 sales of this repo's lead run. Design a bilingual B2B export quotation: Smart Pricing Structure, Embedded Value Offers, Trust Clause, Outcome Framing, and Reorder Logic with soft lock-in. Read the fact-source entry docs/fact-sources.md; write under deliverables/lead/10-sales/. Invent no prices, margins, or QC promises. Not for first-contact copy, post-quote objections, or foundation list pricing."
 ---
 
 # 报价策略（Smart Pricing + Outcome Framing）

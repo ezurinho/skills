@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-risk-assessment
-description: |
-  Identify, score and control the risks in work for manufacturing and product clients in design offices, factories and test facilities.
-  TRIGGERS - Use when a mechanical engineer needs a risk assessment for manufacturing and product clients in design offices, factories and test facilities.
+description: Identify, score and control the risks in work for manufacturing and product clients in design offices, factories and test facilities. TRIGGERS - Use when a mechanical engineer needs a risk assessment for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

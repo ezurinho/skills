@@ -1,10 +1,6 @@
 ---
 name: li-repurpose
-description: >-
-  Turn one long asset - a YouTube video, podcast, newsletter, blog post,
-  transcript or client call - into a week of LinkedIn posts. Use when the user
-  says "repurpose this", "turn this into posts", "I have a video/newsletter/
-  transcript", or pastes a long piece of content and wants it on LinkedIn.
+description: Turn one long asset - a YouTube video, podcast, newsletter, blog post, transcript or client call - into a week of LinkedIn posts. Use when the user says "repurpose this", "turn this into posts", "I have a video/newsletter/ transcript", or pastes a long piece of content and wants it on LinkedIn.
 ---
 
 # li-repurpose

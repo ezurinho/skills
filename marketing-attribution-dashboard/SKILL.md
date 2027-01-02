@@ -2,7 +2,7 @@
 name: marketing-attribution-dashboard
 description: "Build multi-touch attribution dashboards tracking revenue by channel, campaign, and creative with blended ROAS analysis and budget allocation recommendations"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [attribution, analytics, marketing-roi]

@@ -1,5 +1,5 @@
 ---
-name: MAR-047-loyalty-program-designer
+name: loyalty-program-designer
 description: "Generated Analytical skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

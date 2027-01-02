@@ -3,7 +3,7 @@ name: moltflow-ai
 description: "AI-powered WhatsApp features: auto-replies, voice transcription, RAG knowledge base, and style profiles. Use when: ai reply, transcribe voice, knowledge base, upload document, build style, learn mode."
 source: "MoltFlow Team"
 version: "2.16.1"
-risk: safe
+risk: low
 requiredEnv:
   - MOLTFLOW_API_KEY
 primaryEnv: MOLTFLOW_API_KEY

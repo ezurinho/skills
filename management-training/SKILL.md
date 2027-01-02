@@ -1,8 +1,6 @@
 ---
 name: management-training
-description: |
-  Design management training programs.
-  TRIGGERS - Use when user needs help with management-training related tasks.
+description: Design management training programs. TRIGGERS - Use when user needs help with management-training related tasks.
 category: HR & People
 version: 1.0
 ---

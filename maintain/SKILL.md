@@ -1,14 +1,6 @@
 ---
-name: plaindev-maintain
-description: >
-  plaindev maintain — work through open review comments on a GitHub pull
-  request with gh. Checks access and the local branch, loads the linked ticket
-  or spec as the source of truth, triages every unresolved comment against it
-  (agree, disagree, better idea, unclear), makes and pushes the agreed changes,
-  replies, resolves threads, and requests re-review.
-  On-demand only: run when the user invokes /plaindev-maintain, says "address
-  the PR comments", "resolve review comments", or "handle the review". Do not
-  trigger it automatically.
+name: maintain
+description: "plaindev maintain — work through open review comments on a GitHub pull request with gh. Checks access and the local branch, loads the linked ticket or spec as the source of truth, triages every unresolved comment against it (agree, disagree, better idea, unclear), makes and pushes the agreed changes, replies, resolves threads, and requests re-review. On-demand only: run when the user invokes /plaindev-maintain, says \"address the PR comments\", \"resolve review comments\", or \"handle the review\". Do not trigger it automatically."
 disable-model-invocation: true
 ---
 

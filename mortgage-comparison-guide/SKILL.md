@@ -1,8 +1,6 @@
 ---
 name: mortgage-comparison-guide
-description: |
-  Compare mortgage options.
-  TRIGGERS - Use when user needs help with mortgage-comparison-guide related tasks.
+description: Compare mortgage options. TRIGGERS - Use when user needs help with mortgage-comparison-guide related tasks.
 category: Personal Finance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-referral-coordination
-description: |
-  Refer homeowners, businesses and vehicle owners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a locksmith needs a referral & coordination for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Refer homeowners, businesses and vehicle owners onward and coordinate with other professionals and services. TRIGGERS - Use when a locksmith needs a referral & coordination for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

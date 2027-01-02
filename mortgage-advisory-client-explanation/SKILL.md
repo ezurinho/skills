@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-client-explanation
-description: |
-  Explain complex mortgage adviser matters to home buyers and homeowners in plain, honest language.
-  TRIGGERS - Use when a mortgage adviser needs a client explanation & communication guide for home buyers and homeowners in advice firms, branches and online.
+description: Explain complex mortgage adviser matters to home buyers and homeowners in plain, honest language. TRIGGERS - Use when a mortgage adviser needs a client explanation & communication guide for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

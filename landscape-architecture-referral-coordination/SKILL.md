@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-referral-coordination
-description: |
-  Refer developers, councils and private clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a landscape architect needs a referral & coordination for developers, councils and private clients in design studios and outdoor sites.
+description: Refer developers, councils and private clients onward and coordinate with other professionals and services. TRIGGERS - Use when a landscape architect needs a referral & coordination for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

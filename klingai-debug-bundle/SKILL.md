@@ -1,14 +1,9 @@
 ---
 name: klingai-debug-bundle
-description: 'Set up logging and debugging for Kling AI API integrations. Use when
-  troubleshooting video
+description: "'Set up logging and debugging for Kling AI API integrations. Use when troubleshooting video generation or building observability. Trigger with phrases like ''klingai debug'', ''kling ai logging'', ''klingai troubleshoot'', ''debug kling video generation''. '"
 
-  generation or building observability. Trigger with phrases like ''klingai debug'',
-  ''kling ai logging'',
 
-  ''klingai troubleshoot'', ''debug kling video generation''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

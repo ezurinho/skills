@@ -1,8 +1,6 @@
 ---
 name: masonry-emergency-procedure
-description: |
-  Respond to emergencies in construction sites and historic buildings calmly, in role and in the right order.
-  TRIGGERS - Use when a mason and bricklayer needs a emergency response procedure for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Respond to emergencies in construction sites and historic buildings calmly, in role and in the right order. TRIGGERS - Use when a mason and bricklayer needs a emergency response procedure for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

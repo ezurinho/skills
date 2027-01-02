@@ -1,8 +1,6 @@
 ---
 name: masonry-handover-briefing
-description: |
-  Hand over builders, homeowners and heritage organisations or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a mason and bricklayer needs a handover briefing for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Hand over builders, homeowners and heritage organisations or active work to another professional without losing critical detail. TRIGGERS - Use when a mason and bricklayer needs a handover briefing for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

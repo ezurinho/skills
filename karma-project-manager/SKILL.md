@@ -1,5 +1,5 @@
 ---
-name: project-manager
+name: karma-project-manager
 description: Manage projects, grants, milestones, and updates on the Karma protocol. Use when user says "create a project", "new project", "add a grant", "record funding", "add milestone", "complete milestone", "post an update", "project progress", "grant update", "update project", "edit project", "edit grant", "complete grant", "add roadmap milestone", "report impact", "endorse project", "add team member", "set up agent", "configure API key", or any on-chain project management action.
 version: 2.0.0
 tags: [agent, project, grant, milestone, update, create, manage, impact, endorsement, members]

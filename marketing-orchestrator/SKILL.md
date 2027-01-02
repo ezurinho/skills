@@ -1,16 +1,6 @@
 ---
 name: marketing-orchestrator
-description: >
-  Use when starting marketing, SEO, or content work in this repo, when the
-  user asks for the next step, 下一步, 营销, 文案, 内容, 定位, CRO, 反馈,
-  底表, or any multi-step marketing workflow with dependencies or gates, or
-  when the operator reports a real action is done (点完了, 发了, 上线了),
-  or when the operator comments on a draft (改一下, 这句不对, 可以了).
-  Read state/marketing-status.md first, read feedback with
-  scripts/next_step.py, pick one action by docs/feedback-rules.md, pass the
-  evidence gate, revise outgoing copy with the operator until they say
-  it is fine, tell the operator, update the ledger. Use this navigator
-  rather than a parallel workflow. Greetings get a phase recap only.
+description: Use when starting marketing, SEO, or content work in this repo, when the user asks for the next step, 下一步, 营销, 文案, 内容, 定位, CRO, 反馈, 底表, or any multi-step marketing workflow with dependencies or gates, or when the operator reports a real action is done (点完了, 发了, 上线了), or when the operator comments on a draft (改一下, 这句不对, 可以了). Read state/marketing-status.md first, read feedback with scripts/next_step.py, pick one action by docs/feedback-rules.md, pass the evidence gate, revise outgoing copy with the operator until they say it is fine, tell the operator, update the ledger. Use this navigator rather than a parallel workflow. Greetings get a phase recap only.
 ---
 
 # 营销编排（导航）

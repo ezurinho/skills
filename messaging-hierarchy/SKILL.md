@@ -1,8 +1,6 @@
 ---
 name: messaging-hierarchy
-description: |
-  Design messaging hierarchies.
-  TRIGGERS - Use when user needs help with messaging-hierarchy related tasks.
+description: Design messaging hierarchies. TRIGGERS - Use when user needs help with messaging-hierarchy related tasks.
 category: Content Creation
 version: 1.0
 ---

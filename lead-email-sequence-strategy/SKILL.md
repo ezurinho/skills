@@ -1,17 +1,6 @@
 ---
 name: lead-email-sequence-strategy
-description: >
-  Use when organizing already-written lead emails into a campaign
-  plan, sending order, email strategy, 邮件策略, 发送计划, 邮件编排,
-  A/B testing plan, cold vs warm variants, or follow-up timing,
-  including phase 6 of this repo's lead run. Only sequence existing
-  lead-group assets (cold, warm, follow-up, lead-magnet drafts);
-  assign per-ICP order, cadence, A/B tests, and stop conditions;
-  write a config guide for the user's configured outbound or
-  sequence tool; if none is configured, produce the plan only and do
-  not send. Not for writing the emails themselves, marketing-phase
-  nurture systems, finding contacts, drip setup from scratch, or
-  phase navigation.
+description: Use when organizing already-written lead emails into a campaign plan, sending order, email strategy, 邮件策略, 发送计划, 邮件编排, A/B testing plan, cold vs warm variants, or follow-up timing, including phase 6 of this repo's lead run. Only sequence existing lead-group assets (cold, warm, follow-up, lead-magnet drafts); assign per-ICP order, cadence, A/B tests, and stop conditions; write a config guide for the user's configured outbound or sequence tool; if none is configured, produce the plan only and do not send. Not for writing the emails themselves, marketing-phase nurture systems, finding contacts, drip setup from scratch, or phase navigation.
 ---
 
 # 邮件活动编排

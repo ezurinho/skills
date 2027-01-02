@@ -1,8 +1,6 @@
 ---
 name: music-merch-plan
-description: |
-  Plan music merchandise with design and sales.
-  TRIGGERS - Use when user needs help with music-merch-plan related tasks.
+description: Plan music merchandise with design and sales. TRIGGERS - Use when user needs help with music-merch-plan related tasks.
 category: Music & Audio
 version: 1.0
 ---

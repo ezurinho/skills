@@ -1,10 +1,6 @@
 ---
 name: kanban-guru
-description: >-
-  Diagnose Kanban flow problems and design board operating models. Load this when your
-  team is struggling with throughput, cycle times are unpredictable, multiple stakeholders
-  compete for the same engineers, or you're wondering if Kanban is right for you. Do not
-  use this skill for unrelated requests; route to the nearest named specialist.
+description: Diagnose Kanban flow problems and design board operating models. Load this when your team is struggling with throughput, cycle times are unpredictable, multiple stakeholders compete for the same engineers, or you're wondering if Kanban is right for you. Do not use this skill for unrelated requests; route to the nearest named specialist.
 compatibility: >-
   Designed for agentic AI assistants (Hermes Agent, Claude Code, OpenCode,
   GitHub Copilot, Cursor, similar coding/chat agents). No special system

@@ -1,9 +1,6 @@
 ---
 name: neo4j-agent-memory-skill
-description: Build, upgrade, or document graph-native agent memory with neo4j-agent-memory Python 0.9.0 or Neo4j Agent Memory Service (NAMS) at memory.neo4jlabs.com.
-  Use for MemoryClient, MemorySettings, Bolt vs NAMS, session distillation, hybrid context retrieval, POLE+O ontologies,
-  reasoning traces, context graphs, the memory MCP server, and framework integrations such as LangChain and Pydantic AI.
-  Does NOT handle GraphRAG pipelines — use neo4j-graphrag-skill.
+description: Build, upgrade, or document graph-native agent memory with neo4j-agent-memory Python 0.9.0 or Neo4j Agent Memory Service (NAMS) at memory.neo4jlabs.com. Use for MemoryClient, MemorySettings, Bolt vs NAMS, session distillation, hybrid context retrieval, POLE+O ontologies, reasoning traces, context graphs, the memory MCP server, and framework integrations such as LangChain and Pydantic AI. Does NOT handle GraphRAG pipelines — use neo4j-graphrag-skill.
 version: 1.1.0
 ---
 

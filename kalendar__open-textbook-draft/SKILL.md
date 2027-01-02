@@ -1,5 +1,5 @@
 ---
-name: open-textbook-draft
+name: kalendar__open-textbook-draft
 license: CC-BY-SA-4.0
 metadata:
   author: David Wiley

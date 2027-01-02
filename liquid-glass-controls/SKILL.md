@@ -1,16 +1,6 @@
 ---
 name: liquid-glass-controls
-description: >
-  Apply iOS 26 Liquid Glass to standard SwiftUI navigation components: button styles
-  (.glass and .glassProminent), toolbars (ToolbarSpacer, badges, sharedBackgroundVisibility),
-  TabView (search tab role, tabBarMinimizeBehavior, tabViewBottomAccessory), sheets and
-  presentation morphing, NavigationSplitView floating sidebars, and .searchable search UI. Use
-  this skill when the user wants a glass button, primary/secondary glass action, a glass toolbar or
-  navigation bar, a glass tab bar, a floating "Now Playing"-style bottom accessory, a glass sheet or
-  popover, a floating sidebar, or a search field for iOS 26 / iPadOS 26 / macOS Tahoe. Trigger on
-  ".buttonStyle(.glass)", ".glassProminent", "ToolbarSpacer", "tabViewBottomAccessory",
-  "tabBarMinimizeBehavior", "searchable", "NavigationSplitView glass", "glass sheet",
-  "presentationDetents with glass", or "how do I style my toolbar/tab bar with liquid glass".
+description: "Apply iOS 26 Liquid Glass to standard SwiftUI navigation components: button styles (.glass and .glassProminent), toolbars (ToolbarSpacer, badges, sharedBackgroundVisibility), TabView (search tab role, tabBarMinimizeBehavior, tabViewBottomAccessory), sheets and presentation morphing, NavigationSplitView floating sidebars, and .searchable search UI. Use this skill when the user wants a glass button, primary/secondary glass action, a glass toolbar or navigation bar, a glass tab bar, a floating \"Now Playing\"-style bottom accessory, a glass sheet or popover, a floating sidebar, or a search field for iOS 26 / iPadOS 26 / macOS Tahoe. Trigger on \".buttonStyle(.glass)\", \".glassProminent\", \"ToolbarSpacer\", \"tabViewBottomAccessory\", \"tabBarMinimizeBehavior\", \"searchable\", \"NavigationSplitView glass\", \"glass sheet\", \"presentationDetents with glass\", or \"how do I style my toolbar/tab bar with liquid glass\"."
 ---
 
 # Liquid Glass on Standard Controls

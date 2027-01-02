@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-safety-protocol
-description: |
-  Work safely in advice firms, branches and online: a practical safety protocol for a mortgage adviser and home buyers and homeowners.
-  TRIGGERS - Use when a mortgage adviser needs a safety protocol for home buyers and homeowners in advice firms, branches and online.
+description: "Work safely in advice firms, branches and online: a practical safety protocol for a mortgage adviser and home buyers and homeowners. TRIGGERS - Use when a mortgage adviser needs a safety protocol for home buyers and homeowners in advice firms, branches and online."
 category: Mortgage Advisory
 license: MIT
 version: 1.0

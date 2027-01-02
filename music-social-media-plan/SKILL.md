@@ -1,8 +1,6 @@
 ---
 name: music-social-media-plan
-description: |
-  Create music social media strategies.
-  TRIGGERS - Use when user needs help with music-social-media-plan related tasks.
+description: Create music social media strategies. TRIGGERS - Use when user needs help with music-social-media-plan related tasks.
 category: Music Industry
 version: 1.0
 ---

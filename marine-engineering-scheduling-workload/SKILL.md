@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a marine engineer in ships' engine rooms and shipyards.
-  TRIGGERS - Use when a marine engineer needs a scheduling & workload management for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Plan schedules, caseloads and turnaround times for a marine engineer in ships' engine rooms and shipyards. TRIGGERS - Use when a marine engineer needs a scheduling & workload management for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

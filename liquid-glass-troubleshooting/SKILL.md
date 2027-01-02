@@ -1,17 +1,6 @@
 ---
 name: liquid-glass-troubleshooting
-description: >
-  Fix, adapt, and ship iOS 26 Liquid Glass in the real world: readability over busy/media
-  backgrounds (gradient fade, dimming, tinting, variant choice), correct layering (avoid
-  glass-on-glass), platform differences (iOS/iPadOS/macOS/watchOS/tvOS/visionOS) and minimum
-  OS/device requirements, iOS 18 backward compatibility (availability fallback + opt-out via
-  UIDesignRequiresCompatibility), UIKit integration (UIGlassEffect, UIGlassContainerEffect), known
-  beta bugs with workarounds, and performance/battery implications. Use this skill when the user
-  reports glass that's "hard to read", "looks wrong over an image", "has rendering artifacts",
-  widgets showing a black background, disorienting toolbar animation on navigation, asks "how do I
-  support iOS 18 too", "how do I use glass in UIKit", or "why is my battery draining". Trigger on
-  "glass unreadable", "busy background", "glass-on-glass", "UIDesignRequiresCompatibility",
-  "UIGlassEffect", "glassProminent artifacts", "widget black background".
+description: "Fix, adapt, and ship iOS 26 Liquid Glass in the real world: readability over busy/media backgrounds (gradient fade, dimming, tinting, variant choice), correct layering (avoid glass-on-glass), platform differences (iOS/iPadOS/macOS/watchOS/tvOS/visionOS) and minimum OS/device requirements, iOS 18 backward compatibility (availability fallback + opt-out via UIDesignRequiresCompatibility), UIKit integration (UIGlassEffect, UIGlassContainerEffect), known beta bugs with workarounds, and performance/battery implications. Use this skill when the user reports glass that's \"hard to read\", \"looks wrong over an image\", \"has rendering artifacts\", widgets showing a black background, disorienting toolbar animation on navigation, asks \"how do I support iOS 18 too\", \"how do I use glass in UIKit\", or \"why is my battery draining\". Trigger on \"glass unreadable\", \"busy background\", \"glass-on-glass\", \"UIDesignRequiresCompatibility\", \"UIGlassEffect\", \"glassProminent artifacts\", \"widget black background\"."
 ---
 
 # Liquid Glass Troubleshooting & Real-World Adaptation

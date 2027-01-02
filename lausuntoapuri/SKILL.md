@@ -1,14 +1,6 @@
 ---
 name: lausuntoapuri
-description: >
-  Lausunnon laatiminen lakiuudistuksiin ja lakiluonnoksiin minkä tahansa lausunnonantajan
-  (kunta, kaupunki, kuntayhtymä, virasto, järjestö, yritys) näkökulmasta. Auttaa
-  analysoimaan lakiehdotusta, vertaamaan sitä voimassa olevaan lakiin, tunnistamaan
-  vaikutukset, tiivistämään muiden lausunnonantajien näkemyksiä ja kirjoittamaan
-  perustellun lausunnon. Käytä tätä skilliä aina kun käyttäjä mainitsee lausunnon,
-  lausuntokierroksen, lausuntopyynnön, lakiuudistuksen, hallituksen esityksen (HE),
-  lausuntopalvelun tai kannanoton, tai haluaa analysoida lakiehdotusta oman
-  organisaationsa näkökulmasta tai arvioida lakimuutoksen vaikutuksia.
+description: Lausunnon laatiminen lakiuudistuksiin ja lakiluonnoksiin minkä tahansa lausunnonantajan (kunta, kaupunki, kuntayhtymä, virasto, järjestö, yritys) näkökulmasta. Auttaa analysoimaan lakiehdotusta, vertaamaan sitä voimassa olevaan lakiin, tunnistamaan vaikutukset, tiivistämään muiden lausunnonantajien näkemyksiä ja kirjoittamaan perustellun lausunnon. Käytä tätä skilliä aina kun käyttäjä mainitsee lausunnon, lausuntokierroksen, lausuntopyynnön, lakiuudistuksen, hallituksen esityksen (HE), lausuntopalvelun tai kannanoton, tai haluaa analysoida lakiehdotusta oman organisaationsa näkökulmasta tai arvioida lakimuutoksen vaikutuksia.
 ---
 
 # Lausuntoapuri — laadukas lausunto lakiuudistuksiin

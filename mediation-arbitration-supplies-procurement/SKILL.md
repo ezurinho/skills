@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in mediation venues and hearing rooms.
-  TRIGGERS - Use when a mediator and arbitrator needs a supplies & procurement for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Specify, source and manage the supplies and materials used in mediation venues and hearing rooms. TRIGGERS - Use when a mediator and arbitrator needs a supplies & procurement for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

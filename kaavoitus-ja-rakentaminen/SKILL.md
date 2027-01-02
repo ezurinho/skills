@@ -1,17 +1,6 @@
 ---
 name: kaavoitus-ja-rakentaminen
-description: >
-  Kaavoitus ja rakentaminen Suomessa alueidenkäyttölain (132/1999, ent.
-  maankäyttö- ja rakennuslaki) ja uuden rakentamislain (751/2023) mukaan.
-  Käytä tätä skilliä, kun käyttäjä selvittää kaavatilannetta tai
-  kaavamääräysten tulkintaa, osallistuu kaavaprosessiin (mielipide,
-  muistutus, valitus), arvioi rakentamisluvan tarvetta tai edellytyksiä,
-  hakee poikkeamista, valittaa kaava- tai lupapäätöksestä tai arvioi
-  hankkeen toteutettavuutta tontilla. Triggeröi sanoista: kaava,
-  asemakaava, yleiskaava, kaavamääräys, kaavamuutos, osallistumis- ja
-  arviointisuunnitelma, rakentamislupa, rakennuslupa, poikkeaminen,
-  poikkeamislupa, suunnittelutarveratkaisu, rakennusvalvonta,
-  purkamislupa, tontti, rakennusoikeus.
+description: "Kaavoitus ja rakentaminen Suomessa alueidenkäyttölain (132/1999, ent. maankäyttö- ja rakennuslaki) ja uuden rakentamislain (751/2023) mukaan. Käytä tätä skilliä, kun käyttäjä selvittää kaavatilannetta tai kaavamääräysten tulkintaa, osallistuu kaavaprosessiin (mielipide, muistutus, valitus), arvioi rakentamisluvan tarvetta tai edellytyksiä, hakee poikkeamista, valittaa kaava- tai lupapäätöksestä tai arvioi hankkeen toteutettavuutta tontilla. Triggeröi sanoista: kaava, asemakaava, yleiskaava, kaavamääräys, kaavamuutos, osallistumis- ja arviointisuunnitelma, rakentamislupa, rakennuslupa, poikkeaminen, poikkeamislupa, suunnittelutarveratkaisu, rakennusvalvonta, purkamislupa, tontti, rakennusoikeus."
 ---
 
 # Kaavoitus ja rakentaminen

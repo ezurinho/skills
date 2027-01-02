@@ -1,16 +1,6 @@
 ---
 name: lead-linkedin-authority
-description: >
-  Use when writing a LinkedIn industry-trend post, thought-leadership,
-  market-shift analysis, authority content, industry insight, 权威内容,
-  行业趋势帖子, 行业洞察, or "why more buyers choose X" as a market
-  shift not a how-to, including phase 8 LinkedIn of this repo's lead
-  run. Identify one sourced current trend, analyze it for one ICP and
-  region, then draft Structure 2: Hook, Analysis, Connection-and-Value,
-  CTA. Distinct from education tips and export-compliance posts. Read
-  product_context and approved topic research; invent no trends or
-  statistics. Write to deliverables/lead/08-linkedin/. Drafts only;
-  the user publishes. Not for topic lists or phase navigation.
+description: "Use when writing a LinkedIn industry-trend post, thought-leadership, market-shift analysis, authority content, industry insight, 权威内容, 行业趋势帖子, 行业洞察, or \"why more buyers choose X\" as a market shift not a how-to, including phase 8 LinkedIn of this repo's lead run. Identify one sourced current trend, analyze it for one ICP and region, then draft Structure 2: Hook, Analysis, Connection-and-Value, CTA. Distinct from education tips and export-compliance posts. Read product_context and approved topic research; invent no trends or statistics. Write to deliverables/lead/08-linkedin/. Drafts only; the user publishes. Not for topic lists or phase navigation."
 ---
 
 # LinkedIn 权威帖（行业趋势 / Structure 2）

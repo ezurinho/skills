@@ -1,13 +1,6 @@
 ---
 name: makepad-2.0-app-structure
-description: |
-  CRITICAL: Use for Makepad 2.0 app structure and Rust integration. Triggers on:
-  makepad app, makepad getting started, app_main!, App::run, MatchEvent,
-  AppMain, handle_event, handle_actions, ScriptVm, from_script_mod,
-  makepad boilerplate, makepad new project, makepad cargo, Cargo.toml setup,
-  hot reload, --hot, live reload, wasm deploy, cargo makepad, media plugin,
-  audio_output, audio_input, AudioBuffer, cx.audio, makepad audio, 音频,
-  应用结构, 入门, 新项目, 脚手架, 启动, 热重载, 部署
+description: "CRITICAL: Use for Makepad 2.0 app structure and Rust integration. Triggers on: makepad app, makepad getting started, app_main!, App::run, MatchEvent, AppMain, handle_event, handle_actions, ScriptVm, from_script_mod, makepad boilerplate, makepad new project, makepad cargo, Cargo.toml setup, hot reload, --hot, live reload, wasm deploy, cargo makepad, media plugin, audio_output, audio_input, AudioBuffer, cx.audio, makepad audio, 音频, 应用结构, 入门, 新项目, 脚手架, 启动, 热重载, 部署"
 ---
 
 # Makepad 2.0 App Structure Skill

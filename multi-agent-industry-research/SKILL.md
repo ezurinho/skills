@@ -1,14 +1,8 @@
 ---
-name: industry-research
-description: |
-  Multi-agent collaborative industry research for OpenClaw. Dynamically assigns
-  research roles, runs parallel research via sessions_spawn with codex/gemini/claude
-  CLI augmentation, iterative quality review, merge & converge, outputs structured
-  Markdown report.
+name: multi-agent-industry-research
+description: "Multi-agent collaborative industry research for OpenClaw. Dynamically assigns research roles, runs parallel research via sessions_spawn with codex/gemini/claude CLI augmentation, iterative quality review, merge & converge, outputs structured Markdown report. All parameters are configurable via environment variables or interactive setup. Trigger: /research, 行业调研, industry research, 调研报告"
 
-  All parameters are configurable via environment variables or interactive setup.
 
-  Trigger: /research, 行业调研, industry research, 调研报告
 metadata:
   openclaw:
     emoji: "\U0001F50D"

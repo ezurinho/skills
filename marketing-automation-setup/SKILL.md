@@ -1,8 +1,6 @@
 ---
 name: marketing-automation-setup
-description: |
-  Set up marketing automation with workflows.
-  TRIGGERS - Use when user needs help with marketing-automation-setup related tasks.
+description: Set up marketing automation with workflows. TRIGGERS - Use when user needs help with marketing-automation-setup related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

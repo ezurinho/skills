@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-compliance-checklist
-description: |
-  Check work in design studios and outdoor sites against the laws, standards and codes that govern a landscape architect.
-  TRIGGERS - Use when a landscape architect needs a compliance & standards checklist for developers, councils and private clients in design studios and outdoor sites.
+description: Check work in design studios and outdoor sites against the laws, standards and codes that govern a landscape architect. TRIGGERS - Use when a landscape architect needs a compliance & standards checklist for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

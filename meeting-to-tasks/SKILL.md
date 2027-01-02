@@ -1,7 +1,11 @@
 ---
 name: meeting-to-tasks
 description: Takes meeting transcripts, extracts action items with owners and deadlines, detects implicit commitments, generates structured meeting summaries, and outputs task files compatible with Linear, GitHub Issues, and other project management tools.
-tools: Read, Write, Bash, Grep
+tools:
+- Read
+- Write
+- Bash
+- Grep
 model: inherit
 ---
 

@@ -1,27 +1,6 @@
 ---
 name: kwiv-loopbaanpaden
-description: >-
-  KWIV (Kwaliteitsraamwerk Informatievoorziening) loopbaan-, profiel- en
-  leerkaartnavigator voor IT/IV-professionals bij de rijksoverheid. Gebruik
-  deze skill wanneer de gebruiker vraagt over 'KWIV', 'I-loopbaanpad',
-  'I-loopbaanpaden', 'I-leerkaart', 'I-leerkaarten', 'leerkaart KWIV',
-  'leeractiviteiten KWIV', 'e-CF competenties overheid', 'e-Competence Framework',
-  'competentieniveau overheid', 'opleiding IT overheid', 'training IV overheid',
-  'loopbaanpad IT overheid', 'loopbaanpad IV overheid', 'KWIV profiel',
-  'competentieprofiel rijksoverheid', 'IT-profiel overheid', 'IV-profiel overheid',
-  'e-Competence Framework overheid', 'doorgroeimogelijkheden IT', 'volgende stap
-  loopbaan IT', 'functieprofiel informatievoorziening', 'profiel zoeken KWIV',
-  'profielen vergelijken KWIV', 'P-Direkt profiel', 'Functiegebouw Rijk IT',
-  'FGR informatievoorziening', 'FGR ICT', 'FGR functie IT', 'Functiegebouw Rijk
-  koppeling', 'welke FGR hoort bij KWIV', 'KWIV naar FGR', 'FGR naar KWIV',
-  'Medewerker ICT FGR', 'Adviseur ICT FGR', 'Specialist ICT FGR', 'Architect ICT
-  FGR', 'Informatiemanager FGR', 'Projectmanager IV FGR', 'ODI loopbaan',
-  'rijksoverheid IT carrière', 'informatiearchitectuur overheid',
-  'applicatieontwikkeling overheid', 'systeembeheer overheid', 'security management
-  overheid', 'scrum master overheid', 'product owner overheid', 'projectmanagement
-  IV', 'datamanagement overheid', 'informatiemanagement overheid', of vergelijkbare
-  vragen over IT/IV-loopbanen, competentieprofielen, FGR-functies of
-  doorgroeimogelijkheden bij de Nederlandse rijksoverheid.
+description: KWIV (Kwaliteitsraamwerk Informatievoorziening) loopbaan-, profiel- en leerkaartnavigator voor IT/IV-professionals bij de rijksoverheid. Gebruik deze skill wanneer de gebruiker vraagt over 'KWIV', 'I-loopbaanpad', 'I-loopbaanpaden', 'I-leerkaart', 'I-leerkaarten', 'leerkaart KWIV', 'leeractiviteiten KWIV', 'e-CF competenties overheid', 'e-Competence Framework', 'competentieniveau overheid', 'opleiding IT overheid', 'training IV overheid', 'loopbaanpad IT overheid', 'loopbaanpad IV overheid', 'KWIV profiel', 'competentieprofiel rijksoverheid', 'IT-profiel overheid', 'IV-profiel overheid', 'e-Competence Framework overheid', 'doorgroeimogelijkheden IT', 'volgende stap loopbaan IT', 'functieprofiel informatievoorziening', 'profiel zoeken KWIV', 'profielen vergelijken KWIV', 'P-Direkt profiel', 'Functiegebouw Rijk IT', 'FGR informatievoorziening', 'FGR ICT', 'FGR functie IT', 'Functiegebouw Rijk koppeling', 'welke FGR hoort bij KWIV', 'KWIV naar FGR', 'FGR naar KWIV', 'Medewerker ICT FGR', 'Adviseur ICT FGR', 'Specialist ICT FGR', 'Architect ICT FGR', 'Informatiemanager FGR', 'Projectmanager IV FGR', 'ODI loopbaan', 'rijksoverheid IT carrière', 'informatiearchitectuur overheid', 'applicatieontwikkeling overheid', 'systeembeheer overheid', 'security management overheid', 'scrum master overheid', 'product owner overheid', 'projectmanagement IV', 'datamanagement overheid', 'informatiemanagement overheid', of vergelijkbare vragen over IT/IV-loopbanen, competentieprofielen, FGR-functies of doorgroeimogelijkheden bij de Nederlandse rijksoverheid.
 model: sonnet
 ---
 

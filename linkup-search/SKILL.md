@@ -1,7 +1,6 @@
 ---
 name: linkup-search
-description: >
-  Use Linkup Search for web discovery and source-backed answers. Trigger for linkup-search, search depth, outputType, retrieval-plan queries, or Linkup web lookups. Also trigger for search-then-fetch chains, structured web evidence, and choosing Flash versus standard or deep search.
+description: Use Linkup Search for web discovery and source-backed answers. Trigger for linkup-search, search depth, outputType, retrieval-plan queries, or Linkup web lookups. Also trigger for search-then-fetch chains, structured web evidence, and choosing Flash versus standard or deep search.
 ---
 
 # Linkup Search

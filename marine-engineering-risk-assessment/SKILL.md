@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-risk-assessment
-description: |
-  Identify, score and control the risks in work for ship owners, operators and crews in ships' engine rooms and shipyards.
-  TRIGGERS - Use when a marine engineer needs a risk assessment for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Identify, score and control the risks in work for ship owners, operators and crews in ships' engine rooms and shipyards. TRIGGERS - Use when a marine engineer needs a risk assessment for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

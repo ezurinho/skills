@@ -1,8 +1,6 @@
 ---
 name: maritime-law-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for ship owners, insurers and cargo interests are checked and sustained.
-  TRIGGERS - Use when a maritime solicitor needs a follow-up & maintenance schedule for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Plan follow-up and maintenance so gains for ship owners, insurers and cargo interests are checked and sustained. TRIGGERS - Use when a maritime solicitor needs a follow-up & maintenance schedule for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

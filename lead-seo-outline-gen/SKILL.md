@@ -1,16 +1,6 @@
 ---
 name: lead-seo-outline-gen
-description: >
-  Use when article outline, SEO outline, content outline, heading
-  hierarchy, article framework, content planning, keyword outline, 大纲,
-  文章结构, 内容规划, 文章大纲, choosing how-to / listicle / ultimate
-  guide / thought leadership, or mapping sections before writing body
-  text, including phase 9 SEO of this repo's lead run. Research ranking
-  pages and related questions, then write a typed outline under
-  deliverables/lead/09-seo/. Requires approved editorial guidelines.
-  Read the ledger product_context first; invent no competitor headings
-  or statistics. Not for setting editorial tone, writing article body,
-  editorial calendars, or phase navigation.
+description: Use when article outline, SEO outline, content outline, heading hierarchy, article framework, content planning, keyword outline, 大纲, 文章结构, 内容规划, 文章大纲, choosing how-to / listicle / ultimate guide / thought leadership, or mapping sections before writing body text, including phase 9 SEO of this repo's lead run. Research ranking pages and related questions, then write a typed outline under deliverables/lead/09-seo/. Requires approved editorial guidelines. Read the ledger product_context first; invent no competitor headings or statistics. Not for setting editorial tone, writing article body, editorial calendars, or phase navigation.
 ---
 
 # SEO 大纲生成

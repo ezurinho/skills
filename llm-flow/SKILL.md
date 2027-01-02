@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Langflow
+name: llm-flow
 description: "Langflow is a powerful tool for building and deploying AI-powered agents and workflows. llm-flow, python, agents, chatgpt, generative-ai."
 ---
 # LLM Flow

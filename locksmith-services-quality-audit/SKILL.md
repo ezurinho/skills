@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-quality-audit
-description: |
-  Audit the quality of locksmith work in clients' premises and vehicles and drive measurable improvement.
-  TRIGGERS - Use when a locksmith needs a quality audit for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Audit the quality of locksmith work in clients' premises and vehicles and drive measurable improvement. TRIGGERS - Use when a locksmith needs a quality audit for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

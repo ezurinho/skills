@@ -1,9 +1,6 @@
 ---
 name: ms-todo-sync
-description: >
-  A CLI skill to manage Microsoft To Do tasks via Microsoft Graph API.
-  Supports listing, creating, completing, deleting, searching tasks and lists,
-  viewing overdue/today/pending tasks, and exporting data.
+description: A CLI skill to manage Microsoft To Do tasks via Microsoft Graph API. Supports listing, creating, completing, deleting, searching tasks and lists, viewing overdue/today/pending tasks, and exporting data.
 metadata:
   version: 1.0.2
   author: xiaoski@qq.com

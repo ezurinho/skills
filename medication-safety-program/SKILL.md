@@ -1,8 +1,6 @@
 ---
 name: medication-safety-program
-description: |
-  Design medication safety programs.
-  TRIGGERS - Use when user needs help with medication-safety-program related tasks.
+description: Design medication safety programs. TRIGGERS - Use when user needs help with medication-safety-program related tasks.
 category: Healthcare
 version: 1.0
 ---

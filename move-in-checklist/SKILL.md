@@ -1,8 +1,6 @@
 ---
 name: move-in-checklist
-description: |
-  Create move-in inspection checklists.
-  TRIGGERS - Use when user needs help with move-in-checklist related tasks.
+description: Create move-in inspection checklists. TRIGGERS - Use when user needs help with move-in-checklist related tasks.
 category: Real Estate
 version: 1.0
 ---

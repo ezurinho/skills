@@ -1,8 +1,6 @@
 ---
 name: marine-technology-plan
-description: |
-  Plan marine technology.
-  TRIGGERS - Use when user needs help with marine-technology-plan related tasks.
+description: Plan marine technology. TRIGGERS - Use when user needs help with marine-technology-plan related tasks.
 category: Marine
 version: 1.0
 ---

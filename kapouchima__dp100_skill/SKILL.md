@@ -1,5 +1,5 @@
 ---
-name: dp100
+name: kapouchima__dp100_skill
 description: Control an ALIENTEK DP100 / ATK-MDP100 USB bench power supply from the command line - read voltage/current/power, set the output level, enable or disable the output, configure OVP/OCP protection, capture V/I/power traces, power-cycle a device under test, and sweep voltage for brownout and margin testing. Use when the user asks to power a board, change bench supply voltage or current limit, measure current draw or power consumption, power-cycle hardware, brown out a device, or automate power control in a hardware test workflow.
 ---
 

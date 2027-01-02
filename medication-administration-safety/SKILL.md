@@ -1,9 +1,6 @@
 ---
 name: medication-administration-safety
-description: >
-  Five Rights of medication administration checker for nursing. Verifies
-  right patient, drug, dose, route, and time before medication
-  administration.
+description: Five Rights of medication administration checker for nursing. Verifies right patient, drug, dose, route, and time before medication administration.
 ---
 
 # Medication Administration Safety Check

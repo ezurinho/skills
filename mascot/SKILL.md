@@ -1,5 +1,5 @@
 ---
-name: taste-mascot
+name: mascot
 description: Draw an original SVG brand character and a small family of poses when a landing page has a recurring role for a host or guide.
 ---
 

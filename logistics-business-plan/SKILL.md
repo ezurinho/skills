@@ -1,8 +1,6 @@
 ---
 name: logistics-business-plan
-description: |
-  Create logistics business plans.
-  TRIGGERS - Use when user needs help with logistics-business-plan related tasks.
+description: Create logistics business plans. TRIGGERS - Use when user needs help with logistics-business-plan related tasks.
 category: Logistics
 version: 1.0
 ---

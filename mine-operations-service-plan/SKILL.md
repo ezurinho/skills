@@ -1,8 +1,6 @@
 ---
 name: mine-operations-service-plan
-description: |
-  Design a realistic, measurable service plan for mining companies and mineral buyers as a mine operations manager.
-  TRIGGERS - Use when a mine operations manager needs a service plan design for mining companies and mineral buyers in mines and processing plants.
+description: Design a realistic, measurable service plan for mining companies and mineral buyers as a mine operations manager. TRIGGERS - Use when a mine operations manager needs a service plan design for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

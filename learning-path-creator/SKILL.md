@@ -1,8 +1,6 @@
 ---
 name: learning-path-creator
-description: |
-  Create learning paths with sequenced content.
-  TRIGGERS - Use when user needs help with learning-path-creator related tasks.
+description: Create learning paths with sequenced content. TRIGGERS - Use when user needs help with learning-path-creator related tasks.
 category: HR & People
 version: 1.0
 ---

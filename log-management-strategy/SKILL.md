@@ -1,8 +1,6 @@
 ---
 name: log-management-strategy
-description: |
-  Design log management strategies.
-  TRIGGERS - Use when user needs help with log-management-strategy related tasks.
+description: Design log management strategies. TRIGGERS - Use when user needs help with log-management-strategy related tasks.
 category: DevOps
 version: 1.0
 ---

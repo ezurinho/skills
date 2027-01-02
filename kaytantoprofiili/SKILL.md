@@ -1,15 +1,6 @@
 ---
 name: kaytantoprofiili
-description: >
-  Plugarikokoelman räätälöinti organisaation omiin käytäntöihin. Käytä
-  tätä skilliä, kun käyttäjä haluaa mukauttaa, konfiguroida tai
-  personoida claude-for-legal-finland-plugarit oman toimiston,
-  yrityksen, viraston tai kunnan käytäntöihin: vakiolausekkeet ja
-  mallipohjat, riskilinjaukset, sovellettavat työehtosopimukset, talon
-  kirjoitustyyli, toimialarajaukset tai vakiomuotoilut. Triggeröi
-  sanoista: räätälöi, mukauta, konfiguroi, käytäntöprofiili, talon tapa,
-  meidän pohjat, toimiston käytännöt, organisaation linjaukset, aseta
-  oletukset, personointi.
+description: "Plugarikokoelman räätälöinti organisaation omiin käytäntöihin. Käytä tätä skilliä, kun käyttäjä haluaa mukauttaa, konfiguroida tai personoida claude-for-legal-finland-plugarit oman toimiston, yrityksen, viraston tai kunnan käytäntöihin: vakiolausekkeet ja mallipohjat, riskilinjaukset, sovellettavat työehtosopimukset, talon kirjoitustyyli, toimialarajaukset tai vakiomuotoilut. Triggeröi sanoista: räätälöi, mukauta, konfiguroi, käytäntöprofiili, talon tapa, meidän pohjat, toimiston käytännöt, organisaation linjaukset, aseta oletukset, personointi."
 ---
 
 # Käytäntöprofiili — kokoelman räätälöinti organisaatiolle

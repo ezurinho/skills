@@ -1,16 +1,6 @@
 ---
 name: marketing-analytics-and-optimization
-description: >
-  Use when the user asks for analytics setup, GA4/GTM tracking, conversion
-  tracking, event taxonomy, inquiry attribution, A/B testing plans,
-  low-traffic testing, CRM pipeline, lead scoring, sales operations,
-  RevOps, measurement framework, 数据追踪, 实验框架, 收入运营, 询盘归因,
-  or 测量策略. Audit site forms and tags, define events and UTM rules,
-  prioritize low-traffic-safe experiments, and write a sourced measurement
-  system under deliverables/marketing/07-measurement/. Read the ledger
-  product_context first; invent no traffic, conversion values, or pipeline
-  rates. Never paste skill examples into the output. Not for standalone ad
-  plans, landing-page rewrites without measurement, or phase navigation.
+description: Use when the user asks for analytics setup, GA4/GTM tracking, conversion tracking, event taxonomy, inquiry attribution, A/B testing plans, low-traffic testing, CRM pipeline, lead scoring, sales operations, RevOps, measurement framework, 数据追踪, 实验框架, 收入运营, 询盘归因, or 测量策略. Audit site forms and tags, define events and UTM rules, prioritize low-traffic-safe experiments, and write a sourced measurement system under deliverables/marketing/07-measurement/. Read the ledger product_context first; invent no traffic, conversion values, or pipeline rates. Never paste skill examples into the output. Not for standalone ad plans, landing-page rewrites without measurement, or phase navigation.
 ---
 
 # 分析与优化

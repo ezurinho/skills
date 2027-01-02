@@ -1,8 +1,6 @@
 ---
 name: nephrology-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a nephrologist meets in a renal unit and dialysis centre.
-  TRIGGERS - Use when a nephrologist needs a troubleshooting & problem solving for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Diagnose and resolve common problems a nephrologist meets in a renal unit and dialysis centre. TRIGGERS - Use when a nephrologist needs a troubleshooting & problem solving for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

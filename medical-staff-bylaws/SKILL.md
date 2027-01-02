@@ -1,8 +1,6 @@
 ---
 name: medical-staff-bylaws
-description: |
-  Write medical staff bylaws.
-  TRIGGERS - Use when user needs help with medical-staff-bylaws related tasks.
+description: Write medical staff bylaws. TRIGGERS - Use when user needs help with medical-staff-bylaws related tasks.
 category: Healthcare
 version: 1.0
 ---

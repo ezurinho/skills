@@ -1,8 +1,6 @@
 ---
 name: medication-management-senior
-description: |
-  Design medication management systems for seniors.
-  TRIGGERS - Use when user needs help with medication-management-senior related tasks.
+description: Design medication management systems for seniors. TRIGGERS - Use when user needs help with medication-management-senior related tasks.
 category: Senior Care
 version: 1.0
 ---

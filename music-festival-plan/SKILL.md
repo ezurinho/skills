@@ -1,8 +1,6 @@
 ---
 name: music-festival-plan
-description: |
-  Plan music festivals with lineup and logistics.
-  TRIGGERS - Use when user needs help with music-festival-plan related tasks.
+description: Plan music festivals with lineup and logistics. TRIGGERS - Use when user needs help with music-festival-plan related tasks.
 category: Music Industry
 version: 1.0
 ---

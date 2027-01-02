@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-service-plan
-description: |
-  Design a realistic, measurable service plan for parties in dispute and their representatives as a mediator and arbitrator.
-  TRIGGERS - Use when a mediator and arbitrator needs a service plan design for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Design a realistic, measurable service plan for parties in dispute and their representatives as a mediator and arbitrator. TRIGGERS - Use when a mediator and arbitrator needs a service plan design for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

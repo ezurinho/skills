@@ -1,5 +1,5 @@
 ---
-name: deep-catalog-index
+name: local-root-skill-deep-catalog
 description: Index of a catalog nested deeper than two levels.
 ---
 

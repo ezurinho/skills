@@ -1,18 +1,8 @@
 ---
-name: mem9
+name: mem9-ai
 version: 1.0.7
-description: |
-  Persistent cloud memory for OpenClaw agents.
+description: "Persistent cloud memory for OpenClaw agents. Use when users say: - \"install mem9\" - \"setup memory\" - \"add memory plugin\" - \"openclaw memory\" - \"mem9 onboarding\" - \"memory not working\" - \"import memories\" - \"upload sessions\""
 
-  Use when users say:
-  - "install mem9"
-  - "setup memory"
-  - "add memory plugin"
-  - "openclaw memory"
-  - "mem9 onboarding"
-  - "memory not working"
-  - "import memories"
-  - "upload sessions"
 
 keywords:
   - mem9

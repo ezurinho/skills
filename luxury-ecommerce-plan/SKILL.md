@@ -1,8 +1,6 @@
 ---
 name: luxury-ecommerce-plan
-description: |
-  Plan luxury ecommerce.
-  TRIGGERS - Use when user needs help with luxury-ecommerce-plan related tasks.
+description: Plan luxury ecommerce. TRIGGERS - Use when user needs help with luxury-ecommerce-plan related tasks.
 category: Luxury
 version: 1.0
 ---

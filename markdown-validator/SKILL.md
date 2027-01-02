@@ -1,5 +1,5 @@
 ---
-name: Markdown验证器
+name: markdown-validator
 description: "当验证Markdown文件时，检查文档，查找损坏链接，改进文档。发布前验证Markdown。"
 license: MIT
 ---

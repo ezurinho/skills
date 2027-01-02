@@ -1,8 +1,6 @@
 ---
 name: music-video-treatment
-description: |
-  Write music video treatments with creative vision.
-  TRIGGERS - Use when user needs help with music-video-treatment related tasks.
+description: Write music video treatments with creative vision. TRIGGERS - Use when user needs help with music-video-treatment related tasks.
 category: Music Industry
 version: 1.0
 ---

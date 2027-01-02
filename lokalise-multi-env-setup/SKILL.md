@@ -1,16 +1,11 @@
 ---
 name: lokalise-multi-env-setup
-description: 'Configure Lokalise across development, staging, and production environments.
+description: "'Configure Lokalise across development, staging, and production environments. Use when setting up multi-environment deployments, configuring per-environment secrets, or implementing environment-specific Lokalise configurations. Trigger with phrases like \"lokalise environments\", \"lokalise staging\", \"lokalise dev prod\", \"lokalise environment setup\", \"lokalise config by env\". '"
 
-  Use when setting up multi-environment deployments, configuring per-environment secrets,
 
-  or implementing environment-specific Lokalise configurations.
 
-  Trigger with phrases like "lokalise environments", "lokalise staging",
 
-  "lokalise dev prod", "lokalise environment setup", "lokalise config by env".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*), Bash(gcloud:*), Bash(vault:*)
 version: 1.16.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: defender-xdr-advanced-hunting
+name: ml58158__defender-xdr-advanced-hunting
 description: Schema-aware Microsoft Defender XDR Advanced Hunting KQL assistant.
 ---
 

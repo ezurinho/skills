@@ -1,17 +1,11 @@
 ---
 name: lindy-sdk-patterns
-description: 'Lindy integration patterns for webhook handling, HTTP actions, and
-  Run Code.
+description: "'Lindy integration patterns for webhook handling, HTTP actions, and Run Code. Use when building integrations, calling Lindy agents from code, or implementing the Run Code action with Python/JavaScript. Trigger with phrases like \"lindy integration patterns\", \"lindy best practices\", \"lindy webhook patterns\", \"lindy Run Code\", \"lindy HTTP Request\". '"
 
-  Use when building integrations, calling Lindy agents from code,
 
-  or implementing the Run Code action with Python/JavaScript.
 
-  Trigger with phrases like "lindy integration patterns", "lindy best practices",
 
-  "lindy webhook patterns", "lindy Run Code", "lindy HTTP Request".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.20.0
 license: MIT

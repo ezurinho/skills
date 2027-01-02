@@ -1,8 +1,6 @@
 ---
 name: network-monitoring
-description: |
-  Design network monitoring systems with alerts.
-  TRIGGERS - Use when user needs help with network-monitoring related tasks.
+description: Design network monitoring systems with alerts. TRIGGERS - Use when user needs help with network-monitoring related tasks.
 category: Telecom
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: marshal-dev-cycle
-description: >
-  Run a full development cycle on the fleet: decompose a goal into independent worker jobs, spawn
-  them in isolated worktrees, verify what came back, gate the risky diffs through a review panel,
-  integrate one at a time, and record every outcome including the rejections. Use when a coding
-  goal has parallelisable parts you would otherwise do serially. Trigger on "delegate this",
-  "fan this out", "run the fleet", "build this with marshal", "parallelise this work".
+description: "Run a full development cycle on the fleet: decompose a goal into independent worker jobs, spawn them in isolated worktrees, verify what came back, gate the risky diffs through a review panel, integrate one at a time, and record every outcome including the rejections. Use when a coding goal has parallelisable parts you would otherwise do serially. Trigger on \"delegate this\", \"fan this out\", \"run the fleet\", \"build this with marshal\", \"parallelise this work\"."
 ---
 
 # Dev cycle on the fleet

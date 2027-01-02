@@ -1,16 +1,6 @@
 ---
 name: merge-cleanup
-description: >-
-  Run post-merge cleanup when a user reports "merged", "PR merged, please
-  clean up", "PR #N is merged", "just merged it, tidy up", or "the PR landed".
-  Safely tidies branches, refs, and the merged branch's clean worktree,
-  verifies issue closure, performs documented project reconciliation, and
-  stops review watches. Also sweeps the
-  worktrees of merged branches when the owner asks: "sweep the worktrees" or
-  "remove the worktrees for merged branches". Not for merging a PR or
-  cleaning up one that remains open. The bundled executor requires a
-  shell-capable environment with Bash, Git, required utilities, and
-  authenticated GitHub CLI for GitHub or a compatible GitHub Enterprise host.
+description: "Run post-merge cleanup when a user reports \"merged\", \"PR merged, please clean up\", \"PR #N is merged\", \"just merged it, tidy up\", or \"the PR landed\". Safely tidies branches, refs, and the merged branch's clean worktree, verifies issue closure, performs documented project reconciliation, and stops review watches. Also sweeps the worktrees of merged branches when the owner asks: \"sweep the worktrees\" or \"remove the worktrees for merged branches\". Not for merging a PR or cleaning up one that remains open. The bundled executor requires a shell-capable environment with Bash, Git, required utilities, and authenticated GitHub CLI for GitHub or a compatible GitHub Enterprise host."
 ---
 
 # Merge Cleanup

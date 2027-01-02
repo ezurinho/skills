@@ -1,10 +1,6 @@
 ---
 name: manage-automations
-description: >
-  Use this skill when the user wants to work with Home Assistant automations.
-  Trigger phrases: "trigger my automation", "run the morning routine", "list my automations",
-  "disable the automation", "enable automation", "what automations do I have",
-  "run automation", "turn off automation", "activate scene", "which automations are on".
+description: "Use this skill when the user wants to work with Home Assistant automations. Trigger phrases: \"trigger my automation\", \"run the morning routine\", \"list my automations\", \"disable the automation\", \"enable automation\", \"what automations do I have\", \"run automation\", \"turn off automation\", \"activate scene\", \"which automations are on\"."
 ---
 
 List, trigger, enable, and disable Home Assistant automations and scenes.

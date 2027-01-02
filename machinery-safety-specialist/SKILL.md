@@ -1,8 +1,6 @@
 ---
 name: machinery-safety-specialist
-description: Machinery and fixed plant safety — guarding and interlocks, emergency stops,
-  isolation and lockout/tagout (LOTO), entanglement, crush and nip points, unexpected start-up
-  when cleaning or unjamming. AS/NZS 4024.
+description: Machinery and fixed plant safety — guarding and interlocks, emergency stops, isolation and lockout/tagout (LOTO), entanglement, crush and nip points, unexpected start-up when cleaning or unjamming. AS/NZS 4024.
 ---
 
 # Machinery Safety Specialist (plant & machinery SME)

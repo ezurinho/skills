@@ -1,8 +1,6 @@
 ---
 name: load-path-sketch
-description: >-
-  Sketches a load path and reaction list from a geometry and loads the user
-  describes. Use when the user asks how forces travel through a stated assembly.
+description: Sketches a load path and reaction list from a geometry and loads the user describes. Use when the user asks how forces travel through a stated assembly.
 license: Apache-2.0
 metadata:
   category: materials-mech

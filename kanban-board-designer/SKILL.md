@@ -1,8 +1,6 @@
 ---
 name: kanban-board-designer
-description: |
-  Design kanban boards with columns, WIP limits, and policies.
-  TRIGGERS - Use when user needs help with kanban-board-designer related tasks.
+description: Design kanban boards with columns, WIP limits, and policies. TRIGGERS - Use when user needs help with kanban-board-designer related tasks.
 category: Operations
 version: 1.0
 ---

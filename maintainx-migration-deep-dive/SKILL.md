@@ -1,9 +1,6 @@
 ---
 name: maintainx-migration-deep-dive
-description: >-
-  Audit legacy CMMS exports, map fields, import work orders, assets and locations into MaintainX,
-  then validate counts and samples. Use when moving from Maximo, UpKeep, Fiix or spreadsheets.
-  Trigger with "migrate to maintainx", "cmms migration", "import work orders to maintainx".
+description: Audit legacy CMMS exports, map fields, import work orders, assets and locations into MaintainX, then validate counts and samples. Use when moving from Maximo, UpKeep, Fiix or spreadsheets. Trigger with "migrate to maintainx", "cmms migration", "import work orders to maintainx".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*)
 version: 1.12.0
 license: MIT

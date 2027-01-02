@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a landscape architect in design studios and outdoor sites.
-  TRIGGERS - Use when a landscape architect needs a scheduling & workload management for developers, councils and private clients in design studios and outdoor sites.
+description: Plan schedules, caseloads and turnaround times for a landscape architect in design studios and outdoor sites. TRIGGERS - Use when a landscape architect needs a scheduling & workload management for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

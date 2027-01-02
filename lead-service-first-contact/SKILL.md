@@ -1,16 +1,6 @@
 ---
 name: lead-service-first-contact
-description: >
-  Use when first contact, initial buyer message, first approach, opening
-  message, first-touch strategy, first impression, pattern interrupt,
-  首次联系, 初次接触, 首触策略, 开场消息, or contacting a qualified
-  buyer, including phase 10 sales of this repo's lead run. Write a
-  bilingual EN+CN one-to-one first-contact plan: Market Insight Hook,
-  3-sentence pattern-interrupt message, Differentiation Tagline, and an
-  embedded soft lock-in that feels like value. Read approved ICP and USP;
-  search the buyer's market before drafting; invent no statistics. Not
-  for mass cold emails, objection handling, quotation drafts, or phase
-  navigation.
+description: "Use when first contact, initial buyer message, first approach, opening message, first-touch strategy, first impression, pattern interrupt, 首次联系, 初次接触, 首触策略, 开场消息, or contacting a qualified buyer, including phase 10 sales of this repo's lead run. Write a bilingual EN+CN one-to-one first-contact plan: Market Insight Hook, 3-sentence pattern-interrupt message, Differentiation Tagline, and an embedded soft lock-in that feels like value. Read approved ICP and USP; search the buyer's market before drafting; invent no statistics. Not for mass cold emails, objection handling, quotation drafts, or phase navigation."
 ---
 
 # 首次联系策略（Market Insight Hook + Lock-In）

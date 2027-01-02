@@ -1,8 +1,6 @@
 ---
 name: meal-prep-system
-description: |
-  Design meal prep systems.
-  TRIGGERS - Use when user needs help with meal-prep-system related tasks.
+description: Design meal prep systems. TRIGGERS - Use when user needs help with meal-prep-system related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

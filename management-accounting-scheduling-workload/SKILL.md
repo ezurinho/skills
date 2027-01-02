@@ -1,8 +1,6 @@
 ---
 name: management-accounting-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a management accountant in a finance department.
-  TRIGGERS - Use when a management accountant needs a scheduling & workload management for business managers and leadership teams in a finance department.
+description: Plan schedules, caseloads and turnaround times for a management accountant in a finance department. TRIGGERS - Use when a management accountant needs a scheduling & workload management for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: "media_library"
+name: media-library
 description: "Search and inspect the user's photo library, including connected device galleries. Use for photo requests and whenever a photo could ground or personalize a response; lookups of uploaded photos are cheap, so check opportunistically and move on if nothing fits."
 metadata: { "includeInPrompt": true }
 ---

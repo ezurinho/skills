@@ -1,8 +1,6 @@
 ---
 name: material-requirements-planning
-description: |
-  Design MRP systems.
-  TRIGGERS - Use when user needs help with material-requirements-planning related tasks.
+description: Design MRP systems. TRIGGERS - Use when user needs help with material-requirements-planning related tasks.
 category: Manufacturing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: marketplace-strategy-pm
-description: |
-  Design marketplace strategies.
-  TRIGGERS - Use when user needs help with marketplace-strategy-pm related tasks.
+description: Design marketplace strategies. TRIGGERS - Use when user needs help with marketplace-strategy-pm related tasks.
 category: Product Management
 version: 1.0
 ---

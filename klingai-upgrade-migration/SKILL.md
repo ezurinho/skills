@@ -1,14 +1,9 @@
 ---
 name: klingai-upgrade-migration
-description: 'Migrate between Kling AI model versions safely. Use when upgrading from
-  v1.x to v2.x or
+description: "'Migrate between Kling AI model versions safely. Use when upgrading from v1.x to v2.x or adopting new features. Trigger with phrases like ''klingai upgrade'', ''kling ai migrate'', ''klingai version update'', ''upgrade kling model''. '"
 
-  adopting new features. Trigger with phrases like ''klingai upgrade'', ''kling ai
-  migrate'',
 
-  ''klingai version update'', ''upgrade kling model''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

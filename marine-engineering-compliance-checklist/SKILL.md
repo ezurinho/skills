@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-compliance-checklist
-description: |
-  Check work in ships' engine rooms and shipyards against the laws, standards and codes that govern a marine engineer.
-  TRIGGERS - Use when a marine engineer needs a compliance & standards checklist for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Check work in ships' engine rooms and shipyards against the laws, standards and codes that govern a marine engineer. TRIGGERS - Use when a marine engineer needs a compliance & standards checklist for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

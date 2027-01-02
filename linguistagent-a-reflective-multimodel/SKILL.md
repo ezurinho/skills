@@ -1,15 +1,6 @@
 ---
 name: "linguistagent-a-reflective-multimodel"
-description: >
-  Implements a reflective dual-agent (Annotator + Reviewer) workflow for automated
-  linguistic annotation tasks such as metaphor identification, sentiment labeling,
-  named entity recognition, and other sequence-labeling problems. The Annotator marks
-  spans in text using XML tags and provides reasoning; the Reviewer critiques the
-  annotations against a codebook, catching false positives and missed instances, then
-  feeds corrections back for self-improvement.
-  Trigger phrases: "annotate this text for metaphors", "dual-agent annotation pipeline",
-  "reflective annotation workflow", "linguistic annotation with LLM review",
-  "peer-review annotation system", "automated text labeling with self-correction"
+description: "Implements a reflective dual-agent (Annotator + Reviewer) workflow for automated linguistic annotation tasks such as metaphor identification, sentiment labeling, named entity recognition, and other sequence-labeling problems. The Annotator marks spans in text using XML tags and provides reasoning; the Reviewer critiques the annotations against a codebook, catching false positives and missed instances, then feeds corrections back for self-improvement. Trigger phrases: \"annotate this text for metaphors\", \"dual-agent annotation pipeline\", \"reflective annotation workflow\", \"linguistic annotation with LLM review\", \"peer-review annotation system\", \"automated text labeling with self-correction\""
 ---
 
 # LinguistAgent: Reflective Dual-Agent Linguistic Annotation

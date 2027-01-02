@@ -1,8 +1,6 @@
 ---
 name: live-chat-script
-description: |
-  Write live chat scripts for support and sales.
-  TRIGGERS - Use when user needs help with live-chat-script related tasks.
+description: Write live chat scripts for support and sales. TRIGGERS - Use when user needs help with live-chat-script related tasks.
 category: Ecommerce
 version: 1.0
 ---

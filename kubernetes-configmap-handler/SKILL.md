@@ -1,15 +1,9 @@
 ---
 name: kubernetes-configmap-handler
-description: 'Configure kubernetes configmap handler operations. Auto-activating skill
-  for DevOps Advanced.
+description: "'Configure kubernetes configmap handler operations. Auto-activating skill for DevOps Advanced. Triggers on: kubernetes configmap handler, kubernetes configmap handler Part of the DevOps Advanced skill category. Use when configuring systems or services. Trigger with phrases like \"kubernetes configmap handler\", \"kubernetes handler\", \"kubernetes\". '"
 
-  Triggers on: kubernetes configmap handler, kubernetes configmap handler
 
-  Part of the DevOps Advanced skill category. Use when configuring systems or services.
-  Trigger with phrases like "kubernetes configmap handler", "kubernetes handler",
-  "kubernetes".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

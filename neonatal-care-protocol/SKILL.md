@@ -1,8 +1,6 @@
 ---
 name: neonatal-care-protocol
-description: |
-  Design neonatal care protocols.
-  TRIGGERS - Use when user needs help with neonatal-care-protocol related tasks.
+description: Design neonatal care protocols. TRIGGERS - Use when user needs help with neonatal-care-protocol related tasks.
 category: Healthcare
 version: 1.0
 ---

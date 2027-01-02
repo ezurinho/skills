@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a livestock farmer needs a case conference & meeting notes for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a livestock farmer needs a case conference & meeting notes for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

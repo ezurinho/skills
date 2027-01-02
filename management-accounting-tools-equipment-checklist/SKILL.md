@@ -1,8 +1,6 @@
 ---
 name: management-accounting-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a management accountant relies on.
-  TRIGGERS - Use when a management accountant needs a tools & equipment checklist for business managers and leadership teams in a finance department.
+description: Select, check and maintain the tools and equipment a management accountant relies on. TRIGGERS - Use when a management accountant needs a tools & equipment checklist for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

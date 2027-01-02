@@ -1,8 +1,6 @@
 ---
 name: lease-agreement-template
-description: |
-  Create lease agreement templates.
-  TRIGGERS - Use when user needs help with lease-agreement-template related tasks.
+description: Create lease agreement templates. TRIGGERS - Use when user needs help with lease-agreement-template related tasks.
 category: Real Estate
 version: 1.0
 ---

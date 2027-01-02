@@ -1,11 +1,6 @@
 ---
 name: llm-judge-rubric-designer
-description: >-
-  Designs LLM-as-a-judge rubrics with G-Eval style criteria, explicit evaluation steps,
-  and anchored scoring scales. Use when an SDET says "write a judge prompt for this",
-  "design a rubric for grading answers", "can we trust the LLM judge", or pastes sample
-  outputs that need consistent grading. Produces a draft rubric, a calibration plan
-  against human labels, and bias checks, for the engineer to run and tune.
+description: Designs LLM-as-a-judge rubrics with G-Eval style criteria, explicit evaluation steps, and anchored scoring scales. Use when an SDET says "write a judge prompt for this", "design a rubric for grading answers", "can we trust the LLM judge", or pastes sample outputs that need consistent grading. Produces a draft rubric, a calibration plan against human labels, and bias checks, for the engineer to run and tune.
 license: MIT
 metadata:
   author: TheTestingAcademy

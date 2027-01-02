@@ -1,19 +1,6 @@
 ---
 name: lead-linkedin-personal-story
-description: >
-  Use when personal story post, work anecdote, day in the life,
-  founder story, team story, 个人故事帖子, 工作经历分享,
-  创业故事帖子, founder journey, factory origin story, engineer
-  story, overtime story, lessons learned, career reflection,
-  what I wish I knew, years in business, or human narrative
-  rather than process explanation, including phase 8 LinkedIn
-  of this repo's lead run. Distinct from behind-the-scenes and
-  authority trend posts. Brainstorm two or three candidate
-  anecdotes, optimize only with user-confirmed details, write a
-  Structure 19 post under deliverables/lead/08-linkedin/.
-  Invent no lived experience or unsourced stats. Not for
-  factory tours, thought-leadership, topic research, or
-  posting.
+description: Use when personal story post, work anecdote, day in the life, founder story, team story, 个人故事帖子, 工作经历分享, 创业故事帖子, founder journey, factory origin story, engineer story, overtime story, lessons learned, career reflection, what I wish I knew, years in business, or human narrative rather than process explanation, including phase 8 LinkedIn of this repo's lead run. Distinct from behind-the-scenes and authority trend posts. Brainstorm two or three candidate anecdotes, optimize only with user-confirmed details, write a Structure 19 post under deliverables/lead/08-linkedin/. Invent no lived experience or unsourced stats. Not for factory tours, thought-leadership, topic research, or posting.
 ---
 
 # LinkedIn 个人故事帖

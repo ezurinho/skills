@@ -1,8 +1,6 @@
 ---
 name: maintenance-request-system
-description: |
-  Design maintenance request systems.
-  TRIGGERS - Use when user needs help with maintenance-request-system related tasks.
+description: Design maintenance request systems. TRIGGERS - Use when user needs help with maintenance-request-system related tasks.
 category: Real Estate
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: masonry-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising mason and bricklayer.
-  TRIGGERS - Use when a mason and bricklayer needs a continuing professional development plan for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Plan and evidence continuing professional development for a practising mason and bricklayer. TRIGGERS - Use when a mason and bricklayer needs a continuing professional development plan for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

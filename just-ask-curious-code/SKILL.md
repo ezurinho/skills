@@ -1,16 +1,6 @@
 ---
 name: "just-ask-curious-code"
-description: >
-  Audit and defend LLM-powered applications against system prompt extraction attacks
-  using the JustAsk framework's UCB-based probing strategy. Helps security engineers
-  red-team their own AI deployments and harden prompt confidentiality.
-  Trigger phrases:
-  - "Test if my system prompt can be extracted"
-  - "Red-team my LLM application for prompt leakage"
-  - "Audit my chatbot's system prompt security"
-  - "Harden my AI agent against prompt extraction"
-  - "Check if my API endpoint leaks its instructions"
-  - "Build a prompt extraction defense layer"
+description: "Audit and defend LLM-powered applications against system prompt extraction attacks using the JustAsk framework's UCB-based probing strategy. Helps security engineers red-team their own AI deployments and harden prompt confidentiality. Trigger phrases: - \"Test if my system prompt can be extracted\" - \"Red-team my LLM application for prompt leakage\" - \"Audit my chatbot's system prompt security\" - \"Harden my AI agent against prompt extraction\" - \"Check if my API endpoint leaks its instructions\" - \"Build a prompt extraction defense layer\""
 ---
 
 This skill enables Claude to serve as a defensive security auditor for LLM-powered applications, applying the JustAsk framework (Zheng et al., 2026) to systematically test whether an AI system's hidden instructions can be recovered through standard user interaction. The core technique treats prompt extraction as an online exploration problem: instead of relying on a fixed set of jailbreak prompts, it uses Upper Confidence Bound (UCB) bandit selection over a hierarchical space of probing strategies -- from simple atomic queries to multi-turn orchestrated sequences -- automatically discovering which approaches succeed against a given target. This skill is strictly for authorized security testing of systems you own or have permission to audit.

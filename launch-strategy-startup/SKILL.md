@@ -1,8 +1,6 @@
 ---
 name: launch-strategy-startup
-description: |
-  Design startup launch strategies.
-  TRIGGERS - Use when user needs help with launch-strategy-startup related tasks.
+description: Design startup launch strategies. TRIGGERS - Use when user needs help with launch-strategy-startup related tasks.
 category: Startup
 version: 1.0
 ---

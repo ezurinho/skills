@@ -1,7 +1,6 @@
 ---
 name: negotiation-trade
-description: >-
-  In-person negotiation skills and barter/trade techniques. Use when someone needs to negotiate a price, hire a contractor, dispute a bill, buy or sell used goods, or wants to trade skills and labor instead of money.
+description: In-person negotiation skills and barter/trade techniques. Use when someone needs to negotiate a price, hire a contractor, dispute a bill, buy or sell used goods, or wants to trade skills and labor instead of money.
 metadata:
   category: skills
   tagline: >-

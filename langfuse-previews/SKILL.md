@@ -1,9 +1,6 @@
 ---
 name: langfuse-previews
-description: >
-  Use Langfuse's disposable per-PR previews at pr-N.preview.langfuse.com
-  (synthetic data only). Use for preview access, failed deployments, test-data
-  seeding, kubectl debugging, or waking sleeping previews.
+description: Use Langfuse's disposable per-PR previews at pr-N.preview.langfuse.com (synthetic data only). Use for preview access, failed deployments, test-data seeding, kubectl debugging, or waking sleeping previews.
 ---
 
 # Langfuse PR Previews

@@ -1,17 +1,11 @@
 ---
 name: lokalise-migration-deep-dive
-description: 'Execute major migration to Lokalise from other TMS platforms with data
-  migration strategies.
+description: "'Execute major migration to Lokalise from other TMS platforms with data migration strategies. Use when migrating to Lokalise from competitors, performing data imports, or re-platforming existing translation management to Lokalise. Trigger with phrases like \"migrate to lokalise\", \"lokalise migration\", \"switch to lokalise\", \"lokalise import\", \"lokalise replatform\". '"
 
-  Use when migrating to Lokalise from competitors, performing data imports,
 
-  or re-platforming existing translation management to Lokalise.
 
-  Trigger with phrases like "migrate to lokalise", "lokalise migration",
 
-  "switch to lokalise", "lokalise import", "lokalise replatform".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(lokalise2:*), Bash(curl:*), Bash(jq:*),
   Bash(node:*), Bash(python3:*), Bash(mkdir:*), Grep
 version: 1.16.0

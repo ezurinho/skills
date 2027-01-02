@@ -1,16 +1,11 @@
 ---
 name: lindy-ci-integration
-description: 'Configure CI/CD pipelines for testing Lindy AI agent integrations.
+description: "'Configure CI/CD pipelines for testing Lindy AI agent integrations. Use when setting up automated testing, configuring GitHub Actions for webhook receiver tests, or validating agent connectivity in CI. Trigger with phrases like \"lindy CI\", \"lindy GitHub Actions\", \"lindy automated tests\", \"CI lindy pipeline\". '"
 
-  Use when setting up automated testing, configuring GitHub Actions
 
-  for webhook receiver tests, or validating agent connectivity in CI.
 
-  Trigger with phrases like "lindy CI", "lindy GitHub Actions",
 
-  "lindy automated tests", "CI lindy pipeline".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gh:*), Bash(npm:*)
 version: 1.20.0
 license: MIT

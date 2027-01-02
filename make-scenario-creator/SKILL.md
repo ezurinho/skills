@@ -1,15 +1,9 @@
 ---
 name: make-scenario-creator
-description: 'Create make scenario creator operations. Auto-activating skill for Business
-  Automation.
+description: "'Create make scenario creator operations. Auto-activating skill for Business Automation. Triggers on: make scenario creator, make scenario creator Part of the Business Automation skill category. Use when working with make scenario creator functionality. Trigger with phrases like \"make scenario creator\", \"make creator\", \"make\". '"
 
-  Triggers on: make scenario creator, make scenario creator
 
-  Part of the Business Automation skill category. Use when working with make scenario
-  creator functionality. Trigger with phrases like "make scenario creator", "make
-  creator", "make".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

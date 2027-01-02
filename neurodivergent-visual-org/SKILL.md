@@ -1,9 +1,6 @@
 ---
 name: neurodivergent-visual-org
-description: |
-  Creates ADHD-friendly visual organizational tools using Mermaid diagrams
-  optimized for neurodivergent thinking patterns. Auto-detects overwhelm,
-  provides compassionate task breakdowns with realistic time estimates.
+description: Creates ADHD-friendly visual organizational tools using Mermaid diagrams optimized for neurodivergent thinking patterns. Auto-detects overwhelm, provides compassionate task breakdowns with realistic time estimates.
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash
 license: MIT
 metadata:

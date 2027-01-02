@@ -1,5 +1,5 @@
 ---
-name: 监控与告警
+name: monitoring-alerting
 description: "当设计监控系统时，收集系统指标，设置告警规则，分析性能数据。验证监控配置，优化告警策略，和最佳实践。"
 license: MIT
 ---

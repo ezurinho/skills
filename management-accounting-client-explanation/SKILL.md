@@ -1,8 +1,6 @@
 ---
 name: management-accounting-client-explanation
-description: |
-  Explain complex management accountant matters to business managers and leadership teams in plain, honest language.
-  TRIGGERS - Use when a management accountant needs a client explanation & communication guide for business managers and leadership teams in a finance department.
+description: Explain complex management accountant matters to business managers and leadership teams in plain, honest language. TRIGGERS - Use when a management accountant needs a client explanation & communication guide for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

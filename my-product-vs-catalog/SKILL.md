@@ -1,19 +1,6 @@
 ---
 name: my-product-vs-catalog
-description: >
-  Compares the seller's own Mercado Livre listing against the available competing
-  listings of the same catalog product — the buy-box competition — and says where they win,
-  lose, and what to fix first. Use it when a seller asks why they don't win the
-  buy-box, why they don't sell despite the same product, or how they rank inside a
-  catalog, given a Mercado Livre or JoomPulse link or a listing or catalog product
-  identifier. It scores each parameter — price, free shipping, Full, listing type,
-  seller reputation, official store — as Melhor, Na média, Pior, or Criticamente
-  pior, presents reviews and rating as context, and returns a verdict, a comparison
-  table, prioritized actions, and a spreadsheet. Triggers include "why don't I
-  win the buy-box" and the pt-BR "por que não ganho o buy-box". Mercado Livre
-  (Brasil) only; sales and revenue are JoomPulse estimates, not real transactions.
-  For a product and its competitors, use the single-product analysis skill; for one
-  over time, the change-monitor skill.
+description: Compares the seller's own Mercado Livre listing against the available competing listings of the same catalog product — the buy-box competition — and says where they win, lose, and what to fix first. Use it when a seller asks why they don't win the buy-box, why they don't sell despite the same product, or how they rank inside a catalog, given a Mercado Livre or JoomPulse link or a listing or catalog product identifier. It scores each parameter — price, free shipping, Full, listing type, seller reputation, official store — as Melhor, Na média, Pior, or Criticamente pior, presents reviews and rating as context, and returns a verdict, a comparison table, prioritized actions, and a spreadsheet. Triggers include "why don't I win the buy-box" and the pt-BR "por que não ganho o buy-box". Mercado Livre (Brasil) only; sales and revenue are JoomPulse estimates, not real transactions. For a product and its competitors, use the single-product analysis skill; for one over time, the change-monitor skill.
 ---
 
 # Mercado Livre — My Product vs. Catalog (Buy-Box Competitiveness)

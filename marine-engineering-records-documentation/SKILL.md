@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with ship owners, operators and crews.
-  TRIGGERS - Use when a marine engineer needs a records & documentation for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Create and maintain accurate, auditable records for work with ship owners, operators and crews. TRIGGERS - Use when a marine engineer needs a records & documentation for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

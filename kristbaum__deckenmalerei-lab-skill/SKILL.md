@@ -1,5 +1,5 @@
 ---
-name: deckenmalerei-lab-skill
+name: kristbaum__deckenmalerei-lab-skill
 description: Use for any question about Baroque ceiling painting in Germany (Deckenmalerei, Deckenfresko, Deckenbild, Stuck, Stuckatur, Quadratura) — a church, monastery or palace and its painted ceilings, a painter or stuccator of the 17th/18th century, a commissioner, an iconographic programme, or an abbreviation or citation from the printed Corpus. The Deckenmalerei-Lab wiki holds the printed *Corpus der barocken Deckenmalerei* (CBD, 14 vols, Oberbayern) and the online *Corpus der barocken Deckenmalerei in Deutschland* (CbDD, deckenmalerei.eu, all of Germany). Not for Austrian or Italian ceilings or general art history outside these corpora; for writing Wikidata statements from the corpus use extract-cbd-to-wd-skill.
 license: GPL-3.0. LICENSE has complete terms
 compatibility: Best with the Deckenmalerei-Lab MCP connector (https://deckenmalerei-lab.badw.de/mcp); without it, falls back to the public MediaWiki API (https://deckenmalerei-lab.badw.de/api.php) via any HTTP fetch tool. The Iconclass MCP connector is recommended for iconography.

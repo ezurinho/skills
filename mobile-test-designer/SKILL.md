@@ -1,12 +1,6 @@
 ---
 name: mobile-test-designer
-description: >-
-  Design mobile app test coverage: device and OS matrix, gestures, interruptions, network
-  conditions, permissions, background/foreground behavior and install/upgrade paths.
-  Use when a tester says "design mobile tests for this app",
-  "which devices should we test on", "what mobile edge cases are we missing", or describes
-  an iOS or Android feature. Produces a device matrix and scenario coverage map, as a
-  draft that stops for review.
+description: "Design mobile app test coverage: device and OS matrix, gestures, interruptions, network conditions, permissions, background/foreground behavior and install/upgrade paths. Use when a tester says \"design mobile tests for this app\", \"which devices should we test on\", \"what mobile edge cases are we missing\", or describes an iOS or Android feature. Produces a device matrix and scenario coverage map, as a draft that stops for review."
 license: MIT
 metadata:
   author: TheTestingAcademy

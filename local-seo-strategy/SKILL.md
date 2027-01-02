@@ -1,8 +1,6 @@
 ---
 name: local-seo-strategy
-description: |
-  Design local SEO strategies for businesses.
-  TRIGGERS - Use when user needs help with local-seo-strategy related tasks.
+description: Design local SEO strategies for businesses. TRIGGERS - Use when user needs help with local-seo-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: masonry-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for builders, homeowners and heritage organisations are checked and sustained.
-  TRIGGERS - Use when a mason and bricklayer needs a follow-up & maintenance schedule for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Plan follow-up and maintenance so gains for builders, homeowners and heritage organisations are checked and sustained. TRIGGERS - Use when a mason and bricklayer needs a follow-up & maintenance schedule for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

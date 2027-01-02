@@ -1,7 +1,7 @@
 ---
 name: kling-ai-generate-image
 description: "Use when writing Kling AI / 可灵 image prompts, generating posters/product stills, or editing images via text_to_image and image_to_image."
-risk: safe
+risk: low
 source: "klingai-tech/claude-plugin (MIT)"
 source_repo: klingai-tech/claude-plugin
 source_type: official

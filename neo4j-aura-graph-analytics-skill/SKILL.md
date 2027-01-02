@@ -1,15 +1,6 @@
 ---
 name: neo4j-aura-graph-analytics-skill
-description: Serverless Aura Graph Analytics (AGA) GDS Sessions — covers GdsSessions,
-  AuraGraphDataScience, AuraAPICredentials, DbmsConnectionInfo, SessionMemory, get_or_create,
-  remote graph projection with gds.graph.project.cypher and gds.graph.project.remote,
-  gds.graph.project.native, gds.graph.construct, graphdatascience client 2.0 session
-  endpoints, async compute and gds.jobs, AuraDB Cypher API memory/sessionId projection,
-  algorithms, write-back, and session lifecycle. Use for AuraDB-connected, self-managed
-  Neo4j, or standalone DataFrame/Spark session workloads.
-  Does NOT cover the embedded GDS plugin on Aura Pro or self-managed Neo4j — use neo4j-gds-skill.
-  Does NOT handle Cypher authoring — use neo4j-cypher-skill.
-  Does NOT cover Snowflake Graph Analytics — use neo4j-snowflake-graph-analytics-skill.
+description: Serverless Aura Graph Analytics (AGA) GDS Sessions — covers GdsSessions, AuraGraphDataScience, AuraAPICredentials, DbmsConnectionInfo, SessionMemory, get_or_create, remote graph projection with gds.graph.project.cypher and gds.graph.project.remote, gds.graph.project.native, gds.graph.construct, graphdatascience client 2.0 session endpoints, async compute and gds.jobs, AuraDB Cypher API memory/sessionId projection, algorithms, write-back, and session lifecycle. Use for AuraDB-connected, self-managed Neo4j, or standalone DataFrame/Spark session workloads. Does NOT cover the embedded GDS plugin on Aura Pro or self-managed Neo4j — use neo4j-gds-skill. Does NOT handle Cypher authoring — use neo4j-cypher-skill. Does NOT cover Snowflake Graph Analytics — use neo4j-snowflake-graph-analytics-skill.
 version: 1.0.16
 allowed-tools: Bash WebFetch
 ---

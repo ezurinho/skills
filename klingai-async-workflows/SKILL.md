@@ -1,13 +1,9 @@
 ---
 name: klingai-async-workflows
-description: 'Build async video generation workflows with Kling AI using queues, state
-  machines, and
+description: "'Build async video generation workflows with Kling AI using queues, state machines, and event-driven patterns. Trigger with phrases like ''klingai async'', ''kling ai workflow'', ''klingai pipeline'', ''async video generation''. '"
 
-  event-driven patterns. Trigger with phrases like ''klingai async'', ''kling ai workflow'',
 
-  ''klingai pipeline'', ''async video generation''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

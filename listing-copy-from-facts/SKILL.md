@@ -1,8 +1,6 @@
 ---
 name: listing-copy-from-facts
-description: >-
-  Drafts listing copy from property facts the user supplies. Use when the user
-  asks for listing text that stays inside stated facts.
+description: Drafts listing copy from property facts the user supplies. Use when the user asks for listing text that stays inside stated facts.
 license: Apache-2.0
 metadata:
   category: real-estate

@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-intake-assessment
-description: |
-  Run a structured intake and initial assessment for homeowners, businesses and vehicle owners in clients' premises and vehicles.
-  TRIGGERS - Use when a locksmith needs a intake & initial assessment for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Run a structured intake and initial assessment for homeowners, businesses and vehicle owners in clients' premises and vehicles. TRIGGERS - Use when a locksmith needs a intake & initial assessment for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

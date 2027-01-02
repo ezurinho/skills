@@ -1,8 +1,6 @@
 ---
 name: mentorship-curriculum
-description: |
-  Create mentorship program curricula with milestones.
-  TRIGGERS - Use when user needs help with mentorship-curriculum related tasks.
+description: Create mentorship program curricula with milestones. TRIGGERS - Use when user needs help with mentorship-curriculum related tasks.
 category: Education
 version: 1.0
 ---

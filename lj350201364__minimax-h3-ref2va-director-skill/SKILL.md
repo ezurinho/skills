@@ -1,5 +1,5 @@
 ---
-name: minimaxh3-vibe
+name: lj350201364__minimax-h3-ref2va-director-skill
 description: 将图片、视频、音频参考与简短创意扩写为 MiniMax H3 Ref2VA 英文六段提示词，强调标签映射、口型物理合理性、道具账本和逐镜状态继承。适用于全参考视频提示词扩写、单人氛围短片及连续性修订，不负责直接渲染视频。
 ---
 

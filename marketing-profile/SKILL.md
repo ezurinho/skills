@@ -1,15 +1,6 @@
 ---
 name: marketing-profile
-description: >
-  Use when the user says profile, product context, product profile,
-  positioning, target audience, ICP, describe my product, 产品档案,
-  产品上下文, 产品定位, 目标受众, company profile, 公司档案, set
-  up my product, or needs product facts confirmed before a marketing
-  run. Read the fact-source entry docs/fact-sources.md and follow it to
-  the live site, the new-site repo, and competitor research. Check coverage against the
-  fifteen-section checklist; search only to judge coverage, never copy
-  product facts into this repo, never write a second company dossier.
-  Not for playbook init, phase navigation, or conversion copy.
+description: Use when the user says profile, product context, product profile, positioning, target audience, ICP, describe my product, 产品档案, 产品上下文, 产品定位, 目标受众, company profile, 公司档案, set up my product, or needs product facts confirmed before a marketing run. Read the fact-source entry docs/fact-sources.md and follow it to the live site, the new-site repo, and competitor research. Check coverage against the fifteen-section checklist; search only to judge coverage, never copy product facts into this repo, never write a second company dossier. Not for playbook init, phase navigation, or conversion copy.
 ---
 
 # 营销档案（指路）

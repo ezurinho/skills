@@ -1,5 +1,5 @@
 ---
-name: montecarlo-manage-mac
+name: manage-mac
 description: Create, edit, validate, and import Monitors-as-Code YAML files. CLI-first; falls back to MC MCP tools, then manual validation.
 when_to_use: |
   Invoke when the user has a MaC YAML file they want to create, edit, or validate, or when they

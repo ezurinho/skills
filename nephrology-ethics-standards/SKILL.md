@@ -1,8 +1,6 @@
 ---
 name: nephrology-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a nephrologist.
-  TRIGGERS - Use when a nephrologist needs a ethics & professional standards for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Apply the ethical codes and professional standards that govern a nephrologist. TRIGGERS - Use when a nephrologist needs a ethics & professional standards for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: music-education-new-client-onboarding
-description: |
-  Onboard music students of all ages and their parents smoothly into a music teacher's service in music services, schools and private studios.
-  TRIGGERS - Use when a music teacher needs a new client onboarding pack for music students of all ages and their parents in music services, schools and private studios.
+description: Onboard music students of all ages and their parents smoothly into a music teacher's service in music services, schools and private studios. TRIGGERS - Use when a music teacher needs a new client onboarding pack for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

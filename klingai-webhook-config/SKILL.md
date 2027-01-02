@@ -1,14 +1,9 @@
 ---
 name: klingai-webhook-config
-description: 'Configure webhook callbacks for Kling AI task completion. Use when building
-  event-driven
+description: "'Configure webhook callbacks for Kling AI task completion. Use when building event-driven pipelines or replacing polling. Trigger with phrases like ''klingai webhook'', ''kling ai callback'', ''klingai notifications'', ''video completion webhook''. '"
 
-  pipelines or replacing polling. Trigger with phrases like ''klingai webhook'', ''kling
-  ai callback'',
 
-  ''klingai notifications'', ''video completion webhook''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

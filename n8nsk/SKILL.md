@@ -1,5 +1,5 @@
 ---
-name: n8n
+name: n8nsk
 description: Manage n8n workflows and automations via API. Use when working with n8n workflows, executions, or automation tasks - listing workflows, activating/deactivating, checking execution status, manually triggering workflows, or debugging automation issues.
 ---
 

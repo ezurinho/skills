@@ -1,8 +1,6 @@
 ---
 name: master-planning
-description: |
-  Design master plans for developments.
-  TRIGGERS - Use when user needs help with master-planning related tasks.
+description: Design master plans for developments. TRIGGERS - Use when user needs help with master-planning related tasks.
 category: Architecture
 version: 1.0
 ---

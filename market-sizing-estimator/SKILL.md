@@ -1,5 +1,5 @@
 ---
-name: MAR-017-market-sizing-estimator
+name: market-sizing-estimator
 description: "Generated Analytical skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

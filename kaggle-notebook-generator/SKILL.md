@@ -1,9 +1,6 @@
 ---  
 name: kaggle-notebook-generator  
-description: >  
-  Generates a complete Kaggle Notebook (`*.ipynb`) from a natural‑language user query.  
-  Use when the user asks for a Kaggle notebook, a Kaggle “kernel”, or a reproducible notebook for a competition/ dataset.  
-  Do **NOT** use for generic scripts that are not intended to run on Kaggle, for HTML‑only notebooks, or when the user explicitly wants only a code snippet without notebook metadata.  
+description: Generates a complete Kaggle Notebook (`*.ipynb`) from a natural‑language user query. Use when the user asks for a Kaggle notebook, a Kaggle “kernel”, or a reproducible notebook for a competition/ dataset. Do **NOT** use for generic scripts that are not intended to run on Kaggle, for HTML‑only notebooks, or when the user explicitly wants only a code snippet without notebook metadata.
 version: "1.0.0"  
 tags: [kaggle, notebook, ipynb, data‑science, automation]  
 context_priority: high  

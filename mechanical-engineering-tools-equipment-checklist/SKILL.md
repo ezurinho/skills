@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a mechanical engineer relies on.
-  TRIGGERS - Use when a mechanical engineer needs a tools & equipment checklist for manufacturing and product clients in design offices, factories and test facilities.
+description: Select, check and maintain the tools and equipment a mechanical engineer relies on. TRIGGERS - Use when a mechanical engineer needs a tools & equipment checklist for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

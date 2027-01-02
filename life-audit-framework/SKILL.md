@@ -1,8 +1,6 @@
 ---
 name: life-audit-framework
-description: |
-  Design life audit frameworks.
-  TRIGGERS - Use when user needs help with life-audit-framework related tasks.
+description: Design life audit frameworks. TRIGGERS - Use when user needs help with life-audit-framework related tasks.
 category: Personal Development
 version: 1.0
 ---

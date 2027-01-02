@@ -2,7 +2,7 @@
 name: magento-indexing-caching
 description: "Speed up Magento by managing indexers correctly, configuring Varnish full-page cache, and using Redis for session and object caching"
 category: platform-magento
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [magento, indexing, varnish, full-page-cache, fpc, redis, cache-management, performance]

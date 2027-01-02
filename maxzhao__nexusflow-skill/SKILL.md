@@ -1,5 +1,5 @@
 ---
-name: nexusflow-skill
+name: maxzhao__nexusflow-skill
 description: Operate Unreal Engine and Blueprint workflows through the NexusFlow desktop application's MCP server.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: marketing-analytics-plan
-description: |
-  Design marketing analytics frameworks.
-  TRIGGERS - Use when user needs help with marketing-analytics-plan related tasks.
+description: Design marketing analytics frameworks. TRIGGERS - Use when user needs help with marketing-analytics-plan related tasks.
 category: Data & Analytics
 version: 1.0
 ---

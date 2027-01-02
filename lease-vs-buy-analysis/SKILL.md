@@ -1,8 +1,6 @@
 ---
 name: lease-vs-buy-analysis
-description: |
-  Create lease vs buy analysis frameworks for customers.
-  TRIGGERS - Use when user needs help with lease-vs-buy-analysis related tasks.
+description: Create lease vs buy analysis frameworks for customers. TRIGGERS - Use when user needs help with lease-vs-buy-analysis related tasks.
 category: Automotive
 version: 1.0
 ---

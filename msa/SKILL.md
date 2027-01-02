@@ -1,5 +1,5 @@
 ---
-name: bioconductor-msa
+name: msa
 description: The 'msa' package provides a unified R/Bioconductor interface to the multiple sequence alignment algorithms ClustalW, ClustalOmega, and Muscle. All three algorithms are integrated in the package, therefore, they do not depend on any externa
 when_to_use: "Use when: Performing multiple sequence alignment of amino acid or nucleotide sequences using msa().; Generating highly customizable, publication-ready PDF visualizations of alignments using msaPrettyPrint().; Calculating consensus sequences and conservation scores using msaConsensusSequence() and msaConservationScore().. Not for: For aligning massive genomic datasets (e.g., whole genomes), use minimap2 because msa is designed for gene- or protein-scale alignments.; For basic pairwise sequence alignments, use pwalign because it is specifically built for pairwise comparisons."
 user-invocable: false

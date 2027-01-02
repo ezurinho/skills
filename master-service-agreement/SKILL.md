@@ -1,8 +1,6 @@
 ---
 name: master-service-agreement
-description: |
-  Draft master service agreements with terms.
-  TRIGGERS - Use when user needs help with master-service-agreement related tasks.
+description: Draft master service agreements with terms. TRIGGERS - Use when user needs help with master-service-agreement related tasks.
 category: Consulting
 version: 1.0
 ---

@@ -1,16 +1,6 @@
 ---
 name: lead-targeted-research
-description: >
-  Use when researching a specific named company, doing a company deep dive,
-  prospect background check, single-company analysis, prospect intelligence,
-  targeted research, value mapping for one target, 客户背调, 定向调研,
-  单个公司调研, or 价值匹配. Run a six-source public-intelligence pass on
-  one already identified prospect, then map findings to product USPs for a
-  Value Alignment Summary, Custom Opportunity Framing, and Strategic
-  Narrative. Distinct from lead-company-research, which builds batch
-  prospect lists. Read the ledger product_context and the approved USP
-  file; invent no intelligence when a source is empty. Not for batch
-  company lists, contact harvesting, or sending outreach.
+description: Use when researching a specific named company, doing a company deep dive, prospect background check, single-company analysis, prospect intelligence, targeted research, value mapping for one target, 客户背调, 定向调研, 单个公司调研, or 价值匹配. Run a six-source public-intelligence pass on one already identified prospect, then map findings to product USPs for a Value Alignment Summary, Custom Opportunity Framing, and Strategic Narrative. Distinct from lead-company-research, which builds batch prospect lists. Read the ledger product_context and the approved USP file; invent no intelligence when a source is empty. Not for batch company lists, contact harvesting, or sending outreach.
 ---
 
 # 定向客户调研（单公司深调与价值映射）

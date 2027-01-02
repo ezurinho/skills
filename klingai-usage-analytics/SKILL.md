@@ -1,13 +1,9 @@
 ---
 name: klingai-usage-analytics
-description: 'Build usage analytics and reporting for Kling AI video generation. Use
-  when tracking patterns,
+description: "'Build usage analytics and reporting for Kling AI video generation. Use when tracking patterns, analyzing costs, or building dashboards. Trigger with phrases like ''klingai analytics'', ''kling ai usage report'', ''klingai metrics'', ''video generation stats''. '"
 
-  analyzing costs, or building dashboards. Trigger with phrases like ''klingai analytics'',
 
-  ''kling ai usage report'', ''klingai metrics'', ''video generation stats''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

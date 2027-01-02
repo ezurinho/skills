@@ -1,8 +1,6 @@
 ---
 name: music-nft-strategy
-description: |
-  Design music NFT strategies.
-  TRIGGERS - Use when user needs help with music-nft-strategy related tasks.
+description: Design music NFT strategies. TRIGGERS - Use when user needs help with music-nft-strategy related tasks.
 category: Music Industry
 version: 1.0
 ---

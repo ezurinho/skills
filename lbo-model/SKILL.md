@@ -1,14 +1,6 @@
 ---
 name: "lbo-model"
-description: >-
-  Builds a leveraged buyout model: sources and uses, a debt schedule with cash
-  sweep, operating projections, and returns to the sponsor as IRR and money
-  multiple, plus sensitivity on entry multiple, exit multiple, and leverage.
-  Use when the user asks to "build an LBO model", "what returns does this deal
-  generate", "run the sponsor returns", "how much leverage can this support",
-  "model the buyout", or "IRR and MOIC for this transaction". Do NOT use for
-  intrinsic cash-flow valuation, trading comparables, or corporate budgeting
-  and forecasting.
+description: "Builds a leveraged buyout model: sources and uses, a debt schedule with cash sweep, operating projections, and returns to the sponsor as IRR and money multiple, plus sensitivity on entry multiple, exit multiple, and leverage. Use when the user asks to \"build an LBO model\", \"what returns does this deal generate\", \"run the sponsor returns\", \"how much leverage can this support\", \"model the buyout\", or \"IRR and MOIC for this transaction\". Do NOT use for intrinsic cash-flow valuation, trading comparables, or corporate budgeting and forecasting."
 metadata:
   icon: MoneyHand
 license: MIT

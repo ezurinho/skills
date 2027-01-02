@@ -1,5 +1,5 @@
 ---
-name: FIN-045-m-a-synergy-estimator
+name: m-a-synergy-estimator
 description: "Generated Transformative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

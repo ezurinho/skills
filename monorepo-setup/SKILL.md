@@ -1,8 +1,6 @@
 ---
 name: monorepo-setup
-description: |
-  Set up monorepo architectures with tooling.
-  TRIGGERS - Use when user needs help with monorepo-setup related tasks.
+description: Set up monorepo architectures with tooling. TRIGGERS - Use when user needs help with monorepo-setup related tasks.
 category: Development
 version: 1.0
 ---

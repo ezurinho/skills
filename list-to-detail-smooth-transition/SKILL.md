@@ -1,11 +1,6 @@
 ---
 name: list-to-detail-smooth-transition
-description: >-
-  Taobao-style navigation data path: first-paint preview/snapshot, press-in
-  prefetch, main fetch parallel with push, silent refresh. Does NOT own
-  transition-frame render budget. Use for list→detail / list→list TTI,
-  onPressIn prefetch, peek/remember hydrate. For slide/jank during animation,
-  use page-transition-render-budget.
+description: "Taobao-style navigation data path: first-paint preview/snapshot, press-in prefetch, main fetch parallel with push, silent refresh. Does NOT own transition-frame render budget. Use for list→detail / list→list TTI, onPressIn prefetch, peek/remember hydrate. For slide/jank during animation, use page-transition-render-budget."
 ---
 
 # List → Detail / List 淘宝式切换（数据路径）

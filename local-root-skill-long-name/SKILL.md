@@ -1,5 +1,5 @@
 ---
-name: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+name: local-root-skill-long-name
 description: A frontmatter name one character over the 64-character limit.
 ---
 

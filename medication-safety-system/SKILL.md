@@ -1,8 +1,6 @@
 ---
 name: medication-safety-system
-description: |
-  Design medication safety systems.
-  TRIGGERS - Use when user needs help with medication-safety-system related tasks.
+description: Design medication safety systems. TRIGGERS - Use when user needs help with medication-safety-system related tasks.
 category: Healthcare
 version: 1.0
 ---

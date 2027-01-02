@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-compliance-checklist
-description: |
-  Check work in mediation venues and hearing rooms against the laws, standards and codes that govern a mediator and arbitrator.
-  TRIGGERS - Use when a mediator and arbitrator needs a compliance & standards checklist for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Check work in mediation venues and hearing rooms against the laws, standards and codes that govern a mediator and arbitrator. TRIGGERS - Use when a mediator and arbitrator needs a compliance & standards checklist for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

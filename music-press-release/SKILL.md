@@ -1,8 +1,6 @@
 ---
 name: music-press-release
-description: |
-  Write music press releases for releases and events.
-  TRIGGERS - Use when user needs help with music-press-release related tasks.
+description: Write music press releases for releases and events. TRIGGERS - Use when user needs help with music-press-release related tasks.
 category: Media
 version: 1.0
 ---

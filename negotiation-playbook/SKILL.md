@@ -1,8 +1,6 @@
 ---
 name: negotiation-playbook
-description: |
-  Create negotiation playbooks with tactics and BATNA.
-  TRIGGERS - Use when user needs help with negotiation-playbook related tasks.
+description: Create negotiation playbooks with tactics and BATNA. TRIGGERS - Use when user needs help with negotiation-playbook related tasks.
 category: Consulting
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: maturity-model
-description: |
-  Build maturity models for capability assessment and roadmapping.
-  TRIGGERS - Use when user needs help with maturity-model related tasks.
+description: Build maturity models for capability assessment and roadmapping. TRIGGERS - Use when user needs help with maturity-model related tasks.
 category: Consulting
 version: 1.0
 ---

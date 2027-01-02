@@ -1,8 +1,6 @@
 ---
 name: maintenance-agreement
-description: |
-  Draft maintenance agreement outlines with scope.
-  TRIGGERS - Use when user needs help with maintenance-agreement related tasks.
+description: Draft maintenance agreement outlines with scope. TRIGGERS - Use when user needs help with maintenance-agreement related tasks.
 category: Legal
 version: 1.0
 ---

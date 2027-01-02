@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-safety-protocol
-description: |
-  Work safely in clinics, spas and sports settings: a practical safety protocol for a massage therapist and clients seeking treatment for tension, pain or relaxation.
-  TRIGGERS - Use when a massage therapist needs a safety protocol for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: "Work safely in clinics, spas and sports settings: a practical safety protocol for a massage therapist and clients seeking treatment for tension, pain or relaxation. TRIGGERS - Use when a massage therapist needs a safety protocol for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings."
 category: Massage Therapy
 license: MIT
 version: 1.0

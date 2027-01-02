@@ -1,8 +1,6 @@
 ---
 name: mine-operations-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe mine operations manager practice.
-  TRIGGERS - Use when a mine operations manager needs a mentoring & training junior staff for mining companies and mineral buyers in mines and processing plants.
+description: Train and mentor junior colleagues toward competent, safe mine operations manager practice. TRIGGERS - Use when a mine operations manager needs a mentoring & training junior staff for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

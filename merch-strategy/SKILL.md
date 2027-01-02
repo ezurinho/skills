@@ -1,8 +1,6 @@
 ---
 name: merch-strategy
-description: |
-  Design merchandise strategies with products and pricing.
-  TRIGGERS - Use when user needs help with merch-strategy related tasks.
+description: Design merchandise strategies with products and pricing. TRIGGERS - Use when user needs help with merch-strategy related tasks.
 category: Media
 version: 1.0
 ---

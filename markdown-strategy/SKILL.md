@@ -1,8 +1,6 @@
 ---
 name: markdown-strategy
-description: |
-  Design markdown strategies for seasonal retail.
-  TRIGGERS - Use when user needs help with markdown-strategy related tasks.
+description: Design markdown strategies for seasonal retail. TRIGGERS - Use when user needs help with markdown-strategy related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

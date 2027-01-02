@@ -1,8 +1,6 @@
 ---
 name: music-tech-product
-description: |
-  Design music technology products.
-  TRIGGERS - Use when user needs help with music-tech-product related tasks.
+description: Design music technology products. TRIGGERS - Use when user needs help with music-tech-product related tasks.
 category: Music Industry
 version: 1.0
 ---

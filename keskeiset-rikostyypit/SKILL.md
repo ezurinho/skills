@@ -1,16 +1,6 @@
 ---
 name: keskeiset-rikostyypit
-description: >
-  Keskeisten rikostyyppien tunnusmerkistöt ja rajanvedot Suomen
-  rikosoikeudessa (rikoslaki 39/1889, erityisosa). Käytä tätä skilliä,
-  kun jäsennetään mihin rikosnimikkeeseen teko mahdollisesti sopii,
-  erotetaan perus-, törkeä- ja lievä tekomuoto, vedetään rajaa
-  lähirikosten välillä (esim. varkaus–kavallus–petos) tai arvioidaan
-  talous-, väkivalta-, omaisuus- tai seksuaalirikoksen tunnusmerkistöä
-  puolustuksen, asianomistajan tai compliancen näkökulmasta. Triggeröi
-  sanoista: rikosnimike, varkaus, petos, kavallus, pahoinpitely,
-  talousrikos, kirjanpitorikos, veropetos, velallisen rikos,
-  seksuaalirikos, huumausainerikos, törkeä tekomuoto, rikostyyppi.
+description: "Keskeisten rikostyyppien tunnusmerkistöt ja rajanvedot Suomen rikosoikeudessa (rikoslaki 39/1889, erityisosa). Käytä tätä skilliä, kun jäsennetään mihin rikosnimikkeeseen teko mahdollisesti sopii, erotetaan perus-, törkeä- ja lievä tekomuoto, vedetään rajaa lähirikosten välillä (esim. varkaus–kavallus–petos) tai arvioidaan talous-, väkivalta-, omaisuus- tai seksuaalirikoksen tunnusmerkistöä puolustuksen, asianomistajan tai compliancen näkökulmasta. Triggeröi sanoista: rikosnimike, varkaus, petos, kavallus, pahoinpitely, talousrikos, kirjanpitorikos, veropetos, velallisen rikos, seksuaalirikos, huumausainerikos, törkeä tekomuoto, rikostyyppi."
 ---
 
 # Keskeiset rikostyypit — nimike, tekomuoto ja rajanveto

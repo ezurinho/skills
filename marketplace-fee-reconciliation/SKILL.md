@@ -2,7 +2,7 @@
 name: marketplace-fee-reconciliation
 description: "Reconcile and analyze seller fees from Amazon, eBay, Walmart, and Etsy with net revenue calculation, fee categorization, and optimization recommendations"
 category: data-analytics
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [marketplace-fees, reconciliation, amazon-fees]

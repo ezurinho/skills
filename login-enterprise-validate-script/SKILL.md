@@ -1,10 +1,6 @@
 ---
 name: login-enterprise-validate-script
-description: >-
-  Validate a Login Enterprise .cs automation script against the 8 Roslyn analyzer
-  rules. Checks for correct timer usage, prohibited API calls, proper ScriptBase
-  inheritance, and other compliance requirements. Use when the user asks to validate,
-  check, or lint a Login Enterprise script.
+description: Validate a Login Enterprise .cs automation script against the 8 Roslyn analyzer rules. Checks for correct timer usage, prohibited API calls, proper ScriptBase inheritance, and other compliance requirements. Use when the user asks to validate, check, or lint a Login Enterprise script.
 license: Apache-2.0
 compatibility: >-
   Requires Windows, .NET 8 SDK, and Login Enterprise ScriptEditor installed

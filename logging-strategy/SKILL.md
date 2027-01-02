@@ -1,8 +1,6 @@
 ---
 name: logging-strategy
-description: |
-  Design logging strategies with levels and aggregation.
-  TRIGGERS - Use when user needs help with logging-strategy related tasks.
+description: Design logging strategies with levels and aggregation. TRIGGERS - Use when user needs help with logging-strategy related tasks.
 category: Development
 version: 1.0
 ---

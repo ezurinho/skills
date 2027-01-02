@@ -1,16 +1,11 @@
 ---
 name: lindy-hello-world
-description: 'Create your first Lindy AI agent with a real trigger and action.
+description: "'Create your first Lindy AI agent with a real trigger and action. Use when starting with Lindy, testing your setup, or learning basic agent workflow patterns. Trigger with phrases like \"lindy hello world\", \"lindy example\", \"lindy quick start\", \"simple lindy agent\", \"first lindy\". '"
 
-  Use when starting with Lindy, testing your setup,
 
-  or learning basic agent workflow patterns.
 
-  Trigger with phrases like "lindy hello world", "lindy example",
 
-  "lindy quick start", "simple lindy agent", "first lindy".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.20.0
 license: MIT

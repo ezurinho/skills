@@ -1,9 +1,6 @@
 ---
 name: meta-router
-description: |
-  Primary intent classifier and entry point for all skill routing. Routes requests through
-  the unified 7-router hierarchy based on intent analysis. Triggers on any task requiring
-  specialized skills or delegation.
+description: Primary intent classifier and entry point for all skill routing. Routes requests through the unified 7-router hierarchy based on intent analysis. Triggers on any task requiring specialized skills or delegation.
 ---
 
 # Meta Router

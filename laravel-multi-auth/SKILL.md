@@ -1,4 +1,5 @@
 ---
+name: laravel-multi-auth
 description: Configure multi auth guard in Laravel with separate tables, models, guards, providers, middleware, and password reset for different user types.
 ---
 

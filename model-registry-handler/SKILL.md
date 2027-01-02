@@ -1,5 +1,5 @@
 ---
-name: DAT-099-model-registry-handler
+name: model-registry-handler
 description: "Generated Conversational skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

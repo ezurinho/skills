@@ -1,8 +1,6 @@
 ---
 name: music-education-platform
-description: |
-  Design music education platforms.
-  TRIGGERS - Use when user needs help with music-education-platform related tasks.
+description: Design music education platforms. TRIGGERS - Use when user needs help with music-education-platform related tasks.
 category: Music Industry
 version: 1.0
 ---

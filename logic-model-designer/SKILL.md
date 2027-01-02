@@ -1,8 +1,6 @@
 ---
 name: logic-model-designer
-description: |
-  Design logic models for programs.
-  TRIGGERS - Use when user needs help with logic-model-designer related tasks.
+description: Design logic models for programs. TRIGGERS - Use when user needs help with logic-model-designer related tasks.
 category: Nonprofit
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: maritime-operations
-description: |
-  Design maritime operations.
-  TRIGGERS - Use when user needs help with maritime-operations related tasks.
+description: Design maritime operations. TRIGGERS - Use when user needs help with maritime-operations related tasks.
 category: Marine
 version: 1.0
 ---

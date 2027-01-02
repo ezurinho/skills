@@ -1,8 +1,6 @@
 ---
 name: lead-enrichment-workflow
-description: |
-  Build lead enrichment workflows with data.
-  TRIGGERS - Use when user needs help with lead-enrichment-workflow related tasks.
+description: Build lead enrichment workflows with data. TRIGGERS - Use when user needs help with lead-enrichment-workflow related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

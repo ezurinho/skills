@@ -1,8 +1,6 @@
 ---
 name: music-sync-strategy
-description: |
-  Design music sync licensing strategies.
-  TRIGGERS - Use when user needs help with music-sync-strategy related tasks.
+description: Design music sync licensing strategies. TRIGGERS - Use when user needs help with music-sync-strategy related tasks.
 category: Music Industry
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: masonry-referral-coordination
-description: |
-  Refer builders, homeowners and heritage organisations onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a mason and bricklayer needs a referral & coordination for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Refer builders, homeowners and heritage organisations onward and coordinate with other professionals and services. TRIGGERS - Use when a mason and bricklayer needs a referral & coordination for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

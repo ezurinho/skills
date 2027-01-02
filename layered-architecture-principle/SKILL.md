@@ -1,5 +1,5 @@
 ---
-name: 分层架构原则
+name: layered-architecture-principle
 description: "将系统划分为职责明确的层次，每层只与相邻层交互，实现关注点分离和独立变化。"
 license: MIT
 ---

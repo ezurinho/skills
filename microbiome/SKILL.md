@@ -1,5 +1,5 @@
 ---
-name: bioconductor-microbiome
+name: microbiome
 description: Utilities for microbiome analysis.
 when_to_use: "Use when: Facilitating phyloseq-based exploration and analysis of taxonomic profiling data.; Performing manipulation, statistical analysis, and visualization of taxonomic profiling data.; Standardizing analyses and developing best practices for targeted microbiome analysis.. Not for: For new projects or multi-omics data analysis, use the miaverse project instead, as microbiome development has been discontinued.; For workflows based on the new TreeSummarizedExperiment data container, use miaverse packages instead of microbiome."
 user-invocable: false

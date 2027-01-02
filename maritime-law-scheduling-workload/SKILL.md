@@ -1,8 +1,6 @@
 ---
 name: maritime-law-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a maritime solicitor in a shipping law firm and admiralty courts.
-  TRIGGERS - Use when a maritime solicitor needs a scheduling & workload management for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Plan schedules, caseloads and turnaround times for a maritime solicitor in a shipping law firm and admiralty courts. TRIGGERS - Use when a maritime solicitor needs a scheduling & workload management for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

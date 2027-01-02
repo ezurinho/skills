@@ -1,8 +1,6 @@
 ---
 name: mining-operations-plan
-description: |
-  Plan mining operations.
-  TRIGGERS - Use when user needs help with mining-operations-plan related tasks.
+description: Plan mining operations. TRIGGERS - Use when user needs help with mining-operations-plan related tasks.
 category: Mining
 version: 1.0
 ---

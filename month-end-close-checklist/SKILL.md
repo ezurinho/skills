@@ -1,8 +1,6 @@
 ---
 name: month-end-close-checklist
-description: >-
-  Builds a month-end close checklist from cutoffs and owners the user names. Use
-  when the user asks what remains before books close.
+description: Builds a month-end close checklist from cutoffs and owners the user names. Use when the user asks what remains before books close.
 license: Apache-2.0
 metadata:
   category: accounting

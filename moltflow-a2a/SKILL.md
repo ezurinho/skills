@@ -3,7 +3,7 @@ name: moltflow-a2a
 description: "Agent-to-Agent protocol for MoltFlow: agent discovery, encrypted messaging, group management, content policy. Use when: a2a, agent card, agent message, encrypted, content policy, agent discovery."
 source: "MoltFlow Team"
 version: "2.16.1"
-risk: safe
+risk: low
 requiredEnv:
   - MOLTFLOW_API_KEY
 primaryEnv: MOLTFLOW_API_KEY

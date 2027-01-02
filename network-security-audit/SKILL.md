@@ -1,8 +1,6 @@
 ---
 name: network-security-audit
-description: |
-  Conduct network security audits with testing.
-  TRIGGERS - Use when user needs help with network-security-audit related tasks.
+description: Conduct network security audits with testing. TRIGGERS - Use when user needs help with network-security-audit related tasks.
 category: Cybersecurity
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a livestock farmer.
-  TRIGGERS - Use when a livestock farmer needs a metrics & outcomes review for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Track, interpret and act on the outcome metrics that matter for a livestock farmer. TRIGGERS - Use when a livestock farmer needs a metrics & outcomes review for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

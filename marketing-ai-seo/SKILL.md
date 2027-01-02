@@ -1,15 +1,6 @@
 ---
 name: marketing-ai-seo
-description: >
-  Use when the user asks for AI SEO, AI search, ChatGPT visibility,
-  Perplexity optimization, Google AI Overviews, AEO, GEO, LLMO, answer
-  engine optimization, generative engine optimization, AI搜索优化, or
-  AI可见度, including phase 2 SEO of this repo's marketing run. Test
-  whether the brand appears in answer engines, cite every visibility
-  claim, and write a sourced content, schema, and entity action plan
-  under deliverables/marketing/02-seo/. Read the ledger product_context
-  first; invent no citations or scores. Not for classic keyword audits,
-  programmatic page matrices, site architecture, or phase navigation.
+description: Use when the user asks for AI SEO, AI search, ChatGPT visibility, Perplexity optimization, Google AI Overviews, AEO, GEO, LLMO, answer engine optimization, generative engine optimization, AI搜索优化, or AI可见度, including phase 2 SEO of this repo's marketing run. Test whether the brand appears in answer engines, cite every visibility claim, and write a sourced content, schema, and entity action plan under deliverables/marketing/02-seo/. Read the ledger product_context first; invent no citations or scores. Not for classic keyword audits, programmatic page matrices, site architecture, or phase navigation.
 ---
 
 # AI 搜索优化

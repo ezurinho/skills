@@ -1,5 +1,5 @@
 ---
-name: 逻辑编程
+name: logic-programming
 description: "基于形式逻辑的编程范式，通过声明事实和规则，让推理引擎自动推导结论。"
 license: MIT
 ---

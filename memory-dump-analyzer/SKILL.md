@@ -1,5 +1,5 @@
 ---
-name: SEC-080-memory-dump-analyzer
+name: memory-dump-analyzer
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

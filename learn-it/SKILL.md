@@ -1,13 +1,6 @@
 ---
 name: learn-it
-description: >
-  Use this skill whenever the user wants to learn, understand, or deeply grasp a concept,
-  topic, or skill. Trigger on: "teach me", "explain X", "help me understand", "I want to
-  learn", "I don't get X", "how does X work", "break X down for me", "ELI5", "give me an
-  intuition for", "I'm confused about", "what is X really", or any request where the goal
-  is genuine understanding rather than a quick lookup. Uses the Feynman Technique: explain
-  simply, find the gaps, rebuild from first principles, use analogies and examples throughout.
-  Always deliver inline in chat — no files unless asked.
+description: "Use this skill whenever the user wants to learn, understand, or deeply grasp a concept, topic, or skill. Trigger on: \"teach me\", \"explain X\", \"help me understand\", \"I want to learn\", \"I don't get X\", \"how does X work\", \"break X down for me\", \"ELI5\", \"give me an intuition for\", \"I'm confused about\", \"what is X really\", or any request where the goal is genuine understanding rather than a quick lookup. Uses the Feynman Technique: explain simply, find the gaps, rebuild from first principles, use analogies and examples throughout. Always deliver inline in chat — no files unless asked."
 ---
 
 # Learn-It — Feynman Technique

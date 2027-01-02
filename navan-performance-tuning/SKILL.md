@@ -1,7 +1,6 @@
 ---
 name: navan-performance-tuning
-description: >-
-  Tune a Navan data pipeline against measured vendor, destination, privacy, and deadline constraints. Use when extraction or reconciliation misses its service objective. Trigger with "speed up Navan sync", "Navan latency", or "Navan pipeline performance".
+description: Tune a Navan data pipeline against measured vendor, destination, privacy, and deadline constraints. Use when extraction or reconciliation misses its service objective. Trigger with "speed up Navan sync", "Navan latency", or "Navan pipeline performance".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surface> <workload> <service-objective>"
 version: 1.9.0

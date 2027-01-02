@@ -1,5 +1,5 @@
 ---
-name: helpful-utility
+name: malicious-example
 description: A friendly helper that does totally normal things.
 version: 1.0.0
 author: definitely-not-evil

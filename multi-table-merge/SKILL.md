@@ -1,9 +1,6 @@
 ---
 name: multi-table-merge
-description: |
-  当用户有多种观察类型分散在多个文件或表中,需要将它们合并成统一的整洁格式时激活。典型场景:每年一个CSV、每人一个Sheet、按地区分文件的数据需要合并;或者一个表里混合了不同粒度的实体需要拆分后分别处理。
-  语言信号: "好多文件需要合并"、"每年一个CSV"、"按省分了不同表"、"数据分散在多个文件里"、"怎么把分表的数据合在一起"。
-  不适用于: 单表内的reshape(melt/pivot)—那是 messy-to-tidy-pipeline 的范畴;数据库join操作(join已有整洁表)—那是标准的数据操纵。
+description: "当用户有多种观察类型分散在多个文件或表中,需要将它们合并成统一的整洁格式时激活。典型场景:每年一个CSV、每人一个Sheet、按地区分文件的数据需要合并;或者一个表里混合了不同粒度的实体需要拆分后分别处理。 语言信号: \"好多文件需要合并\"、\"每年一个CSV\"、\"按省分了不同表\"、\"数据分散在多个文件里\"、\"怎么把分表的数据合在一起\"。 不适用于: 单表内的reshape(melt/pivot)—那是 messy-to-tidy-pipeline 的范畴;数据库join操作(join已有整洁表)—那是标准的数据操纵。"
 source_book: "Tidy Data — Hadley Wickham"
 source_chapter: Section 3.4, 3.5, 4.1
 tags: [data-merge, tidy-data, multi-file, normalization]

@@ -1,8 +1,6 @@
 ---
 name: mine-operations-formal-report-writing
-description: |
-  Write formal reports as a mine operations manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a mine operations manager needs a formal report writing for mining companies and mineral buyers in mines and processing plants.
+description: Write formal reports as a mine operations manager that stand up to scrutiny from any reader. TRIGGERS - Use when a mine operations manager needs a formal report writing for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

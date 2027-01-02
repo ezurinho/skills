@@ -1,8 +1,6 @@
 ---
 name: lms-setup-guide
-description: |
-  Guide LMS setup with configuration and content.
-  TRIGGERS - Use when user needs help with lms-setup-guide related tasks.
+description: Guide LMS setup with configuration and content. TRIGGERS - Use when user needs help with lms-setup-guide related tasks.
 category: Education
 version: 1.0
 ---

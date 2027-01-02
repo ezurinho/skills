@@ -1,12 +1,6 @@
 ---
 name: log-analytics
-description: >
-  Analyze logs in OpenSearch using PPL and Query DSL. Use this skill when the
-  user wants to query logs, analyze error patterns, discover log patterns,
-  check error rates, perform anomaly detection on logs, or investigate
-  application issues through log data. Activate even if the user says log
-  analysis, Fluent Bit, Fluentd, Logstash, syslog, PPL, error rate, anomaly
-  detection, log patterns, or log analytics without mentioning OpenSearch.
+description: Analyze logs in OpenSearch using PPL and Query DSL. Use this skill when the user wants to query logs, analyze error patterns, discover log patterns, check error rates, perform anomaly detection on logs, or investigate application issues through log data. Activate even if the user says log analysis, Fluent Bit, Fluentd, Logstash, syslog, PPL, error rate, anomaly detection, log patterns, or log analytics without mentioning OpenSearch.
 compatibility: Requires a running OpenSearch cluster. PPL queries require the SQL plugin (built-in).
 metadata:
   author: opensearch-project

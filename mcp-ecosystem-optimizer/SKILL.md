@@ -1,7 +1,6 @@
 ---
 name: mcp-ecosystem-optimizer
-description: >
-  Comprehensive workflow for analyzing, improving, and expanding Model Context Protocol (MCP) server ecosystems. Use when users request: MCP ecosystem analysis, recommendations for new MCP servers, improving MCP infrastructure, finding tools to manage MCP servers, creating MCP management dashboards, or optimizing MCP workflows.
+description: "Comprehensive workflow for analyzing, improving, and expanding Model Context Protocol (MCP) server ecosystems. Use when users request: MCP ecosystem analysis, recommendations for new MCP servers, improving MCP infrastructure, finding tools to manage MCP servers, creating MCP management dashboards, or optimizing MCP workflows."
 ---
 
 # MCP Ecosystem Optimizer

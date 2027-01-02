@@ -1,5 +1,5 @@
 ---
-name: Microsoft Teams Automation
+name: microsoft-teams
 description: Automate Microsoft Teams messaging, meetings, channels, and workflow integrations
 version: 1.0.0
 author: Claude Office Skills

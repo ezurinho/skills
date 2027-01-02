@@ -1,8 +1,6 @@
 ---
 name: midwifery-quality-audit
-description: |
-  Audit the quality of midwife work in a maternity unit, birth centre and community clinics and drive measurable improvement.
-  TRIGGERS - Use when a midwife needs a quality audit for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Audit the quality of midwife work in a maternity unit, birth centre and community clinics and drive measurable improvement. TRIGGERS - Use when a midwife needs a quality audit for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

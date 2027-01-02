@@ -1,9 +1,6 @@
 ---
 name: media-inventory
-description: >-
-  Use when cataloguing digital purchases (games, ebooks, audiobooks, movies, TV,
-  music) into Libib: finding purchases in receipt mail, gathering metadata,
-  checking for duplicates and creating entries through the Libib website.
+description: "Use when cataloguing digital purchases (games, ebooks, audiobooks, movies, TV, music) into Libib: finding purchases in receipt mail, gathering metadata, checking for duplicates and creating entries through the Libib website."
 ---
 # Cataloguing digital purchases in Libib
 

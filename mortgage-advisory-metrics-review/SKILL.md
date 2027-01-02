@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a mortgage adviser.
-  TRIGGERS - Use when a mortgage adviser needs a metrics & outcomes review for home buyers and homeowners in advice firms, branches and online.
+description: Track, interpret and act on the outcome metrics that matter for a mortgage adviser. TRIGGERS - Use when a mortgage adviser needs a metrics & outcomes review for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

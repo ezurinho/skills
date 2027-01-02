@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a landscape architect.
-  TRIGGERS - Use when a landscape architect needs a metrics & outcomes review for developers, councils and private clients in design studios and outdoor sites.
+description: Track, interpret and act on the outcome metrics that matter for a landscape architect. TRIGGERS - Use when a landscape architect needs a metrics & outcomes review for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

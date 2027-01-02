@@ -1,16 +1,6 @@
 ---
 name: nature-figure-production
-description: >-
-  Produce, style and audit submission-ready 1:1 composite research figures once
-  the chart type is settled. Use for Nature-family artwork, matplotlib styling,
-  multi-panel GridSpec layouts, distributions, forest plots, compositions, fits,
-  densities, timelines, matrices, Sankey flows, small multiples, maps, quadrant
-  plots and chord diagrams, or when a figure looks unprofessional or bare.
-  Applies exact 88/180 mm widths, uniform journal typography, aligned panel
-  letters, in-figure shared legends, editable PDF/SVG plus PNG previews,
-  automated PDF audits and visual self-inspection. For chart-type selection use
-  chart-type-chooser first. Excludes slides, posters, dashboards and conceptual
-  schematics without data.
+description: Produce, style and audit submission-ready 1:1 composite research figures once the chart type is settled. Use for Nature-family artwork, matplotlib styling, multi-panel GridSpec layouts, distributions, forest plots, compositions, fits, densities, timelines, matrices, Sankey flows, small multiples, maps, quadrant plots and chord diagrams, or when a figure looks unprofessional or bare. Applies exact 88/180 mm widths, uniform journal typography, aligned panel letters, in-figure shared legends, editable PDF/SVG plus PNG previews, automated PDF audits and visual self-inspection. For chart-type selection use chart-type-chooser first. Excludes slides, posters, dashboards and conceptual schematics without data.
 license: CC-BY-4.0
 ---
 

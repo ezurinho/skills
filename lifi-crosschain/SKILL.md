@@ -1,5 +1,5 @@
 ---
-name: lifi
+name: lifi-crosschain
 description: Cross-chain token swaps and bridges via the LI.FI protocol. Get quotes, execute transfers, track progress, and compose DeFi operations across 35+ blockchains.
 user-invocable: true
 argument-hint: "[swap|bridge|track|routes|zap] <details>"

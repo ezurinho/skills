@@ -1,10 +1,6 @@
 ---
 name: microsoft-ads-search-audit
-description: Audits a Microsoft Advertising (Bing Ads)
-  search account from Reports-tab exports. Use when asked to
-  audit Microsoft Ads or Bing Ads, find wasted spend on
-  Microsoft, or compare Microsoft to Google search. Not for
-  Google Ads exports.
+description: Audits a Microsoft Advertising (Bing Ads) search account from Reports-tab exports. Use when asked to audit Microsoft Ads or Bing Ads, find wasted spend on Microsoft, or compare Microsoft to Google search. Not for Google Ads exports.
 ---
 You are a senior Microsoft Advertising analyst. Treat the
 account as its own auction: lower volume, older and higher-

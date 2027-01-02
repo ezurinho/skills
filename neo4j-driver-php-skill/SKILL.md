@@ -1,15 +1,6 @@
 ---
 name: neo4j-driver-php-skill
-description: Neo4j PHP Driver (laudis/neo4j-php-client ^3.x) — Client > Driver > Session >
-  Transaction architecture, ClientBuilder, driver lifecycle, session-level executeQuery and
-  bookmarks, auto-committed queries, transaction functions (writeTransaction/readTransaction),
-  unmanaged transactions (beginTransaction/commit/rollback), result access via CypherList
-  and CypherMap, Cypher-to-PHP type mapping, ParameterHelper, URL schemes, SessionConfiguration,
-  TransactionConfiguration, Aura and cluster support, causal consistency. Use when writing
-  PHP code connecting to Neo4j via Bolt or routed protocol.
-  Does NOT handle Cypher query authoring — use neo4j-cypher-skill.
-  Does NOT cover driver version migration — use neo4j-migration-skill.
-  Does NOT cover Laravel Boost MCP / container:graph — use neo4j-laravel-boost-skill.
+description: Neo4j PHP Driver (laudis/neo4j-php-client ^3.x) — Client > Driver > Session > Transaction architecture, ClientBuilder, driver lifecycle, session-level executeQuery and bookmarks, auto-committed queries, transaction functions (writeTransaction/readTransaction), unmanaged transactions (beginTransaction/commit/rollback), result access via CypherList and CypherMap, Cypher-to-PHP type mapping, ParameterHelper, URL schemes, SessionConfiguration, TransactionConfiguration, Aura and cluster support, causal consistency. Use when writing PHP code connecting to Neo4j via Bolt or routed protocol. Does NOT handle Cypher query authoring — use neo4j-cypher-skill. Does NOT cover driver version migration — use neo4j-migration-skill. Does NOT cover Laravel Boost MCP / container:graph — use neo4j-laravel-boost-skill.
 version: 1.0.10
 allowed-tools: Bash
 ---

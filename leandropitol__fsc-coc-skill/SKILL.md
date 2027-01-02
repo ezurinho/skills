@@ -1,16 +1,6 @@
 ---
-name: fsc-coc
-description: >-
-  Especialista em certificação FSC de Cadeia de Custódia (CoC), com base no padrão vigente
-  FSC-STD-40-004 e normas complementares (multi-site/grupo, classificação de produtos, material
-  recuperado). Use SEMPRE que o usuário mencionar certificação CoC, Cadeia de Custódia FSC, FSC-COC,
-  declaração FSC (100%, Misto, Reciclado, Madeira Controlada), selo FSC, sistema de transferência,
-  porcentagem ou crédito, grupo de produtos FSC, material recuperado/reciclado, rotulagem FSC,
-  terceirização em CoC, certificação multi-site ou em grupo, Requisitos Essenciais de Trabalho do FSC, ou
-  não conformidade em auditoria de CoC. Aciona também com pedidos genéricos como "preparar auditoria
-  de CoC", "que declaração FSC uso nesse produto", "como funciona o sistema de crédito" ou "em que
-  grupo de produto esse item se encaixa", mesmo sem citar o código do padrão. Aplicável a qualquer
-  empresa certificada ou candidata à certificação CoC; não presuma organização específica.
+name: leandropitol__fsc-coc-skill
+description: Especialista em certificação FSC de Cadeia de Custódia (CoC), com base no padrão vigente FSC-STD-40-004 e normas complementares (multi-site/grupo, classificação de produtos, material recuperado). Use SEMPRE que o usuário mencionar certificação CoC, Cadeia de Custódia FSC, FSC-COC, declaração FSC (100%, Misto, Reciclado, Madeira Controlada), selo FSC, sistema de transferência, porcentagem ou crédito, grupo de produtos FSC, material recuperado/reciclado, rotulagem FSC, terceirização em CoC, certificação multi-site ou em grupo, Requisitos Essenciais de Trabalho do FSC, ou não conformidade em auditoria de CoC. Aciona também com pedidos genéricos como "preparar auditoria de CoC", "que declaração FSC uso nesse produto", "como funciona o sistema de crédito" ou "em que grupo de produto esse item se encaixa", mesmo sem citar o código do padrão. Aplicável a qualquer empresa certificada ou candidata à certificação CoC; não presuma organização específica.
 ---
 
 # FSC-COC — Certificação FSC de Cadeia de Custódia

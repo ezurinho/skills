@@ -1,16 +1,6 @@
 ---
 name: marketing-launch-strategy
-description: >
-  Use when the user needs a new product launch, new market entry, trade-show
-  debut, website launch, new capability launch, GTM plan, launch timeline,
-  channel plan, post-launch growth plan, 上市策略, 发布计划, or 展会上市. Collect
-  market and competitor evidence, then write a three-phase launch plan that
-  connects positioning, channels, landing pages, inquiry handling, referral
-  loops, and retention, with owners, dates, and sources. Read the ledger
-  product_context first; invent no company, market, pricing, or competitor
-  facts. Output under deliverables/marketing/06-growth/. Not for evergreen
-  retention without a launch event, not for pure paid-media planning, and
-  not for phase navigation.
+description: Use when the user needs a new product launch, new market entry, trade-show debut, website launch, new capability launch, GTM plan, launch timeline, channel plan, post-launch growth plan, 上市策略, 发布计划, or 展会上市. Collect market and competitor evidence, then write a three-phase launch plan that connects positioning, channels, landing pages, inquiry handling, referral loops, and retention, with owners, dates, and sources. Read the ledger product_context first; invent no company, market, pricing, or competitor facts. Output under deliverables/marketing/06-growth/. Not for evergreen retention without a launch event, not for pure paid-media planning, and not for phase navigation.
 ---
 
 # 上市策略

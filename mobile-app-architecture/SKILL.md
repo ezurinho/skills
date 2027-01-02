@@ -1,8 +1,6 @@
 ---
 name: mobile-app-architecture
-description: |
-  Design mobile app architectures with patterns.
-  TRIGGERS - Use when user needs help with mobile-app-architecture related tasks.
+description: Design mobile app architectures with patterns. TRIGGERS - Use when user needs help with mobile-app-architecture related tasks.
 category: Development
 version: 1.0
 ---

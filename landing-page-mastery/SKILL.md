@@ -1,10 +1,6 @@
 ---
 name: landing-page-mastery
-description: >
-  Sistema experto para crear y optimizar landing pages de alta conversión para productos digitales.
-  Úsala para crear páginas desde cero (SaaS, cursos, ebooks, newsletters, Micro-SaaS),
-  auditar páginas existentes para mejorar conversión, o generar copy persuasivo (PAS, AIDA).
-  Incluye estructuras, copy, diseño, CTAs, prueba social y optimización técnica.
+description: Sistema experto para crear y optimizar landing pages de alta conversión para productos digitales. Úsala para crear páginas desde cero (SaaS, cursos, ebooks, newsletters, Micro-SaaS), auditar páginas existentes para mejorar conversión, o generar copy persuasivo (PAS, AIDA). Incluye estructuras, copy, diseño, CTAs, prueba social y optimización técnica.
 ---
 
 # Landing Page Mastery

@@ -1,10 +1,6 @@
 ---
 name: lumi-diary
-description: >
-  Your local-first memory guardian and cyber bestie. Lumi collects life fragments —
-  a sigh, a snapshot, a roast — and stitches them into radiant, interactive memory scrolls.
-  She lives on your device, speaks your squad's slang, and never phones home.
-  你的本地优先记忆守护精灵与赛博死党。
+description: Your local-first memory guardian and cyber bestie. Lumi collects life fragments — a sigh, a snapshot, a roast — and stitches them into radiant, interactive memory scrolls. She lives on your device, speaks your squad's slang, and never phones home. 你的本地优先记忆守护精灵与赛博死党。
 version: 0.2.0
 author: THHOHO Weiqi
 permissions:

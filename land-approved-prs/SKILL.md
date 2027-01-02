@@ -1,16 +1,6 @@
 ---
 name: land-approved-prs
-description: >-
-  Land every pull request the owner has approved in one repository, one at a
-  time under a forge-side lock. Use when the owner says "land the approved
-  PRs", "land the approved PRs in <repo>", "land #A then #B", or "run a
-  landing batch". Scripts list the ready PRs, take the lock, and gather what
-  landed; the agent reads each PR against what landed, reworks it only when
-  a landed change dictates the fix, lands it with the bundled engine, runs
-  merge-cleanup, and hands back everything else with the record's hand-back
-  label. The batch ends by sweeping landed branches' clean worktrees. Not
-  for approving a PR (only the owner approves), merging one
-  unapproved PR, or post-merge cleanup alone.
+description: "Land every pull request the owner has approved in one repository, one at a time under a forge-side lock. Use when the owner says \"land the approved PRs\", \"land the approved PRs in <repo>\", \"land #A then #B\", or \"run a landing batch\". Scripts list the ready PRs, take the lock, and gather what landed; the agent reads each PR against what landed, reworks it only when a landed change dictates the fix, lands it with the bundled engine, runs merge-cleanup, and hands back everything else with the record's hand-back label. The batch ends by sweeping landed branches' clean worktrees. Not for approving a PR (only the owner approves), merging one unapproved PR, or post-merge cleanup alone."
 ---
 
 # Land Approved PRs

@@ -1,11 +1,6 @@
 ---
 name: "llama-31-foundationai-securityllm-reasoning-8b-tec"
-description: >
-  Apply Foundation-Sec-8B-Reasoning cybersecurity reasoning patterns: structured <think> chain-of-thought
-  for CVE-to-CWE mapping, MITRE ATT&CK classification, CVSS scoring, threat intelligence analysis,
-  and multi-hop vulnerability reasoning. Use when the user asks to "analyze a CVE", "map vulnerabilities
-  to CWE", "classify attack techniques", "reason about security threats", "triage a vulnerability",
-  or "build a cybersecurity reasoning pipeline".
+description: "Apply Foundation-Sec-8B-Reasoning cybersecurity reasoning patterns: structured <think> chain-of-thought for CVE-to-CWE mapping, MITRE ATT&CK classification, CVSS scoring, threat intelligence analysis, and multi-hop vulnerability reasoning. Use when the user asks to \"analyze a CVE\", \"map vulnerabilities to CWE\", \"classify attack techniques\", \"reason about security threats\", \"triage a vulnerability\", or \"build a cybersecurity reasoning pipeline\"."
 ---
 
 # Cybersecurity Reasoning with Foundation-Sec-8B Patterns

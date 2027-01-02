@@ -1,17 +1,6 @@
 ---
 name: marketing-retention
-description: >
-  Use when the user asks for retention strategy, churn prevention, repeat
-  order rate, win back dormant clients, customer health score, lifecycle
-  marketing, B2B foreign trade retention, 留存策略, 复购率, 流失预警,
-  沉默客户挽回, 客户健康度, 生命周期营销, or 挽回序列. Collect baseline
-  repeat-order and funnel metrics, score client health, design win-back
-  sequences, keep a referral-log skeleton, and write a sourced plan
-  under deliverables/marketing/06-growth/. Read the ledger product_context
-  first; invent no repeat rates, churn counts, or competitor URLs. Never paste
-  skill examples into the output. Not for a launch-event GTM, standalone
-  inquiry-form redesign, referral or partner-commission design, or phase
-  navigation.
+description: Use when the user asks for retention strategy, churn prevention, repeat order rate, win back dormant clients, customer health score, lifecycle marketing, B2B foreign trade retention, 留存策略, 复购率, 流失预警, 沉默客户挽回, 客户健康度, 生命周期营销, or 挽回序列. Collect baseline repeat-order and funnel metrics, score client health, design win-back sequences, keep a referral-log skeleton, and write a sourced plan under deliverables/marketing/06-growth/. Read the ledger product_context first; invent no repeat rates, churn counts, or competitor URLs. Never paste skill examples into the output. Not for a launch-event GTM, standalone inquiry-form redesign, referral or partner-commission design, or phase navigation.
 ---
 
 # 客户留存

@@ -1,8 +1,6 @@
 ---
 name: micro-frontend-design
-description: |
-  Design micro-frontend architectures.
-  TRIGGERS - Use when user needs help with micro-frontend-design related tasks.
+description: Design micro-frontend architectures. TRIGGERS - Use when user needs help with micro-frontend-design related tasks.
 category: Development
 version: 1.0
 ---

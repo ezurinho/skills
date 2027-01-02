@@ -1,9 +1,6 @@
 ---
 name: lokalise-ci-integration
-description: |
-  Build GitHub Actions workflows that upload source strings to Lokalise, download translations, check locale coverage and manage translation branches.
-  Use when automating translation sync in CI.
-  Trigger with "Lokalise GitHub Actions", "fail PRs on missing translations".
+description: Build GitHub Actions workflows that upload source strings to Lokalise, download translations, check locale coverage and manage translation branches. Use when automating translation sync in CI. Trigger with "Lokalise GitHub Actions", "fail PRs on missing translations".
 allowed-tools: Read, Write, Edit, Bash(gh:*)
 version: 1.16.0
 license: MIT

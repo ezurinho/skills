@@ -1,5 +1,5 @@
 ---
-name: tech-matrix
+name: monopoly-tech-matrix
 description: Reference document for monopoly tech-matrix. 
 category: Document Processing
 source: antigravity

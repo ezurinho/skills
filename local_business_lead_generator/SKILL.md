@@ -1,5 +1,5 @@
 ---
-name: local-business-lead-generator
+name: local_business_lead_generator
 version: "1.0.0"
 description: "Harvests local business leads from Google Maps, scrapes their websites for contact emails, and formats them into a clean prospect list."
 use_cases:

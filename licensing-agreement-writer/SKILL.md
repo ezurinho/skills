@@ -1,8 +1,6 @@
 ---
 name: licensing-agreement-writer
-description: |
-  Write licensing agreements.
-  TRIGGERS - Use when user needs help with licensing-agreement-writer related tasks.
+description: Write licensing agreements. TRIGGERS - Use when user needs help with licensing-agreement-writer related tasks.
 category: Legal
 version: 1.0
 ---

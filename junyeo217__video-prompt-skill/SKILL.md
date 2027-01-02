@@ -1,5 +1,5 @@
 ---
-name: video-prompt
+name: junyeo217__video-prompt-skill
 description: 범용 영상 생성 프롬프트 스킬. Kling/클링, Seedance/시댄스, i2v/t2v, 이미지→영상, 멀티샷/스토리보드 영상화, 광고 영상/커머셜, 뮤직비디오/뮤비/비트매칭, 숏드라마/웹드라마, 카메라 무브먼트/앵글, 대사/보이스/립싱크/SFX, 참조영상/@Video/@Image/@Audio, 애니메이션/호러/사이버펑크 룩, 프롬프트 검증(check_prompt) 등 영상 생성 프롬프트를 쓰거나 검토·수정할 때 이 스킬을 사용한다.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: masonry-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a mason and bricklayer needs a case conference & meeting notes for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a mason and bricklayer needs a case conference & meeting notes for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

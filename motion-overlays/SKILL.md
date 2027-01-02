@@ -2,7 +2,7 @@
 name: motion-overlays
 description: Brand motion graphics for creator videos - a Remotion component kit (key phrases, lists, lower thirds, journeys, big words…) timed to the creator's words from a beats sheet, rendered as transparent ProRes and placed on V2+ in DaVinci Resolve, with face-safe and caption-safe layouts. Use for "overlays", "motion graphics", "make it interesting", "graphics", or when overlays cover the face or fight the captions.
 category: media
-risk: safe
+risk: low
 author: appariciojunior
 license: CC-BY-NC-4.0
 source_repo: appariciojunior/video-editor-skills

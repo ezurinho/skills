@@ -1,17 +1,6 @@
 ---
 name: lead-warm-email-transform
-description: >
-  Use when rewriting existing cold emails into warmer buyer-centric
-  outreach, reducing sales tone, transforming drafted emails, or when
-  the user mentions warm email, rewrite email, soften email, 暖邮件,
-  邮件改写, 邮件转化, 改写成暖邮件, 太冷了, 去掉自我推销, or warm
-  outreach, including phase 6 of this repo's lead run. Scan forbidden
-  phrases, replace generic quality-and-price claims with operational
-  value from product context, add a verifiable buyer-context hook, and
-  close with low-friction A/B/C CTAs. Read ledger product_context and
-  deliverables/lead/06-outreach/cold-emails.md when present; invent no
-  market events or numbers. Not for writing cold emails from scratch,
-  follow-up sequences, or sending mail.
+description: Use when rewriting existing cold emails into warmer buyer-centric outreach, reducing sales tone, transforming drafted emails, or when the user mentions warm email, rewrite email, soften email, 暖邮件, 邮件改写, 邮件转化, 改写成暖邮件, 太冷了, 去掉自我推销, or warm outreach, including phase 6 of this repo's lead run. Scan forbidden phrases, replace generic quality-and-price claims with operational value from product context, add a verifiable buyer-context hook, and close with low-friction A/B/C CTAs. Read ledger product_context and deliverables/lead/06-outreach/cold-emails.md when present; invent no market events or numbers. Not for writing cold emails from scratch, follow-up sequences, or sending mail.
 ---
 
 # 暖邮件改写

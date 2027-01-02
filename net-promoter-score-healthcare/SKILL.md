@@ -1,5 +1,5 @@
 ---
-name: HEA-091-net-promoter-score-healthcare
+name: net-promoter-score-healthcare
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

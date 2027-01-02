@@ -1,12 +1,6 @@
 ---
 name: neo4j-driver-go-skill
-description: Covers the Neo4j Go Driver v6 — driver lifecycle, ExecuteQuery, managed and
-  explicit transactions, session config, error handling, data type mapping, and connection
-  tuning. Use when writing Go code that connects to Neo4j, setting up NewDriver or ExecuteQuery,
-  or debugging sessions/transactions/result handling.
-  Triggers on NewDriver, ExecuteQuery, SessionConfig, ManagedTransaction, neo4j-go-driver.
-  Does NOT handle Cypher query authoring — use neo4j-cypher-skill.
-  Does NOT cover driver version migration steps — use neo4j-migration-skill.
+description: Covers the Neo4j Go Driver v6 — driver lifecycle, ExecuteQuery, managed and explicit transactions, session config, error handling, data type mapping, and connection tuning. Use when writing Go code that connects to Neo4j, setting up NewDriver or ExecuteQuery, or debugging sessions/transactions/result handling. Triggers on NewDriver, ExecuteQuery, SessionConfig, ManagedTransaction, neo4j-go-driver. Does NOT handle Cypher query authoring — use neo4j-cypher-skill. Does NOT cover driver version migration steps — use neo4j-migration-skill.
 version: 1.0.9
 allowed-tools: Bash WebFetch
 ---

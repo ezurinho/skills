@@ -1,17 +1,6 @@
 ---
 name: marketing-referral-program
-description: >
-  Use when the user asks for referral program, partner program, agent
-  recruitment, distributor incentives, commission structure, B2B channel
-  partners, trade referrals, word of mouth manufacturing, 转介绍计划,
-  合作伙伴计划, 代理招募, 分销激励, or 佣金结构. Research B2B incentive
-  and agent-commission benchmarks, then write a sourced referral and
-  partner program with implementation plan, agreement outline, outreach
-  templates, and tracking log under deliverables/marketing/06-growth/.
-  Read the ledger product_context first; invent no commission rates,
-  competitor partner pages, or order values. Never paste skill examples
-  into the output. Not for SaaS viral loops, paid ads, or phase
-  navigation.
+description: Use when the user asks for referral program, partner program, agent recruitment, distributor incentives, commission structure, B2B channel partners, trade referrals, word of mouth manufacturing, 转介绍计划, 合作伙伴计划, 代理招募, 分销激励, or 佣金结构. Research B2B incentive and agent-commission benchmarks, then write a sourced referral and partner program with implementation plan, agreement outline, outreach templates, and tracking log under deliverables/marketing/06-growth/. Read the ledger product_context first; invent no commission rates, competitor partner pages, or order values. Never paste skill examples into the output. Not for SaaS viral loops, paid ads, or phase navigation.
 ---
 
 # 推荐与合作伙伴计划

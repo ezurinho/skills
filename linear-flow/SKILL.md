@@ -1,14 +1,6 @@
 ---
 name: linear-flow
-description: >-
-  Linear-driven issue lifecycle protocol: /issue-start (check out issue context into a session),
-  /issue-sync (checkpoint progress + session resume info to Linear), /issue-ship (verify, deliver,
-  hand off to the human gate), /issue-close (post-completion cleanup). Auto-advances the Linear
-  issue status to match the work stage. Two project profiles: dev (FinLab-X / DEV-XX — worktrees,
-  PRs, Design→…→Merge & Deployed) and content (HQ / HQ-XX — articles, presentations, skill/workflow
-  improvements, interview practice, Idea→…→Published/Done). Use whenever work corresponds to a Linear issue, when the
-  user says issue-start/sync/ship/close, mentions a DEV-XX or HQ-XX id, or asks to update
-  Linear progress.
+description: "Linear-driven issue lifecycle protocol: /issue-start (check out issue context into a session), /issue-sync (checkpoint progress + session resume info to Linear), /issue-ship (verify, deliver, hand off to the human gate), /issue-close (post-completion cleanup). Auto-advances the Linear issue status to match the work stage. Two project profiles: dev (FinLab-X / DEV-XX — worktrees, PRs, Design→…→Merge & Deployed) and content (HQ / HQ-XX — articles, presentations, skill/workflow improvements, interview practice, Idea→…→Published/Done). Use whenever work corresponds to a Linear issue, when the user says issue-start/sync/ship/close, mentions a DEV-XX or HQ-XX id, or asks to update Linear progress."
 ---
 
 # Linear Flow

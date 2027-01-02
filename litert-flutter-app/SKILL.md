@@ -1,16 +1,6 @@
 ---
 name: litert-flutter-app
-description: >-
-  Plans and starts an on-device, offline AI app in Flutter (Dart) with
-  LiteRT and LiteRT-LM: Gemma or another LLM, speech, a local knowledge
-  base or a camera model, one codebase for Android, iOS, macOS, Windows,
-  Linux and boards, through the flutter_edge_ai packages. Use when a
-  developer wants an on-device or offline AI app, a hackathon prototype on
-  a phone or a board, voice chat or a camera assistant with Gemma, a GPU
-  or NPU on a device, or one app on several platforms. Don't use for an
-  Android-only app (litert-lm, litert-runtime), an iOS/macOS-only app
-  (LiteRT-LM's Swift API), Python, or model conversion
-  (litert-conversion-workflow).
+description: "Plans and starts an on-device, offline AI app in Flutter (Dart) with LiteRT and LiteRT-LM: Gemma or another LLM, speech, a local knowledge base or a camera model, one codebase for Android, iOS, macOS, Windows, Linux and boards, through the flutter_edge_ai packages. Use when a developer wants an on-device or offline AI app, a hackathon prototype on a phone or a board, voice chat or a camera assistant with Gemma, a GPU or NPU on a device, or one app on several platforms. Don't use for an Android-only app (litert-lm, litert-runtime), an iOS/macOS-only app (LiteRT-LM's Swift API), Python, or model conversion (litert-conversion-workflow)."
 license: Apache-2.0
 metadata:
   author: Google LLC

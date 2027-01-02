@@ -1,11 +1,7 @@
 ---
 name: neo4j
 version: 1.0.0
-description: >
-  Neo4j graph database reference. Covers Cypher query language,
-  node/relationship CRUD, path traversal, shortest path, graph
-  algorithms (PageRank, Louvain, similarity), indexes, constraints,
-  full-text search, and Python driver usage.
+description: Neo4j graph database reference. Covers Cypher query language, node/relationship CRUD, path traversal, shortest path, graph algorithms (PageRank, Louvain, similarity), indexes, constraints, full-text search, and Python driver usage.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

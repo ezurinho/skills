@@ -1,11 +1,6 @@
 ---
 name: liteparse-ingest
-description: >
-  Ingest documents (PDF, DOCX, XLSX, PPTX, images) into agent context via liteparse.
-  Trigger when user says: "parse this document", "read this PDF", "what's in this file",
-  "ingest this doc", "OCR this", "extract text from", "show me this document",
-  "screenshot this page", "highlight where it says", "batch parse these files",
-  or references a document file they want content from.
+description: "Ingest documents (PDF, DOCX, XLSX, PPTX, images) into agent context via liteparse. Trigger when user says: \"parse this document\", \"read this PDF\", \"what's in this file\", \"ingest this doc\", \"OCR this\", \"extract text from\", \"show me this document\", \"screenshot this page\", \"highlight where it says\", \"batch parse these files\", or references a document file they want content from."
 allowed-tools: Bash(lit, liteparse, ingest-*)
 ---
 

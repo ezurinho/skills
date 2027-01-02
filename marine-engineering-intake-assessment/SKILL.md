@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-intake-assessment
-description: |
-  Run a structured intake and initial assessment for ship owners, operators and crews in ships' engine rooms and shipyards.
-  TRIGGERS - Use when a marine engineer needs a intake & initial assessment for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Run a structured intake and initial assessment for ship owners, operators and crews in ships' engine rooms and shipyards. TRIGGERS - Use when a marine engineer needs a intake & initial assessment for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

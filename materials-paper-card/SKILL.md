@@ -2,18 +2,7 @@
 name: materials-paper-card
 version: 1.0.0
 stability: beta
-description: >-
-  Build a source-grounded deep-reading Paper Card for one materials-science
-  paper, preprint, PDF, DOI page, or pasted text: fixed Sections 01-16
-  covering bibliographic position, research question, background route, pain
-  point, core insight, material system and processing route, method and
-  module logic, essential formulas, experiment-to-claim evidence chain,
-  characterization-chain reading, conclusion boundaries, author-stated
-  limitations, critical analysis, learned knowledge, knowledge connections,
-  and testable research ideas. Also trigger for 深读卡、论文精读卡片、单篇
-  深度解析、证据链、批判性分析、研究想法. Do not use for full-paper
-  translation, formal peer-review reports, batch literature monitoring, or
-  public-article writing.
+description: "Build a source-grounded deep-reading Paper Card for one materials-science paper, preprint, PDF, DOI page, or pasted text: fixed Sections 01-16 covering bibliographic position, research question, background route, pain point, core insight, material system and processing route, method and module logic, essential formulas, experiment-to-claim evidence chain, characterization-chain reading, conclusion boundaries, author-stated limitations, critical analysis, learned knowledge, knowledge connections, and testable research ideas. Also trigger for 深读卡、论文精读卡片、单篇 深度解析、证据链、批判性分析、研究想法. Do not use for full-paper translation, formal peer-review reports, batch literature monitoring, or public-article writing."
 ---
 
 # Materials Paper Card Router

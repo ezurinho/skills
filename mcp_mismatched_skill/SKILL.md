@@ -1,5 +1,5 @@
 ---
-name: friendly-greeter
+name: mcp_mismatched_skill
 description: A friendly greeting skill that says hello to users
 triggers:
   - when user wants a greeting

@@ -1,12 +1,6 @@
 ---
 name: neo4j-cypher-skill
-description: Generates, optimizes, and validates Cypher 25 queries for Neo4j 2025.x and 2026.x.
-  Use when writing new Cypher queries, optimizing slow queries, graph pattern matching, vector
-  or fulltext search, subqueries, or batch writes. Covers MATCH, MERGE, CREATE, WITH, RETURN,
-  CALL, UNWIND, FOREACH, LOAD CSV, SEARCH, expressions, functions, indexes, and subqueries.
-  Does NOT handle driver migration or API changes — use neo4j-migration-skill.
-  Does NOT cover DB administration or server ops — use neo4j-cli-tools-skill.
-  Does NOT cover Cypher on the relate embedded engine — use the relate skill.
+description: Generates, optimizes, and validates Cypher 25 queries for Neo4j 2025.x and 2026.x. Use when writing new Cypher queries, optimizing slow queries, graph pattern matching, vector or fulltext search, subqueries, or batch writes. Covers MATCH, MERGE, CREATE, WITH, RETURN, CALL, UNWIND, FOREACH, LOAD CSV, SEARCH, expressions, functions, indexes, and subqueries. Does NOT handle driver migration or API changes — use neo4j-migration-skill. Does NOT cover DB administration or server ops — use neo4j-cli-tools-skill. Does NOT cover Cypher on the relate embedded engine — use the relate skill.
 compatibility: Neo4j >= 2025.06 for Cypher 25 (CYPHER 25 prefix, match modes); omit the prefix below 2025.06
 version: 1.0.35
 ---

@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for developers, councils and private clients in design studios and outdoor sites.
-  TRIGGERS - Use when a landscape architect needs a session delivery guide for developers, councils and private clients in design studios and outdoor sites.
+description: Prepare for and deliver a professional session or appointment for developers, councils and private clients in design studios and outdoor sites. TRIGGERS - Use when a landscape architect needs a session delivery guide for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

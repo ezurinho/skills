@@ -1,5 +1,5 @@
 ---
-name: EDU-081-lab-safety-checklist
+name: lab-safety-checklist
 description: "Generated Generative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

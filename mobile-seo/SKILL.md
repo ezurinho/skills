@@ -1,5 +1,5 @@
 ---
-name: seo-03-mobile-seo
+name: mobile-seo
 description: Mobile SEO (SEO). Use when the request involves: mobile friendly, responsive, mobile first indexing. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

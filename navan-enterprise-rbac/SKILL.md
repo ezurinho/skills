@@ -1,7 +1,6 @@
 ---
 name: navan-enterprise-rbac
-description: >-
-  Map Navan account roles and integration privileges to application-owned enterprise controls. Use when designing admin, API, SFTP, SCIM, SSO, finance, or support access. Trigger with "Navan RBAC", "Navan permissions", or "review Navan access".
+description: Map Navan account roles and integration privileges to application-owned enterprise controls. Use when designing admin, API, SFTP, SCIM, SSO, finance, or support access. Trigger with "Navan RBAC", "Navan permissions", or "review Navan access".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<tenant> <role-set> <integration-set>"
 version: 1.9.0

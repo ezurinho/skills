@@ -1,8 +1,6 @@
 ---
 name: logic-model
-description: |
-  Build logic models linking activities to impact.
-  TRIGGERS - Use when user needs help with logic-model related tasks.
+description: Build logic models linking activities to impact. TRIGGERS - Use when user needs help with logic-model related tasks.
 category: Nonprofit
 version: 1.0
 ---

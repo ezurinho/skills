@@ -1,5 +1,5 @@
 ---
-name: EDU-060-metacognition-prompter
+name: metacognition-prompter
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

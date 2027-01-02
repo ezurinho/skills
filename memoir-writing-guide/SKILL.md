@@ -1,8 +1,6 @@
 ---
 name: memoir-writing-guide
-description: |
-  Guide memoir writing.
-  TRIGGERS - Use when user needs help with memoir-writing-guide related tasks.
+description: Guide memoir writing. TRIGGERS - Use when user needs help with memoir-writing-guide related tasks.
 category: Writing
 version: 1.0
 ---

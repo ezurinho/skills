@@ -1,12 +1,6 @@
 ---
 name: langchain-upgrade-migration
-description: "Migrate a LangChain 0.3.x Python codebase to LangChain 1.0 / LangGraph\
-  \ 1.0 without\nbreaking production \u2014 named breaking changes, codemod patterns,\
-  \ and a phased rollout.\nUse when upgrading LangChain or LangGraph from 0.2 or 0.3\
-  \ to 1.0, when hitting\nImportError after an upgrade, or when preparing a migration\
-  \ PR.\nTrigger with \"langchain 1.0 migration\", \"langchain upgrade\", \"LLMChain\
-  \ removed\",\n\"initialize_agent removed\", \"ConversationBufferMemory removed\"\
-  , \"astream_log deprecated\",\n\"langchain-anthropic 1.0\".\n"
+description: "\"Migrate a LangChain 0.3.x Python codebase to LangChain 1.0 / LangGraph\\ \\ 1.0 without\\nbreaking production \\u2014 named breaking changes, codemod patterns,\\ \\ and a phased rollout.\\nUse when upgrading LangChain or LangGraph from 0.2 or 0.3\\ \\ to 1.0, when hitting\\nImportError after an upgrade, or when preparing a migration\\ \\ PR.\\nTrigger with \\\"langchain 1.0 migration\\\", \\\"langchain upgrade\\\", \\\"LLMChain\\ \\ removed\\\",\\n\\\"initialize_agent removed\\\", \\\"ConversationBufferMemory removed\\\"\\ , \\\"astream_log deprecated\\\",\\n\\\"langchain-anthropic 1.0\\\".\\n\""
 allowed-tools: Read, Write, Edit, Grep, Bash(python:*)
 version: 2.7.0
 license: MIT

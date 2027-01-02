@@ -1,7 +1,7 @@
 ---
 name: kling-ai-generate-video
 description: "Use when writing Kling AI / 可灵 video prompts and storyboards or generating 3-45s videos (4.5 Preview/4.0, draft_to_final_video, omni_ref_video, motion_control)."
-risk: safe
+risk: low
 source: "klingai-tech/claude-plugin (MIT)"
 source_repo: klingai-tech/claude-plugin
 source_type: official

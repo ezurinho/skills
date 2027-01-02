@@ -2,7 +2,7 @@
 name: mmaudio-video-sfx
 description: "Generate synchronized foley and sound effects matched to silent video clips using MMAudio (MIT, Sony Research). Covers PyTorch 2.5.1+ setup, large_44k_v2 (~6 GB VRAM in fp16), CLI invocation, prompt phrasing, and upstream failure modes."
 category: media
-risk: safe
+risk: low
 source: local-original
 author: "Vie Agentic Skill contributors"
 license: MIT

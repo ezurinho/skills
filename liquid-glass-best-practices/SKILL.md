@@ -1,16 +1,6 @@
 ---
 name: liquid-glass-best-practices
-description: >
-  Design guidance and review checklist for iOS 26 Liquid Glass in SwiftUI: when to use glass vs
-  traditional UI, the hierarchy/contrast/tinting/morphing design principles, accessibility
-  excellence (system features + developer responsibilities + a testing checklist), the visual /
-  technical / usability anti-patterns to avoid, and a device/environment/performance testing
-  strategy. Use this skill when the user asks "should I use glass here", "is this good liquid glass
-  design", "am I overusing glass", "what are the do's and don'ts", wants a design review or
-  accessibility check of a glass UI, is deciding where glass belongs in an app, or needs a
-  pre-ship testing plan. Trigger on "when to use liquid glass", "liquid glass anti-patterns",
-  "glass accessibility checklist", "glass design principles", "review my glass UI", "glass
-  contrast", or "glass testing".
+description: "Design guidance and review checklist for iOS 26 Liquid Glass in SwiftUI: when to use glass vs traditional UI, the hierarchy/contrast/tinting/morphing design principles, accessibility excellence (system features + developer responsibilities + a testing checklist), the visual / technical / usability anti-patterns to avoid, and a device/environment/performance testing strategy. Use this skill when the user asks \"should I use glass here\", \"is this good liquid glass design\", \"am I overusing glass\", \"what are the do's and don'ts\", wants a design review or accessibility check of a glass UI, is deciding where glass belongs in an app, or needs a pre-ship testing plan. Trigger on \"when to use liquid glass\", \"liquid glass anti-patterns\", \"glass accessibility checklist\", \"glass design principles\", \"review my glass UI\", \"glass contrast\", or \"glass testing\"."
 ---
 
 # Liquid Glass Best Practices & Design Patterns

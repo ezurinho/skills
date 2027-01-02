@@ -1,5 +1,5 @@
 ---
-name: readme-polisher
+name: low
 description: Improve the prose, headings, and structure of a README.md file. Use when the user asks to clean up or polish a README.
 allowed-tools: Read, Write, Bash
 ---

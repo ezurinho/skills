@@ -1,8 +1,6 @@
 ---
 name: media-partnership-strategy
-description: |
-  Design media partnership strategies.
-  TRIGGERS - Use when user needs help with media-partnership-strategy related tasks.
+description: Design media partnership strategies. TRIGGERS - Use when user needs help with media-partnership-strategy related tasks.
 category: Media
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: lokalise-rate-limits
-description: |
-  Implement a request queue, Retry-After backoff and paced bulk operations for the Lokalise limit of 6 requests per second, and monitor remaining quota.
-  Use when Lokalise returns 429s.
-  Trigger with "Lokalise 429 error", "throttle Lokalise requests".
+description: Implement a request queue, Retry-After backoff and paced bulk operations for the Lokalise limit of 6 requests per second, and monitor remaining quota. Use when Lokalise returns 429s. Trigger with "Lokalise 429 error", "throttle Lokalise requests".
 allowed-tools: Read, Write, Edit
 version: 1.16.0
 license: MIT

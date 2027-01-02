@@ -1,7 +1,6 @@
 ---
 name: navan-local-dev-loop
-description: >-
-  Develop Navan integrations against sanitized contract fixtures with networking denied by default. Use when changing adapters, mappings, or reconciliation logic. Trigger with "develop Navan locally", "mock Navan data", or "add Navan fixtures".
+description: Develop Navan integrations against sanitized contract fixtures with networking denied by default. Use when changing adapters, mappings, or reconciliation logic. Trigger with "develop Navan locally", "mock Navan data", or "add Navan fixtures".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surface> <fixture-set> <test-command>"
 version: 1.9.0

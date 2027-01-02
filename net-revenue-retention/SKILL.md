@@ -1,8 +1,6 @@
 ---
 name: net-revenue-retention
-description: |
-  Optimize net revenue retention with strategies.
-  TRIGGERS - Use when user needs help with net-revenue-retention related tasks.
+description: Optimize net revenue retention with strategies. TRIGGERS - Use when user needs help with net-revenue-retention related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

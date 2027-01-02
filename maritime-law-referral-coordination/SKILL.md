@@ -1,8 +1,6 @@
 ---
 name: maritime-law-referral-coordination
-description: |
-  Refer ship owners, insurers and cargo interests onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a maritime solicitor needs a referral & coordination for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Refer ship owners, insurers and cargo interests onward and coordinate with other professionals and services. TRIGGERS - Use when a maritime solicitor needs a referral & coordination for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

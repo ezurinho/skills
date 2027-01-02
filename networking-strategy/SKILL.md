@@ -1,8 +1,6 @@
 ---
 name: networking-strategy
-description: |
-  Build networking strategies with approach and follow-up.
-  TRIGGERS - Use when user needs help with networking-strategy related tasks.
+description: Build networking strategies with approach and follow-up. TRIGGERS - Use when user needs help with networking-strategy related tasks.
 category: Personal Development
 version: 1.0
 ---

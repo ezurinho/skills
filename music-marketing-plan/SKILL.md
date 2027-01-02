@@ -1,8 +1,6 @@
 ---
 name: music-marketing-plan
-description: |
-  Create marketing plans for music artists.
-  TRIGGERS - Use when user needs help with music-marketing-plan related tasks.
+description: Create marketing plans for music artists. TRIGGERS - Use when user needs help with music-marketing-plan related tasks.
 category: Music & Audio
 version: 1.0
 ---

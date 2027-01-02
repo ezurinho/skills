@@ -1,8 +1,6 @@
 ---
 name: management-accounting-referral-coordination
-description: |
-  Refer business managers and leadership teams onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a management accountant needs a referral & coordination for business managers and leadership teams in a finance department.
+description: Refer business managers and leadership teams onward and coordinate with other professionals and services. TRIGGERS - Use when a management accountant needs a referral & coordination for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

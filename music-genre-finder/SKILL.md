@@ -1,13 +1,7 @@
 ---
 name: music-genre-finder
-description: |
-  Intelligent music genre search assistant with 5947 genres from RateYourMusic. Supports quick lookup, smart recommendations, and hierarchical exploration.
+description: "Intelligent music genre search assistant with 5947 genres from RateYourMusic. Supports quick lookup, smart recommendations, and hierarchical exploration. USE THIS SKILL when user mentions: - Explicit commands: /genre, /music-style, \"查询音乐风格\", \"推荐音乐类型\" - Creation needs: \"我想做个XX风格的歌/音乐\", \"帮我选个音乐风格\", \"什么风格适合XX场景\", \"推荐一些XX特点的音乐风格\" (e.g., 适合深夜, 有活力, 空灵, 暗黑) - Exploration: \"XX风格有哪些子分类\", \"Ambient 下面有什么\", \"给我看看 Rock 的分支\" - Suno music generation: Before using suno-music-creator skill when genre needs to be determined, or when user says \"用 Suno 生成\" but hasn't specified a genre"
 
-  USE THIS SKILL when user mentions:
-  - Explicit commands: /genre, /music-style, "查询音乐风格", "推荐音乐类型"
-  - Creation needs: "我想做个XX风格的歌/音乐", "帮我选个音乐风格", "什么风格适合XX场景", "推荐一些XX特点的音乐风格" (e.g., 适合深夜, 有活力, 空灵, 暗黑)
-  - Exploration: "XX风格有哪些子分类", "Ambient 下面有什么", "给我看看 Rock 的分支"
-  - Suno music generation: Before using suno-music-creator skill when genre needs to be determined, or when user says "用 Suno 生成" but hasn't specified a genre
 ---
 
 # Music Genre Finder

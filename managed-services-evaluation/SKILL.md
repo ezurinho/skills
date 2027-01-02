@@ -1,8 +1,6 @@
 ---
 name: managed-services-evaluation
-description: |
-  Evaluate managed service providers.
-  TRIGGERS - Use when user needs help with managed-services-evaluation related tasks.
+description: Evaluate managed service providers. TRIGGERS - Use when user needs help with managed-services-evaluation related tasks.
 category: Operations
 version: 1.0
 ---

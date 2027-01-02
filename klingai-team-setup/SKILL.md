@@ -1,14 +1,9 @@
 ---
 name: klingai-team-setup
-description: 'Configure Kling AI for teams with per-project API keys, usage quotas,
-  and role-based access.
+description: "'Configure Kling AI for teams with per-project API keys, usage quotas, and role-based access. Trigger with phrases like ''klingai team'', ''kling ai organization'', ''klingai multi-user'', ''shared klingai access''. '"
 
-  Trigger with phrases like ''klingai team'', ''kling ai organization'', ''klingai
-  multi-user'',
 
-  ''shared klingai access''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

@@ -1,12 +1,6 @@
 ---
 name: md-to-confluence
-description: |
-  Push markdown files to Confluence - update existing pages or create new ones under a parent page.
-  Use this skill whenever the user wants to publish markdown to Confluence, update a Confluence page
-  from a local .md file, create new Confluence pages, or batch-create pages. Also triggers on "push
-  to confluence", "update confluence page", "create confluence page", "publish to confluence",
-  "sync to confluence", or any mention of uploading/pushing markdown content to Confluence. Use this
-  even when the user says "put this on confluence" or "make a confluence page for this".
+description: Push markdown files to Confluence - update existing pages or create new ones under a parent page. Use this skill whenever the user wants to publish markdown to Confluence, update a Confluence page from a local .md file, create new Confluence pages, or batch-create pages. Also triggers on "push to confluence", "update confluence page", "create confluence page", "publish to confluence", "sync to confluence", or any mention of uploading/pushing markdown content to Confluence. Use this even when the user says "put this on confluence" or "make a confluence page for this".
 ---
 
 # Markdown to Confluence

@@ -1,5 +1,5 @@
 ---
-name: WEB-030-monorepo-structurer
+name: monorepo-structurer
 description: "Generated Transformative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

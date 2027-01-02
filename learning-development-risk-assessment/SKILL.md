@@ -1,8 +1,6 @@
 ---
 name: learning-development-risk-assessment
-description: |
-  Identify, score and control the risks in work for employees and organisational leaders in organisations across all sectors.
-  TRIGGERS - Use when a learning and development specialist needs a risk assessment for employees and organisational leaders in organisations across all sectors.
+description: Identify, score and control the risks in work for employees and organisational leaders in organisations across all sectors. TRIGGERS - Use when a learning and development specialist needs a risk assessment for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: jwt-strategy
-description: |
-  Design JWT strategies with refresh tokens.
-  TRIGGERS - Use when user needs help with jwt-strategy related tasks.
+description: Design JWT strategies with refresh tokens. TRIGGERS - Use when user needs help with jwt-strategy related tasks.
 category: Development
 version: 1.0
 ---

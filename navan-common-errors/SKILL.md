@@ -1,7 +1,6 @@
 ---
 name: navan-common-errors
-description: >-
-  Triage Navan integration failures without exposing travel or payment data or applying blind retries. Use when a contracted API, SFTP, SCIM, or direct integration fails. Trigger with "Navan error", "Navan sync failed", or "debug Navan integration".
+description: Triage Navan integration failures without exposing travel or payment data or applying blind retries. Use when a contracted API, SFTP, SCIM, or direct integration fails. Trigger with "Navan error", "Navan sync failed", or "debug Navan integration".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surface> <failure-time> <correlation-id>"
 version: 1.9.0

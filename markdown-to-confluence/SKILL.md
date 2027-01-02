@@ -1,11 +1,6 @@
 ---
 name: markdown-to-confluence
-description: >
-  Publishes a local Markdown file to a user-specified Confluence location, creating a new page or updating an existing
-  one through the Atlassian MCP server. Use when the user wants to post, publish, push, or sync a Markdown file to a
-  Confluence space or page. Requires a configured Atlassian MCP server. Does not write or generate the Markdown itself —
-  point it at an existing file, or use project-documentation-to-confluence for the document-then-publish flow, or
-  plan-a-feature-to-confluence for the plan-then-publish flow. Does not publish to Jira — use work-items-to-jira.
+description: Publishes a local Markdown file to a user-specified Confluence location, creating a new page or updating an existing one through the Atlassian MCP server. Use when the user wants to post, publish, push, or sync a Markdown file to a Confluence space or page. Requires a configured Atlassian MCP server. Does not write or generate the Markdown itself — point it at an existing file, or use project-documentation-to-confluence for the document-then-publish flow, or plan-a-feature-to-confluence for the plan-then-publish flow. Does not publish to Jira — use work-items-to-jira.
 argument-hint:
   "[path to markdown file] [confluence location: page URL or space + parent] [--mode draft|live (default draft)]"
 allowed-tools:

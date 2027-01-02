@@ -1,15 +1,9 @@
 ---
 name: linux-commands-guide
-description: 'Manage linux commands guide operations. Auto-activating skill for DevOps
-  Basics.
+description: "'Manage linux commands guide operations. Auto-activating skill for DevOps Basics. Triggers on: linux commands guide, linux commands guide Part of the DevOps Basics skill category. Use when working with linux commands guide functionality. Trigger with phrases like \"linux commands guide\", \"linux guide\", \"linux\". '"
 
-  Triggers on: linux commands guide, linux commands guide
 
-  Part of the DevOps Basics skill category. Use when working with linux commands guide
-  functionality. Trigger with phrases like "linux commands guide", "linux guide",
-  "linux".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

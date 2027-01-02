@@ -1,16 +1,6 @@
 ---
 name: marketing-skill-eval
-description: >
-  Use when 八维, Pass 2, 综合分 0-100, 最弱维, 八维评分, 定义质量,
-  skill-eval, or scoring a skill definition on eight weighted
-  dimensions; also before a marketing-evolve cycle that needs a
-  weakest dimension. Read the named skill under skills/, score
-  Pass 2 definition quality with cited evidence, write the report
-  to deliverables/marketing/00-system/, and if the composite is
-  below 70 name exactly one weakest dimension for marketing-evolve.
-  Not for the extraction-spec ten-item acceptance checklist,
-  fixtures, or pass-fail (open marketing-eval), campaign plans,
-  SEO audits, or phase navigation.
+description: Use when 八维, Pass 2, 综合分 0-100, 最弱维, 八维评分, 定义质量, skill-eval, or scoring a skill definition on eight weighted dimensions; also before a marketing-evolve cycle that needs a weakest dimension. Read the named skill under skills/, score Pass 2 definition quality with cited evidence, write the report to deliverables/marketing/00-system/, and if the composite is below 70 name exactly one weakest dimension for marketing-evolve. Not for the extraction-spec ten-item acceptance checklist, fixtures, or pass-fail (open marketing-eval), campaign plans, SEO audits, or phase navigation.
 ---
 
 # 营销 Skill 定义评测

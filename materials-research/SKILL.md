@@ -1,13 +1,7 @@
 ---
 name: materials-research
 version: "1.3.0"
-description: >-
-  Use when planning, scoping, or routing a materials research workflow across
-  skills. Trigger for research positioning,
-  novelty and gap analysis, mini-reviews, evidence audits, topic selection,
-  and multi-skill pipeline orchestration across civil, polymers, metals,
-  ceramics, functional, and nano families.
-  Chinese triggers 中文触发：材料科研、科研选题、文献综述规划、实验方案规划、投稿策略.
+description: Use when planning, scoping, or routing a materials research workflow across skills. Trigger for research positioning, novelty and gap analysis, mini-reviews, evidence audits, topic selection, and multi-skill pipeline orchestration across civil, polymers, metals, ceramics, functional, and nano families. Chinese triggers 中文触发：材料科研、科研选题、文献综述规划、实验方案规划、投稿策略.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Mortgage Calculator
+name: mortgage-calculator
 description: "Calculate mortgage payments with equal-principal and equal-interest comparisons. Use when comparing loans, calculating payments, evaluating prepayment."
 author: BytesAgain
 homepage: https://bytesagain.com

@@ -1,15 +1,6 @@
 ---
 name: naturalize-ukrainian
-description: >
-  Edit Ukrainian texts to sound natural without loss of meaning. Specialized for three problem types:
-  (1) texts translated into Ukrainian (human, DeepL, Google Translate) that carry English or Russian
-  syntax and calques; (2) texts written by AI directly in Ukrainian; (3) texts written by AI in English
-  and then translated into Ukrainian - the worst case, combining AI cliches with translationese.
-  Trigger whenever the user asks to edit, polish, naturalize, or de-AI a Ukrainian text, says a text
-  "звучить як переклад", "звучить штучно", "звучить не по-людськи", asks to "відредагуй", "зроби
-  природнішим", "перепиши людською мовою", "прибери кальки", "прибери русизми", or shares Ukrainian
-  text that reads as machine-translated or AI-generated. Also trigger when the user asks to translate
-  something INTO Ukrainian and wants it to sound native, not translated.
+description: "Edit Ukrainian texts to sound natural without loss of meaning. Specialized for three problem types: (1) texts translated into Ukrainian (human, DeepL, Google Translate) that carry English or Russian syntax and calques; (2) texts written by AI directly in Ukrainian; (3) texts written by AI in English and then translated into Ukrainian - the worst case, combining AI cliches with translationese. Trigger whenever the user asks to edit, polish, naturalize, or de-AI a Ukrainian text, says a text \"звучить як переклад\", \"звучить штучно\", \"звучить не по-людськи\", asks to \"відредагуй\", \"зроби природнішим\", \"перепиши людською мовою\", \"прибери кальки\", \"прибери русизми\", or shares Ukrainian text that reads as machine-translated or AI-generated. Also trigger when the user asks to translate something INTO Ukrainian and wants it to sound native, not translated."
 ---
 
 # Naturalize Ukrainian Text

@@ -1,8 +1,6 @@
 ---
 name: makeup-artist-portfolio
-description: |
-  Create makeup artist portfolio guides.
-  TRIGGERS - Use when user needs help with makeup-artist-portfolio related tasks.
+description: Create makeup artist portfolio guides. TRIGGERS - Use when user needs help with makeup-artist-portfolio related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

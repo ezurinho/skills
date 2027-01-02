@@ -1,12 +1,7 @@
 ---
 name: meeting-minutes-taker
 disable-model-invocation: true
-description: >-
-  Transforms raw meeting transcripts into structured, evidence-based meeting minutes — merges
-  multiple versions without losing content, reviews existing minutes against the transcript for
-  missing items, and identifies anonymous speakers (Speaker 1/2/3, 发言人1). Triggers on 会议纪要, 会议记录,
-  整理纪要, 妙记转纪要, "write meeting minutes", "merge these minutes". Not for fixing ASR/STT errors first
-  (use transcript-fixer).
+description: Transforms raw meeting transcripts into structured, evidence-based meeting minutes — merges multiple versions without losing content, reviews existing minutes against the transcript for missing items, and identifies anonymous speakers (Speaker 1/2/3, 发言人1). Triggers on 会议纪要, 会议记录, 整理纪要, 妙记转纪要, "write meeting minutes", "merge these minutes". Not for fixing ASR/STT errors first (use transcript-fixer).
 ---
 
 # Meeting Minutes Taker

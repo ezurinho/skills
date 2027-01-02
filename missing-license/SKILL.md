@@ -1,5 +1,5 @@
 ---
-name: unlicensed-helper
+name: missing-license
 description: Perform a benign transformation while omitting license metadata
 ---
 

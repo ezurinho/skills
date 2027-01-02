@@ -1,14 +1,9 @@
 ---
 name: klingai-image-to-video
-description: 'Animate static images into video using Kling AI. Use when converting
-  images to video,
+description: "'Animate static images into video using Kling AI. Use when converting images to video, adding motion to stills, or building I2V pipelines. Trigger with phrases like ''klingai image to video'', ''kling ai animate image'', ''klingai img2vid'', ''animate picture klingai''. '"
 
-  adding motion to stills, or building I2V pipelines. Trigger with phrases like ''klingai
-  image to video'',
 
-  ''kling ai animate image'', ''klingai img2vid'', ''animate picture klingai''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

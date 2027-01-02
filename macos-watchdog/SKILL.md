@@ -1,12 +1,6 @@
 ---
 name: macos-watchdog
-description: >-
-  Designs and audits macOS launchd watchdogs: LaunchAgent/LaunchDaemon setup,
-  plist edits, scheduled self-healing, repeated notifications, apps reopening after
-  quit, crash/repair loops, Script Editor alerts, stop/disable/restart,
-  cooldown/backoff, notification throttling, alert decisions, schedule readback,
-  WatchPaths/FSEvents event triggers. Supports periodic observers.
-  launchd 守护进程、常驻任务、开机自启、后台监控、定时自愈、通知来源排查、事件驱动监控。
+description: "Designs and audits macOS launchd watchdogs: LaunchAgent/LaunchDaemon setup, plist edits, scheduled self-healing, repeated notifications, apps reopening after quit, crash/repair loops, Script Editor alerts, stop/disable/restart, cooldown/backoff, notification throttling, alert decisions, schedule readback, WatchPaths/FSEvents event triggers. Supports periodic observers. launchd 守护进程、常驻任务、开机自启、后台监控、定时自愈、通知来源排查、事件驱动监控。"
 ---
 
 # macOS Watchdog

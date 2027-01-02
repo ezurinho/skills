@@ -1,11 +1,6 @@
 ---
 name: macos-permissions
-description: >-
-  Diagnoses TCC denials, Local Network access and stuck Keychain dialogs: Full Disk Access,
-  Screen Recording, Microphone, Camera, Accessibility, Automation. Use for repeated prompts,
-  background-only LaunchAgent/uv failures, broken grants or FDA automation
-  (权限弹窗 / 授权了没用 / 完全磁盘访问 / 本地网络权限). Checks requester/grants first.
-  Not launchd design (macos-watchdog) or app permission UX (developing-ios-apps).
+description: "Diagnoses TCC denials, Local Network access and stuck Keychain dialogs: Full Disk Access, Screen Recording, Microphone, Camera, Accessibility, Automation. Use for repeated prompts, background-only LaunchAgent/uv failures, broken grants or FDA automation (权限弹窗 / 授权了没用 / 完全磁盘访问 / 本地网络权限). Checks requester/grants first. Not launchd design (macos-watchdog) or app permission UX (developing-ios-apps)."
 ---
 
 # macOS Permission Dialogs

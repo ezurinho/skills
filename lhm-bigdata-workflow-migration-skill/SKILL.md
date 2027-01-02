@@ -1,22 +1,8 @@
 ---
-name: lhm-sch-workflowmigration
-description: |
-  User-facing entry Skill for LHM schedule migration (workflow migration). Provides three capabilities:
-  (1) Query skill capabilities — output the skill introduction document;
-  (2) Create data source — recognize "建数据源/创建数据源" (create data source) instructions and route to lhm-sch-ds
-  to complete data source creation, name validation, metadata upload, and connectivity testing;
-  (3) Schedule migration — complete a migration instruction end-to-end: config validation → environment
-  initialization (lhm-sch-env) → data source existence check (lhm-sch-ds) → workflow exploration & conversion
-  (lhm-sch-read-exec) → deployment & upload to DataWorks (lhm-sch-deploy).
+name: lhm-bigdata-workflow-migration-skill
+description: "User-facing entry Skill for LHM schedule migration (workflow migration). Provides three capabilities: (1) Query skill capabilities — output the skill introduction document; (2) Create data source — recognize \"建数据源/创建数据源\" (create data source) instructions and route to lhm-sch-ds to complete data source creation, name validation, metadata upload, and connectivity testing; (3) Schedule migration — complete a migration instruction end-to-end: config validation → environment initialization (lhm-sch-env) → data source existence check (lhm-sch-ds) → workflow exploration & conversion (lhm-sch-read-exec) → deployment & upload to DataWorks (lhm-sch-deploy). Triggers: asking what this skill can do / introducing capabilities; instructions such as \"建数据源 / 创建（新增、添加）一个 XX 类型的数据源\" (create a data source of type XX); or migration instructions such as \"把 <源数据源> 迁移到 <目标数据源>\" (migrate <source> to <target>), in natural language or the -source/-tag/-exStr/-dir parameter form, as well as any request mentioning migrating scheduler systems such as DolphinScheduler / Airflow to DataWorks. Do not trigger for: SQL conversion (sql-trans), DDL migration (ddl-trans), data validation (DataCheck), or other non-schedule-migration tasks."
 
-  Triggers: asking what this skill can do / introducing capabilities; instructions such as
-  "建数据源 / 创建（新增、添加）一个 XX 类型的数据源" (create a data source of type XX);
-  or migration instructions such as "把 <源数据源> 迁移到 <目标数据源>" (migrate <source> to <target>),
-  in natural language or the -source/-tag/-exStr/-dir parameter form, as well as any request mentioning
-  migrating scheduler systems such as DolphinScheduler / Airflow to DataWorks.
 
-  Do not trigger for: SQL conversion (sql-trans), DDL migration (ddl-trans), data validation (DataCheck),
-  or other non-schedule-migration tasks.
 ---
 
 # LHM Schedule Migration User Entry

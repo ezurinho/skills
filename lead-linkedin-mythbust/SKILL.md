@@ -1,17 +1,6 @@
 ---
 name: lead-linkedin-mythbust
-description: >
-  Use when the user asks to debunk a myth, bust a misconception, write a
-  comparison post, challenge a common belief, or mentions myth-busting,
-  industry myths, common misconceptions, comparison post, debunk, 揭秘内幕,
-  误区纠正, 行业迷思, 辟谣, 对比帖, myth vs reality, true cost, hidden cost,
-  X vs Y, or which lasts longer, including phase 8 LinkedIn of this repo's
-  lead run. Verify the misconception exists, then write a Structure 7 post
-  (Hook, Myth or Comparison, Reality, Buyer Benefit, CTA) under
-  deliverables/lead/08-linkedin/. Distinct from lead-linkedin-buyer-concern
-  (real worries) and lead-linkedin-faq (factual questions). Invent no
-  evidence. Not for authority posts, education explainers, or phase
-  navigation.
+description: Use when the user asks to debunk a myth, bust a misconception, write a comparison post, challenge a common belief, or mentions myth-busting, industry myths, common misconceptions, comparison post, debunk, 揭秘内幕, 误区纠正, 行业迷思, 辟谣, 对比帖, myth vs reality, true cost, hidden cost, X vs Y, or which lasts longer, including phase 8 LinkedIn of this repo's lead run. Verify the misconception exists, then write a Structure 7 post (Hook, Myth or Comparison, Reality, Buyer Benefit, CTA) under deliverables/lead/08-linkedin/. Distinct from lead-linkedin-buyer-concern (real worries) and lead-linkedin-faq (factual questions). Invent no evidence. Not for authority posts, education explainers, or phase navigation.
 ---
 
 # LinkedIn 辟谣与对比帖（Structure 7）

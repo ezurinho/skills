@@ -1,11 +1,7 @@
 ---
 name: meta-prompting
 class: meta
-description: >-
-  Short commands that ask for one kind of scrutiny of an answer or plan: /adversarial,
-  /verify, /premortem, /edge, /assumptions, /flip, /blindspot, /tensions, /compare,
-  /confidence, /think. Use when the user types one of them or asks to stress-test,
-  steelman, or argue against a decision.
+description: "Short commands that ask for one kind of scrutiny of an answer or plan: /adversarial, /verify, /premortem, /edge, /assumptions, /flip, /blindspot, /tensions, /compare, /confidence, /think. Use when the user types one of them or asks to stress-test, steelman, or argue against a decision."
 ---
 
 # Scrutiny commands

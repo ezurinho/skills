@@ -1,12 +1,7 @@
 ---
 disable-model-invocation: true
 name: legal-hold-planner
-description: >-
-  Plans defensible preservation and legal-hold measures for anticipated or active
-  disputes, investigations, regulatory matters, or disclosure obligations. Use
-  when identifying custodians and data sources, defining preservation scope,
-  drafting hold notices, suspending deletion, monitoring compliance, documenting
-  collection, or deciding when a hold may be narrowed or released.
+description: Plans defensible preservation and legal-hold measures for anticipated or active disputes, investigations, regulatory matters, or disclosure obligations. Use when identifying custodians and data sources, defining preservation scope, drafting hold notices, suspending deletion, monitoring compliance, documenting collection, or deciding when a hold may be narrowed or released.
 ---
 
 # Legal Hold Planner

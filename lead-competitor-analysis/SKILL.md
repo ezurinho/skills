@@ -1,16 +1,6 @@
 ---
 name: lead-competitor-analysis
-description: >
-  Use when niche positioning strategy map, ICP whitespace, competitor
-  positioning strategy, finding market gaps against ICP pain, 利基定位,
-  策略地图, 竞品定位, 市场空白, or ICP 空白 in a B2B lead run.
-  Map observed positioning strategies to representative companies with
-  overview, audience, and selling points; then name uncovered spaces,
-  underperforming claims, and unmet needs checked against ICP pain. Read
-  the fact-source entry docs/fact-sources.md and
-  approved ICP; invent no companies or domains. Battle cards, vs pages,
-  and channel prices belong to `marketing-competitor-intelligence`. Not
-  for USP extraction, market-size reports, or phase navigation.
+description: Use when niche positioning strategy map, ICP whitespace, competitor positioning strategy, finding market gaps against ICP pain, 利基定位, 策略地图, 竞品定位, 市场空白, or ICP 空白 in a B2B lead run. Map observed positioning strategies to representative companies with overview, audience, and selling points; then name uncovered spaces, underperforming claims, and unmet needs checked against ICP pain. Read the fact-source entry docs/fact-sources.md and approved ICP; invent no companies or domains. Battle cards, vs pages, and channel prices belong to `marketing-competitor-intelligence`. Not for USP extraction, market-size reports, or phase navigation.
 ---
 
 # 竞品定位（策略×公司 + 市场空白）

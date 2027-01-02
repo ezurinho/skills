@@ -1,8 +1,6 @@
 ---
 name: mine-operations-handover-briefing
-description: |
-  Hand over mining companies and mineral buyers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a mine operations manager needs a handover briefing for mining companies and mineral buyers in mines and processing plants.
+description: Hand over mining companies and mineral buyers or active work to another professional without losing critical detail. TRIGGERS - Use when a mine operations manager needs a handover briefing for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

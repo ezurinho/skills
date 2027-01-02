@@ -1,8 +1,6 @@
 ---
 name: mine-operations-safety-protocol
-description: |
-  Work safely in mines and processing plants: a practical safety protocol for a mine operations manager and mining companies and mineral buyers.
-  TRIGGERS - Use when a mine operations manager needs a safety protocol for mining companies and mineral buyers in mines and processing plants.
+description: "Work safely in mines and processing plants: a practical safety protocol for a mine operations manager and mining companies and mineral buyers. TRIGGERS - Use when a mine operations manager needs a safety protocol for mining companies and mineral buyers in mines and processing plants."
 category: Mine Operations
 license: MIT
 version: 1.0

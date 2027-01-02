@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for meat, milk and egg buyers and the food chain are checked and sustained.
-  TRIGGERS - Use when a livestock farmer needs a follow-up & maintenance schedule for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Plan follow-up and maintenance so gains for meat, milk and egg buyers and the food chain are checked and sustained. TRIGGERS - Use when a livestock farmer needs a follow-up & maintenance schedule for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

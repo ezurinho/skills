@@ -1,12 +1,6 @@
 ---
 name: "kg-craft-knowledge-graph-based-contrastive"
-description: >
-  Fact-check claims using knowledge graph-based contrastive reasoning. Constructs a KG from claims
-  and evidence sources, generates contrastive questions ("Why X rather than Y?") grounded in the KG
-  structure, distills evidence through targeted Q&A, and synthesizes a summary for veracity assessment.
-  Trigger phrases: "fact-check this claim", "verify this statement against sources",
-  "build a knowledge graph for claim verification", "contrastive reasoning for fact-checking",
-  "check if this claim is true using these reports", "KG-CRAFT pipeline"
+description: "Fact-check claims using knowledge graph-based contrastive reasoning. Constructs a KG from claims and evidence sources, generates contrastive questions (\"Why X rather than Y?\") grounded in the KG structure, distills evidence through targeted Q&A, and synthesizes a summary for veracity assessment. Trigger phrases: \"fact-check this claim\", \"verify this statement against sources\", \"build a knowledge graph for claim verification\", \"contrastive reasoning for fact-checking\", \"check if this claim is true using these reports\", \"KG-CRAFT pipeline\""
 ---
 
 # KG-CRAFT: Knowledge Graph-Based Contrastive Reasoning for Fact-Checking

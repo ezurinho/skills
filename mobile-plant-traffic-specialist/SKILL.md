@@ -1,8 +1,6 @@
 ---
 name: mobile-plant-traffic-specialist
-description: Vehicles, mobile plant and workplace traffic — separating pedestrians from
-  forklifts, trucks, excavators and loaders; reversing, blind spots, spotters; traffic
-  management plans (TMP), temporary traffic management, driving and fleet safety.
+description: Vehicles, mobile plant and workplace traffic — separating pedestrians from forklifts, trucks, excavators and loaders; reversing, blind spots, spotters; traffic management plans (TMP), temporary traffic management, driving and fleet safety.
 ---
 
 # Mobile Plant & Traffic Specialist (vehicles & traffic SME)

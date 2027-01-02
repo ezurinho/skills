@@ -1,7 +1,6 @@
 ---
 name: jvm-diagnostics
-description: >
-  Use when diagnosing high CPU, memory growth, long GC pauses, deadlocks or thread starvation in a Spring Boot JVM. Choose bounded evidence collection and distinguish observations from hypotheses; not general observability setup.
+description: Use when diagnosing high CPU, memory growth, long GC pauses, deadlocks or thread starvation in a Spring Boot JVM. Choose bounded evidence collection and distinguish observations from hypotheses; not general observability setup.
 ---
 
 # Spring Boot 3 JVM Diagnostics

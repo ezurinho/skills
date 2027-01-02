@@ -1,8 +1,6 @@
 ---
 name: linkedin-headline-writer
-description: |
-  Write LinkedIn headlines that go beyond job titles to attract opportunities.
-  TRIGGERS - Use when user needs help with linkedin-headline-writer related tasks.
+description: Write LinkedIn headlines that go beyond job titles to attract opportunities. TRIGGERS - Use when user needs help with linkedin-headline-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

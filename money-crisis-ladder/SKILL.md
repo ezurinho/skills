@@ -1,7 +1,6 @@
 ---
 name: money-crisis-ladder
-description: >-
-  Three-phase money crisis protocol: immediate triage when you can't pay bills, surviving on drastically reduced income, and building financial resilience once stable. Covers payment priority, creditor scripts, assistance programs, austerity strategies, and emergency fund automation. Use when someone faces any financial emergency — from can't-make-rent today to rebuilding after income loss.
+description: "Three-phase money crisis protocol: immediate triage when you can't pay bills, surviving on drastically reduced income, and building financial resilience once stable. Covers payment priority, creditor scripts, assistance programs, austerity strategies, and emergency fund automation. Use when someone faces any financial emergency — from can't-make-rent today to rebuilding after income loss."
 metadata:
   category: money
   tagline: >-

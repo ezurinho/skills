@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-quality-audit
-description: |
-  Audit the quality of biomedical scientist work in a hospital pathology laboratory and drive measurable improvement.
-  TRIGGERS - Use when a biomedical scientist needs a quality audit for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Audit the quality of biomedical scientist work in a hospital pathology laboratory and drive measurable improvement. TRIGGERS - Use when a biomedical scientist needs a quality audit for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

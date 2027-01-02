@@ -1,9 +1,6 @@
 ---
-name: molecular-targets-query
-description: >
-  Query the NCI CCDI Molecular Targets Platform (pediatric oncology) for
-  targets (genes), diseases, drugs, and target-disease associations via
-  its public GraphQL API.  Auto-detects entity type from input string.
+name: molecular_targets
+description: Query the NCI CCDI Molecular Targets Platform (pediatric oncology) for targets (genes), diseases, drugs, and target-disease associations via its public GraphQL API. Auto-detects entity type from input string.
 ---
 
 # Molecular Targets Platform Query Skill

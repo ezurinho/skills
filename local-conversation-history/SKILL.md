@@ -1,11 +1,6 @@
 ---
 name: local-conversation-history
-description: >-
-  Entry point for local AI conversation history across Claude Code, Codex, Kimi CLI, and
-  Antigravity (agy): routes each request to its owning reader or continuation skill and keeps
-  cross-provider scope. Use when the platform is unknown or plural ("what was I working on", "we
-  discussed this once"), Kimi/Antigravity history, or taking over Antigravity work in the
-  current agent. Load the owning skill directly when clear.
+description: "Entry point for local AI conversation history across Claude Code, Codex, Kimi CLI, and Antigravity (agy): routes each request to its owning reader or continuation skill and keeps cross-provider scope. Use when the platform is unknown or plural (\"what was I working on\", \"we discussed this once\"), Kimi/Antigravity history, or taking over Antigravity work in the current agent. Load the owning skill directly when clear."
 argument-hint: "[keywords | session-id | workspace-path]"
 ---
 

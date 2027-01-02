@@ -1,8 +1,6 @@
 ---
 name: music-education-formal-report-writing
-description: |
-  Write formal reports as a music teacher that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a music teacher needs a formal report writing for music students of all ages and their parents in music services, schools and private studios.
+description: Write formal reports as a music teacher that stand up to scrutiny from any reader. TRIGGERS - Use when a music teacher needs a formal report writing for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

@@ -1,14 +1,9 @@
 ---
 name: klingai-storage-integration
-description: 'Download and store Kling AI generated videos in cloud storage (S3, GCS,
-  Azure). Use when
+description: "'Download and store Kling AI generated videos in cloud storage (S3, GCS, Azure). Use when persisting videos or building CDN pipelines. Trigger with phrases like ''klingai storage'', ''save klingai video'', ''kling ai s3 upload'', ''klingai cloud storage''. '"
 
-  persisting videos or building CDN pipelines. Trigger with phrases like ''klingai
-  storage'',
 
-  ''save klingai video'', ''kling ai s3 upload'', ''klingai cloud storage''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

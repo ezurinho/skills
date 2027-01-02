@@ -1,8 +1,6 @@
 ---
 name: knowledge-management-system
-description: |
-  Design knowledge management systems.
-  TRIGGERS - Use when user needs help with knowledge-management-system related tasks.
+description: Design knowledge management systems. TRIGGERS - Use when user needs help with knowledge-management-system related tasks.
 category: Operations
 version: 1.0
 ---

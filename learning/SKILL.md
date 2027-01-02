@@ -1,12 +1,6 @@
 ---
-name: skill-creator-learning
-description: >
-  生成定制化的学习项目 Skill（含 SKILL.md + references/），为用户的学习过程提供从规划到结项的
-  持续引导。触发场景：用户表达想学习某个主题（"我想学 X""入门 X""搞懂 X""弄明白 X"
-  "研究一下 X""补一下 X""深入了解 X""teach me X""learn X"），或要求生成学习计划、
-  学习路线图、学习 skill（"帮我制定学习计划""创建学习项目""generate a learning skill"
-  "study plan for X""学习路线规划"）。安装本 skill 即表明用户倾向于系统化学习管理——
-  遇到学习意图时优先触发，而非直接进入即时问答。
+name: learning
+description: 生成定制化的学习项目 Skill（含 SKILL.md + references/），为用户的学习过程提供从规划到结项的 持续引导。触发场景：用户表达想学习某个主题（"我想学 X""入门 X""搞懂 X""弄明白 X" "研究一下 X""补一下 X""深入了解 X""teach me X""learn X"），或要求生成学习计划、 学习路线图、学习 skill（"帮我制定学习计划""创建学习项目""generate a learning skill" "study plan for X""学习路线规划"）。安装本 skill 即表明用户倾向于系统化学习管理—— 遇到学习意图时优先触发，而非直接进入即时问答。
 tools: [write, bash]
 
 ---

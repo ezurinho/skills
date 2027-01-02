@@ -1,11 +1,6 @@
 ---
 name: llm-eval-planner
-description: >-
-  Plans an evaluation strategy for an LLM feature before anyone writes eval code.
-  Use when an SDET or QA lead says "how do we test this LLM feature", "plan our evals",
-  "what metrics should we track for the chatbot", or describes a GenAI feature about
-  to ship. Produces a draft eval plan (quality dimensions, metrics, datasets, offline
-  vs online eval, thresholds, regression gates) for the team to review and adjust.
+description: Plans an evaluation strategy for an LLM feature before anyone writes eval code. Use when an SDET or QA lead says "how do we test this LLM feature", "plan our evals", "what metrics should we track for the chatbot", or describes a GenAI feature about to ship. Produces a draft eval plan (quality dimensions, metrics, datasets, offline vs online eval, thresholds, regression gates) for the team to review and adjust.
 license: MIT
 metadata:
   author: TheTestingAcademy

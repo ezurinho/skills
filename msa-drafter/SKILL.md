@@ -1,5 +1,5 @@
 ---
-name: LEG-028-msa-drafter
+name: msa-drafter
 description: "Generated Agentic skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: mine-operations-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a mine operations manager.
-  TRIGGERS - Use when a mine operations manager needs a ethics & professional standards for mining companies and mineral buyers in mines and processing plants.
+description: Apply the ethical codes and professional standards that govern a mine operations manager. TRIGGERS - Use when a mine operations manager needs a ethics & professional standards for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

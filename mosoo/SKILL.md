@@ -1,8 +1,6 @@
 ---
 name: mosoo
-description: >
-  Use when a coding agent needs to work with mosoo setup, local or cloud runtime
-  state, mosoo CLI operations, or durable Project Sessions with optional Agent presets.
+description: Use when a coding agent needs to work with mosoo setup, local or cloud runtime state, mosoo CLI operations, or durable Project Sessions with optional Agent presets.
 ---
 
 # mosoo

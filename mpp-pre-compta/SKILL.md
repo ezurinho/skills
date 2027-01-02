@@ -1,15 +1,6 @@
 ---
 name: mpp-pre-compta
-description: >-
-  Books-ready check for a French business on Qonto, for a period or a fiscal year. Audits what blocks the books
-  (missing receipts ranked by VAT at stake, supplier invoices paid by no transaction, bank balance tie-out, internal
-  transfers, VAT figures to check), proposes a French chart of accounts (PCG 2026) account for every transaction with
-  its VAT split, confidence and reason, then writes a pre-journal in the 18-column FEC layout that imports into any
-  accounting software. Read-only on Qonto. Use for "is my Qonto ready for my accountant", "prepare my books from
-  Qonto", "export Qonto to my accounting software", "which receipts are missing before closing", "map my
-  transactions to accounts", "mon dossier est-il prêt pour la compta", "prépare ma pré-compta", "exporte Qonto pour
-  mon expert-comptable", "il me manque quels justificatifs", "impute mes transactions au plan comptable", "génère un
-  FEC depuis Qonto".
+description: Books-ready check for a French business on Qonto, for a period or a fiscal year. Audits what blocks the books (missing receipts ranked by VAT at stake, supplier invoices paid by no transaction, bank balance tie-out, internal transfers, VAT figures to check), proposes a French chart of accounts (PCG 2026) account for every transaction with its VAT split, confidence and reason, then writes a pre-journal in the 18-column FEC layout that imports into any accounting software. Read-only on Qonto. Use for "is my Qonto ready for my accountant", "prepare my books from Qonto", "export Qonto to my accounting software", "which receipts are missing before closing", "map my transactions to accounts", "mon dossier est-il prêt pour la compta", "prépare ma pré-compta", "exporte Qonto pour mon expert-comptable", "il me manque quels justificatifs", "impute mes transactions au plan comptable", "génère un FEC depuis Qonto".
 permissions:
   mcp:
     qonto: [get_organization, list_bank_accounts, list_transactions, get_transaction, list_transaction_attachments, get_attachment, list_supplier_invoices, get_supplier_invoice, list_client_invoices, list_statements, list_labels]

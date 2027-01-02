@@ -1,16 +1,6 @@
 ---
 name: lead-linkedin-education
-description: >
-  Use when writing a LinkedIn tips post, educational content, how-to guide,
-  buyer guide, education post, quick guide, sourcing tips, 教育型帖子,
-  实用技巧帖子, 选购指南帖子, how to choose, selection criteria, or buyer
-  decision guide, including phase 8 LinkedIn of this repo's lead run.
-  Brainstorm two or three actionable tips, then write one Structure 6 post
-  (hook, tip, why it matters, resource offer, CTA) under
-  deliverables/lead/08-linkedin/. Read the ledger product_context and
-  approved ICP first; invent no procedures or statistics. Distinct from
-  industry-trend authority posts and export-regulation expertise posts.
-  Not for mythbust, FAQ, personal story, or phase navigation.
+description: Use when writing a LinkedIn tips post, educational content, how-to guide, buyer guide, education post, quick guide, sourcing tips, 教育型帖子, 实用技巧帖子, 选购指南帖子, how to choose, selection criteria, or buyer decision guide, including phase 8 LinkedIn of this repo's lead run. Brainstorm two or three actionable tips, then write one Structure 6 post (hook, tip, why it matters, resource offer, CTA) under deliverables/lead/08-linkedin/. Read the ledger product_context and approved ICP first; invent no procedures or statistics. Distinct from industry-trend authority posts and export-regulation expertise posts. Not for mythbust, FAQ, personal story, or phase navigation.
 ---
 
 # LinkedIn 教育帖（Structure 6）

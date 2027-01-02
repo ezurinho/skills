@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-assessment-report
-description: |
-  Assess home buyers and homeowners and write a defensible findings report as a mortgage adviser.
-  TRIGGERS - Use when a mortgage adviser needs a assessment & findings report for home buyers and homeowners in advice firms, branches and online.
+description: Assess home buyers and homeowners and write a defensible findings report as a mortgage adviser. TRIGGERS - Use when a mortgage adviser needs a assessment & findings report for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

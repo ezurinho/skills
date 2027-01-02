@@ -1,5 +1,5 @@
 ---
-name: bioconductor-macsr
+name: macsr
 description: The Model-based Analysis of ChIP-Seq (MACS) is a widely used toolkit for identifying transcript factor binding sites. This package is an R wrapper of the lastest MACS3.
 when_to_use: Use when: ChIP-seq peak analysis (MACSr); ATAC-seq chromatin accessibility analysis (MACSr). Not for: Requires R ≥ 4.1.0
 user-invocable: false

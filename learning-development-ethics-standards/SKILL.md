@@ -1,8 +1,6 @@
 ---
 name: learning-development-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a learning and development specialist.
-  TRIGGERS - Use when a learning and development specialist needs a ethics & professional standards for employees and organisational leaders in organisations across all sectors.
+description: Apply the ethical codes and professional standards that govern a learning and development specialist. TRIGGERS - Use when a learning and development specialist needs a ethics & professional standards for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

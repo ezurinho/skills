@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-compliance-checklist
-description: |
-  Check work in design offices, factories and test facilities against the laws, standards and codes that govern a mechanical engineer.
-  TRIGGERS - Use when a mechanical engineer needs a compliance & standards checklist for manufacturing and product clients in design offices, factories and test facilities.
+description: Check work in design offices, factories and test facilities against the laws, standards and codes that govern a mechanical engineer. TRIGGERS - Use when a mechanical engineer needs a compliance & standards checklist for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

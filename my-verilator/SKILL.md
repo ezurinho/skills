@@ -1,11 +1,6 @@
 ---
 name: my-verilator
-description: >-
-  Lint Verilog/SystemVerilog and build or run simulations with Verilator.
-  Use for RTL lint checks, testbench compilation and execution, temporary
-  simulation experiments, C++ simulation harnesses, reproducible simulation
-  scripts, and Verilator command or diagnostic questions. Respect an explicitly
-  requested alternative simulator.
+description: Lint Verilog/SystemVerilog and build or run simulations with Verilator. Use for RTL lint checks, testbench compilation and execution, temporary simulation experiments, C++ simulation harnesses, reproducible simulation scripts, and Verilator command or diagnostic questions. Respect an explicitly requested alternative simulator.
 ---
 
 # Verilator usage

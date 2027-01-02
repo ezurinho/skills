@@ -1,8 +1,6 @@
 ---
 name: masonry-incident-report
-description: |
-  Respond to, record and learn from incidents involving builders, homeowners and heritage organisations in construction sites and historic buildings.
-  TRIGGERS - Use when a mason and bricklayer needs a incident reporting & response for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Respond to, record and learn from incidents involving builders, homeowners and heritage organisations in construction sites and historic buildings. TRIGGERS - Use when a mason and bricklayer needs a incident reporting & response for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

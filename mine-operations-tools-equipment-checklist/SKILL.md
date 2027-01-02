@@ -1,8 +1,6 @@
 ---
 name: mine-operations-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a mine operations manager relies on.
-  TRIGGERS - Use when a mine operations manager needs a tools & equipment checklist for mining companies and mineral buyers in mines and processing plants.
+description: Select, check and maintain the tools and equipment a mine operations manager relies on. TRIGGERS - Use when a mine operations manager needs a tools & equipment checklist for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

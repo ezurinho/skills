@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-quality-audit
-description: |
-  Audit the quality of mortgage adviser work in advice firms, branches and online and drive measurable improvement.
-  TRIGGERS - Use when a mortgage adviser needs a quality audit for home buyers and homeowners in advice firms, branches and online.
+description: Audit the quality of mortgage adviser work in advice firms, branches and online and drive measurable improvement. TRIGGERS - Use when a mortgage adviser needs a quality audit for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

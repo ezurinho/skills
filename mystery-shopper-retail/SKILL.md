@@ -1,8 +1,6 @@
 ---
 name: mystery-shopper-retail
-description: |
-  Design mystery shopper programs for retail.
-  TRIGGERS - Use when user needs help with mystery-shopper-retail related tasks.
+description: Design mystery shopper programs for retail. TRIGGERS - Use when user needs help with mystery-shopper-retail related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

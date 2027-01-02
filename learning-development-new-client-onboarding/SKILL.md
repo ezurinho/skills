@@ -1,8 +1,6 @@
 ---
 name: learning-development-new-client-onboarding
-description: |
-  Onboard employees and organisational leaders smoothly into a learning and development specialist's service in organisations across all sectors.
-  TRIGGERS - Use when a learning and development specialist needs a new client onboarding pack for employees and organisational leaders in organisations across all sectors.
+description: Onboard employees and organisational leaders smoothly into a learning and development specialist's service in organisations across all sectors. TRIGGERS - Use when a learning and development specialist needs a new client onboarding pack for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

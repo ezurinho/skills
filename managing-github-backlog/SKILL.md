@@ -1,7 +1,6 @@
 ---
 name: managing-github-backlog
-description: >-
-  Creates labels and publishes drafted JSON issues to a GitHub repository. Use when a set of migration tasks has been drafted and needs to be pushed to the issue tracker. Don't use for reading existing issues, managing pull requests, or drafting the issues themselves.
+description: Creates labels and publishes drafted JSON issues to a GitHub repository. Use when a set of migration tasks has been drafted and needs to be pushed to the issue tracker. Don't use for reading existing issues, managing pull requests, or drafting the issues themselves.
 ---
 
 # Managing GitHub Backlog

@@ -1,8 +1,6 @@
 ---
 name: metric-definition
-description: >-
-  Writes a metric spec with grain, formula, filters, and known caveats. Use when
-  the user asks to define a KPI, a funnel step, or what a reported number means.
+description: Writes a metric spec with grain, formula, filters, and known caveats. Use when the user asks to define a KPI, a funnel step, or what a reported number means.
 license: Apache-2.0
 metadata:
   category: data-analysis

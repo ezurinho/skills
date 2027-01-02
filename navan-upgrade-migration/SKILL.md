@@ -1,7 +1,6 @@
 ---
 name: navan-upgrade-migration
-description: >-
-  Upgrade a Navan API, file, identity, or direct-integration contract without silent data loss. Use when documentation, schemas, or tenant features change. Trigger with "upgrade Navan integration", "Navan schema changed", or "migrate Navan API".
+description: Upgrade a Navan API, file, identity, or direct-integration contract without silent data loss. Use when documentation, schemas, or tenant features change. Trigger with "upgrade Navan integration", "Navan schema changed", or "migrate Navan API".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surface> <from-revision> <to-revision>"
 version: 1.9.0

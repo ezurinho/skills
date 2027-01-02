@@ -1,5 +1,5 @@
 ---
-name: EDU-063-mindfulness-exercise-for-class
+name: mindfulness-exercise-for-class
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

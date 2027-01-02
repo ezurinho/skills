@@ -1,7 +1,6 @@
 ---
 name: navan-entity-management
-description: >-
-  Govern workforce, organization, and access lifecycle changes across Navan and enterprise identity sources. Use when operating HRIS, SCIM, SSO, or manual provisioning. Trigger with "manage Navan users", "Navan SCIM", or "offboard Navan traveler".
+description: Govern workforce, organization, and access lifecycle changes across Navan and enterprise identity sources. Use when operating HRIS, SCIM, SSO, or manual provisioning. Trigger with "manage Navan users", "Navan SCIM", or "offboard Navan traveler".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<identity-source> <tenant> <lifecycle-event>"
 version: 1.9.0

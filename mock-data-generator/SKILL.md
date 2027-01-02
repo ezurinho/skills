@@ -1,8 +1,6 @@
 ---
 name: mock-data-generator
-description: |
-  Generate realistic mock data for prototyping and testing.
-  TRIGGERS - Use when user needs help with mock-data-generator related tasks.
+description: Generate realistic mock data for prototyping and testing. TRIGGERS - Use when user needs help with mock-data-generator related tasks.
 category: Development
 version: 1.0
 ---

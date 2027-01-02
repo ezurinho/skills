@@ -1,8 +1,6 @@
 ---
 name: needs-assessment
-description: |
-  Perform needs assessments for projects and initiatives.
-  TRIGGERS - Use when user needs help with needs-assessment related tasks.
+description: Perform needs assessments for projects and initiatives. TRIGGERS - Use when user needs help with needs-assessment related tasks.
 category: Consulting
 version: 1.0
 ---

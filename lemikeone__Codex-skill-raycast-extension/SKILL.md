@@ -1,5 +1,5 @@
 ---
-name: raycast-extension-docs
+name: lemikeone__Codex-skill-raycast-extension
 description: Guidance for building, debugging, and publishing Raycast extensions using the Raycast documentation set. Use when Codex needs to create or modify Raycast extensions (React/TypeScript/Node), consult Raycast API reference or UI components, build AI extensions, handle manifest/lifecycle/preferences, troubleshoot issues, or prepare/publish extensions to the Raycast Store or Teams.
 ---
 

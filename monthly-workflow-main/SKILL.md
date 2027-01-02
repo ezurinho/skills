@@ -1,5 +1,5 @@
 ---
-name: monthly-workflow
+name: monthly-workflow-main
 description: Create and operate a file-based monthly planning, daily work log, task board, decision log, weekly review, and monthly settlement workflow. Use when the user wants to plan a month, track daily tasks, maintain honest progress records, monitor goals, review a week/month, archive work, or turn a personal/project sprint into reusable Markdown logs.
 ---
 

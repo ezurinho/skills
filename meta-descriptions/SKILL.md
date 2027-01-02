@@ -1,5 +1,5 @@
 ---
-name: seo-04-meta-descriptions
+name: meta-descriptions
 description: Meta descriptions (SEO). Use when the request involves: meta description, snippet. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

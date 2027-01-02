@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a landscape architect relies on.
-  TRIGGERS - Use when a landscape architect needs a tools & equipment checklist for developers, councils and private clients in design studios and outdoor sites.
+description: Select, check and maintain the tools and equipment a landscape architect relies on. TRIGGERS - Use when a landscape architect needs a tools & equipment checklist for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

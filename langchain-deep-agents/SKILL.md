@@ -1,11 +1,6 @@
 ---
 name: langchain-deep-agents
-description: "Build a LangGraph 1.0 Deep Agent \u2014 planner + subagents + virtual\
-  \ filesystem +\nreflection loop \u2014 without the state-growth and prompt-inheritance\
-  \ traps. Use\nwhen building a long-horizon agent that must plan, delegate subtasks,\
-  \ work\nagainst a scratchpad filesystem, and reflect on progress.\nTrigger with\
-  \ \"langchain deep agent\", \"planner subagent\", \"virtual filesystem\nagent\"\
-  , \"reflection loop\", \"langgraph deep agent\".\n"
+description: "\"Build a LangGraph 1.0 Deep Agent \\u2014 planner + subagents + virtual\\ \\ filesystem +\\nreflection loop \\u2014 without the state-growth and prompt-inheritance\\ \\ traps. Use\\nwhen building a long-horizon agent that must plan, delegate subtasks,\\ \\ work\\nagainst a scratchpad filesystem, and reflect on progress.\\nTrigger with\\ \\ \\\"langchain deep agent\\\", \\\"planner subagent\\\", \\\"virtual filesystem\\nagent\\\"\\ , \\\"reflection loop\\\", \\\"langgraph deep agent\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(python:*)
 version: 2.7.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: google-seo-fundamentals
+name: mikezupper__google-seo-skill
 description: Apply Google's official SEO and generative-AI-search (AEO/GEO) guidance when writing, reviewing, or auditing blog posts, articles, or web pages. Covers crawlability/indexing (robots.txt, sitemaps, JS rendering), site/URL structure and canonicalization, redirects, content quality and helpfulness, title tags and meta descriptions, structured data and rich results, image/video/favicon optimization, ecommerce and international sites, promotion, controlling how content is used in Google's generative AI features (Search generative AI control, Google-Extended, nosnippet), traffic-drop debugging, Search Console + GA4 usage, evaluating SEO vendors/tools, and what NOT to bother with (myths and outdated tactics — meta keywords, keyword stuffing, llms.txt, content "chunking"). Use whenever the task involves creating new content intended to rank in Google Search or AI Overviews/AI Mode, auditing existing content/pages for SEO, or diagnosing a search-visibility problem.
 ---
 

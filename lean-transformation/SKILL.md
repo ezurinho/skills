@@ -1,8 +1,6 @@
 ---
 name: lean-transformation
-description: |
-  Plan lean transformation programs.
-  TRIGGERS - Use when user needs help with lean-transformation related tasks.
+description: Plan lean transformation programs. TRIGGERS - Use when user needs help with lean-transformation related tasks.
 category: Operations
 version: 1.0
 ---

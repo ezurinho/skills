@@ -1,8 +1,6 @@
 ---
 name: midwifery-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a midwife in a maternity unit, birth centre and community clinics.
-  TRIGGERS - Use when a midwife needs a scheduling & workload management for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Plan schedules, caseloads and turnaround times for a midwife in a maternity unit, birth centre and community clinics. TRIGGERS - Use when a midwife needs a scheduling & workload management for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

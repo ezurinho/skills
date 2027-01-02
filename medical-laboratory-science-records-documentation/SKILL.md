@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients whose diagnosis depends on laboratory results, via clinical teams.
-  TRIGGERS - Use when a biomedical scientist needs a records & documentation for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Create and maintain accurate, auditable records for work with patients whose diagnosis depends on laboratory results, via clinical teams. TRIGGERS - Use when a biomedical scientist needs a records & documentation for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

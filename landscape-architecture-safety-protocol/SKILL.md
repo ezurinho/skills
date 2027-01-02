@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-safety-protocol
-description: |
-  Work safely in design studios and outdoor sites: a practical safety protocol for a landscape architect and developers, councils and private clients.
-  TRIGGERS - Use when a landscape architect needs a safety protocol for developers, councils and private clients in design studios and outdoor sites.
+description: "Work safely in design studios and outdoor sites: a practical safety protocol for a landscape architect and developers, councils and private clients. TRIGGERS - Use when a landscape architect needs a safety protocol for developers, councils and private clients in design studios and outdoor sites."
 category: Landscape Architecture
 license: MIT
 version: 1.0

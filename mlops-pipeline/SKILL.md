@@ -1,8 +1,6 @@
 ---
 name: mlops-pipeline
-description: |
-  Design MLOps pipelines with automation.
-  TRIGGERS - Use when user needs help with mlops-pipeline related tasks.
+description: Design MLOps pipelines with automation. TRIGGERS - Use when user needs help with mlops-pipeline related tasks.
 category: Data & Analytics
 version: 1.0
 ---

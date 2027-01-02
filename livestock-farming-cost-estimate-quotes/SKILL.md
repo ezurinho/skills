@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a livestock farmer.
-  TRIGGERS - Use when a livestock farmer needs a cost estimates & quotes for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Build transparent, defensible cost estimates and quotes as a livestock farmer. TRIGGERS - Use when a livestock farmer needs a cost estimates & quotes for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

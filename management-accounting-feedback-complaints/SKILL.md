@@ -1,8 +1,6 @@
 ---
 name: management-accounting-feedback-complaints
-description: |
-  Collect feedback from business managers and leadership teams and handle complaints fairly and visibly.
-  TRIGGERS - Use when a management accountant needs a feedback & complaints handling for business managers and leadership teams in a finance department.
+description: Collect feedback from business managers and leadership teams and handle complaints fairly and visibly. TRIGGERS - Use when a management accountant needs a feedback & complaints handling for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

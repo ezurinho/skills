@@ -1,8 +1,6 @@
 ---
 name: maintenance-request
-description: |
-  Design maintenance request systems and workflows.
-  TRIGGERS - Use when user needs help with maintenance-request related tasks.
+description: Design maintenance request systems and workflows. TRIGGERS - Use when user needs help with maintenance-request related tasks.
 category: Real Estate
 version: 1.0
 ---

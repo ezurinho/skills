@@ -1,7 +1,6 @@
 ---
 name: manuscript-proposal
-description: >
-  Research proposal, thesis, or dissertation proposal rules on top of manuscript-integrity: planned work in future tense, no fabricated preliminary results, feasibility, risk and fallback narrative, defence preparation. Use when drafting or checking a research proposal or chapters 1-3 of a thesis/dissertation. Kata kunci: proposal penelitian, disertasi, tesis, bab 1-3.
+description: "Research proposal, thesis, or dissertation proposal rules on top of manuscript-integrity: planned work in future tense, no fabricated preliminary results, feasibility, risk and fallback narrative, defence preparation. Use when drafting or checking a research proposal or chapters 1-3 of a thesis/dissertation. Kata kunci: proposal penelitian, disertasi, tesis, bab 1-3."
 license: GPL-3.0
 ---
 

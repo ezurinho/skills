@@ -1,8 +1,6 @@
 ---
 name: loading-state-designer
-description: |
-  Design loading states for apps.
-  TRIGGERS - Use when user needs help with loading-state-designer related tasks.
+description: Design loading states for apps. TRIGGERS - Use when user needs help with loading-state-designer related tasks.
 category: UX Design
 version: 1.0
 ---

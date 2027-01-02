@@ -1,7 +1,6 @@
 ---
 name: navan-migration-deep-dive
-description: >-
-  Migrate travel or expense data flows to Navan with staged cutover and financial and traveler reconciliation. Use when replacing a TMC, expense platform, card feed, or custom integration. Trigger with "migrate to Navan", "Navan cutover", or "replace travel platform".
+description: Migrate travel or expense data flows to Navan with staged cutover and financial and traveler reconciliation. Use when replacing a TMC, expense platform, card feed, or custom integration. Trigger with "migrate to Navan", "Navan cutover", or "replace travel platform".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<legacy-system> <navan-surfaces> <cutover-window>"
 version: 1.9.0

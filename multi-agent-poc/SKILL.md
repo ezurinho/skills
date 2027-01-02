@@ -1,10 +1,6 @@
 ---
 name: multi-agent-poc
-description: >-
-  Builds and demos XingAI multi-agent POCs that validate Enterprise Agent
-  Platform architecture. Use when creating orchestrator + specialist agent
-  pipelines, trace timelines, agent registry, MCP placeholders, or team demos
-  for non-agent audiences.
+description: Builds and demos XingAI multi-agent POCs that validate Enterprise Agent Platform architecture. Use when creating orchestrator + specialist agent pipelines, trace timelines, agent registry, MCP placeholders, or team demos for non-agent audiences.
 ---
 
 # Multi-Agent POC

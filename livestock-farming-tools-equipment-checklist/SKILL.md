@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a livestock farmer relies on.
-  TRIGGERS - Use when a livestock farmer needs a tools & equipment checklist for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Select, check and maintain the tools and equipment a livestock farmer relies on. TRIGGERS - Use when a livestock farmer needs a tools & equipment checklist for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

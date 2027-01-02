@@ -1,13 +1,10 @@
 ---
 name: legal-beweislage-sigmacodeat
 title: Legal-Beweislage Skill
-description: 'Analyzes evidence in a legal case: evaluates strengths and weaknesses,
+description: "'Analyzes evidence in a legal case: evaluates strengths and weaknesses, identifies gaps, assesses admissibility, and recommends evidence gathering. Produces an evidence board summary with weighted items and source verification.'"
 
-  identifies gaps, assesses admissibility, and recommends evidence
 
-  gathering. Produces an evidence board summary with weighted items
 
-  and source verification.'
 author: Sigmacodeat
 author_url: https://github.com/Sigmacodeat/Sigmabrain/tree/main/server/skills/legal-beweislage
 license: MIT

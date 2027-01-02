@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for home buyers and homeowners are checked and sustained.
-  TRIGGERS - Use when a mortgage adviser needs a follow-up & maintenance schedule for home buyers and homeowners in advice firms, branches and online.
+description: Plan follow-up and maintenance so gains for home buyers and homeowners are checked and sustained. TRIGGERS - Use when a mortgage adviser needs a follow-up & maintenance schedule for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

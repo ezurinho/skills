@@ -1,5 +1,5 @@
 ---
-name: DEV-050-lift-and-shift-advisor
+name: lift-and-shift-advisor
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

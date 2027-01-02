@@ -1,8 +1,6 @@
 ---
 name: music-education-service-plan
-description: |
-  Design a realistic, measurable service plan for music students of all ages and their parents as a music teacher.
-  TRIGGERS - Use when a music teacher needs a service plan design for music students of all ages and their parents in music services, schools and private studios.
+description: Design a realistic, measurable service plan for music students of all ages and their parents as a music teacher. TRIGGERS - Use when a music teacher needs a service plan design for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

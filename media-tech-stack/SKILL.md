@@ -1,8 +1,6 @@
 ---
 name: media-tech-stack
-description: |
-  Design media technology stacks.
-  TRIGGERS - Use when user needs help with media-tech-stack related tasks.
+description: Design media technology stacks. TRIGGERS - Use when user needs help with media-tech-stack related tasks.
 category: Media
 version: 1.0
 ---

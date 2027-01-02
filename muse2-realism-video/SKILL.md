@@ -1,9 +1,6 @@
 ---
 name: muse2-realism-video
-description: >-
-  【以假乱真视频提示词 / Muse 2 纪实写实风】基于 @billelxyz《AI Realism using Muse 2 (FULL GUIDE)》与 @gokayfem 纪实方法论构建。
-  专用于生成像真人手机随手拍、难以分辨 AI 的 UGC/生活纪实/带货反应视频（原生环境音 + 双人自然对话 + 默认 15 秒 / 按需扩展至 20–30 秒连拍 + 多参考图锁人与锁物）。
-  当用户提到「以假乱真」「去AI味」「写实UGC」「随手拍视频」「Muse 2 写实」「muse2-realism-video」「纪实反应视频」或输入想法想生成逼真真人感 AI 视频时激活。
+description: 【以假乱真视频提示词 / Muse 2 纪实写实风】基于 @billelxyz《AI Realism using Muse 2 (FULL GUIDE)》与 @gokayfem 纪实方法论构建。 专用于生成像真人手机随手拍、难以分辨 AI 的 UGC/生活纪实/带货反应视频（原生环境音 + 双人自然对话 + 默认 15 秒 / 按需扩展至 20–30 秒连拍 + 多参考图锁人与锁物）。 当用户提到「以假乱真」「去AI味」「写实UGC」「随手拍视频」「Muse 2 写实」「muse2-realism-video」「纪实反应视频」或输入想法想生成逼真真人感 AI 视频时激活。
 ---
 
 # 以假乱真视频提示词（Muse 2 AI Realism Video Skill）

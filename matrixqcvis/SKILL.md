@@ -1,5 +1,5 @@
 ---
-name: bioconductor-matrixqcvis
+name: matrixqcvis
 description: Data quality assessment is an integral part of preparatory data analysis to ensure sound biological information retrieval. We present here the MatrixQCvis package, which provides shiny-based interactive visualization of data quality metrics at the per-sample and per-feature level. It is broadly applicable to quantitative omics data types that come in matrix-like format (features x samples). It enables the detection of low-quality samples, drifts, outliers and batch effects in data sets. Visualiz
 when_to_use: Use when: Shiny-based interactive data quality exploration of omics data; Metabolomics data analysis (MatrixQCvis); Proteomics quantification (MatrixQCvis); Quality control and preprocessing (MatrixQCvis). Not for: Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

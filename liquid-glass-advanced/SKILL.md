@@ -1,16 +1,6 @@
 ---
 name: liquid-glass-advanced
-description: >
-  Advanced iOS 26 Liquid Glass composition and integration patterns in SwiftUI: floating action
-  clusters / expandable FABs, SF Symbol effects on glass (contentTransition symbolEffect / replace /
-  numericText), performance optimization for glass, dynamic color-scheme adaptation to background,
-  custom floating glass navigation/sidebars, drag-gesture-driven glass, and CoreText-based custom
-  glass text (converting glyphs to a Path used as the glass shape). Use this skill when the user is
-  building something beyond a single control — an expanding menu of glass buttons, an animated icon
-  that morphs on a glass surface, a draggable glass element, glass that adapts as content scrolls
-  light-to-dark, a bespoke floating sidebar, or glass-shaped text. Trigger on "floating action
-  button cluster", "expandable FAB", "symbolEffect", "glass performance", "glass adapts to
-  background", "draggable glass", "CoreText glass", or "custom glass text".
+description: "Advanced iOS 26 Liquid Glass composition and integration patterns in SwiftUI: floating action clusters / expandable FABs, SF Symbol effects on glass (contentTransition symbolEffect / replace / numericText), performance optimization for glass, dynamic color-scheme adaptation to background, custom floating glass navigation/sidebars, drag-gesture-driven glass, and CoreText-based custom glass text (converting glyphs to a Path used as the glass shape). Use this skill when the user is building something beyond a single control — an expanding menu of glass buttons, an animated icon that morphs on a glass surface, a draggable glass element, glass that adapts as content scrolls light-to-dark, a bespoke floating sidebar, or glass-shaped text. Trigger on \"floating action button cluster\", \"expandable FAB\", \"symbolEffect\", \"glass performance\", \"glass adapts to background\", \"draggable glass\", \"CoreText glass\", or \"custom glass text\"."
 ---
 
 # Advanced Liquid Glass

@@ -1,8 +1,6 @@
 ---
 name: knowledge-graph-builder
-description: |
-  Design knowledge graphs for structured information retrieval.
-  TRIGGERS - Use when user needs help with knowledge-graph-builder related tasks.
+description: Design knowledge graphs for structured information retrieval. TRIGGERS - Use when user needs help with knowledge-graph-builder related tasks.
 category: AI & Automation
 version: 1.0
 ---

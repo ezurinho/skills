@@ -1,5 +1,5 @@
 ---
-name: root-host
+name: local-root-host
 description: A root skill whose directory also contains the sync target.
 ---
 

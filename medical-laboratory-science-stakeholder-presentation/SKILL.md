@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-stakeholder-presentation
-description: |
-  Present biomedical scientist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a biomedical scientist needs a stakeholder presentation for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Present biomedical scientist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a biomedical scientist needs a stakeholder presentation for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

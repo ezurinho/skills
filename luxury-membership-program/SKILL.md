@@ -1,8 +1,6 @@
 ---
 name: luxury-membership-program
-description: |
-  Design luxury membership programs.
-  TRIGGERS - Use when user needs help with luxury-membership-program related tasks.
+description: Design luxury membership programs. TRIGGERS - Use when user needs help with luxury-membership-program related tasks.
 category: Luxury
 version: 1.0
 ---

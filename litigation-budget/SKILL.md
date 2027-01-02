@@ -1,8 +1,6 @@
 ---
 name: litigation-budget
-description: |
-  Create litigation budget estimates.
-  TRIGGERS - Use when user needs help with litigation-budget related tasks.
+description: Create litigation budget estimates. TRIGGERS - Use when user needs help with litigation-budget related tasks.
 category: Legal
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: nda-template-suite
-description: |
-  Create NDA template suites for different scenarios.
-  TRIGGERS - Use when user needs help with nda-template-suite related tasks.
+description: Create NDA template suites for different scenarios. TRIGGERS - Use when user needs help with nda-template-suite related tasks.
 category: Legal
 version: 1.0
 ---

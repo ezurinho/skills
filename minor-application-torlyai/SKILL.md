@@ -1,17 +1,12 @@
 ---
 name: minor-application-torlyai
 title: /minor-application
-description: '未成年人（18 岁以下）儿童申请法国申根短期签证的入口。引导用户处理
+description: "'未成年人（18 岁以下）儿童申请法国申根短期签证的入口。引导用户处理 未成年人特定文件要求：出生证明、父母一方/双方不随行时的同意书、 学校请假信、父母护照复印件 + 英国签证/BRP/分享码（如适用）。 路由到 /minor-parent-consent 起草同意书。当用户说\"我和孩子一起 申请\"、\"未成年人申请\"、\"为我的孩子申请\"或家庭出行范围涉及未满 18 岁时使用。(Schengen-master 技能)'"
 
-  未成年人特定文件要求：出生证明、父母一方/双方不随行时的同意书、
 
-  学校请假信、父母护照复印件 + 英国签证/BRP/分享码（如适用）。
 
-  路由到 /minor-parent-consent 起草同意书。当用户说"我和孩子一起
 
-  申请"、"未成年人申请"、"为我的孩子申请"或家庭出行范围涉及未满
 
-  18 岁时使用。(Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/minor-application
 license: MIT

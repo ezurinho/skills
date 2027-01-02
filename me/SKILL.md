@@ -1,5 +1,5 @@
 ---
-name: drill-me
+name: me
 description: Teach the user a topic as an adaptive tutor — retrieval practice, spaced repetition with decay, and persistent memory in ~/.drill-me/. Use when the user wants to learn or be drilled on something, says "drill me on X", "teach me X", or wants to study a topic, a codebase, or a document.
 argument-hint: <topic | path | url>
 allowed-tools: "Read Write Edit Glob Grep Bash AskUserQuestion WebFetch"

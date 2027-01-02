@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-assessment-report
-description: |
-  Assess ship owners, operators and crews and write a defensible findings report as a marine engineer.
-  TRIGGERS - Use when a marine engineer needs a assessment & findings report for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Assess ship owners, operators and crews and write a defensible findings report as a marine engineer. TRIGGERS - Use when a marine engineer needs a assessment & findings report for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

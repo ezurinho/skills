@@ -1,5 +1,5 @@
 ---
-name: bioconductor-mirtarrnaseq
+name: mirtarrnaseq
 description: mirTarRnaSeq R package can be used for interactive mRNA miRNA sequencing statistical analysis. This package utilizes expression or differential expression mRNA and miRNA sequencing results and performs interactive correlation and various GLMs (Regular GLM, Multivariate GLM, and Interaction GLMs ) analysis between mRNA and miRNA expriments. These experiments can be time point experiments, and or condition expriments.
 when_to_use: Use when: mirTarRnaSeq; Differential expression analysis (mirTarRnaSeq). Not for: Requires R ≥ 4.1.0 and Bioconductor ≥ 3.16
 user-invocable: false

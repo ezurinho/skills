@@ -1,8 +1,6 @@
 ---
 name: music-education-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising music teacher.
-  TRIGGERS - Use when a music teacher needs a continuing professional development plan for music students of all ages and their parents in music services, schools and private studios.
+description: Plan and evidence continuing professional development for a practising music teacher. TRIGGERS - Use when a music teacher needs a continuing professional development plan for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

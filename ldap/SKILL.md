@@ -1,11 +1,7 @@
 ---
 name: ldap
 version: 1.0.0
-description: >
-  LDAP directory access protocol reference. Covers DN anatomy,
-  search filters, ldapsearch/ldapadd/ldapmodify CLI tools,
-  OpenLDAP setup, Python ldap3 library, user authentication,
-  and app integration (Grafana, GitLab, Jenkins, Nextcloud).
+description: LDAP directory access protocol reference. Covers DN anatomy, search filters, ldapsearch/ldapadd/ldapmodify CLI tools, OpenLDAP setup, Python ldap3 library, user authentication, and app integration (Grafana, GitLab, Jenkins, Nextcloud).
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

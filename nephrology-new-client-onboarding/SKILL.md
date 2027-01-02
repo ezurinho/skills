@@ -1,8 +1,6 @@
 ---
 name: nephrology-new-client-onboarding
-description: |
-  Onboard patients with kidney disease, including dialysis patients smoothly into a nephrologist's service in a renal unit and dialysis centre.
-  TRIGGERS - Use when a nephrologist needs a new client onboarding pack for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Onboard patients with kidney disease, including dialysis patients smoothly into a nephrologist's service in a renal unit and dialysis centre. TRIGGERS - Use when a nephrologist needs a new client onboarding pack for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

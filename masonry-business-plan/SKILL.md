@@ -1,8 +1,6 @@
 ---
 name: masonry-business-plan
-description: |
-  Plan masonry businesses.
-  TRIGGERS - Use when user needs help with masonry-business-plan related tasks.
+description: Plan masonry businesses. TRIGGERS - Use when user needs help with masonry-business-plan related tasks.
 category: Skilled Trades
 version: 1.0
 ---

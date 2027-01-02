@@ -1,15 +1,6 @@
 ---
 name: litert-flutter-tflite
-description: >-
-  Runs a .tflite model (detector, classifier, segmenter, pose) from Dart
-  with flutter_litert's CompiledModel on the GPU or CPU on Android, iOS,
-  macOS, Windows and Linux: a strict GPU load with no silent CPU fallback,
-  a worker isolate, camera frames, box decoding, next to a LiteRT-LM chat
-  model. Use when a Flutter app needs live detection or another classical
-  model, or when CompiledModel fails to load, silently runs on the CPU, or
-  clashes with libLiteRt on desktop. Don't use for .litertlm models
-  (flutter-edge-ai-inference), native Android-only apps (litert-runtime)
-  or model conversion (gpu-clean-conversion).
+description: "Runs a .tflite model (detector, classifier, segmenter, pose) from Dart with flutter_litert's CompiledModel on the GPU or CPU on Android, iOS, macOS, Windows and Linux: a strict GPU load with no silent CPU fallback, a worker isolate, camera frames, box decoding, next to a LiteRT-LM chat model. Use when a Flutter app needs live detection or another classical model, or when CompiledModel fails to load, silently runs on the CPU, or clashes with libLiteRt on desktop. Don't use for .litertlm models (flutter-edge-ai-inference), native Android-only apps (litert-runtime) or model conversion (gpu-clean-conversion)."
 license: Apache-2.0
 metadata:
   author: Google LLC

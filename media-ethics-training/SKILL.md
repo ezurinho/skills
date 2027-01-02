@@ -1,8 +1,6 @@
 ---
 name: media-ethics-training
-description: |
-  Design media ethics training.
-  TRIGGERS - Use when user needs help with media-ethics-training related tasks.
+description: Design media ethics training. TRIGGERS - Use when user needs help with media-ethics-training related tasks.
 category: Journalism
 version: 1.0
 ---

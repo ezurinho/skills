@@ -1,5 +1,5 @@
 ---
-name: nature-story
+name: nature-story-main
 description: Turn early engineering research ideas into evidence-grounded, general-interest scientific story architectures. Use for atmospheric science, air pollution, energy, cities, infrastructure, human behaviour, socioeconomic systems, and policy when the user needs literature analogues, conceptual reframing, competing storylines, missing analyses, or a figure-led paper plan—not final prose polishing.
 ---
 

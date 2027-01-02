@@ -1,7 +1,6 @@
 ---
 name: liaison
-description: Translate multi-agent ecosystem activity into human-readable status briefings, decision requests, and progress summaries. Use for 'status update', 'brief me', 'what happened', 'summarize progress'.
-  NOT for project planning (use project-management-guru-adhd), code review, or technical documentation.
+description: Translate multi-agent ecosystem activity into human-readable status briefings, decision requests, and progress summaries. Use for 'status update', 'brief me', 'what happened', 'summarize progress'. NOT for project planning (use project-management-guru-adhd), code review, or technical documentation.
 allowed-tools: Read,Bash,Grep,Glob
 metadata:
   category: Productivity & Meta

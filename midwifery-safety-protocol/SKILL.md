@@ -1,8 +1,6 @@
 ---
 name: midwifery-safety-protocol
-description: |
-  Work safely in a maternity unit, birth centre and community clinics: a practical safety protocol for a midwife and pregnant and postnatal women and newborn babies.
-  TRIGGERS - Use when a midwife needs a safety protocol for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: "Work safely in a maternity unit, birth centre and community clinics: a practical safety protocol for a midwife and pregnant and postnatal women and newborn babies. TRIGGERS - Use when a midwife needs a safety protocol for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics."
 category: Midwifery
 license: MIT
 version: 1.0

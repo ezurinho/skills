@@ -1,10 +1,6 @@
 ---
 name: maker-checker
-description: |
-  设计 Loop 中的 Maker-Checker 模式: 用独立 agent 审查产出,避免自产自检。
-  当用户发现 loop 产出质量不稳定、agent 自我评估过于宽容、或需要提升产出可信度时使用。
-  不适用于: 产出可以客观验证 (测试通过/失败) 的任务、或成本极其敏感的场景。
-  关键 trigger: "agent 自评不准确"、"产出质量不稳定"、"怎么让 agent 审查 agent"。
+description: "设计 Loop 中的 Maker-Checker 模式: 用独立 agent 审查产出,避免自产自检。 当用户发现 loop 产出质量不稳定、agent 自我评估过于宽容、或需要提升产出可信度时使用。 不适用于: 产出可以客观验证 (测试通过/失败) 的任务、或成本极其敏感的场景。 关键 trigger: \"agent 自评不准确\"、\"产出质量不稳定\"、\"怎么让 agent 审查 agent\"。"
 ---
 
 ## Source Metadata

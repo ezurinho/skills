@@ -1,8 +1,6 @@
 ---
 name: music-education-intake-assessment
-description: |
-  Run a structured intake and initial assessment for music students of all ages and their parents in music services, schools and private studios.
-  TRIGGERS - Use when a music teacher needs a intake & initial assessment for music students of all ages and their parents in music services, schools and private studios.
+description: Run a structured intake and initial assessment for music students of all ages and their parents in music services, schools and private studios. TRIGGERS - Use when a music teacher needs a intake & initial assessment for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

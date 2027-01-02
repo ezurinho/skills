@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with parties in dispute and their representatives.
-  TRIGGERS - Use when a mediator and arbitrator needs a records & documentation for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Create and maintain accurate, auditable records for work with parties in dispute and their representatives. TRIGGERS - Use when a mediator and arbitrator needs a records & documentation for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

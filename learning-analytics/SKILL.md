@@ -1,8 +1,6 @@
 ---
 name: learning-analytics
-description: |
-  Design learning analytics dashboards and reports.
-  TRIGGERS - Use when user needs help with learning-analytics related tasks.
+description: Design learning analytics dashboards and reports. TRIGGERS - Use when user needs help with learning-analytics related tasks.
 category: Education
 version: 1.0
 ---

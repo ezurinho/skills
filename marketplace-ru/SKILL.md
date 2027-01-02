@@ -1,12 +1,6 @@
 ---
 name: marketplace-ru
-description: >
-  Use when managing orders, prices, or inventory on Russian e-commerce marketplaces:
-  Ozon, Wildberries, Yandex Market. Triggers on mentions of marketplace orders,
-  seller API, stock management, price updates, order status, shipping deadlines,
-  mp-orders, mp-prices, mp-stocks, or any Ozon/WB/YM seller operations. Always use
-  this skill when the user mentions marketplace management, even if they don't
-  specify which platform.
+description: "Use when managing orders, prices, or inventory on Russian e-commerce marketplaces: Ozon, Wildberries, Yandex Market. Triggers on mentions of marketplace orders, seller API, stock management, price updates, order status, shipping deadlines, mp-orders, mp-prices, mp-stocks, or any Ozon/WB/YM seller operations. Always use this skill when the user mentions marketplace management, even if they don't specify which platform."
 ---
 
 # Marketplace RU — Ozon / Wildberries / Яндекс Маркет

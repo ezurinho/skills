@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-service-plan
-description: |
-  Design a realistic, measurable service plan for home buyers and homeowners as a mortgage adviser.
-  TRIGGERS - Use when a mortgage adviser needs a service plan design for home buyers and homeowners in advice firms, branches and online.
+description: Design a realistic, measurable service plan for home buyers and homeowners as a mortgage adviser. TRIGGERS - Use when a mortgage adviser needs a service plan design for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

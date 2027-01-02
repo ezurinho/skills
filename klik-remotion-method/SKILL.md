@@ -1,20 +1,6 @@
 ---
 name: klik-remotion-method
-description: >-
-  The Klik production method — takes a user from prompt to COMPLETE animated
-  video (motion graphics + typography) in Remotion. Runs a fixed discovery
-  questioning sequence into a single source of truth, then a visual storyboard
-  the user approves as PIXELS, then a frozen execution plan built on Opus.
-  Trigger whenever the user asks to produce a full video — "make a
-  promo/launch/brand video", "create an animated video for X", "turn this
-  script into a video" — or when a project contains *_animation_SSOT.md /
-  *_storyboard.html / *_execution_plan.md / PROGRESS.md artifacts (at the root
-  or in a klik/ planning folder) mid-production, or the user asks to update or
-  check progress on such a project. Do NOT run the full method for single-scene
-  tweaks or one-off animation edits — the klik-anim skill (with klik-cam for
-  camera work) alone covers those. This method decides WHAT gets made and in
-  what order; klik-anim governs HOW every frame moves and klik-cam governs the
-  camera.
+description: The Klik production method — takes a user from prompt to COMPLETE animated video (motion graphics + typography) in Remotion. Runs a fixed discovery questioning sequence into a single source of truth, then a visual storyboard the user approves as PIXELS, then a frozen execution plan built on Opus. Trigger whenever the user asks to produce a full video — "make a promo/launch/brand video", "create an animated video for X", "turn this script into a video" — or when a project contains *_animation_SSOT.md / *_storyboard.html / *_execution_plan.md / PROGRESS.md artifacts (at the root or in a klik/ planning folder) mid-production, or the user asks to update or check progress on such a project. Do NOT run the full method for single-scene tweaks or one-off animation edits — the klik-anim skill (with klik-cam for camera work) alone covers those. This method decides WHAT gets made and in what order; klik-anim governs HOW every frame moves and klik-cam governs the camera.
 ---
 
 # Klik Motion Method

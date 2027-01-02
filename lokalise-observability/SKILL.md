@@ -1,11 +1,6 @@
 ---
 name: lokalise-observability
-description: |
-  Monitor a Lokalise integration with metrics for API errors, request time, translation progress
-  and webhook freshness, plus Prometheus alerts that separate an API fault from unfinished
-  translation. Use when implementing Lokalise monitoring, building a dashboard, or fixing alerts
-  that fire for the wrong reason. Trigger with "lokalise monitoring", "lokalise metrics",
-  "lokalise alerts", "monitor lokalise".
+description: Monitor a Lokalise integration with metrics for API errors, request time, translation progress and webhook freshness, plus Prometheus alerts that separate an API fault from unfinished translation. Use when implementing Lokalise monitoring, building a dashboard, or fixing alerts that fire for the wrong reason. Trigger with "lokalise monitoring", "lokalise metrics", "lokalise alerts", "monitor lokalise".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(npm:*), Bash(node:*)
 version: 1.16.0
 license: MIT

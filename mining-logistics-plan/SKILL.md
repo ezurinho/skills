@@ -1,8 +1,6 @@
 ---
 name: mining-logistics-plan
-description: |
-  Plan mining logistics.
-  TRIGGERS - Use when user needs help with mining-logistics-plan related tasks.
+description: Plan mining logistics. TRIGGERS - Use when user needs help with mining-logistics-plan related tasks.
 category: Mining
 version: 1.0
 ---

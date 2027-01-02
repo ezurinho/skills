@@ -1,14 +1,6 @@
 ---
 name: neo4j-aws-glue-skill
-description: Set up and run the Neo4j Connector for AWS Glue — a custom JDBC connector
-  (Neo4j JDBC driver + SQL translator, class org.neo4j.jdbc.Neo4jDriver) for AWS Glue Studio
-  Visual ETL. Covers uploading neo4j-aws-glue jar to S3, Secrets Manager credentials, custom
-  connector and connection setup, blueprint schema, importing nodes and relationships
-  (Label_TYPE_Label virtual tables) from S3 Parquet/CSV into Neo4j or AuraDB, exporting Neo4j
-  to S3, and fixing "Glue ETL Marketplace" errors. Does NOT handle Glue PySpark scripts using
-  org.neo4j.spark.DataSource — use neo4j-spark-skill. Does NOT handle Bolt Java driver app code —
-  use neo4j-driver-java-skill. Does NOT handle Cypher authoring — use neo4j-cypher-skill. Does NOT
-  handle LOAD CSV or neo4j-admin import — use neo4j-import-skill.
+description: Set up and run the Neo4j Connector for AWS Glue — a custom JDBC connector (Neo4j JDBC driver + SQL translator, class org.neo4j.jdbc.Neo4jDriver) for AWS Glue Studio Visual ETL. Covers uploading neo4j-aws-glue jar to S3, Secrets Manager credentials, custom connector and connection setup, blueprint schema, importing nodes and relationships (Label_TYPE_Label virtual tables) from S3 Parquet/CSV into Neo4j or AuraDB, exporting Neo4j to S3, and fixing "Glue ETL Marketplace" errors. Does NOT handle Glue PySpark scripts using org.neo4j.spark.DataSource — use neo4j-spark-skill. Does NOT handle Bolt Java driver app code — use neo4j-driver-java-skill. Does NOT handle Cypher authoring — use neo4j-cypher-skill. Does NOT handle LOAD CSV or neo4j-admin import — use neo4j-import-skill.
 version: 1.0.0
 allowed-tools: Bash WebFetch
 ---

@@ -1,5 +1,5 @@
 ---
-name: "law-expertise-to-skill-ignacio-adrian-lerer"
+name: law-expertise-to-skill-adrian-lerer
 description: "Turn a lawyer's bounded expertise, workflow, review standard, or legal judgment pattern into a safe, inspectable legal AI skill. Use when a user provides legal memos, comments, checklists, negotiation notes, review habits, compliance playbooks, or professional feedback and wants a reusable Lawve-style skill. Do not impersonate the lawyer or claim to reproduce a person; distill only authorized, source-bounded capability."
 metadata:
   author: "Ignacio Adrián Lerer"

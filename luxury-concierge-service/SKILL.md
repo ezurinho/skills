@@ -1,8 +1,6 @@
 ---
 name: luxury-concierge-service
-description: |
-  Design luxury concierge services.
-  TRIGGERS - Use when user needs help with luxury-concierge-service related tasks.
+description: Design luxury concierge services. TRIGGERS - Use when user needs help with luxury-concierge-service related tasks.
 category: Luxury
 version: 1.0
 ---

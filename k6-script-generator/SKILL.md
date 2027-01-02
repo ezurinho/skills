@@ -1,15 +1,9 @@
 ---
 name: k6-script-generator
-description: 'Generate k6 script generator operations. Auto-activating skill for Performance
-  Testing.
+description: "'Generate k6 script generator operations. Auto-activating skill for Performance Testing. Triggers on: k6 script generator, k6 script generator Part of the Performance Testing skill category. Use when working with k6 script generator functionality. Trigger with phrases like \"k6 script generator\", \"k6 generator\", \"k6\". '"
 
-  Triggers on: k6 script generator, k6 script generator
 
-  Part of the Performance Testing skill category. Use when working with k6 script
-  generator functionality. Trigger with phrases like "k6 script generator", "k6 generator",
-  "k6".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

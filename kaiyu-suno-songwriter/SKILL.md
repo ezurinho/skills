@@ -1,8 +1,6 @@
 ---
 name: kaiyu-suno-songwriter
-description: |
-  Suno 写歌助手——把一个故事/剧情脉络谱成有起承转合的歌。核心是「叙事音乐架构师」方法：解决叙事节奏与音乐节奏脱节的问题，产出 Style 风格标签 + 结构化 Lyrics 歌词，引导复制粘贴到 suno.com 生成（Suno 官方无 API）。基线 Suno v5.5，默认歌词中文、Style 标签英文。
-  **触发场景**：写歌、把这个故事写成歌、做首歌、帮我写歌词、生成音乐、做一首歌、Suno、suno 提示词、音乐提示词、来首 BGM、配个曲。
+description: Suno 写歌助手——把一个故事/剧情脉络谱成有起承转合的歌。核心是「叙事音乐架构师」方法：解决叙事节奏与音乐节奏脱节的问题，产出 Style 风格标签 + 结构化 Lyrics 歌词，引导复制粘贴到 suno.com 生成（Suno 官方无 API）。基线 Suno v5.5，默认歌词中文、Style 标签英文。 **触发场景**：写歌、把这个故事写成歌、做首歌、帮我写歌词、生成音乐、做一首歌、Suno、suno 提示词、音乐提示词、来首 BGM、配个曲。
 version: "1.0.0"
 user_invocable: true
 ---

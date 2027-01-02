@@ -1,11 +1,6 @@
 ---
 name: langchain-langgraph-checkpointing
-description: "Persist LangGraph agent state correctly with MemorySaver and PostgresSaver\
-  \ \u2014\nthread_id discipline, JSON-serializable state rules, time-travel, schema\n\
-  migration. Use when adding chat memory, migrating from ConversationBufferMemory,\n\
-  or time-traveling an agent state to debug an incident.\nTrigger with \"langgraph\
-  \ checkpointer\", \"MemorySaver\", \"PostgresSaver\",\n\"thread_id\", \"langgraph\
-  \ time travel\", \"langgraph state persistence\".\n"
+description: "\"Persist LangGraph agent state correctly with MemorySaver and PostgresSaver\\ \\ \\u2014\\nthread_id discipline, JSON-serializable state rules, time-travel, schema\\n\\ migration. Use when adding chat memory, migrating from ConversationBufferMemory,\\n\\ or time-traveling an agent state to debug an incident.\\nTrigger with \\\"langgraph\\ \\ checkpointer\\\", \\\"MemorySaver\\\", \\\"PostgresSaver\\\",\\n\\\"thread_id\\\", \\\"langgraph\\ \\ time travel\\\", \\\"langgraph state persistence\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(python:*), Bash(psql:*)
 version: 2.7.0
 license: MIT

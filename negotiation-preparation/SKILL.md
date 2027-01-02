@@ -1,8 +1,6 @@
 ---
 name: negotiation-preparation
-description: |
-  Prepare for negotiations with frameworks.
-  TRIGGERS - Use when user needs help with negotiation-preparation related tasks.
+description: Prepare for negotiations with frameworks. TRIGGERS - Use when user needs help with negotiation-preparation related tasks.
 category: Personal Development
 version: 1.0
 ---

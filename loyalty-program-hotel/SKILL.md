@@ -1,8 +1,6 @@
 ---
 name: loyalty-program-hotel
-description: |
-  Design hotel loyalty programs.
-  TRIGGERS - Use when user needs help with loyalty-program-hotel related tasks.
+description: Design hotel loyalty programs. TRIGGERS - Use when user needs help with loyalty-program-hotel related tasks.
 category: Hospitality
 version: 1.0
 ---

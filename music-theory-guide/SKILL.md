@@ -1,8 +1,6 @@
 ---
 name: music-theory-guide
-description: |
-  Write music theory guides for students.
-  TRIGGERS - Use when user needs help with music-theory-guide related tasks.
+description: Write music theory guides for students. TRIGGERS - Use when user needs help with music-theory-guide related tasks.
 category: Music & Audio
 version: 1.0
 ---

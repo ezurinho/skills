@@ -1,8 +1,6 @@
 ---
 name: music-copyright-guide
-description: |
-  Guide music copyright with registration and protection.
-  TRIGGERS - Use when user needs help with music-copyright-guide related tasks.
+description: Guide music copyright with registration and protection. TRIGGERS - Use when user needs help with music-copyright-guide related tasks.
 category: Music Industry
 version: 1.0
 ---

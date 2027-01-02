@@ -1,5 +1,5 @@
 ---
-name: cowart-canvas-workflow
+name: liyujinyu__cowart-canvas-skill
 description: Open and operate a bundled Cowart/tldraw local canvas for Codex projects. Use when the user asks to open a Cowart canvas, use an infinite visual canvas, insert generated images into a project canvas, preserve before/after image revisions, or apply Cowart annotation screenshots by generating clean revised images beside originals.
 ---
 

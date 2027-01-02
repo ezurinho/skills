@@ -1,8 +1,6 @@
 ---
 name: medical-practice-marketing
-description: |
-  Design medical practice marketing.
-  TRIGGERS - Use when user needs help with medical-practice-marketing related tasks.
+description: Design medical practice marketing. TRIGGERS - Use when user needs help with medical-practice-marketing related tasks.
 category: Healthcare
 version: 1.0
 ---

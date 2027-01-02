@@ -1,8 +1,6 @@
 ---
 name: maritime-law-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a maritime solicitor.
-  TRIGGERS - Use when a maritime solicitor needs a cost estimates & quotes for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Build transparent, defensible cost estimates and quotes as a maritime solicitor. TRIGGERS - Use when a maritime solicitor needs a cost estimates & quotes for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

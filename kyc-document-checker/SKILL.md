@@ -1,5 +1,5 @@
 ---
-name: FIN-071-kyc-document-checker
+name: kyc-document-checker
 description: "Generated Generative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

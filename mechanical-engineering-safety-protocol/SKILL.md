@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-safety-protocol
-description: |
-  Work safely in design offices, factories and test facilities: a practical safety protocol for a mechanical engineer and manufacturing and product clients.
-  TRIGGERS - Use when a mechanical engineer needs a safety protocol for manufacturing and product clients in design offices, factories and test facilities.
+description: "Work safely in design offices, factories and test facilities: a practical safety protocol for a mechanical engineer and manufacturing and product clients. TRIGGERS - Use when a mechanical engineer needs a safety protocol for manufacturing and product clients in design offices, factories and test facilities."
 category: Mechanical Engineering
 license: MIT
 version: 1.0

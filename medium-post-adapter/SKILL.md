@@ -1,5 +1,5 @@
 ---
-name: MAR-078-medium-post-adapter
+name: medium-post-adapter
 description: "Generated Agentic skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

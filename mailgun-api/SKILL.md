@@ -1,9 +1,6 @@
 ---
-name: mailgun
-description: |
-  Mailgun API integration with managed OAuth. Transactional email service for sending, receiving, and tracking emails.
-  Use this skill when users want to send emails, manage domains, routes, templates, mailing lists, or suppressions in Mailgun.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
+name: mailgun-api
+description: Mailgun API integration with managed OAuth. Transactional email service for sending, receiving, and tracking emails. Use this skill when users want to send emails, manage domains, routes, templates, mailing lists, or suppressions in Mailgun. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
 compatibility: Requires network access and valid Maton API key
 metadata:
   author: maton

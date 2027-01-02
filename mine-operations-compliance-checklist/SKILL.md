@@ -1,8 +1,6 @@
 ---
 name: mine-operations-compliance-checklist
-description: |
-  Check work in mines and processing plants against the laws, standards and codes that govern a mine operations manager.
-  TRIGGERS - Use when a mine operations manager needs a compliance & standards checklist for mining companies and mineral buyers in mines and processing plants.
+description: Check work in mines and processing plants against the laws, standards and codes that govern a mine operations manager. TRIGGERS - Use when a mine operations manager needs a compliance & standards checklist for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: google-ads
+name: manage
 description: Manage Google Ads — performance, keywords, bids, budgets, negatives, campaigns, ads, search terms, QS, location targeting, bulk operations, experiments, asset management, portfolio bidding, offline conversions. Use for any mention of Google Ads, CPA, ROAS, ad spend, or campaign settings.
 argument-hint: "<campaign name, keyword, or 'show performance'>"
 triggers:

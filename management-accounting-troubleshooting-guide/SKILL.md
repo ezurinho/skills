@@ -1,8 +1,6 @@
 ---
 name: management-accounting-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a management accountant meets in a finance department.
-  TRIGGERS - Use when a management accountant needs a troubleshooting & problem solving for business managers and leadership teams in a finance department.
+description: Diagnose and resolve common problems a management accountant meets in a finance department. TRIGGERS - Use when a management accountant needs a troubleshooting & problem solving for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

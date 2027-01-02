@@ -1,9 +1,6 @@
 ---
 name: k12-check-for-understanding
-description: >-
-  Writes one to three math items that show whether students understood one
-  idea, plus a teacher note for each wrong answer. Use when the user asks for a
-  check for understanding, a formative check, or an exit ticket.
+description: Writes one to three math items that show whether students understood one idea, plus a teacher note for each wrong answer. Use when the user asks for a check for understanding, a formative check, or an exit ticket.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/check_questions.py. No network and no extra packages.

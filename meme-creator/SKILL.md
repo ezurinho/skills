@@ -1,8 +1,6 @@
 ---
 name: meme-creator
-description: |
-  Create meme concepts with trending formats, captions, and brand alignment.
-  TRIGGERS - Use when user needs help with meme-creator related tasks.
+description: Create meme concepts with trending formats, captions, and brand alignment. TRIGGERS - Use when user needs help with meme-creator related tasks.
 category: Content Creation
 version: 1.0
 ---

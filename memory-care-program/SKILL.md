@@ -1,8 +1,6 @@
 ---
 name: memory-care-program
-description: |
-  Design memory care programs for dementia.
-  TRIGGERS - Use when user needs help with memory-care-program related tasks.
+description: Design memory care programs for dementia. TRIGGERS - Use when user needs help with memory-care-program related tasks.
 category: Senior Care
 version: 1.0
 ---

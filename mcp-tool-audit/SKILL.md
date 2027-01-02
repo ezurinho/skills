@@ -1,10 +1,6 @@
 ---
 name: mcp-tool-audit
-description: >-
-  Reviews each tool on an MCP connector the user pastes, covering scope, writes,
-  destructive actions, data egress, auth, and prompt-injection surface, then
-  recommends keep, trim, or block. Use when the user asks whether an agent
-  should install a connector.
+description: Reviews each tool on an MCP connector the user pastes, covering scope, writes, destructive actions, data egress, auth, and prompt-injection surface, then recommends keep, trim, or block. Use when the user asks whether an agent should install a connector.
 license: Apache-2.0
 metadata:
   category: agent-ops

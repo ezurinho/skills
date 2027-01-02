@@ -1,10 +1,6 @@
 ---
 name: loop-de-design
-description: >-
-  Prepare critérios, previews do arquivo real e crítica independente para entregas
-  visualmente relevantes, inclusive revisão pontual de direção, hierarquia ou
-  acabamento. Reutilize o briefing e o perfil visual quando existirem. Use também
-  quando o pedido envolver um ciclo de design com feedback e revisão independente.
+description: Prepare critérios, previews do arquivo real e crítica independente para entregas visualmente relevantes, inclusive revisão pontual de direção, hierarquia ou acabamento. Reutilize o briefing e o perfil visual quando existirem. Use também quando o pedido envolver um ciclo de design com feedback e revisão independente.
 license: MIT
 metadata:
   author: Felipe Borges

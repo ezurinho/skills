@@ -1,5 +1,5 @@
 ---
-name: HEA-086-macra-compliance-checker
+name: macra-compliance-checker
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

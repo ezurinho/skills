@@ -1,13 +1,6 @@
 ---
-name: my-game-design-director
-description: >
-  Direct a new game-design decision the way this author decides: one primary
-  paradigm, a story window that stops before anyone truly leaves, a marked
-  deadly side path on the same map, speech that sounds like the person
-  already in the scene, and a player action with a visible result. Use when
-  designing or revising an opening, scene, character, quest, or playable
-  beat, or when the user says 设计导演, 这场怎么开, 不说人话, 不好玩,
-  参照原书, 取舍, or runs /my-game-design-director.
+name: luaproxy1993__my-game-design-director
+description: "Direct a new game-design decision the way this author decides: one primary paradigm, a story window that stops before anyone truly leaves, a marked deadly side path on the same map, speech that sounds like the person already in the scene, and a player action with a visible result. Use when designing or revising an opening, scene, character, quest, or playable beat, or when the user says 设计导演, 这场怎么开, 不说人话, 不好玩, 参照原书, 取舍, or runs /my-game-design-director."
 ---
 
 # 设计导演

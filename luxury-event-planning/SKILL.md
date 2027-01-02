@@ -1,8 +1,6 @@
 ---
 name: luxury-event-planning
-description: |
-  Plan luxury events.
-  TRIGGERS - Use when user needs help with luxury-event-planning related tasks.
+description: Plan luxury events. TRIGGERS - Use when user needs help with luxury-event-planning related tasks.
 category: Luxury
 version: 1.0
 ---

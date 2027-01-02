@@ -1,5 +1,5 @@
 ---
-name: bio-reporting-jupyter-reports
+name: jupyter-reports
 description: Creates reproducible Jupyter notebooks for bioinformatics analysis with parameterization using papermill. Use when generating automated analysis reports, running notebook-based pipelines, or creating shareable computational notebooks.
 tool_type: python
 primary_tool: papermill

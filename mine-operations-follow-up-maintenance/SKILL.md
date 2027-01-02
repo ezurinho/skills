@@ -1,8 +1,6 @@
 ---
 name: mine-operations-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for mining companies and mineral buyers are checked and sustained.
-  TRIGGERS - Use when a mine operations manager needs a follow-up & maintenance schedule for mining companies and mineral buyers in mines and processing plants.
+description: Plan follow-up and maintenance so gains for mining companies and mineral buyers are checked and sustained. TRIGGERS - Use when a mine operations manager needs a follow-up & maintenance schedule for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

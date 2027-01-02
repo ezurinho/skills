@@ -1,10 +1,6 @@
 ---
 name: liquibase-postgres-migrations
-description: >-
-  Use when writing or editing Liquibase formatted SQL migrations for Postgres,
-  especially changesets with DO $$ blocks, CREATE FUNCTION, plpgsql, dollar
-  quotes, or when seeing "Unterminated dollar quote" / statement-splitting
-  migration failures.
+description: Use when writing or editing Liquibase formatted SQL migrations for Postgres, especially changesets with DO $$ blocks, CREATE FUNCTION, plpgsql, dollar quotes, or when seeing "Unterminated dollar quote" / statement-splitting migration failures.
 ---
 
 # Liquibase Postgres migrations

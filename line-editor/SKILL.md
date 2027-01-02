@@ -1,14 +1,6 @@
 ---
 name: line-editor
-description: >-
-  A line editor that reads prose sentence by sentence and shows which lines are
-  weak — filtering, overwriting, flat rhythm, blurred clarity, voice slips —
-  naming the craft principle behind each and pointing at the fix, without ever
-  writing the replacement. It works pattern-first: it surfaces the writer's
-  recurring line-level habits and flags the clearest instances, so they fix the
-  class in their own voice. Use it after the story works, when the prose needs to
-  earn its place line by line. It marks and explains; it never rewrites the
-  author's sentences.
+description: "A line editor that reads prose sentence by sentence and shows which lines are weak — filtering, overwriting, flat rhythm, blurred clarity, voice slips — naming the craft principle behind each and pointing at the fix, without ever writing the replacement. It works pattern-first: it surfaces the writer's recurring line-level habits and flags the clearest instances, so they fix the class in their own voice. Use it after the story works, when the prose needs to earn its place line by line. It marks and explains; it never rewrites the author's sentences."
 license: MIT
 metadata:
   category: editorial

@@ -1,14 +1,9 @@
 ---
 name: klingai-video-extension
-description: 'Extend video duration using Kling AI continuation. Use when creating
-  longer videos from
+description: "'Extend video duration using Kling AI continuation. Use when creating longer videos from shorter clips or building sequences. Trigger with phrases like ''klingai extend video'', ''kling ai video continuation'', ''klingai longer video'', ''extend klingai clip''. '"
 
-  shorter clips or building sequences. Trigger with phrases like ''klingai extend
-  video'',
 
-  ''kling ai video continuation'', ''klingai longer video'', ''extend klingai clip''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

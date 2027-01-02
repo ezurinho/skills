@@ -1,8 +1,6 @@
 ---
 name: logistics-kpi-dashboard
-description: |
-  Design logistics KPI dashboards.
-  TRIGGERS - Use when user needs help with logistics-kpi-dashboard related tasks.
+description: Design logistics KPI dashboards. TRIGGERS - Use when user needs help with logistics-kpi-dashboard related tasks.
 category: Logistics
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
 name: legal-writing
-description: >
-  Structural feedback on a legal writing draft (memo, brief, paper, exam
-  essay) — organization, analysis depth, clarity, citation form. NEVER
-  rewrites the draft. Use when the user says "feedback on my memo", "read my
-  draft", or "critique my brief".
+description: Structural feedback on a legal writing draft (memo, brief, paper, exam essay) — organization, analysis depth, clarity, citation form. NEVER rewrites the draft. Use when the user says "feedback on my memo", "read my draft", or "critique my brief".
 argument-hint: "[paste draft OR path to file]"
 ---
 

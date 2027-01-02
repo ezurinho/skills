@@ -1,8 +1,6 @@
 ---
 name: nephrology-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients with kidney disease, including dialysis patients are checked and sustained.
-  TRIGGERS - Use when a nephrologist needs a follow-up & maintenance schedule for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Plan follow-up and maintenance so gains for patients with kidney disease, including dialysis patients are checked and sustained. TRIGGERS - Use when a nephrologist needs a follow-up & maintenance schedule for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: management-consulting-deck
-description: |
-  Create management consulting presentations.
-  TRIGGERS - Use when user needs help with management-consulting-deck related tasks.
+description: Create management consulting presentations. TRIGGERS - Use when user needs help with management-consulting-deck related tasks.
 category: Consulting
 version: 1.0
 ---

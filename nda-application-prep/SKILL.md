@@ -1,8 +1,6 @@
 ---
 name: nda-application-prep
-description: |
-  Prepare NDA applications.
-  TRIGGERS - Use when user needs help with nda-application-prep related tasks.
+description: Prepare NDA applications. TRIGGERS - Use when user needs help with nda-application-prep related tasks.
 category: Biotech
 version: 1.0
 ---

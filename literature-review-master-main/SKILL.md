@@ -1,5 +1,5 @@
 ---
-name: literature-review-master
+name: literature-review-master-main
 description: Mode-driven literature review master skill for academic research. It covers strategic research decisions, topic exploration, idea validation, killer-paper analysis, project foundation, manuscript support, citation and evidence verification, rolling updates, reviewer-attack defence, journal-specific positioning, systematic survey work, and theory-only or simulation-only gap viability. It is designed as a general literature intelligence system for quantitative and theory-intensive research across business, management, economics, finance, marketing, operations, information systems, computer science, engineering, statistics, social science, public policy, health, education, and adjacent interdisciplinary fields. It includes a bundled ABS AJG 2024 database covering all 4*, 4 and 3 journals in the supplied AJG-derived dataset.
 ---
 

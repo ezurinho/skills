@@ -1,14 +1,9 @@
 ---
 name: klingai-ci-integration
-description: 'Integrate Kling AI video generation into CI/CD pipelines. Use when automating
-  video content
+description: "'Integrate Kling AI video generation into CI/CD pipelines. Use when automating video content in GitHub Actions or GitLab CI. Trigger with phrases like ''klingai ci'', ''kling ai github actions'', ''klingai automation'', ''automated video generation''. '"
 
-  in GitHub Actions or GitLab CI. Trigger with phrases like ''klingai ci'', ''kling
-  ai github actions'',
 
-  ''klingai automation'', ''automated video generation''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

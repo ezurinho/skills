@@ -1,5 +1,5 @@
 ---
-name: bio-workflows-metabolomics-pipeline
+name: metabolomics-pipeline
 description: End-to-end metabolomics workflow from raw MS data to pathway analysis. Orchestrates XCMS preprocessing, annotation, normalization, statistical analysis, and pathway mapping. Use when processing LC-MS metabolomics data.
 tool_type: r
 primary_tool: XCMS

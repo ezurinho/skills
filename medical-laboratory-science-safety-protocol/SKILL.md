@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-safety-protocol
-description: |
-  Work safely in a hospital pathology laboratory: a practical safety protocol for a biomedical scientist and patients whose diagnosis depends on laboratory results, via clinical teams.
-  TRIGGERS - Use when a biomedical scientist needs a safety protocol for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: "Work safely in a hospital pathology laboratory: a practical safety protocol for a biomedical scientist and patients whose diagnosis depends on laboratory results, via clinical teams. TRIGGERS - Use when a biomedical scientist needs a safety protocol for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory."
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

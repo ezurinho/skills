@@ -1,9 +1,6 @@
 ---
 name: multi-cloud-ai-architecture
-description: >
-  Choose the right cloud, database, mobile, desktop, and game-server tier across Vercel,
-  Cloudflare, Supabase, GCP, Firebase, and native shells without infrastructure sprawl. Use when
-  architecting full-stack AI apps, mobile games, or desktop studios.
+description: Choose the right cloud, database, mobile, desktop, and game-server tier across Vercel, Cloudflare, Supabase, GCP, Firebase, and native shells without infrastructure sprawl. Use when architecting full-stack AI apps, mobile games, or desktop studios.
 license: MIT
 compatibility: Agent Skills portable standard (Claude Code, Codex, Antigravity, Gemini CLI, Cursor, OpenCode)
 metadata:

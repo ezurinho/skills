@@ -1,12 +1,6 @@
 ---
 name: merchant-openim-chat-ux
-description: >-
-  Merchant Expo OpenIM chat: cross-tab ChatRoom navigation (external vs Messages
-  stack), local message cache (engine + RN AsyncStorage adapter), and chat room
-  layout so composer stays bottom-docked on first paint. Use when changing
-  merchant Messages tab, Home/Promotion open-client-chat, ExternalChatRoute,
-  merchantChatNavUtil, ChatRoomScreen, openim-history-loader.merchant,
-  message cache storage, or composer/input stuck at top / chat pollutes Messages.
+description: "Merchant Expo OpenIM chat: cross-tab ChatRoom navigation (external vs Messages stack), local message cache (engine + RN AsyncStorage adapter), and chat room layout so composer stays bottom-docked on first paint. Use when changing merchant Messages tab, Home/Promotion open-client-chat, ExternalChatRoute, merchantChatNavUtil, ChatRoomScreen, openim-history-loader.merchant, message cache storage, or composer/input stuck at top / chat pollutes Messages."
 ---
 
 # Merchant OpenIM Chat UX

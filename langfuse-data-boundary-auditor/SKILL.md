@@ -1,12 +1,6 @@
 ---
 name: langfuse-data-boundary-auditor
-description: |
-  Audit Langfuse observation payloads for fields outside a reviewed field policy,
-  incomplete cursor coverage and retention evidence gaps, capturing the evidence
-  with read-only API calls. Separate project retention from Cloud access windows
-  and dataset/audit/external-copy scope. Use when reviewing what Langfuse stores.
-  Trigger with "review a Langfuse debug export", "did anonymization leave
-  metadata?" or "does retention cover all these Langfuse records?".
+description: Audit Langfuse observation payloads for fields outside a reviewed field policy, incomplete cursor coverage and retention evidence gaps, capturing the evidence with read-only API calls. Separate project retention from Cloud access windows and dataset/audit/external-copy scope. Use when reviewing what Langfuse stores. Trigger with "review a Langfuse debug export", "did anonymization leave metadata?" or "does retention cover all these Langfuse records?".
 allowed-tools: Read, Bash(python3:*)
 version: 2.3.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

@@ -1,8 +1,6 @@
 ---
 name: library-fundraising-plan
-description: |
-  Plan library fundraising.
-  TRIGGERS - Use when user needs help with library-fundraising-plan related tasks.
+description: Plan library fundraising. TRIGGERS - Use when user needs help with library-fundraising-plan related tasks.
 category: Library
 version: 1.0
 ---

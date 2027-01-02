@@ -1,8 +1,6 @@
 ---
 name: last-mile-delivery
-description: |
-  Design last-mile delivery solutions with efficiency.
-  TRIGGERS - Use when user needs help with last-mile-delivery related tasks.
+description: Design last-mile delivery solutions with efficiency. TRIGGERS - Use when user needs help with last-mile-delivery related tasks.
 category: Transportation
 version: 1.0
 ---

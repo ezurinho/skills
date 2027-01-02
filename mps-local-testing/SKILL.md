@@ -1,11 +1,6 @@
 ---
 name: mps-local-testing
-description: >
-  Run an existing MATLAB Production Server (MPS) CTF locally with `muserve`.
-  Use this skill whenever the user mentions muserve, local MPS testing,
-  running a CTF locally, debugging a MATLAB Production Server archive without a
-  deployed server, or locating the `muserve` executable inside a MATLAB
-  installation.
+description: Run an existing MATLAB Production Server (MPS) CTF locally with `muserve`. Use this skill whenever the user mentions muserve, local MPS testing, running a CTF locally, debugging a MATLAB Production Server archive without a deployed server, or locating the `muserve` executable inside a MATLAB installation.
 disable-model-invocation: true
 argument-hint: "<archive.ctf> <routes.json> [port]"
 allowed-tools: Read Bash(*) Glob Grep

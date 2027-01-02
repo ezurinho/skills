@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with clients seeking treatment for tension, pain or relaxation.
-  TRIGGERS - Use when a massage therapist needs a records & documentation for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Create and maintain accurate, auditable records for work with clients seeking treatment for tension, pain or relaxation. TRIGGERS - Use when a massage therapist needs a records & documentation for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

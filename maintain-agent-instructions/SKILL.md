@@ -1,10 +1,6 @@
 ---
 name: maintain-agent-instructions
-description: >-
-  Use when agent instruction files have drifted from each other or from the policy model —
-  CLAUDE.md, copilot-instructions.md, AGENTS.md, hosted-review and path-scoped instruction files
-  — or when validation/drift checks fail in CI. Reconciles them from the machine-readable model
-  in .ai-badger/agent-instructions/.
+description: Use when agent instruction files have drifted from each other or from the policy model — CLAUDE.md, copilot-instructions.md, AGENTS.md, hosted-review and path-scoped instruction files — or when validation/drift checks fail in CI. Reconciles them from the machine-readable model in .ai-badger/agent-instructions/.
 version: 1.0.0
 author: ai-badger
 license: MIT

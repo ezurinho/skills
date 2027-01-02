@@ -1,8 +1,6 @@
 ---
 name: location-scout
-description: |
-  Create location scouting checklists and reports.
-  TRIGGERS - Use when user needs help with location-scout related tasks.
+description: Create location scouting checklists and reports. TRIGGERS - Use when user needs help with location-scout related tasks.
 category: Media
 version: 1.0
 ---

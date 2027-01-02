@@ -1,16 +1,6 @@
 ---
 name: lapsen-asema-ja-elatus
-description: >
-  Lapsen huolto, asuminen, tapaaminen ja elatus Suomessa (laki lapsen
-  huollosta ja tapaamisoikeudesta 361/1983 ja laki lapsen elatuksesta
-  704/1975) sekä vanhemmuuden vahvistaminen (vanhemmuuslaki
-  775/2022). Käytä tätä skilliä, kun jäsennetään
-  huoltojärjestelyä, laaditaan tai arvioidaan huolto-, asumis-,
-  tapaamis- tai elatussopimusta, lasketaan elatusavun suuruutta tai
-  selvitetään vanhemmuutta. Triggeröi sanoista: lapsen huolto,
-  yhteishuolto, yksinhuolto, tapaamisoikeus, vuoroasuminen, elatusapu,
-  elatussopimus, lastenvalvoja, huoltoriita, isyys, äitiys,
-  vanhemmuuden tunnustaminen, lapsen etu.
+description: "Lapsen huolto, asuminen, tapaaminen ja elatus Suomessa (laki lapsen huollosta ja tapaamisoikeudesta 361/1983 ja laki lapsen elatuksesta 704/1975) sekä vanhemmuuden vahvistaminen (vanhemmuuslaki 775/2022). Käytä tätä skilliä, kun jäsennetään huoltojärjestelyä, laaditaan tai arvioidaan huolto-, asumis-, tapaamis- tai elatussopimusta, lasketaan elatusavun suuruutta tai selvitetään vanhemmuutta. Triggeröi sanoista: lapsen huolto, yhteishuolto, yksinhuolto, tapaamisoikeus, vuoroasuminen, elatusapu, elatussopimus, lastenvalvoja, huoltoriita, isyys, äitiys, vanhemmuuden tunnustaminen, lapsen etu."
 ---
 
 # Lapsen asema ja elatus — huolto, tapaaminen ja elatusapu

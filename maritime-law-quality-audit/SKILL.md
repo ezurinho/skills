@@ -1,8 +1,6 @@
 ---
 name: maritime-law-quality-audit
-description: |
-  Audit the quality of maritime solicitor work in a shipping law firm and admiralty courts and drive measurable improvement.
-  TRIGGERS - Use when a maritime solicitor needs a quality audit for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Audit the quality of maritime solicitor work in a shipping law firm and admiralty courts and drive measurable improvement. TRIGGERS - Use when a maritime solicitor needs a quality audit for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

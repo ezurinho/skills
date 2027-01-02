@@ -1,11 +1,6 @@
 ---
 name: langchain-enterprise-rbac
-description: "Enforce tenant isolation and role-based access across LangChain 1.0\
-  \ chains and\nLangGraph 1.0 agents \u2014 per-request retriever construction, tenant-scoped\
-  \ rate\nlimits, role-scoped tool allowlists, and structured audit logs. Use when\n\
-  building multi-tenant saas, passing soc2 review, or debugging cross-tenant\nleak.\
-  \ Trigger with \"langchain multi-tenant\", \"langchain tenant isolation\",\n\"langchain\
-  \ rbac\", \"langchain row-level security\", \"langchain audit log\".\n"
+description: "\"Enforce tenant isolation and role-based access across LangChain 1.0\\ \\ chains and\\nLangGraph 1.0 agents \\u2014 per-request retriever construction, tenant-scoped\\ \\ rate\\nlimits, role-scoped tool allowlists, and structured audit logs. Use when\\n\\ building multi-tenant saas, passing soc2 review, or debugging cross-tenant\\nleak.\\ \\ Trigger with \\\"langchain multi-tenant\\\", \\\"langchain tenant isolation\\\",\\n\\\"langchain\\ \\ rbac\\\", \\\"langchain row-level security\\\", \\\"langchain audit log\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(python:*)
 version: 2.7.0
 license: MIT

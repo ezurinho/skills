@@ -1,8 +1,6 @@
 ---
 name: lien-waiver-tracker
-description: |
-  Track lien waivers for construction payment management.
-  TRIGGERS - Use when user needs help with lien-waiver-tracker related tasks.
+description: Track lien waivers for construction payment management. TRIGGERS - Use when user needs help with lien-waiver-tracker related tasks.
 category: Construction
 version: 1.0
 ---

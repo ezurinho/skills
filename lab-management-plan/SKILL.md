@@ -1,8 +1,6 @@
 ---
 name: lab-management-plan
-description: |
-  Design lab management.
-  TRIGGERS - Use when user needs help with lab-management-plan related tasks.
+description: Design lab management. TRIGGERS - Use when user needs help with lab-management-plan related tasks.
 category: Science & Research
 version: 1.0
 ---

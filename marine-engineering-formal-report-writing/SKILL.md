@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-formal-report-writing
-description: |
-  Write formal reports as a marine engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a marine engineer needs a formal report writing for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Write formal reports as a marine engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a marine engineer needs a formal report writing for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

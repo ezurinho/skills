@@ -1,8 +1,6 @@
 ---
 name: learning-development-assessment-report
-description: |
-  Assess employees and organisational leaders and write a defensible findings report as a learning and development specialist.
-  TRIGGERS - Use when a learning and development specialist needs a assessment & findings report for employees and organisational leaders in organisations across all sectors.
+description: Assess employees and organisational leaders and write a defensible findings report as a learning and development specialist. TRIGGERS - Use when a learning and development specialist needs a assessment & findings report for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

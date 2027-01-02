@@ -1,15 +1,8 @@
 ---
 name: ma-cvp-break-even
-description: |
-  CVP（Cost-Volume-Profit）分析・損益分岐点分析スキル。固定費・変動費の構造分析、
-  限界利益率の算出、損益分岐点売上高/数量の計算、安全余裕率の評価、
-  目標利益達成に必要な売上高のシミュレーションを行う。多品目分析にも対応。
+description: "CVP（Cost-Volume-Profit）分析・損益分岐点分析スキル。固定費・変動費の構造分析、 限界利益率の算出、損益分岐点売上高/数量の計算、安全余裕率の評価、 目標利益達成に必要な売上高のシミュレーションを行う。多品目分析にも対応。 Use when: 損益分岐点を知りたいとき、新規事業や価格変更の採算シミュレーション、 固定費削減・変動費率改善の効果試算、What-if分析に使用。 Triggers: \"損益分岐点\", \"CVP\", \"break-even\", \"限界利益\", \"contribution margin\", \"安全余裕率\", \"margin of safety\", \"固変分解\", \"変動費率\""
 
-  Use when: 損益分岐点を知りたいとき、新規事業や価格変更の採算シミュレーション、
-  固定費削減・変動費率改善の効果試算、What-if分析に使用。
 
-  Triggers: "損益分岐点", "CVP", "break-even", "限界利益", "contribution margin",
-  "安全余裕率", "margin of safety", "固変分解", "変動費率"
 ---
 
 # CVP / Break-Even Analysis

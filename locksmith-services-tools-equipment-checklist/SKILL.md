@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a locksmith relies on.
-  TRIGGERS - Use when a locksmith needs a tools & equipment checklist for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Select, check and maintain the tools and equipment a locksmith relies on. TRIGGERS - Use when a locksmith needs a tools & equipment checklist for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

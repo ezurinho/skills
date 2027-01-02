@@ -1,8 +1,6 @@
 ---
 name: menu-engineering
-description: |
-  Apply menu engineering for profitability and design.
-  TRIGGERS - Use when user needs help with menu-engineering related tasks.
+description: Apply menu engineering for profitability and design. TRIGGERS - Use when user needs help with menu-engineering related tasks.
 category: Hospitality
 version: 1.0
 ---

@@ -1,14 +1,6 @@
 ---
 name: mila-local-setup
-description: >-
-  Use this skill when the user asks about setting up their local machine to
-  connect to the Mila cluster. Trigger phrases include: "How do I install
-  WSL", "How do I install uv", "How do I install milatools", "What is
-  milatools", "How do I configure milatools", "How do I set up my laptop for
-  the cluster", "mila init", "uv tool install milatools", "curl uv install",
-  "How do I install the mila CLI", "Windows setup for the cluster",
-  "What tools do I need on my laptop", "SSH config", "SSH config setup",
-  "authorized_keys".
+description: "Use this skill when the user asks about setting up their local machine to connect to the Mila cluster. Trigger phrases include: \"How do I install WSL\", \"How do I install uv\", \"How do I install milatools\", \"What is milatools\", \"How do I configure milatools\", \"How do I set up my laptop for the cluster\", \"mila init\", \"uv tool install milatools\", \"curl uv install\", \"How do I install the mila CLI\", \"Windows setup for the cluster\", \"What tools do I need on my laptop\", \"SSH config\", \"SSH config setup\", \"authorized_keys\"."
 version: 1.0.0
 argument-hint: <wsl|uv|milatools>
 ---

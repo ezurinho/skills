@@ -1,17 +1,11 @@
 ---
 name: klaviyo-cost-tuning
-description: 'Optimize Klaviyo costs through plan selection, contact management, and
-  usage monitoring.
+description: "'Optimize Klaviyo costs through plan selection, contact management, and usage monitoring. Use when analyzing Klaviyo billing, reducing active profile costs, or implementing usage monitoring and budget alerts. Trigger with phrases like \"klaviyo cost\", \"klaviyo billing\", \"reduce klaviyo costs\", \"klaviyo pricing\", \"klaviyo expensive\", \"klaviyo budget\". '"
 
-  Use when analyzing Klaviyo billing, reducing active profile costs,
 
-  or implementing usage monitoring and budget alerts.
 
-  Trigger with phrases like "klaviyo cost", "klaviyo billing",
 
-  "reduce klaviyo costs", "klaviyo pricing", "klaviyo expensive", "klaviyo budget".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.7.0
 license: MIT

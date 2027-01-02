@@ -1,7 +1,6 @@
 ---
 name: linkup-extract
-description: >
-  Use Linkup Extract for structured rows from one listing page. Trigger for linkup-extract, /v1/extract, listing-page extraction, row schemas, and Linkup closed-beta access. Also trigger for directory, catalog, or event-list extraction and choosing Extract versus Search or Fetch.
+description: Use Linkup Extract for structured rows from one listing page. Trigger for linkup-extract, /v1/extract, listing-page extraction, row schemas, and Linkup closed-beta access. Also trigger for directory, catalog, or event-list extraction and choosing Extract versus Search or Fetch.
 ---
 
 # Linkup Extract

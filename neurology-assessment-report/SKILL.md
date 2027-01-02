@@ -1,8 +1,6 @@
 ---
 name: neurology-assessment-report
-description: |
-  Assess patients with brain, spinal cord and nerve disorders and write a defensible findings report as a neurologist.
-  TRIGGERS - Use when a neurologist needs a assessment & findings report for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Assess patients with brain, spinal cord and nerve disorders and write a defensible findings report as a neurologist. TRIGGERS - Use when a neurologist needs a assessment & findings report for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: monitoring-alerting-system
-description: |
-  Design monitoring and alerting systems.
-  TRIGGERS - Use when user needs help with monitoring-alerting-system related tasks.
+description: Design monitoring and alerting systems. TRIGGERS - Use when user needs help with monitoring-alerting-system related tasks.
 category: Development
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: 最少知识原则
+name: least-knowledge-principle
 description: "一个对象应该对其他对象有尽可能少的了解，只与直接朋友通信，不与陌生人说话。又称迪米特法则。"
 license: MIT
 ---

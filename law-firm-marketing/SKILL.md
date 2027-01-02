@@ -1,8 +1,6 @@
 ---
 name: law-firm-marketing
-description: |
-  Market law firms.
-  TRIGGERS - Use when user needs help with law-firm-marketing related tasks.
+description: Market law firms. TRIGGERS - Use when user needs help with law-firm-marketing related tasks.
 category: Professional Services
 version: 1.0
 ---

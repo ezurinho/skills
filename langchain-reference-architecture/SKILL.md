@@ -1,13 +1,6 @@
 ---
 name: langchain-reference-architecture
-description: "A reference layered architecture for production LangChain 1.0 / LangGraph\
-  \ 1.0\nservices \u2014 LLM factory with version-safe defaults, chain/graph registry,\n\
-  retriever and tool DI, Pydantic-validated config, per-request tenant scoping,\n\
-  middleware ordering, checkpointer selection per environment. Use when starting\n\
-  a new service, refactoring a tangled chain, or onboarding a team to existing code.\n\
-  Trigger with \"langchain architecture\", \"langchain llm factory\",\n\"langchain\
-  \ chain registry\", \"langchain dependency injection\",\n\"langchain project structure\"\
-  .\n"
+description: "\"A reference layered architecture for production LangChain 1.0 / LangGraph\\ \\ 1.0\\nservices \\u2014 LLM factory with version-safe defaults, chain/graph registry,\\n\\ retriever and tool DI, Pydantic-validated config, per-request tenant scoping,\\n\\ middleware ordering, checkpointer selection per environment. Use when starting\\n\\ a new service, refactoring a tangled chain, or onboarding a team to existing code.\\n\\ Trigger with \\\"langchain architecture\\\", \\\"langchain llm factory\\\",\\n\\\"langchain\\ \\ chain registry\\\", \\\"langchain dependency injection\\\",\\n\\\"langchain project structure\\\"\\ .\\n\""
 allowed-tools: Read, Write, Edit
 version: 2.7.0
 license: MIT

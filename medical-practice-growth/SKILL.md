@@ -1,8 +1,6 @@
 ---
 name: medical-practice-growth
-description: |
-  Grow medical practices.
-  TRIGGERS - Use when user needs help with medical-practice-growth related tasks.
+description: Grow medical practices. TRIGGERS - Use when user needs help with medical-practice-growth related tasks.
 category: Professional Services
 version: 1.0
 ---

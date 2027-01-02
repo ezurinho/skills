@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for developers, councils and private clients are checked and sustained.
-  TRIGGERS - Use when a landscape architect needs a follow-up & maintenance schedule for developers, councils and private clients in design studios and outdoor sites.
+description: Plan follow-up and maintenance so gains for developers, councils and private clients are checked and sustained. TRIGGERS - Use when a landscape architect needs a follow-up & maintenance schedule for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

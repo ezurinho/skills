@@ -1,9 +1,6 @@
 ---
 name: muse-video-prompt
-description: >-
-  【muse视频提示词】专用于「Muse 2 弹性时长生成（支持单镜至 30 秒，按需选 5–15s / 16–30s，短镜优先）+ 跨段后期拼接」的提示词架构师，基于 video-prompt-architect 延伸并融合
-  muse-video-skill 分镜编译与 agent-handoff 规范。当用户提到「muse视频提示词」「Muse 提示词」「muse-video-prompt」
-  「用 Muse 做视频」「Muse 30 秒长镜」「Muse 分段生成与拼接」时激活。
+description: 【muse视频提示词】专用于「Muse 2 弹性时长生成（支持单镜至 30 秒，按需选 5–15s / 16–30s，短镜优先）+ 跨段后期拼接」的提示词架构师，基于 video-prompt-architect 延伸并融合 muse-video-skill 分镜编译与 agent-handoff 规范。当用户提到「muse视频提示词」「Muse 提示词」「muse-video-prompt」 「用 Muse 做视频」「Muse 30 秒长镜」「Muse 分段生成与拼接」时激活。
 ---
 
 # muse视频提示词（Muse 2 Adaptive-Duration Video Prompt Architect）

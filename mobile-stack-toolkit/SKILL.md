@@ -2,19 +2,7 @@
 name: mobile-stack-toolkit
 version: "1.0.0"
 author: Eren Öz <eren@qoodly.com>
-description: >-
-  Production-grade playbook for shipping AI-first mobile apps with Expo (React
-  Native) or Flutter, Supabase, RevenueCat, and Firebase. Use this whenever the
-  task involves building, scaffolding, or extending a mobile app and mentions any
-  of: Expo / React Native / EAS, Flutter, Supabase (Postgres, Auth, Edge
-  Functions, RLS, Realtime, Storage), RevenueCat or in-app purchases /
-  subscriptions / paywalls, push notifications (Expo Notifications / FCM / APNs),
-  AI features via OpenAI or Gemini, App Store / Play Store submission, or mobile
-  CI/CD. Triggers on requests like "build an Expo + Supabase app with a paywall",
-  "add RevenueCat subscriptions", "set up push notifications", "call OpenAI safely
-  from a mobile app", or "submit my app to the App Store". Gives the correct
-  2025-2026 order, commands, and current SDK versions, and routes to deep
-  reference files per topic.
+description: "Production-grade playbook for shipping AI-first mobile apps with Expo (React Native) or Flutter, Supabase, RevenueCat, and Firebase. Use this whenever the task involves building, scaffolding, or extending a mobile app and mentions any of: Expo / React Native / EAS, Flutter, Supabase (Postgres, Auth, Edge Functions, RLS, Realtime, Storage), RevenueCat or in-app purchases / subscriptions / paywalls, push notifications (Expo Notifications / FCM / APNs), AI features via OpenAI or Gemini, App Store / Play Store submission, or mobile CI/CD. Triggers on requests like \"build an Expo + Supabase app with a paywall\", \"add RevenueCat subscriptions\", \"set up push notifications\", \"call OpenAI safely from a mobile app\", or \"submit my app to the App Store\". Gives the correct 2025-2026 order, commands, and current SDK versions, and routes to deep reference files per topic."
 ---
 
 # Mobile Stack Toolkit

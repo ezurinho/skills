@@ -1,5 +1,5 @@
 ---
-name: DAT-015-named-entity-recognizer
+name: named-entity-recognizer
 description: "Generated Transformative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

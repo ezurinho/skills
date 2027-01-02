@@ -1,8 +1,6 @@
 ---
 name: multimodal-transport
-description: |
-  Design multimodal transport.
-  TRIGGERS - Use when user needs help with multimodal-transport related tasks.
+description: Design multimodal transport. TRIGGERS - Use when user needs help with multimodal-transport related tasks.
 category: Transportation
 version: 1.0
 ---

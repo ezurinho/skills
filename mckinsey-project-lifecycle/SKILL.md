@@ -1,5 +1,5 @@
 ---
-name: 麦肯锡咨询项目全流程管理
+name: mckinsey-project-lifecycle
 description: 当启动管理咨询项目且需要系统化麦肯锡方法论指导时使用。提供从团队建设到方案实施的四阶段完整框架。
 ---
 

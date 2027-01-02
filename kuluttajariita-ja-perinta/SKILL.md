@@ -1,17 +1,6 @@
 ---
 name: kuluttajariita-ja-perinta
-description: >
-  Kuluttajariidan ratkaisukanavat ja kuluttajasaatavan hyvä perintätapa
-  (laki kuluttajariitalautakunnasta 8/2007, laki Kilpailu- ja
-  kuluttajavirastosta 661/2012 ja laki saatavien perinnästä 513/1999).
-  Käytä tätä skilliä, kun kuluttaja vie riidan kuluttajaneuvontaan tai
-  kuluttajariitalautakuntaan, valmistellaan valitusta tai vastausta
-  lautakuntaan, tai arvioidaan kuluttajasaatavan perinnän
-  lainmukaisuutta, perintäkuluja ja maksuvaatimuksen sisältöä.
-  Triggeröi sanoista: kuluttajariita, kuluttajariitalautakunta,
-  kuluttajaneuvonta, kuluttaja-asiamies, KKV, valitus, ratkaisusuositus,
-  perintä, perintäkulut, maksuvaatimus, hyvä perintätapa, viivästyskorko,
-  velkomus.
+description: "Kuluttajariidan ratkaisukanavat ja kuluttajasaatavan hyvä perintätapa (laki kuluttajariitalautakunnasta 8/2007, laki Kilpailu- ja kuluttajavirastosta 661/2012 ja laki saatavien perinnästä 513/1999). Käytä tätä skilliä, kun kuluttaja vie riidan kuluttajaneuvontaan tai kuluttajariitalautakuntaan, valmistellaan valitusta tai vastausta lautakuntaan, tai arvioidaan kuluttajasaatavan perinnän lainmukaisuutta, perintäkuluja ja maksuvaatimuksen sisältöä. Triggeröi sanoista: kuluttajariita, kuluttajariitalautakunta, kuluttajaneuvonta, kuluttaja-asiamies, KKV, valitus, ratkaisusuositus, perintä, perintäkulut, maksuvaatimus, hyvä perintätapa, viivästyskorko, velkomus."
 ---
 
 # Kuluttajariita ja perintä — ratkaisukanavat ja hyvä perintätapa

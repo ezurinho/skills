@@ -1,8 +1,6 @@
 ---
 name: legal-ops-design
-description: |
-  Design legal operations.
-  TRIGGERS - Use when user needs help with legal-ops-design related tasks.
+description: Design legal operations. TRIGGERS - Use when user needs help with legal-ops-design related tasks.
 category: Legal
 version: 1.0
 ---

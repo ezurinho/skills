@@ -1,8 +1,6 @@
 ---
 name: management-accounting-incident-report
-description: |
-  Respond to, record and learn from incidents involving business managers and leadership teams in a finance department.
-  TRIGGERS - Use when a management accountant needs a incident reporting & response for business managers and leadership teams in a finance department.
+description: Respond to, record and learn from incidents involving business managers and leadership teams in a finance department. TRIGGERS - Use when a management accountant needs a incident reporting & response for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

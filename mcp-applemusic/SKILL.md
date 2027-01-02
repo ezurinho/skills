@@ -1,5 +1,5 @@
 ---
-name: apple-music
+name: mcp-applemusic
 version: 0.6.0
 description: Apple Music integration via AppleScript (macOS) or MusicKit API
 ---

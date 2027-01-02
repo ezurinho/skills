@@ -1,8 +1,6 @@
 ---
 name: meditation-guide
-description: |
-  Create meditation guides for beginners and practitioners.
-  TRIGGERS - Use when user needs help with meditation-guide related tasks.
+description: Create meditation guides for beginners and practitioners. TRIGGERS - Use when user needs help with meditation-guide related tasks.
 category: Personal Development
 version: 1.0
 ---

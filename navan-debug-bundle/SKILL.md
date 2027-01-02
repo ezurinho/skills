@@ -1,7 +1,6 @@
 ---
 name: navan-debug-bundle
-description: >-
-  Assemble a content-free Navan integration support bundle for operators or vendor escalation. Use when triage needs reproducible evidence. Trigger with "collect Navan diagnostics", "Navan support bundle", or "sanitize Navan logs".
+description: Assemble a content-free Navan integration support bundle for operators or vendor escalation. Use when triage needs reproducible evidence. Trigger with "collect Navan diagnostics", "Navan support bundle", or "sanitize Navan logs".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surface> <time-window> <incident-id>"
 version: 1.9.0

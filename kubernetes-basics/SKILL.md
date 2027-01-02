@@ -1,5 +1,5 @@
 ---
-name: Kubernetes编排
+name: kubernetes-basics
 description: "当实施Kubernetes编排时，分析集群架构设计，优化容器编排性能，解决K8s相关问题。验证资源配置，设计服务部署策略，和最佳实践。"
 license: MIT
 ---

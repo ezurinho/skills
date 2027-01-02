@@ -1,8 +1,6 @@
 ---
 name: multi-tenancy-design
-description: |
-  Design multi-tenant architectures with isolation.
-  TRIGGERS - Use when user needs help with multi-tenancy-design related tasks.
+description: Design multi-tenant architectures with isolation. TRIGGERS - Use when user needs help with multi-tenancy-design related tasks.
 category: Development
 version: 1.0
 ---

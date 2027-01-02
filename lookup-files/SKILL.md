@@ -1,11 +1,6 @@
 ---
-name: Falcon Next-Gen SIEM Lookup Files
-description: >
-  Create, list, download, update, and delete CrowdStrike Falcon Next-Gen SIEM
-  lookup files. Upload CSV or JSON files for use with the match() function in
-  CrowdStrike Query Language (CQL) queries. Use this skill when asked to manage
-  lookup files, upload CSV data to CrowdStrike, create reference tables for
-  SIEM queries, or work with Falcon Next-Gen SIEM lookup file operations.
+name: lookup-files
+description: Create, list, download, update, and delete CrowdStrike Falcon Next-Gen SIEM lookup files. Upload CSV or JSON files for use with the match() function in CrowdStrike Query Language (CQL) queries. Use this skill when asked to manage lookup files, upload CSV data to CrowdStrike, create reference tables for SIEM queries, or work with Falcon Next-Gen SIEM lookup file operations.
 ---
 
 # Falcon Next-Gen SIEM Lookup Files

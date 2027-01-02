@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-referral-coordination
-description: |
-  Refer patients whose diagnosis depends on laboratory results, via clinical teams onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a biomedical scientist needs a referral & coordination for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Refer patients whose diagnosis depends on laboratory results, via clinical teams onward and coordinate with other professionals and services. TRIGGERS - Use when a biomedical scientist needs a referral & coordination for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

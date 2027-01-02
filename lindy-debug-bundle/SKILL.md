@@ -1,16 +1,11 @@
 ---
 name: lindy-debug-bundle
-description: 'Comprehensive debugging toolkit for Lindy AI agents.
+description: "'Comprehensive debugging toolkit for Lindy AI agents. Use when investigating complex agent failures, collecting diagnostics, or preparing support tickets for Lindy support. Trigger with phrases like \"lindy debug\", \"lindy diagnostics\", \"lindy support bundle\", \"investigate lindy issue\". '"
 
-  Use when investigating complex agent failures, collecting diagnostics,
 
-  or preparing support tickets for Lindy support.
 
-  Trigger with phrases like "lindy debug", "lindy diagnostics",
 
-  "lindy support bundle", "investigate lindy issue".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Grep
 version: 1.20.0
 license: MIT

@@ -1,12 +1,6 @@
 ---
 name: marshal-workflow
-description: >
-  Author and run declarative YAML workflows on the Marshal fleet - reusable orchestration recipes
-  (fan a goal out across clients, collect the diffs, then merge the good ones) that you run by name
-  instead of re-planning each time. Use when the same multi-agent shape recurs (review, compare,
-  fix-across-clients). For a one-off decomposition, use marshal-orchestrate instead. The engine runs
-  the recipe by sequencing safe primitives; the judgment - which recipe, and which diff to keep -
-  stays with you.
+description: Author and run declarative YAML workflows on the Marshal fleet - reusable orchestration recipes (fan a goal out across clients, collect the diffs, then merge the good ones) that you run by name instead of re-planning each time. Use when the same multi-agent shape recurs (review, compare, fix-across-clients). For a one-off decomposition, use marshal-orchestrate instead. The engine runs the recipe by sequencing safe primitives; the judgment - which recipe, and which diff to keep - stays with you.
 ---
 
 # Running Marshal workflows

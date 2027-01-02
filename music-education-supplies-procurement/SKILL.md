@@ -1,8 +1,6 @@
 ---
 name: music-education-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in music services, schools and private studios.
-  TRIGGERS - Use when a music teacher needs a supplies & procurement for music students of all ages and their parents in music services, schools and private studios.
+description: Specify, source and manage the supplies and materials used in music services, schools and private studios. TRIGGERS - Use when a music teacher needs a supplies & procurement for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

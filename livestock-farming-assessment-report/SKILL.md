@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-assessment-report
-description: |
-  Assess meat, milk and egg buyers and the food chain and write a defensible findings report as a livestock farmer.
-  TRIGGERS - Use when a livestock farmer needs a assessment & findings report for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Assess meat, milk and egg buyers and the food chain and write a defensible findings report as a livestock farmer. TRIGGERS - Use when a livestock farmer needs a assessment & findings report for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

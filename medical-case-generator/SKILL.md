@@ -1,9 +1,6 @@
 ---
 name: medical-case-generator
-description: >
-  Generate realistic clinical case scenarios for medical education and
-  assessment. Customizable by specialty, complexity level, and learning
-  objectives.
+description: Generate realistic clinical case scenarios for medical education and assessment. Customizable by specialty, complexity level, and learning objectives.
 ---
 
 # Clinical Case Scenario Generator

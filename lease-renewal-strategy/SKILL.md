@@ -1,8 +1,6 @@
 ---
 name: lease-renewal-strategy
-description: |
-  Design lease renewal strategies.
-  TRIGGERS - Use when user needs help with lease-renewal-strategy related tasks.
+description: Design lease renewal strategies. TRIGGERS - Use when user needs help with lease-renewal-strategy related tasks.
 category: Real Estate
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: mosquitto
-description: >-
-  Operate Eclipse Mosquitto MQTT brokers. Use for installation, mosquitto.conf,
-  MQTT 3.1.1 or 5 delivery, TLS and WebSocket listeners, password files and ACLs,
-  Dynamic Security, bridges, persistence, backups, upgrades, performance tuning,
-  and broker or client troubleshooting with mosquitto_pub and mosquitto_sub.
-  Do not use for operating other brokers, generic IoT application architecture,
-  or client SDK implementation without a Mosquitto behavior to investigate.
+description: Operate Eclipse Mosquitto MQTT brokers. Use for installation, mosquitto.conf, MQTT 3.1.1 or 5 delivery, TLS and WebSocket listeners, password files and ACLs, Dynamic Security, bridges, persistence, backups, upgrades, performance tuning, and broker or client troubleshooting with mosquitto_pub and mosquitto_sub. Do not use for operating other brokers, generic IoT application architecture, or client SDK implementation without a Mosquitto behavior to investigate.
 license: MIT
 ---
 

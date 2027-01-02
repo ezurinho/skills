@@ -1,7 +1,6 @@
 ---
 name: navan-data-handling
-description: >-
-  Manage Navan personal, corporate, travel, payment, receipt, profile, and location data across integrations. Use when defining collection, sharing, retention, or AI access. Trigger with "Navan data handling", "Navan privacy", or "classify Navan data".
+description: Manage Navan personal, corporate, travel, payment, receipt, profile, and location data across integrations. Use when defining collection, sharing, retention, or AI access. Trigger with "Navan data handling", "Navan privacy", or "classify Navan data".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workflow> <data-classes> <jurisdictions>"
 version: 1.9.0

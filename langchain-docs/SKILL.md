@@ -1,8 +1,6 @@
 ---
 name: langchain-docs
-description: >
-  Use this skill for requests related to LangChain, LangGraph, or Deep Agents 
-  to fetch relevant documentation and provide accurate, up-to-date guidance.
+description: Use this skill for requests related to LangChain, LangGraph, or Deep Agents to fetch relevant documentation and provide accurate, up-to-date guidance.
 metadata:
   version: 1.0.0
   author: SkullRender AI

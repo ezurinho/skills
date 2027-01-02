@@ -1,5 +1,5 @@
 ---
-name: mojoauth-m2m-client-credentials
+name: m2m-client-credentials
 description: Implement Machine-to-Machine (M2M) authentication using MojoAuth OAuth2 Client Credentials flow for backend services and daemons.
 ---
 

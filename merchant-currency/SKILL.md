@@ -1,11 +1,6 @@
 ---
 name: merchant-currency
-description: >-
-  Xituan merchant book currency (currently hardcoded AUD), ledger source
-  currency, FX into books, and 计入/不计入 rules. Use when adding merchant currency
-  settings, changing epLedgerCurrency, fxToMerchant, ledger intake
-  计入账目汇总, auto-posted revenues/expenses, tax overlay conversion, or any
-  AUD/CNY/RMB amount path that could conflict with existing books.
+description: Xituan merchant book currency (currently hardcoded AUD), ledger source currency, FX into books, and 计入/不计入 rules. Use when adding merchant currency settings, changing epLedgerCurrency, fxToMerchant, ledger intake 计入账目汇总, auto-posted revenues/expenses, tax overlay conversion, or any AUD/CNY/RMB amount path that could conflict with existing books.
 ---
 
 # Merchant book currency

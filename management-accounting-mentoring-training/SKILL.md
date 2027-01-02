@@ -1,8 +1,6 @@
 ---
 name: management-accounting-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe management accountant practice.
-  TRIGGERS - Use when a management accountant needs a mentoring & training junior staff for business managers and leadership teams in a finance department.
+description: Train and mentor junior colleagues toward competent, safe management accountant practice. TRIGGERS - Use when a management accountant needs a mentoring & training junior staff for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

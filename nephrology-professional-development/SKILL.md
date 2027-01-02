@@ -1,8 +1,6 @@
 ---
 name: nephrology-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising nephrologist.
-  TRIGGERS - Use when a nephrologist needs a continuing professional development plan for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Plan and evidence continuing professional development for a practising nephrologist. TRIGGERS - Use when a nephrologist needs a continuing professional development plan for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

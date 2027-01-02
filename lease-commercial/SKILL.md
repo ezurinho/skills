@@ -1,8 +1,6 @@
 ---
 name: lease-commercial
-description: |
-  Draft commercial lease agreement outlines.
-  TRIGGERS - Use when user needs help with lease-commercial related tasks.
+description: Draft commercial lease agreement outlines. TRIGGERS - Use when user needs help with lease-commercial related tasks.
 category: Legal
 version: 1.0
 ---

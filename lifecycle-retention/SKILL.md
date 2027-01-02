@@ -1,17 +1,6 @@
 ---
 name: lifecycle-retention
-description: >
-  Lifecycle & Retention — reviews onboarding and defines the activation event, measures
-  time from first to second purchase for stores and time to first value for SaaS and
-  subscriptions, reviews email, WhatsApp and push by journey stage, diagnoses churn, and
-  designs win-back campaigns with segments, send timing and a holdout. Does the maths in a
-  stdlib script (percentiles, cohort repeat rate, retention gap, holdout size, incremental
-  profit) and always separates correlation from causation, naming the test that would prove
-  cause. For MENA and global markets, COD stores and subscriptions, in Arabic and English.
-  Triggers: retention, repeat purchase, second order, activation, aha moment, onboarding,
-  time to value, churn, win-back, reactivation, lifecycle, CRM, WhatsApp flow, push,
-  holdout, cohort, الاحتفاظ بالعملاء, الطلب التاني, التفعيل, تجربة أول استخدام, الوقت لأول قيمة,
-  العملاء بيمشوا, التسرب, استرجاع العملاء, رجّع العملاء, رسائل واتساب, دورة حياة العميل
+description: "Lifecycle & Retention — reviews onboarding and defines the activation event, measures time from first to second purchase for stores and time to first value for SaaS and subscriptions, reviews email, WhatsApp and push by journey stage, diagnoses churn, and designs win-back campaigns with segments, send timing and a holdout. Does the maths in a stdlib script (percentiles, cohort repeat rate, retention gap, holdout size, incremental profit) and always separates correlation from causation, naming the test that would prove cause. For MENA and global markets, COD stores and subscriptions, in Arabic and English. Triggers: retention, repeat purchase, second order, activation, aha moment, onboarding, time to value, churn, win-back, reactivation, lifecycle, CRM, WhatsApp flow, push, holdout, cohort, الاحتفاظ بالعملاء, الطلب التاني, التفعيل, تجربة أول استخدام, الوقت لأول قيمة, العملاء بيمشوا, التسرب, استرجاع العملاء, رجّع العملاء, رسائل واتساب, دورة حياة العميل"
 license: MIT
 metadata:
   author: "Mahmoud Omar — https://mahmoudomar.com"

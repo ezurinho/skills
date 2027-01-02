@@ -1,8 +1,6 @@
 ---
 name: learning-development-service-plan
-description: |
-  Design a realistic, measurable service plan for employees and organisational leaders as a learning and development specialist.
-  TRIGGERS - Use when a learning and development specialist needs a service plan design for employees and organisational leaders in organisations across all sectors.
+description: Design a realistic, measurable service plan for employees and organisational leaders as a learning and development specialist. TRIGGERS - Use when a learning and development specialist needs a service plan design for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

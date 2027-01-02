@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-intake-assessment
-description: |
-  Run a structured intake and initial assessment for developers, councils and private clients in design studios and outdoor sites.
-  TRIGGERS - Use when a landscape architect needs a intake & initial assessment for developers, councils and private clients in design studios and outdoor sites.
+description: Run a structured intake and initial assessment for developers, councils and private clients in design studios and outdoor sites. TRIGGERS - Use when a landscape architect needs a intake & initial assessment for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

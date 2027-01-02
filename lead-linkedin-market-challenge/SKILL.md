@@ -1,19 +1,6 @@
 ---
 name: lead-linkedin-market-challenge
-description: >
-  Use when market challenge, regional challenge, local market
-  conditions, country-specific LinkedIn post, region-specific
-  solutions, 市场挑战, 区域解决方案帖子, 特定市场帖子, or
-  named-country constraints such as humidity, coastal corrosion,
-  fire codes, winter, heat, or local building codes, including
-  phase 8 LinkedIn of this repo's lead run. Research
-  geography-specific climate, regulation, and standard obstacles,
-  match them to evidenced capabilities, and write Structure 20
-  posts under deliverables/lead/08-linkedin/. Distinct from
-  lead-linkedin-pain-solution (universal pain) and
-  lead-linkedin-buyer-concern (sourcing fears). Invent no local
-  codes or capabilities. Not for topic research or phase
-  navigation.
+description: Use when market challenge, regional challenge, local market conditions, country-specific LinkedIn post, region-specific solutions, 市场挑战, 区域解决方案帖子, 特定市场帖子, or named-country constraints such as humidity, coastal corrosion, fire codes, winter, heat, or local building codes, including phase 8 LinkedIn of this repo's lead run. Research geography-specific climate, regulation, and standard obstacles, match them to evidenced capabilities, and write Structure 20 posts under deliverables/lead/08-linkedin/. Distinct from lead-linkedin-pain-solution (universal pain) and lead-linkedin-buyer-concern (sourcing fears). Invent no local codes or capabilities. Not for topic research or phase navigation.
 ---
 
 # 市场挑战帖（Structure 20）

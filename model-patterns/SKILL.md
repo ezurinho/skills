@@ -1,12 +1,6 @@
 ---
 name: model-patterns
-description: >-
-  Builds rich domain models with business logic, concerns, and proper
-  associations following the fat-models-over-service-objects philosophy.
-  Use when creating models, adding validations, scopes, callbacks, business
-  logic methods, or associations.
-  WHEN NOT: Controller/routing work (use crud-patterns), concern extraction
-  (use concern-patterns), state record design (use state-records).
+description: "Builds rich domain models with business logic, concerns, and proper associations following the fat-models-over-service-objects philosophy. Use when creating models, adding validations, scopes, callbacks, business logic methods, or associations. WHEN NOT: Controller/routing work (use crud-patterns), concern extraction (use concern-patterns), state record design (use state-records)."
 license: MIT
 compatibility: Ruby 3.3+, Rails 8.0+
 ---

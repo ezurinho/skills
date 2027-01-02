@@ -1,8 +1,6 @@
 ---
 name: microlearning-program
-description: |
-  Design microlearning programs.
-  TRIGGERS - Use when user needs help with microlearning-program related tasks.
+description: Design microlearning programs. TRIGGERS - Use when user needs help with microlearning-program related tasks.
 category: Education
 version: 1.0
 ---

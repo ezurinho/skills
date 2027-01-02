@@ -2,7 +2,7 @@
 name: marketing-spend-analysis
 description: "Track and analyze marketing spend across all channels with ROAS calculation, diminishing returns analysis, and budget reallocation recommendations by platform"
 category: data-analytics
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [marketing-spend, roas, budget-optimization]

@@ -1,9 +1,6 @@
 ---
 name: lokalise-performance-tuning
-description: |
-  Optimize Lokalise API work with cursor pagination, download caching, 500-key batches and request queues, then test endpoint response times.
-  Use when large projects sync slowly.
-  Trigger with "Lokalise is slow", "batch update Lokalise keys".
+description: Optimize Lokalise API work with cursor pagination, download caching, 500-key batches and request queues, then test endpoint response times. Use when large projects sync slowly. Trigger with "Lokalise is slow", "batch update Lokalise keys".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*), Bash(curl:*), Bash(jq:*),
   Grep
 version: 1.16.0

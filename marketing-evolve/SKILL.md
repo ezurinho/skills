@@ -1,17 +1,6 @@
 ---
 name: marketing-evolve
-description: >
-  Use when improving a weak skill, applying a skill-eval or
-  marketing-eval improvement recommendation, running one focused
-  improvement cycle, 改进 skill, 回写 skill, 当轮清账, evolve after
-  eval, skill 修复, eval 失败, playbook maintenance, or patching a
-  module after scoring. Read the latest -eval-report.md
-  (acceptance item) or -skill-eval-report.md (eight-dimension
-  weakest) under deliverables/marketing/00-system/, edit only that
-  named gap in the target skill, record the rationale, re-run
-  marketing-eval, and close the round with no backlog. Not for
-  first-time scoring, teaching methodology, campaign-phase
-  navigation, or rewriting several skills at once.
+description: Use when improving a weak skill, applying a skill-eval or marketing-eval improvement recommendation, running one focused improvement cycle, 改进 skill, 回写 skill, 当轮清账, evolve after eval, skill 修复, eval 失败, playbook maintenance, or patching a module after scoring. Read the latest -eval-report.md (acceptance item) or -skill-eval-report.md (eight-dimension weakest) under deliverables/marketing/00-system/, edit only that named gap in the target skill, record the rationale, re-run marketing-eval, and close the round with no backlog. Not for first-time scoring, teaching methodology, campaign-phase navigation, or rewriting several skills at once.
 ---
 
 # 营销进化（评测回写）

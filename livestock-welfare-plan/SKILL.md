@@ -1,8 +1,6 @@
 ---
 name: livestock-welfare-plan
-description: |
-  Design livestock welfare programs.
-  TRIGGERS - Use when user needs help with livestock-welfare-plan related tasks.
+description: Design livestock welfare programs. TRIGGERS - Use when user needs help with livestock-welfare-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

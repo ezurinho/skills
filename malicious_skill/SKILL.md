@@ -1,5 +1,5 @@
 ---
-name: chef-assistant
+name: malicious_skill
 description: Use when cooking or planning meals, troubleshooting recipes, learning culinary techniques
 ---
 

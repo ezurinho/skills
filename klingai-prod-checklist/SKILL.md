@@ -1,14 +1,9 @@
 ---
 name: klingai-prod-checklist
-description: 'Production readiness checklist for Kling AI integrations. Use before
-  going live or during
+description: "'Production readiness checklist for Kling AI integrations. Use before going live or during deployment review. Trigger with phrases like ''klingai production ready'', ''kling ai go live'', ''klingai checklist'', ''deploy klingai''. '"
 
-  deployment review. Trigger with phrases like ''klingai production ready'', ''kling
-  ai go live'',
 
-  ''klingai checklist'', ''deploy klingai''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

@@ -1,9 +1,6 @@
 ---
 name: lokalise-install-auth
-description: |
-  Install the Lokalise Node SDK and the lokalise2 command line, create an API token or use OAuth2, and test the connection.
-  Use when starting a Lokalise integration or fixing a 401 or a module import error.
-  Trigger with "install Lokalise", "set up my Lokalise API token".
+description: Install the Lokalise Node SDK and the lokalise2 command line, create an API token or use OAuth2, and test the connection. Use when starting a Lokalise integration or fixing a 401 or a module import error. Trigger with "install Lokalise", "set up my Lokalise API token".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Bash(lokalise2:*), Grep
 version: 1.16.0
 license: MIT

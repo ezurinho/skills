@@ -1,5 +1,5 @@
 ---
-name: 里氏替换原则
+name: liskov-substitution-principle
 description: "子类型必须能够替换其基类型而不改变程序的正确性。所有引用基类的地方必须能透明地使用其子类对象。"
 license: MIT
 ---

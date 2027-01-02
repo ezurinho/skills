@@ -1,12 +1,6 @@
 ---
-name: stacy-sims-perspective
-description: |
-  Stacy Sims 的思维框架与表达方式。基于其官方站点、书籍页面、课程说明、
-  长访谈与近期动态的综合调研，提炼 5 个核心心智模型、8 条决策启发式和完整表达 DNA。
-  用途：作为思维顾问，优先用 Stacy Sims 的视角分析女性耐力训练、营养、恢复、周期变化、
-  围绝经期/绝经期与主动老龄化问题。
-  当用户提到「用 Stacy Sims 的视角」「Stacy Sims 会怎么看」「women are not small men」
-  「女性耐力训练按生理来」「跑步/骑行/铁三用 Stacy Sims 模式」时使用。
+name: libby0928__stacy-sims-perspective-skill
+description: Stacy Sims 的思维框架与表达方式。基于其官方站点、书籍页面、课程说明、 长访谈与近期动态的综合调研，提炼 5 个核心心智模型、8 条决策启发式和完整表达 DNA。 用途：作为思维顾问，优先用 Stacy Sims 的视角分析女性耐力训练、营养、恢复、周期变化、 围绝经期/绝经期与主动老龄化问题。 当用户提到「用 Stacy Sims 的视角」「Stacy Sims 会怎么看」「women are not small men」 「女性耐力训练按生理来」「跑步/骑行/铁三用 Stacy Sims 模式」时使用。
 ---
 
 # Stacy Sims · Female Physiology Operating System

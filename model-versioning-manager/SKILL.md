@@ -1,15 +1,9 @@
 ---
 name: model-versioning-manager
-description: 'Manage model versioning manager operations. Auto-activating skill for
-  ML Deployment.
+description: "'Manage model versioning manager operations. Auto-activating skill for ML Deployment. Triggers on: model versioning manager, model versioning manager Part of the ML Deployment skill category. Use when working with model versioning manager functionality. Trigger with phrases like \"model versioning manager\", \"model manager\", \"model\". '"
 
-  Triggers on: model versioning manager, model versioning manager
 
-  Part of the ML Deployment skill category. Use when working with model versioning
-  manager functionality. Trigger with phrases like "model versioning manager", "model
-  manager", "model".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

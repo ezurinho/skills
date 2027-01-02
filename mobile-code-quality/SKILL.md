@@ -1,12 +1,6 @@
 ---
 name: mobile-code-quality
-description: >
-  Detects code quality vulnerabilities in mobile apps (Android/iOS). Trigger on: SQL injection in SQLite,
-  JavaScript injection in WebViews, intent injection, unsafe deserialization, NSKeyedUnarchiver,
-  NSCoding, Java serialization, Parcelable, buffer overflow, JNI native code, PIE disabled, NX disabled,
-  stack canary absent, RELRO, ARC disabled, third-party library CVE, vulnerable dependency, outdated SDK,
-  targetSdkVersion, update enforcement missing, implicit Intent, URL loading in WebView,
-  object persistence, memory corruption, OWASP dependency check. Covers MASVS-CODE-1/2/3/4.
+description: "Detects code quality vulnerabilities in mobile apps (Android/iOS). Trigger on: SQL injection in SQLite, JavaScript injection in WebViews, intent injection, unsafe deserialization, NSKeyedUnarchiver, NSCoding, Java serialization, Parcelable, buffer overflow, JNI native code, PIE disabled, NX disabled, stack canary absent, RELRO, ARC disabled, third-party library CVE, vulnerable dependency, outdated SDK, targetSdkVersion, update enforcement missing, implicit Intent, URL loading in WebView, object persistence, memory corruption, OWASP dependency check. Covers MASVS-CODE-1/2/3/4."
 license: MIT
 compatibility: Designed for Claude Code. jadx, apktool, semgrep, MobSF, OWASP Dependency-Check, checksec, Frida recommended.
 metadata:

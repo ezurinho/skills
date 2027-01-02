@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
-  TRIGGERS - Use when a massage therapist needs a session delivery guide for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Prepare for and deliver a professional session or appointment for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings. TRIGGERS - Use when a massage therapist needs a session delivery guide for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

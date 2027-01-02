@@ -1,8 +1,6 @@
 ---
 name: mental-health-plan
-description: |
-  Design mental health treatment plans with interventions.
-  TRIGGERS - Use when user needs help with mental-health-plan related tasks.
+description: Design mental health treatment plans with interventions. TRIGGERS - Use when user needs help with mental-health-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

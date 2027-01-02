@@ -1,8 +1,6 @@
 ---
 name: learning-path-designer
-description: |
-  Design learning paths for skills.
-  TRIGGERS - Use when user needs help with learning-path-designer related tasks.
+description: Design learning paths for skills. TRIGGERS - Use when user needs help with learning-path-designer related tasks.
 category: Personal Development
 version: 1.0
 ---

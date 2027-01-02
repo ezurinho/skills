@@ -1,14 +1,6 @@
 ---
 name: mesh-rpg-craft
-description: >
-  Doki 魔改网状 RPG 的锁序与踩坑：立绘/alpha intro/粒子、场景静帧与 idle loop、
-  NPC 拍门控认知、导演只消费已闸内容、世界书与硬节点、GUI 数值绑定。
-  GitHub 技能能省时间，Doki 接线不能省。改一层再推下一层；未锁主外观时禁止并行开特效。
-  LOOK 接受后按已锁锚 + 空间清单出图；失败/未对齐板不得当下一稿参考；
-  须装回正在跑的 DokiDemo 战役包，并在同一趟退役被取代的旧锚。
-  Use when the user runs /mesh-rpg-craft, says 网状任务, NPC认知, 立绘alpha,
-  idle loop, 导演agent, 吸血鬼战役踩坑, doki campaign, 主线支线硬节点,
-  or is stuck regenerating one-off art/NPC lines that fight each other.
+description: Doki 魔改网状 RPG 的锁序与踩坑：立绘/alpha intro/粒子、场景静帧与 idle loop、 NPC 拍门控认知、导演只消费已闸内容、世界书与硬节点、GUI 数值绑定。 GitHub 技能能省时间，Doki 接线不能省。改一层再推下一层；未锁主外观时禁止并行开特效。 LOOK 接受后按已锁锚 + 空间清单出图；失败/未对齐板不得当下一稿参考； 须装回正在跑的 DokiDemo 战役包，并在同一趟退役被取代的旧锚。 Use when the user runs /mesh-rpg-craft, says 网状任务, NPC认知, 立绘alpha, idle loop, 导演agent, 吸血鬼战役踩坑, doki campaign, 主线支线硬节点, or is stuck regenerating one-off art/NPC lines that fight each other.
 argument-hint: "[campaign_path] [lock|look|portrait|intro|fx|scene|loop|bible|nodes|npc|director|numbers|audit]"
 user-invocable: true
 metadata:

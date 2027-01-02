@@ -1,16 +1,11 @@
 ---
 name: maintainx-local-dev-loop
-description: 'Set up a local development loop for MaintainX integration development.
+description: "'Set up a local development loop for MaintainX integration development. Use when configuring dev environment, testing API calls locally, or setting up a sandbox workflow for MaintainX. Trigger with phrases like \"maintainx dev setup\", \"maintainx local\", \"maintainx development environment\", \"maintainx testing setup\". '"
 
-  Use when configuring dev environment, testing API calls locally,
 
-  or setting up a sandbox workflow for MaintainX.
 
-  Trigger with phrases like "maintainx dev setup", "maintainx local",
 
-  "maintainx development environment", "maintainx testing setup".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*), Bash(docker:*)
 version: 1.12.0
 license: MIT

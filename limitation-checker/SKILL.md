@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: limitation-checker
-description: >-
-  Identify and calculate competing limitation, prescription, repose, appeal,
-  review, and procedural deadline scenarios. Use when dates, cause-of-action
-  characterisation, accrual, knowledge, continuing breach, exclusion, suspension,
-  extension, acknowledgement, fraud, disability, service, or forum choice matter.
+description: Identify and calculate competing limitation, prescription, repose, appeal, review, and procedural deadline scenarios. Use when dates, cause-of-action characterisation, accrual, knowledge, continuing breach, exclusion, suspension, extension, acknowledgement, fraud, disability, service, or forum choice matter.
 ---
 
 # Limitation Checker

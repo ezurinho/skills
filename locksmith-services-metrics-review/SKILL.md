@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a locksmith.
-  TRIGGERS - Use when a locksmith needs a metrics & outcomes review for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Track, interpret and act on the outcome metrics that matter for a locksmith. TRIGGERS - Use when a locksmith needs a metrics & outcomes review for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

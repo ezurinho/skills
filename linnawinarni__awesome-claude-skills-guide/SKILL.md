@@ -1,5 +1,5 @@
 ---
-name: skills-curator
+name: linnawinarni__awesome-claude-skills-guide
 description: Expert guide for evaluating, reviewing, and curating quality skills and resources. Includes submission assessment, quality standards, and contribution best practices.
 ---
 

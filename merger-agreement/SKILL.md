@@ -1,8 +1,6 @@
 ---
 name: merger-agreement
-description: |
-  Draft merger agreement outlines with conditions.
-  TRIGGERS - Use when user needs help with merger-agreement related tasks.
+description: Draft merger agreement outlines with conditions. TRIGGERS - Use when user needs help with merger-agreement related tasks.
 category: Legal
 version: 1.0
 ---

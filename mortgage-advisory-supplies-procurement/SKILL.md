@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in advice firms, branches and online.
-  TRIGGERS - Use when a mortgage adviser needs a supplies & procurement for home buyers and homeowners in advice firms, branches and online.
+description: Specify, source and manage the supplies and materials used in advice firms, branches and online. TRIGGERS - Use when a mortgage adviser needs a supplies & procurement for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

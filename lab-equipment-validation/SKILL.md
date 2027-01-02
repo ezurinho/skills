@@ -1,8 +1,6 @@
 ---
 name: lab-equipment-validation
-description: |
-  Design lab equipment validation protocols.
-  TRIGGERS - Use when user needs help with lab-equipment-validation related tasks.
+description: Design lab equipment validation protocols. TRIGGERS - Use when user needs help with lab-equipment-validation related tasks.
 category: Biotech
 version: 1.0
 ---

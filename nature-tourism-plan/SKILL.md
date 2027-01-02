@@ -1,8 +1,6 @@
 ---
 name: nature-tourism-plan
-description: |
-  Design nature tourism.
-  TRIGGERS - Use when user needs help with nature-tourism-plan related tasks.
+description: Design nature tourism. TRIGGERS - Use when user needs help with nature-tourism-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

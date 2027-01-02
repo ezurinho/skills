@@ -1,16 +1,6 @@
 ---
 name: liquid-glass-containers
-description: >
-  Combine, group, and morph multiple Liquid Glass elements in iOS 26 SwiftUI. Covers
-  GlassEffectContainer (required whenever you have more than one glass element — glass cannot
-  sample other glass), morphing transitions with glassEffectID + a shared @Namespace,
-  glassEffectUnion for merging distant elements, and glassEffectTransition
-  (.identity / .matchedGeometry / .materialize). Use this skill when the user has two or more
-  glass views, wants glass buttons/icons that "blend", "merge", or "morph" into each other, is
-  building an expandable/collapsing cluster of glass controls, asks "why does my glass look wrong
-  with multiple elements", "how do I animate between glass states", mentions "GlassEffectContainer",
-  "glassEffectID", "glassEffectUnion", "matchedGeometry" for glass, or needs fluid transitions
-  between glass shapes.
+description: Combine, group, and morph multiple Liquid Glass elements in iOS 26 SwiftUI. Covers GlassEffectContainer (required whenever you have more than one glass element — glass cannot sample other glass), morphing transitions with glassEffectID + a shared @Namespace, glassEffectUnion for merging distant elements, and glassEffectTransition (.identity / .matchedGeometry / .materialize). Use this skill when the user has two or more glass views, wants glass buttons/icons that "blend", "merge", or "morph" into each other, is building an expandable/collapsing cluster of glass controls, asks "why does my glass look wrong with multiple elements", "how do I animate between glass states", mentions "GlassEffectContainer", "glassEffectID", "glassEffectUnion", "matchedGeometry" for glass, or needs fluid transitions between glass shapes.
 ---
 
 # Liquid Glass Containers, Morphing & Unions

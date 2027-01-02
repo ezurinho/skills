@@ -1,5 +1,5 @@
 ---
-name: 网络策略配置
+name: networking-policies
 description: "当配置Kubernetes网络策略时，分析网络流量控制，优化安全隔离策略，解决网络通信问题。验证网络规则，设计微服务安全架构，和最佳实践。"
 license: MIT
 ---

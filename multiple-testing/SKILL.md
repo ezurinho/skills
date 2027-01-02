@@ -1,5 +1,5 @@
 ---
-name: bio-experimental-design-multiple-testing
+name: multiple-testing
 description: Applies multiple testing correction methods including FDR, Bonferroni, and q-value for genomics data. Use when filtering differential expression results, setting significance thresholds, or choosing between correction methods for different study designs.
 tool_type: r
 primary_tool: qvalue

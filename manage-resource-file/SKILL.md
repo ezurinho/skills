@@ -1,19 +1,9 @@
 ---
 name: manage-resource-file
-description: |-
-  管理 Dataphin 资源文件（上传 JAR/配置文件等 UDF 资源并创建/更新/查询/删除 Dataphin 资源）。
-  当用户场景涉及上传资源文件、创建资源、UDF 所需 JAR、更新资源、查询资源版本、删除资源时进入。
+description: 管理 Dataphin 资源文件（上传 JAR/配置文件等 UDF 资源并创建/更新/查询/删除 Dataphin 资源）。 当用户场景涉及上传资源文件、创建资源、UDF 所需 JAR、更新资源、查询资源版本、删除资源时进入。 触发场景： - 上传 JAR/配置文件作为 Dataphin 资源（UDF 依赖的 JAR 包等） - 创建资源（create-resource） - 查询资源最新版本或指定版本 - 更新资源（先 get-resource 再 update-resource） - 删除资源 触发词：上传资源、资源文件、UDF 资源、JAR 资源、创建资源、create-resource、get-resource、get-resource-by-version、update-resource、delete-resource、get-file-storage-credential、ossutil、minio mc、ceph。 关键限制：StorageType 决定上传工具（oss 用 ossutil，ceph 用 minio mc）；oss 凭证带临时 SecurityToken（sts-token），ceph 无；create-resource 的 compute-engine-type 仅 UDF 资源需指定引擎，非 UDF 用 NONE；19 位 ID 一律字符串传参。
 
-  触发场景：
-  - 上传 JAR/配置文件作为 Dataphin 资源（UDF 依赖的 JAR 包等）
-  - 创建资源（create-resource）
-  - 查询资源最新版本或指定版本
-  - 更新资源（先 get-resource 再 update-resource）
-  - 删除资源
 
-  触发词：上传资源、资源文件、UDF 资源、JAR 资源、创建资源、create-resource、get-resource、get-resource-by-version、update-resource、delete-resource、get-file-storage-credential、ossutil、minio mc、ceph。
 
-  关键限制：StorageType 决定上传工具（oss 用 ossutil，ceph 用 minio mc）；oss 凭证带临时 SecurityToken（sts-token），ceph 无；create-resource 的 compute-engine-type 仅 UDF 资源需指定引擎，非 UDF 用 NONE；19 位 ID 一律字符串传参。
 ---
 
 # 资源文件管理 Skill

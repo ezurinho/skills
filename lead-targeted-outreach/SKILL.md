@@ -1,17 +1,6 @@
 ---
 name: lead-targeted-outreach
-description: >
-  Use when writing emails for a specific company, personalized outreach
-  sequence, company-specific cold email, targeted outreach, follow-up for
-  a researched prospect, 定向开发邮件, 定向邮件序列, 针对性冷邮件, or
-  定向外展. Turn approved targeted-research into a default 3-email
-  sequence (Hook, Proof, Nudge) or an extended multi-angle sequence for
-  one named prospect. Distinct from batch ICP cold email. Read the ledger
-  product_context and deliverables/lead/07-targeted/research.md; invent no
-  company facts, case studies, or testimonials. Write copy under
-  deliverables/lead/07-targeted/; send only if an outbound tool is already
-  configured. Not for batch cold email, contact harvesting, or the
-  research pass itself.
+description: Use when writing emails for a specific company, personalized outreach sequence, company-specific cold email, targeted outreach, follow-up for a researched prospect, 定向开发邮件, 定向邮件序列, 针对性冷邮件, or 定向外展. Turn approved targeted-research into a default 3-email sequence (Hook, Proof, Nudge) or an extended multi-angle sequence for one named prospect. Distinct from batch ICP cold email. Read the ledger product_context and deliverables/lead/07-targeted/research.md; invent no company facts, case studies, or testimonials. Write copy under deliverables/lead/07-targeted/; send only if an outbound tool is already configured. Not for batch cold email, contact harvesting, or the research pass itself.
 ---
 
 # 定向外展（单公司个性化邮件序列）

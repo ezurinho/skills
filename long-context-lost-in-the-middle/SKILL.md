@@ -7,10 +7,7 @@ tags:
   - long-context
   - retrieval
   - evaluation
-description: >
-  Optimise l'usage d'un long contexte d'entrée en structurant explicitement
-  le placement des morceaux de contexte (chunks) en début, milieu et fin,
-  pour atténuer l'effet "Lost in the Middle" mis en évidence par Liu et al. (2023).
+description: Optimise l'usage d'un long contexte d'entrée en structurant explicitement le placement des morceaux de contexte (chunks) en début, milieu et fin, pour atténuer l'effet "Lost in the Middle" mis en évidence par Liu et al. (2023).
 references:
   - title: "Lost in the Middle: How Language Models Use Long Contexts"
     url: https://arxiv.org/pdf/2307.03172.pdf

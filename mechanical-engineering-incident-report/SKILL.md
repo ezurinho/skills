@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-incident-report
-description: |
-  Respond to, record and learn from incidents involving manufacturing and product clients in design offices, factories and test facilities.
-  TRIGGERS - Use when a mechanical engineer needs a incident reporting & response for manufacturing and product clients in design offices, factories and test facilities.
+description: Respond to, record and learn from incidents involving manufacturing and product clients in design offices, factories and test facilities. TRIGGERS - Use when a mechanical engineer needs a incident reporting & response for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: mobile-auth-bypass
-description: >
-  Detects authentication and biometric bypass vulnerabilities in mobile apps (Android/iOS). Trigger on:
-  BiometricPrompt, LocalAuthentication, LAContext, evaluatePolicy, CryptoObject, Android Keystore,
-  Secure Enclave, kSecAccessControlBiometryCurrentSet, userAuthenticationValidityDurationSeconds,
-  confirmCredentials, biometric fallback, PIN bypass, passive authentication, enrolled biometrics detection,
-  Frida hook auth, jailbreak bypass, TouchID, FaceID, fingerprint. Covers MASVS-AUTH-1/2/3.
+description: "Detects authentication and biometric bypass vulnerabilities in mobile apps (Android/iOS). Trigger on: BiometricPrompt, LocalAuthentication, LAContext, evaluatePolicy, CryptoObject, Android Keystore, Secure Enclave, kSecAccessControlBiometryCurrentSet, userAuthenticationValidityDurationSeconds, confirmCredentials, biometric fallback, PIN bypass, passive authentication, enrolled biometrics detection, Frida hook auth, jailbreak bypass, TouchID, FaceID, fingerprint. Covers MASVS-AUTH-1/2/3."
 license: MIT
 compatibility: Designed for Claude Code. Frida, objection, jadx, apktool, Burp Suite recommended.
 metadata:

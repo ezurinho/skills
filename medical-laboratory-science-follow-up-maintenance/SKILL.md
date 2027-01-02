@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients whose diagnosis depends on laboratory results, via clinical teams are checked and sustained.
-  TRIGGERS - Use when a biomedical scientist needs a follow-up & maintenance schedule for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Plan follow-up and maintenance so gains for patients whose diagnosis depends on laboratory results, via clinical teams are checked and sustained. TRIGGERS - Use when a biomedical scientist needs a follow-up & maintenance schedule for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

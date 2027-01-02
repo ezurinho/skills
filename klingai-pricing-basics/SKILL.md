@@ -1,13 +1,9 @@
 ---
 name: klingai-pricing-basics
-description: 'Understand Kling AI pricing, credits, and cost optimization strategies.
-  Use when budgeting
+description: "'Understand Kling AI pricing, credits, and cost optimization strategies. Use when budgeting or estimating costs. Trigger with phrases like ''kling ai pricing'', ''klingai credits'', ''kling ai cost'', ''klingai budget''. '"
 
-  or estimating costs. Trigger with phrases like ''kling ai pricing'', ''klingai credits'',
 
-  ''kling ai cost'', ''klingai budget''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

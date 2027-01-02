@@ -1,20 +1,6 @@
 ---
 name: lemonade-router-builder
-description: >-
-  Turns a natural-language description of routing intent into a valid Lemonade
-  `collection.router` policy JSON. The skill generates and validates the JSON
-  only - it does not register it or call the live server.
-  Use when the user wants to route requests between models ("route sensitive
-  queries to X and everything else to Y"), generate a router/hybrid-router
-  config or policy, author a collection.router JSON, split traffic between a
-  small local model and a big/cloud model, add PII/jailbreak/topic classifiers
-  to routing, route on a yes/no or graded question about the prompt using a
-  decision model, route to the cheapest model by price, escalate a long or
-  stalled agent conversation (turn count, tool-error streak) to a bigger model,
-  or mentions Lemonade Router, routing rules, routing.router, cost_select,
-  candidates/default_model, keywords_any, semantic_similarity, zero_shot,
-  systemone, min_turns, decision models (Laya, Julia-1, d3), or LLM-as-router.
-  Fills every field the user did not specify with safe defaults.
+description: Turns a natural-language description of routing intent into a valid Lemonade `collection.router` policy JSON. The skill generates and validates the JSON only - it does not register it or call the live server. Use when the user wants to route requests between models ("route sensitive queries to X and everything else to Y"), generate a router/hybrid-router config or policy, author a collection.router JSON, split traffic between a small local model and a big/cloud model, add PII/jailbreak/topic classifiers to routing, route on a yes/no or graded question about the prompt using a decision model, route to the cheapest model by price, escalate a long or stalled agent conversation (turn count, tool-error streak) to a bigger model, or mentions Lemonade Router, routing rules, routing.router, cost_select, candidates/default_model, keywords_any, semantic_similarity, zero_shot, systemone, min_turns, decision models (Laya, Julia-1, d3), or LLM-as-router. Fills every field the user did not specify with safe defaults.
 ---
 
 # Lemonade Router Config Generator

@@ -1,8 +1,6 @@
 ---
 name: llm-latency-optimizer
-description: |
-  Optimize LLM response latency with caching and architecture.
-  TRIGGERS - Use when user needs help with llm-latency-optimizer related tasks.
+description: Optimize LLM response latency with caching and architecture. TRIGGERS - Use when user needs help with llm-latency-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
-name: ultraplot-figures
-description: >-
-  Create, revise, troubleshoot, review, and validate publication-quality static
-  scientific figures with UltraPlot (import ultraplot as uplt). Use for
-  UltraPlot or ProPlot-style tasks that require scientifically honest encodings,
-  maintainable reproduction code, accessible layouts, or publication-ready
-  exports. Also use when the user explicitly asks to configure or troubleshoot
-  the official UltraPlot MCP server.
+name: lwq-star__ultraplot-figures
+description: Create, revise, troubleshoot, review, and validate publication-quality static scientific figures with UltraPlot (import ultraplot as uplt). Use for UltraPlot or ProPlot-style tasks that require scientifically honest encodings, maintainable reproduction code, accessible layouts, or publication-ready exports. Also use when the user explicitly asks to configure or troubleshoot the official UltraPlot MCP server.
 ---
 
 # UltraPlot Figures

@@ -1,14 +1,6 @@
 ---
 name: meeting-to-spec-update
-description: |
-  Update a product spec from a meeting transcript — extract decisions, open questions, spec changes,
-  and flowchart updates. Use this skill when:
-  - A meeting discussed changes to a product spec and you need to update the local .md + wiki page
-  - The user shares a meeting URL or transcript ID and says "update the spec"
-  - The user says "what needs to change in the spec from this meeting"
-  - After processing a meeting, when decisions affect a spec's content (not just action items)
-  Trigger phrases: "update spec from meeting", "what changed in the spec", "meeting to spec",
-  "sync meeting decisions to spec", "add meeting decisions to spec"
+description: "Update a product spec from a meeting transcript — extract decisions, open questions, spec changes, and flowchart updates. Use this skill when: - A meeting discussed changes to a product spec and you need to update the local .md + wiki page - The user shares a meeting URL or transcript ID and says \"update the spec\" - The user says \"what needs to change in the spec from this meeting\" - After processing a meeting, when decisions affect a spec's content (not just action items) Trigger phrases: \"update spec from meeting\", \"what changed in the spec\", \"meeting to spec\", \"sync meeting decisions to spec\", \"add meeting decisions to spec\""
 ---
 
 # Meeting-to-Spec Update

@@ -1,5 +1,5 @@
 ---
-name: LEG-035-liability-cap-analyzer
+name: liability-cap-analyzer
 description: "Generated Transformative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

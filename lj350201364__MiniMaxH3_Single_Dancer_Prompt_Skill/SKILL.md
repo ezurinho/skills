@@ -1,5 +1,5 @@
 ---
-name: minimax-h3-single-dancer-prompt
+name: lj350201364__MiniMaxH3_Single_Dancer_Prompt_Skill
 description: After a dancer image is attached, present all dance, duration, performance, camera, audio, and ending options in one Chinese selection message, then convert one comma-separated reply into a complete English MiniMax H3 single-dancer prompt. Use for one visible dancer; do not use for group choreography or generating the video itself.
 ---
 

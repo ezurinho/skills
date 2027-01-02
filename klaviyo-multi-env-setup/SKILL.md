@@ -1,17 +1,11 @@
 ---
 name: klaviyo-multi-env-setup
-description: 'Configure Klaviyo across development, staging, and production environments.
+description: "'Configure Klaviyo across development, staging, and production environments. Use when setting up multi-environment deployments, configuring per-environment API keys, or implementing environment-specific Klaviyo configurations. Trigger with phrases like \"klaviyo environments\", \"klaviyo staging\", \"klaviyo dev prod\", \"klaviyo environment setup\", \"klaviyo config by env\". '"
 
-  Use when setting up multi-environment deployments, configuring per-environment API
-  keys,
 
-  or implementing environment-specific Klaviyo configurations.
 
-  Trigger with phrases like "klaviyo environments", "klaviyo staging",
 
-  "klaviyo dev prod", "klaviyo environment setup", "klaviyo config by env".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*), Bash(gcloud:*), Bash(vault:*)
 version: 1.7.0
 license: MIT

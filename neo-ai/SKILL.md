@@ -1,5 +1,5 @@
 ---
-name: neodomain-ai
+name: neo-ai
 description: Generate images and videos via Neodomain AI API. Supports text-to-image, image-to-video, text-to-video, universal multi-modal video, motion control video, and batch storyboard video generation. Use when user wants to create AI-generated images or videos using the Neodomain platform.
 metadata:
   {

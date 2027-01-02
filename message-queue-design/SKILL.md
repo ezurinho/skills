@@ -1,8 +1,6 @@
 ---
 name: message-queue-design
-description: |
-  Design message queue architectures.
-  TRIGGERS - Use when user needs help with message-queue-design related tasks.
+description: Design message queue architectures. TRIGGERS - Use when user needs help with message-queue-design related tasks.
 category: Development
 version: 1.0
 ---

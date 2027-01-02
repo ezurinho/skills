@@ -1,5 +1,5 @@
 ---
-name: serenity-skill
+name: muxuuu__serenity-skill
 description: Research technology and advanced-manufacturing investments using Serenity-inspired supply-chain bottleneck analysis. Use for theme scans, company thesis challenges, candidate comparisons, or learning this method. Prioritize A-shares unless another market is requested. Return research priorities, dated evidence, profit implications, and conditions that would change the judgment.
 license: MIT
 compatibility: Requires a host agent with web search or access to current filings for live research.

@@ -1,7 +1,6 @@
 ---
 name: manual-creator-scan-codebase
-description: >
-  Cria, atualiza e verifica manuais de uso de sistemas em Markdown por entrevista e varredura da codebase, com adaptador próprio do repositório, personas, telas e regras funcionais. Use quando o pedido envolver manual do usuário, instruções de operação ou documentação de funcionalidades para pessoas baseada no código, inclusive preparar somente o adaptador ou conferir manual existente. Publica no destino declarado pelo adaptador, com imagens locais. Sempre utiliza "Regras de Escrita".
+description: Cria, atualiza e verifica manuais de uso de sistemas em Markdown por entrevista e varredura da codebase, com adaptador próprio do repositório, personas, telas e regras funcionais. Use quando o pedido envolver manual do usuário, instruções de operação ou documentação de funcionalidades para pessoas baseada no código, inclusive preparar somente o adaptador ou conferir manual existente. Publica no destino declarado pelo adaptador, com imagens locais. Sempre utiliza "Regras de Escrita".
 ---
 
 # manual-creator-scan-codebase

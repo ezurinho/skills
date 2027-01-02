@@ -1,8 +1,6 @@
 ---
 name: mine-operations-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a mine operations manager.
-  TRIGGERS - Use when a mine operations manager needs a metrics & outcomes review for mining companies and mineral buyers in mines and processing plants.
+description: Track, interpret and act on the outcome metrics that matter for a mine operations manager. TRIGGERS - Use when a mine operations manager needs a metrics & outcomes review for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

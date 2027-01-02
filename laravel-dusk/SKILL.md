@@ -1,4 +1,5 @@
 ---
+name: laravel-dusk
 description: laravel-dusk
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: letsfinddomain-skill
+name: meepo-it__letsfinddomain-skill
 description: Generate, check, and vet domain names. Use when the user wants domain name ideas, wants to check whether domains are available, or wants to compare registration and renewal prices across TLDs.
 allowed-tools: Bash, Read, WebSearch
 ---

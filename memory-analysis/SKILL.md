@@ -1,16 +1,6 @@
 ---
 name: memory-analysis
-description: >
-  Use this skill for all memory analysis tasks on Qualcomm Linux devices.
-  Supports four modes auto-detected from the parameters provided:
-  (1) Snapshot: single memory snapshot from a connected device;
-  (2) Workload: measure memory impact of a workload or application —
-      2A Preset: use a named preset; 2B Custom: provide a shell command;
-      2C User-Launched: user launches the workload manually, skill collects before/after;
-  (3) Regression: compare a live device against a pre-collected reference snapshot;
-  (4) Comparison: compare two pre-collected snapshots offline (no device needed).
-  Generates a unified HTML report with memory breakdown, process ranking,
-  kernel/userspace diffs, and root cause analysis.
+description: "Use this skill for all memory analysis tasks on Qualcomm Linux devices. Supports four modes auto-detected from the parameters provided: (1) Snapshot: single memory snapshot from a connected device; (2) Workload: measure memory impact of a workload or application — 2A Preset: use a named preset; 2B Custom: provide a shell command; 2C User-Launched: user launches the workload manually, skill collects before/after; (3) Regression: compare a live device against a pre-collected reference snapshot; (4) Comparison: compare two pre-collected snapshots offline (no device needed). Generates a unified HTML report with memory breakdown, process ranking, kernel/userspace diffs, and root cause analysis."
 license: BSD 3-Clause License
 compatibility: >
   Requires Python 3.10+. pip install -r requirements.txt.

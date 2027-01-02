@@ -1,8 +1,6 @@
 ---
 name: media-brand-extension
-description: |
-  Design media brand extensions.
-  TRIGGERS - Use when user needs help with media-brand-extension related tasks.
+description: Design media brand extensions. TRIGGERS - Use when user needs help with media-brand-extension related tasks.
 category: Media
 version: 1.0
 ---

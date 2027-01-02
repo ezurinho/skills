@@ -1,8 +1,6 @@
 ---
 name: maritime-law-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising maritime solicitor.
-  TRIGGERS - Use when a maritime solicitor needs a continuing professional development plan for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Plan and evidence continuing professional development for a practising maritime solicitor. TRIGGERS - Use when a maritime solicitor needs a continuing professional development plan for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

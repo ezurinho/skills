@@ -1,8 +1,6 @@
 ---
 name: management-accounting-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with business managers and leadership teams.
-  TRIGGERS - Use when a management accountant needs a records & documentation for business managers and leadership teams in a finance department.
+description: Create and maintain accurate, auditable records for work with business managers and leadership teams. TRIGGERS - Use when a management accountant needs a records & documentation for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

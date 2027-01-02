@@ -1,15 +1,8 @@
 ---
 name: ma-budget-actual-variance
-description: |
-  予算実績差異分析スキル。勘定科目タイプ（収益/費用）に応じた有利・不利差異の自動判定、
-  差異の分解（価格差異・数量差異）、重要度ランキング、根本原因の仮説提示を行う。
-  CSVデータのアップロードによる自動分析に対応。
+description: "予算実績差異分析スキル。勘定科目タイプ（収益/費用）に応じた有利・不利差異の自動判定、 差異の分解（価格差異・数量差異）、重要度ランキング、根本原因の仮説提示を行う。 CSVデータのアップロードによる自動分析に対応。 Use when: 予算と実績の比較分析を行いたいとき。月次・四半期の予実管理レポート作成、 差異の原因分析、経営会議向けの予実サマリ作成に使用。 Triggers: \"予実差異\", \"予算実績\", \"budget variance\", \"budget vs actual\", \"予算対比\", \"差異分析\", \"variance analysis\""
 
-  Use when: 予算と実績の比較分析を行いたいとき。月次・四半期の予実管理レポート作成、
-  差異の原因分析、経営会議向けの予実サマリ作成に使用。
 
-  Triggers: "予実差異", "予算実績", "budget variance", "budget vs actual",
-  "予算対比", "差異分析", "variance analysis"
 ---
 
 # Budget-Actual Variance Analysis

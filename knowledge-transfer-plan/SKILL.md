@@ -1,5 +1,5 @@
 ---
-name: HR-040-knowledge-transfer-plan
+name: knowledge-transfer-plan
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: library-partnership-plan
-description: |
-  Design library partnerships.
-  TRIGGERS - Use when user needs help with library-partnership-plan related tasks.
+description: Design library partnerships. TRIGGERS - Use when user needs help with library-partnership-plan related tasks.
 category: Library
 version: 1.0
 ---

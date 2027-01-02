@@ -1,10 +1,6 @@
 ---
 name: ltx-video
-description: |
-  Generate videos via LTX-2.3 API (ltx.video). Supports text-to-video, image-to-video,
-  audio-to-video (lip-sync from audio + image), extend, and retake.
-  Use when: generating AI video from text/image/audio, animating a portrait,
-  creating lip-sync video from an existing image + audio recording.
+description: "Generate videos via LTX-2.3 API (ltx.video). Supports text-to-video, image-to-video, audio-to-video (lip-sync from audio + image), extend, and retake. Use when: generating AI video from text/image/audio, animating a portrait, creating lip-sync video from an existing image + audio recording."
 ---
 
 # LTX-2.3 Video API

@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-referral-coordination
-description: |
-  Refer home buyers and homeowners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a mortgage adviser needs a referral & coordination for home buyers and homeowners in advice firms, branches and online.
+description: Refer home buyers and homeowners onward and coordinate with other professionals and services. TRIGGERS - Use when a mortgage adviser needs a referral & coordination for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

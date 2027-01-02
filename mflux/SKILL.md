@@ -1,13 +1,6 @@
 ---
 name: mflux
-description: >
-  Make pictures locally on a Mac with mflux and FLUX.2 klein: icons, sprites,
-  illustrations, stickers, game art, placeholder images, one picture or a
-  thousand. Load it whenever a project needs images generated, or the user
-  mentions mflux, Flux, klein, or drawing pictures on this machine, and before
-  writing any script that calls mflux. It has tested scripts for drawing a
-  batch, removing backgrounds and checking the results, plus the settings and
-  prompt wording that worked and the mistakes that cost time.
+description: "Make pictures locally on a Mac with mflux and FLUX.2 klein: icons, sprites, illustrations, stickers, game art, placeholder images, one picture or a thousand. Load it whenever a project needs images generated, or the user mentions mflux, Flux, klein, or drawing pictures on this machine, and before writing any script that calls mflux. It has tested scripts for drawing a batch, removing backgrounds and checking the results, plus the settings and prompt wording that worked and the mistakes that cost time."
 allowed-tools: "Read,Write,Edit,Bash,Glob,Grep"
 version: "0.1.0"
 author: "ohnotnow <https://github.com/ohnotnow>"

@@ -1,8 +1,6 @@
 ---
 name: muscle-building-plan
-description: |
-  Design muscle building plans.
-  TRIGGERS - Use when user needs help with muscle-building-plan related tasks.
+description: Design muscle building plans. TRIGGERS - Use when user needs help with muscle-building-plan related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

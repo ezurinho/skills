@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-safety-protocol
-description: |
-  Work safely in farms and livestock units: a practical safety protocol for a livestock farmer and meat, milk and egg buyers and the food chain.
-  TRIGGERS - Use when a livestock farmer needs a safety protocol for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: "Work safely in farms and livestock units: a practical safety protocol for a livestock farmer and meat, milk and egg buyers and the food chain. TRIGGERS - Use when a livestock farmer needs a safety protocol for meat, milk and egg buyers and the food chain in farms and livestock units."
 category: Livestock Farming
 license: MIT
 version: 1.0

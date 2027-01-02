@@ -1,8 +1,6 @@
 ---
 name: music-publishing-guide
-description: |
-  Guide music publishing with rights and royalties.
-  TRIGGERS - Use when user needs help with music-publishing-guide related tasks.
+description: Guide music publishing with rights and royalties. TRIGGERS - Use when user needs help with music-publishing-guide related tasks.
 category: Music & Audio
 version: 1.0
 ---

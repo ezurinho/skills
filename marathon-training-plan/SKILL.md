@@ -1,8 +1,6 @@
 ---
 name: marathon-training-plan
-description: |
-  Design marathon training.
-  TRIGGERS - Use when user needs help with marathon-training-plan related tasks.
+description: Design marathon training. TRIGGERS - Use when user needs help with marathon-training-plan related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

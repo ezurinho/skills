@@ -1,20 +1,7 @@
 ---
 name: "llms-as-orchestrators-constraint-compliant"
-description: |
-  Build constraint-compliant multi-objective recommendation systems using
-  a dual-agent architecture coordinated by an LLM. Implements the DualAgent-Rec
-  framework: an Exploitation Agent that optimizes accuracy under hard business
-  constraints and an Exploration Agent that searches unconstrained Pareto space
-  for diversity, with adaptive epsilon-relaxation guaranteeing 100% constraint
-  satisfaction.
+description: "Build constraint-compliant multi-objective recommendation systems using a dual-agent architecture coordinated by an LLM. Implements the DualAgent-Rec framework: an Exploitation Agent that optimizes accuracy under hard business constraints and an Exploration Agent that searches unconstrained Pareto space for diversity, with adaptive epsilon-relaxation guaranteeing 100% constraint satisfaction. Trigger phrases: - \"Build a recommendation system with hard constraints\" - \"Multi-objective optimization with constraint satisfaction\" - \"DualAgent-Rec\" or \"dual-agent recommendation\" - \"Constrained Pareto optimization for recommendations\" - \"Fairness and coverage constraints in recommendations\" - \"LLM-coordinated multi-agent optimization\""
 
-  Trigger phrases:
-  - "Build a recommendation system with hard constraints"
-  - "Multi-objective optimization with constraint satisfaction"
-  - "DualAgent-Rec" or "dual-agent recommendation"
-  - "Constrained Pareto optimization for recommendations"
-  - "Fairness and coverage constraints in recommendations"
-  - "LLM-coordinated multi-agent optimization"
 ---
 
 # LLM-Orchestrated Constraint-Compliant Multi-Agent Recommendation

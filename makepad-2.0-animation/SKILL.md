@@ -1,11 +1,6 @@
 ---
 name: makepad-2.0-animation
-description: |
-  CRITICAL: Use for Makepad 2.0 animation system. Triggers on:
-  makepad animation, makepad animator, Animator, AnimatorState, hover effect,
-  makepad transition, animation state, Forward, Snap, Loop, ease function,
-  makepad animate, timeline, snap(), default @off, animation group,
-  动画, 过渡, 悬停效果, 动画状态, 缓动函数
+description: "CRITICAL: Use for Makepad 2.0 animation system. Triggers on: makepad animation, makepad animator, Animator, AnimatorState, hover effect, makepad transition, animation state, Forward, Snap, Loop, ease function, makepad animate, timeline, snap(), default @off, animation group, 动画, 过渡, 悬停效果, 动画状态, 缓动函数"
 ---
 
 # Makepad 2.0 Animation Skill

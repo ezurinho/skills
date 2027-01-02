@@ -1,16 +1,11 @@
 ---
 name: maintainx-webhooks-events
-description: 'Implement MaintainX webhook handling and event-driven integrations.
+description: "'Implement MaintainX webhook handling and event-driven integrations. Use when setting up webhooks, handling MaintainX events, or building real-time integrations with MaintainX. Trigger with phrases like \"maintainx webhook\", \"maintainx events\", \"maintainx notifications\", \"maintainx real-time\", \"maintainx triggers\". '"
 
-  Use when setting up webhooks, handling MaintainX events,
 
-  or building real-time integrations with MaintainX.
 
-  Trigger with phrases like "maintainx webhook", "maintainx events",
 
-  "maintainx notifications", "maintainx real-time", "maintainx triggers".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(npm:*)
 version: 1.12.0
 license: MIT

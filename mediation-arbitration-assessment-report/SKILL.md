@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-assessment-report
-description: |
-  Assess parties in dispute and their representatives and write a defensible findings report as a mediator and arbitrator.
-  TRIGGERS - Use when a mediator and arbitrator needs a assessment & findings report for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Assess parties in dispute and their representatives and write a defensible findings report as a mediator and arbitrator. TRIGGERS - Use when a mediator and arbitrator needs a assessment & findings report for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

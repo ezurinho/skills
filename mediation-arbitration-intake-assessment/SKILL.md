@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-intake-assessment
-description: |
-  Run a structured intake and initial assessment for parties in dispute and their representatives in mediation venues and hearing rooms.
-  TRIGGERS - Use when a mediator and arbitrator needs a intake & initial assessment for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Run a structured intake and initial assessment for parties in dispute and their representatives in mediation venues and hearing rooms. TRIGGERS - Use when a mediator and arbitrator needs a intake & initial assessment for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

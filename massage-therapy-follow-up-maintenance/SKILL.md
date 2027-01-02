@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for clients seeking treatment for tension, pain or relaxation are checked and sustained.
-  TRIGGERS - Use when a massage therapist needs a follow-up & maintenance schedule for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Plan follow-up and maintenance so gains for clients seeking treatment for tension, pain or relaxation are checked and sustained. TRIGGERS - Use when a massage therapist needs a follow-up & maintenance schedule for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

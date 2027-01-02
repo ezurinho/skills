@@ -1,11 +1,6 @@
 ---
 name: launch-cursor-autoapprove
-description: >-
-  Launch a dedicated, verified IDE Cursor window with auto-approval and bounded
-  nested/pinned-agent recovery pre-injected via CDP. Provides on/off and cycling
-  controls. Use when the user wants a dedicated auto-approve Cursor instance,
-  or says "launch auto-approve cursor", "open a cursor that auto-approves", or
-  "I don't want to click accept."
+description: Launch a dedicated, verified IDE Cursor window with auto-approval and bounded nested/pinned-agent recovery pre-injected via CDP. Provides on/off and cycling controls. Use when the user wants a dedicated auto-approve Cursor instance, or says "launch auto-approve cursor", "open a cursor that auto-approves", or "I don't want to click accept."
 ---
 
 > **AGENT: REINSTALL AFTER EVERY CODE CHANGE.**

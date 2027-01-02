@@ -1,8 +1,6 @@
 ---
 name: kubernetes-security-guide
-description: |
-  Secure Kubernetes deployments.
-  TRIGGERS - Use when user needs help with kubernetes-security-guide related tasks.
+description: Secure Kubernetes deployments. TRIGGERS - Use when user needs help with kubernetes-security-guide related tasks.
 category: Cybersecurity
 version: 1.0
 ---

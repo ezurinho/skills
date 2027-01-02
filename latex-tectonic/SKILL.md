@@ -1,11 +1,6 @@
 ---
 name: latex-tectonic
-description: >
-  Compile LaTeX with the lightest setup: Tectonic, a single binary (10 MB download) with no admin rights that downloads only the
-  packages a document uses, runs BibTeX/Biber and reruns automatically. Covers installing it on Linux, macOS, and Windows,
-  compiling, reading errors (undefined citations/references), and when to fall back to TinyTeX or TeX Live. Use when
-  LaTeX/pdflatex/latexmk is missing, when a .tex file must be built or checked, or when the user wants a light LaTeX
-  install. Kata kunci: pasang LaTeX ringan, kompilasi tex, pdflatex tidak ada, Tectonic.
+description: "Compile LaTeX with the lightest setup: Tectonic, a single binary (10 MB download) with no admin rights that downloads only the packages a document uses, runs BibTeX/Biber and reruns automatically. Covers installing it on Linux, macOS, and Windows, compiling, reading errors (undefined citations/references), and when to fall back to TinyTeX or TeX Live. Use when LaTeX/pdflatex/latexmk is missing, when a .tex file must be built or checked, or when the user wants a light LaTeX install. Kata kunci: pasang LaTeX ringan, kompilasi tex, pdflatex tidak ada, Tectonic."
 license: GPL-3.0
 compatibility: Butuh internet saat kompilasi pertama (unduh paket TeX); sesudah itu dari cache.
 ---

@@ -2,7 +2,7 @@
 name: mega-menu-builder
 description: "Build a rich navigation mega menu with product images, category highlights, featured banners, and keyboard-accessible dropdowns for large catalogs"
 category: storefront-ui
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [navigation, mega-menu, cms, categories, banners, accessibility, keyboard-nav]

@@ -1,16 +1,11 @@
 ---
 name: maintainx-rate-limits
-description: 'Implement MaintainX API rate limiting, pagination, and backoff patterns.
+description: "'Implement MaintainX API rate limiting, pagination, and backoff patterns. Use when handling rate limit errors, implementing retry logic, or optimizing API request throughput for MaintainX. Trigger with phrases like \"maintainx rate limit\", \"maintainx throttling\", \"maintainx 429\", \"maintainx retry\", \"maintainx backoff\", \"maintainx pagination\". '"
 
-  Use when handling rate limit errors, implementing retry logic,
 
-  or optimizing API request throughput for MaintainX.
 
-  Trigger with phrases like "maintainx rate limit", "maintainx throttling",
 
-  "maintainx 429", "maintainx retry", "maintainx backoff", "maintainx pagination".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.12.0
 license: MIT

@@ -1,12 +1,6 @@
 ---
 name: marshal-adversarial-review
-description: >
-  Get a candidate judged by a panel of independent, read-only reviewer agents - each pinned to the
-  model that is actually good at its lens - and act on their reports. Use before a high-stakes
-  merge, on a plan you are about to commit to, on a commit range you did not write, or to audit a
-  repo. The engine runs the panel and hands you one report per reviewer plus a unified one; it
-  computes no verdict. This playbook is the judgment: which panel to reach for, how to write a
-  lens, and how to read several independent reviews and decide.
+description: "Get a candidate judged by a panel of independent, read-only reviewer agents - each pinned to the model that is actually good at its lens - and act on their reports. Use before a high-stakes merge, on a plan you are about to commit to, on a commit range you did not write, or to audit a repo. The engine runs the panel and hands you one report per reviewer plus a unified one; it computes no verdict. This playbook is the judgment: which panel to reach for, how to write a lens, and how to read several independent reviews and decide."
 ---
 
 # Reviewing with an adversarial panel

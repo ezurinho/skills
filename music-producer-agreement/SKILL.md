@@ -1,8 +1,6 @@
 ---
 name: music-producer-agreement
-description: |
-  Draft music producer agreement outlines.
-  TRIGGERS - Use when user needs help with music-producer-agreement related tasks.
+description: Draft music producer agreement outlines. TRIGGERS - Use when user needs help with music-producer-agreement related tasks.
 category: Music Industry
 version: 1.0
 ---

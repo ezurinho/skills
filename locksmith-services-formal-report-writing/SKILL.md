@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-formal-report-writing
-description: |
-  Write formal reports as a locksmith that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a locksmith needs a formal report writing for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Write formal reports as a locksmith that stand up to scrutiny from any reader. TRIGGERS - Use when a locksmith needs a formal report writing for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

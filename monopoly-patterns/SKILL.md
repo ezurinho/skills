@@ -1,5 +1,5 @@
 ---
-name: patterns
+name: monopoly-patterns
 description: Reference document for monopoly patterns. 
 category: AI & Agents
 source: antigravity

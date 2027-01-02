@@ -1,8 +1,6 @@
 ---
 name: monthly-report
-description: |
-  Create monthly reports with performance metrics.
-  TRIGGERS - Use when user needs help with monthly-report related tasks.
+description: Create monthly reports with performance metrics. TRIGGERS - Use when user needs help with monthly-report related tasks.
 category: Operations
 version: 1.0
 ---

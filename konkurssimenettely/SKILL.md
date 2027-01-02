@@ -1,15 +1,6 @@
 ---
 name: konkurssimenettely
-description: >
-  Konkurssimenettelyn kulku Suomen konkurssilain (120/2004) mukaan velkojan
-  ja velallisen näkökulmasta. Käytä tätä skilliä, kun käyttäjä valmistelee
-  tai arvioi konkurssihakemusta, on saanut tiedon vastapuolen konkurssista,
-  valvoo saatavaa konkurssissa (valvontakirjelmä), arvioi jako-osuutta tai
-  maksunsaantijärjestystä, käsittelee takaisinsaantivaatimusta tai toimii
-  pesänhoitajan, velkojatoimikunnan tai velkojainkokouksen kanssa.
-  Triggeröi sanoista: konkurssi, konkurssihakemus, pesänhoitaja,
-  konkurssipesä, valvontapäivä, valvontakirjelmä, jakoluettelo, jako-osuus,
-  velkojainkokous, takaisinsaanti, konkurssin raukeaminen, julkisselvitys.
+description: "Konkurssimenettelyn kulku Suomen konkurssilain (120/2004) mukaan velkojan ja velallisen näkökulmasta. Käytä tätä skilliä, kun käyttäjä valmistelee tai arvioi konkurssihakemusta, on saanut tiedon vastapuolen konkurssista, valvoo saatavaa konkurssissa (valvontakirjelmä), arvioi jako-osuutta tai maksunsaantijärjestystä, käsittelee takaisinsaantivaatimusta tai toimii pesänhoitajan, velkojatoimikunnan tai velkojainkokouksen kanssa. Triggeröi sanoista: konkurssi, konkurssihakemus, pesänhoitaja, konkurssipesä, valvontapäivä, valvontakirjelmä, jakoluettelo, jako-osuus, velkojainkokous, takaisinsaanti, konkurssin raukeaminen, julkisselvitys."
 ---
 
 # Konkurssimenettely — kulku, valvonta ja jako

@@ -1,8 +1,6 @@
 ---
 name: liquidity-management
-description: |
-  Design liquidity management frameworks for banks.
-  TRIGGERS - Use when user needs help with liquidity-management related tasks.
+description: Design liquidity management frameworks for banks. TRIGGERS - Use when user needs help with liquidity-management related tasks.
 category: Banking
 version: 1.0
 ---

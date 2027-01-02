@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe mechanical engineer practice.
-  TRIGGERS - Use when a mechanical engineer needs a mentoring & training junior staff for manufacturing and product clients in design offices, factories and test facilities.
+description: Train and mentor junior colleagues toward competent, safe mechanical engineer practice. TRIGGERS - Use when a mechanical engineer needs a mentoring & training junior staff for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

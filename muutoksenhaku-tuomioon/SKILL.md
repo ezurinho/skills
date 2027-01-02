@@ -1,12 +1,6 @@
 ---
 name: muutoksenhaku-tuomioon
-description: >
-  Muutoksenhaku yleisen tuomioistuimen tuomioon oikeudenkäymiskaaren (4/1734) mukaan:
-  valitus käräjäoikeuden tuomiosta hovioikeuteen ja jatkokäsittelylupa, valitus
-  korkeimpaan oikeuteen ja valituslupa, tyytymättömyyden ilmoitus, määräajat ja
-  valituskirjelmän sisältö. Käytä tätä skilliä, kun käyttäjä hakee tai harkitsee muutosta
-  käräjäoikeuden tai hovioikeuden tuomioon riita-asiassa, laatii valitusta, kysyy
-  jatkokäsittelyluvasta, valitusluvasta tai valitusajasta.
+description: "Muutoksenhaku yleisen tuomioistuimen tuomioon oikeudenkäymiskaaren (4/1734) mukaan: valitus käräjäoikeuden tuomiosta hovioikeuteen ja jatkokäsittelylupa, valitus korkeimpaan oikeuteen ja valituslupa, tyytymättömyyden ilmoitus, määräajat ja valituskirjelmän sisältö. Käytä tätä skilliä, kun käyttäjä hakee tai harkitsee muutosta käräjäoikeuden tai hovioikeuden tuomioon riita-asiassa, laatii valitusta, kysyy jatkokäsittelyluvasta, valitusluvasta tai valitusajasta."
 ---
 
 # Muutoksenhaku tuomioon (oikeudenkäymiskaari)

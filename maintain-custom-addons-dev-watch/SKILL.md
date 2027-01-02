@@ -1,9 +1,6 @@
 ---
 name: maintain-custom-addons-dev-watch
-description: >
-  Build and iterate custom add-ons/templates with tanstack add-on init,
-  add-on compile, add-on dev, and tanstack create --dev-watch, including sync
-  loop preconditions, watch-path validation, and project metadata constraints.
+description: Build and iterate custom add-ons/templates with tanstack add-on init, add-on compile, add-on dev, and tanstack create --dev-watch, including sync loop preconditions, watch-path validation, and project metadata constraints.
 metadata:
   type: lifecycle
   library: tanstack-cli

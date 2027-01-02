@@ -1,18 +1,6 @@
 ---
 name: lead-linkedin-pain-solution
-description: >
-  Use when LinkedIn pain-solution post, problem-solution post, buyer
-  pain point, pain solution, 痛点解决, 问题解决帖子, 产品方案帖子,
-  operational problem, or phase 8 LinkedIn of this repo's lead run.
-  Identify universal operational pains the product can solve, then
-  write one Problem/Solution/Benefit post (Structure 5: Hook,
-  Elaboration, Solution, Benefits, CTA). Distinct from
-  region-specific market-challenge, sourcing-relationship
-  buyer-concern, and mythbust. Read approved ICP; verify pain and
-  impact with web search; invent no cost figures. Write to
-  deliverables/lead/08-linkedin/. Copy only unless the user or a
-  user-configured tool publishes. Not for topic research or other
-  LinkedIn post types.
+description: "Use when LinkedIn pain-solution post, problem-solution post, buyer pain point, pain solution, 痛点解决, 问题解决帖子, 产品方案帖子, operational problem, or phase 8 LinkedIn of this repo's lead run. Identify universal operational pains the product can solve, then write one Problem/Solution/Benefit post (Structure 5: Hook, Elaboration, Solution, Benefits, CTA). Distinct from region-specific market-challenge, sourcing-relationship buyer-concern, and mythbust. Read approved ICP; verify pain and impact with web search; invent no cost figures. Write to deliverables/lead/08-linkedin/. Copy only unless the user or a user-configured tool publishes. Not for topic research or other LinkedIn post types."
 ---
 
 # LinkedIn 痛点-方案帖（Structure 5）

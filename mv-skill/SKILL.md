@@ -1,21 +1,9 @@
 ---
 name: mv-skill
-description: |
-  Use this skill WHENEVER the user wants to create a music video, MV, short video, video clip, or animated video
-  with music. This is the go-to skill for any video creation request involving music, style templates, or visual
-  storytelling. It produces a commercial-quality MP4 (9:16 vertical, 50-60s) using Remotion + AI music generation.
+description: "Use this skill WHENEVER the user wants to create a music video, MV, short video, video clip, or animated video with music. This is the go-to skill for any video creation request involving music, style templates, or visual storytelling. It produces a commercial-quality MP4 (9:16 vertical, 50-60s) using Remotion + AI music generation. TRIGGER on phrases like: - 制作MV / 生成MV / 做一个音乐视频 / 帮我做个MV / 做视频 / 做一支MV - create a music video / make an MV / generate a music video / make a video clip - 热血风格视频 / 赛博朋克MV / 抒情MV / 动漫风视频 - anime MV / cyberpunk video / lyric video / hype video - /mv DO NOT use this for: static image generation (use zimage-skill), plain screen recordings, or documentaries with no music. ALWAYS prefer this skill over manual Remotion coding when the user just wants a finished video."
 
-  TRIGGER on phrases like:
-  - 制作MV / 生成MV / 做一个音乐视频 / 帮我做个MV / 做视频 / 做一支MV
-  - create a music video / make an MV / generate a music video / make a video clip
-  - 热血风格视频 / 赛博朋克MV / 抒情MV / 动漫风视频
-  - anime MV / cyberpunk video / lyric video / hype video
-  - /mv
 
-  DO NOT use this for: static image generation (use zimage-skill), plain screen recordings,
-  or documentaries with no music.
 
-  ALWAYS prefer this skill over manual Remotion coding when the user just wants a finished video.
 dependencies:
   - remotion-best-practices
   - zimage-skill

@@ -1,8 +1,6 @@
 ---
 name: live-workshop-plan
-description: |
-  Plan live workshops with facilitation and materials.
-  TRIGGERS - Use when user needs help with live-workshop-plan related tasks.
+description: Plan live workshops with facilitation and materials. TRIGGERS - Use when user needs help with live-workshop-plan related tasks.
 category: Education
 version: 1.0
 ---

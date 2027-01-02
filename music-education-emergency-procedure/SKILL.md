@@ -1,8 +1,6 @@
 ---
 name: music-education-emergency-procedure
-description: |
-  Respond to emergencies in music services, schools and private studios calmly, in role and in the right order.
-  TRIGGERS - Use when a music teacher needs a emergency response procedure for music students of all ages and their parents in music services, schools and private studios.
+description: Respond to emergencies in music services, schools and private studios calmly, in role and in the right order. TRIGGERS - Use when a music teacher needs a emergency response procedure for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: mongodb-query-builder
-description: >
-  Build and optimize MongoDB queries, aggregation pipelines, and CRUD operations.
-  Use when the user asks to query data, filter documents, join collections,
-  aggregate results, update documents, or work with MongoDB data in any way.
+description: Build and optimize MongoDB queries, aggregation pipelines, and CRUD operations. Use when the user asks to query data, filter documents, join collections, aggregate results, update documents, or work with MongoDB data in any way.
 ---
 
 # MongoDB Query Builder

@@ -1,15 +1,6 @@
 ---
 name: marketing-paid-advertising
-description: >
-  Use when the user asks for paid ads, Google Ads, Meta ads, LinkedIn ads,
-  PPC, SEM, ad creative, campaign planning, media buying, B2B advertising,
-  付费广告, 广告投放, CPC research, or a B2B paid acquisition plan, including
-  phase 4 acquisition work. Collect keyword CPC, competitor creatives, and
-  platform benchmarks, then write sourced budget scenarios, campaign
-  structure, and creative briefs under deliverables/marketing/04-acquisition/.
-  Read the ledger product_context first; invent no CPC or conversion rates.
-  Never paste skill examples into the output. Not for organic social, email
-  sequences, or phase navigation.
+description: Use when the user asks for paid ads, Google Ads, Meta ads, LinkedIn ads, PPC, SEM, ad creative, campaign planning, media buying, B2B advertising, 付费广告, 广告投放, CPC research, or a B2B paid acquisition plan, including phase 4 acquisition work. Collect keyword CPC, competitor creatives, and platform benchmarks, then write sourced budget scenarios, campaign structure, and creative briefs under deliverables/marketing/04-acquisition/. Read the ledger product_context first; invent no CPC or conversion rates. Never paste skill examples into the output. Not for organic social, email sequences, or phase navigation.
 ---
 
 # 付费广告

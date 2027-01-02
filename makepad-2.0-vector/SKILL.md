@@ -1,11 +1,6 @@
 ---
 name: makepad-2.0-vector
-description: |
-  CRITICAL: Use for Makepad 2.0 Vector graphics widget. Triggers on:
-  makepad vector, Vector widget, SVG path, makepad path, makepad circle,
-  makepad gradient, makepad tween, vector animation, Gradient, RadGradient,
-  Filter, DropShadow, Group transform, vector drawing, inline SVG,
-  矢量图形, SVG, 路径, 渐变, 矢量动画
+description: "CRITICAL: Use for Makepad 2.0 Vector graphics widget. Triggers on: makepad vector, Vector widget, SVG path, makepad path, makepad circle, makepad gradient, makepad tween, vector animation, Gradient, RadGradient, Filter, DropShadow, Group transform, vector drawing, inline SVG, 矢量图形, SVG, 路径, 渐变, 矢量动画"
 ---
 
 # Makepad 2.0 Vector Graphics Skill

@@ -1,8 +1,6 @@
 ---
 name: learning-management-setup
-description: |
-  Set up learning management systems.
-  TRIGGERS - Use when user needs help with learning-management-setup related tasks.
+description: Set up learning management systems. TRIGGERS - Use when user needs help with learning-management-setup related tasks.
 category: Education
 version: 1.0
 ---

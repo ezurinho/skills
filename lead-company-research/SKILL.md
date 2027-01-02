@@ -1,17 +1,6 @@
 ---
 name: lead-company-research
-description: >
-  Use when building prospect lists, researching target companies, finding
-  B2B customers, creating company shortlists, or when the user mentions
-  company list, target companies, prospect list, company research, emerging
-  companies, company profiling, 公司名单, 目标公司, 公司调研,
-  潜在客户, or 新兴公司. Profile ICP-matched buyers with three blocks: domain,
-  buying behavior, and decision process. Standard mode writes
-  target-companies; emerging mode (under 200 employees, growth signals, no
-  overlap) and list mode (激活名单, one company per file) are extra
-  deliverables, not entries. Read ledger product_context; invent no
-  companies or volumes. Not for distributor or retailer lists, contact
-  scraping, or phase navigation.
+description: "Use when building prospect lists, researching target companies, finding B2B customers, creating company shortlists, or when the user mentions company list, target companies, prospect list, company research, emerging companies, company profiling, 公司名单, 目标公司, 公司调研, 潜在客户, or 新兴公司. Profile ICP-matched buyers with three blocks: domain, buying behavior, and decision process. Standard mode writes target-companies; emerging mode (under 200 employees, growth signals, no overlap) and list mode (激活名单, one company per file) are extra deliverables, not entries. Read ledger product_context; invent no companies or volumes. Not for distributor or retailer lists, contact scraping, or phase navigation."
 ---
 
 # 目标公司调研

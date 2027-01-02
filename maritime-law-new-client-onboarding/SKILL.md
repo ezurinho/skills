@@ -1,8 +1,6 @@
 ---
 name: maritime-law-new-client-onboarding
-description: |
-  Onboard ship owners, insurers and cargo interests smoothly into a maritime solicitor's service in a shipping law firm and admiralty courts.
-  TRIGGERS - Use when a maritime solicitor needs a new client onboarding pack for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Onboard ship owners, insurers and cargo interests smoothly into a maritime solicitor's service in a shipping law firm and admiralty courts. TRIGGERS - Use when a maritime solicitor needs a new client onboarding pack for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

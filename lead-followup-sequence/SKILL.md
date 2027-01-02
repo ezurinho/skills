@@ -1,17 +1,6 @@
 ---
 name: lead-followup-sequence
-description: >
-  Use when follow-up, followup, no response, no reply, prospect went
-  silent, re-engage, breakup email, 跟进邮件, 跟进序列, 跟进策略,
-  没有回复, or when the first cold or warm email got no reply and the
-  user needs what to send next. Write a nine-strategy follow-up
-  sequence, each email a distinct tactic, into
-  deliverables/lead/06-outreach/. Every touch adds value, proof, a
-  yes-or-no ask, or a graceful exit. Read the ledger product_context
-  and approved cold emails; invent no testimonials, discounts, or
-  deadlines. Send only with a user-configured outbound tool;
-  otherwise copy only. Not for the first cold email, LinkedIn posts,
-  or phase navigation.
+description: Use when follow-up, followup, no response, no reply, prospect went silent, re-engage, breakup email, 跟进邮件, 跟进序列, 跟进策略, 没有回复, or when the first cold or warm email got no reply and the user needs what to send next. Write a nine-strategy follow-up sequence, each email a distinct tactic, into deliverables/lead/06-outreach/. Every touch adds value, proof, a yes-or-no ask, or a graceful exit. Read the ledger product_context and approved cold emails; invent no testimonials, discounts, or deadlines. Send only with a user-configured outbound tool; otherwise copy only. Not for the first cold email, LinkedIn posts, or phase navigation.
 ---
 
 # 跟进序列（九策略）

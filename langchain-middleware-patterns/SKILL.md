@@ -1,12 +1,6 @@
 ---
 name: langchain-middleware-patterns
-description: "Build composable middleware for LangChain 1.0 chains and LangGraph 1.0\
-  \ agents \u2014\nPII redaction, caching, retry, token budgets, guardrails \u2014\
-  \ with ORDERING rules\nthat avoid cache-key leakage and double-counting. Use when\
-  \ adding cross-cutting\nbehavior, hardening against prompt injection, enforcing\
-  \ per-tenant budgets, or\ndebugging cache-poisoning incidents.\nTrigger with \"\
-  langchain middleware\", \"langgraph middleware\", \"PII redaction\nmiddleware\"\
-  , \"cache middleware order\", \"langchain guardrails\".\n"
+description: "\"Build composable middleware for LangChain 1.0 chains and LangGraph 1.0\\ \\ agents \\u2014\\nPII redaction, caching, retry, token budgets, guardrails \\u2014\\ \\ with ORDERING rules\\nthat avoid cache-key leakage and double-counting. Use when\\ \\ adding cross-cutting\\nbehavior, hardening against prompt injection, enforcing\\ \\ per-tenant budgets, or\\ndebugging cache-poisoning incidents.\\nTrigger with \\\"\\ langchain middleware\\\", \\\"langgraph middleware\\\", \\\"PII redaction\\nmiddleware\\\"\\ , \\\"cache middleware order\\\", \\\"langchain guardrails\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(python:*)
 version: 2.7.0
 license: MIT

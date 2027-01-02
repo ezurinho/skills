@@ -1,8 +1,6 @@
 ---
 name: motion-design-guide
-description: |
-  Design motion guidelines.
-  TRIGGERS - Use when user needs help with motion-design-guide related tasks.
+description: Design motion guidelines. TRIGGERS - Use when user needs help with motion-design-guide related tasks.
 category: UX Design
 version: 1.0
 ---

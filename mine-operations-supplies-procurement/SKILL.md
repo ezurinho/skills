@@ -1,8 +1,6 @@
 ---
 name: mine-operations-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in mines and processing plants.
-  TRIGGERS - Use when a mine operations manager needs a supplies & procurement for mining companies and mineral buyers in mines and processing plants.
+description: Specify, source and manage the supplies and materials used in mines and processing plants. TRIGGERS - Use when a mine operations manager needs a supplies & procurement for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

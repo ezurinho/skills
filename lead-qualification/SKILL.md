@@ -4,7 +4,7 @@
 # ═══════════════════════════════════════════════════════════════════════════════
 
 # Basic Information
-name: Lead Qualification
+name: lead-qualification
 description: "Score and qualify leads based on criteria and fit"
 version: "1.0"
 author: claude-office-skills

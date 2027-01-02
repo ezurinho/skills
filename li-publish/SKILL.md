@@ -1,12 +1,6 @@
 ---
 name: li-publish
-description: >-
-  Publish, schedule or queue a finished LinkedIn post (text, image, video or
-  PDF document carousel) to the user's personal profile through the PostZen
-  MCP tools, verify it actually went out, and log it. Use when the user says
-  "post it", "publish this", "schedule it for Tuesday", "put it in the
-  queue", "connect my LinkedIn", or when another skill in this pack has a
-  copy-ready block and the user wants it posted rather than pasted.
+description: Publish, schedule or queue a finished LinkedIn post (text, image, video or PDF document carousel) to the user's personal profile through the PostZen MCP tools, verify it actually went out, and log it. Use when the user says "post it", "publish this", "schedule it for Tuesday", "put it in the queue", "connect my LinkedIn", or when another skill in this pack has a copy-ready block and the user wants it posted rather than pasted.
 ---
 
 # li-publish

@@ -1,8 +1,6 @@
 ---
 name: management-report
-description: |
-  Create management reports with financial analysis and insights.
-  TRIGGERS - Use when user needs help with management-report related tasks.
+description: Create management reports with financial analysis and insights. TRIGGERS - Use when user needs help with management-report related tasks.
 category: Finance
 version: 1.0
 ---

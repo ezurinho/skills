@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a biomedical scientist.
-  TRIGGERS - Use when a biomedical scientist needs a cost estimates & quotes for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Build transparent, defensible cost estimates and quotes as a biomedical scientist. TRIGGERS - Use when a biomedical scientist needs a cost estimates & quotes for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

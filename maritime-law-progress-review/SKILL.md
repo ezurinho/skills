@@ -1,8 +1,6 @@
 ---
 name: maritime-law-progress-review
-description: |
-  Review progress for ship owners, insurers and cargo interests against their plan and adjust it with evidence.
-  TRIGGERS - Use when a maritime solicitor needs a progress review & adjustment for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Review progress for ship owners, insurers and cargo interests against their plan and adjust it with evidence. TRIGGERS - Use when a maritime solicitor needs a progress review & adjustment for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

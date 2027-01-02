@@ -1,11 +1,6 @@
 ---
 name: mcp-server-tester
-description: >-
-  Tests an MCP server: lists tools, resources and prompts, calls tools with valid and
-  invalid arguments, and checks errors with the MCP Inspector CLI and the FastMCP Client.
-  Use when an engineer says "test my MCP server", "check these MCP tools work", "write
-  pytest tests for my FastMCP server", or shares a server URL or server.py. Produces
-  Inspector smoke commands and a pytest suite, a draft the engineer runs and verifies.
+description: "Tests an MCP server: lists tools, resources and prompts, calls tools with valid and invalid arguments, and checks errors with the MCP Inspector CLI and the FastMCP Client. Use when an engineer says \"test my MCP server\", \"check these MCP tools work\", \"write pytest tests for my FastMCP server\", or shares a server URL or server.py. Produces Inspector smoke commands and a pytest suite, a draft the engineer runs and verifies."
 license: MIT
 metadata:
   author: TheTestingAcademy

@@ -1,5 +1,5 @@
 ---
-name: wechat-sticker-pack
+name: lindaifeng__wechat-sticker-pack
 description: 根据一句需求和一张用户有权使用的角色参考图，生成微信表情专辑的动态或静态表情、封面、聊天图标、详情页横幅，检查并整理投稿素材。适用于制作微信表情包或角色 GIF 表情合集；不负责特效、账户注册或自动投稿。
 ---
 

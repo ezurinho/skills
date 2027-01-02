@@ -1,8 +1,6 @@
 ---
 name: management-accounting-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for business managers and leadership teams are checked and sustained.
-  TRIGGERS - Use when a management accountant needs a follow-up & maintenance schedule for business managers and leadership teams in a finance department.
+description: Plan follow-up and maintenance so gains for business managers and leadership teams are checked and sustained. TRIGGERS - Use when a management accountant needs a follow-up & maintenance schedule for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

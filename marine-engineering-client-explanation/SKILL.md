@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-client-explanation
-description: |
-  Explain complex marine engineer matters to ship owners, operators and crews in plain, honest language.
-  TRIGGERS - Use when a marine engineer needs a client explanation & communication guide for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Explain complex marine engineer matters to ship owners, operators and crews in plain, honest language. TRIGGERS - Use when a marine engineer needs a client explanation & communication guide for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-progress-review
-description: |
-  Review progress for home buyers and homeowners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a mortgage adviser needs a progress review & adjustment for home buyers and homeowners in advice firms, branches and online.
+description: Review progress for home buyers and homeowners against their plan and adjust it with evidence. TRIGGERS - Use when a mortgage adviser needs a progress review & adjustment for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

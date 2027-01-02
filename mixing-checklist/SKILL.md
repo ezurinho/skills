@@ -1,8 +1,6 @@
 ---
 name: mixing-checklist
-description: |
-  Create mixing checklists for audio production.
-  TRIGGERS - Use when user needs help with mixing-checklist related tasks.
+description: Create mixing checklists for audio production. TRIGGERS - Use when user needs help with mixing-checklist related tasks.
 category: Music & Audio
 version: 1.0
 ---

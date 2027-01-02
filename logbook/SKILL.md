@@ -1,5 +1,5 @@
 ---
-name: LogBook
+name: logbook
 version: "2.0.0"
 author: "BytesAgain"
 homepage: https://bytesagain.com

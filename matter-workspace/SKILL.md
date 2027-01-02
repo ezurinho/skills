@@ -1,11 +1,6 @@
 ---
 name: matter-workspace
-description: >
-  Manage matter workspaces — new, list, switch, close, or detach (practice-level).
-  File-management logic for keeping one client or engagement's context separate
-  from every other. Use when working across multiple clients or matters, when the
-  user says "new matter", "switch matter", "list matters", "close matter", or when
-  any substantive skill needs to know which matter it's working in.
+description: Manage matter workspaces — new, list, switch, close, or detach (practice-level). File-management logic for keeping one client or engagement's context separate from every other. Use when working across multiple clients or matters, when the user says "new matter", "switch matter", "list matters", "close matter", or when any substantive skill needs to know which matter it's working in.
 argument-hint: "<new | list | switch | close | none> [slug]"
 ---
 

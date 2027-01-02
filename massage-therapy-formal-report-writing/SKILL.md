@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-formal-report-writing
-description: |
-  Write formal reports as a massage therapist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a massage therapist needs a formal report writing for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Write formal reports as a massage therapist that stand up to scrutiny from any reader. TRIGGERS - Use when a massage therapist needs a formal report writing for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-progress-review
-description: |
-  Review progress for meat, milk and egg buyers and the food chain against their plan and adjust it with evidence.
-  TRIGGERS - Use when a livestock farmer needs a progress review & adjustment for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Review progress for meat, milk and egg buyers and the food chain against their plan and adjust it with evidence. TRIGGERS - Use when a livestock farmer needs a progress review & adjustment for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

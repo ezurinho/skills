@@ -1,14 +1,8 @@
 ---
 name: lhm-sch-ds
-description: |
-  Agent Playbook for LHM schedule data source management.
-  Guides the user through data source creation, validation, OSS file upload, and connectivity testing.
+description: "Agent Playbook for LHM schedule data source management. Guides the user through data source creation, validation, OSS file upload, and connectivity testing. Triggers: create a data source, add a data source, validate a data source name, upload a metadata file, test connectivity, or any request related to LHM schedule data source management. Do not trigger for: schedule migration tasks, SQL conversion, DDL translation, or other non-data-source-management tasks."
 
-  Triggers: create a data source, add a data source, validate a data source name, upload a metadata
-  file, test connectivity, or any request related to LHM schedule data source management.
 
-  Do not trigger for: schedule migration tasks, SQL conversion, DDL translation, or other
-  non-data-source-management tasks.
 ---
 
 # LHM Schedule Data Source CLI & Agent Playbook

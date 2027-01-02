@@ -1,11 +1,6 @@
 ---
-name: observability-k8s-investigation
-description: >
-  Investigate Kubernetes workload, node, and control-plane issues using OTel telemetry
-  (EDOT). Use when diagnosing pod failures (CrashLoopBackOff, OOMKilled, Error), node
-  pressure, resource exhaustion, image pull failures, admission rejections, autoscaling
-  anomalies, or correlating K8s state with application signals. OTel ingest path only
-  — the legacy ECS Kubernetes integration shape is out of scope.
+name: k8s-investigation
+description: Investigate Kubernetes workload, node, and control-plane issues using OTel telemetry (EDOT). Use when diagnosing pod failures (CrashLoopBackOff, OOMKilled, Error), node pressure, resource exhaustion, image pull failures, admission rejections, autoscaling anomalies, or correlating K8s state with application signals. OTel ingest path only — the legacy ECS Kubernetes integration shape is out of scope.
 compatibility: >
   Requires the `elastic` CLI (>= 0.2) with an Elasticsearch context, and Kubernetes
   telemetry ingested through EDOT / the OpenTelemetry kube-stack collector into OTel-receiver-namespaced

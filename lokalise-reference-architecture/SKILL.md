@@ -1,17 +1,11 @@
 ---
 name: lokalise-reference-architecture
-description: 'Implement Lokalise reference architecture with best-practice project
-  layout.
+description: "'Implement Lokalise reference architecture with best-practice project layout. Use when designing new Lokalise integrations, reviewing project structure, or establishing architecture standards for Lokalise applications. Trigger with phrases like \"lokalise architecture\", \"lokalise best practices\", \"lokalise project structure\", \"how to organize lokalise\", \"lokalise layout\". '"
 
-  Use when designing new Lokalise integrations, reviewing project structure,
 
-  or establishing architecture standards for Lokalise applications.
 
-  Trigger with phrases like "lokalise architecture", "lokalise best practices",
 
-  "lokalise project structure", "how to organize lokalise", "lokalise layout".
 
-  '
 allowed-tools: Read, Grep
 version: 1.16.0
 license: MIT

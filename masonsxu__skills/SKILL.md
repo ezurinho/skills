@@ -1,5 +1,5 @@
 ---
-name: skills
+name: masonsxu__skills
 description: A brief description of what this skill does
 ---
 

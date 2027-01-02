@@ -1,8 +1,6 @@
 ---
 name: monthly-review
-description: |
-  Create monthly review frameworks for reflection.
-  TRIGGERS - Use when user needs help with monthly-review related tasks.
+description: Create monthly review frameworks for reflection. TRIGGERS - Use when user needs help with monthly-review related tasks.
 category: Personal Development
 version: 1.0
 ---

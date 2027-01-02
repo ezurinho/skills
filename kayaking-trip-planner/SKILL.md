@@ -1,8 +1,6 @@
 ---
 name: kayaking-trip-planner
-description: |
-  Plan kayaking trips.
-  TRIGGERS - Use when user needs help with kayaking-trip-planner related tasks.
+description: Plan kayaking trips. TRIGGERS - Use when user needs help with kayaking-trip-planner related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

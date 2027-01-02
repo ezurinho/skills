@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-compliance-checklist
-description: |
-  Check work in advice firms, branches and online against the laws, standards and codes that govern a mortgage adviser.
-  TRIGGERS - Use when a mortgage adviser needs a compliance & standards checklist for home buyers and homeowners in advice firms, branches and online.
+description: Check work in advice firms, branches and online against the laws, standards and codes that govern a mortgage adviser. TRIGGERS - Use when a mortgage adviser needs a compliance & standards checklist for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

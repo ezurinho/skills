@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a livestock farmer.
-  TRIGGERS - Use when a livestock farmer needs a ethics & professional standards for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Apply the ethical codes and professional standards that govern a livestock farmer. TRIGGERS - Use when a livestock farmer needs a ethics & professional standards for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

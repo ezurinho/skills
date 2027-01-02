@@ -1,7 +1,6 @@
 ---
 name: navan-security-basics
-description: >-
-  Threat-model a Navan integration across identity, travel, expense, payment, file, and downstream systems. Use when performing design or security review. Trigger with "secure Navan integration", "Navan threat model", or "review Navan data flow".
+description: Threat-model a Navan integration across identity, travel, expense, payment, file, and downstream systems. Use when performing design or security review. Trigger with "secure Navan integration", "Navan threat model", or "review Navan data flow".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surface> <data-class> <destination>"
 version: 1.9.0

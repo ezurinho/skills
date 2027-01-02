@@ -1,9 +1,6 @@
 ---
 name: maintainx-install-auth
-description: >-
-  Create a MaintainX API key, configure it in the environment, build a TypeScript or Python client
-  and test the connection. Use when starting a MaintainX integration or fixing 401 and 403 errors.
-  Trigger with "install maintainx", "maintainx api key", "maintainx auth".
+description: Create a MaintainX API key, configure it in the environment, build a TypeScript or Python client and test the connection. Use when starting a MaintainX integration or fixing 401 and 403 errors. Trigger with "install maintainx", "maintainx api key", "maintainx auth".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Bash(curl:*), Grep
 version: 1.12.0
 license: MIT

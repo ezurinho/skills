@@ -1,17 +1,6 @@
 ---
 name: msp-website-setup
-description: Your MSP's standard process for setting up a new static client website hosted on
-  your static hosting platform with a git-based dev/prod CI/CD pipeline, plus the
-  client-practice rules around it. Use this skill whenever starting a new website project for a
-  client, setting up a static site, initializing a website repo, connecting a site to your
-  static hosting platform, or wiring up dev and prod deployments for a small business site, even
-  if the user just says "let's build a site for this client" or "set up the repo for the new
-  website". Also trigger for questions about who owns a client's site, domain, repo, or content,
-  which agreement a website project needs and when in the sequence (drafting the document itself
-  is msp-legal), website accessibility (WCAG, alt text, contrast),
-  privacy policy or form-data questions on a client site, and handing a site back at
-  offboarding. Load before writing any site code or running git init so the project starts on
-  the standard structure.
+description: Your MSP's standard process for setting up a new static client website hosted on your static hosting platform with a git-based dev/prod CI/CD pipeline, plus the client-practice rules around it. Use this skill whenever starting a new website project for a client, setting up a static site, initializing a website repo, connecting a site to your static hosting platform, or wiring up dev and prod deployments for a small business site, even if the user just says "let's build a site for this client" or "set up the repo for the new website". Also trigger for questions about who owns a client's site, domain, repo, or content, which agreement a website project needs and when in the sequence (drafting the document itself is msp-legal), website accessibility (WCAG, alt text, contrast), privacy policy or form-data questions on a client site, and handing a site back at offboarding. Load before writing any site code or running git init so the project starts on the standard structure.
 ---
 
 # {{COMPANY_NAME}} Static Website Setup

@@ -1,12 +1,6 @@
 ---
 name: managing-youtrack
-description: |
-  Interact with YouTrack issue tracker via REST API. Create, read, update, and
-  search issues and drafts; manage comments, tags, and issue links; log work
-  items; inspect custom field schemas; list saved queries; look up users and
-  groups. Use when the user asks about YouTrack issues, wants to file bugs,
-  update tickets, add comments, manage tags or links, track time, or search
-  for issues. Requires YOUTRACK_URL and YOUTRACK_TOKEN environment variables.
+description: Interact with YouTrack issue tracker via REST API. Create, read, update, and search issues and drafts; manage comments, tags, and issue links; log work items; inspect custom field schemas; list saved queries; look up users and groups. Use when the user asks about YouTrack issues, wants to file bugs, update tickets, add comments, manage tags or links, track time, or search for issues. Requires YOUTRACK_URL and YOUTRACK_TOKEN environment variables.
 allowed-tools:
   - Bash
   - Read

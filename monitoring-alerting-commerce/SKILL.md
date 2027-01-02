@@ -2,7 +2,7 @@
 name: monitoring-alerting-commerce
 description: "Track store health in real time with dashboards for checkout success rate, payment failures, cart errors, and custom SLO alerting"
 category: infrastructure-performance
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [monitoring, alerting, datadog, grafana, prometheus, checkout-funnel, payment-monitoring, slo, error-tracking]

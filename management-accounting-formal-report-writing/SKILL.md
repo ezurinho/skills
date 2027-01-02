@@ -1,8 +1,6 @@
 ---
 name: management-accounting-formal-report-writing
-description: |
-  Write formal reports as a management accountant that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a management accountant needs a formal report writing for business managers and leadership teams in a finance department.
+description: Write formal reports as a management accountant that stand up to scrutiny from any reader. TRIGGERS - Use when a management accountant needs a formal report writing for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

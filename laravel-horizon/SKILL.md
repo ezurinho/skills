@@ -1,4 +1,5 @@
 ---
+name: laravel-horizon
 description: Configure Laravel Horizon for Redis queue management. Dashboard, supervisors, balancing strategies, metrics, notifications, tags, deployment with Supervisor.
 ---
 

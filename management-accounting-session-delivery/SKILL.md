@@ -1,8 +1,6 @@
 ---
 name: management-accounting-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for business managers and leadership teams in a finance department.
-  TRIGGERS - Use when a management accountant needs a session delivery guide for business managers and leadership teams in a finance department.
+description: Prepare for and deliver a professional session or appointment for business managers and leadership teams in a finance department. TRIGGERS - Use when a management accountant needs a session delivery guide for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

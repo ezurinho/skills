@@ -1,16 +1,11 @@
 ---
 name: lindy-multi-env-setup
-description: 'Configure Lindy AI across development, staging, and production environments.
+description: "'Configure Lindy AI across development, staging, and production environments. Use when setting up isolated workspaces, per-environment secrets, or environment-specific agent configurations. Trigger with phrases like \"lindy environments\", \"lindy staging\", \"lindy dev prod\", \"lindy environment setup\", \"lindy workspace isolation\". '"
 
-  Use when setting up isolated workspaces, per-environment secrets,
 
-  or environment-specific agent configurations.
 
-  Trigger with phrases like "lindy environments", "lindy staging",
 
-  "lindy dev prod", "lindy environment setup", "lindy workspace isolation".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*), Bash(gcloud:*), Bash(vault:*)
 version: 1.20.0
 license: MIT

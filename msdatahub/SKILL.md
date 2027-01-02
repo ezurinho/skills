@@ -1,5 +1,5 @@
 ---
-name: bioconductor-msdatahub
+name: msdatahub
 description: The MsDataHub package uses the ExperimentHub infrastructure to distribute raw mass spectrometry data files, peptide spectrum matches or quantitative data from proteomics and metabolomics experiments.
 when_to_use: Use when: The MsDataHub package uses the ExperimentHub infrastructure to distribute raw mass spectrometry data files, peptide spec; data using datatable; install1 using install; lfdia using readQFeaturesFromDIANN; pledia using readQFeaturesFromDIANN; Mass Spectrometry Data on ExperimentHub. Not for: Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

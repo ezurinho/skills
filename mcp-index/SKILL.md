@@ -1,10 +1,6 @@
 ---
 name: mcp-index
-description: >-
-  Use when MCP tool selection needs help — the agent keeps picking the wrong tool, server tool
-  definitions are bloating the prompt, or MCP servers were just added or removed. Manages
-  .ai-badger/mcp-tools.json: tags, intent descriptions, and the hook that recommends tools per
-  turn.
+description: "Use when MCP tool selection needs help — the agent keeps picking the wrong tool, server tool definitions are bloating the prompt, or MCP servers were just added or removed. Manages .ai-badger/mcp-tools.json: tags, intent descriptions, and the hook that recommends tools per turn."
 version: 0.1.0
 author: ai-badger
 license: MIT

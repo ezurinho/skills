@@ -1,5 +1,5 @@
 ---
-name: LEG-092-legal-risk-scorer
+name: legal-risk-scorer
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

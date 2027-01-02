@@ -1,12 +1,6 @@
 ---
 name: mapx-sdk-dev
-description: >
-  Reference skill for developing with the MapX SDK (UNEP/GRID-Geneva).
-  Auto-invoked when creating or modifying code that embeds MapX maps,
-  manages views, queries geospatial data, or controls the map via the
-  SDK's postMessage bridge. Covers the full SDK resolver API, the MapLibre
-  GL JS passthrough pattern, GeoJSON overlays, filtering, data export,
-  and known limitations.
+description: Reference skill for developing with the MapX SDK (UNEP/GRID-Geneva). Auto-invoked when creating or modifying code that embeds MapX maps, manages views, queries geospatial data, or controls the map via the SDK's postMessage bridge. Covers the full SDK resolver API, the MapLibre GL JS passthrough pattern, GeoJSON overlays, filtering, data export, and known limitations.
 allowed-tools:
   - Read
   - Grep

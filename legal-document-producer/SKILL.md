@@ -1,14 +1,7 @@
 ---
 disable-model-invocation: true
 name: legal-document-producer
-description: >-
-  Produces polished legal deliverables from completed or supplied content by
-  applying an authorised template, styles, numbering, headers, footers,
-  signature blocks, schedules and exhibits; creates or converts DOCX and PDF;
-  makes scanned material searchable with OCR; and assembles document bundles.
-  Use when the user asks to format, typeset, convert, OCR, paginate, bundle or
-  prepare a legal document for delivery. Not for deciding the substantive legal
-  content, reviewing legal risk, applying an electronic signature or filing.
+description: Produces polished legal deliverables from completed or supplied content by applying an authorised template, styles, numbering, headers, footers, signature blocks, schedules and exhibits; creates or converts DOCX and PDF; makes scanned material searchable with OCR; and assembles document bundles. Use when the user asks to format, typeset, convert, OCR, paginate, bundle or prepare a legal document for delivery. Not for deciding the substantive legal content, reviewing legal risk, applying an electronic signature or filing.
 ---
 
 # Legal Document Producer

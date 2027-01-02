@@ -1,10 +1,6 @@
 ---
 name: kampagnen-finder
-description: >-
-  Der Kampagnen-Finder. Sucht per Websuche laufende Clipping-Kampagnen zu GTA 6 und zu
-  Streamern, nennt Satz pro 1.000 Aufrufe, Regeln, Restbudget und Link. Nutze ihn, wenn der
-  Nutzer sagt "wo verdiene ich mit GTA-6-Clips", "welche Kampagnen laufen", "Clipping-Kampagne
-  finden", "Content Rewards" oder "wer zahlt fürs Clippen".
+description: Der Kampagnen-Finder. Sucht per Websuche laufende Clipping-Kampagnen zu GTA 6 und zu Streamern, nennt Satz pro 1.000 Aufrufe, Regeln, Restbudget und Link. Nutze ihn, wenn der Nutzer sagt "wo verdiene ich mit GTA-6-Clips", "welche Kampagnen laufen", "Clipping-Kampagne finden", "Content Rewards" oder "wer zahlt fürs Clippen".
 argument-hint: "[Streamer oder Plattform]"
 ---
 

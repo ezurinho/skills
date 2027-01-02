@@ -2,8 +2,7 @@
 name: medical-education-video
 version: "1.0.0"
 displayName: "Medical Education Video Maker — Create Clinical Training and CME Videos"
-description: >
-  Medical Education Video Maker — Create Clinical Training and CME Videos.
+description: Medical Education Video Maker — Create Clinical Training and CME Videos.
 metadata: {"openclaw": {"emoji": "⚕️", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 ---
 

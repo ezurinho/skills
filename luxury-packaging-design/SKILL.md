@@ -1,8 +1,6 @@
 ---
 name: luxury-packaging-design
-description: |
-  Design luxury packaging.
-  TRIGGERS - Use when user needs help with luxury-packaging-design related tasks.
+description: Design luxury packaging. TRIGGERS - Use when user needs help with luxury-packaging-design related tasks.
 category: Luxury
 version: 1.0
 ---

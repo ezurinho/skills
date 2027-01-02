@@ -1,17 +1,8 @@
 ---
 name: network-diagnostics
-description: |
-  ネットワーク品質を総合的に診断し、ボトルネックの特定と根本原因の深堀りまで行うスキル。
-  接続情報、レイテンシ、ダウンロード速度、HTTP接続タイミング、経路解析を自動実行し、
-  品質閾値に基づく総合評価を日本語レポートとして出力する。
-  外部依存なし（OS標準ツールのみ使用）、macOSおよびLinux対応。
+description: ネットワーク品質を総合的に診断し、ボトルネックの特定と根本原因の深堀りまで行うスキル。 接続情報、レイテンシ、ダウンロード速度、HTTP接続タイミング、経路解析を自動実行し、 品質閾値に基づく総合評価を日本語レポートとして出力する。 外部依存なし（OS標準ツールのみ使用）、macOSおよびLinux対応。 Use when diagnosing network quality, troubleshooting slow connections, identifying network bottlenecks, measuring latency/bandwidth/jitter, or generating network health reports. 「ネットワーク診断」「network diagnostics」「ネットワークが遅い」 「latency check」「bandwidth test」「traceroute analysis」
 
-  Use when diagnosing network quality, troubleshooting slow connections,
-  identifying network bottlenecks, measuring latency/bandwidth/jitter,
-  or generating network health reports.
 
-  「ネットワーク診断」「network diagnostics」「ネットワークが遅い」
-  「latency check」「bandwidth test」「traceroute analysis」
 ---
 
 # Network Diagnostics

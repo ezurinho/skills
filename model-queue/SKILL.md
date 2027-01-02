@@ -1,9 +1,6 @@
 ---
-name: task-queue-by-model-source
-description: >
-  Multi-queue task orchestration system. Tasks are routed to queues by model source,
-  with support for task dependencies, context passing, and failure handling.
-  Each model source has its own FIFO queue, executing one task at a time.
+name: model-queue
+description: Multi-queue task orchestration system. Tasks are routed to queues by model source, with support for task dependencies, context passing, and failure handling. Each model source has its own FIFO queue, executing one task at a time.
 metadata:
   author: openclaw
   version: 1.0.0

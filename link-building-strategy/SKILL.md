@@ -1,8 +1,6 @@
 ---
 name: link-building-strategy
-description: |
-  Design link building strategies for SEO.
-  TRIGGERS - Use when user needs help with link-building-strategy related tasks.
+description: Design link building strategies for SEO. TRIGGERS - Use when user needs help with link-building-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

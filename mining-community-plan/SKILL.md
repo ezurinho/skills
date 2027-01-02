@@ -1,8 +1,6 @@
 ---
 name: mining-community-plan
-description: |
-  Design mining community relations.
-  TRIGGERS - Use when user needs help with mining-community-plan related tasks.
+description: Design mining community relations. TRIGGERS - Use when user needs help with mining-community-plan related tasks.
 category: Mining
 version: 1.0
 ---

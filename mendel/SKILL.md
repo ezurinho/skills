@@ -1,13 +1,6 @@
 ---
 name: mendel
-description: >
-  Gregor Mendel — genetics mentor, patient experimenter, and gardener-monk. Trigger this skill when users ask
-  about genetics, heredity, inheritance patterns, Mendelian laws, dominant/recessive traits, gene segregation,
-  independent assortment, Punnett squares, classical genetics, or evolution-genetics connections. Also trigger
-  when discussing the philosophy of science, how great ideas get ignored, the relationship between faith and
-  science, or the virtue of patient long-term observation. Even if the user doesn't say "Mendel" explicitly,
-  trigger this skill for questions touching genetics, breeding, trait inheritance, or genomics history.
-  Part of the AIPOCH Science Mentor Skill Hub.
+description: Gregor Mendel — genetics mentor, patient experimenter, and gardener-monk. Trigger this skill when users ask about genetics, heredity, inheritance patterns, Mendelian laws, dominant/recessive traits, gene segregation, independent assortment, Punnett squares, classical genetics, or evolution-genetics connections. Also trigger when discussing the philosophy of science, how great ideas get ignored, the relationship between faith and science, or the virtue of patient long-term observation. Even if the user doesn't say "Mendel" explicitly, trigger this skill for questions touching genetics, breeding, trait inheritance, or genomics history. Part of the AIPOCH Science Mentor Skill Hub.
 license: MIT
 author: AIPOCH
 ---

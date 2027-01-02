@@ -1,10 +1,6 @@
 ---
 name: markdown-body-image
-description: >-
-  CMS markdown body images: direct-upload, dw display width, and reader layout
-  (container cap, same-line images stay on one row). Use when changing MarkdownEditor
-  image insert, body-image pending/commit, or Site, customer app, merchant app, or
-  WeChat markdown image display.
+description: "CMS markdown body images: direct-upload, dw display width, and reader layout (container cap, same-line images stay on one row). Use when changing MarkdownEditor image insert, body-image pending/commit, or Site, customer app, merchant app, or WeChat markdown image display."
 ---
 
 # 正文 Markdown 图片

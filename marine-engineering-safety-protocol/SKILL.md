@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-safety-protocol
-description: |
-  Work safely in ships' engine rooms and shipyards: a practical safety protocol for a marine engineer and ship owners, operators and crews.
-  TRIGGERS - Use when a marine engineer needs a safety protocol for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: "Work safely in ships' engine rooms and shipyards: a practical safety protocol for a marine engineer and ship owners, operators and crews. TRIGGERS - Use when a marine engineer needs a safety protocol for ship owners, operators and crews in ships' engine rooms and shipyards."
 category: Marine Engineering
 license: MIT
 version: 1.0

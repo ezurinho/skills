@@ -1,10 +1,6 @@
 ---
 name: multienv
-description: >-
-  Wybiera i obsługuje izolowane środowiska issue w Git worktree z konfiguracji
-  projektu. Przygotowuje pliki, uruchamia TEST lub DEV i sprząta środowiska.
-  Użyj, gdy wybierasz worktree issue, przygotowujesz, uruchamiasz lub zatrzymujesz
-  DEV albo TEST, diagnozujesz gotowość lub usuwasz środowisko.
+description: Wybiera i obsługuje izolowane środowiska issue w Git worktree z konfiguracji projektu. Przygotowuje pliki, uruchamia TEST lub DEV i sprząta środowiska. Użyj, gdy wybierasz worktree issue, przygotowujesz, uruchamiasz lub zatrzymujesz DEV albo TEST, diagnozujesz gotowość lub usuwasz środowisko.
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

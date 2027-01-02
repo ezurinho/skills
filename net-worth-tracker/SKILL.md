@@ -1,8 +1,6 @@
 ---
 name: net-worth-tracker
-description: |
-  Track personal net worth.
-  TRIGGERS - Use when user needs help with net-worth-tracker related tasks.
+description: Track personal net worth. TRIGGERS - Use when user needs help with net-worth-tracker related tasks.
 category: Personal Finance
 version: 1.0
 ---

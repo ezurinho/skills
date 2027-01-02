@@ -1,8 +1,6 @@
 ---
 name: mro-operations
-description: |
-  Design MRO operations with workflow and quality.
-  TRIGGERS - Use when user needs help with mro-operations related tasks.
+description: Design MRO operations with workflow and quality. TRIGGERS - Use when user needs help with mro-operations related tasks.
 category: Aviation
 version: 1.0
 ---

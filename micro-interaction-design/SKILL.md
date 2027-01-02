@@ -1,8 +1,6 @@
 ---
 name: micro-interaction-design
-description: |
-  Design micro-interactions.
-  TRIGGERS - Use when user needs help with micro-interaction-design related tasks.
+description: Design micro-interactions. TRIGGERS - Use when user needs help with micro-interaction-design related tasks.
 category: UX Design
 version: 1.0
 ---

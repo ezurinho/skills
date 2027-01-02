@@ -1,16 +1,11 @@
 ---
 name: lindy-install-auth
-description: 'Set up a Lindy account and authenticated webhook trigger.
+description: "'Set up a Lindy account and authenticated webhook trigger. Use when onboarding to Lindy, configuring bearer authentication for webhook triggers, or connecting Lindy agents to your application. Trigger with phrases like \"install lindy\", \"setup lindy\", \"lindy auth\", \"configure lindy webhook\", \"lindy webhook secret\". '"
 
-  Use when onboarding to Lindy, configuring bearer authentication for webhook triggers,
 
-  or connecting Lindy agents to your application.
 
-  Trigger with phrases like "install lindy", "setup lindy",
 
-  "lindy auth", "configure lindy webhook", "lindy webhook secret".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.20.0
 license: MIT

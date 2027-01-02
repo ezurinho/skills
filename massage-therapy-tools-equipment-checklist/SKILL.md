@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a massage therapist relies on.
-  TRIGGERS - Use when a massage therapist needs a tools & equipment checklist for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Select, check and maintain the tools and equipment a massage therapist relies on. TRIGGERS - Use when a massage therapist needs a tools & equipment checklist for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

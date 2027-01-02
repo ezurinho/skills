@@ -1,8 +1,6 @@
 ---
 name: media-kit-publication
-description: |
-  Create media kits for advertising sales.
-  TRIGGERS - Use when user needs help with media-kit-publication related tasks.
+description: Create media kits for advertising sales. TRIGGERS - Use when user needs help with media-kit-publication related tasks.
 category: Journalism
 version: 1.0
 ---

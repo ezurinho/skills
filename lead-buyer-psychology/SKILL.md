@@ -1,15 +1,6 @@
 ---
 name: lead-buyer-psychology
-description: >
-  Use when buyer psychology, buyer silence, why buyer went silent, buyer
-  behavior, trade show psychology, closing stall, existing supplier
-  displacement, information loop, 买家心理, 买家沉默, 展会策略, 价格卡点,
-  成交卡点, MOQ 异议, 已有供应商, or 信息循环. Decode why a B2B buyer went
-  silent, stalled, pushed price, or stayed with an incumbent, using a
-  two-step empathy-then-strategy frame across nine sales scenes. Read the fact-source entry docs/fact-sources.md; write
-  bilingual scripts under deliverables/lead/10-sales/. Invent no studies;
-  do not default to discounting. Not for service-objection rebuttal
-  scripts, ICP research, or phase navigation.
+description: Use when buyer psychology, buyer silence, why buyer went silent, buyer behavior, trade show psychology, closing stall, existing supplier displacement, information loop, 买家心理, 买家沉默, 展会策略, 价格卡点, 成交卡点, MOQ 异议, 已有供应商, or 信息循环. Decode why a B2B buyer went silent, stalled, pushed price, or stayed with an incumbent, using a two-step empathy-then-strategy frame across nine sales scenes. Read the fact-source entry docs/fact-sources.md; write bilingual scripts under deliverables/lead/10-sales/. Invent no studies; do not default to discounting. Not for service-objection rebuttal scripts, ICP research, or phase navigation.
 ---
 
 # 买家心理分析（9 场景）

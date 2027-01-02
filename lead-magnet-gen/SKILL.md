@@ -1,16 +1,6 @@
 ---
 name: lead-magnet-gen
-description: >
-  Use when creating lead magnets, buyer guides, sourcing checklists, vendor
-  scorecards, quizzes, templates, gated content, downloadable PDFs, cost
-  breakdown explainers, 引流磁铁, 引流素材, 获客工具, 内容资产, or 买家指南,
-  including phase 6 outreach of this repo's lead run. Read the ledger
-  product_context and upstream ICP or USP files when present; recommend
-  three of six formats (Mistake Guide, Checklist, Scorecard, Quiz, Template,
-  Explainer); then write the magnet plus a low-pressure follow-up script
-  under deliverables/lead/06-outreach/. Invent no statistics, case studies,
-  or certifications. Not for cold-email sequences, LinkedIn posts, SEO
-  articles, or phase navigation.
+description: Use when creating lead magnets, buyer guides, sourcing checklists, vendor scorecards, quizzes, templates, gated content, downloadable PDFs, cost breakdown explainers, 引流磁铁, 引流素材, 获客工具, 内容资产, or 买家指南, including phase 6 outreach of this repo's lead run. Read the ledger product_context and upstream ICP or USP files when present; recommend three of six formats (Mistake Guide, Checklist, Scorecard, Quiz, Template, Explainer); then write the magnet plus a low-pressure follow-up script under deliverables/lead/06-outreach/. Invent no statistics, case studies, or certifications. Not for cold-email sequences, LinkedIn posts, SEO articles, or phase navigation.
 ---
 
 # 引流磁铁

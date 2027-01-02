@@ -1,11 +1,6 @@
 ---
 name: n8n-sdk-rules
-description: >
-  Reglas canónicas de generación de workflows n8n extraídas del @n8n/workflow-sdk oficial.
-  Cubre: reglas estrictas de flow control, cuándo $json es inseguro, selección de nodos por
-  caso de uso, guías de parámetros para nodos críticos (IF, Set, Switch, Webhook, HTTP Request,
-  Tool nodes, AI Agent), y buenas prácticas por categoría. Usar siempre que se cree o edite
-  cualquier workflow n8n — estas reglas previenen los errores más comunes.
+description: "Reglas canónicas de generación de workflows n8n extraídas del @n8n/workflow-sdk oficial. Cubre: reglas estrictas de flow control, cuándo $json es inseguro, selección de nodos por caso de uso, guías de parámetros para nodos críticos (IF, Set, Switch, Webhook, HTTP Request, Tool nodes, AI Agent), y buenas prácticas por categoría. Usar siempre que se cree o edite cualquier workflow n8n — estas reglas previenen los errores más comunes."
 ---
 
 # n8n SDK Rules — Reglas Canónicas de Generación

@@ -1,13 +1,6 @@
 ---
 name: neo4j-driver-dotnet-skill
-description: Neo4j .NET Driver v6 — IDriver lifecycle, DI registration (singleton), ExecutableQuery
-  fluent API, ExecuteReadAsync/ExecuteWriteAsync managed transactions, IResultCursor (FetchAsync/
-  ToListAsync), record value access (.Get<T>/As<T>), null safety, UNWIND batching, temporal types,
-  await using, EagerResult, object mapping, CancellationToken, error handling, and common traps.
-  Use when writing C# or .NET code connecting to Neo4j. Also triggers on Neo4j.Driver, IDriver,
-  ExecutableQuery, ExecuteReadAsync, ExecuteWriteAsync, IResultCursor, IAsyncSession, or any Bolt/Aura
-  work in .NET/C#. Does NOT handle Cypher authoring — use neo4j-cypher-skill.
-  Does NOT cover driver version upgrades — use neo4j-migration-skill.
+description: Neo4j .NET Driver v6 — IDriver lifecycle, DI registration (singleton), ExecutableQuery fluent API, ExecuteReadAsync/ExecuteWriteAsync managed transactions, IResultCursor (FetchAsync/ ToListAsync), record value access (.Get<T>/As<T>), null safety, UNWIND batching, temporal types, await using, EagerResult, object mapping, CancellationToken, error handling, and common traps. Use when writing C# or .NET code connecting to Neo4j. Also triggers on Neo4j.Driver, IDriver, ExecutableQuery, ExecuteReadAsync, ExecuteWriteAsync, IResultCursor, IAsyncSession, or any Bolt/Aura work in .NET/C#. Does NOT handle Cypher authoring — use neo4j-cypher-skill. Does NOT cover driver version upgrades — use neo4j-migration-skill.
 compatibility: .NET 8, 9, 10; Neo4j.Driver v6
 allowed-tools: Bash WebFetch
 version: 1.0.9

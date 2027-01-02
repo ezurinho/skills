@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a marine engineer.
-  TRIGGERS - Use when a marine engineer needs a cost estimates & quotes for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Build transparent, defensible cost estimates and quotes as a marine engineer. TRIGGERS - Use when a marine engineer needs a cost estimates & quotes for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

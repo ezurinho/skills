@@ -1,8 +1,6 @@
 ---
 name: nephrology-progress-review
-description: |
-  Review progress for patients with kidney disease, including dialysis patients against their plan and adjust it with evidence.
-  TRIGGERS - Use when a nephrologist needs a progress review & adjustment for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Review progress for patients with kidney disease, including dialysis patients against their plan and adjust it with evidence. TRIGGERS - Use when a nephrologist needs a progress review & adjustment for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

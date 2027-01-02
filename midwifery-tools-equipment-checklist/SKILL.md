@@ -1,8 +1,6 @@
 ---
 name: midwifery-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a midwife relies on.
-  TRIGGERS - Use when a midwife needs a tools & equipment checklist for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Select, check and maintain the tools and equipment a midwife relies on. TRIGGERS - Use when a midwife needs a tools & equipment checklist for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

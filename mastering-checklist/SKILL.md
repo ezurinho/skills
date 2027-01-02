@@ -1,8 +1,6 @@
 ---
 name: mastering-checklist
-description: |
-  Create mastering checklists for audio finalization.
-  TRIGGERS - Use when user needs help with mastering-checklist related tasks.
+description: Create mastering checklists for audio finalization. TRIGGERS - Use when user needs help with mastering-checklist related tasks.
 category: Music & Audio
 version: 1.0
 ---

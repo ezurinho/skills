@@ -1,12 +1,6 @@
 ---
 name: makepad-2.0-widgets
-description: |
-  CRITICAL: Use for Makepad 2.0 widget catalog and usage. Triggers on:
-  makepad widget, makepad View, makepad Button, makepad Label, makepad TextInput,
-  makepad PortalList, makepad Dock, makepad Modal, makepad Image, makepad CheckBox,
-  makepad Slider, makepad DropDown, widget catalog, widget reference, widget list,
-  SolidView, RoundedView, ScrollYView, FoldHeader, Splitter, FileTree,
-  组件, 控件, 视图, 按钮, 标签, 输入框, 列表, 模态框
+description: "CRITICAL: Use for Makepad 2.0 widget catalog and usage. Triggers on: makepad widget, makepad View, makepad Button, makepad Label, makepad TextInput, makepad PortalList, makepad Dock, makepad Modal, makepad Image, makepad CheckBox, makepad Slider, makepad DropDown, widget catalog, widget reference, widget list, SolidView, RoundedView, ScrollYView, FoldHeader, Splitter, FileTree, 组件, 控件, 视图, 按钮, 标签, 输入框, 列表, 模态框"
 ---
 
 # Makepad 2.0 Widget Catalog Skill

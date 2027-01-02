@@ -1,8 +1,6 @@
 ---
 name: midwifery-new-client-onboarding
-description: |
-  Onboard pregnant and postnatal women and newborn babies smoothly into a midwife's service in a maternity unit, birth centre and community clinics.
-  TRIGGERS - Use when a midwife needs a new client onboarding pack for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Onboard pregnant and postnatal women and newborn babies smoothly into a midwife's service in a maternity unit, birth centre and community clinics. TRIGGERS - Use when a midwife needs a new client onboarding pack for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

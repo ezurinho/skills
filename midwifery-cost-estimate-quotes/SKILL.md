@@ -1,8 +1,6 @@
 ---
 name: midwifery-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a midwife.
-  TRIGGERS - Use when a midwife needs a cost estimates & quotes for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Build transparent, defensible cost estimates and quotes as a midwife. TRIGGERS - Use when a midwife needs a cost estimates & quotes for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

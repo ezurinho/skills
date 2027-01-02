@@ -1,14 +1,9 @@
 ---
 name: locust-test-creator
-description: 'Create locust test creator operations. Auto-activating skill for Performance
-  Testing.
+description: "'Create locust test creator operations. Auto-activating skill for Performance Testing. Triggers on: locust test creator, locust test creator Part of the Performance Testing skill category. Use when writing or running tests. Trigger with phrases like \"locust test creator\", \"locust creator\", \"locust\". '"
 
-  Triggers on: locust test creator, locust test creator
 
-  Part of the Performance Testing skill category. Use when writing or running tests.
-  Trigger with phrases like "locust test creator", "locust creator", "locust".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

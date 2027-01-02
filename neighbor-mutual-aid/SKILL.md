@@ -1,7 +1,6 @@
 ---
 name: neighbor-mutual-aid
-description: >-
-  Setting up a hyperlocal mutual aid network with neighbors. Use when someone wants to build community resilience, organize neighbors for mutual support, share resources, or create emergency preparedness networks on their block or in their building.
+description: Setting up a hyperlocal mutual aid network with neighbors. Use when someone wants to build community resilience, organize neighbors for mutual support, share resources, or create emergency preparedness networks on their block or in their building.
 metadata:
   category: life
   tagline: >-

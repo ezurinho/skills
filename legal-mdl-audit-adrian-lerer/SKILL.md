@@ -1,5 +1,5 @@
 ---
-name: "legal-mdl-audit-ignacio-adrian-lerer"
+name: legal-mdl-audit-adrian-lerer
 description: "Audits legal AI outputs and workflows for honest compression: unnecessary complexity, false simplicity, excessive caveats, hidden uncertainty and poor cost per legally acceptable output."
 license: agpl-3.0
 metadata:

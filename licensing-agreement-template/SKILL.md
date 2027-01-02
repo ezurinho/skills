@@ -1,8 +1,6 @@
 ---
 name: licensing-agreement-template
-description: |
-  Create licensing agreement templates.
-  TRIGGERS - Use when user needs help with licensing-agreement-template related tasks.
+description: Create licensing agreement templates. TRIGGERS - Use when user needs help with licensing-agreement-template related tasks.
 category: Legal
 version: 1.0
 ---

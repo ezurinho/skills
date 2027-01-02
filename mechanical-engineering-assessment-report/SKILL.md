@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-assessment-report
-description: |
-  Assess manufacturing and product clients and write a defensible findings report as a mechanical engineer.
-  TRIGGERS - Use when a mechanical engineer needs a assessment & findings report for manufacturing and product clients in design offices, factories and test facilities.
+description: Assess manufacturing and product clients and write a defensible findings report as a mechanical engineer. TRIGGERS - Use when a mechanical engineer needs a assessment & findings report for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

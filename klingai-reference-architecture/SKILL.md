@@ -1,14 +1,9 @@
 ---
 name: klingai-reference-architecture
-description: 'Production reference architecture for Kling AI video generation platforms.
-  Use when designing
+description: "'Production reference architecture for Kling AI video generation platforms. Use when designing scalable systems. Trigger with phrases like ''klingai architecture'', ''kling ai system design'', ''video platform architecture'', ''klingai production setup''. '"
 
-  scalable systems. Trigger with phrases like ''klingai architecture'', ''kling ai
-  system design'',
 
-  ''video platform architecture'', ''klingai production setup''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

@@ -1,13 +1,6 @@
 ---
 name: mila-paperoni
-description: >-
-  Query and manage the Mila Paperoni publication database via its REST API at
-  https://paperoni.mila.quebec. Use when the user wants to search for papers,
-  look up an author's publications, filter by venue or date, add missing papers,
-  populate a paper entry from an external link (arXiv, DOI, etc.), or claim papers
-  to their Mila profile with their @mila.quebec email. Also use when the user asks
-  about the Paperoni API, authentication/token setup, which identity a token
-  belongs to, or how to submit a paper suggestion.
+description: Query and manage the Mila Paperoni publication database via its REST API at https://paperoni.mila.quebec. Use when the user wants to search for papers, look up an author's publications, filter by venue or date, add missing papers, populate a paper entry from an external link (arXiv, DOI, etc.), or claim papers to their Mila profile with their @mila.quebec email. Also use when the user asks about the Paperoni API, authentication/token setup, which identity a token belongs to, or how to submit a paper suggestion.
 ---
 
 # Paperoni

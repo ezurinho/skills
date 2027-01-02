@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-service-plan
-description: |
-  Design a realistic, measurable service plan for clients seeking treatment for tension, pain or relaxation as a massage therapist.
-  TRIGGERS - Use when a massage therapist needs a service plan design for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Design a realistic, measurable service plan for clients seeking treatment for tension, pain or relaxation as a massage therapist. TRIGGERS - Use when a massage therapist needs a service plan design for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

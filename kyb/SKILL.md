@@ -1,5 +1,5 @@
 ---
-name: tyc-kyb
+name: kyb
 description: 银行开户和授信审批前的企业主体核验与全维风险扫描，30 秒输出符合 FATF/PBOC/CBIRC 标准的合规报告
 category: banking
 version: 1.0

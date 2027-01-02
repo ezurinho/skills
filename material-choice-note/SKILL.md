@@ -1,8 +1,6 @@
 ---
 name: material-choice-note
-description: >-
-  Compares candidate materials against load and environment facts the user
-  states. Use when the user asks which material fits a stated use.
+description: Compares candidate materials against load and environment facts the user states. Use when the user asks which material fits a stated use.
 license: Apache-2.0
 metadata:
   category: materials-mech

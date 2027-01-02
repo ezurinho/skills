@@ -1,16 +1,7 @@
 ---
 name: neo4j-nvl-skill
 version: 2.1.0
-description: Neo4j Visualization Library (NVL) — framework-agnostic graph rendering for the browser.
-  Covers @neo4j-nvl/base (NVL class, nodes/relationships, Canvas vs WebGL renderer),
-  @neo4j-nvl/interaction-handlers (zoom, pan, drag, click, hover, box/lasso select, keyboard) and
-  @neo4j-nvl/react (InteractiveNvlWrapper, BasicNvlWrapper, StaticPictureWrapper). Use when rendering
-  a Neo4j graph in a browser, feeding driver results through nvlResultTransformer, choosing Canvas vs
-  WebGL, clustering or laying out nodes, wiring node/relationship/cluster interactions, or embedding
-  NVL in React, Vite or vanilla JS apps.
-  Does NOT handle Cypher authoring — use neo4j-cypher-skill.
-  Does NOT handle driver lifecycle, sessions or executeQuery setup — use neo4j-driver-javascript-skill.
-  Does NOT handle the pre-styled GraphVisualization embed — use @neo4j-ndl/react.
+description: Neo4j Visualization Library (NVL) — framework-agnostic graph rendering for the browser. Covers @neo4j-nvl/base (NVL class, nodes/relationships, Canvas vs WebGL renderer), @neo4j-nvl/interaction-handlers (zoom, pan, drag, click, hover, box/lasso select, keyboard) and @neo4j-nvl/react (InteractiveNvlWrapper, BasicNvlWrapper, StaticPictureWrapper). Use when rendering a Neo4j graph in a browser, feeding driver results through nvlResultTransformer, choosing Canvas vs WebGL, clustering or laying out nodes, wiring node/relationship/cluster interactions, or embedding NVL in React, Vite or vanilla JS apps. Does NOT handle Cypher authoring — use neo4j-cypher-skill. Does NOT handle driver lifecycle, sessions or executeQuery setup — use neo4j-driver-javascript-skill. Does NOT handle the pre-styled GraphVisualization embed — use @neo4j-ndl/react.
 compatibility: '@neo4j-nvl packages 2.x; React 19 for @neo4j-nvl/react; browsers with Canvas2D and WebGL2'
 ---
 

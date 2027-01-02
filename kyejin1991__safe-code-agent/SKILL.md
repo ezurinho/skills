@@ -1,5 +1,5 @@
 ---
-name: safe-code-agent
+name: kyejin1991__safe-code-agent
 description: A coding skill for complex or risky coding tasks such as debugging, multi-file changes, refactors, architecture-sensitive work, unclear root causes, contract/fallback logic, negative tests, and high-risk changes. Use it to reduce over-editing, context loss, hallucinated certainty, and unverified changes.
 ---
 

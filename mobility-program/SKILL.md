@@ -1,8 +1,6 @@
 ---
 name: mobility-program
-description: |
-  Design mobility programs.
-  TRIGGERS - Use when user needs help with mobility-program related tasks.
+description: Design mobility programs. TRIGGERS - Use when user needs help with mobility-program related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

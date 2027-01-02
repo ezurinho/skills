@@ -1,16 +1,6 @@
 ---
 name: mcp-playbook
-description: >-
-  Deep reference / playbook for correctly driving the crevideo-reach MCP — TikTok Shop affiliate (分销) and affiliate (分销) work:
-  tool map and current capability boundaries, the affiliate create flow, TC automation-wrapper vs direct entity, Open Collaboration (OC),
-  read-side tool choice, filter schema, ID-space gotchas, message components, naming, reporting gotchas,
-  sample approval, email centre, and debugging. Use when creating/listing/debugging outreach automations
-  (TC / DM), running Open Collaborations, pulling affiliate analytics (collaboration / product /
-  shoppable-video GMV / orders), managing affiliate creators (list / detail / blacklist / tags / lists /
-  segments / journeys), discovering creators, approving sample requests, handling DM / email conversations,
-  Campaign/marketing remains out of scope. Triggers on
-  自动化/目标合作/公开合作/给达人发消息/发邮件/分销报表/分销订单/
-  GMV/达人表现/我的达人/找达人/黑名单/分群/申样/私信 and the English equivalents.
+description: "Deep reference / playbook for correctly driving the crevideo-reach MCP — TikTok Shop affiliate (分销) and affiliate (分销) work: tool map and current capability boundaries, the affiliate create flow, TC automation-wrapper vs direct entity, Open Collaboration (OC), read-side tool choice, filter schema, ID-space gotchas, message components, naming, reporting gotchas, sample approval, email centre, and debugging. Use when creating/listing/debugging outreach automations (TC / DM), running Open Collaborations, pulling affiliate analytics (collaboration / product / shoppable-video GMV / orders), managing affiliate creators (list / detail / blacklist / tags / lists / segments / journeys), discovering creators, approving sample requests, handling DM / email conversations, Campaign/marketing remains out of scope. Triggers on 自动化/目标合作/公开合作/给达人发消息/发邮件/分销报表/分销订单/ GMV/达人表现/我的达人/找达人/黑名单/分群/申样/私信 and the English equivalents."
 ---
 
 # Crevideo Reach MCP — Playbook

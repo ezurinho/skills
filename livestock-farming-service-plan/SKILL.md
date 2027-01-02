@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-service-plan
-description: |
-  Design a realistic, measurable service plan for meat, milk and egg buyers and the food chain as a livestock farmer.
-  TRIGGERS - Use when a livestock farmer needs a service plan design for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Design a realistic, measurable service plan for meat, milk and egg buyers and the food chain as a livestock farmer. TRIGGERS - Use when a livestock farmer needs a service plan design for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

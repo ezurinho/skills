@@ -1,8 +1,6 @@
 ---
 name: learning-development-client-explanation
-description: |
-  Explain complex learning and development specialist matters to employees and organisational leaders in plain, honest language.
-  TRIGGERS - Use when a learning and development specialist needs a client explanation & communication guide for employees and organisational leaders in organisations across all sectors.
+description: Explain complex learning and development specialist matters to employees and organisational leaders in plain, honest language. TRIGGERS - Use when a learning and development specialist needs a client explanation & communication guide for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

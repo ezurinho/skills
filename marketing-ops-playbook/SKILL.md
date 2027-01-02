@@ -1,8 +1,6 @@
 ---
 name: marketing-ops-playbook
-description: |
-  Create marketing ops playbooks.
-  TRIGGERS - Use when user needs help with marketing-ops-playbook related tasks.
+description: Create marketing ops playbooks. TRIGGERS - Use when user needs help with marketing-ops-playbook related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

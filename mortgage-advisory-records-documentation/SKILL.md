@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with home buyers and homeowners.
-  TRIGGERS - Use when a mortgage adviser needs a records & documentation for home buyers and homeowners in advice firms, branches and online.
+description: Create and maintain accurate, auditable records for work with home buyers and homeowners. TRIGGERS - Use when a mortgage adviser needs a records & documentation for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

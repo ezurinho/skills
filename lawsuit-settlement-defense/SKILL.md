@@ -1,9 +1,6 @@
 ---
 name: lawsuit-settlement-defense
-description: >-
-  Use when a business owner has been sued or threatened with a suit they think
-  is frivolous and wants to vet the plaintiff, size up the claim, and settle
-  fast and cheap by dealing with the plaintiff's attorney directly.
+description: Use when a business owner has been sued or threatened with a suit they think is frivolous and wants to vet the plaintiff, size up the claim, and settle fast and cheap by dealing with the plaintiff's attorney directly.
 ---
 # Lawsuit settlement defense
 

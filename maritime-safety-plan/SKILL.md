@@ -1,8 +1,6 @@
 ---
 name: maritime-safety-plan
-description: |
-  Design maritime safety.
-  TRIGGERS - Use when user needs help with maritime-safety-plan related tasks.
+description: Design maritime safety. TRIGGERS - Use when user needs help with maritime-safety-plan related tasks.
 category: Marine
 version: 1.0
 ---

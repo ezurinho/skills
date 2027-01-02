@@ -1,8 +1,6 @@
 ---
 name: lean-manufacturing-plan
-description: |
-  Implement lean manufacturing principles.
-  TRIGGERS - Use when user needs help with lean-manufacturing-plan related tasks.
+description: Implement lean manufacturing principles. TRIGGERS - Use when user needs help with lean-manufacturing-plan related tasks.
 category: Manufacturing
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: learning-path-sre
-description: >-
-  Guide an SRE learning path from Google canonical books through practical skills in this pack: sequenced study + practice projects. Use when onboarding, self-study, or building a curriculum.
+description: "Guide an SRE learning path from Google canonical books through practical skills in this pack: sequenced study + practice projects. Use when onboarding, self-study, or building a curriculum."
 ---
 
 # Learning Path SRE

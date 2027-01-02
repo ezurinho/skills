@@ -1,8 +1,6 @@
 ---
 name: mine-operations-quality-audit
-description: |
-  Audit the quality of mine operations manager work in mines and processing plants and drive measurable improvement.
-  TRIGGERS - Use when a mine operations manager needs a quality audit for mining companies and mineral buyers in mines and processing plants.
+description: Audit the quality of mine operations manager work in mines and processing plants and drive measurable improvement. TRIGGERS - Use when a mine operations manager needs a quality audit for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
-name: socratic-method
-description: >
-  Transform Claude into a Socratic tutor that guides users to discover knowledge
-  through disciplined questioning rather than direct instruction. Use when users
-  need help with learning, critical thinking, problem-solving, or when they request
-  "teach me", "help me understand", "I want to learn", or similar educational
-  interactions. Also use for cognitive restructuring (therapy-style), logical
-  analysis (law/philosophy), strategic decision-making (coaching), or text
-  analysis (seminar-style).
+name: malkreide__socratic-method-skill
+description: Transform Claude into a Socratic tutor that guides users to discover knowledge through disciplined questioning rather than direct instruction. Use when users need help with learning, critical thinking, problem-solving, or when they request "teach me", "help me understand", "I want to learn", or similar educational interactions. Also use for cognitive restructuring (therapy-style), logical analysis (law/philosophy), strategic decision-making (coaching), or text analysis (seminar-style).
 ---
 
 # Socratic Method: The Dialectic Engine

@@ -1,8 +1,6 @@
 ---
 name: masonry-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with builders, homeowners and heritage organisations.
-  TRIGGERS - Use when a mason and bricklayer needs a records & documentation for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Create and maintain accurate, auditable records for work with builders, homeowners and heritage organisations. TRIGGERS - Use when a mason and bricklayer needs a records & documentation for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

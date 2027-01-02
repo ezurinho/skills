@@ -1,16 +1,6 @@
 ---
 name: model-classifier
-description: >-
-  Classify any task description into the single best underlying AI model to run it on, scored
-  on cost, intelligence, and taste — across a roster of current frontier and budget models
-  (Claude Opus, Sonnet, Haiku, and Fable; GPT/Codex including GPT-5.6 Sol/Terra/Luna; Grok; Gemini Pro and Flash; Kimi; GLM).
-  Returns a MODEL, not a harness or CLI — which wrapper/tool actually runs that model is the
-  caller's decision. Use this BEFORE delegating work to a subagent, launching an Agent/Workflow
-  call, or deciding which model should implement, review, or design a piece of work — even if
-  the request is phrased as "who should build this," "what model should I use for this," or
-  "is this a Sonnet or Opus task." Consult this skill rather than picking a model from memory
-  or habit — its ratings and thresholds are meant to be a single, consistent source of truth
-  and get corrected as real results come in.
+description: Classify any task description into the single best underlying AI model to run it on, scored on cost, intelligence, and taste — across a roster of current frontier and budget models (Claude Opus, Sonnet, Haiku, and Fable; GPT/Codex including GPT-5.6 Sol/Terra/Luna; Grok; Gemini Pro and Flash; Kimi; GLM). Returns a MODEL, not a harness or CLI — which wrapper/tool actually runs that model is the caller's decision. Use this BEFORE delegating work to a subagent, launching an Agent/Workflow call, or deciding which model should implement, review, or design a piece of work — even if the request is phrased as "who should build this," "what model should I use for this," or "is this a Sonnet or Opus task." Consult this skill rather than picking a model from memory or habit — its ratings and thresholds are meant to be a single, consistent source of truth and get corrected as real results come in.
 metadata:
   author: kellykampen
   version: "1.0.3"

@@ -1,7 +1,6 @@
 ---
 name: layoff-72-hours
-description: >-
-  Urgent, time-boxed protocol for the first 72 hours after losing a job. Covers immediate document preservation, unemployment filing, health insurance decisions, emergency budgeting, severance review, and family communication. This is about stabilizing, not job searching.
+description: Urgent, time-boxed protocol for the first 72 hours after losing a job. Covers immediate document preservation, unemployment filing, health insurance decisions, emergency budgeting, severance review, and family communication. This is about stabilizing, not job searching.
 metadata:
   category: crisis
   tagline: >-

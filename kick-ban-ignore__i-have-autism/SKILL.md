@@ -1,5 +1,5 @@
 ---
-name: i-have-autism
+name: kick-ban-ignore__i-have-autism
 description: 'Shape output for a reader with Asperger autism: literal language, explicit certainty labels, frozen terminology, complete ranked detail, identical structure every turn, flagged changes. Invoke with /i-have-autism; stays on until "stop autism mode".'
 license: MIT
 metadata:

@@ -1,12 +1,6 @@
 ---
 name: market-brief
-description: >
-  Generate a current morning market brief for Mick's indices, commodities,
-  currencies, macro, and expanded crypto watchlist. Trigger immediately when the
-  user starts with "mb" or asks for a market brief, morning brief, market update,
-  pre-market summary, market open summary, or asks what the market is doing.
-  Always verify live prices, market session context, and news before answering.
-  Never use memory for prices, levels, market status, or headlines.
+description: Generate a current morning market brief for Mick's indices, commodities, currencies, macro, and expanded crypto watchlist. Trigger immediately when the user starts with "mb" or asks for a market brief, morning brief, market update, pre-market summary, market open summary, or asks what the market is doing. Always verify live prices, market session context, and news before answering. Never use memory for prices, levels, market status, or headlines.
 version: 1.0.0
 ---
 

@@ -1,15 +1,7 @@
 ---
 name: markout
 version: 0.22.0
-description: >-
-  Use when generating Markdown or other structured output (plain text, ANSI, pretty tables,
-  TSV/JSONL) from C# objects instead of hand-built strings — CLIs, tools, reports, agent
-  output. Markout is a source-generated .NET serializer: it looks like System.Text.Json
-  source-gen but the rules differ (NO reflection fallback), so it needs a generated
-  MarkoutSerializerContext and Markout-specific attributes. Start here for the required
-  pattern; branch to the domain skills for conditional reports, multi-view/verbosity,
-  output formats, built-in shapes, and composite cells/cards. Don't decompile the Markout
-  assembly or web-search its API — every idiom you need is in these skills.
+description: "Use when generating Markdown or other structured output (plain text, ANSI, pretty tables, TSV/JSONL) from C# objects instead of hand-built strings — CLIs, tools, reports, agent output. Markout is a source-generated .NET serializer: it looks like System.Text.Json source-gen but the rules differ (NO reflection fallback), so it needs a generated MarkoutSerializerContext and Markout-specific attributes. Start here for the required pattern; branch to the domain skills for conditional reports, multi-view/verbosity, output formats, built-in shapes, and composite cells/cards. Don't decompile the Markout assembly or web-search its API — every idiom you need is in these skills."
 ---
 
 # Markout — structured output from objects

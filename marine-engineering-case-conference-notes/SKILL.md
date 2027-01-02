@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a marine engineer needs a case conference & meeting notes for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a marine engineer needs a case conference & meeting notes for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

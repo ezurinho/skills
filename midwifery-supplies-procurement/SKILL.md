@@ -1,8 +1,6 @@
 ---
 name: midwifery-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a maternity unit, birth centre and community clinics.
-  TRIGGERS - Use when a midwife needs a supplies & procurement for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Specify, source and manage the supplies and materials used in a maternity unit, birth centre and community clinics. TRIGGERS - Use when a midwife needs a supplies & procurement for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

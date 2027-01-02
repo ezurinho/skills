@@ -1,8 +1,6 @@
 ---
 name: live-shopping-plan
-description: |
-  Plan live shopping events with production.
-  TRIGGERS - Use when user needs help with live-shopping-plan related tasks.
+description: Plan live shopping events with production. TRIGGERS - Use when user needs help with live-shopping-plan related tasks.
 category: Ecommerce
 version: 1.0
 ---

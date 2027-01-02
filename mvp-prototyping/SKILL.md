@@ -1,15 +1,6 @@
 ---
 name: mvp-prototyping
-description: >-
-  Build the smallest thing that tests an idea: identify the riskiest
-  assumption, decide what to fake and what to make real, choose throwaway vs
-  evolvable code on purpose, time-box the build, make it demo-able, and
-  document what was deliberately skipped. Use when asked for an MVP, a
-  prototype, a proof of concept, a spike, a demo for investors or users, "a
-  quick version to see if this works", a hackathon build, or a clickable
-  mock to validate demand or feasibility before investing in a full build.
-  Not for production-grade applications (full-stack-app-build) or design-only
-  mockups with no working logic (wireframing-and-prototyping).
+description: "Build the smallest thing that tests an idea: identify the riskiest assumption, decide what to fake and what to make real, choose throwaway vs evolvable code on purpose, time-box the build, make it demo-able, and document what was deliberately skipped. Use when asked for an MVP, a prototype, a proof of concept, a spike, a demo for investors or users, \"a quick version to see if this works\", a hackathon build, or a clickable mock to validate demand or feasibility before investing in a full build. Not for production-grade applications (full-stack-app-build) or design-only mockups with no working logic (wireframing-and-prototyping)."
 metadata:
   category: app-generation
   related: full-stack-app-build, product-requirements, experiment-design, wireframing-and-prototyping, ux-research, roadmap-and-prioritization, estimate-effort, project-scaffolding, technical-decision-making, usability-evaluation

@@ -1,8 +1,6 @@
 ---
 name: mine-operations-progress-review
-description: |
-  Review progress for mining companies and mineral buyers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a mine operations manager needs a progress review & adjustment for mining companies and mineral buyers in mines and processing plants.
+description: Review progress for mining companies and mineral buyers against their plan and adjust it with evidence. TRIGGERS - Use when a mine operations manager needs a progress review & adjustment for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

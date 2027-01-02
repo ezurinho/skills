@@ -1,16 +1,11 @@
 ---
 name: klaviyo-prod-checklist
-description: 'Execute Klaviyo production deployment checklist and validation procedures.
+description: "'Execute Klaviyo production deployment checklist and validation procedures. Use when deploying Klaviyo integrations to production, preparing for launch, or implementing go-live procedures for email/SMS marketing. Trigger with phrases like \"klaviyo production\", \"deploy klaviyo\", \"klaviyo go-live\", \"klaviyo launch checklist\", \"klaviyo prod ready\". '"
 
-  Use when deploying Klaviyo integrations to production, preparing for launch,
 
-  or implementing go-live procedures for email/SMS marketing.
 
-  Trigger with phrases like "klaviyo production", "deploy klaviyo",
 
-  "klaviyo go-live", "klaviyo launch checklist", "klaviyo prod ready".
 
-  '
 allowed-tools: Read, Bash(curl:*), Bash(npm:*), Grep
 version: 1.7.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: KISS原则
+name: kiss-principle
 description: "Keep It Simple, Stupid - 保持简单，避免不必要的复杂性。简单的设计更易理解、维护和扩展。"
 license: MIT
 ---

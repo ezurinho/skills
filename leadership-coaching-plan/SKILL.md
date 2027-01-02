@@ -1,8 +1,6 @@
 ---
 name: leadership-coaching-plan
-description: |
-  Design leadership coaching plans.
-  TRIGGERS - Use when user needs help with leadership-coaching-plan related tasks.
+description: Design leadership coaching plans. TRIGGERS - Use when user needs help with leadership-coaching-plan related tasks.
 category: Coaching
 version: 1.0
 ---

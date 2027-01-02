@@ -1,8 +1,6 @@
 ---
 name: maritime-law-feedback-complaints
-description: |
-  Collect feedback from ship owners, insurers and cargo interests and handle complaints fairly and visibly.
-  TRIGGERS - Use when a maritime solicitor needs a feedback & complaints handling for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Collect feedback from ship owners, insurers and cargo interests and handle complaints fairly and visibly. TRIGGERS - Use when a maritime solicitor needs a feedback & complaints handling for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

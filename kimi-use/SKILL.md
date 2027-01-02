@@ -1,13 +1,6 @@
 ---
 name: kimi-use
-description: >-
-  Two scopes: (1) drives Kimi.app via computer-use for Work/Agent data-plugin queries
-  (天眼查、同花顺 iFinD、SEC、IMF etc.) and Chat's built-in 深度研究 report;
-  (2) kimi-cu macOS desktop-automation playbook — AX set_value / keyboard / click
-  channel selection, foregrounding, AX-tree recovery, form & dialog recipes.
-  Use for "用 Kimi 查" / "操作 Kimi 客户端" / "Kimi 插件" / "Kimi 深度研究" /
-  driving any macOS desktop app (Electron/webview/native) via kimi-cu.
-  Not for kimi.com browser automation (use kimi-webbridge) or direct iFinD API access.
+description: "Two scopes: (1) drives Kimi.app via computer-use for Work/Agent data-plugin queries (天眼查、同花顺 iFinD、SEC、IMF etc.) and Chat's built-in 深度研究 report; (2) kimi-cu macOS desktop-automation playbook — AX set_value / keyboard / click channel selection, foregrounding, AX-tree recovery, form & dialog recipes. Use for \"用 Kimi 查\" / \"操作 Kimi 客户端\" / \"Kimi 插件\" / \"Kimi 深度研究\" / driving any macOS desktop app (Electron/webview/native) via kimi-cu. Not for kimi.com browser automation (use kimi-webbridge) or direct iFinD API access."
 ---
 
 # kimi-use — Kimi 桌面客户端的插件取数与 Chat 深度研究

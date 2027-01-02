@@ -1,5 +1,5 @@
 ---
-name: seo-28-keyword-tracking
+name: keyword-tracking
 description: Keyword tracking (SEO). Use when the request involves: keyword tracking. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

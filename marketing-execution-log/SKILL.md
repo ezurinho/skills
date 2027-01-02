@@ -1,14 +1,6 @@
 ---
 name: marketing-execution-log
-description: >
-  Use when the operator reports a real action is done (我发了, 上线了,
-  更新了, 改了, 发出去了, 发帖了, 下线了, 点完了) on any channel, when the
-  new-site repo has deployed merged PRs that change what Google indexes or
-  visitors see, or when a failed verification in 执行登记 needs rechecking.
-  Verify the action live, then write one row per URL into the base table
-  执行登记 with scripts/execution_log.py. Both lines (营销, 获客) use this one
-  flow; ledgers only quote the 登记编号. Not for GSC request-indexing, which
-  uses scripts/next_step.py log-request.
+description: Use when the operator reports a real action is done (我发了, 上线了, 更新了, 改了, 发出去了, 发帖了, 下线了, 点完了) on any channel, when the new-site repo has deployed merged PRs that change what Google indexes or visitors see, or when a failed verification in 执行登记 needs rechecking. Verify the action live, then write one row per URL into the base table 执行登记 with scripts/execution_log.py. Both lines (营销, 获客) use this one flow; ledgers only quote the 登记编号. Not for GSC request-indexing, which uses scripts/next_step.py log-request.
 ---
 
 # 执行登记

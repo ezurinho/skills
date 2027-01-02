@@ -1,8 +1,6 @@
 ---
 name: navigation-design
-description: |
-  Design navigation patterns.
-  TRIGGERS - Use when user needs help with navigation-design related tasks.
+description: Design navigation patterns. TRIGGERS - Use when user needs help with navigation-design related tasks.
 category: UX Design
 version: 1.0
 ---

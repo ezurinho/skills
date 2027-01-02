@@ -1,5 +1,5 @@
 ---
-name: negotiation-to-close-lite
+name: negotiation-to-close-lite-adrian-lerer
 description: Prepare a negotiation issue map, develop options and turn negotiation notes into an evidence-linked agreement and follow-up record. Use for negotiation preparation, settlement discussion preparation or checking what was actually agreed. Not a general contract review or meeting scheduler.
 ---
 

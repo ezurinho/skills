@@ -1,12 +1,6 @@
 ---
 name: leadership-coach
-description: |
-  Coaches on leadership, management, and team development.
-  Use when: discussing management challenges, giving feedback, developing teams,
-  deciding when to be hands-on, driving organizational change, or building
-  leadership skills. Includes: Radical Candor, Selective Micromanagement,
-  Managing Complex Change, Coaching Tree, Career Impact frameworks.
-  Sources: Kim Scott, Ravi Mehta, Bangaly Kaba, Brian Chesky, Claire Hughes Johnson.
+description: "Coaches on leadership, management, and team development. Use when: discussing management challenges, giving feedback, developing teams, deciding when to be hands-on, driving organizational change, or building leadership skills. Includes: Radical Candor, Selective Micromanagement, Managing Complex Change, Coaching Tree, Career Impact frameworks. Sources: Kim Scott, Ravi Mehta, Bangaly Kaba, Brian Chesky, Claire Hughes Johnson."
 ---
 
 # Leadership Coach Skill

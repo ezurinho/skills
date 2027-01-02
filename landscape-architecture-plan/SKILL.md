@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-plan
-description: |
-  Plan landscape architecture.
-  TRIGGERS - Use when user needs help with landscape-architecture-plan related tasks.
+description: Plan landscape architecture. TRIGGERS - Use when user needs help with landscape-architecture-plan related tasks.
 category: Architecture
 version: 1.0
 ---

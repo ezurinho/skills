@@ -1,20 +1,6 @@
 ---
 name: llm-system-architecture
-description: >-
-  Design production LLM systems end-to-end: architecture, retrieval (RAG),
-  agentic/multi-agent workflows, and evaluation & observability. Use this
-  skill whenever the user is designing, reviewing, or making decisions about
-  an AI/LLM-powered system — e.g. "how should I architect a RAG chatbot over
-  our docs", "design an agent that files tickets", "should this be one prompt
-  or a multi-agent pipeline", "how do I know if my LLM feature is good enough
-  to ship", "our retrieval quality is bad, how do I fix it", "help me plan
-  evals for our summarizer", or any request that turns a fuzzy AI product idea
-  into a concrete, defensible technical design. Trigger even when the user
-  doesn't say "architecture" — questions about chunking, embeddings,
-  reranking, context windows, tool design, memory, guardrails, hallucination,
-  latency/cost budgets, model selection, or "is my LLM app good" all belong
-  here. Produces a decision-first design document with explicit trade-offs,
-  not code.
+description: "Design production LLM systems end-to-end: architecture, retrieval (RAG), agentic/multi-agent workflows, and evaluation & observability. Use this skill whenever the user is designing, reviewing, or making decisions about an AI/LLM-powered system — e.g. \"how should I architect a RAG chatbot over our docs\", \"design an agent that files tickets\", \"should this be one prompt or a multi-agent pipeline\", \"how do I know if my LLM feature is good enough to ship\", \"our retrieval quality is bad, how do I fix it\", \"help me plan evals for our summarizer\", or any request that turns a fuzzy AI product idea into a concrete, defensible technical design. Trigger even when the user doesn't say \"architecture\" — questions about chunking, embeddings, reranking, context windows, tool design, memory, guardrails, hallucination, latency/cost budgets, model selection, or \"is my LLM app good\" all belong here. Produces a decision-first design document with explicit trade-offs, not code."
 ---
 
 # LLM System Architect

@@ -1,8 +1,6 @@
 ---
 name: nail-salon-operations
-description: |
-  Design nail salon operations with hygiene standards.
-  TRIGGERS - Use when user needs help with nail-salon-operations related tasks.
+description: Design nail salon operations with hygiene standards. TRIGGERS - Use when user needs help with nail-salon-operations related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

@@ -1,17 +1,6 @@
 ---
 name: marketing-init
-description: >
-  Use when starting this marketing playbook for the first time,
-  re-initializing the project, 初始化, 第一次跑, 重新初始化, or when
-  asked to set up folders, config, or a product profile. Confirm
-  both ledgers in state/ exist; ensure deliverables/marketing/ and
-  deliverables/lead/ trees exist in this repo; keep product_context
-  pointing at docs/fact-sources.md. Do not create an extra-repo
-  output root, do not write a project-root config file, and do not use
-  slash commands. If the product context is unreadable, open
-  skills/marketing-profile/SKILL.md next; if ready, open
-  skills/marketing-orchestrator/SKILL.md. Not for drafting copy, SEO
-  audits, or running a campaign phase.
+description: Use when starting this marketing playbook for the first time, re-initializing the project, 初始化, 第一次跑, 重新初始化, or when asked to set up folders, config, or a product profile. Confirm both ledgers in state/ exist; ensure deliverables/marketing/ and deliverables/lead/ trees exist in this repo; keep product_context pointing at docs/fact-sources.md. Do not create an extra-repo output root, do not write a project-root config file, and do not use slash commands. If the product context is unreadable, open skills/marketing-profile/SKILL.md next; if ready, open skills/marketing-orchestrator/SKILL.md. Not for drafting copy, SEO audits, or running a campaign phase.
 ---
 
 # 营销初始化

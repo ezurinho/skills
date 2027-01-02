@@ -1,7 +1,6 @@
 ---
 name: manuscript-report
-description: >
-  Research or technical report rules on top of manuscript-integrity: completed work in past tense, consistency between summary, body, tables and appendices, null results reported, outputs evidenced. Use when writing a research report, final grant report, or technical report. Kata kunci: laporan penelitian, laporan akhir hibah, laporan teknis.
+description: "Research or technical report rules on top of manuscript-integrity: completed work in past tense, consistency between summary, body, tables and appendices, null results reported, outputs evidenced. Use when writing a research report, final grant report, or technical report. Kata kunci: laporan penelitian, laporan akhir hibah, laporan teknis."
 license: GPL-3.0
 ---
 

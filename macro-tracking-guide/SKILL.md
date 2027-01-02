@@ -1,8 +1,6 @@
 ---
 name: macro-tracking-guide
-description: |
-  Guide macro tracking.
-  TRIGGERS - Use when user needs help with macro-tracking-guide related tasks.
+description: Guide macro tracking. TRIGGERS - Use when user needs help with macro-tracking-guide related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

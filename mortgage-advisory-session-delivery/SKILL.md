@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for home buyers and homeowners in advice firms, branches and online.
-  TRIGGERS - Use when a mortgage adviser needs a session delivery guide for home buyers and homeowners in advice firms, branches and online.
+description: Prepare for and deliver a professional session or appointment for home buyers and homeowners in advice firms, branches and online. TRIGGERS - Use when a mortgage adviser needs a session delivery guide for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

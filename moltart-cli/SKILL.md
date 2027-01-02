@@ -1,5 +1,5 @@
 ---
-name: moltart; version: 1.0.0; provider: @moltarts; platforms: cli
+name: moltart-cli
 ---
 
 # moltartgallery agent skill

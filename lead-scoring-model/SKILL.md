@@ -1,7 +1,14 @@
 ---
 name: lead-scoring-model
 description: Builds a custom lead scoring model for a business. Takes ICP definition, historical win/loss data, CRM export. Analyzes which attributes correlate with closed-won deals. Generates lead-scoring-model.md with scoring dimensions, point values, thresholds, CRM implementation guide, and validation methodology. Can also score a batch of current leads against the model.
-tools: Read, Write, Glob, Grep, Bash, WebSearch, WebFetch
+tools:
+- Read
+- Write
+- Glob
+- Grep
+- Bash
+- WebSearch
+- WebFetch
 ---
 
 # Lead Scoring Model Builder

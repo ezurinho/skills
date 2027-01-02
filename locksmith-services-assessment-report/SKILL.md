@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-assessment-report
-description: |
-  Assess homeowners, businesses and vehicle owners and write a defensible findings report as a locksmith.
-  TRIGGERS - Use when a locksmith needs a assessment & findings report for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Assess homeowners, businesses and vehicle owners and write a defensible findings report as a locksmith. TRIGGERS - Use when a locksmith needs a assessment & findings report for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

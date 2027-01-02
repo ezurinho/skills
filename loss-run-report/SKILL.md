@@ -1,8 +1,6 @@
 ---
 name: loss-run-report
-description: |
-  Prepare loss run report requests and analysis for renewals.
-  TRIGGERS - Use when user needs help with loss-run-report related tasks.
+description: Prepare loss run report requests and analysis for renewals. TRIGGERS - Use when user needs help with loss-run-report related tasks.
 category: Insurance
 version: 1.0
 ---

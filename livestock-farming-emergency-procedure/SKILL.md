@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-emergency-procedure
-description: |
-  Respond to emergencies in farms and livestock units calmly, in role and in the right order.
-  TRIGGERS - Use when a livestock farmer needs a emergency response procedure for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Respond to emergencies in farms and livestock units calmly, in role and in the right order. TRIGGERS - Use when a livestock farmer needs a emergency response procedure for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

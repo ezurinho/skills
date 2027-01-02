@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-client-explanation
-description: |
-  Explain complex locksmith matters to homeowners, businesses and vehicle owners in plain, honest language.
-  TRIGGERS - Use when a locksmith needs a client explanation & communication guide for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Explain complex locksmith matters to homeowners, businesses and vehicle owners in plain, honest language. TRIGGERS - Use when a locksmith needs a client explanation & communication guide for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

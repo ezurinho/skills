@@ -1,8 +1,6 @@
 ---
 name: mine-operations-stakeholder-presentation
-description: |
-  Present mine operations manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a mine operations manager needs a stakeholder presentation for mining companies and mineral buyers in mines and processing plants.
+description: Present mine operations manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a mine operations manager needs a stakeholder presentation for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

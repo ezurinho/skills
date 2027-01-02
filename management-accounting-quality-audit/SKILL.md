@@ -1,8 +1,6 @@
 ---
 name: management-accounting-quality-audit
-description: |
-  Audit the quality of management accountant work in a finance department and drive measurable improvement.
-  TRIGGERS - Use when a management accountant needs a quality audit for business managers and leadership teams in a finance department.
+description: Audit the quality of management accountant work in a finance department and drive measurable improvement. TRIGGERS - Use when a management accountant needs a quality audit for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

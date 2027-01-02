@@ -1,8 +1,6 @@
 ---
 name: midwifery-incident-report
-description: |
-  Respond to, record and learn from incidents involving pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
-  TRIGGERS - Use when a midwife needs a incident reporting & response for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Respond to, record and learn from incidents involving pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics. TRIGGERS - Use when a midwife needs a incident reporting & response for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

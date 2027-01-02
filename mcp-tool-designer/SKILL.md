@@ -1,11 +1,6 @@
 ---
 name: mcp-tool-designer
-description: >-
-  Designs MCP tools an LLM can pick and call correctly: clear names, schemas with enums
-  and bounds, descriptions that say when to use the tool, and paginated, size-capped
-  responses. Use when an engineer says "design the tools for my MCP server", "review my
-  MCP tool schema", "the model keeps calling the wrong tool", or pastes tool definitions.
-  Produces tool specs and a FastMCP draft for the engineer to implement and verify.
+description: "Designs MCP tools an LLM can pick and call correctly: clear names, schemas with enums and bounds, descriptions that say when to use the tool, and paginated, size-capped responses. Use when an engineer says \"design the tools for my MCP server\", \"review my MCP tool schema\", \"the model keeps calling the wrong tool\", or pastes tool definitions. Produces tool specs and a FastMCP draft for the engineer to implement and verify."
 license: MIT
 metadata:
   author: TheTestingAcademy

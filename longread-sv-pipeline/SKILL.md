@@ -1,5 +1,5 @@
 ---
-name: bio-workflows-longread-sv-pipeline
+name: longread-sv-pipeline
 description: End-to-end workflow for detecting structural variants from long-read sequencing data. Covers ONT/PacBio alignment with minimap2 and SV calling with Sniffles or cuteSV. Use when detecting structural variants from long reads.
 tool_type: cli
 primary_tool: Sniffles

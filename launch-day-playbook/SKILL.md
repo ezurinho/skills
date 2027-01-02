@@ -1,8 +1,6 @@
 ---
 name: launch-day-playbook
-description: |
-  Create launch day playbooks with coordination.
-  TRIGGERS - Use when user needs help with launch-day-playbook related tasks.
+description: Create launch day playbooks with coordination. TRIGGERS - Use when user needs help with launch-day-playbook related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

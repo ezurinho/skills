@@ -1,5 +1,5 @@
 ---
-name: seo-18-multilingual
+name: multilingual
 description: Multilingual content (SEO). Use when the request involves: translation, localization. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

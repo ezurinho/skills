@@ -1,5 +1,5 @@
 ---
-name: swagger-to-mcp
+name: mcp-com-ai__api-to-mcp-skills
 description: Convert OpenAPI v3 specifications into MCP servers using HAPI CLI. Supports local, Docker, and Cloudflare Workers deployment. Zero code required. Use when you need to expose API functionality as MCP tools or deploy API-based services to multiple hosting platforms.
 license: MIT
 compatibility: Requires hapi, curl; optionally docker and wrangler for deployment

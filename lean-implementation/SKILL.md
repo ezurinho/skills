@@ -1,8 +1,6 @@
 ---
 name: lean-implementation
-description: |
-  Implement lean principles in operations.
-  TRIGGERS - Use when user needs help with lean-implementation related tasks.
+description: Implement lean principles in operations. TRIGGERS - Use when user needs help with lean-implementation related tasks.
 category: Operations
 version: 1.0
 ---

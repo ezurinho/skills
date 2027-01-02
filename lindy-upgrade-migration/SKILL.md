@@ -1,16 +1,11 @@
 ---
 name: lindy-upgrade-migration
-description: 'Manage Lindy agent configuration changes, platform updates, and migrations.
+description: "'Manage Lindy agent configuration changes, platform updates, and migrations. Use when reconfiguring agents, handling platform changes, or migrating agents between workspaces. Trigger with phrases like \"upgrade lindy\", \"lindy migration\", \"lindy reconfigure\", \"update lindy agents\", \"lindy workspace migration\". '"
 
-  Use when reconfiguring agents, handling platform changes,
 
-  or migrating agents between workspaces.
 
-  Trigger with phrases like "upgrade lindy", "lindy migration",
 
-  "lindy reconfigure", "update lindy agents", "lindy workspace migration".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.20.0
 license: MIT

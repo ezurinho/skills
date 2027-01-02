@@ -1,5 +1,5 @@
 ---
-name: markdown-edges-skill
+name: markdown-edges
 description: Skill whose SKILL.md uses markdown constructs that must not fool reference extraction.
 ---
 

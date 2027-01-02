@@ -1,8 +1,6 @@
 ---
 name: manuscript-evaluation
-description: |
-  Evaluate manuscripts with editorial criteria.
-  TRIGGERS - Use when user needs help with manuscript-evaluation related tasks.
+description: Evaluate manuscripts with editorial criteria. TRIGGERS - Use when user needs help with manuscript-evaluation related tasks.
 category: Journalism
 version: 1.0
 ---

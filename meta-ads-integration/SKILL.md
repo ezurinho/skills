@@ -2,7 +2,7 @@
 name: meta-ads-integration
 description: "Set up and optimize Meta (Facebook/Instagram) ad campaigns with Conversions API server-side tracking, dynamic product ads, and catalog sync for ecommerce"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [meta, facebook, instagram, advertising, capi, pixel]

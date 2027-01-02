@@ -1,8 +1,6 @@
 ---
 name: music-business-plan
-description: |
-  Create music business plans with revenue streams.
-  TRIGGERS - Use when user needs help with music-business-plan related tasks.
+description: Create music business plans with revenue streams. TRIGGERS - Use when user needs help with music-business-plan related tasks.
 category: Music Industry
 version: 1.0
 ---

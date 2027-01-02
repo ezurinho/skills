@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-safety-protocol
-description: |
-  Work safely in clients' premises and vehicles: a practical safety protocol for a locksmith and homeowners, businesses and vehicle owners.
-  TRIGGERS - Use when a locksmith needs a safety protocol for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: "Work safely in clients' premises and vehicles: a practical safety protocol for a locksmith and homeowners, businesses and vehicle owners. TRIGGERS - Use when a locksmith needs a safety protocol for homeowners, businesses and vehicle owners in clients' premises and vehicles."
 category: Locksmith Services
 license: MIT
 version: 1.0

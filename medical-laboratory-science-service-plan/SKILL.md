@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-service-plan
-description: |
-  Design a realistic, measurable service plan for patients whose diagnosis depends on laboratory results, via clinical teams as a biomedical scientist.
-  TRIGGERS - Use when a biomedical scientist needs a service plan design for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Design a realistic, measurable service plan for patients whose diagnosis depends on laboratory results, via clinical teams as a biomedical scientist. TRIGGERS - Use when a biomedical scientist needs a service plan design for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

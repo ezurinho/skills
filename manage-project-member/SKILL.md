@@ -1,18 +1,9 @@
 ---
 name: manage-project-member
-description: |-
-  管理 Dataphin 项目成员（添加 / 移除 / 更新角色 / 查询列表）。
-  当用户场景涉及项目成员变更、角色分配、权限调整时进入。
+description: 管理 Dataphin 项目成员（添加 / 移除 / 更新角色 / 查询列表）。 当用户场景涉及项目成员变更、角色分配、权限调整时进入。 触发场景： - 需要给项目添加开发者或运维人员 - 需要调整成员角色（如从访客改为开发者） - 需要批量移除项目成员 - 查询项目当前成员列表 触发词：项目成员、添加成员、移除成员、更新角色、成员管理、add-project-member、remove-project-member、update-project-member。 关键限制：角色码为整数枚举（1-5）；DEV_PROD 模式项目需指定 Env（DEV/PROD）；19 位 ID 必须字符串呈现。
 
-  触发场景：
-  - 需要给项目添加开发者或运维人员
-  - 需要调整成员角色（如从访客改为开发者）
-  - 需要批量移除项目成员
-  - 查询项目当前成员列表
 
-  触发词：项目成员、添加成员、移除成员、更新角色、成员管理、add-project-member、remove-project-member、update-project-member。
 
-  关键限制：角色码为整数枚举（1-5）；DEV_PROD 模式项目需指定 Env（DEV/PROD）；19 位 ID 必须字符串呈现。
 ---
 
 # 项目成员管理 skill

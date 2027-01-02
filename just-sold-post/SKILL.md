@@ -1,8 +1,6 @@
 ---
 name: just-sold-post
-description: |
-  Write just sold announcements for social media.
-  TRIGGERS - Use when user needs help with just-sold-post related tasks.
+description: Write just sold announcements for social media. TRIGGERS - Use when user needs help with just-sold-post related tasks.
 category: Real Estate
 version: 1.0
 ---

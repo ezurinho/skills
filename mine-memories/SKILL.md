@@ -1,7 +1,6 @@
 ---
 name: mine-memories
-description: >
-  MANDATORY: Run this skill immediately when a plan is accepted before any implementation work begins, and after every commit, group of commits, or push. Also use when the user asks to "mine memories", "update mempalace", or whenever a major milestone/decision is reached. This ensures the AI's long-term memory is updated with accepted plans, workspace context, architectural decisions, and conversation history.
+description: "MANDATORY: Run this skill immediately when a plan is accepted before any implementation work begins, and after every commit, group of commits, or push. Also use when the user asks to \"mine memories\", \"update mempalace\", or whenever a major milestone/decision is reached. This ensures the AI's long-term memory is updated with accepted plans, workspace context, architectural decisions, and conversation history."
 ---
 
 # Mine Memories

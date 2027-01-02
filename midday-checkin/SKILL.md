@@ -1,10 +1,6 @@
 ---
 name: midday-checkin
-description: >
-  Midday check-in combining pattern detection and context warming.
-  Runs at midday via scheduled agent. Surfaces task drift, stale threads,
-  and pre-loads context for afternoon calendar. Only texts the user if
-  something matters. Also serves as an AI continuity checkpoint.
+description: Midday check-in combining pattern detection and context warming. Runs at midday via scheduled agent. Surfaces task drift, stale threads, and pre-loads context for afternoon calendar. Only texts the user if something matters. Also serves as an AI continuity checkpoint.
 compatibility: Created for Zo Computer
 metadata:
   author: skeletorjs

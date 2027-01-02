@@ -1,13 +1,6 @@
 ---
 name: n8n-coolify-fullstack
-description: >
-  Gestión fullstack de automatizaciones n8n en infraestructura Coolify self-hosted.
-  Combina: Coolify MCP para gestionar microservicios, sticky notes para documentación
-  visual obligatoria en workflows, validación dual MCP + Playwright E2E con sesión
-  Chrome persistente, sub-workflows estructurados (patrón Router → Subs), e integración
-  de microservicios Docker con n8n. Activar cuando el usuario gestione n8n en VPS con
-  Coolify, trabaje con sub-workflows complejos, necesite validación visual E2E, o quiera
-  documentar workflows con sticky notes estructuradas.
+description: "Gestión fullstack de automatizaciones n8n en infraestructura Coolify self-hosted. Combina: Coolify MCP para gestionar microservicios, sticky notes para documentación visual obligatoria en workflows, validación dual MCP + Playwright E2E con sesión Chrome persistente, sub-workflows estructurados (patrón Router → Subs), e integración de microservicios Docker con n8n. Activar cuando el usuario gestione n8n en VPS con Coolify, trabaje con sub-workflows complejos, necesite validación visual E2E, o quiera documentar workflows con sticky notes estructuradas."
 ---
 
 # n8n Coolify Fullstack

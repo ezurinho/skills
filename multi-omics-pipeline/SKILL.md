@@ -1,5 +1,5 @@
 ---
-name: bio-workflows-multi-omics-pipeline
+name: multi-omics-pipeline
 description: End-to-end multi-omics integration workflow. Orchestrates data harmonization, MOFA/mixOmics integration, factor interpretation, and downstream analysis across transcriptomics, proteomics, metabolomics, and other modalities. Use when integrating multiple omics datasets.
 tool_type: r
 primary_tool: MOFA2

@@ -1,8 +1,6 @@
 ---
 name: management-accounting-intake-assessment
-description: |
-  Run a structured intake and initial assessment for business managers and leadership teams in a finance department.
-  TRIGGERS - Use when a management accountant needs a intake & initial assessment for business managers and leadership teams in a finance department.
+description: Run a structured intake and initial assessment for business managers and leadership teams in a finance department. TRIGGERS - Use when a management accountant needs a intake & initial assessment for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

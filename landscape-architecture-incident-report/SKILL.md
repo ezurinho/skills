@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-incident-report
-description: |
-  Respond to, record and learn from incidents involving developers, councils and private clients in design studios and outdoor sites.
-  TRIGGERS - Use when a landscape architect needs a incident reporting & response for developers, councils and private clients in design studios and outdoor sites.
+description: Respond to, record and learn from incidents involving developers, councils and private clients in design studios and outdoor sites. TRIGGERS - Use when a landscape architect needs a incident reporting & response for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

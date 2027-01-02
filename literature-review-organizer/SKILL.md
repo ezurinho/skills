@@ -1,5 +1,5 @@
 ---
-name: EDU-046-literature-review-organizer
+name: literature-review-organizer
 description: "Generated Generative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

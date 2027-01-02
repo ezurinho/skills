@@ -1,6 +1,6 @@
 ---
 id: mendelian-randomization-twosamplemr
-name: "Two-Sample Mendelian Randomization"
+name: mendelian-randomization-twosamplemr
 category: genomics_genetics
 short-description: "Assess causal relationships between traits using GWAS summary statistics and genetic instruments."
 detailed-description: "Performs two-sample Mendelian Randomization (MR) analysis using genetic variants as instrumental variables to test causal effects of an exposure on an outcome. Supports OpenGWAS database access and user-provided GWAS summary statistics. Applies IVW, MR-Egger, weighted median, and weighted mode methods with comprehensive sensitivity analyses."

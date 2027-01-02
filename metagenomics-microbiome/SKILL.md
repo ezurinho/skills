@@ -1,10 +1,6 @@
 ---
 name: metagenomics-microbiome
-description: >
-  Use for microbiome and metagenomic data: 16S or ITS amplicon sequencing,
-  shotgun metagenomics, ASVs, taxonomy assignment, contamination, diversity
-  metrics, PERMANOVA, compositional differential abundance, functional
-  profiling, and longitudinal or low-biomass studies.
+description: "Use for microbiome and metagenomic data: 16S or ITS amplicon sequencing, shotgun metagenomics, ASVs, taxonomy assignment, contamination, diversity metrics, PERMANOVA, compositional differential abundance, functional profiling, and longitudinal or low-biomass studies."
 license: CC-BY-4.0
 ---
 

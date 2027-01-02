@@ -1,8 +1,6 @@
 ---
 name: meeting-optimization
-description: |
-  Optimize meeting culture and efficiency.
-  TRIGGERS - Use when user needs help with meeting-optimization related tasks.
+description: Optimize meeting culture and efficiency. TRIGGERS - Use when user needs help with meeting-optimization related tasks.
 category: Operations
 version: 1.0
 ---

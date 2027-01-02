@@ -1,17 +1,6 @@
 ---
 name: lead-cold-email-gen
-description: >
-  Use when writing cold email, 开发信, 冷邮件, first-touch email,
-  or outreach email not tied to one researched company, including
-  phase 6 outreach of this repo's lead run. Read approved ICP and
-  USP; run Standard (strong CTA, target five drafts) or Low-Pressure
-  (weak CTA, one per persona). Each email is under 200 words, one
-  ICP, one USP, with A/B subject lines. Write to
-  deliverables/lead/06-outreach/. Send only with a user-configured
-  outbound tool; otherwise copy only. Invent no pain points, USPs, or
-  statistics. Not for marketing-phase prospect lists or lifecycle
-  nurture (marketing-email-outreach), follow-up sequences, warm
-  rewrites, sequence strategy, or single-company targeted outreach.
+description: Use when writing cold email, 开发信, 冷邮件, first-touch email, or outreach email not tied to one researched company, including phase 6 outreach of this repo's lead run. Read approved ICP and USP; run Standard (strong CTA, target five drafts) or Low-Pressure (weak CTA, one per persona). Each email is under 200 words, one ICP, one USP, with A/B subject lines. Write to deliverables/lead/06-outreach/. Send only with a user-configured outbound tool; otherwise copy only. Invent no pain points, USPs, or statistics. Not for marketing-phase prospect lists or lifecycle nurture (marketing-email-outreach), follow-up sequences, warm rewrites, sequence strategy, or single-company targeted outreach.
 ---
 
 # 冷邮件生成（双模式）

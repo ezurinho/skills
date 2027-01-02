@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe locksmith practice.
-  TRIGGERS - Use when a locksmith needs a mentoring & training junior staff for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Train and mentor junior colleagues toward competent, safe locksmith practice. TRIGGERS - Use when a locksmith needs a mentoring & training junior staff for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

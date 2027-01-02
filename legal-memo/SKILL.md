@@ -1,8 +1,6 @@
 ---
 name: legal-memo
-description: |
-  Write legal memoranda with analysis and conclusions.
-  TRIGGERS - Use when user needs help with legal-memo related tasks.
+description: Write legal memoranda with analysis and conclusions. TRIGGERS - Use when user needs help with legal-memo related tasks.
 category: Legal
 version: 1.0
 ---

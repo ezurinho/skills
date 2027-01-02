@@ -1,15 +1,9 @@
 ---
 name: memory-profiler-setup
-description: 'Configure memory profiler setup operations. Auto-activating skill for
-  Performance Testing.
+description: "'Configure memory profiler setup operations. Auto-activating skill for Performance Testing. Triggers on: memory profiler setup, memory profiler setup Part of the Performance Testing skill category. Use when working with memory profiler setup functionality. Trigger with phrases like \"memory profiler setup\", \"memory setup\", \"memory\". '"
 
-  Triggers on: memory profiler setup, memory profiler setup
 
-  Part of the Performance Testing skill category. Use when working with memory profiler
-  setup functionality. Trigger with phrases like "memory profiler setup", "memory
-  setup", "memory".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

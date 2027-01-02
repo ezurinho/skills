@@ -1,9 +1,6 @@
 ---
 name: kibana-workflows
-description: >
-  Author, validate, test, run, and inspect Elastic Workflow YAML definitions. Use
-  when the user wants to turn natural language into a Kibana workflow, fix workflow
-  YAML, understand triggers or steps, or run a quick test loop against a real Kibana.
+description: Author, validate, test, run, and inspect Elastic Workflow YAML definitions. Use when the user wants to turn natural language into a Kibana workflow, fix workflow YAML, understand triggers or steps, or run a quick test loop against a real Kibana.
 metadata:
   author: elastic
   version: 0.5.1

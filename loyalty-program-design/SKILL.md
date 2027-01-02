@@ -1,8 +1,6 @@
 ---
 name: loyalty-program-design
-description: |
-  Design customer loyalty programs.
-  TRIGGERS - Use when user needs help with loyalty-program-design related tasks.
+description: Design customer loyalty programs. TRIGGERS - Use when user needs help with loyalty-program-design related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,18 +1,6 @@
 ---
 name: lead-teach
-description: >
-  Use when the user says 教我获客, 双轨学习, 获客培训, how lead
-  generation works, 教我客户开发, or wants to understand HOW a
-  lead pipeline skill works before seeing results. Run a
-  dual-track four-stage loop on one lead-* method skill: teach
-  methodology with everyday analogies and a task card, coach the
-  user without giving answers, independently execute the same
-  skill, then score coverage and compare and have the user write
-  notes. Assumes zero B2B knowledge. Persist across sessions.
-  Write user work, system output, and notes to
-  deliverables/lead/00-system/. Not for campaign execution,
-  outreach sending, phase navigation, or teaching marketing-tree
-  methods.
+description: "Use when the user says 教我获客, 双轨学习, 获客培训, how lead generation works, 教我客户开发, or wants to understand HOW a lead pipeline skill works before seeing results. Run a dual-track four-stage loop on one lead-* method skill: teach methodology with everyday analogies and a task card, coach the user without giving answers, independently execute the same skill, then score coverage and compare and have the user write notes. Assumes zero B2B knowledge. Persist across sessions. Write user work, system output, and notes to deliverables/lead/00-system/. Not for campaign execution, outreach sending, phase navigation, or teaching marketing-tree methods."
 ---
 
 # 获客教学

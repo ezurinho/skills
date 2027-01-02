@@ -1,5 +1,5 @@
 ---
-name: Logic-Engineer
+name: logic_engineer
 description: 負責前端專案的狀態管理、API 串接與業務邏輯實現。
 triggers:
   - 'API 串接'

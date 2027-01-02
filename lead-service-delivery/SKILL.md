@@ -1,15 +1,6 @@
 ---
 name: lead-service-delivery
-description: >
-  Use when delivery communication, shipment tracking, production update,
-  order fulfillment, delivery transparency, shipping updates, QC reporting,
-  交付, 发货, 物流跟踪, 生产进度, order tracking, fulfillment visibility,
-  周更, or 包装风险. After first-order onboarding, write a bilingual
-  production-to-shipment visibility pack: four-stage timeline, proof-asset
-  plan, packaging risk protocol, weekly update templates, and a proactive
-  reassurance deliverable, under deliverables/lead/10-sales/. Read the fact-source entry docs/fact-sources.md and approved
-  first-order notes; invent no carton specs or test results. Not for
-  first-order onboarding, post-delivery retention, or phase navigation.
+description: "Use when delivery communication, shipment tracking, production update, order fulfillment, delivery transparency, shipping updates, QC reporting, 交付, 发货, 物流跟踪, 生产进度, order tracking, fulfillment visibility, 周更, or 包装风险. After first-order onboarding, write a bilingual production-to-shipment visibility pack: four-stage timeline, proof-asset plan, packaging risk protocol, weekly update templates, and a proactive reassurance deliverable, under deliverables/lead/10-sales/. Read the fact-source entry docs/fact-sources.md and approved first-order notes; invent no carton specs or test results. Not for first-order onboarding, post-delivery retention, or phase navigation."
 ---
 
 # 交付透明化（可视化时间线 + 证明资产）

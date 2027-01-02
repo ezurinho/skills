@@ -1,12 +1,6 @@
 ---
 name: nemo-gym-reward-profiling
-description: >-
-  Use when deciding which NeMo Gym tasks to train on with RL: collecting
-  repeated rollouts with gym eval run, profiling their rewards with gym eval
-  profile, reading per-task pass rates and reward spread, finding tasks that
-  never or always pass, and reporting coverage honestly for partial runs. Not
-  for benchmark scoring runs, comparing runs or explaining score gaps, planning
-  benchmark repeats, or debugging crashed runs.
+description: "Use when deciding which NeMo Gym tasks to train on with RL: collecting repeated rollouts with gym eval run, profiling their rewards with gym eval profile, reading per-task pass rates and reward spread, finding tasks that never or always pass, and reporting coverage honestly for partial runs. Not for benchmark scoring runs, comparing runs or explaining score gaps, planning benchmark repeats, or debugging crashed runs."
 license: Apache-2.0
 metadata:
   author: NVIDIA

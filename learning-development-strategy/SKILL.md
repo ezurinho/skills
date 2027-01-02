@@ -1,8 +1,6 @@
 ---
 name: learning-development-strategy
-description: |
-  Design L&D strategies for organizations.
-  TRIGGERS - Use when user needs help with learning-development-strategy related tasks.
+description: Design L&D strategies for organizations. TRIGGERS - Use when user needs help with learning-development-strategy related tasks.
 category: HR & People
 version: 1.0
 ---

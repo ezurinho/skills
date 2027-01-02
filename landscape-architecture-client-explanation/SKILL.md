@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-client-explanation
-description: |
-  Explain complex landscape architect matters to developers, councils and private clients in plain, honest language.
-  TRIGGERS - Use when a landscape architect needs a client explanation & communication guide for developers, councils and private clients in design studios and outdoor sites.
+description: Explain complex landscape architect matters to developers, councils and private clients in plain, honest language. TRIGGERS - Use when a landscape architect needs a client explanation & communication guide for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

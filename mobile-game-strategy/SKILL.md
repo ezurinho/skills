@@ -1,8 +1,6 @@
 ---
 name: mobile-game-strategy
-description: |
-  Create mobile game strategies with UA and retention.
-  TRIGGERS - Use when user needs help with mobile-game-strategy related tasks.
+description: Create mobile game strategies with UA and retention. TRIGGERS - Use when user needs help with mobile-game-strategy related tasks.
 category: Gaming
 version: 1.0
 ---

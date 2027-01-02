@@ -1,8 +1,6 @@
 ---
 name: maritime-law-assessment-report
-description: |
-  Assess ship owners, insurers and cargo interests and write a defensible findings report as a maritime solicitor.
-  TRIGGERS - Use when a maritime solicitor needs a assessment & findings report for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Assess ship owners, insurers and cargo interests and write a defensible findings report as a maritime solicitor. TRIGGERS - Use when a maritime solicitor needs a assessment & findings report for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: marketing-campaign-brief
-description: |
-  Write marketing campaign briefs with objectives.
-  TRIGGERS - Use when user needs help with marketing-campaign-brief related tasks.
+description: Write marketing campaign briefs with objectives. TRIGGERS - Use when user needs help with marketing-campaign-brief related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-stakeholder-presentation
-description: |
-  Present mechanical engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a mechanical engineer needs a stakeholder presentation for manufacturing and product clients in design offices, factories and test facilities.
+description: Present mechanical engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a mechanical engineer needs a stakeholder presentation for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

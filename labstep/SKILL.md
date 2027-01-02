@@ -1,7 +1,6 @@
 ---
 name: labstep
-description: Query and display Labstep electronic lab notebook data — experiments, protocols, resources, and inventory — via
-  labstepPy.  Supports offline demo mode with synthetic biology data.
+description: Query and display Labstep electronic lab notebook data — experiments, protocols, resources, and inventory — via labstepPy. Supports offline demo mode with synthetic biology data.
 license: MIT
 metadata:
   version: 0.2.0

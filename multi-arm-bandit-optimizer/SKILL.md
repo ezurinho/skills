@@ -1,5 +1,5 @@
 ---
-name: DAT-066-multi-arm-bandit-optimizer
+name: multi-arm-bandit-optimizer
 description: "Generated Generative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

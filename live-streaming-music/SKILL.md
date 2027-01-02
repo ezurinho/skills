@@ -1,8 +1,6 @@
 ---
 name: live-streaming-music
-description: |
-  Plan live streaming music performances.
-  TRIGGERS - Use when user needs help with live-streaming-music related tasks.
+description: Plan live streaming music performances. TRIGGERS - Use when user needs help with live-streaming-music related tasks.
 category: Music Industry
 version: 1.0
 ---

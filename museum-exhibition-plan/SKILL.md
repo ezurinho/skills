@@ -1,8 +1,6 @@
 ---
 name: museum-exhibition-plan
-description: |
-  Plan museum exhibitions.
-  TRIGGERS - Use when user needs help with museum-exhibition-plan related tasks.
+description: Plan museum exhibitions. TRIGGERS - Use when user needs help with museum-exhibition-plan related tasks.
 category: Arts & Culture
 version: 1.0
 ---

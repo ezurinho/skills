@@ -1,8 +1,6 @@
 ---
 name: material-selection-guide
-description: |
-  Guide material selection with durability and aesthetics.
-  TRIGGERS - Use when user needs help with material-selection-guide related tasks.
+description: Guide material selection with durability and aesthetics. TRIGGERS - Use when user needs help with material-selection-guide related tasks.
 category: Interior Design
 version: 1.0
 ---

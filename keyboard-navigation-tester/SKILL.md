@@ -1,14 +1,9 @@
 ---
 name: keyboard-navigation-tester
-description: 'Test keyboard navigation tester operations. Auto-activating skill for
-  Frontend Development.
+description: "'Test keyboard navigation tester operations. Auto-activating skill for Frontend Development. Triggers on: keyboard navigation tester, keyboard navigation tester Part of the Frontend Development skill category. Use when writing or running tests. Trigger with phrases like \"keyboard navigation tester\", \"keyboard tester\", \"keyboard\". '"
 
-  Triggers on: keyboard navigation tester, keyboard navigation tester
 
-  Part of the Frontend Development skill category. Use when writing or running tests.
-  Trigger with phrases like "keyboard navigation tester", "keyboard tester", "keyboard".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: mobile-commerce-strategy
-description: |
-  Design mobile commerce optimization strategies.
-  TRIGGERS - Use when user needs help with mobile-commerce-strategy related tasks.
+description: Design mobile commerce optimization strategies. TRIGGERS - Use when user needs help with mobile-commerce-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

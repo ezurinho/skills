@@ -1,16 +1,11 @@
 ---
 name: klaviyo-deploy-integration
-description: 'Deploy Klaviyo integrations to Vercel, Fly.io, and Cloud Run platforms.
+description: "'Deploy Klaviyo integrations to Vercel, Fly.io, and Cloud Run platforms. Use when deploying Klaviyo-powered applications to production, configuring platform-specific secrets, or setting up deployment pipelines. Trigger with phrases like \"deploy klaviyo\", \"klaviyo Vercel\", \"klaviyo production deploy\", \"klaviyo Cloud Run\", \"klaviyo Fly.io\". '"
 
-  Use when deploying Klaviyo-powered applications to production,
 
-  configuring platform-specific secrets, or setting up deployment pipelines.
 
-  Trigger with phrases like "deploy klaviyo", "klaviyo Vercel",
 
-  "klaviyo production deploy", "klaviyo Cloud Run", "klaviyo Fly.io".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(fly:*), Bash(gcloud:*)
 version: 1.7.0
 license: MIT

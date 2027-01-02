@@ -1,5 +1,5 @@
 ---
-name: create-mentor
+name: mentor-skill
 description: "Distill a mentor/advisor into an AI Skill. Import chat logs, notes, documents, and your own descriptions to generate Teaching Style + Persona + Knowledge Base, with continuous evolution. | 把导师蒸馏成 AI Skill，导入聊天记录、笔记、文档和你的描述，生成教学风格 + 人格画像 + 知识体系，支持持续进化。"
 argument-hint: "[mentor-name-or-slug]"
 version: "1.0.0"

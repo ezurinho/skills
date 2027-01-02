@@ -1,5 +1,5 @@
 ---
-name: metalbear-mirrord-db-branching
+name: mirrord-db-branching
 description: Helps users configure mirrord.json for database branching, enabling isolated database copies for safe development and testing. Use when the user wants to set up MySQL or PostgreSQL branching, configure copy modes, IAM authentication, or manage database branches.
 metadata:
   author: MetalBear

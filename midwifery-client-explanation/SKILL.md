@@ -1,8 +1,6 @@
 ---
 name: midwifery-client-explanation
-description: |
-  Explain complex midwife matters to pregnant and postnatal women and newborn babies in plain, honest language.
-  TRIGGERS - Use when a midwife needs a client explanation & communication guide for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Explain complex midwife matters to pregnant and postnatal women and newborn babies in plain, honest language. TRIGGERS - Use when a midwife needs a client explanation & communication guide for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

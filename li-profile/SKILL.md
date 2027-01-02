@@ -1,11 +1,6 @@
 ---
 name: li-profile
-description: >-
-  Score a LinkedIn profile out of 100 against a 12-part rubric and rewrite the
-  parts that lose points - headline, about, experience, featured, banner. Use
-  when the user says "optimize my profile", "score my LinkedIn", "rewrite my
-  headline", "fix my about section", or pastes their profile and asks how it
-  reads.
+description: Score a LinkedIn profile out of 100 against a 12-part rubric and rewrite the parts that lose points - headline, about, experience, featured, banner. Use when the user says "optimize my profile", "score my LinkedIn", "rewrite my headline", "fix my about section", or pastes their profile and asks how it reads.
 ---
 
 # li-profile

@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a mortgage adviser in advice firms, branches and online.
-  TRIGGERS - Use when a mortgage adviser needs a scheduling & workload management for home buyers and homeowners in advice firms, branches and online.
+description: Plan schedules, caseloads and turnaround times for a mortgage adviser in advice firms, branches and online. TRIGGERS - Use when a mortgage adviser needs a scheduling & workload management for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

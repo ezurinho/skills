@@ -1,12 +1,6 @@
 ---
 name: limite
-description: >-
-  Stop burning the Claude Code usage limit on easy work. Installs two Haiku
-  sub-agents (Explore for code search and reading, chores for mechanical
-  edits and commands) and a CLAUDE.md note that routes every easy task to
-  them, so Opus keeps only planning, debugging and multi-file changes. Use
-  when the user says "limite", hits their Claude limit too fast, or wants
-  cheap models on easy tasks.
+description: Stop burning the Claude Code usage limit on easy work. Installs two Haiku sub-agents (Explore for code search and reading, chores for mechanical edits and commands) and a CLAUDE.md note that routes every easy task to them, so Opus keeps only planning, debugging and multi-file changes. Use when the user says "limite", hits their Claude limit too fast, or wants cheap models on easy tasks.
 argument-hint: "[--project]"
 disable-model-invocation: true
 ---

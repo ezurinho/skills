@@ -1,15 +1,6 @@
 ---
 name: marketing-landing-page
-description: >
-  Use when the user asks for landing page, homepage CTA, inquiry form, popup,
-  page audit, form redesign, 着陆页, 落地页, 询盘表单, 弹窗, 页面审计, or
-  表单改版. Audit live homepage, product, and inquiry pages against competitor
-  CTAs, forms, and trust signals; write a sourced page audit, form redesign,
-  popup plan, and experiment queue under deliverables/marketing/05-cro/. Read
-  the ledger product_context first; invent no conversion rates, field counts,
-  or competitor URLs. Never paste skill examples into the output. Not for
-  post-submit reply scripts, launch/referral/retention playbooks, paid-media
-  plans, technical site rebuilds, or phase navigation.
+description: Use when the user asks for landing page, homepage CTA, inquiry form, popup, page audit, form redesign, 着陆页, 落地页, 询盘表单, 弹窗, 页面审计, or 表单改版. Audit live homepage, product, and inquiry pages against competitor CTAs, forms, and trust signals; write a sourced page audit, form redesign, popup plan, and experiment queue under deliverables/marketing/05-cro/. Read the ledger product_context first; invent no conversion rates, field counts, or competitor URLs. Never paste skill examples into the output. Not for post-submit reply scripts, launch/referral/retention playbooks, paid-media plans, technical site rebuilds, or phase navigation.
 ---
 
 # 着陆页

@@ -1,5 +1,5 @@
 ---
-name: BSC-Amazon-Rufus-Cosmo
+name: luotwo__BSC-Amazon-Rufus-Cosmo
 description: 审计 Amazon ASIN 在 COSMO、Rufus 和 Listing 转化上的表现，并产出可直接落地的改写方案。用户提到 ASIN 分析、COSMO 审计、Rufus 适配、Listing 评分、语义盲区、Q&A、Backend Search Terms、图片卖点、A+ 方案，或只是说“分析这个 ASIN”“看下这个 listing 为什么卖不好”“帮我重写亚马逊文案”时都应触发；即使用户没有明确说 COSMO 或 Rufus，也优先使用本技能。输入通常是 1 个 ASIN，可附站点和补充证据；输出必须是基于证据的诊断、优先级和可执行文案。
 ---
 

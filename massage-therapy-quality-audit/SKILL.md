@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-quality-audit
-description: |
-  Audit the quality of massage therapist work in clinics, spas and sports settings and drive measurable improvement.
-  TRIGGERS - Use when a massage therapist needs a quality audit for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Audit the quality of massage therapist work in clinics, spas and sports settings and drive measurable improvement. TRIGGERS - Use when a massage therapist needs a quality audit for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

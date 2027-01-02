@@ -1,8 +1,6 @@
 ---
 name: management-presentation
-description: |
-  Create management presentations for investors.
-  TRIGGERS - Use when user needs help with management-presentation related tasks.
+description: Create management presentations for investors. TRIGGERS - Use when user needs help with management-presentation related tasks.
 category: Finance
 version: 1.0
 ---

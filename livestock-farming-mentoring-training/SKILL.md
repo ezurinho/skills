@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe livestock farmer practice.
-  TRIGGERS - Use when a livestock farmer needs a mentoring & training junior staff for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Train and mentor junior colleagues toward competent, safe livestock farmer practice. TRIGGERS - Use when a livestock farmer needs a mentoring & training junior staff for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with homeowners, businesses and vehicle owners.
-  TRIGGERS - Use when a locksmith needs a records & documentation for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Create and maintain accurate, auditable records for work with homeowners, businesses and vehicle owners. TRIGGERS - Use when a locksmith needs a records & documentation for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

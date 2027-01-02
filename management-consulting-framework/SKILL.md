@@ -1,8 +1,6 @@
 ---
 name: management-consulting-framework
-description: |
-  Apply management consulting frameworks.
-  TRIGGERS - Use when user needs help with management-consulting-framework related tasks.
+description: Apply management consulting frameworks. TRIGGERS - Use when user needs help with management-consulting-framework related tasks.
 category: Consulting
 version: 1.0
 ---

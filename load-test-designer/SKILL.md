@@ -1,5 +1,5 @@
 ---
-name: DEV-078-load-test-designer
+name: load-test-designer
 description: "Generated Agentic skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

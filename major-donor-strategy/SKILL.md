@@ -1,8 +1,6 @@
 ---
 name: major-donor-strategy
-description: |
-  Design major donor cultivation strategies.
-  TRIGGERS - Use when user needs help with major-donor-strategy related tasks.
+description: Design major donor cultivation strategies. TRIGGERS - Use when user needs help with major-donor-strategy related tasks.
 category: Nonprofit
 version: 1.0
 ---

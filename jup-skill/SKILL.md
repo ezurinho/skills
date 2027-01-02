@@ -1,5 +1,5 @@
 ---
-name: jupiter-skill
+name: jup-skill
 description: Execute Jupiter API operations on Solana - fetch quotes, sign transactions, execute swaps, prediction markets. Use when implementing token swaps, DCA, limit orders, lending, prediction markets, or any Jupiter integration. Includes scripts for Ultra and Metis swap flows.
 metadata:
   primary_credential: JUP_API_KEY

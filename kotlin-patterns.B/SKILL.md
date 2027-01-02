@@ -1,5 +1,5 @@
 ---
-name: kotlin-patterns
+name: kotlin-patterns.B
 description: Kodeeksempler for Kotlin-backend i Nav. Ktor og Rapids & Rivers står i references/ktor.md; Spring Boot står i references/spring.md.
 license: MIT
 compatibility: Kotlin/JVM backend with Ktor or Spring Boot

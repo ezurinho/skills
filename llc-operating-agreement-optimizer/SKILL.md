@@ -1,5 +1,5 @@
 ---
-name: LEG-099-llc-operating-agreement-optimizer
+name: llc-operating-agreement-optimizer
 description: "Generated Conversational skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

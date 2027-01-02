@@ -1,15 +1,6 @@
 ---
 name: kde-theming
-description: >
-  Create, scaffold, and explain KDE Plasma theming. Covers all four pillars of
-  KDE visual customization: Plasma Styles (SVG desktop themes — panel, widgets,
-  clock), Aurorae window decorations (KWin titlebar/button SVGs), Plasma
-  widgets/plasmoids (QML), and KWin declarative effects. Use this skill whenever
-  the user mentions: making a KDE theme, customizing Plasma appearance, creating
-  a window decoration, writing a plasmoid, KWin effects, "how do I theme X in
-  KDE", "make a Plasma style", or any variation of "KDE theming." Also trigger
-  for questions about SVG element IDs in Plasma, the colors file format, metadata.json
-  for KDE packages, or debugging why a Plasma style isn't loading.
+description: "Create, scaffold, and explain KDE Plasma theming. Covers all four pillars of KDE visual customization: Plasma Styles (SVG desktop themes — panel, widgets, clock), Aurorae window decorations (KWin titlebar/button SVGs), Plasma widgets/plasmoids (QML), and KWin declarative effects. Use this skill whenever the user mentions: making a KDE theme, customizing Plasma appearance, creating a window decoration, writing a plasmoid, KWin effects, \"how do I theme X in KDE\", \"make a Plasma style\", or any variation of \"KDE theming.\" Also trigger for questions about SVG element IDs in Plasma, the colors file format, metadata.json for KDE packages, or debugging why a Plasma style isn't loading."
 ---
 
 # KDE Theming

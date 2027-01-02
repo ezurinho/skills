@@ -1,15 +1,9 @@
 ---
 name: meeting-scheduler-helper
-description: 'Configure with meeting scheduler helper operations. Auto-activating
-  skill for Business Automation.
+description: "'Configure with meeting scheduler helper operations. Auto-activating skill for Business Automation. Triggers on: meeting scheduler helper, meeting scheduler helper Part of the Business Automation skill category. Use when working with meeting scheduler helper functionality. Trigger with phrases like \"meeting scheduler helper\", \"meeting helper\", \"meeting\". '"
 
-  Triggers on: meeting scheduler helper, meeting scheduler helper
 
-  Part of the Business Automation skill category. Use when working with meeting scheduler
-  helper functionality. Trigger with phrases like "meeting scheduler helper", "meeting
-  helper", "meeting".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

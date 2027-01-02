@@ -1,7 +1,6 @@
 ---
 name: migrating-nextjs-to-python
-description: >-
-  Translates Next.js JavaScript/TypeScript API routes (req, res) into clean FastAPI Python backend endpoints. Use when translating server-side API endpoints, request validation interfaces, and database handlers to Python. Don't use for frontend React component migration, building Dockerfiles, or creating GitHub backlogs.
+description: Translates Next.js JavaScript/TypeScript API routes (req, res) into clean FastAPI Python backend endpoints. Use when translating server-side API endpoints, request validation interfaces, and database handlers to Python. Don't use for frontend React component migration, building Dockerfiles, or creating GitHub backlogs.
 ---
 
 # Migrating Next.js to Python Backend

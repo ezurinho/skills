@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising mechanical engineer.
-  TRIGGERS - Use when a mechanical engineer needs a continuing professional development plan for manufacturing and product clients in design offices, factories and test facilities.
+description: Plan and evidence continuing professional development for a practising mechanical engineer. TRIGGERS - Use when a mechanical engineer needs a continuing professional development plan for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

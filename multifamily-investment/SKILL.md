@@ -1,8 +1,6 @@
 ---
 name: multifamily-investment
-description: |
-  Guide multifamily investment analysis.
-  TRIGGERS - Use when user needs help with multifamily-investment related tasks.
+description: Guide multifamily investment analysis. TRIGGERS - Use when user needs help with multifamily-investment related tasks.
 category: Real Estate
 version: 1.0
 ---

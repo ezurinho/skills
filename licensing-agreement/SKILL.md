@@ -1,8 +1,6 @@
 ---
 name: licensing-agreement
-description: |
-  Draft licensing agreement outlines with terms.
-  TRIGGERS - Use when user needs help with licensing-agreement related tasks.
+description: Draft licensing agreement outlines with terms. TRIGGERS - Use when user needs help with licensing-agreement related tasks.
 category: Legal
 version: 1.0
 ---

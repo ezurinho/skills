@@ -1,5 +1,5 @@
 ---
-name: 语言特性对比
+name: language-features
 description: "对比主流编程语言对各种范式特性的支持程度，帮助技术选型和跨语言学习。"
 license: MIT
 ---

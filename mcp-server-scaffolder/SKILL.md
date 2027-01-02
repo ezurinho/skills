@@ -1,11 +1,6 @@
 ---
 name: mcp-server-scaffolder
-description: >-
-  Scaffolds a Python FastMCP server with tools, a resource, a prompt, stdio and HTTP entry
-  points, pytest tests, and client config snippets. Use when an engineer says "scaffold an
-  MCP server", "create a FastMCP server for our test data", "start a new MCP server in
-  Python", or describes the tools they need. Produces a project layout, server.py, tests,
-  and Claude config snippets, a draft the engineer runs and verifies.
+description: Scaffolds a Python FastMCP server with tools, a resource, a prompt, stdio and HTTP entry points, pytest tests, and client config snippets. Use when an engineer says "scaffold an MCP server", "create a FastMCP server for our test data", "start a new MCP server in Python", or describes the tools they need. Produces a project layout, server.py, tests, and Claude config snippets, a draft the engineer runs and verifies.
 license: MIT
 metadata:
   author: TheTestingAcademy

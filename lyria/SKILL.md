@@ -1,12 +1,6 @@
 ---
 name: lyria
-description: >
-  Generative music and audio synthesis from text prompts or reference images
-  using Google Lyria models. Generates 44.1 kHz stereo music clips, full songs
-  with custom lyrics, and instrumental soundtracks using lyria-3.5 and
-  lyria-3-clip-preview, with support for multimodal image inputs and MP3/WAV
-  export. Activate when composing background music, generating songs, creating
-  soundtracks from images, or producing AI audio clips.
+description: Generative music and audio synthesis from text prompts or reference images using Google Lyria models. Generates 44.1 kHz stereo music clips, full songs with custom lyrics, and instrumental soundtracks using lyria-3.5 and lyria-3-clip-preview, with support for multimodal image inputs and MP3/WAV export. Activate when composing background music, generating songs, creating soundtracks from images, or producing AI audio clips.
 license: Apache-2.0
 metadata:
   category: media

@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising marine engineer.
-  TRIGGERS - Use when a marine engineer needs a continuing professional development plan for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Plan and evidence continuing professional development for a practising marine engineer. TRIGGERS - Use when a marine engineer needs a continuing professional development plan for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

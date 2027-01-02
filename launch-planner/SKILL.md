@@ -1,12 +1,6 @@
 ---
 name: launch-planner
-description: >-
-  Launch Planner. Plans the launch once it is paid for. Works backwards from the earliest date you promised
-  a paying customer: requirements confirmed, feature complete, customers testing, fixes, first ship, then the
-  rest. The public launch comes last, behind a gate that stays closed until someone has the product, nobody is
-  late, and everything they paid for is built. Use when the user says "launch plan", "when do we launch",
-  "are we on track", "what's next", "plan the launch", "can we launch yet", "launch checklist", or once
-  customers have paid.
+description: "Launch Planner. Plans the launch once it is paid for. Works backwards from the earliest date you promised a paying customer: requirements confirmed, feature complete, customers testing, fixes, first ship, then the rest. The public launch comes last, behind a gate that stays closed until someone has the product, nobody is late, and everything they paid for is built. Use when the user says \"launch plan\", \"when do we launch\", \"are we on track\", \"what's next\", \"plan the launch\", \"can we launch yet\", \"launch checklist\", or once customers have paid."
 argument-hint: "[plan | status | gate]"
 ---
 

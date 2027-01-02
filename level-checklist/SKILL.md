@@ -1,8 +1,6 @@
 ---
 name: level-checklist
-description: >-
-  Builds a level QA checklist from layout goals the user describes. Use when the
-  user asks what to verify in a level before playtest.
+description: Builds a level QA checklist from layout goals the user describes. Use when the user asks what to verify in a level before playtest.
 license: Apache-2.0
 metadata:
   category: gaming

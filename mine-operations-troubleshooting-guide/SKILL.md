@@ -1,8 +1,6 @@
 ---
 name: mine-operations-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a mine operations manager meets in mines and processing plants.
-  TRIGGERS - Use when a mine operations manager needs a troubleshooting & problem solving for mining companies and mineral buyers in mines and processing plants.
+description: Diagnose and resolve common problems a mine operations manager meets in mines and processing plants. TRIGGERS - Use when a mine operations manager needs a troubleshooting & problem solving for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

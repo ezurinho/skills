@@ -1,20 +1,6 @@
 ---
 name: live-app-security-audit
-description: >-
-  Runtime security audit of any deployed, live web application. Use proactively
-  whenever the user asks to audit a live URL, scan a deployed app, check the
-  production posture of a running site, vet a "vibe-coded" app, pentest a live
-  or deployed app, or run any of the seven checks on a running target: security
-  headers, TLS/SSL, frontend-bundle secrets, localStorage tokens,
-  unauthenticated endpoints, login rate-limiting, and username enumeration.
-  Triggers on phrases like audit my live site, scan my deployed app, run an SSL
-  Labs scan, are my API keys exposed, test login rate limiting, password reset
-  enumeration, penetration test the production site, production/live/runtime
-  security audit. Step 0 requires target-ownership confirmation before any step,
-  and separate consent for active probes (rate-limit, enumeration). Writes a
-  dated report to audit/YYYY-MM-DD/live-audit.md. Complementary to
-  security-vulnerability-scan (static source review); if neither a live URL nor
-  a source tree is given, ask which and offer both.
+description: "Runtime security audit of any deployed, live web application. Use proactively whenever the user asks to audit a live URL, scan a deployed app, check the production posture of a running site, vet a \"vibe-coded\" app, pentest a live or deployed app, or run any of the seven checks on a running target: security headers, TLS/SSL, frontend-bundle secrets, localStorage tokens, unauthenticated endpoints, login rate-limiting, and username enumeration. Triggers on phrases like audit my live site, scan my deployed app, run an SSL Labs scan, are my API keys exposed, test login rate limiting, password reset enumeration, penetration test the production site, production/live/runtime security audit. Step 0 requires target-ownership confirmation before any step, and separate consent for active probes (rate-limit, enumeration). Writes a dated report to audit/YYYY-MM-DD/live-audit.md. Complementary to security-vulnerability-scan (static source review); if neither a live URL nor a source tree is given, ask which and offer both."
 allowed-tools: Read, Grep, Bash, WebFetch, Write
 disallowed-tools: Edit, NotebookEdit
 ---

@@ -1,8 +1,6 @@
 ---
 name: maintainer-orchestrator
-description:
-  "Delegated PR maintenance: update open PRs, address AI GitHub review comments,
-  resolve threads, fix merge conflicts, and keep PRs merge-ready."
+description: "Delegated PR maintenance: update open PRs, address AI GitHub review comments, resolve threads, fix merge conflicts, and keep PRs merge-ready."
 ---
 
 # Maintainer Orchestrator

@@ -1,5 +1,5 @@
 ---
-name: roblox-story-kit
+name: kit
 description: Make an original Roblox-style 3D animated story video (9:16 short, 60-120s, "In this world, X makes you Y" format, first-person narrator) end to end on this computer in Blender, with ElevenLabs voice, polished lighting/camera/props, sound effects, captions and music. v2 adds approval gates (voice sample, look-dev pack, script), natural-pace narration, camera recipes, a lighting/grade system and a pacing checker. Use when the user says "roblox story", "roblox animation video", "make a story video about X", "make a roblox short about X", asks for story ideas for this format, or sends popular Roblox animation videos to learn from. Also for first-time setup or updating of the kit ("set up the roblox kit", "update the roblox kit").
 ---
 

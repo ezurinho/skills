@@ -1,7 +1,6 @@
 ---
 name: navan-cost-tuning
-description: >-
-  Analyze Navan travel, expense, integration, and operating costs without freezing mutable prices. Use when setting budgets or evaluating workflow tradeoffs. Trigger with "reduce Navan cost", "Navan budget", or "control travel spend".
+description: Analyze Navan travel, expense, integration, and operating costs without freezing mutable prices. Use when setting budgets or evaluating workflow tradeoffs. Trigger with "reduce Navan cost", "Navan budget", or "control travel spend".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<program> <period> <budget-owner>"
 version: 1.9.0

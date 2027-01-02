@@ -1,8 +1,6 @@
 ---
 name: medical-tourism-plan
-description: |
-  Design medical tourism packages.
-  TRIGGERS - Use when user needs help with medical-tourism-plan related tasks.
+description: Design medical tourism packages. TRIGGERS - Use when user needs help with medical-tourism-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

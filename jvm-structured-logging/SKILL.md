@@ -1,10 +1,6 @@
 ---
 name: jvm-structured-logging
-description: >-
-  Use when writing or editing a log call (log.info, log.warn, log.error,
-  log.debug, logger.*) in Kotlin or Java with logstash-logback
-  StructuredArguments on the classpath, including interpolating values into
-  the message, SLF4J {}, or kv("exception", ...).
+description: Use when writing or editing a log call (log.info, log.warn, log.error, log.debug, logger.*) in Kotlin or Java with logstash-logback StructuredArguments on the classpath, including interpolating values into the message, SLF4J {}, or kv("exception", ...).
 ---
 
 # JVM Structured Logging

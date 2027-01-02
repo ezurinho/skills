@@ -1,8 +1,6 @@
 ---
 name: medical-staff-governance
-description: |
-  Design medical staff governance structures.
-  TRIGGERS - Use when user needs help with medical-staff-governance related tasks.
+description: Design medical staff governance structures. TRIGGERS - Use when user needs help with medical-staff-governance related tasks.
 category: Healthcare
 version: 1.0
 ---

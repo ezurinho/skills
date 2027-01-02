@@ -1,7 +1,6 @@
 ---
 name: math-dependency-graph
-description: >-
-  Use when the user asks for a direct assumptions-to-results dependency graph of a LaTeX mathematical document. Do not use for proof, notation, prose, or literature review.
+description: Use when the user asks for a direct assumptions-to-results dependency graph of a LaTeX mathematical document. Do not use for proof, notation, prose, or literature review.
 ---
 
 

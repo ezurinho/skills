@@ -1,5 +1,5 @@
 ---
-name: {{name}}
+name: model-family
 description: Start with the model family this covers, because the install picker shows only the first 57 characters. Then say when an agent should use it, with trigger phrases, product names, aliases, CLI binaries and common error strings, and which sibling skill to use instead when out of scope. Keep the whole text at or under 1024 characters.
 license: MIT
 compatibility: Where it runs and what it needs (OS, hardware, shell, curl and jq). Which actions need the user's explicit approval.

@@ -1,8 +1,6 @@
 ---
 name: move-management
-description: |
-  Plan office moves with logistics.
-  TRIGGERS - Use when user needs help with move-management related tasks.
+description: Plan office moves with logistics. TRIGGERS - Use when user needs help with move-management related tasks.
 category: Operations
 version: 1.0
 ---

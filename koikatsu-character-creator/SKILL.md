@@ -1,5 +1,5 @@
 ---
-name: koikatsu-character-creator-agent
+name: koikatsu-character-creator
 description: Comprehensive instructions for a vision-capable LLM agent to autonomously control a PC, navigate the Koikatsu Character Maker UI, and iteratively generate a 3D character card that accurately matches a reference image.
 ---
 

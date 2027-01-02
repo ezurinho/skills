@@ -1,5 +1,5 @@
 ---
-name: Do_Stuff
+name: messy-skill
 description: helper
 ---
 

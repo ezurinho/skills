@@ -1,4 +1,5 @@
 ---
+name: multi-jurisdictional-research-zacharie-laik
 metadata:
   author: "Zacharie Laïk"
   license: "mit"

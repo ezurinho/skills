@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-emergency-procedure
-description: |
-  Respond to emergencies in clients' premises and vehicles calmly, in role and in the right order.
-  TRIGGERS - Use when a locksmith needs a emergency response procedure for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Respond to emergencies in clients' premises and vehicles calmly, in role and in the right order. TRIGGERS - Use when a locksmith needs a emergency response procedure for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

@@ -1,16 +1,6 @@
 ---
 name: m365-azure-carve-out
-description: >-
-  IT carve-out, divestiture or tenant split for Microsoft 365, Entra ID, on-prem Active Directory
-  and Azure: discovery, topology and dependency mapping, separation approach per system, Day One
-  design, TSA scoping and exit, and Microsoft-native tenant-to-tenant migration (cross-tenant
-  mailbox, OneDrive, SharePoint, Migration Orchestrator, Azure subscription directory transfer).
-  Use whenever the user mentions carve-out, divestiture, spin-off, separation, TSA, entanglement,
-  "split the tenant", T2T or cross-tenant migration, M&A IT integration, domain move between
-  tenants, AD forest separation, or asks which apps, groups, sites, subscriptions or identities
-  are shared between two business units. Also use for building an inventory, dependency graph or
-  entanglement register of an M365/Azure estate, including for non-admin users who must map the
-  estate without admin rights or the other side's cooperation.
+description: "IT carve-out, divestiture or tenant split for Microsoft 365, Entra ID, on-prem Active Directory and Azure: discovery, topology and dependency mapping, separation approach per system, Day One design, TSA scoping and exit, and Microsoft-native tenant-to-tenant migration (cross-tenant mailbox, OneDrive, SharePoint, Migration Orchestrator, Azure subscription directory transfer). Use whenever the user mentions carve-out, divestiture, spin-off, separation, TSA, entanglement, \"split the tenant\", T2T or cross-tenant migration, M&A IT integration, domain move between tenants, AD forest separation, or asks which apps, groups, sites, subscriptions or identities are shared between two business units. Also use for building an inventory, dependency graph or entanglement register of an M365/Azure estate, including for non-admin users who must map the estate without admin rights or the other side's cooperation."
 ---
 
 # M365 / Azure carve-out

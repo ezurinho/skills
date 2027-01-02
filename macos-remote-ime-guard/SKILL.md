@@ -1,10 +1,6 @@
 ---
 name: macos-remote-ime-guard
-description: >-
-  Installs, upgrades, verifies, and troubleshoots a native Swift + Hammerspoon HID guard
-  for NetEase UU Remote (网易 UU 远程) / ToDesk + DoubaoIme (豆包输入法) on macOS. Use for
-  远程打字上不了屏, 手机语音直输终端, 豆包 vk=0 拦截 / markedText 吞字, or remote-ime-guard setup.
-  Not for general macOS triage (macos-troubleshooting) or general Hammerspoon hotkey/window setup.
+description: Installs, upgrades, verifies, and troubleshoots a native Swift + Hammerspoon HID guard for NetEase UU Remote (网易 UU 远程) / ToDesk + DoubaoIme (豆包输入法) on macOS. Use for 远程打字上不了屏, 手机语音直输终端, 豆包 vk=0 拦截 / markedText 吞字, or remote-ime-guard setup. Not for general macOS triage (macos-troubleshooting) or general Hammerspoon hotkey/window setup.
 ---
 
 # macOS Remote IME Guard

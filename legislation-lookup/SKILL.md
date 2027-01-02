@@ -1,10 +1,6 @@
 ---
 name: legislation-lookup
-description: |
-  Look up a UK Act of Parliament or Statutory Instrument and retrieve a specific
-  section. Returns the section text, in-force status, and territorial extent.
-  Use when someone asks "what does the law say about X?" or "find me the section
-  on X". Requires the UK Legal MCP server to be connected.
+description: Look up a UK Act of Parliament or Statutory Instrument and retrieve a specific section. Returns the section text, in-force status, and territorial extent. Use when someone asks "what does the law say about X?" or "find me the section on X". Requires the UK Legal MCP server to be connected.
 ---
 
 # Quick Legislation Lookup

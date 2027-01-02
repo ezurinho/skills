@@ -1,5 +1,5 @@
 ---
-name: LEG-081-litigation-hold-notice
+name: litigation-hold-notice
 description: "Generated Generative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

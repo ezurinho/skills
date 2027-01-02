@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a massage therapist needs a case conference & meeting notes for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a massage therapist needs a case conference & meeting notes for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

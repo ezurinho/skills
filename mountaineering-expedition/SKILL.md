@@ -1,8 +1,6 @@
 ---
 name: mountaineering-expedition
-description: |
-  Plan mountaineering expeditions.
-  TRIGGERS - Use when user needs help with mountaineering-expedition related tasks.
+description: Plan mountaineering expeditions. TRIGGERS - Use when user needs help with mountaineering-expedition related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: nearshoring-strategy
-description: |
-  Design nearshoring strategies.
-  TRIGGERS - Use when user needs help with nearshoring-strategy related tasks.
+description: Design nearshoring strategies. TRIGGERS - Use when user needs help with nearshoring-strategy related tasks.
 category: Supply Chain
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: matchmaking-design
-description: |
-  Design matchmaking systems for multiplayer games.
-  TRIGGERS - Use when user needs help with matchmaking-design related tasks.
+description: Design matchmaking systems for multiplayer games. TRIGGERS - Use when user needs help with matchmaking-design related tasks.
 category: Gaming
 version: 1.0
 ---

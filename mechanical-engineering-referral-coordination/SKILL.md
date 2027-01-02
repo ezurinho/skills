@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-referral-coordination
-description: |
-  Refer manufacturing and product clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a mechanical engineer needs a referral & coordination for manufacturing and product clients in design offices, factories and test facilities.
+description: Refer manufacturing and product clients onward and coordinate with other professionals and services. TRIGGERS - Use when a mechanical engineer needs a referral & coordination for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

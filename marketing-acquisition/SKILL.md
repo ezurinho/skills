@@ -1,18 +1,6 @@
 ---
 name: marketing-acquisition
-description: >
-  Use when the user wants to build acquisition channels, run Phase 4
-  Acquisition, 获客, 获客阶段, 社媒内容, 付费广告, 开发信, 冷邮件, 邮件序列,
-  制定社媒内容计划, 帮我写开发信, 我要跑付费广告, 先跑一遍 acquisition
-  阶段, or a full acquisition pass that needs social content, paid
-  advertising, and email outreach together. Coordinate
-  marketing-social-content, marketing-paid-advertising, and
-  marketing-email-outreach from the product context named in the
-  ledger; enforce hard dependencies before each method; write
-  strategy docs and matching tables under
-  deliverables/marketing/04-acquisition/. Not for a single ad
-  campaign, email-sequence-only work, organic calendar only,
-  product-profile setup, or phase navigation.
+description: Use when the user wants to build acquisition channels, run Phase 4 Acquisition, 获客, 获客阶段, 社媒内容, 付费广告, 开发信, 冷邮件, 邮件序列, 制定社媒内容计划, 帮我写开发信, 我要跑付费广告, 先跑一遍 acquisition 阶段, or a full acquisition pass that needs social content, paid advertising, and email outreach together. Coordinate marketing-social-content, marketing-paid-advertising, and marketing-email-outreach from the product context named in the ledger; enforce hard dependencies before each method; write strategy docs and matching tables under deliverables/marketing/04-acquisition/. Not for a single ad campaign, email-sequence-only work, organic calendar only, product-profile setup, or phase navigation.
 ---
 
 # 营销获客阶段

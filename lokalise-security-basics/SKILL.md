@@ -1,9 +1,6 @@
 ---
 name: lokalise-security-basics
-description: |
-  Audit Lokalise token exposure, separate read and write tokens, validate translations for script injection, and verify webhook secrets.
-  Use when securing a Lokalise integration or its CI pipeline.
-  Trigger with "secure my Lokalise tokens", "scan for Lokalise secrets".
+description: Audit Lokalise token exposure, separate read and write tokens, validate translations for script injection, and verify webhook secrets. Use when securing a Lokalise integration or its CI pipeline. Trigger with "secure my Lokalise tokens", "scan for Lokalise secrets".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Grep
 version: 1.16.0
 license: MIT

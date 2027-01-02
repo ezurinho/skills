@@ -1,8 +1,6 @@
 ---
 name: net-zero-roadmap
-description: |
-  Create net-zero emissions roadmaps with milestones.
-  TRIGGERS - Use when user needs help with net-zero-roadmap related tasks.
+description: Create net-zero emissions roadmaps with milestones. TRIGGERS - Use when user needs help with net-zero-roadmap related tasks.
 category: Sustainability
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: FIN-004-lbo-model-creator
+name: lbo-model-creator
 description: "Generated Conversational skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

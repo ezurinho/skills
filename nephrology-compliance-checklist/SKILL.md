@@ -1,8 +1,6 @@
 ---
 name: nephrology-compliance-checklist
-description: |
-  Check work in a renal unit and dialysis centre against the laws, standards and codes that govern a nephrologist.
-  TRIGGERS - Use when a nephrologist needs a compliance & standards checklist for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Check work in a renal unit and dialysis centre against the laws, standards and codes that govern a nephrologist. TRIGGERS - Use when a nephrologist needs a compliance & standards checklist for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

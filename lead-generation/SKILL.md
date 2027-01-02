@@ -1,17 +1,6 @@
 ---
 name: lead-generation
-description: >
-  Use when starting B2B lead generation, 获客, 客户开发, ICP, 找客户,
-  分销商调研, 联系人采集, 冷邮件, 开发信, 外展, LinkedIn 获客, 社媒调研,
-  social listening, OpenCLI 取证, 定向开发,
-  when the user asks 下一步获客 or about 回信, 退信, 询盘, when the operator
-  reports an outreach email is sent (发了), or comments on a draft (改一下,
-  可以了). Read state/lead-status.md first, read lead-line feedback with
-  scripts/next_step.py --line 获客, pick one action by
-  docs/feedback-rules.md, pass the evidence gate, revise outgoing copy with
-  the operator until they say it is fine, tell the operator, update the
-  ledger. Use this navigator rather than a parallel pipeline. Greetings get
-  a phase recap only. Marketing-tree work stays with marketing-orchestrator.
+description: Use when starting B2B lead generation, 获客, 客户开发, ICP, 找客户, 分销商调研, 联系人采集, 冷邮件, 开发信, 外展, LinkedIn 获客, 社媒调研, social listening, OpenCLI 取证, 定向开发, when the user asks 下一步获客 or about 回信, 退信, 询盘, when the operator reports an outreach email is sent (发了), or comments on a draft (改一下, 可以了). Read state/lead-status.md first, read lead-line feedback with scripts/next_step.py --line 获客, pick one action by docs/feedback-rules.md, pass the evidence gate, revise outgoing copy with the operator until they say it is fine, tell the operator, update the ledger. Use this navigator rather than a parallel pipeline. Greetings get a phase recap only. Marketing-tree work stays with marketing-orchestrator.
 ---
 
 # 获客编排（导航）

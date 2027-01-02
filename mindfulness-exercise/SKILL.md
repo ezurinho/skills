@@ -1,8 +1,6 @@
 ---
 name: mindfulness-exercise
-description: |
-  Design mindfulness exercises for stress reduction.
-  TRIGGERS - Use when user needs help with mindfulness-exercise related tasks.
+description: Design mindfulness exercises for stress reduction. TRIGGERS - Use when user needs help with mindfulness-exercise related tasks.
 category: Personal Development
 version: 1.0
 ---

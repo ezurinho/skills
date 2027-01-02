@@ -1,14 +1,9 @@
 ---
 name: klingai-known-pitfalls
-description: 'Avoid common mistakes when using Kling AI API. Use when troubleshooting
-  or learning best
+description: "'Avoid common mistakes when using Kling AI API. Use when troubleshooting or learning best practices. Trigger with phrases like ''klingai pitfalls'', ''kling ai mistakes'', ''klingai gotchas'', ''klingai best practices''. '"
 
-  practices. Trigger with phrases like ''klingai pitfalls'', ''kling ai mistakes'',
-  ''klingai gotchas'',
 
-  ''klingai best practices''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

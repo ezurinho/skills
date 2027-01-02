@@ -1,7 +1,6 @@
 ---
 name: linkup-fetch
-description: >
-  Use Linkup Fetch to read one known URL as Markdown. Trigger for linkup-fetch, known-page retrieval, renderJs, or reading a discovered Linkup source. Also trigger for choosing Fetch versus Search scraping and handling incomplete, blocked, or JavaScript-rendered pages.
+description: Use Linkup Fetch to read one known URL as Markdown. Trigger for linkup-fetch, known-page retrieval, renderJs, or reading a discovered Linkup source. Also trigger for choosing Fetch versus Search scraping and handling incomplete, blocked, or JavaScript-rendered pages.
 ---
 
 # Linkup Fetch

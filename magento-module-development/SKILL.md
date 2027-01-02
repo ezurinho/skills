@@ -2,7 +2,7 @@
 name: magento-module-development
 description: "Build custom Magento 2 modules using dependency injection, plugins, observers, and service contracts to extend core functionality cleanly"
 category: platform-magento
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [magento, magento2, module, dependency-injection, service-contracts, plugins, observers]

@@ -1,8 +1,6 @@
 ---
 name: kubernetes-cluster-design
-description: |
-  Design Kubernetes cluster architectures.
-  TRIGGERS - Use when user needs help with kubernetes-cluster-design related tasks.
+description: Design Kubernetes cluster architectures. TRIGGERS - Use when user needs help with kubernetes-cluster-design related tasks.
 category: DevOps
 version: 1.0
 ---

@@ -1,16 +1,11 @@
 ---
 name: klaviyo-rate-limits
-description: 'Implement Klaviyo rate limiting, backoff, and request queuing patterns.
+description: "'Implement Klaviyo rate limiting, backoff, and request queuing patterns. Use when handling 429 errors, implementing retry logic, or optimizing API request throughput for Klaviyo. Trigger with phrases like \"klaviyo rate limit\", \"klaviyo throttling\", \"klaviyo 429\", \"klaviyo retry\", \"klaviyo backoff\", \"klaviyo Retry-After\". '"
 
-  Use when handling 429 errors, implementing retry logic,
 
-  or optimizing API request throughput for Klaviyo.
 
-  Trigger with phrases like "klaviyo rate limit", "klaviyo throttling",
 
-  "klaviyo 429", "klaviyo retry", "klaviyo backoff", "klaviyo Retry-After".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

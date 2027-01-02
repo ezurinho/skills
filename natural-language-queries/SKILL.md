@@ -6,8 +6,8 @@ author: Happy Technologies LLC
 tags: [itsm, search, natural-language, queries]
 platforms: [claude-code, claude-desktop]
 tools:
-  mcp: [SN-Natural-Language-Search, SN-Query-Table]
-  rest: ["/api/now/table/{table}"]
+- "mcp: [SN-Natural-Language-Search"
+- "SN-Query-Table] rest: [\"/api/now/table/{table}\"]"
 complexity: beginner
 estimated_time: 5-10 minutes
 ---

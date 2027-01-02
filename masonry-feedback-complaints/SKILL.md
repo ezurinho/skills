@@ -1,8 +1,6 @@
 ---
 name: masonry-feedback-complaints
-description: |
-  Collect feedback from builders, homeowners and heritage organisations and handle complaints fairly and visibly.
-  TRIGGERS - Use when a mason and bricklayer needs a feedback & complaints handling for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Collect feedback from builders, homeowners and heritage organisations and handle complaints fairly and visibly. TRIGGERS - Use when a mason and bricklayer needs a feedback & complaints handling for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

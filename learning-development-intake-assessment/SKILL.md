@@ -1,8 +1,6 @@
 ---
 name: learning-development-intake-assessment
-description: |
-  Run a structured intake and initial assessment for employees and organisational leaders in organisations across all sectors.
-  TRIGGERS - Use when a learning and development specialist needs a intake & initial assessment for employees and organisational leaders in organisations across all sectors.
+description: Run a structured intake and initial assessment for employees and organisational leaders in organisations across all sectors. TRIGGERS - Use when a learning and development specialist needs a intake & initial assessment for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

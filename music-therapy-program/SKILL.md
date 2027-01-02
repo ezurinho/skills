@@ -1,8 +1,6 @@
 ---
 name: music-therapy-program
-description: |
-  Design music therapy programs.
-  TRIGGERS - Use when user needs help with music-therapy-program related tasks.
+description: Design music therapy programs. TRIGGERS - Use when user needs help with music-therapy-program related tasks.
 category: Music Industry
 version: 1.0
 ---

@@ -1,16 +1,11 @@
 ---
 name: maintainx-deploy-integration
-description: 'Deploy MaintainX integrations to production environments.
+description: "'Deploy MaintainX integrations to production environments. Use when deploying to cloud platforms, configuring production environments, or automating deployment pipelines for MaintainX integrations. Trigger with phrases like \"deploy maintainx\", \"maintainx deployment\", \"maintainx cloud deploy\", \"maintainx kubernetes\", \"maintainx docker\". '"
 
-  Use when deploying to cloud platforms, configuring production environments,
 
-  or automating deployment pipelines for MaintainX integrations.
 
-  Trigger with phrases like "deploy maintainx", "maintainx deployment",
 
-  "maintainx cloud deploy", "maintainx kubernetes", "maintainx docker".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(docker:*), Bash(kubectl:*)
 version: 1.12.0
 license: MIT

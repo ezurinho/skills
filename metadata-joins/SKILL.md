@@ -1,5 +1,5 @@
 ---
-name: bio-expression-matrix-metadata-joins
+name: metadata-joins
 description: Merge sample metadata with count matrices and add gene annotations. Use when preparing data for differential expression analysis or visualization.
 tool_type: mixed
 primary_tool: pandas

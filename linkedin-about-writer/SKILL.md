@@ -1,8 +1,6 @@
 ---
 name: linkedin-about-writer
-description: |
-  Write LinkedIn About sections with storytelling and keyword optimization.
-  TRIGGERS - Use when user needs help with linkedin-about-writer related tasks.
+description: Write LinkedIn About sections with storytelling and keyword optimization. TRIGGERS - Use when user needs help with linkedin-about-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

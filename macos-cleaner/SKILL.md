@@ -1,10 +1,6 @@
 ---
 name: macos-cleaner
-description: >-
-  Diagnoses and safely reclaims macOS disk space: caches, logs, app remnants, large/duplicate files,
-  Docker/OrbStack, Chromium code-sign clones, developer caches, and an interactive disk usage tree. Use when a Mac is low on storage,
-  shows “Caching needs more space”, when consolidating old task evidence, or before deleting anything to avoid data loss. Not for
-  Windows/Linux or permission issues (use macos-permissions).
+description: "Diagnoses and safely reclaims macOS disk space: caches, logs, app remnants, large/duplicate files, Docker/OrbStack, Chromium code-sign clones, developer caches, and an interactive disk usage tree. Use when a Mac is low on storage, shows “Caching needs more space”, when consolidating old task evidence, or before deleting anything to avoid data loss. Not for Windows/Linux or permission issues (use macos-permissions)."
 ---
 
 # macOS Cleaner

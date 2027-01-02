@@ -1,16 +1,11 @@
 ---
 name: lokalise-webhooks-events
-description: 'Implement Lokalise webhook handling and event processing.
+description: "'Implement Lokalise webhook handling and event processing. Use when setting up webhook endpoints, handling translation events, or building automation based on Lokalise notifications. Trigger with phrases like \"lokalise webhook\", \"lokalise events\", \"lokalise notifications\", \"handle lokalise events\", \"lokalise automation\". '"
 
-  Use when setting up webhook endpoints, handling translation events,
 
-  or building automation based on Lokalise notifications.
 
-  Trigger with phrases like "lokalise webhook", "lokalise events",
 
-  "lokalise notifications", "handle lokalise events", "lokalise automation".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.16.0
 license: MIT

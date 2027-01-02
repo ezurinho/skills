@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a massage therapist.
-  TRIGGERS - Use when a massage therapist needs a cost estimates & quotes for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Build transparent, defensible cost estimates and quotes as a massage therapist. TRIGGERS - Use when a massage therapist needs a cost estimates & quotes for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

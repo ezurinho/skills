@@ -1,5 +1,5 @@
 ---
-name: LEG-016-legal-brief-summarizer
+name: legal-brief-summarizer
 description: "Generated Generative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

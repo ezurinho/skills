@@ -1,11 +1,7 @@
 ---
 name: loki
 version: 1.0.0
-description: >
-  Grafana Loki log aggregation reference. Covers LogQL query
-  language (stream selectors, line filters, JSON/logfmt parsers,
-  aggregations), Loki vs ELK comparison, Helm deployment,
-  Promtail and Grafana Alloy agent config, and storage setup.
+description: Grafana Loki log aggregation reference. Covers LogQL query language (stream selectors, line filters, JSON/logfmt parsers, aggregations), Loki vs ELK comparison, Helm deployment, Promtail and Grafana Alloy agent config, and storage setup.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

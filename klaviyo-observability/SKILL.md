@@ -1,17 +1,11 @@
 ---
 name: klaviyo-observability
-description: 'Set up observability for Klaviyo integrations with metrics, traces,
-  and alerts.
+description: "'Set up observability for Klaviyo integrations with metrics, traces, and alerts. Use when implementing monitoring for Klaviyo API operations, setting up dashboards, or configuring alerting for Klaviyo integration health. Trigger with phrases like \"klaviyo monitoring\", \"klaviyo metrics\", \"klaviyo observability\", \"monitor klaviyo\", \"klaviyo alerts\", \"klaviyo tracing\". '"
 
-  Use when implementing monitoring for Klaviyo API operations, setting up dashboards,
 
-  or configuring alerting for Klaviyo integration health.
 
-  Trigger with phrases like "klaviyo monitoring", "klaviyo metrics",
 
-  "klaviyo observability", "monitor klaviyo", "klaviyo alerts", "klaviyo tracing".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

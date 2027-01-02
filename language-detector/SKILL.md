@@ -1,5 +1,5 @@
 ---
-name: DAT-079-language-detector
+name: language-detector
 description: "Generated Conversational skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

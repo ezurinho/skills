@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-new-client-onboarding
-description: |
-  Onboard meat, milk and egg buyers and the food chain smoothly into a livestock farmer's service in farms and livestock units.
-  TRIGGERS - Use when a livestock farmer needs a new client onboarding pack for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Onboard meat, milk and egg buyers and the food chain smoothly into a livestock farmer's service in farms and livestock units. TRIGGERS - Use when a livestock farmer needs a new client onboarding pack for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

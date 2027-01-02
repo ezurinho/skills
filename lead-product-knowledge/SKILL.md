@@ -1,15 +1,6 @@
 ---
 name: lead-product-knowledge
-description: >
-  Use when the user says product knowledge, product training, pitch
-  playbook, objection handling, product 101, compliance matrix, 产品知识,
-  产品培训, 话术手册, or 异议处理; when sales or training needs bilingual
-  buyer-ready expertise from specs; or when preparing trade-show or
-  sales-call materials. Read the fact-source entry docs/fact-sources.md; do not copy that archive into this repo.
-  Classify the family, verify benchmarks and regional compliance, then
-  write a sales or training report at brief, full, or deep_dive depth.
-  Invent no certifications, tests, or numbers. Not for ICP interviews,
-  USP extraction, competitor crawls, or phase navigation.
+description: Use when the user says product knowledge, product training, pitch playbook, objection handling, product 101, compliance matrix, 产品知识, 产品培训, 话术手册, or 异议处理; when sales or training needs bilingual buyer-ready expertise from specs; or when preparing trade-show or sales-call materials. Read the fact-source entry docs/fact-sources.md; do not copy that archive into this repo. Classify the family, verify benchmarks and regional compliance, then write a sales or training report at brief, full, or deep_dive depth. Invent no certifications, tests, or numbers. Not for ICP interviews, USP extraction, competitor crawls, or phase navigation.
 ---
 
 # 产品知识教练

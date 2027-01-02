@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-referral-coordination
-description: |
-  Refer ship owners, operators and crews onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a marine engineer needs a referral & coordination for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Refer ship owners, operators and crews onward and coordinate with other professionals and services. TRIGGERS - Use when a marine engineer needs a referral & coordination for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

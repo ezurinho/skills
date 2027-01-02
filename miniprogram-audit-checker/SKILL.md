@@ -1,5 +1,5 @@
 ---
-name: "mini-program-audit-checker"
+name: miniprogram-audit-checker
 description: "帮助开发者在小程序提审前进行自我排查，检查是否符合微信审核要求。当用户准备提交小程序审核、担心审核被拒、或需要了解审核规范时调用。"
 ---
 

@@ -1,15 +1,6 @@
 ---
 name: license-philosopher
-description: >-
-  Apply the Free as in Bird licensing philosophy to a repository: selecting
-  and adding the appropriate copyleft license (CC BY-SA 4.0, LGPL-3.0, MPL-2.0,
-  GPL-3.0, or AGPL-3.0) based on the type of work. Use this skill when the
-  user asks to "add a license", "set up licensing", "apply the licensing
-  philosophy", "add LICENSING-PHILOSOPHY.md", "choose a license for this
-  project", or wants to license a project under a copyleft license matched
-  to whether it's a knowledge artifact, library, application, or network
-  service. Also use when the user mentions "Free as in Bird licensing" or
-  asks about which copyleft license fits their project type.
+description: "Apply the Free as in Bird licensing philosophy to a repository: selecting and adding the appropriate copyleft license (CC BY-SA 4.0, LGPL-3.0, MPL-2.0, GPL-3.0, or AGPL-3.0) based on the type of work. Use this skill when the user asks to \"add a license\", \"set up licensing\", \"apply the licensing philosophy\", \"add LICENSING-PHILOSOPHY.md\", \"choose a license for this project\", or wants to license a project under a copyleft license matched to whether it's a knowledge artifact, library, application, or network service. Also use when the user mentions \"Free as in Bird licensing\" or asks about which copyleft license fits their project type."
 ---
 
 # License Philosopher

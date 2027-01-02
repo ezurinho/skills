@@ -1,4 +1,5 @@
 ---
+name: mcp-endpoint
 description: "A public, read-only MCP server for a website: stateless Streamable HTTP on one POST endpoint (initialize, ping, tools/list, tools/call, notifications 202), protocol version negotiation, JSON-RPC errors versus tool errors, body size limit, CORS, caching headers, server card at /.well-known/mcp.json, running on an edge worker or serverless function, and tests with curl and unit fixtures. Use when exposing a site's search and content to MCP clients, or when reviewing an existing endpoint for protocol, security or caching mistakes."
 ---
 

@@ -1,16 +1,6 @@
 ---
 name: marketing-competitor-intelligence
-description: >
-  Use when the user asks for battle cards, channel prices, MOQ, vs page,
-  vs-page inputs, procurement path, alternative sourcing analysis,
-  alternative supplier comparison, marketplace benchmarking, 战斗卡,
-  渠道价, 起订量, vs 页, 采购路径, or competitor evidence for B2B trade
-  decisions, including phase 1 of this repo's marketing run. Collect public
-  evidence, cite every claim, write battle cards and comparison tables, and
-  save them under deliverables/marketing/01-foundation/. Invent no prices or
-  competitor facts. Strategy maps and ICP whitespace belong to
-  `lead-competitor-analysis`. Not for SEO keyword strategy, price
-  architecture, or phase navigation.
+description: Use when the user asks for battle cards, channel prices, MOQ, vs page, vs-page inputs, procurement path, alternative sourcing analysis, alternative supplier comparison, marketplace benchmarking, 战斗卡, 渠道价, 起订量, vs 页, 采购路径, or competitor evidence for B2B trade decisions, including phase 1 of this repo's marketing run. Collect public evidence, cite every claim, write battle cards and comparison tables, and save them under deliverables/marketing/01-foundation/. Invent no prices or competitor facts. Strategy maps and ICP whitespace belong to `lead-competitor-analysis`. Not for SEO keyword strategy, price architecture, or phase navigation.
 ---
 
 # 竞品情报

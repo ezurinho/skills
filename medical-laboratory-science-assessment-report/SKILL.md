@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-assessment-report
-description: |
-  Assess patients whose diagnosis depends on laboratory results, via clinical teams and write a defensible findings report as a biomedical scientist.
-  TRIGGERS - Use when a biomedical scientist needs a assessment & findings report for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Assess patients whose diagnosis depends on laboratory results, via clinical teams and write a defensible findings report as a biomedical scientist. TRIGGERS - Use when a biomedical scientist needs a assessment & findings report for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

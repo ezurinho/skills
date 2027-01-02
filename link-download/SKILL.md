@@ -1,10 +1,6 @@
 ---
-name: 	
-description: >
-  Download videos as MP4 or extract audio as MP3 from Instagram, YouTube, TikTok, Twitter/X,
-  Facebook, and 1000+ other platforms using yt-dlp. Use this skill when the user wants to
-  download, save, or grab a video or audio/song/music from any URL. Supports MP4 (default)
-  and MP3 (with --mp3 flag). Handles authentication via browser cookies when needed.
+name: link-download
+description: Download videos as MP4 or extract audio as MP3 from Instagram, YouTube, TikTok, Twitter/X, Facebook, and 1000+ other platforms using yt-dlp. Use this skill when the user wants to download, save, or grab a video or audio/song/music from any URL. Supports MP4 (default) and MP3 (with --mp3 flag). Handles authentication via browser cookies when needed.
 ---
 
 # Video & Audio Download Skill

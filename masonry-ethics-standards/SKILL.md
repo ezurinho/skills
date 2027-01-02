@@ -1,8 +1,6 @@
 ---
 name: masonry-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a mason and bricklayer.
-  TRIGGERS - Use when a mason and bricklayer needs a ethics & professional standards for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Apply the ethical codes and professional standards that govern a mason and bricklayer. TRIGGERS - Use when a mason and bricklayer needs a ethics & professional standards for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

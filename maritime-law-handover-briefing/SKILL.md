@@ -1,8 +1,6 @@
 ---
 name: maritime-law-handover-briefing
-description: |
-  Hand over ship owners, insurers and cargo interests or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a maritime solicitor needs a handover briefing for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Hand over ship owners, insurers and cargo interests or active work to another professional without losing critical detail. TRIGGERS - Use when a maritime solicitor needs a handover briefing for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

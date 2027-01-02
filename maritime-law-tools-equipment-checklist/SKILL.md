@@ -1,8 +1,6 @@
 ---
 name: maritime-law-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a maritime solicitor relies on.
-  TRIGGERS - Use when a maritime solicitor needs a tools & equipment checklist for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Select, check and maintain the tools and equipment a maritime solicitor relies on. TRIGGERS - Use when a maritime solicitor needs a tools & equipment checklist for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

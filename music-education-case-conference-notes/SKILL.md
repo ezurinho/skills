@@ -1,8 +1,6 @@
 ---
 name: music-education-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a music teacher needs a case conference & meeting notes for music students of all ages and their parents in music services, schools and private studios.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a music teacher needs a case conference & meeting notes for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

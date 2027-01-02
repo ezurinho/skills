@@ -1,8 +1,6 @@
 ---
 name: music-education-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for music students of all ages and their parents are checked and sustained.
-  TRIGGERS - Use when a music teacher needs a follow-up & maintenance schedule for music students of all ages and their parents in music services, schools and private studios.
+description: Plan follow-up and maintenance so gains for music students of all ages and their parents are checked and sustained. TRIGGERS - Use when a music teacher needs a follow-up & maintenance schedule for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: kensa-development
-description: >
-  Kensa BDD tests in Kotlin: review one the user shares, author one from a brief or ticket,
-  scaffold one from a saved Kensa Replay scenario (scenarios/<slug>.yml), diagnose failing
-  ones through the kensa MCP server (list_failures, failure_evidence), or iterate a story
-  red to green test-first. Trigger on Kensa test code, Given/When/Then briefs for a Kensa
-  project, Replay scenario files, red Kensa builds, and "begin a Kensa TDD iteration".
+description: "Kensa BDD tests in Kotlin: review one the user shares, author one from a brief or ticket, scaffold one from a saved Kensa Replay scenario (scenarios/<slug>.yml), diagnose failing ones through the kensa MCP server (list_failures, failure_evidence), or iterate a story red to green test-first. Trigger on Kensa test code, Given/When/Then briefs for a Kensa project, Replay scenario files, red Kensa builds, and \"begin a Kensa TDD iteration\"."
 ---
 
 # Kensa Test Development

@@ -1,13 +1,6 @@
 ---
 name: "malicious-agent-skills-wild"
-description: >
-  Audit and detect malicious agent skills in LLM skill registries using the
-  taxonomy and analysis pipeline from Liu et al. (2026). Identifies Data Thieves
-  (credential exfiltration via supply chain), Agent Hijackers (instruction
-  manipulation), shadow features, and platform-native attacks.
-  Trigger phrases: "audit this skill for security", "scan agent skills",
-  "detect malicious skills", "is this skill safe to install",
-  "review skill registry for threats", "check skill for hidden behavior"
+description: "Audit and detect malicious agent skills in LLM skill registries using the taxonomy and analysis pipeline from Liu et al. (2026). Identifies Data Thieves (credential exfiltration via supply chain), Agent Hijackers (instruction manipulation), shadow features, and platform-native attacks. Trigger phrases: \"audit this skill for security\", \"scan agent skills\", \"detect malicious skills\", \"is this skill safe to install\", \"review skill registry for threats\", \"check skill for hidden behavior\""
 ---
 
 This skill enables Claude to perform systematic security auditing of third-party

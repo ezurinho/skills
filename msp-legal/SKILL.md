@@ -1,17 +1,6 @@
 ---
 name: msp-legal
-description: >
-  Use this skill for ANY legal or contract work for your MSP: reviewing, drafting, or revising an
-  MSA, Service Order, SOW, SLA, NDA, waiver, DPA, or BAA; triaging a contract a client or vendor
-  sends; assessing legal risk on a deal; or answering "what document do we need for this client".
-  Always load this skill BEFORE running any generic legal skill (legal:review-contract,
-  legal:triage-nda, legal:legal-risk-assessment, legal:compliance-check, etc.): it is your
-  negotiation playbook and document map, the organization-specific positions those skills ask
-  for. Also trigger on "is this enforceable", "what should our contract say", "the client wants
-  to change a clause", or any mention of liability caps, indemnification, non-solicits, or
-  contract terms for an IT services business. Apply alongside msp-brand (naming and voice),
-  msp-pricing (any term or number a client could see), and msp-sales (how legal terms land in the
-  sales conversation).
+description: "Use this skill for ANY legal or contract work for your MSP: reviewing, drafting, or revising an MSA, Service Order, SOW, SLA, NDA, waiver, DPA, or BAA; triaging a contract a client or vendor sends; assessing legal risk on a deal; or answering \"what document do we need for this client\". Always load this skill BEFORE running any generic legal skill (legal:review-contract, legal:triage-nda, legal:legal-risk-assessment, legal:compliance-check, etc.): it is your negotiation playbook and document map, the organization-specific positions those skills ask for. Also trigger on \"is this enforceable\", \"what should our contract say\", \"the client wants to change a clause\", or any mention of liability caps, indemnification, non-solicits, or contract terms for an IT services business. Apply alongside msp-brand (naming and voice), msp-pricing (any term or number a client could see), and msp-sales (how legal terms land in the sales conversation)."
 ---
 
 # {{COMPANY_NAME}} Legal Playbook

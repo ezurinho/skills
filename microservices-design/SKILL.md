@@ -1,8 +1,6 @@
 ---
 name: microservices-design
-description: |
-  Design microservices architectures with service boundaries.
-  TRIGGERS - Use when user needs help with microservices-design related tasks.
+description: Design microservices architectures with service boundaries. TRIGGERS - Use when user needs help with microservices-design related tasks.
 category: Development
 version: 1.0
 ---

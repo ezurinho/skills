@@ -1,7 +1,6 @@
 ---
 name: list-manager
-description: >-
-  Use when the user asks to view or change a persistent personal list. Do not use for an ad hoc generated list, repository inventory, or prose checklist.
+description: Use when the user asks to view or change a persistent personal list. Do not use for an ad hoc generated list, repository inventory, or prose checklist.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

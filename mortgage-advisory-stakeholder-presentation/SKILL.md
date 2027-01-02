@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-stakeholder-presentation
-description: |
-  Present mortgage adviser findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a mortgage adviser needs a stakeholder presentation for home buyers and homeowners in advice firms, branches and online.
+description: Present mortgage adviser findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a mortgage adviser needs a stakeholder presentation for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

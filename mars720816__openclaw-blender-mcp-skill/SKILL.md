@@ -1,5 +1,5 @@
 ---
-name: blender-mcp
+name: mars720816__openclaw-blender-mcp-skill
 description: Integrate Blender MCP (Model Context Protocol) allowing OpenClaw to control Blender for 3D modeling, scene creation, and manipulation. Use when you need to interact with Blender, create 3D models, modify scenes, or generate 3D content.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: library-space-design
-description: |
-  Design library spaces.
-  TRIGGERS - Use when user needs help with library-space-design related tasks.
+description: Design library spaces. TRIGGERS - Use when user needs help with library-space-design related tasks.
 category: Library
 version: 1.0
 ---

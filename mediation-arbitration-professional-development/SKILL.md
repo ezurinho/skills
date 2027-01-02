@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising mediator and arbitrator.
-  TRIGGERS - Use when a mediator and arbitrator needs a continuing professional development plan for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Plan and evidence continuing professional development for a practising mediator and arbitrator. TRIGGERS - Use when a mediator and arbitrator needs a continuing professional development plan for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

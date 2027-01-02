@@ -1,5 +1,5 @@
 ---
-name: DAT-002-missing-value-imputer
+name: missing-value-imputer
 description: "Generated Analytical skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

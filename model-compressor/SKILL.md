@@ -1,5 +1,5 @@
 ---
-name: DAT-092-model-compressor
+name: model-compressor
 description: "Generated Analytical skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

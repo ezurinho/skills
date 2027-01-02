@@ -1,10 +1,6 @@
 ---
 name: market-overview
-description: >-
-  Generate a broad market overview — major indices, sector performance, top
-  movers, macro indicators, Treasury rates, and commodities. Use when the user
-  asks "how's the market?", wants a daily market summary, or needs a macro
-  context for investment decisions.
+description: Generate a broad market overview — major indices, sector performance, top movers, macro indicators, Treasury rates, and commodities. Use when the user asks "how's the market?", wants a daily market summary, or needs a macro context for investment decisions.
 version: 0.4.0
 ---
 

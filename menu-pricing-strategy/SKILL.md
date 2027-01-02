@@ -1,8 +1,6 @@
 ---
 name: menu-pricing-strategy
-description: |
-  Design menu pricing strategies for profitability.
-  TRIGGERS - Use when user needs help with menu-pricing-strategy related tasks.
+description: Design menu pricing strategies for profitability. TRIGGERS - Use when user needs help with menu-pricing-strategy related tasks.
 category: Food & Beverage
 version: 1.0
 ---

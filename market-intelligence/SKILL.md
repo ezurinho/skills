@@ -1,8 +1,6 @@
 ---
 name: market-intelligence
-description: |
-  Design market intelligence gathering systems.
-  TRIGGERS - Use when user needs help with market-intelligence related tasks.
+description: Design market intelligence gathering systems. TRIGGERS - Use when user needs help with market-intelligence related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

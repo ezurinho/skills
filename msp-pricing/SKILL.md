@@ -1,17 +1,6 @@
 ---
 name: msp-pricing
-description: >
-  Use this skill whenever pricing or packaging a managed-services or break-fix engagement for
-  your MSP: building a quote or proposal, deciding what to charge a prospect, assembling options
-  for a client, working out a price band for negotiation, or sanity-checking margin on a deal.
-  Triggers include "how much should we charge", "price this client", "put together options for",
-  "what should I quote", "build a package for", "what's the floor on this deal", "per-user price",
-  "how deep can we discount", "should this include on-site", or any mention of quoting devices,
-  seats, servers, network gear, on-site visits, contract length, or monthly recurring revenue for
-  an IT services deal. Also trigger when reviewing or revising the price sheet or the building
-  blocks. Always load this skill before producing any number a client could see, and apply it
-  alongside msp-sales (the value conversation and discovery) and msp-brand (how the number is
-  presented), and msp-client-comms (the price-increase letter, once the new number is set).
+description: "Use this skill whenever pricing or packaging a managed-services or break-fix engagement for your MSP: building a quote or proposal, deciding what to charge a prospect, assembling options for a client, working out a price band for negotiation, or sanity-checking margin on a deal. Triggers include \"how much should we charge\", \"price this client\", \"put together options for\", \"what should I quote\", \"build a package for\", \"what's the floor on this deal\", \"per-user price\", \"how deep can we discount\", \"should this include on-site\", or any mention of quoting devices, seats, servers, network gear, on-site visits, contract length, or monthly recurring revenue for an IT services deal. Also trigger when reviewing or revising the price sheet or the building blocks. Always load this skill before producing any number a client could see, and apply it alongside msp-sales (the value conversation and discovery) and msp-brand (how the number is presented), and msp-client-comms (the price-increase letter, once the new number is set)."
 ---
 
 # {{COMPANY_NAME}} Pricing

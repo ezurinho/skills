@@ -1,8 +1,6 @@
 ---
 name: multimedia-story-plan
-description: |
-  Plan multimedia stories.
-  TRIGGERS - Use when user needs help with multimedia-story-plan related tasks.
+description: Plan multimedia stories. TRIGGERS - Use when user needs help with multimedia-story-plan related tasks.
 category: Journalism
 version: 1.0
 ---

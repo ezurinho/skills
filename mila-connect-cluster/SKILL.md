@@ -1,15 +1,6 @@
 ---
 name: mila-connect-cluster
-description: >-
-  Use this skill when the user asks about connecting to the Mila cluster via
-  SSH, verifying the connection, entering an OTP, or troubleshooting
-  connection failures. Trigger phrases include: "How do I connect to the
-  cluster", "How do I SSH into the cluster", "ssh mila",
-  "login.server.mila.quebec", "How do I verify my connection",
-  "I can't connect", "connection refused", "permission denied",
-  "host key verification failed", "OTP", "one-time password",
-  "The login node banner does not appear", "Not prompted for OTP",
-  "How do I install uv on the cluster", "I'm connected, what's next".
+description: "Use this skill when the user asks about connecting to the Mila cluster via SSH, verifying the connection, entering an OTP, or troubleshooting connection failures. Trigger phrases include: \"How do I connect to the cluster\", \"How do I SSH into the cluster\", \"ssh mila\", \"login.server.mila.quebec\", \"How do I verify my connection\", \"I can't connect\", \"connection refused\", \"permission denied\", \"host key verification failed\", \"OTP\", \"one-time password\", \"The login node banner does not appear\", \"Not prompted for OTP\", \"How do I install uv on the cluster\", \"I'm connected, what's next\"."
 version: 1.0.0
 argument-hint: <connect|troubleshoot>
 ---

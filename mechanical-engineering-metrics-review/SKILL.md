@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a mechanical engineer.
-  TRIGGERS - Use when a mechanical engineer needs a metrics & outcomes review for manufacturing and product clients in design offices, factories and test facilities.
+description: Track, interpret and act on the outcome metrics that matter for a mechanical engineer. TRIGGERS - Use when a mechanical engineer needs a metrics & outcomes review for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: mine-operations-risk-assessment
-description: |
-  Identify, score and control the risks in work for mining companies and mineral buyers in mines and processing plants.
-  TRIGGERS - Use when a mine operations manager needs a risk assessment for mining companies and mineral buyers in mines and processing plants.
+description: Identify, score and control the risks in work for mining companies and mineral buyers in mines and processing plants. TRIGGERS - Use when a mine operations manager needs a risk assessment for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

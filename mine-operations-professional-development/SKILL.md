@@ -1,8 +1,6 @@
 ---
 name: mine-operations-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising mine operations manager.
-  TRIGGERS - Use when a mine operations manager needs a continuing professional development plan for mining companies and mineral buyers in mines and processing plants.
+description: Plan and evidence continuing professional development for a practising mine operations manager. TRIGGERS - Use when a mine operations manager needs a continuing professional development plan for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

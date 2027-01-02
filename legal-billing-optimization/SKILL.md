@@ -1,8 +1,6 @@
 ---
 name: legal-billing-optimization
-description: |
-  Optimize legal billing.
-  TRIGGERS - Use when user needs help with legal-billing-optimization related tasks.
+description: Optimize legal billing. TRIGGERS - Use when user needs help with legal-billing-optimization related tasks.
 category: Legal
 version: 1.0
 ---

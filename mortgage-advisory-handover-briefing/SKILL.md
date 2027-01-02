@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-handover-briefing
-description: |
-  Hand over home buyers and homeowners or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a mortgage adviser needs a handover briefing for home buyers and homeowners in advice firms, branches and online.
+description: Hand over home buyers and homeowners or active work to another professional without losing critical detail. TRIGGERS - Use when a mortgage adviser needs a handover briefing for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: masonry-client-explanation
-description: |
-  Explain complex mason and bricklayer matters to builders, homeowners and heritage organisations in plain, honest language.
-  TRIGGERS - Use when a mason and bricklayer needs a client explanation & communication guide for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Explain complex mason and bricklayer matters to builders, homeowners and heritage organisations in plain, honest language. TRIGGERS - Use when a mason and bricklayer needs a client explanation & communication guide for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

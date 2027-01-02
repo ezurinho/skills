@@ -1,13 +1,6 @@
 ---
 name: makepad-2.0-performance
-description: |
-  CRITICAL: Use for Makepad 2.0 performance optimization and debugging. Triggers on:
-  makepad performance, makepad debug, makepad profiling, makepad gc,
-  new_batch, texture_caching, render optimization, draw batching,
-  mod.gc, garbage collection, memory, debug logging, troubleshoot,
-  ViewOptimize, PortalList, CachedView, render tree,
-  invisible text, text disappears, UI freezes, scroll stuttering,
-  性能, 调试, 优化, 垃圾回收, 渲染, 批处理, 日志
+description: "CRITICAL: Use for Makepad 2.0 performance optimization and debugging. Triggers on: makepad performance, makepad debug, makepad profiling, makepad gc, new_batch, texture_caching, render optimization, draw batching, mod.gc, garbage collection, memory, debug logging, troubleshoot, ViewOptimize, PortalList, CachedView, render tree, invisible text, text disappears, UI freezes, scroll stuttering, 性能, 调试, 优化, 垃圾回收, 渲染, 批处理, 日志"
 ---
 
 # Makepad 2.0 Performance & Debugging Skill

@@ -1,8 +1,6 @@
 ---
 name: mine-operations-assessment-report
-description: |
-  Assess mining companies and mineral buyers and write a defensible findings report as a mine operations manager.
-  TRIGGERS - Use when a mine operations manager needs a assessment & findings report for mining companies and mineral buyers in mines and processing plants.
+description: Assess mining companies and mineral buyers and write a defensible findings report as a mine operations manager. TRIGGERS - Use when a mine operations manager needs a assessment & findings report for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

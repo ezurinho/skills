@@ -1,8 +1,6 @@
 ---
 name: library-program-design
-description: |
-  Design library programs and services.
-  TRIGGERS - Use when user needs help with library-program-design related tasks.
+description: Design library programs and services. TRIGGERS - Use when user needs help with library-program-design related tasks.
 category: Education
 version: 1.0
 ---

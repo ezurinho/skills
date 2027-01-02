@@ -1,8 +1,6 @@
 ---
 name: music-education-program
-description: |
-  Design music education programs with curriculum.
-  TRIGGERS - Use when user needs help with music-education-program related tasks.
+description: Design music education programs with curriculum. TRIGGERS - Use when user needs help with music-education-program related tasks.
 category: Music Industry
 version: 1.0
 ---

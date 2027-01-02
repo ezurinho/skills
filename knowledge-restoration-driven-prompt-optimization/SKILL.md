@@ -1,17 +1,6 @@
 ---
 name: "knowledge-restoration-driven-prompt-optimization"
-description: |
-  Iteratively optimize LLM prompts for information extraction tasks using self-evaluation feedback loops.
-  Applies the KRPO framework: extract structured data, restore it to natural language, score semantic
-  consistency via NLI, then generate textual gradients to refine the prompt. Includes relation
-  canonicalization to deduplicate and normalize extracted schemas.
-  Trigger phrases:
-  - "Extract relations from text and optimize the prompt"
-  - "Build a self-improving extraction pipeline"
-  - "Optimize my prompt for triplet extraction"
-  - "Extract knowledge graph triples from unstructured text"
-  - "Set up iterative prompt refinement with feedback"
-  - "Canonicalize extracted relations across documents"
+description: "Iteratively optimize LLM prompts for information extraction tasks using self-evaluation feedback loops. Applies the KRPO framework: extract structured data, restore it to natural language, score semantic consistency via NLI, then generate textual gradients to refine the prompt. Includes relation canonicalization to deduplicate and normalize extracted schemas. Trigger phrases: - \"Extract relations from text and optimize the prompt\" - \"Build a self-improving extraction pipeline\" - \"Optimize my prompt for triplet extraction\" - \"Extract knowledge graph triples from unstructured text\" - \"Set up iterative prompt refinement with feedback\" - \"Canonicalize extracted relations across documents\""
 ---
 
 # Knowledge Restoration-driven Prompt Optimization (KRPO)

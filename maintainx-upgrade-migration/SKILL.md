@@ -1,16 +1,11 @@
 ---
 name: maintainx-upgrade-migration
-description: 'Migrate MaintainX API versions and handle breaking changes.
+description: "'Migrate MaintainX API versions and handle breaking changes. Use when upgrading API versions, handling deprecations, or migrating between MaintainX API releases. Trigger with phrases like \"maintainx upgrade\", \"maintainx api version\", \"maintainx migration\", \"maintainx breaking changes\", \"maintainx deprecation\". '"
 
-  Use when upgrading API versions, handling deprecations,
 
-  or migrating between MaintainX API releases.
 
-  Trigger with phrases like "maintainx upgrade", "maintainx api version",
 
-  "maintainx migration", "maintainx breaking changes", "maintainx deprecation".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.12.0
 license: MIT

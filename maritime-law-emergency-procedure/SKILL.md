@@ -1,8 +1,6 @@
 ---
 name: maritime-law-emergency-procedure
-description: |
-  Respond to emergencies in a shipping law firm and admiralty courts calmly, in role and in the right order.
-  TRIGGERS - Use when a maritime solicitor needs a emergency response procedure for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Respond to emergencies in a shipping law firm and admiralty courts calmly, in role and in the right order. TRIGGERS - Use when a maritime solicitor needs a emergency response procedure for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

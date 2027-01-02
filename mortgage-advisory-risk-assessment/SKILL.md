@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-risk-assessment
-description: |
-  Identify, score and control the risks in work for home buyers and homeowners in advice firms, branches and online.
-  TRIGGERS - Use when a mortgage adviser needs a risk assessment for home buyers and homeowners in advice firms, branches and online.
+description: Identify, score and control the risks in work for home buyers and homeowners in advice firms, branches and online. TRIGGERS - Use when a mortgage adviser needs a risk assessment for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

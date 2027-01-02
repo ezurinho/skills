@@ -1,8 +1,6 @@
 ---
 name: multi-channel-selling
-description: |
-  Design multi-channel selling strategies.
-  TRIGGERS - Use when user needs help with multi-channel-selling related tasks.
+description: Design multi-channel selling strategies. TRIGGERS - Use when user needs help with multi-channel-selling related tasks.
 category: Ecommerce
 version: 1.0
 ---

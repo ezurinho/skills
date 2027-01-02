@@ -1,9 +1,6 @@
 ---
 name: migration-checklist
-description: >-
-  Plans an expand-and-contract migration for a schema, an API, or a config flag.
-  Use when the user asks how to migrate without a big-bang cutover or wants a
-  migration checklist.
+description: Plans an expand-and-contract migration for a schema, an API, or a config flag. Use when the user asks how to migrate without a big-bang cutover or wants a migration checklist.
 license: Apache-2.0
 metadata:
   category: dev-tools

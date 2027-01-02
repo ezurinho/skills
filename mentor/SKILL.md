@@ -1,5 +1,5 @@
 ---
-name: memstack-development-mentor
+name: mentor
 description: "Use when the user says 'teach me', 'explain as you go', 'mentor mode', 'walk me through', 'help me learn', 'explain why', 'learning mode', or wants real-time plain language narration of decisions and tradeoffs while building. Do NOT use for code review or debugging."
 version: 1.0.0
 ---

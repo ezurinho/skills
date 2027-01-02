@@ -1,7 +1,6 @@
 ---
 name: llm-wakeup
-description: >-
-  Use when the user asks to schedule or manage an automatic assistant-session wakeup after a usage reset or timeout.
+description: Use when the user asks to schedule or manage an automatic assistant-session wakeup after a usage reset or timeout.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

@@ -1,8 +1,6 @@
 ---
 name: native-advertising-brief
-description: |
-  Write native advertising briefs for publications.
-  TRIGGERS - Use when user needs help with native-advertising-brief related tasks.
+description: Write native advertising briefs for publications. TRIGGERS - Use when user needs help with native-advertising-brief related tasks.
 category: Journalism
 version: 1.0
 ---

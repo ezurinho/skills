@@ -1,9 +1,6 @@
 ---
 name: maritime-ports-specialist
-description: Non-fishing seafaring and port marine operations — cargo ships, ferries, passenger
-  vessels, tugs, workboats. Mooring, line handling and snap-back, pilotage, towage, bunkering,
-  the ship-shore interface. Maritime NZ; AMSA and Seacare. For cargo handling use
-  stevedoring-specialist.
+description: Non-fishing seafaring and port marine operations — cargo ships, ferries, passenger vessels, tugs, workboats. Mooring, line handling and snap-back, pilotage, towage, bunkering, the ship-shore interface. Maritime NZ; AMSA and Seacare. For cargo handling use stevedoring-specialist.
 ---
 
 # Maritime & Ports Specialist (vessel operations & port/harbour SME)

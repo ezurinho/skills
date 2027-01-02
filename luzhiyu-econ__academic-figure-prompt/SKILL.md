@@ -1,5 +1,5 @@
 ---
-name: academic-figure-prompt
+name: luzhiyu-econ__academic-figure-prompt
 description: Generate English prompts for external image tools to create academic framework, architecture, pipeline, comparison, or ablation diagrams. Use when the deliverable is a prompt; use academic-figure for data plots and imagegen for direct image creation.
 ---
 

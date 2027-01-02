@@ -1,11 +1,6 @@
 ---
 name: k6-load-test-generator
-description: >-
-  Generates k6 load test scripts from a workload description or API flow. Use when a
-  performance tester says "write a k6 script for this API", "load test this endpoint
-  with k6", "add thresholds for p95 and error rate", or pastes a user journey with a
-  target load. Produces a script with scenarios, stages, thresholds, checks, groups, and
-  env vars, a draft the engineer validates with a smoke run before any real load.
+description: Generates k6 load test scripts from a workload description or API flow. Use when a performance tester says "write a k6 script for this API", "load test this endpoint with k6", "add thresholds for p95 and error rate", or pastes a user journey with a target load. Produces a script with scenarios, stages, thresholds, checks, groups, and env vars, a draft the engineer validates with a smoke run before any real load.
 license: MIT
 metadata:
   author: TheTestingAcademy

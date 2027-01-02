@@ -1,11 +1,6 @@
 ---
 name: mock-behavior-not-data
-description: >-
-  Use when writing or editing unit tests that introduce mocks (mockk, Mockito,
-  relaxed mocks), stubbing exceptions, DTOs, or other value objects, choosing
-  between a real instance and a mock for a collaborator, writing sociable tests
-  where the SUT depends on real collaborator behavior, or mocking a type that
-  already has a public constructor or builder.
+description: Use when writing or editing unit tests that introduce mocks (mockk, Mockito, relaxed mocks), stubbing exceptions, DTOs, or other value objects, choosing between a real instance and a mock for a collaborator, writing sociable tests where the SUT depends on real collaborator behavior, or mocking a type that already has a public constructor or builder.
 ---
 
 # Mock Behavior, Not Data

@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-stakeholder-presentation
-description: |
-  Present massage therapist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a massage therapist needs a stakeholder presentation for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Present massage therapist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a massage therapist needs a stakeholder presentation for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

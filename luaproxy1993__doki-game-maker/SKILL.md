@@ -1,20 +1,6 @@
 ---
-name: doki-game-maker
-description: >-
-  Dokiworld 完整管线入口 v2.5。顺序：world-bible → world-bible-pack →
-  rpg-campaign-maker →（网状 RPG）mesh-rpg-craft → 本技能卡带 D0–D6 →
-  world-ship-qa。五份兄弟技能已收在 skills/，克隆本仓库即可离线走完。
-  Game-as-Card / 卡带：角色卡是入口，后面可挂结构参差的玩法
-  （日程、小机制、静态页、AR/实时 demo、PixVerse R1 数字人、R2 realtime_dialogue
-  后台提示词、locked-portrait seed、同页嵌入完整 Dokiworld game SPA）。开发用薄契约收成标准 doki.pack。
-  吸收 galgame-maker 的 Doki 轨 + heartbeat-70 / 爱花实战 + pixverse-r1 实测实时流
-  + 哈兰德 R2 示范提示词 + tang-noble-lady 数字人×完整德州。Use for
-  /doki-game-maker, doki pack, 卡带, Game-as-Card, Mutator, heartbeat, 点卡进游戏,
-  frontend-static, host bridge, stream-client, pixverse-r1, R1 实时陪伴, R2,
-  realtime_dialogue, 数字人提示词, seed video, locked-portrait, idle loop,
-  完整德州, game-c 嵌入, 心理战, 进程感知,
-  唐朝高门贵女, 高嶺愛花, 日程养成, a full-quality Doki campaign sitting,
-  or when building Dokiworlddevwong packs.
+name: luaproxy1993__doki-game-maker
+description: Dokiworld 完整管线入口 v2.5。顺序：world-bible → world-bible-pack → rpg-campaign-maker →（网状 RPG）mesh-rpg-craft → 本技能卡带 D0–D6 → world-ship-qa。五份兄弟技能已收在 skills/，克隆本仓库即可离线走完。 Game-as-Card / 卡带：角色卡是入口，后面可挂结构参差的玩法 （日程、小机制、静态页、AR/实时 demo、PixVerse R1 数字人、R2 realtime_dialogue 后台提示词、locked-portrait seed、同页嵌入完整 Dokiworld game SPA）。开发用薄契约收成标准 doki.pack。 吸收 galgame-maker 的 Doki 轨 + heartbeat-70 / 爱花实战 + pixverse-r1 实测实时流 + 哈兰德 R2 示范提示词 + tang-noble-lady 数字人×完整德州。Use for /doki-game-maker, doki pack, 卡带, Game-as-Card, Mutator, heartbeat, 点卡进游戏, frontend-static, host bridge, stream-client, pixverse-r1, R1 实时陪伴, R2, realtime_dialogue, 数字人提示词, seed video, locked-portrait, idle loop, 完整德州, game-c 嵌入, 心理战, 进程感知, 唐朝高门贵女, 高嶺愛花, 日程养成, a full-quality Doki campaign sitting, or when building Dokiworlddevwong packs.
 argument-hint: "[project_path] [phase|command]"
 user-invocable: true
 allowed-tools: Read, Glob, Grep, Write, Bash, Task, TodoWrite

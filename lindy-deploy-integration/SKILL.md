@@ -1,16 +1,11 @@
 ---
 name: lindy-deploy-integration
-description: 'Deploy applications that integrate with Lindy AI agents.
+description: "'Deploy applications that integrate with Lindy AI agents. Use when deploying webhook receivers, callback handlers, or applications connected to Lindy agents. Trigger with phrases like \"deploy lindy\", \"lindy deployment\", \"lindy production deploy\", \"release lindy integration\". '"
 
-  Use when deploying webhook receivers, callback handlers,
 
-  or applications connected to Lindy agents.
 
-  Trigger with phrases like "deploy lindy", "lindy deployment",
 
-  "lindy production deploy", "release lindy integration".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gh:*), Bash(docker:*), Bash(npm:*)
 version: 1.20.0
 license: MIT

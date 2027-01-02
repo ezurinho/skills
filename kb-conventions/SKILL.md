@@ -1,10 +1,6 @@
 ---
 name: kb-conventions
-description: >-
-  Shared conventions for the agent-knowledge repository: directory layout,
-  confidence annotation markers, KB divergence markers, and frontmatter schemas
-  for sources, analysis, and synthesis. Read whenever writing or reviewing any
-  KB document. Referenced by research-paper and research-extraction.
+description: "Shared conventions for the agent-knowledge repository: directory layout, confidence annotation markers, KB divergence markers, and frontmatter schemas for sources, analysis, and synthesis. Read whenever writing or reviewing any KB document. Referenced by research-paper and research-extraction."
 metadata:
   version: "0.3.0"
 ---

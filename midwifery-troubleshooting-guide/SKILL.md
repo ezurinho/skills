@@ -1,8 +1,6 @@
 ---
 name: midwifery-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a midwife meets in a maternity unit, birth centre and community clinics.
-  TRIGGERS - Use when a midwife needs a troubleshooting & problem solving for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Diagnose and resolve common problems a midwife meets in a maternity unit, birth centre and community clinics. TRIGGERS - Use when a midwife needs a troubleshooting & problem solving for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

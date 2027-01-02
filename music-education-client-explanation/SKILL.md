@@ -1,8 +1,6 @@
 ---
 name: music-education-client-explanation
-description: |
-  Explain complex music teacher matters to music students of all ages and their parents in plain, honest language.
-  TRIGGERS - Use when a music teacher needs a client explanation & communication guide for music students of all ages and their parents in music services, schools and private studios.
+description: Explain complex music teacher matters to music students of all ages and their parents in plain, honest language. TRIGGERS - Use when a music teacher needs a client explanation & communication guide for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

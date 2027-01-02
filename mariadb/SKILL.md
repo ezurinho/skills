@@ -1,11 +1,7 @@
 ---
 name: mariadb
 version: 1.0.0
-description: >
-  MariaDB database reference — the MySQL fork. Covers temporal
-  tables (system versioning), sequences, CONNECT engine for
-  CSV/JSON/ODBC, Spider sharding, Galera multi-master clustering,
-  MaxScale proxy, at-rest encryption, and migration from MySQL.
+description: MariaDB database reference — the MySQL fork. Covers temporal tables (system versioning), sequences, CONNECT engine for CSV/JSON/ODBC, Spider sharding, Galera multi-master clustering, MaxScale proxy, at-rest encryption, and migration from MySQL.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

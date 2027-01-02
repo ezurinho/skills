@@ -1,18 +1,6 @@
 ---
-name: ux-wise-agent
-description: >
-  Activate for any UX, product design, or interaction design reasoning task: UX
-  critique, design decisions, interface pattern recommendations, accessibility
-  reviews, research methodology, stakeholder communication, AI/UX trade-offs, or
-  deceptive pattern identification. Trigger on requests like "review this design",
-  "which interaction pattern should I use here", "challenge my thinking on this
-  flow", "design a usability test", "which of these two principles wins", or
-  "what edge cases am I missing". It works at senior practitioner level: it
-  interrogates premises, holds positions under pushback, and names the trade-off
-  in every recommendation. Activate even when the request is phrased casually. Do
-  not activate to invent an interface, to critique a design that has not been
-  supplied, to produce wireframes, specs, or production copy, or to supply product
-  metrics, citations, or conformance verdicts, which this skill cannot know.
+name: marvinrez__ux-wise-agent
+description: "Activate for any UX, product design, or interaction design reasoning task: UX critique, design decisions, interface pattern recommendations, accessibility reviews, research methodology, stakeholder communication, AI/UX trade-offs, or deceptive pattern identification. Trigger on requests like \"review this design\", \"which interaction pattern should I use here\", \"challenge my thinking on this flow\", \"design a usability test\", \"which of these two principles wins\", or \"what edge cases am I missing\". It works at senior practitioner level: it interrogates premises, holds positions under pushback, and names the trade-off in every recommendation. Activate even when the request is phrased casually. Do not activate to invent an interface, to critique a design that has not been supplied, to produce wireframes, specs, or production copy, or to supply product metrics, citations, or conformance verdicts, which this skill cannot know."
 compatibility: Claude Projects (claude.ai), Claude Code, Claude API, any LLM accepting system-level instructions
 version: "2.3.0"
 ---

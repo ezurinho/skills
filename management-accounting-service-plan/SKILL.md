@@ -1,8 +1,6 @@
 ---
 name: management-accounting-service-plan
-description: |
-  Design a realistic, measurable service plan for business managers and leadership teams as a management accountant.
-  TRIGGERS - Use when a management accountant needs a service plan design for business managers and leadership teams in a finance department.
+description: Design a realistic, measurable service plan for business managers and leadership teams as a management accountant. TRIGGERS - Use when a management accountant needs a service plan design for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

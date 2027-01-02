@@ -1,12 +1,6 @@
 ---
 name: markdown-conventions
-description: >
-  Markdown formatting conventions covering heading hierarchy, code blocks, tables, lists,
-  links, images, and accessibility best practices. Apply this skill whenever writing or
-  editing .md files -- including READMEs, documentation pages, changelogs, or any markdown
-  content -- even if the user does not explicitly mention "markdown formatting." Also apply
-  when reviewing markdown for consistency, readability, or accessibility concerns such as
-  missing alt text or non-descriptive link text.
+description: Markdown formatting conventions covering heading hierarchy, code blocks, tables, lists, links, images, and accessibility best practices. Apply this skill whenever writing or editing .md files -- including READMEs, documentation pages, changelogs, or any markdown content -- even if the user does not explicitly mention "markdown formatting." Also apply when reviewing markdown for consistency, readability, or accessibility concerns such as missing alt text or non-descriptive link text.
 user-invocable: false
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: masonry-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a mason and bricklayer meets in construction sites and historic buildings.
-  TRIGGERS - Use when a mason and bricklayer needs a troubleshooting & problem solving for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Diagnose and resolve common problems a mason and bricklayer meets in construction sites and historic buildings. TRIGGERS - Use when a mason and bricklayer needs a troubleshooting & problem solving for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a mediator and arbitrator.
-  TRIGGERS - Use when a mediator and arbitrator needs a ethics & professional standards for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Apply the ethical codes and professional standards that govern a mediator and arbitrator. TRIGGERS - Use when a mediator and arbitrator needs a ethics & professional standards for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: learning-development-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a learning and development specialist in organisations across all sectors.
-  TRIGGERS - Use when a learning and development specialist needs a scheduling & workload management for employees and organisational leaders in organisations across all sectors.
+description: Plan schedules, caseloads and turnaround times for a learning and development specialist in organisations across all sectors. TRIGGERS - Use when a learning and development specialist needs a scheduling & workload management for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

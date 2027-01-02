@@ -1,8 +1,6 @@
 ---
 name: mou-writer
-description: |
-  Write memoranda of understanding for partnerships.
-  TRIGGERS - Use when user needs help with mou-writer related tasks.
+description: Write memoranda of understanding for partnerships. TRIGGERS - Use when user needs help with mou-writer related tasks.
 category: Legal
 version: 1.0
 ---

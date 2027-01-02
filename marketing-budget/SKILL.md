@@ -1,8 +1,6 @@
 ---
 name: marketing-budget
-description: |
-  Plan marketing budgets with channel allocation and ROI targets.
-  TRIGGERS - Use when user needs help with marketing-budget related tasks.
+description: Plan marketing budgets with channel allocation and ROI targets. TRIGGERS - Use when user needs help with marketing-budget related tasks.
 category: Finance
 version: 1.0
 ---

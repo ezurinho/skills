@@ -1,10 +1,6 @@
 ---
-name: vibe-testing
-description: >
-  This skill should be used when the user asks to "test my specs",
-  "validate my design docs", "find gaps in my architecture", "stress-test
-  the spec", "vibe test", "pressure test the docs", or mentions spec
-  validation before implementation begins.
+name: knot0-com__vibe-testing
+description: This skill should be used when the user asks to "test my specs", "validate my design docs", "find gaps in my architecture", "stress-test the spec", "vibe test", "pressure test the docs", or mentions spec validation before implementation begins.
 version: 1.0.0
 ---
 

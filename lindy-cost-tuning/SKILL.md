@@ -1,18 +1,12 @@
 ---
 name: lindy-cost-tuning
-description: 'Optimize Lindy AI costs through credit management, model selection,
+description: "'Optimize Lindy AI costs through credit management, model selection, and agent consolidation. Use when reducing spend, analyzing credit usage patterns, or optimizing budget allocation across agents. Trigger with phrases like \"lindy cost\", \"lindy billing\", \"reduce lindy spend\", \"lindy budget\", \"lindy credits\". '"
 
-  and agent consolidation.
 
-  Use when reducing spend, analyzing credit usage patterns,
 
-  or optimizing budget allocation across agents.
 
-  Trigger with phrases like "lindy cost", "lindy billing",
 
-  "reduce lindy spend", "lindy budget", "lindy credits".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.20.0
 license: MIT

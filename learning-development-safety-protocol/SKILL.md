@@ -1,8 +1,6 @@
 ---
 name: learning-development-safety-protocol
-description: |
-  Work safely in organisations across all sectors: a practical safety protocol for a learning and development specialist and employees and organisational leaders.
-  TRIGGERS - Use when a learning and development specialist needs a safety protocol for employees and organisational leaders in organisations across all sectors.
+description: "Work safely in organisations across all sectors: a practical safety protocol for a learning and development specialist and employees and organisational leaders. TRIGGERS - Use when a learning and development specialist needs a safety protocol for employees and organisational leaders in organisations across all sectors."
 category: Learning & Development
 license: MIT
 version: 1.0

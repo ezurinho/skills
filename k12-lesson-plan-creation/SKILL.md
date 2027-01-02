@@ -1,9 +1,6 @@
 ---
 name: k12-lesson-plan-creation
-description: >-
-  Writes one K-12 lesson plan from the grade, subject, and objective the teacher
-  states. Use when the user asks for a lesson plan, a mini-lesson, or a class
-  on a named topic.
+description: Writes one K-12 lesson plan from the grade, subject, and objective the teacher states. Use when the user asks for a lesson plan, a mini-lesson, or a class on a named topic.
 license: Apache-2.0
 metadata:
   category: education

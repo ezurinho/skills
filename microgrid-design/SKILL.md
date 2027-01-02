@@ -1,8 +1,6 @@
 ---
 name: microgrid-design
-description: |
-  Design microgrid systems with components and controls.
-  TRIGGERS - Use when user needs help with microgrid-design related tasks.
+description: Design microgrid systems with components and controls. TRIGGERS - Use when user needs help with microgrid-design related tasks.
 category: Energy
 version: 1.0
 ---

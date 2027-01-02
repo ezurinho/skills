@@ -1,16 +1,6 @@
 ---
 name: morpheus
-description: >
-  Challenges low-ambition framing, inherited assumptions, and self-imposed
-  limits before intent capture and execution. Runs at the front of the skill
-  pipeline before intent-framed-agent on Medium, Large, Long-running, and Batch
-  tasks, pushing back when a request aims too low, patches a symptom instead of
-  the real problem, or carries habits from older, weaker tooling. Use on Medium
-  or larger tasks to test first-principles framing before locking in scope, or
-  invoke /morpheus directly to rethink any problem from scratch. Not for
-  Trivial or Small tasks (unless explicitly invoked via /morpheus), re-litigating
-  an already approved intent frame, or forcing speculative bloat onto an already
-  right-sized task.
+description: Challenges low-ambition framing, inherited assumptions, and self-imposed limits before intent capture and execution. Runs at the front of the skill pipeline before intent-framed-agent on Medium, Large, Long-running, and Batch tasks, pushing back when a request aims too low, patches a symptom instead of the real problem, or carries habits from older, weaker tooling. Use on Medium or larger tasks to test first-principles framing before locking in scope, or invoke /morpheus directly to rethink any problem from scratch. Not for Trivial or Small tasks (unless explicitly invoked via /morpheus), re-litigating an already approved intent frame, or forcing speculative bloat onto an already right-sized task.
 ---
 
 # Morpheus

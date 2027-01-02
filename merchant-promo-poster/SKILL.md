@@ -1,10 +1,6 @@
 ---
 name: merchant-promo-poster
-description: >-
-  Builds a 1080x1920 Xituan merchant promo poster for one shop by replacing
-  the approved Happy Balloons template with that shop's real products, prices,
-  options, and photos. Use when the user asks to 替换海报, 生成店铺海报,
-  给店主做推广海报, or adapt cake.png / happyballoons.png for another merchant site.
+description: Builds a 1080x1920 Xituan merchant promo poster for one shop by replacing the approved Happy Balloons template with that shop's real products, prices, options, and photos. Use when the user asks to 替换海报, 生成店铺海报, 给店主做推广海报, or adapt cake.png / happyballoons.png for another merchant site.
 ---
 
 # 商户推广海报替换

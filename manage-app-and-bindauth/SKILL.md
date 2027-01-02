@@ -1,8 +1,6 @@
 ---
 name: manage-app-and-bindauth
-description: |
-  数据服务应用管理与 API 权限绑定。创建应用 → 添加成员 → 为应用授权 API → 验证授权结果 → 获取 AppKey/AppSecret 供后续调用使用。
-  触发场景：创建数据服务应用 / API 授权 / 权限绑定 / 应用管理 / 密钥管理。
+description: 数据服务应用管理与 API 权限绑定。创建应用 → 添加成员 → 为应用授权 API → 验证授权结果 → 获取 AppKey/AppSecret 供后续调用使用。 触发场景：创建数据服务应用 / API 授权 / 权限绑定 / 应用管理 / 密钥管理。
 ---
 
 # 数据服务应用管理与 API 权限绑定

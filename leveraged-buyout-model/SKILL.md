@@ -1,8 +1,6 @@
 ---
 name: leveraged-buyout-model
-description: |
-  Build leveraged buyout financial models.
-  TRIGGERS - Use when user needs help with leveraged-buyout-model related tasks.
+description: Build leveraged buyout financial models. TRIGGERS - Use when user needs help with leveraged-buyout-model related tasks.
 category: Finance
 version: 1.0
 ---

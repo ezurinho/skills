@@ -1,5 +1,5 @@
 ---
-name: HR-086-leadership-development-plan
+name: leadership-development-plan
 description: "Generated Generative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

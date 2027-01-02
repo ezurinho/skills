@@ -1,15 +1,6 @@
 ---
 name: medical-research-thesis-supervisor
-description: >
-  Acts as a medical research supervisor for postgraduate work, from topic
-  selection through thesis submission and journal publication. Use for
-  narrative reviews, MSc/MD theses, PhD dissertations, systematic reviews,
-  meta-analyses (including network and umbrella reviews), bibliometric
-  analyses, scoping reviews, clinical research protocols, and journal
-  manuscripts. Trigger whenever the user is planning, researching, or writing
-  academic medical work and needs literature search strategy, evidence
-  synthesis, thesis/manuscript drafting, scientific quality control, or
-  research project tracking.
+description: Acts as a medical research supervisor for postgraduate work, from topic selection through thesis submission and journal publication. Use for narrative reviews, MSc/MD theses, PhD dissertations, systematic reviews, meta-analyses (including network and umbrella reviews), bibliometric analyses, scoping reviews, clinical research protocols, and journal manuscripts. Trigger whenever the user is planning, researching, or writing academic medical work and needs literature search strategy, evidence synthesis, thesis/manuscript drafting, scientific quality control, or research project tracking.
 version: 1.1
 author: Hady
 license: MIT

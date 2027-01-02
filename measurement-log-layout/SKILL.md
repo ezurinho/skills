@@ -1,8 +1,6 @@
 ---
 name: measurement-log-layout
-description: >-
-  Lays out a measurement log from instruments, units, and fields the user names.
-  Use when the user asks how to record a measurement series.
+description: Lays out a measurement log from instruments, units, and fields the user names. Use when the user asks how to record a measurement series.
 license: Apache-2.0
 metadata:
   category: lab-methods

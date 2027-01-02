@@ -1,5 +1,5 @@
 ---
-name: streaming-pipeline
+name: kalilurrahman__kr-claudiator-skills-original-prompts
 description: Design real-time streaming pipelines with Kafka, Flink, Spark Streaming. Outputs producer/consumer patterns, windowing, state management, and exactly-once semantics.
 argument-hint: [data volume, latency requirements, processing needs]
 allowed-tools: Read, Write, Bash

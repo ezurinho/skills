@@ -1,5 +1,5 @@
 ---
-name: tk-knowledge-base
+name: luckyscript__tk-knowledge-skill
 description: Search, synthesize, and trace tombkeeper's (TK / @tombkeeper) historical Weibo posts, WeChat articles, and distilled topic dossiers. Use when the user asks about tombkeeper's viewpoints, security research advice, learning/growth methodology, mental models, historical stance evolution across years, or wants to analyze a problem through TK's frameworks.
 ---
 

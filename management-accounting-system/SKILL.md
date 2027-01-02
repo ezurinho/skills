@@ -1,8 +1,6 @@
 ---
 name: management-accounting-system
-description: |
-  Design management accounting systems.
-  TRIGGERS - Use when user needs help with management-accounting-system related tasks.
+description: Design management accounting systems. TRIGGERS - Use when user needs help with management-accounting-system related tasks.
 category: Finance
 version: 1.0
 ---

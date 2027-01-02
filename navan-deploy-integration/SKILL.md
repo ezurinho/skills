@@ -1,7 +1,6 @@
 ---
 name: navan-deploy-integration
-description: >-
-  Deploy a Navan integration with tenant isolation, canary controls, and reversible data flow. Use when releasing an API, file, identity, or finance connector. Trigger with "deploy Navan integration", "release Navan connector", or "canary Navan sync".
+description: Deploy a Navan integration with tenant isolation, canary controls, and reversible data flow. Use when releasing an API, file, identity, or finance connector. Trigger with "deploy Navan integration", "release Navan connector", or "canary Navan sync".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surface> <target> <canary-scope>"
 version: 1.9.0

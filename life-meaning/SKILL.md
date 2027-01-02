@@ -1,10 +1,6 @@
 ---
 name: life-meaning
-description: |
-  当用户问「活着的意义是什么/找不到方向/虚无感/该为什么努力」时调用。
-  核心理念: 生命没有外在赋予的意义(宇宙尺度一切会消失); 意义=个人创造+愿意为之受苦; 拥抱死亡是意义的入口。
-  不适用于: 急性自杀风险(先紧急求助)。
-  Triggers: 生命的意义/虚无/找不到意义/为什么活着/meaning/purpose/nihilism
+description: "当用户问「活着的意义是什么/找不到方向/虚无感/该为什么努力」时调用。 核心理念: 生命没有外在赋予的意义(宇宙尺度一切会消失); 意义=个人创造+愿意为之受苦; 拥抱死亡是意义的入口。 不适用于: 急性自杀风险(先紧急求助)。 Triggers: 生命的意义/虚无/找不到意义/为什么活着/meaning/purpose/nihilism"
 source_book: 《纳瓦尔宝典：财富与幸福指南》 纳瓦尔·拉维坎特
 source_chapter: 第二章·幸福 / 第三节 哲学 / 生命的意义
 tags: [philosophy, meaning, mortality, values]

@@ -1,5 +1,5 @@
 ---
-name: kurzgesagt-style-explainer
+name: maxeffortyt__kurzgesagt-style-explainer
 description: Make a short flat-vector science explainer (about 60 s) in the measured visual style of Kurzgesagt – In a Nutshell, style only (no characters, logos or footage), with Remotion, an ElevenLabs voice-over synced by word timestamps, and a measurement loop that scores the finished render against the style. Use when asked for a Kurzgesagt-style or "flat vector space-y" animated explainer, or when you need to measure a video style in numbers and hit those numbers.
 ---
 

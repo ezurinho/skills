@@ -1,5 +1,5 @@
 ---
-name: channel-line
+name: line
 description: "LINE messaging channel for Clawdbot agent"
 version: 1.0.0
 

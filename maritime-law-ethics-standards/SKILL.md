@@ -1,8 +1,6 @@
 ---
 name: maritime-law-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a maritime solicitor.
-  TRIGGERS - Use when a maritime solicitor needs a ethics & professional standards for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Apply the ethical codes and professional standards that govern a maritime solicitor. TRIGGERS - Use when a maritime solicitor needs a ethics & professional standards for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

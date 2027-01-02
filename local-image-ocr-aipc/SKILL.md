@@ -1,12 +1,7 @@
 ---
 name: local-image-ocr-aipc
 version: 1.0.0
-description: >
-  Image OCR, text recognition, extract text from image, scan document, read image text,
-  invoice OCR, receipt OCR, contract recognition, table extraction, business card OCR,
-  ID recognition, screenshot text extraction, document digitization.
-  Runs locally on Windows using the GLM-OCR model, supports mixed Chinese/English text,
-  prioritizes Intel iGPU inference, no cloud API calls.
+description: Image OCR, text recognition, extract text from image, scan document, read image text, invoice OCR, receipt OCR, contract recognition, table extraction, business card OCR, ID recognition, screenshot text extraction, document digitization. Runs locally on Windows using the GLM-OCR model, supports mixed Chinese/English text, prioritizes Intel iGPU inference, no cloud API calls.
 user-invocable: true
 allowed-tools: Bash(powershell *), Bash(llama-cli *), Read, Write, message
 ---

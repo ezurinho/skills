@@ -1,17 +1,6 @@
 ---
 name: mode-migration
-description: >-
-  Migrate Mode (Mode Analytics / ThoughtSpot Mode) reports into Hex by delegating
-  the build to Hex's in-product notebook agent. Use when someone wants to convert,
-  port, rebuild, or migrate Mode content (reports, queries, charts, Report Builder /
-  HTML-Liquid layouts, Python/R notebooks) into Hex. This coding agent pulls the
-  report via the Mode API, reads its SQL + Liquid + chart defs as the source of
-  truth, translates the Mode-specific bits (Liquid params, definitions, dataset
-  refs), and writes a migration brief. Then Hex's notebook agent (which can
-  see the live warehouse schema + workspace context) builds a generative app on
-  top of gated SQL cells, and this agent verifies with a SQL-fidelity gate + a
-  visual-QA loop. Triggers: "migrate Mode to Hex", "port my Mode reports with the
-  Hex agent", "convert a Mode report", "Mode → Hex".
+description: "Migrate Mode (Mode Analytics / ThoughtSpot Mode) reports into Hex by delegating the build to Hex's in-product notebook agent. Use when someone wants to convert, port, rebuild, or migrate Mode content (reports, queries, charts, Report Builder / HTML-Liquid layouts, Python/R notebooks) into Hex. This coding agent pulls the report via the Mode API, reads its SQL + Liquid + chart defs as the source of truth, translates the Mode-specific bits (Liquid params, definitions, dataset refs), and writes a migration brief. Then Hex's notebook agent (which can see the live warehouse schema + workspace context) builds a generative app on top of gated SQL cells, and this agent verifies with a SQL-fidelity gate + a visual-QA loop. Triggers: \"migrate Mode to Hex\", \"port my Mode reports with the Hex agent\", \"convert a Mode report\", \"Mode → Hex\"."
 ---
 
 # Mode → Hex Migration (generative-app build)

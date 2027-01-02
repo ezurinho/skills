@@ -1,14 +1,6 @@
 ---
 name: moss-polish
-description: >-
-  Produce polished Microsoft Word `.docx` files using real Word tracked changes
-  and anchored comments. Use when a user asks an AI agent to polish, revise,
-  proofread, edit, redline, or 审校/润色 a Word document while preserving original
-  formatting and showing changes as Word revisions that can be accepted/rejected.
-  This skill is a formatting/revision execution layer: combine it with any
-  writing-style skill or user instruction that decides what the text should
-  become, then use this skill to write those edits back as true DOCX tracked
-  insertions/deletions and comments.
+description: "Produce polished Microsoft Word `.docx` files using real Word tracked changes and anchored comments. Use when a user asks an AI agent to polish, revise, proofread, edit, redline, or 审校/润色 a Word document while preserving original formatting and showing changes as Word revisions that can be accepted/rejected. This skill is a formatting/revision execution layer: combine it with any writing-style skill or user instruction that decides what the text should become, then use this skill to write those edits back as true DOCX tracked insertions/deletions and comments."
 ---
 
 # Moss Polish

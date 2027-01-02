@@ -1,7 +1,6 @@
 ---
 name: navan-ci-integration
-description: >-
-  Gate Navan integration changes with deterministic fixtures and an isolated optional live smoke. Use when adding CI checks for adapters or data pipelines. Trigger with "test Navan in CI", "Navan contract tests", or "secure Navan CI".
+description: Gate Navan integration changes with deterministic fixtures and an isolated optional live smoke. Use when adding CI checks for adapters or data pipelines. Trigger with "test Navan in CI", "Navan contract tests", or "secure Navan CI".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<ci-provider> <required-suite> <live-policy>"
 version: 1.9.0

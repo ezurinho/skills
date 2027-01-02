@@ -1,10 +1,6 @@
 ---
 name: mck-ppt-design
-description: |
-  Professional PowerPoint presentation design framework with Python-pptx automation.
-  Creates top-tier decks from scratch using a comprehensive design system
-  including typography hierarchy, color palettes, layout patterns, and line treatments.
-  Trigger when users need professional presentations, slide decks, or pitch materials.
+description: Professional PowerPoint presentation design framework with Python-pptx automation. Creates top-tier decks from scratch using a comprehensive design system including typography hierarchy, color palettes, layout patterns, and line treatments. Trigger when users need professional presentations, slide decks, or pitch materials.
 quadrant: hollow-victory
 tier: production
 author: Kaku

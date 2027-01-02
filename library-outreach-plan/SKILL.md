@@ -1,8 +1,6 @@
 ---
 name: library-outreach-plan
-description: |
-  Design library outreach.
-  TRIGGERS - Use when user needs help with library-outreach-plan related tasks.
+description: Design library outreach. TRIGGERS - Use when user needs help with library-outreach-plan related tasks.
 category: Library
 version: 1.0
 ---

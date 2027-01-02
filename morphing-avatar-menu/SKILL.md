@@ -1,11 +1,6 @@
 ---
 name: morphing-avatar-menu
-description: >-
-  Build a morphing avatar-to-menu component in React + Motion where a circular
-  avatar expands into an account menu card using dual layoutId ("card" and
-  "avatar"), one shared spring, 180ms delayed content fade-in, and 120ms
-  content-first exit. Use when implementing or reviewing a morphing
-  profile/avatar dropdown or shared-layout button-to-menu transition.
+description: Build a morphing avatar-to-menu component in React + Motion where a circular avatar expands into an account menu card using dual layoutId ("card" and "avatar"), one shared spring, 180ms delayed content fade-in, and 120ms content-first exit. Use when implementing or reviewing a morphing profile/avatar dropdown or shared-layout button-to-menu transition.
 category: design
 author: julianromli
 license: see-upstream

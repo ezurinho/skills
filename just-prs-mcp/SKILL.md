@@ -1,8 +1,6 @@
 ---
 name: just-prs-mcp
-description: >-
-  Compute evidence-aware polygenic risk scores from a local VCF or WGS file
-  through the validated just-prs engine and a pinned local just-prs MCP server.
+description: Compute evidence-aware polygenic risk scores from a local VCF or WGS file through the validated just-prs engine and a pinned local just-prs MCP server.
 license: MIT
 metadata:
   version: "0.1.1"

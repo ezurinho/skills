@@ -1,8 +1,6 @@
 ---
 name: meal-prep-business
-description: |
-  Plan meal prep businesses with logistics.
-  TRIGGERS - Use when user needs help with meal-prep-business related tasks.
+description: Plan meal prep businesses with logistics. TRIGGERS - Use when user needs help with meal-prep-business related tasks.
 category: Food & Beverage
 version: 1.0
 ---

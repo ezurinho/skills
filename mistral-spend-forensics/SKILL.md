@@ -1,12 +1,6 @@
 ---
 name: mistral-spend-forensics
-description: |
-  Price Mistral application usage logs at a dated price table and report the
-  gap to a supplied invoice total or, on Enterprise, to Admin API usage, with
-  ranked drivers and labelled savings hypotheses. Never states a confirmed
-  total. Use when a Mistral bill is unexpected, credits run low, a 402 code
-  2308 appears, or a budget review needs evidence. Trigger with "why is our
-  Mistral bill higher", "reconcile Mistral spend" or "what drives our Mistral cost?".
+description: Price Mistral application usage logs at a dated price table and report the gap to a supplied invoice total or, on Enterprise, to Admin API usage, with ranked drivers and labelled savings hypotheses. Never states a confirmed total. Use when a Mistral bill is unexpected, credits run low, a 402 code 2308 appears, or a budget review needs evidence. Trigger with "why is our Mistral bill higher", "reconcile Mistral spend" or "what drives our Mistral cost?".
 allowed-tools: Read, Bash(python3:*)
 version: 2.1.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

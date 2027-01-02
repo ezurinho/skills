@@ -1,15 +1,9 @@
 ---
 name: mkdocs-config-generator
-description: 'Generate mkdocs config generator operations. Auto-activating skill for
-  Technical Documentation.
+description: "'Generate mkdocs config generator operations. Auto-activating skill for Technical Documentation. Triggers on: mkdocs config generator, mkdocs config generator Part of the Technical Documentation skill category. Use when configuring systems or services. Trigger with phrases like \"mkdocs config generator\", \"mkdocs generator\", \"mkdocs\". '"
 
-  Triggers on: mkdocs config generator, mkdocs config generator
 
-  Part of the Technical Documentation skill category. Use when configuring systems
-  or services. Trigger with phrases like "mkdocs config generator", "mkdocs generator",
-  "mkdocs".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

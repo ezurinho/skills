@@ -1,16 +1,6 @@
 ---
 name: network-collection-triage
-description: >-
-  Triage bug reports, CI failures, and GitHub issues across Ansible network
-  collections (cisco.ios, cisco.iosxr, cisco.nxos, arista.eos,
-  ansible.netcommon, ansible.utils, etc.). Two modes: scan mode for bulk weekly
-  triage across all repos, and direct mode for deep triage of a single
-  issue. Network-specific: uses cross-collection cascade detection for
-  shared dependencies (netcommon, utils) and known network CI failure
-  patterns. Outputs structured JSON and markdown. Use when asked to triage
-  network issues, scan network issues, weekly triage, triage CI failure,
-  or triage collection issue. Do not use for non-network collections or
-  general Ansible questions.
+description: "Triage bug reports, CI failures, and GitHub issues across Ansible network collections (cisco.ios, cisco.iosxr, cisco.nxos, arista.eos, ansible.netcommon, ansible.utils, etc.). Two modes: scan mode for bulk weekly triage across all repos, and direct mode for deep triage of a single issue. Network-specific: uses cross-collection cascade detection for shared dependencies (netcommon, utils) and known network CI failure patterns. Outputs structured JSON and markdown. Use when asked to triage network issues, scan network issues, weekly triage, triage CI failure, or triage collection issue. Do not use for non-network collections or general Ansible questions."
 triggers:
   - triage network issues
   - triage network

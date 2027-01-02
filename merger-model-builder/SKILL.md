@@ -1,8 +1,6 @@
 ---
 name: merger-model-builder
-description: |
-  Build merger models for M&A analysis.
-  TRIGGERS - Use when user needs help with merger-model-builder related tasks.
+description: Build merger models for M&A analysis. TRIGGERS - Use when user needs help with merger-model-builder related tasks.
 category: Finance
 version: 1.0
 ---

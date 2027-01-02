@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-intake-assessment
-description: |
-  Run a structured intake and initial assessment for manufacturing and product clients in design offices, factories and test facilities.
-  TRIGGERS - Use when a mechanical engineer needs a intake & initial assessment for manufacturing and product clients in design offices, factories and test facilities.
+description: Run a structured intake and initial assessment for manufacturing and product clients in design offices, factories and test facilities. TRIGGERS - Use when a mechanical engineer needs a intake & initial assessment for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

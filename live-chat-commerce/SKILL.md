@@ -2,7 +2,7 @@
 name: live-chat-commerce
 description: "Add real-time chat to your storefront using a platform-native app so agents can share product links, assist with cart questions, and close sales"
 category: customer-crm
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [live-chat, websocket, customer-support, product-sharing, cart-assistance, agent-tools, real-time, commerce-chat]

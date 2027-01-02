@@ -1,8 +1,6 @@
 ---
 name: multi-agent-system
-description: |
-  Design multi-agent AI systems with coordination.
-  TRIGGERS - Use when user needs help with multi-agent-system related tasks.
+description: Design multi-agent AI systems with coordination. TRIGGERS - Use when user needs help with multi-agent-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: midwifery-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
-  TRIGGERS - Use when a midwife needs a session delivery guide for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Prepare for and deliver a professional session or appointment for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics. TRIGGERS - Use when a midwife needs a session delivery guide for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

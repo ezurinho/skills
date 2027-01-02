@@ -1,13 +1,6 @@
 ---
 name: mutation-gate
-description: >-
-  Supplies the approval rule another RHDH skill applies when it is already about
-  to change something outside the session: how to state each operation, what
-  approval binds to, what to report afterwards, and how to keep credentials out
-  of a plan preview. Cited by name from the skill doing the work. Not an entry
-  point — it performs no forge, Jira, or repository action itself, and a request
-  to open, comment, transition, push, or post belongs to the skill that owns
-  that target.
+description: "Supplies the approval rule another RHDH skill applies when it is already about to change something outside the session: how to state each operation, what approval binds to, what to report afterwards, and how to keep credentials out of a plan preview. Cited by name from the skill doing the work. Not an entry point — it performs no forge, Jira, or repository action itself, and a request to open, comment, transition, push, or post belongs to the skill that owns that target."
 compatibility: "Python 3.9+ for the credential scanner. No other tools required."
 ---
 

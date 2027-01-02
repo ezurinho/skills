@@ -1,16 +1,11 @@
 ---
 name: lokalise-sdk-patterns
-description: 'Apply production-ready Lokalise SDK patterns for TypeScript and Node.js.
+description: "'Apply production-ready Lokalise SDK patterns for TypeScript and Node.js. Use when implementing Lokalise integrations, refactoring SDK usage, or establishing team coding standards for Lokalise. Trigger with phrases like \"lokalise SDK patterns\", \"lokalise best practices\", \"lokalise code patterns\", \"idiomatic lokalise\". '"
 
-  Use when implementing Lokalise integrations, refactoring SDK usage,
 
-  or establishing team coding standards for Lokalise.
 
-  Trigger with phrases like "lokalise SDK patterns", "lokalise best practices",
 
-  "lokalise code patterns", "idiomatic lokalise".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.16.0
 license: MIT

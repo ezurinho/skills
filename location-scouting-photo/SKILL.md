@@ -1,8 +1,6 @@
 ---
 name: location-scouting-photo
-description: |
-  Guide location scouting for photography.
-  TRIGGERS - Use when user needs help with location-scouting-photo related tasks.
+description: Guide location scouting for photography. TRIGGERS - Use when user needs help with location-scouting-photo related tasks.
 category: Photography
 version: 1.0
 ---

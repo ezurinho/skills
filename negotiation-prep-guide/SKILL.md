@@ -1,8 +1,6 @@
 ---
 name: negotiation-prep-guide
-description: |
-  Prepare for negotiations with strategy.
-  TRIGGERS - Use when user needs help with negotiation-prep-guide related tasks.
+description: Prepare for negotiations with strategy. TRIGGERS - Use when user needs help with negotiation-prep-guide related tasks.
 category: Personal Development
 version: 1.0
 ---

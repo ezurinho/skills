@@ -1,8 +1,6 @@
 ---
 name: linkedin-ads-strategy
-description: |
-  Design LinkedIn Ads strategies for B2B.
-  TRIGGERS - Use when user needs help with linkedin-ads-strategy related tasks.
+description: Design LinkedIn Ads strategies for B2B. TRIGGERS - Use when user needs help with linkedin-ads-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

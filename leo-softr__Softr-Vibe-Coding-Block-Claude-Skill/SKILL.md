@@ -1,19 +1,6 @@
 ---
-name: softr-vibe-coding
-description: >-
-  Build, fix and run Softr apps and client portals, with custom Softr Vibe
-  Coding blocks at the core: React (TSX) components on a Softr page, wired to
-  any Softr data source. Use for any work on a Softr app: a list, form,
-  dashboard, chart, detail page or hero block; a block that renders empty,
-  crashes or loses Action permissions after a push; code with useRecords,
-  q.select or @/lib/datasource; pushing a block, or making apps, pages, users,
-  databases or workflows, with the Softr MCP; native block settings in Studio;
-  Custom Code CSS for Softr's header, sidebar or footer; QA of a Softr app
-  before go-live. Not for vibe coding in general or the same UI outside Softr:
-  charts go to dataviz, React pages to artifact-design or plain code. Not for
-  Airtable scripts or formulas (airtable-automation), website copy about Softr
-  (flow-digital-voice-copywriting), or brand tokens with no Softr app (run
-  dembrandt directly).
+name: leo-softr__Softr-Vibe-Coding-Block-Claude-Skill
+description: "Build, fix and run Softr apps and client portals, with custom Softr Vibe Coding blocks at the core: React (TSX) components on a Softr page, wired to any Softr data source. Use for any work on a Softr app: a list, form, dashboard, chart, detail page or hero block; a block that renders empty, crashes or loses Action permissions after a push; code with useRecords, q.select or @/lib/datasource; pushing a block, or making apps, pages, users, databases or workflows, with the Softr MCP; native block settings in Studio; Custom Code CSS for Softr's header, sidebar or footer; QA of a Softr app before go-live. Not for vibe coding in general or the same UI outside Softr: charts go to dataviz, React pages to artifact-design or plain code. Not for Airtable scripts or formulas (airtable-automation), website copy about Softr (flow-digital-voice-copywriting), or brand tokens with no Softr app (run dembrandt directly)."
 effort: max
 allowed-tools: Read Write Glob Grep Bash
 ---

@@ -1,10 +1,6 @@
 ---
 name: marshal-benchmark
-description: >
-  Compare AI coding strategies on a real task with Marshal: run the same goal through several
-  configured clients (e.g. a premium model vs a cheaper one) and get a measured cost/latency/outcome
-  comparison. Use when you want evidence for which provider/model to route a kind of work to, or to
-  prove what a cheaper strategy actually saved. Honest by construction - it measures, it never guesses.
+description: "Compare AI coding strategies on a real task with Marshal: run the same goal through several configured clients (e.g. a premium model vs a cheaper one) and get a measured cost/latency/outcome comparison. Use when you want evidence for which provider/model to route a kind of work to, or to prove what a cheaper strategy actually saved. Honest by construction - it measures, it never guesses."
 ---
 
 # Benchmarking routing strategies

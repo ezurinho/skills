@@ -1,5 +1,5 @@
 ---
-name: tradewink-mcp
+name: leancoderkavy__tradewink-mcp-skill
 description: Connect to and safely use Tradewink MCP for market research, portfolio context, and confirmation-gated orders. Use when the user mentions Tradewink, @tradewink/mcp, tradewink.com/mcp, trading quotes/portfolio via MCP, or wants an AI trading assistant connected to brokers.
 ---
 

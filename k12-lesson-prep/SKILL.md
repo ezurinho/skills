@@ -1,8 +1,6 @@
 ---
 name: k12-lesson-prep
-description: >-
-  Writes a teacher-only prep note for a K-12 lesson the user already has. Use
-  when the user asks to prepare, internalize, or get ready to teach that lesson.
+description: Writes a teacher-only prep note for a K-12 lesson the user already has. Use when the user asks to prepare, internalize, or get ready to teach that lesson.
 license: Apache-2.0
 metadata:
   category: education

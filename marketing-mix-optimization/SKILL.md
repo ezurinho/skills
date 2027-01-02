@@ -1,8 +1,6 @@
 ---
 name: marketing-mix-optimization
-description: |
-  Optimize marketing mix with budget allocation.
-  TRIGGERS - Use when user needs help with marketing-mix-optimization related tasks.
+description: Optimize marketing mix with budget allocation. TRIGGERS - Use when user needs help with marketing-mix-optimization related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,14 +1,6 @@
 ---
 name: modelprism
-description: >
-  Standalone zero-dependency ModelPrism (HuePrint) Skill for full-pipeline LLM model authenticity
-  auditing, A/B endpoint comparison, Claude 1-bit thinking-signature verification, offline audit JSON
-  deep forensics, custom baseline enrollment, and zero-API-key Subagent Self-Audit (spawning fresh
-  isolated subagents to fingerprint the host agent's own underlying model).
-  Trigger whenever the user asks to test whether an LLM API/relay/proxy model is real or swapped,
-  audit a third-party relay site, compare two endpoints, check Claude thinking signatures, analyze an
-  exported HuePrint/ModelPrism audit JSON, or test "what model are you really running?" / "测真假" /
-  "验中转站" / "检测套壳或降级" / "用子代理自检你自己".
+description: Standalone zero-dependency ModelPrism (HuePrint) Skill for full-pipeline LLM model authenticity auditing, A/B endpoint comparison, Claude 1-bit thinking-signature verification, offline audit JSON deep forensics, custom baseline enrollment, and zero-API-key Subagent Self-Audit (spawning fresh isolated subagents to fingerprint the host agent's own underlying model). Trigger whenever the user asks to test whether an LLM API/relay/proxy model is real or swapped, audit a third-party relay site, compare two endpoints, check Claude thinking signatures, analyze an exported HuePrint/ModelPrism audit JSON, or test "what model are you really running?" / "测真假" / "验中转站" / "检测套壳或降级" / "用子代理自检你自己".
 ---
 
 # ModelPrism Skill 版（独立全链路 LLM 真伪检测与深度取证）

@@ -1,14 +1,6 @@
 ---
 name: msp-offboarding
-description: >
-  Use this skill whenever a client relationship is ending or might end: a client
-  gives notice, says they are not renewing, is switching providers, or asks to cancel; you decide
-  to exit a client (see msp-metrics for that decision); or anyone mentions data return, removing
-  our access, transitioning to a successor provider, a final invoice, or "offboarding" a client.
-  Also trigger when drafting termination acknowledgments or closure letters. Apply alongside
-  msp-legal (the signed MSA and Order govern notice, fees, and data handling; this is a
-  legal-adjacent workflow), msp-brand (every message), msp-client-comms (the letters), and
-  msp-metrics (log the loss and the reason).
+description: "Use this skill whenever a client relationship is ending or might end: a client gives notice, says they are not renewing, is switching providers, or asks to cancel; you decide to exit a client (see msp-metrics for that decision); or anyone mentions data return, removing our access, transitioning to a successor provider, a final invoice, or \"offboarding\" a client. Also trigger when drafting termination acknowledgments or closure letters. Apply alongside msp-legal (the signed MSA and Order govern notice, fees, and data handling; this is a legal-adjacent workflow), msp-brand (every message), msp-client-comms (the letters), and msp-metrics (log the loss and the reason)."
 ---
 
 # {{COMPANY_NAME}} Client Offboarding

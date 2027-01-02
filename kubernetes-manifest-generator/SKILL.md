@@ -1,5 +1,5 @@
 ---
-name: DEV-003-kubernetes-manifest-generator
+name: kubernetes-manifest-generator
 description: "Generated Agentic skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

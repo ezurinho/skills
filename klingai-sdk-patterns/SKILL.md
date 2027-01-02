@@ -1,14 +1,9 @@
 ---
 name: klingai-sdk-patterns
-description: 'Production SDK patterns for Kling AI: client wrapper, retry logic, async
-  polling, and error
+description: "'Production SDK patterns for Kling AI: client wrapper, retry logic, async polling, and error handling. Use when building robust integrations. Trigger with phrases like ''klingai sdk'', ''kling ai client'', ''klingai patterns'', ''kling ai wrapper''. '"
 
-  handling. Use when building robust integrations. Trigger with phrases like ''klingai
-  sdk'',
 
-  ''kling ai client'', ''klingai patterns'', ''kling ai wrapper''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

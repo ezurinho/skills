@@ -1,7 +1,6 @@
 ---
 name: navan-sdk-patterns
-description: >-
-  Design an application-owned Navan adapter pinned to the tenant's actual integration contract. Use when wrapping Booking API, Expense API, SFTP, or direct integration behavior. Trigger with "build a Navan client", "wrap Navan API", or "type Navan responses".
+description: Design an application-owned Navan adapter pinned to the tenant's actual integration contract. Use when wrapping Booking API, Expense API, SFTP, or direct integration behavior. Trigger with "build a Navan client", "wrap Navan API", or "type Navan responses".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surface> <contract-revision> <language>"
 version: 1.9.0

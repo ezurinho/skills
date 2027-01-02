@@ -1,10 +1,7 @@
 ---
 name: manifest-generator
 version: 1.0.0
-description: |
-  Turns a free-form project description into PROJECT_MANIFEST.md and
-  SOFTWARE_FACTORY_MANIFEST.md for a 6-agent software factory pipeline.
-  Agent-agnostic: works in Claude Code, Codex CLI, Gemini CLI.
+description: "Turns a free-form project description into PROJECT_MANIFEST.md and SOFTWARE_FACTORY_MANIFEST.md for a 6-agent software factory pipeline. Agent-agnostic: works in Claude Code, Codex CLI, Gemini CLI."
 allowed-tools:
   - Write
   - Read

@@ -1,5 +1,5 @@
 ---
-name: malformed-yaml-skill
+name: malformed-yaml
 invalid: [yaml: content: missing closing bracket
 version: 1.0.0
 ---

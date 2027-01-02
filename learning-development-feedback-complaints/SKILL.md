@@ -1,8 +1,6 @@
 ---
 name: learning-development-feedback-complaints
-description: |
-  Collect feedback from employees and organisational leaders and handle complaints fairly and visibly.
-  TRIGGERS - Use when a learning and development specialist needs a feedback & complaints handling for employees and organisational leaders in organisations across all sectors.
+description: Collect feedback from employees and organisational leaders and handle complaints fairly and visibly. TRIGGERS - Use when a learning and development specialist needs a feedback & complaints handling for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: masonry-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for builders, homeowners and heritage organisations in construction sites and historic buildings.
-  TRIGGERS - Use when a mason and bricklayer needs a session delivery guide for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Prepare for and deliver a professional session or appointment for builders, homeowners and heritage organisations in construction sites and historic buildings. TRIGGERS - Use when a mason and bricklayer needs a session delivery guide for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

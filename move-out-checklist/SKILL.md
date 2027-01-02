@@ -1,8 +1,6 @@
 ---
 name: move-out-checklist
-description: |
-  Create move-out inspection and deposit checklists.
-  TRIGGERS - Use when user needs help with move-out-checklist related tasks.
+description: Create move-out inspection and deposit checklists. TRIGGERS - Use when user needs help with move-out-checklist related tasks.
 category: Real Estate
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: mrscraper-fetch
-description: |
-  Retrieve a known public URL with MrScraper MCP as HTML, Markdown, a screenshot, brand data, or structured JSON. Use for reading, summarizing, archiving, or extracting a page; supports browser rendering, waiting for delayed content, loading a page from a chosen country, and reusing a recent result. Use mrscraper-web-search when no URL is known.
+description: Retrieve a known public URL with MrScraper MCP as HTML, Markdown, a screenshot, brand data, or structured JSON. Use for reading, summarizing, archiving, or extracting a page; supports browser rendering, waiting for delayed content, loading a page from a chosen country, and reusing a recent result. Use mrscraper-web-search when no URL is known.
 ---
 
 # Retrieve Page Content with MrScraper MCP

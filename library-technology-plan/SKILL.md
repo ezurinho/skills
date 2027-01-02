@@ -1,8 +1,6 @@
 ---
 name: library-technology-plan
-description: |
-  Plan library technology.
-  TRIGGERS - Use when user needs help with library-technology-plan related tasks.
+description: Plan library technology. TRIGGERS - Use when user needs help with library-technology-plan related tasks.
 category: Library
 version: 1.0
 ---

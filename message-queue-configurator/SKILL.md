@@ -1,5 +1,5 @@
 ---
-name: DEV-053-message-queue-configurator
+name: message-queue-configurator
 description: "Generated Agentic skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,5 +1,5 @@
 ---
-name: skill-builder
+name: metaskills__skill-builder
 description: Use this skill when creating new Claude Code skills from scratch, editing existing skills to improve their descriptions or structure, or converting Claude Code sub-agents to skills. This includes designing skill workflows, writing SKILL.md files, organizing supporting files with intention-revealing names, and leveraging CLI tools and Node.js scripting.
 ---
 

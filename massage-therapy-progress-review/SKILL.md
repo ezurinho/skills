@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-progress-review
-description: |
-  Review progress for clients seeking treatment for tension, pain or relaxation against their plan and adjust it with evidence.
-  TRIGGERS - Use when a massage therapist needs a progress review & adjustment for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Review progress for clients seeking treatment for tension, pain or relaxation against their plan and adjust it with evidence. TRIGGERS - Use when a massage therapist needs a progress review & adjustment for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

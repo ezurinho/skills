@@ -1,8 +1,6 @@
 ---
 name: learn-harness-engineering-skills-harness-creator
-description: >-
-  Harness engineering for AI coding agents — five subsystems, memory persistence,
-  session continuity, verification workflows, scope control, lifecycle management.
+description: Harness engineering for AI coding agents — five subsystems, memory persistence, session continuity, verification workflows, scope control, lifecycle management.
 when_to_use: >-
   Use whenever: building harness from scratch, improving agent reliability, agent forgets
   between sessions, agent overreach or scope creep, broken tests after agent work,

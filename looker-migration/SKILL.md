@@ -1,17 +1,6 @@
 ---
 name: looker-migration
-description: >-
-  Migrate Looker dashboards/Looks into Hex by delegating the build to Hex's
-  in-product notebook agent. Use when someone wants to convert, port, rebuild, or
-  migrate Looker content (LookML models/explores, user-defined or LookML
-  dashboards, Looks) into Hex — this coding agent discovers content over the Looker
-  REST API 4.0, resolves the LookML connection to a Hex data connection, and
-  translates Looker's generated SQL + LookML calc logic; then Hex's notebook agent
-  (which can see the live warehouse schema + workspace context) builds a
-  **generative app** on top of gated SQL cells, and this agent verifies with a
-  SQL-fidelity gate (numeric parity against Looker's own values) + a visual-QA loop.
-  Triggers: "migrate Looker to Hex", "port my Looker dashboards", "convert a LookML
-  dashboard", "rebuild my Looks in Hex", "Looker → Hex".
+description: "Migrate Looker dashboards/Looks into Hex by delegating the build to Hex's in-product notebook agent. Use when someone wants to convert, port, rebuild, or migrate Looker content (LookML models/explores, user-defined or LookML dashboards, Looks) into Hex — this coding agent discovers content over the Looker REST API 4.0, resolves the LookML connection to a Hex data connection, and translates Looker's generated SQL + LookML calc logic; then Hex's notebook agent (which can see the live warehouse schema + workspace context) builds a **generative app** on top of gated SQL cells, and this agent verifies with a SQL-fidelity gate (numeric parity against Looker's own values) + a visual-QA loop. Triggers: \"migrate Looker to Hex\", \"port my Looker dashboards\", \"convert a LookML dashboard\", \"rebuild my Looks in Hex\", \"Looker → Hex\"."
 ---
 
 # Looker → Hex Migration (generative-app build)

@@ -1,8 +1,6 @@
 ---
 name: maturity-model-design
-description: |
-  Design capability maturity models.
-  TRIGGERS - Use when user needs help with maturity-model-design related tasks.
+description: Design capability maturity models. TRIGGERS - Use when user needs help with maturity-model-design related tasks.
 category: Consulting
 version: 1.0
 ---

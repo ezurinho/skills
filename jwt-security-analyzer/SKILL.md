@@ -1,5 +1,5 @@
 ---
-name: SEC-100-jwt-security-analyzer
+name: jwt-security-analyzer
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,5 +1,5 @@
 ---
-name: bio-single-cell-metabolite-communication
+name: metabolite-communication
 description: Analyze metabolite-mediated cell-cell communication using MeboCost for metabolic signaling inference between cell types. Predict metabolite secretion and sensing patterns from scRNA-seq data. Use when studying metabolic crosstalk between cell populations or metabolite-receptor interactions.
 tool_type: python
 primary_tool: MeboCost

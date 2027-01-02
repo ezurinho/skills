@@ -2,13 +2,7 @@
 name: meta-ads-mcp
 version: 1.1.0
 license: MIT-0
-description: >
-  Production-grade operational guide for creating, managing, optimizing, and documenting Meta
-  (Facebook/Instagram) ad campaigns via the Facebook Ads MCP. Use whenever the
-  user mentions Facebook ads, Instagram ads, Meta campaign planning, ad budgets/spend,
-  ad audiences (incl. Custom Audiences), retargeting, ad performance, Pixel/CAPI tracking, creative briefs,
-  naming conventions, campaign documentation, or safe MCP-based campaign
-  operations.
+description: Production-grade operational guide for creating, managing, optimizing, and documenting Meta (Facebook/Instagram) ad campaigns via the Facebook Ads MCP. Use whenever the user mentions Facebook ads, Instagram ads, Meta campaign planning, ad budgets/spend, ad audiences (incl. Custom Audiences), retargeting, ad performance, Pixel/CAPI tracking, creative briefs, naming conventions, campaign documentation, or safe MCP-based campaign operations.
 ---
 
 # Meta Ads MCP — Operational Guide

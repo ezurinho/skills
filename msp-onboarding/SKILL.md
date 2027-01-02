@@ -1,14 +1,6 @@
 ---
 name: msp-onboarding
-description: >
-  Use this skill whenever a new client signs or client onboarding comes up in any
-  form: a deal hits Closed Won, someone says "we signed", "kickoff", "welcome email", "get them set
-  up", "take over from their old IT guy", or names a new client that needs setting up. Also trigger
-  for planning or quoting onboarding work, building a credential collection list, deploying agents
-  to a new environment, or the 30-day review. This is the handoff target for msp-sales pipeline
-  stage 7 (Closed Won). Apply alongside msp-legal (paper gates before work starts), msp-pricing
-  (onboarding is always billed separately), msp-brand (every client-facing message), and hand off
-  to msp-helpdesk and msp-qbr at the end.
+description: "Use this skill whenever a new client signs or client onboarding comes up in any form: a deal hits Closed Won, someone says \"we signed\", \"kickoff\", \"welcome email\", \"get them set up\", \"take over from their old IT guy\", or names a new client that needs setting up. Also trigger for planning or quoting onboarding work, building a credential collection list, deploying agents to a new environment, or the 30-day review. This is the handoff target for msp-sales pipeline stage 7 (Closed Won). Apply alongside msp-legal (paper gates before work starts), msp-pricing (onboarding is always billed separately), msp-brand (every client-facing message), and hand off to msp-helpdesk and msp-qbr at the end."
 ---
 
 # {{COMPANY_NAME}} Client Onboarding

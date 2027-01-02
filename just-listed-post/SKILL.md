@@ -1,8 +1,6 @@
 ---
 name: just-listed-post
-description: |
-  Write just listed social media and marketing posts.
-  TRIGGERS - Use when user needs help with just-listed-post related tasks.
+description: Write just listed social media and marketing posts. TRIGGERS - Use when user needs help with just-listed-post related tasks.
 category: Real Estate
 version: 1.0
 ---

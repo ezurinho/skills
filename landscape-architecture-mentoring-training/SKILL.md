@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe landscape architect practice.
-  TRIGGERS - Use when a landscape architect needs a mentoring & training junior staff for developers, councils and private clients in design studios and outdoor sites.
+description: Train and mentor junior colleagues toward competent, safe landscape architect practice. TRIGGERS - Use when a landscape architect needs a mentoring & training junior staff for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

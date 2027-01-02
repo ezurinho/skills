@@ -1,8 +1,6 @@
 ---
 name: maritime-law-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a maritime solicitor.
-  TRIGGERS - Use when a maritime solicitor needs a metrics & outcomes review for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Track, interpret and act on the outcome metrics that matter for a maritime solicitor. TRIGGERS - Use when a maritime solicitor needs a metrics & outcomes review for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

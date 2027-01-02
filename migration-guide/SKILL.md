@@ -1,10 +1,6 @@
 ---
 name: migration-guide
-description: >
-  Generate step-by-step migration guides between tools, frameworks, or workflows.
-  Outputs: Phase-by-phase migration plan, compatibility mapping, rollback strategy.
-  Use when switching tools, upgrading frameworks, or adopting new workflows.
-  Triggers: migrate from X to Y, switch to, upgrade from, moving from, /migrate
+description: "Generate step-by-step migration guides between tools, frameworks, or workflows. Outputs: Phase-by-phase migration plan, compatibility mapping, rollback strategy. Use when switching tools, upgrading frameworks, or adopting new workflows. Triggers: migrate from X to Y, switch to, upgrade from, moving from, /migrate"
 ---
 
 # Migration Guide

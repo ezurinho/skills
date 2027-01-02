@@ -1,7 +1,6 @@
 ---
 name: linear-incident-runbook
-description: >-
-  Analyze and contain Linear integration incidents across authentication, GraphQL, rate budgets, webhooks, and data synchronization. Use when responding to an active degradation or reconciling after an incident. Trigger with "Linear integration incident", "Linear webhook outage", or "Linear API degradation".
+description: Analyze and contain Linear integration incidents across authentication, GraphQL, rate budgets, webhooks, and data synchronization. Use when responding to an active degradation or reconciling after an incident. Trigger with "Linear integration incident", "Linear webhook outage", or "Linear API degradation".
 argument-hint: "[incident-id] [auth|api|rate|webhook|sync]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.13.0

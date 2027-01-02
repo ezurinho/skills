@@ -1,8 +1,6 @@
 ---
 name: learning-development-referral-coordination
-description: |
-  Refer employees and organisational leaders onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a learning and development specialist needs a referral & coordination for employees and organisational leaders in organisations across all sectors.
+description: Refer employees and organisational leaders onward and coordinate with other professionals and services. TRIGGERS - Use when a learning and development specialist needs a referral & coordination for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

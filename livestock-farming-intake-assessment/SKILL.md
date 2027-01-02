@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-intake-assessment
-description: |
-  Run a structured intake and initial assessment for meat, milk and egg buyers and the food chain in farms and livestock units.
-  TRIGGERS - Use when a livestock farmer needs a intake & initial assessment for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Run a structured intake and initial assessment for meat, milk and egg buyers and the food chain in farms and livestock units. TRIGGERS - Use when a livestock farmer needs a intake & initial assessment for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

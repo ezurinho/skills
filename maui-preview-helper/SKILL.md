@@ -1,16 +1,6 @@
 ---
 name: maui-preview-helper
-description: >-
-  Set up and manage .NET MAUI preview/dogfood environments across macOS, Windows, and Linux.
-  USE FOR: installing a preview/CI .NET SDK + MAUI workloads, downloading Azure DevOps build
-  artifacts (SDK installers, NuGet packages), building workload rollback files from a dotnet/maui
-  branch, wiring NuGet.config to a local package source, installing prerelease VS Code VSIXes
-  (C#, C# Dev Kit, .NET MAUI Dev Kit), setting preview project properties (SourceGen XAML Hot
-  Reload, Mono vs CoreCLR), and looking up which preview/RC release to target. Triggers: "maui
-  preview", "maui dogfood", "install maui workload", "rollback file", "sourcegen hot reload",
-  "maui vsix", "preview sdk", "dogfood build". DO NOT USE FOR: general MAUI app coding/debugging,
-  shipping-stable MAUI setup, or non-MAUI .NET workloads. INVOKES: pwsh scripts (Get-AzdoArtifact,
-  New-WorkloadRollbackFile, Get-DotNetReleaseStatus), az, dotnet, darc, code CLIs.
+description: "Set up and manage .NET MAUI preview/dogfood environments across macOS, Windows, and Linux. USE FOR: installing a preview/CI .NET SDK + MAUI workloads, downloading Azure DevOps build artifacts (SDK installers, NuGet packages), building workload rollback files from a dotnet/maui branch, wiring NuGet.config to a local package source, installing prerelease VS Code VSIXes (C#, C# Dev Kit, .NET MAUI Dev Kit), setting preview project properties (SourceGen XAML Hot Reload, Mono vs CoreCLR), and looking up which preview/RC release to target. Triggers: \"maui preview\", \"maui dogfood\", \"install maui workload\", \"rollback file\", \"sourcegen hot reload\", \"maui vsix\", \"preview sdk\", \"dogfood build\". DO NOT USE FOR: general MAUI app coding/debugging, shipping-stable MAUI setup, or non-MAUI .NET workloads. INVOKES: pwsh scripts (Get-AzdoArtifact, New-WorkloadRollbackFile, Get-DotNetReleaseStatus), az, dotnet, darc, code CLIs."
 source_repo: Redth/maui-skillz
 ---
 

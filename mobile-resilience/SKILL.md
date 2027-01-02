@@ -1,12 +1,6 @@
 ---
 name: mobile-resilience
-description: >
-  Detects weak reverse engineering and tampering protections in mobile apps (Android/iOS). Trigger on:
-  root detection bypass, jailbreak detection bypass, Frida detection, debugger detection, anti-debugging,
-  ptrace, sysctl, emulator detection, code obfuscation absent, debug symbols present, get-task-allow,
-  ProGuard disabled, R8 disabled, string encryption, integrity check, file tampering, repackaging,
-  dynamic instrumentation, runtime hook, Magisk hide, Magisk, frida-server, objection bypass,
-  signing verification, apk resign. Covers MASVS-RESILIENCE-1/2/3/4.
+description: "Detects weak reverse engineering and tampering protections in mobile apps (Android/iOS). Trigger on: root detection bypass, jailbreak detection bypass, Frida detection, debugger detection, anti-debugging, ptrace, sysctl, emulator detection, code obfuscation absent, debug symbols present, get-task-allow, ProGuard disabled, R8 disabled, string encryption, integrity check, file tampering, repackaging, dynamic instrumentation, runtime hook, Magisk hide, Magisk, frida-server, objection bypass, signing verification, apk resign. Covers MASVS-RESILIENCE-1/2/3/4."
 license: MIT
 compatibility: Designed for Claude Code. Frida, objection, apktool, jadx, Magisk, jadx, apk-mitm recommended.
 metadata:

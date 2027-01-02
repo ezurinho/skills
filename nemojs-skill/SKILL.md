@@ -1,10 +1,6 @@
 ---
 name: nemojs-skill
-description: >
-  Generates Nemo.js automation tests in JavaScript. PayPal's Selenium-based
-  test framework for Node.js. Use when user mentions "Nemo.js", "nemo
-  automation". Triggers on: "Nemo.js", "nemo automation", "nemo test",
-  "PayPal test framework".
+description: "Generates Nemo.js automation tests in JavaScript. PayPal's Selenium-based test framework for Node.js. Use when user mentions \"Nemo.js\", \"nemo automation\". Triggers on: \"Nemo.js\", \"nemo automation\", \"nemo test\", \"PayPal test framework\"."
 license: MIT
 metadata:
   author: TestMu AI

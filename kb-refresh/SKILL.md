@@ -1,8 +1,6 @@
 ---
 name: kb-refresh
-description: |
-  Add new sources to your knowledge base or re-scrape existing ones to pick up changes.
-  Supports Notion, Slack, Confluence, and local files. Can be run anytime after /setup-knowledge-base.
+description: Add new sources to your knowledge base or re-scrape existing ones to pick up changes. Supports Notion, Slack, Confluence, and local files. Can be run anytime after /setup-knowledge-base.
 ---
 
 # KB Refresh

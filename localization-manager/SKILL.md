@@ -1,5 +1,5 @@
 ---
-name: WEB-043-localization-manager
+name: localization-manager
 description: "Generated Agentic skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,13 +1,6 @@
 ---
 name: navigating-github
-description: "First-time GitHub setup and interactive git learning. Walks users from\n\
-  zero to a working GitHub repo, then teaches git through 9 hands-on\nlessons on their\
-  \ actual project. Adapts language and depth to skill\nlevel \u2014 inferred from\
-  \ environment, not questionnaires. Two modes:\nSetup (guided onboarding) and Learn\
-  \ (progressive curriculum from\ncommits to CI/CD). Use when the user asks to set\
-  \ up GitHub, learn\ngit, or says \"teach me github\". Trigger with \"set up my repo\"\
-  ,\n\"help me with github\", \"teach me github\", \"learn git\", \"what are\nbranches\"\
-  , \"teach me PRs\", or \"how do I use github\".\n"
+description: "\"First-time GitHub setup and interactive git learning. Walks users from\\n\\ zero to a working GitHub repo, then teaches git through 9 hands-on\\nlessons on their\\ \\ actual project. Adapts language and depth to skill\\nlevel \\u2014 inferred from\\ \\ environment, not questionnaires. Two modes:\\nSetup (guided onboarding) and Learn\\ \\ (progressive curriculum from\\ncommits to CI/CD). Use when the user asks to set\\ \\ up GitHub, learn\\ngit, or says \\\"teach me github\\\". Trigger with \\\"set up my repo\\\"\\ ,\\n\\\"help me with github\\\", \\\"teach me github\\\", \\\"learn git\\\", \\\"what are\\nbranches\\\"\\ , \\\"teach me PRs\\\", or \\\"how do I use github\\\".\\n\""
 allowed-tools: Read, Write, Glob, Grep, Bash(git:*), Bash(gh:*), Bash(ssh:*), Bash(test:*),
   Bash(echo:*), AskUserQuestion
 version: 2.6.0

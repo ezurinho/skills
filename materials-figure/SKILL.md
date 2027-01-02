@@ -1,8 +1,6 @@
 ---
 name: materials-figure
-description: >-
-  Use when creating, revising, auditing, polishing submission-grade materials-science figures, multi-panel plots, mechanism schematics, evidence maps, journal SVG/PDF/TIFF outputs for materials, construction materials, or civil engineering research. Trigger for XRD, FTIR, TG/DTG, SEM, performance curves, bonding, rheology, and figure-package QA requests. Data plots go through the Python/R backend. Conceptual/schematic figures (mechanism maps, interface schematics, TOC, covers) default to R hybrid composition: an AI image model (user-provided) generates watermark-free decoration assets only, R draws every semantic element as editable vector. Do not use for dashboards or Illustrator/Figma-first infographics.
-  Chinese triggers 中文触发：论文配图、科研绘图、出版级图表、多面板图、机制示意图.
+description: "Use when creating, revising, auditing, polishing submission-grade materials-science figures, multi-panel plots, mechanism schematics, evidence maps, journal SVG/PDF/TIFF outputs for materials, construction materials, or civil engineering research. Trigger for XRD, FTIR, TG/DTG, SEM, performance curves, bonding, rheology, and figure-package QA requests. Data plots go through the Python/R backend. Conceptual/schematic figures (mechanism maps, interface schematics, TOC, covers) default to R hybrid composition: an AI image model (user-provided) generates watermark-free decoration assets only, R draws every semantic element as editable vector. Do not use for dashboards or Illustrator/Figma-first infographics. Chinese triggers 中文触发：论文配图、科研绘图、出版级图表、多面板图、机制示意图."
 version: "2.6.0"
 stability: stable
 ---

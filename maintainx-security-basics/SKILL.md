@@ -1,17 +1,11 @@
 ---
 name: maintainx-security-basics
-description: 'Configure MaintainX API security, credential management, and access
-  control.
+description: "'Configure MaintainX API security, credential management, and access control. Use when securing API keys, implementing access controls, or hardening your MaintainX integration. Trigger with phrases like \"maintainx security\", \"maintainx api key security\", \"secure maintainx\", \"maintainx credentials\", \"maintainx access control\". '"
 
-  Use when securing API keys, implementing access controls,
 
-  or hardening your MaintainX integration.
 
-  Trigger with phrases like "maintainx security", "maintainx api key security",
 
-  "secure maintainx", "maintainx credentials", "maintainx access control".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 1.12.0
 license: MIT

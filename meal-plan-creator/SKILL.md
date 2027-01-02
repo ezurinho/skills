@@ -1,8 +1,6 @@
 ---
 name: meal-plan-creator
-description: |
-  Create meal plans with recipes and shopping lists.
-  TRIGGERS - Use when user needs help with meal-plan-creator related tasks.
+description: Create meal plans with recipes and shopping lists. TRIGGERS - Use when user needs help with meal-plan-creator related tasks.
 category: Healthcare
 version: 1.0
 ---

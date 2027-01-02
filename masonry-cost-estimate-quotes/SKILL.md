@@ -1,8 +1,6 @@
 ---
 name: masonry-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a mason and bricklayer.
-  TRIGGERS - Use when a mason and bricklayer needs a cost estimates & quotes for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Build transparent, defensible cost estimates and quotes as a mason and bricklayer. TRIGGERS - Use when a mason and bricklayer needs a cost estimates & quotes for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

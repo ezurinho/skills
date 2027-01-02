@@ -1,16 +1,11 @@
 ---
 name: maintainx-common-errors
-description: 'Debug and resolve common MaintainX API errors.
+description: "'Debug and resolve common MaintainX API errors. Use when encountering API errors, authentication issues, or unexpected responses from the MaintainX API. Trigger with phrases like \"maintainx error\", \"maintainx 401\", \"maintainx api problem\", \"maintainx not working\", \"debug maintainx\". '"
 
-  Use when encountering API errors, authentication issues,
 
-  or unexpected responses from the MaintainX API.
 
-  Trigger with phrases like "maintainx error", "maintainx 401",
 
-  "maintainx api problem", "maintainx not working", "debug maintainx".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Grep
 version: 1.12.0
 license: MIT

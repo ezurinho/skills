@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-handover-briefing
-description: |
-  Hand over parties in dispute and their representatives or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a mediator and arbitrator needs a handover briefing for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Hand over parties in dispute and their representatives or active work to another professional without losing critical detail. TRIGGERS - Use when a mediator and arbitrator needs a handover briefing for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

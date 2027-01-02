@@ -1,5 +1,5 @@
 ---
-name: navifare-flight-validator
+name: navifare-hidden-flight-deals
 description: Verify and compare flight prices across multiple booking sites using Navifare. Trigger when users share flight prices from any booking site (Skyscanner, Kayak, etc.) or upload flight screenshots to find better deals. Returns ranked results with booking links from multiple providers.
 license: MIT
 compatibility: Requires Navifare MCP server configured. Access to mcp__navifare-mcp tools required.

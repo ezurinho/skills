@@ -1,5 +1,5 @@
 ---
-name: research-junshi
+name: junshi-research__research-junshi
 description: Personalized academic literature digests and ranked research ideas grounded in the researcher's papers and persistent memory. Use for research brainstorming, daily paper discovery, strategic research advice, and updating research interests, projects, or feedback.
 ---
 

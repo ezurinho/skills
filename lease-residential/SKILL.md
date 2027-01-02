@@ -1,8 +1,6 @@
 ---
 name: lease-residential
-description: |
-  Draft residential lease agreement outlines.
-  TRIGGERS - Use when user needs help with lease-residential related tasks.
+description: Draft residential lease agreement outlines. TRIGGERS - Use when user needs help with lease-residential related tasks.
 category: Legal
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: media-crisis-communication
-description: |
-  Design media crisis plans.
-  TRIGGERS - Use when user needs help with media-crisis-communication related tasks.
+description: Design media crisis plans. TRIGGERS - Use when user needs help with media-crisis-communication related tasks.
 category: Media
 version: 1.0
 ---

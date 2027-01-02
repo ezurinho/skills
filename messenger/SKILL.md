@@ -1,5 +1,5 @@
 ---
-name: "messenger_read"
+name: messenger
 title: "Messenger"
 icon: "messenger"
 description: "Work with the user's Messenger account: read call history; read and search contacts; read, search, and summarize conversations; send, react to, unsend, or edit messages; and message Marketplace listing threads."

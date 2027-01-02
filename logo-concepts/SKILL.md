@@ -1,9 +1,6 @@
 ---
 name: logo-concepts
-description: >
-  Generate logo and icon concept stills via NexLLM MCP generate_image.
-  Use for "logo ideas", "icon concepts", "brand mark sketch", "app icon
-  mock", or "logo exploration". Not true SVG or vector delivery.
+description: Generate logo and icon concept stills via NexLLM MCP generate_image. Use for "logo ideas", "icon concepts", "brand mark sketch", "app icon mock", or "logo exploration". Not true SVG or vector delivery.
 ---
 
 # Logo concepts

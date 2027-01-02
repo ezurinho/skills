@@ -1,9 +1,6 @@
 ---
 name: module-atlas-sync
-description: >-
-  Utrzymuje atlas modułów wskazany przez `MODULE_INDEX_DOC` jako zwięzłą mapę
-  ról, punktów wejścia, powiązań i API modułów oraz odnośników do `MAIN_DOC`.
-  Użyj, gdy zmienia się struktura lub dokumentacja modułów.
+description: Utrzymuje atlas modułów wskazany przez `MODULE_INDEX_DOC` jako zwięzłą mapę ról, punktów wejścia, powiązań i API modułów oraz odnośników do `MAIN_DOC`. Użyj, gdy zmienia się struktura lub dokumentacja modułów.
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

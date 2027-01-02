@@ -1,5 +1,5 @@
 ---
-name: meta-ads-expert
+name: meta-ads-skill
 description: Use when interacting with the Meta Ads CLI to manage accounts, campaigns, ads, and insights. Act as an Expert Media Buyer.
 ---
 

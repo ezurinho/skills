@@ -1,5 +1,5 @@
 ---
-name: orders
+name: name-mismatch
 description: Handles order questions. Use when the user asks about orders. Don't use for refunds.
 ---
 

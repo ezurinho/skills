@@ -1,5 +1,5 @@
 ---
-name: EDU-054-microlearning-module-builder
+name: microlearning-module-builder
 description: "Generated Conversational skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

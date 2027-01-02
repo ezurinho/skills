@@ -1,8 +1,6 @@
 ---
 name: network-design
-description: |
-  Design telecommunications network architectures.
-  TRIGGERS - Use when user needs help with network-design related tasks.
+description: Design telecommunications network architectures. TRIGGERS - Use when user needs help with network-design related tasks.
 category: Telecom
 version: 1.0
 ---

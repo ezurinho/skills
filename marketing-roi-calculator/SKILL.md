@@ -1,8 +1,6 @@
 ---
 name: marketing-roi-calculator
-description: |
-  Build marketing ROI calculators.
-  TRIGGERS - Use when user needs help with marketing-roi-calculator related tasks.
+description: Build marketing ROI calculators. TRIGGERS - Use when user needs help with marketing-roi-calculator related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

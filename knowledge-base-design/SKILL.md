@@ -1,8 +1,6 @@
 ---
 name: knowledge-base-design
-description: |
-  Design knowledge bases with structure.
-  TRIGGERS - Use when user needs help with knowledge-base-design related tasks.
+description: Design knowledge bases with structure. TRIGGERS - Use when user needs help with knowledge-base-design related tasks.
 category: Content Creation
 version: 1.0
 ---

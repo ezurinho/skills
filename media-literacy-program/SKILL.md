@@ -1,8 +1,6 @@
 ---
 name: media-literacy-program
-description: |
-  Design media literacy programs.
-  TRIGGERS - Use when user needs help with media-literacy-program related tasks.
+description: Design media literacy programs. TRIGGERS - Use when user needs help with media-literacy-program related tasks.
 category: Education
 version: 1.0
 ---

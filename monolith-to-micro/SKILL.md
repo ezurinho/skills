@@ -1,8 +1,6 @@
 ---
 name: monolith-to-micro
-description: |
-  Plan monolith to microservices migration strategies.
-  TRIGGERS - Use when user needs help with monolith-to-micro related tasks.
+description: Plan monolith to microservices migration strategies. TRIGGERS - Use when user needs help with monolith-to-micro related tasks.
 category: Development
 version: 1.0
 ---

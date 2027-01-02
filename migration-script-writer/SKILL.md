@@ -1,5 +1,5 @@
 ---
-name: WEB-019-migration-script-writer
+name: migration-script-writer
 description: "Generated Conversational skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

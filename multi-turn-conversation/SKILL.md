@@ -1,5 +1,5 @@
 ---
-name: sdd-riper
+name: multi-turn-conversation
 description: SDD-RIPER workflow executor with phase gating
 version: 1.0.0
 ---

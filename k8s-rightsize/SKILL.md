@@ -1,9 +1,6 @@
 ---
 name: k8s-rightsize
-description: >-
-  Right-size Kubernetes CPU and memory requests from Prometheus usage (p95 CPU, p98 memory over 7
-  days), size the node count, tune KEDA autoscaling. Use when asked to rightsize workloads, cut
-  node cost, or "how many nodes do we need".
+description: Right-size Kubernetes CPU and memory requests from Prometheus usage (p95 CPU, p98 memory over 7 days), size the node count, tune KEDA autoscaling. Use when asked to rightsize workloads, cut node cost, or "how many nodes do we need".
 ---
 
 # k8s-rightsize: data-driven pod request sizing from Prometheus

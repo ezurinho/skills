@@ -1,8 +1,6 @@
 ---
 name: music-program-kids
-description: |
-  Design music programs for early childhood.
-  TRIGGERS - Use when user needs help with music-program-kids related tasks.
+description: Design music programs for early childhood. TRIGGERS - Use when user needs help with music-program-kids related tasks.
 category: Childcare
 version: 1.0
 ---

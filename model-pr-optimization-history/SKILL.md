@@ -1,5 +1,5 @@
 ---
-name: model-pr-history-knowledge
+name: model-pr-optimization-history
 description: Use when an SGLang, vLLM, TensorRT-LLM, or TokenSpeed serving/model optimization task needs prior model-family PR evidence. Query and read the PR-driven history docs under model-pr-optimization-history before choosing source paths, fast paths, kernel/fusion ideas, regression risks, or validation lanes.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising locksmith.
-  TRIGGERS - Use when a locksmith needs a continuing professional development plan for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Plan and evidence continuing professional development for a practising locksmith. TRIGGERS - Use when a locksmith needs a continuing professional development plan for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

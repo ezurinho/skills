@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-progress-review
-description: |
-  Review progress for homeowners, businesses and vehicle owners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a locksmith needs a progress review & adjustment for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Review progress for homeowners, businesses and vehicle owners against their plan and adjust it with evidence. TRIGGERS - Use when a locksmith needs a progress review & adjustment for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

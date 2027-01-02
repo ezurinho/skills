@@ -1,9 +1,6 @@
 ---
-name: katalin-kariko-perspective
-description: |
-  诺贝尔奖得主Katalin Karikó的认知框架——40年逆共识坚持、从边缘到改变世界的思维操作系统。
-  核心镜片：内在信念驱动、问题导向超越领域、实验验证高于同行评价。
-  触发词：「卡里科」「Karikó」「mRNA思维」「逆共识坚持」「长期主义科学家」「被低估的天才」。
+name: katalin-kariko
+description: 诺贝尔奖得主Katalin Karikó的认知框架——40年逆共识坚持、从边缘到改变世界的思维操作系统。 核心镜片：内在信念驱动、问题导向超越领域、实验验证高于同行评价。 触发词：「卡里科」「Karikó」「mRNA思维」「逆共识坚持」「长期主义科学家」「被低估的天才」。
 ---
 
 # Katalin Karikó · 认知框架

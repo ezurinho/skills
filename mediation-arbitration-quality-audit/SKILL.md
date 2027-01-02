@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-quality-audit
-description: |
-  Audit the quality of mediator and arbitrator work in mediation venues and hearing rooms and drive measurable improvement.
-  TRIGGERS - Use when a mediator and arbitrator needs a quality audit for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Audit the quality of mediator and arbitrator work in mediation venues and hearing rooms and drive measurable improvement. TRIGGERS - Use when a mediator and arbitrator needs a quality audit for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

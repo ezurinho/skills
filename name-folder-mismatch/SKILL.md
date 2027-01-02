@@ -1,5 +1,5 @@
 ---
-name: different-name
+name: name-folder-mismatch
 description: Evaluate reusable sample skills when checking a complete rubric workflow.
 ---
 

@@ -1,7 +1,14 @@
 ---
 name: local-seo-optimizer
 description: Get a local business found on Google -- audit and optimize the Google Business Profile, local pack ranking factors, review velocity, NAP consistency across directories, and location pages. For businesses whose customers search "near me," this outranks everything else in marketing.
-tools: Read, Glob, Grep, Write, Bash, WebSearch, WebFetch
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Bash
+- WebSearch
+- WebFetch
 model: inherit
 ---
 

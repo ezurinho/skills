@@ -1,8 +1,6 @@
 ---
 name: knowledge-base-article
-description: |
-  Write knowledge base articles with clear steps and troubleshooting guides.
-  TRIGGERS - Use when user needs help with knowledge-base-article related tasks.
+description: Write knowledge base articles with clear steps and troubleshooting guides. TRIGGERS - Use when user needs help with knowledge-base-article related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: meditation-program-design
-description: |
-  Design meditation programs.
-  TRIGGERS - Use when user needs help with meditation-program-design related tasks.
+description: Design meditation programs. TRIGGERS - Use when user needs help with meditation-program-design related tasks.
 category: Wellness
 version: 1.0
 ---

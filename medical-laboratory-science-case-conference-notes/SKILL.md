@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a biomedical scientist needs a case conference & meeting notes for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a biomedical scientist needs a case conference & meeting notes for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

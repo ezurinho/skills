@@ -1,8 +1,6 @@
 ---
 name: medical-device-plan
-description: |
-  Plan medical device development with 510k/PMA.
-  TRIGGERS - Use when user needs help with medical-device-plan related tasks.
+description: Plan medical device development with 510k/PMA. TRIGGERS - Use when user needs help with medical-device-plan related tasks.
 category: Biotech
 version: 1.0
 ---

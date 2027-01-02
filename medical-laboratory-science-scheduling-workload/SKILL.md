@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a biomedical scientist in a hospital pathology laboratory.
-  TRIGGERS - Use when a biomedical scientist needs a scheduling & workload management for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Plan schedules, caseloads and turnaround times for a biomedical scientist in a hospital pathology laboratory. TRIGGERS - Use when a biomedical scientist needs a scheduling & workload management for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

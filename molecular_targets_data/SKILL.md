@@ -1,10 +1,6 @@
 ---
-name: NCI-DTP-MolTarget
-description: >
-  Query the NCI-60 Molecular Target (Protein) database from the Developmental
-  Therapeutics Program. Use when the user asks about protein expression of drug
-  targets across the NCI-60 cancer cell line panel, or wants to look up a gene,
-  cell line, or cancer panel in the NCI DTP molecular target dataset.
+name: molecular_targets_data
+description: Query the NCI-60 Molecular Target (Protein) database from the Developmental Therapeutics Program. Use when the user asks about protein expression of drug targets across the NCI-60 cancer cell line panel, or wants to look up a gene, cell line, or cancer panel in the NCI DTP molecular target dataset.
 ---
 
 # NCI DTP Molecular Target Query Skill

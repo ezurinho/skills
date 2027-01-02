@@ -1,11 +1,6 @@
 ---
 name: kai-sales-meeting-prep
-description: >
-  Prepare sales meetings from SDR replies, account dossiers, CRM notes, call notes, or transcripts.
-  Produces account brief, buyer map, pain hypotheses, discovery questions, objection plan,
-  meeting agenda, CRM handoff, follow-up email, and outcome memory. Use when "sales meeting prep",
-  "prep this demo", "discovery call", "booked meeting", "SDR handoff", "post-call follow-up",
-  "call notes", "sales transcript", or any request to prepare or follow up on sales development meetings.
+description: Prepare sales meetings from SDR replies, account dossiers, CRM notes, call notes, or transcripts. Produces account brief, buyer map, pain hypotheses, discovery questions, objection plan, meeting agenda, CRM handoff, follow-up email, and outcome memory. Use when "sales meeting prep", "prep this demo", "discovery call", "booked meeting", "SDR handoff", "post-call follow-up", "call notes", "sales transcript", or any request to prepare or follow up on sales development meetings.
 ---
 
 # kai-sales-meeting-prep - Meeting Loop

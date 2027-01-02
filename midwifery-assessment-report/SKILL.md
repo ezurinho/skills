@@ -1,8 +1,6 @@
 ---
 name: midwifery-assessment-report
-description: |
-  Assess pregnant and postnatal women and newborn babies and write a defensible findings report as a midwife.
-  TRIGGERS - Use when a midwife needs a assessment & findings report for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Assess pregnant and postnatal women and newborn babies and write a defensible findings report as a midwife. TRIGGERS - Use when a midwife needs a assessment & findings report for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

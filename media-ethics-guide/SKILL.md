@@ -1,8 +1,6 @@
 ---
 name: media-ethics-guide
-description: |
-  Create media ethics guidelines with standards.
-  TRIGGERS - Use when user needs help with media-ethics-guide related tasks.
+description: Create media ethics guidelines with standards. TRIGGERS - Use when user needs help with media-ethics-guide related tasks.
 category: Journalism
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: kibana-anomaly-detection
-description: >
-  Elastic ML anomaly detection — investigation/RCA, score explanation, job lifecycle
-  troubleshooting, and job operations. Use when answering "what broke?"/"which entity?"/RCA,
-  "why is score high/low?"/renormalization, "datafeed stopped"/"memory limit"/hard_limit,
-  or configuring ML anomaly detection jobs. Reads results from `.ml-anomalies-*` and
-  job state from ML REST APIs.
+description: Elastic ML anomaly detection — investigation/RCA, score explanation, job lifecycle troubleshooting, and job operations. Use when answering "what broke?"/"which entity?"/RCA, "why is score high/low?"/renormalization, "datafeed stopped"/"memory limit"/hard_limit, or configuring ML anomaly detection jobs. Reads results from `.ml-anomalies-*` and job state from ML REST APIs.
 metadata:
   author: elastic
   version: 0.3.2

@@ -1,5 +1,5 @@
 ---
-name: LEG-089-legal-research-summarizer
+name: legal-research-summarizer
 description: "Generated Conversational skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

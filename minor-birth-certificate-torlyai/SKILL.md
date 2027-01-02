@@ -1,21 +1,14 @@
 ---
 name: minor-birth-certificate-torlyai
 title: /minor-birth-certificate
-description: 'Verifies birth certificate requirements for minor (under-18) France
+description: "'Verifies birth certificate requirements for minor (under-18) France Schengen visa applicants. UK-issued birth certificates accepted as-is; foreign-issued may need apostille + translation. Original or certified copy required; photocopies not accepted. Special handling for adopted children, single-parent families, and birth certificates without both parents named. Use when the user is preparing a child''s visa application and asks about birth certificate, or after /minor-application identified the document need. (Schengen-master skills)'"
 
-  Schengen visa applicants. UK-issued birth certificates accepted as-is;
 
-  foreign-issued may need apostille + translation. Original or certified
 
-  copy required; photocopies not accepted. Special handling for adopted
 
-  children, single-parent families, and birth certificates without both
 
-  parents named. Use when the user is preparing a child''s visa
 
-  application and asks about birth certificate, or after /minor-application
 
-  identified the document need. (Schengen-master skills)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/minor-birth-certificate
 license: MIT

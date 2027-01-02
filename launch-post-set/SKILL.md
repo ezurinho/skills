@@ -1,8 +1,6 @@
 ---
 name: launch-post-set
-description: >-
-  Writes a small set of launch posts that describe the actual product. Use when
-  the user asks for launch copy, an announcement, or a short post for X.
+description: Writes a small set of launch posts that describe the actual product. Use when the user asks for launch copy, an announcement, or a short post for X.
 license: Apache-2.0
 metadata:
   category: marketing

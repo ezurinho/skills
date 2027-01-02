@@ -1,5 +1,5 @@
 ---
-name: bioconductor-lintind
+name: lintind
 description: When we combine gene-editing technology and sequencing technology, we need to reconstruct a lineage tree from alleles generated and calculate the similarity between each pair of groups. FindIndel() and IndelForm() function will help you align each read to reference sequence and generate scar form strings respectively. IndelIdents() function will help you to define a scar form for each cell or read. IndelPlot() function will help you to visualize the distribution of deletion and insertion. TagPro
 when_to_use: Use when: When we combine gene-editing technology and sequencing technology, we need to reconstruct a lineage tree from alleles ge; find indels and generate array using FindIndel, IndelForm; IndelIdents using IndelIdents; IndelPlot using IndelPlot; TagProcess using TagProcess; BuildTree using BuildTree. Not for: Requires R ≥ 4.0 and Bioconductor ≥ 3.16
 user-invocable: false

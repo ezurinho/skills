@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-compliance-checklist
-description: |
-  Check work in a hospital pathology laboratory against the laws, standards and codes that govern a biomedical scientist.
-  TRIGGERS - Use when a biomedical scientist needs a compliance & standards checklist for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Check work in a hospital pathology laboratory against the laws, standards and codes that govern a biomedical scientist. TRIGGERS - Use when a biomedical scientist needs a compliance & standards checklist for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

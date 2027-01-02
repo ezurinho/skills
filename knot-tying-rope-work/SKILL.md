@@ -1,7 +1,6 @@
 ---
 name: knot-tying-rope-work
-description: >-
-  Practical knot tying and rope skills for everyday and outdoor use. Use when someone needs to secure a load, set up camp, tie something down, join ropes, or wants to learn the foundational physical skill that crosses every manual domain.
+description: Practical knot tying and rope skills for everyday and outdoor use. Use when someone needs to secure a load, set up camp, tie something down, join ropes, or wants to learn the foundational physical skill that crosses every manual domain.
 metadata:
   category: skills
   tagline: >-

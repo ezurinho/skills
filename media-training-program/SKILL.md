@@ -1,8 +1,6 @@
 ---
 name: media-training-program
-description: |
-  Design media training programs.
-  TRIGGERS - Use when user needs help with media-training-program related tasks.
+description: Design media training programs. TRIGGERS - Use when user needs help with media-training-program related tasks.
 category: Communications
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: "mcp-agent-patterns"
-description: >-
-  Use when integrating or optimizing Model Context Protocol (MCP) servers and clients. Keywords: MCP, Model Context Protocol, tool discovery, lazy loading, sampling, resource subscription, MCP server.
+description: "Use when integrating or optimizing Model Context Protocol (MCP) servers and clients. Keywords: MCP, Model Context Protocol, tool discovery, lazy loading, sampling, resource subscription, MCP server."
 ---
 # MCP Agent Patterns (Model Context Protocol)
 

@@ -1,5 +1,5 @@
 ---
-name: metalbear-mirrord-quickstart
+name: mirrord-quickstart
 description: Guide users from zero to their first working mirrord session. Use when a user is new to mirrord, wants to install it, or needs help running their first session connecting to a Kubernetes cluster.
 metadata:
   author: MetalBear

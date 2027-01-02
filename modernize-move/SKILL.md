@@ -1,9 +1,6 @@
 ---
 name: modernize-move
-description: >-
-  Detects and modernizes outdated Move V1 syntax, patterns, and APIs to Move V2+. Use when upgrading legacy contracts,
-  migrating to modern syntax, or converting old patterns to current best practices. NOT for writing new contracts (use
-  write-contracts) or fixing bugs.
+description: Detects and modernizes outdated Move V1 syntax, patterns, and APIs to Move V2+. Use when upgrading legacy contracts, migrating to modern syntax, or converting old patterns to current best practices. NOT for writing new contracts (use write-contracts) or fixing bugs.
 license: MIT
 metadata:
   author: aptos-labs

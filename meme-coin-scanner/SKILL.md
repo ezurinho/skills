@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: bytesagain-meme-coin-scanner
+name: meme-coin-scanner
 description: "Scan meme coins for scam signals, rug-pull risk, and on-chain audit flags. Use when evaluating tokens, auditing contracts, checking liquidity lock status."
 author: BytesAgain
 homepage: https://bytesagain.com

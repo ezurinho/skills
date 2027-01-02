@@ -1,16 +1,6 @@
 ---
 name: marketing-playbook-standards
-description: >
-  Use when applying shared playbook rules, quality gates, 共用规则, 质量标准,
-  数据锚定, citation rules, 引用规则, 营销策略, 调研, 文案, 创意, 评审, or 编排,
-  or when acting as a marketing strategist, researcher, copywriter, reviewer,
-  or orchestrator. Open this file as step 0 of a method skill by relative
-  path; do not inject it at session-start. Anchor every claim to a real
-  source, use Apify as the mandatory research gateway, never paste skill
-  examples into deliverables, write output only under deliverables/, and
-  record the gap only after Apify and the documented repair paths have been
-  exhausted. Not for running a campaign phase, drafting copy, SEO audits, or
-  navigating the ledger.
+description: Use when applying shared playbook rules, quality gates, 共用规则, 质量标准, 数据锚定, citation rules, 引用规则, 营销策略, 调研, 文案, 创意, 评审, or 编排, or when acting as a marketing strategist, researcher, copywriter, reviewer, or orchestrator. Open this file as step 0 of a method skill by relative path; do not inject it at session-start. Anchor every claim to a real source, use Apify as the mandatory research gateway, never paste skill examples into deliverables, write output only under deliverables/, and record the gap only after Apify and the documented repair paths have been exhausted. Not for running a campaign phase, drafting copy, SEO audits, or navigating the ledger.
 ---
 
 # 营销共用规则

@@ -1,8 +1,6 @@
 ---
 name: learning-development-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in organisations across all sectors.
-  TRIGGERS - Use when a learning and development specialist needs a supplies & procurement for employees and organisational leaders in organisations across all sectors.
+description: Specify, source and manage the supplies and materials used in organisations across all sectors. TRIGGERS - Use when a learning and development specialist needs a supplies & procurement for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

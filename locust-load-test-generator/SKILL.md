@@ -1,11 +1,6 @@
 ---
 name: locust-load-test-generator
-description: >-
-  Generates Locust load tests in Python from a user journey or API flow. Use when a
-  performance tester says "write a Locust test", "load test this API with Python", "run
-  Locust headless in CI", or pastes endpoints with a target user count. Produces a
-  locustfile with HttpUser classes, weighted tasks, wait_time, and response checks, plus
-  the headless run command, a draft the engineer smoke-tests before a real run.
+description: Generates Locust load tests in Python from a user journey or API flow. Use when a performance tester says "write a Locust test", "load test this API with Python", "run Locust headless in CI", or pastes endpoints with a target user count. Produces a locustfile with HttpUser classes, weighted tasks, wait_time, and response checks, plus the headless run command, a draft the engineer smoke-tests before a real run.
 license: MIT
 metadata:
   author: TheTestingAcademy

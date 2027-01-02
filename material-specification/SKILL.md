@@ -1,8 +1,6 @@
 ---
 name: material-specification
-description: |
-  Write material specifications with standards and alternatives.
-  TRIGGERS - Use when user needs help with material-specification related tasks.
+description: Write material specifications with standards and alternatives. TRIGGERS - Use when user needs help with material-specification related tasks.
 category: Architecture
 version: 1.0
 ---

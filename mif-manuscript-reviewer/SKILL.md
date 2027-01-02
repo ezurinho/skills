@@ -1,13 +1,6 @@
 ---
 name: mif-manuscript-reviewer
-description: >
-  Critically reviews scientific manuscript drafts for an audience of cancer researchers specializing
-  in multiplexed immunofluorescence (mIF) image analysis. Use this skill whenever a user uploads or
-  pastes a manuscript draft — or any section of one — and wants feedback, critique, gap analysis, or
-  suggestions for additional analyses. Trigger on phrases like "review my manuscript", "give me
-  feedback on my paper", "what's missing from my paper", "critique this draft", "what analyses should
-  I add", or whenever a scientific document and a request for improvement are both present. Also
-  trigger when the user asks about strengthening a paper for cancer biology or spatial biology journals.
+description: Critically reviews scientific manuscript drafts for an audience of cancer researchers specializing in multiplexed immunofluorescence (mIF) image analysis. Use this skill whenever a user uploads or pastes a manuscript draft — or any section of one — and wants feedback, critique, gap analysis, or suggestions for additional analyses. Trigger on phrases like "review my manuscript", "give me feedback on my paper", "what's missing from my paper", "critique this draft", "what analyses should I add", or whenever a scientific document and a request for improvement are both present. Also trigger when the user asks about strengthening a paper for cancer biology or spatial biology journals.
 ---
 
 # mIF Manuscript Reviewer

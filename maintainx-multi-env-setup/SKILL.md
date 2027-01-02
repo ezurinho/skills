@@ -1,16 +1,11 @@
 ---
 name: maintainx-multi-env-setup
-description: 'Configure multiple MaintainX environments (dev, staging, production).
+description: "'Configure multiple MaintainX environments (dev, staging, production). Use when setting up environment-specific configurations, managing multiple MaintainX accounts, or implementing environment promotion. Trigger with phrases like \"maintainx environments\", \"maintainx staging\", \"maintainx dev prod\", \"maintainx multi-environment\", \"maintainx config\". '"
 
-  Use when setting up environment-specific configurations,
 
-  managing multiple MaintainX accounts, or implementing environment promotion.
 
-  Trigger with phrases like "maintainx environments", "maintainx staging",
 
-  "maintainx dev prod", "maintainx multi-environment", "maintainx config".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 1.12.0
 license: MIT

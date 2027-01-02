@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-feedback-complaints
-description: |
-  Collect feedback from manufacturing and product clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a mechanical engineer needs a feedback & complaints handling for manufacturing and product clients in design offices, factories and test facilities.
+description: Collect feedback from manufacturing and product clients and handle complaints fairly and visibly. TRIGGERS - Use when a mechanical engineer needs a feedback & complaints handling for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

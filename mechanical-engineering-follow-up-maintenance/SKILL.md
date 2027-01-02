@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for manufacturing and product clients are checked and sustained.
-  TRIGGERS - Use when a mechanical engineer needs a follow-up & maintenance schedule for manufacturing and product clients in design offices, factories and test facilities.
+description: Plan follow-up and maintenance so gains for manufacturing and product clients are checked and sustained. TRIGGERS - Use when a mechanical engineer needs a follow-up & maintenance schedule for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

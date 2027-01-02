@@ -1,5 +1,5 @@
 ---
-name: calc
+name: libreoffice-calc
 description: Spreadsheet creation, format conversion (ODS/XLSX/CSV), formulas, data automation with LibreOffice Calc. 
 category: Document Processing
 source: antigravity

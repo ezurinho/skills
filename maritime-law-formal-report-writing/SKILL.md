@@ -1,8 +1,6 @@
 ---
 name: maritime-law-formal-report-writing
-description: |
-  Write formal reports as a maritime solicitor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a maritime solicitor needs a formal report writing for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Write formal reports as a maritime solicitor that stand up to scrutiny from any reader. TRIGGERS - Use when a maritime solicitor needs a formal report writing for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

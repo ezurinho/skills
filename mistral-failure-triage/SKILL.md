@@ -1,12 +1,6 @@
 ---
 name: mistral-failure-triage
-description: |
-  Triage Mistral API errors, 429s and incidents from supplied application logs plus the public
-  status JSON: classify every response against the documented status and code table, separate
-  our limits, budgets and keys from Mistral capacity, and produce a triage packet and a redacted
-  support bundle. Use when production calls to Mistral fail, 429 or 402 errors spike, latency jumps
-  or an incident page fires. Trigger with "Mistral 429s in production", "is this our limit or
-  Mistral's?" or "triage these Mistral errors".
+description: "Triage Mistral API errors, 429s and incidents from supplied application logs plus the public status JSON: classify every response against the documented status and code table, separate our limits, budgets and keys from Mistral capacity, and produce a triage packet and a redacted support bundle. Use when production calls to Mistral fail, 429 or 402 errors spike, latency jumps or an incident page fires. Trigger with \"Mistral 429s in production\", \"is this our limit or Mistral's?\" or \"triage these Mistral errors\"."
 allowed-tools: Read, Bash(python3:*), Bash(rg:*)
 version: 2.1.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

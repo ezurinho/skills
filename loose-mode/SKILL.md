@@ -1,7 +1,6 @@
 ---
 name: loose-mode
-description: >-
-  Use when the user explicitly asks to enter or continue loose mode. Do not infer it from an ordinary request for ideas, options, strategy, or an overview.
+description: Use when the user explicitly asks to enter or continue loose mode. Do not infer it from an ordinary request for ideas, options, strategy, or an overview.
 ---
 
 

@@ -1,14 +1,9 @@
 ---
 name: klingai-audit-logging
-description: 'Implement audit logging for Kling AI operations for compliance and security.
-  Use when tracking
+description: "'Implement audit logging for Kling AI operations for compliance and security. Use when tracking API usage or preparing for audits. Trigger with phrases like ''klingai audit'', ''kling ai audit log'', ''klingai compliance log'', ''video generation audit trail''. '"
 
-  API usage or preparing for audits. Trigger with phrases like ''klingai audit'',
-  ''kling ai audit log'',
 
-  ''klingai compliance log'', ''video generation audit trail''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

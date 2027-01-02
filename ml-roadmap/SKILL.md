@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Machine Learning Roadmap
+name: ml-roadmap
 description: "A roadmap connecting many of the most important concepts in machine learning, how to learn them and machine learning roadmap, python, data, data-science."
 ---
 

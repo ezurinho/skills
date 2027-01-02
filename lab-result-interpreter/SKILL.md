@@ -1,9 +1,6 @@
 ---
 name: lab-result-interpreter
-description: >
-  Automatically extract and interpret biochemical test data from lab reports.
-  Provides clinical significance analysis, reference range comparisons, and
-  flags critical values.
+description: Automatically extract and interpret biochemical test data from lab reports. Provides clinical significance analysis, reference range comparisons, and flags critical values.
 ---
 
 # Lab Result Interpretation Assistant

@@ -1,15 +1,8 @@
 ---
 name: multi-file-log-correlator
-description: |
-  Correlate events across multiple log files from different sources, systems, or time periods.
-  Build unified timelines, identify causal relationships between events, and highlight anomalies
-  that span multiple data sources. Supports timezone normalization and gap detection.
+description: "Correlate events across multiple log files from different sources, systems, or time periods. Build unified timelines, identify causal relationships between events, and highlight anomalies that span multiple data sources. Supports timezone normalization and gap detection. Use when analyzing logs from multiple systems (frontend, backend, database, infrastructure), investigating distributed system failures, or building event timelines across services. Triggers: \"correlate these logs\", \"build timeline from multiple logs\", \"cross-system analysis\", \"find related events across logs\", \"multi-source log analysis\", \"distributed trace analysis\""
 
-  Use when analyzing logs from multiple systems (frontend, backend, database, infrastructure),
-  investigating distributed system failures, or building event timelines across services.
 
-  Triggers: "correlate these logs", "build timeline from multiple logs", "cross-system analysis",
-  "find related events across logs", "multi-source log analysis", "distributed trace analysis"
 ---
 
 # Multi-File Log Correlator

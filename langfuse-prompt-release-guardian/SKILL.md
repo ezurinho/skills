@@ -1,12 +1,6 @@
 ---
 name: langfuse-prompt-release-guardian
-description: |
-  Review Langfuse prompt promotions or rollbacks using explicit versions, fresh
-  label snapshots, reviewed content hashes and runtime template-variable contracts.
-  Capture the evidence with read-only API calls and verify supplied prompt webhooks
-  without treating signatures as release approval. Use when reviewing a prompt
-  release. Trigger with "promote this Langfuse prompt", "check a prompt rollback" or
-  "is this signed prompt update enough to deploy?".
+description: Review Langfuse prompt promotions or rollbacks using explicit versions, fresh label snapshots, reviewed content hashes and runtime template-variable contracts. Capture the evidence with read-only API calls and verify supplied prompt webhooks without treating signatures as release approval. Use when reviewing a prompt release. Trigger with "promote this Langfuse prompt", "check a prompt rollback" or "is this signed prompt update enough to deploy?".
 allowed-tools: Read, Edit, Bash(python3:*)
 version: 2.3.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

@@ -1,7 +1,6 @@
 ---
 name: navigation-without-screens
-description: >-
-  Physical navigation skills without digital devices. Use when someone wants to learn map reading, compass use, natural navigation, or needs to navigate when technology fails.
+description: Physical navigation skills without digital devices. Use when someone wants to learn map reading, compass use, natural navigation, or needs to navigate when technology fails.
 metadata:
   category: skills
   tagline: >-

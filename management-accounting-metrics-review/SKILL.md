@@ -1,8 +1,6 @@
 ---
 name: management-accounting-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a management accountant.
-  TRIGGERS - Use when a management accountant needs a metrics & outcomes review for business managers and leadership teams in a finance department.
+description: Track, interpret and act on the outcome metrics that matter for a management accountant. TRIGGERS - Use when a management accountant needs a metrics & outcomes review for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

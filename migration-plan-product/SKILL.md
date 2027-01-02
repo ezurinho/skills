@@ -1,8 +1,6 @@
 ---
 name: migration-plan-product
-description: |
-  Plan product migration paths.
-  TRIGGERS - Use when user needs help with migration-plan-product related tasks.
+description: Plan product migration paths. TRIGGERS - Use when user needs help with migration-plan-product related tasks.
 category: Product Management
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: "MACD — Moving Average Convergence Divergence"
+name: macd
 description: "Calculate MACD from price data. Use when computing MACD/signal/histogram from a price series, spotting crossovers, reading momentum, or planning MACD-based entries."
 version: "2.0.4"
 author: "BytesAgain"

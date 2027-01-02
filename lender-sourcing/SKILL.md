@@ -1,18 +1,6 @@
 ---
 name: lender-sourcing
-description: >
-  Qualifies a multifamily or mixed-use CRE acquisition for every lender category
-  (Agency/Fannie/Freddie, CMBS, bank/credit union, bridge/debt fund), identifies
-  2-3 specific lender sources per qualified category, researches current terms
-  for each, scores and ranks all options on a weighted basis, and produces a
-  lender package with a submission requirements checklist. Use when moving from
-  underwriting into the financing phase and need to understand which lender types
-  the deal qualifies for, which specific lenders to approach, and what terms to
-  expect. Triggers include any request to "source debt," "find lenders,"
-  "identify financing," "who should we approach for the loan," "what lender
-  categories qualify," or any attachment of deal terms and financials with a
-  financing question. Default to this skill for any lender identification or
-  qualification request even if the user does not name it.
+description: Qualifies a multifamily or mixed-use CRE acquisition for every lender category (Agency/Fannie/Freddie, CMBS, bank/credit union, bridge/debt fund), identifies 2-3 specific lender sources per qualified category, researches current terms for each, scores and ranks all options on a weighted basis, and produces a lender package with a submission requirements checklist. Use when moving from underwriting into the financing phase and need to understand which lender types the deal qualifies for, which specific lenders to approach, and what terms to expect. Triggers include any request to "source debt," "find lenders," "identify financing," "who should we approach for the loan," "what lender categories qualify," or any attachment of deal terms and financials with a financing question. Default to this skill for any lender identification or qualification request even if the user does not name it.
 ---
 
 # Lender sourcing

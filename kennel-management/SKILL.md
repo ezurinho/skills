@@ -1,8 +1,6 @@
 ---
 name: kennel-management
-description: |
-  Design kennel management systems.
-  TRIGGERS - Use when user needs help with kennel-management related tasks.
+description: Design kennel management systems. TRIGGERS - Use when user needs help with kennel-management related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

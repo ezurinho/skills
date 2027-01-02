@@ -1,12 +1,6 @@
 ---
 name: mcp-security-reviewer
-description: >-
-  Reviews an MCP server for security risks: tool poisoning in descriptions, prompt
-  injection through tool results, over-broad write tools, missing auth on HTTP transport,
-  path traversal in resources, and secrets in responses. Use when an engineer says
-  "security review my MCP server", "is this MCP server safe to install", "check our tools
-  for prompt injection risk", or shares server code or a tools/list dump. Produces a
-  findings report with evidence and fixes, a draft for human security sign-off.
+description: "Reviews an MCP server for security risks: tool poisoning in descriptions, prompt injection through tool results, over-broad write tools, missing auth on HTTP transport, path traversal in resources, and secrets in responses. Use when an engineer says \"security review my MCP server\", \"is this MCP server safe to install\", \"check our tools for prompt injection risk\", or shares server code or a tools/list dump. Produces a findings report with evidence and fixes, a draft for human security sign-off."
 license: MIT
 metadata:
   author: TheTestingAcademy

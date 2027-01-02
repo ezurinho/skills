@@ -1,10 +1,6 @@
 ---
-name: 52_NDF_RT
-description: >
-  Query NDF-RT (National Drug File Reference Terminology) via the NCI EVS REST
-  API. Use when looking up drug mechanisms of action, physiological effects,
-  pharmacologic classes, chemical structures, or drug–disease relationships
-  (may_treat / may_prevent) in NDF-RT. Accepts drug names or NDF-RT codes.
+name: ndfrt
+description: Query NDF-RT (National Drug File Reference Terminology) via the NCI EVS REST API. Use when looking up drug mechanisms of action, physiological effects, pharmacologic classes, chemical structures, or drug–disease relationships (may_treat / may_prevent) in NDF-RT. Accepts drug names or NDF-RT codes.
 ---
 
 # NDF-RT Query Skill

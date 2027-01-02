@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-stakeholder-presentation
-description: |
-  Present marine engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a marine engineer needs a stakeholder presentation for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Present marine engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a marine engineer needs a stakeholder presentation for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: maritime-law-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a maritime solicitor meets in a shipping law firm and admiralty courts.
-  TRIGGERS - Use when a maritime solicitor needs a troubleshooting & problem solving for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Diagnose and resolve common problems a maritime solicitor meets in a shipping law firm and admiralty courts. TRIGGERS - Use when a maritime solicitor needs a troubleshooting & problem solving for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

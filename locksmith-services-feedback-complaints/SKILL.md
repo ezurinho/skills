@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-feedback-complaints
-description: |
-  Collect feedback from homeowners, businesses and vehicle owners and handle complaints fairly and visibly.
-  TRIGGERS - Use when a locksmith needs a feedback & complaints handling for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Collect feedback from homeowners, businesses and vehicle owners and handle complaints fairly and visibly. TRIGGERS - Use when a locksmith needs a feedback & complaints handling for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

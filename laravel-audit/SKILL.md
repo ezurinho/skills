@@ -1,10 +1,6 @@
 ---
 name: laravel-audit
-description: >-
-  Audit PHP and Laravel code for N+1 Eloquent queries, missing authorization/
-  policies, mass-assignment or SQL injection holes, blocking I/O in HTTP
-  requests, and transaction pitfalls. Use when reviewing or hardening PHP or
-  Laravel changes.
+description: Audit PHP and Laravel code for N+1 Eloquent queries, missing authorization/ policies, mass-assignment or SQL injection holes, blocking I/O in HTTP requests, and transaction pitfalls. Use when reviewing or hardening PHP or Laravel changes.
 ---
 
 # PHP / Laravel Audit

@@ -1,11 +1,6 @@
 ---
 name: klaviyo-core-workflow-b
-description: |
-  Execute the Klaviyo secondary workflow: event tracking, segments, and campaigns.
-  Use when you need to track customer events, query or size segments, build and send
-  email campaigns, or inspect metric-triggered flows through the Klaviyo API.
-  Trigger with phrases like "klaviyo events", "klaviyo segments", "klaviyo campaigns",
-  "track klaviyo event", "klaviyo flow trigger".
+description: "Execute the Klaviyo secondary workflow: event tracking, segments, and campaigns. Use when you need to track customer events, query or size segments, build and send email campaigns, or inspect metric-triggered flows through the Klaviyo API. Trigger with phrases like \"klaviyo events\", \"klaviyo segments\", \"klaviyo campaigns\", \"track klaviyo event\", \"klaviyo flow trigger\"."
 allowed-tools: Read, Write, Bash(npm:*)
 version: 1.7.0
 license: MIT

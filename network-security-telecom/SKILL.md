@@ -1,8 +1,6 @@
 ---
 name: network-security-telecom
-description: |
-  Design telecom network security.
-  TRIGGERS - Use when user needs help with network-security-telecom related tasks.
+description: Design telecom network security. TRIGGERS - Use when user needs help with network-security-telecom related tasks.
 category: Telecom
 version: 1.0
 ---

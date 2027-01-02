@@ -1,8 +1,6 @@
 ---
 name: music-community-plan
-description: |
-  Design music community programs.
-  TRIGGERS - Use when user needs help with music-community-plan related tasks.
+description: Design music community programs. TRIGGERS - Use when user needs help with music-community-plan related tasks.
 category: Music Industry
 version: 1.0
 ---

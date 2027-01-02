@@ -1,8 +1,6 @@
 ---
 name: masonry-compliance-checklist
-description: |
-  Check work in construction sites and historic buildings against the laws, standards and codes that govern a mason and bricklayer.
-  TRIGGERS - Use when a mason and bricklayer needs a compliance & standards checklist for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Check work in construction sites and historic buildings against the laws, standards and codes that govern a mason and bricklayer. TRIGGERS - Use when a mason and bricklayer needs a compliance & standards checklist for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

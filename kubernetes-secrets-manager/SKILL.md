@@ -1,15 +1,9 @@
 ---
 name: kubernetes-secrets-manager
-description: 'Manage kubernetes secrets manager operations. Auto-activating skill
-  for DevOps Advanced.
+description: "'Manage kubernetes secrets manager operations. Auto-activating skill for DevOps Advanced. Triggers on: kubernetes secrets manager, kubernetes secrets manager Part of the DevOps Advanced skill category. Use when working with kubernetes secrets manager functionality. Trigger with phrases like \"kubernetes secrets manager\", \"kubernetes manager\", \"kubernetes\". '"
 
-  Triggers on: kubernetes secrets manager, kubernetes secrets manager
 
-  Part of the DevOps Advanced skill category. Use when working with kubernetes secrets
-  manager functionality. Trigger with phrases like "kubernetes secrets manager", "kubernetes
-  manager", "kubernetes".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

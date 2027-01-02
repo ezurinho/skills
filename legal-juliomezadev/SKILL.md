@@ -1,23 +1,15 @@
 ---
 name: legal-juliomezadev
 title: /legal — Razonamiento jurídico colombiano para builders
-description: 'Asesor legal de la fábrica en derecho colombiano: derecho LABORAL en todos
+description: "'Asesor legal de la fábrica en derecho colombiano: derecho LABORAL en todos sus ámbitos (contratos, jornada, prestaciones, terminación e indemnizaciones, estabilidad reforzada, seguridad social), protección de datos (Ley 1581/2012), delitos informáticos (Ley 1273/2009), comercio electrónico (Ley 527/1999), consumidor (Ley 1480/2011) y software como obra (Ley 23/1982). Lee y analiza documentos y pregunta los hechos antes de asesorar — nunca adivina cifras ni normas. Úsala cuando el usuario diga \"revisa mi contrato laboral\", \"¿me liquidaron bien?\", \"me despidieron\", \"¿esto es legal en Colombia?\", \"revisa los términos\". (repofibe)'"
 
-  sus ámbitos (contratos, jornada, prestaciones, terminación e
 
-  indemnizaciones, estabilidad reforzada, seguridad social), protección de
 
-  datos (Ley 1581/2012), delitos informáticos (Ley 1273/2009), comercio
 
-  electrónico (Ley 527/1999), consumidor (Ley 1480/2011) y software como obra
 
-  (Ley 23/1982). Lee y analiza documentos y pregunta los hechos antes de
 
-  asesorar — nunca adivina cifras ni normas. Úsala cuando el usuario diga
 
-  "revisa mi contrato laboral", "¿me liquidaron bien?", "me despidieron",
 
-  "¿esto es legal en Colombia?", "revisa los términos". (repofibe)'
 author: juliomezadev
 author_url: https://github.com/juliomezadev/repofibe/tree/main/skills/legal
 license: MIT

@@ -1,17 +1,11 @@
 ---
 name: lokalise-incident-runbook
-description: 'Execute Lokalise incident response procedures with triage, mitigation,
-  and postmortem.
+description: "'Execute Lokalise incident response procedures with triage, mitigation, and postmortem. Use when responding to Lokalise-related outages, investigating errors, or running post-incident reviews for Lokalise integration failures. Trigger with phrases like \"lokalise incident\", \"lokalise outage\", \"lokalise down\", \"lokalise on-call\", \"lokalise emergency\", \"translations broken\". '"
 
-  Use when responding to Lokalise-related outages, investigating errors,
 
-  or running post-incident reviews for Lokalise integration failures.
 
-  Trigger with phrases like "lokalise incident", "lokalise outage",
 
-  "lokalise down", "lokalise on-call", "lokalise emergency", "translations broken".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*), Bash(lokalise2:*)
 version: 1.16.0
 license: MIT

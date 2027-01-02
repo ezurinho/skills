@@ -1,12 +1,6 @@
 ---
 name: langchain-eval-harness
-description: "Build reproducible evaluation pipelines for LangChain 1.0 chains and\
-  \ LangGraph 1.0\nagents \u2014 golden datasets, LangSmith evaluate(), ragas RAG\
-  \ metrics, deepeval\nLLM-as-judge, agent trajectory analysis, and CI gating on quality\
-  \ regressions.\nUse when setting up quality measurement for a new chain, diagnosing\
-  \ regression\nafter a model switch, or building an evaluation gate for a pull request.\n\
-  Trigger with \"langchain eval\", \"langsmith evaluate\", \"ragas\", \"llm-as-judge\"\
-  ,\n\"agent trajectory eval\", \"eval regression gate\".\n"
+description: "\"Build reproducible evaluation pipelines for LangChain 1.0 chains and\\ \\ LangGraph 1.0\\nagents \\u2014 golden datasets, LangSmith evaluate(), ragas RAG\\ \\ metrics, deepeval\\nLLM-as-judge, agent trajectory analysis, and CI gating on quality\\ \\ regressions.\\nUse when setting up quality measurement for a new chain, diagnosing\\ \\ regression\\nafter a model switch, or building an evaluation gate for a pull request.\\n\\ Trigger with \\\"langchain eval\\\", \\\"langsmith evaluate\\\", \\\"ragas\\\", \\\"llm-as-judge\\\"\\ ,\\n\\\"agent trajectory eval\\\", \\\"eval regression gate\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(python:*), Bash(pip:*), Bash(pytest:*)
 version: 2.7.0
 license: MIT

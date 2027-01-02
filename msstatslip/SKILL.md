@@ -1,5 +1,5 @@
 ---
-name: bioconductor-msstatslip
+name: msstatslip
 description: Tools for LiP peptide and protein significance analysis. Provides functions for summarization, estimation of LiP peptide abundance, and detection of changes across conditions. Utilizes functionality across the MSstats family of packages.
 when_to_use: Use when: MSstatsLiP Workflow: An example workflow and analysis of the MSstatsLiP package; MSstatsLiP Proteolytic Workflow; Differential expression analysis (MSstatsLiP); Proteomics quantification (MSstatsLiP); Data normalization and preprocessing (MSstatsLiP). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

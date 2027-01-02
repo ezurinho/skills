@@ -1,11 +1,6 @@
 ---
 name: narration-video
-description: >
-  텍스트(에세이/명언/스크립트)를 입력하면 AI 이미지 + TTS 나레이션 + 자막 + BGM을 조합하여
-  완성된 롱폼 나레이션 영상(1920x1080, 30fps)을 자동 생성합니다.
-  모든 처리는 MCP 서버를 통해 호스트 머신에서 실행되므로 컨테이너 환경에서도 동작합니다.
-  최종 영상은 사용자의 바탕화면(~/Desktop/narration_output/)에 저장됩니다.
-  사용: /narration-video [텍스트파일경로 또는 주제]
+description: "텍스트(에세이/명언/스크립트)를 입력하면 AI 이미지 + TTS 나레이션 + 자막 + BGM을 조합하여 완성된 롱폼 나레이션 영상(1920x1080, 30fps)을 자동 생성합니다. 모든 처리는 MCP 서버를 통해 호스트 머신에서 실행되므로 컨테이너 환경에서도 동작합니다. 최종 영상은 사용자의 바탕화면(~/Desktop/narration_output/)에 저장됩니다. 사용: /narration-video [텍스트파일경로 또는 주제]"
 argument-hint: "[텍스트파일경로 또는 주제]"
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep, Task, mcp__gemini-proxy__gemini_generate_image, mcp__gemini-proxy__gemini_generate_tts, mcp__gemini-proxy__gemini_generate_text, mcp__gemini-proxy__gemini_analyze_audio, mcp__gemini-proxy__prepare_text, mcp__gemini-proxy__generate_bgm, mcp__gemini-proxy__compose_video, mcp__gemini-proxy__save_file, mcp__gemini-proxy__read_file
 ---

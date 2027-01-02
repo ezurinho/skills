@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-service-plan
-description: |
-  Design a realistic, measurable service plan for manufacturing and product clients as a mechanical engineer.
-  TRIGGERS - Use when a mechanical engineer needs a service plan design for manufacturing and product clients in design offices, factories and test facilities.
+description: Design a realistic, measurable service plan for manufacturing and product clients as a mechanical engineer. TRIGGERS - Use when a mechanical engineer needs a service plan design for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

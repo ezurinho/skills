@@ -1,7 +1,6 @@
 ---
 name: manuscript-integrity
-description: >
-  Core academic-integrity rules for any scientific manuscript (journal article, proposal, thesis, dissertation, report): every citation verified, every number traceable to real data and runs, argument rigour, de-AI prose style, natural Indonesian academic terms, figures, LaTeX with Tectonic, and a final checklist. Use whenever writing, editing, or checking an academic manuscript; the manuscript-* skills build on it. Kata kunci: naskah ilmiah, integritas akademik, sitasi, klaim sesuai bukti, de-AI.
+description: "Core academic-integrity rules for any scientific manuscript (journal article, proposal, thesis, dissertation, report): every citation verified, every number traceable to real data and runs, argument rigour, de-AI prose style, natural Indonesian academic terms, figures, LaTeX with Tectonic, and a final checklist. Use whenever writing, editing, or checking an academic manuscript; the manuscript-* skills build on it. Kata kunci: naskah ilmiah, integritas akademik, sitasi, klaim sesuai bukti, de-AI."
 license: GPL-3.0
 ---
 

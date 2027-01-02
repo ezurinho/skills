@@ -1,14 +1,9 @@
 ---
 name: network-latency-tester
-description: 'Test network latency tester operations. Auto-activating skill for Performance
-  Testing.
+description: "'Test network latency tester operations. Auto-activating skill for Performance Testing. Triggers on: network latency tester, network latency tester Part of the Performance Testing skill category. Use when writing or running tests. Trigger with phrases like \"network latency tester\", \"network tester\", \"network\". '"
 
-  Triggers on: network latency tester, network latency tester
 
-  Part of the Performance Testing skill category. Use when writing or running tests.
-  Trigger with phrases like "network latency tester", "network tester", "network".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

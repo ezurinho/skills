@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-emergency-procedure
-description: |
-  Respond to emergencies in advice firms, branches and online calmly, in role and in the right order.
-  TRIGGERS - Use when a mortgage adviser needs a emergency response procedure for home buyers and homeowners in advice firms, branches and online.
+description: Respond to emergencies in advice firms, branches and online calmly, in role and in the right order. TRIGGERS - Use when a mortgage adviser needs a emergency response procedure for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

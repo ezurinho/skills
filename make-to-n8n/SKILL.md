@@ -1,10 +1,6 @@
 ---
 name: make-to-n8n
-description: >
-  Guía experta para migrar flujos de Make (Integromat) a n8n. Cubre el mapeo de módulos,
-  conversión de expresiones, manejo de iterators/routers/aggregators, y traducción de
-  estructuras JSON de Make a workflows n8n. Usar cuando el usuario tenga un escenario
-  de Make y quiera recrearlo en n8n, o cuando analice un JSON exportado de Make.
+description: Guía experta para migrar flujos de Make (Integromat) a n8n. Cubre el mapeo de módulos, conversión de expresiones, manejo de iterators/routers/aggregators, y traducción de estructuras JSON de Make a workflows n8n. Usar cuando el usuario tenga un escenario de Make y quiera recrearlo en n8n, o cuando analice un JSON exportado de Make.
 ---
 
 # Make → n8n Conversion Guide

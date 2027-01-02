@@ -1,17 +1,6 @@
 ---
 name: local-env-requirements
-description: >
-  Produce a requirements specification for a containerized local development
-  environment. Documents WHAT the environment must provide — not HOW to
-  implement it. Use when the user asks to document, specify, or plan a local
-  dev environment setup using containers (Docker, Compose, etc.), or wants to
-  capture containerized setup requirements without prescribing implementation.
-  Trigger when the user says: "document local environment requirements",
-  "write a spec for containerized local dev", "what should our local Docker
-  setup look like", "capture requirements for local env", or "help me plan a
-  containerized local environment for this project". Also trigger when
-  CLAUDE.md mentions host-installed software that should be containerized.
-  Fits in the design phase — run after `task` captures the requirement.
+description: "Produce a requirements specification for a containerized local development environment. Documents WHAT the environment must provide — not HOW to implement it. Use when the user asks to document, specify, or plan a local dev environment setup using containers (Docker, Compose, etc.), or wants to capture containerized setup requirements without prescribing implementation. Trigger when the user says: \"document local environment requirements\", \"write a spec for containerized local dev\", \"what should our local Docker setup look like\", \"capture requirements for local env\", or \"help me plan a containerized local environment for this project\". Also trigger when CLAUDE.md mentions host-installed software that should be containerized. Fits in the design phase — run after `task` captures the requirement."
 user-invocable: true
 allowed-tools: Read, Write, Bash, Glob
 ---

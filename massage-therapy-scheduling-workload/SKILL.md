@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a massage therapist in clinics, spas and sports settings.
-  TRIGGERS - Use when a massage therapist needs a scheduling & workload management for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Plan schedules, caseloads and turnaround times for a massage therapist in clinics, spas and sports settings. TRIGGERS - Use when a massage therapist needs a scheduling & workload management for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

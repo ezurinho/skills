@@ -1,8 +1,6 @@
 ---
 name: midwifery-formal-report-writing
-description: |
-  Write formal reports as a midwife that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a midwife needs a formal report writing for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Write formal reports as a midwife that stand up to scrutiny from any reader. TRIGGERS - Use when a midwife needs a formal report writing for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

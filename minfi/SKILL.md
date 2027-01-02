@@ -1,5 +1,5 @@
 ---
-name: bioconductor-minfi
+name: minfi
 description: Tools to analyze & visualize Illumina Infinium methylation arrays.
 when_to_use: "Use when: Import and QC of 450K/EPIC array data; Normalisation (SWAN, Noob, Funnorm); Differential methylation at individual CpGs (dmpFinder); Differentially Methylated Regions (DMRs); Cell-type deconvolution from whole blood"
 user-invocable: false

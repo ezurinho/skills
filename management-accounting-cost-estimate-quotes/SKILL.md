@@ -1,8 +1,6 @@
 ---
 name: management-accounting-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a management accountant.
-  TRIGGERS - Use when a management accountant needs a cost estimates & quotes for business managers and leadership teams in a finance department.
+description: Build transparent, defensible cost estimates and quotes as a management accountant. TRIGGERS - Use when a management accountant needs a cost estimates & quotes for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

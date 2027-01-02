@@ -1,15 +1,6 @@
 ---
 name: narrative-systems-designer
-description: >
-  Design the systems that deliver narrative — not the story itself, but the
-  machinery of storytelling in the game. Use this skill when: (1) choosing
-  between narrative delivery methods (linear, branching, emergent, environmental,
-  systemic), (2) designing how story and mechanics interact and reinforce each
-  other, (3) building quest/mission/scenario structures, (4) defining player
-  agency within the narrative, (5) integrating faction and character systems
-  with gameplay, (6) ensuring narrative serves the emotional arc defined in the
-  experience model, (7) designing lore delivery that doesn't interrupt gameplay.
-  Medium-agnostic — works for digital, tabletop, and hybrid games.
+description: "Design the systems that deliver narrative — not the story itself, but the machinery of storytelling in the game. Use this skill when: (1) choosing between narrative delivery methods (linear, branching, emergent, environmental, systemic), (2) designing how story and mechanics interact and reinforce each other, (3) building quest/mission/scenario structures, (4) defining player agency within the narrative, (5) integrating faction and character systems with gameplay, (6) ensuring narrative serves the emotional arc defined in the experience model, (7) designing lore delivery that doesn't interrupt gameplay. Medium-agnostic — works for digital, tabletop, and hybrid games."
 category: game-development
 author: SDF-01
 license: MIT

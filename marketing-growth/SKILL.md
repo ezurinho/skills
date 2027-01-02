@@ -1,17 +1,6 @@
 ---
 name: marketing-growth
-description: >
-  Use when the user wants to plan growth, retention, and expansion, run
-  Phase 6 Growth, 增长, 增长阶段, 上市策略, 推荐计划, 留存, 复购, 新品上市,
-  我要做新品上市, 设计推荐计划, 提高老客户复购, 先跑一遍 growth 阶段, or a
-  full growth pass that needs launch strategy, referral program, and
-  retention together. Coordinate marketing-launch-strategy,
-  marketing-referral-program, and marketing-retention from the product
-  context named in the ledger; enforce hard dependencies before each
-  method; write strategy docs and matching tables under
-  deliverables/marketing/06-growth/. Not for standalone launch planning,
-  referral-only work, retention-only work, product-profile setup, or
-  phase navigation.
+description: Use when the user wants to plan growth, retention, and expansion, run Phase 6 Growth, 增长, 增长阶段, 上市策略, 推荐计划, 留存, 复购, 新品上市, 我要做新品上市, 设计推荐计划, 提高老客户复购, 先跑一遍 growth 阶段, or a full growth pass that needs launch strategy, referral program, and retention together. Coordinate marketing-launch-strategy, marketing-referral-program, and marketing-retention from the product context named in the ledger; enforce hard dependencies before each method; write strategy docs and matching tables under deliverables/marketing/06-growth/. Not for standalone launch planning, referral-only work, retention-only work, product-profile setup, or phase navigation.
 ---
 
 # 营销增长阶段

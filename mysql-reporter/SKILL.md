@@ -1,5 +1,5 @@
 ---
-name: mysql reporter
+name: mysql-reporter
 slug: mysql-reporter
 description: "生成 MySQL 查询报表。当用户需要查询 MySQL 数据库并以报表形式展示结果时使用此技能，包括：统计销售数据、分析用户行为、生成业务报表、查询业务指标等。"
 version: "2026.12.05"

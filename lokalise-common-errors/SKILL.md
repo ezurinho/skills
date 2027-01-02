@@ -1,16 +1,11 @@
 ---
 name: lokalise-common-errors
-description: 'Diagnose and fix Lokalise common errors and exceptions.
+description: "'Diagnose and fix Lokalise common errors and exceptions. Use when encountering Lokalise errors, debugging failed requests, or troubleshooting integration issues. Trigger with phrases like \"lokalise error\", \"fix lokalise\", \"lokalise not working\", \"debug lokalise\", \"lokalise 401\", \"lokalise 429\". '"
 
-  Use when encountering Lokalise errors, debugging failed requests,
 
-  or troubleshooting integration issues.
 
-  Trigger with phrases like "lokalise error", "fix lokalise",
 
-  "lokalise not working", "debug lokalise", "lokalise 401", "lokalise 429".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*), Bash(lokalise2:*)
 version: 1.16.0
 license: MIT

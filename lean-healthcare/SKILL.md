@@ -1,8 +1,6 @@
 ---
 name: lean-healthcare
-description: |
-  Apply lean principles in healthcare.
-  TRIGGERS - Use when user needs help with lean-healthcare related tasks.
+description: Apply lean principles in healthcare. TRIGGERS - Use when user needs help with lean-healthcare related tasks.
 category: Healthcare
 version: 1.0
 ---

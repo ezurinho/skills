@@ -1,8 +1,6 @@
 ---
 name: maritime-law-safety-protocol
-description: |
-  Work safely in a shipping law firm and admiralty courts: a practical safety protocol for a maritime solicitor and ship owners, insurers and cargo interests.
-  TRIGGERS - Use when a maritime solicitor needs a safety protocol for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: "Work safely in a shipping law firm and admiralty courts: a practical safety protocol for a maritime solicitor and ship owners, insurers and cargo interests. TRIGGERS - Use when a maritime solicitor needs a safety protocol for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts."
 category: Maritime Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-feedback-complaints
-description: |
-  Collect feedback from patients whose diagnosis depends on laboratory results, via clinical teams and handle complaints fairly and visibly.
-  TRIGGERS - Use when a biomedical scientist needs a feedback & complaints handling for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Collect feedback from patients whose diagnosis depends on laboratory results, via clinical teams and handle complaints fairly and visibly. TRIGGERS - Use when a biomedical scientist needs a feedback & complaints handling for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

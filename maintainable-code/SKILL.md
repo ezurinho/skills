@@ -1,7 +1,6 @@
 ---
 name: maintainable-code
-description: >-
-  Guides language-agnostic design and implementation for long-term changeability: volatility-based boundaries, managing complexity, deep modules, and lean error handling. Use when designing modules or APIs, refactoring, reviewing architecture, reducing coupling, or when the user asks for maintainable or evolvable structure. Do not use for language-specific style formatting or simple syntax fixes.
+description: "Guides language-agnostic design and implementation for long-term changeability: volatility-based boundaries, managing complexity, deep modules, and lean error handling. Use when designing modules or APIs, refactoring, reviewing architecture, reducing coupling, or when the user asks for maintainable or evolvable structure. Do not use for language-specific style formatting or simple syntax fixes."
 ---
 
 # Maintainable code (language-agnostic)

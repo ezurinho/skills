@@ -1,14 +1,7 @@
 ---
 name: multi-timeframe-analysis
-description: |
-  Three-screen multi-timeframe analysis for NSE/BSE stocks and indices: weekly (or monthly) sets the
-  bias, daily finds the setup, and 75-minute / 15-minute bars time the entry, with a 6-factor
-  confluence score that sets position size. Uses ta.py mtf to resample daily data into weekly and
-  monthly views automatically.
+description: "Three-screen multi-timeframe analysis for NSE/BSE stocks and indices: weekly (or monthly) sets the bias, daily finds the setup, and 75-minute / 15-minute bars time the entry, with a 6-factor confluence score that sets position size. Uses ta.py mtf to resample daily data into weekly and monthly views automatically. Use when the user asks: \"weekly vs daily trend\", \"multi-timeframe check\", \"higher timeframe view\", \"3-screen analysis\", \"is the daily setup aligned with weekly\", \"what's the bigger trend on X\", or wants a quality score for a setup."
 
-  Use when the user asks: "weekly vs daily trend", "multi-timeframe check", "higher timeframe view",
-  "3-screen analysis", "is the daily setup aligned with weekly", "what's the bigger trend on X", or
-  wants a quality score for a setup.
 ---
 
 # Multi-Timeframe Analysis

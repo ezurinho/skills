@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a biomedical scientist meets in a hospital pathology laboratory.
-  TRIGGERS - Use when a biomedical scientist needs a troubleshooting & problem solving for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Diagnose and resolve common problems a biomedical scientist meets in a hospital pathology laboratory. TRIGGERS - Use when a biomedical scientist needs a troubleshooting & problem solving for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

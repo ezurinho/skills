@@ -1,8 +1,6 @@
 ---
 name: loan-application-review
-description: |
-  Design loan application review processes and criteria.
-  TRIGGERS - Use when user needs help with loan-application-review related tasks.
+description: Design loan application review processes and criteria. TRIGGERS - Use when user needs help with loan-application-review related tasks.
 category: Banking
 version: 1.0
 ---

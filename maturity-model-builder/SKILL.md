@@ -1,8 +1,6 @@
 ---
 name: maturity-model-builder
-description: |
-  Build maturity models for assessment.
-  TRIGGERS - Use when user needs help with maturity-model-builder related tasks.
+description: Build maturity models for assessment. TRIGGERS - Use when user needs help with maturity-model-builder related tasks.
 category: Consulting
 version: 1.0
 ---

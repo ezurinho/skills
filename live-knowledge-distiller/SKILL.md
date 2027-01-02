@@ -1,10 +1,6 @@
 ---
 name: live-knowledge-distiller
-description: >
-  触发词「直播总结」「直播提炼」「转录精华」「视频文稿分析」「金融知识提取」「直播文本结构化」。
-  从直播转录文稿中提炼有价值的金融/交易知识点，输出结构化 Markdown 文档。
-  不关心文本来源（bili-archiver、local-transcribe、手动粘贴均可）。
-  核心能力：去噪 → 知识提取 → 按主题归并 → 输出含 frontmatter 的 MD 文档。
+description: 触发词「直播总结」「直播提炼」「转录精华」「视频文稿分析」「金融知识提取」「直播文本结构化」。 从直播转录文稿中提炼有价值的金融/交易知识点，输出结构化 Markdown 文档。 不关心文本来源（bili-archiver、local-transcribe、手动粘贴均可）。 核心能力：去噪 → 知识提取 → 按主题归并 → 输出含 frontmatter 的 MD 文档。
 metadata:
   craft:
     type: skill

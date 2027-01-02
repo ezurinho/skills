@@ -1,8 +1,6 @@
 ---
 name: management-accounting-compliance-checklist
-description: |
-  Check work in a finance department against the laws, standards and codes that govern a management accountant.
-  TRIGGERS - Use when a management accountant needs a compliance & standards checklist for business managers and leadership teams in a finance department.
+description: Check work in a finance department against the laws, standards and codes that govern a management accountant. TRIGGERS - Use when a management accountant needs a compliance & standards checklist for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

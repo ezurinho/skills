@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for manufacturing and product clients in design offices, factories and test facilities.
-  TRIGGERS - Use when a mechanical engineer needs a session delivery guide for manufacturing and product clients in design offices, factories and test facilities.
+description: Prepare for and deliver a professional session or appointment for manufacturing and product clients in design offices, factories and test facilities. TRIGGERS - Use when a mechanical engineer needs a session delivery guide for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

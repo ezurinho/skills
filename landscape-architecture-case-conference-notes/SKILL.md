@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a landscape architect needs a case conference & meeting notes for developers, councils and private clients in design studios and outdoor sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a landscape architect needs a case conference & meeting notes for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

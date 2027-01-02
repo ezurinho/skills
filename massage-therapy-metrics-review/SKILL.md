@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a massage therapist.
-  TRIGGERS - Use when a massage therapist needs a metrics & outcomes review for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Track, interpret and act on the outcome metrics that matter for a massage therapist. TRIGGERS - Use when a massage therapist needs a metrics & outcomes review for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

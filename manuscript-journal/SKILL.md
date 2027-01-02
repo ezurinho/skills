@@ -1,7 +1,6 @@
 ---
 name: manuscript-journal
-description: >
-  Journal or conference article rules on top of manuscript-integrity: overall narrative, IMRaD content per section, methodological and statistical rigour (leakage, fair baselines, multiple comparisons, ablation, reproducibility pack), publication ethics and target-journal compliance, handling reviews. Use when writing or polishing a paper for a reputable journal or conference. Kata kunci: artikel jurnal, paper, IMRaD, jurnal bereputasi, Scopus.
+description: "Journal or conference article rules on top of manuscript-integrity: overall narrative, IMRaD content per section, methodological and statistical rigour (leakage, fair baselines, multiple comparisons, ablation, reproducibility pack), publication ethics and target-journal compliance, handling reviews. Use when writing or polishing a paper for a reputable journal or conference. Kata kunci: artikel jurnal, paper, IMRaD, jurnal bereputasi, Scopus."
 license: GPL-3.0
 ---
 

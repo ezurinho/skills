@@ -1,16 +1,6 @@
 ---
-name: lanbow-ads-skills
-description: |
-  End-to-end Meta (Facebook/Instagram) advertising system orchestrator covering the full ad lifecycle:
-  strategy research, creative generation, campaign delivery, and post-campaign optimization.
-  Use when:
-  (1) Planning and executing a complete Meta Ads campaign from scratch
-  (2) Running the full ads lifecycle: research → create → launch → review → optimize
-  (3) User says "run ads", "launch campaign", "full ads system", "ads pipeline", "广告投放全流程"
-  (4) User needs guidance on which ads skill to use for their current task
-  (5) Coordinating between strategy, creative, delivery, and review phases
-  This skill orchestrates 4 sub-skills: ads-strategy-researcher (insights), creative_gen (creatives),
-  lanbow-ads (delivery), and post-campaign-review (optimization). Each can also be used independently.
+name: lanbow-claw-skill
+description: "End-to-end Meta (Facebook/Instagram) advertising system orchestrator covering the full ad lifecycle: strategy research, creative generation, campaign delivery, and post-campaign optimization. Use when: (1) Planning and executing a complete Meta Ads campaign from scratch (2) Running the full ads lifecycle: research → create → launch → review → optimize (3) User says \"run ads\", \"launch campaign\", \"full ads system\", \"ads pipeline\", \"广告投放全流程\" (4) User needs guidance on which ads skill to use for their current task (5) Coordinating between strategy, creative, delivery, and review phases This skill orchestrates 4 sub-skills: ads-strategy-researcher (insights), creative_gen (creatives), lanbow-ads (delivery), and post-campaign-review (optimization). Each can also be used independently."
 homepage: https://lanbow.com/
 metadata:
   {

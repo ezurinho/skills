@@ -1,9 +1,6 @@
 ---
-name: literature-search-europepmc
-description: >
-  Search Europe PMC for scientific literature and download open-access full
-  texts and PDFs. Retrieve full-text XML/plain text by PMCID, get citation
-  lists and bibliography.
+name: literature_search_europepmc
+description: Search Europe PMC for scientific literature and download open-access full texts and PDFs. Retrieve full-text XML/plain text by PMCID, get citation lists and bibliography.
 ---
 
 # Europe PMC Database

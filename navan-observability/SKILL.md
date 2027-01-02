@@ -1,7 +1,6 @@
 ---
 name: navan-observability
-description: >-
-  Observe Navan integrations with content-free signals that support reconciliation and incidents. Use when defining logs, metrics, traces, and alerts. Trigger with "monitor Navan", "Navan observability", or "alert on Navan sync".
+description: Observe Navan integrations with content-free signals that support reconciliation and incidents. Use when defining logs, metrics, traces, and alerts. Trigger with "monitor Navan", "Navan observability", or "alert on Navan sync".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<surface> <service-objectives> <oncall>"
 version: 1.9.0

@@ -1,5 +1,5 @@
 ---
-name: DAT-033-model-explainer-shap-lime
+name: model-explainer-shap-lime
 description: "Generated Agentic skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

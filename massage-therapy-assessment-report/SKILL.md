@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-assessment-report
-description: |
-  Assess clients seeking treatment for tension, pain or relaxation and write a defensible findings report as a massage therapist.
-  TRIGGERS - Use when a massage therapist needs a assessment & findings report for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Assess clients seeking treatment for tension, pain or relaxation and write a defensible findings report as a massage therapist. TRIGGERS - Use when a massage therapist needs a assessment & findings report for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

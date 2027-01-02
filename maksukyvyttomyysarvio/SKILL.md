@@ -1,16 +1,6 @@
 ---
 name: maksukyvyttomyysarvio
-description: >
-  Maksukyvyttömyystilanteen jäsennys ja menettelyn valinta Suomen
-  insolvenssioikeuden mukaan. Käytä tätä skilliä, kun yrityksen tai
-  yksityishenkilön maksukyky horjuu tai velkaa ei pystytä maksamaan ja
-  pitää arvioida vaihtoehdot: vapaaehtoinen järjestely, yrityssaneeraus
-  (varhainen tai perusmuotoinen), konkurssi tai yksityishenkilön
-  velkajärjestely. Triggeröi myös kun arvioidaan kriisiyhtiön johdon
-  riskejä, takaisinsaantivaaraa tai vastapuolen maksukyvyttömyysriskiä.
-  Triggeröi sanoista: maksukyvytön, maksuvaikeudet, rahat loppu,
-  kassakriisi, ylivelkaantunut, saneeraus, velkajärjestely, konkurssiuhka,
-  akordi, maksuohjelma, takaisinsaanti.
+description: "Maksukyvyttömyystilanteen jäsennys ja menettelyn valinta Suomen insolvenssioikeuden mukaan. Käytä tätä skilliä, kun yrityksen tai yksityishenkilön maksukyky horjuu tai velkaa ei pystytä maksamaan ja pitää arvioida vaihtoehdot: vapaaehtoinen järjestely, yrityssaneeraus (varhainen tai perusmuotoinen), konkurssi tai yksityishenkilön velkajärjestely. Triggeröi myös kun arvioidaan kriisiyhtiön johdon riskejä, takaisinsaantivaaraa tai vastapuolen maksukyvyttömyysriskiä. Triggeröi sanoista: maksukyvytön, maksuvaikeudet, rahat loppu, kassakriisi, ylivelkaantunut, saneeraus, velkajärjestely, konkurssiuhka, akordi, maksuohjelma, takaisinsaanti."
 ---
 
 # Maksukyvyttömyysarvio — tilanteen jäsennys ja menettelyn valinta

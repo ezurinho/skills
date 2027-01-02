@@ -1,8 +1,6 @@
 ---
 name: nephrology-stakeholder-presentation
-description: |
-  Present nephrologist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a nephrologist needs a stakeholder presentation for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Present nephrologist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a nephrologist needs a stakeholder presentation for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

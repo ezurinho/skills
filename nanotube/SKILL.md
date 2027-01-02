@@ -1,5 +1,5 @@
 ---
-name: bioconductor-nanotube
+name: nanotube
 description: NanoTube includes functions for the processing, quality control, analysis, and visualization of NanoString nCounter data. Analysis functions include differential analysis and gene set analysis methods, as well as postprocessing steps to help understand the results. Additional functions are included to enable interoperability with other Bioconductor NanoString data analysis packages.
 when_to_use: Use when: NanoTube Vignette; Differential expression analysis (NanoTube); Quality control and preprocessing (NanoTube). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

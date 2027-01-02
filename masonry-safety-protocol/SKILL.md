@@ -1,8 +1,6 @@
 ---
 name: masonry-safety-protocol
-description: |
-  Work safely in construction sites and historic buildings: a practical safety protocol for a mason and bricklayer and builders, homeowners and heritage organisations.
-  TRIGGERS - Use when a mason and bricklayer needs a safety protocol for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: "Work safely in construction sites and historic buildings: a practical safety protocol for a mason and bricklayer and builders, homeowners and heritage organisations. TRIGGERS - Use when a mason and bricklayer needs a safety protocol for builders, homeowners and heritage organisations in construction sites and historic buildings."
 category: Masonry
 license: MIT
 version: 1.0

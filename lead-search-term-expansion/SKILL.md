@@ -1,16 +1,6 @@
 ---
 name: lead-search-term-expansion
-description: >
-  Use when expanding search keywords, generating positioning terms,
-  building prospecting keyword lists, 搜索词, 搜索词扩展, 定位术语,
-  关键词扩展, Google search terms, LinkedIn search terms, company
-  types, or lead discovery keywords. For each approved ICP, collect
-  how target companies describe themselves across four tones
-  (Professional, Casual, Cutting-edge, Traditional) and turn those
-  phrases into search-ready queries. Read the fact-source entry docs/fact-sources.md and the upstream ICP file;
-  verify every term with web search; invent no monthly volumes. Not
-  for compiling company lists, scraping contacts, or writing the ICP
-  itself.
+description: Use when expanding search keywords, generating positioning terms, building prospecting keyword lists, 搜索词, 搜索词扩展, 定位术语, 关键词扩展, Google search terms, LinkedIn search terms, company types, or lead discovery keywords. For each approved ICP, collect how target companies describe themselves across four tones (Professional, Casual, Cutting-edge, Traditional) and turn those phrases into search-ready queries. Read the fact-source entry docs/fact-sources.md and the upstream ICP file; verify every term with web search; invent no monthly volumes. Not for compiling company lists, scraping contacts, or writing the ICP itself.
 ---
 
 # 搜索词扩展（四语气）

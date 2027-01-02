@@ -1,10 +1,6 @@
 ---
 name: light-dark-mode
-description: >
-  Load this skill when the project supports light/dark themes, a theme selector,
-  or system colour-scheme preferences. Do not load it for a project with one
-  fixed theme and no theme-switching work. Test both themes, forced colours and
-  contrast preferences; respect OS preferences with CSS media queries.
+description: Load this skill when the project supports light/dark themes, a theme selector, or system colour-scheme preferences. Do not load it for a project with one fixed theme and no theme-switching work. Test both themes, forced colours and contrast preferences; respect OS preferences with CSS media queries.
 ---
 
 # Light/Dark Mode Accessibility Skill

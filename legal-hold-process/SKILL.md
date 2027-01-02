@@ -1,8 +1,6 @@
 ---
 name: legal-hold-process
-description: |
-  Design legal hold processes.
-  TRIGGERS - Use when user needs help with legal-hold-process related tasks.
+description: Design legal hold processes. TRIGGERS - Use when user needs help with legal-hold-process related tasks.
 category: Legal
 version: 1.0
 ---

@@ -1,19 +1,6 @@
 ---
 name: marketing-cro
-description: >
-  Use when the user wants to improve conversion rates, run Phase 5
-  CRO, CRO 阶段, 转化优化, 转化率, 着陆页, 落地页, 漏斗优化, 询盘流程,
-  我要提高询盘转化率, 优化着陆页, 诊断询盘流程, conversion rate
-  optimization, landing page diagnosis, funnel drop-off, 先跑一遍
-  cro 阶段, or a full CRO pass that needs landing page, funnel
-  optimization, and inquiry flow together. Coordinate
-  marketing-landing-page, marketing-inquiry-flow, and
-  marketing-funnel-optimization from the product context named in
-  the ledger; enforce hard dependencies before funnel optimization;
-  write strategy docs and matching tables under
-  deliverables/marketing/05-cro/. Not for a single page copy edit,
-  analytics instrumentation only, product-profile setup, or phase
-  navigation.
+description: Use when the user wants to improve conversion rates, run Phase 5 CRO, CRO 阶段, 转化优化, 转化率, 着陆页, 落地页, 漏斗优化, 询盘流程, 我要提高询盘转化率, 优化着陆页, 诊断询盘流程, conversion rate optimization, landing page diagnosis, funnel drop-off, 先跑一遍 cro 阶段, or a full CRO pass that needs landing page, funnel optimization, and inquiry flow together. Coordinate marketing-landing-page, marketing-inquiry-flow, and marketing-funnel-optimization from the product context named in the ledger; enforce hard dependencies before funnel optimization; write strategy docs and matching tables under deliverables/marketing/05-cro/. Not for a single page copy edit, analytics instrumentation only, product-profile setup, or phase navigation.
 ---
 
 # 营销 CRO 阶段

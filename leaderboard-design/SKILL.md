@@ -1,8 +1,6 @@
 ---
 name: leaderboard-design
-description: |
-  Design leaderboards for motivation and engagement.
-  TRIGGERS - Use when user needs help with leaderboard-design related tasks.
+description: Design leaderboards for motivation and engagement. TRIGGERS - Use when user needs help with leaderboard-design related tasks.
 category: Education
 version: 1.0
 ---

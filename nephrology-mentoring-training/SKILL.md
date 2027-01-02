@@ -1,8 +1,6 @@
 ---
 name: nephrology-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe nephrologist practice.
-  TRIGGERS - Use when a nephrologist needs a mentoring & training junior staff for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Train and mentor junior colleagues toward competent, safe nephrologist practice. TRIGGERS - Use when a nephrologist needs a mentoring & training junior staff for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

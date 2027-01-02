@@ -1,8 +1,6 @@
 ---
 name: network-effects-analysis
-description: |
-  Analyze network effects.
-  TRIGGERS - Use when user needs help with network-effects-analysis related tasks.
+description: Analyze network effects. TRIGGERS - Use when user needs help with network-effects-analysis related tasks.
 category: Mental Models
 version: 1.0
 ---

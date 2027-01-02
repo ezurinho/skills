@@ -1,8 +1,6 @@
 ---
 name: llm-output-parser
-description: |
-  Build output parsing for structured data from LLMs.
-  TRIGGERS - Use when user needs help with llm-output-parser related tasks.
+description: Build output parsing for structured data from LLMs. TRIGGERS - Use when user needs help with llm-output-parser related tasks.
 category: AI & Automation
 version: 1.0
 ---

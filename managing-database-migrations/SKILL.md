@@ -1,15 +1,10 @@
 ---
 name: managing-database-migrations
-description: 'Process use when you need to work with database migrations.
+description: "'Process use when you need to work with database migrations. This skill provides schema migration management with comprehensive guidance and automation. Trigger with phrases like \"create migration\", \"run migrations\", or \"manage schema versions\". '"
 
-  This skill provides schema migration management with comprehensive guidance and
-  automation.
 
-  Trigger with phrases like "create migration", "run migrations",
 
-  or "manage schema versions".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(psql:*), Bash(mysql:*), Bash(mongosh:*)
 version: 1.23.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

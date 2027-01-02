@@ -1,5 +1,5 @@
 ---
-name: seo-03-core-web-vitals-lcp
+name: lcp
 description: LCP (SEO). Use when the request involves: lcp, largest contentful paint. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

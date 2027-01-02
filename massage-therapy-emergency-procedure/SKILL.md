@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-emergency-procedure
-description: |
-  Respond to emergencies in clinics, spas and sports settings calmly, in role and in the right order.
-  TRIGGERS - Use when a massage therapist needs a emergency response procedure for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Respond to emergencies in clinics, spas and sports settings calmly, in role and in the right order. TRIGGERS - Use when a massage therapist needs a emergency response procedure for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

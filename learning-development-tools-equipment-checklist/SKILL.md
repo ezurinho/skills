@@ -1,8 +1,6 @@
 ---
 name: learning-development-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a learning and development specialist relies on.
-  TRIGGERS - Use when a learning and development specialist needs a tools & equipment checklist for employees and organisational leaders in organisations across all sectors.
+description: Select, check and maintain the tools and equipment a learning and development specialist relies on. TRIGGERS - Use when a learning and development specialist needs a tools & equipment checklist for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

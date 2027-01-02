@@ -1,8 +1,6 @@
 ---
 name: mine-operations-feedback-complaints
-description: |
-  Collect feedback from mining companies and mineral buyers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a mine operations manager needs a feedback & complaints handling for mining companies and mineral buyers in mines and processing plants.
+description: Collect feedback from mining companies and mineral buyers and handle complaints fairly and visibly. TRIGGERS - Use when a mine operations manager needs a feedback & complaints handling for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

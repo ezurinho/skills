@@ -1,8 +1,6 @@
 ---
 name: kitchen-remodel-plan
-description: |
-  Plan kitchen remodels.
-  TRIGGERS - Use when user needs help with kitchen-remodel-plan related tasks.
+description: Plan kitchen remodels. TRIGGERS - Use when user needs help with kitchen-remodel-plan related tasks.
 category: Home & DIY
 version: 1.0
 ---

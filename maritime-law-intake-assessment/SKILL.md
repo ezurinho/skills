@@ -1,8 +1,6 @@
 ---
 name: maritime-law-intake-assessment
-description: |
-  Run a structured intake and initial assessment for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
-  TRIGGERS - Use when a maritime solicitor needs a intake & initial assessment for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Run a structured intake and initial assessment for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts. TRIGGERS - Use when a maritime solicitor needs a intake & initial assessment for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

@@ -1,17 +1,7 @@
 ---
 name: market-valuation
-description: |
-  How expensive and how frothy the Indian market is, from files you download and numbers you look
-  up: NIFTY (or any NSE index) P/E, P/B and dividend-yield percentiles over 5/10/all years with a
-  cheap/fair/expensive/extreme band, handling NSE's 2021 switch to consolidated P/E; earnings yield
-  vs the 10-year G-sec; market cap to GDP with India reference levels; and a 0–100 froth score from
-  valuation, India VIX, breadth, IPO and SME-IPO heat, SIP and demat growth, F&O activity and MTF
-  leverage, mapped to a phase and a risk posture. valuation.py works offline.
+description: "How expensive and how frothy the Indian market is, from files you download and numbers you look up: NIFTY (or any NSE index) P/E, P/B and dividend-yield percentiles over 5/10/all years with a cheap/fair/expensive/extreme band, handling NSE's 2021 switch to consolidated P/E; earnings yield vs the 10-year G-sec; market cap to GDP with India reference levels; and a 0–100 froth score from valuation, India VIX, breadth, IPO and SME-IPO heat, SIP and demat growth, F&O activity and MTF leverage, mapped to a phase and a risk posture. valuation.py works offline. Use when the user asks: \"is the market expensive\", \"NIFTY PE percentile\", \"is NIFTY overvalued\", \"are we in a bubble\", \"is there froth in small caps\", \"market cap to GDP India\", \"Buffett indicator India\", \"bond yield vs earnings yield\", \"should I slow down my buying\", \"is the IPO market too hot\", or wants valuation context before adding equity exposure."
 
-  Use when the user asks: "is the market expensive", "NIFTY PE percentile", "is NIFTY overvalued",
-  "are we in a bubble", "is there froth in small caps", "market cap to GDP India", "Buffett
-  indicator India", "bond yield vs earnings yield", "should I slow down my buying", "is the IPO
-  market too hot", or wants valuation context before adding equity exposure.
 ---
 
 # Market Valuation and Froth (India)

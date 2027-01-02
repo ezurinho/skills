@@ -1,4 +1,5 @@
 ---
+name: modules
 description: Go modules — go.mod setup, dependency management, versioning, Go workspaces, vendoring, and private modules. Use when setting up, upgrading or debugging Go module dependencies.
 ---
 

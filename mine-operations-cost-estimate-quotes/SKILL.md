@@ -1,8 +1,6 @@
 ---
 name: mine-operations-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a mine operations manager.
-  TRIGGERS - Use when a mine operations manager needs a cost estimates & quotes for mining companies and mineral buyers in mines and processing plants.
+description: Build transparent, defensible cost estimates and quotes as a mine operations manager. TRIGGERS - Use when a mine operations manager needs a cost estimates & quotes for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

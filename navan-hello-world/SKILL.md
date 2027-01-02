@@ -1,7 +1,6 @@
 ---
 name: navan-hello-world
-description: >-
-  Prove one contracted Navan integration can authenticate and return a bounded read-only response without inventing a universal API. Use when completing access intake. Trigger with "test Navan access", "first Navan read", or "Navan connectivity proof".
+description: Prove one contracted Navan integration can authenticate and return a bounded read-only response without inventing a universal API. Use when completing access intake. Trigger with "test Navan access", "first Navan read", or "Navan connectivity proof".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<tenant> <surface> <approved-read>"
 version: 1.9.0

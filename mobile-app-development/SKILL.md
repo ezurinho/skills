@@ -1,17 +1,6 @@
 ---
 name: mobile-app-development
-description: >-
-  Build mobile applications for iOS and Android: choose native vs
-  cross-platform by constraints, follow each platform's navigation and
-  interaction conventions, design for offline use and data sync, request
-  permissions in context, implement push notifications, manage performance,
-  battery and app size, meet app store review and privacy requirements, and
-  test on real devices. Use when asked to build, extend or ship a phone or
-  tablet app, choose between Swift/Kotlin and cross-platform frameworks
-  (e.g. React Native, Flutter), add offline mode, push, deep links or in-app
-  purchases, or prepare an app for store submission. Not for mobile-friendly
-  websites (website-and-landing-pages, layout-and-responsive-design) or the
-  backend alone (backend-development, full-stack-app-build).
+description: "Build mobile applications for iOS and Android: choose native vs cross-platform by constraints, follow each platform's navigation and interaction conventions, design for offline use and data sync, request permissions in context, implement push notifications, manage performance, battery and app size, meet app store review and privacy requirements, and test on real devices. Use when asked to build, extend or ship a phone or tablet app, choose between Swift/Kotlin and cross-platform frameworks (e.g. React Native, Flutter), add offline mode, push, deep links or in-app purchases, or prepare an app for store submission. Not for mobile-friendly websites (website-and-landing-pages, layout-and-responsive-design) or the backend alone (backend-development, full-stack-app-build)."
 metadata:
   category: app-generation
   related: full-stack-app-build, frontend-development, api-design, authentication-and-authorization, interaction-design, accessible-design, performance-optimization, testing-strategy, end-to-end-testing, release-management, secure-coding, ci-cd-pipelines

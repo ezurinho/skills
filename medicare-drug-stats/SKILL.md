@@ -1,8 +1,6 @@
 ---
 name: medicare-drug-stats
-description: >
-  Access CMS Medicare data including physician services, prescriber data,
-  hospital utilization, and drug spending analysis via Socrata API.
+description: Access CMS Medicare data including physician services, prescriber data, hospital utilization, and drug spending analysis via Socrata API.
 ---
 
 # Medicare Drug Spending & Utilization

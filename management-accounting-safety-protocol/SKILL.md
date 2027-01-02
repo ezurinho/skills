@@ -1,8 +1,6 @@
 ---
 name: management-accounting-safety-protocol
-description: |
-  Work safely in a finance department: a practical safety protocol for a management accountant and business managers and leadership teams.
-  TRIGGERS - Use when a management accountant needs a safety protocol for business managers and leadership teams in a finance department.
+description: "Work safely in a finance department: a practical safety protocol for a management accountant and business managers and leadership teams. TRIGGERS - Use when a management accountant needs a safety protocol for business managers and leadership teams in a finance department."
 category: Management Accounting
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: nephrology-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a nephrologist in a renal unit and dialysis centre.
-  TRIGGERS - Use when a nephrologist needs a scheduling & workload management for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Plan schedules, caseloads and turnaround times for a nephrologist in a renal unit and dialysis centre. TRIGGERS - Use when a nephrologist needs a scheduling & workload management for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

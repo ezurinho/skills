@@ -1,5 +1,5 @@
 ---
-name: seo-26-machine-readable-content
+name: machine-readable-content
 description: Machine-readable content (SEO). Use when the request involves: machine readable. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

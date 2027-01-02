@@ -1,5 +1,5 @@
 ---
-name: "medical-records-and-chronology"
+name: medical-records-and-chronology-elijah-stone
 description: "Turns medical records into a verified, causation-focused treatment chronology, a billed, adjusted and paid summary under Texas paid-or-incurred rules, and an admissible records package with business-records and section 18.001 affidavits and their deadlines. Use when ordering, summarizing, auditing or proving up medical records or bills in an injury case. Does not evaluate medical-malpractice merits or Chapter 74 expert reports."
 license: "cc-by-4.0"
 metadata:

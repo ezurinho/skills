@@ -1,10 +1,6 @@
 ---
 name: mcporter-setup
-description: >-
-  Install MCPorter and configure MCP servers from scratch. Use when setting up
-  MCP integration for the first time, adding new MCP servers, or troubleshooting
-  MCP connectivity. Handles installation, configuration, secrets management,
-  and connection testing.
+description: Install MCPorter and configure MCP servers from scratch. Use when setting up MCP integration for the first time, adding new MCP servers, or troubleshooting MCP connectivity. Handles installation, configuration, secrets management, and connection testing.
 compatibility: Created for Zo Computer
 metadata:
   author: curtastrophe

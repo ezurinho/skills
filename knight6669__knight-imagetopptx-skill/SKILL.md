@@ -1,5 +1,5 @@
 ---
-name: knight-imagetopptx-skill
+name: knight6669__knight-imagetopptx-skill
 description: Use when Codex must rebuild an existing slide image, screenshot, or image-only PPTX page into an editable .pptx replica, especially Chinese business report slides with editable text, cards, arrows, complex visuals, and independently movable generated image assets.
 ---
 

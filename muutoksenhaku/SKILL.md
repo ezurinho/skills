@@ -1,12 +1,6 @@
 ---
 name: muutoksenhaku
-description: >
-  Muutoksenhaku hallintopäätökseen Suomen hallintoprosessissa: oikaisuvaatimus,
-  hallintovalitus hallinto-oikeuteen ja valitus korkeimpaan hallinto-oikeuteen (laki
-  oikeudenkäynnistä hallintoasioissa 808/2019), valitusoikeus, määräajat, valituksen
-  sisältö ja valituslupa. Käytä tätä skilliä, kun käyttäjä hakee tai harkitsee muutosta
-  viranomaisen päätökseen, laatii oikaisuvaatimusta tai valitusta, kysyy
-  valitusajasta, valitusoikeudesta, valituslupaperusteista tai muutoksenhakutiestä.
+description: "Muutoksenhaku hallintopäätökseen Suomen hallintoprosessissa: oikaisuvaatimus, hallintovalitus hallinto-oikeuteen ja valitus korkeimpaan hallinto-oikeuteen (laki oikeudenkäynnistä hallintoasioissa 808/2019), valitusoikeus, määräajat, valituksen sisältö ja valituslupa. Käytä tätä skilliä, kun käyttäjä hakee tai harkitsee muutosta viranomaisen päätökseen, laatii oikaisuvaatimusta tai valitusta, kysyy valitusajasta, valitusoikeudesta, valituslupaperusteista tai muutoksenhakutiestä."
 ---
 
 # Muutoksenhaku hallintopäätökseen

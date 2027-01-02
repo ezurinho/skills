@@ -1,16 +1,6 @@
 ---
 name: monocle-auto-instrument
-description: >-
-  Use when instrumenting a Python agentic app with Monocle telemetry — this is the
-  default, deep posture. Beyond placing the setup call and grading traces, when a gap
-  turns out to be in Monocle itself this skill fixes Monocle directly against a local,
-  writable clone (cloning it from upstream on first use if absent) and proves the fix
-  with Monocle's own tests. Only frameworks Monocle already supports are in scope —
-  if the app's framework is unsupported, the skill stops and reports instead of
-  extending Monocle with a new framework metamodel. Triggers: "instrument this with
-  monocle", "add monocle to this repo", "set up monocle telemetry", "trace this
-  agent", "deep-instrument this", or any ask to fix Monocle's instrumentation of a
-  supported framework (repair span handlers/processors/entities; edit the registry).
+description: "Use when instrumenting a Python agentic app with Monocle telemetry — this is the default, deep posture. Beyond placing the setup call and grading traces, when a gap turns out to be in Monocle itself this skill fixes Monocle directly against a local, writable clone (cloning it from upstream on first use if absent) and proves the fix with Monocle's own tests. Only frameworks Monocle already supports are in scope — if the app's framework is unsupported, the skill stops and reports instead of extending Monocle with a new framework metamodel. Triggers: \"instrument this with monocle\", \"add monocle to this repo\", \"set up monocle telemetry\", \"trace this agent\", \"deep-instrument this\", or any ask to fix Monocle's instrumentation of a supported framework (repair span handlers/processors/entities; edit the registry)."
 argument-hint: [app_folder]
 allowed-tools:
   - Read

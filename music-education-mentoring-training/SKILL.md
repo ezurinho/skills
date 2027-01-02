@@ -1,8 +1,6 @@
 ---
 name: music-education-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe music teacher practice.
-  TRIGGERS - Use when a music teacher needs a mentoring & training junior staff for music students of all ages and their parents in music services, schools and private studios.
+description: Train and mentor junior colleagues toward competent, safe music teacher practice. TRIGGERS - Use when a music teacher needs a mentoring & training junior staff for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

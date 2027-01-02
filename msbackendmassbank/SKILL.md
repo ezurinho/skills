@@ -1,5 +1,5 @@
 ---
-name: bioconductor-msbackendmassbank
+name: msbackendmassbank
 description: Mass spectrometry (MS) data backend supporting import and export of MS/MS library spectra from MassBank record files. Different backends are available that allow handling of data in plain MassBank text file format or allow also to interact directly with MassBank SQL databases. Objects from this package are supposed to be used with the Spectra Bioconductor package. This package thus adds MassBank support to the Spectra package.
 when_to_use: Use when: Description and usage of MsBackendMassbank; Metabolomics data analysis (MsBackendMassbank). Not for: Requires R ≥ 4.0 and Bioconductor ≥ 3.16
 user-invocable: false

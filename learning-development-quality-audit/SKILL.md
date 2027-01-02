@@ -1,8 +1,6 @@
 ---
 name: learning-development-quality-audit
-description: |
-  Audit the quality of learning and development specialist work in organisations across all sectors and drive measurable improvement.
-  TRIGGERS - Use when a learning and development specialist needs a quality audit for employees and organisational leaders in organisations across all sectors.
+description: Audit the quality of learning and development specialist work in organisations across all sectors and drive measurable improvement. TRIGGERS - Use when a learning and development specialist needs a quality audit for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

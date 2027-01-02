@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
-  TRIGGERS - Use when a biomedical scientist needs a session delivery guide for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Prepare for and deliver a professional session or appointment for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory. TRIGGERS - Use when a biomedical scientist needs a session delivery guide for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

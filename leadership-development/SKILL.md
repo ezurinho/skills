@@ -1,8 +1,6 @@
 ---
 name: leadership-development
-description: |
-  Design leadership development programs.
-  TRIGGERS - Use when user needs help with leadership-development related tasks.
+description: Design leadership development programs. TRIGGERS - Use when user needs help with leadership-development related tasks.
 category: HR & People
 version: 1.0
 ---

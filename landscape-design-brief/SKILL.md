@@ -1,8 +1,6 @@
 ---
 name: landscape-design-brief
-description: |
-  Write landscape design project briefs.
-  TRIGGERS - Use when user needs help with landscape-design-brief related tasks.
+description: Write landscape design project briefs. TRIGGERS - Use when user needs help with landscape-design-brief related tasks.
 category: Architecture
 version: 1.0
 ---

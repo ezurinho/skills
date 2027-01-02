@@ -1,5 +1,5 @@
 ---
-name: lovable-website-builder-v2
+name: lovable-website-builder
 description: Build production-quality websites using Lovable.dev with research-first, design-system approach and production architecture. Use when user asks to create a website, landing page, or web app using Lovable. Triggers on mentions of Lovable, lovable.dev, AI website builder, website prompts, design systems, or production web development.
 ---
 

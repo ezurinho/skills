@@ -1,8 +1,6 @@
 ---
 name: live-event-production
-description: |
-  Design live event productions.
-  TRIGGERS - Use when user needs help with live-event-production related tasks.
+description: Design live event productions. TRIGGERS - Use when user needs help with live-event-production related tasks.
 category: Media
 version: 1.0
 ---

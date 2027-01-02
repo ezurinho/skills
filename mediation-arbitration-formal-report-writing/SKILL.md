@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-formal-report-writing
-description: |
-  Write formal reports as a mediator and arbitrator that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a mediator and arbitrator needs a formal report writing for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Write formal reports as a mediator and arbitrator that stand up to scrutiny from any reader. TRIGGERS - Use when a mediator and arbitrator needs a formal report writing for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: DEV-009-log-aggregator
+name: log-aggregator
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-service-plan
-description: |
-  Design a realistic, measurable service plan for homeowners, businesses and vehicle owners as a locksmith.
-  TRIGGERS - Use when a locksmith needs a service plan design for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Design a realistic, measurable service plan for homeowners, businesses and vehicle owners as a locksmith. TRIGGERS - Use when a locksmith needs a service plan design for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

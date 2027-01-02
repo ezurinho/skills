@@ -1,16 +1,6 @@
 ---
 name: mock
-description: |
-  Quickly mock up alternative UI / interface designs as a single self-contained
-  HTML file with a built-in view-switcher across variations, then hand it over:
-  download the file, attach it to an email draft, or (if you wire your own static
-  host) publish it to a URL. Runs a short interview (what to mock, how many
-  variations, what dimension varies, any reference) before building, and passes
-  the output through an anti-AI-slop design gate. Also supports a build-only mode
-  (`/mock --local`, "just build the file", "don't publish") that stops after
-  writing the file. Triggers on `/mock`, "mock up an alternative", "mock up some
-  variations of this screen", "build a few design options for X",
-  "show me alternatives to this interface".
+description: "Quickly mock up alternative UI / interface designs as a single self-contained HTML file with a built-in view-switcher across variations, then hand it over: download the file, attach it to an email draft, or (if you wire your own static host) publish it to a URL. Runs a short interview (what to mock, how many variations, what dimension varies, any reference) before building, and passes the output through an anti-AI-slop design gate. Also supports a build-only mode (`/mock --local`, \"just build the file\", \"don't publish\") that stops after writing the file. Triggers on `/mock`, \"mock up an alternative\", \"mock up some variations of this screen\", \"build a few design options for X\", \"show me alternatives to this interface\"."
 ---
 
 # mock — build and share UI design variations

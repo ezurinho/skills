@@ -1,5 +1,5 @@
 ---
-name: WEB-031-micro-frontend-orchestrator
+name: micro-frontend-orchestrator
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

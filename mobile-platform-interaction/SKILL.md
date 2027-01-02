@@ -1,12 +1,6 @@
 ---
 name: mobile-platform-interaction
-description: >
-  Detects insecure platform interaction in mobile apps (Android/iOS). Trigger on: exported Activity,
-  exported Service, exported BroadcastReceiver, Content Provider, Intent injection, deep link hijacking,
-  WebView JavaScript enabled, JavascriptInterface, addJavascriptInterface, setJavaScriptEnabled,
-  intent:// scheme, file:// scheme, WKWebView, WKScriptMessageHandler, UIPasteboard, URL scheme hijacking,
-  Universal Links, PendingIntent, FLAG_IMMUTABLE, overlay attack, tapjacking, screenshot prevention,
-  FLAG_SECURE, Broadcast sniffing, IPC data exposure. Covers MASVS-PLATFORM-1/2/3.
+description: "Detects insecure platform interaction in mobile apps (Android/iOS). Trigger on: exported Activity, exported Service, exported BroadcastReceiver, Content Provider, Intent injection, deep link hijacking, WebView JavaScript enabled, JavascriptInterface, addJavascriptInterface, setJavaScriptEnabled, intent:// scheme, file:// scheme, WKWebView, WKScriptMessageHandler, UIPasteboard, URL scheme hijacking, Universal Links, PendingIntent, FLAG_IMMUTABLE, overlay attack, tapjacking, screenshot prevention, FLAG_SECURE, Broadcast sniffing, IPC data exposure. Covers MASVS-PLATFORM-1/2/3."
 license: MIT
 compatibility: Designed for Claude Code. drozer, adb, apktool, jadx, Frida, objection, Burp Suite recommended.
 metadata:

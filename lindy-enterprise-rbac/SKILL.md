@@ -1,16 +1,11 @@
 ---
 name: lindy-enterprise-rbac
-description: 'Configure enterprise role-based access control for Lindy AI workspaces.
+description: "'Configure enterprise role-based access control for Lindy AI workspaces. Use when setting up team permissions, managing workspace access, or implementing enterprise security policies with SSO/SCIM. Trigger with phrases like \"lindy permissions\", \"lindy RBAC\", \"lindy access control\", \"lindy enterprise security\", \"lindy SSO\". '"
 
-  Use when setting up team permissions, managing workspace access,
 
-  or implementing enterprise security policies with SSO/SCIM.
 
-  Trigger with phrases like "lindy permissions", "lindy RBAC",
 
-  "lindy access control", "lindy enterprise security", "lindy SSO".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.20.0
 license: MIT

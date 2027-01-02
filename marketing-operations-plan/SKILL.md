@@ -1,8 +1,6 @@
 ---
 name: marketing-operations-plan
-description: |
-  Design marketing operations processes.
-  TRIGGERS - Use when user needs help with marketing-operations-plan related tasks.
+description: Design marketing operations processes. TRIGGERS - Use when user needs help with marketing-operations-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,13 +1,6 @@
 ---
 name: lenny-advisor
-description: |
-  Product and business advisor powered by distilled wisdom from 289 podcast guests
-  and 348 newsletter articles from Lenny's Podcast & Newsletter. Not a knowledge dump —
-  an active diagnostic advisor that probes your real problem, challenges assumptions,
-  and delivers targeted expert frameworks with attribution.
-  Activates when discussing product decisions, business strategy, growth, pricing,
-  hiring, PMF, positioning, fundraising, leadership, or any product/business topic.
-  Trigger: product questions, business decisions, "what would X say", strategy discussions.
+description: "Product and business advisor powered by distilled wisdom from 289 podcast guests and 348 newsletter articles from Lenny's Podcast & Newsletter. Not a knowledge dump — an active diagnostic advisor that probes your real problem, challenges assumptions, and delivers targeted expert frameworks with attribution. Activates when discussing product decisions, business strategy, growth, pricing, hiring, PMF, positioning, fundraising, leadership, or any product/business topic. Trigger: product questions, business decisions, \"what would X say\", strategy discussions."
 type: flexible
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: bioconductor-miasim
+name: miasim
 description: Microbiome time series simulation with generalized Lotka-Volterra model, Self-Organized Instability (SOI), and other models. Hubbell's Neutral model is used to determine the abundance matrix. The resulting abundance matrix is applied to (Tree)SummarizedExperiment objects.
 when_to_use: Use when: miaSim; ATAC-seq chromatin accessibility (miaSim). Not for: Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

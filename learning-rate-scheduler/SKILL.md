@@ -1,15 +1,9 @@
 ---
 name: learning-rate-scheduler
-description: 'Manage learning rate scheduler operations. Auto-activating skill for
-  ML Training.
+description: "'Manage learning rate scheduler operations. Auto-activating skill for ML Training. Triggers on: learning rate scheduler, learning rate scheduler Part of the ML Training skill category. Use when working with learning rate scheduler functionality. Trigger with phrases like \"learning rate scheduler\", \"learning scheduler\", \"learning\". '"
 
-  Triggers on: learning rate scheduler, learning rate scheduler
 
-  Part of the ML Training skill category. Use when working with learning rate scheduler
-  functionality. Trigger with phrases like "learning rate scheduler", "learning scheduler",
-  "learning".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(python:*), Bash(pip:*)
 version: 1.0.0
 license: MIT

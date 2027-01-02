@@ -1,8 +1,6 @@
 ---
 name: nephrology-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a nephrologist.
-  TRIGGERS - Use when a nephrologist needs a metrics & outcomes review for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Track, interpret and act on the outcome metrics that matter for a nephrologist. TRIGGERS - Use when a nephrologist needs a metrics & outcomes review for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

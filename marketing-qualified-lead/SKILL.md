@@ -1,8 +1,6 @@
 ---
 name: marketing-qualified-lead
-description: |
-  Define MQL criteria and scoring models.
-  TRIGGERS - Use when user needs help with marketing-qualified-lead related tasks.
+description: Define MQL criteria and scoring models. TRIGGERS - Use when user needs help with marketing-qualified-lead related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

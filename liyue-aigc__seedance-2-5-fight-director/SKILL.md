@@ -1,5 +1,5 @@
 ---
-name: seedance-2-5-fight-director
+name: liyue-aigc__seedance-2-5-fight-director
 description: 为即梦／Dreamina Seedance 2.5 编写、扩写、优化和诊断高燃打斗执行脚本与可复制提示词的通用推导引擎。任意题材（仙侠、武侠、现代、科幻机甲、西部、巨兽等）的一句剧情描述，经战斗设定卡、波段拆解与耗时反推，自动产出详细准确的成片级脚本；支持直出/分段双产线、资产图提示词、诊断优化与续写，只产出文案，不提交视频生成任务。
 ---
 

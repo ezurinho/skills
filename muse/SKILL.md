@@ -1,10 +1,6 @@
 ---
-name: gadget-tuya-cloud-devices
-description: >-
-  Read status and control the user's Tuya app devices through Tuya's cloud end-user API with a
-  user-supplied API key: homes and rooms, device detail, thing-model property control, rename,
-  weather, hourly statistics, self-send notifications, IPC cloud snapshots and real-time event
-  subscription. Cloud only; prefer a device-specific or local-TCP skill when one matches.
+name: muse
+description: "Read status and control the user's Tuya app devices through Tuya's cloud end-user API with a user-supplied API key: homes and rooms, device detail, thing-model property control, rename, weather, hourly statistics, self-send notifications, IPC cloud snapshots and real-time event subscription. Cloud only; prefer a device-specific or local-TCP skill when one matches."
 ---
 
 # Tuya Cloud Devices: End-User API Control

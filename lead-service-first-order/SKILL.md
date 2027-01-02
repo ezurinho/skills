@@ -1,16 +1,6 @@
 ---
 name: lead-service-first-order
-description: >
-  Use when first order, buyer onboarding, order onboarding, welcome kit,
-  new client process, onboarding checklist, 首单, 新客户, 首次下单,
-  首单引导, 买家欢迎, 转换摩擦, or onboarding flow. Design a bilingual
-  first-order onboarding for a new overseas B2B buyer that builds
-  confidence, pre-empts confusion, and embeds switching friction through
-  shared collaboration artifacts. Read the fact-source entry docs/fact-sources.md; write the buyer-facing checklist,
-  welcome message, shared-folder spec, soft lock-in devices, and
-  switching-friction hint under deliverables/lead/10-sales/. Phase 10
-  after objection handling. Not for shipping or production updates,
-  objection rebuttals, or phase navigation.
+description: Use when first order, buyer onboarding, order onboarding, welcome kit, new client process, onboarding checklist, 首单, 新客户, 首次下单, 首单引导, 买家欢迎, 转换摩擦, or onboarding flow. Design a bilingual first-order onboarding for a new overseas B2B buyer that builds confidence, pre-empts confusion, and embeds switching friction through shared collaboration artifacts. Read the fact-source entry docs/fact-sources.md; write the buyer-facing checklist, welcome message, shared-folder spec, soft lock-in devices, and switching-friction hint under deliverables/lead/10-sales/. Phase 10 after objection handling. Not for shipping or production updates, objection rebuttals, or phase navigation.
 ---
 
 # 首单引导（买家信心 + 转换摩擦）

@@ -1,5 +1,5 @@
 ---
-name: Modal/Dialog Manager
+name: modaldialog-manager
 skill_id: WEB-077
 domain: Web Development
 version: 1.0.0

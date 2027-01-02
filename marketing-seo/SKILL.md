@@ -1,18 +1,6 @@
 ---
 name: marketing-seo
-description: >
-  Use when the user wants to build or optimize SEO strategy, run Phase 2
-  SEO, SEO 策略, 帮我审计网站 SEO, SEO 审计, 怎么做 AI 搜索可见性,
-  AI SEO, 程序化 SEO, programmatic SEO, 网站架构与 schema, 先跑一遍
-  seo 阶段, or a full SEO pass that needs audit, AI SEO, programmatic
-  SEO, and site/schema together. Coordinate
-  marketing-seo-audit, marketing-ai-seo, marketing-programmatic-seo, and
-  marketing-site-and-schema from the product context named in the ledger;
-  enforce hard dependencies before AI SEO, programmatic SEO, and
-  site/schema; write strategy docs and matching tables under
-  deliverables/marketing/02-seo/. Not for a single schema map,
-  AI-visibility-only work, one content calendar, product-profile setup,
-  or phase navigation.
+description: Use when the user wants to build or optimize SEO strategy, run Phase 2 SEO, SEO 策略, 帮我审计网站 SEO, SEO 审计, 怎么做 AI 搜索可见性, AI SEO, 程序化 SEO, programmatic SEO, 网站架构与 schema, 先跑一遍 seo 阶段, or a full SEO pass that needs audit, AI SEO, programmatic SEO, and site/schema together. Coordinate marketing-seo-audit, marketing-ai-seo, marketing-programmatic-seo, and marketing-site-and-schema from the product context named in the ledger; enforce hard dependencies before AI SEO, programmatic SEO, and site/schema; write strategy docs and matching tables under deliverables/marketing/02-seo/. Not for a single schema map, AI-visibility-only work, one content calendar, product-profile setup, or phase navigation.
 ---
 
 # 营销 SEO 阶段

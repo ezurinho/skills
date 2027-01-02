@@ -1,8 +1,6 @@
 ---
 name: music-education-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for music students of all ages and their parents in music services, schools and private studios.
-  TRIGGERS - Use when a music teacher needs a session delivery guide for music students of all ages and their parents in music services, schools and private studios.
+description: Prepare for and deliver a professional session or appointment for music students of all ages and their parents in music services, schools and private studios. TRIGGERS - Use when a music teacher needs a session delivery guide for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

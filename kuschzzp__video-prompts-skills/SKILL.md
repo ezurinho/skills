@@ -1,5 +1,5 @@
 ---
-name: video-prompts-skills
+name: kuschzzp__video-prompts-skills
 description: "把视频创意、小说或散文片段转为中文视频生成提示词；先确定整片表达，再按容量拆分约15秒的片段，完成镜头、表演、空间与声音设计，适配 MiniMax H3、Seedance 或通用表达。也用于提示词优化、转换、分析及成片偏差修正，不用于一般视频问答。"
 ---
 

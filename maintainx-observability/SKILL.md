@@ -1,16 +1,11 @@
 ---
 name: maintainx-observability
-description: 'Implement comprehensive observability for MaintainX integrations.
+description: "'Implement comprehensive observability for MaintainX integrations. Use when setting up monitoring, logging, tracing, and alerting for MaintainX API integrations. Trigger with phrases like \"maintainx monitoring\", \"maintainx logging\", \"maintainx metrics\", \"maintainx observability\", \"maintainx alerts\". '"
 
-  Use when setting up monitoring, logging, tracing, and alerting
 
-  for MaintainX API integrations.
 
-  Trigger with phrases like "maintainx monitoring", "maintainx logging",
 
-  "maintainx metrics", "maintainx observability", "maintainx alerts".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 1.12.0
 license: MIT

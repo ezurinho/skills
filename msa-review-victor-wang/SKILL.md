@@ -1,13 +1,6 @@
 ---
-name: msa-review
-description: >
-  Reviews supplied Master Services Agreements, customer agreements,
-  SaaS-plus-services contracts, and counterparty redlines for commercial,
-  intellectual-property, data, security, professional-services, indemnity, and
-  liability risk. Use when the user asks to review, check, mark up, compare, or
-  negotiate an MSA or customer agreement, including a redline of existing
-  paper. Do not use to draft a new MSA from the bundled template; use an
-  appropriate MSA-drafting workflow for that task.
+name: msa-review-victor-wang
+description: Reviews supplied Master Services Agreements, customer agreements, SaaS-plus-services contracts, and counterparty redlines for commercial, intellectual-property, data, security, professional-services, indemnity, and liability risk. Use when the user asks to review, check, mark up, compare, or negotiate an MSA or customer agreement, including a redline of existing paper. Do not use to draft a new MSA from the bundled template; use an appropriate MSA-drafting workflow for that task.
 license: CC-BY-4.0
 metadata:
   version: 1.0.0

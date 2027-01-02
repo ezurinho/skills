@@ -1,15 +1,9 @@
 ---
 name: mermaid-er-diagram-creator
-description: 'Create mermaid er diagram creator operations. Auto-activating skill
-  for Visual Content.
+description: "'Create mermaid er diagram creator operations. Auto-activating skill for Visual Content. Triggers on: mermaid er diagram creator, mermaid er diagram creator Part of the Visual Content skill category. Use when working with mermaid er diagram creator functionality. Trigger with phrases like \"mermaid er diagram creator\", \"mermaid creator\", \"mermaid\". '"
 
-  Triggers on: mermaid er diagram creator, mermaid er diagram creator
 
-  Part of the Visual Content skill category. Use when working with mermaid er diagram
-  creator functionality. Trigger with phrases like "mermaid er diagram creator", "mermaid
-  creator", "mermaid".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

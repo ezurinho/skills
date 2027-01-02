@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with meat, milk and egg buyers and the food chain.
-  TRIGGERS - Use when a livestock farmer needs a records & documentation for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Create and maintain accurate, auditable records for work with meat, milk and egg buyers and the food chain. TRIGGERS - Use when a livestock farmer needs a records & documentation for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

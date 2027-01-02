@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-emergency-procedure
-description: |
-  Respond to emergencies in design studios and outdoor sites calmly, in role and in the right order.
-  TRIGGERS - Use when a landscape architect needs a emergency response procedure for developers, councils and private clients in design studios and outdoor sites.
+description: Respond to emergencies in design studios and outdoor sites calmly, in role and in the right order. TRIGGERS - Use when a landscape architect needs a emergency response procedure for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

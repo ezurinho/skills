@@ -1,5 +1,5 @@
 ---
-name: DEV-025-load-balancer-config-writer
+name: load-balancer-config-writer
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

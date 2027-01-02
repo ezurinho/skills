@@ -1,20 +1,6 @@
 ---
 name: mapping-findings-to-owasp-top10
-description: |
-  Annotate every pentest finding with its OWASP Top 10 (2021)
-  category by applying a deterministic rule table keyed on source
-  skill, finding category, detail keywords, and CWE identifier when
-  present. Produces an enriched findings JSONL plus a per-category
-  rollup report showing how findings distribute across A01 through
-  A10. Required for customer-facing OWASP coverage sections and
-  compliance contexts (PCI DSS 6.5, SOC2 CC7, ISO 27001 A.14.2).
-  Use when: enriching findings after cluster 1-4 scans, regenerating
-  the report with OWASP tags, producing the OWASP coverage section
-  for an exec summary, or auditing engagement OWASP coverage.
-  Threshold: unclassifiable findings emitted as INFO with UNMAPPED
-  category for operator review.
-  Trigger with: "map to OWASP", "owasp top 10 mapping",
-  "annotate owasp categories", "owasp coverage check".
+description: "Annotate every pentest finding with its OWASP Top 10 (2021) category by applying a deterministic rule table keyed on source skill, finding category, detail keywords, and CWE identifier when present. Produces an enriched findings JSONL plus a per-category rollup report showing how findings distribute across A01 through A10. Required for customer-facing OWASP coverage sections and compliance contexts (PCI DSS 6.5, SOC2 CC7, ISO 27001 A.14.2). Use when: enriching findings after cluster 1-4 scans, regenerating the report with OWASP tags, producing the OWASP coverage section for an exec summary, or auditing engagement OWASP coverage. Threshold: unclassifiable findings emitted as INFO with UNMAPPED category for operator review. Trigger with: \"map to OWASP\", \"owasp top 10 mapping\", \"annotate owasp categories\", \"owasp coverage check\"."
 allowed-tools:
   - Read
   - Write

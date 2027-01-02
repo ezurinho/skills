@@ -1,5 +1,5 @@
 ---
-name: last30days
+name: last30days-skill
 version: "2.1"
 description: "Research a topic from the last 30 days. Also triggered by 'last30'. Sources: Reddit, X, YouTube, web. Become an expert and write copy-paste-ready prompts."
 argument-hint: 'last30 AI video tools, last30 best project management tools'

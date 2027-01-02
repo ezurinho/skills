@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-handover-briefing
-description: |
-  Hand over manufacturing and product clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a mechanical engineer needs a handover briefing for manufacturing and product clients in design offices, factories and test facilities.
+description: Hand over manufacturing and product clients or active work to another professional without losing critical detail. TRIGGERS - Use when a mechanical engineer needs a handover briefing for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

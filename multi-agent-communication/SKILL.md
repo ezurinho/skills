@@ -1,11 +1,6 @@
 ---
 name: multi-agent-communication
-description: >-
-  Use when multiple agent sessions share one project and must coordinate without stepping
-  on each other — announcing started work, touched files, opened PRs, review requests,
-  review feedback, and merges to main over the project message bus. Covers when to
-  broadcast, the message shape, and the ack-without-reply rule that keeps the bus
-  loop-free.
+description: Use when multiple agent sessions share one project and must coordinate without stepping on each other — announcing started work, touched files, opened PRs, review requests, review feedback, and merges to main over the project message bus. Covers when to broadcast, the message shape, and the ack-without-reply rule that keeps the bus loop-free.
 version: 1.0.0
 author: ai-badger
 license: MIT

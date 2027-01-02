@@ -1,8 +1,6 @@
 ---
 name: mine-operations-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for mining companies and mineral buyers in mines and processing plants.
-  TRIGGERS - Use when a mine operations manager needs a session delivery guide for mining companies and mineral buyers in mines and processing plants.
+description: Prepare for and deliver a professional session or appointment for mining companies and mineral buyers in mines and processing plants. TRIGGERS - Use when a mine operations manager needs a session delivery guide for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

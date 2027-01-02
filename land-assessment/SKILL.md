@@ -1,7 +1,6 @@
 ---
 name: land-assessment
-description: >-
-  Evaluating and purchasing rural or semi-rural property. Use when someone is considering buying land, wants to homestead, is evaluating a property for food production potential, or needs to understand what to look for in rural real estate.
+description: Evaluating and purchasing rural or semi-rural property. Use when someone is considering buying land, wants to homestead, is evaluating a property for food production potential, or needs to understand what to look for in rural real estate.
 metadata:
   category: skills
   tagline: >-

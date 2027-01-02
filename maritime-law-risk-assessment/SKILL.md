@@ -1,8 +1,6 @@
 ---
 name: maritime-law-risk-assessment
-description: |
-  Identify, score and control the risks in work for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
-  TRIGGERS - Use when a maritime solicitor needs a risk assessment for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
+description: Identify, score and control the risks in work for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts. TRIGGERS - Use when a maritime solicitor needs a risk assessment for ship owners, insurers and cargo interests in a shipping law firm and admiralty courts.
 category: Maritime Law
 license: MIT
 version: 1.0

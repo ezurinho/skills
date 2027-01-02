@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a landscape architect.
-  TRIGGERS - Use when a landscape architect needs a ethics & professional standards for developers, councils and private clients in design studios and outdoor sites.
+description: Apply the ethical codes and professional standards that govern a landscape architect. TRIGGERS - Use when a landscape architect needs a ethics & professional standards for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

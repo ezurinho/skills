@@ -1,5 +1,5 @@
 ---
-name: threejs-architecture-effects
+name: lhlGitHub__threejs-architecture-effects
 description: Build or refine real Three.js architectural construction animations, especially Chinese pavilions, pagodas and clock towers with brick-by-brick growth, timber framing, layered eaves, procedural PBR materials and interactive detail cameras. Use for 3D建筑生长、古建搭建特效、楼台逐层建造、建筑动态组装 or similar architectural miniatures; not for flat image reveals or generic website styling.
 license: MIT
 metadata:

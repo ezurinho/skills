@@ -1,17 +1,6 @@
 ---
 name: marketing-social-content
-description: >
-  Use when the user asks for social media strategy, social calendar,
-  multi-platform content, 社媒策略, 社媒日历, 多平台, Instagram B2B,
-  Instagram content, Facebook page, TikTok B2B, TikTok manufacturing,
-  社媒内容, 社交媒体策略, social selling, organic social, or a B2B
-  foreign-trade social content plan, including phase 4 acquisition
-  work. Collect competitor posts and platform benchmarks, then write a
-  sourced pillar mix, 4-week calendar, post drafts, and hashtag sets
-  under deliverables/marketing/04-acquisition/. Read the ledger
-  product_context first; invent no engagement rates or follower
-  counts. Not for a single LinkedIn post, paid ads, email sequences,
-  转化文案库 (`marketing-copywriting`), or phase navigation.
+description: Use when the user asks for social media strategy, social calendar, multi-platform content, 社媒策略, 社媒日历, 多平台, Instagram B2B, Instagram content, Facebook page, TikTok B2B, TikTok manufacturing, 社媒内容, 社交媒体策略, social selling, organic social, or a B2B foreign-trade social content plan, including phase 4 acquisition work. Collect competitor posts and platform benchmarks, then write a sourced pillar mix, 4-week calendar, post drafts, and hashtag sets under deliverables/marketing/04-acquisition/. Read the ledger product_context first; invent no engagement rates or follower counts. Not for a single LinkedIn post, paid ads, email sequences, 转化文案库 (`marketing-copywriting`), or phase navigation.
 ---
 
 # 社媒内容

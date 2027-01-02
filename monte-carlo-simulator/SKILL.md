@@ -1,8 +1,6 @@
 ---
 name: monte-carlo-simulator
-description: |
-  Design Monte Carlo simulations for risk analysis and probability modeling.
-  TRIGGERS - Use when user needs help with monte-carlo-simulator related tasks.
+description: Design Monte Carlo simulations for risk analysis and probability modeling. TRIGGERS - Use when user needs help with monte-carlo-simulator related tasks.
 category: Data & Analytics
 version: 1.0
 ---

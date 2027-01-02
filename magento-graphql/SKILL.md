@@ -2,7 +2,7 @@
 name: magento-graphql
 description: "Query Magento's GraphQL API to build headless storefronts or PWA Studio frontends with products, cart, checkout, and customer operations"
 category: platform-magento
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [magento, graphql, headless, pwa-studio, storefront, cart, products, luma]

@@ -1,16 +1,6 @@
 ---
 name: marketing-site-and-schema
-description: >
-  Use when the user asks for site architecture, sitemap, navigation, URL
-  structure, schema markup, structured data, JSON-LD, information
-  architecture, breadcrumbs, 网站架构, 站点结构, 结构化数据, or a B2B
-  website IA and Schema.org plan, including phase 2 SEO work. Read the
-  ledger product_context; crawl the live site plus robots, sitemap, and
-  at least two competitor URL trees; map taxonomy, URLs, internal links,
-  inquiry paths, and JSON-LD by page type to the target site stack named
-  in context; write the strategy document and blueprint workbook under
-  deliverables/marketing/02-seo/. Invent no URLs or schema facts. Not for
-  keyword-only audits, conversion copy, paid ads, or phase navigation.
+description: Use when the user asks for site architecture, sitemap, navigation, URL structure, schema markup, structured data, JSON-LD, information architecture, breadcrumbs, 网站架构, 站点结构, 结构化数据, or a B2B website IA and Schema.org plan, including phase 2 SEO work. Read the ledger product_context; crawl the live site plus robots, sitemap, and at least two competitor URL trees; map taxonomy, URLs, internal links, inquiry paths, and JSON-LD by page type to the target site stack named in context; write the strategy document and blueprint workbook under deliverables/marketing/02-seo/. Invent no URLs or schema facts. Not for keyword-only audits, conversion copy, paid ads, or phase navigation.
 ---
 
 # 站点架构与结构化数据

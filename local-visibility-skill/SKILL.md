@@ -1,5 +1,5 @@
 ---
-name: local-falcon
+name: local-visibility-skill
 display_name: Local Falcon - AI Visibility & Local SEO Expert
 description: Expert guidance on AI Visibility and Local SEO from Local Falcon, the pioneer of geo-grid rank tracking. Provides deep knowledge on optimizing for AI search platforms (ChatGPT, Gemini, AI Mode, AI Overviews, Grok), local pack rankings, Google Business Profile optimization, and actionable strategies for agencies, enterprises, and SMBs. Includes guidance on using Local Falcon's MCP server for data-driven analysis.
 version: 1.0.0

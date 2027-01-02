@@ -1,15 +1,6 @@
 ---
 name: lecture-video
-description: >
-  Turns a source (PDF, markdown spec, design doc, or a GitHub pull request)
-  into an animated, narrated explainer video that helps people understand and
-  check AI-generated work: motion graphics synced sentence by sentence to a
-  natural local voice, with captions and chapters, rendered to MP4 with
-  React, headless Chrome, and Kokoro TTS. Use when the user asks to make a
-  video, lecture, explainer, or narrated walkthrough of a doc, spec, design,
-  or PR. Not for
-  static slide decks or single diagrams (use a slides or diagram skill, or
-  /pr-figure for pull requests).
+description: "Turns a source (PDF, markdown spec, design doc, or a GitHub pull request) into an animated, narrated explainer video that helps people understand and check AI-generated work: motion graphics synced sentence by sentence to a natural local voice, with captions and chapters, rendered to MP4 with React, headless Chrome, and Kokoro TTS. Use when the user asks to make a video, lecture, explainer, or narrated walkthrough of a doc, spec, design, or PR. Not for static slide decks or single diagrams (use a slides or diagram skill, or /pr-figure for pull requests)."
 argument-hint: "[path, URL, or PR URL|#N] [decision brief] [--review] [audience, length, voice, or save path overrides]"
 disable-model-invocation: false
 allowed-tools:

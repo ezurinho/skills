@@ -1,8 +1,6 @@
 ---
 name: music-education-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a music teacher.
-  TRIGGERS - Use when a music teacher needs a cost estimates & quotes for music students of all ages and their parents in music services, schools and private studios.
+description: Build transparent, defensible cost estimates and quotes as a music teacher. TRIGGERS - Use when a music teacher needs a cost estimates & quotes for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

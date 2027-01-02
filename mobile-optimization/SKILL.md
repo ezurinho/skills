@@ -1,8 +1,6 @@
 ---
 name: mobile-optimization
-description: |
-  Optimize mobile experiences for performance and usability.
-  TRIGGERS - Use when user needs help with mobile-optimization related tasks.
+description: Optimize mobile experiences for performance and usability. TRIGGERS - Use when user needs help with mobile-optimization related tasks.
 category: Development
 version: 1.0
 ---

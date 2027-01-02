@@ -1,8 +1,6 @@
 ---
 name: networking-event-plan
-description: |
-  Plan networking events.
-  TRIGGERS - Use when user needs help with networking-event-plan related tasks.
+description: Plan networking events. TRIGGERS - Use when user needs help with networking-event-plan related tasks.
 category: Event Management
 version: 1.0
 ---

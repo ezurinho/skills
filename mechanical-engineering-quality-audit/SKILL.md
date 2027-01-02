@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-quality-audit
-description: |
-  Audit the quality of mechanical engineer work in design offices, factories and test facilities and drive measurable improvement.
-  TRIGGERS - Use when a mechanical engineer needs a quality audit for manufacturing and product clients in design offices, factories and test facilities.
+description: Audit the quality of mechanical engineer work in design offices, factories and test facilities and drive measurable improvement. TRIGGERS - Use when a mechanical engineer needs a quality audit for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: HR-052-leave-request-manager
+name: leave-request-manager
 description: "Generated Analytical skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

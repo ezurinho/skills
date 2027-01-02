@@ -1,8 +1,6 @@
 ---
 name: management-accounting-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a management accountant.
-  TRIGGERS - Use when a management accountant needs a ethics & professional standards for business managers and leadership teams in a finance department.
+description: Apply the ethical codes and professional standards that govern a management accountant. TRIGGERS - Use when a management accountant needs a ethics & professional standards for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

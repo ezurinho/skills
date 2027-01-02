@@ -1,15 +1,9 @@
 ---
 name: mermaid-flowchart-generator
-description: 'Generate mermaid flowchart generator operations. Auto-activating skill
-  for Visual Content.
+description: "'Generate mermaid flowchart generator operations. Auto-activating skill for Visual Content. Triggers on: mermaid flowchart generator, mermaid flowchart generator Part of the Visual Content skill category. Use when working with mermaid flowchart generator functionality. Trigger with phrases like \"mermaid flowchart generator\", \"mermaid generator\", \"mermaid\". '"
 
-  Triggers on: mermaid flowchart generator, mermaid flowchart generator
 
-  Part of the Visual Content skill category. Use when working with mermaid flowchart
-  generator functionality. Trigger with phrases like "mermaid flowchart generator",
-  "mermaid generator", "mermaid".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

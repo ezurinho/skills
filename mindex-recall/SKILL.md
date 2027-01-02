@@ -1,4 +1,5 @@
 ---
+name: mindex-recall
 description: Search MIndex for relevant long-term preferences, project facts, decisions, and technical notes. Use when the user asks what Claude remembers or requests information from prior sessions.
 argument-hint: "<topic to recall>"
 disable-model-invocation: true

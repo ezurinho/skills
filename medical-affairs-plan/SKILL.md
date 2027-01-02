@@ -1,8 +1,6 @@
 ---
 name: medical-affairs-plan
-description: |
-  Create medical affairs strategies with KOL management.
-  TRIGGERS - Use when user needs help with medical-affairs-plan related tasks.
+description: Create medical affairs strategies with KOL management. TRIGGERS - Use when user needs help with medical-affairs-plan related tasks.
 category: Biotech
 version: 1.0
 ---

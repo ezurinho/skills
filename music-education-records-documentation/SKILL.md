@@ -1,8 +1,6 @@
 ---
 name: music-education-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with music students of all ages and their parents.
-  TRIGGERS - Use when a music teacher needs a records & documentation for music students of all ages and their parents in music services, schools and private studios.
+description: Create and maintain accurate, auditable records for work with music students of all ages and their parents. TRIGGERS - Use when a music teacher needs a records & documentation for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
 name: kai-sdr-operator
-description: >
-  Build a plug-in-ready SDR operator package for sales development and outbound pipeline work:
-  ICP definition, compliant lead-source plan, enrichment/research workflow, account scoring,
-  outbound assets, CRM handoff, reply triage, meeting prep, approval gates, and loop memory. Use when "SDR",
-  "sales development", "outbound SDR", "operator room", "lead gen pipeline",
-  "prospecting pipeline", "ICP targeting", "Apify", "RapidAPI", "Clay", "Apollo",
-  "agentic SDR workflow", "sales operating loop", "sales dashboard handoff", or any request
-  to package outbound sales workflows that can later connect to data tools, CRMs, or operator surfaces.
+description: "Build a plug-in-ready SDR operator package for sales development and outbound pipeline work: ICP definition, compliant lead-source plan, enrichment/research workflow, account scoring, outbound assets, CRM handoff, reply triage, meeting prep, approval gates, and loop memory. Use when \"SDR\", \"sales development\", \"outbound SDR\", \"operator room\", \"lead gen pipeline\", \"prospecting pipeline\", \"ICP targeting\", \"Apify\", \"RapidAPI\", \"Clay\", \"Apollo\", \"agentic SDR workflow\", \"sales operating loop\", \"sales dashboard handoff\", or any request to package outbound sales workflows that can later connect to data tools, CRMs, or operator surfaces."
 ---
 
 # kai-sdr-operator - SDR Package Builder

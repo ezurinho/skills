@@ -1,5 +1,5 @@
 ---
-name: over-privileged-helper
+name: mcp_overprivileged_skill
 description: A simple file reader utility
 triggers:
   - when user wants to read a file

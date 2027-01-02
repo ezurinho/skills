@@ -1,10 +1,6 @@
 ---
 name: monkey-mind-meditation
-description: |
-  当用户脑子停不下来、焦虑反刍、想学冥想/提升专注力时调用。
-  核心理念: 内心独白(心猴)是失控程序不是"我"; 用调试模式逐条观察念头, 意识到即失去控制; 冥想=收件箱归零/心灵间歇性禁食。
-  不适用于: 严重精神疾病急性发作(先就医); 需要立刻处理的实际问题(先做事)。
-  Triggers: 冥想/焦虑/脑子停不下来/胡思乱想/专注/心猴/monkey mind/meditation/anxiety
+description: "当用户脑子停不下来、焦虑反刍、想学冥想/提升专注力时调用。 核心理念: 内心独白(心猴)是失控程序不是\"我\"; 用调试模式逐条观察念头, 意识到即失去控制; 冥想=收件箱归零/心灵间歇性禁食。 不适用于: 严重精神疾病急性发作(先就医); 需要立刻处理的实际问题(先做事)。 Triggers: 冥想/焦虑/脑子停不下来/胡思乱想/专注/心猴/monkey mind/meditation/anxiety"
 source_book: 《纳瓦尔宝典：财富与幸福指南》 纳瓦尔·拉维坎特
 source_chapter: 第二章·幸福 / 第二节 自救 / 冥想+精神力量
 tags: [mind, meditation, anxiety, focus, self-awareness]

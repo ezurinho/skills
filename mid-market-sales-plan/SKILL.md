@@ -1,8 +1,6 @@
 ---
 name: mid-market-sales-plan
-description: |
-  Plan mid-market sales strategies.
-  TRIGGERS - Use when user needs help with mid-market-sales-plan related tasks.
+description: Plan mid-market sales strategies. TRIGGERS - Use when user needs help with mid-market-sales-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

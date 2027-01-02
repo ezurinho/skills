@@ -1,5 +1,5 @@
 ---
-name: context-engineering-collection
+name: muratcankoylan__Agent-Skills-for-Context-Engineering
 description: "Selects a context engineering skill for a concrete agent problem. Use when choosing between context management, coordination, runtime controls and evaluation."
 ---
 

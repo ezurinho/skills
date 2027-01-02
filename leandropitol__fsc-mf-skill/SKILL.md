@@ -1,16 +1,6 @@
 ---
-name: fsc-mf
-description: >-
-  Especialista em certificação FSC de Manejo Florestal (FM) para plantações florestais no Brasil, com
-  base no padrão vigente FSC-STD-BRA-01-2025-Plantações (10 Princípios, Critérios e Indicadores, SLIMF,
-  Alto Valor de Conservação). Use SEMPRE que o usuário mencionar certificação FSC, Manejo Florestal FSC,
-  FSC-MF, Princípios e Critérios do FSC, indicadores FSC, plano de manejo florestal, diagnóstico de
-  conformidade, gap analysis, auditoria FSC, não conformidade (NC menor/maior), ação corretiva, SLIMF,
-  AVC, Rede de Áreas de Conservação, Reserva Legal/APP em manejo florestal, engajamento com partes
-  interessadas, direitos de povos indígenas/tradicionais em floresta, ou condições de trabalho florestal.
-  Aciona também com pedidos genéricos como "preparar auditoria FSC", "estamos conformes?", "evidência
-  para o indicador X" ou "o que o Princípio 6/9 exige", mesmo sem citar o código do padrão. Aplicável a
-  qualquer empresa ou unidade de manejo florestal no Brasil; não presuma organização específica.
+name: leandropitol__fsc-mf-skill
+description: Especialista em certificação FSC de Manejo Florestal (FM) para plantações florestais no Brasil, com base no padrão vigente FSC-STD-BRA-01-2025-Plantações (10 Princípios, Critérios e Indicadores, SLIMF, Alto Valor de Conservação). Use SEMPRE que o usuário mencionar certificação FSC, Manejo Florestal FSC, FSC-MF, Princípios e Critérios do FSC, indicadores FSC, plano de manejo florestal, diagnóstico de conformidade, gap analysis, auditoria FSC, não conformidade (NC menor/maior), ação corretiva, SLIMF, AVC, Rede de Áreas de Conservação, Reserva Legal/APP em manejo florestal, engajamento com partes interessadas, direitos de povos indígenas/tradicionais em floresta, ou condições de trabalho florestal. Aciona também com pedidos genéricos como "preparar auditoria FSC", "estamos conformes?", "evidência para o indicador X" ou "o que o Princípio 6/9 exige", mesmo sem citar o código do padrão. Aplicável a qualquer empresa ou unidade de manejo florestal no Brasil; não presuma organização específica.
 ---
 
 # FSC-MF — Certificação FSC de Manejo Florestal (Plantações no Brasil)

@@ -1,8 +1,6 @@
 ---
 name: mental-health-content-plan
-description: |
-  Design mental health content.
-  TRIGGERS - Use when user needs help with mental-health-content-plan related tasks.
+description: Design mental health content. TRIGGERS - Use when user needs help with mental-health-content-plan related tasks.
 category: Wellness
 version: 1.0
 ---

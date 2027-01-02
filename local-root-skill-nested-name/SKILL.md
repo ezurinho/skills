@@ -1,5 +1,5 @@
 ---
-name: nn-tool # the installed name
+name: local-root-skill-nested-name
 description: A root skill whose metadata carries a name of its own.
 metadata:
   name: nn-helper

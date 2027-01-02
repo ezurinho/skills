@@ -1,8 +1,6 @@
 ---
 name: marine-engineering-incident-report
-description: |
-  Respond to, record and learn from incidents involving ship owners, operators and crews in ships' engine rooms and shipyards.
-  TRIGGERS - Use when a marine engineer needs a incident reporting & response for ship owners, operators and crews in ships' engine rooms and shipyards.
+description: Respond to, record and learn from incidents involving ship owners, operators and crews in ships' engine rooms and shipyards. TRIGGERS - Use when a marine engineer needs a incident reporting & response for ship owners, operators and crews in ships' engine rooms and shipyards.
 category: Marine Engineering
 license: MIT
 version: 1.0

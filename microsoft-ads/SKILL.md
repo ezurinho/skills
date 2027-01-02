@@ -1,11 +1,7 @@
 ---
 name: microsoft-ads
 displayName: "AdKit for Microsoft Ads (Bing Ads): Campaigns, Ad Groups, Ads and Reports"
-description: >
-  Read and change Microsoft Advertising (Bing Ads) campaigns from an AI agent through the
-  AdKit MCP connector, using the official Microsoft Advertising API v13. Every change is saved
-  as a draft that the user approves before it goes live. Use when the user wants to run,
-  change, or check Microsoft or Bing ads. Not for Microsoft Ads strategy or ad copy advice.
+description: Read and change Microsoft Advertising (Bing Ads) campaigns from an AI agent through the AdKit MCP connector, using the official Microsoft Advertising API v13. Every change is saved as a draft that the user approves before it goes live. Use when the user wants to run, change, or check Microsoft or Bing ads. Not for Microsoft Ads strategy or ad copy advice.
 version: 0.1.0
 metadata:
   openclaw:

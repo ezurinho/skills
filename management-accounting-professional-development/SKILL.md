@@ -1,8 +1,6 @@
 ---
 name: management-accounting-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising management accountant.
-  TRIGGERS - Use when a management accountant needs a continuing professional development plan for business managers and leadership teams in a finance department.
+description: Plan and evidence continuing professional development for a practising management accountant. TRIGGERS - Use when a management accountant needs a continuing professional development plan for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

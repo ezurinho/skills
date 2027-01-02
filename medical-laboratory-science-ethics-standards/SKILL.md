@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a biomedical scientist.
-  TRIGGERS - Use when a biomedical scientist needs a ethics & professional standards for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Apply the ethical codes and professional standards that govern a biomedical scientist. TRIGGERS - Use when a biomedical scientist needs a ethics & professional standards for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

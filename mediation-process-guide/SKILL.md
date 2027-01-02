@@ -1,5 +1,5 @@
 ---
-name: HR-075-mediation-process-guide
+name: mediation-process-guide
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

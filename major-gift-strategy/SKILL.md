@@ -1,8 +1,6 @@
 ---
 name: major-gift-strategy
-description: |
-  Design major gift fundraising strategies.
-  TRIGGERS - Use when user needs help with major-gift-strategy related tasks.
+description: Design major gift fundraising strategies. TRIGGERS - Use when user needs help with major-gift-strategy related tasks.
 category: Nonprofit
 version: 1.0
 ---

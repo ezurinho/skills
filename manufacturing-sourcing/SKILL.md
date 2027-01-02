@@ -1,7 +1,6 @@
 ---
 name: manufacturing-sourcing
-description: >-
-  Compare manufacturing suppliers, OEM or ODM offers, RFQs, tooling terms, MOQ, landed cost, inspection plans, freight and working capital for physical goods. Use to negotiate a pilot or decide whether to place a production order. Do not use for circuit design, firmware work, formal legal advice or engineering build release.
+description: Compare manufacturing suppliers, OEM or ODM offers, RFQs, tooling terms, MOQ, landed cost, inspection plans, freight and working capital for physical goods. Use to negotiate a pilot or decide whether to place a production order. Do not use for circuit design, firmware work, formal legal advice or engineering build release.
 license: MIT
 ---
 

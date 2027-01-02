@@ -1,15 +1,9 @@
 ---
 name: kubernetes-deployment-creator
-description: 'Create kubernetes deployment creator operations. Auto-activating skill
-  for DevOps Advanced.
+description: "'Create kubernetes deployment creator operations. Auto-activating skill for DevOps Advanced. Triggers on: kubernetes deployment creator, kubernetes deployment creator Part of the DevOps Advanced skill category. Use when deploying applications or services. Trigger with phrases like \"kubernetes deployment creator\", \"kubernetes creator\", \"deploy kubernetes ment creator\". '"
 
-  Triggers on: kubernetes deployment creator, kubernetes deployment creator
 
-  Part of the DevOps Advanced skill category. Use when deploying applications or services.
-  Trigger with phrases like "kubernetes deployment creator", "kubernetes creator",
-  "deploy kubernetes ment creator".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

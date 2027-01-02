@@ -1,8 +1,6 @@
 ---
 name: learning-development-progress-review
-description: |
-  Review progress for employees and organisational leaders against their plan and adjust it with evidence.
-  TRIGGERS - Use when a learning and development specialist needs a progress review & adjustment for employees and organisational leaders in organisations across all sectors.
+description: Review progress for employees and organisational leaders against their plan and adjust it with evidence. TRIGGERS - Use when a learning and development specialist needs a progress review & adjustment for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

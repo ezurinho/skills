@@ -1,8 +1,6 @@
 ---
 name: medical-laboratory-science-client-explanation
-description: |
-  Explain complex biomedical scientist matters to patients whose diagnosis depends on laboratory results, via clinical teams in plain, honest language.
-  TRIGGERS - Use when a biomedical scientist needs a client explanation & communication guide for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
+description: Explain complex biomedical scientist matters to patients whose diagnosis depends on laboratory results, via clinical teams in plain, honest language. TRIGGERS - Use when a biomedical scientist needs a client explanation & communication guide for patients whose diagnosis depends on laboratory results, via clinical teams in a hospital pathology laboratory.
 category: Medical Laboratory Science
 license: MIT
 version: 1.0

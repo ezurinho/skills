@@ -1,8 +1,6 @@
 ---
 name: music-education-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a music teacher in music services, schools and private studios.
-  TRIGGERS - Use when a music teacher needs a scheduling & workload management for music students of all ages and their parents in music services, schools and private studios.
+description: Plan schedules, caseloads and turnaround times for a music teacher in music services, schools and private studios. TRIGGERS - Use when a music teacher needs a scheduling & workload management for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

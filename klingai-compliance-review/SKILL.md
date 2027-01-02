@@ -1,13 +1,9 @@
 ---
 name: klingai-compliance-review
-description: 'Security and compliance review framework for Kling AI integrations.
-  Use when preparing for
+description: "'Security and compliance review framework for Kling AI integrations. Use when preparing for audits or reviewing security posture. Trigger with phrases like ''klingai compliance'', ''kling ai security review'', ''klingai audit prep'', ''video generation compliance''. '"
 
-  audits or reviewing security posture. Trigger with phrases like ''klingai compliance'',
 
-  ''kling ai security review'', ''klingai audit prep'', ''video generation compliance''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: liquidity-pool-design
-description: |
-  Design liquidity pool strategies.
-  TRIGGERS - Use when user needs help with liquidity-pool-design related tasks.
+description: Design liquidity pool strategies. TRIGGERS - Use when user needs help with liquidity-pool-design related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

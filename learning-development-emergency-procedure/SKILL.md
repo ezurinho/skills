@@ -1,8 +1,6 @@
 ---
 name: learning-development-emergency-procedure
-description: |
-  Respond to emergencies in organisations across all sectors calmly, in role and in the right order.
-  TRIGGERS - Use when a learning and development specialist needs a emergency response procedure for employees and organisational leaders in organisations across all sectors.
+description: Respond to emergencies in organisations across all sectors calmly, in role and in the right order. TRIGGERS - Use when a learning and development specialist needs a emergency response procedure for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

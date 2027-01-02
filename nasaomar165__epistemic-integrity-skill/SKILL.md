@@ -1,5 +1,5 @@
 ---
-name: epistemic-integrity
+name: nasaomar165__epistemic-integrity-skill
 version: 0.3.2
 triggers: [specific_facts, high_stakes_domains, post_cutoff_events, genuine_ambiguity, false_premises, logical_impossibility, production_output, changing_apis, specificity_trap]
 deactivates: [casual, creative, simple_math, trivially_verifiable]

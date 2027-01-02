@@ -1,16 +1,11 @@
 ---
 name: lindy-webhooks-events
-description: 'Configure Lindy AI webhook triggers, callback patterns, and event handling.
+description: "'Configure Lindy AI webhook triggers, callback patterns, and event handling. Use when setting up webhook triggers, implementing callback receivers, or building event-driven Lindy integrations. Trigger with phrases like \"lindy webhook\", \"lindy events\", \"lindy callback\", \"lindy webhook trigger\". '"
 
-  Use when setting up webhook triggers, implementing callback receivers,
 
-  or building event-driven Lindy integrations.
 
-  Trigger with phrases like "lindy webhook", "lindy events",
 
-  "lindy callback", "lindy webhook trigger".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.20.0
 license: MIT

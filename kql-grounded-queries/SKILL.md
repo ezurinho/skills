@@ -1,13 +1,6 @@
 ---
 name: kql-grounded-queries
-description: >-
-  Use whenever the user asks for a KQL query for Microsoft Sentinel, Log
-  Analytics or Defender XDR Advanced Hunting — writing one, fixing one,
-  modifying one, or explaining one — including requests that never say "KQL"
-  (for example "query SigninLogs", "hunt for phishing URLs in Defender",
-  "write a Sentinel detection"). Verify every table and column BEFORE composing any
-  query — against Microsoft documentation, or against the tenant's own schema where
-  the table is custom and Microsoft does not document it.
+description: Use whenever the user asks for a KQL query for Microsoft Sentinel, Log Analytics or Defender XDR Advanced Hunting — writing one, fixing one, modifying one, or explaining one — including requests that never say "KQL" (for example "query SigninLogs", "hunt for phishing URLs in Defender", "write a Sentinel detection"). Verify every table and column BEFORE composing any query — against Microsoft documentation, or against the tenant's own schema where the table is custom and Microsoft does not document it.
 ---
 
 Never emit a table or column name you have not verified in this session. One

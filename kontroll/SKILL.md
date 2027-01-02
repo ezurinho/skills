@@ -1,5 +1,5 @@
 ---
-name: tidevann
+name: kontroll
 description: Beregn tidevann, flo og fjære for norske havner fra Kartverkets tabeller
 ---
 

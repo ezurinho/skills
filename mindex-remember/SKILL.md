@@ -1,4 +1,5 @@
 ---
+name: mindex-remember
 description: Save a durable preference, verified fact, project decision, or technical conclusion to MIndex. Use when the user explicitly asks Claude to remember something for future sessions.
 argument-hint: "<fact or decision to remember>"
 disable-model-invocation: true

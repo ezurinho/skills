@@ -1,16 +1,6 @@
 ---
 name: lead-linkedin-buyer-concern
-description: >
-  Use when buyer concerns, buyer worries, buyer hesitations, trust-building
-  LinkedIn posts, sourcing fears, 买家顾虑, 买家关切, 信任建设帖, deposit
-  hesitation, sample mismatch, first-time buyer trust, communication worries,
-  or supplier reliability doubts, including phase 8 LinkedIn of this repo's
-  lead run. Brainstorm two or three verified overseas-buyer hesitations, then
-  write one empathy-first Structure 9 post (Hook, Acknowledgment, Validation,
-  Solution, Proof, CTA) under deliverables/lead/08-linkedin/. Distinct from
-  mythbust, pain-solution, and FAQ. Read product_context first; invent no
-  concerns, processes, or statistics. Copy only unless the user publishes.
-  Not for topic research or phase navigation.
+description: Use when buyer concerns, buyer worries, buyer hesitations, trust-building LinkedIn posts, sourcing fears, 买家顾虑, 买家关切, 信任建设帖, deposit hesitation, sample mismatch, first-time buyer trust, communication worries, or supplier reliability doubts, including phase 8 LinkedIn of this repo's lead run. Brainstorm two or three verified overseas-buyer hesitations, then write one empathy-first Structure 9 post (Hook, Acknowledgment, Validation, Solution, Proof, CTA) under deliverables/lead/08-linkedin/. Distinct from mythbust, pain-solution, and FAQ. Read product_context first; invent no concerns, processes, or statistics. Copy only unless the user publishes. Not for topic research or phase navigation.
 ---
 
 # LinkedIn 买家顾虑帖（Structure 9）

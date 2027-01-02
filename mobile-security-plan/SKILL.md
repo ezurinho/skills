@@ -1,8 +1,6 @@
 ---
 name: mobile-security-plan
-description: |
-  Design mobile device security policies.
-  TRIGGERS - Use when user needs help with mobile-security-plan related tasks.
+description: Design mobile device security policies. TRIGGERS - Use when user needs help with mobile-security-plan related tasks.
 category: Cybersecurity
 version: 1.0
 ---

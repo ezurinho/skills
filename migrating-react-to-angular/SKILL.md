@@ -1,7 +1,6 @@
 ---
 name: migrating-react-to-angular
-description: >-
-  Converts React components (.jsx/.tsx) into standalone Angular 17+ components using Angular Material. Use when a user asks to migrate frontend components or translate React hooks/JSX into Angular. Don't use for backend Python API migrations, database design, or pipeline scheduling.
+description: Converts React components (.jsx/.tsx) into standalone Angular 17+ components using Angular Material. Use when a user asks to migrate frontend components or translate React hooks/JSX into Angular. Don't use for backend Python API migrations, database design, or pipeline scheduling.
 ---
 
 # Migrating React to Angular

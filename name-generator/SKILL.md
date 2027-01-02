@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Name Generator
+name: name-generator
 description: "Generate names for babies, brands, and pen names with meaning analysis. Use when brainstorming names, picking brand names, choosing names with meanings."
 author: BytesAgain
 homepage: https://bytesagain.com

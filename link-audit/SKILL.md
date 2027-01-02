@@ -1,5 +1,5 @@
 ---
-name: seo-05-link-audit
+name: link-audit
 description: Link audit (SEO). Use when the request involves: toxic links, disavow, link penalty, backlink audit. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

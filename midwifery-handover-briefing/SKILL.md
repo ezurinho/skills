@@ -1,8 +1,6 @@
 ---
 name: midwifery-handover-briefing
-description: |
-  Hand over pregnant and postnatal women and newborn babies or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a midwife needs a handover briefing for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Hand over pregnant and postnatal women and newborn babies or active work to another professional without losing critical detail. TRIGGERS - Use when a midwife needs a handover briefing for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

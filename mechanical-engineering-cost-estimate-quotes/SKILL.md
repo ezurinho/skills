@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a mechanical engineer.
-  TRIGGERS - Use when a mechanical engineer needs a cost estimates & quotes for manufacturing and product clients in design offices, factories and test facilities.
+description: Build transparent, defensible cost estimates and quotes as a mechanical engineer. TRIGGERS - Use when a mechanical engineer needs a cost estimates & quotes for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

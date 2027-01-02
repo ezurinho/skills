@@ -1,8 +1,6 @@
 ---
 name: mindfulness-practice-guide
-description: |
-  Guide mindfulness practice development.
-  TRIGGERS - Use when user needs help with mindfulness-practice-guide related tasks.
+description: Guide mindfulness practice development. TRIGGERS - Use when user needs help with mindfulness-practice-guide related tasks.
 category: Personal Development
 version: 1.0
 ---

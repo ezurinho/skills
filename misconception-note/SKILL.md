@@ -1,9 +1,6 @@
 ---
 name: misconception-note
-description: >-
-  Names the gap between a learner answer the user pasted and the expected point
-  in the user's own notes. Use when a teacher wants that mismatch written down.
-  It does not grade and it does not add a fact from outside the notes.
+description: Names the gap between a learner answer the user pasted and the expected point in the user's own notes. Use when a teacher wants that mismatch written down. It does not grade and it does not add a fact from outside the notes.
 license: Apache-2.0
 metadata:
   category: education

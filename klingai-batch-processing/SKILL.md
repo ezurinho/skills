@@ -1,14 +1,9 @@
 ---
 name: klingai-batch-processing
-description: 'Process multiple video generation requests efficiently with Kling AI.
-  Use when generating
+description: "'Process multiple video generation requests efficiently with Kling AI. Use when generating batches of videos or building content pipelines. Trigger with phrases like ''klingai batch'', ''kling ai bulk'', ''multiple videos klingai'', ''klingai parallel generation''. '"
 
-  batches of videos or building content pipelines. Trigger with phrases like ''klingai
-  batch'',
 
-  ''kling ai bulk'', ''multiple videos klingai'', ''klingai parallel generation''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

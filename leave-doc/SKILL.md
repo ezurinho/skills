@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Leave Doc
+name: leave-doc
 description: "Generate leave request forms with workday calculation and annual leave planning. Use when filing leave requests, calculating days off, planning leave."
 author: BytesAgain
 homepage: https://bytesagain.com

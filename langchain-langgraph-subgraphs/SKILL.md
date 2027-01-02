@@ -1,12 +1,6 @@
 ---
 name: langchain-langgraph-subgraphs
-description: "Compose LangGraph 1.0 subgraphs correctly \u2014 shared state key propagation,\n\
-  Send / Command(graph=...) dispatch, callback scoping, per-subgraph recursion\nbudgets,\
-  \ and testing each subgraph in isolation. Use when building a planner +\nexecutor,\
-  \ a nested agent team, or a reusable subgraph library. Trigger with\n\"langgraph\
-  \ subgraph\", \"langgraph composition\", \"langgraph send\",\n\"nested agents\"\
-  , \"langgraph state propagation\", \"Command(graph=...)\",\n\"langgraph subgraph\
-  \ callbacks\".\n"
+description: "\"Compose LangGraph 1.0 subgraphs correctly \\u2014 shared state key propagation,\\n\\ Send / Command(graph=...) dispatch, callback scoping, per-subgraph recursion\\nbudgets,\\ \\ and testing each subgraph in isolation. Use when building a planner +\\nexecutor,\\ \\ a nested agent team, or a reusable subgraph library. Trigger with\\n\\\"langgraph\\ \\ subgraph\\\", \\\"langgraph composition\\\", \\\"langgraph send\\\",\\n\\\"nested agents\\\"\\ , \\\"langgraph state propagation\\\", \\\"Command(graph=...)\\\",\\n\\\"langgraph subgraph\\ \\ callbacks\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(python:*)
 version: 2.7.0
 license: MIT

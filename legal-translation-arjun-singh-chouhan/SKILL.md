@@ -1,16 +1,6 @@
 ---
-name: legal-translation
-description: >
-  Expert-level legal document translation — understands law, not just language. Use
-  whenever a user wants to translate any legal document or legal text between any
-  languages. Triggers: "translate this contract/agreement/order/affidavit/MoU/lease/
-  notice/petition", any legal document upload with a target language, or any request
-  to make legal content readable in another language. Also trigger for transliteration
-  of legal names/entities, bilingual legal document creation, and legal terminology
-  lookups. Covers all major language pairs — contracts, MoUs, affidavits, court
-  orders, power of attorney, wills, leases, legal notices, petitions, appeals,
-  corporate filings, immigration docs, IP agreements, and employment contracts.
-  Use when both law and language are involved. See "Not in Scope" before proceeding.
+name: legal-translation-arjun-singh-chouhan
+description: "Expert-level legal document translation — understands law, not just language. Use whenever a user wants to translate any legal document or legal text between any languages. Triggers: \"translate this contract/agreement/order/affidavit/MoU/lease/ notice/petition\", any legal document upload with a target language, or any request to make legal content readable in another language. Also trigger for transliteration of legal names/entities, bilingual legal document creation, and legal terminology lookups. Covers all major language pairs — contracts, MoUs, affidavits, court orders, power of attorney, wills, leases, legal notices, petitions, appeals, corporate filings, immigration docs, IP agreements, and employment contracts. Use when both law and language are involved. See \"Not in Scope\" before proceeding."
 author: Arjun Singh Chouhan
 license: CC-BY-4.0
 version: 0.2.0

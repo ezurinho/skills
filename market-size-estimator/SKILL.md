@@ -1,8 +1,6 @@
 ---
 name: market-size-estimator
-description: |
-  Estimate market sizes using top-down and bottom-up methodologies.
-  TRIGGERS - Use when user needs help with market-size-estimator related tasks.
+description: Estimate market sizes using top-down and bottom-up methodologies. TRIGGERS - Use when user needs help with market-size-estimator related tasks.
 category: Data & Analytics
 version: 1.0
 ---

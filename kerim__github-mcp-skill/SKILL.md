@@ -1,5 +1,5 @@
 ---
-name: github-mcp
+name: kerim__github-mcp-skill
 description: Set up project-level GitHub MCP when GitHub operations (PRs, issues, repo access) are needed and no project GitHub MCP is configured. Automatically triggers when Claude detects GitHub access is required.
 ---
 

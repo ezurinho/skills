@@ -1,8 +1,6 @@
 ---
 name: lit-review-matrix
-description: >-
-  Builds a literature matrix from papers the user already listed. Use when the
-  user asks to compare sources side by side.
+description: Builds a literature matrix from papers the user already listed. Use when the user asks to compare sources side by side.
 license: Apache-2.0
 metadata:
   category: research-methods

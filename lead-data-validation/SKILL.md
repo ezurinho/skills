@@ -1,16 +1,6 @@
 ---
 name: lead-data-validation
-description: >
-  Use when the user asks for 数据验证, 验证, 核查, data validation, URL
-  验证, 公司真实性, 联系人真实性, domain match, employee-count check,
-  or to verify a company list, contact list, or lead dataset before
-  approval. Run five checks (URL reachability, company cross-check,
-  domain match, contact authenticity, employee count) with one default
-  fetch or search plus one fallback; mark url_verified and related
-  fields, never delete rows. Prioritize high ICP matches, cache the
-  same domain in-session, and write the validation report beside the
-  dataset under deliverables/lead/. Not for six-dimension review, user
-  approval, outreach sending, or inventing missing firms.
+description: Use when the user asks for 数据验证, 验证, 核查, data validation, URL 验证, 公司真实性, 联系人真实性, domain match, employee-count check, or to verify a company list, contact list, or lead dataset before approval. Run five checks (URL reachability, company cross-check, domain match, contact authenticity, employee count) with one default fetch or search plus one fallback; mark url_verified and related fields, never delete rows. Prioritize high ICP matches, cache the same domain in-session, and write the validation report beside the dataset under deliverables/lead/. Not for six-dimension review, user approval, outreach sending, or inventing missing firms.
 ---
 
 # 数据验证

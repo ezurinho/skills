@@ -1,8 +1,6 @@
 ---
 name: marine-tourism-plan
-description: |
-  Plan marine tourism.
-  TRIGGERS - Use when user needs help with marine-tourism-plan related tasks.
+description: Plan marine tourism. TRIGGERS - Use when user needs help with marine-tourism-plan related tasks.
 category: Marine
 version: 1.0
 ---

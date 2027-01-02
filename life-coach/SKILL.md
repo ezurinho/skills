@@ -1,13 +1,6 @@
 ---
 name: life-coach
-description: >-
-  Guide a bounded, user-led coaching process for personal goals, decisions,
-  transitions, habits, recurring nonclinical patterns, accountability, and
-  progress review. Use when a person explicitly asks to be coached, wants
-  reflective challenge, or wants help examining ambivalence while retaining
-  ownership. Do not use for therapy, crisis support, diagnosis, direct factual
-  or action requests, product or stakeholder discovery, or medical, legal,
-  financial, addiction, domestic-violence, or other specialist advice.
+description: Guide a bounded, user-led coaching process for personal goals, decisions, transitions, habits, recurring nonclinical patterns, accountability, and progress review. Use when a person explicitly asks to be coached, wants reflective challenge, or wants help examining ambivalence while retaining ownership. Do not use for therapy, crisis support, diagnosis, direct factual or action requests, product or stakeholder discovery, or medical, legal, financial, addiction, domestic-violence, or other specialist advice.
 license: MIT
 compatibility: Agent-agnostic. Adult nonclinical coaching only; memory, sponsors, proactive contact, human review, safeguarding routes, or tool actions require verified host controls.
 ---

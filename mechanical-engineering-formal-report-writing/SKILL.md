@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-formal-report-writing
-description: |
-  Write formal reports as a mechanical engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a mechanical engineer needs a formal report writing for manufacturing and product clients in design offices, factories and test facilities.
+description: Write formal reports as a mechanical engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a mechanical engineer needs a formal report writing for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

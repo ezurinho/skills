@@ -1,12 +1,6 @@
 ---
 name: mobile-network-security
-description: >
-  Detects insecure network communication in mobile apps (Android/iOS). Trigger on: cleartext HTTP,
-  TLS misconfiguration, certificate pinning bypass, hostname verification disabled, allowCleartextTraffic,
-  NSAllowsArbitraryLoads, ATS exceptions, custom TrustManager, ALLOW_ALL_HOSTNAME_VERIFIER, TLS 1.0/1.1,
-  weak cipher suites, certificate pinning absent, Network Security Configuration, onReceivedSslError,
-  SSLSocket, OkHttp, NSURL, URLSession, certificate transparency, HSTS, MITM.
-  Covers MASVS-NETWORK-1 (TLS required) and MASVS-NETWORK-2 (certificate validation).
+description: "Detects insecure network communication in mobile apps (Android/iOS). Trigger on: cleartext HTTP, TLS misconfiguration, certificate pinning bypass, hostname verification disabled, allowCleartextTraffic, NSAllowsArbitraryLoads, ATS exceptions, custom TrustManager, ALLOW_ALL_HOSTNAME_VERIFIER, TLS 1.0/1.1, weak cipher suites, certificate pinning absent, Network Security Configuration, onReceivedSslError, SSLSocket, OkHttp, NSURL, URLSession, certificate transparency, HSTS, MITM. Covers MASVS-NETWORK-1 (TLS required) and MASVS-NETWORK-2 (certificate validation)."
 license: MIT
 compatibility: Designed for Claude Code. Burp Suite, mitmproxy, Frida, objection, apktool, jadx, Proxyman recommended.
 metadata:

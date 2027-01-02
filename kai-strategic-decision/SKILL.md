@@ -1,8 +1,7 @@
 ---
-name: strategic-decision
+name: kai-strategic-decision
 version: 1.2.0
-description: |
-  CEO/executive-mode strategic decision making. Challenge premises, diagnose problems, design definitive strategies. Four modes: AGGRESSIVE (dream big), SELECTIVE (hold baseline + cherry-pick expansions), DIAGNOSTIC (maximum rigor), VALIDATION (strip to essentials). Use when founders, executives, or product leaders need strategic decisions on product, growth, market, technology, or resource allocation.
+description: "CEO/executive-mode strategic decision making. Challenge premises, diagnose problems, design definitive strategies. Four modes: AGGRESSIVE (dream big), SELECTIVE (hold baseline + cherry-pick expansions), DIAGNOSTIC (maximum rigor), VALIDATION (strip to essentials). Use when founders, executives, or product leaders need strategic decisions on product, growth, market, technology, or resource allocation."
 benefits-from: [office-hours]
 ---
 

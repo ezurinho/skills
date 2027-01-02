@@ -1,11 +1,6 @@
 ---
 name: keda
-description: >-
-  Kubernetes Event-driven Autoscaling (KEDA) patterns for Azure Container Apps and AKS.
-  Covers all 70+ scalers, advanced scaling patterns, cost optimization, job orchestration,
-  Dapr integration, troubleshooting, and production best practices. WHEN: configuring
-  autoscaling for event-driven workloads, choosing KEDA scalers, optimizing cold start,
-  orchestrating jobs, or debugging scaling issues on ACA or AKS.
+description: "Kubernetes Event-driven Autoscaling (KEDA) patterns for Azure Container Apps and AKS. Covers all 70+ scalers, advanced scaling patterns, cost optimization, job orchestration, Dapr integration, troubleshooting, and production best practices. WHEN: configuring autoscaling for event-driven workloads, choosing KEDA scalers, optimizing cold start, orchestrating jobs, or debugging scaling issues on ACA or AKS."
 argument-hint: "platform=<aks|aca>; workload=<api|worker|job>; scaler=<http|queue|cron|custom>; scale=<zero|always-on>"
 metadata:
   last_verified: "2026-08-26"

@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-new-client-onboarding
-description: |
-  Onboard clients seeking treatment for tension, pain or relaxation smoothly into a massage therapist's service in clinics, spas and sports settings.
-  TRIGGERS - Use when a massage therapist needs a new client onboarding pack for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Onboard clients seeking treatment for tension, pain or relaxation smoothly into a massage therapist's service in clinics, spas and sports settings. TRIGGERS - Use when a massage therapist needs a new client onboarding pack for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

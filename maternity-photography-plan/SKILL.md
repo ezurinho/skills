@@ -1,8 +1,6 @@
 ---
 name: maternity-photography-plan
-description: |
-  Plan maternity photography sessions.
-  TRIGGERS - Use when user needs help with maternity-photography-plan related tasks.
+description: Plan maternity photography sessions. TRIGGERS - Use when user needs help with maternity-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

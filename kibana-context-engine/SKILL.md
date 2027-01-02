@@ -1,10 +1,6 @@
 ---
 name: kibana-context-engine
-description: >
-  Query Elastic Context Engine AI Indices, and the Knowledge Indicators (KIs) they
-  store. Use when asked to search, explore, count, or answer questions from an AI
-  Index / KI / Context Engine knowledge index, and when writing the ES|QL that queries
-  one.
+description: Query Elastic Context Engine AI Indices, and the Knowledge Indicators (KIs) they store. Use when asked to search, explore, count, or answer questions from an AI Index / KI / Context Engine knowledge index, and when writing the ES|QL that queries one.
 metadata:
   author: elastic
   version: 0.2.2

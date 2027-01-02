@@ -1,7 +1,6 @@
 ---
 name: labor-optimization
-description: >
-  Hotel labor optimization and staffing analysis. Use when the user asks about 'staffing levels', 'labor cost', 'overtime prevention', 'scheduling optimization', 'housekeeping productivity', 'FTE recommendations', 'CPOR labor', or any workforce planning task for a hotel.
+description: Hotel labor optimization and staffing analysis. Use when the user asks about 'staffing levels', 'labor cost', 'overtime prevention', 'scheduling optimization', 'housekeeping productivity', 'FTE recommendations', 'CPOR labor', or any workforce planning task for a hotel.
 metadata:
   version: "1.0.0"
   author: "HospitalityOS"

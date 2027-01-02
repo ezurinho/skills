@@ -1,8 +1,6 @@
 ---
 name: lookbook-creator
-description: |
-  Create lookbook concepts with styling and photography.
-  TRIGGERS - Use when user needs help with lookbook-creator related tasks.
+description: Create lookbook concepts with styling and photography. TRIGGERS - Use when user needs help with lookbook-creator related tasks.
 category: Fashion
 version: 1.0
 ---

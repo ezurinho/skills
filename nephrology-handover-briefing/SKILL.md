@@ -1,8 +1,6 @@
 ---
 name: nephrology-handover-briefing
-description: |
-  Hand over patients with kidney disease, including dialysis patients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a nephrologist needs a handover briefing for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Hand over patients with kidney disease, including dialysis patients or active work to another professional without losing critical detail. TRIGGERS - Use when a nephrologist needs a handover briefing for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

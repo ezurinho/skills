@@ -1,14 +1,6 @@
 ---
 name: liquid-glass-reference
-description: >
-  Quick-reference API cheat sheet and resources for iOS 26 Liquid Glass in SwiftUI — every core
-  modifier, Glass type, button style, container, toolbar/navigation/TabView/search/sheet API, plus
-  a complete working sample app and links to Apple's official WWDC 2025 sessions, docs, and the HIG.
-  Use this skill when the user wants a fast API lookup ("what's the signature for glassEffectID",
-  "list the glass modifiers", "which control sizes exist"), a full runnable example to copy, or
-  authoritative links to Apple documentation and WWDC sessions on Liquid Glass. Trigger on "liquid
-  glass cheat sheet", "glass API reference", "liquid glass sample app", "full glass example", "WWDC
-  liquid glass", or "apple liquid glass docs".
+description: Quick-reference API cheat sheet and resources for iOS 26 Liquid Glass in SwiftUI — every core modifier, Glass type, button style, container, toolbar/navigation/TabView/search/sheet API, plus a complete working sample app and links to Apple's official WWDC 2025 sessions, docs, and the HIG. Use this skill when the user wants a fast API lookup ("what's the signature for glassEffectID", "list the glass modifiers", "which control sizes exist"), a full runnable example to copy, or authoritative links to Apple documentation and WWDC sessions on Liquid Glass. Trigger on "liquid glass cheat sheet", "glass API reference", "liquid glass sample app", "full glass example", "WWDC liquid glass", or "apple liquid glass docs".
 ---
 
 # Liquid Glass API Quick Reference

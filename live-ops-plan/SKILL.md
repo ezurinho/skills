@@ -1,8 +1,6 @@
 ---
 name: live-ops-plan
-description: |
-  Plan live operations for online games.
-  TRIGGERS - Use when user needs help with live-ops-plan related tasks.
+description: Plan live operations for online games. TRIGGERS - Use when user needs help with live-ops-plan related tasks.
 category: Gaming
 version: 1.0
 ---

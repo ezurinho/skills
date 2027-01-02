@@ -1,8 +1,6 @@
 ---
 name: library-strategic-plan
-description: |
-  Plan library strategies.
-  TRIGGERS - Use when user needs help with library-strategic-plan related tasks.
+description: Plan library strategies. TRIGGERS - Use when user needs help with library-strategic-plan related tasks.
 category: Library
 version: 1.0
 ---

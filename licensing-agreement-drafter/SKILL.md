@@ -1,5 +1,5 @@
 ---
-name: LEG-010-licensing-agreement-drafter
+name: licensing-agreement-drafter
 description: "Generated Transformative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

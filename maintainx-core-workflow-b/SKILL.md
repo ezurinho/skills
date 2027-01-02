@@ -1,16 +1,11 @@
 ---
 name: maintainx-core-workflow-b
-description: 'Execute MaintainX secondary workflow: Asset and Location management.
+description: "'Execute MaintainX secondary workflow: Asset and Location management. Use when managing equipment assets, organizing locations/facilities, building asset hierarchies, and tracking equipment maintenance history. Trigger with phrases like \"maintainx asset\", \"maintainx location\", \"equipment tracking\", \"asset management\", \"facility hierarchy\". '"
 
-  Use when managing equipment assets, organizing locations/facilities,
 
-  building asset hierarchies, and tracking equipment maintenance history.
 
-  Trigger with phrases like "maintainx asset", "maintainx location",
 
-  "equipment tracking", "asset management", "facility hierarchy".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.12.0
 license: MIT

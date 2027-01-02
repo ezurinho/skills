@@ -1,8 +1,6 @@
 ---
 name: lms-implementation
-description: |
-  Implement learning management systems.
-  TRIGGERS - Use when user needs help with lms-implementation related tasks.
+description: Implement learning management systems. TRIGGERS - Use when user needs help with lms-implementation related tasks.
 category: Education
 version: 1.0
 ---

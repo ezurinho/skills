@@ -1,5 +1,5 @@
 ---
-name: 模块化原则
+name: modularity-principle
 description: "将系统分解为独立、可替换的模块，每个模块高内聚低耦合，可独立开发、测试和部署。"
 license: MIT
 ---

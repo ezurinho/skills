@@ -1,10 +1,6 @@
 ---
 name: matplotlib-data-visualization
-description: >-
-  Chart design and data storytelling guidelines for matplotlib.
-  Use when creating visualizations that need to communicate a clear message,
-  tell a story with data, or follow best practices for readability and design.
-  Focuses on visualization principles rather than matplotlib API syntax.
+description: Chart design and data storytelling guidelines for matplotlib. Use when creating visualizations that need to communicate a clear message, tell a story with data, or follow best practices for readability and design. Focuses on visualization principles rather than matplotlib API syntax.
 license: BSD-3-Clause
 ---
 

@@ -1,12 +1,6 @@
 ---
 name: langchain-data-handling
-description: "Load and chunk documents for LangChain 1.0 RAG pipelines correctly \u2014\
-  \nlanguage-aware splitters, table-safe PDF loaders, Cloudflare-compatible web\n\
-  loaders, chunk-boundary strategies that survive real-world structure. Use when\n\
-  building a RAG pipeline, diagnosing why retrieval misquotes a table, or\ndebugging\
-  \ a crawler returning blank content. Trigger with \"langchain document\nloader\"\
-  , \"text splitter\", \"chunking strategy\", \"pdf loader\",\n\"markdown splitter\"\
-  , \"webbaseloader\".\n"
+description: "\"Load and chunk documents for LangChain 1.0 RAG pipelines correctly \\u2014\\ \\nlanguage-aware splitters, table-safe PDF loaders, Cloudflare-compatible web\\n\\ loaders, chunk-boundary strategies that survive real-world structure. Use when\\n\\ building a RAG pipeline, diagnosing why retrieval misquotes a table, or\\ndebugging\\ \\ a crawler returning blank content. Trigger with \\\"langchain document\\nloader\\\"\\ , \\\"text splitter\\\", \\\"chunking strategy\\\", \\\"pdf loader\\\",\\n\\\"markdown splitter\\\"\\ , \\\"webbaseloader\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(python:*), Bash(pip:*)
 version: 2.7.0
 license: MIT

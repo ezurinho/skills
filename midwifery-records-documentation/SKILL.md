@@ -1,8 +1,6 @@
 ---
 name: midwifery-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with pregnant and postnatal women and newborn babies.
-  TRIGGERS - Use when a midwife needs a records & documentation for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
+description: Create and maintain accurate, auditable records for work with pregnant and postnatal women and newborn babies. TRIGGERS - Use when a midwife needs a records & documentation for pregnant and postnatal women and newborn babies in a maternity unit, birth centre and community clinics.
 category: Midwifery
 license: MIT
 version: 1.0

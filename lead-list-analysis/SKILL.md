@@ -1,9 +1,6 @@
 ---
 name: lead-list-analysis
-description: >-
-  Assesses the quality, composition, and usefulness of a lead list.
-  Use when the user provides a lead list and wants completeness,
-  distribution, quality issues, and recommended next actions.
+description: Assesses the quality, composition, and usefulness of a lead list. Use when the user provides a lead list and wants completeness, distribution, quality issues, and recommended next actions.
 license: MIT
 metadata:
   author: ProfileSpider

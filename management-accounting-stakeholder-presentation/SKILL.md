@@ -1,8 +1,6 @@
 ---
 name: management-accounting-stakeholder-presentation
-description: |
-  Present management accountant findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a management accountant needs a stakeholder presentation for business managers and leadership teams in a finance department.
+description: Present management accountant findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a management accountant needs a stakeholder presentation for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

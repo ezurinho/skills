@@ -1,10 +1,6 @@
 ---
 name: laravel-dusk-skill
-description: >
-  Generates Laravel Dusk browser tests in PHP. Chrome-based E2E testing for
-  Laravel apps. Use when user mentions "Dusk", "Laravel Dusk", "$browser->visit",
-  "DuskTestCase". Triggers on: "Laravel Dusk", "Dusk test", "$browser->visit",
-  "DuskTestCase".
+description: "Generates Laravel Dusk browser tests in PHP. Chrome-based E2E testing for Laravel apps. Use when user mentions \"Dusk\", \"Laravel Dusk\", \"$browser->visit\", \"DuskTestCase\". Triggers on: \"Laravel Dusk\", \"Dusk test\", \"$browser->visit\", \"DuskTestCase\"."
 license: MIT
 metadata:
   author: TestMu AI

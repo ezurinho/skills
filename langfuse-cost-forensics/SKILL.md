@@ -1,11 +1,6 @@
 ---
 name: langfuse-cost-forensics
-description: |
-  Capture and audit Langfuse recorded-cost observations for missing usage,
-  unavailable cost, cursor gaps and scope mismatches. Separate explicit zero from
-  unknown and partial subtotals from complete retrieved sets. Use when reviewing
-  Langfuse cost evidence for a time window. Trigger with "Langfuse spend looks
-  wrong", "missing generation cost" or "does this first page prove our total?".
+description: Capture and audit Langfuse recorded-cost observations for missing usage, unavailable cost, cursor gaps and scope mismatches. Separate explicit zero from unknown and partial subtotals from complete retrieved sets. Use when reviewing Langfuse cost evidence for a time window. Trigger with "Langfuse spend looks wrong", "missing generation cost" or "does this first page prove our total?".
 allowed-tools: Read, Bash(python3:*), Bash(date:*)
 version: 2.3.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

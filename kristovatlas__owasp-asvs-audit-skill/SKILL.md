@@ -1,5 +1,5 @@
 ---
-name: owasp-asvs-audit
+name: kristovatlas__owasp-asvs-audit-skill
 description: Performs a comprehensive security audit of a web application codebase against all ~350 requirements of the OWASP Application Security Verification Standard (ASVS) v5.0.0. Covers 17 chapters including injection prevention, authentication, authorization, cryptography, session management, and API security. Produces a structured report with findings, evidence, confidence scores, and remediation guidance.
 version: 1.0.0
 tags: [security, audit, owasp, asvs, code-review, static-analysis]

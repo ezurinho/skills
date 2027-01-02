@@ -1,8 +1,6 @@
 ---
 name: masonry-stakeholder-presentation
-description: |
-  Present mason and bricklayer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a mason and bricklayer needs a stakeholder presentation for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Present mason and bricklayer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a mason and bricklayer needs a stakeholder presentation for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-new-client-onboarding
-description: |
-  Onboard manufacturing and product clients smoothly into a mechanical engineer's service in design offices, factories and test facilities.
-  TRIGGERS - Use when a mechanical engineer needs a new client onboarding pack for manufacturing and product clients in design offices, factories and test facilities.
+description: Onboard manufacturing and product clients smoothly into a mechanical engineer's service in design offices, factories and test facilities. TRIGGERS - Use when a mechanical engineer needs a new client onboarding pack for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

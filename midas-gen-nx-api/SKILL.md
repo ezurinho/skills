@@ -2,10 +2,7 @@
 name: midas-gen-nx-api
 display_name: MIDAS Gen NX API
 display_name_en: MIDAS Gen NX API
-description: >-
-  当用户要通过 MIDAS Gen NX Open API 连接、查阅官方 NX 共享目录或核验字段时使用。不适用于经典 Gen，也不混用 Civil
-  接口。本包为资料受限初版：没有完整 Gen 专用字段手册，默认检索只返回已证实的 Gen 连接资料与官方 NX 共享字段；Civil
-  对照需显式开启且不得当作 Gen 可执行契约。尚未在真实 Gen NX 会话中实测。
+description: 当用户要通过 MIDAS Gen NX Open API 连接、查阅官方 NX 共享目录或核验字段时使用。不适用于经典 Gen，也不混用 Civil 接口。本包为资料受限初版：没有完整 Gen 专用字段手册，默认检索只返回已证实的 Gen 连接资料与官方 NX 共享字段；Civil 对照需显式开启且不得当作 Gen 可执行契约。尚未在真实 Gen NX 会话中实测。
 description_zh: >-
   面向 MIDAS Gen NX Open API 的资料受限初版。默认只能检索已证实的连接方法与官方 NX 共享字段；缺少 Gen 专用手册的字段会如实标为缺口。尚未实机验证。
 description_en: >-

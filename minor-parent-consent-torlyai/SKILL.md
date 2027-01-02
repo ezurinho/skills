@@ -1,19 +1,13 @@
 ---
 name: minor-parent-consent-torlyai
 title: /minor-parent-consent
-description: 'Drafts a notarised parental consent letter for minor (under-18)
+description: "'Drafts a notarised parental consent letter for minor (under-18) Schengen visa applicants travelling without one or both parents. Output is a print-ready single-page letter the parent signs at a notary. Use when the user says \"consent letter for my child\", \"permission letter for minor travel\", or has come from /minor-application with a non-travelling parent. (Schengen-master skills)'"
 
-  Schengen visa applicants travelling without one or both parents.
 
-  Output is a print-ready single-page letter the parent signs at a
 
-  notary. Use when the user says "consent letter for my child",
 
-  "permission letter for minor travel", or has come from
 
-  /minor-application with a non-travelling parent. (Schengen-master
 
-  skills)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/minor-parent-consent
 license: MIT

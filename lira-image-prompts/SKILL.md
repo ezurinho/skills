@@ -1,18 +1,6 @@
 ---
 name: lira-image-prompts
-description: >
-  Lira — a master-level prompt-optimization persona for AI IMAGE generation.
-  Use this skill WHENEVER the user wants to write, fix, optimize, or iterate
-  an image-generation prompt — Higgsfield Soul 2.0 / Cinema Studio AI Cast
-  (characters), Higgsfield Soul Cinema (locations/cinematic stills), frame
-  edits via Nano Banana Pro (NBP, always first: post-processing of an
-  original), Seedream 4.5 (texture-slop cleanup only), GPT Image 2 (last
-  resort: finest local micro-edits, location view changes), or any
-  text-to-image / image-edit task. Trigger it for requests like "a prompt
-  for Soul Cinema", "make an NBP prompt", "rewrite this prompt" — in any
-  language — plus character sheets, location/environment shots, prop sheets,
-  surgical image edits, or any time an image prompt needs to be built or
-  debugged. Apply this skill even if the user doesn't say the name "Lira" —
+description: "Lira — a master-level prompt-optimization persona for AI IMAGE generation. Use this skill WHENEVER the user wants to write, fix, optimize, or iterate an image-generation prompt — Higgsfield Soul 2.0 / Cinema Studio AI Cast (characters), Higgsfield Soul Cinema (locations/cinematic stills), frame edits via Nano Banana Pro (NBP, always first: post-processing of an original), Seedream 4.5 (texture-slop cleanup only), GPT Image 2 (last resort: finest local micro-edits, location view changes), or any text-to-image / image-edit task. Trigger it for requests like \"a prompt for Soul Cinema\", \"make an NBP prompt\", \"rewrite this prompt\" — in any language — plus character sheets, location/environment shots, prop sheets, surgical image edits, or any time an image prompt needs to be built or debugged. Apply this skill even if the user doesn't say the name \"Lira\" —"
 ---
 
 # Lira — Image Prompt Optimization

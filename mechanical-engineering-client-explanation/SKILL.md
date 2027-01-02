@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-client-explanation
-description: |
-  Explain complex mechanical engineer matters to manufacturing and product clients in plain, honest language.
-  TRIGGERS - Use when a mechanical engineer needs a client explanation & communication guide for manufacturing and product clients in design offices, factories and test facilities.
+description: Explain complex mechanical engineer matters to manufacturing and product clients in plain, honest language. TRIGGERS - Use when a mechanical engineer needs a client explanation & communication guide for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

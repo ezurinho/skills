@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-stakeholder-presentation
-description: |
-  Present livestock farmer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a livestock farmer needs a stakeholder presentation for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Present livestock farmer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a livestock farmer needs a stakeholder presentation for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

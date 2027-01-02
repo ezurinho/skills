@@ -1,16 +1,11 @@
 ---
 name: klaviyo-debug-bundle
-description: 'Collect Klaviyo debug evidence for support tickets and troubleshooting.
+description: "'Collect Klaviyo debug evidence for support tickets and troubleshooting. Use when a Klaviyo integration is failing, when preparing a support ticket, or when collecting diagnostic information for a Klaviyo API problem. Trigger with phrases like \"klaviyo debug\", \"klaviyo support bundle\", \"collect klaviyo logs\", \"klaviyo diagnostic\", \"klaviyo troubleshoot\". '"
 
-  Use when a Klaviyo integration is failing, when preparing a support ticket,
 
-  or when collecting diagnostic information for a Klaviyo API problem.
 
-  Trigger with phrases like "klaviyo debug", "klaviyo support bundle",
 
-  "collect klaviyo logs", "klaviyo diagnostic", "klaviyo troubleshoot".
 
-  '
 allowed-tools: Bash(grep:*), Bash(curl:*), Bash(tar:*), Bash(npm:*)
 version: 1.7.0
 license: MIT

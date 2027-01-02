@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-feedback-complaints
-description: |
-  Collect feedback from clients seeking treatment for tension, pain or relaxation and handle complaints fairly and visibly.
-  TRIGGERS - Use when a massage therapist needs a feedback & complaints handling for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Collect feedback from clients seeking treatment for tension, pain or relaxation and handle complaints fairly and visibly. TRIGGERS - Use when a massage therapist needs a feedback & complaints handling for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

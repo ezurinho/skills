@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-assessment-report
-description: |
-  Assess developers, councils and private clients and write a defensible findings report as a landscape architect.
-  TRIGGERS - Use when a landscape architect needs a assessment & findings report for developers, councils and private clients in design studios and outdoor sites.
+description: Assess developers, councils and private clients and write a defensible findings report as a landscape architect. TRIGGERS - Use when a landscape architect needs a assessment & findings report for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

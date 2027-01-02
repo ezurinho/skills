@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-risk-assessment
-description: |
-  Identify, score and control the risks in work for homeowners, businesses and vehicle owners in clients' premises and vehicles.
-  TRIGGERS - Use when a locksmith needs a risk assessment for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Identify, score and control the risks in work for homeowners, businesses and vehicle owners in clients' premises and vehicles. TRIGGERS - Use when a locksmith needs a risk assessment for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: legal-how-to
-description: |
-  A practical guide for UK lawyers and legal researchers using Claude with the
-  UK Legal MCP server. Explains the five core research workflows — legislation
-  lookup, case law drill-down, citation tracing, parliamentary intent, and HMRC
-  guidance — with example prompts and real output. Use when a lawyer wants to
-  understand what the tools can do or how to structure a legal research session.
+description: A practical guide for UK lawyers and legal researchers using Claude with the UK Legal MCP server. Explains the five core research workflows — legislation lookup, case law drill-down, citation tracing, parliamentary intent, and HMRC guidance — with example prompts and real output. Use when a lawyer wants to understand what the tools can do or how to structure a legal research session.
 license: Apache-2.0
 compatibility: Requires the UK Legal MCP server (uk-legal-mcp). Connect via Claude Code, Cursor, Windsurf, or any MCP-compatible client.
 metadata:

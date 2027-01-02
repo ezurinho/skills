@@ -1,13 +1,6 @@
 ---
 name: nemo-gym-analyzing-results
-description: >-
-  Use when finished NeMo Gym evaluation results need explaining: whether a
-  score change is real or noise, whether two runs or a run and a published
-  number are comparable, what the confidence interval and task flips from gym
-  eval compare mean, which tasks failed and why, and what to fix. Not for
-  running, resuming or speeding up evaluations, adding benchmarks or metrics,
-  choosing RL training tasks or fixing training, planning repeats before a
-  run, or debugging crashed runs.
+description: "Use when finished NeMo Gym evaluation results need explaining: whether a score change is real or noise, whether two runs or a run and a published number are comparable, what the confidence interval and task flips from gym eval compare mean, which tasks failed and why, and what to fix. Not for running, resuming or speeding up evaluations, adding benchmarks or metrics, choosing RL training tasks or fixing training, planning repeats before a run, or debugging crashed runs."
 license: Apache-2.0
 metadata:
   author: NVIDIA

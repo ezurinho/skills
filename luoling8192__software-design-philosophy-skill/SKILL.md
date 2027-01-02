@@ -1,13 +1,6 @@
 ---
-name: software-design-philosophy
-description: >
-  Software design philosophy guide based on John Ousterhout's "A Philosophy of Software Design."
-  Use this skill during: code reviews, architecture discussions, API design, module decomposition decisions,
-  refactoring guidance, complexity analysis, naming and commenting improvements, error handling strategy design.
-  Trigger when the user mentions "code is too complex", "how to split modules", "interface design",
-  "reduce coupling", "deep/shallow modules", "information leakage", "error handling", "code readability",
-  "design philosophy", "pull complexity down", "define errors out of existence", or similar topics.
-  Also trigger for any code review where design quality feedback is requested.
+name: luoling8192__software-design-philosophy-skill
+description: "Software design philosophy guide based on John Ousterhout's \"A Philosophy of Software Design.\" Use this skill during: code reviews, architecture discussions, API design, module decomposition decisions, refactoring guidance, complexity analysis, naming and commenting improvements, error handling strategy design. Trigger when the user mentions \"code is too complex\", \"how to split modules\", \"interface design\", \"reduce coupling\", \"deep/shallow modules\", \"information leakage\", \"error handling\", \"code readability\", \"design philosophy\", \"pull complexity down\", \"define errors out of existence\", or similar topics. Also trigger for any code review where design quality feedback is requested."
 ---
 
 # A Philosophy of Software Design — Distilled Guide

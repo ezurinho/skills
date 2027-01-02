@@ -1,8 +1,6 @@
 ---
-name: doris-debug-materialized-view
-description: >
-  Use for Doris sync MV (rollup) miss or async MTMV refresh/rewrite issues.
-  Commands: SHOW ALTER TABLE MATERIALIZED VIEW, mv_infos(), EXPLAIN, REFRESH MATERIALIZED VIEW.
+name: materialized-view
+description: "Use for Doris sync MV (rollup) miss or async MTMV refresh/rewrite issues. Commands: SHOW ALTER TABLE MATERIALIZED VIEW, mv_infos(), EXPLAIN, REFRESH MATERIALIZED VIEW."
 version: 0.2.0
 category: materialized-view
 ---

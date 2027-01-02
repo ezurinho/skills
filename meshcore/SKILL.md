@@ -1,12 +1,6 @@
 ---
 name: meshcore
-description: >-
-  Set up, operate, troubleshoot, and develop for MeshCore LoRa networks. Covers
-  Companion, Repeater, Room Server and sensor firmware, on-air and host protocols,
-  release compatibility, KeyMind Cascade repeater firmware and LoRa OTA,
-  openHop Repeater host software and Modem firmware, meshcore-packet-capture,
-  MQTT observers, and CoreScope.
-  Do not use for Meshtastic, generic LoRa or electronics work, or unrelated MQTT administration.
+description: Set up, operate, troubleshoot, and develop for MeshCore LoRa networks. Covers Companion, Repeater, Room Server and sensor firmware, on-air and host protocols, release compatibility, KeyMind Cascade repeater firmware and LoRa OTA, openHop Repeater host software and Modem firmware, meshcore-packet-capture, MQTT observers, and CoreScope. Do not use for Meshtastic, generic LoRa or electronics work, or unrelated MQTT administration.
 license: MIT
 compatibility: Documentation requires no runtime. Identifying and testing radio behavior requires the relevant MeshCore hardware and firmware. Capture, firmware builds, and monitoring need the tools specified in their references.
 ---

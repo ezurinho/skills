@@ -1,22 +1,6 @@
 ---
 name: lyrics-translator
-description: >-
-  Turn Japanese song lyrics into polished Chinese lyrics under the
-  faithfulness-expressiveness-elegance (信达雅) principles: read the whole song,
-  pick a Chinese style matching its emotion and theme, draft a line-by-line
-  translation, have a subagent review the draft, then revise before delivery.
-  Use this skill whenever the user wants a Japanese song's lyrics rendered in
-  Chinese, however they phrase it — 翻译歌词 / 歌词翻译 / 翻成中文 / 给我一个中文版 /
-  弄成中文版 / 想知道这首歌唱的是什么, or quality asks like 求信达雅 / 不要机翻腔 /
-  翻得有味道一点. Trigger it even when the request is terse or implicit: the user
-  pastes Japanese lyrics into the chat, names a Japanese song or artist, or just
-  gives a lyric file path (.txt/.lrc, the filename often a Japanese or romaji
-  song title like 夜に駆ける.txt / hana_no_uta.lrc / jpn_lemon.txt) — a lyrics
-  file plus a wish for Chinese is enough, the user need not say "日语" or
-  "翻译" explicitly. Covers every genre with Japanese lyrics: J-pop, anime,
-  vocaloid/UTAU, idol, enka, rock, folk. Do NOT use for lyrics in other
-  languages, subtitle/news/prose translation, adding furigana/romaji,
-  transcribing audio, writing original lyrics, or fixing .lrc timestamps.
+description: "Turn Japanese song lyrics into polished Chinese lyrics under the faithfulness-expressiveness-elegance (信达雅) principles: read the whole song, pick a Chinese style matching its emotion and theme, draft a line-by-line translation, have a subagent review the draft, then revise before delivery. Use this skill whenever the user wants a Japanese song's lyrics rendered in Chinese, however they phrase it — 翻译歌词 / 歌词翻译 / 翻成中文 / 给我一个中文版 / 弄成中文版 / 想知道这首歌唱的是什么, or quality asks like 求信达雅 / 不要机翻腔 / 翻得有味道一点. Trigger it even when the request is terse or implicit: the user pastes Japanese lyrics into the chat, names a Japanese song or artist, or just gives a lyric file path (.txt/.lrc, the filename often a Japanese or romaji song title like 夜に駆ける.txt / hana_no_uta.lrc / jpn_lemon.txt) — a lyrics file plus a wish for Chinese is enough, the user need not say \"日语\" or \"翻译\" explicitly. Covers every genre with Japanese lyrics: J-pop, anime, vocaloid/UTAU, idol, enka, rock, folk. Do NOT use for lyrics in other languages, subtitle/news/prose translation, adding furigana/romaji, transcribing audio, writing original lyrics, or fixing .lrc timestamps."
 ---
 
 # lyrics-translator

@@ -1,17 +1,6 @@
 ---
 name: marketing-pricing-strategy
-description: >
-  Use when the user says pricing strategy, quotation, cost structure,
-  margin, MOQ pricing, FOB/CIF price, competitor pricing, export
-  pricing, price tiers, 定价策略, 报价, 成本结构, 毛利, 出口定价, or
-  定价层级; when B2B manufacturing or foreign-trade work needs a sourced
-  price ladder, landed cost, distributor MAP, MOQ grid, or quote
-  calculator, including foundation-phase pricing in this repo. Read
-  the ledger product_context; collect verified public listing and
-  competitor prices; write the strategy document and
-  pricing-benchmark workbook under deliverables/marketing/01-foundation/.
-  Invent no numbers. Not for conversion copy, SEO audits, campaign
-  plans, or phase navigation.
+description: Use when the user says pricing strategy, quotation, cost structure, margin, MOQ pricing, FOB/CIF price, competitor pricing, export pricing, price tiers, 定价策略, 报价, 成本结构, 毛利, 出口定价, or 定价层级; when B2B manufacturing or foreign-trade work needs a sourced price ladder, landed cost, distributor MAP, MOQ grid, or quote calculator, including foundation-phase pricing in this repo. Read the ledger product_context; collect verified public listing and competitor prices; write the strategy document and pricing-benchmark workbook under deliverables/marketing/01-foundation/. Invent no numbers. Not for conversion copy, SEO audits, campaign plans, or phase navigation.
 ---
 
 # 定价策略

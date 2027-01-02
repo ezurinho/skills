@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-risk-assessment
-description: |
-  Identify, score and control the risks in work for meat, milk and egg buyers and the food chain in farms and livestock units.
-  TRIGGERS - Use when a livestock farmer needs a risk assessment for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Identify, score and control the risks in work for meat, milk and egg buyers and the food chain in farms and livestock units. TRIGGERS - Use when a livestock farmer needs a risk assessment for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

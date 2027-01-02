@@ -1,8 +1,6 @@
 ---
 name: mobile-security-policy
-description: |
-  Create mobile device security policies.
-  TRIGGERS - Use when user needs help with mobile-security-policy related tasks.
+description: Create mobile device security policies. TRIGGERS - Use when user needs help with mobile-security-policy related tasks.
 category: Cybersecurity
 version: 1.0
 ---

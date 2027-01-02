@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in design studios and outdoor sites.
-  TRIGGERS - Use when a landscape architect needs a supplies & procurement for developers, councils and private clients in design studios and outdoor sites.
+description: Specify, source and manage the supplies and materials used in design studios and outdoor sites. TRIGGERS - Use when a landscape architect needs a supplies & procurement for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

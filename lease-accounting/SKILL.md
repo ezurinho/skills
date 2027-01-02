@@ -1,8 +1,6 @@
 ---
 name: lease-accounting
-description: |
-  Guide lease accounting with ASC 842.
-  TRIGGERS - Use when user needs help with lease-accounting related tasks.
+description: Guide lease accounting with ASC 842. TRIGGERS - Use when user needs help with lease-accounting related tasks.
 category: Finance
 version: 1.0
 ---

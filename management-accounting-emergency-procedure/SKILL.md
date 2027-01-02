@@ -1,8 +1,6 @@
 ---
 name: management-accounting-emergency-procedure
-description: |
-  Respond to emergencies in a finance department calmly, in role and in the right order.
-  TRIGGERS - Use when a management accountant needs a emergency response procedure for business managers and leadership teams in a finance department.
+description: Respond to emergencies in a finance department calmly, in role and in the right order. TRIGGERS - Use when a management accountant needs a emergency response procedure for business managers and leadership teams in a finance department.
 category: Management Accounting
 license: MIT
 version: 1.0

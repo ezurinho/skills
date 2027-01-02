@@ -1,9 +1,6 @@
 ---
 name: kb-article-update
-description: >-
-  Updates a knowledge-base article from the current article and the tickets
-  that show it is wrong or thin. Use when the user asks to fix a help article
-  after the same question keeps arriving.
+description: Updates a knowledge-base article from the current article and the tickets that show it is wrong or thin. Use when the user asks to fix a help article after the same question keeps arriving.
 license: Apache-2.0
 metadata:
   category: customer-support

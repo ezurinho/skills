@@ -1,7 +1,6 @@
 ---
 name: navan-incident-runbook
-description: >-
-  Manage containment, reconciliation, and recovery for a Navan integration incident. Use when handling credential, privacy, booking, expense, identity, or delivery failures. Trigger with "Navan incident", "Navan outage", or "Navan data exposure".
+description: Manage containment, reconciliation, and recovery for a Navan integration incident. Use when handling credential, privacy, booking, expense, identity, or delivery failures. Trigger with "Navan incident", "Navan outage", or "Navan data exposure".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<incident-id> <surface> <severity>"
 version: 1.9.0

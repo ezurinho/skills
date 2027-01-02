@@ -1,7 +1,6 @@
 ---
 name: linear-data-handling
-description: >-
-  Classify, minimize, export, retain, and delete Linear-derived data with workspace visibility intact. Use when handling issue content, comments, attachments, audit records, exports, or analytics copies. Trigger with "handle Linear data safely", "export Linear records", or "set Linear retention".
+description: Classify, minimize, export, retain, and delete Linear-derived data with workspace visibility intact. Use when handling issue content, comments, attachments, audit records, exports, or analytics copies. Trigger with "handle Linear data safely", "export Linear records", or "set Linear retention".
 argument-hint: "[repository-path] [data-flow-or-export]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.13.0

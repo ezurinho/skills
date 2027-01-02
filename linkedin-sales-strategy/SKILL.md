@@ -1,8 +1,6 @@
 ---
 name: linkedin-sales-strategy
-description: |
-  Design LinkedIn sales strategies with outreach.
-  TRIGGERS - Use when user needs help with linkedin-sales-strategy related tasks.
+description: Design LinkedIn sales strategies with outreach. TRIGGERS - Use when user needs help with linkedin-sales-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

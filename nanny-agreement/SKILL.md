@@ -1,8 +1,6 @@
 ---
 name: nanny-agreement
-description: |
-  Draft nanny employment agreement outlines.
-  TRIGGERS - Use when user needs help with nanny-agreement related tasks.
+description: Draft nanny employment agreement outlines. TRIGGERS - Use when user needs help with nanny-agreement related tasks.
 category: Childcare
 version: 1.0
 ---

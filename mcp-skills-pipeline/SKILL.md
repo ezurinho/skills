@@ -1,8 +1,6 @@
 ---
 name: mcp-skills-pipeline
-description: >-
-  Ingest MCP skill resources into tools ChromaDB and run retrieval-based MCP
-  tool calling. Use when working on mcp_skills, mcp_server, or tool routing.
+description: Ingest MCP skill resources into tools ChromaDB and run retrieval-based MCP tool calling. Use when working on mcp_skills, mcp_server, or tool routing.
 ---
 
 # MCP Skills Pipeline

@@ -1,20 +1,8 @@
 ---
 name: log-debugger
-description: |
-  システムログを分析してエラーの根本原因を特定し、段階的に深堀りしていくデバッグ専門家スキル。
-  アプリケーションログ、システムログ、クラウドサービスログなど様々な形式に対応。
-  5 Whys、タイムライン分析、Fishbone分析などのRCA（根本原因分析）手法を用いて
-  問題の本質を突き止め、再発防止策まで提案する。
+description: "システムログを分析してエラーの根本原因を特定し、段階的に深堀りしていくデバッグ専門家スキル。 アプリケーションログ、システムログ、クラウドサービスログなど様々な形式に対応。 5 Whys、タイムライン分析、Fishbone分析などのRCA（根本原因分析）手法を用いて 問題の本質を突き止め、再発防止策まで提案する。 Use when analyzing system logs to find error root causes, debugging application issues, or performing technical post-mortem analysis with log data. For organizational incident management processes (post-incident review, corrective action plans, incident reports without log data), use incident-rca-specialist instead. Triggers: \"analyze this log\", \"find the root cause\", \"debug this error\", \"why is this failing\", \"log analysis\", \"what caused this crash\", \"troubleshoot this issue\""
 
-  Use when analyzing system logs to find error root causes, debugging application issues,
-  or performing technical post-mortem analysis with log data.
-  For organizational incident management processes (post-incident review,
-  corrective action plans, incident reports without log data),
-  use incident-rca-specialist instead.
 
-  Triggers: "analyze this log", "find the root cause", "debug this error",
-  "why is this failing", "log analysis",
-  "what caused this crash", "troubleshoot this issue"
 ---
 
 # Log Debugger

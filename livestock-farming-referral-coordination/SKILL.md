@@ -1,8 +1,6 @@
 ---
 name: livestock-farming-referral-coordination
-description: |
-  Refer meat, milk and egg buyers and the food chain onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a livestock farmer needs a referral & coordination for meat, milk and egg buyers and the food chain in farms and livestock units.
+description: Refer meat, milk and egg buyers and the food chain onward and coordinate with other professionals and services. TRIGGERS - Use when a livestock farmer needs a referral & coordination for meat, milk and egg buyers and the food chain in farms and livestock units.
 category: Livestock Farming
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: model-release-form
-description: |
-  Create model release forms and processes.
-  TRIGGERS - Use when user needs help with model-release-form related tasks.
+description: Create model release forms and processes. TRIGGERS - Use when user needs help with model-release-form related tasks.
 category: Photography
 version: 1.0
 ---

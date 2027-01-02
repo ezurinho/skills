@@ -1,16 +1,11 @@
 ---
 name: maintainx-enterprise-rbac
-description: 'Configure enterprise role-based access control for MaintainX integrations.
+description: "'Configure enterprise role-based access control for MaintainX integrations. Use when implementing SSO, managing organization-level permissions, or setting up enterprise access controls with MaintainX. Trigger with phrases like \"maintainx rbac\", \"maintainx sso\", \"maintainx enterprise\", \"maintainx permissions\", \"maintainx roles\". '"
 
-  Use when implementing SSO, managing organization-level permissions,
 
-  or setting up enterprise access controls with MaintainX.
 
-  Trigger with phrases like "maintainx rbac", "maintainx sso",
 
-  "maintainx enterprise", "maintainx permissions", "maintainx roles".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 1.12.0
 license: MIT

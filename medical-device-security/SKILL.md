@@ -1,8 +1,6 @@
 ---
 name: medical-device-security
-description: |
-  Design medical device security programs.
-  TRIGGERS - Use when user needs help with medical-device-security related tasks.
+description: Design medical device security programs. TRIGGERS - Use when user needs help with medical-device-security related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,11 +1,7 @@
 ---
 name: kerberos
 version: 1.0.0
-description: >
-  Kerberos network authentication protocol reference. Ticket-based
-  SSO used by Active Directory. Covers TGT/TGS flow, krb5.conf,
-  kinit/klist/kdestroy commands, keytab management, KDC setup,
-  SSH/Apache/Nginx integration, AD realm join, and debugging.
+description: Kerberos network authentication protocol reference. Ticket-based SSO used by Active Directory. Covers TGT/TGS flow, krb5.conf, kinit/klist/kdestroy commands, keytab management, KDC setup, SSH/Apache/Nginx integration, AD realm join, and debugging.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

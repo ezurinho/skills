@@ -1,8 +1,6 @@
 ---
 name: monologue-writer
-description: |
-  Write monologues for performances and presentations.
-  TRIGGERS - Use when user needs help with monologue-writer related tasks.
+description: Write monologues for performances and presentations. TRIGGERS - Use when user needs help with monologue-writer related tasks.
 category: Media
 version: 1.0
 ---

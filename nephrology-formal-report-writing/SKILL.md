@@ -1,8 +1,6 @@
 ---
 name: nephrology-formal-report-writing
-description: |
-  Write formal reports as a nephrologist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a nephrologist needs a formal report writing for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Write formal reports as a nephrologist that stand up to scrutiny from any reader. TRIGGERS - Use when a nephrologist needs a formal report writing for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

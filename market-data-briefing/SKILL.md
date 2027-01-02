@@ -1,9 +1,6 @@
 ---
 name: market-data-briefing
-description: >-
-  Writes a pre-session market briefing from quotes and headlines the user or a
-  data connector supplies. Use when the user asks for a morning brief, a session
-  outlook, or a note on what the market just did.
+description: Writes a pre-session market briefing from quotes and headlines the user or a data connector supplies. Use when the user asks for a morning brief, a session outlook, or a note on what the market just did.
 license: Apache-2.0
 compatibility: >-
   Uses quotes the user pastes or a market-data connector they have authorized.

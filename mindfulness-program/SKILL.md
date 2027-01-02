@@ -1,8 +1,6 @@
 ---
 name: mindfulness-program
-description: |
-  Design mindfulness programs.
-  TRIGGERS - Use when user needs help with mindfulness-program related tasks.
+description: Design mindfulness programs. TRIGGERS - Use when user needs help with mindfulness-program related tasks.
 category: Personal Development
 version: 1.0
 ---

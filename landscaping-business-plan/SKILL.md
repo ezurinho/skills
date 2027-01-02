@@ -1,8 +1,6 @@
 ---
 name: landscaping-business-plan
-description: |
-  Plan landscaping businesses.
-  TRIGGERS - Use when user needs help with landscaping-business-plan related tasks.
+description: Plan landscaping businesses. TRIGGERS - Use when user needs help with landscaping-business-plan related tasks.
 category: Skilled Trades
 version: 1.0
 ---

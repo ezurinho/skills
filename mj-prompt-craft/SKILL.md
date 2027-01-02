@@ -1,15 +1,6 @@
 ---
 name: mj-prompt-craft
-description: >
-  Master skill for writing cinematic, production-grade Midjourney prompts that generate
-  photorealistic, film-quality images. Use this skill whenever the user asks to write,
-  generate, improve, or critique a Midjourney prompt — or when they want to plan a visual
-  sequence, storyboard, or frame-by-frame image breakdown for any creative production
-  (ads, films, music videos, editorial shoots, AI pipelines). Also trigger when user says
-  "write me a prompt", "MJ prompt", "image prompt", "generate this scene", "describe
-  this shot", or asks for visual consistency across multiple frames. This skill encodes
-  principles extracted from real high-output MJ production work — not generic advice.
-  Always use it over improvising prompt structure.
+description: Master skill for writing cinematic, production-grade Midjourney prompts that generate photorealistic, film-quality images. Use this skill whenever the user asks to write, generate, improve, or critique a Midjourney prompt — or when they want to plan a visual sequence, storyboard, or frame-by-frame image breakdown for any creative production (ads, films, music videos, editorial shoots, AI pipelines). Also trigger when user says "write me a prompt", "MJ prompt", "image prompt", "generate this scene", "describe this shot", or asks for visual consistency across multiple frames. This skill encodes principles extracted from real high-output MJ production work — not generic advice. Always use it over improvising prompt structure.
 ---
 
 # MJ Prompt Craft — Cinematic Production Standard

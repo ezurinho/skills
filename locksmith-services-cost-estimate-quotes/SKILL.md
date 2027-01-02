@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a locksmith.
-  TRIGGERS - Use when a locksmith needs a cost estimates & quotes for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Build transparent, defensible cost estimates and quotes as a locksmith. TRIGGERS - Use when a locksmith needs a cost estimates & quotes for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

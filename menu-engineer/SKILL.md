@@ -1,9 +1,6 @@
 ---
 name: menu-engineer
-description: >-
-  Optimize menu pricing, placement, and item mix to maximize profitability.
-  Uses menu engineering frameworks to analyze item performance by popularity
-  and margin, then recommends pricing tweaks, repositioning, and removals.
+description: Optimize menu pricing, placement, and item mix to maximize profitability. Uses menu engineering frameworks to analyze item performance by popularity and margin, then recommends pricing tweaks, repositioning, and removals.
 metadata:
   author: cosmicstack-labs
   version: 1.0.0

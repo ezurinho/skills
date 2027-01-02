@@ -1,17 +1,6 @@
 ---
 name: lead-service-objection
-description: >
-  Use when objection handling, handle pushback, price pushback,
-  rebuttal script, 异议处理, 客户反对, 应对话术, price too high, MOQ
-  objection, quality concern, existing supplier objection, supplier
-  displacement reply, or buyer asks why switch suppliers, including
-  phase 10 sales of this repo's lead run. Reframe buyer objections as
-  buying triggers and write bilingual Acknowledge-Reframe-Prove-Pivot
-  scripts plus a sourced trust narrative and lock-in, under
-  deliverables/lead/10-sales/objection-handling.md. Read the ledger
-  product_context first; invent no proof, ROI, or case studies. Not
-  for buyer-psychology scene analysis, quotation drafting,
-  product-knowledge playbooks, or phase navigation.
+description: Use when objection handling, handle pushback, price pushback, rebuttal script, 异议处理, 客户反对, 应对话术, price too high, MOQ objection, quality concern, existing supplier objection, supplier displacement reply, or buyer asks why switch suppliers, including phase 10 sales of this repo's lead run. Reframe buyer objections as buying triggers and write bilingual Acknowledge-Reframe-Prove-Pivot scripts plus a sourced trust narrative and lock-in, under deliverables/lead/10-sales/objection-handling.md. Read the ledger product_context first; invent no proof, ROI, or case studies. Not for buyer-psychology scene analysis, quotation drafting, product-knowledge playbooks, or phase navigation.
 ---
 
 # 异议处理（购买触发点）

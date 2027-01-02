@@ -2,7 +2,7 @@
 name: magento-multi-store
 description: "Configure multiple websites and store views in Magento with shared or scoped catalogs, separate URL structures, and store-specific settings"
 category: platform-magento
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [magento, multi-store, multi-website, store-scope, catalog, shared-catalog, b2b, scoped-config]

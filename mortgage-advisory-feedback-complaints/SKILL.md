@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-feedback-complaints
-description: |
-  Collect feedback from home buyers and homeowners and handle complaints fairly and visibly.
-  TRIGGERS - Use when a mortgage adviser needs a feedback & complaints handling for home buyers and homeowners in advice firms, branches and online.
+description: Collect feedback from home buyers and homeowners and handle complaints fairly and visibly. TRIGGERS - Use when a mortgage adviser needs a feedback & complaints handling for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

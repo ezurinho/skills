@@ -1,16 +1,11 @@
 ---
 name: lindy-local-dev-loop
-description: 'Set up local development workflow for testing Lindy AI agent integrations.
+description: "'Set up local development workflow for testing Lindy AI agent integrations. Use when building webhook receivers, testing agent callbacks, or iterating on Lindy-connected applications locally. Trigger with phrases like \"lindy local dev\", \"lindy development\", \"test lindy locally\", \"lindy webhook local\". '"
 
-  Use when building webhook receivers, testing agent callbacks,
 
-  or iterating on Lindy-connected applications locally.
 
-  Trigger with phrases like "lindy local dev", "lindy development",
 
-  "test lindy locally", "lindy webhook local".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*), Bash(npx:*)
 version: 1.20.0
 license: MIT

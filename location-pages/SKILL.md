@@ -1,5 +1,5 @@
 ---
-name: seo-15-location-pages
+name: location-pages
 description: Location pages (SEO). Use when the request involves: location x service. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

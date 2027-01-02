@@ -1,16 +1,6 @@
 ---
 name: local-codex
-description: >-
-  Launches and manages the local OpenAI Codex CLI as a non-interactive coding sub-agent via ChatGPT
-  OAuth, never API keys. Use to delegate coding tasks to Codex, run codex exec, generate or
-  refactor code, or get a Codex code review; phrases like 'codex', 'run codex', 'codex exec',
-  'delegate to codex'. Also route here for local Codex upgrades (including prereleases),
-  shared app-server daemon lifecycle and fault recovery:
-  daemon restart, Codex hooks or spawns failing with 'Too many open files', fd exhaustion
-  diagnostics; phrases like 'codex daemon', 'daemon 重启', 'Too many open files',
-  'Automatic reconnect timed out', or multiple Codex tabs losing the server.
-  Use for Codex account switching when an existing session still uses the previous login
-  or reports a usage limit after a switch.
+description: "Launches and manages the local OpenAI Codex CLI as a non-interactive coding sub-agent via ChatGPT OAuth, never API keys. Use to delegate coding tasks to Codex, run codex exec, generate or refactor code, or get a Codex code review; phrases like 'codex', 'run codex', 'codex exec', 'delegate to codex'. Also route here for local Codex upgrades (including prereleases), shared app-server daemon lifecycle and fault recovery: daemon restart, Codex hooks or spawns failing with 'Too many open files', fd exhaustion diagnostics; phrases like 'codex daemon', 'daemon 重启', 'Too many open files', 'Automatic reconnect timed out', or multiple Codex tabs losing the server. Use for Codex account switching when an existing session still uses the previous login or reports a usage limit after a switch."
 ---
 
 # Local Codex

@@ -1,8 +1,6 @@
 ---
 name: live-sound-checklist
-description: |
-  Create live sound checklists for performances.
-  TRIGGERS - Use when user needs help with live-sound-checklist related tasks.
+description: Create live sound checklists for performances. TRIGGERS - Use when user needs help with live-sound-checklist related tasks.
 category: Music & Audio
 version: 1.0
 ---

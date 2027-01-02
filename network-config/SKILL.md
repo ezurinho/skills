@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Networkmanager
+name: network-config
 description: "A powerful open-source tool for managing networks and troubleshooting network problems! network-config, c#, aws-ssm, dns, dns-lookup, icmp."
 ---
 

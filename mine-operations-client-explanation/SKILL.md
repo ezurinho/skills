@@ -1,8 +1,6 @@
 ---
 name: mine-operations-client-explanation
-description: |
-  Explain complex mine operations manager matters to mining companies and mineral buyers in plain, honest language.
-  TRIGGERS - Use when a mine operations manager needs a client explanation & communication guide for mining companies and mineral buyers in mines and processing plants.
+description: Explain complex mine operations manager matters to mining companies and mineral buyers in plain, honest language. TRIGGERS - Use when a mine operations manager needs a client explanation & communication guide for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

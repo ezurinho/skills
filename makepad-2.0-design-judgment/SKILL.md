@@ -1,15 +1,6 @@
 ---
 name: makepad-2.0-design-judgment
-description: |
-  CRITICAL: Entry-level skill for Makepad 2.0 GUI development.
-  This is the FIRST skill to load for any Makepad task — it provides design
-  judgment anchors ABOVE the other 13 Makepad 2.0 skills.
-  Triggers on: makepad, makepad app, makepad project, makepad design,
-  live_design!, app_main!, script_mod!, Cx, WidgetRef, Widget,
-  makepad-widgets, makepad architecture, makepad how to,
-  "how should I", "should I use", "what's the best way",
-  makepad 架构, makepad 设计, makepad 怎么做, makepad 最佳实践,
-  组件拆分, 状态管理, 数据流, 渲染思维
+description: "CRITICAL: Entry-level skill for Makepad 2.0 GUI development. This is the FIRST skill to load for any Makepad task — it provides design judgment anchors ABOVE the other 13 Makepad 2.0 skills. Triggers on: makepad, makepad app, makepad project, makepad design, live_design!, app_main!, script_mod!, Cx, WidgetRef, Widget, makepad-widgets, makepad architecture, makepad how to, \"how should I\", \"should I use\", \"what's the best way\", makepad 架构, makepad 设计, makepad 怎么做, makepad 最佳实践, 组件拆分, 状态管理, 数据流, 渲染思维"
 ---
 
 # Makepad 2.0 Design Judgment Skill

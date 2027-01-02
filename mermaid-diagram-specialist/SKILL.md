@@ -1,9 +1,7 @@
 ---
 name: mermaid-diagram-specialist
 category: developer-tools
-description:
-  Mermaid diagram specialist for creating flowcharts, sequence diagrams, ERDs,
-  and architecture visualizations
+description: Mermaid diagram specialist for creating flowcharts, sequence diagrams, ERDs, and architecture visualizations
 usage:
   Use when creating technical documentation, visualizing workflows, documenting
   architecture, or explaining system design

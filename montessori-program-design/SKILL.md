@@ -1,8 +1,6 @@
 ---
 name: montessori-program-design
-description: |
-  Design Montessori programs.
-  TRIGGERS - Use when user needs help with montessori-program-design related tasks.
+description: Design Montessori programs. TRIGGERS - Use when user needs help with montessori-program-design related tasks.
 category: Childcare
 version: 1.0
 ---

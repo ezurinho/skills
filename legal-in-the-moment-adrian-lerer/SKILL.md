@@ -1,5 +1,5 @@
 ---
-name: legal-in-the-moment
+name: legal-in-the-moment-adrian-lerer
 description: "Draft a concise, grounded response when a lawyer needs to answer a client, court objection, negotiation point or WhatsApp message now. Also use when the surrounding matter makes the legal context clear and the user says the client is waiting, what do I say now, can we accept this, or help me reply, without naming the legal domain. Do not trigger on unrelated everyday replies, proofreading alone or requests for a full opinion. Drafting does not authorize sending or replace source verification and professional review."
 license: CC-BY-SA-4.0
 ---

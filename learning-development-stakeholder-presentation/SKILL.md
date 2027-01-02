@@ -1,8 +1,6 @@
 ---
 name: learning-development-stakeholder-presentation
-description: |
-  Present learning and development specialist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a learning and development specialist needs a stakeholder presentation for employees and organisational leaders in organisations across all sectors.
+description: Present learning and development specialist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a learning and development specialist needs a stakeholder presentation for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

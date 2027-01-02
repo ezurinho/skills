@@ -1,17 +1,6 @@
 ---
 name: lov-any2pdf
-description: >
-  Convert Markdown documents to professionally typeset PDF files with reportlab.
-  Handles CJK/Latin mixed text, fenced code blocks, tables, blockquotes, Obsidian
-  callouts, inline images, emoji fallback, LaTeX-style formulas, cover pages,
-  clickable TOC, PDF bookmarks, watermarks, and page numbers. Supports multiple
-  color themes (Configurable Academic, Nord, GitHub Light, Solarized, etc.) and is
-  battle-tested for Chinese technical reports. Use this skill whenever the user
-  wants to turn a .md file into a styled PDF, generate a report PDF from markdown,
-  or create a print-ready document from markdown content — especially if CJK
-  characters, code blocks, or tables are involved. Also trigger when the user
-  mentions "markdown to PDF", "md2pdf", "any2pdf", "md转pdf", "报告生成", or asks for a "typeset" or
-  "professionally formatted" PDF from markdown source.
+description: Convert Markdown documents to professionally typeset PDF files with reportlab. Handles CJK/Latin mixed text, fenced code blocks, tables, blockquotes, Obsidian callouts, inline images, emoji fallback, LaTeX-style formulas, cover pages, clickable TOC, PDF bookmarks, watermarks, and page numbers. Supports multiple color themes (Configurable Academic, Nord, GitHub Light, Solarized, etc.) and is battle-tested for Chinese technical reports. Use this skill whenever the user wants to turn a .md file into a styled PDF, generate a report PDF from markdown, or create a print-ready document from markdown content — especially if CJK characters, code blocks, or tables are involved. Also trigger when the user mentions "markdown to PDF", "md2pdf", "any2pdf", "md转pdf", "报告生成", or asks for a "typeset" or "professionally formatted" PDF from markdown source.
 license: MIT
 compatibility: >
   Requires Python 3.8+ and reportlab (`pip install reportlab`).

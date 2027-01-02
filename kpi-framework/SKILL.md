@@ -1,8 +1,6 @@
 ---
 name: kpi-framework
-description: |
-  Design KPI frameworks with hierarchies.
-  TRIGGERS - Use when user needs help with kpi-framework related tasks.
+description: Design KPI frameworks with hierarchies. TRIGGERS - Use when user needs help with kpi-framework related tasks.
 category: Data & Analytics
 version: 1.0
 ---

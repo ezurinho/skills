@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a massage therapist meets in clinics, spas and sports settings.
-  TRIGGERS - Use when a massage therapist needs a troubleshooting & problem solving for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Diagnose and resolve common problems a massage therapist meets in clinics, spas and sports settings. TRIGGERS - Use when a massage therapist needs a troubleshooting & problem solving for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: mobile-weak-crypto
-description: >
-  Detects weak or misconfigured cryptography in mobile apps (Android/iOS). Trigger on: hardcoded keys,
-  ECB mode, DES, 3DES, RC4, MD5, SHA-1, SecureRandom misuse, static IV, reused IV, Math.random,
-  arc4random, CommonCrypto, CryptoKit, Android Keystore, SecKey, AES-ECB, RSA without OAEP,
-  insufficient key size, predictable seed, insecure key storage, broken hash, PBKDF2 iteration count.
-  Covers MASVS-CRYPTO-1 (algorithm choice) and MASVS-CRYPTO-2 (key management).
+description: "Detects weak or misconfigured cryptography in mobile apps (Android/iOS). Trigger on: hardcoded keys, ECB mode, DES, 3DES, RC4, MD5, SHA-1, SecureRandom misuse, static IV, reused IV, Math.random, arc4random, CommonCrypto, CryptoKit, Android Keystore, SecKey, AES-ECB, RSA without OAEP, insufficient key size, predictable seed, insecure key storage, broken hash, PBKDF2 iteration count. Covers MASVS-CRYPTO-1 (algorithm choice) and MASVS-CRYPTO-2 (key management)."
 license: MIT
 compatibility: Designed for Claude Code. jadx, apktool, MobSF, objection, Frida, semgrep recommended.
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: multicultural-communication
-description: |
-  Design multicultural communications.
-  TRIGGERS - Use when user needs help with multicultural-communication related tasks.
+description: Design multicultural communications. TRIGGERS - Use when user needs help with multicultural-communication related tasks.
 category: Communications
 version: 1.0
 ---

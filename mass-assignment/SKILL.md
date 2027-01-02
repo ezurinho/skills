@@ -1,13 +1,6 @@
 ---
 name: mass-assignment
-description: >
-  Use when testing APIs and web frameworks for mass assignment vulnerabilities where
-  user-controlled request body fields are bound directly to model attributes without
-  a field allowlist. Trigger on: ORM update/create endpoints, REST APIs accepting JSON
-  body, Rails strong parameters, Django model forms, Laravel fillable/guarded, Node.js
-  Mongoose/Sequelize, PUT/PATCH requests, registration endpoints, profile update endpoints,
-  GraphQL mutations. Detects privilege escalation via role/admin/isAdmin fields, plan
-  upgrades via subscription fields, and horizontal access via ownerId/userId injection.
+description: "Use when testing APIs and web frameworks for mass assignment vulnerabilities where user-controlled request body fields are bound directly to model attributes without a field allowlist. Trigger on: ORM update/create endpoints, REST APIs accepting JSON body, Rails strong parameters, Django model forms, Laravel fillable/guarded, Node.js Mongoose/Sequelize, PUT/PATCH requests, registration endpoints, profile update endpoints, GraphQL mutations. Detects privilege escalation via role/admin/isAdmin fields, plan upgrades via subscription fields, and horizontal access via ownerId/userId injection."
 license: Apache-2.0
 compatibility: Designed for Claude Code. Tools: Burp Suite.
 metadata:

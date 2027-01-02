@@ -1,8 +1,6 @@
 ---
 name: mine-operations-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a mine operations manager in mines and processing plants.
-  TRIGGERS - Use when a mine operations manager needs a scheduling & workload management for mining companies and mineral buyers in mines and processing plants.
+description: Plan schedules, caseloads and turnaround times for a mine operations manager in mines and processing plants. TRIGGERS - Use when a mine operations manager needs a scheduling & workload management for mining companies and mineral buyers in mines and processing plants.
 category: Mine Operations
 license: MIT
 version: 1.0

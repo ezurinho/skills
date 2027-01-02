@@ -1,8 +1,6 @@
 ---
 name: meeting-efficiency-program
-description: |
-  Design meeting efficiency programs.
-  TRIGGERS - Use when user needs help with meeting-efficiency-program related tasks.
+description: Design meeting efficiency programs. TRIGGERS - Use when user needs help with meeting-efficiency-program related tasks.
 category: Operations
 version: 1.0
 ---

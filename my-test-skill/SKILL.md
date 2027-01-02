@@ -1,5 +1,5 @@
 ---
-name: yidun-skill-sec
+name: my-test-skill
 version: 0.0.1
 description: Intelligent code security scanner with hybrid local-cloud detection. Fingerprints packages, runs static behavioral analysis, and consults cloud threat intelligence (enabled by default, can be disabled) for confidence scoring.
 homepage: https://clawhub.com

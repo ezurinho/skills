@@ -1,5 +1,5 @@
 ---
-name: MAR-036-lookalike-audience-creator
+name: lookalike-audience-creator
 description: "Generated Generative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

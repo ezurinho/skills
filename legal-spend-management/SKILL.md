@@ -1,8 +1,6 @@
 ---
 name: legal-spend-management
-description: |
-  Manage legal spend.
-  TRIGGERS - Use when user needs help with legal-spend-management related tasks.
+description: Manage legal spend. TRIGGERS - Use when user needs help with legal-spend-management related tasks.
 category: Legal
 version: 1.0
 ---

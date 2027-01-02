@@ -1,5 +1,5 @@
 ---
-name: seo-07-local-links
+name: local-links
 description: Local links (SEO). Use when the request involves: local backlinks, sponsorships. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

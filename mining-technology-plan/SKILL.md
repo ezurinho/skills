@@ -1,8 +1,6 @@
 ---
 name: mining-technology-plan
-description: |
-  Plan mining technology adoption.
-  TRIGGERS - Use when user needs help with mining-technology-plan related tasks.
+description: Plan mining technology adoption. TRIGGERS - Use when user needs help with mining-technology-plan related tasks.
 category: Mining
 version: 1.0
 ---

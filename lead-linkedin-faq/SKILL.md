@@ -1,16 +1,6 @@
 ---
 name: lead-linkedin-faq
-description: >
-  Use when writing a FAQ post, Q&A post, LinkedIn FAQ, common buyer
-  questions, frequently asked questions, 常见问题帖子, 买家问答帖子,
-  FAQ内容, or a factual answer on MOQ, sample policy, lead time, payment
-  terms, packaging standards, or shipping damage prevention, including
-  phase 8 LinkedIn of this repo's lead run. Read approved ICP; brainstorm
-  questions buyers actually ask; write one Structure 14 post (Hook, FAQ,
-  Concise Answer, more-detail offer, CTA) to deliverables/lead/08-linkedin/.
-  Use linkedin-post-guidelines for length, four styles, and soft-sell.
-  Invent no policies or statistics. Not for buyer-concern empathy posts,
-  mythbust, education tips, or phase navigation.
+description: Use when writing a FAQ post, Q&A post, LinkedIn FAQ, common buyer questions, frequently asked questions, 常见问题帖子, 买家问答帖子, FAQ内容, or a factual answer on MOQ, sample policy, lead time, payment terms, packaging standards, or shipping damage prevention, including phase 8 LinkedIn of this repo's lead run. Read approved ICP; brainstorm questions buyers actually ask; write one Structure 14 post (Hook, FAQ, Concise Answer, more-detail offer, CTA) to deliverables/lead/08-linkedin/. Use linkedin-post-guidelines for length, four styles, and soft-sell. Invent no policies or statistics. Not for buyer-concern empathy posts, mythbust, education tips, or phase navigation.
 ---
 
 # LinkedIn FAQ 帖（Structure 14）

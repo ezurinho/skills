@@ -1,10 +1,6 @@
 ---
 name: kpi-designer
-description: |
-  KPI体系設計とOKR策定支援スキル。ビジネス目標に整合したKPI設計、バランススコアカード、OKRフレームワーク、
-  ダッシュボード設計を提供。SMART原則、リーディング/ラギング指標の選定を支援。
-  Use when designing KPI frameworks, implementing OKR methodology, or creating performance measurement systems.
-  Triggers: "KPI design", "OKR", "performance metrics", "balanced scorecard", "dashboard design", "measurement framework".
+description: "KPI体系設計とOKR策定支援スキル。ビジネス目標に整合したKPI設計、バランススコアカード、OKRフレームワーク、 ダッシュボード設計を提供。SMART原則、リーディング/ラギング指標の選定を支援。 Use when designing KPI frameworks, implementing OKR methodology, or creating performance measurement systems. Triggers: \"KPI design\", \"OKR\", \"performance metrics\", \"balanced scorecard\", \"dashboard design\", \"measurement framework\"."
 ---
 
 # KPI Designer（KPI体系設計支援）

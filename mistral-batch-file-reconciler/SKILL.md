@@ -1,14 +1,6 @@
 ---
 name: mistral-batch-file-reconciler
-description: |
-  Capture Mistral batch jobs and stored files read-only, audit them and reconcile
-  them with the application's own job ledger: jobs past their own timeout, partial
-  failures, jobs the app lost track of, ledger jobs missing at the provider, files
-  with no expiry, Workspace-wide files and orphaned batch inputs, for a human to
-  review. Use when a batch job looks stuck,
-  results are incomplete, files pile up, or after an incident. Trigger with
-  "Mistral batch job is stuck", "reconcile our Mistral batch jobs" or "which Mistral
-  files can we clean up?".
+description: "Capture Mistral batch jobs and stored files read-only, audit them and reconcile them with the application's own job ledger: jobs past their own timeout, partial failures, jobs the app lost track of, ledger jobs missing at the provider, files with no expiry, Workspace-wide files and orphaned batch inputs, for a human to review. Use when a batch job looks stuck, results are incomplete, files pile up, or after an incident. Trigger with \"Mistral batch job is stuck\", \"reconcile our Mistral batch jobs\" or \"which Mistral files can we clean up?\"."
 allowed-tools: Read, Bash(python3:*), Bash(date:*), Bash(mkdir:*)
 version: 2.1.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

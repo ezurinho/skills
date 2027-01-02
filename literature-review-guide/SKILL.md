@@ -1,8 +1,6 @@
 ---
 name: literature-review-guide
-description: |
-  Guide literature reviews.
-  TRIGGERS - Use when user needs help with literature-review-guide related tasks.
+description: Guide literature reviews. TRIGGERS - Use when user needs help with literature-review-guide related tasks.
 category: Science & Research
 version: 1.0
 ---

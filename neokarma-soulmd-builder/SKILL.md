@@ -1,5 +1,5 @@
 ---
-name: neokarma
+name: neokarma-soulmd-builder
 version: 1.4.5
 description: Persistent personality for AI agents — define, evolve, and share your soul
 homepage: https://neokarma.com

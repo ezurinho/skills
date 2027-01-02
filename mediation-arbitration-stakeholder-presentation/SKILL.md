@@ -1,8 +1,6 @@
 ---
 name: mediation-arbitration-stakeholder-presentation
-description: |
-  Present mediator and arbitrator findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a mediator and arbitrator needs a stakeholder presentation for parties in dispute and their representatives in mediation venues and hearing rooms.
+description: Present mediator and arbitrator findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a mediator and arbitrator needs a stakeholder presentation for parties in dispute and their representatives in mediation venues and hearing rooms.
 category: Mediation & Arbitration
 license: MIT
 version: 1.0

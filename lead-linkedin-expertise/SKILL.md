@@ -1,17 +1,6 @@
 ---
 name: lead-linkedin-expertise
-description: >
-  Use when LinkedIn expertise post, market access knowledge, export
-  compliance, shipping expertise, trade documentation, compliance post,
-  regulations post, 出口专业知识, 市场准入帖子, or 贸易合规帖子, including
-  CE marking, UL, HS codes, Incoterms, letters of credit, customs
-  documents, fumigation, or regional certification, as phase 8 LinkedIn
-  of this repo's lead run. Distinct from education tips, trend authority
-  posts, and factory behind-the-scenes. Brainstorm then write a Structure
-  12 post to deliverables/lead/08-linkedin/. Verify every regulation;
-  claim only what product context supports. Draft only; the user
-  publishes. Not for product how-tos, trend analysis, or sending the
-  post.
+description: Use when LinkedIn expertise post, market access knowledge, export compliance, shipping expertise, trade documentation, compliance post, regulations post, 出口专业知识, 市场准入帖子, or 贸易合规帖子, including CE marking, UL, HS codes, Incoterms, letters of credit, customs documents, fumigation, or regional certification, as phase 8 LinkedIn of this repo's lead run. Distinct from education tips, trend authority posts, and factory behind-the-scenes. Brainstorm then write a Structure 12 post to deliverables/lead/08-linkedin/. Verify every regulation; claim only what product context supports. Draft only; the user publishes. Not for product how-tos, trend analysis, or sending the post.
 ---
 
 # LinkedIn 专业帖（市场准入）

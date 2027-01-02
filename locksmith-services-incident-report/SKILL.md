@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-incident-report
-description: |
-  Respond to, record and learn from incidents involving homeowners, businesses and vehicle owners in clients' premises and vehicles.
-  TRIGGERS - Use when a locksmith needs a incident reporting & response for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Respond to, record and learn from incidents involving homeowners, businesses and vehicle owners in clients' premises and vehicles. TRIGGERS - Use when a locksmith needs a incident reporting & response for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

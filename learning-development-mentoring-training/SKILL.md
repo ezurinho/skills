@@ -1,8 +1,6 @@
 ---
 name: learning-development-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe learning and development specialist practice.
-  TRIGGERS - Use when a learning and development specialist needs a mentoring & training junior staff for employees and organisational leaders in organisations across all sectors.
+description: Train and mentor junior colleagues toward competent, safe learning and development specialist practice. TRIGGERS - Use when a learning and development specialist needs a mentoring & training junior staff for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

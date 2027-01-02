@@ -1,8 +1,6 @@
 ---
 name: nephrology-feedback-complaints
-description: |
-  Collect feedback from patients with kidney disease, including dialysis patients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a nephrologist needs a feedback & complaints handling for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Collect feedback from patients with kidney disease, including dialysis patients and handle complaints fairly and visibly. TRIGGERS - Use when a nephrologist needs a feedback & complaints handling for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

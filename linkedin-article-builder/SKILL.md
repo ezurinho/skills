@@ -1,5 +1,5 @@
 ---
-name: MAR-079-linkedin-article-builder
+name: linkedin-article-builder
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

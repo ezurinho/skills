@@ -1,8 +1,6 @@
 ---
 name: mobile-testing-strategy
-description: |
-  Design mobile app testing strategies.
-  TRIGGERS - Use when user needs help with mobile-testing-strategy related tasks.
+description: Design mobile app testing strategies. TRIGGERS - Use when user needs help with mobile-testing-strategy related tasks.
 category: Development
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: mechanical-engineering-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a mechanical engineer in design offices, factories and test facilities.
-  TRIGGERS - Use when a mechanical engineer needs a scheduling & workload management for manufacturing and product clients in design offices, factories and test facilities.
+description: Plan schedules, caseloads and turnaround times for a mechanical engineer in design offices, factories and test facilities. TRIGGERS - Use when a mechanical engineer needs a scheduling & workload management for manufacturing and product clients in design offices, factories and test facilities.
 category: Mechanical Engineering
 license: MIT
 version: 1.0

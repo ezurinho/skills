@@ -1,8 +1,6 @@
 ---
 name: learning-development-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with employees and organisational leaders.
-  TRIGGERS - Use when a learning and development specialist needs a records & documentation for employees and organisational leaders in organisations across all sectors.
+description: Create and maintain accurate, auditable records for work with employees and organisational leaders. TRIGGERS - Use when a learning and development specialist needs a records & documentation for employees and organisational leaders in organisations across all sectors.
 category: Learning & Development
 license: MIT
 version: 1.0

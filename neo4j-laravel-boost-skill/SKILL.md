@@ -1,12 +1,6 @@
 ---
 name: neo4j-laravel-boost-skill
-description: Use when adding Neo4j MCP tools and app knowledge graph to Laravel 12/13 via
-  neo4j/laravel-boost — container:graph, neo4j-boost:setup/doctor/cursor-config, driver/STDIO/HTTP
-  transport, get-schema/read-cypher/write-cypher, get-class-dependency-graph, contribute-graph-knowledge.
-  Does NOT handle neo4j-php/neo4j-laravel app data access (DB::connection, Neo4jModel, migrations) —
-  out of scope for this skill; use package docs or neo4j-driver-php-skill for raw ClientBuilder.
-  Does NOT handle Cypher query authoring — use neo4j-cypher-skill.
-  Does NOT handle standalone MCP server setup — use neo4j-mcp-skill.
+description: Use when adding Neo4j MCP tools and app knowledge graph to Laravel 12/13 via neo4j/laravel-boost — container:graph, neo4j-boost:setup/doctor/cursor-config, driver/STDIO/HTTP transport, get-schema/read-cypher/write-cypher, get-class-dependency-graph, contribute-graph-knowledge. Does NOT handle neo4j-php/neo4j-laravel app data access (DB::connection, Neo4jModel, migrations) — out of scope for this skill; use package docs or neo4j-driver-php-skill for raw ClientBuilder. Does NOT handle Cypher query authoring — use neo4j-cypher-skill. Does NOT handle standalone MCP server setup — use neo4j-mcp-skill.
 version: 1.0.1
 allowed-tools: Bash
 ---

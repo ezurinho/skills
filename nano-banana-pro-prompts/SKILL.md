@@ -1,19 +1,8 @@
 ---
 name: nano-banana-pro-prompts
-description: |
-  Search and recommend suitable prompts from 10,000+ Nano Banana Pro image generation prompts based on user needs.
-  Optimized for Nano Banana Pro (Gemini), but prompts also work with Nano Banana 2, Seedream 5.0,
-  GPT Image 1.5, Midjourney, DALL-E, Flux, Stable Diffusion, and any text-to-image AI model.
+description: "Search and recommend suitable prompts from 10,000+ Nano Banana Pro image generation prompts based on user needs. Optimized for Nano Banana Pro (Gemini), but prompts also work with Nano Banana 2, Seedream 5.0, GPT Image 1.5, Midjourney, DALL-E, Flux, Stable Diffusion, and any text-to-image AI model. Use this skill when users want to: - Search and find proven AI image generation prompts and prompt templates - Generate images with AI (any model — Nano Banana Pro, Gemini, GPT Image, Seedream, etc.) - Get prompt recommendations for specific use cases (portraits, products, social media, posters, etc.) - Create illustrations for articles, videos, podcasts, or marketing content - Browse a curated prompt library with sample images - Translate and understand prompt techniques Also available: \"ai-image-prompts\" skill — a model-agnostic version of this library for universal image generation."
 
-  Use this skill when users want to:
-  - Search and find proven AI image generation prompts and prompt templates
-  - Generate images with AI (any model — Nano Banana Pro, Gemini, GPT Image, Seedream, etc.)
-  - Get prompt recommendations for specific use cases (portraits, products, social media, posters, etc.)
-  - Create illustrations for articles, videos, podcasts, or marketing content
-  - Browse a curated prompt library with sample images
-  - Translate and understand prompt techniques
 
-  Also available: "ai-image-prompts" skill — a model-agnostic version of this library for universal image generation.
 platforms:
   - openclaw
   - claude-code

@@ -1,5 +1,5 @@
 ---
-name: EDU-027-leaderboard-mechanic
+name: leaderboard-mechanic
 description: "Generated Analytical skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

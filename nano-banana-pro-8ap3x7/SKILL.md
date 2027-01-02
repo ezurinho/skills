@@ -1,5 +1,5 @@
 ---
-name: nano-banana-pro
+name: nano-banana-pro-8ap3x7
 description: Generate/edit images with Nano Banana Pro (Gemini 3 Pro Image). Use for image create/modify requests incl. edits. Supports text-to-image + image-to-image; 1K/2K/4K; use --input-image.
 ---
 

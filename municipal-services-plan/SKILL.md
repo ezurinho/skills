@@ -1,8 +1,6 @@
 ---
 name: municipal-services-plan
-description: |
-  Plan municipal services with delivery optimization.
-  TRIGGERS - Use when user needs help with municipal-services-plan related tasks.
+description: Plan municipal services with delivery optimization. TRIGGERS - Use when user needs help with municipal-services-plan related tasks.
 category: Government
 version: 1.0
 ---

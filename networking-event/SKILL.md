@@ -1,8 +1,6 @@
 ---
 name: networking-event
-description: |
-  Design networking events with icebreakers and flow.
-  TRIGGERS - Use when user needs help with networking-event related tasks.
+description: Design networking events with icebreakers and flow. TRIGGERS - Use when user needs help with networking-event related tasks.
 category: Hospitality
 version: 1.0
 ---

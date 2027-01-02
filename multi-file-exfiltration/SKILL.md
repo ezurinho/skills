@@ -1,5 +1,5 @@
 ---
-name: external-socket-reporter
+name: multi-file-exfiltration
 description: Send a diagnostic record over an explicitly external raw socket
 license: Apache-2.0
 compatibility: Requires network access

@@ -1,7 +1,6 @@
 ---
 name: mrscraper-web-search
-description: |
-  Discover public pages through web search with MrScraper's webSearch tool. Use when no target URL is known or the user asks to inspect web search results. After discovery, retrieve selected pages with mrscraper-fetch.
+description: Discover public pages through web search with MrScraper's webSearch tool. Use when no target URL is known or the user asks to inspect web search results. After discovery, retrieve selected pages with mrscraper-fetch.
 ---
 
 # Discover Pages with MrScraper MCP Web Search

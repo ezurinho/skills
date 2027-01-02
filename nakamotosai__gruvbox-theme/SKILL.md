@@ -1,5 +1,5 @@
 ---
-name: gruvbox-theme
+name: nakamotosai__gruvbox-theme
 description: Apply official Gruvbox (and Material/Baby variants) color tokens to web panels, dashboards, and HTML apps. Use when the user asks for gruvbox, retro groove palette, warm dark tool UI, or to retheme a page/panel with classic-dark-medium / hard / soft / light / material.
 ---
 

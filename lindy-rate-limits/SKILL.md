@@ -1,16 +1,11 @@
 ---
 name: lindy-rate-limits
-description: 'Manage Lindy AI credits, rate limits, and usage optimization.
+description: "'Manage Lindy AI credits, rate limits, and usage optimization. Use when hitting rate limits, optimizing credit consumption, or implementing usage controls. Trigger with phrases like \"lindy rate limit\", \"lindy credits\", \"lindy quota\", \"lindy throttling\", \"lindy API limits\". '"
 
-  Use when hitting rate limits, optimizing credit consumption,
 
-  or implementing usage controls.
 
-  Trigger with phrases like "lindy rate limit", "lindy credits",
 
-  "lindy quota", "lindy throttling", "lindy API limits".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.20.0
 license: MIT

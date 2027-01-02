@@ -1,16 +1,6 @@
 ---
 name: marketing-inquiry-flow
-description: >
-  Use when the user asks for inquiry flow, RFQ process, quote request, lead
-  qualification, inquiry abandonment, sample request conversion, WhatsApp
-  inquiry handling, first-response SLA, 询盘流程, 报价流程, 询盘转化,
-  首次回复, 样品转化, or 外贸获客流程. Audit the inquiry-to-quote path from
-  submit through qualification, first response, and sample conversion; crawl
-  the live site and competitor quote pages; write a sourced flow plan under
-  deliverables/marketing/05-cro/. Read the ledger product_context first;
-  invent no conversion rates, response times, or competitor URLs. Never paste
-  skill examples into the output. Not for page layout or field redesign,
-  paid-media plans, or phase navigation.
+description: Use when the user asks for inquiry flow, RFQ process, quote request, lead qualification, inquiry abandonment, sample request conversion, WhatsApp inquiry handling, first-response SLA, 询盘流程, 报价流程, 询盘转化, 首次回复, 样品转化, or 外贸获客流程. Audit the inquiry-to-quote path from submit through qualification, first response, and sample conversion; crawl the live site and competitor quote pages; write a sourced flow plan under deliverables/marketing/05-cro/. Read the ledger product_context first; invent no conversion rates, response times, or competitor URLs. Never paste skill examples into the output. Not for page layout or field redesign, paid-media plans, or phase navigation.
 ---
 
 # 询盘流程

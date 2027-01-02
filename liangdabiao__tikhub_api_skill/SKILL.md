@@ -1,5 +1,5 @@
 ---
-name: tikhub-api-helper
+name: liangdabiao__tikhub_api_skill
 description: 搜索并调用 TikHub API，获取抖音/Douyin、TikTok、小红书、B站、微博、知乎、快手、Instagram、YouTube、Twitter/X、Reddit、Lemon8 等平台的公开数据（用户资料、视频/帖子、评论、搜索、热榜、趋势）。当用户想查社交媒体数据、找某个平台的数据接口、跨平台调研话题或账号、或提到 TikHub / TikHub API / 抖音 API / TikTok API 时使用。支持中英文提问。Use when the user needs to discover or call TikHub social-media data endpoints.
 ---
 

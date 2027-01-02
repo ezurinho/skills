@@ -1,9 +1,6 @@
 ---
 name: kibana-dashboards
-description: >
-  Create and manage Kibana Dashboards and Lens visualizations. Use when you need to
-  define dashboards and visualizations declaratively, version control them, automate
-  their deployment, or improve layout, sections, controls, or chart design.
+description: Create and manage Kibana Dashboards and Lens visualizations. Use when you need to define dashboards and visualizations declaratively, version control them, automate their deployment, or improve layout, sections, controls, or chart design.
 metadata:
   author: elastic
   version: 0.6.0

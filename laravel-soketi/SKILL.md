@@ -1,4 +1,5 @@
 ---
+name: laravel-soketi
 description: Integrate Laravel with Soketi WebSocket server for real-time broadcasting. Covers installation, Docker, Echo, channels, events, SSL, and production deployment.
 ---
 

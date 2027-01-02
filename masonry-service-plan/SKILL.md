@@ -1,8 +1,6 @@
 ---
 name: masonry-service-plan
-description: |
-  Design a realistic, measurable service plan for builders, homeowners and heritage organisations as a mason and bricklayer.
-  TRIGGERS - Use when a mason and bricklayer needs a service plan design for builders, homeowners and heritage organisations in construction sites and historic buildings.
+description: Design a realistic, measurable service plan for builders, homeowners and heritage organisations as a mason and bricklayer. TRIGGERS - Use when a mason and bricklayer needs a service plan design for builders, homeowners and heritage organisations in construction sites and historic buildings.
 category: Masonry
 license: MIT
 version: 1.0

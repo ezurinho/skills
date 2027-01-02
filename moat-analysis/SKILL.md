@@ -1,8 +1,6 @@
 ---
 name: moat-analysis
-description: |
-  Analyze competitive moats.
-  TRIGGERS - Use when user needs help with moat-analysis related tasks.
+description: Analyze competitive moats. TRIGGERS - Use when user needs help with moat-analysis related tasks.
 category: Mental Models
 version: 1.0
 ---

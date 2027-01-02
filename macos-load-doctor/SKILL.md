@@ -1,12 +1,6 @@
 ---
 name: macos-load-doctor
-description: >-
-  Diagnoses macOS system-level slowness, heat and fleet-wide timeouts: high load
-  average, leaked per-session child processes (MCP servers, helpers), fork
-  storms, busy loops. Use when the Mac feels slow or hot, fans spin up, or
-  everything times out at once (电脑发烫/卡顿/负载高/全部超时). Not for single-app
-  bugs, network slowness (use tunnel-doctor), launchd watchdog design (use
-  macos-watchdog), or disk-full (use macos-cleaner).
+description: "Diagnoses macOS system-level slowness, heat and fleet-wide timeouts: high load average, leaked per-session child processes (MCP servers, helpers), fork storms, busy loops. Use when the Mac feels slow or hot, fans spin up, or everything times out at once (电脑发烫/卡顿/负载高/全部超时). Not for single-app bugs, network slowness (use tunnel-doctor), launchd watchdog design (use macos-watchdog), or disk-full (use macos-cleaner)."
 ---
 
 # macOS Load Doctor

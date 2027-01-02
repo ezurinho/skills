@@ -1,8 +1,6 @@
 ---
 name: livestock-management
-description: |
-  Design livestock management systems with health and breeding.
-  TRIGGERS - Use when user needs help with livestock-management related tasks.
+description: Design livestock management systems with health and breeding. TRIGGERS - Use when user needs help with livestock-management related tasks.
 category: Agriculture
 version: 1.0
 ---

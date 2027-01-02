@@ -1,23 +1,8 @@
 ---
 name: lhm-sch-env
-description: |
-  Environment and session preparation skill for LHM schedule migration (non-interactive execution stage). It does three things:
-  (1) Install the lhm-sch-* CLIs as needed; (2) read the **already filled-in** user configuration
-  (business fields must come from the config file; credentials are NOT collected here), validate it, and
-  transcribe it into a temporary session config file that subsequent sub-skills load directly;
-  (3) run environment checks (network connectivity / resource group status / Agent online status).
+description: "Environment and session preparation skill for LHM schedule migration (non-interactive execution stage). It does three things: (1) Install the lhm-sch-* CLIs as needed; (2) read the **already filled-in** user configuration (business fields must come from the config file; credentials are NOT collected here), validate it, and transcribe it into a temporary session config file that subsequent sub-skills load directly; (3) run environment checks (network connectivity / resource group status / Agent online status). Triggers: validate and transcribe migration configuration, prepare the schedule migration session environment, check LHM API connectivity / DataWorks resource group / service agent status, a credential error surfacing from the aliyun CLI default credential chain, lhm-sch-ds / lhm-sch-read-exec / lhm-sch-deploy command not found, install or uninstall the lhm schedule migration CLIs, confirm whether the current target is staging or production, clean up the session config after migration ends. Do not trigger for: guiding the user to fill in the configuration template (handled by the upper-level entry flow); and concrete migration business operations (creating data sources, exploring/converting workflows, deployment & upload), which are handled by lhm-sch-ds, lhm-sch-read-exec, and lhm-sch-deploy respectively."
 
-  Triggers: validate and transcribe migration configuration, prepare the schedule migration session
-  environment, check LHM API connectivity / DataWorks resource group / service agent status,
-  a credential error surfacing from the aliyun CLI default credential chain, lhm-sch-ds /
-  lhm-sch-read-exec / lhm-sch-deploy command not found, install or uninstall the lhm schedule migration
-  CLIs, confirm whether the current target is staging or production, clean up the session config after
-  migration ends.
 
-  Do not trigger for: guiding the user to fill in the configuration template (handled by the upper-level
-  entry flow); and concrete migration business operations (creating data sources, exploring/converting
-  workflows, deployment & upload), which are handled by lhm-sch-ds, lhm-sch-read-exec, and
-  lhm-sch-deploy respectively.
 ---
 
 # LHM Schedule Migration Environment and Session Preparation

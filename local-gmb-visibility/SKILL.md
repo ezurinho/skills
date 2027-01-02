@@ -1,13 +1,6 @@
 ---
 name: local-gmb-visibility
-description: >
-  Build and track local search visibility with SE Ranking city-level rank tracking and turn it into
-  local social content in Planable, including Google Business Profile posts. Use this skill whenever the
-  user wants to grow a business's presence in a specific city or cities and pair it with local social,
-  or says things like "track our rankings in [city]", "set up local rank tracking", "we want to show up
-  in local search", "create Google Business Profile posts", "local SEO plus social for our locations", or
-  "how are we ranking city by city and what should we post locally". Always activate for local/multi-location
-  visibility work that combines SE Ranking rankings with Planable local/GMB content.
+description: Build and track local search visibility with SE Ranking city-level rank tracking and turn it into local social content in Planable, including Google Business Profile posts. Use this skill whenever the user wants to grow a business's presence in a specific city or cities and pair it with local social, or says things like "track our rankings in [city]", "set up local rank tracking", "we want to show up in local search", "create Google Business Profile posts", "local SEO plus social for our locations", or "how are we ranking city by city and what should we post locally". Always activate for local/multi-location visibility work that combines SE Ranking rankings with Planable local/GMB content.
 ---
 
 # Local + Google Business Profile visibility

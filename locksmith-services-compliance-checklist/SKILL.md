@@ -1,8 +1,6 @@
 ---
 name: locksmith-services-compliance-checklist
-description: |
-  Check work in clients' premises and vehicles against the laws, standards and codes that govern a locksmith.
-  TRIGGERS - Use when a locksmith needs a compliance & standards checklist for homeowners, businesses and vehicle owners in clients' premises and vehicles.
+description: Check work in clients' premises and vehicles against the laws, standards and codes that govern a locksmith. TRIGGERS - Use when a locksmith needs a compliance & standards checklist for homeowners, businesses and vehicle owners in clients' premises and vehicles.
 category: Locksmith Services
 license: MIT
 version: 1.0

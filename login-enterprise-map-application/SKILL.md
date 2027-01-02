@@ -1,12 +1,6 @@
 ---
 name: login-enterprise-map-application
-description: >-
-  Map a desktop application's UI controls or a web page's interactive elements
-  by walking through a workflow step by step. For each action, tries multiple
-  finder strategies (FindAutomationElementByXPathOrInformation, FindControlWithXPath,
-  FindControl) and records which succeeded. Produces an app-map.json with verified
-  control identifiers and fallback finders. Maps accumulate across workflows.
-  Use when the user asks to map, discover, or identify UI elements in an application.
+description: Map a desktop application's UI controls or a web page's interactive elements by walking through a workflow step by step. For each action, tries multiple finder strategies (FindAutomationElementByXPathOrInformation, FindControlWithXPath, FindControl) and records which succeeded. Produces an app-map.json with verified control identifiers and fallback finders. Maps accumulate across workflows. Use when the user asks to map, discover, or identify UI elements in an application.
 license: Apache-2.0
 compatibility: >-
   Desktop mapping requires Windows, Login Enterprise Engine (standalone), and the

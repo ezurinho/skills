@@ -1,8 +1,6 @@
 ---
 name: music-education-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a music teacher relies on.
-  TRIGGERS - Use when a music teacher needs a tools & equipment checklist for music students of all ages and their parents in music services, schools and private studios.
+description: Select, check and maintain the tools and equipment a music teacher relies on. TRIGGERS - Use when a music teacher needs a tools & equipment checklist for music students of all ages and their parents in music services, schools and private studios.
 category: Music Education
 license: MIT
 version: 1.0

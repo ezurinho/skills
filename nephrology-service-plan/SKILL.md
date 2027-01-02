@@ -1,8 +1,6 @@
 ---
 name: nephrology-service-plan
-description: |
-  Design a realistic, measurable service plan for patients with kidney disease, including dialysis patients as a nephrologist.
-  TRIGGERS - Use when a nephrologist needs a service plan design for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Design a realistic, measurable service plan for patients with kidney disease, including dialysis patients as a nephrologist. TRIGGERS - Use when a nephrologist needs a service plan design for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

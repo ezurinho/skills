@@ -1,14 +1,9 @@
 ---
 name: klingai-common-errors
-description: 'Diagnose and fix common Kling AI API errors. Use when troubleshooting
-  failed video generation
+description: "'Diagnose and fix common Kling AI API errors. Use when troubleshooting failed video generation or API issues. Trigger with phrases like ''kling ai error'', ''klingai not working'', ''fix klingai'', ''klingai failed''. '"
 
-  or API issues. Trigger with phrases like ''kling ai error'', ''klingai not working'',
-  ''fix klingai'',
 
-  ''klingai failed''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

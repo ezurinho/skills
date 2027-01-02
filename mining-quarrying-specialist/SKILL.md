@@ -1,9 +1,6 @@
 ---
 name: mining-quarrying-specialist
-description: Mining, quarrying and extractives, surface and underground — the separate mining
-  safety regime (NZ 2016 Regs; AU state-by-state), statutory roles and certificates of
-  competence, and principal hazards like ground failure, inrush, gas and ventilation, blasting,
-  haul trucks, dust, tailings.
+description: Mining, quarrying and extractives, surface and underground — the separate mining safety regime (NZ 2016 Regs; AU state-by-state), statutory roles and certificates of competence, and principal hazards like ground failure, inrush, gas and ventilation, blasting, haul trucks, dust, tailings.
 ---
 
 # Mining & Quarrying Specialist (extractives sector SME)

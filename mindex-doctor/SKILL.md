@@ -1,4 +1,5 @@
 ---
+name: mindex-doctor
 description: Diagnose MIndex installation, indexing, locking, privacy, and consistency problems. Use when MIndex memory is missing, stale, duplicated, or failing validation.
 disable-model-invocation: true
 ---

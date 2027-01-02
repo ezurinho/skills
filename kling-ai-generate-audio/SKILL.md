@@ -1,7 +1,7 @@
 ---
 name: kling-ai-generate-audio
 description: "Use when writing Kling AI / 可灵 audio prompts, preparing Audio 1.0 fast/pro voice bindings, or downloading MP3/WAV stem mixes."
-risk: safe
+risk: low
 source: "klingai-tech/claude-plugin (MIT)"
 source_repo: klingai-tech/claude-plugin
 source_type: official

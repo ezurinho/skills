@@ -2,12 +2,7 @@
 name: materials-submission
 version: "1.1.0"
 stability: beta
-description: >-
-  Use when assembling a journal submission package for the supported materials
-  journals declared in journal-templates. Trigger for submission checklists,
-  cover letter assembly, file manifest and format checks, and final
-  pre-submission gate reports for CBM, CCC, JBE, RMPD, and related journals.
-  Chinese triggers 中文触发：投稿包、投稿信、highlights、期刊投稿材料.
+description: Use when assembling a journal submission package for the supported materials journals declared in journal-templates. Trigger for submission checklists, cover letter assembly, file manifest and format checks, and final pre-submission gate reports for CBM, CCC, JBE, RMPD, and related journals. Chinese triggers 中文触发：投稿包、投稿信、highlights、期刊投稿材料.
 
 ---
 

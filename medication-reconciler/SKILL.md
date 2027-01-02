@@ -1,5 +1,5 @@
 ---
-name: HEA-017-medication-reconciler
+name: medication-reconciler
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

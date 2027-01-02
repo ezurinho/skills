@@ -1,13 +1,6 @@
 ---
 name: neo4j-aura-provisioning-skill
-description: Connects to and manages Neo4j Aura with neo4j-cli. Use before importing Aura
-  API credentials, selecting a project/workspace, creating AuraDB Free/Professional/Business
-  Critical/VDC instances, verifying database access, or pausing, resuming, resizing and
-  deleting instances. Covers file-based credential handoff, Free-tier configuration,
-  approval boundaries, async status and CI/CD provisioning; links REST and Terraform
-  alternatives. Does NOT author Cypher or import datasets — use neo4j-cypher-skill or
-  neo4j-import-skill. Does NOT cover Graph Data Science — use neo4j-gds-skill or
-  neo4j-aura-graph-analytics-skill. Does NOT cover neo4j-admin/cypher-shell — use neo4j-cli-tools-skill.
+description: Connects to and manages Neo4j Aura with neo4j-cli. Use before importing Aura API credentials, selecting a project/workspace, creating AuraDB Free/Professional/Business Critical/VDC instances, verifying database access, or pausing, resuming, resizing and deleting instances. Covers file-based credential handoff, Free-tier configuration, approval boundaries, async status and CI/CD provisioning; links REST and Terraform alternatives. Does NOT author Cypher or import datasets — use neo4j-cypher-skill or neo4j-import-skill. Does NOT cover Graph Data Science — use neo4j-gds-skill or neo4j-aura-graph-analytics-skill. Does NOT cover neo4j-admin/cypher-shell — use neo4j-cli-tools-skill.
 version: 1.0.7
 allowed-tools: Bash WebFetch
 ---

@@ -1,5 +1,5 @@
 ---
-name: EDU-029-learning-analytics-dashboard
+name: learning-analytics-dashboard
 description: "Generated Conversational skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

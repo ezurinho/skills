@@ -1,14 +1,9 @@
 ---
 name: klingai-hello-world
-description: 'Create your first Kling AI video generation with a minimal working example.
-  Use when learning
+description: "'Create your first Kling AI video generation with a minimal working example. Use when learning Kling AI or testing your setup. Trigger with phrases like ''kling ai hello world'', ''first kling video'', ''klingai quickstart'', ''test klingai''. '"
 
-  Kling AI or testing your setup. Trigger with phrases like ''kling ai hello world'',
-  ''first kling video'',
 
-  ''klingai quickstart'', ''test klingai''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

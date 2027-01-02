@@ -1,11 +1,6 @@
 ---
 name: momente-finder
-description: >-
-  Der Momente-Finder. Findet die stärksten Momente in einem VOD über Transkript (yt-dlp
-  Untertitel oder Whisper, falls installiert) und, wenn verfügbar, Lautstärke- und Chat-
-  Spitzen. Liefert eine Liste mit Zeitstempeln und Grund. Nutze ihn, wenn der Nutzer sagt
-  "finde die besten Stellen", "was ist clipbar", "Highlights im VOD", "Momente suchen" oder
-  einen VOD-Link gibt.
+description: Der Momente-Finder. Findet die stärksten Momente in einem VOD über Transkript (yt-dlp Untertitel oder Whisper, falls installiert) und, wenn verfügbar, Lautstärke- und Chat- Spitzen. Liefert eine Liste mit Zeitstempeln und Grund. Nutze ihn, wenn der Nutzer sagt "finde die besten Stellen", "was ist clipbar", "Highlights im VOD", "Momente suchen" oder einen VOD-Link gibt.
 argument-hint: "[VOD-Link oder Datei]"
 ---
 

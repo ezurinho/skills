@@ -2,7 +2,7 @@
 name: lifecycle-marketing-automation
 description: "Map customer journey stages from first visit to loyal advocate with personalized messaging, triggered workflows, and segment-based campaign automation"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [lifecycle, customer-journey, automation, klaviyo, customer-stages]

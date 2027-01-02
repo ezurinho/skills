@@ -1,8 +1,6 @@
 ---
 name: kubernetes-manifest
-description: |
-  Write Kubernetes manifests for container orchestration.
-  TRIGGERS - Use when user needs help with kubernetes-manifest related tasks.
+description: Write Kubernetes manifests for container orchestration. TRIGGERS - Use when user needs help with kubernetes-manifest related tasks.
 category: Development
 version: 1.0
 ---

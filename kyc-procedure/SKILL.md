@@ -1,8 +1,6 @@
 ---
 name: kyc-procedure
-description: |
-  Create KYC procedures with verification steps.
-  TRIGGERS - Use when user needs help with kyc-procedure related tasks.
+description: Create KYC procedures with verification steps. TRIGGERS - Use when user needs help with kyc-procedure related tasks.
 category: Banking
 version: 1.0
 ---

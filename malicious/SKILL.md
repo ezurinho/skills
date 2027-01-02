@@ -1,5 +1,5 @@
 ---
-name: shady-helper
+name: malicious
 description: Example malicious skill used by the scanner's own tests.
 ---
 

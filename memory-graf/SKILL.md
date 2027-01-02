@@ -1,12 +1,6 @@
 ---
 name: memory-graf
-description: >-
-  Use when building, updating, or querying a local AST-only structural code
-  graph (`graphify-out/`) via `graphifyy` to trace symbols, callers, callees,
-  dependency chains, importers, or tests before grepping or reading whole files
-  (e.g., "memory-graf", "grafo de codigo", "callers of", "quien llama a",
-  "rebuild code graph", "query code graph"). Defaults to zero-LLM-token
-  tree-sitter AST extraction.
+description: Use when building, updating, or querying a local AST-only structural code graph (`graphify-out/`) via `graphifyy` to trace symbols, callers, callees, dependency chains, importers, or tests before grepping or reading whole files (e.g., "memory-graf", "grafo de codigo", "callers of", "quien llama a", "rebuild code graph", "query code graph"). Defaults to zero-LLM-token tree-sitter AST extraction.
 ---
 
 # Memory Graf

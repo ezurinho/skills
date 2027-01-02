@@ -1,5 +1,5 @@
 ---
-name: SEC-032-mfa-implementation-planner
+name: mfa-implementation-planner
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

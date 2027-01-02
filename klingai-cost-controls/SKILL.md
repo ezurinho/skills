@@ -1,14 +1,9 @@
 ---
 name: klingai-cost-controls
-description: 'Implement budget limits, usage alerts, and spending controls for Kling
-  AI. Use when managing
+description: "'Implement budget limits, usage alerts, and spending controls for Kling AI. Use when managing costs or preventing overruns. Trigger with phrases like ''klingai cost'', ''kling ai budget'', ''klingai spending limit'', ''video generation costs''. '"
 
-  costs or preventing overruns. Trigger with phrases like ''klingai cost'', ''kling
-  ai budget'',
 
-  ''klingai spending limit'', ''video generation costs''.
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.18.0
 license: MIT

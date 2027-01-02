@@ -1,5 +1,5 @@
 ---
-name: LEG-049-letter-of-intent-drafter
+name: letter-of-intent-drafter
 description: "Generated Conversational skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

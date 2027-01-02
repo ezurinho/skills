@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Langchain4J
+name: llm-chain
 description: "LangChain4j is an open-source Java library that simplifies the integration of LLMs into Java applica llm-chain, java, anthropic, chatgpt, chroma, embeddings."
 ---
 # LLM Chain

@@ -1,11 +1,8 @@
 ---
 name: kay-xhs
 version: 1.0.3
-description: |
-  小红书全自动内容创作工作流 - 从爆款研究到草稿发布的完整 pipeline。
-  使用场景：(1) 研究小红书爆款笔记风格和趋势，(2) 生成 AI 图片/漫画/封面，(3) 自动发布到小红书草稿箱。
+description: "小红书全自动内容创作工作流 - 从爆款研究到草稿发布的完整 pipeline。 使用场景：(1) 研究小红书爆款笔记风格和趋势，(2) 生成 AI 图片/漫画/封面，(3) 自动发布到小红书草稿箱。 **依赖**: 需要安装 kay-image skill 并配置 KIE_API_KEY"
 
-  **依赖**: 需要安装 kay-image skill 并配置 KIE_API_KEY
 metadata:
   openclaw:
     requires:

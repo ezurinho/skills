@@ -1,8 +1,6 @@
 ---
 name: mortgage-advisory-incident-report
-description: |
-  Respond to, record and learn from incidents involving home buyers and homeowners in advice firms, branches and online.
-  TRIGGERS - Use when a mortgage adviser needs a incident reporting & response for home buyers and homeowners in advice firms, branches and online.
+description: Respond to, record and learn from incidents involving home buyers and homeowners in advice firms, branches and online. TRIGGERS - Use when a mortgage adviser needs a incident reporting & response for home buyers and homeowners in advice firms, branches and online.
 category: Mortgage Advisory
 license: MIT
 version: 1.0

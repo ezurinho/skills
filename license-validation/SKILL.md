@@ -1,5 +1,5 @@
 ---
-name: tyc-license-validation
+name: license-validation
 description: 合作方准入与续约前的资质有效性批量核验，防范因证件过期导致的业务违规
 category: legal
 version: 1.0

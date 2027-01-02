@@ -1,17 +1,6 @@
 ---
 name: marketing-copy-editing
-description: >
-  Use when copy edit, polish copy, review marketing copy, tone check,
-  proofread, rewrite copy, copy polish, 文案编辑, 文案审查, 文案润色,
-  文案审核, or 修改文案. Run seven sequential sweeps on existing B2B
-  marketing copy for clarity, voice, buyer benefit, proof, specificity,
-  emotion, and friction; write an audit report, a project style guide,
-  and a copy-audit table under deliverables/marketing/03-content/copy-editing/.
-  Read the ledger product_context first; invent no numbers or testimonials;
-  never paste skill examples into the output. Not for drafting a new value
-  proposition from scratch, technical SEO audits, SEO 成稿编辑
-  (`lead-seo-content-edit`), competitor crawls, campaign plans, or
-  phase navigation.
+description: Use when copy edit, polish copy, review marketing copy, tone check, proofread, rewrite copy, copy polish, 文案编辑, 文案审查, 文案润色, 文案审核, or 修改文案. Run seven sequential sweeps on existing B2B marketing copy for clarity, voice, buyer benefit, proof, specificity, emotion, and friction; write an audit report, a project style guide, and a copy-audit table under deliverables/marketing/03-content/copy-editing/. Read the ledger product_context first; invent no numbers or testimonials; never paste skill examples into the output. Not for drafting a new value proposition from scratch, technical SEO audits, SEO 成稿编辑 (`lead-seo-content-edit`), competitor crawls, campaign plans, or phase navigation.
 ---
 
 # 营销文案审查与精修

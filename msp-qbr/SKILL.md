@@ -1,14 +1,6 @@
 ---
 name: msp-qbr
-description: >
-  Use this skill whenever preparing, running, or following up a client business review:
-  "QBR", "quarterly review", "business review", "account review", "prep for the [client]
-  meeting", building a client scorecard, planning a client's technology roadmap or budget, or
-  preparing the renewal and repricing conversation. Also trigger when someone asks how often to
-  meet with clients or what to show them. Apply alongside msp-metrics (the numbers and the client
-  health scorecard), msp-helpdesk (performance against targets), msp-pricing (any cost band shown
-  to the client), msp-client-comms (the price letter and follow-up), msp-legal (waivers for
-  declined recommendations), and msp-brand (anything the client sees).
+description: "Use this skill whenever preparing, running, or following up a client business review: \"QBR\", \"quarterly review\", \"business review\", \"account review\", \"prep for the [client] meeting\", building a client scorecard, planning a client's technology roadmap or budget, or preparing the renewal and repricing conversation. Also trigger when someone asks how often to meet with clients or what to show them. Apply alongside msp-metrics (the numbers and the client health scorecard), msp-helpdesk (performance against targets), msp-pricing (any cost band shown to the client), msp-client-comms (the price letter and follow-up), msp-legal (waivers for declined recommendations), and msp-brand (anything the client sees)."
 ---
 
 # {{COMPANY_NAME}} Quarterly Business Reviews

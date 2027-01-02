@@ -1,8 +1,6 @@
 ---
 name: keto-meal-plan
-description: |
-  Design keto meal plans.
-  TRIGGERS - Use when user needs help with keto-meal-plan related tasks.
+description: Design keto meal plans. TRIGGERS - Use when user needs help with keto-meal-plan related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

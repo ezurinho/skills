@@ -1,8 +1,6 @@
 ---
 name: massage-therapy-compliance-checklist
-description: |
-  Check work in clinics, spas and sports settings against the laws, standards and codes that govern a massage therapist.
-  TRIGGERS - Use when a massage therapist needs a compliance & standards checklist for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
+description: Check work in clinics, spas and sports settings against the laws, standards and codes that govern a massage therapist. TRIGGERS - Use when a massage therapist needs a compliance & standards checklist for clients seeking treatment for tension, pain or relaxation in clinics, spas and sports settings.
 category: Massage Therapy
 license: MIT
 version: 1.0

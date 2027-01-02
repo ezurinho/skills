@@ -1,8 +1,6 @@
 ---
 name: logistics-cost-analysis
-description: |
-  Analyze logistics costs with optimization.
-  TRIGGERS - Use when user needs help with logistics-cost-analysis related tasks.
+description: Analyze logistics costs with optimization. TRIGGERS - Use when user needs help with logistics-cost-analysis related tasks.
 category: Transportation
 version: 1.0
 ---

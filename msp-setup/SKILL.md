@@ -1,13 +1,6 @@
 ---
 name: msp-setup
-description: >
-  Guided first-run setup for the MSP Operations Kit. Use this skill whenever the user wants to set
-  up, customize, personalize, or get started with the kit or its skills: "set up the kit", "help me
-  customize these skills", "make these skills mine", "replace the placeholders", "finish setup",
-  "resume setup", "am I ready to use this with clients", or any first-run intent after purchase.
-  Also trigger when another msp skill surfaces an unfilled placeholder token or an unreviewed
-  example default, since that means setup is incomplete. Works through msp-brand first, then
-  msp-pricing, then every skill's Setup Decisions, and finishes with a readiness check.
+description: "Guided first-run setup for the MSP Operations Kit. Use this skill whenever the user wants to set up, customize, personalize, or get started with the kit or its skills: \"set up the kit\", \"help me customize these skills\", \"make these skills mine\", \"replace the placeholders\", \"finish setup\", \"resume setup\", \"am I ready to use this with clients\", or any first-run intent after purchase. Also trigger when another msp skill surfaces an unfilled placeholder token or an unreviewed example default, since that means setup is incomplete. Works through msp-brand first, then msp-pricing, then every skill's Setup Decisions, and finishes with a readiness check."
 ---
 
 # MSP Operations Kit: Guided Setup

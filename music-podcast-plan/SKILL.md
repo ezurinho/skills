@@ -1,8 +1,6 @@
 ---
 name: music-podcast-plan
-description: |
-  Plan music podcasts.
-  TRIGGERS - Use when user needs help with music-podcast-plan related tasks.
+description: Plan music podcasts. TRIGGERS - Use when user needs help with music-podcast-plan related tasks.
 category: Music Industry
 version: 1.0
 ---

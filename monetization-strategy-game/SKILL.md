@@ -1,8 +1,6 @@
 ---
 name: monetization-strategy-game
-description: |
-  Design game monetization strategies.
-  TRIGGERS - Use when user needs help with monetization-strategy-game related tasks.
+description: Design game monetization strategies. TRIGGERS - Use when user needs help with monetization-strategy-game related tasks.
 category: Gaming
 version: 1.0
 ---

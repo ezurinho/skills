@@ -1,9 +1,6 @@
 ---
 name: mobile-app-deep-review
-description: >-
-  Use when a mobile app (iOS or Android) must be verified end to end before real
-  people use it daily: persona-driven simulator QA, a prioritised bug list, a
-  fix loop, a re-verification and a ship gate.
+description: "Use when a mobile app (iOS or Android) must be verified end to end before real people use it daily: persona-driven simulator QA, a prioritised bug list, a fix loop, a re-verification and a ship gate."
 ---
 # Mobile app deep review
 

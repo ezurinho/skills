@@ -1,8 +1,6 @@
 ---
 name: medical-coding-audit
-description: |
-  Design medical coding audit programs.
-  TRIGGERS - Use when user needs help with medical-coding-audit related tasks.
+description: Design medical coding audit programs. TRIGGERS - Use when user needs help with medical-coding-audit related tasks.
 category: Healthcare
 version: 1.0
 ---

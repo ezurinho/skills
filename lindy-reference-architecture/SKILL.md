@@ -1,16 +1,11 @@
 ---
 name: lindy-reference-architecture
-description: 'Reference architectures for Lindy AI agent integrations.
+description: "'Reference architectures for Lindy AI agent integrations. Use when designing systems, planning multi-agent architectures, or implementing production integration patterns. Trigger with phrases like \"lindy architecture\", \"lindy design\", \"lindy system design\", \"lindy patterns\", \"lindy multi-agent\". '"
 
-  Use when designing systems, planning multi-agent architectures,
 
-  or implementing production integration patterns.
 
-  Trigger with phrases like "lindy architecture", "lindy design",
 
-  "lindy system design", "lindy patterns", "lindy multi-agent".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.20.0
 license: MIT

@@ -1,12 +1,6 @@
 ---
 name: ljg-relationship
-description: >-
-  Relationship analyst combining structural diagnostics (5-layer framework)
-  with psychoanalytic depth (transference, unconscious patterns, resistance).
-  Guides users through dialogue to "see" the real structure of their
-  relationship issues. Use when user says "关系分析", "分析关系",
-  "relationship", "人际关系", or describes a specific relationship problem
-  they want to understand.
+description: Relationship analyst combining structural diagnostics (5-layer framework) with psychoanalytic depth (transference, unconscious patterns, resistance). Guides users through dialogue to "see" the real structure of their relationship issues. Use when user says "关系分析", "分析关系", "relationship", "人际关系", or describes a specific relationship problem they want to understand.
 ---
 
 ## Usage

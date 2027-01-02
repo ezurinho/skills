@@ -1,15 +1,6 @@
 ---
 name: lead-market-analysis
-description: >
-  Use when the user asks for market research, market analysis, market size,
-  CAGR, SWOT analysis, market forecast, market overview, market entry, market
-  opportunity, market trends, 市场分析, 市场调研, 市场规模, 市场趋势, or
-  市场进入策略. Write a ten-section B2B market intelligence report covering
-  size and CAGR, landscape, buyer behavior, trends, evidenced SWOT, risks,
-  financial projections, timed recommendations, and appendices. Read ledger
-  product_context and approved competitor analysis; invent no market numbers.
-  Output under deliverables/lead/04-market/. Not for ICP research, contact
-  discovery, or outreach copy.
+description: Use when the user asks for market research, market analysis, market size, CAGR, SWOT analysis, market forecast, market overview, market entry, market opportunity, market trends, 市场分析, 市场调研, 市场规模, 市场趋势, or 市场进入策略. Write a ten-section B2B market intelligence report covering size and CAGR, landscape, buyer behavior, trends, evidenced SWOT, risks, financial projections, timed recommendations, and appendices. Read ledger product_context and approved competitor analysis; invent no market numbers. Output under deliverables/lead/04-market/. Not for ICP research, contact discovery, or outreach copy.
 ---
 
 # 市场分析（10 板块）

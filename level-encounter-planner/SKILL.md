@@ -1,15 +1,6 @@
 ---
 name: level-encounter-planner
-description: >
-  Structure spaces and encounters to deliver on pillars and pacing. The craft of
-  "what happens where and in what order." Use this skill when: (1) designing
-  level layouts, encounter sequences, or scenario structures, (2) building
-  pacing curves (tension/release patterns), (3) defining encounter composition
-  (enemy mix, challenge types, resource pressure), (4) choosing spatial flow
-  models (linear, hub-and-spoke, open, gated), (5) planning difficulty ramping
-  across a game, (6) designing for replayability through encounter variation,
-  (7) mapping narrative beats to specific encounters or locations. Medium-agnostic
-  — works for digital levels, tabletop scenarios, and hybrid encounters.
+description: "Structure spaces and encounters to deliver on pillars and pacing. The craft of \"what happens where and in what order.\" Use this skill when: (1) designing level layouts, encounter sequences, or scenario structures, (2) building pacing curves (tension/release patterns), (3) defining encounter composition (enemy mix, challenge types, resource pressure), (4) choosing spatial flow models (linear, hub-and-spoke, open, gated), (5) planning difficulty ramping across a game, (6) designing for replayability through encounter variation, (7) mapping narrative beats to specific encounters or locations. Medium-agnostic — works for digital levels, tabletop scenarios, and hybrid encounters."
 category: game-development
 author: SDF-01
 license: MIT

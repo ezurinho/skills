@@ -1,5 +1,5 @@
 ---
-name: metalbear-mirrord-operator
+name: mirrord-operator
 description: Help users install and configure the mirrord operator for team environments. Use when users ask about operator setup, Helm installation, licensing, or multi-user mirrord deployments.
 metadata:
   author: MetalBear

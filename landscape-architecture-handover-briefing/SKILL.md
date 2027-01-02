@@ -1,8 +1,6 @@
 ---
 name: landscape-architecture-handover-briefing
-description: |
-  Hand over developers, councils and private clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a landscape architect needs a handover briefing for developers, councils and private clients in design studios and outdoor sites.
+description: Hand over developers, councils and private clients or active work to another professional without losing critical detail. TRIGGERS - Use when a landscape architect needs a handover briefing for developers, councils and private clients in design studios and outdoor sites.
 category: Landscape Architecture
 license: MIT
 version: 1.0

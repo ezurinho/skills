@@ -1,17 +1,7 @@
 ---
 name: long-running-agent-guide
-description: |
-  长时间运行 Agent 架构设计指南 —— 从架构模式、状态管理、上下文策略到成本安全控制，
-  提供构建可持续运行的自主 Agent 的完整方法论。覆盖三种典型场景：开发者编码 Agent、
-  托管 Agent 产品、自主运维 Agent，并给出每种场景的技术栈选择和关键决策清单。
+description: 长时间运行 Agent 架构设计指南 —— 从架构模式、状态管理、上下文策略到成本安全控制， 提供构建可持续运行的自主 Agent 的完整方法论。覆盖三种典型场景：开发者编码 Agent、 托管 Agent 产品、自主运维 Agent，并给出每种场景的技术栈选择和关键决策清单。 触发场景： - 用户想构建长时间运行的 Agent："如何构建长时间运行的 Agent"、"怎么让 Agent 通宵跑" - 用户讨论 Agent 架构设计："Agent 的架构应该怎么设计"、"Agent 状态管理" - 用户遇到 Agent 对齐漂移问题："Agent 跑偏了"、"Agent 忘了原来的目标" - 用户讨论 Agent 成本或安全："Agent 太贵了"、"Agent 安全怎么做" - 用户想做 Agent 编排或多 Agent 协调："多个 Agent 怎么协作" - 用户提到相关概念：Memory Bank、上下文重置、规划器/工作者/评判器、Agent 运行框架
 
-  触发场景：
-  - 用户想构建长时间运行的 Agent："如何构建长时间运行的 Agent"、"怎么让 Agent 通宵跑"
-  - 用户讨论 Agent 架构设计："Agent 的架构应该怎么设计"、"Agent 状态管理"
-  - 用户遇到 Agent 对齐漂移问题："Agent 跑偏了"、"Agent 忘了原来的目标"
-  - 用户讨论 Agent 成本或安全："Agent 太贵了"、"Agent 安全怎么做"
-  - 用户想做 Agent 编排或多 Agent 协调："多个 Agent 怎么协作"
-  - 用户提到相关概念：Memory Bank、上下文重置、规划器/工作者/评判器、Agent 运行框架
 version: 1.0.0
 author: tunsuy
 license: MIT

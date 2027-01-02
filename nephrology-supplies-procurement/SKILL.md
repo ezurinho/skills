@@ -1,8 +1,6 @@
 ---
 name: nephrology-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a renal unit and dialysis centre.
-  TRIGGERS - Use when a nephrologist needs a supplies & procurement for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
+description: Specify, source and manage the supplies and materials used in a renal unit and dialysis centre. TRIGGERS - Use when a nephrologist needs a supplies & procurement for patients with kidney disease, including dialysis patients in a renal unit and dialysis centre.
 category: Nephrology
 license: MIT
 version: 1.0

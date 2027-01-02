@@ -1,5 +1,5 @@
 ---
-name: tyc-legal-dd
+name: legal-dd
 description: 法律尽职调查（10 大板块底稿 + 报告）— 主体 / 股权 / 治理 / 资产 / 经营 / 财税 / 劳动 / 债权 / 诉讼 / 其他
 category: legal
 version: 1.0

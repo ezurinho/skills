@@ -1,8 +1,6 @@
 ---
 name: monorepo-strategy
-description: |
-  Design monorepo strategies with tools.
-  TRIGGERS - Use when user needs help with monorepo-strategy related tasks.
+description: Design monorepo strategies with tools. TRIGGERS - Use when user needs help with monorepo-strategy related tasks.
 category: Development
 version: 1.0
 ---

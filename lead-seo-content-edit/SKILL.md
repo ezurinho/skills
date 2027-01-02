@@ -1,17 +1,6 @@
 ---
 name: lead-seo-content-edit
-description: >
-  Use when SEO edit, 扩写, 改写, 去水分, 编辑文章, 润色, 内容审查,
-  polish SEO draft, readability check, remove fluff, keyword
-  density, or AI edit pass, including phase 9 SEO of this repo's
-  lead run. Edit an approved lead-seo-content-gen draft with four
-  operations (elaborate, rephrase, add helpful, remove fluff) and
-  an eight-point check. Write the edit report and edited article
-  under deliverables/lead/09-seo/. Read the ledger product_context
-  first; invent no statistics, URLs, or testimonials; never paste
-  skill examples into the output. Not for new articles from
-  scratch, outlines, editorial guidelines, marketing copy polish
-  (`marketing-copy-editing`), or phase navigation.
+description: Use when SEO edit, 扩写, 改写, 去水分, 编辑文章, 润色, 内容审查, polish SEO draft, readability check, remove fluff, keyword density, or AI edit pass, including phase 9 SEO of this repo's lead run. Edit an approved lead-seo-content-gen draft with four operations (elaborate, rephrase, add helpful, remove fluff) and an eight-point check. Write the edit report and edited article under deliverables/lead/09-seo/. Read the ledger product_context first; invent no statistics, URLs, or testimonials; never paste skill examples into the output. Not for new articles from scratch, outlines, editorial guidelines, marketing copy polish (`marketing-copy-editing`), or phase navigation.
 ---
 
 # SEO 成稿编辑（扩写、改写、去水分）

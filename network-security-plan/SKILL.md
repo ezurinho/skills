@@ -1,8 +1,6 @@
 ---
 name: network-security-plan
-description: |
-  Design network security plans with firewalls and segmentation.
-  TRIGGERS - Use when user needs help with network-security-plan related tasks.
+description: Design network security plans with firewalls and segmentation. TRIGGERS - Use when user needs help with network-security-plan related tasks.
 category: Cybersecurity
 version: 1.0
 ---
