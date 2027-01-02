@@ -3,7 +3,7 @@
 Clean skills by author.
 The repo agent only lists them and never edits skills.
 
-16,220 skills: 728 clean, 724 clean with authors, 340 authors with clean skills.
+127,657 skills: 885 clean, 724 clean with authors, 340 authors with clean skills.
 
 Top 20 authors by clean skill count.
 

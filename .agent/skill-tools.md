@@ -3,29 +3,29 @@
 Tools from SKILL.md front matter.
 The repo agent only lists them and never edits skills.
 
-16,220 skills: 759 with tools, 15,461 without tools. 52 different tools in 2,553 uses.
+127,657 skills: 1,340 with tools, 126,317 without tools. 844 different tools in 6,939 uses.
 
 Top 20 tools by skill count.
 
 | Tool | Skills |
 | --- | --- |
-| `cursor` | 514 |
-| `claude` | 489 |
-| `codex` | 475 |
+| `cursor` | 671 |
+| `claude` | 490 |
+| `codex` | 476 |
 | `gemini` | 380 |
-| `claude-code` | 112 |
-| `antigravity` | 106 |
-| `codex-cli` | 99 |
-| `gemini-cli` | 72 |
-| `copilot` | 32 |
-| `read` | 30 |
-| `bash` | 26 |
-| `glob` | 26 |
-| `grep` | 26 |
-| `write` | 23 |
-| `windsurf` | 20 |
-| `edit` | 19 |
-| `opencode` | 18 |
-| `codebuddy` | 14 |
-| `agent skills` | 12 |
-| `webfetch` | 7 |
+| `bash` | 304 |
+| `claude-code` | 268 |
+| `codex-cli` | 255 |
+| `gemini-cli` | 228 |
+| `read` | 193 |
+| `copilot` | 189 |
+| `sn-query-table` | 146 |
+| `write` | 139 |
+| `grep` | 137 |
+| `opencode` | 134 |
+| `glob` | 127 |
+| `kiro` | 116 |
+| `antigravity` | 107 |
+| `sn-update-record` | 104 |
+| `sn-get-record` | 94 |
+| `sn-natural-language-search` | 85 |

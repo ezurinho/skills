@@ -3,15 +3,15 @@
 Front matter field coverage for every skill.
 The repo agent only lists them and never edits skills.
 
-16,220 skills: 8 fields checked.
+127,657 skills: 8 fields checked.
 
 | Field | With field | Missing | Coverage |
 | --- | --- | --- | --- |
-| Name | 15,949 | 271 | 98.3% |
-| Description | 15,946 | 274 | 98.3% |
-| Risk | 2,893 | 13,327 | 17.8% |
-| Date added | 2,915 | 13,305 | 18.0% |
-| Source | 2,972 | 13,248 | 18.3% |
-| Author | 1,742 | 14,478 | 10.7% |
-| Tags | 1,702 | 14,518 | 10.5% |
-| Tools | 759 | 15,461 | 4.7% |
+| Name | 110,243 | 17,414 | 86.4% |
+| Description | 110,089 | 17,568 | 86.2% |
+| Risk | 3,218 | 124,439 | 2.5% |
+| Date added | 3,993 | 123,664 | 3.1% |
+| Source | 6,567 | 121,090 | 5.1% |
+| Author | 26,074 | 101,583 | 20.4% |
+| Tags | 8,604 | 119,053 | 6.7% |
+| Tools | 1,340 | 126,317 | 1.0% |

@@ -1,9 +1,9 @@
 # Skills
 
 Agent skills collected by ezurinho. One folder per skill, with a
-`SKILL.md` inside. 16,220 skills in total.
+`SKILL.md` inside. 127,657 skills in total.
 
-Current version: 1.54.0
+Current version: 1.55.0
 
 ## Layout
 

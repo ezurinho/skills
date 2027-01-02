@@ -2,13 +2,13 @@
 
 Warning counts from tools/check_skills.py.
 
-16,220 skills checked, 15,219 with warnings, 55,480 warnings.
+127,657 skills checked, 109,356 with warnings, 422,901 warnings.
 
 | Warning | Skills |
 | --- | --- |
-| `missing tools` | 15,058 |
-| `missing tags` | 14,241 |
-| `missing date_added` | 13,034 |
-| `missing risk` | 13,009 |
-| `tools list is empty` | 132 |
-| `tags list is empty` | 6 |
+| `missing tools` | 108,755 |
+| `missing date_added` | 106,250 |
+| `missing risk` | 106,109 |
+| `missing tags` | 101,611 |
+| `tools list is empty` | 148 |
+| `tags list is empty` | 28 |

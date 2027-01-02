@@ -2,6 +2,52 @@
 
 All notable changes to this repo.
 
+## 1.55.0 - 2027-01-02
+
+- Add the missing skills from the local skills folder: 111,437 new skills
+  (16,220 to 127,657 in total). Each new folder holds only a `SKILL.md`
+  file, the same layout as the rest of the library. Pushed in batches.
+- Add `tools/sync_skills.py` to copy skills that are missing in the library
+  from another skills folder, for example a local skills folder. It copies
+  only the `SKILL.md` file, never copies other files, never overwrites a
+  skill that is already in the library and compares names without case.
+  Flags: `--source DIR`, `--root DIR`, `--limit N`, `--dry-run` and
+  `--json`. Text output shows the missing, copied and left counts; JSON
+  output has `missing`, `copied_count`, `remaining`, `errors` and
+  `dry_run`. It exits with code 1 when a copy fails and 2 when a folder is
+  missing.
+- Add 8 tests to `tools/test_tools.py` (281 in total) for the sync tool:
+  copy only SKILL.md, keep existing skills, case-insensitive names, limit,
+  dry run, JSON and text output, missing folder and copy error.
+- Remove the Capy crew credit: the README now says the skills are collected
+  by ezurinho, and two skill files (`modernize`, `runaway-stopper`) no
+  longer mention Capy names.
+- Update `README.md` and `tools/README.md` with the sync tool and the new
+  skill count.
+- Repo agent fixes on the new skills: `fix_skills_safe` fixed 28,686 skills
+  (29,606 changes) in 52.4s and left 18,680 errors (description one line:
+  21,966, name from folder: 7,538, list from text: 102); `fix_risk_words`
+  fixed 195 skills (195 changes, `safe` to `low`).
+- Regenerate every `.agent` report with the repo agent for 127,657 skills:
+  the run wrote 48 reports and the overview, then a follow-up run reported
+  `agent: nothing to do · hit rate 100% (185/185) · 0 blocked`.
+  Report lines: `agent: Fix risk words · hit rate 100% (137/137) · 0 blocked`,
+  `agent: Write duplicate skill report · hit rate 100% (138/138) · 0 blocked`,
+  `agent: Write skill errors report · hit rate 100% (139/139) · 0 blocked`,
+  `agent: Write overview report · hit rate 100% (144/144) · 0 blocked` and
+  `agent: Write agent index · hit rate 100% (185/185) · 0 blocked`.
+  `status` shows `avg action time: 1.85s`, `slowest kind: fix_skills_safe ·
+  avg 52.56s`, `best kind: write_agent_readme · rate 83% (45/45)`,
+  `worst kind: fix_risk_words · rate 73% (2/2)`, `confidence: 98% (185 tries)`,
+  `memory: memory is clean (185 history entries, 0 blocked)`,
+  `recent: 10/10 wins · rate 92% (last 10) · outcomes WWWWWWWWWW`.
+- Check result on this repo: 127,657 skills, 885 clean, 18,485 with errors
+  (18,485 errors), 109,356 with warnings (422,901 warnings), 155 duplicate
+  name groups (316 folders), 1,776 duplicate description groups (4,626
+  skills), 1,916 folder names to review, 1,640 high or critical risk skills,
+  106,109 missing risk and 17,414 with no front matter.
+- The full test suite ran 281 tests in 81.494s and all passed.
+
 ## 1.54.0 - 2027-01-01
 
 - Add a new report `.agent/skill-risky-warning-dates.md` with high and

@@ -2,31 +2,35 @@
 
 Short summary of the skills library from the repo agent.
 
-- Skills: 16,220
-- Clean: 728
-- With errors: 321 (321 errors)
-- With warnings: 15,219 (55,480 warnings)
-- Duplicate names: 31 groups (62 folders)
-- Duplicate descriptions: 168 groups (346 skills)
-- Folder names to review: 261
+- Skills: 127,657
+- Clean: 885
+- With errors: 18,485 (18,485 errors)
+- With warnings: 109,356 (422,901 warnings)
+- Duplicate names: 155 groups (316 folders)
+- Duplicate descriptions: 1,776 groups (4,626 skills)
+- Folder names to review: 1,916
 
 ## Risks
 
 | Risk | Skills |
 | --- | --- |
-| `critical` | 1,568 |
-| `low` | 1,325 |
-| `missing` | 13,009 |
-| `invalid` | 47 |
-| `no front matter` | 271 |
+| `critical` | 1,624 |
+| `high` | 16 |
+| `medium` | 34 |
+| `low` | 1,544 |
+| `missing` | 106,109 |
+| `invalid` | 916 |
+| `no front matter` | 17,414 |
 
 ## Errors by type
 
 | Error | Skills |
 | --- | --- |
-| `no front matter` | 271 |
-| `risk is not low, medium, high or critical` | 47 |
-| `missing description` | 3 |
+| `no front matter` | 17,406 |
+| `risk is not low, medium, high or critical` | 916 |
+| `missing description` | 154 |
+| `front matter is not closed` | 8 |
+| `description is not one line` | 1 |
 
 ## Reports
 

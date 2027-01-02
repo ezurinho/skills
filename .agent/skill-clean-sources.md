@@ -3,14 +3,15 @@
 Clean skills by source.
 The repo agent only lists them and never edits skills.
 
-16,220 skills: 728 clean, 728 clean with a source, 150 sources with clean skills.
+127,657 skills: 885 clean, 885 clean with a source, 152 sources with clean skills.
 
 Top 20 sources by clean skill count.
 
 | Source | Clean | Total skills | Clean share |
 | --- | --- | --- | --- |
-| `community` | 349 | 1,054 | 33.1% |
-| `self` | 210 | 743 | 28.3% |
+| `community` | 349 | 1,077 | 32.4% |
+| `self` | 210 | 756 | 27.8% |
+| `curated` | 156 | 156 | 100.0% |
 | `official` | 15 | 17 | 88.2% |
 | `https://github.com/alapha888/agent-skills-en` | 5 | 5 | 100.0% |
 | `https://github.com/Natchannnn/repository-engineering-skills` | 2 | 2 | 100.0% |
@@ -28,4 +29,3 @@ Top 20 sources by clean skill count.
 | `https://github.com/anzy-renlab-ai/pronounce/blob/83381775b52d8e66d39afcfb43c502d2e55cc14c/skills/pronounce-word/SKILL.md` | 1 | 1 | 100.0% |
 | `https://github.com/arcmira/mcp/tree/v0.10.6/plugins/arcmira/skills/find-quotes` | 1 | 1 | 100.0% |
 | `https://github.com/ASI2030/Fact-Check-X/tree/4dd7eef0452a4c31e4b3b3b0d643c9daeea7fdbe` | 1 | 1 | 100.0% |
-| `https://github.com/assaylabdesk-sudo/assay-lite` | 1 | 1 | 100.0% |

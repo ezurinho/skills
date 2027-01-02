@@ -2,804 +2,804 @@
   "version": 1,
   "stats": {
     "fix_skills_safe": {
-      "wins": 2,
+      "wins": 3,
       "losses": 0,
-      "tries": 2,
-      "last": "2026-12-29T23:14:47Z",
+      "tries": 3,
+      "last": "2027-01-02T05:05:09Z",
       "streak": 0
     },
     "fix_risk_words": {
-      "wins": 1,
-      "losses": 0,
-      "tries": 1,
-      "last": "2026-12-30T04:19:18Z",
-      "streak": 0
-    },
-    "write_duplicate_report": {
       "wins": 2,
       "losses": 0,
       "tries": 2,
-      "last": "2026-12-30T18:04:42Z",
+      "last": "2027-01-02T05:08:13Z",
+      "streak": 0
+    },
+    "write_duplicate_report": {
+      "wins": 3,
+      "losses": 0,
+      "tries": 3,
+      "last": "2027-01-02T05:08:46Z",
       "streak": 0
     },
     "write_skill_errors_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-30T10:31:08Z",
+      "tries": 2,
+      "last": "2027-01-02T05:09:09Z",
       "streak": 0
     },
     "write_warning_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-30T13:14:29Z",
+      "tries": 2,
+      "last": "2027-01-02T05:09:38Z",
       "streak": 0
     },
     "write_skill_names_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-30T16:12:26Z",
+      "tries": 2,
+      "last": "2027-01-02T05:09:45Z",
       "streak": 0
     },
     "write_agent_readme": {
-      "wins": 44,
+      "wins": 45,
       "losses": 0,
-      "tries": 44,
-      "last": "2027-01-01T20:44:06Z",
+      "tries": 45,
+      "last": "2027-01-02T05:16:53Z",
       "streak": 0
     },
     "write_risk_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-30T21:07:46Z",
+      "tries": 2,
+      "last": "2027-01-02T05:09:28Z",
       "streak": 0
     },
     "write_description_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T00:00:21Z",
+      "tries": 2,
+      "last": "2027-01-02T05:09:18Z",
       "streak": 0
     },
     "write_overview_report": {
-      "wins": 41,
+      "wins": 42,
       "losses": 0,
-      "tries": 41,
-      "last": "2027-01-01T20:44:02Z",
+      "tries": 42,
+      "last": "2027-01-02T05:09:57Z",
       "streak": 0
     },
     "write_tag_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T01:47:30Z",
+      "tries": 2,
+      "last": "2027-01-02T05:10:06Z",
       "streak": 0
     },
     "write_tool_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T02:08:15Z",
+      "tries": 2,
+      "last": "2027-01-02T05:10:32Z",
       "streak": 0
     },
     "write_source_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T03:12:31Z",
+      "tries": 2,
+      "last": "2027-01-02T05:11:03Z",
       "streak": 0
     },
     "write_date_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T03:47:36Z",
+      "tries": 2,
+      "last": "2027-01-02T05:10:23Z",
       "streak": 0
     },
     "write_size_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T05:23:22Z",
+      "tries": 2,
+      "last": "2027-01-02T05:10:15Z",
       "streak": 0
     },
     "write_coverage_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T20:15:33Z",
+      "tries": 2,
+      "last": "2027-01-02T05:10:49Z",
       "streak": 0
     },
     "write_description_length_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T21:04:12Z",
+      "tries": 2,
+      "last": "2027-01-02T05:10:41Z",
       "streak": 0
     },
     "write_source_risk_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T21:19:14Z",
+      "tries": 2,
+      "last": "2027-01-02T05:11:22Z",
       "streak": 0
     },
     "write_warning_skills_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T21:40:07Z",
+      "tries": 2,
+      "last": "2027-01-02T05:11:12Z",
       "streak": 0
     },
     "write_tag_risk_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T21:48:35Z",
+      "tries": 2,
+      "last": "2027-01-02T05:11:41Z",
       "streak": 0
     },
     "write_author_risk_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T21:58:19Z",
+      "tries": 2,
+      "last": "2027-01-02T05:12:09Z",
       "streak": 0
     },
     "write_warning_tags_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T22:07:57Z",
+      "tries": 2,
+      "last": "2027-01-02T05:12:00Z",
       "streak": 0
     },
     "write_tool_risk_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T22:19:12Z",
+      "tries": 2,
+      "last": "2027-01-02T05:12:37Z",
       "streak": 0
     },
     "write_warning_tools_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T22:25:22Z",
+      "tries": 2,
+      "last": "2027-01-02T05:11:32Z",
       "streak": 0
     },
     "write_warning_sources_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T22:31:19Z",
+      "tries": 2,
+      "last": "2027-01-02T05:11:51Z",
       "streak": 0
     },
     "write_warning_authors_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T22:36:46Z",
+      "tries": 2,
+      "last": "2027-01-02T05:12:28Z",
       "streak": 0
     },
     "write_date_risk_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T22:45:49Z",
+      "tries": 2,
+      "last": "2027-01-02T05:12:19Z",
       "streak": 0
     },
     "write_warning_dates_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T22:53:11Z",
+      "tries": 2,
+      "last": "2027-01-02T05:13:11Z",
       "streak": 0
     },
     "write_risk_warnings_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T23:02:10Z",
+      "tries": 2,
+      "last": "2027-01-02T05:14:57Z",
       "streak": 0
     },
     "write_warning_pairs_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T23:12:32Z",
+      "tries": 2,
+      "last": "2027-01-02T05:13:00Z",
       "streak": 0
     },
     "write_clean_sources_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T23:42:01Z",
+      "tries": 2,
+      "last": "2027-01-02T05:14:46Z",
       "streak": 0
     },
     "write_tag_pairs_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2026-12-31T23:57:26Z",
+      "tries": 2,
+      "last": "2027-01-02T05:15:36Z",
       "streak": 0
     },
     "write_clean_tags_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T00:13:13Z",
+      "tries": 2,
+      "last": "2027-01-02T05:14:36Z",
       "streak": 0
     },
     "write_clean_tools_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T00:32:53Z",
+      "tries": 2,
+      "last": "2027-01-02T05:14:12Z",
       "streak": 0
     },
     "write_tool_pairs_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T00:43:17Z",
+      "tries": 2,
+      "last": "2027-01-02T05:12:48Z",
       "streak": 0
     },
     "write_clean_authors_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T00:54:12Z",
+      "tries": 2,
+      "last": "2027-01-02T05:13:43Z",
       "streak": 0
     },
     "write_clean_tool_pairs_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T01:09:23Z",
+      "tries": 2,
+      "last": "2027-01-02T05:14:25Z",
       "streak": 0
     },
     "write_clean_tag_pairs_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T01:20:33Z",
+      "tries": 2,
+      "last": "2027-01-02T05:14:03Z",
       "streak": 0
     },
     "write_clean_dates_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T01:31:01Z",
+      "tries": 2,
+      "last": "2027-01-02T05:13:25Z",
       "streak": 0
     },
     "write_clean_sizes_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T01:44:34Z",
+      "tries": 2,
+      "last": "2027-01-02T05:13:53Z",
       "streak": 0
     },
     "write_clean_description_lengths_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T01:57:49Z",
+      "tries": 2,
+      "last": "2027-01-02T05:13:34Z",
       "streak": 0
     },
     "write_size_risk_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T02:08:46Z",
+      "tries": 2,
+      "last": "2027-01-02T05:15:17Z",
       "streak": 0
     },
     "write_warning_sizes_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T02:17:56Z",
+      "tries": 2,
+      "last": "2027-01-02T05:15:07Z",
       "streak": 0
     },
     "write_warning_description_lengths_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T02:32:22Z",
+      "tries": 2,
+      "last": "2027-01-02T05:15:27Z",
       "streak": 0
     },
     "write_warning_tag_pairs_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T02:45:03Z",
+      "tries": 2,
+      "last": "2027-01-02T05:16:16Z",
       "streak": 0
     },
     "write_warning_tool_pairs_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T02:55:02Z",
+      "tries": 2,
+      "last": "2027-01-02T05:16:40Z",
       "streak": 0
     },
     "write_risky_warning_skills_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T18:51:42Z",
+      "tries": 2,
+      "last": "2027-01-02T05:16:06Z",
       "streak": 0
     },
     "write_risky_warning_sources_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T19:30:11Z",
+      "tries": 2,
+      "last": "2027-01-02T05:15:47Z",
       "streak": 0
     },
     "write_risky_warning_authors_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T20:00:28Z",
+      "tries": 2,
+      "last": "2027-01-02T05:15:57Z",
       "streak": 0
     },
     "write_risky_warning_dates_report": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "tries": 1,
-      "last": "2027-01-01T20:33:54Z",
+      "tries": 2,
+      "last": "2027-01-02T05:16:28Z",
       "streak": 0
     }
   },
   "contexts": {
     "fix_skills_safe": {
       "skills": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-29T23:14:47Z",
+        "tries": 2,
+        "last": "2027-01-02T05:05:09Z",
         "streak": 0
       }
     },
     "fix_risk_words": {
       "skills": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-30T04:19:18Z",
+        "tries": 2,
+        "last": "2027-01-02T05:08:13Z",
         "streak": 0
       }
     },
     "write_duplicate_report": {
       ".agent/duplicate-skills.md": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "tries": 2,
-        "last": "2026-12-30T18:04:42Z",
+        "tries": 3,
+        "last": "2027-01-02T05:08:46Z",
         "streak": 0
       }
     },
     "write_skill_errors_report": {
       ".agent/skill-errors.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-30T10:31:08Z",
+        "tries": 2,
+        "last": "2027-01-02T05:09:09Z",
         "streak": 0
       }
     },
     "write_warning_report": {
       ".agent/skill-warnings.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-30T13:14:29Z",
+        "tries": 2,
+        "last": "2027-01-02T05:09:38Z",
         "streak": 0
       }
     },
     "write_skill_names_report": {
       ".agent/skill-names.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-30T16:12:26Z",
+        "tries": 2,
+        "last": "2027-01-02T05:09:45Z",
         "streak": 0
       }
     },
     "write_agent_readme": {
       ".agent/README.md": {
-        "wins": 44,
+        "wins": 45,
         "losses": 0,
-        "tries": 44,
-        "last": "2027-01-01T20:44:06Z",
+        "tries": 45,
+        "last": "2027-01-02T05:16:53Z",
         "streak": 0
       }
     },
     "write_risk_report": {
       ".agent/skill-risks.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-30T21:07:46Z",
+        "tries": 2,
+        "last": "2027-01-02T05:09:28Z",
         "streak": 0
       }
     },
     "write_description_report": {
       ".agent/skill-descriptions.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T00:00:21Z",
+        "tries": 2,
+        "last": "2027-01-02T05:09:18Z",
         "streak": 0
       }
     },
     "write_overview_report": {
       ".agent/overview.md": {
-        "wins": 41,
+        "wins": 42,
         "losses": 0,
-        "tries": 41,
-        "last": "2027-01-01T20:44:02Z",
+        "tries": 42,
+        "last": "2027-01-02T05:09:57Z",
         "streak": 0
       }
     },
     "write_tag_report": {
       ".agent/skill-tags.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T01:47:30Z",
+        "tries": 2,
+        "last": "2027-01-02T05:10:06Z",
         "streak": 0
       }
     },
     "write_tool_report": {
       ".agent/skill-tools.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T02:08:15Z",
+        "tries": 2,
+        "last": "2027-01-02T05:10:32Z",
         "streak": 0
       }
     },
     "write_source_report": {
       ".agent/skill-sources.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T03:12:31Z",
+        "tries": 2,
+        "last": "2027-01-02T05:11:03Z",
         "streak": 0
       }
     },
     "write_date_report": {
       ".agent/skill-dates.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T03:47:36Z",
+        "tries": 2,
+        "last": "2027-01-02T05:10:23Z",
         "streak": 0
       }
     },
     "write_size_report": {
       ".agent/skill-sizes.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T05:23:22Z",
+        "tries": 2,
+        "last": "2027-01-02T05:10:15Z",
         "streak": 0
       }
     },
     "write_coverage_report": {
       ".agent/skill-coverage.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T20:15:33Z",
+        "tries": 2,
+        "last": "2027-01-02T05:10:49Z",
         "streak": 0
       }
     },
     "write_description_length_report": {
       ".agent/skill-description-lengths.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T21:04:12Z",
+        "tries": 2,
+        "last": "2027-01-02T05:10:41Z",
         "streak": 0
       }
     },
     "write_source_risk_report": {
       ".agent/skill-source-risks.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T21:19:14Z",
+        "tries": 2,
+        "last": "2027-01-02T05:11:22Z",
         "streak": 0
       }
     },
     "write_warning_skills_report": {
       ".agent/skill-warning-skills.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T21:40:07Z",
+        "tries": 2,
+        "last": "2027-01-02T05:11:12Z",
         "streak": 0
       }
     },
     "write_tag_risk_report": {
       ".agent/skill-tag-risks.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T21:48:35Z",
+        "tries": 2,
+        "last": "2027-01-02T05:11:41Z",
         "streak": 0
       }
     },
     "write_author_risk_report": {
       ".agent/skill-author-risks.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T21:58:19Z",
+        "tries": 2,
+        "last": "2027-01-02T05:12:09Z",
         "streak": 0
       }
     },
     "write_warning_tags_report": {
       ".agent/skill-warning-tags.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T22:07:57Z",
+        "tries": 2,
+        "last": "2027-01-02T05:12:00Z",
         "streak": 0
       }
     },
     "write_tool_risk_report": {
       ".agent/skill-tool-risks.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T22:19:12Z",
+        "tries": 2,
+        "last": "2027-01-02T05:12:37Z",
         "streak": 0
       }
     },
     "write_warning_tools_report": {
       ".agent/skill-warning-tools.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T22:25:22Z",
+        "tries": 2,
+        "last": "2027-01-02T05:11:32Z",
         "streak": 0
       }
     },
     "write_warning_sources_report": {
       ".agent/skill-warning-sources.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T22:31:19Z",
+        "tries": 2,
+        "last": "2027-01-02T05:11:51Z",
         "streak": 0
       }
     },
     "write_warning_authors_report": {
       ".agent/skill-warning-authors.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T22:36:46Z",
+        "tries": 2,
+        "last": "2027-01-02T05:12:28Z",
         "streak": 0
       }
     },
     "write_date_risk_report": {
       ".agent/skill-date-risks.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T22:45:49Z",
+        "tries": 2,
+        "last": "2027-01-02T05:12:19Z",
         "streak": 0
       }
     },
     "write_warning_dates_report": {
       ".agent/skill-warning-dates.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T22:53:11Z",
+        "tries": 2,
+        "last": "2027-01-02T05:13:11Z",
         "streak": 0
       }
     },
     "write_risk_warnings_report": {
       ".agent/skill-risk-warnings.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T23:02:10Z",
+        "tries": 2,
+        "last": "2027-01-02T05:14:57Z",
         "streak": 0
       }
     },
     "write_warning_pairs_report": {
       ".agent/skill-warning-pairs.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T23:12:32Z",
+        "tries": 2,
+        "last": "2027-01-02T05:13:00Z",
         "streak": 0
       }
     },
     "write_clean_sources_report": {
       ".agent/skill-clean-sources.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T23:42:01Z",
+        "tries": 2,
+        "last": "2027-01-02T05:14:46Z",
         "streak": 0
       }
     },
     "write_tag_pairs_report": {
       ".agent/skill-tag-pairs.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2026-12-31T23:57:26Z",
+        "tries": 2,
+        "last": "2027-01-02T05:15:36Z",
         "streak": 0
       }
     },
     "write_clean_tags_report": {
       ".agent/skill-clean-tags.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T00:13:13Z",
+        "tries": 2,
+        "last": "2027-01-02T05:14:36Z",
         "streak": 0
       }
     },
     "write_clean_tools_report": {
       ".agent/skill-clean-tools.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T00:32:53Z",
+        "tries": 2,
+        "last": "2027-01-02T05:14:12Z",
         "streak": 0
       }
     },
     "write_tool_pairs_report": {
       ".agent/skill-tool-pairs.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T00:43:17Z",
+        "tries": 2,
+        "last": "2027-01-02T05:12:48Z",
         "streak": 0
       }
     },
     "write_clean_authors_report": {
       ".agent/skill-clean-authors.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T00:54:12Z",
+        "tries": 2,
+        "last": "2027-01-02T05:13:43Z",
         "streak": 0
       }
     },
     "write_clean_tool_pairs_report": {
       ".agent/skill-clean-tool-pairs.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T01:09:23Z",
+        "tries": 2,
+        "last": "2027-01-02T05:14:25Z",
         "streak": 0
       }
     },
     "write_clean_tag_pairs_report": {
       ".agent/skill-clean-tag-pairs.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T01:20:33Z",
+        "tries": 2,
+        "last": "2027-01-02T05:14:03Z",
         "streak": 0
       }
     },
     "write_clean_dates_report": {
       ".agent/skill-clean-dates.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T01:31:01Z",
+        "tries": 2,
+        "last": "2027-01-02T05:13:25Z",
         "streak": 0
       }
     },
     "write_clean_sizes_report": {
       ".agent/skill-clean-sizes.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T01:44:34Z",
+        "tries": 2,
+        "last": "2027-01-02T05:13:53Z",
         "streak": 0
       }
     },
     "write_clean_description_lengths_report": {
       ".agent/skill-clean-description-lengths.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T01:57:49Z",
+        "tries": 2,
+        "last": "2027-01-02T05:13:34Z",
         "streak": 0
       }
     },
     "write_size_risk_report": {
       ".agent/skill-size-risks.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T02:08:46Z",
+        "tries": 2,
+        "last": "2027-01-02T05:15:17Z",
         "streak": 0
       }
     },
     "write_warning_sizes_report": {
       ".agent/skill-warning-sizes.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T02:17:56Z",
+        "tries": 2,
+        "last": "2027-01-02T05:15:07Z",
         "streak": 0
       }
     },
     "write_warning_description_lengths_report": {
       ".agent/skill-warning-description-lengths.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T02:32:22Z",
+        "tries": 2,
+        "last": "2027-01-02T05:15:27Z",
         "streak": 0
       }
     },
     "write_warning_tag_pairs_report": {
       ".agent/skill-warning-tag-pairs.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T02:45:03Z",
+        "tries": 2,
+        "last": "2027-01-02T05:16:16Z",
         "streak": 0
       }
     },
     "write_warning_tool_pairs_report": {
       ".agent/skill-warning-tool-pairs.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T02:55:02Z",
+        "tries": 2,
+        "last": "2027-01-02T05:16:40Z",
         "streak": 0
       }
     },
     "write_risky_warning_skills_report": {
       ".agent/skill-risky-warning-skills.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T18:51:42Z",
+        "tries": 2,
+        "last": "2027-01-02T05:16:06Z",
         "streak": 0
       }
     },
     "write_risky_warning_sources_report": {
       ".agent/skill-risky-warning-sources.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T19:30:11Z",
+        "tries": 2,
+        "last": "2027-01-02T05:15:47Z",
         "streak": 0
       }
     },
     "write_risky_warning_authors_report": {
       ".agent/skill-risky-warning-authors.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T20:00:28Z",
+        "tries": 2,
+        "last": "2027-01-02T05:15:57Z",
         "streak": 0
       }
     },
     "write_risky_warning_dates_report": {
       ".agent/skill-risky-warning-dates.md": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "tries": 1,
-        "last": "2027-01-01T20:33:54Z",
+        "tries": 2,
+        "last": "2027-01-02T05:16:28Z",
         "streak": 0
       }
     }
@@ -2404,23 +2404,624 @@
       "explored": false,
       "detail": "wrote .agent/README.md with 48 files",
       "seconds": 0.002
+    },
+    {
+      "ts": "2027-01-02T05:05:09Z",
+      "kind": "fix_skills_safe",
+      "title": "Fix safe skill issues",
+      "context": "skills",
+      "score": 0.76,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "fixed 28,686 skills (29,606 changes) in 52.4s; 18,680 errors left [description one line: 21,966, name from folder: 7,538, list from text: 102]",
+      "seconds": 52.561
+    },
+    {
+      "ts": "2027-01-02T05:08:13Z",
+      "kind": "fix_risk_words",
+      "title": "Fix risk words",
+      "context": "skills",
+      "score": 0.675,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "fixed 195 skills (195 changes) in 17.8s [safe: 195]",
+      "seconds": 17.832
+    },
+    {
+      "ts": "2027-01-02T05:08:46Z",
+      "kind": "write_duplicate_report",
+      "title": "Write duplicate skill report",
+      "context": ".agent/duplicate-skills.md",
+      "score": 0.36000000000000004,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 155 duplicate groups (316 folders) to .agent/duplicate-skills.md",
+      "seconds": 1.066
+    },
+    {
+      "ts": "2027-01-02T05:09:09Z",
+      "kind": "write_skill_errors_report",
+      "title": "Write skill errors report",
+      "context": ".agent/skill-errors.md",
+      "score": 0.315,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 18,485 error skills (18,485 errors) to .agent/skill-errors.md",
+      "seconds": 16.969
+    },
+    {
+      "ts": "2027-01-02T05:09:18Z",
+      "kind": "write_description_report",
+      "title": "Write duplicate description report",
+      "context": ".agent/skill-descriptions.md",
+      "score": 0.27749999999999997,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 1,776 description groups (4,626 skills) to .agent/skill-descriptions.md",
+      "seconds": 3.228
+    },
+    {
+      "ts": "2027-01-02T05:09:28Z",
+      "kind": "write_risk_report",
+      "title": "Write risk report",
+      "context": ".agent/skill-risks.md",
+      "score": 0.27,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 1,640 high or critical skills and 123,523 missing risk to .agent/skill-risks.md",
+      "seconds": 3.061
+    },
+    {
+      "ts": "2027-01-02T05:09:38Z",
+      "kind": "write_warning_report",
+      "title": "Write warning report",
+      "context": ".agent/skill-warnings.md",
+      "score": 0.30000000000000004,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 422,901 warnings (109,356 skills) to .agent/skill-warnings.md",
+      "seconds": 3.072
+    },
+    {
+      "ts": "2027-01-02T05:09:45Z",
+      "kind": "write_skill_names_report",
+      "title": "Write skill names report",
+      "context": ".agent/skill-names.md",
+      "score": 0.28500000000000003,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 1,916 folder names (of 127,657 skills) to .agent/skill-names.md",
+      "seconds": 1.204
+    },
+    {
+      "ts": "2027-01-02T05:09:57Z",
+      "kind": "write_overview_report",
+      "title": "Write overview report",
+      "context": ".agent/overview.md",
+      "score": 0.2965831415383937,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote overview of 127,657 skills to .agent/overview.md",
+      "seconds": 5.384
+    },
+    {
+      "ts": "2027-01-02T05:10:06Z",
+      "kind": "write_tag_report",
+      "title": "Write tag report",
+      "context": ".agent/skill-tags.md",
+      "score": 0.2475,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote top 50 tags (11,349 tags, 8,604 skills) to .agent/skill-tags.md",
+      "seconds": 2.823
+    },
+    {
+      "ts": "2027-01-02T05:10:15Z",
+      "kind": "write_size_report",
+      "title": "Write size report",
+      "context": ".agent/skill-sizes.md",
+      "score": 0.21749999999999997,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 127,657 skills in 5 size groups to .agent/skill-sizes.md",
+      "seconds": 3.077
+    },
+    {
+      "ts": "2027-01-02T05:10:23Z",
+      "kind": "write_date_report",
+      "title": "Write date report",
+      "context": ".agent/skill-dates.md",
+      "score": 0.22499999999999998,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 3,993 dated skills (2 years, 13 months) to .agent/skill-dates.md",
+      "seconds": 2.842
+    },
+    {
+      "ts": "2027-01-02T05:10:32Z",
+      "kind": "write_tool_report",
+      "title": "Write tool report",
+      "context": ".agent/skill-tools.md",
+      "score": 0.24,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote top 20 tools (844 tools, 1,340 skills) to .agent/skill-tools.md",
+      "seconds": 2.843
+    },
+    {
+      "ts": "2027-01-02T05:10:41Z",
+      "kind": "write_description_length_report",
+      "title": "Write description length report",
+      "context": ".agent/skill-description-lengths.md",
+      "score": 0.2025,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 127,657 skills, 110,089 with a description to .agent/skill-description-lengths.md",
+      "seconds": 2.84
+    },
+    {
+      "ts": "2027-01-02T05:10:49Z",
+      "kind": "write_coverage_report",
+      "title": "Write coverage report",
+      "context": ".agent/skill-coverage.md",
+      "score": 0.21000000000000002,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 127,657 skills and 8 fields to .agent/skill-coverage.md",
+      "seconds": 2.934
+    },
+    {
+      "ts": "2027-01-02T05:11:03Z",
+      "kind": "write_source_report",
+      "title": "Write source report",
+      "context": ".agent/skill-sources.md",
+      "score": 0.23249999999999998,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote top 20 sources and authors (990 sources, 1,363 authors) to .agent/skill-sources.md",
+      "seconds": 3.439
+    },
+    {
+      "ts": "2027-01-02T05:11:12Z",
+      "kind": "write_warning_skills_report",
+      "title": "Write warning skills report",
+      "context": ".agent/skill-warning-skills.md",
+      "score": 0.1875,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 109,356 skills with warnings (422,901 warnings) to .agent/skill-warning-skills.md",
+      "seconds": 3.237
+    },
+    {
+      "ts": "2027-01-02T05:11:22Z",
+      "kind": "write_source_risk_report",
+      "title": "Write source risk report",
+      "context": ".agent/skill-source-risks.md",
+      "score": 0.195,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 1,640 high or critical skills in 516 sources to .agent/skill-source-risks.md",
+      "seconds": 3.525
+    },
+    {
+      "ts": "2027-01-02T05:11:32Z",
+      "kind": "write_warning_tools_report",
+      "title": "Write warning tools report",
+      "context": ".agent/skill-warning-tools.md",
+      "score": 0.15000000000000002,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 453 skills with warnings and tools in 810 tools to .agent/skill-warning-tools.md",
+      "seconds": 2.976
+    },
+    {
+      "ts": "2027-01-02T05:11:41Z",
+      "kind": "write_tag_risk_report",
+      "title": "Write tag risk report",
+      "context": ".agent/skill-tag-risks.md",
+      "score": 0.18,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 642 high or critical skills with tags in 1,818 tags to .agent/skill-tag-risks.md",
+      "seconds": 2.981
+    },
+    {
+      "ts": "2027-01-02T05:11:51Z",
+      "kind": "write_warning_sources_report",
+      "title": "Write warning sources report",
+      "context": ".agent/skill-warning-sources.md",
+      "score": 0.14250000000000002,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 5,680 skills with warnings and sources in 840 sources to .agent/skill-warning-sources.md",
+      "seconds": 3.846
+    },
+    {
+      "ts": "2027-01-02T05:12:00Z",
+      "kind": "write_warning_tags_report",
+      "title": "Write warning tags report",
+      "context": ".agent/skill-warning-tags.md",
+      "score": 0.165,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 7,717 skills with warnings and tags in 10,170 tags to .agent/skill-warning-tags.md",
+      "seconds": 3.004
+    },
+    {
+      "ts": "2027-01-02T05:12:09Z",
+      "kind": "write_author_risk_report",
+      "title": "Write author risk report",
+      "context": ".agent/skill-author-risks.md",
+      "score": 0.17250000000000001,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 673 high or critical skills with authors in 349 authors to .agent/skill-author-risks.md",
+      "seconds": 2.939
+    },
+    {
+      "ts": "2027-01-02T05:12:19Z",
+      "kind": "write_date_risk_report",
+      "title": "Write date risk report",
+      "context": ".agent/skill-date-risks.md",
+      "score": 0.1275,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 1,616 high or critical skills with dates in 13 months to .agent/skill-date-risks.md",
+      "seconds": 3.283
+    },
+    {
+      "ts": "2027-01-02T05:12:28Z",
+      "kind": "write_warning_authors_report",
+      "title": "Write warning authors report",
+      "context": ".agent/skill-warning-authors.md",
+      "score": 0.135,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 25,348 skills with warnings and authors in 1,035 authors to .agent/skill-warning-authors.md",
+      "seconds": 2.976
+    },
+    {
+      "ts": "2027-01-02T05:12:37Z",
+      "kind": "write_tool_risk_report",
+      "title": "Write tool risk report",
+      "context": ".agent/skill-tool-risks.md",
+      "score": 0.1575,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 384 high or critical skills with tools in 28 tools to .agent/skill-tool-risks.md",
+      "seconds": 2.933
+    },
+    {
+      "ts": "2027-01-02T05:12:48Z",
+      "kind": "write_tool_pairs_report",
+      "title": "Write tool pairs report",
+      "context": ".agent/skill-tool-pairs.md",
+      "score": 0.09,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 1,340 skills with tools, 8,225 tool pairs to .agent/skill-tool-pairs.md",
+      "seconds": 3.261
+    },
+    {
+      "ts": "2027-01-02T05:13:00Z",
+      "kind": "write_warning_pairs_report",
+      "title": "Write warning pairs report",
+      "context": ".agent/skill-warning-pairs.md",
+      "score": 0.10500000000000001,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 109,356 skills with warnings, 13 warning pairs to .agent/skill-warning-pairs.md",
+      "seconds": 5.843
+    },
+    {
+      "ts": "2027-01-02T05:13:11Z",
+      "kind": "write_warning_dates_report",
+      "title": "Write warning dates report",
+      "context": ".agent/skill-warning-dates.md",
+      "score": 0.12,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 3,106 skills with warnings and dates in 12 months to .agent/skill-warning-dates.md",
+      "seconds": 3.406
+    },
+    {
+      "ts": "2027-01-02T05:13:25Z",
+      "kind": "write_clean_dates_report",
+      "title": "Write clean dates report",
+      "context": ".agent/skill-clean-dates.md",
+      "score": 0.0825,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 885 clean skills in 11 months to .agent/skill-clean-dates.md",
+      "seconds": 3.399
+    },
+    {
+      "ts": "2027-01-02T05:13:34Z",
+      "kind": "write_clean_description_lengths_report",
+      "title": "Write clean description lengths report",
+      "context": ".agent/skill-clean-description-lengths.md",
+      "score": 0.0825,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 885 clean skills with descriptions in 4 length groups to .agent/skill-clean-description-lengths.md",
+      "seconds": 2.994
+    },
+    {
+      "ts": "2027-01-02T05:13:43Z",
+      "kind": "write_clean_authors_report",
+      "title": "Write clean authors report",
+      "context": ".agent/skill-clean-authors.md",
+      "score": 0.0825,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 724 clean skills in 340 authors to .agent/skill-clean-authors.md",
+      "seconds": 3.172
+    },
+    {
+      "ts": "2027-01-02T05:13:53Z",
+      "kind": "write_clean_sizes_report",
+      "title": "Write clean sizes report",
+      "context": ".agent/skill-clean-sizes.md",
+      "score": 0.0825,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 885 clean readable files in 5 size groups to .agent/skill-clean-sizes.md",
+      "seconds": 2.982
+    },
+    {
+      "ts": "2027-01-02T05:14:03Z",
+      "kind": "write_clean_tag_pairs_report",
+      "title": "Write clean tag pairs report",
+      "context": ".agent/skill-clean-tag-pairs.md",
+      "score": 0.0825,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 885 clean skills with tags, 10,338 clean tag pairs to .agent/skill-clean-tag-pairs.md",
+      "seconds": 3.129
+    },
+    {
+      "ts": "2027-01-02T05:14:12Z",
+      "kind": "write_clean_tools_report",
+      "title": "Write clean tools report",
+      "context": ".agent/skill-clean-tools.md",
+      "score": 0.0825,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 885 clean skills in 44 tools to .agent/skill-clean-tools.md",
+      "seconds": 3.256
+    },
+    {
+      "ts": "2027-01-02T05:14:25Z",
+      "kind": "write_clean_tool_pairs_report",
+      "title": "Write clean tool pairs report",
+      "context": ".agent/skill-clean-tool-pairs.md",
+      "score": 0.0825,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 885 clean skills with tools, 139 clean tool pairs to .agent/skill-clean-tool-pairs.md",
+      "seconds": 3.683
+    },
+    {
+      "ts": "2027-01-02T05:14:36Z",
+      "kind": "write_clean_tags_report",
+      "title": "Write clean tags report",
+      "context": ".agent/skill-clean-tags.md",
+      "score": 0.0825,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 885 clean skills in 2,291 tags to .agent/skill-clean-tags.md",
+      "seconds": 3.735
+    },
+    {
+      "ts": "2027-01-02T05:14:46Z",
+      "kind": "write_clean_sources_report",
+      "title": "Write clean sources report",
+      "context": ".agent/skill-clean-sources.md",
+      "score": 0.0975,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 885 clean skills in 152 sources to .agent/skill-clean-sources.md",
+      "seconds": 3.194
+    },
+    {
+      "ts": "2027-01-02T05:14:57Z",
+      "kind": "write_risk_warnings_report",
+      "title": "Write risk warnings report",
+      "context": ".agent/skill-risk-warnings.md",
+      "score": 0.11249999999999999,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 109,356 skills with warnings in 7 risk levels to .agent/skill-risk-warnings.md",
+      "seconds": 3.241
+    },
+    {
+      "ts": "2027-01-02T05:15:07Z",
+      "kind": "write_warning_sizes_report",
+      "title": "Write warning sizes report",
+      "context": ".agent/skill-warning-sizes.md",
+      "score": 0.0675,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 109,356 warning readable files in 5 size groups to .agent/skill-warning-sizes.md",
+      "seconds": 2.964
+    },
+    {
+      "ts": "2027-01-02T05:15:17Z",
+      "kind": "write_size_risk_report",
+      "title": "Write size risk report",
+      "context": ".agent/skill-size-risks.md",
+      "score": 0.07500000000000001,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 1,640 high or critical readable files in 5 size groups to .agent/skill-size-risks.md",
+      "seconds": 4.299
+    },
+    {
+      "ts": "2027-01-02T05:15:27Z",
+      "kind": "write_warning_description_lengths_report",
+      "title": "Write warning description lengths report",
+      "context": ".agent/skill-warning-description-lengths.md",
+      "score": 0.06,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 109,202 warning skills with descriptions in 4 length groups to .agent/skill-warning-description-lengths.md",
+      "seconds": 2.941
+    },
+    {
+      "ts": "2027-01-02T05:15:36Z",
+      "kind": "write_tag_pairs_report",
+      "title": "Write tag pairs report",
+      "context": ".agent/skill-tag-pairs.md",
+      "score": 0.09,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 8,604 skills with tags, 70,802 tag pairs to .agent/skill-tag-pairs.md",
+      "seconds": 2.997
+    },
+    {
+      "ts": "2027-01-02T05:15:47Z",
+      "kind": "write_risky_warning_sources_report",
+      "title": "Write risky warning sources report",
+      "context": ".agent/skill-risky-warning-sources.md",
+      "score": 0.037500000000000006,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 1,254 high or critical skills with warnings and sources in 421 sources to .agent/skill-risky-warning-sources.md",
+      "seconds": 5.842
+    },
+    {
+      "ts": "2027-01-02T05:15:57Z",
+      "kind": "write_risky_warning_authors_report",
+      "title": "Write risky warning authors report",
+      "context": ".agent/skill-risky-warning-authors.md",
+      "score": 0.037500000000000006,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 330 high or critical skills with warnings and authors in 147 authors to .agent/skill-risky-warning-authors.md",
+      "seconds": 3.031
+    },
+    {
+      "ts": "2027-01-02T05:16:06Z",
+      "kind": "write_risky_warning_skills_report",
+      "title": "Write risk warning skills report",
+      "context": ".agent/skill-risky-warning-skills.md",
+      "score": 0.037500000000000006,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 1,257 high or critical skills with warnings to .agent/skill-risky-warning-skills.md",
+      "seconds": 2.935
+    },
+    {
+      "ts": "2027-01-02T05:16:16Z",
+      "kind": "write_warning_tag_pairs_report",
+      "title": "Write warning tag pairs report",
+      "context": ".agent/skill-warning-tag-pairs.md",
+      "score": 0.052500000000000005,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 7,717 warning skills with tags, 61,762 warning tag pairs to .agent/skill-warning-tag-pairs.md",
+      "seconds": 3.022
+    },
+    {
+      "ts": "2027-01-02T05:16:28Z",
+      "kind": "write_risky_warning_dates_report",
+      "title": "Write risky warning dates report",
+      "context": ".agent/skill-risky-warning-dates.md",
+      "score": 0.037500000000000006,
+      "ok": true,
+      "changed": true,
+      "explored": true,
+      "detail": "wrote 1,233 high or critical skills with warnings and dates in 12 months to .agent/skill-risky-warning-dates.md",
+      "seconds": 3.89
+    },
+    {
+      "ts": "2027-01-02T05:16:40Z",
+      "kind": "write_warning_tool_pairs_report",
+      "title": "Write warning tool pairs report",
+      "context": ".agent/skill-warning-tool-pairs.md",
+      "score": 0.045,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote 453 warning skills with tools, 8,101 warning tool pairs to .agent/skill-warning-tool-pairs.md",
+      "seconds": 3.734
+    },
+    {
+      "ts": "2027-01-02T05:16:53Z",
+      "kind": "write_agent_readme",
+      "title": "Write agent index",
+      "context": ".agent/README.md",
+      "score": 0.3053061751130523,
+      "ok": true,
+      "changed": true,
+      "explored": false,
+      "detail": "wrote .agent/README.md with 48 files",
+      "seconds": 0.008
     }
   ],
   "last_observation": {
-    "timestamp": "2027-01-01T20:45:49Z",
-    "version": "1.54.0",
-    "checks_ok": 61,
+    "timestamp": "2027-01-02T05:17:05Z",
+    "version": "1.55.0",
+    "checks_ok": 60,
     "checks_total": 63,
     "checks_failed": [
       "skills_check",
+      "skill_bodies",
       "duplicate_skills"
     ],
     "skills": {
-      "total": 16220,
-      "errors": 321,
-      "warnings": 55480,
+      "total": 127657,
+      "errors": 18485,
+      "warnings": 422901,
       "missing_files": 0,
-      "empty_bodies": 0
+      "empty_bodies": 5
     },
     "fixable": {
       "skills": 0,
@@ -2428,24 +3029,24 @@
       "risk_words": 0
     },
     "tests": {
-      "total": 273,
-      "passed": 273,
+      "total": 281,
+      "passed": 281,
       "failed": 0
     },
     "duplicates": {
-      "groups": 31,
+      "groups": 155,
       "report_current": true
     },
     "skill_errors": {
-      "skills": 321,
+      "skills": 18485,
       "report_current": true
     },
     "warning_report": {
-      "skills": 15219,
+      "skills": 109356,
       "report_current": true
     },
     "skill_names": {
-      "folders": 261,
+      "folders": 1916,
       "report_current": true
     },
     "agent_readme": {
@@ -2457,13 +3058,13 @@
       "reports": 47
     },
     "risk_report": {
-      "high_critical": 1568,
-      "missing": 13280,
+      "high_critical": 1640,
+      "missing": 123523,
       "report_current": true
     },
     "description_report": {
-      "groups": 168,
-      "skills": 346,
+      "groups": 1776,
+      "skills": 4626,
       "report_current": true
     },
     "overview_report": {
@@ -2471,256 +3072,256 @@
       "report_current": true
     },
     "tag_report": {
-      "tags": 3687,
-      "skills": 1702,
+      "tags": 11349,
+      "skills": 8604,
       "report_current": true
     },
     "tool_report": {
-      "tools": 52,
-      "skills": 759,
+      "tools": 844,
+      "skills": 1340,
       "report_current": true
     },
     "source_report": {
-      "sources": 773,
-      "authors": 600,
+      "sources": 990,
+      "authors": 1363,
       "report_current": true
     },
     "date_report": {
-      "dated": 2915,
+      "dated": 3993,
       "months": 13,
       "years": 2,
       "report_current": true
     },
     "size_report": {
-      "sized": 16220,
+      "sized": 127657,
       "buckets": 5,
       "report_current": true
     },
     "coverage_report": {
-      "total": 16220,
+      "total": 127657,
       "fields": 8,
       "report_current": true
     },
     "description_length_report": {
-      "total": 16220,
-      "described": 15946,
+      "total": 127657,
+      "described": 110089,
       "report_current": true
     },
     "source_risks_report": {
-      "risky": 1568,
-      "sources": 492,
+      "risky": 1640,
+      "sources": 516,
       "report_current": true
     },
     "warning_skills_report": {
-      "with_warnings": 15219,
-      "warnings": 55480,
+      "with_warnings": 109356,
+      "warnings": 422901,
       "report_current": true
     },
     "warning_tags_report": {
-      "with_warnings": 15219,
-      "tagged": 972,
-      "tags": 2608,
+      "with_warnings": 109356,
+      "tagged": 7717,
+      "tags": 10170,
       "report_current": true
     },
     "warning_tools_report": {
-      "with_warnings": 15219,
-      "tooled": 29,
-      "tools": 17,
+      "with_warnings": 109356,
+      "tooled": 453,
+      "tools": 810,
       "report_current": true
     },
     "warning_sources_report": {
-      "with_warnings": 15219,
-      "sourced": 2242,
-      "sources": 625,
+      "with_warnings": 109356,
+      "sourced": 5680,
+      "sources": 840,
       "report_current": true
     },
     "warning_authors_report": {
-      "with_warnings": 15219,
-      "authored": 1016,
-      "authors": 268,
+      "with_warnings": 109356,
+      "authored": 25348,
+      "authors": 1035,
       "report_current": true
     },
     "tag_risks_report": {
-      "risky": 1568,
-      "tagged": 592,
-      "tags": 1581,
+      "risky": 1640,
+      "tagged": 642,
+      "tags": 1818,
       "report_current": true
     },
     "author_risks_report": {
-      "risky": 1568,
-      "risky_authored": 660,
-      "authors": 339,
+      "risky": 1640,
+      "risky_authored": 673,
+      "authors": 349,
       "report_current": true
     },
     "tool_risks_report": {
-      "risky": 1568,
-      "risky_tooled": 347,
-      "tools": 27,
+      "risky": 1640,
+      "risky_tooled": 384,
+      "tools": 28,
       "report_current": true
     },
     "date_risks_report": {
-      "risky": 1568,
-      "risky_dated": 1568,
+      "risky": 1640,
+      "risky_dated": 1616,
       "months": 13,
       "report_current": true
     },
     "warning_dates_report": {
-      "with_warnings": 15219,
-      "dated": 2185,
+      "with_warnings": 109356,
+      "dated": 3106,
       "months": 12,
       "report_current": true
     },
     "risk_warnings_report": {
-      "total": 16220,
-      "with_warnings": 15219,
-      "risks": 5,
+      "total": 127657,
+      "with_warnings": 109356,
+      "risks": 7,
       "report_current": true
     },
     "warning_pairs_report": {
-      "total": 16220,
-      "with_warnings": 15219,
-      "pairs": 7,
+      "total": 127657,
+      "with_warnings": 109356,
+      "pairs": 13,
       "report_current": true
     },
     "clean_sources_report": {
-      "total": 16220,
-      "clean": 728,
-      "clean_sourced": 728,
-      "sources": 150,
+      "total": 127657,
+      "clean": 885,
+      "clean_sourced": 885,
+      "sources": 152,
       "report_current": true
     },
     "tag_pairs_report": {
-      "total": 16220,
-      "tagged": 1702,
-      "pairs": 19780,
+      "total": 127657,
+      "tagged": 8604,
+      "pairs": 70802,
       "report_current": true
     },
     "clean_tags_report": {
-      "total": 16220,
-      "clean": 728,
-      "clean_tagged": 728,
-      "tags": 1638,
+      "total": 127657,
+      "clean": 885,
+      "clean_tagged": 885,
+      "tags": 2291,
       "report_current": true
     },
     "clean_tools_report": {
-      "total": 16220,
-      "clean": 728,
-      "clean_tooled": 728,
-      "tools": 42,
+      "total": 127657,
+      "clean": 885,
+      "clean_tooled": 885,
+      "tools": 44,
       "report_current": true
     },
     "tool_pairs_report": {
-      "total": 16220,
-      "tooled": 759,
-      "pairs": 176,
+      "total": 127657,
+      "tooled": 1340,
+      "pairs": 8225,
       "report_current": true
     },
     "clean_authors_report": {
-      "total": 16220,
-      "clean": 728,
+      "total": 127657,
+      "clean": 885,
       "clean_authored": 724,
       "authors": 340,
       "report_current": true
     },
     "clean_tool_pairs_report": {
-      "total": 16220,
-      "clean": 728,
-      "clean_tooled": 728,
-      "pairs": 128,
+      "total": 127657,
+      "clean": 885,
+      "clean_tooled": 885,
+      "pairs": 139,
       "report_current": true
     },
     "clean_tag_pairs_report": {
-      "total": 16220,
-      "clean": 728,
-      "clean_tagged": 728,
-      "pairs": 7310,
+      "total": 127657,
+      "clean": 885,
+      "clean_tagged": 885,
+      "pairs": 10338,
       "report_current": true
     },
     "warning_tag_pairs_report": {
-      "total": 16220,
-      "with_warnings": 15219,
-      "warning_tagged": 972,
-      "pairs": 13011,
+      "total": 127657,
+      "with_warnings": 109356,
+      "warning_tagged": 7717,
+      "pairs": 61762,
       "report_current": true
     },
     "warning_tool_pairs_report": {
-      "total": 16220,
-      "with_warnings": 15219,
-      "warning_tooled": 29,
-      "pairs": 63,
+      "total": 127657,
+      "with_warnings": 109356,
+      "warning_tooled": 453,
+      "pairs": 8101,
       "report_current": true
     },
     "risky_warning_skills_report": {
-      "total": 16220,
-      "risky": 1568,
-      "risky_warning": 1222,
+      "total": 127657,
+      "risky": 1640,
+      "risky_warning": 1257,
       "report_current": true
     },
     "risky_warning_sources_report": {
-      "risky_warning": 1222,
-      "sourced": 1222,
-      "sources": 398,
+      "risky_warning": 1257,
+      "sourced": 1254,
+      "sources": 421,
       "report_current": true
     },
     "risky_warning_authors_report": {
-      "risky_warning": 1222,
-      "authored": 317,
-      "authors": 137,
+      "risky_warning": 1257,
+      "authored": 330,
+      "authors": 147,
       "report_current": true
     },
     "risky_warning_dates_report": {
-      "risky_warning": 1222,
-      "dated": 1222,
+      "risky_warning": 1257,
+      "dated": 1233,
       "months": 12,
       "report_current": true
     },
     "clean_dates_report": {
-      "total": 16220,
-      "clean": 728,
-      "clean_dated": 728,
+      "total": 127657,
+      "clean": 885,
+      "clean_dated": 885,
       "months": 11,
       "report_current": true
     },
     "clean_sizes_report": {
-      "total": 16220,
-      "clean": 728,
-      "clean_sized": 728,
+      "total": 127657,
+      "clean": 885,
+      "clean_sized": 885,
       "buckets": 5,
       "report_current": true
     },
     "clean_description_lengths_report": {
-      "total": 16220,
-      "clean": 728,
-      "clean_described": 728,
+      "total": 127657,
+      "clean": 885,
+      "clean_described": 885,
       "groups": 4,
       "report_current": true
     },
     "size_risks_report": {
-      "total": 16220,
-      "sized": 16220,
-      "risky": 1568,
-      "groups": 4,
+      "total": 127657,
+      "sized": 127657,
+      "risky": 1640,
+      "groups": 5,
       "report_current": true
     },
     "warning_sizes_report": {
-      "total": 16220,
-      "with_warnings": 15219,
-      "warning_sized": 15219,
+      "total": 127657,
+      "with_warnings": 109356,
+      "warning_sized": 109356,
       "buckets": 5,
       "report_current": true
     },
     "warning_description_lengths_report": {
-      "total": 16220,
-      "with_warnings": 15219,
-      "warning_described": 15216,
+      "total": 127657,
+      "with_warnings": 109356,
+      "warning_described": 109202,
       "groups": 4,
       "report_current": true
     },
     "errors": [
-      "skills: no front matter (271)",
-      "skills: risk is not low, medium, high or critical (47)",
-      "skills: missing description (3)"
+      "skills: no front matter (17,406)",
+      "skills: risk is not low, medium, high or critical (916)",
+      "skills: missing description (154)"
     ],
-    "top_error": "skills: no front matter (271)"
+    "top_error": "skills: no front matter (17,406)"
   }
 }

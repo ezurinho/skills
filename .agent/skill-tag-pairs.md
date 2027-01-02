@@ -3,29 +3,29 @@
 Tag pairs that appear together in one skill.
 The repo agent only lists them and never edits skills.
 
-16,220 skills: 1,702 with tags, 19,780 tag pairs.
+127,657 skills: 8,604 with tags, 70,802 tag pairs.
 
 Top 20 tag pairs by skill count.
 
 | Tag pair | Skills | Share of tagged skills |
 | --- | --- | --- |
-| `seo + tool` | 103 | 6.1% |
-| `csv + notion` | 100 | 5.9% |
-| `csv + sme` | 100 | 5.9% |
-| `csv + sql` | 100 | 5.9% |
-| `sme + sql` | 100 | 5.9% |
-| `notion + sme` | 99 | 5.8% |
-| `notion + sql` | 99 | 5.8% |
-| `database + sql` | 91 | 5.3% |
-| `csv + database` | 87 | 5.1% |
-| `database + sme` | 87 | 5.1% |
-| `database + notion` | 86 | 5.1% |
-| `csv + operations` | 72 | 4.2% |
-| `notion + operations` | 71 | 4.2% |
-| `business + csv` | 70 | 4.1% |
-| `business + database` | 70 | 4.1% |
-| `business + notion` | 70 | 4.1% |
-| `business + operations` | 70 | 4.1% |
-| `business + sme` | 70 | 4.1% |
-| `business + sql` | 70 | 4.1% |
-| `database + operations` | 70 | 4.1% |
+| `domain: enterprise + level: expert` | 160 | 1.9% |
+| `cli + reference` | 145 | 1.7% |
+| `cli + tool` | 136 | 1.6% |
+| `api + saas` | 111 | 1.3% |
+| `domain: tools + level: expert` | 107 | 1.2% |
+| `seo + tool` | 103 | 1.2% |
+| `csv + notion` | 100 | 1.2% |
+| `csv + sme` | 100 | 1.2% |
+| `csv + sql` | 100 | 1.2% |
+| `sme + sql` | 100 | 1.2% |
+| `database + sql` | 99 | 1.2% |
+| `notion + sme` | 99 | 1.2% |
+| `notion + sql` | 99 | 1.2% |
+| `saas + security` | 96 | 1.1% |
+| `deployment + saas` | 92 | 1.1% |
+| `compliance + security` | 91 | 1.1% |
+| `migration + saas` | 89 | 1.0% |
+| `csv + database` | 87 | 1.0% |
+| `database + sme` | 87 | 1.0% |
+| `database + notion` | 86 | 1.0% |

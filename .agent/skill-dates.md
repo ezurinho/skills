@@ -3,37 +3,37 @@
 date_added from SKILL.md front matter.
 The repo agent only lists them and never edits skills.
 
-16,220 skills: 2,915 with a valid date, 13,305 without a valid date.
+127,657 skills: 3,993 with a valid date, 123,664 without a valid date.
 2 different years and 13 different months.
 
 | Date state | Skills |
 | --- | --- |
-| `valid` | 2,915 |
-| `missing` | 13,034 |
+| `valid` | 3,993 |
+| `missing` | 106,250 |
 | `invalid` | 0 |
-| `no front matter` | 271 |
+| `no front matter` | 17,414 |
 
 ## By year
 
 | Year | Skills |
 | --- | --- |
-| `2026` | 2,914 |
+| `2026` | 3,992 |
 | `2025` | 1 |
 
 ## By month
 
 | Month | Skills |
 | --- | --- |
-| `2026-12` | 637 |
+| `2026-12` | 672 |
 | `2026-11` | 208 |
-| `2026-10` | 277 |
-| `2026-09` | 386 |
+| `2026-10` | 290 |
+| `2026-09` | 387 |
 | `2026-08` | 102 |
-| `2026-07` | 253 |
+| `2026-07` | 254 |
 | `2026-06` | 172 |
-| `2026-05` | 47 |
-| `2026-04` | 88 |
-| `2026-03` | 243 |
-| `2026-02` | 493 |
+| `2026-05` | 48 |
+| `2026-04` | 92 |
+| `2026-03` | 1,264 |
+| `2026-02` | 495 |
 | `2026-01` | 8 |
 | `2025-03` | 1 |

@@ -3,59 +3,59 @@
 Tags from SKILL.md front matter.
 The repo agent only lists them and never edits skills.
 
-16,220 skills: 1,702 with tags, 14,518 without tags. 3,687 different tags in 9,589 uses.
+127,657 skills: 8,604 with tags, 119,053 without tags. 11,349 different tags in 40,613 uses.
 
 Top 50 tags by skill count.
 
 | Tag | Skills |
 | --- | --- |
-| `mcp` | 250 |
-| `seo` | 144 |
-| `sql` | 111 |
-| `csv` | 108 |
-| `tool` | 104 |
-| `notion` | 103 |
+| `saas` | 1,952 |
+| `level: expert` | 849 |
+| `security` | 427 |
+| `cli` | 344 |
+| `reference` | 336 |
+| `mcp` | 328 |
+| `api` | 323 |
+| `testing` | 264 |
+| `tool` | 253 |
+| `automation` | 225 |
+| `ai` | 217 |
+| `workflow` | 208 |
+| `database` | 197 |
+| `compliance` | 196 |
+| `design` | 193 |
+| `performance` | 193 |
+| `seo` | 177 |
+| `domain: enterprise` | 160 |
+| `operations` | 151 |
+| `deployment` | 147 |
+| `analytics` | 144 |
+| `notion` | 143 |
+| `python` | 141 |
+| `devops` | 137 |
+| `sql` | 128 |
+| `product-management` | 127 |
+| `migration` | 121 |
+| `audit` | 118 |
+| `csv` | 118 |
+| `debugging` | 118 |
+| `data` | 114 |
+| `frontend` | 114 |
+| `development` | 113 |
+| `architecture` | 111 |
+| `business` | 110 |
+| `finance` | 109 |
+| `authentication` | 107 |
+| `domain: tools` | 107 |
+| `validation` | 104 |
 | `sme` | 101 |
-| `database` | 96 |
-| `business` | 78 |
-| `operations` | 76 |
-| `validation` | 69 |
-| `testing` | 59 |
-| `frontend` | 58 |
-| `offline` | 55 |
-| `security` | 55 |
-| `rust` | 53 |
-| `affiliate-marketing` | 47 |
-| `audit` | 46 |
-| `api` | 45 |
-| `research` | 45 |
-| `automation` | 37 |
-| `cli` | 36 |
-| `verification` | 34 |
-| `video` | 34 |
-| `python` | 33 |
-| `ui` | 33 |
-| `accessibility` | 32 |
-| `finance` | 32 |
-| `social-media` | 32 |
-| `workflow` | 28 |
-| `design` | 27 |
-| `image-generation` | 27 |
-| `paid-api` | 27 |
-| `marketing` | 25 |
-| `performance` | 25 |
-| `analytics` | 24 |
-| `codex` | 24 |
-| `beatra` | 23 |
-| `code-review` | 22 |
-| `compliance` | 22 |
-| `documentation` | 22 |
-| `markdown` | 22 |
-| `crypto` | 21 |
-| `ffmpeg` | 21 |
-| `multi-agent` | 21 |
-| `playwright` | 21 |
-| `typescript` | 20 |
-| `writing` | 20 |
-| `agents` | 19 |
-| `ai-agents` | 19 |
+| `react` | 92 |
+| `monitoring` | 86 |
+| `ci-cd` | 85 |
+| `dev` | 81 |
+| `research` | 79 |
+| `governance` | 78 |
+| `general` | 77 |
+| `privacy` | 77 |
+| `webhooks` | 77 |
+| `documentation` | 74 |

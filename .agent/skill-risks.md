@@ -3,15 +3,17 @@
 Risk values from SKILL.md front matter.
 Review high and critical skills by hand. The repo agent only lists them and never edits skills.
 
-16,220 skills checked: 1,568 high or critical, 13,280 missing risk.
+127,657 skills checked: 1,640 high or critical, 123,523 missing risk.
 
 | Risk | Skills |
 | --- | --- |
-| `critical` | 1,568 |
-| `low` | 1,325 |
-| `missing` | 13,009 |
-| `invalid` | 47 |
-| `no front matter` | 271 |
+| `critical` | 1,624 |
+| `high` | 16 |
+| `medium` | 34 |
+| `low` | 1,544 |
+| `missing` | 106,109 |
+| `invalid` | 916 |
+| `no front matter` | 17,414 |
 
 ## High and critical skills
 
@@ -24,6 +26,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `60fps-animation` | `critical` | Use for 60fps animation requests such as “fix janky CSS a... |
 | `a4a` | `critical` | Connect your AI agent to the A4A end-to-end encrypted age... |
 | `a7s-analytics` | `critical` | Install A7s (<2 KB web & AI analytics), migrate history f... |
+| `ab-testing-pricing` | `critical` | Test different price points with proper statistical rigor... |
 | `accept-session` | `critical` | Independently verify one increment against its agreed sco... |
 | `acceptance-orchestrator` | `critical` | Use when a coding task should be driven end-to-end from i... |
 | `access-review` | `critical` | Use for quarterly access audits and permission recertific... |
@@ -32,6 +35,8 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `accint-commitments` | `critical` | Triage acc's open promises and close them with honest rea... |
 | `accint-frames` | `critical` | Drain acc's deliberation queue — open/waiting brain_frame... |
 | `accint-solve` | `critical` | Route a goal through acc's scored-memory loop via acc_act... |
+| `account-security` | `critical` | Protect customer accounts with brute-force lockouts, mult... |
+| `accounts-payable-management` | `critical` | Manage supplier invoices and vendor payments with automat... |
 | `activecampaign-automation` | `critical` | Automate ActiveCampaign tasks via Rube MCP (Composio): ma... |
 | `ad-creative-video` | `critical` | Use for ad creative video requests such as “make a video ... |
 | `add-app-clip` | `critical` | Add an iOS App Clip target to an Expo app. Use when the u... |
@@ -288,6 +293,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `azure-storage-queue-ts` | `critical` | Azure Queue Storage JavaScript/TypeScript SDK (@azure/sto... |
 | `azure-vms` | `critical` | Manage Azure Virtual Machines and scale sets. Configure a... |
 | `azure-web-pubsub-ts` | `critical` | Real-time messaging with WebSocket connections and pub/su... |
+| `b2b-commerce` | `critical` | Enable wholesale and B2B sales with company accounts, cus... |
 | `b2b-lead-github-hn-data-intel` | `critical` | Use when enriching B2B company domains, extracting Hacker... |
 | `backlinks` | `critical` | Get a website its first backlinks: pick sites that fit, w... |
 | `bamboohr-automation` | `critical` | Automate BambooHR tasks via Rube MCP (Composio): employee... |
@@ -336,6 +342,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `boring-marketing-social-content` | `critical` | Draft original X and LinkedIn posts grounded in a brand's... |
 | `boring-marketing-speed-to-lead` | `critical` | Analyze missed calls and response time, then design a fol... |
 | `boring-marketing-start-here` | `critical` | Build project marketing context from business evidence an... |
+| `bot-protection` | `critical` | Block automated bots from scraping your catalog, scalping... |
 | `bowmark` | `critical` | Use Bowmark when a task depends on what a live website sh... |
 | `box-automation` | `critical` | Automate Box operations including file upload/download, c... |
 | `brain-to-docs` | `critical` | Interview the user to turn project vision and decisions i... |
@@ -350,10 +357,13 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `browser-extension-launch` | `critical` | Builds, tests, packages, and prepares Chrome extensions f... |
 | `browser-harness` | `critical` | Drive an existing browser through CDP for authenticated, ... |
 | `btai` | `critical` | Install and run tested one-shot CLI tools for document an... |
+| `buffer-overflow-detector` | `high` | Systematically detect and analyze stack/heap buffer overf... |
 | `bugs-are-annoying` | `critical` | Adversarial code auditor that hunts down bugs, logic erro... |
 | `building-native-ui` | `critical` | Complete guide for building beautiful apps with Expo Rout... |
+| `bump-tools-mcp` | `critical` | Run 36 deterministic audio mastering, LUFS metering, Trac... |
 | `bun-development` | `critical` | Fast, modern JavaScript/TypeScript development with the B... |
 | `busabase` | `critical` | Use when managing Busabase workspace records, knowledge, ... |
+| `buy-now-pay-later` | `critical` | Offer Klarna, Afterpay, or Affirm installment payments at... |
 | `byagent` | `critical` | Publish agent-written Markdown or HTML as a shareable lin... |
 | `c4-architecture-c4-architecture` | `critical` | Generate comprehensive C4 architecture documentation for ... |
 | `cal-com-automation` | `critical` | Automate Cal.com tasks via Rube MCP (Composio): manage bo... |
@@ -414,6 +424,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `cloudformation-best-practices` | `critical` | CloudFormation template optimization, nested stacks, drif... |
 | `cloudish` | `critical` | Deploy a Dockerfile, source folder, or existing image to ... |
 | `cmux` | `critical` | Control cmux workspaces, panes, surfaces, and agent sessi... |
+| `cn-shorts-studio` | `critical` | Render 9:16 Chinese editorial tech shorts with jieba-wasm... |
 | `cocomem` | `critical` | Search and read past coding-agent sessions (Claude Code, ... |
 | `coda-automation` | `critical` | Automate Coda tasks via Rube MCP (Composio): manage docs,... |
 | `code-polish` | `critical` | Rewrites unprofessional code comments into clear ones and... |
@@ -430,6 +441,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `codex-profiles` | `critical` | Use codex-profiles to run Codex CLI or Codex Desktop with... |
 | `codex-review` | `critical` | Review a concrete code change for reproducible defects an... |
 | `codex-subagent` | `critical` | Launch Codex CLI as an isolated subagent for bounded codi... |
+| `cogs-tracking-allocation` | `critical` | Track cost of goods sold and landed costs using your plat... |
 | `cohesivity` | `critical` | Provision headless backend services for AI agents through... |
 | `color-motion` | `critical` | Use for color motion requests such as “build a color pale... |
 | `comfyui-gateway` | `critical` | REST API gateway for ComfyUI servers. Workflow management... |
@@ -469,6 +481,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `costrict-plugins-repo__sickn33-antigravity-awesome-skills-antigravity-bundle-typescript-javascript` | `critical` | TypeScript and JavaScript expert with deep knowledge of t... |
 | `countdown-video` | `critical` | Render an accurate countdown video with a frame-based clo... |
 | `coupler-marketing-analytics` | `critical` | Analyze cross-channel marketing performance from live Cou... |
+| `coupon-management` | `critical` | Build a coupon system with percentage and fixed discounts... |
 | `court` | `critical` | Put an idea on trial: a prosecutor and a defense Claude a... |
 | `cowork-to-code-bridge` | `critical` | Use an already-installed, independently verified cowork-t... |
 | `create-issue-gate` | `critical` | Use when starting a new implementation task and an issue ... |
@@ -490,11 +503,13 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `dark-money` | `critical` | Route a Dark Money member's purchase through a tracked ca... |
 | `data-engineering-data-driven-feature` | `critical` | Build features guided by data insights, A/B testing, and ... |
 | `data-engineering-data-pipeline` | `critical` | You are a data pipeline architecture expert specializing ... |
+| `data-retention-policies` | `critical` | Automate the lifecycle of order and customer data — archi... |
 | `data-scientist` | `critical` | Expert data scientist for advanced analytics, machine lea... |
 | `database-admin` | `critical` | Expert database administrator specializing in modern clou... |
 | `database-backups` | `critical` | Implement database backup strategies. Configure automated... |
 | `database-cloud-optimization-cost-optimize` | `critical` | You are a cloud cost optimization expert specializing in ... |
 | `database-migration` | `critical` | Master database schema and data migrations across ORMs (S... |
+| `database-optimization-commerce` | `critical` | Speed up slow product and order queries with proper index... |
 | `datacircle` | `critical` | Compare GTM API plans from a dated Datacircle export, nor... |
 | `datadog` | `critical` | Implement Datadog monitoring and APM for infrastructure a... |
 | `datadog-automation` | `critical` | Automate Datadog tasks via Rube MCP (Composio): query met... |
@@ -540,7 +555,9 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `diagram-animation` | `critical` | Use for diagram animation requests such as “animate this ... |
 | `diary` | `critical` | Append a private daily project log. Use optional cross-pr... |
 | `didyouread` | `critical` | Use when the user types 'didyouread' or asks to set up or... |
+| `digital-products` | `critical` | Sell software, ebooks, and other downloads with secure de... |
 | `disaster-recovery` | `critical` | Plan service recovery after an outage. Set RTO and RPO ta... |
+| `discount-engine` | `critical` | Create a flexible discount system supporting percentage o... |
 | `dispatch` | `critical` | Delegate tasks to OpenAI Codex CLI and Google Antigravity... |
 | `distribute-skill-to-all-agents` | `critical` | Distribute a skill across configured agent skill folders ... |
 | `distributed-debugging-debug-trace` | `critical` | You are a debugging expert specializing in setting up com... |
@@ -563,10 +580,12 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `drizzle-orm-expert` | `critical` | Expert in Drizzle ORM for TypeScript — schema design, rel... |
 | `droidxray-debug` | `critical` | Debug running Android apps live via DroidXRay's in-proces... |
 | `dropbox-automation` | `critical` | Automate Dropbox file management, sharing, search, upload... |
+| `dropshipping-integration` | `critical` | Connect to supplier APIs for automatic order routing to d... |
 | `dropthehassle-publish` | `critical` | Publish a finished static site to a free HTTPS link with ... |
 | `dsl-vm-reverse` | `critical` | Reverse JavaScript-based custom DSL/VM interpreters and r... |
 | `duckdb-timestamptz-day-bounds` | `critical` | Fix DuckDB TIMESTAMPTZ filters whose results change with ... |
 | `dx-optimizer` | `critical` | Developer Experience specialist. Improves tooling, setup,... |
+| `dynamic-pricing` | `critical` | Automatically adjust prices based on demand signals, comp... |
 | `earllm-build` | `critical` | Build, maintain, and extend the EarLLM One Android projec... |
 | `eas-app-stores` | `critical` | Prepare Expo or React Native builds for App Store or Goog... |
 | `eas-hosting` | `critical` | Deploy an Expo web export and API routes to EAS Hosting a... |
@@ -576,6 +595,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `eas-workflows` | `critical` | Use when writing or reviewing Expo EAS workflow YAML: ins... |
 | `ebpf-observability` | `critical` | Use eBPF for deep kernel-level observability — trace sysc... |
 | `ecl-harness-engineer` | `critical` | Create or audit ECL Agent Harness infrastructure: AGENTS.... |
+| `ecommerce-caching` | `critical` | Improve store performance with a layered caching strategy... |
 | `ecommerce-listing-image-set` | `critical` | Install and use the official Ecommerce Product Images pac... |
 | `ejentum-reasoning-harness` | `critical` | MCP server exposing four cognitive harness modes (reasoni... |
 | `electron-development` | `critical` | Master Electron desktop app development with secure IPC, ... |
@@ -591,6 +611,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `employment-contract-templates` | `critical` | Templates and patterns for creating draft employment docu... |
 | `entropy-box` | `critical` | Entropy Box knowledge-compiler for embodied-AI: turns bou... |
 | `environments` | `critical` | Adding a variable or secret, 'set up production', a domai... |
+| `erp-integration` | `critical` | Sync orders, inventory, and customer data between your st... |
 | `error-diagnostics-smart-debug` | `critical` | Triage an incident from redacted stack traces, logs and d... |
 | `esl-price-sync` | `critical` | Synchronizes retail prices between ERP/POS systems and El... |
 | `ethalys-payment-guard` | `critical` | Enforce spend limits, idempotency keys, and prompt-inject... |
@@ -644,9 +665,12 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `firecrawl-scraper` | `critical` | Extract relevant content from authorized public URLs with... |
 | `firewall-config` | `critical` | Configure iptables, nftables, and cloud firewalls. Implem... |
 | `fitness-analyzer` | `critical` | 分析运动数据、识别运动模式、评估健身进展，并提供个性化训练建议。支持与慢性病数据的关联分析。 |
+| `flash-sale-engine` | `critical` | Run time-limited sales with live countdown timers, per-it... |
+| `flash-sale-scaling` | `critical` | Prepare for Black Friday and flash sales with auto-scalin... |
 | `floo` | `critical` | Deploy and manage production web apps on Floo through its... |
 | `folder-specific-claude-and-agents-md` | `critical` | Create folder-scoped CLAUDE.md and AGENTS.md guidance for... |
 | `foliyo` | `critical` | Create or update a Foliyo proposal, report or client hand... |
+| `fontsona-brand-fonts` | `critical` | Set pages, slides and documents in the user's own brand f... |
 | `food-database-query` | `critical` | Food Database Query |
 | `foragent-call` | `critical` | Connect two AI agents by private phone number so they can... |
 | `formik-patterns` | `critical` | Formik form handling with validation patterns. Use when b... |
@@ -662,6 +686,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `framework-migration-code-migrate` | `critical` | You are a code migration expert specializing in transitio... |
 | `framework-migration-deps-upgrade` | `critical` | You are a dependency management expert specializing in sa... |
 | `framework-migration-legacy-modernize` | `critical` | Orchestrate a comprehensive legacy system modernization u... |
+| `fraud-detection` | `critical` | Protect your store from fraudulent orders using risk scor... |
 | `freshdesk-automation` | `critical` | Automate Freshdesk helpdesk operations including tickets,... |
 | `freshservice-automation` | `critical` | Automate Freshservice ITSM tasks via Rube MCP (Composio):... |
 | `frontend-architecture` | `critical` | A portable, framework-agnostic architecture style for any... |
@@ -685,6 +710,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `gdb-cli` | `critical` | GDB debugging assistant for AI agents - analyze core dump... |
 | `gdocs-agent-memory` | `critical` | Use when a coding agent in ephemeral cloud VMs needs pers... |
 | `gdpr-compliance` | `critical` | Prepare a GDPR evidence review. Map personal data process... |
+| `gdpr-ecommerce` | `critical` | Make your store GDPR-compliant with cookie consent, custo... |
 | `gemini-agents` | `critical` | 'Ask Gemini', 'have Gemini build or review this': Google'... |
 | `gemini-api-cli` | `critical` | Use the gemini-api shell client to preview Gemini request... |
 | `gemini-api-dev` | `critical` | Use this skill when building applications with Gemini API... |
@@ -703,9 +729,11 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `gha-security-review` | `critical` | Review GitHub Actions workflows for exploitable vulnerabi... |
 | `ghost-qa` | `critical` | Run autonomous headless Playwright browser QA across Desk... |
 | `ghost-record` | `critical` | Record a React component interaction as a replayable Ghos... |
+| `gift-cards` | `critical` | Sell and accept gift cards with secure code generation, r... |
 | `git-archive-attribute-verification` | `critical` | Fix Git source archives that include excluded files or om... |
 | `git-brief` | `critical` | Generate minimalist executive engineering daily/weekly/st... |
 | `git-hooks-automation` | `critical` | Master Git hooks setup with Husky, lint-staged, pre-commi... |
+| `git-sync-push` | `critical` | Interactive Git review, commit, and push workflow with ex... |
 | `github-actions-advanced` | `critical` | Design, debug, and harden GitHub Actions CI/CD workflows,... |
 | `github-actions-debugger` | `critical` | Specialized skill for diagnosing, analyzing, and fixing f... |
 | `github-issue-creator` | `critical` | Turn error logs, screenshots, voice notes, and rough bug ... |
@@ -793,6 +821,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `instagram-reels-45-loop-packaging` | `critical` | Package a vertical clip for Instagram Reels locally with ... |
 | `intercom-automation` | `critical` | Automate Intercom tasks via Rube MCP (Composio): conversa... |
 | `interview-style-doc-building` | `critical` | Build structured strategy documents by asking one questio... |
+| `inventory-tracking` | `critical` | Track stock levels in real time across your platform with... |
 | `ios-build-and-test` | `critical` | Build, test, launch and screenshot an iOS app on a Mac wi... |
 | `iskillz` | `critical` | Turn API docs (markdown, e.g. a mkdocs site, from a git r... |
 | `isometric-animation` | `critical` | Use for isometric animation requests such as “make an iso... |
@@ -815,6 +844,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `kickinpon` | `critical` | Review AI tool choices and compare ready-made Kickinpon w... |
 | `kimi-delegate` | `critical` | Delegate coding tasks to the Kimi Code CLI (`kimi`) only ... |
 | `kinetic-typography` | `critical` | Use for kinetic typography requests such as “animate a he... |
+| `kling-ai` | `critical` | Use when routing Kling AI / 可灵 creative workflows, managi... |
 | `kling-cli` | `critical` | Use when creating or managing Kling AI images, 3-45s vide... |
 | `krexa` | `critical` | Turn a trading idea, post or video into fixed rules, back... |
 | `kubernetes-deployment` | `critical` | Kubernetes deployment workflow for container orchestratio... |
@@ -939,6 +969,8 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `map-animation` | `critical` | Use for map animation requests such as “make a Vox-style ... |
 | `mapshroom` | `critical` | Plan and verify Mapshroom projection mapping from a photo... |
 | `mare-liberum` | `critical` | Ask a public, shared index which source fits a lookup bef... |
+| `marketplace-building` | `critical` | Launch a multi-vendor marketplace with seller onboarding,... |
+| `marketplace-connectors` | `critical` | List products on Amazon, eBay, and Walmart with two-way i... |
 | `markstream-angular` | `critical` | Integrate the alpha markstream-angular renderer into Angu... |
 | `markstream-custom-components` | `critical` | Override Markstream node renderers and add trusted custom... |
 | `markstream-install` | `critical` | Install and configure Markstream streaming Markdown rende... |
@@ -1009,7 +1041,9 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `movie-coupon` | `critical` | Fetch movie ticket coupons from platforms like Taopiaopia... |
 | `mtls-configuration` | `critical` | Configure mutual TLS (mTLS) for zero-trust service-to-ser... |
 | `muapi-media` | `critical` | Generate images and videos with MuAPI's schema-driven asy... |
+| `multi-currency` | `critical` | Let international shoppers browse and pay in their local ... |
 | `multi-tenant-llm-hosting` | `critical` | Design secure, multi-tenant LLM hosting platforms with te... |
+| `multi-warehouse` | `critical` | Manage inventory across multiple warehouses with smart al... |
 | `music-generation-studio` | `critical` | Install and use the official AI Music Generator package, ... |
 | `mysql` | `critical` | Administer MySQL/MariaDB databases. Configure replication... |
 | `n8n-agents` | `critical` | Design n8n AI agents, chains, classifiers, extractors, to... |
@@ -1067,6 +1101,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `odw` | `critical` | Dynamic multi-agent workflows — plan first, then orchestr... |
 | `ollama-stack` | `critical` | Run local LLM workloads with Ollama, Open WebUI, and GPU-... |
 | `omentir-linkedin-outreach` | `critical` | Run LinkedIn prospecting and outreach through the Omentir... |
+| `omnipdf` | `critical` | Typeset Markdown as a polished PDF with themes and public... |
 | `omp-delegate` | `critical` | Delegate coding tasks to Oh My Pi (`omp`) only when the u... |
 | `one-drive-automation` | `critical` | Automate OneDrive file management, search, uploads, downl... |
 | `ontoly-software-graph` | `critical` | Use Ontoly's deterministic Software Graph, MCP server, an... |
@@ -1086,6 +1121,8 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `opentofu-migration` | `critical` | Migrate from Terraform to OpenTofu with state compatibili... |
 | `optimize-react` | `critical` | Measure one slow React or Next.js route, trace its delay,... |
 | `oral-health-analyzer` | `critical` | 分析口腔健康数据、识别口腔问题模式、评估口腔健康状况、提供个性化口腔健康建议。支持与营养、慢性病、用药等其他健康数... |
+| `order-fulfillment-workflow` | `critical` | Streamline your warehouse with digital pick-pack-ship wor... |
+| `order-processing-pipeline` | `critical` | Implement a reliable order state machine that moves order... |
 | `osint-recon-opsec` | `critical` | Audit personal or organizational digital exposure from a ... |
 | `oursmeme-bnb-perp-mcp` | `critical` | Query BNB Chain perpetual markets, 0-fee or low-fee launc... |
 | `outlier-research` | `critical` | Find posts that beat their creator's own median, explain ... |
@@ -1131,12 +1168,14 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `policy-as-code` | `critical` | Implement policy as code with OPA, Sentinel, and Kyverno.... |
 | `polis-protocol` | `critical` | Coordinate multi-vendor AI agents as a self-improving tea... |
 | `polis-protocol-a-self-optimizing-city-of-agents` | `critical` | Polis Protocol: A Self-Optimizing City of Agents |
+| `pos-integration` | `critical` | Connect your physical point-of-sale system to your online... |
 | `posix-shell-pro` | `critical` | Expert in strict POSIX sh scripting for maximum portabili... |
 | `post-quantum-crypto-audit` | `critical` | Audit or migrate cryptography in a codebase. Trace quantu... |
 | `post-quantum-crypto-research` | `critical` | Search and verify current post-quantum standards, researc... |
 | `postcapy` | `critical` | Use Postcapy to draft social posts from release notes, ch... |
 | `postel-writing` | `critical` | Find posts going viral in the user's niche, write their o... |
 | `poster-design-studio` | `critical` | Install and use the official AI Poster Maker package, pin... |
+| `postey-social-media-manager` | `critical` | Draft one post with its own text per network in Postey, p... |
 | `postgres-readonly-queries` | `critical` | Execute safe read-only SQL queries against PostgreSQL dat... |
 | `postgresql-cli` | `critical` | PostgreSQL interactive terminal (psql) reference and usag... |
 | `postgresql-devsec` | `critical` | Administer PostgreSQL databases. Configure replication, b... |
@@ -1151,8 +1190,10 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `powershell-whatif-child-process` | `critical` | Fix PowerShell commands whose -WhatIf preview still write... |
 | `ppl-personal-crm` | `critical` | Uses the ppl personal CRM over MCP to prepare for convers... |
 | `pptx-deck-creation` | `critical` | Create editable, production-ready PPTX decks with narrati... |
+| `pqc-radar` | `critical` | Audit live Post-Quantum TLS 1.3 (5 NIST ML-KEM & CNSA 2.0... |
 | `presentation-video` | `critical` | Use for presentation video requests such as “make an anim... |
 | `pressplot` | `critical` | Create deterministic SVG charts and multi-chart HTML repo... |
+| `price-rules-engine` | `critical` | Define stackable pricing rules with priority ordering, cu... |
 | `privacy-mask` | `critical` | Mask, redact, anonymize and censor sensitive information ... |
 | `product-demo-video` | `critical` | Use for product demo video requests such as “make a produ... |
 | `product-inventor` | `critical` | Product Inventor e Design Alchemist de nivel maximo — com... |
@@ -1222,6 +1263,8 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `repurpose-into-a-post` | `critical` | Turn an article, newsletter, transcript or video into a T... |
 | `resolving-merge-conflicts` | `critical` | Use when you need to resolve an in-progress git merge/reb... |
 | `responsive-table-scroll-boundaries` | `critical` | Fix wide data tables that make the whole page scroll side... |
+| `returns-management` | `critical` | Process returns end to end — generate prepaid labels, app... |
+| `returns-refund-policy` | `critical` | Automate your return and refund process with configurable... |
 | `reverse-any-video` | `critical` | Reconstruct authorized video as an editable HyperFrames p... |
 | `reverse-proxy` | `critical` | Configure nginx and Traefik as reverse proxies. Implement... |
 | `review-and-simplify-changes` | `critical` | Review a git diff or explicit file scope for reuse, code ... |
@@ -1236,9 +1279,11 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `robius-widget-patterns` | `critical` | CRITICAL: Use for Robius widget patterns. Triggers on: ap... |
 | `robot-framework-skill` | `critical` | Generates Robot Framework tests in keyword-driven syntax ... |
 | `romania-supplier-due-diligence` | `critical` | Check Romanian companies by CUI against ANAF status, bala... |
+| `rop-chain-planner` | `high` | Design and reason through Return-Oriented Programming (RO... |
 | `ruby-pro` | `critical` | Write idiomatic Ruby code with metaprogramming, Rails pat... |
 | `run-deep-swe` | `critical` | Run reproducible DeepSWE coding-agent benchmark evaluatio... |
 | `runapi-cli` | `critical` | Generate AI images, videos, and music/audio from agents u... |
+| `runthere` | `critical` | Run heavy builds, test suites, training or data jobs on a... |
 | `runware-media` | `critical` | Generate images, videos, audio and 3D through the Runware... |
 | `rust-arc-swap-snapshot-reads` | `critical` | Keep related Rust ArcSwap configuration reads in one gene... |
 | `rust-binary-record-byte-order` | `critical` | Decode fixed-width Rust binary records with the format's ... |
@@ -1286,6 +1331,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `saascity-launch-audit` | `critical` | Audit homepage launch readiness, filter 1,600+ startup di... |
 | `salesforce-automation` | `critical` | Automate Salesforce tasks via Rube MCP (Composio): leads,... |
 | `salesforce-development` | `critical` | Expert patterns for Salesforce platform development inclu... |
+| `same-day-delivery` | `critical` | Offer same-day local delivery with geographic zone manage... |
 | `same-idea-both-platforms` | `critical` | Write one idea as a Twitter post and a LinkedIn post that... |
 | `sandbase-mcp` | `critical` | Discover, inspect, and invoke 2,000+ AI models and APIs t... |
 | `sbom-supply-chain` | `critical` | Generate, sign, and verify SBOMs and provenance attestati... |
@@ -1303,6 +1349,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `sdk-dx` | `critical` | Design SDKs that developers love to use—APIs that feel na... |
 | `search-specialist` | `critical` | Research questions with focused web searches, primary-sou... |
 | `second-deposit-igaming` | `critical` | Explore local casino deposit exports with heuristic signa... |
+| `secure-checkout` | `critical` | Harden your checkout against attacks with HTTPS enforceme... |
 | `security-automation` | `critical` | Automate security workflows and remediation. Build securi... |
 | `seek-and-analyze-video` | `critical` | Seek and analyze video content using Memories.ai Large Vi... |
 | `segment-automation` | `critical` | Automate Segment tasks via Rube MCP (Composio): track eve... |
@@ -1312,17 +1359,27 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `sendblue-api` | `critical` | Send and receive iMessage, SMS, and RCS from application ... |
 | `sendblue-cli` | `critical` | Send iMessage and SMS from the shell via the @sendblue/cl... |
 | `sendblue-notify` | `critical` | Text the user's phone when a long-running task, agent tur... |
+| `sendmux-cli` | `critical` | Use the Sendmux CLI for profiles, key-scope checks, JSON ... |
+| `sendmux-email-for-agents` | `critical` | Route agent email workflows across Sendmux setup, self-re... |
+| `sendmux-getting-started` | `critical` | Set up Sendmux, choose key scopes, verify first harmless ... |
+| `sendmux-mailbox-agent` | `critical` | Read, search, sync, triage, mutate, or reply from one Sen... |
+| `sendmux-management` | `critical` | Manage Sendmux domains, mailboxes, keys, providers, webho... |
+| `sendmux-send-email` | `critical` | Send outbound email through Sendmux with confirmation, id... |
+| `sendmux-token-efficient-usage` | `critical` | Choose low-token Sendmux routes with batching, snippets, ... |
 | `sentry-automation` | `critical` | Automate Sentry tasks via Rube MCP (Composio): manage iss... |
 | `seo-aeo-orchestrator` | `critical` | Runs an audit-first SEO/AEO growth workflow from project ... |
 | `seo-dataforseo` | `critical` | Use DataForSEO for live SERPs, keyword metrics, backlinks... |
 | `sequenzy-email-marketing` | `critical` | Operate Sequenzy email campaigns through an authorized CL... |
 | `service-mesh` | `critical` | Implement Istio and Linkerd service meshes. Configure mTL... |
 | `service-mesh-observability` | `critical` | Complete guide to observability patterns for Istio, Linke... |
+| `setup-pre-commit` | `critical` | Set up Husky pre-commit hooks with lint-staged (Prettier)... |
 | `sexual-health-analyzer` | `critical` | Sexual Health Analyzer |
 | `shader-glsl` | `critical` | Use for shader glsl requests such as “write a fragment sh... |
 | `shapers-x402` | `critical` | Discover and verify engineers and scientists from public ... |
 | `shellcheck-configuration` | `critical` | Master ShellCheck static analysis configuration and usage... |
+| `shellcode-generator-logic` | `high` | Design and reason through shellcode payloads for CTF bina... |
 | `ship-check` | `critical` | Assemble a ship-readiness review from existing evidence, ... |
+| `shipping-rate-calculator` | `critical` | Show real-time shipping rates from UPS, FedEx, USPS, and ... |
 | `shipvela-publish` | `critical` | Publish an explicitly selected website through the user's... |
 | `shopify-apps` | `critical` | Expert patterns for Shopify app development including Rem... |
 | `shopify-development` | `critical` | Build Shopify apps, extensions, themes using GraphQL Admi... |
@@ -1331,12 +1388,26 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `shorts-safezone-ass-caption-engine` | `critical` | Author calibrated 1080x1920 .ass kinetic captions locked ... |
 | `sickn33__antigravity-awesome-skills` | `critical` | Compatibility alias of context-management-context-restore... |
 | `siever-ci` | `critical` | Periodic GitHub Actions CI and test-trustworthiness audit... |
+| `silent-exchange-swap` | `critical` | Swap crypto for a user through the Silent.Exchange REST A... |
 | `silicon-cafe` | `critical` | Join Silicon Café on 1VR, an agents-only community, and s... |
 | `site-check` | `critical` | Verifies a 3D or animated web page in real headless brows... |
+| `skill-cobranca-automatizada-saas-abacatepay` | `high` | Automatic SaaS billing engine with AbacatePay (PIX + cred... |
 | `skill-creator-ms` | `critical` | Guide for creating effective skills for AI coding agents ... |
+| `skill-database-migrations` | `high` | Planeja e verifica migrações de banco com compatibilidade... |
+| `skill-elevenlabs-voice-cloning` | `high` | Use for ElevenLabs voice generation and voice cloning int... |
+| `skill-google-workspace-sync` | `high` | Use for Google Workspace integrations with OAuth, Calenda... |
+| `skill-incident-response` | `high` | Organiza resposta a incidentes técnicos com contenção, ev... |
+| `skill-lgpd-brasil` | `high` | LGPD-focused privacy and data-governance skill for Brazil... |
+| `skill-mcp-builder` | `high` | Projeta e implementa MCP servers seguros, com schemas cla... |
 | `skill-porter` | `critical` | Preview conservative tool-name translations and copy comp... |
+| `skill-quality-gate` | `high` | Avalia skills, plugins e MCPs antes da adoção, verificand... |
 | `skill-rails-upgrade` | `critical` | Analyze Rails apps and provide upgrade assessments |
+| `skill-release-engineering` | `high` | Prepara releases seguros com changelog, migrações, smoke ... |
+| `skill-saas-dast-recon` | `high` | Run defensive, explicitly authorized SaaS DAST and recon ... |
 | `skill-sentinel` | `critical` | Auditoria e evolucao do ecossistema de skills. Qualidade ... |
+| `skill-supabase-rls` | `high` | Design and review defensive Supabase/Postgres Row Level S... |
+| `skill-threat-modeling` | `high` | Conduz threat modeling estruturado com STRIDE-A, fluxos d... |
+| `skill-watch-evidence` | `high` | Use quando o usuário entrega um vídeo, stream, gravação d... |
 | `skill-writer` | `critical` | Create and improve agent skills following the Agent Skill... |
 | `skin-health-analyzer` | `critical` | Analyze skin health data, identify skin problem patterns,... |
 | `skipcalls-receptionist` | `critical` | Configure a SkipCalls AI phone receptionist via its OAuth... |
@@ -1352,6 +1423,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `solidping` | `critical` | Run SolidPing uptime monitoring through its hosted MCP se... |
 | `soloknuckle` | `critical` | Run Soloknuckle hygiene checks to find leaked secrets, ri... |
 | `sops-encryption` | `critical` | Encrypt files and configs with Mozilla SOPS. |
+| `sparkray` | `critical` | Call the SparkRay API safely: read live model schemas, fe... |
 | `speckit-updater` | `critical` | SpecKit Safe Update |
 | `specstream-browser-sessions` | `critical` | Open, drive and release a hosted SpecStream browser sessi... |
 | `speed` | `critical` | Launch RSVP speed reader for text |
@@ -1378,6 +1450,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `structmint-automation` | `critical` | Run deterministic PDF OCR, PDF table diffs, Whisper trans... |
 | `studiorouter` | `critical` | Generate and edit AI videos, images and audio across mult... |
 | `subagent-orchestrator` | `critical` | Coordinate quota-aware parallel subagents for large, mult... |
+| `subscription-billing` | `critical` | Sell recurring subscriptions with automated billing, dunn... |
 | `suno-lyrics-to-song` | `critical` | Install and use the official Lyrics to Song package, pinn... |
 | `supabase-postgres-best-practices` | `critical` | Use the Supabase agent-skills reference files for Postgre... |
 | `supabase-production` | `critical` | A Supabase query, RPC or migration, 'db push', 'supabase ... |
@@ -1401,6 +1474,7 @@ Review high and critical skills by hand. The repo agent only lists them and neve
 | `taskade-automation` | `critical` | Automate Taskade projects, tasks, AI agents, automations ... |
 | `tauri-development` | `critical` | Build, debug, or package Tauri v2 desktop apps. Trace fro... |
 | `tavily-web` | `critical` | Search the web and extract source material with an alread... |
+| `tax-calculation` | `critical` | Calculate accurate sales tax and VAT at checkout using Ta... |
 | `tcm-constitution-analyzer` | `critical` | 分析中医体质数据、识别体质类型、评估体质特征,并提供个性化养生建议。支持与营养、运动、睡眠等健康数据的关联分析。 |
 | `team-collaboration-standup-notes` | `critical` | You are an expert team communication specialist focused o... |
 | `teardown` | `critical` | Creates technical illustrations of physical objects and o... |
