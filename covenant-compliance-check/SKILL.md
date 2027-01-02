@@ -1,7 +1,6 @@
 ---
 name: covenant-compliance-check
-description: |
-  Perform a standalone agreement-led covenant or borrowing-base review using amendments, defined terms, test dates, verified inputs, exclusive states, and independent flags. Use when the user says "check this agreement's covenants", "verify this compliance certificate", "show leverage-covenant headroom", "test the springing covenant", or "review the borrowing base". Do NOT use for integrated-model completion or its embedded covenant tab — use Finance 3-statements if available instead. Do NOT use for historical spreads — use financial-statement-spread instead. Do NOT use for memo narrative — use credit-memo-narrative instead. Do NOT use for workbook formatting — use xlsx instead.
+description: Perform a standalone agreement-led covenant or borrowing-base review using amendments, defined terms, test dates, verified inputs, exclusive states, and independent flags. Use when the user says "check this agreement's covenants", "verify this compliance certificate", "show leverage-covenant headroom", "test the springing covenant", or "review the borrowing base". Do NOT use for integrated-model completion or its embedded covenant tab — use Finance 3-statements if available instead. Do NOT use for historical spreads — use financial-statement-spread instead. Do NOT use for memo narrative — use credit-memo-narrative instead. Do NOT use for workbook formatting — use xlsx instead.
 license: MIT
 metadata:
   plugin: fsi-commercial-banking

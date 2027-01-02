@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Comic Script
+name: comic-script
 description: "Draft comic storyboards with panels, dialogue, and scene pacing. Use when designing panels, writing dialogue, structuring comic chapters."
 author: BytesAgain
 homepage: https://bytesagain.com

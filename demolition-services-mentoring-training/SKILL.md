@@ -1,8 +1,6 @@
 ---
 name: demolition-services-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe demolition contractor practice.
-  TRIGGERS - Use when a demolition contractor needs a mentoring & training junior staff for developers, councils and property owners in demolition sites.
+description: Train and mentor junior colleagues toward competent, safe demolition contractor practice. TRIGGERS - Use when a demolition contractor needs a mentoring & training junior staff for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for landowners, visitors and conservation charities are checked and sustained.
-  TRIGGERS - Use when a conservation officer needs a follow-up & maintenance schedule for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Plan follow-up and maintenance so gains for landowners, visitors and conservation charities are checked and sustained. TRIGGERS - Use when a conservation officer needs a follow-up & maintenance schedule for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

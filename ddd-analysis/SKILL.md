@@ -1,15 +1,6 @@
 ---
 name: "ddd-analysis"
-description:
-  "Analyzes an existing codebase using strategic Domain-Driven Design to discover bounded contexts, surface
-  ubiquitous language and semantic collisions, find places where code boundaries diverge from domain boundaries,
-  and produce an evidence-backed domain and context map. Use when the goal is DDD-specific: bounded context
-  discovery, ubiquitous language analysis, domain model discovery, or mapping contested ownership and
-  responsibility. The entire repository is a valid scope; no module or directory must be named first. Does not
-  assess architectural coupling, cohesion, or technical debt — use architectural-analysis. Does not design
-  service communication, integration patterns, or deployment topology — use architectural-analysis or
-  plan-a-feature. Does not refactor code, diagnose bugs, or review code quality — use refactor, investigate,
-  or code-review."
+description: "Analyzes an existing codebase using strategic Domain-Driven Design to discover bounded contexts, surface ubiquitous language and semantic collisions, find places where code boundaries diverge from domain boundaries, and produce an evidence-backed domain and context map. Use when the goal is DDD-specific: bounded context discovery, ubiquitous language analysis, domain model discovery, or mapping contested ownership and responsibility. The entire repository is a valid scope; no module or directory must be named first. Does not assess architectural coupling, cohesion, or technical debt — use architectural-analysis. Does not design service communication, integration patterns, or deployment topology — use architectural-analysis or plan-a-feature. Does not refactor code, diagnose bugs, or review code quality — use refactor, investigate, or code-review."
 arguments: size
 argument-hint: "[size: small | medium | large] [focus area: module or directory to restrict analysis to]"
 allowed-tools: Read, Glob, Grep, Agent, Write, Bash(find *), Bash(date *), Bash(mkdir *), Bash(bash "${CLAUDE_PLUGIN_ROOT}/scripts/han-config-dir.sh")

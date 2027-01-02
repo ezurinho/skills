@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-emergency-procedure
-description: |
-  Respond to emergencies in nature reserves and countryside sites calmly, in role and in the right order.
-  TRIGGERS - Use when a conservation officer needs a emergency response procedure for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Respond to emergencies in nature reserves and countryside sites calmly, in role and in the right order. TRIGGERS - Use when a conservation officer needs a emergency response procedure for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

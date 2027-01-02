@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-quality-audit
-description: |
-  Audit the quality of criminal defence solicitor work in police stations, law firms and criminal courts and drive measurable improvement.
-  TRIGGERS - Use when a criminal defence solicitor needs a quality audit for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Audit the quality of criminal defence solicitor work in police stations, law firms and criminal courts and drive measurable improvement. TRIGGERS - Use when a criminal defence solicitor needs a quality audit for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

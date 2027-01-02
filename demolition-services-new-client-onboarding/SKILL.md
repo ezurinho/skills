@@ -1,8 +1,6 @@
 ---
 name: demolition-services-new-client-onboarding
-description: |
-  Onboard developers, councils and property owners smoothly into a demolition contractor's service in demolition sites.
-  TRIGGERS - Use when a demolition contractor needs a new client onboarding pack for developers, councils and property owners in demolition sites.
+description: Onboard developers, councils and property owners smoothly into a demolition contractor's service in demolition sites. TRIGGERS - Use when a demolition contractor needs a new client onboarding pack for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

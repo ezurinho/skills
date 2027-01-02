@@ -1,5 +1,5 @@
 ---
-name: create-date
+name: date-skill
 description: "Distill a crush / date into an AI Skill. Import WeChat/iMessage/SMS/photos, generate Dating Memories + Persona, with continuous evolution. | 把约会对象蒸馏成 AI Skill，导入微信/iMessage/短信/照片，生成约会记忆 + Persona，支持持续进化。"
 argument-hint: "[date-name-or-slug]"
 version: "1.0.0"

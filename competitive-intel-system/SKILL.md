@@ -1,8 +1,6 @@
 ---
 name: competitive-intel-system
-description: |
-  Build competitive intel systems.
-  TRIGGERS - Use when user needs help with competitive-intel-system related tasks.
+description: Build competitive intel systems. TRIGGERS - Use when user needs help with competitive-intel-system related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

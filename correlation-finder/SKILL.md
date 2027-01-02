@@ -1,8 +1,6 @@
 ---
 name: correlation-finder
-description: |
-  Identify correlations in data sets and distinguish from causation.
-  TRIGGERS - Use when user needs help with correlation-finder related tasks.
+description: Identify correlations in data sets and distinguish from causation. TRIGGERS - Use when user needs help with correlation-finder related tasks.
 category: Data & Analytics
 version: 1.0
 ---

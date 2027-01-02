@@ -1,14 +1,6 @@
 ---
 name: content-pattern-intelligence
-description: >
-  Analyze top-performing posts across three performance lenses — engagement, impressions,
-  and engagement rate — to identify content patterns and give the user specific hypotheses
-  to test in their next posts. Use this skill when the user asks things like "what's
-  working in my content", "what should I post more of", "why are some posts doing better",
-  "what patterns do you see", "give me content ideas based on my best posts", "what content
-  works best for [client]", "analyze my top posts", or "what should I try next month".
-  It fits when the user wants creative direction for future posts, not just a report.
-  For a numbers recap, use monthly-performance-summary.
+description: Analyze top-performing posts across three performance lenses — engagement, impressions, and engagement rate — to identify content patterns and give the user specific hypotheses to test in their next posts. Use this skill when the user asks things like "what's working in my content", "what should I post more of", "why are some posts doing better", "what patterns do you see", "give me content ideas based on my best posts", "what content works best for [client]", "analyze my top posts", or "what should I try next month". It fits when the user wants creative direction for future posts, not just a report. For a numbers recap, use monthly-performance-summary.
 ---
 
 # Content pattern intelligence

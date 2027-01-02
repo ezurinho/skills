@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe conservation officer practice.
-  TRIGGERS - Use when a conservation officer needs a mentoring & training junior staff for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Train and mentor junior colleagues toward competent, safe conservation officer practice. TRIGGERS - Use when a conservation officer needs a mentoring & training junior staff for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

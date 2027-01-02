@@ -1,13 +1,6 @@
 ---
 name: coverage-report
-description: >
-  Explain an OSAC capability-area coverage report from the deterministic
-  reporter at tools/coverage-report/ in the osac mono-repo. Use when the user
-  asks for coverage of a working group ("coverage for VMaaS"), an area
-  ("coverage for IAM"), or a full quality plan. Runs make coverage-report from
-  the osac repo root against the working-group configs in org-pulse-data, reads
-  report.md and report.json, and explains the overview, verdicts and reasons,
-  Feature x tier rows, evidence, and gaps. Never computes or adjusts a number.
+description: Explain an OSAC capability-area coverage report from the deterministic reporter at tools/coverage-report/ in the osac mono-repo. Use when the user asks for coverage of a working group ("coverage for VMaaS"), an area ("coverage for IAM"), or a full quality plan. Runs make coverage-report from the osac repo root against the working-group configs in org-pulse-data, reads report.md and report.json, and explains the overview, verdicts and reasons, Feature x tier rows, evidence, and gaps. Never computes or adjusts a number.
 metadata:
   version: "0.1.0"
 ---

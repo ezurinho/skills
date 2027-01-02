@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a commercial pilot relies on.
-  TRIGGERS - Use when a commercial pilot needs a tools & equipment checklist for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Select, check and maintain the tools and equipment a commercial pilot relies on. TRIGGERS - Use when a commercial pilot needs a tools & equipment checklist for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

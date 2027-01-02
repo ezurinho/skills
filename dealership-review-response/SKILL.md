@@ -1,8 +1,6 @@
 ---
 name: dealership-review-response
-description: |
-  Write responses to online dealership reviews.
-  TRIGGERS - Use when user needs help with dealership-review-response related tasks.
+description: Write responses to online dealership reviews. TRIGGERS - Use when user needs help with dealership-review-response related tasks.
 category: Automotive
 version: 1.0
 ---

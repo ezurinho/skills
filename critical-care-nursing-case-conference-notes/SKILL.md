@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a critical care nurse needs a case conference & meeting notes for critically ill patients and their families in an intensive care unit.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a critical care nurse needs a case conference & meeting notes for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: commit-messages
-description: >-
-  Writes and makes commits: Conventional Commits in English with the scopes used in this
-  repository, explicit staging, and multi-line messages on Windows. Use whenever you commit, as
-  required by .cursor/rules/auto-commit.mdc.
+description: "Writes and makes commits: Conventional Commits in English with the scopes used in this repository, explicit staging, and multi-line messages on Windows. Use whenever you commit, as required by .cursor/rules/auto-commit.mdc."
 ---
 
 # Commit messages

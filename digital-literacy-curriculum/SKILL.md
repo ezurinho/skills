@@ -1,8 +1,6 @@
 ---
 name: digital-literacy-curriculum
-description: |
-  Design digital literacy curricula.
-  TRIGGERS - Use when user needs help with digital-literacy-curriculum related tasks.
+description: Design digital literacy curricula. TRIGGERS - Use when user needs help with digital-literacy-curriculum related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: crane-operations-compliance-checklist
-description: |
-  Check work in construction and industrial sites against the laws, standards and codes that govern a crane operator.
-  TRIGGERS - Use when a crane operator needs a compliance & standards checklist for construction and industrial clients in construction and industrial sites.
+description: Check work in construction and industrial sites against the laws, standards and codes that govern a crane operator. TRIGGERS - Use when a crane operator needs a compliance & standards checklist for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

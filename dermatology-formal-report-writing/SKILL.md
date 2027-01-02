@@ -1,8 +1,6 @@
 ---
 name: dermatology-formal-report-writing
-description: |
-  Write formal reports as a dermatologist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a dermatologist needs a formal report writing for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Write formal reports as a dermatologist that stand up to scrutiny from any reader. TRIGGERS - Use when a dermatologist needs a formal report writing for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

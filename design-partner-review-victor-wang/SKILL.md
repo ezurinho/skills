@@ -1,5 +1,5 @@
 ---
-name: design-partner-review
+name: design-partner-review-victor-wang
 description: Review a supplied Design Partner Agreement or early-access co-design agreement for program obligations, feature commitments, fees, conversion, confidentiality, data and security, intellectual property, publicity, warranties, liability, indemnity, and general commercial risk. Use when a user asks to review, negotiate, issue-spot, summarize, or redline design-partner paper. Do not use to draft a new agreement or for a pure trial or pass/fail evaluation with no meaningful co-design obligations.
 license: CC-BY-4.0
 metadata:

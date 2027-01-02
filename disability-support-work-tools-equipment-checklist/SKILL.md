@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a disability support worker relies on.
-  TRIGGERS - Use when a disability support worker needs a tools & equipment checklist for people with disabilities and their families in homes, day services and community settings.
+description: Select, check and maintain the tools and equipment a disability support worker relies on. TRIGGERS - Use when a disability support worker needs a tools & equipment checklist for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

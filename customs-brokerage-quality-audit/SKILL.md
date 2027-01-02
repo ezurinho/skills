@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-quality-audit
-description: |
-  Audit the quality of customs broker work in customs offices and freight operations and drive measurable improvement.
-  TRIGGERS - Use when a customs broker needs a quality audit for importers and exporters in customs offices and freight operations.
+description: Audit the quality of customs broker work in customs offices and freight operations and drive measurable improvement. TRIGGERS - Use when a customs broker needs a quality audit for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

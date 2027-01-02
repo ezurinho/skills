@@ -1,11 +1,6 @@
 ---
 name: concern-patterns
-description: >-
-  Creates and refactors model and controller concerns for shared behavior.
-  Use when extracting shared code, organizing models with horizontal concerns,
-  DRYing up controllers, or when user mentions concerns, mixins, or modules.
-  WHEN NOT: Logic used by only one model (keep in place), service object
-  extraction (use model-patterns), or job organization (use job-patterns).
+description: "Creates and refactors model and controller concerns for shared behavior. Use when extracting shared code, organizing models with horizontal concerns, DRYing up controllers, or when user mentions concerns, mixins, or modules. WHEN NOT: Logic used by only one model (keep in place), service object extraction (use model-patterns), or job organization (use job-patterns)."
 license: MIT
 compatibility: Ruby 3.3+, Rails 8.0+
 ---

@@ -1,8 +1,6 @@
 ---
 name: content-onboarding-writer
-description: |
-  Design writer onboarding.
-  TRIGGERS - Use when user needs help with content-onboarding-writer related tasks.
+description: Design writer onboarding. TRIGGERS - Use when user needs help with content-onboarding-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

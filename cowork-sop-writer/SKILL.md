@@ -1,7 +1,12 @@
 ---
 name: cowork-sop-writer
 description: Turn a process walkthrough -- meeting transcript, screen-recording transcript, rough notes, or a folder of scattered how-to docs -- into a clean standard operating procedure: numbered steps, roles, decision points, exceptions, and a consistent template across your whole SOP library.
-tools: Read, Glob, Grep, Write, Bash
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Bash
 model: inherit
 ---
 

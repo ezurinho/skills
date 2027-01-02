@@ -1,19 +1,6 @@
 ---
 name: craft-prompt
-description: >-
-  Execution advisor + prompt: turns the user's request (vague or detailed) for a task they will run
-  with Claude Code into a strategy (one session, several in parallel by worktree, phases with a plan,
-  autonomous Fable or ultracode; verification check; where the user steps in) and into the English
-  prompt or prompts for Claude Code, with model, effort and ultracode per chunk. Applies the
-  official practices of the target model (Fable 5.1, Opus 5.5, Sonnet 5.5 or Haiku 5.5). Use this
-  skill ONLY when the user explicitly asks to build or improve a prompt for Claude Code, or how to
-  approach a task with Claude: "/craft-prompt", "hazme un prompt para...", "mejora este prompt
-  para Claude", "conviérteme esto en un prompt", "prepárame el prompt", "cómo le pido a Claude
-  que...", "cómo abordo esto con Claude", "lo hago en una sesión o lo divido", "qué modelo/effort
-  uso para...", "un prompt para Fable que...", "make me a prompt for...", "how do I ask Claude
-  to...". Do NOT use it when the user asks to run a task directly (do the task), nor for prompts
-  that live inside product code (an LLM call, a system prompt in the app). Works in Spanish and
-  English.
+description: "Execution advisor + prompt: turns the user's request (vague or detailed) for a task they will run with Claude Code into a strategy (one session, several in parallel by worktree, phases with a plan, autonomous Fable or ultracode; verification check; where the user steps in) and into the English prompt or prompts for Claude Code, with model, effort and ultracode per chunk. Applies the official practices of the target model (Fable 5.1, Opus 5.5, Sonnet 5.5 or Haiku 5.5). Use this skill ONLY when the user explicitly asks to build or improve a prompt for Claude Code, or how to approach a task with Claude: \"/craft-prompt\", \"hazme un prompt para...\", \"mejora este prompt para Claude\", \"conviérteme esto en un prompt\", \"prepárame el prompt\", \"cómo le pido a Claude que...\", \"cómo abordo esto con Claude\", \"lo hago en una sesión o lo divido\", \"qué modelo/effort uso para...\", \"un prompt para Fable que...\", \"make me a prompt for...\", \"how do I ask Claude to...\". Do NOT use it when the user asks to run a task directly (do the task), nor for prompts that live inside product code (an LLM call, a system prompt in the app). Works in Spanish and English."
 ---
 
 # Craft Prompt

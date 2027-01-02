@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-formal-report-writing
-description: |
-  Write formal reports as a commercial pilot that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a commercial pilot needs a formal report writing for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Write formal reports as a commercial pilot that stand up to scrutiny from any reader. TRIGGERS - Use when a commercial pilot needs a formal report writing for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

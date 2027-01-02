@@ -1,13 +1,6 @@
 ---
 name: consistency-audit
-description: >
-  On-demand framework self-audit. Checks the three layers (skills ↔ lib ↔
-  dictionary) for drift, internal inconsistency, and doc-vs-practice mismatch.
-  Use when the user asks to "audit the framework", "check for consistency /
-  drift", "is the workflow consistent", "go through the end-to-end process",
-  before a release or promotion, or after a batch of edits to skills, lib, or
-  the dictionary. This is NOT a stage of the 7-stage research loop; it is a
-  maintenance pass run occasionally, on demand, by a framework developer.
+description: On-demand framework self-audit. Checks the three layers (skills ↔ lib ↔ dictionary) for drift, internal inconsistency, and doc-vs-practice mismatch. Use when the user asks to "audit the framework", "check for consistency / drift", "is the workflow consistent", "go through the end-to-end process", before a release or promotion, or after a batch of edits to skills, lib, or the dictionary. This is NOT a stage of the 7-stage research loop; it is a maintenance pass run occasionally, on demand, by a framework developer.
 ---
 
 # Consistency audit

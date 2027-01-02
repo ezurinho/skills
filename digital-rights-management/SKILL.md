@@ -1,8 +1,6 @@
 ---
 name: digital-rights-management
-description: |
-  Design digital rights management.
-  TRIGGERS - Use when user needs help with digital-rights-management related tasks.
+description: Design digital rights management. TRIGGERS - Use when user needs help with digital-rights-management related tasks.
 category: Media
 version: 1.0
 ---

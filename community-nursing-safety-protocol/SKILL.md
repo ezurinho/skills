@@ -1,8 +1,6 @@
 ---
 name: community-nursing-safety-protocol
-description: |
-  Work safely in patients' homes and community clinics: a practical safety protocol for a community nurse and patients receiving care in their own homes.
-  TRIGGERS - Use when a community nurse needs a safety protocol for patients receiving care in their own homes in patients' homes and community clinics.
+description: "Work safely in patients' homes and community clinics: a practical safety protocol for a community nurse and patients receiving care in their own homes. TRIGGERS - Use when a community nurse needs a safety protocol for patients receiving care in their own homes in patients' homes and community clinics."
 category: Community Nursing
 license: MIT
 version: 1.0

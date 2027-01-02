@@ -1,9 +1,6 @@
 ---
 name: devkit-android-xml-conventions
-description: >
-  Convenciones de UI para layouts XML en Android Legacy: ConstraintLayout como estructura por defecto y
-  sustitución de vistas estándar por los widgets propios del proyecto, leídas de `conventions.android.ui`
-  en `.devkit/project.yaml` y de la skill de proyecto referenciada.
+description: "Convenciones de UI para layouts XML en Android Legacy: ConstraintLayout como estructura por defecto y sustitución de vistas estándar por los widgets propios del proyecto, leídas de `conventions.android.ui` en `.devkit/project.yaml` y de la skill de proyecto referenciada."
 triggers:
   - "layout xml android"
   - "convenciones ui android"

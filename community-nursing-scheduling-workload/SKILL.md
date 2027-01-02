@@ -1,8 +1,6 @@
 ---
 name: community-nursing-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a community nurse in patients' homes and community clinics.
-  TRIGGERS - Use when a community nurse needs a scheduling & workload management for patients receiving care in their own homes in patients' homes and community clinics.
+description: Plan schedules, caseloads and turnaround times for a community nurse in patients' homes and community clinics. TRIGGERS - Use when a community nurse needs a scheduling & workload management for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

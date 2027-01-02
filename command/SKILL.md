@@ -1,5 +1,5 @@
 ---
-name: translation-quality
+name: command
 description: Translation quality check workflow and criteria using xCOMET
 version: 1.0.0
 owner: "@shuji-bonji"

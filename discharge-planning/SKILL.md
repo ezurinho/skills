@@ -1,8 +1,6 @@
 ---
 name: discharge-planning
-description: |
-  Design discharge planning processes.
-  TRIGGERS - Use when user needs help with discharge-planning related tasks.
+description: Design discharge planning processes. TRIGGERS - Use when user needs help with discharge-planning related tasks.
 category: Healthcare
 version: 1.0
 ---

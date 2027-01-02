@@ -1,10 +1,6 @@
 ---
 name: comment-security-audit
-description: >-
-  Use when auditing source code comments, docstrings, TODO/FIXME notes, HTML
-  comments, or git diffs for security leaks such as passwords, API tokens,
-  private URLs, internal IPs/hosts, credentials, or risky operational notes.
-  Delegates triage to a dedicated read-only background subagent.
+description: Use when auditing source code comments, docstrings, TODO/FIXME notes, HTML comments, or git diffs for security leaks such as passwords, API tokens, private URLs, internal IPs/hosts, credentials, or risky operational notes. Delegates triage to a dedicated read-only background subagent.
 ---
 
 # Comment Security Audit

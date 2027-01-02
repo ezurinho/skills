@@ -1,8 +1,6 @@
 ---
 name: competitor-ad-spy
-description: |
-  Analyze competitor advertising strategies across platforms.
-  TRIGGERS - Use when user wants to spy on competitor ads, analyze ad strategies, or research ad creative.
+description: Analyze competitor advertising strategies across platforms. TRIGGERS - Use when user wants to spy on competitor ads, analyze ad strategies, or research ad creative.
 ---
 
 # Competitor Ad Spy

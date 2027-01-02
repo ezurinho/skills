@@ -1,5 +1,5 @@
 ---
-name: plate-lock-vfx-prompt-ko
+name: ddokkang2__plate-lock-vfx-prompt-ko
 description: Turn a source-video edit request into a production-ready Korean VFX prompt that changes only the named area while preserving the original plate, camera path, people, objects, timing, lighting, and texture. Use for video-to-video editing, plate-locked impacts, explosions, smoke, debris, or structural collapse. Do not use for new-scene storyboards or broad restyling.
 license: MIT
 metadata:

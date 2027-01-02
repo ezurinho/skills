@@ -1,8 +1,6 @@
 ---
 name: cruise-itinerary-plan
-description: |
-  Plan cruise itineraries with ports and excursions.
-  TRIGGERS - Use when user needs help with cruise-itinerary-plan related tasks.
+description: Plan cruise itineraries with ports and excursions. TRIGGERS - Use when user needs help with cruise-itinerary-plan related tasks.
 category: Travel
 version: 1.0
 ---

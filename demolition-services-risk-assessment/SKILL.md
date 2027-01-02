@@ -1,8 +1,6 @@
 ---
 name: demolition-services-risk-assessment
-description: |
-  Identify, score and control the risks in work for developers, councils and property owners in demolition sites.
-  TRIGGERS - Use when a demolition contractor needs a risk assessment for developers, councils and property owners in demolition sites.
+description: Identify, score and control the risks in work for developers, councils and property owners in demolition sites. TRIGGERS - Use when a demolition contractor needs a risk assessment for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

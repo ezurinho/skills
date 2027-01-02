@@ -1,8 +1,6 @@
 ---
 name: crane-operations-handover-briefing
-description: |
-  Hand over construction and industrial clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a crane operator needs a handover briefing for construction and industrial clients in construction and industrial sites.
+description: Hand over construction and industrial clients or active work to another professional without losing critical detail. TRIGGERS - Use when a crane operator needs a handover briefing for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

@@ -1,7 +1,12 @@
 ---
 name: cowork-tax-prep-organizer
 description: Sweep your folders and downloads for tax documents and build a CPA-ready package -- checklist by form type, everything renamed and organized, a missing-document chase list, and flagged items worth asking your accountant about. Organization, not tax advice.
-tools: Read, Glob, Grep, Write, Bash
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Bash
 model: inherit
 ---
 

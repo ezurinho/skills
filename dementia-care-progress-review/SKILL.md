@@ -1,8 +1,6 @@
 ---
 name: dementia-care-progress-review
-description: |
-  Review progress for people living with dementia and their families against their plan and adjust it with evidence.
-  TRIGGERS - Use when a dementia care specialist needs a progress review & adjustment for people living with dementia and their families in care homes, hospitals and homes.
+description: Review progress for people living with dementia and their families against their plan and adjust it with evidence. TRIGGERS - Use when a dementia care specialist needs a progress review & adjustment for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

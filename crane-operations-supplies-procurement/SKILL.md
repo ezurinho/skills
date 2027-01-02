@@ -1,8 +1,6 @@
 ---
 name: crane-operations-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in construction and industrial sites.
-  TRIGGERS - Use when a crane operator needs a supplies & procurement for construction and industrial clients in construction and industrial sites.
+description: Specify, source and manage the supplies and materials used in construction and industrial sites. TRIGGERS - Use when a crane operator needs a supplies & procurement for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

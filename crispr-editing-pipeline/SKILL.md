@@ -1,5 +1,5 @@
 ---
-name: bio-workflows-crispr-editing-pipeline
+name: crispr-editing-pipeline
 description: End-to-end CRISPR experiment design from target selection to delivery-ready constructs. Covers guide RNA design, off-target assessment, and specialized editing strategies including knockouts, base editing, and HDR knockins. Use when designing complete CRISPR editing experiments for gene knockout, correction, or tagging.
 tool_type: mixed
 primary_tool: crisprscan

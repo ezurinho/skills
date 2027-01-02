@@ -1,10 +1,6 @@
 ---
 name: company-research-workflow-planner
-description: >-
-  Creates a repeatable process for researching and comparing
-  companies. Use when the user wants a structured, reusable
-  company-research workflow with objectives, sources, fields, and
-  validation.
+description: Creates a repeatable process for researching and comparing companies. Use when the user wants a structured, reusable company-research workflow with objectives, sources, fields, and validation.
 license: MIT
 metadata:
   author: ProfileSpider

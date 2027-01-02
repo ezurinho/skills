@@ -1,11 +1,6 @@
 ---
 name: discord-community-support
-description: >-
-  Answers questions about an open-source project in a public Discord from the
-  project's own source tree and docs, and helps reporters draft GitHub issues as
-  prefilled links they submit themselves. Use for public community support
-  channels where the assistant must never file, label, or comment on the tracker
-  itself.
+description: Answers questions about an open-source project in a public Discord from the project's own source tree and docs, and helps reporters draft GitHub issues as prefilled links they submit themselves. Use for public community support channels where the assistant must never file, label, or comment on the tracker itself.
 version: "0.1.0"
 author: zeroclaw-labs
 license: Apache-2.0

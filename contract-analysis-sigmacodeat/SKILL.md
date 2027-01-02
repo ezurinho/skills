@@ -1,15 +1,11 @@
 ---
 name: contract-analysis-sigmacodeat
 title: Contract Analysis Skill
-description: 'Analyzes contracts (Verträge) for risks, unusual clauses, missing provisions,
+description: "'Analyzes contracts (Verträge) for risks, unusual clauses, missing provisions, and enforceability issues under DE/AT/CH/EU law. Input: contract text or brain slug. Output: clause-by-clause risk matrix, red flags, recommended changes, and an overall risk score (low/medium/high/critical). Marks all conclusions as requiring attorney review.'"
 
-  and enforceability issues under DE/AT/CH/EU law. Input: contract text or
 
-  brain slug. Output: clause-by-clause risk matrix, red flags, recommended
 
-  changes, and an overall risk score (low/medium/high/critical).
 
-  Marks all conclusions as requiring attorney review.'
 author: Sigmacodeat
 author_url: https://github.com/Sigmacodeat/Sigmabrain/tree/main/server/skills/contract-analysis
 license: MIT

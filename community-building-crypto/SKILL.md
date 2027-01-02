@@ -1,8 +1,6 @@
 ---
 name: community-building-crypto
-description: |
-  Design community building for crypto projects.
-  TRIGGERS - Use when user needs help with community-building-crypto related tasks.
+description: Design community building for crypto projects. TRIGGERS - Use when user needs help with community-building-crypto related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

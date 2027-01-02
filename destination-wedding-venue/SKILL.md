@@ -1,8 +1,6 @@
 ---
 name: destination-wedding-venue
-description: |
-  Design destination wedding venue operations.
-  TRIGGERS - Use when user needs help with destination-wedding-venue related tasks.
+description: Design destination wedding venue operations. TRIGGERS - Use when user needs help with destination-wedding-venue related tasks.
 category: Hospitality
 version: 1.0
 ---

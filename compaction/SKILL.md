@@ -1,9 +1,6 @@
 ---
-name: doris-debug-compaction
-description: >
-  Use for Doris -235 / too many versions and compaction lag. Error raised in
-  RowsetBuilder::check_tablet_version_count when version_count > max_tablet_version_num
-  (default 2000) or meta serialize size limit.
+name: compaction
+description: Use for Doris -235 / too many versions and compaction lag. Error raised in RowsetBuilder::check_tablet_version_count when version_count > max_tablet_version_num (default 2000) or meta serialize size limit.
 version: 0.2.0
 category: compaction
 ---

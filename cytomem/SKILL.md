@@ -1,5 +1,5 @@
 ---
-name: bioconductor-cytomem
+name: cytomem
 description: MEM, Marker Enrichment Modeling, automatically generates and displays quantitative labels for cell populations that have been identified from single-cell data. The input for MEM is a dataset that has pre-clustered or pre-gated populations with cells in rows and features in columns. Labels convey a list of measured features and the features' levels of relative enrichment on each population. MEM can be applied to a wide variety of data types and can compare between MEM labels from flow cytometry,
 when_to_use: Use when: Intro_to_Marker_Enrichment_Modeling_Analysis; Single-cell RNA-seq analysis (cytoMEM); Proteomics quantification (cytoMEM); Flow cytometry analysis (cytoMEM). Not for: Requires R ≥ 4.2.0 and Bioconductor ≥ 3.16
 user-invocable: false

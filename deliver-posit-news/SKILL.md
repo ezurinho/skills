@@ -1,8 +1,6 @@
 ---
-name: posit-news
-description: |
-  Use multiple sub-agents to fetch and display news from Posit, including blog posts, podcast episodes, videos, and events.
-  Use when the user wants to see recent Posit news, blog updates, podcast episodes, videos, or company announcements.
+name: deliver-posit-news
+description: Use multiple sub-agents to fetch and display news from Posit, including blog posts, podcast episodes, videos, and events. Use when the user wants to see recent Posit news, blog updates, podcast episodes, videos, or company announcements.
 
 ---
 

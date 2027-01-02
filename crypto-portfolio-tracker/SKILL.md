@@ -1,5 +1,5 @@
 ---
-name: FIN-077-crypto-portfolio-tracker
+name: crypto-portfolio-tracker
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: credit-score-optimizer
-description: |
-  Optimize credit scores.
-  TRIGGERS - Use when user needs help with credit-score-optimizer related tasks.
+description: Optimize credit scores. TRIGGERS - Use when user needs help with credit-score-optimizer related tasks.
 category: Personal Finance
 version: 1.0
 ---

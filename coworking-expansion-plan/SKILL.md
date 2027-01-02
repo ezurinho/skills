@@ -1,8 +1,6 @@
 ---
 name: coworking-expansion-plan
-description: |
-  Plan coworking expansion.
-  TRIGGERS - Use when user needs help with coworking-expansion-plan related tasks.
+description: Plan coworking expansion. TRIGGERS - Use when user needs help with coworking-expansion-plan related tasks.
 category: Coworking
 version: 1.0
 ---

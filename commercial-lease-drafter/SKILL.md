@@ -1,5 +1,5 @@
 ---
-name: LEG-062-commercial-lease-drafter
+name: commercial-lease-drafter
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,5 +1,5 @@
 ---
-name: computer-use
+name: computer-use-computer-use
 description: Control Windows apps from Codex
 ---
 

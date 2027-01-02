@@ -1,8 +1,6 @@
 ---
 name: data-privacy-implementation
-description: |
-  Implement data privacy features with compliance.
-  TRIGGERS - Use when user needs help with data-privacy-implementation related tasks.
+description: Implement data privacy features with compliance. TRIGGERS - Use when user needs help with data-privacy-implementation related tasks.
 category: Development
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: community-development-strategy
-description: |
-  Design community development.
-  TRIGGERS - Use when user needs help with community-development-strategy related tasks.
+description: Design community development. TRIGGERS - Use when user needs help with community-development-strategy related tasks.
 category: Social Impact
 version: 1.0
 ---

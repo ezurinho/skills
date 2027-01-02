@@ -1,8 +1,6 @@
 ---
 name: customer-support-ops
-description: |
-  Design customer support operations.
-  TRIGGERS - Use when user needs help with customer-support-ops related tasks.
+description: Design customer support operations. TRIGGERS - Use when user needs help with customer-support-ops related tasks.
 category: Operations
 version: 1.0
 ---

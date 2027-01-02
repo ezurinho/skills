@@ -1,12 +1,6 @@
 ---
 name: didww-to-vapi
-description: >
-  Connect a DIDWW phone number to a Vapi assistant over BYO SIP trunking,
-  as automatically as Vapi allows. Use whenever the user wants a Vapi
-  assistant on a real phone number via DIDWW, mentions pairing DIDWW with
-  Vapi, byo-sip-trunk credentials, sip.vapi.ai, or debugging calls
-  between the two. Covers inbound, outbound, transfers and agent
-  binding, following Vapi's and DIDWW's own DIDWW guides.
+description: Connect a DIDWW phone number to a Vapi assistant over BYO SIP trunking, as automatically as Vapi allows. Use whenever the user wants a Vapi assistant on a real phone number via DIDWW, mentions pairing DIDWW with Vapi, byo-sip-trunk credentials, sip.vapi.ai, or debugging calls between the two. Covers inbound, outbound, transfers and agent binding, following Vapi's and DIDWW's own DIDWW guides.
 ---
 
 # DIDWW to Vapi

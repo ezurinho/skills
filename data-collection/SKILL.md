@@ -1,5 +1,5 @@
 ---
-name: seo-29-data-collection
+name: data-collection
 description: Data collection (SEO). Use when the request involves: export data, crawl data, screaming frog. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

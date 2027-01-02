@@ -1,7 +1,6 @@
 ---
 name: design-system-documenter
-description: Creates comprehensive documentation for design systems - token tables, usage guidelines, component examples, and accessibility notes. Use after generating tokens to create developer-friendly
-  docs.
+description: Creates comprehensive documentation for design systems - token tables, usage guidelines, component examples, and accessibility notes. Use after generating tokens to create developer-friendly docs.
 allowed-tools: Read,Write,Glob
 metadata:
   category: Documentation

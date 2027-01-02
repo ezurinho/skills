@@ -1,14 +1,6 @@
 ---
 name: "curiosity-driven-knowledge-retrieval"
-description: |
-  Implements a curiosity-driven knowledge retrieval framework for autonomous agents.
-  Formalizes agent uncertainty as a curiosity score, triggers external knowledge
-  retrieval when uncertainty exceeds a threshold, and organizes retrieved knowledge
-  into structured AppCards for selective integration into reasoning.
-  Trigger phrases: "build an agent with curiosity-driven retrieval",
-  "add uncertainty-aware knowledge lookup", "implement AppCard knowledge system",
-  "create a curiosity-scored agent pipeline", "build adaptive knowledge retrieval",
-  "implement uncertainty-triggered documentation lookup"
+description: "Implements a curiosity-driven knowledge retrieval framework for autonomous agents. Formalizes agent uncertainty as a curiosity score, triggers external knowledge retrieval when uncertainty exceeds a threshold, and organizes retrieved knowledge into structured AppCards for selective integration into reasoning. Trigger phrases: \"build an agent with curiosity-driven retrieval\", \"add uncertainty-aware knowledge lookup\", \"implement AppCard knowledge system\", \"create a curiosity-scored agent pipeline\", \"build adaptive knowledge retrieval\", \"implement uncertainty-triggered documentation lookup\""
 ---
 
 # Curiosity-Driven Knowledge Retrieval

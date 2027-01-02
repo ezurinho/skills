@@ -1,8 +1,6 @@
 ---
 name: data-visualization-standards
-description: |
-  Create data visualization standards and guidelines.
-  TRIGGERS - Use when user needs help with data-visualization-standards related tasks.
+description: Create data visualization standards and guidelines. TRIGGERS - Use when user needs help with data-visualization-standards related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: design-system-builder
-description: |
-  Build design systems with components.
-  TRIGGERS - Use when user needs help with design-system-builder related tasks.
+description: Build design systems with components. TRIGGERS - Use when user needs help with design-system-builder related tasks.
 category: Development
 version: 1.0
 ---

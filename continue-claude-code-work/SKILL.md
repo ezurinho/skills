@@ -1,10 +1,6 @@
 ---
 name: continue-claude-code-work
-description: >-
-  Continues interrupted Claude Code work after local history is read and reconciled — reconstructs
-  the original outcome, unfulfilled requests, and the next action. Use when given a Claude Code
-  Session ID, asked to pick up prior Claude work, told a run was interrupted or compacted, or asked
-  to take over without `claude --resume`. Not for Codex sessions (use continue-codex-work).
+description: Continues interrupted Claude Code work after local history is read and reconciled — reconstructs the original outcome, unfulfilled requests, and the next action. Use when given a Claude Code Session ID, asked to pick up prior Claude work, told a run was interrupted or compacted, or asked to take over without `claude --resume`. Not for Codex sessions (use continue-codex-work).
 argument-hint: "[session-id]"
 ---
 

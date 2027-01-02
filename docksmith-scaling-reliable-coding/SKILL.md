@@ -1,12 +1,6 @@
 ---
 name: "docksmith-scaling-reliable-coding"
-description: >
-  Build reliable Docker environments for arbitrary code repositories using an agentic, multi-phase
-  approach with dependency reasoning, loop detection, and cross-task success memory. Applies the
-  DockSmith methodology to construct reproducible containers that pass test suites.
-  Trigger phrases: "dockerize this repo", "build a Docker environment for this project",
-  "create a reliable Dockerfile", "set up a containerized dev environment",
-  "fix my Docker build failures", "make this repo's tests run in Docker"
+description: "Build reliable Docker environments for arbitrary code repositories using an agentic, multi-phase approach with dependency reasoning, loop detection, and cross-task success memory. Applies the DockSmith methodology to construct reproducible containers that pass test suites. Trigger phrases: \"dockerize this repo\", \"build a Docker environment for this project\", \"create a reliable Dockerfile\", \"set up a containerized dev environment\", \"fix my Docker build failures\", \"make this repo's tests run in Docker\""
 ---
 
 # DockSmith: Agentic Docker Environment Construction

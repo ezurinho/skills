@@ -1,7 +1,6 @@
 ---
 name: de-ai-tone
-description: >-
-  【主动必执·去AI味与直给结论汇报】仅在撰写长篇工程报告、故障复盘、多方案评审文稿或跑 de-ai-check 扫描时加载（日常中短回复直接按 GEMINI.md §4 执行）。
+description: 【主动必执·去AI味与直给结论汇报】仅在撰写长篇工程报告、故障复盘、多方案评审文稿或跑 de-ai-check 扫描时加载（日常中短回复直接按 GEMINI.md §4 执行）。
 ---
 
 # De-AI Tone — 去 AI 味、直给结论与清爽结构化汇报（仅长文/复盘加载）

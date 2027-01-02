@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: CSV Data Analyzer
+name: csv-analyzer-cn
 description: "Analyze CSV files with stats, SVG charts, merging, and format export. Use when generating summaries, creating charts, merging CSV files."
 author: BytesAgain
 homepage: https://bytesagain.com

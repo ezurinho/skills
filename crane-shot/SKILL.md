@@ -1,7 +1,6 @@
 ---
 name: crane-shot
-description: >
-  Camera starts low and rises up to reveal the full product. Great for dramatic product reveals on a pedestal.
+description: Camera starts low and rises up to reveal the full product. Great for dramatic product reveals on a pedestal.
 license: MIT
 author: https://github.com/kevinbadi/blender-skills
 depends_on_skill:

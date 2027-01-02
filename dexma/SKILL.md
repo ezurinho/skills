@@ -1,5 +1,5 @@
 ---
-name: bioconductor-dexma
+name: dexma
 description: performing all the steps of gene expression meta-analysis considering the possible existence of missing genes. It provides the necessary functions to be able to perform the different methods of gene expression meta-analysis. In addition, it contains functions to apply quality controls, download GEO datasets and show graphical representations of the results.
 when_to_use: Use when: Differential Expression Meta-Analysis with DExMA package; Differential expression analysis (DExMA); Quality control and preprocessing (DExMA). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

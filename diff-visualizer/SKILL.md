@@ -1,7 +1,6 @@
 ---
 name: diff-visualizer
-description: Rich downstream visualisation and reporting for bulk RNA-seq differential expression and scRNA marker/contrast
-  outputs.
+description: Rich downstream visualisation and reporting for bulk RNA-seq differential expression and scRNA marker/contrast outputs.
 license: MIT
 metadata:
   version: 0.1.0

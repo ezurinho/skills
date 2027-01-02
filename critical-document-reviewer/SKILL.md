@@ -1,11 +1,6 @@
 ---
 name: critical-document-reviewer
-description: |
-  設計文書、分析レポート、報告書などを批判的な視点で徹底レビューするスキル。
-  6つの異なる立場（開発者、PM、顧客、QA、セキュリティ、運用）のペルソナを持つサブエージェントが並列でレビューを実行し、
-  「本当にそうか？」「根拠は何か？」「テストできるか？」「運用できるか？」という視点で
-  曖昧さ、根拠不足、論理飛躍、テスト不能、セキュリティリスク、運用懸念を検出する。
-  Use when reviewing design documents, analysis reports, incident reports, or any document requiring rigorous validation of claims and evidence.
+description: 設計文書、分析レポート、報告書などを批判的な視点で徹底レビューするスキル。 6つの異なる立場（開発者、PM、顧客、QA、セキュリティ、運用）のペルソナを持つサブエージェントが並列でレビューを実行し、 「本当にそうか？」「根拠は何か？」「テストできるか？」「運用できるか？」という視点で 曖昧さ、根拠不足、論理飛躍、テスト不能、セキュリティリスク、運用懸念を検出する。 Use when reviewing design documents, analysis reports, incident reports, or any document requiring rigorous validation of claims and evidence.
 ---
 
 # Critical Document Reviewer

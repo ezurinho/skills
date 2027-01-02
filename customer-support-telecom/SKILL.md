@@ -1,8 +1,6 @@
 ---
 name: customer-support-telecom
-description: |
-  Design customer support systems for telecom.
-  TRIGGERS - Use when user needs help with customer-support-telecom related tasks.
+description: Design customer support systems for telecom. TRIGGERS - Use when user needs help with customer-support-telecom related tasks.
 category: Telecom
 version: 1.0
 ---

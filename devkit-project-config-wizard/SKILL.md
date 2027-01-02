@@ -1,10 +1,6 @@
 ---
 name: "devkit-project-config-wizard"
-description: >
-  Conducts an interactive interview to configure the development lifecycle for a consumer project.
-  Asks about stack, testing strategy (unit/E2E/smoke), quality gates and thresholds, branch strategy,
-  MR/PR rules, and the authoritative documentation repository or wiki. Generates `.github/devkit-project.config.md`
-  and records the documentation source in `.devkit/project.yaml` for agentic runtime projects.
+description: Conducts an interactive interview to configure the development lifecycle for a consumer project. Asks about stack, testing strategy (unit/E2E/smoke), quality gates and thresholds, branch strategy, MR/PR rules, and the authoritative documentation repository or wiki. Generates `.github/devkit-project.config.md` and records the documentation source in `.devkit/project.yaml` for agentic runtime projects.
 triggers:
   - "configura el ciclo de desarrollo de este proyecto"
   - "setup lifecycle for this project"

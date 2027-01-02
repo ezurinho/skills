@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a criminal defence solicitor in police stations, law firms and criminal courts.
-  TRIGGERS - Use when a criminal defence solicitor needs a scheduling & workload management for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Plan schedules, caseloads and turnaround times for a criminal defence solicitor in police stations, law firms and criminal courts. TRIGGERS - Use when a criminal defence solicitor needs a scheduling & workload management for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

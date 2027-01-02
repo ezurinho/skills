@@ -1,8 +1,6 @@
 ---
 name: dementia-care-compliance-checklist
-description: |
-  Check work in care homes, hospitals and homes against the laws, standards and codes that govern a dementia care specialist.
-  TRIGGERS - Use when a dementia care specialist needs a compliance & standards checklist for people living with dementia and their families in care homes, hospitals and homes.
+description: Check work in care homes, hospitals and homes against the laws, standards and codes that govern a dementia care specialist. TRIGGERS - Use when a dementia care specialist needs a compliance & standards checklist for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

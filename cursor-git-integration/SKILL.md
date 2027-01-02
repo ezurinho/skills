@@ -1,14 +1,9 @@
 ---
 name: cursor-git-integration
-description: 'Integrate Git workflows with Cursor IDE: AI commit messages, @Git context,
-  diff review, and conflict
+description: "'Integrate Git workflows with Cursor IDE: AI commit messages, @Git context, diff review, and conflict resolution. Triggers on \"cursor git\", \"git in cursor\", \"cursor version control\", \"cursor commit\", \"cursor branch\", \"@Git\". '"
 
-  resolution. Triggers on "cursor git", "git in cursor", "cursor version control",
-  "cursor commit",
 
-  "cursor branch", "@Git".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

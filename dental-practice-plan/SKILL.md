@@ -1,8 +1,6 @@
 ---
 name: dental-practice-plan
-description: |
-  Create dental practice business plans.
-  TRIGGERS - Use when user needs help with dental-practice-plan related tasks.
+description: Create dental practice business plans. TRIGGERS - Use when user needs help with dental-practice-plan related tasks.
 category: Dental
 version: 1.0
 ---

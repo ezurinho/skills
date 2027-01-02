@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients needing preventive oral care and gum treatment in a dental practice.
-  TRIGGERS - Use when a dental hygienist needs a intake & initial assessment for patients needing preventive oral care and gum treatment in a dental practice.
+description: Run a structured intake and initial assessment for patients needing preventive oral care and gum treatment in a dental practice. TRIGGERS - Use when a dental hygienist needs a intake & initial assessment for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

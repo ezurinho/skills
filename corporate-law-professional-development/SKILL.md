@@ -1,8 +1,6 @@
 ---
 name: corporate-law-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising corporate solicitor.
-  TRIGGERS - Use when a corporate solicitor needs a continuing professional development plan for companies, directors and investors in a commercial law firm.
+description: Plan and evidence continuing professional development for a practising corporate solicitor. TRIGGERS - Use when a corporate solicitor needs a continuing professional development plan for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

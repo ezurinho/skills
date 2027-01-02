@@ -1,15 +1,6 @@
 ---
 name: deep-reader
-description: >-
-  Read, study, and answer questions about long books and papers without loading
-  the whole text into one context window, keeping page-anchored notes as a
-  reusable workspace. Use whenever the user asks to read, study, summarize,
-  analyze, review, or answer questions about a long book, textbook, PDF, EPUB,
-  thesis, dissertation, survey paper, or any document of roughly 50+ pages, in
-  any language (Vietnamese "đọc sách", "tóm tắt sách", "phân tích luận án").
-  Also use when a `{slug}-notes/` workspace from a previous session sits next to
-  a source file and the user asks a follow-up question about that book. Not for
-  short documents (under ~30 pages) that fit in context; read those directly.
+description: Read, study, and answer questions about long books and papers without loading the whole text into one context window, keeping page-anchored notes as a reusable workspace. Use whenever the user asks to read, study, summarize, analyze, review, or answer questions about a long book, textbook, PDF, EPUB, thesis, dissertation, survey paper, or any document of roughly 50+ pages, in any language (Vietnamese "đọc sách", "tóm tắt sách", "phân tích luận án"). Also use when a `{slug}-notes/` workspace from a previous session sits next to a source file and the user asks a follow-up question about that book. Not for short documents (under ~30 pages) that fit in context; read those directly.
 metadata:
   version: "1.0.1"
 ---

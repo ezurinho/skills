@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for landlords, tenants and investors are checked and sustained.
-  TRIGGERS - Use when a commercial leasing agent needs a follow-up & maintenance schedule for landlords, tenants and investors in commercial properties and agency offices.
+description: Plan follow-up and maintenance so gains for landlords, tenants and investors are checked and sustained. TRIGGERS - Use when a commercial leasing agent needs a follow-up & maintenance schedule for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

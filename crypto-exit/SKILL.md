@@ -1,9 +1,6 @@
 ---
 name: crypto-exit
-description: >-
-  Exit Planner: sets the stop, the target (in R multiples of the risk) and the flat-by time before the entry, so
-  the user knows when to get out. Stops: range-mid, range (far edge), atr:K, or a price. Use when the user says
-  "where's my stop", "set a target", "plan the exit", "how much am I risking", or right after an entry triggers.
+description: "Exit Planner: sets the stop, the target (in R multiples of the risk) and the flat-by time before the entry, so the user knows when to get out. Stops: range-mid, range (far edge), atr:K, or a price. Use when the user says \"where's my stop\", \"set a target\", \"plan the exit\", \"how much am I risking\", or right after an entry triggers."
 argument-hint: "<symbol> [--stop range-mid|range|atr:K|price] [--target-r 2] [--side long|short]"
 ---
 

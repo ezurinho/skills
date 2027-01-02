@@ -1,5 +1,5 @@
 ---
-name: 微服务中的DDD
+name: ddd-in-microservices
 description: "将DDD战略设计应用于微服务架构，限界上下文指导服务拆分，领域事件实现服务间通信。"
 ---
 

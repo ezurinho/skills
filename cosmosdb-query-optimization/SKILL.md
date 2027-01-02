@@ -1,15 +1,6 @@
 ---
 name: cosmosdb-query-optimization
-description: >
-  Azure Cosmos DB query optimization best practices: point reads, projections,
-  pagination with continuation tokens, parameterized queries, filter ordering,
-  cross-partition query avoidance, and analytical query detection.
-  USE FOR: Cosmos DB queries, point reads vs queries, SELECT projections,
-  continuation tokens, parameterized queries, avoid cross-partition, avoid scans,
-  filter selectivity, TOP literal, ORDER BY, latest by timestamp, OLAP detection,
-  aggregate queries, DISTINCT keyword.
-  DO NOT USE FOR: indexing (use cosmosdb-indexing), data modeling (use cosmosdb-data-modeling),
-  SDK client code (use cosmosdb-sdk).
+description: "Azure Cosmos DB query optimization best practices: point reads, projections, pagination with continuation tokens, parameterized queries, filter ordering, cross-partition query avoidance, and analytical query detection. USE FOR: Cosmos DB queries, point reads vs queries, SELECT projections, continuation tokens, parameterized queries, avoid cross-partition, avoid scans, filter selectivity, TOP literal, ORDER BY, latest by timestamp, OLAP detection, aggregate queries, DISTINCT keyword. DO NOT USE FOR: indexing (use cosmosdb-indexing), data modeling (use cosmosdb-data-modeling), SDK client code (use cosmosdb-sdk)."
 ---
 
 # Azure Cosmos DB Query Optimization

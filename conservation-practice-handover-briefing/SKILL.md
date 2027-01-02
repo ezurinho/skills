@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-handover-briefing
-description: |
-  Hand over landowners, visitors and conservation charities or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a conservation officer needs a handover briefing for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Hand over landowners, visitors and conservation charities or active work to another professional without losing critical detail. TRIGGERS - Use when a conservation officer needs a handover briefing for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

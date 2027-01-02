@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-new-client-onboarding
-description: |
-  Onboard landowners, visitors and conservation charities smoothly into a conservation officer's service in nature reserves and countryside sites.
-  TRIGGERS - Use when a conservation officer needs a new client onboarding pack for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Onboard landowners, visitors and conservation charities smoothly into a conservation officer's service in nature reserves and countryside sites. TRIGGERS - Use when a conservation officer needs a new client onboarding pack for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: cs-career-ladder
-description: |
-  Design CS career ladders.
-  TRIGGERS - Use when user needs help with cs-career-ladder related tasks.
+description: Design CS career ladders. TRIGGERS - Use when user needs help with cs-career-ladder related tasks.
 category: Customer Success
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in cockpits and flight operations.
-  TRIGGERS - Use when a commercial pilot needs a supplies & procurement for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Specify, source and manage the supplies and materials used in cockpits and flight operations. TRIGGERS - Use when a commercial pilot needs a supplies & procurement for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

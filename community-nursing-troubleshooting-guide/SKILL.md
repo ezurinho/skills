@@ -1,8 +1,6 @@
 ---
 name: community-nursing-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a community nurse meets in patients' homes and community clinics.
-  TRIGGERS - Use when a community nurse needs a troubleshooting & problem solving for patients receiving care in their own homes in patients' homes and community clinics.
+description: Diagnose and resolve common problems a community nurse meets in patients' homes and community clinics. TRIGGERS - Use when a community nurse needs a troubleshooting & problem solving for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

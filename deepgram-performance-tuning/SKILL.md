@@ -1,10 +1,6 @@
 ---
 name: deepgram-performance-tuning
-description: |
-  Optimize Deepgram speed with ffmpeg preprocessing, model choice, streaming, parallel batches and
-  Redis caching, then test with a benchmark.
-  Use when transcription is slow or many files are queued.
-  Trigger with "deepgram slow", "speed up deepgram", "deepgram batch transcription".
+description: Optimize Deepgram speed with ffmpeg preprocessing, model choice, streaming, parallel batches and Redis caching, then test with a benchmark. Use when transcription is slow or many files are queued. Trigger with "deepgram slow", "speed up deepgram", "deepgram batch transcription".
 allowed-tools: Read, Write, Edit, Bash(ffmpeg:*), Bash(ffprobe:*)
 version: 1.14.0
 license: MIT

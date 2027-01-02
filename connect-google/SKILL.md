@@ -1,7 +1,6 @@
 ---
 name: connect-google
-description: >-
-  Use when the user needs to set up or restore Google authentication for Famulus. Do not use for ordinary Google-service operations.
+description: Use when the user needs to set up or restore Google authentication for Famulus. Do not use for ordinary Google-service operations.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

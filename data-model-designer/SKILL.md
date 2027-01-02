@@ -1,8 +1,6 @@
 ---
 name: data-model-designer
-description: |
-  Design data models for applications and analytics.
-  TRIGGERS - Use when user needs help with data-model-designer related tasks.
+description: Design data models for applications and analytics. TRIGGERS - Use when user needs help with data-model-designer related tasks.
 category: Development
 version: 1.0
 ---

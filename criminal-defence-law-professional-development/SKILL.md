@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising criminal defence solicitor.
-  TRIGGERS - Use when a criminal defence solicitor needs a continuing professional development plan for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Plan and evidence continuing professional development for a practising criminal defence solicitor. TRIGGERS - Use when a criminal defence solicitor needs a continuing professional development plan for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

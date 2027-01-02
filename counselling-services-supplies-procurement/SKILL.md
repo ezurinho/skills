@@ -1,8 +1,6 @@
 ---
 name: counselling-services-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in clinics, schools, workplaces and online.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a supplies & procurement for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Specify, source and manage the supplies and materials used in clinics, schools, workplaces and online. TRIGGERS - Use when a counsellor and psychotherapist needs a supplies & procurement for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

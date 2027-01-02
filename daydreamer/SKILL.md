@@ -2,7 +2,12 @@
 name: daydreamer
 description: Use this skill when the user says "daydream", "start daydreaming", "force a daydream", "run daydream cycles", or when a scheduled daydream is triggered. Also activates on first install to configure daydream frequency and cycles. Use when maintaining the Daydreams.MD memory log or writing new memories. This skill emulates the human act of daydreaming by randomly traversing accumulated memories and web searches to generate novel ideas.
 version: 2.2.0
-tools: Read, Write, Edit, Bash, WebSearch
+tools:
+- Read
+- Write
+- Edit
+- Bash
+- WebSearch
 env:
   DAYDREAM_WORKSPACE:
     description: Path to the workspace root where Daydreams.MD and related files are stored. Defaults to the current working directory if not set.

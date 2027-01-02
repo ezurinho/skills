@@ -1,5 +1,5 @@
 ---
-name: MAR-093-conversational-marketing-flow
+name: conversational-marketing-flow
 description: "Generated Agentic skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

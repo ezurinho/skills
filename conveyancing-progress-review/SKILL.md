@@ -1,8 +1,6 @@
 ---
 name: conveyancing-progress-review
-description: |
-  Review progress for home buyers, sellers and lenders against their plan and adjust it with evidence.
-  TRIGGERS - Use when a conveyancer needs a progress review & adjustment for home buyers, sellers and lenders in a conveyancing firm.
+description: Review progress for home buyers, sellers and lenders against their plan and adjust it with evidence. TRIGGERS - Use when a conveyancer needs a progress review & adjustment for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: compliance-fedramp
-description: >-
-  Prepare FedRAMP cloud service reviews. Use for FedRAMP Marketplace scope, Rev5,
-  20x and agency cloud authorization to produce a certification path decision,
-  package inventory and monitoring plan. Do not use for authorizing agency use or
-  making cloud configuration changes.
+description: Prepare FedRAMP cloud service reviews. Use for FedRAMP Marketplace scope, Rev5, 20x and agency cloud authorization to produce a certification path decision, package inventory and monitoring plan. Do not use for authorizing agency use or making cloud configuration changes.
 license: MIT
 ---
 

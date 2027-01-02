@@ -1,14 +1,9 @@
 ---
 name: database-test-helper
-description: 'Assist with database test helper operations. Auto-activating skill for
-  Test Automation.
+description: "'Assist with database test helper operations. Auto-activating skill for Test Automation. Triggers on: database test helper, database test helper Part of the Test Automation skill category. Use when writing or running tests. Trigger with phrases like \"database test helper\", \"database helper\", \"database\". '"
 
-  Triggers on: database test helper, database test helper
 
-  Part of the Test Automation skill category. Use when writing or running tests. Trigger
-  with phrases like "database test helper", "database helper", "database".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

@@ -1,10 +1,6 @@
 ---
 name: curate-style-reference
-description: >-
-  On-demand subskill of tech-talk-slide-craft for collecting, exporting, compressing, verifying,
-  and indexing slide style references under style-reference/YYYY-MM-DD-stylename/ (covering external
-  web slide apps/repos with dark & light modes + video/animations, self-authored open-slide style guides,
-  talk video slide extractions, and brand screenshots, plus optional Obsidian study note handoff).
+description: On-demand subskill of tech-talk-slide-craft for collecting, exporting, compressing, verifying, and indexing slide style references under style-reference/YYYY-MM-DD-stylename/ (covering external web slide apps/repos with dark & light modes + video/animations, self-authored open-slide style guides, talk video slide extractions, and brand screenshots, plus optional Obsidian study note handoff).
 license: Apache-2.0
 author: github/cafe3310
 depends_on_skill:

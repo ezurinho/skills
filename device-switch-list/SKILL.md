@@ -1,9 +1,6 @@
 ---
 name: device-switch-list
-description: >-
-  Lists accounts and files the user says must move to a new device, and where
-  they said each one lives. Use when the user is replacing a phone or a
-  computer. It does not sign in and it does not print a one-time code.
+description: Lists accounts and files the user says must move to a new device, and where they said each one lives. Use when the user is replacing a phone or a computer. It does not sign in and it does not print a one-time code.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/switch_check.py. No network and no extra

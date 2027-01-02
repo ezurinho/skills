@@ -1,15 +1,6 @@
 ---
 name: cpu-select
-description: >-
-  Recommend a Siemens S7-1500/S7-1200 CPU family + variant + order number (MLFB) from
-  an engineering need (I/O count, scan/performance, memory, communication ports, safety,
-  redundancy, motion). USE when the user asks "which CPU / PLC should I use", gives
-  selection criteria instead of a model, or needs a typeIdentifier for a project-spec.
-  Output: recommended CPU + justification + the OrderNumber:{MLFB}/V{fw} TypeIdentifier
-  (flagged: confirm/resolve the concrete MLFB+firmware with tia_catalog before building).
-  Do NOT use when the user already gave a concrete model, to validate a spec (use
-  spec-validate), to build a plan (use spec-plan), or to audit a project (use tia-review).
-  Deterministic heuristic over the bundled CPU reference — NO MCP.
+description: "Recommend a Siemens S7-1500/S7-1200 CPU family + variant + order number (MLFB) from an engineering need (I/O count, scan/performance, memory, communication ports, safety, redundancy, motion). USE when the user asks \"which CPU / PLC should I use\", gives selection criteria instead of a model, or needs a typeIdentifier for a project-spec. Output: recommended CPU + justification + the OrderNumber:{MLFB}/V{fw} TypeIdentifier (flagged: confirm/resolve the concrete MLFB+firmware with tia_catalog before building). Do NOT use when the user already gave a concrete model, to validate a spec (use spec-validate), to build a plan (use spec-plan), or to audit a project (use tia-review). Deterministic heuristic over the bundled CPU reference — NO MCP."
 ---
 
 # cpu-select — heuristic CPU selection (class R, no MCP)

@@ -1,10 +1,6 @@
 ---
 name: design-engineer-router
-description: >-
-  Use at the start of EVERY design, UI/UX, frontend, motion, copy-on-screen,
-  component, review, or product-idea task, even when the user names no skill.
-  Picks the relevant emil-* skills (Emil Kowalski design engineering pack) and
-  runs their checks without being asked. Jakub Krehel skills are a second opinion.
+description: Use at the start of EVERY design, UI/UX, frontend, motion, copy-on-screen, component, review, or product-idea task, even when the user names no skill. Picks the relevant emil-* skills (Emil Kowalski design engineering pack) and runs their checks without being asked. Jakub Krehel skills are a second opinion.
 category: design
 author: julianromli
 license: see-upstream

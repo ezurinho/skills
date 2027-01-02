@@ -1,8 +1,6 @@
 ---
 name: digital-forensics-guide
-description: |
-  Guide digital forensics investigations.
-  TRIGGERS - Use when user needs help with digital-forensics-guide related tasks.
+description: Guide digital forensics investigations. TRIGGERS - Use when user needs help with digital-forensics-guide related tasks.
 category: Cybersecurity
 version: 1.0
 ---

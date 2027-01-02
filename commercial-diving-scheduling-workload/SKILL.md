@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a commercial diver in underwater work sites and support vessels.
-  TRIGGERS - Use when a commercial diver needs a scheduling & workload management for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Plan schedules, caseloads and turnaround times for a commercial diver in underwater work sites and support vessels. TRIGGERS - Use when a commercial diver needs a scheduling & workload management for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

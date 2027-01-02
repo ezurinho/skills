@@ -1,10 +1,6 @@
 ---
 name: compliance-hipaa
-description: >-
-  Prepare US HIPAA applicability reviews. Use for HIPAA Privacy Rule, ePHI
-  safeguards, business associate agreements and breach notification to produce a
-  role map, agreement gap list and incident review. Do not use for clinical
-  decisions, legal opinions or live incident operations.
+description: Prepare US HIPAA applicability reviews. Use for HIPAA Privacy Rule, ePHI safeguards, business associate agreements and breach notification to produce a role map, agreement gap list and incident review. Do not use for clinical decisions, legal opinions or live incident operations.
 license: MIT
 ---
 

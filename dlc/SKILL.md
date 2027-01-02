@@ -1,15 +1,6 @@
 ---
 name: dlc
-description: >
-  Orchestrate the full software delivery lifecycle — from logging an issue through refinement,
-  implementation, and review. Use this skill whenever the user wants to start a piece of work,
-  pick up an existing ticket, refine requirements, plan implementation, write code against a plan,
-  open a PR, or get something reviewed and shipped. Also trigger when the user says things like
-  "let's work on this", "pick up PROJ-123", "what's next on this ticket?", "I need to build X",
-  "let's refine this", "ready for review", or gives you a problem to solve end-to-end. If the user
-  has an issue tracker link, a spec, a plan, or a PR in progress — this skill helps figure out what
-  step comes next and drives it forward. Don't wait for the user to name every step — if they're
-  doing delivery work, this skill applies.
+description: Orchestrate the full software delivery lifecycle — from logging an issue through refinement, implementation, and review. Use this skill whenever the user wants to start a piece of work, pick up an existing ticket, refine requirements, plan implementation, write code against a plan, open a PR, or get something reviewed and shipped. Also trigger when the user says things like "let's work on this", "pick up PROJ-123", "what's next on this ticket?", "I need to build X", "let's refine this", "ready for review", or gives you a problem to solve end-to-end. If the user has an issue tracker link, a spec, a plan, or a PR in progress — this skill helps figure out what step comes next and drives it forward. Don't wait for the user to name every step — if they're doing delivery work, this skill applies.
 ---
 
 # Workflow Orchestrator

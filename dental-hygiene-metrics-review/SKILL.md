@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a dental hygienist.
-  TRIGGERS - Use when a dental hygienist needs a metrics & outcomes review for patients needing preventive oral care and gum treatment in a dental practice.
+description: Track, interpret and act on the outcome metrics that matter for a dental hygienist. TRIGGERS - Use when a dental hygienist needs a metrics & outcomes review for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

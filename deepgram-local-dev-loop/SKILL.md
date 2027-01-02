@@ -1,16 +1,11 @@
 ---
 name: deepgram-local-dev-loop
-description: 'Configure Deepgram local development workflow with testing and mocks.
+description: "'Configure Deepgram local development workflow with testing and mocks. Use when setting up development environment, configuring test fixtures, or establishing rapid iteration patterns for Deepgram integration. Trigger: \"deepgram local dev\", \"deepgram development setup\", \"deepgram test environment\", \"deepgram dev workflow\", \"deepgram mock\". '"
 
-  Use when setting up development environment, configuring test fixtures,
 
-  or establishing rapid iteration patterns for Deepgram integration.
 
-  Trigger: "deepgram local dev", "deepgram development setup",
 
-  "deepgram test environment", "deepgram dev workflow", "deepgram mock".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
 version: 1.14.0
 license: MIT

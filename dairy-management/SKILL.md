@@ -1,8 +1,6 @@
 ---
 name: dairy-management
-description: |
-  Plan dairy farm operations with milking and quality.
-  TRIGGERS - Use when user needs help with dairy-management related tasks.
+description: Plan dairy farm operations with milking and quality. TRIGGERS - Use when user needs help with dairy-management related tasks.
 category: Agriculture
 version: 1.0
 ---

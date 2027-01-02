@@ -1,8 +1,6 @@
 ---
 name: de-ai-zh-optimized
-description: |
-  一次性对中文论文、课程作业、技术文档和通用中文进行去 AI 痕迹改写，并支持读取本地 `.txt`/`.md` 文件输出新文件。
-  重组优化自 aigc-v1、humanizer-zh 和 baibaiAIGC，保留核心经验，但允许方法去重、顺序重排和更强的最终收口。
+description: 一次性对中文论文、课程作业、技术文档和通用中文进行去 AI 痕迹改写，并支持读取本地 `.txt`/`.md` 文件输出新文件。 重组优化自 aigc-v1、humanizer-zh 和 baibaiAIGC，保留核心经验，但允许方法去重、顺序重排和更强的最终收口。
 ---
 
 # De-AI ZH Optimized

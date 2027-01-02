@@ -1,8 +1,6 @@
 ---
 name: disaster-recovery-system
-description: |
-  Design disaster recovery systems for applications.
-  TRIGGERS - Use when user needs help with disaster-recovery-system related tasks.
+description: Design disaster recovery systems for applications. TRIGGERS - Use when user needs help with disaster-recovery-system related tasks.
 category: Development
 version: 1.0
 ---

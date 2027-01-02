@@ -1,14 +1,9 @@
 ---
 name: cursor-context-management
-description: 'Optimize context window usage in Cursor with @-mentions, context pills,
-  and conversation strategy.
+description: "'Optimize context window usage in Cursor with @-mentions, context pills, and conversation strategy. Triggers on \"cursor context\", \"context window\", \"context limit\", \"cursor memory\", \"context management\", \"@-mentions\", \"context pills\". '"
 
-  Triggers on "cursor context", "context window", "context limit", "cursor memory",
-  "context management",
 
-  "@-mentions", "context pills".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

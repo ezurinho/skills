@@ -1,12 +1,6 @@
 ---
 name: "decomposing-reasoning-efficiency"
-description: >
-  Analyze and optimize LLM reasoning token efficiency using a multiplicative decomposition framework.
-  Breaks down reasoning performance into completion rate, conditional correctness, verbosity,
-  verbalization overhead, and coupling coefficient. Identifies bottleneck profiles and suggests
-  targeted interventions. Includes trace-quality diagnostics (grounding, repetition, prompt copying).
-  Trigger phrases: "analyze reasoning efficiency", "decompose token usage", "why is this model
-  so verbose", "token budget analysis", "reasoning trace quality", "optimize reasoning tokens"
+description: "Analyze and optimize LLM reasoning token efficiency using a multiplicative decomposition framework. Breaks down reasoning performance into completion rate, conditional correctness, verbosity, verbalization overhead, and coupling coefficient. Identifies bottleneck profiles and suggests targeted interventions. Includes trace-quality diagnostics (grounding, repetition, prompt copying). Trigger phrases: \"analyze reasoning efficiency\", \"decompose token usage\", \"why is this model so verbose\", \"token budget analysis\", \"reasoning trace quality\", \"optimize reasoning tokens\""
 ---
 
 # Decomposing Reasoning Efficiency

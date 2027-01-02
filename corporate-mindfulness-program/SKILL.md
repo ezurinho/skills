@@ -1,8 +1,6 @@
 ---
 name: corporate-mindfulness-program
-description: |
-  Design corporate mindfulness programs.
-  TRIGGERS - Use when user needs help with corporate-mindfulness-program related tasks.
+description: Design corporate mindfulness programs. TRIGGERS - Use when user needs help with corporate-mindfulness-program related tasks.
 category: Wellness
 version: 1.0
 ---

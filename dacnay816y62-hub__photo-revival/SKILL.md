@@ -1,5 +1,5 @@
 ---
-name: photo-revival
+name: dacnay816y62-hub__photo-revival
 description: Turn ordinary photos or everyday snapshots into poetic hand-drawn illustrations with large white-paper negative space, vivid localized color, subtle collage accents, and tiny handwritten captions. Use when a user wants a real photo reimagined as an illustration rather than filtered, beautified, or photorealistically edited.
 ---
 

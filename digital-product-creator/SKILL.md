@@ -1,8 +1,6 @@
 ---
 name: digital-product-creator
-description: |
-  Create digital products for passive income.
-  TRIGGERS - Use when user needs help with digital-product-creator related tasks.
+description: Create digital products for passive income. TRIGGERS - Use when user needs help with digital-product-creator related tasks.
 category: Freelance
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: docker-compose-monitoring-stack
+name: deep-agents-output-2
 description: "Deploys a complete monitoring stack with Prometheus, Grafana, and Node Exporter using Docker Compose."
 metadata:
   converted-from: claude-code

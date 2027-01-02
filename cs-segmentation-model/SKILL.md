@@ -1,8 +1,6 @@
 ---
 name: cs-segmentation-model
-description: |
-  Design customer segmentation models.
-  TRIGGERS - Use when user needs help with cs-segmentation-model related tasks.
+description: Design customer segmentation models. TRIGGERS - Use when user needs help with cs-segmentation-model related tasks.
 category: Customer Success
 version: 1.0
 ---

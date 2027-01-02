@@ -1,8 +1,6 @@
 ---
 name: data-storytelling-framework
-description: |
-  Build data storytelling frameworks.
-  TRIGGERS - Use when user needs help with data-storytelling-framework related tasks.
+description: Build data storytelling frameworks. TRIGGERS - Use when user needs help with data-storytelling-framework related tasks.
 category: Data & Analytics
 version: 1.0
 ---

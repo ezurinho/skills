@@ -1,11 +1,6 @@
 ---
 name: deepeval-test-writer
-description: >-
-  Writes DeepEval tests in pytest style for LLM outputs and runs them with the DeepEval
-  CLI. Use when an SDET says "write DeepEval tests for this prompt", "add answer
-  relevancy and faithfulness checks", "turn these examples into LLM unit tests", or
-  pastes a prompt, input/output pairs, or a RAG response. Produces a draft test file
-  with LLMTestCase objects and metric thresholds that the engineer must run and tune.
+description: Writes DeepEval tests in pytest style for LLM outputs and runs them with the DeepEval CLI. Use when an SDET says "write DeepEval tests for this prompt", "add answer relevancy and faithfulness checks", "turn these examples into LLM unit tests", or pastes a prompt, input/output pairs, or a RAG response. Produces a draft test file with LLMTestCase objects and metric thresholds that the engineer must run and tune.
 license: MIT
 metadata:
   author: TheTestingAcademy

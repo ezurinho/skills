@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-new-client-onboarding
-description: |
-  Onboard companies and institutions smoothly into a corporate relationship manager's service in bank offices and client sites.
-  TRIGGERS - Use when a corporate relationship manager needs a new client onboarding pack for companies and institutions in bank offices and client sites.
+description: Onboard companies and institutions smoothly into a corporate relationship manager's service in bank offices and client sites. TRIGGERS - Use when a corporate relationship manager needs a new client onboarding pack for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

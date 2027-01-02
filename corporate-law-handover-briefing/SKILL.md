@@ -1,8 +1,6 @@
 ---
 name: corporate-law-handover-briefing
-description: |
-  Hand over companies, directors and investors or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a corporate solicitor needs a handover briefing for companies, directors and investors in a commercial law firm.
+description: Hand over companies, directors and investors or active work to another professional without losing critical detail. TRIGGERS - Use when a corporate solicitor needs a handover briefing for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

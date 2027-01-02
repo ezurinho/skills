@@ -1,10 +1,6 @@
 ---
 name: compliance-nist-800-171
-description: >-
-  Prepare NIST SP 800-171 contract readiness reviews. Use for NIST 800-171,
-  controlled unclassified information, SSP and 171A assessment planning to produce a
-  system security plan and objective evidence register. Do not use for granting CMMC
-  status or performing live security testing.
+description: Prepare NIST SP 800-171 contract readiness reviews. Use for NIST 800-171, controlled unclassified information, SSP and 171A assessment planning to produce a system security plan and objective evidence register. Do not use for granting CMMC status or performing live security testing.
 license: MIT
 ---
 

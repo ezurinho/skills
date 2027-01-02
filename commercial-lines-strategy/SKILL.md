@@ -1,8 +1,6 @@
 ---
 name: commercial-lines-strategy
-description: |
-  Design commercial lines strategies.
-  TRIGGERS - Use when user needs help with commercial-lines-strategy related tasks.
+description: Design commercial lines strategies. TRIGGERS - Use when user needs help with commercial-lines-strategy related tasks.
 category: Insurance
 version: 1.0
 ---

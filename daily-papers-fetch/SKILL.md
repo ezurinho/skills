@@ -1,13 +1,8 @@
 ---
 name: daily-papers-fetch
-description: |
-  Fetch, rank, and enrich recent arXiv and Hugging Face papers. English triggers: "fetch papers", "fetch papers from the last three days". This is pipeline stage 1.
+description: "Fetch, rank, and enrich recent arXiv and Hugging Face papers. English triggers: \"fetch papers\", \"fetch papers from the last three days\". This is pipeline stage 1. 论文抓取（3 步流水线的第 1 步）。抓取 arXiv + HuggingFace 最新论文，打分筛选，富化信息， 输出 daily_papers_enriched.json 到共享临时目录，供后续 skill 使用。 触发词：\"论文抓取\"、\"跑一下论文抓取\" 支持多天模式：\"过去3天论文推荐\"、\"过去一周论文推荐\"、\"过去一周的论文\"、\"抓 3 天的论文\"、\"最近5天\""
 
-  论文抓取（3 步流水线的第 1 步）。抓取 arXiv + HuggingFace 最新论文，打分筛选，富化信息，
-  输出 daily_papers_enriched.json 到共享临时目录，供后续 skill 使用。
 
-  触发词："论文抓取"、"跑一下论文抓取"
-  支持多天模式："过去3天论文推荐"、"过去一周论文推荐"、"过去一周的论文"、"抓 3 天的论文"、"最近5天"
 ---
 
 ## Language / 语言

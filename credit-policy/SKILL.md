@@ -1,8 +1,6 @@
 ---
 name: credit-policy
-description: |
-  Create credit policies with terms and risk assessment.
-  TRIGGERS - Use when user needs help with credit-policy related tasks.
+description: Create credit policies with terms and risk assessment. TRIGGERS - Use when user needs help with credit-policy related tasks.
 category: Finance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: concert-rider
-description: |
-  Create concert riders with technical and hospitality needs.
-  TRIGGERS - Use when user needs help with concert-rider related tasks.
+description: Create concert riders with technical and hospitality needs. TRIGGERS - Use when user needs help with concert-rider related tasks.
 category: Media
 version: 1.0
 ---

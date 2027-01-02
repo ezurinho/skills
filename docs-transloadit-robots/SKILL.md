@@ -1,5 +1,5 @@
 ---
-name: transloadit-docs-transloadit-robots
+name: docs-transloadit-robots
 description: Offline lookup for Transloadit Robots and their parameter docs/examples via the `transloadit` CLI. Use to draft or validate `steps` JSON without guessing robot names/params.
 ---
 

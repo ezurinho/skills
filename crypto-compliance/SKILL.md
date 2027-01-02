@@ -1,8 +1,6 @@
 ---
 name: crypto-compliance
-description: |
-  Guide crypto regulatory compliance.
-  TRIGGERS - Use when user needs help with crypto-compliance related tasks.
+description: Guide crypto regulatory compliance. TRIGGERS - Use when user needs help with crypto-compliance related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

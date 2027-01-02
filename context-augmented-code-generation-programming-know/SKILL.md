@@ -1,17 +1,7 @@
 ---
 name: "context-augmented-code-generation-programming-know"
-description: |
-  Enhance code generation with Programming Knowledge Graph (PKG) retrieval, tree pruning, and re-ranking.
-  Uses fine-grained knowledge graph nodes (function blocks, code snippets, documentation paths) to retrieve
-  precisely relevant context, then prunes and re-ranks results to minimize hallucination.
+description: "Enhance code generation with Programming Knowledge Graph (PKG) retrieval, tree pruning, and re-ranking. Uses fine-grained knowledge graph nodes (function blocks, code snippets, documentation paths) to retrieve precisely relevant context, then prunes and re-ranks results to minimize hallucination. Trigger phrases: - \"Generate code using knowledge graph context\" - \"Help me solve this coding problem with relevant examples\" - \"Retrieve similar code patterns for this function\" - \"Augment my code generation with external knowledge\" - \"Find relevant code context and generate a solution\" - \"Use PKG-style retrieval for this programming task\""
 
-  Trigger phrases:
-  - "Generate code using knowledge graph context"
-  - "Help me solve this coding problem with relevant examples"
-  - "Retrieve similar code patterns for this function"
-  - "Augment my code generation with external knowledge"
-  - "Find relevant code context and generate a solution"
-  - "Use PKG-style retrieval for this programming task"
 ---
 
 # Context-Augmented Code Generation Using Programming Knowledge Graphs

@@ -1,5 +1,5 @@
 ---
-name: "performance-profiler"
+name: cs-performance-profiler
 description: "Performance Profiler"
 ---
 

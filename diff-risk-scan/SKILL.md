@@ -1,9 +1,6 @@
 ---
 name: diff-risk-scan
-description: >-
-  Flags risk in a diff across auth, data loss, migrations, money, concurrency,
-  and silent behavior changes. Use when the user asks what could break, what is
-  risky, or what to look at before merging.
+description: Flags risk in a diff across auth, data loss, migrations, money, concurrency, and silent behavior changes. Use when the user asks what could break, what is risky, or what to look at before merging.
 license: Apache-2.0
 metadata:
   category: dev-tools

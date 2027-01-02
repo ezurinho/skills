@@ -1,8 +1,6 @@
 ---
 name: comparison-content
-description: |
-  Write comparison content with frameworks.
-  TRIGGERS - Use when user needs help with comparison-content related tasks.
+description: Write comparison content with frameworks. TRIGGERS - Use when user needs help with comparison-content related tasks.
 category: Content Creation
 version: 1.0
 ---

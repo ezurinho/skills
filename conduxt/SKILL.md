@@ -1,11 +1,6 @@
 ---
 name: conduxt
-description: >
-  Orchestrate full-duplex coding agent sessions via ACPX (preferred) or tmux
-  (fallback), composing OpenClaw native tools and community Skills.
-  Handles any coding task: requirements, bug fixes, refactoring, investigations.
-  Use when: "implement feature X", "fix this bug", "refactor the API layer",
-  "start agent", "open a session", "code this", "fix issue #N".
+description: "Orchestrate full-duplex coding agent sessions via ACPX (preferred) or tmux (fallback), composing OpenClaw native tools and community Skills. Handles any coding task: requirements, bug fixes, refactoring, investigations. Use when: \"implement feature X\", \"fix this bug\", \"refactor the API layer\", \"start agent\", \"open a session\", \"code this\", \"fix issue #N\"."
 user-invocable: true
 homepage: https://github.com/xuezhouyang/conduxt
 metadata: {"openclaw": {"emoji": "🎛️", "requires": {"bins": ["git", "jq"], "anyBins": ["acpx", "tmux"]}, "os": ["darwin", "linux"]}}

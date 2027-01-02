@@ -1,8 +1,6 @@
 ---
 name: data-clean-room
-description: |
-  Design data clean room implementations.
-  TRIGGERS - Use when user needs help with data-clean-room related tasks.
+description: Design data clean room implementations. TRIGGERS - Use when user needs help with data-clean-room related tasks.
 category: Data & Analytics
 version: 1.0
 ---

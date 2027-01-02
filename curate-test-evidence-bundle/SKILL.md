@@ -1,12 +1,6 @@
 ---
 name: curate-test-evidence-bundle
-description: >-
-  Inventory and validate existing test evidence such as logs, screenshots, traces,
-  reports, recordings, and defect links into a versioned manifest for release, audit,
-  incident, or client review. Use when asked to assemble an evidence pack, verify
-  artifact provenance and freshness, identify missing proof, calculate file hashes, or
-  prepare safe sharing. Does not generate evidence, assign test results, configure
-  reporters, or claim that an artifact proves more than its source supports.
+description: Inventory and validate existing test evidence such as logs, screenshots, traces, reports, recordings, and defect links into a versioned manifest for release, audit, incident, or client review. Use when asked to assemble an evidence pack, verify artifact provenance and freshness, identify missing proof, calculate file hashes, or prepare safe sharing. Does not generate evidence, assign test results, configure reporters, or claim that an artifact proves more than its source supports.
 license: MIT
 metadata:
   author: TheTestingAcademy

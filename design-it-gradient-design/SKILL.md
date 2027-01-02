@@ -1,5 +1,5 @@
 ---
-name: gradient-design
+name: design-it-gradient-design
 description: Web and App implementation guide for Gradient Design. Trigger when user wants heavy gradient usage, vibrant transitions, and modern energetic feels. 
 category: Creative & Media
 source: antigravity

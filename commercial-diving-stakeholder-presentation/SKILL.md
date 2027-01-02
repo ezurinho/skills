@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-stakeholder-presentation
-description: |
-  Present commercial diver findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a commercial diver needs a stakeholder presentation for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Present commercial diver findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a commercial diver needs a stakeholder presentation for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

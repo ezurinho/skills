@@ -1,11 +1,7 @@
 ---
 name: dicionario-dados-db-scan-codebase-docs
-description: >
-  Cria, atualiza e verifica dicionários de dados e changelogs estruturais de banco de dados a partir
-  da codebase, dos scripts de banco, do dicionário já existente e de material complementar.
+description: Cria, atualiza e verifica dicionários de dados e changelogs estruturais de banco de dados a partir da codebase, dos scripts de banco, do dicionário já existente e de material complementar. Use quando o pedido envolver dicionário de dados, descrição de tabelas e colunas ou changelog estrutural de banco, seja para criar, atualizar, revisar ou auditar.
 
-  Use quando o pedido envolver dicionário de dados, descrição de tabelas e colunas ou changelog
-  estrutural de banco, seja para criar, atualizar, revisar ou auditar.
 ---
 
 # dicionario-dados-db-scan-codebase-docs

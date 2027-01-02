@@ -1,8 +1,6 @@
 ---
 name: dermatology-stakeholder-presentation
-description: |
-  Present dermatologist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a dermatologist needs a stakeholder presentation for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Present dermatologist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a dermatologist needs a stakeholder presentation for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

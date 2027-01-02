@@ -1,5 +1,5 @@
 ---
-name: FIN-041-dilution-analyzer
+name: dilution-analyzer
 description: "Generated Generative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

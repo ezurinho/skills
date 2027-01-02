@@ -1,14 +1,6 @@
 ---
 name: data-profiler
-description: >
-  Systematic dataset profiling protocol for empirical research. Use this
-  skill when the user has a new dataset and wants to understand it before
-  analysis — including unit of observation, variable definitions, panel
-  structure, data quality, and descriptive statistics. Trigger on phrases
-  like "explore this data", "profile this dataset", "what's in this data",
-  "understand this dataset", "describe this data", "what are the variables",
-  "check the panel structure", or any request to examine a dataset before
-  running regressions.
+description: Systematic dataset profiling protocol for empirical research. Use this skill when the user has a new dataset and wants to understand it before analysis — including unit of observation, variable definitions, panel structure, data quality, and descriptive statistics. Trigger on phrases like "explore this data", "profile this dataset", "what's in this data", "understand this dataset", "describe this data", "what are the variables", "check the panel structure", or any request to examine a dataset before running regressions.
 ---
 
 # Dataset Profiler: Systematic Data Exploration Protocol

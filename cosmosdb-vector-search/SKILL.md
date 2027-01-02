@@ -1,15 +1,6 @@
 ---
 name: cosmosdb-vector-search
-description: >
-  Azure Cosmos DB vector search best practices: enabling the feature, defining
-  embedding policies, configuring vector indexes (flat, quantizedFlat, diskANN),
-  normalizing embeddings, VectorDistance queries, and repository patterns for RAG.
-  USE FOR: Cosmos DB vector search, vector embedding policy, vector index,
-  flat index, quantizedFlat, diskANN, VectorDistance, cosine similarity,
-  embedding normalization, RAG, retrieval augmented generation, semantic search,
-  vector repository pattern, AI search.
-  DO NOT USE FOR: full-text search (use cosmosdb-full-text-search),
-  LangChain integration (use cosmosdb-sdk or cosmosdb-design-patterns).
+description: "Azure Cosmos DB vector search best practices: enabling the feature, defining embedding policies, configuring vector indexes (flat, quantizedFlat, diskANN), normalizing embeddings, VectorDistance queries, and repository patterns for RAG. USE FOR: Cosmos DB vector search, vector embedding policy, vector index, flat index, quantizedFlat, diskANN, VectorDistance, cosine similarity, embedding normalization, RAG, retrieval augmented generation, semantic search, vector repository pattern, AI search. DO NOT USE FOR: full-text search (use cosmosdb-full-text-search), LangChain integration (use cosmosdb-sdk or cosmosdb-design-patterns)."
 ---
 
 # Azure Cosmos DB Vector Search

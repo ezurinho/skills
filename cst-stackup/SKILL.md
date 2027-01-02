@@ -1,10 +1,6 @@
 ---
 name: cst-stackup
-description: >-
-  把板厂给的 PCB 叠层表(StackUp Report,xlsx/csv)在 CST 里还原成多层板模型。当用户丢来叠层表
-  /层压结构表、说"按这个叠层建板子"、或做天线时指定了真实生产叠层时使用。核心难点在读懂叠层表的
-  行业约定(D 层占号不占铜、连续同名 PP 是组总厚、oz→mm 与电镀增量),读错一条整板厚度就错。
-  依赖已注册的 cst-agent MCP server;建完的板子上要放天线,接 cst-design skill。
+description: 把板厂给的 PCB 叠层表(StackUp Report,xlsx/csv)在 CST 里还原成多层板模型。当用户丢来叠层表 /层压结构表、说"按这个叠层建板子"、或做天线时指定了真实生产叠层时使用。核心难点在读懂叠层表的 行业约定(D 层占号不占铜、连续同名 PP 是组总厚、oz→mm 与电镀增量),读错一条整板厚度就错。 依赖已注册的 cst-agent MCP server;建完的板子上要放天线,接 cst-design skill。
 ---
 
 # PCB 叠层表 → CST 多层板(板级/工艺,跨天线类型)

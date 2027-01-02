@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for airlines, passengers and cargo customers in cockpits and flight operations.
-  TRIGGERS - Use when a commercial pilot needs a session delivery guide for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Prepare for and deliver a professional session or appointment for airlines, passengers and cargo customers in cockpits and flight operations. TRIGGERS - Use when a commercial pilot needs a session delivery guide for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

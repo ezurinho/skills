@@ -1,5 +1,5 @@
 ---
-name: EDU-011-discussion-prompt-generator
+name: discussion-prompt-generator
 description: "Generated Generative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

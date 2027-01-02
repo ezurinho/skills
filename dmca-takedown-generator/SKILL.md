@@ -1,5 +1,5 @@
 ---
-name: LEG-014-dmca-takedown-generator
+name: dmca-takedown-generator
 description: "Generated Conversational skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

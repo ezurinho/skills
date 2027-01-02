@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-stakeholder-presentation
-description: |
-  Present corporate relationship manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a corporate relationship manager needs a stakeholder presentation for companies and institutions in bank offices and client sites.
+description: Present corporate relationship manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a corporate relationship manager needs a stakeholder presentation for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

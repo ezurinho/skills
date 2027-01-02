@@ -1,8 +1,6 @@
 ---
 name: digital-identity-program
-description: |
-  Design digital identity programs.
-  TRIGGERS - Use when user needs help with digital-identity-program related tasks.
+description: Design digital identity programs. TRIGGERS - Use when user needs help with digital-identity-program related tasks.
 category: Government
 version: 1.0
 ---

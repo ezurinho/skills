@@ -1,8 +1,6 @@
 ---
 name: content-migration-plan
-description: |
-  Plan content migrations.
-  TRIGGERS - Use when user needs help with content-migration-plan related tasks.
+description: Plan content migrations. TRIGGERS - Use when user needs help with content-migration-plan related tasks.
 category: Content Creation
 version: 1.0
 ---

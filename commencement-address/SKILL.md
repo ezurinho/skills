@@ -1,8 +1,6 @@
 ---
 name: commencement-address
-description: |
-  Write commencement addresses with inspiration.
-  TRIGGERS - Use when user needs help with commencement-address related tasks.
+description: Write commencement addresses with inspiration. TRIGGERS - Use when user needs help with commencement-address related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: data-democratization-plan
-description: |
-  Plan data democratization initiatives.
-  TRIGGERS - Use when user needs help with data-democratization-plan related tasks.
+description: Plan data democratization initiatives. TRIGGERS - Use when user needs help with data-democratization-plan related tasks.
 category: Data & Analytics
 version: 1.0
 ---

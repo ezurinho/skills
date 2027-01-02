@@ -1,5 +1,5 @@
 ---
-name: bioconductor-condiments
+name: condiments
 description: This package encapsulate many functions to conduct a differential topology analysis. It focuses on analyzing an 'omic dataset with multiple conditions. While the package is mostly geared toward scRNASeq, it does not place any restriction on the actual input format.
 when_to_use: Use when: The condiments workflow; Using condiments; Generating more examples; Single-cell RNA-seq analysis (condiments). Not for: Requires R ≥ 4.0 and Bioconductor ≥ 3.16
 user-invocable: false

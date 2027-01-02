@@ -1,8 +1,6 @@
 ---
 name: database-reliability
-description: |
-  Design database reliability practices.
-  TRIGGERS - Use when user needs help with database-reliability related tasks.
+description: Design database reliability practices. TRIGGERS - Use when user needs help with database-reliability related tasks.
 category: DevOps
 version: 1.0
 ---

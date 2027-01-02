@@ -1,8 +1,6 @@
 ---
 name: destination-guide
-description: |
-  Write destination guides with attractions, dining, and tips.
-  TRIGGERS - Use when user needs help with destination-guide related tasks.
+description: Write destination guides with attractions, dining, and tips. TRIGGERS - Use when user needs help with destination-guide related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: dementia-care-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a dementia care specialist.
-  TRIGGERS - Use when a dementia care specialist needs a metrics & outcomes review for people living with dementia and their families in care homes, hospitals and homes.
+description: Track, interpret and act on the outcome metrics that matter for a dementia care specialist. TRIGGERS - Use when a dementia care specialist needs a metrics & outcomes review for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

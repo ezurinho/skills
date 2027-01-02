@@ -1,8 +1,6 @@
 ---
 name: consolidation-accounting
-description: |
-  Guide financial consolidation procedures.
-  TRIGGERS - Use when user needs help with consolidation-accounting related tasks.
+description: Guide financial consolidation procedures. TRIGGERS - Use when user needs help with consolidation-accounting related tasks.
 category: Finance
 version: 1.0
 ---

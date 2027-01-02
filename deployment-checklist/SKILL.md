@@ -1,8 +1,6 @@
 ---
 name: deployment-checklist
-description: |
-  Build deployment checklists with pre/post steps.
-  TRIGGERS - Use when user needs help with deployment-checklist related tasks.
+description: Build deployment checklists with pre/post steps. TRIGGERS - Use when user needs help with deployment-checklist related tasks.
 category: Operations
 version: 1.0
 ---

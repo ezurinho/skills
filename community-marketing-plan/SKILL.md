@@ -1,8 +1,6 @@
 ---
 name: community-marketing-plan
-description: |
-  Design community-led marketing strategies.
-  TRIGGERS - Use when user needs help with community-marketing-plan related tasks.
+description: Design community-led marketing strategies. TRIGGERS - Use when user needs help with community-marketing-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

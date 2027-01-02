@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a site manager.
-  TRIGGERS - Use when a site manager needs a metrics & outcomes review for clients, contractors and construction teams in construction sites.
+description: Track, interpret and act on the outcome metrics that matter for a site manager. TRIGGERS - Use when a site manager needs a metrics & outcomes review for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

@@ -1,14 +1,9 @@
 ---
 name: cursor-advanced-composer
-description: 'Advanced Cursor Composer techniques: agent mode, parallel agents, complex
-  refactoring, and multi-step
+description: "'Advanced Cursor Composer techniques: agent mode, parallel agents, complex refactoring, and multi-step orchestration. Triggers on \"advanced composer\", \"composer patterns\", \"multi-file generation\", \"composer refactoring\", \"agent mode\", \"parallel agents\". '"
 
-  orchestration. Triggers on "advanced composer", "composer patterns", "multi-file
-  generation",
 
-  "composer refactoring", "agent mode", "parallel agents".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

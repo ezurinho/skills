@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-intake-assessment
-description: |
-  Run a structured intake and initial assessment for companies and institutions in bank offices and client sites.
-  TRIGGERS - Use when a corporate relationship manager needs a intake & initial assessment for companies and institutions in bank offices and client sites.
+description: Run a structured intake and initial assessment for companies and institutions in bank offices and client sites. TRIGGERS - Use when a corporate relationship manager needs a intake & initial assessment for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

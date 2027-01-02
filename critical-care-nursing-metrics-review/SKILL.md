@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a critical care nurse.
-  TRIGGERS - Use when a critical care nurse needs a metrics & outcomes review for critically ill patients and their families in an intensive care unit.
+description: Track, interpret and act on the outcome metrics that matter for a critical care nurse. TRIGGERS - Use when a critical care nurse needs a metrics & outcomes review for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

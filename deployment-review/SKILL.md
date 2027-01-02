@@ -1,10 +1,6 @@
 ---
 name: deployment-review
-description: >
-  RU-unique. Pre-deployment review AI system перед production. Final gates:
-  AIA approved, technical safeguards implemented, monitoring set up, incident
-  response ready, training данных compliant, vendor contracts signed.
-  Differs от AIA — это checklist на действительной готовности.
+description: "RU-unique. Pre-deployment review AI system перед production. Final gates: AIA approved, technical safeguards implemented, monitoring set up, incident response ready, training данных compliant, vendor contracts signed. Differs от AIA — это checklist на действительной готовности."
 argument-hint: "[AI system ID или name]"
 user_invocable: true
 ported_at: 2026-05-19

@@ -1,5 +1,5 @@
 ---
-name: FIN-035-dividend-reinvestment-planner
+name: dividend-reinvestment-planner
 description: "Generated Transformative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: consulting-agreement-writer
-description: |
-  Write consulting agreements.
-  TRIGGERS - Use when user needs help with consulting-agreement-writer related tasks.
+description: Write consulting agreements. TRIGGERS - Use when user needs help with consulting-agreement-writer related tasks.
 category: Legal
 version: 1.0
 ---

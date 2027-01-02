@@ -1,9 +1,6 @@
 ---
 name: dev-event-hiring
-description: >-
-  Writes a scorecard and an interview loop for hiring a tech-event producer,
-  manager, or community manager. Use when the user is the employer and wants
-  those hiring notes for one role.
+description: Writes a scorecard and an interview loop for hiring a tech-event producer, manager, or community manager. Use when the user is the employer and wants those hiring notes for one role.
 license: MIT
 metadata:
   category: people

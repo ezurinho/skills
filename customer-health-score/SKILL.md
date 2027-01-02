@@ -1,8 +1,6 @@
 ---
 name: customer-health-score
-description: |
-  Design customer health scoring systems.
-  TRIGGERS - Use when user needs help with customer-health-score related tasks.
+description: Design customer health scoring systems. TRIGGERS - Use when user needs help with customer-health-score related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

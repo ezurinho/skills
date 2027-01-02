@@ -1,12 +1,6 @@
 ---
 name: create-bug
-description: >-
-  Draft or create GitHub Bug issues using the repo's bug template. Use when
-  the user reports a defect, asks for a bug issue, when type is bug in issue
-  frontmatter, or when drafting an accepted root INTENT.md that describes a
-  defect, including a larger defect that started as INTENT.md. A short defect
-  report with no INTENT.md still uses this skill. A bug may reference a related
-  feature or task and is never a child of any issue.
+description: Draft or create GitHub Bug issues using the repo's bug template. Use when the user reports a defect, asks for a bug issue, when type is bug in issue frontmatter, or when drafting an accepted root INTENT.md that describes a defect, including a larger defect that started as INTENT.md. A short defect report with no INTENT.md still uses this skill. A bug may reference a related feature or task and is never a child of any issue.
 ---
 
 # Create Bug Issue

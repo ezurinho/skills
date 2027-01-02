@@ -1,8 +1,6 @@
 ---
 name: content-taxonomy-design
-description: |
-  Design content taxonomies.
-  TRIGGERS - Use when user needs help with content-taxonomy-design related tasks.
+description: Design content taxonomies. TRIGGERS - Use when user needs help with content-taxonomy-design related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: content-personalization
-description: |
-  Design content personalization strategies with segments.
-  TRIGGERS - Use when user needs help with content-personalization related tasks.
+description: Design content personalization strategies with segments. TRIGGERS - Use when user needs help with content-personalization related tasks.
 category: Content Creation
 version: 1.0
 ---

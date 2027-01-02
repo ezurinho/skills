@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-client-explanation
-description: |
-  Explain complex conservation architect matters to heritage bodies, owners of historic buildings and councils in plain, honest language.
-  TRIGGERS - Use when a conservation architect needs a client explanation & communication guide for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Explain complex conservation architect matters to heritage bodies, owners of historic buildings and councils in plain, honest language. TRIGGERS - Use when a conservation architect needs a client explanation & communication guide for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

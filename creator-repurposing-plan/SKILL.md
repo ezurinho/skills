@@ -1,8 +1,6 @@
 ---
 name: creator-repurposing-plan
-description: |
-  Plan content repurposing.
-  TRIGGERS - Use when user needs help with creator-repurposing-plan related tasks.
+description: Plan content repurposing. TRIGGERS - Use when user needs help with creator-repurposing-plan related tasks.
 category: Creator Economy
 version: 1.0
 ---

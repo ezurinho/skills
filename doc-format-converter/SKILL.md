@@ -1,14 +1,6 @@
 ---
 name: doc-format-converter
-description: >-
-  Use this skill whenever the user asks to convert a document or file from one
-  format to another — Markdown, HTML, PDF, Word (.docx), PowerPoint (.pptx),
-  Excel (.xlsx), CSV, or plain text (e.g. "turn this Word doc into a PDF",
-  "make slides from this markdown", "save this page as markdown"). Only for
-  producing a converted file as a deliverable. Do NOT use this skill to answer
-  questions about a document's content — the analyzing-* skills handle that.
-  Run the bundled scripts/convert.py instead of writing ad-hoc conversion
-  code, BEFORE attempting any conversion yourself.
+description: Use this skill whenever the user asks to convert a document or file from one format to another — Markdown, HTML, PDF, Word (.docx), PowerPoint (.pptx), Excel (.xlsx), CSV, or plain text (e.g. "turn this Word doc into a PDF", "make slides from this markdown", "save this page as markdown"). Only for producing a converted file as a deliverable. Do NOT use this skill to answer questions about a document's content — the analyzing-* skills handle that. Run the bundled scripts/convert.py instead of writing ad-hoc conversion code, BEFORE attempting any conversion yourself.
 ---
 
 Convert documents between formats using the bundled `scripts/convert.py`. It

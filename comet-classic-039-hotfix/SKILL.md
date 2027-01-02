@@ -1,5 +1,5 @@
 ---
-name: comet-hotfix
+name: comet-classic-039-hotfix
 description: "Comet preset path: Bug fix / hotfix. Skip brainstorming, directly open → build → verify → archive. Applicable for behavior fixes, scenarios not involving new capability design."
 ---
 

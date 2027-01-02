@@ -1,13 +1,9 @@
 ---
 name: cursor-usage-analytics
-description: 'Track and analyze Cursor usage metrics via admin dashboard: requests,
-  model usage, team productivity,
+description: "'Track and analyze Cursor usage metrics via admin dashboard: requests, model usage, team productivity, and cost optimization. Triggers on \"cursor analytics\", \"cursor usage\", \"cursor metrics\", \"cursor reporting\", \"cursor dashboard\", \"cursor ROI\". '"
 
-  and cost optimization. Triggers on "cursor analytics", "cursor usage", "cursor metrics",
 
-  "cursor reporting", "cursor dashboard", "cursor ROI".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

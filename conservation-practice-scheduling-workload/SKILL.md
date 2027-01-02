@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a conservation officer in nature reserves and countryside sites.
-  TRIGGERS - Use when a conservation officer needs a scheduling & workload management for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Plan schedules, caseloads and turnaround times for a conservation officer in nature reserves and countryside sites. TRIGGERS - Use when a conservation officer needs a scheduling & workload management for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

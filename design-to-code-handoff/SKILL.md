@@ -1,17 +1,6 @@
 ---
 name: design-to-code-handoff
-description: >-
-  Make designs buildable and keep implementation faithful to them: writing
-  specs and annotations, mapping design decisions to design tokens and
-  existing components, specifying every state and edge case, responsive and
-  adaptive behavior, interaction and motion details, accessibility
-  requirements, preparing and exporting assets, collaborating from both the
-  design and engineering side, and running design QA against the built
-  product. Use when preparing designs for developers, implementing a design
-  from a mockup or design file, writing a design spec, reviewing a build
-  against designs, or reducing rework between design and engineering. For
-  building the design system itself use design-systems; for frontend
-  implementation technique use frontend-development.
+description: "Make designs buildable and keep implementation faithful to them: writing specs and annotations, mapping design decisions to design tokens and existing components, specifying every state and edge case, responsive and adaptive behavior, interaction and motion details, accessibility requirements, preparing and exporting assets, collaborating from both the design and engineering side, and running design QA against the built product. Use when preparing designs for developers, implementing a design from a mockup or design file, writing a design spec, reviewing a build against designs, or reducing rework between design and engineering. For building the design system itself use design-systems; for frontend implementation technique use frontend-development."
 metadata:
   category: design
   related: design-systems, frontend-development, ui-design-fundamentals, layout-and-responsive-design, interaction-design, motion-design, accessible-design, ux-writing, wireframing-and-prototyping, code-review, qa-test-planning, design-critique, estimate-effort, mobile-app-development

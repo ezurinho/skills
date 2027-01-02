@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in construction sites.
-  TRIGGERS - Use when a site manager needs a supplies & procurement for clients, contractors and construction teams in construction sites.
+description: Specify, source and manage the supplies and materials used in construction sites. TRIGGERS - Use when a site manager needs a supplies & procurement for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

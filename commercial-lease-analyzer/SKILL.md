@@ -1,7 +1,12 @@
 ---
 name: commercial-lease-analyzer
 description: Decode a commercial lease before signing or renewing -- true all-in occupancy cost (base rent plus NNN/CAM plus escalations), the clauses that hurt small tenants (personal guarantees, relocation, restoration), and the negotiation asks landlords routinely grant. The lease is most SMBs' biggest fixed cost and least-read document.
-tools: Read, Glob, Grep, Write, Bash
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Bash
 model: inherit
 ---
 

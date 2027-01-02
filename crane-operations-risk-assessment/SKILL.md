@@ -1,8 +1,6 @@
 ---
 name: crane-operations-risk-assessment
-description: |
-  Identify, score and control the risks in work for construction and industrial clients in construction and industrial sites.
-  TRIGGERS - Use when a crane operator needs a risk assessment for construction and industrial clients in construction and industrial sites.
+description: Identify, score and control the risks in work for construction and industrial clients in construction and industrial sites. TRIGGERS - Use when a crane operator needs a risk assessment for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

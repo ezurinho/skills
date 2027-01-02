@@ -1,5 +1,5 @@
 ---
-name: bylaws-best-practices-deviation-report
+name: compare-bylaws-against-best-practices
 task_id: corporate-governance/compare-bylaws-against-best-practices
 description: Board-ready deviation report comparing restated bylaws against current corporate governance best practice guidelines, identifying gaps in proxy access, director election standards, exclusive forum provisions, and related governance interactions.
 activates_for: [planner, solver, checker]

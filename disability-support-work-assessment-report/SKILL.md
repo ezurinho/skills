@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-assessment-report
-description: |
-  Assess people with disabilities and their families and write a defensible findings report as a disability support worker.
-  TRIGGERS - Use when a disability support worker needs a assessment & findings report for people with disabilities and their families in homes, day services and community settings.
+description: Assess people with disabilities and their families and write a defensible findings report as a disability support worker. TRIGGERS - Use when a disability support worker needs a assessment & findings report for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

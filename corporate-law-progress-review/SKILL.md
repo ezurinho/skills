@@ -1,8 +1,6 @@
 ---
 name: corporate-law-progress-review
-description: |
-  Review progress for companies, directors and investors against their plan and adjust it with evidence.
-  TRIGGERS - Use when a corporate solicitor needs a progress review & adjustment for companies, directors and investors in a commercial law firm.
+description: Review progress for companies, directors and investors against their plan and adjust it with evidence. TRIGGERS - Use when a corporate solicitor needs a progress review & adjustment for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

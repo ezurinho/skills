@@ -1,9 +1,6 @@
 ---
 name: contrast-pair-check
-description: >-
-  Computes the WCAG 2 contrast ratio of two opaque sRGB colors the user
-  supplies. Use when the user asks whether a foreground and background pair
-  meets a contrast threshold they name.
+description: Computes the WCAG 2 contrast ratio of two opaque sRGB colors the user supplies. Use when the user asks whether a foreground and background pair meets a contrast threshold they name.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/contrast_pair.py. No network and no browser.

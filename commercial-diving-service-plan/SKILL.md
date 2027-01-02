@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-service-plan
-description: |
-  Design a realistic, measurable service plan for offshore, construction and salvage clients as a commercial diver.
-  TRIGGERS - Use when a commercial diver needs a service plan design for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Design a realistic, measurable service plan for offshore, construction and salvage clients as a commercial diver. TRIGGERS - Use when a commercial diver needs a service plan design for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

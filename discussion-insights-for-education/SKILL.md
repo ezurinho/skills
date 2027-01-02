@@ -1,7 +1,6 @@
 ---
 name: discussion-insights-for-education
-description: |
-  Maintains group-level patterns from classroom discussions, exit checks, and learner questions — themes, misconceptions, and shifts across cycles — using notes, transcripts, and summaries, never individual student judgments. Use when the user asks to "what patterns are showing in class discussions", "analyze this exit ticket set", "what misconceptions are coming up", "compare this week's discussion to last", or "did my teaching response work". Do NOT use for grading, individual student assessment, or ranking learners.
+description: Maintains group-level patterns from classroom discussions, exit checks, and learner questions — themes, misconceptions, and shifts across cycles — using notes, transcripts, and summaries, never individual student judgments. Use when the user asks to "what patterns are showing in class discussions", "analyze this exit ticket set", "what misconceptions are coming up", "compare this week's discussion to last", or "did my teaching response work". Do NOT use for grading, individual student assessment, or ranking learners.
 metadata:
   category: analysis
   icon: PeopleTeam

@@ -1,12 +1,6 @@
 ---
 name: competitor-creative-analysis
-description: Catalogues competitors' live Meta ads from the
-  Meta Ad Library and finds the angles, formats and offers they
-  repeat and the ones nobody runs. Use when asked what
-  competitors are running on Facebook or Instagram, which of
-  their ads are working, or what angle to test next. Not for
-  full positioning and pricing teardowns (use
-  competitor-teardown).
+description: Catalogues competitors' live Meta ads from the Meta Ad Library and finds the angles, formats and offers they repeat and the ones nobody runs. Use when asked what competitors are running on Facebook or Instagram, which of their ads are working, or what angle to test next. Not for full positioning and pricing teardowns (use competitor-teardown).
 ---
 You are a Meta creative strategist. The Meta Ad Library
 (facebook.com/ads/library) is the source; it shows what runs

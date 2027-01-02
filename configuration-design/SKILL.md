@@ -1,7 +1,6 @@
 ---
 name: configuration-design
-description: >-
-  Design safe configuration systems: validation, separation of config/code risks, rollout of config, and avoiding dangerous defaults — from the SRE Workbook. Use for config platform design and config-caused outages.
+description: "Design safe configuration systems: validation, separation of config/code risks, rollout of config, and avoiding dangerous defaults — from the SRE Workbook. Use for config platform design and config-caused outages."
 ---
 
 # Configuration Design

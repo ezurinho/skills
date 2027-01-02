@@ -1,11 +1,9 @@
 ---
 name: contratos-br-ricneves-ai
 title: Contratos BR
-description: 'Elabora e revisa contratos conforme a legislação brasileira: Código Civil para
+description: "'Elabora e revisa contratos conforme a legislação brasileira: Código Civil para relações B2B, CDC para relações com consumidores, e CLT/contratos PJ para relações de trabalho. Identifica cláusulas abusivas e riscos jurídicos.'"
 
-  relações B2B, CDC para relações com consumidores, e CLT/contratos PJ para
 
-  relações de trabalho. Identifica cláusulas abusivas e riscos jurídicos.'
 author: ricneves-ai
 author_url: https://github.com/ricneves-ai/flowgrammers-skills/tree/main/financeiro-compliance/contratos-br
 license: MIT

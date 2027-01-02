@@ -1,5 +1,5 @@
 ---
-name: mobbin-ui-research
+name: ddruids__mobbin-skill
 description: "Use when the user needs UI/UX research using Mobbin MCP — screen references, flow research, competitive audits, pattern exploration, PRD-driven research, or researching a target UI component by component to pick the best reference for development. Triggers on: Mobbin search, mobbin research, screen references, product flow research, pattern analysis, competitive UI audit, UX benchmarking, onboarding flow, checkout flow, empty states, error states, confirmation screens, fintech UX, crypto UX, AI product patterns, SaaS dashboard patterns, ecommerce checkout patterns, PRD research, build this UI, implement this screen, find the best reference for each component, research components for a design, component-by-component reference research, or turning abstract product questions into concrete screen and flow searches. This skill uses the Mobbin MCP server specifically — not Refero or other design reference tools."
 ---
 

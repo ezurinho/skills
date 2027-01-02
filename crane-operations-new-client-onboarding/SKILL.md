@@ -1,8 +1,6 @@
 ---
 name: crane-operations-new-client-onboarding
-description: |
-  Onboard construction and industrial clients smoothly into a crane operator's service in construction and industrial sites.
-  TRIGGERS - Use when a crane operator needs a new client onboarding pack for construction and industrial clients in construction and industrial sites.
+description: Onboard construction and industrial clients smoothly into a crane operator's service in construction and industrial sites. TRIGGERS - Use when a crane operator needs a new client onboarding pack for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

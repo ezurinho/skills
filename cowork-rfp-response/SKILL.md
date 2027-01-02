@@ -1,7 +1,13 @@
 ---
 name: cowork-rfp-response
 description: Turn an RFP and a folder of your past proposals, case studies, and capability docs into a requirement-by-requirement compliance matrix and a drafted response. Flags disqualifiers and unanswerable requirements before you burn a week writing.
-tools: Read, Glob, Grep, Write, Bash, WebSearch
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Bash
+- WebSearch
 model: inherit
 ---
 

@@ -1,10 +1,6 @@
 ---
 name: compliance-ccpa
-description: >-
-  Prepare California CCPA and CPRA reviews. Use for CCPA business thresholds, CPRA
-  amendments, sale and sharing opt-outs and browser signals to produce a California
-  notice, rights and advertising partner matrix. Do not use for EU-only analysis or
-  changing consent settings.
+description: Prepare California CCPA and CPRA reviews. Use for CCPA business thresholds, CPRA amendments, sale and sharing opt-outs and browser signals to produce a California notice, rights and advertising partner matrix. Do not use for EU-only analysis or changing consent settings.
 license: MIT
 ---
 

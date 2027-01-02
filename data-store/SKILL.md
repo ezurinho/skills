@@ -1,16 +1,6 @@
 ---
 name: data-store
-description: >
-  Store small amounts of data on Android with Jetpack DataStore. Use this skill
-  when the user persists key-value pairs or typed objects locally on Android —
-  saving user settings or app preferences, replacing SharedPreferences, reading
-  and writing values as a Kotlin Flow, defining Preferences/Proto/JSON
-  DataStores, wiring a serializer, accessing a store across processes, or
-  handling file corruption. Applies even when the user doesn't say "DataStore"
-  by name — e.g. "save the user's settings on Android," "store a toggle that
-  survives restarts," "migrate off SharedPreferences," or "persist app config
-  as a Flow." Skip for large, relational, or partially-updated datasets (use
-  Room instead), and for non-Android or server-side storage.
+description: Store small amounts of data on Android with Jetpack DataStore. Use this skill when the user persists key-value pairs or typed objects locally on Android — saving user settings or app preferences, replacing SharedPreferences, reading and writing values as a Kotlin Flow, defining Preferences/Proto/JSON DataStores, wiring a serializer, accessing a store across processes, or handling file corruption. Applies even when the user doesn't say "DataStore" by name — e.g. "save the user's settings on Android," "store a toggle that survives restarts," "migrate off SharedPreferences," or "persist app config as a Flow." Skip for large, relational, or partially-updated datasets (use Room instead), and for non-Android or server-side storage.
 ---
 
 # DataStore

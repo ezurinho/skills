@@ -1,8 +1,6 @@
 ---
 name: dietetics-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients needing nutrition support or dietary treatment are checked and sustained.
-  TRIGGERS - Use when a dietitian needs a follow-up & maintenance schedule for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Plan follow-up and maintenance so gains for patients needing nutrition support or dietary treatment are checked and sustained. TRIGGERS - Use when a dietitian needs a follow-up & maintenance schedule for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

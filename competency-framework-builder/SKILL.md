@@ -1,5 +1,5 @@
 ---
-name: HR-002-competency-framework-builder
+name: competency-framework-builder
 description: "Generated Analytical skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

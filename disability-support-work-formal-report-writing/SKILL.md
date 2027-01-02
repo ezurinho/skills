@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-formal-report-writing
-description: |
-  Write formal reports as a disability support worker that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a disability support worker needs a formal report writing for people with disabilities and their families in homes, day services and community settings.
+description: Write formal reports as a disability support worker that stand up to scrutiny from any reader. TRIGGERS - Use when a disability support worker needs a formal report writing for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: cpt-coding-assistant
-description: >
-  AI-driven CPT coding validation and suggestion tool. Validates procedure
-  codes against clinical documentation and identifies potential coding gaps.
+description: AI-driven CPT coding validation and suggestion tool. Validates procedure codes against clinical documentation and identifies potential coding gaps.
 ---
 
 # CPT Procedure Code Assistant

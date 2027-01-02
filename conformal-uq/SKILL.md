@@ -1,18 +1,6 @@
 ---
 name: conformal-uq
-description: >
-  Distribution-free uncertainty quantification via conformal prediction (Candès school):
-  split conformal with the exact finite-sample guarantee, CQR for heteroscedastic
-  regression, APS/RAPS prediction sets for classification, jackknife+/CV+, weighted
-  conformal under covariate shift, adaptive/online conformal (ACI/dtACI) for streaming,
-  conformal risk control for monotone losses, and calibrated acceptance gates for
-  LLM/verifier pipelines (conformal alignment, abstention, trust-or-escalate). Use
-  whenever a prediction feeds a decision and needs coverage a model can't fake —
-  "prediction interval for this score", "how confident is the classifier", "guarantee
-  the flagged list misses at most 10%", "calibrate the verifier threshold", "coverage
-  under drift" — and for monitoring deployed models. Owns COVERAGE/RISK guarantees for
-  predictions only: NOT FDR-controlled selection (selective-inference), NOT posterior
-  inference (bayesian-workflow), NOT what the loss should be (statistical-grounding).
+description: "Distribution-free uncertainty quantification via conformal prediction (Candès school): split conformal with the exact finite-sample guarantee, CQR for heteroscedastic regression, APS/RAPS prediction sets for classification, jackknife+/CV+, weighted conformal under covariate shift, adaptive/online conformal (ACI/dtACI) for streaming, conformal risk control for monotone losses, and calibrated acceptance gates for LLM/verifier pipelines (conformal alignment, abstention, trust-or-escalate). Use whenever a prediction feeds a decision and needs coverage a model can't fake — \"prediction interval for this score\", \"how confident is the classifier\", \"guarantee the flagged list misses at most 10%\", \"calibrate the verifier threshold\", \"coverage under drift\" — and for monitoring deployed models. Owns COVERAGE/RISK guarantees for predictions only: NOT FDR-controlled selection (selective-inference), NOT posterior inference (bayesian-workflow), NOT what the loss should be (statistical-grounding)."
 compatibility: "Bundled scripts/conformal.py (stdlib): split conformal with exact
   finite-sample verification — band check, off-by-one bug detection, Beta-spread
   validation, adaptive-score coverage, tie handling (randomized tie-breaking verified

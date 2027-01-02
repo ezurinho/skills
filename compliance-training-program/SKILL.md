@@ -1,8 +1,6 @@
 ---
 name: compliance-training-program
-description: |
-  Design compliance training programs.
-  TRIGGERS - Use when user needs help with compliance-training-program related tasks.
+description: Design compliance training programs. TRIGGERS - Use when user needs help with compliance-training-program related tasks.
 category: Legal
 version: 1.0
 ---

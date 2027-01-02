@@ -1,5 +1,5 @@
 ---
-name: express-jwt-postgres-api
+name: deep-agents-output-3
 description: "Builds a production-style Express.js REST API with JWT authentication, PostgreSQL, layered middleware, and Docker Compose for local development. Use when the user asks to scaffold a secure Node.js/Express API with login, protected routes, and a relational database."
 metadata:
   converted-from: claude-code

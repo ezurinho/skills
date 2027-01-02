@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-client-explanation
-description: |
-  Explain complex commercial pilot matters to airlines, passengers and cargo customers in plain, honest language.
-  TRIGGERS - Use when a commercial pilot needs a client explanation & communication guide for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Explain complex commercial pilot matters to airlines, passengers and cargo customers in plain, honest language. TRIGGERS - Use when a commercial pilot needs a client explanation & communication guide for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

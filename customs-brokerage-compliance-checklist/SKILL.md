@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-compliance-checklist
-description: |
-  Check work in customs offices and freight operations against the laws, standards and codes that govern a customs broker.
-  TRIGGERS - Use when a customs broker needs a compliance & standards checklist for importers and exporters in customs offices and freight operations.
+description: Check work in customs offices and freight operations against the laws, standards and codes that govern a customs broker. TRIGGERS - Use when a customs broker needs a compliance & standards checklist for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

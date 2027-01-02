@@ -1,8 +1,6 @@
 ---
 name: commercial-lease-analysis
-description: |
-  Analyze commercial lease terms.
-  TRIGGERS - Use when user needs help with commercial-lease-analysis related tasks.
+description: Analyze commercial lease terms. TRIGGERS - Use when user needs help with commercial-lease-analysis related tasks.
 category: Real Estate
 version: 1.0
 ---

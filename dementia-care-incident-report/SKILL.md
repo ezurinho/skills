@@ -1,8 +1,6 @@
 ---
 name: dementia-care-incident-report
-description: |
-  Respond to, record and learn from incidents involving people living with dementia and their families in care homes, hospitals and homes.
-  TRIGGERS - Use when a dementia care specialist needs a incident reporting & response for people living with dementia and their families in care homes, hospitals and homes.
+description: Respond to, record and learn from incidents involving people living with dementia and their families in care homes, hospitals and homes. TRIGGERS - Use when a dementia care specialist needs a incident reporting & response for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

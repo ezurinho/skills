@@ -1,8 +1,6 @@
 ---
 name: counselling-services-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a counsellor and psychotherapist meets in clinics, schools, workplaces and online.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a troubleshooting & problem solving for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Diagnose and resolve common problems a counsellor and psychotherapist meets in clinics, schools, workplaces and online. TRIGGERS - Use when a counsellor and psychotherapist needs a troubleshooting & problem solving for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

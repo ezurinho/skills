@@ -1,16 +1,11 @@
 ---
 name: documenso-hello-world
-description: 'Create a minimal working Documenso example.
+description: "'Create a minimal working Documenso example. Use when starting a new Documenso integration, testing your setup, or learning basic document signing patterns. Trigger with phrases like \"documenso hello world\", \"documenso example\", \"documenso quick start\", \"simple documenso code\", \"first document\". '"
 
-  Use when starting a new Documenso integration, testing your setup,
 
-  or learning basic document signing patterns.
 
-  Trigger with phrases like "documenso hello world", "documenso example",
 
-  "documenso quick start", "simple documenso code", "first document".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.15.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: cs-implementation-plan
-description: |
-  Design implementation programs.
-  TRIGGERS - Use when user needs help with cs-implementation-plan related tasks.
+description: Design implementation programs. TRIGGERS - Use when user needs help with cs-implementation-plan related tasks.
 category: Customer Success
 version: 1.0
 ---

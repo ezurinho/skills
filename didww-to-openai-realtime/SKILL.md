@@ -1,16 +1,6 @@
 ---
 name: didww-to-openai-realtime
-description: >
-  Connect DIDWW phone numbers directly to OpenAI over SIP, in two separate
-  setups the user chooses between: incoming calls answered by gpt-realtime
-  (Realtime API, webhook backend, optional transfer to a live person), and
-  outbound calls placed by GPT-Live (Live API) through a DIDWW outbound
-  trunk with its username and password. Use whenever the user wants an
-  OpenAI voice agent on a DIDWW number, mentions sip.api.openai.com,
-  realtime.call.incoming webhooks, Realtime SIP, GPT-Live, gpt-live-1,
-  /v1/live/sessions, outbound AI calls from OpenAI, or debugging calls
-  between DIDWW and OpenAI. Developer-grade: the agent is code the user
-  runs.
+description: "Connect DIDWW phone numbers directly to OpenAI over SIP, in two separate setups the user chooses between: incoming calls answered by gpt-realtime (Realtime API, webhook backend, optional transfer to a live person), and outbound calls placed by GPT-Live (Live API) through a DIDWW outbound trunk with its username and password. Use whenever the user wants an OpenAI voice agent on a DIDWW number, mentions sip.api.openai.com, realtime.call.incoming webhooks, Realtime SIP, GPT-Live, gpt-live-1, /v1/live/sessions, outbound AI calls from OpenAI, or debugging calls between DIDWW and OpenAI. Developer-grade: the agent is code the user runs."
 ---
 
 # DIDWW to OpenAI (Realtime incoming, GPT-Live outbound)

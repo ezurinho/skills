@@ -1,4 +1,5 @@
 ---
+name: debugbar
 description: Configure and use fruitcake/laravel-debugbar for debugging Laravel applications. Inspect queries, views, routes, and performance.
 ---
 

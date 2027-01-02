@@ -1,8 +1,6 @@
 ---
 name: coreweave-cks-provisioning
-description: Review original Terraform CKS cluster, VPC and node-pool plans for cost,
-  ownership and replacement risks. Use when reviewing CoreWeave cks provisioning or
-  checking supplied operational evidence. Trigger with "coreweave cks provisioning".
+description: Review original Terraform CKS cluster, VPC and node-pool plans for cost, ownership and replacement risks. Use when reviewing CoreWeave cks provisioning or checking supplied operational evidence. Trigger with "coreweave cks provisioning".
 allowed-tools: Read, Write, Edit, Bash(python3:*), Grep
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

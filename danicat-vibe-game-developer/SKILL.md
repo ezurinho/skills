@@ -1,12 +1,6 @@
 ---
-name: vibe-game-developer
-description: >
-  Workflow router and orchestrator for building 2D games in Go with
-  Ebitengine. Coordinates game design and GDD creation (game-design), engine
-  architecture and WebAssembly builds (ebitengineer), 2D HD and pixel-art
-  sprites (sprite-design and nano-banana), procedural and AI audio and video
-  cutscenes (procedural-sfx, procedural-music, lyria, and gemini-omni), Go
-  verification (godoctor), and multi-agent scaling (swarm-coding, parallel).
+name: danicat-vibe-game-developer
+description: Workflow router and orchestrator for building 2D games in Go with Ebitengine. Coordinates game design and GDD creation (game-design), engine architecture and WebAssembly builds (ebitengineer), 2D HD and pixel-art sprites (sprite-design and nano-banana), procedural and AI audio and video cutscenes (procedural-sfx, procedural-music, lyria, and gemini-omni), Go verification (godoctor), and multi-agent scaling (swarm-coding, parallel).
 license: Apache-2.0
 metadata:
   category: game-dev

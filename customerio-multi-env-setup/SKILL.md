@@ -1,11 +1,6 @@
 ---
 name: customerio-multi-env-setup
-description: |
-  Build separate Customer.io dev, staging and production setups with validated config, Kubernetes
-  overlays and a connection check.
-  Use when splitting workspaces or keeping test events out of production.
-  Trigger with "customer.io staging", "customer.io environments", "separate customer.io
-  workspaces".
+description: Build separate Customer.io dev, staging and production setups with validated config, Kubernetes overlays and a connection check. Use when splitting workspaces or keeping test events out of production. Trigger with "customer.io staging", "customer.io environments", "separate customer.io workspaces".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(kubectl:*), Glob, Grep
 version: 1.15.0
 license: MIT

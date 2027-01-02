@@ -1,7 +1,6 @@
 ---
 name: designing-for-resilience
-description: >-
-  Design resilient products using Google SRE 2e principles: progressive rollout, defense in depth, failure domains, overload controls, data resilience, and emergency modes. Use for architecture reviews and reliability design decisions.
+description: "Design resilient products using Google SRE 2e principles: progressive rollout, defense in depth, failure domains, overload controls, data resilience, and emergency modes. Use for architecture reviews and reliability design decisions."
 ---
 
 # Designing For Resilience

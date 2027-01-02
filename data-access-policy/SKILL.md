@@ -1,8 +1,6 @@
 ---
 name: data-access-policy
-description: |
-  Design data access policies.
-  TRIGGERS - Use when user needs help with data-access-policy related tasks.
+description: Design data access policies. TRIGGERS - Use when user needs help with data-access-policy related tasks.
 category: Data & Analytics
 version: 1.0
 ---

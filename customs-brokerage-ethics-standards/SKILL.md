@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a customs broker.
-  TRIGGERS - Use when a customs broker needs a ethics & professional standards for importers and exporters in customs offices and freight operations.
+description: Apply the ethical codes and professional standards that govern a customs broker. TRIGGERS - Use when a customs broker needs a ethics & professional standards for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

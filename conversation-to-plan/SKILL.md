@@ -1,11 +1,6 @@
 ---
 name: conversation-to-plan
-description: >
-  Use this skill when the user wants to turn a conversation into an actionable plan.
-  Trigger on: "make a plan from this", "convert this to a plan", "what's our plan",
-  "turn this into steps", "create a roadmap from this", "plan this out", "next steps",
-  "what do we need to do", or when a brainstorm/discussion naturally needs execution structure.
-  Output a clean .md file with Docusaurus-compatible frontmatter.
+description: "Use this skill when the user wants to turn a conversation into an actionable plan. Trigger on: \"make a plan from this\", \"convert this to a plan\", \"what's our plan\", \"turn this into steps\", \"create a roadmap from this\", \"plan this out\", \"next steps\", \"what do we need to do\", or when a brainstorm/discussion naturally needs execution structure. Output a clean .md file with Docusaurus-compatible frontmatter."
 ---
 
 # Conversation to Plan

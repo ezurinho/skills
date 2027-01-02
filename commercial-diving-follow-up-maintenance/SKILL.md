@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for offshore, construction and salvage clients are checked and sustained.
-  TRIGGERS - Use when a commercial diver needs a follow-up & maintenance schedule for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Plan follow-up and maintenance so gains for offshore, construction and salvage clients are checked and sustained. TRIGGERS - Use when a commercial diver needs a follow-up & maintenance schedule for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: conveyancing-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a conveyancing firm.
-  TRIGGERS - Use when a conveyancer needs a supplies & procurement for home buyers, sellers and lenders in a conveyancing firm.
+description: Specify, source and manage the supplies and materials used in a conveyancing firm. TRIGGERS - Use when a conveyancer needs a supplies & procurement for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

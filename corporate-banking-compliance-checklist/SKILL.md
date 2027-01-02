@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-compliance-checklist
-description: |
-  Check work in bank offices and client sites against the laws, standards and codes that govern a corporate relationship manager.
-  TRIGGERS - Use when a corporate relationship manager needs a compliance & standards checklist for companies and institutions in bank offices and client sites.
+description: Check work in bank offices and client sites against the laws, standards and codes that govern a corporate relationship manager. TRIGGERS - Use when a corporate relationship manager needs a compliance & standards checklist for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

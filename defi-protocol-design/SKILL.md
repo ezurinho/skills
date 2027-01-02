@@ -1,8 +1,6 @@
 ---
 name: defi-protocol-design
-description: |
-  Design DeFi protocol architectures.
-  TRIGGERS - Use when user needs help with defi-protocol-design related tasks.
+description: Design DeFi protocol architectures. TRIGGERS - Use when user needs help with defi-protocol-design related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

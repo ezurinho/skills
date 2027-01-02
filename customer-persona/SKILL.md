@@ -1,12 +1,6 @@
 ---
 name: customer-persona
-description: >-
-  Build a detailed buyer persona or customer profile. Use when the user says "write a
-  persona", "build a buyer persona", "customer persona for [product]", "who is our target
-  customer", "ICP document", "ideal customer profile", "define our buyer", "who are we
-  building this for", "customer profile", "audience profile", or wants to create a
-  documented, research-backed profile of who buys the product and why.
-  For sourcing the real research behind a persona, see customer-research. For segment and firmographic definition, see icp-research. For writing it into the knowledge base, see brand-context.
+description: Build a detailed buyer persona or customer profile. Use when the user says "write a persona", "build a buyer persona", "customer persona for [product]", "who is our target customer", "ICP document", "ideal customer profile", "define our buyer", "who are we building this for", "customer profile", "audience profile", or wants to create a documented, research-backed profile of who buys the product and why. For sourcing the real research behind a persona, see customer-research. For segment and firmographic definition, see icp-research. For writing it into the knowledge base, see brand-context.
 metadata:
   grounded_in:
     - "Obviously Awesome - April Dunford"

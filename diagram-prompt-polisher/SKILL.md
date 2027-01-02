@@ -1,5 +1,5 @@
 ---
-name: diagram_prompt_polisher
+name: diagram-prompt-polisher
 description: Upgrade a rough diagram prompt into a more professional, structured, and image-model-friendly version with stronger layout, module, and style control.
 ---
 

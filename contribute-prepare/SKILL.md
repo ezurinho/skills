@@ -1,12 +1,6 @@
 ---
 name: contribute-prepare
-description: |
-  Prepare an OSS contribution locally after a read-only contribution audit.
-  Creates explicitly scoped candidate records, repository dossiers, worktrees,
-  test evidence, and gate results, but never publishes to GitHub. Use when the
-  user has selected an issue and asks to set up, research, implement, test, or
-  draft the contribution. Trigger with "/contribute-prepare" or "prepare this
-  contribution locally".
+description: Prepare an OSS contribution locally after a read-only contribution audit. Creates explicitly scoped candidate records, repository dossiers, worktrees, test evidence, and gate results, but never publishes to GitHub. Use when the user has selected an issue and asks to set up, research, implement, test, or draft the contribution. Trigger with "/contribute-prepare" or "prepare this contribution locally".
 allowed-tools:
   - Read
   - Write

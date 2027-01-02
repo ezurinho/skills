@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with clients, contractors and construction teams.
-  TRIGGERS - Use when a site manager needs a records & documentation for clients, contractors and construction teams in construction sites.
+description: Create and maintain accurate, auditable records for work with clients, contractors and construction teams. TRIGGERS - Use when a site manager needs a records & documentation for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

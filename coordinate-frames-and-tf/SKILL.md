@@ -1,9 +1,6 @@
 ---
 name: coordinate-frames-and-tf
-description: >-
-  Checks a REP-105 frame chain (map, odom, base_link) from stated TF facts the
-  user supplies. Use when the user asks to review robot frames, TF parents, or
-  a missing transform before navigation.
+description: Checks a REP-105 frame chain (map, odom, base_link) from stated TF facts the user supplies. Use when the user asks to review robot frames, TF parents, or a missing transform before navigation.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/check_frames.py. No network and no extra packages.

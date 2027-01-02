@@ -1,11 +1,6 @@
 ---
 name: "discovering-process-outcome-credit-multi-step"
-description: >
-  Apply Step-wise Marginal Information Gain (MIG) credit assignment to multi-step reasoning tasks.
-  Evaluates each reasoning step by its marginal contribution toward the correct answer rather than
-  by position or final outcome alone. Use this skill when asked to: "evaluate my chain-of-thought",
-  "score each reasoning step", "find where my logic goes wrong", "credit assign my solution steps",
-  "debug my multi-step reasoning", "identify which steps actually matter in this derivation".
+description: "Apply Step-wise Marginal Information Gain (MIG) credit assignment to multi-step reasoning tasks. Evaluates each reasoning step by its marginal contribution toward the correct answer rather than by position or final outcome alone. Use this skill when asked to: \"evaluate my chain-of-thought\", \"score each reasoning step\", \"find where my logic goes wrong\", \"credit assign my solution steps\", \"debug my multi-step reasoning\", \"identify which steps actually matter in this derivation\"."
 ---
 
 # Process-Outcome Credit Assignment for Multi-Step Reasoning

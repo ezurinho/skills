@@ -1,14 +1,6 @@
 ---
 name: databricks-uc-migration-pilot
-description: |
-  Pilot a Databricks Hive Metastore (HMS) → Unity Catalog (UC) migration before
-  the deadline — audit every table's migratability, produce a dependency-ordered
-  migration plan, trace UC's two-level permission model, and pick an environment
-  isolation pattern. Use when a user asks how to migrate off the Hive metastore,
-  move to Unity Catalog, which tables are UC-ready, why a table won't migrate, why
-  a user lacks access after migration, or how to isolate dev/test/prod under UC.
-  Trigger with "migrate to unity catalog", "hive metastore migration", "uc
-  migration", "which tables can migrate", "unity catalog permission".
+description: Pilot a Databricks Hive Metastore (HMS) → Unity Catalog (UC) migration before the deadline — audit every table's migratability, produce a dependency-ordered migration plan, trace UC's two-level permission model, and pick an environment isolation pattern. Use when a user asks how to migrate off the Hive metastore, move to Unity Catalog, which tables are UC-ready, why a table won't migrate, why a user lacks access after migration, or how to isolate dev/test/prod under UC. Trigger with "migrate to unity catalog", "hive metastore migration", "uc migration", "which tables can migrate", "unity catalog permission".
 allowed-tools: Read, Write, Edit, Bash(databricks:*), Bash(jq:*), Bash(aws:*), Bash(python3:*), Glob
 version: 2.29.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

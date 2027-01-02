@@ -1,10 +1,6 @@
 ---
 name: compliance-glba
-description: >-
-  Prepare FTC GLBA Safeguards Rule reviews. Use for FTC Safeguards Rule, nonbank
-  finance, customer information and notification events to produce a scope memo,
-  safeguards program and notification checklist. Do not use for assuming FTC
-  authority over all banks or implementing security changes.
+description: Prepare FTC GLBA Safeguards Rule reviews. Use for FTC Safeguards Rule, nonbank finance, customer information and notification events to produce a scope memo, safeguards program and notification checklist. Do not use for assuming FTC authority over all banks or implementing security changes.
 license: MIT
 ---
 

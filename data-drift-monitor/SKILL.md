@@ -1,5 +1,5 @@
 ---
-name: DAT-038-data-drift-monitor
+name: data-drift-monitor
 description: "Generated Agentic skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

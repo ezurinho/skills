@@ -1,8 +1,6 @@
 ---
 name: construction-loan-guide
-description: |
-  Guide construction loan processes.
-  TRIGGERS - Use when user needs help with construction-loan-guide related tasks.
+description: Guide construction loan processes. TRIGGERS - Use when user needs help with construction-loan-guide related tasks.
 category: Real Estate
 version: 1.0
 ---

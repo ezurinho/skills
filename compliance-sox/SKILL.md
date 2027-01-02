@@ -1,10 +1,6 @@
 ---
 name: compliance-sox
-description: >-
-  Prepare US SOX financial reporting reviews. Use for SOX 404, issuer walkthroughs,
-  spreadsheet reviews and ICFR deficiencies to produce an ICFR risk-control matrix
-  and deficiency escalation record. Do not use for issuing audit opinions or
-  performing account postings.
+description: Prepare US SOX financial reporting reviews. Use for SOX 404, issuer walkthroughs, spreadsheet reviews and ICFR deficiencies to produce an ICFR risk-control matrix and deficiency escalation record. Do not use for issuing audit opinions or performing account postings.
 license: MIT
 ---
 

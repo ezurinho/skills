@@ -1,5 +1,5 @@
 ---
-name: Daily Knowledge Synthesis and Documentation
+name: daily-knowledge-synthesis
 description: Use at the end of each workday to synthesize key learnings from interviews, brainstorming, or fieldwork into visual charts or structured notes, preventing information loss and supporting solution development.
 ---
 

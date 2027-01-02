@@ -2,7 +2,7 @@
 name: customer-support-integration
 description: "Connect your helpdesk (Gorgias, Zendesk, Intercom) to your store so support agents see full order history and customer details without switching tools"
 category: customer-crm
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [zendesk, intercom, helpdesk, customer-support, order-context, ticket, crm-integration, support-automation, gorgias]

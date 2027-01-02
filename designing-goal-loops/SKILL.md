@@ -1,7 +1,6 @@
 ---
 name: designing-goal-loops
-description: >-
-  Converts development tasks, bug reports, or feature ideas into robust, verifiable goal specifications for autonomous LLM execution (/goal or subagents). Use when preparing to run long-running or unmonitored agent loops that require self-contained context, atomic task boundaries, and executable verification criteria to prevent premature completion and looping. Don't use for executing code changes directly or for writing general product requirement documents (use refining-feature-requests).
+description: Converts development tasks, bug reports, or feature ideas into robust, verifiable goal specifications for autonomous LLM execution (/goal or subagents). Use when preparing to run long-running or unmonitored agent loops that require self-contained context, atomic task boundaries, and executable verification criteria to prevent premature completion and looping. Don't use for executing code changes directly or for writing general product requirement documents (use refining-feature-requests).
 ---
 
 # Designing Goal Loops

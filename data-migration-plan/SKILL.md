@@ -1,8 +1,6 @@
 ---
 name: data-migration-plan
-description: |
-  Plan data migrations with mapping, validation, and rollback.
-  TRIGGERS - Use when user needs help with data-migration-plan related tasks.
+description: Plan data migrations with mapping, validation, and rollback. TRIGGERS - Use when user needs help with data-migration-plan related tasks.
 category: AI & Automation
 version: 1.0
 ---

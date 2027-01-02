@@ -1,8 +1,6 @@
 ---
 name: customer-acquisition-cost
-description: |
-  Calculate and optimize CAC.
-  TRIGGERS - Use when user needs help with customer-acquisition-cost related tasks.
+description: Calculate and optimize CAC. TRIGGERS - Use when user needs help with customer-acquisition-cost related tasks.
 category: Finance
 version: 1.0
 ---

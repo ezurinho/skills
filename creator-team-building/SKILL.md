@@ -1,8 +1,6 @@
 ---
 name: creator-team-building
-description: |
-  Build creator teams.
-  TRIGGERS - Use when user needs help with creator-team-building related tasks.
+description: Build creator teams. TRIGGERS - Use when user needs help with creator-team-building related tasks.
 category: Creator Economy
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: corporate-law-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe corporate solicitor practice.
-  TRIGGERS - Use when a corporate solicitor needs a mentoring & training junior staff for companies, directors and investors in a commercial law firm.
+description: Train and mentor junior colleagues toward competent, safe corporate solicitor practice. TRIGGERS - Use when a corporate solicitor needs a mentoring & training junior staff for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

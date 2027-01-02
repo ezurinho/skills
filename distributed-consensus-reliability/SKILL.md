@@ -1,7 +1,6 @@
 ---
 name: distributed-consensus-reliability
-description: >-
-  Reason about distributed consensus for reliability: when to use Paxos/Raft style systems, failure modes, and operational risks from Google SRE. Use when designing strongly consistent control planes or debugging quorum pain.
+description: "Reason about distributed consensus for reliability: when to use Paxos/Raft style systems, failure modes, and operational risks from Google SRE. Use when designing strongly consistent control planes or debugging quorum pain."
 ---
 
 # Distributed Consensus Reliability

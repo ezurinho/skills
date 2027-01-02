@@ -1,8 +1,6 @@
 ---
 name: crop-farming-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe crop farmer and agronomist practice.
-  TRIGGERS - Use when a crop farmer and agronomist needs a mentoring & training junior staff for food companies, markets and land owners in farms and fields.
+description: Train and mentor junior colleagues toward competent, safe crop farmer and agronomist practice. TRIGGERS - Use when a crop farmer and agronomist needs a mentoring & training junior staff for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: creativity-practice
-description: |
-  Design creativity practice routines.
-  TRIGGERS - Use when user needs help with creativity-practice related tasks.
+description: Design creativity practice routines. TRIGGERS - Use when user needs help with creativity-practice related tasks.
 category: Personal Development
 version: 1.0
 ---

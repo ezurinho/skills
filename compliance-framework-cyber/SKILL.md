@@ -1,8 +1,6 @@
 ---
 name: compliance-framework-cyber
-description: |
-  Map compliance frameworks (NIST, CIS, ISO).
-  TRIGGERS - Use when user needs help with compliance-framework-cyber related tasks.
+description: Map compliance frameworks (NIST, CIS, ISO). TRIGGERS - Use when user needs help with compliance-framework-cyber related tasks.
 category: Cybersecurity
 version: 1.0
 ---

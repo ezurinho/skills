@@ -1,14 +1,9 @@
 ---
 name: cursor-api-key-management
-description: 'Configure BYOK API keys for OpenAI, Anthropic, Google, Azure, and custom
-  models in Cursor.
+description: "'Configure BYOK API keys for OpenAI, Anthropic, Google, Azure, and custom models in Cursor. Triggers on \"cursor api key\", \"cursor openai key\", \"cursor anthropic key\", \"own api key cursor\", \"BYOK cursor\", \"cursor azure key\". '"
 
-  Triggers on "cursor api key", "cursor openai key", "cursor anthropic key", "own
-  api key cursor",
 
-  "BYOK cursor", "cursor azure key".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

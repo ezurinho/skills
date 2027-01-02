@@ -1,8 +1,6 @@
 ---
 name: counselling-services-client-explanation
-description: |
-  Explain complex counsellor and psychotherapist matters to individuals seeking psychological support in plain, honest language.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a client explanation & communication guide for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Explain complex counsellor and psychotherapist matters to individuals seeking psychological support in plain, honest language. TRIGGERS - Use when a counsellor and psychotherapist needs a client explanation & communication guide for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

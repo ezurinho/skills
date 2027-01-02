@@ -1,8 +1,6 @@
 ---
 name: community-nursing-quality-audit
-description: |
-  Audit the quality of community nurse work in patients' homes and community clinics and drive measurable improvement.
-  TRIGGERS - Use when a community nurse needs a quality audit for patients receiving care in their own homes in patients' homes and community clinics.
+description: Audit the quality of community nurse work in patients' homes and community clinics and drive measurable improvement. TRIGGERS - Use when a community nurse needs a quality audit for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising disability support worker.
-  TRIGGERS - Use when a disability support worker needs a continuing professional development plan for people with disabilities and their families in homes, day services and community settings.
+description: Plan and evidence continuing professional development for a practising disability support worker. TRIGGERS - Use when a disability support worker needs a continuing professional development plan for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

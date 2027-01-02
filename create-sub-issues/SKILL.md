@@ -1,9 +1,6 @@
 ---
 name: create-sub-issues
-description: >-
-  Use when user wants to create GitHub sub-issues from a plan or breakdown,
-  convert plan phases to trackable issues, or break a parent issue into
-  independently-grabbable tasks.
+description: Use when user wants to create GitHub sub-issues from a plan or breakdown, convert plan phases to trackable issues, or break a parent issue into independently-grabbable tasks.
 ---
 
 # Create GitHub Sub-Issues

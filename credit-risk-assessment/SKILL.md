@@ -1,8 +1,6 @@
 ---
 name: credit-risk-assessment
-description: |
-  Create credit risk assessment frameworks and scoring.
-  TRIGGERS - Use when user needs help with credit-risk-assessment related tasks.
+description: Create credit risk assessment frameworks and scoring. TRIGGERS - Use when user needs help with credit-risk-assessment related tasks.
 category: Banking
 version: 1.0
 ---

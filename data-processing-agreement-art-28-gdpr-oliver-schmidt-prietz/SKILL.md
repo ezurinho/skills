@@ -1,5 +1,5 @@
 ---
-name: "dpa-art-28-oliver-schmidt-prietz"
+name: data-processing-agreement-art-28-gdpr-oliver-schmidt-prietz
 description: "Review, draft, or redline a Data Processing Agreement (DPA / Auftragsverarbeitungsvertrag / AVV) under Art. 28 GDPR, or prepare a Joint Controller Arrangement under Art. 26 GDPR. Supports bilingual output (DE/EN), both controller- and processor-side perspectives, and two review depths — quick (Art. 28(3)(a)–(h) coverage) and negotiation-grade (clause-by-clause risk scoring)."
 metadata:
   author: "Oliver Schmidt-Prietz"

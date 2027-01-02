@@ -1,5 +1,5 @@
 ---
-name: DEV-030-disaster-recovery-designer
+name: disaster-recovery-designer
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

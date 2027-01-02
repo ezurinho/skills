@@ -1,8 +1,6 @@
 ---
 name: dbt-project-setup
-description: |
-  Set up dbt projects for data transformation.
-  TRIGGERS - Use when user needs help with dbt-project-setup related tasks.
+description: Set up dbt projects for data transformation. TRIGGERS - Use when user needs help with dbt-project-setup related tasks.
 category: Data & Analytics
 version: 1.0
 ---

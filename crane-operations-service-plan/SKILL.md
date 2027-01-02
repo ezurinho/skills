@@ -1,8 +1,6 @@
 ---
 name: crane-operations-service-plan
-description: |
-  Design a realistic, measurable service plan for construction and industrial clients as a crane operator.
-  TRIGGERS - Use when a crane operator needs a service plan design for construction and industrial clients in construction and industrial sites.
+description: Design a realistic, measurable service plan for construction and industrial clients as a crane operator. TRIGGERS - Use when a crane operator needs a service plan design for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

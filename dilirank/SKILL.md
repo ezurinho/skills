@@ -1,10 +1,6 @@
 ---
-name: 48_LTKB
-description: >
-  Query the DILIrank/FDA Liver Toxicity Knowledge Base (LTKB). Use whenever the user asks
-  about drug-induced liver injury (DILI) risk, hepatotoxicity classification,
-  or wants to look up any drug (by name, LTKB ID, or DILIst ID) in the
-  DILIrank or DILIst datasets.
+name: dilirank
+description: Query the DILIrank/FDA Liver Toxicity Knowledge Base (LTKB). Use whenever the user asks about drug-induced liver injury (DILI) risk, hepatotoxicity classification, or wants to look up any drug (by name, LTKB ID, or DILIst ID) in the DILIrank or DILIst datasets.
 ---
 
 # LTKB Query Skill

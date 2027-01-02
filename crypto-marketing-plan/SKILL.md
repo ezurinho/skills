@@ -1,8 +1,6 @@
 ---
 name: crypto-marketing-plan
-description: |
-  Create marketing plans for crypto projects.
-  TRIGGERS - Use when user needs help with crypto-marketing-plan related tasks.
+description: Create marketing plans for crypto projects. TRIGGERS - Use when user needs help with crypto-marketing-plan related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

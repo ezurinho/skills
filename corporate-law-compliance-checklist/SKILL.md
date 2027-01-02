@@ -1,8 +1,6 @@
 ---
 name: corporate-law-compliance-checklist
-description: |
-  Check work in a commercial law firm against the laws, standards and codes that govern a corporate solicitor.
-  TRIGGERS - Use when a corporate solicitor needs a compliance & standards checklist for companies, directors and investors in a commercial law firm.
+description: Check work in a commercial law firm against the laws, standards and codes that govern a corporate solicitor. TRIGGERS - Use when a corporate solicitor needs a compliance & standards checklist for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

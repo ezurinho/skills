@@ -1,14 +1,9 @@
 ---
 name: cursor-indexing-issues
-description: 'Troubleshoot Cursor codebase indexing: stuck indexing, empty search,
-  @codebase failures, and
+description: "'Troubleshoot Cursor codebase indexing: stuck indexing, empty search, @codebase failures, and performance issues. Triggers on \"cursor indexing\", \"cursor index\", \"@codebase not working\", \"cursor search broken\", \"indexing stuck\". '"
 
-  performance issues. Triggers on "cursor indexing", "cursor index", "@codebase not
-  working",
 
-  "cursor search broken", "indexing stuck".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

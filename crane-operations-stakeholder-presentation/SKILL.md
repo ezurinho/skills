@@ -1,8 +1,6 @@
 ---
 name: crane-operations-stakeholder-presentation
-description: |
-  Present crane operator findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a crane operator needs a stakeholder presentation for construction and industrial clients in construction and industrial sites.
+description: Present crane operator findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a crane operator needs a stakeholder presentation for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

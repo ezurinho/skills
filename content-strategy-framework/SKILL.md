@@ -1,8 +1,6 @@
 ---
 name: content-strategy-framework
-description: |
-  Design content strategy frameworks for organizations.
-  TRIGGERS - Use when user needs help with content-strategy-framework related tasks.
+description: Design content strategy frameworks for organizations. TRIGGERS - Use when user needs help with content-strategy-framework related tasks.
 category: Content Creation
 version: 1.0
 ---

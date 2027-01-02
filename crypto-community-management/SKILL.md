@@ -1,8 +1,6 @@
 ---
 name: crypto-community-management
-description: |
-  Manage crypto communities.
-  TRIGGERS - Use when user needs help with crypto-community-management related tasks.
+description: Manage crypto communities. TRIGGERS - Use when user needs help with crypto-community-management related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

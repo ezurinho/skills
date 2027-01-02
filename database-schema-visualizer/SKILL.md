@@ -1,15 +1,9 @@
 ---
 name: database-schema-visualizer
-description: 'Generate database schema visualizer operations. Auto-activating skill
-  for Visual Content.
+description: "'Generate database schema visualizer operations. Auto-activating skill for Visual Content. Triggers on: database schema visualizer, database schema visualizer Part of the Visual Content skill category. Use when working with database schema visualizer functionality. Trigger with phrases like \"database schema visualizer\", \"database visualizer\", \"database\". '"
 
-  Triggers on: database schema visualizer, database schema visualizer
 
-  Part of the Visual Content skill category. Use when working with database schema
-  visualizer functionality. Trigger with phrases like "database schema visualizer",
-  "database visualizer", "database".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

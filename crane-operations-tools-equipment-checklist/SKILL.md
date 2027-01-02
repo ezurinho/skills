@@ -1,8 +1,6 @@
 ---
 name: crane-operations-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a crane operator relies on.
-  TRIGGERS - Use when a crane operator needs a tools & equipment checklist for construction and industrial clients in construction and industrial sites.
+description: Select, check and maintain the tools and equipment a crane operator relies on. TRIGGERS - Use when a crane operator needs a tools & equipment checklist for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

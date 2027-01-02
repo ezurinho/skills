@@ -1,5 +1,5 @@
 ---
-name: seo-03-crawlability
+name: crawlability
 description: Crawlability (SEO). Use when the request involves: crawl budget, crawl depth, crawl errors, blocked, googlebot. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

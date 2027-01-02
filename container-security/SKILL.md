@@ -1,8 +1,6 @@
 ---
 name: container-security
-description: |
-  Design container security strategies with scanning.
-  TRIGGERS - Use when user needs help with container-security related tasks.
+description: Design container security strategies with scanning. TRIGGERS - Use when user needs help with container-security related tasks.
 category: Cybersecurity
 version: 1.0
 ---

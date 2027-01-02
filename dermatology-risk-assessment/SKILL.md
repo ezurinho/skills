@@ -1,8 +1,6 @@
 ---
 name: dermatology-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
-  TRIGGERS - Use when a dermatologist needs a risk assessment for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Identify, score and control the risks in work for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite. TRIGGERS - Use when a dermatologist needs a risk assessment for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

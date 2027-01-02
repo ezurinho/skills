@@ -2,8 +2,7 @@
 name: digen-ai
 version: 1.0.3
 displayName: "DiGen AI — Intelligent Video Generation & Editing Suite"
-description: >
-  digen-ai is a ClawHub skill that brings directed intelligent generation to your video projects. Upload raw footage and let the AI analyze scene structure, pacing, and narrative flow to produce polished edits without manual timeline work. Key features include scene detection, auto-sequencing, style transfer, and caption injection. Whether you're a content creator, filmmaker, or marketer, digen-ai adapts to your creative intent through plain-language instructions. Supports mp4, mov, avi, webm, and mkv formats.
+description: digen-ai is a ClawHub skill that brings directed intelligent generation to your video projects. Upload raw footage and let the AI analyze scene structure, pacing, and narrative flow to produce polished edits without manual timeline work. Key features include scene detection, auto-sequencing, style transfer, and caption injection. Whether you're a content creator, filmmaker, or marketer, digen-ai adapts to your creative intent through plain-language instructions. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 repository: https://github.com/nemovideo/nemovideo_skills

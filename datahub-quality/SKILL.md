@@ -1,7 +1,6 @@
 ---
 name: datahub-quality
-description: |
-  Use this skill when the user wants to manage data quality in DataHub: create or run assertions, check assertion outcomes, raise or resolve incidents, create notification subscriptions, or diagnose health problems across their estate. Triggers on: "create assertion", "run assertion", "check quality", "data quality", "health check", "raise incident", "resolve incident", "subscribe to", "failing assertions", "active incidents", or any request involving data quality, assertions, incidents, or quality notifications.
+description: "Use this skill when the user wants to manage data quality in DataHub: create or run assertions, check assertion outcomes, raise or resolve incidents, create notification subscriptions, or diagnose health problems across their estate. Triggers on: \"create assertion\", \"run assertion\", \"check quality\", \"data quality\", \"health check\", \"raise incident\", \"resolve incident\", \"subscribe to\", \"failing assertions\", \"active incidents\", or any request involving data quality, assertions, incidents, or quality notifications."
 user-invocable: true
 min-cli-version: 1.4.0
 allowed-tools: Bash(datahub *)

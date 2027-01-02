@@ -1,8 +1,6 @@
 ---
 name: corporate-law-quality-audit
-description: |
-  Audit the quality of corporate solicitor work in a commercial law firm and drive measurable improvement.
-  TRIGGERS - Use when a corporate solicitor needs a quality audit for companies, directors and investors in a commercial law firm.
+description: Audit the quality of corporate solicitor work in a commercial law firm and drive measurable improvement. TRIGGERS - Use when a corporate solicitor needs a quality audit for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

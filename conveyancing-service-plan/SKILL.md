@@ -1,8 +1,6 @@
 ---
 name: conveyancing-service-plan
-description: |
-  Design a realistic, measurable service plan for home buyers, sellers and lenders as a conveyancer.
-  TRIGGERS - Use when a conveyancer needs a service plan design for home buyers, sellers and lenders in a conveyancing firm.
+description: Design a realistic, measurable service plan for home buyers, sellers and lenders as a conveyancer. TRIGGERS - Use when a conveyancer needs a service plan design for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

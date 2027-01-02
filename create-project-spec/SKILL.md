@@ -1,9 +1,6 @@
 ---
 name: create-project-spec
-description: >-
-  Create and fill a project's scoping doc in the project store. Use for
-  "/create-project-spec <project-name>", or when starting project scoping
-  before a repo exists.
+description: Create and fill a project's scoping doc in the project store. Use for "/create-project-spec <project-name>", or when starting project scoping before a repo exists.
 disable-model-invocation: true
 ---
 

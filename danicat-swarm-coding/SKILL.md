@@ -1,12 +1,6 @@
 ---
-name: swarm-coding
-description: >
-  Hierarchical multi-agent engineering workflow that divides multi-system
-  codebases across a root Coordinator, domain Tech Leads, and task-scoped
-  Specialists. Uses spec-first contracts, Single Writer file ownership, and a
-  Map-Reduce integration pass to prevent context bloat and edit collisions. Use
-  for large full-stack builds or cross-domain refactors spanning independent
-  subsystems such as backend, frontend, data, and QA.
+name: danicat-swarm-coding
+description: Hierarchical multi-agent engineering workflow that divides multi-system codebases across a root Coordinator, domain Tech Leads, and task-scoped Specialists. Uses spec-first contracts, Single Writer file ownership, and a Map-Reduce integration pass to prevent context bloat and edit collisions. Use for large full-stack builds or cross-domain refactors spanning independent subsystems such as backend, frontend, data, and QA.
 license: Apache-2.0
 metadata:
   category: workflows

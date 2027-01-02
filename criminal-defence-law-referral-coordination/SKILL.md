@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-referral-coordination
-description: |
-  Refer clients accused of criminal offences onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a criminal defence solicitor needs a referral & coordination for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Refer clients accused of criminal offences onward and coordinate with other professionals and services. TRIGGERS - Use when a criminal defence solicitor needs a referral & coordination for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: crop-farming-formal-report-writing
-description: |
-  Write formal reports as a crop farmer and agronomist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a crop farmer and agronomist needs a formal report writing for food companies, markets and land owners in farms and fields.
+description: Write formal reports as a crop farmer and agronomist that stand up to scrutiny from any reader. TRIGGERS - Use when a crop farmer and agronomist needs a formal report writing for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

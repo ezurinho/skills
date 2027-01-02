@@ -1,8 +1,6 @@
 ---
 name: demolition-services-progress-review
-description: |
-  Review progress for developers, councils and property owners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a demolition contractor needs a progress review & adjustment for developers, councils and property owners in demolition sites.
+description: Review progress for developers, councils and property owners against their plan and adjust it with evidence. TRIGGERS - Use when a demolition contractor needs a progress review & adjustment for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

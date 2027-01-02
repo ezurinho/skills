@@ -1,5 +1,5 @@
 ---
-name: r3f-audit
+name: console-buche__r3f-audit-skill
 description: Audit React Three Fiber and Three.js code for performance, GPU cost, and architectural issues.
 ---
 

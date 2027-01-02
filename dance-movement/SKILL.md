@@ -1,7 +1,6 @@
 ---
 name: dance-movement
-description: >-
-  Social dance basics and movement skills for people who have never danced. Use when someone wants to dance at events without embarrassment, use movement for stress relief, connect with others through physical activity, or build body awareness.
+description: Social dance basics and movement skills for people who have never danced. Use when someone wants to dance at events without embarrassment, use movement for stress relief, connect with others through physical activity, or build body awareness.
 metadata:
   category: life
   tagline: >-

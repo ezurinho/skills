@@ -1,7 +1,6 @@
 ---
 name: datahub-evals
-description: |
-  Use this skill to run DataHub's saved evals and report answers for judging. Triggers on: "run our evals", "run the eval suite", "run eval urn:li:eval:...", "how are our evals doing", "check for eval regressions", "upload this answer as an eval result", "score this answer with the DataHub judge", "compare two agents on the same eval". Answers each eval in a fresh agent with the DataHub tools attached, reports the answer through the DataHub Cloud CLI, and reads back the verdict DataHub's own judge produced.
+description: "Use this skill to run DataHub's saved evals and report answers for judging. Triggers on: \"run our evals\", \"run the eval suite\", \"run eval urn:li:eval:...\", \"how are our evals doing\", \"check for eval regressions\", \"upload this answer as an eval result\", \"score this answer with the DataHub judge\", \"compare two agents on the same eval\". Answers each eval in a fresh agent with the DataHub tools attached, reports the answer through the DataHub Cloud CLI, and reads back the verdict DataHub's own judge produced."
 user-invocable: true
 allowed-tools: Bash(acryl-datahub-cloud *), Bash(claude *), Bash(pip install *acryl-datahub-cloud*), Bash(python3 -m venv *), Task
 ---

@@ -1,8 +1,6 @@
 ---
 name: decision-making-framework
-description: |
-  Design decision-making frameworks.
-  TRIGGERS - Use when user needs help with decision-making-framework related tasks.
+description: Design decision-making frameworks. TRIGGERS - Use when user needs help with decision-making-framework related tasks.
 category: Personal Development
 version: 1.0
 ---

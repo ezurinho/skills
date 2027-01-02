@@ -1,8 +1,6 @@
 ---
 name: cs-success-plan-template
-description: |
-  Create customer success plan templates.
-  TRIGGERS - Use when user needs help with cs-success-plan-template related tasks.
+description: Create customer success plan templates. TRIGGERS - Use when user needs help with cs-success-plan-template related tasks.
 category: Customer Success
 version: 1.0
 ---

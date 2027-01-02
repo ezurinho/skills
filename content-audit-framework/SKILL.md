@@ -1,8 +1,6 @@
 ---
 name: content-audit-framework
-description: |
-  Design content audit frameworks.
-  TRIGGERS - Use when user needs help with content-audit-framework related tasks.
+description: Design content audit frameworks. TRIGGERS - Use when user needs help with content-audit-framework related tasks.
 category: Content Creation
 version: 1.0
 ---

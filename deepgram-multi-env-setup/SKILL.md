@@ -1,10 +1,6 @@
 ---
 name: deepgram-multi-env-setup
-description: |
-  Create separate Deepgram dev, staging and production configs with a client factory, Docker
-  Compose profiles, Kustomize overlays and a script to validate each key.
-  Use when isolating keys and projects by environment.
-  Trigger with "deepgram staging", "deepgram environments", "separate deepgram keys".
+description: Create separate Deepgram dev, staging and production configs with a client factory, Docker Compose profiles, Kustomize overlays and a script to validate each key. Use when isolating keys and projects by environment. Trigger with "deepgram staging", "deepgram environments", "separate deepgram keys".
 allowed-tools: Read, Write, Edit, Bash(kubectl:*), Bash(curl:*)
 version: 1.14.0
 license: MIT

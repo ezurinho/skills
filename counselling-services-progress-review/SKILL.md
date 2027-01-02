@@ -1,8 +1,6 @@
 ---
 name: counselling-services-progress-review
-description: |
-  Review progress for individuals seeking psychological support against their plan and adjust it with evidence.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a progress review & adjustment for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Review progress for individuals seeking psychological support against their plan and adjust it with evidence. TRIGGERS - Use when a counsellor and psychotherapist needs a progress review & adjustment for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

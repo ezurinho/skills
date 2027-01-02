@@ -1,14 +1,6 @@
 ---
 name: didww-to-livekit
-description: >
-  Connect a DIDWW phone number to a LiveKit Agents worker over SIP, on
-  LiveKit Cloud or self-hosted: inbound trunk, dispatch rule to a named
-  agent, optional outbound trunk. Use whenever the user wants a LiveKit
-  agent (any STT, LLM and TTS combination, including Claude as the
-  brain) answering a real number via DIDWW, mentions sip.livekit.cloud,
-  SIP inbound trunks or dispatch rules, lk sip commands, agent_name
-  dispatch, or debugging calls between DIDWW and LiveKit. This is the
-  bring-your-own-brain pairing: the agent is code the user runs.
+description: "Connect a DIDWW phone number to a LiveKit Agents worker over SIP, on LiveKit Cloud or self-hosted: inbound trunk, dispatch rule to a named agent, optional outbound trunk. Use whenever the user wants a LiveKit agent (any STT, LLM and TTS combination, including Claude as the brain) answering a real number via DIDWW, mentions sip.livekit.cloud, SIP inbound trunks or dispatch rules, lk sip commands, agent_name dispatch, or debugging calls between DIDWW and LiveKit. This is the bring-your-own-brain pairing: the agent is code the user runs."
 ---
 
 # DIDWW to LiveKit

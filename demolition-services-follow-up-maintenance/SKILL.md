@@ -1,8 +1,6 @@
 ---
 name: demolition-services-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for developers, councils and property owners are checked and sustained.
-  TRIGGERS - Use when a demolition contractor needs a follow-up & maintenance schedule for developers, councils and property owners in demolition sites.
+description: Plan follow-up and maintenance so gains for developers, councils and property owners are checked and sustained. TRIGGERS - Use when a demolition contractor needs a follow-up & maintenance schedule for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: skeuomorphism
+name: design-it-skeuomorphism
 description: Web and App implementation guide for Skeuomorphism. Trigger when user wants UI to mimic real-world objects, realistic textures, or physical metaphors. 
 category: Creative & Media
 source: antigravity

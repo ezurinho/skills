@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a dental practice.
-  TRIGGERS - Use when a dental hygienist needs a supplies & procurement for patients needing preventive oral care and gum treatment in a dental practice.
+description: Specify, source and manage the supplies and materials used in a dental practice. TRIGGERS - Use when a dental hygienist needs a supplies & procurement for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

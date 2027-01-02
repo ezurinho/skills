@@ -1,8 +1,6 @@
 ---
 name: crane-lift-plan
-description: |
-  Create crane lift plans with rigging and safety.
-  TRIGGERS - Use when user needs help with crane-lift-plan related tasks.
+description: Create crane lift plans with rigging and safety. TRIGGERS - Use when user needs help with crane-lift-plan related tasks.
 category: Construction
 version: 1.0
 ---

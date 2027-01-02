@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients needing preventive oral care and gum treatment in a dental practice.
-  TRIGGERS - Use when a dental hygienist needs a incident reporting & response for patients needing preventive oral care and gum treatment in a dental practice.
+description: Respond to, record and learn from incidents involving patients needing preventive oral care and gum treatment in a dental practice. TRIGGERS - Use when a dental hygienist needs a incident reporting & response for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

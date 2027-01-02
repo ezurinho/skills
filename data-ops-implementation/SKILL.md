@@ -1,8 +1,6 @@
 ---
 name: data-ops-implementation
-description: |
-  Implement DataOps practices.
-  TRIGGERS - Use when user needs help with data-ops-implementation related tasks.
+description: Implement DataOps practices. TRIGGERS - Use when user needs help with data-ops-implementation related tasks.
 category: Data & Analytics
 version: 1.0
 ---

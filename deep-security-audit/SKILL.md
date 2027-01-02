@@ -1,15 +1,6 @@
 ---
 name: deep-security-audit
-description: >-
-  Use when conducting a comprehensive end-to-end security hardening audit,
-  secret-leak hunt (including Git/Forgejo commit history, browser-exposed
-  VITE_/NEXT_PUBLIC_ keys, and exposed .env/.git/.map/backup files), dependency
-  security-focused dependency and unused-package hygiene review, active protection
-  testing (auth/RBAC bypass, XSS, SQLi, CSRF, CORS, security headers, rate limits,
-  upload limits, expiring recovery links), and a formal Findings & Remediation
-  Report. Do not use for quick comments-only triage (use comment-security-audit)
-  or fast static code/infra scans without hardening verification (use
-  code-security-audit or security-audit).
+description: Use when conducting a comprehensive end-to-end security hardening audit, secret-leak hunt (including Git/Forgejo commit history, browser-exposed VITE_/NEXT_PUBLIC_ keys, and exposed .env/.git/.map/backup files), dependency security-focused dependency and unused-package hygiene review, active protection testing (auth/RBAC bypass, XSS, SQLi, CSRF, CORS, security headers, rate limits, upload limits, expiring recovery links), and a formal Findings & Remediation Report. Do not use for quick comments-only triage (use comment-security-audit) or fast static code/infra scans without hardening verification (use code-security-audit or security-audit).
 ---
 
 # Deep Security Audit

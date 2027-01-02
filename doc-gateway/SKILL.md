@@ -1,5 +1,5 @@
 ---
-name: Doc Gateway
+name: doc-gateway
 description: Indexes project docs and links contributors to the right workflow notes.
 ---
 

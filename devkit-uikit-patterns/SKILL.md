@@ -1,9 +1,6 @@
 ---
 name: devkit-uikit-patterns
-description: >
-  Skill de patrones UIKit clásicos para desarrollar y mantener apps iOS legacy.
-  Cubre ViewControllers, Auto Layout, UITableView/UICollectionView, MVVM legacy,
-  networking con URLSession, persistencia con CoreData y migración incremental a SwiftUI.
+description: Skill de patrones UIKit clásicos para desarrollar y mantener apps iOS legacy. Cubre ViewControllers, Auto Layout, UITableView/UICollectionView, MVVM legacy, networking con URLSession, persistencia con CoreData y migración incremental a SwiftUI.
 triggers:
   - "patron uikit"
   - "uikit viewcontroller"

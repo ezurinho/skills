@@ -1,8 +1,6 @@
 ---
 name: concert-photography-plan
-description: |
-  Plan concert photography.
-  TRIGGERS - Use when user needs help with concert-photography-plan related tasks.
+description: Plan concert photography. TRIGGERS - Use when user needs help with concert-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

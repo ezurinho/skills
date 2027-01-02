@@ -1,9 +1,6 @@
 ---
 name: coreweave-enterprise-rbac
-description: 'Review CoreWeave identity, credential and RBAC evidence before GPU
-  operations. Use when diagnosing wrong-cluster access, expired credentials,
-  denied reads or privilege paths. Trigger with "coreweave auth", "coreweave
-  kubeconfig", "coreweave rbac", "coreweave security", "coreweave permissions" or "coreweave team access".'
+description: "'Review CoreWeave identity, credential and RBAC evidence before GPU operations. Use when diagnosing wrong-cluster access, expired credentials, denied reads or privilege paths. Trigger with \"coreweave auth\", \"coreweave kubeconfig\", \"coreweave rbac\", \"coreweave security\", \"coreweave permissions\" or \"coreweave team access\".'"
 allowed-tools: Read, Write, Edit, Bash(kubectl:*), Bash(python3:*), Grep
 version: 2.0.0
 license: MIT

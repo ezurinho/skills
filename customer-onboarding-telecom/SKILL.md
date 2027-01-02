@@ -1,8 +1,6 @@
 ---
 name: customer-onboarding-telecom
-description: |
-  Design customer onboarding for telecom services.
-  TRIGGERS - Use when user needs help with customer-onboarding-telecom related tasks.
+description: Design customer onboarding for telecom services. TRIGGERS - Use when user needs help with customer-onboarding-telecom related tasks.
 category: Telecom
 version: 1.0
 ---

@@ -1,7 +1,12 @@
 ---
 name: cowork-expense-audit
 description: Cowork-style sweep of a folder of receipts, statements, and expense exports -- categorizes every transaction, matches receipts to statement lines, flags policy violations and anomalies, and outputs a clean expense report plus a findings memo.
-tools: Read, Glob, Grep, Write, Bash
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Bash
 model: inherit
 ---
 

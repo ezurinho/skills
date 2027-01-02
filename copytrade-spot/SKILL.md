@@ -1,5 +1,5 @@
 ---
-name: bingx-copytrade-spot
+name: copytrade-spot
 description: BingX Copy Trade Spot trading — sell spot assets based on a buy order, query personal trading overview, profit summary, profit details, and historical orders for a copy trader. Use when the user asks about BingX copy trade spot sell, copy trading spot profit, copy trader spot order history, or spot copy trading overview.
 category: copy-trade
 ---

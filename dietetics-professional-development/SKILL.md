@@ -1,8 +1,6 @@
 ---
 name: dietetics-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising dietitian.
-  TRIGGERS - Use when a dietitian needs a continuing professional development plan for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Plan and evidence continuing professional development for a practising dietitian. TRIGGERS - Use when a dietitian needs a continuing professional development plan for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

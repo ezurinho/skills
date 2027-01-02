@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a conservation architect.
-  TRIGGERS - Use when a conservation architect needs a metrics & outcomes review for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Track, interpret and act on the outcome metrics that matter for a conservation architect. TRIGGERS - Use when a conservation architect needs a metrics & outcomes review for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

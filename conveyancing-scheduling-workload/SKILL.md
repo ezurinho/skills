@@ -1,8 +1,6 @@
 ---
 name: conveyancing-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a conveyancer in a conveyancing firm.
-  TRIGGERS - Use when a conveyancer needs a scheduling & workload management for home buyers, sellers and lenders in a conveyancing firm.
+description: Plan schedules, caseloads and turnaround times for a conveyancer in a conveyancing firm. TRIGGERS - Use when a conveyancer needs a scheduling & workload management for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: customerio-ci-integration
-description: |
-  Build a GitHub Actions workflow that runs unit and integration tests for Customer.io code, with
-  test-user cleanup and a pre-commit hook.
-  Use when adding CI against a dedicated test workspace.
-  Trigger with "customer.io ci", "customer.io github actions", "test customer.io in CI".
+description: Build a GitHub Actions workflow that runs unit and integration tests for Customer.io code, with test-user cleanup and a pre-commit hook. Use when adding CI against a dedicated test workspace. Trigger with "customer.io ci", "customer.io github actions", "test customer.io in CI".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(gh:*), Glob, Grep
 version: 1.15.0
 license: MIT

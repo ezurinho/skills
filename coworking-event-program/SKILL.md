@@ -1,8 +1,6 @@
 ---
 name: coworking-event-program
-description: |
-  Design coworking events.
-  TRIGGERS - Use when user needs help with coworking-event-program related tasks.
+description: Design coworking events. TRIGGERS - Use when user needs help with coworking-event-program related tasks.
 category: Coworking
 version: 1.0
 ---

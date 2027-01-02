@@ -1,8 +1,6 @@
 ---
 name: corporate-event-plan
-description: |
-  Plan corporate events.
-  TRIGGERS - Use when user needs help with corporate-event-plan related tasks.
+description: Plan corporate events. TRIGGERS - Use when user needs help with corporate-event-plan related tasks.
 category: Event Management
 version: 1.0
 ---

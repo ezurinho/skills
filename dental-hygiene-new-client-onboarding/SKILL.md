@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-new-client-onboarding
-description: |
-  Onboard patients needing preventive oral care and gum treatment smoothly into a dental hygienist's service in a dental practice.
-  TRIGGERS - Use when a dental hygienist needs a new client onboarding pack for patients needing preventive oral care and gum treatment in a dental practice.
+description: Onboard patients needing preventive oral care and gum treatment smoothly into a dental hygienist's service in a dental practice. TRIGGERS - Use when a dental hygienist needs a new client onboarding pack for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

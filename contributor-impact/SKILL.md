@@ -1,4 +1,5 @@
 ---
+name: contributor-impact
 description: Individual contributor impact — how much of each contributor's code survives vs gets rewritten, churn (add/modify/delete cycles), an overwrite matrix showing who rewrites whose code, and flags for contributors whose work needs attention. Use for "code survival", rewrite patterns, churn analysis, and mentoring signals.
 ---
 

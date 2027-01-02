@@ -1,8 +1,6 @@
 ---
 name: commission-tracker-insurance
-description: |
-  Track insurance commissions with reconciliation and reporting.
-  TRIGGERS - Use when user needs help with commission-tracker-insurance related tasks.
+description: Track insurance commissions with reconciliation and reporting. TRIGGERS - Use when user needs help with commission-tracker-insurance related tasks.
 category: Insurance
 version: 1.0
 ---

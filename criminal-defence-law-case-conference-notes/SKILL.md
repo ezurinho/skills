@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a criminal defence solicitor needs a case conference & meeting notes for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a criminal defence solicitor needs a case conference & meeting notes for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

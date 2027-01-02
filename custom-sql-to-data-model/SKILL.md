@@ -1,10 +1,6 @@
 ---
 name: custom-sql-to-data-model
-description: >-
-  Scan Sigma workbooks for custom SQL elements, dedupe across workbooks, build
-  or reuse Sigma data models, then repoint the workbooks via the v3alpha
-  `:swapSources` endpoint. Use when you want to find ad-hoc SQL in workbooks
-  and promote it to one reusable data model per unique query.
+description: Scan Sigma workbooks for custom SQL elements, dedupe across workbooks, build or reuse Sigma data models, then repoint the workbooks via the v3alpha `:swapSources` endpoint. Use when you want to find ad-hoc SQL in workbooks and promote it to one reusable data model per unique query.
 user-invocable: true
 ---
 

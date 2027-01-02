@@ -1,11 +1,6 @@
 ---
 name: customerio-reliability-patterns
-description: |
-  Implement a circuit breaker, jittered retries, a BullMQ fallback queue, duplicate guards and a
-  health check for Customer.io calls.
-  Use when an outage must not crash the app or lose events.
-  Trigger with "customer.io circuit breaker", "customer.io outage handling", "customer.io retry
-  queue".
+description: Implement a circuit breaker, jittered retries, a BullMQ fallback queue, duplicate guards and a health check for Customer.io calls. Use when an outage must not crash the app or lose events. Trigger with "customer.io circuit breaker", "customer.io outage handling", "customer.io retry queue".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Glob, Grep
 version: 1.15.0
 license: MIT

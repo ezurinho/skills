@@ -1,8 +1,6 @@
 ---
 name: crop-farming-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a crop farmer and agronomist needs a case conference & meeting notes for food companies, markets and land owners in farms and fields.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a crop farmer and agronomist needs a case conference & meeting notes for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

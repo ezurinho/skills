@@ -1,5 +1,5 @@
 ---
-name: SEC-066-disa-stig-compliance-checker
+name: disa-stig-compliance-checker
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

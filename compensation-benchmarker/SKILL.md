@@ -1,5 +1,5 @@
 ---
-name: HR-041-compensation-benchmarker
+name: compensation-benchmarker
 description: "Generated Generative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

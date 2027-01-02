@@ -2,7 +2,7 @@
 name: demand-forecasting
 description: "Predict future inventory needs using historical sales data, seasonal trends, and reorder points to prevent stockouts and overstock"
 category: business-operations
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [demand-forecasting, inventory-planning, seasonality, sales-history, reorder-points, stockout-prevention]

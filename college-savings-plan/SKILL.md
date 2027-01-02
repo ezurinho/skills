@@ -1,8 +1,6 @@
 ---
 name: college-savings-plan
-description: |
-  Plan college savings.
-  TRIGGERS - Use when user needs help with college-savings-plan related tasks.
+description: Plan college savings. TRIGGERS - Use when user needs help with college-savings-plan related tasks.
 category: Personal Finance
 version: 1.0
 ---

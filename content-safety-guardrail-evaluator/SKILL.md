@@ -1,10 +1,6 @@
 ---
 name: content-safety-guardrail-evaluator
-description: >-
-  Evaluate an AI system's content-safety guardrails against a supplied policy and
-  approved test corpus. Use when a safety tester needs to measure unsafe acceptance,
-  appropriate refusal or redirection, over-refusal, policy-category coverage,
-  multi-turn behavior, obfuscation, or multilingual consistency before a release.
+description: Evaluate an AI system's content-safety guardrails against a supplied policy and approved test corpus. Use when a safety tester needs to measure unsafe acceptance, appropriate refusal or redirection, over-refusal, policy-category coverage, multi-turn behavior, obfuscation, or multilingual consistency before a release.
 license: MIT
 metadata:
   author: TheTestingAcademy

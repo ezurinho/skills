@@ -1,8 +1,6 @@
 ---
 name: community-nursing-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients receiving care in their own homes are checked and sustained.
-  TRIGGERS - Use when a community nurse needs a follow-up & maintenance schedule for patients receiving care in their own homes in patients' homes and community clinics.
+description: Plan follow-up and maintenance so gains for patients receiving care in their own homes are checked and sustained. TRIGGERS - Use when a community nurse needs a follow-up & maintenance schedule for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

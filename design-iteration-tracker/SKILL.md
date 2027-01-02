@@ -1,14 +1,6 @@
 ---
 name: design-iteration-tracker
-description: >
-  Track what changed, why it changed, and what the result was. Prevent circular
-  design and build institutional memory. Use this skill when: (1) logging design
-  decisions with rationale and supporting data, (2) detecting when a proposed
-  change moves back toward a previously rejected state, (3) tracking the impact
-  chain of changes across systems, (4) maintaining version history of key design
-  parameters, (5) building a searchable history of design evolution,
-  (6) onboarding new team members who need to understand why things are the way
-  they are. Medium-agnostic — works for digital, tabletop, and hybrid games.
+description: "Track what changed, why it changed, and what the result was. Prevent circular design and build institutional memory. Use this skill when: (1) logging design decisions with rationale and supporting data, (2) detecting when a proposed change moves back toward a previously rejected state, (3) tracking the impact chain of changes across systems, (4) maintaining version history of key design parameters, (5) building a searchable history of design evolution, (6) onboarding new team members who need to understand why things are the way they are. Medium-agnostic — works for digital, tabletop, and hybrid games."
 category: game-development
 author: SDF-01
 license: MIT

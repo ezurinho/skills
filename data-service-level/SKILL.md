@@ -1,8 +1,6 @@
 ---
 name: data-service-level
-description: |
-  Design data service levels.
-  TRIGGERS - Use when user needs help with data-service-level related tasks.
+description: Design data service levels. TRIGGERS - Use when user needs help with data-service-level related tasks.
 category: Data & Analytics
 version: 1.0
 ---

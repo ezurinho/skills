@@ -1,8 +1,6 @@
 ---
 name: data-governance-framework
-description: |
-  Build data governance frameworks with policies.
-  TRIGGERS - Use when user needs help with data-governance-framework related tasks.
+description: Build data governance frameworks with policies. TRIGGERS - Use when user needs help with data-governance-framework related tasks.
 category: Data & Analytics
 version: 1.0
 ---

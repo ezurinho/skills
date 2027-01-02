@@ -1,8 +1,6 @@
 ---
 name: demand-response-program
-description: |
-  Design demand response programs with incentives.
-  TRIGGERS - Use when user needs help with demand-response-program related tasks.
+description: Design demand response programs with incentives. TRIGGERS - Use when user needs help with demand-response-program related tasks.
 category: Energy
 version: 1.0
 ---

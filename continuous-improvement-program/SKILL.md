@@ -1,8 +1,6 @@
 ---
 name: continuous-improvement-program
-description: |
-  Design continuous improvement programs.
-  TRIGGERS - Use when user needs help with continuous-improvement-program related tasks.
+description: Design continuous improvement programs. TRIGGERS - Use when user needs help with continuous-improvement-program related tasks.
 category: Manufacturing
 version: 1.0
 ---

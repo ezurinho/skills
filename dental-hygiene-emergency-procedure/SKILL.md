@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-emergency-procedure
-description: |
-  Respond to emergencies in a dental practice calmly, in role and in the right order.
-  TRIGGERS - Use when a dental hygienist needs a emergency response procedure for patients needing preventive oral care and gum treatment in a dental practice.
+description: Respond to emergencies in a dental practice calmly, in role and in the right order. TRIGGERS - Use when a dental hygienist needs a emergency response procedure for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-client-explanation
-description: |
-  Explain complex criminal defence solicitor matters to clients accused of criminal offences in plain, honest language.
-  TRIGGERS - Use when a criminal defence solicitor needs a client explanation & communication guide for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Explain complex criminal defence solicitor matters to clients accused of criminal offences in plain, honest language. TRIGGERS - Use when a criminal defence solicitor needs a client explanation & communication guide for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

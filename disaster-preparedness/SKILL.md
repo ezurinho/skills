@@ -1,8 +1,6 @@
 ---
 name: disaster-preparedness
-description: |
-  Create disaster preparedness plans with response.
-  TRIGGERS - Use when user needs help with disaster-preparedness related tasks.
+description: Create disaster preparedness plans with response. TRIGGERS - Use when user needs help with disaster-preparedness related tasks.
 category: Government
 version: 1.0
 ---

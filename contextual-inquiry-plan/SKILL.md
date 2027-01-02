@@ -1,8 +1,6 @@
 ---
 name: contextual-inquiry-plan
-description: |
-  Plan contextual inquiry research.
-  TRIGGERS - Use when user needs help with contextual-inquiry-plan related tasks.
+description: Plan contextual inquiry research. TRIGGERS - Use when user needs help with contextual-inquiry-plan related tasks.
 category: UX Design
 version: 1.0
 ---

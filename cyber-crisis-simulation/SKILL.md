@@ -1,8 +1,6 @@
 ---
 name: cyber-crisis-simulation
-description: |
-  Design cyber crisis simulations.
-  TRIGGERS - Use when user needs help with cyber-crisis-simulation related tasks.
+description: Design cyber crisis simulations. TRIGGERS - Use when user needs help with cyber-crisis-simulation related tasks.
 category: Cybersecurity
 version: 1.0
 ---

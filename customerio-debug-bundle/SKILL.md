@@ -1,16 +1,11 @@
 ---
 name: customerio-debug-bundle
-description: 'Collect Customer.io debug evidence for support tickets.
+description: "'Collect Customer.io debug evidence for support tickets. Use when creating support requests, investigating delivery failures, or documenting integration issues. Trigger: \"customer.io debug\", \"customer.io support ticket\", \"collect customer.io logs\", \"customer.io diagnostics\". '"
 
-  Use when creating support requests, investigating delivery
 
-  failures, or documenting integration issues.
 
-  Trigger: "customer.io debug", "customer.io support ticket",
 
-  "collect customer.io logs", "customer.io diagnostics".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*), Bash(npx:*)
 version: 1.15.0
 license: MIT

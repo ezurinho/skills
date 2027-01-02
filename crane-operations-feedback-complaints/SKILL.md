@@ -1,8 +1,6 @@
 ---
 name: crane-operations-feedback-complaints
-description: |
-  Collect feedback from construction and industrial clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a crane operator needs a feedback & complaints handling for construction and industrial clients in construction and industrial sites.
+description: Collect feedback from construction and industrial clients and handle complaints fairly and visibly. TRIGGERS - Use when a crane operator needs a feedback & complaints handling for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

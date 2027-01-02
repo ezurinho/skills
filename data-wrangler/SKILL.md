@@ -1,11 +1,6 @@
 ---
 name: data-wrangler
-description: >
-  Production-grade tabular data manipulation using pandas & openpyxl. This skill should be used
-  when editing, creating, filtering, sorting, merging, pivoting, deduplicating, validating, or
-  transforming CSV, Excel (xlsx/xls), JSON, Parquet, or TSV files. Supports 18 operations via
-  CLI scripts, advanced Excel formatting (multi-sheet, freeze, auto-filter, validation, styling),
-  and file-converter integration for format pipelines.
+description: Production-grade tabular data manipulation using pandas & openpyxl. This skill should be used when editing, creating, filtering, sorting, merging, pivoting, deduplicating, validating, or transforming CSV, Excel (xlsx/xls), JSON, Parquet, or TSV files. Supports 18 operations via CLI scripts, advanced Excel formatting (multi-sheet, freeze, auto-filter, validation, styling), and file-converter integration for format pipelines.
 author: George Khananaev
 ---
 

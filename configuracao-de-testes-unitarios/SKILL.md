@@ -1,18 +1,8 @@
 ---
 name: configuracao-de-testes-unitarios
-description: >
-  Orienta a configuração de testes unitários e de cobertura de um projeto. Faz um diagnóstico
-  somente leitura (linguagem principal, gerenciador de pacotes, versão da linguagem, Docker,
-  testes existentes e padrão de teste) e entrega um plano próprio para o projeto, com o comando,
-  o lugar onde roda e a forma de conferir cada item, incluindo a cobertura sem meta e um teste de
-  fumaça no padrão AAA.
+description: Orienta a configuração de testes unitários e de cobertura de um projeto. Faz um diagnóstico somente leitura (linguagem principal, gerenciador de pacotes, versão da linguagem, Docker, testes existentes e padrão de teste) e entrega um plano próprio para o projeto, com o comando, o lugar onde roda e a forma de conferir cada item, incluindo a cobertura sem meta e um teste de fumaça no padrão AAA. Use quando o pedido for configurar, montar ou ajustar testes unitários ou cobertura, rodar testes dentro de contêiner ou descobrir como executar os testes de um projeto, inclusive legado sem nenhum teste. Não usar para pipeline de integração contínua, meta de cobertura, implementação, correção de defeito ou revisão de código.
 
-  Use quando o pedido for configurar, montar ou ajustar testes unitários ou cobertura, rodar
-  testes dentro de contêiner ou descobrir como executar os testes de um projeto, inclusive legado
-  sem nenhum teste.
 
-  Não usar para pipeline de integração contínua, meta de cobertura, implementação, correção de
-  defeito ou revisão de código.
 ---
 
 # configuracao-de-testes-unitarios

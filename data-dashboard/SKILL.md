@@ -1,8 +1,6 @@
 ---
 name: data-dashboard
-description: |
-  Create visual data dashboards with charts, KPIs, and insights.
-  TRIGGERS - Use when user wants a dashboard, data visualization, or metrics overview.
+description: Create visual data dashboards with charts, KPIs, and insights. TRIGGERS - Use when user wants a dashboard, data visualization, or metrics overview.
 ---
 
 # Data Dashboard Creator

@@ -1,10 +1,6 @@
 ---
 name: decision-heuristics
-description: |
-  当用户在重大选择上纠结（换工作/买房/搬城/合伙/结婚）、列了利弊表还是拿不定主意时调用。
-  核心理念: 无法决定就答否; 三个重大决定(住哪/和谁/做什么)值得花一两年; 两个均等选择选短期更痛苦的路。
-  不适用于: 日常琐碎选择（晚饭吃什么）、信息查询。
-  Triggers: 纠结/拿不定主意/要不要/该不该/利弊/decision/hesitate/should I
+description: "当用户在重大选择上纠结（换工作/买房/搬城/合伙/结婚）、列了利弊表还是拿不定主意时调用。 核心理念: 无法决定就答否; 三个重大决定(住哪/和谁/做什么)值得花一两年; 两个均等选择选短期更痛苦的路。 不适用于: 日常琐碎选择（晚饭吃什么）、信息查询。 Triggers: 纠结/拿不定主意/要不要/该不该/利弊/decision/hesitate/should I"
 source_book: 《纳瓦尔宝典：财富与幸福指南》 纳瓦尔·拉维坎特
 source_chapter: 第一章·财富 / 第二节 培养判断力 / 如果你无法下决定就回答否
 tags: [decision, heuristics, career, life-choice]

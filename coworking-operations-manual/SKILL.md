@@ -1,8 +1,6 @@
 ---
 name: coworking-operations-manual
-description: |
-  Write coworking operations.
-  TRIGGERS - Use when user needs help with coworking-operations-manual related tasks.
+description: Write coworking operations. TRIGGERS - Use when user needs help with coworking-operations-manual related tasks.
 category: Coworking
 version: 1.0
 ---

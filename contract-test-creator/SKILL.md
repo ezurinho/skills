@@ -1,14 +1,9 @@
 ---
 name: contract-test-creator
-description: 'Create contract test creator operations. Auto-activating skill for Test
-  Automation.
+description: "'Create contract test creator operations. Auto-activating skill for Test Automation. Triggers on: contract test creator, contract test creator Part of the Test Automation skill category. Use when writing or running tests. Trigger with phrases like \"contract test creator\", \"contract creator\", \"contract\". '"
 
-  Triggers on: contract test creator, contract test creator
 
-  Part of the Test Automation skill category. Use when writing or running tests. Trigger
-  with phrases like "contract test creator", "contract creator", "contract".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

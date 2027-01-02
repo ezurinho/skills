@@ -1,12 +1,6 @@
 ---
 name: design-system-governor
-description: |
-  This skill should be used after visual-spec-review passes and before
-  OpenSpec UI update or frontend implementation. It expands screenshot-derived
-  visual specs into a production design system by adding interaction states,
-  responsive behavior, accessibility rules, UX checklist, and implementation
-  constraints without overriding UI type, layout paradigm, component tree,
-  rejected assumptions, or asset strategy.
+description: This skill should be used after visual-spec-review passes and before OpenSpec UI update or frontend implementation. It expands screenshot-derived visual specs into a production design system by adding interaction states, responsive behavior, accessibility rules, UX checklist, and implementation constraints without overriding UI type, layout paradigm, component tree, rejected assumptions, or asset strategy.
 argument-hint: "[visual-spec-directory]"
 ---
 

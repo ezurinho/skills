@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-quality-audit
-description: |
-  Audit the quality of conservation architect work in historic buildings and design studios and drive measurable improvement.
-  TRIGGERS - Use when a conservation architect needs a quality audit for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Audit the quality of conservation architect work in historic buildings and design studios and drive measurable improvement. TRIGGERS - Use when a conservation architect needs a quality audit for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

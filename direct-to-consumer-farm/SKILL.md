@@ -1,8 +1,6 @@
 ---
 name: direct-to-consumer-farm
-description: |
-  Design direct-to-consumer sales strategies for farms.
-  TRIGGERS - Use when user needs help with direct-to-consumer-farm related tasks.
+description: Design direct-to-consumer sales strategies for farms. TRIGGERS - Use when user needs help with direct-to-consumer-farm related tasks.
 category: Agriculture
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: company-announcement
-description: |
-  Write company announcements for product launches, changes, and milestones.
-  TRIGGERS - Use when user needs help with company-announcement related tasks.
+description: Write company announcements for product launches, changes, and milestones. TRIGGERS - Use when user needs help with company-announcement related tasks.
 category: Content Creation
 version: 1.0
 ---

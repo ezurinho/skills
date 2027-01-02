@@ -1,16 +1,11 @@
 ---
 name: documenso-migration-deep-dive
-description: 'Execute comprehensive Documenso migration strategies for platform switches.
+description: "'Execute comprehensive Documenso migration strategies for platform switches. Use when migrating from other signing platforms, re-platforming to Documenso, or performing major infrastructure changes. Trigger with phrases like \"migrate to documenso\", \"documenso migration\", \"switch to documenso\", \"documenso replatform\", \"replace docusign\". '"
 
-  Use when migrating from other signing platforms, re-platforming to Documenso,
 
-  or performing major infrastructure changes.
 
-  Trigger with phrases like "migrate to documenso", "documenso migration",
 
-  "switch to documenso", "documenso replatform", "replace docusign".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*)
 version: 1.15.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: counselling-services-risk-assessment
-description: |
-  Identify, score and control the risks in work for individuals seeking psychological support in clinics, schools, workplaces and online.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a risk assessment for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Identify, score and control the risks in work for individuals seeking psychological support in clinics, schools, workplaces and online. TRIGGERS - Use when a counsellor and psychotherapist needs a risk assessment for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

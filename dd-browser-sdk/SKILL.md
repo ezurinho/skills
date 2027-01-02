@@ -1,9 +1,6 @@
 ---
 name: dd-browser-sdk
-description: >
-  Datadog Browser SDK — RUM, Logs, Session Replay, profiling, product analytics, and error tracking
-  setup, configuration, and migration. Use when upgrading Browser SDK versions, setting up RUM or
-  Logs, or troubleshooting browser-side Datadog instrumentation.
+description: Datadog Browser SDK — RUM, Logs, Session Replay, profiling, product analytics, and error tracking setup, configuration, and migration. Use when upgrading Browser SDK versions, setting up RUM or Logs, or troubleshooting browser-side Datadog instrumentation.
 metadata:
   version: "1.0.0"
   author: datadog-labs

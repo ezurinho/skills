@@ -1,8 +1,6 @@
 ---
 name: crop-farming-stakeholder-presentation
-description: |
-  Present crop farmer and agronomist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a crop farmer and agronomist needs a stakeholder presentation for food companies, markets and land owners in farms and fields.
+description: Present crop farmer and agronomist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a crop farmer and agronomist needs a stakeholder presentation for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

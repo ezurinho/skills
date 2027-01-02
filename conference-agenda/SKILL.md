@@ -1,8 +1,6 @@
 ---
 name: conference-agenda
-description: |
-  Create conference agendas with sessions and breaks.
-  TRIGGERS - Use when user needs help with conference-agenda related tasks.
+description: Create conference agendas with sessions and breaks. TRIGGERS - Use when user needs help with conference-agenda related tasks.
 category: Hospitality
 version: 1.0
 ---

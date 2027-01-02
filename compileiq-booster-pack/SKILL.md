@@ -1,14 +1,6 @@
 ---
 name: compileiq-booster-pack
-description: >
-  Use BEFORE running a full CompileIQ search. Walks through downloading a
-  Booster Pack from NVIDIA/CompileIQ GitHub Releases, applying ACF candidates
-  one at a time to the user's compiler (raw PTXAS, NVCC, Triton, Helion,
-  FlashInfer), and keeping only candidates that compile, pass correctness,
-  and beat the no-ACF baseline. Includes the mandatory Debug-pack O0/O3
-  ACF-injection canary that proves the ACF is reaching PTXAS. Triggers on
-  "booster pack", "ACF", "apply-controls", "speed up without searching",
-  "helion fp8", "flashinfer batch decode", "debug pack".
+description: Use BEFORE running a full CompileIQ search. Walks through downloading a Booster Pack from NVIDIA/CompileIQ GitHub Releases, applying ACF candidates one at a time to the user's compiler (raw PTXAS, NVCC, Triton, Helion, FlashInfer), and keeping only candidates that compile, pass correctness, and beat the no-ACF baseline. Includes the mandatory Debug-pack O0/O3 ACF-injection canary that proves the ACF is reaching PTXAS. Triggers on "booster pack", "ACF", "apply-controls", "speed up without searching", "helion fp8", "flashinfer batch decode", "debug pack".
 when_to_use: |
   - Workload is close to a published pack (Helion FP8 quant / causal
     depthwise conv / Gated DeltaNet fwd; FlashInfer BatchDecode is a known

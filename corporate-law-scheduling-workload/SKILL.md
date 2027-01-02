@@ -1,8 +1,6 @@
 ---
 name: corporate-law-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a corporate solicitor in a commercial law firm.
-  TRIGGERS - Use when a corporate solicitor needs a scheduling & workload management for companies, directors and investors in a commercial law firm.
+description: Plan schedules, caseloads and turnaround times for a corporate solicitor in a commercial law firm. TRIGGERS - Use when a corporate solicitor needs a scheduling & workload management for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

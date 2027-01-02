@@ -1,8 +1,6 @@
 ---
 name: dental-compliance
-description: |
-  Guide dental practice compliance requirements.
-  TRIGGERS - Use when user needs help with dental-compliance related tasks.
+description: Guide dental practice compliance requirements. TRIGGERS - Use when user needs help with dental-compliance related tasks.
 category: Dental
 version: 1.0
 ---

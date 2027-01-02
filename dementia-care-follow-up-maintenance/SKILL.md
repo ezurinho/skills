@@ -1,8 +1,6 @@
 ---
 name: dementia-care-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for people living with dementia and their families are checked and sustained.
-  TRIGGERS - Use when a dementia care specialist needs a follow-up & maintenance schedule for people living with dementia and their families in care homes, hospitals and homes.
+description: Plan follow-up and maintenance so gains for people living with dementia and their families are checked and sustained. TRIGGERS - Use when a dementia care specialist needs a follow-up & maintenance schedule for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

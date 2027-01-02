@@ -1,8 +1,6 @@
 ---
 name: developer-documentation
-description: |
-  Write developer documentation with tutorials.
-  TRIGGERS - Use when user needs help with developer-documentation related tasks.
+description: Write developer documentation with tutorials. TRIGGERS - Use when user needs help with developer-documentation related tasks.
 category: Content Creation
 version: 1.0
 ---

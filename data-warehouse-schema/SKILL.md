@@ -1,8 +1,6 @@
 ---
 name: data-warehouse-schema
-description: |
-  Design data warehouse schemas with fact tables and dimensions.
-  TRIGGERS - Use when user needs help with data-warehouse-schema related tasks.
+description: Design data warehouse schemas with fact tables and dimensions. TRIGGERS - Use when user needs help with data-warehouse-schema related tasks.
 category: AI & Automation
 version: 1.0
 ---

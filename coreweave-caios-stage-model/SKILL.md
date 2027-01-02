@@ -1,9 +1,6 @@
 ---
 name: coreweave-caios-stage-model
-description: Plan CAIOS model transfers and verify exact object sizes, checksums and
-  prefix ownership from supplied evidence. Use when reviewing CoreWeave caios stage
-  model or checking supplied operational evidence. Trigger with "coreweave caios stage
-  model".
+description: Plan CAIOS model transfers and verify exact object sizes, checksums and prefix ownership from supplied evidence. Use when reviewing CoreWeave caios stage model or checking supplied operational evidence. Trigger with "coreweave caios stage model".
 allowed-tools: Read, Write, Edit, Bash(python3:*), Grep
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

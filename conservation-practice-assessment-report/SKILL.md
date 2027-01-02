@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-assessment-report
-description: |
-  Assess landowners, visitors and conservation charities and write a defensible findings report as a conservation officer.
-  TRIGGERS - Use when a conservation officer needs a assessment & findings report for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Assess landowners, visitors and conservation charities and write a defensible findings report as a conservation officer. TRIGGERS - Use when a conservation officer needs a assessment & findings report for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

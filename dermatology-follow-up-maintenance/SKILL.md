@@ -1,8 +1,6 @@
 ---
 name: dermatology-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients with skin, hair and nail conditions are checked and sustained.
-  TRIGGERS - Use when a dermatologist needs a follow-up & maintenance schedule for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Plan follow-up and maintenance so gains for patients with skin, hair and nail conditions are checked and sustained. TRIGGERS - Use when a dermatologist needs a follow-up & maintenance schedule for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

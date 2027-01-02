@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a commercial diver needs a case conference & meeting notes for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a commercial diver needs a case conference & meeting notes for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

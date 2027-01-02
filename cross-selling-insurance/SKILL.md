@@ -1,8 +1,6 @@
 ---
 name: cross-selling-insurance
-description: |
-  Design cross-selling strategies for insurance products.
-  TRIGGERS - Use when user needs help with cross-selling-insurance related tasks.
+description: Design cross-selling strategies for insurance products. TRIGGERS - Use when user needs help with cross-selling-insurance related tasks.
 category: Insurance
 version: 1.0
 ---

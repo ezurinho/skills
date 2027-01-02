@@ -1,7 +1,12 @@
 ---
 name: cowork-folder-organizer
 description: Cowork-style cleanup of a messy folder or shared drive -- classifies every file, proposes a target structure, renames to a consistent convention, deduplicates, and writes an index. Use on Downloads, Desktop, client folders, or team shared drives.
-tools: Read, Glob, Grep, Write, Bash
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Bash
 model: inherit
 ---
 

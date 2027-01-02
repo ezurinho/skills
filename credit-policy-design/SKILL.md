@@ -1,8 +1,6 @@
 ---
 name: credit-policy-design
-description: |
-  Design credit policies.
-  TRIGGERS - Use when user needs help with credit-policy-design related tasks.
+description: Design credit policies. TRIGGERS - Use when user needs help with credit-policy-design related tasks.
 category: Finance
 version: 1.0
 ---

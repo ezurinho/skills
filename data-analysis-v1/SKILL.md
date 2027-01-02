@@ -1,5 +1,5 @@
 ---
-name: data-analysis
+name: data-analysis-v1
 description: 数据分析技能。当用户上传 Excel(.xlsx、.xls) 或 CSV 文件并要求分析时使用，读取数据，执行基础统计分析，输出中文结论。
 ---
 

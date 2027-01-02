@@ -1,14 +1,6 @@
 ---
-name: raptor-loop-hunt
-description: >-
-  Autonomous, looping, multi-altitude security vulnerability hunting for source code using RAPTOR's
-  inventory-first generate-judge-verify methodology. Use by default when the user points to a repo,
-  service, app, module, or directory and asks to audit, pentest, security-review, find bugs, or find
-  anything exploitable. Depth cues such as go deep, find every bug, exhaustive, maximum coverage,
-  keep hunting, verified not guessed, auto-research, or file/function-by-function strengthen the
-  match, but a plain source-code security audit also qualifies. Do not use for webserver/config-only
-  audits, one known-CVE reproduction, a one-file/function sanity check, dependency/SCA lookup, PR or
-  style review, debugging one specific crash, or attack-surface mapping without vulnerability hunting.
+name: dinosn__raptor-loop-hunt
+description: Autonomous, looping, multi-altitude security vulnerability hunting for source code using RAPTOR's inventory-first generate-judge-verify methodology. Use by default when the user points to a repo, service, app, module, or directory and asks to audit, pentest, security-review, find bugs, or find anything exploitable. Depth cues such as go deep, find every bug, exhaustive, maximum coverage, keep hunting, verified not guessed, auto-research, or file/function-by-function strengthen the match, but a plain source-code security audit also qualifies. Do not use for webserver/config-only audits, one known-CVE reproduction, a one-file/function sanity check, dependency/SCA lookup, PR or style review, debugging one specific crash, or attack-surface mapping without vulnerability hunting.
 ---
 
 # RAPTOR Auto-Research Vuln Hunt

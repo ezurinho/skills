@@ -1,8 +1,6 @@
 ---
 name: dental-insurance-guide
-description: |
-  Guide dental insurance billing and coding.
-  TRIGGERS - Use when user needs help with dental-insurance-guide related tasks.
+description: Guide dental insurance billing and coding. TRIGGERS - Use when user needs help with dental-insurance-guide related tasks.
 category: Dental
 version: 1.0
 ---

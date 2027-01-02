@@ -1,8 +1,6 @@
 ---
 name: cs-risk-mitigation
-description: |
-  Design churn risk mitigation plans.
-  TRIGGERS - Use when user needs help with cs-risk-mitigation related tasks.
+description: Design churn risk mitigation plans. TRIGGERS - Use when user needs help with cs-risk-mitigation related tasks.
 category: Customer Success
 version: 1.0
 ---

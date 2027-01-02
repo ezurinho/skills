@@ -1,8 +1,6 @@
 ---
 name: dietetics-emergency-procedure
-description: |
-  Respond to emergencies in hospital wards, clinics and community settings calmly, in role and in the right order.
-  TRIGGERS - Use when a dietitian needs a emergency response procedure for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Respond to emergencies in hospital wards, clinics and community settings calmly, in role and in the right order. TRIGGERS - Use when a dietitian needs a emergency response procedure for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-guide
-description: |
-  Guide customs brokerage processes.
-  TRIGGERS - Use when user needs help with customs-brokerage-guide related tasks.
+description: Guide customs brokerage processes. TRIGGERS - Use when user needs help with customs-brokerage-guide related tasks.
 category: Logistics
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: crop-farming-progress-review
-description: |
-  Review progress for food companies, markets and land owners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a crop farmer and agronomist needs a progress review & adjustment for food companies, markets and land owners in farms and fields.
+description: Review progress for food companies, markets and land owners against their plan and adjust it with evidence. TRIGGERS - Use when a crop farmer and agronomist needs a progress review & adjustment for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

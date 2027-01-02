@@ -1,8 +1,6 @@
 ---
 name: destination-marketing
-description: |
-  Create destination marketing strategies with campaigns.
-  TRIGGERS - Use when user needs help with destination-marketing related tasks.
+description: Create destination marketing strategies with campaigns. TRIGGERS - Use when user needs help with destination-marketing related tasks.
 category: Travel
 version: 1.0
 ---

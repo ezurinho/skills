@@ -1,8 +1,6 @@
 ---
 name: dental-sop-manual
-description: |
-  Write SOPs for dental office operations.
-  TRIGGERS - Use when user needs help with dental-sop-manual related tasks.
+description: Write SOPs for dental office operations. TRIGGERS - Use when user needs help with dental-sop-manual related tasks.
 category: Dental
 version: 1.0
 ---

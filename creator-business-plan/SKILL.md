@@ -1,8 +1,6 @@
 ---
 name: creator-business-plan
-description: |
-  Plan creator businesses.
-  TRIGGERS - Use when user needs help with creator-business-plan related tasks.
+description: Plan creator businesses. TRIGGERS - Use when user needs help with creator-business-plan related tasks.
 category: Creator Economy
 version: 1.0
 ---

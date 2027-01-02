@@ -1,8 +1,6 @@
 ---
 name: content-roi-calculator
-description: |
-  Calculate content ROI.
-  TRIGGERS - Use when user needs help with content-roi-calculator related tasks.
+description: Calculate content ROI. TRIGGERS - Use when user needs help with content-roi-calculator related tasks.
 category: Content Creation
 version: 1.0
 ---

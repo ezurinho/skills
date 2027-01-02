@@ -1,17 +1,12 @@
 ---
 name: decide-visa-type-zh-cn-torlyai
 title: /decide-visa-type
-description: '为法国之旅选择正确申根签证类型的向导 — A 类（机场过境）、C 类
+description: "'为法国之旅选择正确申根签证类型的向导 — A 类（机场过境）、C 类 （短期，最多 90 天）、D 类（长期，90+ 天）、单次 vs 多次入境、 旅游/商务/探亲/留学、以及是否在法国领事或别处申请（多国行程的 负责领事规则）。当用户不确定该申哪个签证、或问\"单次还是多次\"、 \"哪个签证类型\"、或在做涉及多个申根国的复杂行程时使用。 (Schengen-master 技能)'"
 
-  （短期，最多 90 天）、D 类（长期，90+ 天）、单次 vs 多次入境、
 
-  旅游/商务/探亲/留学、以及是否在法国领事或别处申请（多国行程的
 
-  负责领事规则）。当用户不确定该申哪个签证、或问"单次还是多次"、
 
-  "哪个签证类型"、或在做涉及多个申根国的复杂行程时使用。
 
-  (Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/decide-visa-type
 license: MIT

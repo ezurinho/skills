@@ -1,8 +1,6 @@
 ---
 name: community-launch-plan
-description: |
-  Plan community launches with platform selection, seeding strategy, and growth tactics.
-  TRIGGERS - Use when user needs help with community-launch-plan related tasks.
+description: Plan community launches with platform selection, seeding strategy, and growth tactics. TRIGGERS - Use when user needs help with community-launch-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

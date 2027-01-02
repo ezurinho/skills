@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-incident-report
-description: |
-  Respond to, record and learn from incidents involving offshore, construction and salvage clients in underwater work sites and support vessels.
-  TRIGGERS - Use when a commercial diver needs a incident reporting & response for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Respond to, record and learn from incidents involving offshore, construction and salvage clients in underwater work sites and support vessels. TRIGGERS - Use when a commercial diver needs a incident reporting & response for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-service-plan
-description: |
-  Design a realistic, measurable service plan for importers and exporters as a customs broker.
-  TRIGGERS - Use when a customs broker needs a service plan design for importers and exporters in customs offices and freight operations.
+description: Design a realistic, measurable service plan for importers and exporters as a customs broker. TRIGGERS - Use when a customs broker needs a service plan design for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

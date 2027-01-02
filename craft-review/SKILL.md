@@ -1,18 +1,7 @@
 ---
 name: craft-review
-description: >-
-  Prepara la revisión de código de la tarea en la que estás trabajando: por defecto devuelve un
-  prompt de code review en inglés listo para pegar (con modelo, effort y ultracode recomendados),
-  y ejecuta esa misma review aquí si se lo pides. Sirve para cualquier repo git: la rama base, el
-  diff y los checks salen del propio proyecto.
+description: "Prepara la revisión de código de la tarea en la que estás trabajando: por defecto devuelve un prompt de code review en inglés listo para pegar (con modelo, effort y ultracode recomendados), y ejecuta esa misma review aquí si se lo pides. Sirve para cualquier repo git: la rama base, el diff y los checks salen del propio proyecto. Usa este skill cuando el usuario pida revisar su trabajo antes de subirlo: \"/craft-review\", \"créame una skill/prompt para codereview de esta tarea\", \"revísame esto antes de subir\", \"prompt de review para esta rama\", \"¿esto se puede subir?\", \"pásale una review a lo que he hecho\". Aplica en español e inglés. NO lo uses para revisar una PR/MR ya abierta en el forge (eso es `review-mr`, o `/code-review-gitlab` si existe ese comando y quiere un único comentario publicado de una vez), ni para auditar un repo entero (`auditoria-integral`), ni cuando pida escribir código: entonces haz la tarea."
 
-  Usa este skill cuando el usuario pida revisar su trabajo antes de subirlo: "/craft-review",
-  "créame una skill/prompt para codereview de esta tarea", "revísame esto antes de subir", "prompt
-  de review para esta rama", "¿esto se puede subir?", "pásale una review a lo que he hecho". Aplica
-  en español e inglés. NO lo uses para revisar una PR/MR ya abierta en el forge (eso es
-  `review-mr`, o `/code-review-gitlab` si existe ese comando y quiere un único comentario publicado
-  de una vez), ni para auditar un repo entero (`auditoria-integral`), ni cuando pida escribir
-  código: entonces haz la tarea.
 ---
 
 # Craft Review

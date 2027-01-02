@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-intake-assessment
-description: |
-  Run a structured intake and initial assessment for people with disabilities and their families in homes, day services and community settings.
-  TRIGGERS - Use when a disability support worker needs a intake & initial assessment for people with disabilities and their families in homes, day services and community settings.
+description: Run a structured intake and initial assessment for people with disabilities and their families in homes, day services and community settings. TRIGGERS - Use when a disability support worker needs a intake & initial assessment for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

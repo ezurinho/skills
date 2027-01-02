@@ -1,11 +1,6 @@
 ---
 name: deslopify
-description: >
-  Editorial guide and rewriting workflow for removing AI cliches, tropes, and
-  formulaic filler from prose. Flags overused vocabulary (such as delve,
-  tapestry, seamlessly), negative parallelism, dramatic countdowns, reasoning
-  throat-clearing, and fractal summaries while preserving the author's voice.
-  Activate when auditing prose for AI tells or polishing drafts to read naturally.
+description: Editorial guide and rewriting workflow for removing AI cliches, tropes, and formulaic filler from prose. Flags overused vocabulary (such as delve, tapestry, seamlessly), negative parallelism, dramatic countdowns, reasoning throat-clearing, and fractal summaries while preserving the author's voice. Activate when auditing prose for AI tells or polishing drafts to read naturally.
 license: Apache-2.0
 metadata:
   category: writing

@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-new-client-onboarding
-description: |
-  Onboard offshore, construction and salvage clients smoothly into a commercial diver's service in underwater work sites and support vessels.
-  TRIGGERS - Use when a commercial diver needs a new client onboarding pack for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Onboard offshore, construction and salvage clients smoothly into a commercial diver's service in underwater work sites and support vessels. TRIGGERS - Use when a commercial diver needs a new client onboarding pack for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

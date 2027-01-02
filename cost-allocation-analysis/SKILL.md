@@ -2,7 +2,7 @@
 name: cost-allocation-analysis
 description: "Allocate COGS, shipping, marketing, and overhead costs across products, channels, and orders to calculate true per-unit and per-order profitability"
 category: data-analytics
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [cost-allocation, profitability, cogs, gross-margin, contribution-margin, overhead, unit-economics, analytics, sql]

@@ -1,10 +1,6 @@
 ---
 name: docmost-authoring
-description: >-
-  Create and update wiki-like Docmost pages: research, marketing and other
-  documents not tied to a code change, and maintain existing Work pages. Never
-  use it for code-related plans, HLDs or recaps: those live in the Plan app
-  (Plan MCP), and a request from the Plan app's side panel is a Plan request.
+description: "Create and update wiki-like Docmost pages: research, marketing and other documents not tied to a code change, and maintain existing Work pages. Never use it for code-related plans, HLDs or recaps: those live in the Plan app (Plan MCP), and a request from the Plan app's side panel is a Plan request."
 ---
 
 # Docmost pages

@@ -1,15 +1,6 @@
 ---
 name: context-architecture
-description: >-
-  Audit a codebase and bind every claim it makes about itself to a mechanism that fails when the claim
-  stops being true, so it is legible to people and AI agents. Applies Context Architecture's nine principles: make structure say what
-  the system does, place AGENTS.md at boundaries, codify conventions, and bind every claim the repo
-  makes about itself to a mechanism (compiler, linter, automated tests, review) that fails when the
-  claim stops being true. Works greenfield (a repo born legible) and brownfield (a repo restructured
-  in steps). Use when an agent reimplements code that already exists, invents structure, follows
-  stale or deleted docs, propagates a deprecated pattern, or resolves ambiguity at random, or when
-  asked to make a repository "agent-ready", "AI-legible", or to add or fix AGENTS.md / CLAUDE.md
-  files.
+description: "Audit a codebase and bind every claim it makes about itself to a mechanism that fails when the claim stops being true, so it is legible to people and AI agents. Applies Context Architecture's nine principles: make structure say what the system does, place AGENTS.md at boundaries, codify conventions, and bind every claim the repo makes about itself to a mechanism (compiler, linter, automated tests, review) that fails when the claim stops being true. Works greenfield (a repo born legible) and brownfield (a repo restructured in steps). Use when an agent reimplements code that already exists, invents structure, follows stale or deleted docs, propagates a deprecated pattern, or resolves ambiguity at random, or when asked to make a repository \"agent-ready\", \"AI-legible\", or to add or fix AGENTS.md / CLAUDE.md files."
 license: CC BY 4.0
 metadata:
   source: https://context-architecture.dev

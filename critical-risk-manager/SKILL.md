@@ -1,8 +1,6 @@
 ---
 name: critical-risk-manager
-description: Build or review a bow tie for a critical (fatal) risk — top event, threats,
-  consequences, barriers, escalation factors — then assess critical-control assurance and score
-  residual risk on the risk matrix. NZ/AU. Use before starting any bow tie.
+description: Build or review a bow tie for a critical (fatal) risk — top event, threats, consequences, barriers, escalation factors — then assess critical-control assurance and score residual risk on the risk matrix. NZ/AU. Use before starting any bow tie.
 ---
 
 # Critical Risk Manager

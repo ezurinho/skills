@@ -1,8 +1,6 @@
 ---
 name: counselling-services-assessment-report
-description: |
-  Assess individuals seeking psychological support and write a defensible findings report as a counsellor and psychotherapist.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a assessment & findings report for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Assess individuals seeking psychological support and write a defensible findings report as a counsellor and psychotherapist. TRIGGERS - Use when a counsellor and psychotherapist needs a assessment & findings report for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: competency-framework
-description: |
-  Build competency frameworks for roles and levels.
-  TRIGGERS - Use when user needs help with competency-framework related tasks.
+description: Build competency frameworks for roles and levels. TRIGGERS - Use when user needs help with competency-framework related tasks.
 category: HR & People
 version: 1.0
 ---

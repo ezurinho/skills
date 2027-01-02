@@ -1,15 +1,6 @@
 ---
 name: competitor-prompt-hijacker
-description: >
-  Use this skill whenever a user wants to win AI citations on prompts that competitors currently
-  dominate — whether they say "competitors are getting cited instead of us", "we're losing on these
-  prompts", "how do I outrank [competitor] in AI answers", "find prompts where we should be winning",
-  "create content to beat [competitor]", or any variation where the goal is capturing AI share on
-  prompts a competitor currently owns. This skill pulls competitor visibility data from AI Visibility,
-  identifies the specific prompts where competitors win and Amplitude is absent, clusters them by
-  intent, and produces targeted comparison pages, alternatives content, or rebuttal assets — then
-  pushes drafts to CMS. Trigger on any mention of competitor, prompt hijack, outrank, or "why is
-  [competitor] getting cited instead of us".
+description: Use this skill whenever a user wants to win AI citations on prompts that competitors currently dominate — whether they say "competitors are getting cited instead of us", "we're losing on these prompts", "how do I outrank [competitor] in AI answers", "find prompts where we should be winning", "create content to beat [competitor]", or any variation where the goal is capturing AI share on prompts a competitor currently owns. This skill pulls competitor visibility data from AI Visibility, identifies the specific prompts where competitors win and Amplitude is absent, clusters them by intent, and produces targeted comparison pages, alternatives content, or rebuttal assets — then pushes drafts to CMS. Trigger on any mention of competitor, prompt hijack, outrank, or "why is [competitor] getting cited instead of us".
 ---
 
 # Competitor Prompt Hijacker

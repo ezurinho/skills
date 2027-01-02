@@ -1,11 +1,6 @@
 ---
 name: default-credentials
-description: >
-  Identify and exploit default or weak credentials on web application login forms, admin panels,
-  CMS backends (WordPress wp-admin, Joomla, Drupal), and embedded device management interfaces.
-  Signals include framework fingerprinting (WhatWeb, Wappalyzer, Nikto), exposed admin paths
-  from robots.txt/dirbusting, and weak password policy acceptance of "Password1" or "123456".
-  Tools: Burp Suite Intruder, Hydra, Medusa, OWASP ZAP.
+description: "Identify and exploit default or weak credentials on web application login forms, admin panels, CMS backends (WordPress wp-admin, Joomla, Drupal), and embedded device management interfaces. Signals include framework fingerprinting (WhatWeb, Wappalyzer, Nikto), exposed admin paths from robots.txt/dirbusting, and weak password policy acceptance of \"Password1\" or \"123456\". Tools: Burp Suite Intruder, Hydra, Medusa, OWASP ZAP."
 license: MIT
 compatibility: Designed for Claude Code. Requires Burp Suite, Hydra, or OWASP ZAP.
 metadata:

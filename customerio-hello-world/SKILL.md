@@ -1,16 +1,11 @@
 ---
 name: customerio-hello-world
-description: 'Create a minimal working Customer.io example.
+description: "'Create a minimal working Customer.io example. Use when learning Customer.io basics, testing SDK setup, or creating your first identify + track integration. Trigger: \"customer.io hello world\", \"first customer.io message\", \"test customer.io\", \"customer.io example\", \"customer.io quickstart\". '"
 
-  Use when learning Customer.io basics, testing SDK setup,
 
-  or creating your first identify + track integration.
 
-  Trigger: "customer.io hello world", "first customer.io message",
 
-  "test customer.io", "customer.io example", "customer.io quickstart".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Glob, Grep
 version: 1.15.0
 license: MIT

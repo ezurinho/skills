@@ -1,10 +1,6 @@
 ---
 name: compliance-nis2
-description: >-
-  Prepare EU NIS2 national applicability reviews. Use for NIS2 transposition,
-  essential and important entities, significant incidents and reporting channels to
-  produce a national scope dossier and incident decision tree. Do not use for filing
-  notices, binding legal advice or directing live response.
+description: Prepare EU NIS2 national applicability reviews. Use for NIS2 transposition, essential and important entities, significant incidents and reporting channels to produce a national scope dossier and incident decision tree. Do not use for filing notices, binding legal advice or directing live response.
 license: MIT
 ---
 

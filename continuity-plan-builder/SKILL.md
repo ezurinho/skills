@@ -1,8 +1,6 @@
 ---
 name: continuity-plan-builder
-description: |
-  Build business continuity plans.
-  TRIGGERS - Use when user needs help with continuity-plan-builder related tasks.
+description: Build business continuity plans. TRIGGERS - Use when user needs help with continuity-plan-builder related tasks.
 category: Operations
 version: 1.0
 ---

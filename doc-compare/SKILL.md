@@ -1,13 +1,10 @@
 ---
 name: doc-compare
 title: 'doc-compare: Semantic Document Comparison'
-description: 'Semantic comparison between two document versions. Goes beyond text diff to
+description: "'Semantic comparison between two document versions. Goes beyond text diff to explain what changed, why it matters, and what risks to watch. Built for contracts, policies, specs, and any versioned document. Outputs a structured change report with risk analysis.'"
 
-  explain what changed, why it matters, and what risks to watch. Built for
 
-  contracts, policies, specs, and any versioned document. Outputs a structured
 
-  change report with risk analysis.'
 author: doculent
 author_url: https://github.com/doculent/community/tree/main/skills/doc-compare
 license: MIT

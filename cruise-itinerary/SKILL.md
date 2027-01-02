@@ -1,8 +1,6 @@
 ---
 name: cruise-itinerary
-description: |
-  Design cruise itineraries with ports and excursions.
-  TRIGGERS - Use when user needs help with cruise-itinerary related tasks.
+description: Design cruise itineraries with ports and excursions. TRIGGERS - Use when user needs help with cruise-itinerary related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

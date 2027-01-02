@@ -1,8 +1,6 @@
 ---
 name: conveyancing-formal-report-writing
-description: |
-  Write formal reports as a conveyancer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a conveyancer needs a formal report writing for home buyers, sellers and lenders in a conveyancing firm.
+description: Write formal reports as a conveyancer that stand up to scrutiny from any reader. TRIGGERS - Use when a conveyancer needs a formal report writing for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

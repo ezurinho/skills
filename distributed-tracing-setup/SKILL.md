@@ -1,5 +1,5 @@
 ---
-name: DEV-074-distributed-tracing-setup
+name: distributed-tracing-setup
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

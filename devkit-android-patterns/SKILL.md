@@ -1,9 +1,6 @@
 ---
 name: devkit-android-patterns
-description: >
-  Skill de patrones de diseño Android/Kotlin para decidir patrón aplicable en
-  una implementación, identificar el patrón existente en código y detectar
-  antipatrones con acciones de remediación.
+description: Skill de patrones de diseño Android/Kotlin para decidir patrón aplicable en una implementación, identificar el patrón existente en código y detectar antipatrones con acciones de remediación.
 triggers:
   - "que patron aplica android"
   - "identifica patron en este codigo kotlin"

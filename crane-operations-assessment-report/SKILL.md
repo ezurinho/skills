@@ -1,8 +1,6 @@
 ---
 name: crane-operations-assessment-report
-description: |
-  Assess construction and industrial clients and write a defensible findings report as a crane operator.
-  TRIGGERS - Use when a crane operator needs a assessment & findings report for construction and industrial clients in construction and industrial sites.
+description: Assess construction and industrial clients and write a defensible findings report as a crane operator. TRIGGERS - Use when a crane operator needs a assessment & findings report for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

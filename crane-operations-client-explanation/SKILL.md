@@ -1,8 +1,6 @@
 ---
 name: crane-operations-client-explanation
-description: |
-  Explain complex crane operator matters to construction and industrial clients in plain, honest language.
-  TRIGGERS - Use when a crane operator needs a client explanation & communication guide for construction and industrial clients in construction and industrial sites.
+description: Explain complex crane operator matters to construction and industrial clients in plain, honest language. TRIGGERS - Use when a crane operator needs a client explanation & communication guide for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

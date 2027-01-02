@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for landlords, tenants and investors in commercial properties and agency offices.
-  TRIGGERS - Use when a commercial leasing agent needs a session delivery guide for landlords, tenants and investors in commercial properties and agency offices.
+description: Prepare for and deliver a professional session or appointment for landlords, tenants and investors in commercial properties and agency offices. TRIGGERS - Use when a commercial leasing agent needs a session delivery guide for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-emergency-procedure
-description: |
-  Respond to emergencies in homes, day services and community settings calmly, in role and in the right order.
-  TRIGGERS - Use when a disability support worker needs a emergency response procedure for people with disabilities and their families in homes, day services and community settings.
+description: Respond to emergencies in homes, day services and community settings calmly, in role and in the right order. TRIGGERS - Use when a disability support worker needs a emergency response procedure for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

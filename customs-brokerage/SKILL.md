@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage
-description: |
-  Guide customs brokerage processes and compliance.
-  TRIGGERS - Use when user needs help with customs-brokerage related tasks.
+description: Guide customs brokerage processes and compliance. TRIGGERS - Use when user needs help with customs-brokerage related tasks.
 category: Transportation
 version: 1.0
 ---

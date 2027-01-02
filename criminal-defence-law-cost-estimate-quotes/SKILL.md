@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a criminal defence solicitor.
-  TRIGGERS - Use when a criminal defence solicitor needs a cost estimates & quotes for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Build transparent, defensible cost estimates and quotes as a criminal defence solicitor. TRIGGERS - Use when a criminal defence solicitor needs a cost estimates & quotes for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

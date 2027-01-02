@@ -1,9 +1,6 @@
 ---
 name: devkit-android-gradle-modularization
-description: >
-  Convenciones Gradle Kotlin DSL y modularización por capas para apps Android/Kotlin:
-  version catalogs, convention plugins, módulo build-logic, reglas de dependencia entre
-  módulos (app, feature, domain, data, core) y validación del grafo de módulos.
+description: "Convenciones Gradle Kotlin DSL y modularización por capas para apps Android/Kotlin: version catalogs, convention plugins, módulo build-logic, reglas de dependencia entre módulos (app, feature, domain, data, core) y validación del grafo de módulos."
 triggers:
   - "gradle kotlin dsl android"
   - "modularizar app android por capas"

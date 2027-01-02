@@ -1,9 +1,6 @@
 ---
 name: "devkit-github-actions-cicd"
-description: >
-  Genera y valida workflows GitHub Actions cross-stack: Kotlin/Ktor, Python FastAPI, Android, iOS.
-  Modelo dos imágenes Docker (CI runner una sola vez + app por push), jobs build/test/docker-build/docker-push/deploy,
-  GitHub Container Registry (GHCR), staging automático en OpenShift y producción en Google Cloud Run con aprobación manual.
+description: "Genera y valida workflows GitHub Actions cross-stack: Kotlin/Ktor, Python FastAPI, Android, iOS. Modelo dos imágenes Docker (CI runner una sola vez + app por push), jobs build/test/docker-build/docker-push/deploy, GitHub Container Registry (GHCR), staging automático en OpenShift y producción en Google Cloud Run con aprobación manual."
 applyTo:
   - ".github/workflows/*.yml"
   - "Dockerfile"

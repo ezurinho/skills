@@ -1,8 +1,6 @@
 ---
 name: dementia-care-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a dementia care specialist relies on.
-  TRIGGERS - Use when a dementia care specialist needs a tools & equipment checklist for people living with dementia and their families in care homes, hospitals and homes.
+description: Select, check and maintain the tools and equipment a dementia care specialist relies on. TRIGGERS - Use when a dementia care specialist needs a tools & equipment checklist for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

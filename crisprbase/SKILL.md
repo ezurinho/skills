@@ -1,5 +1,5 @@
 ---
-name: bioconductor-crisprbase
+name: crisprbase
 description: Provides S4 classes for general nucleases, CRISPR nucleases, CRISPR nickases, and base editors.Several CRISPR-specific genome arithmetic functions are implemented to help extract genomic coordinates of spacer and protospacer sequences. Commonly-used CRISPR nuclease objects are provided that can be readily used in other packages. Both DNA- and RNA-targeting nucleases are supported.
 when_to_use: Use when: Provides S4 classes for general nucleases, CRISPR nucleases, CRISPR nickases, and base editors.Several CRISPR-specific g; Introduction to crisprBase. Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

@@ -1,10 +1,6 @@
 ---
 name: deepgram-ci-integration
-description: |
-  Build a GitHub Actions pipeline for Deepgram code: mocked unit tests, live integration tests, a
-  smoke test and scheduled key rotation.
-  Use when adding CI or testing speech calls on each change.
-  Trigger with "deepgram ci", "deepgram github actions", "deepgram smoke test".
+description: "Build a GitHub Actions pipeline for Deepgram code: mocked unit tests, live integration tests, a smoke test and scheduled key rotation. Use when adding CI or testing speech calls on each change. Trigger with \"deepgram ci\", \"deepgram github actions\", \"deepgram smoke test\"."
 allowed-tools: Read, Write, Edit, Bash(gh:*), Bash(curl:*)
 version: 1.14.0
 license: MIT

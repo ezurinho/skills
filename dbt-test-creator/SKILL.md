@@ -1,13 +1,9 @@
 ---
 name: dbt-test-creator
-description: 'Create dbt test creator operations. Auto-activating skill for Data Pipelines.
+description: "'Create dbt test creator operations. Auto-activating skill for Data Pipelines. Triggers on: dbt test creator, dbt test creator Part of the Data Pipelines skill category. Use when writing or running tests. Trigger with phrases like \"dbt test creator\", \"dbt creator\", \"dbt\". '"
 
-  Triggers on: dbt test creator, dbt test creator
 
-  Part of the Data Pipelines skill category. Use when writing or running tests. Trigger
-  with phrases like "dbt test creator", "dbt creator", "dbt".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

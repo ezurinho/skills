@@ -2,7 +2,7 @@
 name: customer-accounts
 description: "Let shoppers register, manage their profile, save multiple addresses, and view their full order history using your platform's built-in customer account system"
 category: customer-crm
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [customer, accounts, registration, profile, address-book, order-history, authentication]

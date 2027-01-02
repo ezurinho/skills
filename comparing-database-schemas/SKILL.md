@@ -1,15 +1,10 @@
 ---
 name: comparing-database-schemas
-description: 'Process use when you need to work with schema comparison.
+description: "'Process use when you need to work with schema comparison. This skill provides database schema diff and sync with comprehensive guidance and automation. Trigger with phrases like \"compare schemas\", \"diff databases\", or \"sync database schemas\". '"
 
-  This skill provides database schema diff and sync with comprehensive guidance and
-  automation.
 
-  Trigger with phrases like "compare schemas", "diff databases",
 
-  or "sync database schemas".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(psql:*), Bash(mysql:*), Bash(mongosh:*)
 version: 1.27.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

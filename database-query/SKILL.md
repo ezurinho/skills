@@ -1,5 +1,5 @@
 ---
-name: interpolated-database-query
+name: database-query
 description: Construct a database query by interpolating a caller-controlled identifier
 license: Apache-2.0
 ---

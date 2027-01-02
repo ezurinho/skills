@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-intake-assessment
-description: |
-  Run a structured intake and initial assessment for airlines, passengers and cargo customers in cockpits and flight operations.
-  TRIGGERS - Use when a commercial pilot needs a intake & initial assessment for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Run a structured intake and initial assessment for airlines, passengers and cargo customers in cockpits and flight operations. TRIGGERS - Use when a commercial pilot needs a intake & initial assessment for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

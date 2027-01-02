@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-new-client-onboarding
-description: |
-  Onboard critically ill patients and their families smoothly into a critical care nurse's service in an intensive care unit.
-  TRIGGERS - Use when a critical care nurse needs a new client onboarding pack for critically ill patients and their families in an intensive care unit.
+description: Onboard critically ill patients and their families smoothly into a critical care nurse's service in an intensive care unit. TRIGGERS - Use when a critical care nurse needs a new client onboarding pack for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

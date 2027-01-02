@@ -1,8 +1,6 @@
 ---
 name: cs-renewal-playbook
-description: |
-  Design renewal management playbooks.
-  TRIGGERS - Use when user needs help with cs-renewal-playbook related tasks.
+description: Design renewal management playbooks. TRIGGERS - Use when user needs help with cs-renewal-playbook related tasks.
 category: Customer Success
 version: 1.0
 ---

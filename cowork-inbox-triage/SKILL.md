@@ -1,7 +1,11 @@
 ---
 name: cowork-inbox-triage
 description: Daily inbox triage using Cowork's email write tools (Microsoft 365 or Gmail) -- classifies unread mail, drafts replies in your voice, flags what needs a decision, and schedules follow-ups. Built to run as a recurring Cowork scheduled task.
-tools: Read, Write, Bash, WebSearch
+tools:
+- Read
+- Write
+- Bash
+- WebSearch
 model: inherit
 ---
 

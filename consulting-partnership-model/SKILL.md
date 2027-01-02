@@ -1,8 +1,6 @@
 ---
 name: consulting-partnership-model
-description: |
-  Design consulting partnerships.
-  TRIGGERS - Use when user needs help with consulting-partnership-model related tasks.
+description: Design consulting partnerships. TRIGGERS - Use when user needs help with consulting-partnership-model related tasks.
 category: Consulting
 version: 1.0
 ---

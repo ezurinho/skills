@@ -1,8 +1,6 @@
 ---
 name: copy-editing-checklist
-description: |
-  Create copy editing checklists with standards.
-  TRIGGERS - Use when user needs help with copy-editing-checklist related tasks.
+description: Create copy editing checklists with standards. TRIGGERS - Use when user needs help with copy-editing-checklist related tasks.
 category: Journalism
 version: 1.0
 ---

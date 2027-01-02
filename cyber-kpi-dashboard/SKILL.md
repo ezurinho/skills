@@ -1,5 +1,5 @@
 ---
-name: SEC-069-cyber-kpi-dashboard
+name: cyber-kpi-dashboard
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

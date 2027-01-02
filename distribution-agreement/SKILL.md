@@ -1,8 +1,6 @@
 ---
 name: distribution-agreement
-description: |
-  Draft distribution agreement outlines with territories.
-  TRIGGERS - Use when user needs help with distribution-agreement related tasks.
+description: Draft distribution agreement outlines with territories. TRIGGERS - Use when user needs help with distribution-agreement related tasks.
 category: Legal
 version: 1.0
 ---

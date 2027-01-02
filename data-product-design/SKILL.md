@@ -1,8 +1,6 @@
 ---
 name: data-product-design
-description: |
-  Design data products.
-  TRIGGERS - Use when user needs help with data-product-design related tasks.
+description: Design data products. TRIGGERS - Use when user needs help with data-product-design related tasks.
 category: Data & Analytics
 version: 1.0
 ---

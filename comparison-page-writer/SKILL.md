@@ -1,8 +1,6 @@
 ---
 name: comparison-page-writer
-description: |
-  Create product comparison pages that highlight competitive advantages.
-  TRIGGERS - Use when user needs help with comparison-page-writer related tasks.
+description: Create product comparison pages that highlight competitive advantages. TRIGGERS - Use when user needs help with comparison-page-writer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

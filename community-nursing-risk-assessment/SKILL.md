@@ -1,8 +1,6 @@
 ---
 name: community-nursing-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients receiving care in their own homes in patients' homes and community clinics.
-  TRIGGERS - Use when a community nurse needs a risk assessment for patients receiving care in their own homes in patients' homes and community clinics.
+description: Identify, score and control the risks in work for patients receiving care in their own homes in patients' homes and community clinics. TRIGGERS - Use when a community nurse needs a risk assessment for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

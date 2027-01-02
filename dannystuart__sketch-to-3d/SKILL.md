@@ -1,5 +1,5 @@
 ---
-name: sketch-to-3d
+name: dannystuart__sketch-to-3d
 description: Turns any 3D object into a hand-drawn marker sketch that draws itself on (circles, construction box, outlines, hatching, marker fill, colour) and then wipes to the real 3D render. Makes a video at any size (with a see-through version, stage stills and a review strip) and a live version for a web page with code to paste in. Works on three.js scenes, objects built in three.js code, and GLB, GLTF, OBJ, FBX, STL, PLY, USDZ, 3MF and DAE files. Use it whenever someone wants a 3D model shown as a sketch, a drawn-on or sketch-to-render reveal, a concept or marker sketch of a product, or a sketch effect on a 3D object for a video or a website, even if they don't name this skill.
 ---
 

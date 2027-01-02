@@ -1,9 +1,6 @@
 ---
 name: developer-first-gtm
-description: >-
-  Writes a go-to-market note for a developer-facing product from constraints
-  the user states. Use when the user asks which motion fits: self-serve,
-  sales-assisted, or ecosystem. It does not invent signup counts or headcount.
+description: "Writes a go-to-market note for a developer-facing product from constraints the user states. Use when the user asks which motion fits: self-serve, sales-assisted, or ecosystem. It does not invent signup counts or headcount."
 license: MIT
 metadata:
   category: sales-gtm

@@ -1,15 +1,6 @@
 ---
 name: "culturally-grounded-personas-characterization"
-description: >
-  Generate and evaluate culturally-grounded LLM personas using World Values Survey variables,
-  Inglehart-Welzel Cultural Map positioning, and Moral Foundations Theory profiling.
-  Use this skill when the user asks to:
-  - "create culturally diverse personas for user testing"
-  - "build a persona pipeline grounded in real survey data"
-  - "evaluate cultural bias in LLM-generated personas"
-  - "map synthetic personas onto the Inglehart-Welzel cultural map"
-  - "generate moral profiles for different cultural configurations"
-  - "simulate culturally conditioned survey responses"
+description: "Generate and evaluate culturally-grounded LLM personas using World Values Survey variables, Inglehart-Welzel Cultural Map positioning, and Moral Foundations Theory profiling. Use this skill when the user asks to: - \"create culturally diverse personas for user testing\" - \"build a persona pipeline grounded in real survey data\" - \"evaluate cultural bias in LLM-generated personas\" - \"map synthetic personas onto the Inglehart-Welzel cultural map\" - \"generate moral profiles for different cultural configurations\" - \"simulate culturally conditioned survey responses\""
 ---
 
 # Culturally Grounded Persona Characterization

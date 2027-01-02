@@ -1,8 +1,6 @@
 ---
 name: comparable-analysis
-description: |
-  Conduct comparable company and transaction analysis for valuation.
-  TRIGGERS - Use when user needs help with comparable-analysis related tasks.
+description: Conduct comparable company and transaction analysis for valuation. TRIGGERS - Use when user needs help with comparable-analysis related tasks.
 category: Finance
 version: 1.0
 ---

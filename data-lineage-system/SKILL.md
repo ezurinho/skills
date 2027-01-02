@@ -1,8 +1,6 @@
 ---
 name: data-lineage-system
-description: |
-  Design data lineage tracking systems.
-  TRIGGERS - Use when user needs help with data-lineage-system related tasks.
+description: Design data lineage tracking systems. TRIGGERS - Use when user needs help with data-lineage-system related tasks.
 category: Data & Analytics
 version: 1.0
 ---

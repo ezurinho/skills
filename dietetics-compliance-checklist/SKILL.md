@@ -1,8 +1,6 @@
 ---
 name: dietetics-compliance-checklist
-description: |
-  Check work in hospital wards, clinics and community settings against the laws, standards and codes that govern a dietitian.
-  TRIGGERS - Use when a dietitian needs a compliance & standards checklist for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Check work in hospital wards, clinics and community settings against the laws, standards and codes that govern a dietitian. TRIGGERS - Use when a dietitian needs a compliance & standards checklist for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

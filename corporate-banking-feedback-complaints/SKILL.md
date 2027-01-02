@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-feedback-complaints
-description: |
-  Collect feedback from companies and institutions and handle complaints fairly and visibly.
-  TRIGGERS - Use when a corporate relationship manager needs a feedback & complaints handling for companies and institutions in bank offices and client sites.
+description: Collect feedback from companies and institutions and handle complaints fairly and visibly. TRIGGERS - Use when a corporate relationship manager needs a feedback & complaints handling for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

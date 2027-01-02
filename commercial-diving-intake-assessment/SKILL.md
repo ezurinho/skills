@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-intake-assessment
-description: |
-  Run a structured intake and initial assessment for offshore, construction and salvage clients in underwater work sites and support vessels.
-  TRIGGERS - Use when a commercial diver needs a intake & initial assessment for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Run a structured intake and initial assessment for offshore, construction and salvage clients in underwater work sites and support vessels. TRIGGERS - Use when a commercial diver needs a intake & initial assessment for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

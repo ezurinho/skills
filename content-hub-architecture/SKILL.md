@@ -1,8 +1,6 @@
 ---
 name: content-hub-architecture
-description: |
-  Design content hub architectures for SEO.
-  TRIGGERS - Use when user needs help with content-hub-architecture related tasks.
+description: Design content hub architectures for SEO. TRIGGERS - Use when user needs help with content-hub-architecture related tasks.
 category: Content Creation
 version: 1.0
 ---

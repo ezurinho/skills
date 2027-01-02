@@ -1,8 +1,6 @@
 ---
 name: data-processing-agreement
-description: |
-  Create data processing agreements.
-  TRIGGERS - Use when user needs help with data-processing-agreement related tasks.
+description: Create data processing agreements. TRIGGERS - Use when user needs help with data-processing-agreement related tasks.
 category: Legal
 version: 1.0
 ---

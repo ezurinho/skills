@@ -1,8 +1,6 @@
 ---
 name: demo-script-writer
-description: |
-  Write product demo scripts with hooks, feature walkthroughs, and closing sequences.
-  TRIGGERS - Use when user needs help with demo-script-writer related tasks.
+description: Write product demo scripts with hooks, feature walkthroughs, and closing sequences. TRIGGERS - Use when user needs help with demo-script-writer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

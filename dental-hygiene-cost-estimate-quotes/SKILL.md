@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a dental hygienist.
-  TRIGGERS - Use when a dental hygienist needs a cost estimates & quotes for patients needing preventive oral care and gum treatment in a dental practice.
+description: Build transparent, defensible cost estimates and quotes as a dental hygienist. TRIGGERS - Use when a dental hygienist needs a cost estimates & quotes for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

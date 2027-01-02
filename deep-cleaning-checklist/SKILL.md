@@ -1,8 +1,6 @@
 ---
 name: deep-cleaning-checklist
-description: |
-  Create deep cleaning checklists for buildings.
-  TRIGGERS - Use when user needs help with deep-cleaning-checklist related tasks.
+description: Create deep cleaning checklists for buildings. TRIGGERS - Use when user needs help with deep-cleaning-checklist related tasks.
 category: Cleaning
 version: 1.0
 ---

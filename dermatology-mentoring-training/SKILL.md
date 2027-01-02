@@ -1,8 +1,6 @@
 ---
 name: dermatology-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe dermatologist practice.
-  TRIGGERS - Use when a dermatologist needs a mentoring & training junior staff for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Train and mentor junior colleagues toward competent, safe dermatologist practice. TRIGGERS - Use when a dermatologist needs a mentoring & training junior staff for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

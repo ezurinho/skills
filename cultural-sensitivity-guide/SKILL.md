@@ -1,8 +1,6 @@
 ---
 name: cultural-sensitivity-guide
-description: |
-  Create cultural sensitivity guides for travelers.
-  TRIGGERS - Use when user needs help with cultural-sensitivity-guide related tasks.
+description: Create cultural sensitivity guides for travelers. TRIGGERS - Use when user needs help with cultural-sensitivity-guide related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

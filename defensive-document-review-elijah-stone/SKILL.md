@@ -1,5 +1,5 @@
 ---
-name: "defensive-document-review"
+name: defensive-document-review-elijah-stone
 description: "Collects, reviews and produces your own client's documents in response to discovery: legal hold and collection plan, responsiveness coding against each request, privilege review and log, quality control, and a Bates-numbered production. Use when a client must respond to requests for production or needs a privilege log. Does not mine the other side's production for hot documents; use offensive-document-review for that."
 license: "cc-by-4.0"
 metadata:

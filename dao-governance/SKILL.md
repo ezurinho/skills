@@ -1,8 +1,6 @@
 ---
 name: dao-governance
-description: |
-  Design DAO governance structures and voting.
-  TRIGGERS - Use when user needs help with dao-governance related tasks.
+description: Design DAO governance structures and voting. TRIGGERS - Use when user needs help with dao-governance related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

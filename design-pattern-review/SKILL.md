@@ -1,10 +1,6 @@
 ---
 name: design-pattern-review
-description: |
-  Analyze design pattern usage for architectural consistency and appropriate abstraction levels.
-  Identifies over-engineering, under-engineering, and architectural inconsistencies. Suggests
-  pattern-based refactorings. Use for architecture reviews, refactoring analysis, design discussions,
-  or evaluating code structure and abstraction quality.
+description: Analyze design pattern usage for architectural consistency and appropriate abstraction levels. Identifies over-engineering, under-engineering, and architectural inconsistencies. Suggests pattern-based refactorings. Use for architecture reviews, refactoring analysis, design discussions, or evaluating code structure and abstraction quality.
 ---
 
 # Design Pattern Review

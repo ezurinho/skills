@@ -1,8 +1,6 @@
 ---
 name: dermatology-assessment-report
-description: |
-  Assess patients with skin, hair and nail conditions and write a defensible findings report as a dermatologist.
-  TRIGGERS - Use when a dermatologist needs a assessment & findings report for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Assess patients with skin, hair and nail conditions and write a defensible findings report as a dermatologist. TRIGGERS - Use when a dermatologist needs a assessment & findings report for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

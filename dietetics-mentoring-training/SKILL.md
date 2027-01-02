@@ -1,8 +1,6 @@
 ---
 name: dietetics-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe dietitian practice.
-  TRIGGERS - Use when a dietitian needs a mentoring & training junior staff for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Train and mentor junior colleagues toward competent, safe dietitian practice. TRIGGERS - Use when a dietitian needs a mentoring & training junior staff for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

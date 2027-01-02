@@ -1,5 +1,5 @@
 ---
-name: backlink-automation-submission
+name: cuilinhao__backlink-automation-submission-skill
 description: Run resumable, evidence-based, white-hat backlink, product-listing, directory-submission, and public technical-report workflows. Use when Codex must submit or continue submitting a website across an ordered platform queue, avoid historical duplicates, operate an authorized visible browser session through login or verification checkpoints, verify countable evidence, persist a cross-run cursor, and produce an auditable daily report.
 ---
 

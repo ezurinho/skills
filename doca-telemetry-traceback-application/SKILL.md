@@ -1,23 +1,7 @@
 ---
 license: Apache-2.0
 name: doca-telemetry-traceback-application
-description: >
-  Use this skill when the operator is building (from the shipped
-  applications tree) and driving the DOCA Telemetry Traceback
-  application to monitor telemetry data locally on a
-  BlueField DPU or ConnectX NIC, detect long-term trends and
-  threshold breaches with user-defined rules, and capture
-  pre-event history plus active-event data to a log file. Trigger
-  even when the user does not explicitly mention "DOCA Telemetry
-  Traceback" — typical implicit phrasings include "monitor
-  telemetry trends on the DPU without streaming all raw data",
-  "log the samples before and after a threshold breach", "set up
-  a rule that triggers when rx bytes/s exceeds 1M", "differential
-  greater than rule on a data ID", "circular buffer of telemetry
-  samples", or "traceback event log". Refuse and route elsewhere:
-  the DOCA Telemetry Diag programming API and raw counter reads to
-  doca-telemetry, DOCA install/bring-up to doca-setup, and version
-  questions to doca-version.
+description: "Use this skill when the operator is building (from the shipped applications tree) and driving the DOCA Telemetry Traceback application to monitor telemetry data locally on a BlueField DPU or ConnectX NIC, detect long-term trends and threshold breaches with user-defined rules, and capture pre-event history plus active-event data to a log file. Trigger even when the user does not explicitly mention \"DOCA Telemetry Traceback\" — typical implicit phrasings include \"monitor telemetry trends on the DPU without streaming all raw data\", \"log the samples before and after a threshold breach\", \"set up a rule that triggers when rx bytes/s exceeds 1M\", \"differential greater than rule on a data ID\", \"circular buffer of telemetry samples\", or \"traceback event log\". Refuse and route elsewhere: the DOCA Telemetry Diag programming API and raw counter reads to doca-telemetry, DOCA install/bring-up to doca-setup, and version questions to doca-version."
 metadata:
   author: NVIDIA <doca-feedback@nvidia.com>
   kind: tool

@@ -1,5 +1,5 @@
 ---
-name: twitter-saved-continuation
+name: continuation
 description: A test fixture that composes twitter with the packages it calls.
 ---
 

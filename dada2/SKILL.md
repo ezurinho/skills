@@ -1,5 +1,5 @@
 ---
-name: bioconductor-dada2
+name: dada2
 description: The dada2 package infers exact amplicon sequence variants (ASVs) from high-throughput amplicon sequencing data, replacing the coarser and less accurate OTU clustering approach. The dada2 pipeline takes as input demultiplexed fastq files, an
 when_to_use: "Use when: Resolving exact Amplicon Sequence Variants (ASVs) from high-throughput amplicon sequencing data using the dada algorithm.; Filtering and trimming raw paired-end or single-end FASTQ files using filterAndTrim.; Modeling and learning sequencing error rates directly from the data using learnErrors.; Removing chimeric sequences from merged sequence tables using removeBimeraDenovo.. Not for: For shotgun metagenomic sequencing data (use MetaPhlAn or HUMAnN instead).; For clustering sequences based on a fixed 97% identity threshold (use vsearch or UCLUST instead).; For downstream ecological statistics and visualization of ASV tables (use p"
 user-invocable: false

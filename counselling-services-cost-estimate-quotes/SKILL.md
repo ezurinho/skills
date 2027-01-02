@@ -1,8 +1,6 @@
 ---
 name: counselling-services-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a counsellor and psychotherapist.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a cost estimates & quotes for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Build transparent, defensible cost estimates and quotes as a counsellor and psychotherapist. TRIGGERS - Use when a counsellor and psychotherapist needs a cost estimates & quotes for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

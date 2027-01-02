@@ -1,9 +1,6 @@
 ---
 name: construction-specialist
-description: Construction project safety regime — principal contractor, SWMS and high-risk
-  construction work, site induction and coordination, temporary works (formwork, falsework,
-  propping), demolition, precast and tilt-up (AS 3850), residential roles and owner-builder
-  PCBU status.
+description: Construction project safety regime — principal contractor, SWMS and high-risk construction work, site induction and coordination, temporary works (formwork, falsework, propping), demolition, precast and tilt-up (AS 3850), residential roles and owner-builder PCBU status.
 ---
 
 # Construction Specialist (construction-project & activities SME)

@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a customs broker in customs offices and freight operations.
-  TRIGGERS - Use when a customs broker needs a scheduling & workload management for importers and exporters in customs offices and freight operations.
+description: Plan schedules, caseloads and turnaround times for a customs broker in customs offices and freight operations. TRIGGERS - Use when a customs broker needs a scheduling & workload management for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

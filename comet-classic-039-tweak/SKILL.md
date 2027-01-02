@@ -1,5 +1,5 @@
 ---
-name: comet-tweak
+name: comet-classic-039-tweak
 description: "Comet preset path: Non-bug small changes (tweak). Skip brainstorming and full plan, directly open → lightweight build → light verify → archive. Applicable for copy, configuration, documentation or prompt local optimization."
 ---
 

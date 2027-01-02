@@ -1,8 +1,6 @@
 ---
 name: cs-migration-plan
-description: |
-  Design customer migration plans.
-  TRIGGERS - Use when user needs help with cs-migration-plan related tasks.
+description: Design customer migration plans. TRIGGERS - Use when user needs help with cs-migration-plan related tasks.
 category: Customer Success
 version: 1.0
 ---

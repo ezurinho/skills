@@ -1,8 +1,6 @@
 ---
 name: dementia-care-service-plan
-description: |
-  Design a realistic, measurable service plan for people living with dementia and their families as a dementia care specialist.
-  TRIGGERS - Use when a dementia care specialist needs a service plan design for people living with dementia and their families in care homes, hospitals and homes.
+description: Design a realistic, measurable service plan for people living with dementia and their families as a dementia care specialist. TRIGGERS - Use when a dementia care specialist needs a service plan design for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

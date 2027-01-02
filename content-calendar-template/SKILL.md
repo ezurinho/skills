@@ -1,8 +1,6 @@
 ---
 name: content-calendar-template
-description: |
-  Create content calendar templates.
-  TRIGGERS - Use when user needs help with content-calendar-template related tasks.
+description: Create content calendar templates. TRIGGERS - Use when user needs help with content-calendar-template related tasks.
 category: Content Creation
 version: 1.0
 ---

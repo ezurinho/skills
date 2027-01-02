@@ -1,5 +1,5 @@
 ---
-name: MAR-026-crisis-communication-drafter
+name: crisis-communication-drafter
 description: "Generated Generative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

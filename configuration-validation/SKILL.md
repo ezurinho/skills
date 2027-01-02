@@ -6,9 +6,13 @@ author: Happy Technologies LLC
 tags: [admin, validation, quality, testing, configuration]
 platforms: [claude-code, claude-desktop, chatgpt, cursor, any]
 tools:
-  mcp: [SN-Validate-Configuration, SN-Query-Table, SN-Get-Record, SN-Get-Table-Schema]
-  rest: [/api/now/table/sc_cat_item, /api/now/table/wf_workflow, /api/now/table/sys_script]
-  native: [Bash, Read]
+- "mcp: [SN-Validate-Configuration"
+- SN-Query-Table
+- SN-Get-Record
+- "SN-Get-Table-Schema] rest: [/api/now/table/sc_cat_item"
+- /api/now/table/wf_workflow
+- "/api/now/table/sys_script] native: [Bash"
+- Read]
 complexity: advanced
 estimated_time: 15-45 minutes
 ---

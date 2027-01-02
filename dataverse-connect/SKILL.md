@@ -1,15 +1,6 @@
 ---
 name: dataverse-connect
-description: >
-  One-step, idempotent setup and connection diagnostics for a Microsoft Dataverse environment:
-  installs tools, authenticates the Dataverse CLI and PAC CLI, writes `.env`, copies the Python
-  auth helper into the project, registers the Dataverse MCP server, and verifies the connection.
-  USE FOR: connect to Dataverse, set up a new Dataverse project, switch environment, fix Dataverse
-  authentication, dataverse auth create, pac auth create, register Dataverse MCP server, MCP not
-  working, allowlist MCP client, dataverse mcp allow, scripts/auth.py --check, privilege preflight.
-  DO NOT USE FOR: creating tables or columns (use dataverse-metadata), reading or writing records
-  (use dataverse-data), querying data (use dataverse-query), solution export or import
-  (use dataverse-solution), environment settings (use dataverse-admin).
+description: "One-step, idempotent setup and connection diagnostics for a Microsoft Dataverse environment: installs tools, authenticates the Dataverse CLI and PAC CLI, writes `.env`, copies the Python auth helper into the project, registers the Dataverse MCP server, and verifies the connection. USE FOR: connect to Dataverse, set up a new Dataverse project, switch environment, fix Dataverse authentication, dataverse auth create, pac auth create, register Dataverse MCP server, MCP not working, allowlist MCP client, dataverse mcp allow, scripts/auth.py --check, privilege preflight. DO NOT USE FOR: creating tables or columns (use dataverse-metadata), reading or writing records (use dataverse-data), querying data (use dataverse-query), solution export or import (use dataverse-solution), environment settings (use dataverse-admin)."
 ---
 
 # Dataverse Connect

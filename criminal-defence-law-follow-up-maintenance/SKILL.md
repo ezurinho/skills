@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for clients accused of criminal offences are checked and sustained.
-  TRIGGERS - Use when a criminal defence solicitor needs a follow-up & maintenance schedule for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Plan follow-up and maintenance so gains for clients accused of criminal offences are checked and sustained. TRIGGERS - Use when a criminal defence solicitor needs a follow-up & maintenance schedule for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
 name: "comparing-ai-coding-agents"
-description: >
-  Analyze AI coding agent PR datasets using task-stratified acceptance rate methodology.
-  Classify PRs into 9 task categories (feat, fix, docs, chore, refactor, test, ci, build, style),
-  compute per-agent acceptance rates, run stratified chi-square tests with Bonferroni correction,
-  and perform temporal trend analysis. Trigger phrases: "compare AI coding agents",
-  "analyze PR acceptance rates", "stratified PR analysis", "which AI agent is best for",
-  "task-type acceptance rates", "AI agent benchmark pipeline"
+description: "Analyze AI coding agent PR datasets using task-stratified acceptance rate methodology. Classify PRs into 9 task categories (feat, fix, docs, chore, refactor, test, ci, build, style), compute per-agent acceptance rates, run stratified chi-square tests with Bonferroni correction, and perform temporal trend analysis. Trigger phrases: \"compare AI coding agents\", \"analyze PR acceptance rates\", \"stratified PR analysis\", \"which AI agent is best for\", \"task-type acceptance rates\", \"AI agent benchmark pipeline\""
 ---
 
 # Comparing AI Coding Agents: Task-Stratified PR Acceptance Analysis

@@ -1,8 +1,6 @@
 ---
 name: dental-website-copy
-description: |
-  Write dental practice website copy.
-  TRIGGERS - Use when user needs help with dental-website-copy related tasks.
+description: Write dental practice website copy. TRIGGERS - Use when user needs help with dental-website-copy related tasks.
 category: Dental
 version: 1.0
 ---

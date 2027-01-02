@@ -1,16 +1,11 @@
 ---
 name: documenso-local-dev-loop
-description: 'Set up local development environment and testing workflow for Documenso.
+description: "'Set up local development environment and testing workflow for Documenso. Use when configuring dev environment, setting up test workflows, or establishing rapid iteration patterns with Documenso. Trigger with phrases like \"documenso local dev\", \"documenso development\", \"test documenso locally\", \"documenso dev environment\". '"
 
-  Use when configuring dev environment, setting up test workflows,
 
-  or establishing rapid iteration patterns with Documenso.
 
-  Trigger with phrases like "documenso local dev", "documenso development",
 
-  "test documenso locally", "documenso dev environment".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(docker:*), Bash(node:*)
 version: 1.15.0
 license: MIT

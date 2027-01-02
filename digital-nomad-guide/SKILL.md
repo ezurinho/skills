@@ -1,8 +1,6 @@
 ---
 name: digital-nomad-guide
-description: |
-  Create digital nomad guides with destinations and logistics.
-  TRIGGERS - Use when user needs help with digital-nomad-guide related tasks.
+description: Create digital nomad guides with destinations and logistics. TRIGGERS - Use when user needs help with digital-nomad-guide related tasks.
 category: Travel
 version: 1.0
 ---

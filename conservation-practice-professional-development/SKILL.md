@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising conservation officer.
-  TRIGGERS - Use when a conservation officer needs a continuing professional development plan for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Plan and evidence continuing professional development for a practising conservation officer. TRIGGERS - Use when a conservation officer needs a continuing professional development plan for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

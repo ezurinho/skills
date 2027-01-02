@@ -1,8 +1,6 @@
 ---
 name: community-nursing-client-explanation
-description: |
-  Explain complex community nurse matters to patients receiving care in their own homes in plain, honest language.
-  TRIGGERS - Use when a community nurse needs a client explanation & communication guide for patients receiving care in their own homes in patients' homes and community clinics.
+description: Explain complex community nurse matters to patients receiving care in their own homes in plain, honest language. TRIGGERS - Use when a community nurse needs a client explanation & communication guide for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

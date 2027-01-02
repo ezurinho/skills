@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-emergency-procedure
-description: |
-  Respond to emergencies in construction sites calmly, in role and in the right order.
-  TRIGGERS - Use when a site manager needs a emergency response procedure for clients, contractors and construction teams in construction sites.
+description: Respond to emergencies in construction sites calmly, in role and in the right order. TRIGGERS - Use when a site manager needs a emergency response procedure for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

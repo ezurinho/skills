@@ -1,5 +1,5 @@
 ---
-name: Django Web框架
+name: django-development
 description: "当开发Django应用时，分析项目结构，优化ORM查询，解决性能问题。验证MVC架构，设计企业级Web应用，和最佳实践。"
 license: MIT
 ---

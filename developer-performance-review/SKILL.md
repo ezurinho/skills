@@ -1,11 +1,6 @@
 ---
 name: developer-performance-review
-description: >
-  This skill should be used when the user asks to "review [developer]'s work from [date] to [date]",
-  "analyze developer productivity patterns", "prepare performance feedback", "conduct a performance review",
-  "assess developer growth over time", or mentions evaluating a developer over weeks or months.
-  Analyzes git history, PRs, work item context, and code quality patterns with emphasis on quality over quantity.
-  NOT for single PR code reviews — use pr-review for that.
+description: This skill should be used when the user asks to "review [developer]'s work from [date] to [date]", "analyze developer productivity patterns", "prepare performance feedback", "conduct a performance review", "assess developer growth over time", or mentions evaluating a developer over weeks or months. Analyzes git history, PRs, work item context, and code quality patterns with emphasis on quality over quantity. NOT for single PR code reviews — use pr-review for that.
 version: 1.2.0
 allowed-tools:
   - Read

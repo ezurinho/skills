@@ -1,5 +1,5 @@
 ---
-name: MAR-015-competitor-analysis-engine
+name: competitor-analysis-engine
 description: "Generated Transformative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

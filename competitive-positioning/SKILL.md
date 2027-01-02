@@ -1,8 +1,6 @@
 ---
 name: competitive-positioning
-description: |
-  Develop competitive positioning frameworks with differentiation and messaging.
-  TRIGGERS - Use when user needs help with competitive-positioning related tasks.
+description: Develop competitive positioning frameworks with differentiation and messaging. TRIGGERS - Use when user needs help with competitive-positioning related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: content-calendar-generator
-description: |
-  Generate content calendars with themes and timing.
-  TRIGGERS - Use when user needs help with content-calendar-generator related tasks.
+description: Generate content calendars with themes and timing. TRIGGERS - Use when user needs help with content-calendar-generator related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,15 +1,6 @@
 ---
 name: developer-orchestrator-ds
-description: >-
-  Orchestrate a development task in T3 Code as a sequential chain of top-level
-  threads: an Antigravity Neon (medium) planning thread, an OpenCode DeepSeek
-  V4.1 Flash 1214 (max thinking) execute thread, an Antigravity Neon (medium)
-  review thread, then fresh execute/review threads repeating until the
-  reviewer reports no main concerns (max 5 review cycles by default). Use
-  whenever the user asks to spin up planning/execute/review threads, run a
-  plan → execute → review loop, invoke developer-orchestrator-ds, or wants
-  work done by Antigravity Neon for planning/review and DeepSeek V4.1 Flash
-  1214 for execution — even if they do not name the skill or the exact models.
+description: "Orchestrate a development task in T3 Code as a sequential chain of top-level threads: an Antigravity Neon (medium) planning thread, an OpenCode DeepSeek V4.1 Flash 1214 (max thinking) execute thread, an Antigravity Neon (medium) review thread, then fresh execute/review threads repeating until the reviewer reports no main concerns (max 5 review cycles by default). Use whenever the user asks to spin up planning/execute/review threads, run a plan → execute → review loop, invoke developer-orchestrator-ds, or wants work done by Antigravity Neon for planning/review and DeepSeek V4.1 Flash 1214 for execution — even if they do not name the skill or the exact models."
 ---
 
 # Developer Orchestrator

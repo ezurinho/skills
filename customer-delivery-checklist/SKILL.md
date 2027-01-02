@@ -1,8 +1,6 @@
 ---
 name: customer-delivery-checklist
-description: |
-  Create vehicle delivery checklists for customer experience.
-  TRIGGERS - Use when user needs help with customer-delivery-checklist related tasks.
+description: Create vehicle delivery checklists for customer experience. TRIGGERS - Use when user needs help with customer-delivery-checklist related tasks.
 category: Automotive
 version: 1.0
 ---

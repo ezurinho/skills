@@ -1,8 +1,6 @@
 ---
 name: cost-structure
-description: |
-  Analyze and optimize cost structures for profitability.
-  TRIGGERS - Use when user needs help with cost-structure related tasks.
+description: Analyze and optimize cost structures for profitability. TRIGGERS - Use when user needs help with cost-structure related tasks.
 category: Finance
 version: 1.0
 ---

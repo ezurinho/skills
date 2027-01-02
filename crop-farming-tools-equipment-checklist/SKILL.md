@@ -1,8 +1,6 @@
 ---
 name: crop-farming-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a crop farmer and agronomist relies on.
-  TRIGGERS - Use when a crop farmer and agronomist needs a tools & equipment checklist for food companies, markets and land owners in farms and fields.
+description: Select, check and maintain the tools and equipment a crop farmer and agronomist relies on. TRIGGERS - Use when a crop farmer and agronomist needs a tools & equipment checklist for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

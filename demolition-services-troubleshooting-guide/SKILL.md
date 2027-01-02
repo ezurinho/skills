@@ -1,8 +1,6 @@
 ---
 name: demolition-services-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a demolition contractor meets in demolition sites.
-  TRIGGERS - Use when a demolition contractor needs a troubleshooting & problem solving for developers, councils and property owners in demolition sites.
+description: Diagnose and resolve common problems a demolition contractor meets in demolition sites. TRIGGERS - Use when a demolition contractor needs a troubleshooting & problem solving for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

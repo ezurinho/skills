@@ -1,8 +1,6 @@
 ---
 name: creator-economy-strategy
-description: |
-  Design creator economy strategies with monetization.
-  TRIGGERS - Use when user needs help with creator-economy-strategy related tasks.
+description: Design creator economy strategies with monetization. TRIGGERS - Use when user needs help with creator-economy-strategy related tasks.
 category: Freelance
 version: 1.0
 ---

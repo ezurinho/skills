@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: DeFi Calculator
+name: crypto-defi
 description: "Calculate DeFi yields including APY, impermanent loss, and staking rewards. Use when estimating returns, comparing protocols, tracking farming."
 author: BytesAgain
 homepage: https://bytesagain.com

@@ -1,8 +1,6 @@
 ---
 name: content-atomization-plan
-description: |
-  Plan content atomization across formats.
-  TRIGGERS - Use when user needs help with content-atomization-plan related tasks.
+description: Plan content atomization across formats. TRIGGERS - Use when user needs help with content-atomization-plan related tasks.
 category: Content Creation
 version: 1.0
 ---

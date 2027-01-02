@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-risk-assessment
-description: |
-  Identify, score and control the risks in work for clients accused of criminal offences in police stations, law firms and criminal courts.
-  TRIGGERS - Use when a criminal defence solicitor needs a risk assessment for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Identify, score and control the risks in work for clients accused of criminal offences in police stations, law firms and criminal courts. TRIGGERS - Use when a criminal defence solicitor needs a risk assessment for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

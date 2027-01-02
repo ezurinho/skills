@@ -1,8 +1,6 @@
 ---
 name: compensation-philosophy
-description: |
-  Develop compensation philosophies with market positioning.
-  TRIGGERS - Use when user needs help with compensation-philosophy related tasks.
+description: Develop compensation philosophies with market positioning. TRIGGERS - Use when user needs help with compensation-philosophy related tasks.
 category: HR & People
 version: 1.0
 ---

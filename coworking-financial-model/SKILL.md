@@ -1,8 +1,6 @@
 ---
 name: coworking-financial-model
-description: |
-  Build coworking financials.
-  TRIGGERS - Use when user needs help with coworking-financial-model related tasks.
+description: Build coworking financials. TRIGGERS - Use when user needs help with coworking-financial-model related tasks.
 category: Coworking
 version: 1.0
 ---

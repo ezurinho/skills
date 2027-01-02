@@ -1,9 +1,6 @@
 ---
 name: copy-writing-fa
-description: >-
-  Write or edit Persian web copy (blog, product, landing, SEO, microcopy) with Cursor workers, on
-  Cursor's quota. Triggers: «متن فارسی بنویس», «مقاله بنویس», «کپی‌رایتینگ فارسی», «محتوای سئو»,
-  Persian copy at volume.
+description: "Write or edit Persian web copy (blog, product, landing, SEO, microcopy) with Cursor workers, on Cursor's quota. Triggers: «متن فارسی بنویس», «مقاله بنویس», «کپی‌رایتینگ فارسی», «محتوای سئو», Persian copy at volume."
 ---
 
 # کپی‌رایتینگ فارسی با ناوگان Cursor

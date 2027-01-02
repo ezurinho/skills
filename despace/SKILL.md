@@ -1,5 +1,5 @@
 ---
-name: bioconductor-despace
+name: despace
 description: Intuitive framework for identifying spatially variable genes (SVGs) via edgeR, a popular method for performing differential expression analyses. Based on pre-annotated spatial clusters as summarized spatial information, DESpace models gene expression using a negative binomial (NB), via edgeR, with spatial clusters as covariates. SVGs are then identified by testing the significance of spatial clusters. The method is flexible and robust, and is faster than the most SV methods. Furthermore, to the
 when_to_use: Use when: A framework to discover spatially variable genes; Differential expression analysis (DESpace); Single-cell RNA-seq analysis (DESpace). Not for: Requires biological replicates for statistical analysis; Requires R ≥ 4.3.0 and Bioconductor ≥ 3.16
 user-invocable: false

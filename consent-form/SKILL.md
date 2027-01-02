@@ -1,8 +1,6 @@
 ---
 name: consent-form
-description: |
-  Create informed consent forms for procedures.
-  TRIGGERS - Use when user needs help with consent-form related tasks.
+description: Create informed consent forms for procedures. TRIGGERS - Use when user needs help with consent-form related tasks.
 category: Healthcare
 version: 1.0
 ---

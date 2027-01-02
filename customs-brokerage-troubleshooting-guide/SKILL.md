@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a customs broker meets in customs offices and freight operations.
-  TRIGGERS - Use when a customs broker needs a troubleshooting & problem solving for importers and exporters in customs offices and freight operations.
+description: Diagnose and resolve common problems a customs broker meets in customs offices and freight operations. TRIGGERS - Use when a customs broker needs a troubleshooting & problem solving for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

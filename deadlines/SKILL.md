@@ -1,11 +1,6 @@
 ---
 name: deadlines
-description: >
-  Track case deadlines — add, cross-case rollup report, update, complete,
-  close. Warns at configurable thresholds (default 14/7/3/1 days); overdue
-  items stay flagged until resolved. The operational record for a clinic
-  workload. Use when a student or supervisor needs to add a deadline,
-  ask what's due this week, get a deadline report, or update a case deadline.
+description: Track case deadlines — add, cross-case rollup report, update, complete, close. Warns at configurable thresholds (default 14/7/3/1 days); overdue items stay flagged until resolved. The operational record for a clinic workload. Use when a student or supervisor needs to add a deadline, ask what's due this week, get a deadline report, or update a case deadline.
 argument-hint: "[--add | --report (default) | --update [id] | --complete [id] | --close [id] | --horizon=N]"
 ---
 

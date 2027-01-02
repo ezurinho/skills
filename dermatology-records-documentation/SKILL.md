@@ -1,8 +1,6 @@
 ---
 name: dermatology-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients with skin, hair and nail conditions.
-  TRIGGERS - Use when a dermatologist needs a records & documentation for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Create and maintain accurate, auditable records for work with patients with skin, hair and nail conditions. TRIGGERS - Use when a dermatologist needs a records & documentation for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

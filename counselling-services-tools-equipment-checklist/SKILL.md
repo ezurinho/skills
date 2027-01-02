@@ -1,8 +1,6 @@
 ---
 name: counselling-services-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a counsellor and psychotherapist relies on.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a tools & equipment checklist for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Select, check and maintain the tools and equipment a counsellor and psychotherapist relies on. TRIGGERS - Use when a counsellor and psychotherapist needs a tools & equipment checklist for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
 name: control-session-orchestrator
-description: >
-  Control-plane workflow for coordinating multi-agent, multi-session project work from a single
-  Codex, GitHub Copilot, or agent-app control session. Use this skill whenever the user asks to
-  orchestrate agents, create or steer worker sessions, run a workflow-like effort, fan out
-  audits/research/migrations, coordinate parallel implementation streams, monitor other project
-  sessions, or compare this control-session pattern to Claude Code dynamic workflows. This skill is
-  especially relevant when the current session can spawn persistent project sessions and those
-  sessions can spawn their own subagents, creating a two-level orchestration hierarchy.
+description: Control-plane workflow for coordinating multi-agent, multi-session project work from a single Codex, GitHub Copilot, or agent-app control session. Use this skill whenever the user asks to orchestrate agents, create or steer worker sessions, run a workflow-like effort, fan out audits/research/migrations, coordinate parallel implementation streams, monitor other project sessions, or compare this control-session pattern to Claude Code dynamic workflows. This skill is especially relevant when the current session can spawn persistent project sessions and those sessions can spawn their own subagents, creating a two-level orchestration hierarchy.
 ---
 
 # Control Session Orchestrator

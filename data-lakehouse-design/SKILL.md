@@ -1,8 +1,6 @@
 ---
 name: data-lakehouse-design
-description: |
-  Design data lakehouse architectures.
-  TRIGGERS - Use when user needs help with data-lakehouse-design related tasks.
+description: Design data lakehouse architectures. TRIGGERS - Use when user needs help with data-lakehouse-design related tasks.
 category: Data & Analytics
 version: 1.0
 ---

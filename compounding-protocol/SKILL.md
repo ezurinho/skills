@@ -1,8 +1,6 @@
 ---
 name: compounding-protocol
-description: |
-  Create compounding protocols and procedures.
-  TRIGGERS - Use when user needs help with compounding-protocol related tasks.
+description: Create compounding protocols and procedures. TRIGGERS - Use when user needs help with compounding-protocol related tasks.
 category: Pharmacy
 version: 1.0
 ---

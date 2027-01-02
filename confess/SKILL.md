@@ -1,12 +1,6 @@
 ---
 name: confess
-description: >
-  Use when you've just completed work and the user wants an honest audit of it —
-  confidence levels, shortcuts taken, unverified assumptions, and known weaknesses.
-  Triggers on: "confess", "be honest about this", "what are you unsure about",
-  "what did you cut corners on", "what's the weakest part", "audit your own work",
-  "what assumptions did you make", or after any significant output where the user
-  wants unvarnished reflection rather than reassurance.
+description: "Use when you've just completed work and the user wants an honest audit of it — confidence levels, shortcuts taken, unverified assumptions, and known weaknesses. Triggers on: \"confess\", \"be honest about this\", \"what are you unsure about\", \"what did you cut corners on\", \"what's the weakest part\", \"audit your own work\", \"what assumptions did you make\", or after any significant output where the user wants unvarnished reflection rather than reassurance."
 ---
 
 # Confess

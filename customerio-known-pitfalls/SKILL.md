@@ -1,16 +1,11 @@
 ---
 name: customerio-known-pitfalls
-description: 'Identify and avoid Customer.io anti-patterns and gotchas.
+description: "'Identify and avoid Customer.io anti-patterns and gotchas. Use when reviewing integrations, onboarding developers, or auditing existing Customer.io code. Trigger: \"customer.io mistakes\", \"customer.io anti-patterns\", \"customer.io gotchas\", \"customer.io pitfalls\", \"customer.io code review\". '"
 
-  Use when reviewing integrations, onboarding developers,
 
-  or auditing existing Customer.io code.
 
-  Trigger: "customer.io mistakes", "customer.io anti-patterns",
 
-  "customer.io gotchas", "customer.io pitfalls", "customer.io code review".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Glob, Grep
 version: 1.15.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: consulting-framework
-description: |
-  Apply consulting frameworks like McKinsey 7S, BCG Matrix, and Porter's 5 Forces.
-  TRIGGERS - Use when user needs help with consulting-framework related tasks.
+description: Apply consulting frameworks like McKinsey 7S, BCG Matrix, and Porter's 5 Forces. TRIGGERS - Use when user needs help with consulting-framework related tasks.
 category: Consulting
 version: 1.0
 ---

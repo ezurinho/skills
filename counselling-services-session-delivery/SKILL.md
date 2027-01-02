@@ -1,8 +1,6 @@
 ---
 name: counselling-services-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for individuals seeking psychological support in clinics, schools, workplaces and online.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a session delivery guide for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Prepare for and deliver a professional session or appointment for individuals seeking psychological support in clinics, schools, workplaces and online. TRIGGERS - Use when a counsellor and psychotherapist needs a session delivery guide for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

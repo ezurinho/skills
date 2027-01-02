@@ -1,8 +1,6 @@
 ---
 name: critical-thinking-guide
-description: |
-  Guide critical thinking development.
-  TRIGGERS - Use when user needs help with critical-thinking-guide related tasks.
+description: Guide critical thinking development. TRIGGERS - Use when user needs help with critical-thinking-guide related tasks.
 category: Personal Development
 version: 1.0
 ---

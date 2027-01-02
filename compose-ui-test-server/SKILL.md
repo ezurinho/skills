@@ -1,5 +1,5 @@
 ---
-name: compose-ui-control
+name: compose-ui-test-server
 description: Control a running Compose Desktop application via HTTP. Use when you need to interact with UI elements, click buttons, enter text, wait for elements to appear, or capture screenshots in a Compose Desktop app that has compose-ui-test-server enabled.
 argument-hint: "[action] [target]"
 metadata:

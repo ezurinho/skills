@@ -2,7 +2,7 @@
 name: commerce-js-integration
 description: "Build a lightweight headless store using the Commerce.js SDK for product display, cart management, and checkout without a heavy backend"
 category: headless-modern
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [commercejs, chec, headless, sdk, cart, checkout, products, javascript]

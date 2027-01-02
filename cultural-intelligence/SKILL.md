@@ -1,18 +1,6 @@
 ---
 name: cultural-intelligence
-description: |
-  Produces a cultural intelligence dossier on a creator, brand, artist, or
-  cultural figure — drawn from public web signal (Reddit, YouTube, news
-  press, Wikipedia, and similar). Returns a structured brief covering
-  identity, trajectory, community clusters, recent key moments, cultural
-  position, editorial angle, and honest blind spots. Use when the user
-  says "write a dossier on X", "what's the cultural read on X", "give me
-  a briefing on [creator/brand/artist]", "is X culturally relevant right
-  now", "what's happening around X", "prep me to pitch a brand about X",
-  or similar cultural-research requests. Optional: the user can say
-  "for [client]" to tailor the editorial angle (e.g. "for a culture
-  desk", "for a youth-culture agency"). UK and US subjects both work; other
-  markets work but note the blind spots.
+description: "Produces a cultural intelligence dossier on a creator, brand, artist, or cultural figure — drawn from public web signal (Reddit, YouTube, news press, Wikipedia, and similar). Returns a structured brief covering identity, trajectory, community clusters, recent key moments, cultural position, editorial angle, and honest blind spots. Use when the user says \"write a dossier on X\", \"what's the cultural read on X\", \"give me a briefing on [creator/brand/artist]\", \"is X culturally relevant right now\", \"what's happening around X\", \"prep me to pitch a brand about X\", or similar cultural-research requests. Optional: the user can say \"for [client]\" to tailor the editorial angle (e.g. \"for a culture desk\", \"for a youth-culture agency\"). UK and US subjects both work; other markets work but note the blind spots."
 license: Apache-2.0
 compatibility: Requires WebSearch and WebFetch access.
 metadata:

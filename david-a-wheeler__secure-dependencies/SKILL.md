@@ -1,21 +1,8 @@
 ---
-name: secure-dependencies
-description: |
-  Use this skill for any task involving the security of software
-  dependencies: evaluating packages before adding them, updating
-  dependencies safely, applying Dependabot or Renovate alerts, or
-  auditing the health and license status of currently installed packages.
+name: david-a-wheeler__secure-dependencies
+description: "Use this skill for any task involving the security of software dependencies: evaluating packages before adding them, updating dependencies safely, applying Dependabot or Renovate alerts, or auditing the health and license status of currently installed packages. Use it whenever the user works with a package manager (pip, npm, yarn, bundler/gem, cargo, composer, go mod) or asks about a specific library, even if they do not use the words \"dependency\" or \"security.\" Common cases: npm install, bundle update, pip install, yarn upgrade, checking if a package is maintained or licensed, or asking \"should I use X.\" This skill guards against unintentional vulnerabilities (insecure defaults, unmaintained packages, license problems) and supply chain attacks (typosquatting, slopsquatting, compromised maintainer accounts, malicious packages)."
 
-  Use it whenever the user works with a package manager (pip, npm, yarn,
-  bundler/gem, cargo, composer, go mod) or asks about a specific library,
-  even if they do not use the words "dependency" or "security." Common
-  cases: npm install, bundle update, pip install, yarn upgrade, checking
-  if a package is maintained or licensed, or asking "should I use X."
 
-  This skill guards against unintentional vulnerabilities (insecure
-  defaults, unmaintained packages, license problems) and supply chain
-  attacks (typosquatting, slopsquatting, compromised maintainer
-  accounts, malicious packages).
 license: MIT
 compatibility: Requires Python 3.10+ (standard library only, no extra install
   needed). Works with any Agent Skills-compatible agent. Optional tools for

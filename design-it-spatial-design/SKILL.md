@@ -1,5 +1,5 @@
 ---
-name: spatial-design
+name: design-it-spatial-design
 description: Web and App implementation guide for Spatial Design. Trigger when user wants environment-aware layouts, Apple Vision Pro inspiration, and mixed reality aesthetics. 
 category: Creative & Media
 source: antigravity

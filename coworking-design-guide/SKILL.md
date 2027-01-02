@@ -1,8 +1,6 @@
 ---
 name: coworking-design-guide
-description: |
-  Design coworking interiors.
-  TRIGGERS - Use when user needs help with coworking-design-guide related tasks.
+description: Design coworking interiors. TRIGGERS - Use when user needs help with coworking-design-guide related tasks.
 category: Coworking
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: "Cost Control 3-Tier API Spend Protection"
+name: cost-control
 description: "Prevent runaway API costs with 3-tier protection: caution, emergency, and hard cap. Works for ANY expensive API GPT-4, Claude Opus, Gemini, cloud services."
 author: "@TheShadowRose"
 version: "1.0.2"

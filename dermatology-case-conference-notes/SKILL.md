@@ -1,8 +1,6 @@
 ---
 name: dermatology-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a dermatologist needs a case conference & meeting notes for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a dermatologist needs a case conference & meeting notes for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

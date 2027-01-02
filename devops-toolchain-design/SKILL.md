@@ -1,8 +1,6 @@
 ---
 name: devops-toolchain-design
-description: |
-  Design DevOps toolchains.
-  TRIGGERS - Use when user needs help with devops-toolchain-design related tasks.
+description: Design DevOps toolchains. TRIGGERS - Use when user needs help with devops-toolchain-design related tasks.
 category: DevOps
 version: 1.0
 ---

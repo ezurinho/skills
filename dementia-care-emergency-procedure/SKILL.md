@@ -1,8 +1,6 @@
 ---
 name: dementia-care-emergency-procedure
-description: |
-  Respond to emergencies in care homes, hospitals and homes calmly, in role and in the right order.
-  TRIGGERS - Use when a dementia care specialist needs a emergency response procedure for people living with dementia and their families in care homes, hospitals and homes.
+description: Respond to emergencies in care homes, hospitals and homes calmly, in role and in the right order. TRIGGERS - Use when a dementia care specialist needs a emergency response procedure for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

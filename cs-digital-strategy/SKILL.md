@@ -1,8 +1,6 @@
 ---
 name: cs-digital-strategy
-description: |
-  Design digital-first CS strategies.
-  TRIGGERS - Use when user needs help with cs-digital-strategy related tasks.
+description: Design digital-first CS strategies. TRIGGERS - Use when user needs help with cs-digital-strategy related tasks.
 category: Customer Success
 version: 1.0
 ---

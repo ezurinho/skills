@@ -1,8 +1,6 @@
 ---
 name: conveyancing-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a conveyancer needs a case conference & meeting notes for home buyers, sellers and lenders in a conveyancing firm.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a conveyancer needs a case conference & meeting notes for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

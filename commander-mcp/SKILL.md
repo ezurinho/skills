@@ -1,11 +1,6 @@
 ---
 name: commander-mcp
-description: >-
-  Automates Tosca Commander via MCP when Commander is open with a workspace —
-  checkout, tasks, execution results, test cases, and Data Integrity. Use for
-  /commander-mcp, tosca-commander, McpServerAddIn, Distribution Agent, or failed
-  runs. Does NOT cover agent install, unattended RDP, headless TCShell, TCAPI,
-  Remote Control, or CI when Commander is closed (use Tosca.Commander.IDE.integration).
+description: Automates Tosca Commander via MCP when Commander is open with a workspace — checkout, tasks, execution results, test cases, and Data Integrity. Use for /commander-mcp, tosca-commander, McpServerAddIn, Distribution Agent, or failed runs. Does NOT cover agent install, unattended RDP, headless TCShell, TCAPI, Remote Control, or CI when Commander is closed (use Tosca.Commander.IDE.integration).
 metadata:
   version: "1.2.1"
 ---

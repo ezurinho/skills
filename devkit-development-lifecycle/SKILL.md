@@ -1,8 +1,6 @@
 ---
 name: "devkit-development-lifecycle"
-description: >
-  Executes the complete guided development lifecycle for a User Story: planning with expert consultation,
-  implementation, quality gates with correction loop, interactive user decisions, and MR/PR preparation.
+description: "Executes the complete guided development lifecycle for a User Story: planning with expert consultation, implementation, quality gates with correction loop, interactive user decisions, and MR/PR preparation."
 triggers:
   - "ejecuta el ciclo completo"
   - "implementa la US con ciclo guiado"

@@ -1,8 +1,6 @@
 ---
 name: complaint-handler
-description: |
-  Create complaint handling procedures with resolution.
-  TRIGGERS - Use when user needs help with complaint-handler related tasks.
+description: Create complaint handling procedures with resolution. TRIGGERS - Use when user needs help with complaint-handler related tasks.
 category: Consulting
 version: 1.0
 ---

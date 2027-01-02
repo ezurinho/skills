@@ -1,17 +1,6 @@
 ---
 name: compress-llm-documentation
-description: >-
-  Compresses, restructures and token-optimizes LLM-facing Markdown — CLAUDE.md, AGENTS.md,
-  SKILL.md, .cursorrules, .claude/rules, memory files and their references — cutting expected
-  context cost while preserving every command, path, condition and prohibition bit-exact.
-  Use this skill whenever someone wants agent instructions or context files made shorter,
-  tighter, leaner, cheaper, denser or more LLM-friendly; whenever they mention token bloat,
-  context bloat, a rules file that got too long, duplicated or stale instructions, or
-  auditing/cleaning up/optimizing a CLAUDE.md, AGENTS.md or skill; and whenever such a file is
-  being reviewed or committed and nobody has checked what it costs. Runs a gated
-  audit → plan → compress → verify pipeline at safe, medium or max level. Not for summarizing
-  articles, minifying source code, or compressing chat history and transient prompts unless the
-  user ties those to agent instruction files.
+description: Compresses, restructures and token-optimizes LLM-facing Markdown — CLAUDE.md, AGENTS.md, SKILL.md, .cursorrules, .claude/rules, memory files and their references — cutting expected context cost while preserving every command, path, condition and prohibition bit-exact. Use this skill whenever someone wants agent instructions or context files made shorter, tighter, leaner, cheaper, denser or more LLM-friendly; whenever they mention token bloat, context bloat, a rules file that got too long, duplicated or stale instructions, or auditing/cleaning up/optimizing a CLAUDE.md, AGENTS.md or skill; and whenever such a file is being reviewed or committed and nobody has checked what it costs. Runs a gated audit → plan → compress → verify pipeline at safe, medium or max level. Not for summarizing articles, minifying source code, or compressing chat history and transient prompts unless the user ties those to agent instruction files.
 ---
 
 # Compress LLM documentation

@@ -1,12 +1,8 @@
 ---
 name: cursor-rules-config
-description: 'Configure Cursor project rules using .cursor/rules/*.mdc files and legacy
-  .cursorrules. Triggers on "cursorrules",
+description: "'Configure Cursor project rules using .cursor/rules/*.mdc files and legacy .cursorrules. Triggers on \"cursorrules\", \".cursorrules\", \"cursor rules\", \"cursor config\", \"cursor project settings\", \".mdc rules\", \"project rules\". '"
 
-  ".cursorrules", "cursor rules", "cursor config", "cursor project settings", ".mdc
-  rules", "project rules".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

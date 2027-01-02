@@ -1,5 +1,5 @@
 ---
-name: counsel-instructions
+name: counsel-instructions-wordsmith-ai
 description: Drafts clear, complete instructions to external counsel (a barrister, outside counsel, or local counsel in another country) from the papers and the user's directions, for disputes and for non-contentious opinions. Covers written advice or an opinion, drafting, a conference, a hearing brief, supplementary instructions and instructions to local counsel abroad. Puts the task and deadline first, then sourced facts, the procedural position, objectives, weaknesses, numbered questions, scope, deliverables, fees and an index of enclosures, with separate drafting notes listing gaps and unverified points. Always lists events that may start a time limit and asks counsel to confirm them. Works for any jurisdiction and forum. Use when someone asks to instruct or brief counsel, prepare a letter of instruction or update counsel. Does not give legal advice, assess the merits or calculate time limits itself.
 license: Proprietary. See the licence shown on the Lawve listing.
 metadata:

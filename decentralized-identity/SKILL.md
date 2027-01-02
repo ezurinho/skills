@@ -1,8 +1,6 @@
 ---
 name: decentralized-identity
-description: |
-  Design decentralized identity systems.
-  TRIGGERS - Use when user needs help with decentralized-identity related tasks.
+description: Design decentralized identity systems. TRIGGERS - Use when user needs help with decentralized-identity related tasks.
 category: Web3
 version: 1.0
 ---

@@ -1,17 +1,6 @@
 ---
 name: "company-profile-pack"
-description: >-
-  Builds a sourced profile or tear sheet on a public company from SEC filings,
-  its IR site and news: business, segment financials, recent developments,
-  capital structure and management, every figure cited and dated. Use when the
-  user asks to "build a company profile", "give me a one-pager on this
-  company", "pull a tear sheet", "background on this issuer", "tell me about
-  Acme Corp", or "what does this company actually do". Do NOT use for a single
-  quarter's results — use earnings-note instead; peer multiples — use
-  comps-analysis instead; acquisition accretion — use merger-model instead;
-  slide decks — use pitch-deck-skeleton instead; meeting prep — use
-  coverage-meeting-prep-debrief instead; or an investment recommendation — use
-  ic-memo instead.
+description: "Builds a sourced profile or tear sheet on a public company from SEC filings, its IR site and news: business, segment financials, recent developments, capital structure and management, every figure cited and dated. Use when the user asks to \"build a company profile\", \"give me a one-pager on this company\", \"pull a tear sheet\", \"background on this issuer\", \"tell me about Acme Corp\", or \"what does this company actually do\". Do NOT use for a single quarter's results — use earnings-note instead; peer multiples — use comps-analysis instead; acquisition accretion — use merger-model instead; slide decks — use pitch-deck-skeleton instead; meeting prep — use coverage-meeting-prep-debrief instead; or an investment recommendation — use ic-memo instead."
 metadata:
   icon: Building
 license: MIT

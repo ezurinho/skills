@@ -1,8 +1,6 @@
 ---
 name: demolition-services-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with developers, councils and property owners.
-  TRIGGERS - Use when a demolition contractor needs a records & documentation for developers, councils and property owners in demolition sites.
+description: Create and maintain accurate, auditable records for work with developers, councils and property owners. TRIGGERS - Use when a demolition contractor needs a records & documentation for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

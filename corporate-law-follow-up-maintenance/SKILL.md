@@ -1,8 +1,6 @@
 ---
 name: corporate-law-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for companies, directors and investors are checked and sustained.
-  TRIGGERS - Use when a corporate solicitor needs a follow-up & maintenance schedule for companies, directors and investors in a commercial law firm.
+description: Plan follow-up and maintenance so gains for companies, directors and investors are checked and sustained. TRIGGERS - Use when a corporate solicitor needs a follow-up & maintenance schedule for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: crisis-communication-marketing
-description: |
-  Plan marketing crisis communication.
-  TRIGGERS - Use when user needs help with crisis-communication-marketing related tasks.
+description: Plan marketing crisis communication. TRIGGERS - Use when user needs help with crisis-communication-marketing related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

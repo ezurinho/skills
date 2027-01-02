@@ -1,8 +1,6 @@
 ---
 name: crew-scheduling
-description: |
-  Design crew scheduling systems with regulations.
-  TRIGGERS - Use when user needs help with crew-scheduling related tasks.
+description: Design crew scheduling systems with regulations. TRIGGERS - Use when user needs help with crew-scheduling related tasks.
 category: Aviation
 version: 1.0
 ---

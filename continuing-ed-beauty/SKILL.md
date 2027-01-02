@@ -1,8 +1,6 @@
 ---
 name: continuing-ed-beauty
-description: |
-  Plan continuing education for beauty professionals.
-  TRIGGERS - Use when user needs help with continuing-ed-beauty related tasks.
+description: Plan continuing education for beauty professionals. TRIGGERS - Use when user needs help with continuing-ed-beauty related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

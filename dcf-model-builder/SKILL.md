@@ -1,8 +1,6 @@
 ---
 name: dcf-model-builder
-description: |
-  Build DCF valuation models.
-  TRIGGERS - Use when user needs help with dcf-model-builder related tasks.
+description: Build DCF valuation models. TRIGGERS - Use when user needs help with dcf-model-builder related tasks.
 category: Finance
 version: 1.0
 ---

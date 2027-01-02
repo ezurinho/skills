@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-safety-protocol
-description: |
-  Work safely in underwater work sites and support vessels: a practical safety protocol for a commercial diver and offshore, construction and salvage clients.
-  TRIGGERS - Use when a commercial diver needs a safety protocol for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: "Work safely in underwater work sites and support vessels: a practical safety protocol for a commercial diver and offshore, construction and salvage clients. TRIGGERS - Use when a commercial diver needs a safety protocol for offshore, construction and salvage clients in underwater work sites and support vessels."
 category: Commercial Diving
 license: MIT
 version: 1.0

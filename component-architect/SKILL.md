@@ -1,9 +1,6 @@
 ---
 name: component-architect
-description: |
-  Enforces official Claude Code component standards. Use when creating skills,
-  agents, commands, or hooks. Validates existing components and offers remediation.
-  Implements the "one skill = one specialized agent" architecture pattern.
+description: Enforces official Claude Code component standards. Use when creating skills, agents, commands, or hooks. Validates existing components and offers remediation. Implements the "one skill = one specialized agent" architecture pattern.
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch
 model: sonnet
 context: fork

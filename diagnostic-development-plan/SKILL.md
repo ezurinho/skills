@@ -1,8 +1,6 @@
 ---
 name: diagnostic-development-plan
-description: |
-  Plan diagnostic development.
-  TRIGGERS - Use when user needs help with diagnostic-development-plan related tasks.
+description: Plan diagnostic development. TRIGGERS - Use when user needs help with diagnostic-development-plan related tasks.
 category: Biotech
 version: 1.0
 ---

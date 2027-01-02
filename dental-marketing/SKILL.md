@@ -1,8 +1,6 @@
 ---
 name: dental-marketing
-description: |
-  Create marketing plans for dental practices.
-  TRIGGERS - Use when user needs help with dental-marketing related tasks.
+description: Create marketing plans for dental practices. TRIGGERS - Use when user needs help with dental-marketing related tasks.
 category: Dental
 version: 1.0
 ---

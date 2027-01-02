@@ -1,8 +1,6 @@
 ---
 name: dietetics-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a dietitian relies on.
-  TRIGGERS - Use when a dietitian needs a tools & equipment checklist for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Select, check and maintain the tools and equipment a dietitian relies on. TRIGGERS - Use when a dietitian needs a tools & equipment checklist for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

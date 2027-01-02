@@ -1,5 +1,5 @@
 ---
-name: solo-ai-sdlc-de
+name: dnl-rcd__solo-ai-sdlc-de
 description: Leitet den vollständigen, allein durchgeführten und KI-gestützten Softwareentwicklungs-Workflow von der Produktintention über Nutzerreise, User Stories, UX-Realisierungen, Implementierungsdesign, vertikale Implementierungsscheiben mit BDD-Spezifikationen bis zu zentralen Kanban-Aufgaben. Verwende dieses Skill als einzigen Einstiegspunkt zum Erstellen, Überarbeiten, Bewerten, Verknüpfen oder Auswählen dieser Artefakte und bewahre dabei ihre Zuständigkeitsgrenzen.
 ---
 

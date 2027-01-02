@@ -1,8 +1,6 @@
 ---
 name: course-builder
-description: |
-  Structure online courses with modules, lessons, and learning outcomes.
-  TRIGGERS - Use when user wants to create a course, workshop, training program, or educational content.
+description: Structure online courses with modules, lessons, and learning outcomes. TRIGGERS - Use when user wants to create a course, workshop, training program, or educational content.
 ---
 
 # Course Builder

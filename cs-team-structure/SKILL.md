@@ -1,8 +1,6 @@
 ---
 name: cs-team-structure
-description: |
-  Design CS team structures.
-  TRIGGERS - Use when user needs help with cs-team-structure related tasks.
+description: Design CS team structures. TRIGGERS - Use when user needs help with cs-team-structure related tasks.
 category: Customer Success
 version: 1.0
 ---

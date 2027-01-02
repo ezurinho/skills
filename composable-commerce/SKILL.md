@@ -2,7 +2,7 @@
 name: composable-commerce
 description: "Architect a modern store using MACH principles — independent microservices, API-first integrations, cloud-native hosting, and headless frontend"
 category: headless-modern
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [mach, composable, microservices, api-first, headless, cloud-native, architecture, commercetools, contentful]

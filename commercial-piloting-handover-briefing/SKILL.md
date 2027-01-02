@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-handover-briefing
-description: |
-  Hand over airlines, passengers and cargo customers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a commercial pilot needs a handover briefing for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Hand over airlines, passengers and cargo customers or active work to another professional without losing critical detail. TRIGGERS - Use when a commercial pilot needs a handover briefing for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

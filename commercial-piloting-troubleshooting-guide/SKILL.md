@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a commercial pilot meets in cockpits and flight operations.
-  TRIGGERS - Use when a commercial pilot needs a troubleshooting & problem solving for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Diagnose and resolve common problems a commercial pilot meets in cockpits and flight operations. TRIGGERS - Use when a commercial pilot needs a troubleshooting & problem solving for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

@@ -1,7 +1,10 @@
 ---
 name: cowork-calendar-defrag
 description: Audit your calendar with Cowork's calendar tools -- measure meeting load and fragmentation, identify which recurring meetings earn their slot, propose consolidations and focus blocks, and draft the diplomatic messages that reclaim your week.
-tools: Read, Write, Bash
+tools:
+- Read
+- Write
+- Bash
 model: inherit
 ---
 

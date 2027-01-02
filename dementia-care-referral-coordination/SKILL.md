@@ -1,8 +1,6 @@
 ---
 name: dementia-care-referral-coordination
-description: |
-  Refer people living with dementia and their families onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a dementia care specialist needs a referral & coordination for people living with dementia and their families in care homes, hospitals and homes.
+description: Refer people living with dementia and their families onward and coordinate with other professionals and services. TRIGGERS - Use when a dementia care specialist needs a referral & coordination for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

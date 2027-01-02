@@ -1,8 +1,6 @@
 ---
 name: color-scheme-designer
-description: |
-  Design color schemes with palettes and application.
-  TRIGGERS - Use when user needs help with color-scheme-designer related tasks.
+description: Design color schemes with palettes and application. TRIGGERS - Use when user needs help with color-scheme-designer related tasks.
 category: Interior Design
 version: 1.0
 ---

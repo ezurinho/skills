@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a commercial pilot.
-  TRIGGERS - Use when a commercial pilot needs a metrics & outcomes review for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Track, interpret and act on the outcome metrics that matter for a commercial pilot. TRIGGERS - Use when a commercial pilot needs a metrics & outcomes review for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

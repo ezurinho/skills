@@ -1,5 +1,5 @@
 ---
-name: diagram_prompt_library
+name: diagram-prompt-library
 description: Offer or adapt ready-made prompt directions from a curated library of high-value technical, scientific, business, and roadmap diagram scenarios.
 ---
 

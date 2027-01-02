@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a conservation officer.
-  TRIGGERS - Use when a conservation officer needs a ethics & professional standards for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Apply the ethical codes and professional standards that govern a conservation officer. TRIGGERS - Use when a conservation officer needs a ethics & professional standards for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

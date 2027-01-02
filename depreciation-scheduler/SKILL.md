@@ -1,5 +1,5 @@
 ---
-name: FIN-021-depreciation-scheduler
+name: depreciation-scheduler
 description: "Generated Generative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

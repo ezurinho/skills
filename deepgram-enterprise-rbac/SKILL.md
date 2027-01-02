@@ -1,10 +1,6 @@
 ---
 name: deepgram-enterprise-rbac
-description: |
-  Implement role-based access for Deepgram: five roles mapped to key scopes, scoped key creation,
-  Express middleware and key rotation.
-  Use when building team permissions or fixing a 403 scope error.
-  Trigger with "deepgram rbac", "deepgram key scopes", "deepgram team permissions".
+description: "Implement role-based access for Deepgram: five roles mapped to key scopes, scoped key creation, Express middleware and key rotation. Use when building team permissions or fixing a 403 scope error. Trigger with \"deepgram rbac\", \"deepgram key scopes\", \"deepgram team permissions\"."
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.14.0
 license: MIT

@@ -1,17 +1,6 @@
 ---
 name: copilot-studio-agent-inventory-audit
-description: >-
-  Use this skill when the user has, or can get, a Power Platform inventory export of Copilot
-  Studio agents (admin center CSV, inventory API or pac resource-query JSON, Azure Resource Graph
-  results, or this skill's script report) and asks to audit, review, or report on the agents
-  across a tenant or environment, including Entra Agent ID coverage and legacy app registrations,
-  Agent 365 onboarding readiness of the agent estate, agents shared with the entire tenant or
-  published without authentication, tools or knowledge on maker-provided connections, connections
-  shared across agents, orphaned or ownerless agents, what depends on an owner who is leaving,
-  quarantined agents, drafts and sprawl, agents in the Default or a Developer environment,
-  ownership concentration, or out-of-region agents. Users may say agents, copilots, bots, or PPAC
-  export. Not for one agent's design, topics, or instructions; platform or licensing choice;
-  red-teaming; test planning; flows or apps; Copilot Credits; or changing the tenant.
+description: Use this skill when the user has, or can get, a Power Platform inventory export of Copilot Studio agents (admin center CSV, inventory API or pac resource-query JSON, Azure Resource Graph results, or this skill's script report) and asks to audit, review, or report on the agents across a tenant or environment, including Entra Agent ID coverage and legacy app registrations, Agent 365 onboarding readiness of the agent estate, agents shared with the entire tenant or published without authentication, tools or knowledge on maker-provided connections, connections shared across agents, orphaned or ownerless agents, what depends on an owner who is leaving, quarantined agents, drafts and sprawl, agents in the Default or a Developer environment, ownership concentration, or out-of-region agents. Users may say agents, copilots, bots, or PPAC export. Not for one agent's design, topics, or instructions; platform or licensing choice; red-teaming; test planning; flows or apps; Copilot Credits; or changing the tenant.
 ---
 
 # Copilot Studio Agent Inventory Audit

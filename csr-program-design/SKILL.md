@@ -1,8 +1,6 @@
 ---
 name: csr-program-design
-description: |
-  Design CSR programs.
-  TRIGGERS - Use when user needs help with csr-program-design related tasks.
+description: Design CSR programs. TRIGGERS - Use when user needs help with csr-program-design related tasks.
 category: Social Impact
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: counselling-services-new-client-onboarding
-description: |
-  Onboard individuals seeking psychological support smoothly into a counsellor and psychotherapist's service in clinics, schools, workplaces and online.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a new client onboarding pack for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Onboard individuals seeking psychological support smoothly into a counsellor and psychotherapist's service in clinics, schools, workplaces and online. TRIGGERS - Use when a counsellor and psychotherapist needs a new client onboarding pack for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

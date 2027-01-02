@@ -1,9 +1,6 @@
 ---
 name: dart-multiline-strings
-description: |-
-  Guidelines and best practices for refactoring consecutive prints, single-line
-  string concatenations, and complex output blocks into triple-quoted multi-line
-  string literals (''' or """) in Dart.
+description: Guidelines and best practices for refactoring consecutive prints, single-line string concatenations, and complex output blocks into triple-quoted multi-line string literals (''' or """) in Dart.
 license: Apache-2.0
 key_features:
   - Triple-quoted multiline strings

@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a disability support worker.
-  TRIGGERS - Use when a disability support worker needs a ethics & professional standards for people with disabilities and their families in homes, day services and community settings.
+description: Apply the ethical codes and professional standards that govern a disability support worker. TRIGGERS - Use when a disability support worker needs a ethics & professional standards for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

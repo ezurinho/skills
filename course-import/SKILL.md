@@ -1,13 +1,6 @@
 ---
 name: course-import
-description: |
-  Course import from an LMS or a document. Reads IMS Common Cartridge files, SCORM
-  packages, PDF or Word files, pasted course documents, the Canvas REST API, or the
-  Moodle web services. Maps
-  course structure to the idstack manifest with quality flags, task analysis, and
-  Bloom's classification. Use when the user has an existing course to improve or audit,
-  from Canvas, Blackboard, Moodle, D2L, Articulate, or a syllabus file.
-  Framework phase: ADDIE Analyze, backward design Stage 1 (desired results), SAM preparation. (idstack)
+description: "Course import from an LMS or a document. Reads IMS Common Cartridge files, SCORM packages, PDF or Word files, pasted course documents, the Canvas REST API, or the Moodle web services. Maps course structure to the idstack manifest with quality flags, task analysis, and Bloom's classification. Use when the user has an existing course to improve or audit, from Canvas, Blackboard, Moodle, D2L, Articulate, or a syllabus file. Framework phase: ADDIE Analyze, backward design Stage 1 (desired results), SAM preparation. (idstack)"
 allowed-tools:
   - Bash
   - Read

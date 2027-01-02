@@ -1,15 +1,6 @@
 ---
 name: "dd-checklist"
-description: >-
-  Tracks a diligence request list through a live process: sector-tailored
-  workstream requests, which ones have arrived versus which are still owed,
-  aging on outstanding requests with draft chases, and a red flag register
-  carrying severity and an honest mitigant. Use when asked to "build the
-  diligence checklist", "what do we still need from the seller", "where are we
-  on diligence", "track the data room", or "what is outstanding". Do NOT use for
-  auditor evidence requests; questions from a CIM — use cim-teardown instead;
-  the recommendation itself — use ic-memo instead; or reading the documents into
-  an issues list — use document-diligence instead.
+description: "Tracks a diligence request list through a live process: sector-tailored workstream requests, which ones have arrived versus which are still owed, aging on outstanding requests with draft chases, and a red flag register carrying severity and an honest mitigant. Use when asked to \"build the diligence checklist\", \"what do we still need from the seller\", \"where are we on diligence\", \"track the data room\", or \"what is outstanding\". Do NOT use for auditor evidence requests; questions from a CIM — use cim-teardown instead; the recommendation itself — use ic-memo instead; or reading the documents into an issues list — use document-diligence instead."
 metadata:
   icon: ClipboardTaskListLtr
 license: MIT

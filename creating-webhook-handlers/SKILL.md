@@ -1,14 +1,9 @@
 ---
 name: creating-webhook-handlers
-description: 'Create webhook endpoints with signature verification, retry logic, and
-  payload validation.
+description: "'Create webhook endpoints with signature verification, retry logic, and payload validation. Use when receiving and processing webhook events. Trigger with phrases like \"create webhook\", \"handle webhook events\", or \"setup webhook handler\". '"
 
-  Use when receiving and processing webhook events.
 
-  Trigger with phrases like "create webhook", "handle webhook events", or "setup webhook
-  handler".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:webhook-*)
 version: 1.28.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

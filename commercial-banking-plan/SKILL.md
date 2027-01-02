@@ -1,8 +1,6 @@
 ---
 name: commercial-banking-plan
-description: |
-  Design commercial banking plans.
-  TRIGGERS - Use when user needs help with commercial-banking-plan related tasks.
+description: Design commercial banking plans. TRIGGERS - Use when user needs help with commercial-banking-plan related tasks.
 category: Banking
 version: 1.0
 ---

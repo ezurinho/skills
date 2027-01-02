@@ -1,8 +1,6 @@
 ---
 name: distributed-energy-plan
-description: |
-  Plan distributed energy resources.
-  TRIGGERS - Use when user needs help with distributed-energy-plan related tasks.
+description: Plan distributed energy resources. TRIGGERS - Use when user needs help with distributed-energy-plan related tasks.
 category: Energy
 version: 1.0
 ---

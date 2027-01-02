@@ -1,8 +1,6 @@
 ---
 name: conveyancing-handover-briefing
-description: |
-  Hand over home buyers, sellers and lenders or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a conveyancer needs a handover briefing for home buyers, sellers and lenders in a conveyancing firm.
+description: Hand over home buyers, sellers and lenders or active work to another professional without losing critical detail. TRIGGERS - Use when a conveyancer needs a handover briefing for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

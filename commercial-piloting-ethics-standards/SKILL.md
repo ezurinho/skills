@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a commercial pilot.
-  TRIGGERS - Use when a commercial pilot needs a ethics & professional standards for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Apply the ethical codes and professional standards that govern a commercial pilot. TRIGGERS - Use when a commercial pilot needs a ethics & professional standards for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

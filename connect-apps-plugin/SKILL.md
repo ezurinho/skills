@@ -1,5 +1,5 @@
 ---
-name: Connect Apps Plugin
+name: connect-apps-plugin
 description: Let Claude perform real actions in 500+ apps. Handles auth and connections using Composio under the hood. 
 category: Development & Code Tools
 source: composio

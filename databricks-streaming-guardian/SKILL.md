@@ -1,19 +1,6 @@
 ---
 name: databricks-streaming-guardian
-description: |
-  Guard production Databricks data pipelines — Delta Lake, Liquid Clustering,
-  Structured Streaming, Auto Loader, and DLT — against the twelve foot-guns that
-  fire at scale: OPTIMIZE/auto-compaction conflicts, Liquid-Clustering merge
-  conflicts, VACUUM breaking a streaming checkpoint, RocksDB OOM, Auto Loader
-  schema-evolution stops, and DLT refresh data loss. Includes a PreToolUse hook
-  that blocks DROP/CREATE-OR-REPLACE/VACUUM on a table with active streaming
-  consumers. Use when a Delta MERGE/OPTIMIZE fails with a concurrency exception, a
-  stream breaks after VACUUM or a table replace, an Auto Loader stream stops on a
-  new column, a DLT refresh drops data, or before running a destructive op on a
-  streamed-from table. Trigger with "ConcurrentAppendException",
-  "ConcurrentDeleteDeleteException", "DELTA_FILE_NOT_FOUND", "streaming checkpoint
-  broke", "vacuum broke my stream", "autoloader UnknownFieldException", "dlt full
-  refresh".
+description: "Guard production Databricks data pipelines — Delta Lake, Liquid Clustering, Structured Streaming, Auto Loader, and DLT — against the twelve foot-guns that fire at scale: OPTIMIZE/auto-compaction conflicts, Liquid-Clustering merge conflicts, VACUUM breaking a streaming checkpoint, RocksDB OOM, Auto Loader schema-evolution stops, and DLT refresh data loss. Includes a PreToolUse hook that blocks DROP/CREATE-OR-REPLACE/VACUUM on a table with active streaming consumers. Use when a Delta MERGE/OPTIMIZE fails with a concurrency exception, a stream breaks after VACUUM or a table replace, an Auto Loader stream stops on a new column, a DLT refresh drops data, or before running a destructive op on a streamed-from table. Trigger with \"ConcurrentAppendException\", \"ConcurrentDeleteDeleteException\", \"DELTA_FILE_NOT_FOUND\", \"streaming checkpoint broke\", \"vacuum broke my stream\", \"autoloader UnknownFieldException\", \"dlt full refresh\"."
 allowed-tools: Read, Write, Edit, Bash(databricks:*), Bash(jq:*), Bash(python3:*), Bash(bash:*), Glob, mcp__databricks-workspace-mcp__clusters_events, mcp__databricks-workspace-mcp__clusters_list, mcp__databricks-workspace-mcp__pipelines_get
 version: 2.29.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-quality-audit
-description: |
-  Audit the quality of site manager work in construction sites and drive measurable improvement.
-  TRIGGERS - Use when a site manager needs a quality audit for clients, contractors and construction teams in construction sites.
+description: Audit the quality of site manager work in construction sites and drive measurable improvement. TRIGGERS - Use when a site manager needs a quality audit for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

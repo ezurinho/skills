@@ -1,12 +1,6 @@
 ---
 name: cryptpad
-description: >-
-  Use CryptPad encrypted collaboration for integration, automation, and diagnosis with its
-  browser integration API, instance discovery, document import/export, and
-  session-key lifecycle. Use for CryptPad API feasibility, embedded editors,
-  sharing, persistence, or self-hosted instance troubleshooting. Do not use for
-  EncryptPad/OpenPGP, generic office-file conversion, or designing an unrelated
-  collaboration service.
+description: Use CryptPad encrypted collaboration for integration, automation, and diagnosis with its browser integration API, instance discovery, document import/export, and session-key lifecycle. Use for CryptPad API feasibility, embedded editors, sharing, persistence, or self-hosted instance troubleshooting. Do not use for EncryptPad/OpenPGP, generic office-file conversion, or designing an unrelated collaboration service.
 license: MIT
 compatibility: Python 3.10+ for discovery tools; a browser and a compatible CryptPad instance for editing; Node.js for adapter tests.
 ---

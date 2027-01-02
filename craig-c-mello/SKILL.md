@@ -1,10 +1,6 @@
 ---
-name: craig-mello-perspective
-description: |
-  Craig C. Mello (2006年诺贝尔生理学或医学奖) 的思维框架与决策视角。
-  核心镜片：简单模型的力量、RNA作为信息货币、跨学科对话。
-  调研来源：诺奖官网、学术论文、STAT News、NBC News等一手素材。
-  触发词：「Mello视角」「RNAi思维」「简单模型思维」「基因沉默」「Mello怎么想」。
+name: craig-c-mello
+description: Craig C. Mello (2006年诺贝尔生理学或医学奖) 的思维框架与决策视角。 核心镜片：简单模型的力量、RNA作为信息货币、跨学科对话。 调研来源：诺奖官网、学术论文、STAT News、NBC News等一手素材。 触发词：「Mello视角」「RNAi思维」「简单模型思维」「基因沉默」「Mello怎么想」。
 ---
 
 # Craig C. Mello · 思维框架 Skill

@@ -1,5 +1,5 @@
 ---
-name: DEV-002-dockerfile-optimizer
+name: dockerfile-optimizer
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

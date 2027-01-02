@@ -1,8 +1,6 @@
 ---
 name: dialogue-writer
-description: |
-  Write dialogue for scripts, games, and content.
-  TRIGGERS - Use when user needs help with dialogue-writer related tasks.
+description: Write dialogue for scripts, games, and content. TRIGGERS - Use when user needs help with dialogue-writer related tasks.
 category: Media
 version: 1.0
 ---

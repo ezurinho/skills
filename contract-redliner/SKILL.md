@@ -1,7 +1,12 @@
 ---
 name: contract-redliner
 description: Reads a contract and generates redline suggestions with replacement language. Identifies unfavorable terms, missing protections, ambiguous language, liability exposure, IP risks, termination traps, and auto-renewal gotchas. Produces a contract-review.md with clause-by-clause analysis, risk ratings, tracked changes format, and negotiation talking points. Use when the user wants redline markup, contract markup, or suggested contract edits.
-tools: Read, Write, Glob, Grep, Bash
+tools:
+- Read
+- Write
+- Glob
+- Grep
+- Bash
 model: inherit
 ---
 

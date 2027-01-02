@@ -1,8 +1,6 @@
 ---
 name: corporate-law-formal-report-writing
-description: |
-  Write formal reports as a corporate solicitor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a corporate solicitor needs a formal report writing for companies, directors and investors in a commercial law firm.
+description: Write formal reports as a corporate solicitor that stand up to scrutiny from any reader. TRIGGERS - Use when a corporate solicitor needs a formal report writing for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

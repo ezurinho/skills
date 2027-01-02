@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-intake-assessment
-description: |
-  Run a structured intake and initial assessment for landowners, visitors and conservation charities in nature reserves and countryside sites.
-  TRIGGERS - Use when a conservation officer needs a intake & initial assessment for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Run a structured intake and initial assessment for landowners, visitors and conservation charities in nature reserves and countryside sites. TRIGGERS - Use when a conservation officer needs a intake & initial assessment for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

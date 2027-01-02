@@ -1,8 +1,6 @@
 ---
 name: daily-standup-template
-description: |
-  Structure daily standup meetings with blockers, progress, and plans.
-  TRIGGERS - Use when user needs help with daily-standup-template related tasks.
+description: Structure daily standup meetings with blockers, progress, and plans. TRIGGERS - Use when user needs help with daily-standup-template related tasks.
 category: Operations
 version: 1.0
 ---

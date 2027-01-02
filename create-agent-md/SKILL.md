@@ -1,7 +1,6 @@
 ---
-name: create-agents-md
-description: Creates or modifies a project's AGENTS.md file using a standard template. Use when the user asks to create,
-  set up, generate, update, or convert an AGENTS.md file, or to document a project for coding agents.
+name: create-agent-md
+description: Creates or modifies a project's AGENTS.md file using a standard template. Use when the user asks to create, set up, generate, update, or convert an AGENTS.md file, or to document a project for coding agents.
 ---
 
 # AGENTS.md Builder

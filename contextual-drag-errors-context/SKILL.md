@@ -1,17 +1,6 @@
 ---
 name: "contextual-drag-errors-context"
-description: >
-  Mitigate contextual drag — the phenomenon where failed attempts in conversation context
-  bias LLM reasoning toward structurally similar errors. Apply context-denoising and
-  fallback-reasoning strategies when iterating on broken code, debugging multi-step failures,
-  or refining solutions that keep failing in similar ways.
-  Trigger phrases:
-  - "I keep getting the same kind of error"
-  - "My fix attempt made it worse"
-  - "The refactored code has the same bug pattern"
-  - "Each iteration introduces a similar failure"
-  - "Self-correction loop isn't converging"
-  - "Why does my retry keep failing the same way"
+description: "Mitigate contextual drag — the phenomenon where failed attempts in conversation context bias LLM reasoning toward structurally similar errors. Apply context-denoising and fallback-reasoning strategies when iterating on broken code, debugging multi-step failures, or refining solutions that keep failing in similar ways. Trigger phrases: - \"I keep getting the same kind of error\" - \"My fix attempt made it worse\" - \"The refactored code has the same bug pattern\" - \"Each iteration introduces a similar failure\" - \"Self-correction loop isn't converging\" - \"Why does my retry keep failing the same way\""
 ---
 
 # Contextual Drag Mitigation for Iterative Code Reasoning

@@ -1,10 +1,6 @@
 ---
 name: "deep-researcher-sequential-plan"
-description: |
-  Conduct deep, multi-step research on complex topics using Sequential Plan Refinement with Reflection and Candidates Crossover.
-  Maintains a Global Research Context across iterations so each search step builds on prior findings, avoids redundancy, and adapts the plan at runtime.
-  Use this skill when: "research this topic in depth", "write a comprehensive report on", "deep dive into",
-  "investigate and synthesize findings on", "generate a research report about", "analyze this complex topic thoroughly".
+description: "Conduct deep, multi-step research on complex topics using Sequential Plan Refinement with Reflection and Candidates Crossover. Maintains a Global Research Context across iterations so each search step builds on prior findings, avoids redundancy, and adapts the plan at runtime. Use this skill when: \"research this topic in depth\", \"write a comprehensive report on\", \"deep dive into\", \"investigate and synthesize findings on\", \"generate a research report about\", \"analyze this complex topic thoroughly\"."
 ---
 
 # Deep Researcher with Sequential Plan Reflection and Candidates Crossover

@@ -1,10 +1,6 @@
 ---
 name: devguide-documentation
-description: >-
-  Creates and maintains xituan_agent devGuide documentation in Chinese—chooses
-  folder placement, deduplicates against existing docs, updates cross-links, avoids
-  large code dumps. Use when the user asks to write devGuide, design docs, runbooks,
-  implementation guides, or when moving/merging documentation under xituan_agent/devGuide.
+description: Creates and maintains xituan_agent devGuide documentation in Chinese—chooses folder placement, deduplicates against existing docs, updates cross-links, avoids large code dumps. Use when the user asks to write devGuide, design docs, runbooks, implementation guides, or when moving/merging documentation under xituan_agent/devGuide.
 ---
 
 # devGuide 文档编写

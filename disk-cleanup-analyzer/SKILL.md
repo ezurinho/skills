@@ -1,7 +1,6 @@
 ---
 name: disk-cleanup-analyzer
-description: >-
-  macOS 개발자 컴퓨터에서 용량을 차지하는 폴더·파일을 찾아 정리 계획을 만든다. AI 코딩 세션의 작업 폴더는 스크립트로 판정해 열린 세션의 파일을 지우지 않게 한다. "디스크 정리", "용량이 부족해", "맥북이 꽉 찼어", "뭐가 용량을 먹지", "free up disk space", "what's eating my disk"에 쓴다. 삭제는 항목별 승인 뒤에만 한다.
+description: macOS 개발자 컴퓨터에서 용량을 차지하는 폴더·파일을 찾아 정리 계획을 만든다. AI 코딩 세션의 작업 폴더는 스크립트로 판정해 열린 세션의 파일을 지우지 않게 한다. "디스크 정리", "용량이 부족해", "맥북이 꽉 찼어", "뭐가 용량을 먹지", "free up disk space", "what's eating my disk"에 쓴다. 삭제는 항목별 승인 뒤에만 한다.
 compatibility: "macOS 전용. Python 3.9+(표준 라이브러리만), ps·lsof. herdr는 있으면 쓰고 없어도 된다."
 metadata:
   version: "0.1.0"

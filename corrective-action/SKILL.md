@@ -1,8 +1,6 @@
 ---
 name: corrective-action
-description: |
-  Write corrective action reports with root cause analysis.
-  TRIGGERS - Use when user needs help with corrective-action related tasks.
+description: Write corrective action reports with root cause analysis. TRIGGERS - Use when user needs help with corrective-action related tasks.
 category: Manufacturing
 version: 1.0
 ---

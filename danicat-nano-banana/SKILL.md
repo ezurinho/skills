@@ -1,12 +1,6 @@
 ---
-name: nano-banana
-description: >
-  Conversational image generation and multimodal editing with Google Nano
-  Banana models via uv run scripts/banana.py, the gemini-api CLI, and Google
-  Gen AI SDKs. Generates up to 4K visuals, panoramas, character sheets, and
-  chroma-key sprite grids with multi-image reference consistency and Search
-  grounding. Activate when generating or editing images, sprites, or art, or
-  when asked to "banana" an image.
+name: danicat-nano-banana
+description: Conversational image generation and multimodal editing with Google Nano Banana models via uv run scripts/banana.py, the gemini-api CLI, and Google Gen AI SDKs. Generates up to 4K visuals, panoramas, character sheets, and chroma-key sprite grids with multi-image reference consistency and Search grounding. Activate when generating or editing images, sprites, or art, or when asked to "banana" an image.
 license: Apache-2.0
 metadata:
   category: media

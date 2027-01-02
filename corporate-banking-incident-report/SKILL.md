@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-incident-report
-description: |
-  Respond to, record and learn from incidents involving companies and institutions in bank offices and client sites.
-  TRIGGERS - Use when a corporate relationship manager needs a incident reporting & response for companies and institutions in bank offices and client sites.
+description: Respond to, record and learn from incidents involving companies and institutions in bank offices and client sites. TRIGGERS - Use when a corporate relationship manager needs a incident reporting & response for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

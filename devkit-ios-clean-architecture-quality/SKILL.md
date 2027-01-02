@@ -1,8 +1,6 @@
 ---
 name: devkit-ios-clean-architecture-quality
-description: >
-  Auditoria de clean-architecture-quality para iOS/Swift basada en evidencia,
-  con severidad CRITICAL/HIGH/MEDIUM/LOW y plan de remediacion accionable.
+description: Auditoria de clean-architecture-quality para iOS/Swift basada en evidencia, con severidad CRITICAL/HIGH/MEDIUM/LOW y plan de remediacion accionable.
 triggers:
   - "ios clean architecture quality"
   - "audita arquitectura ios"

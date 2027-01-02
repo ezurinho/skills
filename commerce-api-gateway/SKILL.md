@@ -2,7 +2,7 @@
 name: commerce-api-gateway
 description: "Aggregate multiple commerce microservices behind a single API gateway with GraphQL federation, rate limiting, and unified authentication"
 category: headless-modern
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [api-gateway, graphql-federation, bff, microservices, kong, apollo-router, rate-limiting, authentication]

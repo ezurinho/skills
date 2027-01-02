@@ -1,13 +1,6 @@
 ---
 name: daily-life-discovery
-description: >-
-  Guide a consent-based conversation that helps a person discover how an AI
-  agent could improve their day-to-day life: routines, friction, attention,
-  decisions, relationships, learning, and small experiments. Use when someone
-  asks for a daily check-in, wants the agent to learn how they work, says
-  "grill me," wants a conversational journal, or asks what an AI could help
-  with. Do not use for therapy, diagnosis, crisis support, covert monitoring,
-  or product requirements interviews.
+description: "Guide a consent-based conversation that helps a person discover how an AI agent could improve their day-to-day life: routines, friction, attention, decisions, relationships, learning, and small experiments. Use when someone asks for a daily check-in, wants the agent to learn how they work, says \"grill me,\" wants a conversational journal, or asks what an AI could help with. Do not use for therapy, diagnosis, crisis support, covert monitoring, or product requirements interviews."
 license: MIT
 compatibility: Agent-agnostic. Requires only a conversational interface; memory, calendar, and other tools are optional.
 ---

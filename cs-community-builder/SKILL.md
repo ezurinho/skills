@@ -1,8 +1,6 @@
 ---
 name: cs-community-builder
-description: |
-  Build customer communities.
-  TRIGGERS - Use when user needs help with cs-community-builder related tasks.
+description: Build customer communities. TRIGGERS - Use when user needs help with cs-community-builder related tasks.
 category: Customer Success
 version: 1.0
 ---

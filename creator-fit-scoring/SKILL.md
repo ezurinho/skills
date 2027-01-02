@@ -1,12 +1,6 @@
 ---
 name: creator-fit-scoring
-description: >-
-  Scores one or more TikTok Shop creators for real sell-through fit using evidence
-  (conversion over followers), returning a fit verdict + recommendation strength +
-  outreach suggestion, with a lookalike-expansion recruiting mode. Use when the user
-  wants to score, rank, evaluate, shortlist, compare, or find lookalike creators, or
-  to process the sample creators returned by preview_target_collab. Affiliate (分销) context.
-  Chinese triggers: 打分 / 评估 / 筛选 / 找相似达人 / 这批达人合不合适.
+description: "Scores one or more TikTok Shop creators for real sell-through fit using evidence (conversion over followers), returning a fit verdict + recommendation strength + outreach suggestion, with a lookalike-expansion recruiting mode. Use when the user wants to score, rank, evaluate, shortlist, compare, or find lookalike creators, or to process the sample creators returned by preview_target_collab. Affiliate (分销) context. Chinese triggers: 打分 / 评估 / 筛选 / 找相似达人 / 这批达人合不合适."
 ---
 
 # Creator Fit Scoring · 达人契合打分

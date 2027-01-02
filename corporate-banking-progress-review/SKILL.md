@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-progress-review
-description: |
-  Review progress for companies and institutions against their plan and adjust it with evidence.
-  TRIGGERS - Use when a corporate relationship manager needs a progress review & adjustment for companies and institutions in bank offices and client sites.
+description: Review progress for companies and institutions against their plan and adjust it with evidence. TRIGGERS - Use when a corporate relationship manager needs a progress review & adjustment for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

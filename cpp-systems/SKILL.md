@@ -1,12 +1,7 @@
 ---
 name: cpp-systems
 class: language
-description: >-
-  Modern C++ patterns: RAII and ownership, rule of zero/five, exceptions and
-  error handling, API and ABI boundaries, templates, and CMake tooling. Use when
-  writing, reviewing, refactoring, or debugging C++, working with smart pointers,
-  move semantics, memory leaks, template errors, or gtest. For plain C, see
-  ia-c-systems.
+description: "Modern C++ patterns: RAII and ownership, rule of zero/five, exceptions and error handling, API and ABI boundaries, templates, and CMake tooling. Use when writing, reviewing, refactoring, or debugging C++, working with smart pointers, move semantics, memory leaks, template errors, or gtest. For plain C, see ia-c-systems."
 paths:
   - "**/*.cpp"
   - "**/*.hpp"

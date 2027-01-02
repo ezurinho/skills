@@ -1,10 +1,6 @@
 ---
 name: dd-meeting-prep
-description: >-
-  Prepares a diligence meeting brief: objectives, a prioritized question list,
-  and red flags drawn only from notes the user supplied. Use when the user asks
-  to prep for a management meeting, an expert call, a customer reference, or a
-  diligence session.
+description: "Prepares a diligence meeting brief: objectives, a prioritized question list, and red flags drawn only from notes the user supplied. Use when the user asks to prep for a management meeting, an expert call, a customer reference, or a diligence session."
 license: Apache-2.0
 metadata:
   category: sales-gtm

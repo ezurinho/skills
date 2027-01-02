@@ -1,8 +1,6 @@
 ---
 name: dental-new-patient-process
-description: |
-  Design new patient processes for dental offices.
-  TRIGGERS - Use when user needs help with dental-new-patient-process related tasks.
+description: Design new patient processes for dental offices. TRIGGERS - Use when user needs help with dental-new-patient-process related tasks.
 category: Dental
 version: 1.0
 ---

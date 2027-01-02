@@ -1,5 +1,5 @@
 ---
-name: 上下文映射
+name: context-mapping
 description: "描述限界上下文之间的关系和集成方式，包括共享内核、防腐层、客户-供应商等模式。"
 ---
 

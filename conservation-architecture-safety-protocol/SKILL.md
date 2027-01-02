@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-safety-protocol
-description: |
-  Work safely in historic buildings and design studios: a practical safety protocol for a conservation architect and heritage bodies, owners of historic buildings and councils.
-  TRIGGERS - Use when a conservation architect needs a safety protocol for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: "Work safely in historic buildings and design studios: a practical safety protocol for a conservation architect and heritage bodies, owners of historic buildings and councils. TRIGGERS - Use when a conservation architect needs a safety protocol for heritage bodies, owners of historic buildings and councils in historic buildings and design studios."
 category: Conservation Architecture
 license: MIT
 version: 1.0

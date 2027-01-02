@@ -1,8 +1,6 @@
 ---
 name: content-repurposing-system
-description: |
-  Design content repurposing systems for scale.
-  TRIGGERS - Use when user needs help with content-repurposing-system related tasks.
+description: Design content repurposing systems for scale. TRIGGERS - Use when user needs help with content-repurposing-system related tasks.
 category: Content Creation
 version: 1.0
 ---

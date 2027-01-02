@@ -1,10 +1,6 @@
 ---
 name: company-segmentation
-description: >-
-  Groups companies by industry, business model, size, maturity,
-  market, or strategic fit. Use when the user provides company records
-  and wants consistent segment assignments with definitions and
-  confidence.
+description: Groups companies by industry, business model, size, maturity, market, or strategic fit. Use when the user provides company records and wants consistent segment assignments with definitions and confidence.
 license: MIT
 metadata:
   author: ProfileSpider

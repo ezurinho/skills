@@ -1,8 +1,6 @@
 ---
 name: demolition-services-safety-protocol
-description: |
-  Work safely in demolition sites: a practical safety protocol for a demolition contractor and developers, councils and property owners.
-  TRIGGERS - Use when a demolition contractor needs a safety protocol for developers, councils and property owners in demolition sites.
+description: "Work safely in demolition sites: a practical safety protocol for a demolition contractor and developers, councils and property owners. TRIGGERS - Use when a demolition contractor needs a safety protocol for developers, councils and property owners in demolition sites."
 category: Demolition Services
 license: MIT
 version: 1.0

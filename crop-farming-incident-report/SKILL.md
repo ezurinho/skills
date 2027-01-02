@@ -1,8 +1,6 @@
 ---
 name: crop-farming-incident-report
-description: |
-  Respond to, record and learn from incidents involving food companies, markets and land owners in farms and fields.
-  TRIGGERS - Use when a crop farmer and agronomist needs a incident reporting & response for food companies, markets and land owners in farms and fields.
+description: Respond to, record and learn from incidents involving food companies, markets and land owners in farms and fields. TRIGGERS - Use when a crop farmer and agronomist needs a incident reporting & response for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: developer-platform-hiring
-description: >-
-  Writes a hiring scorecard for an external developer-platform role. Use when
-  the user is hiring an API product manager, a platform engineer for an
-  external API, or a partner or integration engineer.
+description: Writes a hiring scorecard for an external developer-platform role. Use when the user is hiring an API product manager, a platform engineer for an external API, or a partner or integration engineer.
 license: MIT
 metadata:
   category: people

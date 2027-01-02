@@ -1,8 +1,6 @@
 ---
 name: daily-log-construction
-description: |
-  Design daily construction logs with weather, labor, and progress.
-  TRIGGERS - Use when user needs help with daily-log-construction related tasks.
+description: Design daily construction logs with weather, labor, and progress. TRIGGERS - Use when user needs help with daily-log-construction related tasks.
 category: Construction
 version: 1.0
 ---

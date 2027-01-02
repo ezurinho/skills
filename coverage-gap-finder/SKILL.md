@@ -1,8 +1,6 @@
 ---
 name: coverage-gap-finder
-description: |
-  Identify coverage gaps in existing insurance portfolios.
-  TRIGGERS - Use when user needs help with coverage-gap-finder related tasks.
+description: Identify coverage gaps in existing insurance portfolios. TRIGGERS - Use when user needs help with coverage-gap-finder related tasks.
 category: Insurance
 version: 1.0
 ---

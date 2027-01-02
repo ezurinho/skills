@@ -1,5 +1,5 @@
 ---
-name: Database Sync
+name: database-sync
 description: Automate database synchronization, replication, migration, and cross-platform data integration
 version: 1.0.0
 author: Claude Office Skills

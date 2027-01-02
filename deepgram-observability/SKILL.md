@@ -1,10 +1,6 @@
 ---
 name: deepgram-observability
-description: |
-  Monitor Deepgram with Prometheus metrics, OpenTelemetry traces, Pino logs, Grafana panels and
-  AlertManager rules.
-  Use when implementing tracking of latency, errors, audio minutes or estimated cost.
-  Trigger with "monitor deepgram", "deepgram metrics", "deepgram grafana dashboard".
+description: Monitor Deepgram with Prometheus metrics, OpenTelemetry traces, Pino logs, Grafana panels and AlertManager rules. Use when implementing tracking of latency, errors, audio minutes or estimated cost. Trigger with "monitor deepgram", "deepgram metrics", "deepgram grafana dashboard".
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.14.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: data-team-structure
-description: |
-  Design data team structures.
-  TRIGGERS - Use when user needs help with data-team-structure related tasks.
+description: Design data team structures. TRIGGERS - Use when user needs help with data-team-structure related tasks.
 category: Data & Analytics
 version: 1.0
 ---

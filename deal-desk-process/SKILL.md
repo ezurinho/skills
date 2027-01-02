@@ -1,8 +1,6 @@
 ---
 name: deal-desk-process
-description: |
-  Design deal desk processes for pricing and approvals.
-  TRIGGERS - Use when user needs help with deal-desk-process related tasks.
+description: Design deal desk processes for pricing and approvals. TRIGGERS - Use when user needs help with deal-desk-process related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

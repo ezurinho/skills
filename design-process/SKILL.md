@@ -1,15 +1,6 @@
 ---
 name: design-process
-description: >-
-  Run a 5-step first-principles design process before jumping into UI or code:
-  (1) ask why and interview to lock the problem and JTBD [STOP GATE], (2) audit
-  the real screens and codebase on a design canvas, (3) benchmark conventions
-  (Mobbin MCP or web) and place the reference screenshots on the canvas, (4)
-  explore 3 structural directions with trade-offs on the canvas [STOP GATE], (5)
-  apply the design system, log gaps, and execute. Works with any AI canvas tool
-  the user brings (Paper, Wonder, pen.dev, Figma MCP, Figma Console MCP, or
-  others), detected at Step 0. Use at the start of any feature design, UX
-  redesign, or canvas-based design session.
+description: "Run a 5-step first-principles design process before jumping into UI or code: (1) ask why and interview to lock the problem and JTBD [STOP GATE], (2) audit the real screens and codebase on a design canvas, (3) benchmark conventions (Mobbin MCP or web) and place the reference screenshots on the canvas, (4) explore 3 structural directions with trade-offs on the canvas [STOP GATE], (5) apply the design system, log gaps, and execute. Works with any AI canvas tool the user brings (Paper, Wonder, pen.dev, Figma MCP, Figma Console MCP, or others), detected at Step 0. Use at the start of any feature design, UX redesign, or canvas-based design session."
 category: design
 author: julianromli
 license: see-upstream

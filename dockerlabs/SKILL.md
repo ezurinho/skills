@@ -1,5 +1,5 @@
 ---
-name: Dockerlabs
+name: dockerlabs
 description: "Learn Docker hands-on with tutorials on containers and orchestration. Use when studying Docker, practicing networking, exploring swarm mode."
 version: "1.0.0"
 license: Apache-2.0

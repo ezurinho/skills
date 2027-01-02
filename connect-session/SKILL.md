@@ -1,5 +1,5 @@
 ---
-name: amazon-kdp-connect
+name: connect-session
 description: Connects and manages the Amazon KDP browser session for Playwright automation. Use when signing in to KDP, checking if the session is valid, reconnecting after expiry, or disconnecting.
 disable-model-invocation: true
 ---

@@ -1,8 +1,6 @@
 ---
 name: data-lake-design
-description: |
-  Design data lake architectures.
-  TRIGGERS - Use when user needs help with data-lake-design related tasks.
+description: Design data lake architectures. TRIGGERS - Use when user needs help with data-lake-design related tasks.
 category: Development
 version: 1.0
 ---

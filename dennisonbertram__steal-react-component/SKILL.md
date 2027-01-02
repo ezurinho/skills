@@ -1,5 +1,5 @@
 ---
-name: steal-react-component
+name: dennisonbertram__steal-react-component
 description: Extract and reconstruct React components from any production website using Chrome browser automation. Use when asked to steal, copy, extract, or reverse-engineer React components from a website.
 ---
 

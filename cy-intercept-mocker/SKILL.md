@@ -1,11 +1,6 @@
 ---
 name: cy-intercept-mocker
-description: >-
-  Mocks, spies on, and asserts network calls in Cypress with cy.intercept. Use when an
-  SDET says "mock this API in Cypress", "stub the response with a fixture", "test the
-  error state when the API fails", or pastes a request the UI depends on. Produces
-  intercepts with fixtures, aliases, cy.wait('@alias') payload assertions, and error and
-  delay simulation, a draft the engineer verifies against the real API contract.
+description: Mocks, spies on, and asserts network calls in Cypress with cy.intercept. Use when an SDET says "mock this API in Cypress", "stub the response with a fixture", "test the error state when the API fails", or pastes a request the UI depends on. Produces intercepts with fixtures, aliases, cy.wait('@alias') payload assertions, and error and delay simulation, a draft the engineer verifies against the real API contract.
 license: MIT
 metadata:
   author: TheTestingAcademy

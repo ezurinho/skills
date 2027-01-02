@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-handover-briefing
-description: |
-  Hand over people with disabilities and their families or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a disability support worker needs a handover briefing for people with disabilities and their families in homes, day services and community settings.
+description: Hand over people with disabilities and their families or active work to another professional without losing critical detail. TRIGGERS - Use when a disability support worker needs a handover briefing for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

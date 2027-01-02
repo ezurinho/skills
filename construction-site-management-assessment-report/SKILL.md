@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-assessment-report
-description: |
-  Assess clients, contractors and construction teams and write a defensible findings report as a site manager.
-  TRIGGERS - Use when a site manager needs a assessment & findings report for clients, contractors and construction teams in construction sites.
+description: Assess clients, contractors and construction teams and write a defensible findings report as a site manager. TRIGGERS - Use when a site manager needs a assessment & findings report for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: compliance-training-elearning
-description: |
-  Design compliance e-learning.
-  TRIGGERS - Use when user needs help with compliance-training-elearning related tasks.
+description: Design compliance e-learning. TRIGGERS - Use when user needs help with compliance-training-elearning related tasks.
 category: E-learning
 version: 1.0
 ---

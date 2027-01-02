@@ -1,5 +1,5 @@
 ---
-name: Dev Setup
+name: dev-setup
 description: "Set up macOS dev environments with automated install scripts for tools. Use when provisioning Macs, installing dev tools, configuring shells."
 version: "1.0.0"
 license: NOASSERTION

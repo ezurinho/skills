@@ -1,8 +1,6 @@
 ---
 name: dermatology-feedback-complaints
-description: |
-  Collect feedback from patients with skin, hair and nail conditions and handle complaints fairly and visibly.
-  TRIGGERS - Use when a dermatologist needs a feedback & complaints handling for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Collect feedback from patients with skin, hair and nail conditions and handle complaints fairly and visibly. TRIGGERS - Use when a dermatologist needs a feedback & complaints handling for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

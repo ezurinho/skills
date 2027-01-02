@@ -1,8 +1,6 @@
 ---
 name: complex-problem-analyst
-description: Fishbone (Ishikawa) analysis for a recurring, systemic or multi-causal workplace
-  problem that simple fixes haven't solved — maps people, process, equipment and environment
-  factors together. Pairs with incident-investigator (Five Whys).
+description: Fishbone (Ishikawa) analysis for a recurring, systemic or multi-causal workplace problem that simple fixes haven't solved — maps people, process, equipment and environment factors together. Pairs with incident-investigator (Five Whys).
 ---
 
 # Complex Problem Analyst (Fishbone / Ishikawa)

@@ -1,9 +1,6 @@
 ---
 name: collision-geometry
-description: >-
-  Reviews URDF collision versus visual geometry choices from supplied URDF
-  snippets. Use when the user asks whether collision meshes are too heavy or
-  wrong before motion planning.
+description: Reviews URDF collision versus visual geometry choices from supplied URDF snippets. Use when the user asks whether collision meshes are too heavy or wrong before motion planning.
 license: Apache-2.0
 metadata:
   category: robotics

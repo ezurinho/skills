@@ -1,4 +1,5 @@
 ---
+name: die
 description: Duplication Is Evil — identify harmful duplication by its failure mode, distinguish it from acceptable similarity, and eliminate it at the right level. Use when reviewing code for duplication that already causes divergent fixes or bugs.
 ---
 

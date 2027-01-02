@@ -1,8 +1,6 @@
 ---
 name: dental-technology-guide
-description: |
-  Guide dental technology selection and adoption.
-  TRIGGERS - Use when user needs help with dental-technology-guide related tasks.
+description: Guide dental technology selection and adoption. TRIGGERS - Use when user needs help with dental-technology-guide related tasks.
 category: Dental
 version: 1.0
 ---

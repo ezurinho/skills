@@ -1,8 +1,6 @@
 ---
 name: crane-operations-safety-protocol
-description: |
-  Work safely in construction and industrial sites: a practical safety protocol for a crane operator and construction and industrial clients.
-  TRIGGERS - Use when a crane operator needs a safety protocol for construction and industrial clients in construction and industrial sites.
+description: "Work safely in construction and industrial sites: a practical safety protocol for a crane operator and construction and industrial clients. TRIGGERS - Use when a crane operator needs a safety protocol for construction and industrial clients in construction and industrial sites."
 category: Crane Operations
 license: MIT
 version: 1.0

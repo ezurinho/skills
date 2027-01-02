@@ -1,15 +1,6 @@
 ---
 name: dataverse-security
-description: >
-  Dataverse access management with PAC CLI: assigning security roles to users and
-  application users, business units, batch role grants across environments, verifying
-  assignments, and tenant admin self-elevation.
-  USE FOR: give someone access, assign security role, grant System Administrator,
-  become admin, application user, service principal access, business unit,
-  pac admin assign-user, pac admin self-elevate, verify role assignment, roles across all environments.
-  DO NOT USE FOR: tables, columns, relationships (use dataverse-metadata), org settings,
-  audit, bulk delete, retention (use dataverse-admin), queries (use dataverse-query),
-  record writes (use dataverse-data), solution deployment (use dataverse-solution).
+description: "Dataverse access management with PAC CLI: assigning security roles to users and application users, business units, batch role grants across environments, verifying assignments, and tenant admin self-elevation. USE FOR: give someone access, assign security role, grant System Administrator, become admin, application user, service principal access, business unit, pac admin assign-user, pac admin self-elevate, verify role assignment, roles across all environments. DO NOT USE FOR: tables, columns, relationships (use dataverse-metadata), org settings, audit, bulk delete, retention (use dataverse-admin), queries (use dataverse-query), record writes (use dataverse-data), solution deployment (use dataverse-solution)."
 ---
 
 # Dataverse Security and Access

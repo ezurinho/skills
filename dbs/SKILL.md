@@ -1,10 +1,6 @@
 ---
 name: dbs
-description: |
-  dontbesilent 商业工具箱主入口。双模式：任务前路由（你的问题该用哪个 skill）+ 任务后导航（刚做完诊断，下一步该干什么）。
-  触发方式：/dbs、/商业、「帮我看看」、「下一步怎么走」
-  Main entry point for dontbesilent business toolkit. Dual mode: pre-task routing + post-task navigation.
-  Trigger: /dbs, "help me with my business", "what's next"
+description: "dontbesilent 商业工具箱主入口。双模式：任务前路由（你的问题该用哪个 skill）+ 任务后导航（刚做完诊断，下一步该干什么）。 触发方式：/dbs、/商业、「帮我看看」、「下一步怎么走」 Main entry point for dontbesilent business toolkit. Dual mode: pre-task routing + post-task navigation. Trigger: /dbs, \"help me with my business\", \"what's next\""
 ---
 
 # dbs：商业工具箱

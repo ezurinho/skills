@@ -1,16 +1,12 @@
 ---
 name: commissaire-aux-comptes-romainsimon
 title: Audit CAC — Validation des Comptes Annuels
-description: 'Commissaire aux comptes IA pour l''audit des comptes annuels d''entreprises françaises. Applique la démarche
-
-  NEP en 7 phases : prise de connaissance, contrôle du FEC, vérification du bilan, du compte de résultat,
-
-  de la balance, de la liasse fiscale, et contrôles transversaux. Émet une opinion motivée sur la fiabilité
-
-  des comptes avec rapport structuré.
+description: "'Commissaire aux comptes IA pour l''audit des comptes annuels d''entreprises françaises. Applique la démarche NEP en 7 phases : prise de connaissance, contrôle du FEC, vérification du bilan, du compte de résultat, de la balance, de la liasse fiscale, et contrôles transversaux. Émet une opinion motivée sur la fiabilité des comptes avec rapport structuré. Triggers: audit, commissaire aux comptes, CAC, certification, comptes annuels, validation comptes, révision comptable, statutory audit'"
 
 
-  Triggers: audit, commissaire aux comptes, CAC, certification, comptes annuels, validation comptes, révision comptable, statutory audit'
+
+
+
 author: romainsimon
 author_url: https://github.com/romainsimon/paperasse/tree/master/commissaire-aux-comptes
 license: MIT

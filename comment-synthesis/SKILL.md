@@ -1,5 +1,5 @@
 ---
-name: comments-synthesis
+name: comment-synthesis
 description: Consolidate feedback from multiple discussants, referees, and commentators on a research paper into one unified revision plan. Use this skill WHENERVER a user has gathered comments, discussion decks, referee reports, or reviewer feedback from more than one source on a paper and wants them synthesized — for example "synthesize the comments", "consolidate the discussant feedback", "what are the common comments across referees", "build a revision plan from the discussion decks", "combine the discussant comments", "summarize the referee reports", or when a Comments/ or quality_reports/ folder contains multiple discussion PDFs/PPTX/DOCX files for one paper. Also trigger when the user says they got discussant comments at a conference, an R&R with referee reports, or workshop feedback and wants it pulled together. Do not trigger for a single comment or a single referee report — this is specifically for cross-source synthesis (2+ sources).
 ---
 

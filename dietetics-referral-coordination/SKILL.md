@@ -1,8 +1,6 @@
 ---
 name: dietetics-referral-coordination
-description: |
-  Refer patients needing nutrition support or dietary treatment onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a dietitian needs a referral & coordination for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Refer patients needing nutrition support or dietary treatment onward and coordinate with other professionals and services. TRIGGERS - Use when a dietitian needs a referral & coordination for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

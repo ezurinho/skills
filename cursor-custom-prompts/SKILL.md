@@ -1,14 +1,9 @@
 ---
 name: cursor-custom-prompts
-description: 'Create effective custom prompts for Cursor AI using project rules, prompt
-  engineering patterns, and
+description: "'Create effective custom prompts for Cursor AI using project rules, prompt engineering patterns, and reusable templates. Triggers on \"cursor prompts\", \"prompt engineering cursor\", \"better cursor prompts\", \"cursor instructions\", \"cursor prompt templates\". '"
 
-  reusable templates. Triggers on "cursor prompts", "prompt engineering cursor", "better
-  cursor prompts",
 
-  "cursor instructions", "cursor prompt templates".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

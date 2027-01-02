@@ -1,8 +1,6 @@
 ---
 name: corporate-law-client-explanation
-description: |
-  Explain complex corporate solicitor matters to companies, directors and investors in plain, honest language.
-  TRIGGERS - Use when a corporate solicitor needs a client explanation & communication guide for companies, directors and investors in a commercial law firm.
+description: Explain complex corporate solicitor matters to companies, directors and investors in plain, honest language. TRIGGERS - Use when a corporate solicitor needs a client explanation & communication guide for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

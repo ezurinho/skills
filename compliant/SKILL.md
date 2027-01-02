@@ -1,5 +1,5 @@
 ---
-name: fixture-compliant
+name: compliant
 description: Inert compliant artifact fixture for PR349 offline verification. Use when testing skill artifact limits.
 ---
 # Fixture Compliant Skill

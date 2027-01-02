@@ -1,21 +1,6 @@
 ---
 name: detecting-command-injection-patterns
-description: |
-  Scan a source tree for command-injection vulnerable patterns:
-  shell=True calls in Python subprocess, os.system / os.popen with
-  interpolated strings, Node child_process.exec with template
-  literals, Ruby backticks / Kernel#system / Kernel#exec with
-  interpolation, Go exec.Command with shell wrapping, PHP system /
-  passthru / shell_exec / backticks with $-interpolation, Java
-  Runtime.exec with concatenated args.
-  Use when: pre-commit gate on code that calls out to shell utilities,
-  audit of file-processing / archive-handling / image-conversion
-  code, post-bug-report investigation for "we shell out to a tool."
-  Threshold: any shell-invocation API called with a string that
-  contains a variable interpolation, OR shell=True with anything
-  other than a fixed literal.
-  Trigger with: "scan command injection", "shell=True audit",
-  "find exec calls", "check os.system".
+description: "Scan a source tree for command-injection vulnerable patterns: shell=True calls in Python subprocess, os.system / os.popen with interpolated strings, Node child_process.exec with template literals, Ruby backticks / Kernel#system / Kernel#exec with interpolation, Go exec.Command with shell wrapping, PHP system / passthru / shell_exec / backticks with $-interpolation, Java Runtime.exec with concatenated args. Use when: pre-commit gate on code that calls out to shell utilities, audit of file-processing / archive-handling / image-conversion code, post-bug-report investigation for \"we shell out to a tool.\" Threshold: any shell-invocation API called with a string that contains a variable interpolation, OR shell=True with anything other than a fixed literal. Trigger with: \"scan command injection\", \"shell=True audit\", \"find exec calls\", \"check os.system\"."
 allowed-tools:
   - Read
   - Bash(python3:*)

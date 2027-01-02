@@ -1,15 +1,9 @@
 ---
 name: data-visualization-helper
-description: 'Configure with data visualization helper operations. Auto-activating
-  skill for Visual Content.
+description: "'Configure with data visualization helper operations. Auto-activating skill for Visual Content. Triggers on: data visualization helper, data visualization helper Part of the Visual Content skill category. Use when working with data visualization helper functionality. Trigger with phrases like \"data visualization helper\", \"data helper\", \"data\". '"
 
-  Triggers on: data visualization helper, data visualization helper
 
-  Part of the Visual Content skill category. Use when working with data visualization
-  helper functionality. Trigger with phrases like "data visualization helper", "data
-  helper", "data".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

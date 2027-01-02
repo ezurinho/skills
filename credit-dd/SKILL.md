@@ -1,5 +1,5 @@
 ---
-name: tyc-credit-dd
+name: credit-dd
 description: 信贷审批流程中的企业全维度尽调工具，输出标准化授信尽调底稿
 category: banking
 version: 1.0

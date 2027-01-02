@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Penpot
+name: design-tool
 description: "Penpot: The open-source design tool for design and code collaboration design-tool, clojure, clojure, clojurescript, design, prototyping."
 ---
 

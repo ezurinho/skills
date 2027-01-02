@@ -1,7 +1,6 @@
 ---
 name: disaster-planning
-description: >-
-  Create pragmatic disaster plans: prestaging, DR tests, roles, and scenario playbooks from Building Secure & Reliable Systems. Use for DR programs and wide-scale outage preparedness.
+description: "Create pragmatic disaster plans: prestaging, DR tests, roles, and scenario playbooks from Building Secure & Reliable Systems. Use for DR programs and wide-scale outage preparedness."
 ---
 
 # Disaster Planning

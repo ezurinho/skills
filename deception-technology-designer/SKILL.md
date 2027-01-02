@@ -1,5 +1,5 @@
 ---
-name: SEC-062-deception-technology-designer
+name: deception-technology-designer
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

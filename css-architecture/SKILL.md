@@ -1,4 +1,5 @@
 ---
+name: css-architecture
 description: CSS architecture — design tokens, utility-first with Tailwind, CSS Modules, scoped styles, avoiding specificity wars, and dark mode. Use when setting up styling for a project or untangling CSS that has grown hard to change.
 ---
 

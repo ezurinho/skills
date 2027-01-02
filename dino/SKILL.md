@@ -1,5 +1,5 @@
 ---
-name: bioconductor-dino
+name: dino
 description: Dino normalizes single-cell, mRNA sequencing data to correct for technical variation, particularly sequencing depth, prior to downstream analysis. The approach produces a matrix of corrected expression for which the dependency between sequencing depth and the full distribution of normalized expression; many existing methods aim to remove only the dependency between sequencing depth and the mean of the normalized expression. This is particuarly useful in the context of highly sparse datasets such
 when_to_use: Use when: Normalization by distributional resampling of high throughput single-cell RNA-sequencing data; Single-cell RNA-seq analysis (Dino); Data normalization and preprocessing (Dino). Not for: Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with clients accused of criminal offences.
-  TRIGGERS - Use when a criminal defence solicitor needs a records & documentation for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Create and maintain accurate, auditable records for work with clients accused of criminal offences. TRIGGERS - Use when a criminal defence solicitor needs a records & documentation for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

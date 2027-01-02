@@ -1,8 +1,6 @@
 ---
 name: cookie-policy-template
-description: |
-  Create cookie policy templates.
-  TRIGGERS - Use when user needs help with cookie-policy-template related tasks.
+description: Create cookie policy templates. TRIGGERS - Use when user needs help with cookie-policy-template related tasks.
 category: Legal
 version: 1.0
 ---

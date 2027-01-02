@@ -1,17 +1,11 @@
 ---
 name: documenso-performance-tuning
-description: 'Optimize Documenso integration performance with caching, batching, and
-  efficient patterns.
+description: "'Optimize Documenso integration performance with caching, batching, and efficient patterns. Use when improving response times, reducing API calls, or optimizing bulk document operations. Trigger with phrases like \"documenso performance\", \"optimize documenso\", \"documenso caching\", \"documenso batch operations\". '"
 
-  Use when improving response times, reducing API calls,
 
-  or optimizing bulk document operations.
 
-  Trigger with phrases like "documenso performance", "optimize documenso",
 
-  "documenso caching", "documenso batch operations".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.15.0
 license: MIT

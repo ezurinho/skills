@@ -1,8 +1,6 @@
 ---
 name: counselling-services-incident-report
-description: |
-  Respond to, record and learn from incidents involving individuals seeking psychological support in clinics, schools, workplaces and online.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a incident reporting & response for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Respond to, record and learn from incidents involving individuals seeking psychological support in clinics, schools, workplaces and online. TRIGGERS - Use when a counsellor and psychotherapist needs a incident reporting & response for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

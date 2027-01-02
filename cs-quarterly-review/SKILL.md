@@ -1,8 +1,6 @@
 ---
 name: cs-quarterly-review
-description: |
-  Design QBR frameworks for customers.
-  TRIGGERS - Use when user needs help with cs-quarterly-review related tasks.
+description: Design QBR frameworks for customers. TRIGGERS - Use when user needs help with cs-quarterly-review related tasks.
 category: Customer Success
 version: 1.0
 ---

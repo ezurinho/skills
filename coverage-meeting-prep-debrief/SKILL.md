@@ -1,16 +1,6 @@
 ---
 name: "coverage-meeting-prep-debrief"
-description: >-
-  Prepares for a client or prospect coverage meeting from mail, calendar,
-  files, and prior debriefs, and afterwards turns notes into a structured
-  debrief with owned follow-ups and a draft recap email that is never sent.
-  Use when the user asks to "prep me for my meeting with Acme", "build a
-  briefing pack for this client", "write up my client meeting notes", "capture
-  the follow-ups from my client call", or "draft a follow-up after the call".
-  Do NOT use for company background with no relationship history — use
-  company-profile-pack instead; building a deck — use pitch-deck-skeleton
-  instead; or summarizing a meeting recording or transcript on its own — use
-  meeting-intel instead.
+description: Prepares for a client or prospect coverage meeting from mail, calendar, files, and prior debriefs, and afterwards turns notes into a structured debrief with owned follow-ups and a draft recap email that is never sent. Use when the user asks to "prep me for my meeting with Acme", "build a briefing pack for this client", "write up my client meeting notes", "capture the follow-ups from my client call", or "draft a follow-up after the call". Do NOT use for company background with no relationship history — use company-profile-pack instead; building a deck — use pitch-deck-skeleton instead; or summarizing a meeting recording or transcript on its own — use meeting-intel instead.
 metadata:
   icon: CalendarPerson
 license: MIT

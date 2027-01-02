@@ -1,8 +1,6 @@
 ---
 name: data-career-ladder
-description: |
-  Design data career ladders.
-  TRIGGERS - Use when user needs help with data-career-ladder related tasks.
+description: Design data career ladders. TRIGGERS - Use when user needs help with data-career-ladder related tasks.
 category: Data & Analytics
 version: 1.0
 ---

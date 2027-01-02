@@ -1,9 +1,7 @@
 ---
-name: ad-creative-evaluator
-description: |
-  AI expert panel that evaluates any video ad creative against a comprehensive rubric. Scores hook effectiveness, message clarity, visual quality, audience targeting, CTA strength, and overall performance potential. Uses multiple persona perspectives (performance marketer, creative director, target consumer) for well-rounded feedback.
+name: creatify-ai__ad-creative-evaluator
+description: "AI expert panel that evaluates any video ad creative against a comprehensive rubric. Scores hook effectiveness, message clarity, visual quality, audience targeting, CTA strength, and overall performance potential. Uses multiple persona perspectives (performance marketer, creative director, target consumer) for well-rounded feedback. Use when: \"evaluate this ad\", \"score my ad\", \"ad creative review\", \"is this ad good\", \"rate this video ad\", \"ad analysis\", \"creative QA\", \"ad scoring\", \"review my creative\", \"grade this ad\", \"ad feedback\", \"creative evaluation\", \"ad quality check\", \"will this ad perform\", or any video ad quality assessment."
 
-  Use when: "evaluate this ad", "score my ad", "ad creative review", "is this ad good", "rate this video ad", "ad analysis", "creative QA", "ad scoring", "review my creative", "grade this ad", "ad feedback", "creative evaluation", "ad quality check", "will this ad perform", or any video ad quality assessment.
 ---
 
 # Ad Creative Evaluator

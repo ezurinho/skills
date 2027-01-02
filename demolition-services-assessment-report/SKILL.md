@@ -1,8 +1,6 @@
 ---
 name: demolition-services-assessment-report
-description: |
-  Assess developers, councils and property owners and write a defensible findings report as a demolition contractor.
-  TRIGGERS - Use when a demolition contractor needs a assessment & findings report for developers, councils and property owners in demolition sites.
+description: Assess developers, councils and property owners and write a defensible findings report as a demolition contractor. TRIGGERS - Use when a demolition contractor needs a assessment & findings report for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

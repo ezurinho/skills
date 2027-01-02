@@ -1,8 +1,6 @@
 ---
 name: data-hiring-guide
-description: |
-  Guide data team hiring.
-  TRIGGERS - Use when user needs help with data-hiring-guide related tasks.
+description: Guide data team hiring. TRIGGERS - Use when user needs help with data-hiring-guide related tasks.
 category: Data & Analytics
 version: 1.0
 ---

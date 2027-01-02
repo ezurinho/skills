@@ -1,8 +1,6 @@
 ---
 name: dementia-care-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for people living with dementia and their families in care homes, hospitals and homes.
-  TRIGGERS - Use when a dementia care specialist needs a session delivery guide for people living with dementia and their families in care homes, hospitals and homes.
+description: Prepare for and deliver a professional session or appointment for people living with dementia and their families in care homes, hospitals and homes. TRIGGERS - Use when a dementia care specialist needs a session delivery guide for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-emergency-procedure
-description: |
-  Respond to emergencies in police stations, law firms and criminal courts calmly, in role and in the right order.
-  TRIGGERS - Use when a criminal defence solicitor needs a emergency response procedure for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Respond to emergencies in police stations, law firms and criminal courts calmly, in role and in the right order. TRIGGERS - Use when a criminal defence solicitor needs a emergency response procedure for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

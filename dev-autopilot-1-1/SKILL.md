@@ -1,12 +1,5 @@
 ---
-description: |-
-    Full-lifecycle autonomous development agent. User provides a requirement or refactoring plan,
-    and the agent drives the entire flow: requirement locking → architecture design → tech spikes →
-    task decomposition → MDU execution → review → delivery.
-    Use when asked to "autopilot this", "build this feature end-to-end", "run the full dev workflow",
-    "autonomous development", or when a user provides a requirement and wants hands-off execution.
-    Proactively suggest when the user describes a multi-step feature, refactoring plan, or says
-    "I want this built automatically".
+description: "Full-lifecycle autonomous development agent. User provides a requirement or refactoring plan, and the agent drives the entire flow: requirement locking → architecture design → tech spikes → task decomposition → MDU execution → review → delivery. Use when asked to \"autopilot this\", \"build this feature end-to-end\", \"run the full dev workflow\", \"autonomous development\", or when a user provides a requirement and wants hands-off execution. Proactively suggest when the user describes a multi-step feature, refactoring plan, or says \"I want this built automatically\"."
 name: dev-autopilot-1-1
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: creator-merch-strategy
-description: |
-  Design creator merchandise strategies.
-  TRIGGERS - Use when user needs help with creator-merch-strategy related tasks.
+description: Design creator merchandise strategies. TRIGGERS - Use when user needs help with creator-merch-strategy related tasks.
 category: Creator Economy
 version: 1.0
 ---

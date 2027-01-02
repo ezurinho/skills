@@ -1,5 +1,5 @@
 ---
-name: SEC-064-cyber-maturity-assessor
+name: cyber-maturity-assessor
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

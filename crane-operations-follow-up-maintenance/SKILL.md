@@ -1,8 +1,6 @@
 ---
 name: crane-operations-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for construction and industrial clients are checked and sustained.
-  TRIGGERS - Use when a crane operator needs a follow-up & maintenance schedule for construction and industrial clients in construction and industrial sites.
+description: Plan follow-up and maintenance so gains for construction and industrial clients are checked and sustained. TRIGGERS - Use when a crane operator needs a follow-up & maintenance schedule for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

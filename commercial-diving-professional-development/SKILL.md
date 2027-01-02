@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising commercial diver.
-  TRIGGERS - Use when a commercial diver needs a continuing professional development plan for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Plan and evidence continuing professional development for a practising commercial diver. TRIGGERS - Use when a commercial diver needs a continuing professional development plan for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

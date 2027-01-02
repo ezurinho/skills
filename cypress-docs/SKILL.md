@@ -1,5 +1,5 @@
 ---
-name: cypress-cypress-docs
+name: cypress-docs
 description: Search and extract Cypress information from official documentation (docs.cypress.io, cypress.io); prefer LLM markdown under /llm/* and refuse unverified API or behavior claims.
 model: inherit
 background: false

@@ -1,12 +1,7 @@
 ---
 id: database_access_index
-name: Database Access Skills Index
-description: |
-  Skills for querying and downloading data from genomic, transcriptomic,
-  3D-genome, and cancer-genomics databases. Covers programmatic access to
-  public repositories, gene annotation, sequence retrieval, processed
-  functional-genomics tracks, Hi-C / Micro-C contact matrices, TCGA-style
-  cohorts, and large-scale single-cell data.
+name: database_access
+description: Skills for querying and downloading data from genomic, transcriptomic, 3D-genome, and cancer-genomics databases. Covers programmatic access to public repositories, gene annotation, sequence retrieval, processed functional-genomics tracks, Hi-C / Micro-C contact matrices, TCGA-style cohorts, and large-scale single-cell data.
 ---
 
 # Database Access Skills

@@ -1,7 +1,6 @@
 ---
 name: dev.shortcuts
-description: Route any request containing literal `trigger:` before ordinary skill
-  dispatch. Read at thread start and whenever `trigger` appears.
+description: Route any request containing literal `trigger:` before ordinary skill dispatch. Read at thread start and whenever `trigger` appears.
 dependencies:
 - babysit-pr
 - branch

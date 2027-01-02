@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a corporate relationship manager meets in bank offices and client sites.
-  TRIGGERS - Use when a corporate relationship manager needs a troubleshooting & problem solving for companies and institutions in bank offices and client sites.
+description: Diagnose and resolve common problems a corporate relationship manager meets in bank offices and client sites. TRIGGERS - Use when a corporate relationship manager needs a troubleshooting & problem solving for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

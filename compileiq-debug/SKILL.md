@@ -1,14 +1,6 @@
 ---
 name: compileiq-debug
-description: >
-  Use when something is wrong: Search() hangs, all evaluations return
-  INVALID_SCORE, scores aren't improving, every config returns the same
-  number, ptxas errors fill the log, CV% is too high, or a winning ACF
-  candidate needs NCU profiling to explain. Symptom-indexed table on top.
-  Triggers on "compileiq hang", "socket timeout", "INVALID_SCORE",
-  "not converging", "every score is the same", "TypeError fromhex",
-  "ncu profile", "register spill", "ptxas error",
-  "not in expected format", "high cv".
+description: "Use when something is wrong: Search() hangs, all evaluations return INVALID_SCORE, scores aren't improving, every config returns the same number, ptxas errors fill the log, CV% is too high, or a winning ACF candidate needs NCU profiling to explain. Symptom-indexed table on top. Triggers on \"compileiq hang\", \"socket timeout\", \"INVALID_SCORE\", \"not converging\", \"every score is the same\", \"TypeError fromhex\", \"ncu profile\", \"register spill\", \"ptxas error\", \"not in expected format\", \"high cv\"."
 when_to_use: |
   - User reports any unexpected behavior from Search() or its results.
   - User wants to NCU-profile a winning ACF to understand WHY it helps.

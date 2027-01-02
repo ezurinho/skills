@@ -1,8 +1,6 @@
 ---
 name: cyber-insurance-program
-description: |
-  Design cyber insurance programs.
-  TRIGGERS - Use when user needs help with cyber-insurance-program related tasks.
+description: Design cyber insurance programs. TRIGGERS - Use when user needs help with cyber-insurance-program related tasks.
 category: Cybersecurity
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: coworking-space-plan
-description: |
-  Plan coworking spaces.
-  TRIGGERS - Use when user needs help with coworking-space-plan related tasks.
+description: Plan coworking spaces. TRIGGERS - Use when user needs help with coworking-space-plan related tasks.
 category: Coworking
 version: 1.0
 ---

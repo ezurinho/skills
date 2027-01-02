@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-assessment-report
-description: |
-  Assess landlords, tenants and investors and write a defensible findings report as a commercial leasing agent.
-  TRIGGERS - Use when a commercial leasing agent needs a assessment & findings report for landlords, tenants and investors in commercial properties and agency offices.
+description: Assess landlords, tenants and investors and write a defensible findings report as a commercial leasing agent. TRIGGERS - Use when a commercial leasing agent needs a assessment & findings report for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

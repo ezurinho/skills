@@ -1,10 +1,6 @@
 ---
 name: create-aptos-project
-description:
-  "Scaffolds new Aptos projects using npx create-aptos-dapp. Supports fullstack (Vite or Next.js) and contract-only
-  templates with network selection and optional API key. Triggers on: 'build app', 'create app', 'make app', 'new app',
-  'build dApp', 'create dApp', 'new dApp', 'build project', 'new project', 'create project', 'scaffold', 'start
-  project', 'set up project', 'build me a', 'I want to build', 'make me a', 'help me build'."
+description: "Scaffolds new Aptos projects using npx create-aptos-dapp. Supports fullstack (Vite or Next.js) and contract-only templates with network selection and optional API key. Triggers on: 'build app', 'create app', 'make app', 'new app', 'build dApp', 'create dApp', 'new dApp', 'build project', 'new project', 'create project', 'scaffold', 'start project', 'set up project', 'build me a', 'I want to build', 'make me a', 'help me build'."
 license: MIT
 metadata:
   author: aptos-labs

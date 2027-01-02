@@ -1,10 +1,6 @@
 ---
 name: debrief
-description: >
-  Alias for `/origin:handoff` — symmetric brief/debrief naming. Same
-  behavior: end-of-session ritual that writes session log + project
-  status + granular MCP captures. Invoked as `/debrief`. Use when the
-  user prefers the brief/debrief pair over brief/handoff.
+description: "Alias for `/origin:handoff` — symmetric brief/debrief naming. Same behavior: end-of-session ritual that writes session log + project status + granular MCP captures. Invoked as `/debrief`. Use when the user prefers the brief/debrief pair over brief/handoff."
 allowed-tools: ["Bash", "mcp__plugin_origin_origin__capture"]
 ---
 

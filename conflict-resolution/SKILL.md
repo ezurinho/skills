@@ -1,8 +1,6 @@
 ---
 name: conflict-resolution
-description: |
-  Apply conflict resolution strategies and frameworks.
-  TRIGGERS - Use when user needs help with conflict-resolution related tasks.
+description: Apply conflict resolution strategies and frameworks. TRIGGERS - Use when user needs help with conflict-resolution related tasks.
 category: Personal Development
 version: 1.0
 ---

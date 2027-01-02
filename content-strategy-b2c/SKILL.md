@@ -1,8 +1,6 @@
 ---
 name: content-strategy-b2c
-description: |
-  Design B2C content strategies with engagement.
-  TRIGGERS - Use when user needs help with content-strategy-b2c related tasks.
+description: Design B2C content strategies with engagement. TRIGGERS - Use when user needs help with content-strategy-b2c related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: conveyancing-stakeholder-presentation
-description: |
-  Present conveyancer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a conveyancer needs a stakeholder presentation for home buyers, sellers and lenders in a conveyancing firm.
+description: Present conveyancer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a conveyancer needs a stakeholder presentation for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: community-nursing-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising community nurse.
-  TRIGGERS - Use when a community nurse needs a continuing professional development plan for patients receiving care in their own homes in patients' homes and community clinics.
+description: Plan and evidence continuing professional development for a practising community nurse. TRIGGERS - Use when a community nurse needs a continuing professional development plan for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

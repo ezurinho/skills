@@ -1,5 +1,5 @@
 ---
-name: biaoqing-yanyi
+name: dashian1__biaoqing-yanyi-skill
 description: Use when creating Chinese AI video acting prompts for micro-expressions, emotional dialogue, eye movement, mouth shape, breathing, posture, voice rhythm, restrained crying, anger, coquettish acting, one-line emotional variations, and time-coded performance breakdowns.
 ---
 

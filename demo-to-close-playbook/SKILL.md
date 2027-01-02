@@ -1,8 +1,6 @@
 ---
 name: demo-to-close-playbook
-description: |
-  Create demo-to-close playbooks with qualification, presentation, and follow-up sequences.
-  TRIGGERS - Use when user needs help with demo-to-close-playbook related tasks.
+description: Create demo-to-close playbooks with qualification, presentation, and follow-up sequences. TRIGGERS - Use when user needs help with demo-to-close-playbook related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

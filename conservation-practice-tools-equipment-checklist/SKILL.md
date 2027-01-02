@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a conservation officer relies on.
-  TRIGGERS - Use when a conservation officer needs a tools & equipment checklist for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Select, check and maintain the tools and equipment a conservation officer relies on. TRIGGERS - Use when a conservation officer needs a tools & equipment checklist for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

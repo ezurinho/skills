@@ -1,16 +1,6 @@
 ---
 name: console-controller
-description: >-
-  Controller Mapper. Hooks the game up to any controller: DualSense, Xbox, Switch Pro, keyboard or
-  touch, remapped how you like. Reads a mapping in console/controls.json (a layout preset plus
-  per-button overrides, radial deadzone, invert Y, stick swap, analog trigger threshold, keyboard
-  keys, two players, Android touch zones) and writes console/ps2_pad.cpp, a drop-in replacement for
-  PS2Recomp's ps2xRuntime/src/lib/ps2_pad.cpp with the same class, signature and DualShock 2 report.
-  Optional input replay and recording for scripted test runs. Backs up the stock file before
-  installing and only touches the PS2Recomp checkout you name. Use when the user says "my controller
-  doesn't work", "remap the buttons", "use my Xbox pad", "Switch Pro buttons are swapped", "invert
-  the camera", "keyboard controls", "two players", "touch controls on Android", or when
-  /console-tester needs scripted input.
+description: "Controller Mapper. Hooks the game up to any controller: DualSense, Xbox, Switch Pro, keyboard or touch, remapped how you like. Reads a mapping in console/controls.json (a layout preset plus per-button overrides, radial deadzone, invert Y, stick swap, analog trigger threshold, keyboard keys, two players, Android touch zones) and writes console/ps2_pad.cpp, a drop-in replacement for PS2Recomp's ps2xRuntime/src/lib/ps2_pad.cpp with the same class, signature and DualShock 2 report. Optional input replay and recording for scripted test runs. Backs up the stock file before installing and only touches the PS2Recomp checkout you name. Use when the user says \"my controller doesn't work\", \"remap the buttons\", \"use my Xbox pad\", \"Switch Pro buttons are swapped\", \"invert the camera\", \"keyboard controls\", \"two players\", \"touch controls on Android\", or when /console-tester needs scripted input."
 argument-hint: "init|check|gen|install|restore|presets|table [flags]"
 ---
 

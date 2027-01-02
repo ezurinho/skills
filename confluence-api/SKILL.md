@@ -1,10 +1,6 @@
 ---
-name: confluence
-description: |
-  Confluence API integration with managed OAuth. Manage pages, spaces, blogposts, comments, and attachments.
-  Use this skill when users want to create, read, update, or delete Confluence content, manage spaces, or work with comments and attachments.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
-  Requires network access and valid Maton API key.
+name: confluence-api
+description: Confluence API integration with managed OAuth. Manage pages, spaces, blogposts, comments, and attachments. Use this skill when users want to create, read, update, or delete Confluence content, manage spaces, or work with comments and attachments. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway). Requires network access and valid Maton API key.
 metadata:
   author: maton
   version: "1.0"

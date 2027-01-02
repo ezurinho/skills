@@ -4,7 +4,7 @@
 # ═══════════════════════════════════════════════════════════════════════════════
 
 # Basic Information
-name: Content Research Writer
+name: content-writer
 description: "Research topics and write content like blog posts, articles, and copy"
 version: "1.0"
 author: claude-office-skills

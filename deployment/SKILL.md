@@ -1,5 +1,5 @@
 ---
-name: railway-deployment
+name: deployment
 description: Manage Railway deployments - view logs, redeploy, restart, or remove deployments. Use for deployment lifecycle (remove, stop, redeploy, restart), deployment visibility (list, status, history), and troubleshooting (logs, errors, failures, crashes). NOT for deleting services - use railway-environment skill with isDeleted for that.
 version: 1.0.0
 author: Railway

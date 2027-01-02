@@ -1,5 +1,5 @@
 ---
-name: fantasy-minimal-magazine
+name: dacnay816y62-hub__FANTASY-Minimal-Magazine
 description: Create FANTASY-branded 3:4 minimal editorial magazine posters from user-provided images by reading the image, reducing visual information, translating it into abstract editorial material, composing with large whitespace, and generating content-driven typography. Use when the user asks for "fantasy-极简杂志", "极简杂志海报", "编辑出版海报", "图片转译海报", "FANTASY magazine poster", or wants a quiet archival/minimal publication-style poster from photos, screenshots, products, spaces, fashion, everyday scenes, landscapes, or cultural objects.
 ---
 

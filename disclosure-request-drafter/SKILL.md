@@ -1,12 +1,7 @@
 ---
 disable-model-invocation: true
 name: disclosure-request-drafter
-description: >-
-  Drafts targeted requests for disclosure, discovery, inspection, production,
-  interrogatories, admissions, or further information in litigation or similar
-  proceedings. Use when requests must be tied to pleaded issues, custodians,
-  sources, time periods, proportionality, format, metadata, privilege, objections,
-  deadlines, or a meet-and-confer process.
+description: Drafts targeted requests for disclosure, discovery, inspection, production, interrogatories, admissions, or further information in litigation or similar proceedings. Use when requests must be tied to pleaded issues, custodians, sources, time periods, proportionality, format, metadata, privilege, objections, deadlines, or a meet-and-confer process.
 ---
 
 # Disclosure Request Drafter

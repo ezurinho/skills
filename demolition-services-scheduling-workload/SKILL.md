@@ -1,8 +1,6 @@
 ---
 name: demolition-services-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a demolition contractor in demolition sites.
-  TRIGGERS - Use when a demolition contractor needs a scheduling & workload management for developers, councils and property owners in demolition sites.
+description: Plan schedules, caseloads and turnaround times for a demolition contractor in demolition sites. TRIGGERS - Use when a demolition contractor needs a scheduling & workload management for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

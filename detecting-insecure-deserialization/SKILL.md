@@ -1,20 +1,6 @@
 ---
 name: detecting-insecure-deserialization
-description: |
-  Scan a source tree for unsafe-by-default deserialization APIs:
-  Python pickle.loads / cPickle / shelve / dill, Ruby Marshal.load /
-  YAML.load (pre-3.1 default), Java ObjectInputStream.readObject,
-  PHP unserialize, .NET BinaryFormatter / NetDataContractSerializer,
-  Node.js node-serialize, JavaScript JSON.parse with reviver
-  containing eval.
-  Use when: pre-commit gate on services that accept binary blobs,
-  audit of legacy job-queue code (workers deserializing tasks),
-  post-bug-report when "we accept user-uploaded archives."
-  Threshold: any call to a known-unsafe deserialization API on
-  data that originates from user input, network, file upload,
-  or untrusted storage.
-  Trigger with: "scan deserialization", "pickle audit", "java
-  readObject scan", "yaml.load check".
+description: "Scan a source tree for unsafe-by-default deserialization APIs: Python pickle.loads / cPickle / shelve / dill, Ruby Marshal.load / YAML.load (pre-3.1 default), Java ObjectInputStream.readObject, PHP unserialize, .NET BinaryFormatter / NetDataContractSerializer, Node.js node-serialize, JavaScript JSON.parse with reviver containing eval. Use when: pre-commit gate on services that accept binary blobs, audit of legacy job-queue code (workers deserializing tasks), post-bug-report when \"we accept user-uploaded archives.\" Threshold: any call to a known-unsafe deserialization API on data that originates from user input, network, file upload, or untrusted storage. Trigger with: \"scan deserialization\", \"pickle audit\", \"java readObject scan\", \"yaml.load check\"."
 allowed-tools:
   - Read
   - Bash(python3:*)

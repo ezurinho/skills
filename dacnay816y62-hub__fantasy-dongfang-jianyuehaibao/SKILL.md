@@ -1,5 +1,5 @@
 ---
-name: oriental-editorial-poster
+name: dacnay816y62-hub__fantasy-dongfang-jianyuehaibao
 description: "Create finished Chinese cultural, fantasy, and minimalist text-material editorial posters or publication covers with mandatory Image 2 style image generation. Use when a user gives a title, theme, exhibition/brand/cultural content, reference images, short keyword batches, ABC tests, or asks for 文字创意极简, fantasy text-driven visuals, 东方编辑海报, art-book covers, refined sparse poster tests, or culturally grounded Chinese typography posters. Supports v2 title refinement, real cultural evidence, Mode A direct creative image posters, Mode B steadier complete image-generated poster layouts, and A/B/C comparison batches; avoid generic AI Chinese-style posters."
 ---
 

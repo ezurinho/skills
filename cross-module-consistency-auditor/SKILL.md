@@ -1,13 +1,6 @@
 ---
 name: cross-module-consistency-auditor
-description: |
-  変更が波及する全モジュール・全フローを特定し、集計ルール、状態遷移、符号反転、
-  コピペ差分、表示/帳票/APIの整合性を監査するスキル。Impact Mapで変更核から
-  影響範囲を可視化し、Consistency Matrixで横断整合を検証し、Copy Propagation
-  Review戦略でコピペ実装を効率的にレビューする。
-  Use when one change affects multiple modules, reports, flows, or copied
-  implementations. Audits aggregation totals, state transitions, sign inversion,
-  and cross-module consistency.
+description: 変更が波及する全モジュール・全フローを特定し、集計ルール、状態遷移、符号反転、 コピペ差分、表示/帳票/APIの整合性を監査するスキル。Impact Mapで変更核から 影響範囲を可視化し、Consistency Matrixで横断整合を検証し、Copy Propagation Review戦略でコピペ実装を効率的にレビューする。 Use when one change affects multiple modules, reports, flows, or copied implementations. Audits aggregation totals, state transitions, sign inversion, and cross-module consistency.
 ---
 
 # Cross Module Consistency Auditor

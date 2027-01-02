@@ -1,8 +1,6 @@
 ---
 name: data-storytelling-guide
-description: |
-  Guide data storytelling with frameworks.
-  TRIGGERS - Use when user needs help with data-storytelling-guide related tasks.
+description: Guide data storytelling with frameworks. TRIGGERS - Use when user needs help with data-storytelling-guide related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: cst-design
-description: >-
-  在 CST Studio Suite(Microwave Studio)里用自然语言做天线/微波结构建模与仿真。当用户要建几何(贴片、偶极、
-  阵列、缝隙耦合、同轴探针馈电等)、加端口/边界、跑 S 参数或远场(增益/轴比/HPBW/效率)、做参数扫描或优化时使用。
-  依赖已注册的 cst-agent MCP server 提供的工具(open_cst / create_brick / run_solver 等)。
+description: 在 CST Studio Suite(Microwave Studio)里用自然语言做天线/微波结构建模与仿真。当用户要建几何(贴片、偶极、 阵列、缝隙耦合、同轴探针馈电等)、加端口/边界、跑 S 参数或远场(增益/轴比/HPBW/效率)、做参数扫描或优化时使用。 依赖已注册的 cst-agent MCP server 提供的工具(open_cst / create_brick / run_solver 等)。
 ---
 
 # CST 天线建模

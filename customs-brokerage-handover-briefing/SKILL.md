@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-handover-briefing
-description: |
-  Hand over importers and exporters or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a customs broker needs a handover briefing for importers and exporters in customs offices and freight operations.
+description: Hand over importers and exporters or active work to another professional without losing critical detail. TRIGGERS - Use when a customs broker needs a handover briefing for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: content-workflow-designer
-description: |
-  Design content production workflows.
-  TRIGGERS - Use when user needs help with content-workflow-designer related tasks.
+description: Design content production workflows. TRIGGERS - Use when user needs help with content-workflow-designer related tasks.
 category: Content Creation
 version: 1.0
 ---

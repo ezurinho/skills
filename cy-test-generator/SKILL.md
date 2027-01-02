@@ -1,11 +1,6 @@
 ---
 name: cy-test-generator
-description: >-
-  Generates Cypress E2E specs from a manual test case or user story. Use when an SDET
-  says "write a Cypress test for this", "automate this test case in Cypress", "convert
-  these steps to a cy spec", or pastes test steps with expected results. Produces a spec
-  with data-cy selectors and retry-able assertions (no cy.wait(ms)), a draft the
-  engineer runs against the real app before merging.
+description: Generates Cypress E2E specs from a manual test case or user story. Use when an SDET says "write a Cypress test for this", "automate this test case in Cypress", "convert these steps to a cy spec", or pastes test steps with expected results. Produces a spec with data-cy selectors and retry-able assertions (no cy.wait(ms)), a draft the engineer runs against the real app before merging.
 license: MIT
 metadata:
   author: TheTestingAcademy

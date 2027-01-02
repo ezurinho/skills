@@ -1,5 +1,5 @@
 ---
-name: SEC-048-dast-scanner-setup
+name: dast-scanner-setup
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

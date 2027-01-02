@@ -1,8 +1,6 @@
 ---
 name: content-pruning-audit
-description: |
-  Audit content for pruning and consolidation.
-  TRIGGERS - Use when user needs help with content-pruning-audit related tasks.
+description: Audit content for pruning and consolidation. TRIGGERS - Use when user needs help with content-pruning-audit related tasks.
 category: Content Creation
 version: 1.0
 ---

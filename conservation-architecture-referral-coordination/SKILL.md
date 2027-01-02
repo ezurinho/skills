@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-referral-coordination
-description: |
-  Refer heritage bodies, owners of historic buildings and councils onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a conservation architect needs a referral & coordination for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Refer heritage bodies, owners of historic buildings and councils onward and coordinate with other professionals and services. TRIGGERS - Use when a conservation architect needs a referral & coordination for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

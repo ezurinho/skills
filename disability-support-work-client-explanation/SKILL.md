@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-client-explanation
-description: |
-  Explain complex disability support worker matters to people with disabilities and their families in plain, honest language.
-  TRIGGERS - Use when a disability support worker needs a client explanation & communication guide for people with disabilities and their families in homes, day services and community settings.
+description: Explain complex disability support worker matters to people with disabilities and their families in plain, honest language. TRIGGERS - Use when a disability support worker needs a client explanation & communication guide for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

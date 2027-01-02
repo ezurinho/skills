@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a disability support worker.
-  TRIGGERS - Use when a disability support worker needs a metrics & outcomes review for people with disabilities and their families in homes, day services and community settings.
+description: Track, interpret and act on the outcome metrics that matter for a disability support worker. TRIGGERS - Use when a disability support worker needs a metrics & outcomes review for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

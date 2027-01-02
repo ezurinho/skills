@@ -1,5 +1,5 @@
 ---
-name: start-end-camera-jump-ko
+name: ddokkang2__start-end-camera-jump-ko
 description: Analyze successful start/end-frame camera-jump video prompts and adapt their frozen-scene, snap-and-hold structure to new reference images. Use for 스타트·엔드 이미지 영상 프롬프트, Google Earth식 점프 이동, 정지 장면 카메라 스냅. Supports analysis-only requests without writing a new prompt.
 metadata:
   version: 1.1.0

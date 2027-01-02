@@ -1,9 +1,6 @@
 ---
-name: compliance-policy-auditor
-description: >
-  Audit corporate policies or data-handling descriptions against regulatory 
-  frameworks (GDPR, SOC2, HIPAA). Use when users need to identify compliance 
-  gaps or risk levels in technical procedures.
+name: compliance-policy-analyzer
+description: Audit corporate policies or data-handling descriptions against regulatory frameworks (GDPR, SOC2, HIPAA). Use when users need to identify compliance gaps or risk levels in technical procedures.
 version: "1.0"
 tags: [legal, compliance, audit, security, risk]
 context_priority: high

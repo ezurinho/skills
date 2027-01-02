@@ -1,5 +1,5 @@
 ---
-name: HEA-080-contact-tracing-planner
+name: contact-tracing-planner
 description: "Generated Transformative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

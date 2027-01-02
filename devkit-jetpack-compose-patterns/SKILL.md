@@ -1,9 +1,6 @@
 ---
 name: devkit-jetpack-compose-patterns
-description: >
-  Practical guidance for implementing modern Jetpack Compose features using
-  production-ready patterns: state hoisting, remember/rememberSaveable,
-  LazyColumn, side effects, custom layout, and performance tuning.
+description: "Practical guidance for implementing modern Jetpack Compose features using production-ready patterns: state hoisting, remember/rememberSaveable, LazyColumn, side effects, custom layout, and performance tuning."
 triggers:
   - "compose state hoisting"
   - "remember saveable in compose"

@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-safety-protocol
-description: |
-  Work safely in customs offices and freight operations: a practical safety protocol for a customs broker and importers and exporters.
-  TRIGGERS - Use when a customs broker needs a safety protocol for importers and exporters in customs offices and freight operations.
+description: "Work safely in customs offices and freight operations: a practical safety protocol for a customs broker and importers and exporters. TRIGGERS - Use when a customs broker needs a safety protocol for importers and exporters in customs offices and freight operations."
 category: Customs Brokerage
 license: MIT
 version: 1.0

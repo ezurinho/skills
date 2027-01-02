@@ -1,8 +1,6 @@
 ---
 name: cs-compensation-plan
-description: |
-  Design CS compensation plans.
-  TRIGGERS - Use when user needs help with cs-compensation-plan related tasks.
+description: Design CS compensation plans. TRIGGERS - Use when user needs help with cs-compensation-plan related tasks.
 category: Customer Success
 version: 1.0
 ---

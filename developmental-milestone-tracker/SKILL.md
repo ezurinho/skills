@@ -1,8 +1,6 @@
 ---
 name: developmental-milestone-tracker
-description: >
-  Track and assess pediatric developmental milestones from birth to 5 years.
-  Flags potential delays using CDC developmental surveillance guidelines.
+description: Track and assess pediatric developmental milestones from birth to 5 years. Flags potential delays using CDC developmental surveillance guidelines.
 ---
 
 # Developmental Milestone Tracker

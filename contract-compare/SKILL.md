@@ -1,10 +1,6 @@
 ---
 name: contract-compare
-description: >
-  Compare two contract versions with clause-level evidence, coverage limits and
-  qualified analysis of possible effects for the identified parties. Use when
-  reviewing a revised contract or redline. Trigger with "contract-compare" or
-  "compare these two contracts".
+description: Compare two contract versions with clause-level evidence, coverage limits and qualified analysis of possible effects for the identified parties. Use when reviewing a revised contract or redline. Trigger with "contract-compare" or "compare these two contracts".
 allowed-tools: Read, Glob, Grep, Write
 version: 1.2.0
 author: Intent Solutions <jeremy@intentsolutions.io>

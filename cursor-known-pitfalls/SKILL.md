@@ -1,14 +1,9 @@
 ---
 name: cursor-known-pitfalls
-description: 'Avoid common Cursor IDE pitfalls: AI feature mistakes, security gotchas,
-  configuration errors, and
+description: "'Avoid common Cursor IDE pitfalls: AI feature mistakes, security gotchas, configuration errors, and team workflow issues. Triggers on \"cursor pitfalls\", \"cursor mistakes\", \"cursor gotchas\", \"cursor issues\", \"cursor problems\", \"cursor tips\". '"
 
-  team workflow issues. Triggers on "cursor pitfalls", "cursor mistakes", "cursor
-  gotchas", "cursor issues",
 
-  "cursor problems", "cursor tips".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

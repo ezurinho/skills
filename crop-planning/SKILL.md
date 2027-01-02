@@ -1,8 +1,6 @@
 ---
 name: crop-planning
-description: |
-  Plan crop rotations, planting schedules, and yield projections.
-  TRIGGERS - Use when user needs help with crop-planning related tasks.
+description: Plan crop rotations, planting schedules, and yield projections. TRIGGERS - Use when user needs help with crop-planning related tasks.
 category: Agriculture
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: credit-score-improvement
-description: |
-  Improve credit scores.
-  TRIGGERS - Use when user needs help with credit-score-improvement related tasks.
+description: Improve credit scores. TRIGGERS - Use when user needs help with credit-score-improvement related tasks.
 category: Personal Finance
 version: 1.0
 ---

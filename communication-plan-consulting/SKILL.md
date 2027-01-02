@@ -1,8 +1,6 @@
 ---
 name: communication-plan-consulting
-description: |
-  Design communication plans for projects.
-  TRIGGERS - Use when user needs help with communication-plan-consulting related tasks.
+description: Design communication plans for projects. TRIGGERS - Use when user needs help with communication-plan-consulting related tasks.
 category: Consulting
 version: 1.0
 ---

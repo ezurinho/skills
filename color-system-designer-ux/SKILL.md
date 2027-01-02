@@ -1,8 +1,6 @@
 ---
 name: color-system-designer-ux
-description: |
-  Design color systems for products.
-  TRIGGERS - Use when user needs help with color-system-designer-ux related tasks.
+description: Design color systems for products. TRIGGERS - Use when user needs help with color-system-designer-ux related tasks.
 category: UX Design
 version: 1.0
 ---

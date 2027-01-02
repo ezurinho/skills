@@ -1,8 +1,6 @@
 ---
 name: contract-review-checklist
-description: |
-  Create contract review checklists for key terms.
-  TRIGGERS - Use when user needs help with contract-review-checklist related tasks.
+description: Create contract review checklists for key terms. TRIGGERS - Use when user needs help with contract-review-checklist related tasks.
 category: Legal
 version: 1.0
 ---

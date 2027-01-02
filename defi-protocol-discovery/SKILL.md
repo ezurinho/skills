@@ -1,14 +1,6 @@
 ---
 name: defi-protocol-discovery
-description: >
-  DeFi protocol opportunity discovery and viability assessment before committing to build.
-  Use when: exploring what DeFi protocol to build, validating a protocol concept, assessing
-  market fit and economic viability, mapping the competitive landscape, stress-testing an
-  economic model, or making a go/no-go decision on a DeFi protocol.
-  Triggers on: "discover protocol", "protocol discovery", "defi idea", "validate idea",
-  "protocol viability", "defi canvas", "lean canvas", "should I build", "protocol opportunity",
-  "find defi problems", "defi landscape", "protocol go/no-go", "discovery phase",
-  "defi ideation", "protocol concept", "what should I build".
+description: "DeFi protocol opportunity discovery and viability assessment before committing to build. Use when: exploring what DeFi protocol to build, validating a protocol concept, assessing market fit and economic viability, mapping the competitive landscape, stress-testing an economic model, or making a go/no-go decision on a DeFi protocol. Triggers on: \"discover protocol\", \"protocol discovery\", \"defi idea\", \"validate idea\", \"protocol viability\", \"defi canvas\", \"lean canvas\", \"should I build\", \"protocol opportunity\", \"find defi problems\", \"defi landscape\", \"protocol go/no-go\", \"discovery phase\", \"defi ideation\", \"protocol concept\", \"what should I build\"."
 license: CC-BY-4.0
 metadata:
   author: Gil Lopes Bueno

@@ -1,8 +1,6 @@
 ---
 name: dermatology-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a dermatologist.
-  TRIGGERS - Use when a dermatologist needs a ethics & professional standards for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Apply the ethical codes and professional standards that govern a dermatologist. TRIGGERS - Use when a dermatologist needs a ethics & professional standards for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

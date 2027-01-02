@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a customs broker.
-  TRIGGERS - Use when a customs broker needs a metrics & outcomes review for importers and exporters in customs offices and freight operations.
+description: Track, interpret and act on the outcome metrics that matter for a customs broker. TRIGGERS - Use when a customs broker needs a metrics & outcomes review for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

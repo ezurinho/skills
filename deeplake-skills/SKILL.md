@@ -1,5 +1,5 @@
 ---
-name: deeplake-managed
+name: deeplake-skills
 description: SDK for ingesting data into Deeplake managed tables. Use when users want to store, ingest, or query data in Deeplake.
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch
 metadata:

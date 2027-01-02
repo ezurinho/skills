@@ -1,8 +1,6 @@
 ---
 name: community-survey
-description: |
-  Design community surveys for needs and feedback.
-  TRIGGERS - Use when user needs help with community-survey related tasks.
+description: Design community surveys for needs and feedback. TRIGGERS - Use when user needs help with community-survey related tasks.
 category: Nonprofit
 version: 1.0
 ---

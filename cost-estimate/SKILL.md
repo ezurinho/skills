@@ -1,8 +1,6 @@
 ---
 name: cost-estimate
-description: |
-  Create construction cost estimates with detailed breakdowns.
-  TRIGGERS - Use when user needs help with cost-estimate related tasks.
+description: Create construction cost estimates with detailed breakdowns. TRIGGERS - Use when user needs help with cost-estimate related tasks.
 category: Architecture
 version: 1.0
 ---

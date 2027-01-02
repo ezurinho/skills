@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Deployer
+name: deploy-tool
 description: "The PHP deployment tool with support for popular frameworks out of the box deploy-tool, php, deploy, deployment, php, provision."
 ---
 

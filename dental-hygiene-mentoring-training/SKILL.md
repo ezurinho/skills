@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe dental hygienist practice.
-  TRIGGERS - Use when a dental hygienist needs a mentoring & training junior staff for patients needing preventive oral care and gum treatment in a dental practice.
+description: Train and mentor junior colleagues toward competent, safe dental hygienist practice. TRIGGERS - Use when a dental hygienist needs a mentoring & training junior staff for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

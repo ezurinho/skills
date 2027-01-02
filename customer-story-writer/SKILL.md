@@ -1,8 +1,6 @@
 ---
 name: customer-story-writer
-description: |
-  Write customer success stories in narrative format for marketing.
-  TRIGGERS - Use when user needs help with customer-story-writer related tasks.
+description: Write customer success stories in narrative format for marketing. TRIGGERS - Use when user needs help with customer-story-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

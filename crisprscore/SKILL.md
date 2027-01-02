@@ -1,5 +1,5 @@
 ---
-name: bioconductor-crisprscore
+name: crisprscore
 description: Provides R wrappers of several on-target and off-target scoring methods for CRISPR guide RNAs (gRNAs). The following nucleases are supported: SpCas9, AsCas12a, enAsCas12a, and RfxCas13d (CasRx). The available on-target cutting efficiency scoring methods are RuleSet1, Azimuth, DeepHF, DeepCpf1, enPAM+GB, and CRISPRscan. Both the CFD and MIT scoring methods are available for off-target specificity prediction. The package also provides a Lindel-derived score to predict the probability of a gRNA to
 when_to_use: Use when: Provides R wrappers of several on-target and off-target scoring methods for CRISPR guide RNAs (gRNAs). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

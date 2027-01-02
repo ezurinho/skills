@@ -1,8 +1,6 @@
 ---
 name: crop-farming-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a crop farmer and agronomist.
-  TRIGGERS - Use when a crop farmer and agronomist needs a metrics & outcomes review for food companies, markets and land owners in farms and fields.
+description: Track, interpret and act on the outcome metrics that matter for a crop farmer and agronomist. TRIGGERS - Use when a crop farmer and agronomist needs a metrics & outcomes review for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: context-router
-description: |
-  Routes context extraction requests to appropriate CLI tools. Triggers on /context,
-  /limitless, /research, /pieces, or detected context needs from intent hook.
-  Supports single, parallel, and augmented extraction modes.
+description: Routes context extraction requests to appropriate CLI tools. Triggers on /context, /limitless, /research, /pieces, or detected context needs from intent hook. Supports single, parallel, and augmented extraction modes.
 ---
 
 # Context Router

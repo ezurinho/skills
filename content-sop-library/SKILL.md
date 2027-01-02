@@ -1,8 +1,6 @@
 ---
 name: content-sop-library
-description: |
-  Build content SOP libraries.
-  TRIGGERS - Use when user needs help with content-sop-library related tasks.
+description: Build content SOP libraries. TRIGGERS - Use when user needs help with content-sop-library related tasks.
 category: Content Creation
 version: 1.0
 ---

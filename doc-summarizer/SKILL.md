@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Doc Summarizer
+name: doc-summarizer
 description: "Summarize documents, extract meeting notes, and create mind map outlines. Use when condensing docs, extracting action items, generating digests."
 author: BytesAgain
 homepage: https://bytesagain.com

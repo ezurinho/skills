@@ -1,8 +1,6 @@
 ---
 name: continuing-education-program
-description: |
-  Design continuing education programs with CEUs.
-  TRIGGERS - Use when user needs help with continuing-education-program related tasks.
+description: Design continuing education programs with CEUs. TRIGGERS - Use when user needs help with continuing-education-program related tasks.
 category: Education
 version: 1.0
 ---

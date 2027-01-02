@@ -1,8 +1,6 @@
 ---
 name: content-strategy-saas
-description: |
-  Design SaaS content strategies with PLG.
-  TRIGGERS - Use when user needs help with content-strategy-saas related tasks.
+description: Design SaaS content strategies with PLG. TRIGGERS - Use when user needs help with content-strategy-saas related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: deploy-config
-description: >
-  Trigger when the user wants to configure deployment for their app — Vercel, Railway, Fly.io, Docker, or CI/CD pipelines. Also trigger for environment variable management, health checks, Docker Compose setup, GitHub Actions workflows, or production readiness reviews.
+description: Trigger when the user wants to configure deployment for their app — Vercel, Railway, Fly.io, Docker, or CI/CD pipelines. Also trigger for environment variable management, health checks, Docker Compose setup, GitHub Actions workflows, or production readiness reviews.
 source:
   repository: armaneker/claude-code-skills
   original_path: saas-builder-kit/skills/deploy-config

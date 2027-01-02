@@ -1,13 +1,6 @@
 ---
 name: "comprehensive-evaluation-software-engineering"
-description: >
-  Evaluate and optimize LLM-driven software engineering workflows across five task types
-  (bug fixing, feature development, code refactoring, technical copywriting, research synthesis)
-  using efficiency-aware metrics that go beyond correctness. Detects and eliminates loop
-  inefficiency and inference inefficiency patterns in agentic tool usage.
-  Use when: "evaluate my coding agent workflow", "optimize tool call efficiency",
-  "benchmark LLM SE performance", "reduce agentic coding cost", "audit agent tool usage",
-  "compare efficiency of coding approaches".
+description: "Evaluate and optimize LLM-driven software engineering workflows across five task types (bug fixing, feature development, code refactoring, technical copywriting, research synthesis) using efficiency-aware metrics that go beyond correctness. Detects and eliminates loop inefficiency and inference inefficiency patterns in agentic tool usage. Use when: \"evaluate my coding agent workflow\", \"optimize tool call efficiency\", \"benchmark LLM SE performance\", \"reduce agentic coding cost\", \"audit agent tool usage\", \"compare efficiency of coding approaches\"."
 ---
 
 # Comprehensive Evaluation of Software Engineering Workflows

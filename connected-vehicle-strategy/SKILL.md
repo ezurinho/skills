@@ -1,8 +1,6 @@
 ---
 name: connected-vehicle-strategy
-description: |
-  Design connected vehicle service strategies.
-  TRIGGERS - Use when user needs help with connected-vehicle-strategy related tasks.
+description: Design connected vehicle service strategies. TRIGGERS - Use when user needs help with connected-vehicle-strategy related tasks.
 category: Automotive
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-formal-report-writing
-description: |
-  Write formal reports as a critical care nurse that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a critical care nurse needs a formal report writing for critically ill patients and their families in an intensive care unit.
+description: Write formal reports as a critical care nurse that stand up to scrutiny from any reader. TRIGGERS - Use when a critical care nurse needs a formal report writing for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: HR-060-diversity-metrics-tracker
+name: diversity-metrics-tracker
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: crowdfunding-nonprofit
-description: |
-  Design nonprofit crowdfunding campaigns.
-  TRIGGERS - Use when user needs help with crowdfunding-nonprofit related tasks.
+description: Design nonprofit crowdfunding campaigns. TRIGGERS - Use when user needs help with crowdfunding-nonprofit related tasks.
 category: Nonprofit
 version: 1.0
 ---

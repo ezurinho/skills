@@ -1,8 +1,6 @@
 ---
 name: commercial-due-diligence
-description: |
-  Conduct commercial due diligence.
-  TRIGGERS - Use when user needs help with commercial-due-diligence related tasks.
+description: Conduct commercial due diligence. TRIGGERS - Use when user needs help with commercial-due-diligence related tasks.
 category: Finance
 version: 1.0
 ---

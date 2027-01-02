@@ -1,11 +1,7 @@
 ---
 name: daymade-sector-research
 disable-model-invocation: true
-description: >-
-  A-share sector research: computes board-wide Top N gainers, cross-checks week/month announcement
-  windows across two sources, and grades market-sentiment evidence (L1–L3), via parallel Agent Team
-  execution with fresh-context adversarial verification. Use for 「XX 行业 Top N/Top 10 标的」,
-  「这些标的最近一周/一个月发过哪些公告」, 「判断 XX 行业/板块现在的市场情绪」, or 「用 Agent Team 做行业投研」/对抗验证行业研究结论。
+description: "A-share sector research: computes board-wide Top N gainers, cross-checks week/month announcement windows across two sources, and grades market-sentiment evidence (L1–L3), via parallel Agent Team execution with fresh-context adversarial verification. Use for 「XX 行业 Top N/Top 10 标的」, 「这些标的最近一周/一个月发过哪些公告」, 「判断 XX 行业/板块现在的市场情绪」, or 「用 Agent Team 做行业投研」/对抗验证行业研究结论。"
 ---
 
 # A股行业投研 Skill

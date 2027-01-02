@@ -1,8 +1,6 @@
 ---
 name: create-release-checklist
-description: >
-  Create a release checklist and GitHub issue for an R package. Use when the
-  user asks to "create a release checklist" or "start a release" for an R package.
+description: Create a release checklist and GitHub issue for an R package. Use when the user asks to "create a release checklist" or "start a release" for an R package.
 allowed-tools: Read, Bash, AskUserQuestion
 metadata:
   author: Aaron Jacobs (@atheriel)

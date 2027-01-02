@@ -1,5 +1,5 @@
 ---
-name: ColorPick
+name: colorpick
 description: "Pick and convert colors between hex, RGB, HSL with palette tools. Use when sampling colors, generating palettes, converting formats."
 version: "2.0.0"
 author: "BytesAgain"

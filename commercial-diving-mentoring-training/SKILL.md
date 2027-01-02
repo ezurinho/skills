@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe commercial diver practice.
-  TRIGGERS - Use when a commercial diver needs a mentoring & training junior staff for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Train and mentor junior colleagues toward competent, safe commercial diver practice. TRIGGERS - Use when a commercial diver needs a mentoring & training junior staff for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

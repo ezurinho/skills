@@ -1,16 +1,11 @@
 ---
 name: deepgram-core-workflow-b
-description: 'Implement real-time streaming transcription with Deepgram WebSocket.
+description: "'Implement real-time streaming transcription with Deepgram WebSocket. Use when building live transcription, voice interfaces, real-time captioning, or voice AI applications. Trigger: \"deepgram streaming\", \"real-time transcription\", \"live transcription\", \"websocket transcription\", \"voice streaming\", \"deepgram live\". '"
 
-  Use when building live transcription, voice interfaces,
 
-  real-time captioning, or voice AI applications.
 
-  Trigger: "deepgram streaming", "real-time transcription", "live transcription",
 
-  "websocket transcription", "voice streaming", "deepgram live".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
 version: 1.14.0
 license: MIT

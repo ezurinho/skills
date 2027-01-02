@@ -1,8 +1,6 @@
 ---
 name: community-nursing-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients receiving care in their own homes.
-  TRIGGERS - Use when a community nurse needs a records & documentation for patients receiving care in their own homes in patients' homes and community clinics.
+description: Create and maintain accurate, auditable records for work with patients receiving care in their own homes. TRIGGERS - Use when a community nurse needs a records & documentation for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

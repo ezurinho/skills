@@ -1,8 +1,6 @@
 ---
 name: cs-hiring-guide
-description: |
-  Guide CS hiring processes.
-  TRIGGERS - Use when user needs help with cs-hiring-guide related tasks.
+description: Guide CS hiring processes. TRIGGERS - Use when user needs help with cs-hiring-guide related tasks.
 category: Customer Success
 version: 1.0
 ---

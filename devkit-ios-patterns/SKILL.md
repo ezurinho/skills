@@ -1,10 +1,6 @@
 ---
 name: devkit-ios-patterns
-description: >
-  Skill de patrones de diseño iOS/Swift para decidir patrón aplicable en una
-  implementación, identificar el patrón existente en código y detectar
-  antipatrones con acciones de remediación. Incluye SwiftUI como subtipo
-  operativo dentro de la misma skill.
+description: Skill de patrones de diseño iOS/Swift para decidir patrón aplicable en una implementación, identificar el patrón existente en código y detectar antipatrones con acciones de remediación. Incluye SwiftUI como subtipo operativo dentro de la misma skill.
 triggers:
   - "que patron aplica"
   - "identifica patron en este codigo swift"

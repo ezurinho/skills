@@ -1,8 +1,6 @@
 ---
 name: counselling-services-handover-briefing
-description: |
-  Hand over individuals seeking psychological support or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a handover briefing for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Hand over individuals seeking psychological support or active work to another professional without losing critical detail. TRIGGERS - Use when a counsellor and psychotherapist needs a handover briefing for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

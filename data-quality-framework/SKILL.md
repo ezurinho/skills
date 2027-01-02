@@ -1,8 +1,6 @@
 ---
 name: data-quality-framework
-description: |
-  Design data quality management frameworks.
-  TRIGGERS - Use when user needs help with data-quality-framework related tasks.
+description: Design data quality management frameworks. TRIGGERS - Use when user needs help with data-quality-framework related tasks.
 category: Data & Analytics
 version: 1.0
 ---

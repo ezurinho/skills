@@ -1,14 +1,9 @@
 ---
 name: cursor-install-auth
-description: 'Install Cursor IDE and configure authentication across macOS, Linux,
-  and Windows. Triggers on
+description: "'Install Cursor IDE and configure authentication across macOS, Linux, and Windows. Triggers on \"install cursor\", \"setup cursor\", \"cursor authentication\", \"cursor login\", \"cursor license\", \"cursor download\". '"
 
-  "install cursor", "setup cursor", "cursor authentication", "cursor login", "cursor
-  license",
 
-  "cursor download".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

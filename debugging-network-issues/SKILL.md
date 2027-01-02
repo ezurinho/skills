@@ -1,11 +1,6 @@
 ---
 name: debugging-network-issues
-description: >-
-  Investigates network, streaming and protocol failures with falsification-first layered
-  experiments, the general fallback for unknown root causes. Use for ECONNRESET / RST_STREAM / SSE
-  stalls, CDN/CGNAT timeouts or certificate errors, throughput collapse where everything returns 200
-  but transfers crawl, or LAN identity/topology mysteries. Not for known
-  Tailscale/TUN/DNS/proxy-path conflicts (use tunnel-doctor).
+description: Investigates network, streaming and protocol failures with falsification-first layered experiments, the general fallback for unknown root causes. Use for ECONNRESET / RST_STREAM / SSE stalls, CDN/CGNAT timeouts or certificate errors, throughput collapse where everything returns 200 but transfers crawl, or LAN identity/topology mysteries. Not for known Tailscale/TUN/DNS/proxy-path conflicts (use tunnel-doctor).
 ---
 
 # Debugging Network Issues

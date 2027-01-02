@@ -1,8 +1,6 @@
 ---
 name: delivery-route-planning
-description: |
-  Plan delivery routes for efficiency.
-  TRIGGERS - Use when user needs help with delivery-route-planning related tasks.
+description: Plan delivery routes for efficiency. TRIGGERS - Use when user needs help with delivery-route-planning related tasks.
 category: Logistics
 version: 1.0
 ---

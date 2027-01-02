@@ -1,8 +1,6 @@
 ---
 name: commercial-design-brief
-description: |
-  Write commercial design briefs with brand.
-  TRIGGERS - Use when user needs help with commercial-design-brief related tasks.
+description: Write commercial design briefs with brand. TRIGGERS - Use when user needs help with commercial-design-brief related tasks.
 category: Interior Design
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: bioconductor-crisprviz
+name: crisprviz
 description: Provides functionalities to visualize and contextualize CRISPR guide RNAs (gRNAs) on genomic tracks across nucleases and applications. Works in conjunction with the crisprBase and crisprDesign Bioconductor packages. Plots are produced using the Gviz framework.
 when_to_use: Use when: Provides functionalities to visualize and contextualize CRISPR guide RNAs (gRNAs) on genomic tracks across nucleases and; Introduction to crisprViz. Not for: Requires R ≥ 4.2.0 and Bioconductor ≥ 3.16
 user-invocable: false

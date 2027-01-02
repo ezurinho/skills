@@ -1,8 +1,6 @@
 ---
 name: counselling-services-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with individuals seeking psychological support.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a records & documentation for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Create and maintain accurate, auditable records for work with individuals seeking psychological support. TRIGGERS - Use when a counsellor and psychotherapist needs a records & documentation for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

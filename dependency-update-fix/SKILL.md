@@ -1,8 +1,6 @@
 ---
 name: dependency-update-fix
-description: >-
-  レビューで「修正が必要」とされた依存関係の更新pull requestを1件、リポジトリの文書が挙げる範囲で直してpushする。
-  dependency-update skillが起動したsubagentが実行する。ユーザーが直接呼び出す事は想定していない。
+description: レビューで「修正が必要」とされた依存関係の更新pull requestを1件、リポジトリの文書が挙げる範囲で直してpushする。 dependency-update skillが起動したsubagentが実行する。ユーザーが直接呼び出す事は想定していない。
 ---
 
 # 1件の依存関係の更新pull requestの修正

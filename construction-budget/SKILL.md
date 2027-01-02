@@ -1,8 +1,6 @@
 ---
 name: construction-budget
-description: |
-  Build construction budgets with estimates and contingency.
-  TRIGGERS - Use when user needs help with construction-budget related tasks.
+description: Build construction budgets with estimates and contingency. TRIGGERS - Use when user needs help with construction-budget related tasks.
 category: Architecture
 version: 1.0
 ---

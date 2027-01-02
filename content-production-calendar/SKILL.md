@@ -1,8 +1,6 @@
 ---
 name: content-production-calendar
-description: |
-  Build content production calendars.
-  TRIGGERS - Use when user needs help with content-production-calendar related tasks.
+description: Build content production calendars. TRIGGERS - Use when user needs help with content-production-calendar related tasks.
 category: Content Creation
 version: 1.0
 ---

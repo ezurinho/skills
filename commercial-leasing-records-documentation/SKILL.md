@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with landlords, tenants and investors.
-  TRIGGERS - Use when a commercial leasing agent needs a records & documentation for landlords, tenants and investors in commercial properties and agency offices.
+description: Create and maintain accurate, auditable records for work with landlords, tenants and investors. TRIGGERS - Use when a commercial leasing agent needs a records & documentation for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

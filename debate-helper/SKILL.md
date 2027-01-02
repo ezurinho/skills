@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Debate Helper
+name: debate-helper
 description: "Build debate arguments and plan rebuttals with structured evidence. Use when constructing arguments, preparing rebuttals, structuring outlines."
 author: BytesAgain
 homepage: https://bytesagain.com

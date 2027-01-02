@@ -1,8 +1,6 @@
 ---
 name: content-approval-workflow
-description: |
-  Design content approval workflows.
-  TRIGGERS - Use when user needs help with content-approval-workflow related tasks.
+description: Design content approval workflows. TRIGGERS - Use when user needs help with content-approval-workflow related tasks.
 category: Content Creation
 version: 1.0
 ---

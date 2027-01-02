@@ -1,8 +1,6 @@
 ---
 name: crypto-tax-guide
-description: |
-  Guide cryptocurrency tax reporting and compliance.
-  TRIGGERS - Use when user needs help with crypto-tax-guide related tasks.
+description: Guide cryptocurrency tax reporting and compliance. TRIGGERS - Use when user needs help with crypto-tax-guide related tasks.
 category: Finance
 version: 1.0
 ---

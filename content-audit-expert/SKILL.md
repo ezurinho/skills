@@ -1,5 +1,5 @@
 ---
-name: Automate Content Audits with Google Sheets Analysis & Slack Reporting
+name: content-audit-expert
 description: "Analyze and audit content for readability, tone, and sentiment with AI-powered insights. Use when the user needs content improvement recommendations, repurposing strategies, or SEO optimization."
 version: 1.0.0
 homepage: https://github.com/ncreighton/empire-skills

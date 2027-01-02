@@ -1,5 +1,5 @@
 ---
-name: WEB-026-docker-compose-generator
+name: docker-compose-generator
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

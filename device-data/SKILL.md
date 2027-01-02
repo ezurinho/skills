@@ -1,5 +1,5 @@
 ---
-name: "device_data"
+name: device-data
 title: "Device Data"
 description: "Read cached contacts and calendar events from Muse storage. Delete Muse's local copy of either source without modifying paired devices."
 metadata: { "includeInPrompt": true }

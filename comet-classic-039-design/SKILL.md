@@ -1,5 +1,5 @@
 ---
-name: comet-design
+name: comet-classic-039-design
 description: "Comet Phase 2: Deep Design. Invoke with /comet-design. Produce Design Doc and delta spec through brainstorming."
 ---
 

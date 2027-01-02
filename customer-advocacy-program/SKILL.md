@@ -1,8 +1,6 @@
 ---
 name: customer-advocacy-program
-description: |
-  Build customer advocacy programs with champions.
-  TRIGGERS - Use when user needs help with customer-advocacy-program related tasks.
+description: Build customer advocacy programs with champions. TRIGGERS - Use when user needs help with customer-advocacy-program related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

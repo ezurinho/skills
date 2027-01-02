@@ -1,5 +1,5 @@
 ---
-name: tyc-debt-recovery
+name: debt-recovery
 description: 诉前财产保全决策的核心评估工具 V2.0，财务硬数据 + 资产清单 + 历史信用 + 实控人画像
 category: legal
 version: 2.0

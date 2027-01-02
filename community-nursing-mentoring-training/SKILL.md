@@ -1,8 +1,6 @@
 ---
 name: community-nursing-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe community nurse practice.
-  TRIGGERS - Use when a community nurse needs a mentoring & training junior staff for patients receiving care in their own homes in patients' homes and community clinics.
+description: Train and mentor junior colleagues toward competent, safe community nurse practice. TRIGGERS - Use when a community nurse needs a mentoring & training junior staff for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-new-client-onboarding
-description: |
-  Onboard airlines, passengers and cargo customers smoothly into a commercial pilot's service in cockpits and flight operations.
-  TRIGGERS - Use when a commercial pilot needs a new client onboarding pack for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Onboard airlines, passengers and cargo customers smoothly into a commercial pilot's service in cockpits and flight operations. TRIGGERS - Use when a commercial pilot needs a new client onboarding pack for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with companies and institutions.
-  TRIGGERS - Use when a corporate relationship manager needs a records & documentation for companies and institutions in bank offices and client sites.
+description: Create and maintain accurate, auditable records for work with companies and institutions. TRIGGERS - Use when a corporate relationship manager needs a records & documentation for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

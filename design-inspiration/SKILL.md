@@ -1,15 +1,6 @@
 ---
 name: design-inspiration
-description: >-
-  Applies reusable design languages to websites, applications, dashboards,
-  presentations, and interface projects. Use whenever the user asks for visual
-  inspiration, a redesign, multiple creative directions, a comparison gallery,
-  or a new aesthetic for an existing project — even if they do not name this
-  skill. Keeps the source product, content, workflows, accessibility, and
-  brand constraints intact while changing the visual system, composition,
-  typography, materials, interaction, and motion. Triggers: design
-  inspiration, visual directions, art direction, creative redesign, aesthetic,
-  multiple concepts, inspiration playbook, and unique designs.
+description: "Applies reusable design languages to websites, applications, dashboards, presentations, and interface projects. Use whenever the user asks for visual inspiration, a redesign, multiple creative directions, a comparison gallery, or a new aesthetic for an existing project — even if they do not name this skill. Keeps the source product, content, workflows, accessibility, and brand constraints intact while changing the visual system, composition, typography, materials, interaction, and motion. Triggers: design inspiration, visual directions, art direction, creative redesign, aesthetic, multiple concepts, inspiration playbook, and unique designs."
 ---
 
 # Design Inspiration

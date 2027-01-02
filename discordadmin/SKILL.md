@@ -1,5 +1,5 @@
 ---
-name: discord-server-ctrl
+name: discordadmin
 description: Complete A-Z Discord server administration. Channel/role/member management, AutoMod, webhooks, templates, audit logs, scheduled events, threads, and full server control via CLI.
 ---
 

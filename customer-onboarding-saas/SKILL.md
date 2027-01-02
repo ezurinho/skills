@@ -1,8 +1,6 @@
 ---
 name: customer-onboarding-saas
-description: |
-  Design SaaS customer onboarding programs.
-  TRIGGERS - Use when user needs help with customer-onboarding-saas related tasks.
+description: Design SaaS customer onboarding programs. TRIGGERS - Use when user needs help with customer-onboarding-saas related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

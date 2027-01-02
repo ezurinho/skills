@@ -1,8 +1,6 @@
 ---
 name: design-sprint-facilitator
-description: |
-  Facilitate design sprints.
-  TRIGGERS - Use when user needs help with design-sprint-facilitator related tasks.
+description: Facilitate design sprints. TRIGGERS - Use when user needs help with design-sprint-facilitator related tasks.
 category: UX Design
 version: 1.0
 ---

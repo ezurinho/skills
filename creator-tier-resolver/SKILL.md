@@ -1,12 +1,6 @@
 ---
 name: creator-tier-resolver
-description: >-
-  Maps a creator's evidence to a collaboration tier (Open / T1 / T2 / T3·VIP) and
-  judges whether they hit the Open→Target graduation line. Use when the user needs
-  to decide which tier a creator belongs to, whether to graduate them, or what
-  priority to give them; also called by creator-fit-scoring and offer-policy-checker.
-  Affiliate (分销) context.
-  Chinese triggers: 判定分级 / 该不该毕业 / 用什么优先级对待.
+description: "Maps a creator's evidence to a collaboration tier (Open / T1 / T2 / T3·VIP) and judges whether they hit the Open→Target graduation line. Use when the user needs to decide which tier a creator belongs to, whether to graduate them, or what priority to give them; also called by creator-fit-scoring and offer-policy-checker. Affiliate (分销) context. Chinese triggers: 判定分级 / 该不该毕业 / 用什么优先级对待."
 ---
 
 # Creator Tier Resolver · 达人分级判定

@@ -1,8 +1,6 @@
 ---
 name: digital-government-strategy
-description: |
-  Create digital government transformation strategies.
-  TRIGGERS - Use when user needs help with digital-government-strategy related tasks.
+description: Create digital government transformation strategies. TRIGGERS - Use when user needs help with digital-government-strategy related tasks.
 category: Government
 version: 1.0
 ---

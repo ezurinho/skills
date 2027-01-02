@@ -1,8 +1,6 @@
 ---
 name: commercial-photography-brief
-description: |
-  Write commercial photography briefs with requirements.
-  TRIGGERS - Use when user needs help with commercial-photography-brief related tasks.
+description: Write commercial photography briefs with requirements. TRIGGERS - Use when user needs help with commercial-photography-brief related tasks.
 category: Photography
 version: 1.0
 ---

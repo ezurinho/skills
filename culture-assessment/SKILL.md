@@ -1,8 +1,6 @@
 ---
 name: culture-assessment
-description: |
-  Assess organizational culture with surveys and analysis.
-  TRIGGERS - Use when user needs help with culture-assessment related tasks.
+description: Assess organizational culture with surveys and analysis. TRIGGERS - Use when user needs help with culture-assessment related tasks.
 category: Consulting
 version: 1.0
 ---

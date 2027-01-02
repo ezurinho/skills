@@ -1,8 +1,6 @@
 ---
 name: digital-library-plan
-description: |
-  Plan digital libraries.
-  TRIGGERS - Use when user needs help with digital-library-plan related tasks.
+description: Plan digital libraries. TRIGGERS - Use when user needs help with digital-library-plan related tasks.
 category: Library
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: DAT-006-distribution-plotter
+name: distribution-plotter
 description: "Generated Generative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

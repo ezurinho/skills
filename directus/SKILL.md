@@ -1,11 +1,7 @@
 ---
 name: directus
 version: 1.0.0
-description: >
-  Directus open data platform and headless CMS reference. Covers
-  auto-generated REST and GraphQL APIs, filter operators, relational
-  queries, authentication, admin panel, roles and permissions,
-  visual Flows automation, file assets with transforms, and extensions.
+description: Directus open data platform and headless CMS reference. Covers auto-generated REST and GraphQL APIs, filter operators, relational queries, authentication, admin panel, roles and permissions, visual Flows automation, file assets with transforms, and extensions.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

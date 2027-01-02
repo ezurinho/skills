@@ -1,8 +1,6 @@
 ---
 name: counselling-services-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising counsellor and psychotherapist.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a continuing professional development plan for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Plan and evidence continuing professional development for a practising counsellor and psychotherapist. TRIGGERS - Use when a counsellor and psychotherapist needs a continuing professional development plan for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

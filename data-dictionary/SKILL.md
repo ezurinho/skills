@@ -1,11 +1,6 @@
 ---
 name: data-dictionary
-description: >
-  Generate a data dictionary documenting entities, fields, and business rules. Use when the
-  user says "data dictionary", "document the data model", "what fields are in this table",
-  "data definitions", "field descriptions", "CRUD matrix", "entity relationship",
-  "data catalogue", "what data does this system store" - even if they don't explicitly
-  say "data dictionary".
+description: Generate a data dictionary documenting entities, fields, and business rules. Use when the user says "data dictionary", "document the data model", "what fields are in this table", "data definitions", "field descriptions", "CRUD matrix", "entity relationship", "data catalogue", "what data does this system store" - even if they don't explicitly say "data dictionary".
 ---
 
 ## Reference Files

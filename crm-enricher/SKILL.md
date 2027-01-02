@@ -1,7 +1,6 @@
 ---
 name: crm-enricher
-description: >
-  Trigger when the user wants to enrich a CRM record, contact, or company with firmographic or technographic data. Also trigger for "update my CRM notes for [company]", "what fields am I missing for [lead]", "help me write up notes from my call", or "generate next steps for this account."
+description: Trigger when the user wants to enrich a CRM record, contact, or company with firmographic or technographic data. Also trigger for "update my CRM notes for [company]", "what fields am I missing for [lead]", "help me write up notes from my call", or "generate next steps for this account."
 source:
   repository: armaneker/claude-code-skills
   original_path: sales-intelligence-kit/skills/crm-enricher

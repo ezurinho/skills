@@ -1,5 +1,5 @@
 ---
-name: tyc-credit-monitor
+name: credit-monitor
 description: 贷后管理中对存量借款客户的持续风险监控，关键风险信号变化即时预警
 category: banking
 version: 1.0

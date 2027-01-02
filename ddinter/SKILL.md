@@ -1,9 +1,6 @@
 ---
-name: DDInter
-description: >
-  Query the DDInter drug-drug interaction database. Use whenever the user asks
-  about drug-drug interactions, DDI severity levels, or wants to look up
-  interactions for a drug name or DDInter ID.
+name: ddinter
+description: Query the DDInter drug-drug interaction database. Use whenever the user asks about drug-drug interactions, DDI severity levels, or wants to look up interactions for a drug name or DDInter ID.
 ---
 
 # DDInter Query Skill

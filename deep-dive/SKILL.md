@@ -1,5 +1,5 @@
 ---
-name: Animation Principles - Deep Dive
+name: deep-dive
 description: Use when someone needs comprehensive reference material on animation principles with technical depth and extensive context
 ---
 

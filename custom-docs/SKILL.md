@@ -1,12 +1,6 @@
 ---
 name: custom-docs
-description: >-
-  Generate project-specific documents from free-text specs kept in the
-  repository under docs/.docgen/custom/*.md — e.g. a reference of environment
-  variables passed to containers, a bespoke Mermaid diagram of one flow, an
-  operational runbook. Use when the user asks for a custom/dedicated
-  document, mentions "custom docs", "dedykowany dokument", "env variables
-  documentation", or when docs/.docgen/custom/ contains specs to render.
+description: Generate project-specific documents from free-text specs kept in the repository under docs/.docgen/custom/*.md — e.g. a reference of environment variables passed to containers, a bespoke Mermaid diagram of one flow, an operational runbook. Use when the user asks for a custom/dedicated document, mentions "custom docs", "dedykowany dokument", "env variables documentation", or when docs/.docgen/custom/ contains specs to render.
 ---
 
 # Custom Document Generator

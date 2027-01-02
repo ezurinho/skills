@@ -1,8 +1,6 @@
 ---
 name: cost-benefit-analysis
-description: |
-  Conduct cost-benefit analyses for decision making.
-  TRIGGERS - Use when user needs help with cost-benefit-analysis related tasks.
+description: Conduct cost-benefit analyses for decision making. TRIGGERS - Use when user needs help with cost-benefit-analysis related tasks.
 category: Consulting
 version: 1.0
 ---

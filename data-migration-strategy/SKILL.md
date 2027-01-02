@@ -1,8 +1,6 @@
 ---
 name: data-migration-strategy
-description: |
-  Design data migration strategies.
-  TRIGGERS - Use when user needs help with data-migration-strategy related tasks.
+description: Design data migration strategies. TRIGGERS - Use when user needs help with data-migration-strategy related tasks.
 category: Data & Analytics
 version: 1.0
 ---

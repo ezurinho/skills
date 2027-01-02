@@ -1,7 +1,6 @@
 ---
 name: death-preparation
-description: >-
-  Practical end-of-life preparation and philosophical mortality awareness. Use when someone needs to create a will or advance directive, wants to have the death conversation with family, is processing mortality after a health scare, or wants to get their affairs in order.
+description: Practical end-of-life preparation and philosophical mortality awareness. Use when someone needs to create a will or advance directive, wants to have the death conversation with family, is processing mortality after a health scare, or wants to get their affairs in order.
 metadata:
   category: life
   tagline: >-

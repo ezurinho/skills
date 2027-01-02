@@ -1,9 +1,6 @@
 ---
 name: devkit-clean-code-guardian
-description: >
-  Review and remediate Clean Code violations across Kotlin, Java, Swift, Python and TypeScript files.
-  Detect oversized classes, long functions, deep nesting, magic numbers,
-  weak naming and SRP violations. Can optionally run a static checker script.
+description: Review and remediate Clean Code violations across Kotlin, Java, Swift, Python and TypeScript files. Detect oversized classes, long functions, deep nesting, magic numbers, weak naming and SRP violations. Can optionally run a static checker script.
 triggers:
   - "review clean code"
   - "apply clean code"

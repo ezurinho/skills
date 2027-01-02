@@ -1,10 +1,6 @@
 ---
 name: crypto-entry
-description: >-
-  Entry Timer: checks one symbol's opening-range breakout bar by bar and says waiting, triggered (the first
-  closed bar beyond the range, with side and close), expired (past the entry deadline) or forming (range not
-  done). Use when the user says "is it time", "did it break out", "should I enter now", "watch BTC for an
-  entry".
+description: "Entry Timer: checks one symbol's opening-range breakout bar by bar and says waiting, triggered (the first closed bar beyond the range, with side and close), expired (past the entry deadline) or forming (range not done). Use when the user says \"is it time\", \"did it break out\", \"should I enter now\", \"watch BTC for an entry\"."
 argument-hint: "<symbol>"
 ---
 

@@ -1,13 +1,6 @@
 ---
 name: data-cleanup
-description: >
-  Clean, normalize, and restructure raw or messy tabular data. Use when the user
-  provides CSV, TSV, JSON arrays, or pasted table data that contains issues like
-  inconsistent formatting, duplicate rows, missing values, mixed data types, or
-  malformed headers. Also use when asked to standardize date formats, normalize
-  casing, strip whitespace, or coerce columns to consistent types.
-  Do NOT use for database query writing, statistical analysis, chart generation,
-  or cleaning unstructured prose or log files.
+description: Clean, normalize, and restructure raw or messy tabular data. Use when the user provides CSV, TSV, JSON arrays, or pasted table data that contains issues like inconsistent formatting, duplicate rows, missing values, mixed data types, or malformed headers. Also use when asked to standardize date formats, normalize casing, strip whitespace, or coerce columns to consistent types. Do NOT use for database query writing, statistical analysis, chart generation, or cleaning unstructured prose or log files.
 version: "1.0"
 tags: [data, cleaning, normalization, csv, tabular]
 context_priority: high

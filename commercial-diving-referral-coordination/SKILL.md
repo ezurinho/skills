@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-referral-coordination
-description: |
-  Refer offshore, construction and salvage clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a commercial diver needs a referral & coordination for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Refer offshore, construction and salvage clients onward and coordinate with other professionals and services. TRIGGERS - Use when a commercial diver needs a referral & coordination for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

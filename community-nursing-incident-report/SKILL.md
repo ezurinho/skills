@@ -1,8 +1,6 @@
 ---
 name: community-nursing-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients receiving care in their own homes in patients' homes and community clinics.
-  TRIGGERS - Use when a community nurse needs a incident reporting & response for patients receiving care in their own homes in patients' homes and community clinics.
+description: Respond to, record and learn from incidents involving patients receiving care in their own homes in patients' homes and community clinics. TRIGGERS - Use when a community nurse needs a incident reporting & response for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

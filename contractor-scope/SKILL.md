@@ -1,8 +1,6 @@
 ---
 name: contractor-scope
-description: |
-  Write contractor scope of work documents.
-  TRIGGERS - Use when user needs help with contractor-scope related tasks.
+description: Write contractor scope of work documents. TRIGGERS - Use when user needs help with contractor-scope related tasks.
 category: Real Estate
 version: 1.0
 ---

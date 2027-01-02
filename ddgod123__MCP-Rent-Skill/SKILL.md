@@ -1,5 +1,5 @@
 ---
-name: rentpro-rent
+name: ddgod123__MCP-Rent-Skill
 description: 北京高端住宅租赁顾问（RentPro）。用于业务楼盘目录、按配套/环线/户型/周边距离筛楼盘、具体楼盘在租挂牌、个人租房需求及联系经理核验约看。不处理买卖房、家装、贷款或行情分析；楼盘和房源事实只通过 RentPro MCP 获取。
 metadata:
   version: 0.18.16

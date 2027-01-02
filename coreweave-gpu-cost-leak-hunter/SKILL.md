@@ -1,12 +1,6 @@
 ---
 name: coreweave-gpu-cost-leak-hunter
-description: |
-  Review CoreWeave GPU usage and cost scenarios from supplied billing and telemetry evidence.
-  Use when investigating a high GPU bill, idle reservations, right-sizing or a commitment decision.
-  Separate measured usage from estimated spend and billing-backed amounts.
-  Trigger with "coreweave cost", "why is my coreweave bill", "idle reserved capacity",
-  "GPU cost leak", "GPU usage and cost review", "coreweave pricing review",
-  or "review CoreWeave budget".
+description: Review CoreWeave GPU usage and cost scenarios from supplied billing and telemetry evidence. Use when investigating a high GPU bill, idle reservations, right-sizing or a commitment decision. Separate measured usage from estimated spend and billing-backed amounts. Trigger with "coreweave cost", "why is my coreweave bill", "idle reserved capacity", "GPU cost leak", "GPU usage and cost review", "coreweave pricing review", or "review CoreWeave budget".
 allowed-tools: Read, Write, Edit, Glob, Bash(curl:*), Bash(jq:*), Bash(kubectl get:*), Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

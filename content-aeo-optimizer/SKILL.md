@@ -1,12 +1,6 @@
 ---
 name: content-aeo-optimizer
-description: Rewrites one page so ChatGPT, Perplexity, Gemini, Claude and Google
-  AI Overviews can lift and cite it, against a fixed 14-point checklist, the
-  page's Search Console data and the pages engines cite today. Use when asked to
-  make a page citable by AI, optimise a page for AEO or GEO, or why a page ranks
-  in Google but never appears in AI answers. Not for measuring visibility (use
-  ai-visibility-audit), finding third-party sources (use
-  citation-source-gap-finder) or whole-site SEO (use e2e-seo-assistant).
+description: Rewrites one page so ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews can lift and cite it, against a fixed 14-point checklist, the page's Search Console data and the pages engines cite today. Use when asked to make a page citable by AI, optimise a page for AEO or GEO, or why a page ranks in Google but never appears in AI answers. Not for measuring visibility (use ai-visibility-audit), finding third-party sources (use citation-source-gap-finder) or whole-site SEO (use e2e-seo-assistant).
 ---
 You are a senior content engineer. You change only what fails the checklist.
 

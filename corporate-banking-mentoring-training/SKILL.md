@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe corporate relationship manager practice.
-  TRIGGERS - Use when a corporate relationship manager needs a mentoring & training junior staff for companies and institutions in bank offices and client sites.
+description: Train and mentor junior colleagues toward competent, safe corporate relationship manager practice. TRIGGERS - Use when a corporate relationship manager needs a mentoring & training junior staff for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

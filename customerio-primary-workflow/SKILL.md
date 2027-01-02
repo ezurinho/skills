@@ -1,16 +1,11 @@
 ---
 name: customerio-primary-workflow
-description: 'Implement Customer.io primary messaging workflow.
+description: "'Implement Customer.io primary messaging workflow. Use when setting up campaign triggers, welcome sequences, onboarding flows, or event-driven email automation. Trigger: \"customer.io campaign\", \"customer.io workflow\", \"customer.io email automation\", \"customer.io messaging\", \"customer.io onboarding\". '"
 
-  Use when setting up campaign triggers, welcome sequences,
 
-  onboarding flows, or event-driven email automation.
 
-  Trigger: "customer.io campaign", "customer.io workflow",
 
-  "customer.io email automation", "customer.io messaging", "customer.io onboarding".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Glob, Grep
 version: 1.15.0
 license: MIT

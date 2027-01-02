@@ -1,8 +1,6 @@
 ---
 name: dental-emergency-protocol
-description: |
-  Create dental emergency response protocols.
-  TRIGGERS - Use when user needs help with dental-emergency-protocol related tasks.
+description: Create dental emergency response protocols. TRIGGERS - Use when user needs help with dental-emergency-protocol related tasks.
 category: Dental
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for offshore, construction and salvage clients in underwater work sites and support vessels.
-  TRIGGERS - Use when a commercial diver needs a session delivery guide for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Prepare for and deliver a professional session or appointment for offshore, construction and salvage clients in underwater work sites and support vessels. TRIGGERS - Use when a commercial diver needs a session delivery guide for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

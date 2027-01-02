@@ -1,8 +1,6 @@
 ---
 name: conveyancing-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a conveyancer.
-  TRIGGERS - Use when a conveyancer needs a metrics & outcomes review for home buyers, sellers and lenders in a conveyancing firm.
+description: Track, interpret and act on the outcome metrics that matter for a conveyancer. TRIGGERS - Use when a conveyancer needs a metrics & outcomes review for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: digital-brain
+name: digital-brain-skill
 description: "Use a personal workspace to prepare a meeting, draft in the owner’s voice, capture an idea or review weekly commitments against recorded activity."
 ---
 

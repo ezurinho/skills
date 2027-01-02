@@ -1,9 +1,6 @@
 ---
 name: coreweave-workload-health
-description: Verify workload readiness, GPU allocation and observed activity from
-  pasted snapshots without changing workloads. Use when reviewing CoreWeave workload
-  health or checking supplied operational evidence. Trigger with "coreweave workload
-  health".
+description: Verify workload readiness, GPU allocation and observed activity from pasted snapshots without changing workloads. Use when reviewing CoreWeave workload health or checking supplied operational evidence. Trigger with "coreweave workload health".
 allowed-tools: Read, Write, Edit, Bash(python3:*), Grep
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

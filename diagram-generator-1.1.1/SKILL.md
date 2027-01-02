@@ -1,5 +1,5 @@
 ---
-name: diagram-generator
+name: diagram-generator-1.1.1
 description: Generate and edit various types of diagrams (including draw.io, Mermaid, and Excalidraw). This tool supports common diagram types such as flowcharts, sequence diagrams, class diagrams, Entity-Relationship (ER) diagrams, mind maps, architecture diagrams, and network topologies.
 Natural Language Creation: Create new diagrams based on simple text descriptions.
 Legacy File Support: Read and modify existing .drawio, .mmd (Mermaid), or Excalidraw files.

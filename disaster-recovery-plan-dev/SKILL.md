@@ -1,8 +1,6 @@
 ---
 name: disaster-recovery-plan-dev
-description: |
-  Design disaster recovery plans for applications.
-  TRIGGERS - Use when user needs help with disaster-recovery-plan-dev related tasks.
+description: Design disaster recovery plans for applications. TRIGGERS - Use when user needs help with disaster-recovery-plan-dev related tasks.
 category: Development
 version: 1.0
 ---

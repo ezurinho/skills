@@ -1,8 +1,6 @@
 ---
 name: "devkit-unit-testing-kotlin"
-description: >
-  Define los patrones de unit testing del proyecto: JUnit5 + MockK + Kotest assertions,
-  cobertura JaCoCo ≥40%, naming given/when/then y tests de repositorio con H2 in-memory.
+description: "Define los patrones de unit testing del proyecto: JUnit5 + MockK + Kotest assertions, cobertura JaCoCo ≥40%, naming given/when/then y tests de repositorio con H2 in-memory."
 applyTo:
   - "**/*Test.kt"
   - "**/*Spec.kt"

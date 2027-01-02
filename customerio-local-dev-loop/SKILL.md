@@ -1,16 +1,11 @@
 ---
 name: customerio-local-dev-loop
-description: 'Configure Customer.io local development workflow.
+description: "'Configure Customer.io local development workflow. Use when setting up local testing, dev/staging isolation, or mocking Customer.io for unit tests. Trigger: \"customer.io local dev\", \"test customer.io locally\", \"customer.io dev environment\", \"customer.io sandbox\", \"mock customer.io\". '"
 
-  Use when setting up local testing, dev/staging isolation,
 
-  or mocking Customer.io for unit tests.
 
-  Trigger: "customer.io local dev", "test customer.io locally",
 
-  "customer.io dev environment", "customer.io sandbox", "mock customer.io".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Glob, Grep
 version: 1.15.0
 license: MIT

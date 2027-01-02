@@ -1,8 +1,6 @@
 ---
 name: content-distribution-plan
-description: |
-  Plan content distribution across owned, earned, paid.
-  TRIGGERS - Use when user needs help with content-distribution-plan related tasks.
+description: Plan content distribution across owned, earned, paid. TRIGGERS - Use when user needs help with content-distribution-plan related tasks.
 category: Content Creation
 version: 1.0
 ---

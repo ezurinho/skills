@@ -1,8 +1,6 @@
 ---
 name: dependency-update-resolve-conflict
-description: >-
-  base branchとconflictした依存関係の更新pull requestを1件、base branchを取り込んで解消し、pushする。
-  dependency-update skillが起動したsubagentが実行する。ユーザーが直接呼び出す事は想定していない。
+description: base branchとconflictした依存関係の更新pull requestを1件、base branchを取り込んで解消し、pushする。 dependency-update skillが起動したsubagentが実行する。ユーザーが直接呼び出す事は想定していない。
 ---
 
 # 1件の依存関係の更新pull requestのconflictの解消

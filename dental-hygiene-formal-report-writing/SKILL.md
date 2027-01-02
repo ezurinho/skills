@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-formal-report-writing
-description: |
-  Write formal reports as a dental hygienist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a dental hygienist needs a formal report writing for patients needing preventive oral care and gum treatment in a dental practice.
+description: Write formal reports as a dental hygienist that stand up to scrutiny from any reader. TRIGGERS - Use when a dental hygienist needs a formal report writing for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

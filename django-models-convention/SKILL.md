@@ -1,10 +1,6 @@
 ---
 name: django-models-convention
-description: >
-  Django models.py 작성 시 컨벤션을 적용합니다.
-  새 모델 작성, 기존 모델 리뷰/수정, models.py 컨벤션 점검 요청 시 자동으로 사용합니다.
-  예: "models.py 작성해줘", "이 모델 컨벤션 맞게 고쳐줘", "모델 리뷰해줘",
-      "UploadedFile 모델 만들어줘", "models.py 컨벤션 체크해줘"
+description: "Django models.py 작성 시 컨벤션을 적용합니다. 새 모델 작성, 기존 모델 리뷰/수정, models.py 컨벤션 점검 요청 시 자동으로 사용합니다. 예: \"models.py 작성해줘\", \"이 모델 컨벤션 맞게 고쳐줘\", \"모델 리뷰해줘\", \"UploadedFile 모델 만들어줘\", \"models.py 컨벤션 체크해줘\""
 ---
 
 # Django models.py 컨벤션 가이드

@@ -1,5 +1,5 @@
 ---
-name: HR-008-day-1-welcome-message
+name: day-1-welcome-message
 description: "Generated Agentic skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

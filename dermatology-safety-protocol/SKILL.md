@@ -1,8 +1,6 @@
 ---
 name: dermatology-safety-protocol
-description: |
-  Work safely in a dermatology outpatient clinic and minor surgery suite: a practical safety protocol for a dermatologist and patients with skin, hair and nail conditions.
-  TRIGGERS - Use when a dermatologist needs a safety protocol for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: "Work safely in a dermatology outpatient clinic and minor surgery suite: a practical safety protocol for a dermatologist and patients with skin, hair and nail conditions. TRIGGERS - Use when a dermatologist needs a safety protocol for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite."
 category: Dermatology
 license: MIT
 version: 1.0

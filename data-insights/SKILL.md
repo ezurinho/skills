@@ -1,6 +1,6 @@
 ---
 id: data-insights
-name: 数据洞察
+name: data-insights
 description: 一句话出 SQL，并生成带业务解读的分析报告；适合常规业务问数
 icon: 📊
 placeholder: 例如：近 7 天 API feed 的推荐量与 CTR 趋势

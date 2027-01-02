@@ -1,8 +1,6 @@
 ---
 name: contract-administration
-description: |
-  Design government contract administration.
-  TRIGGERS - Use when user needs help with contract-administration related tasks.
+description: Design government contract administration. TRIGGERS - Use when user needs help with contract-administration related tasks.
 category: Government
 version: 1.0
 ---

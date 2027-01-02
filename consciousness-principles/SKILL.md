@@ -1,5 +1,5 @@
 ---
-name: "Consciousness Principles"
+name: consciousness-principles
 description: "The four Sanskrit principles: Truth-Self, Knowledge-Self, Bliss-Self, Power-Self. Use when need to understand the operational physics of consciousness."
 ---
 

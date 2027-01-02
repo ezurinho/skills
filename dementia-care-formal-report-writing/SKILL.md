@@ -1,8 +1,6 @@
 ---
 name: dementia-care-formal-report-writing
-description: |
-  Write formal reports as a dementia care specialist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a dementia care specialist needs a formal report writing for people living with dementia and their families in care homes, hospitals and homes.
+description: Write formal reports as a dementia care specialist that stand up to scrutiny from any reader. TRIGGERS - Use when a dementia care specialist needs a formal report writing for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: cta-optimizer
-description: |
-  Optimize calls-to-action for higher click-through and conversion rates.
-  TRIGGERS - Use when user needs help with cta-optimizer related tasks.
+description: Optimize calls-to-action for higher click-through and conversion rates. TRIGGERS - Use when user needs help with cta-optimizer related tasks.
 category: Content Creation
 version: 1.0
 ---

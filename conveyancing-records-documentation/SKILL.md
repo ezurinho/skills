@@ -1,8 +1,6 @@
 ---
 name: conveyancing-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with home buyers, sellers and lenders.
-  TRIGGERS - Use when a conveyancer needs a records & documentation for home buyers, sellers and lenders in a conveyancing firm.
+description: Create and maintain accurate, auditable records for work with home buyers, sellers and lenders. TRIGGERS - Use when a conveyancer needs a records & documentation for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: content-management-architecture
-description: |
-  Design CMS architectures.
-  TRIGGERS - Use when user needs help with content-management-architecture related tasks.
+description: Design CMS architectures. TRIGGERS - Use when user needs help with content-management-architecture related tasks.
 category: Media
 version: 1.0
 ---

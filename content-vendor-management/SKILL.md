@@ -1,8 +1,6 @@
 ---
 name: content-vendor-management
-description: |
-  Manage content vendors.
-  TRIGGERS - Use when user needs help with content-vendor-management related tasks.
+description: Manage content vendors. TRIGGERS - Use when user needs help with content-vendor-management related tasks.
 category: Content Creation
 version: 1.0
 ---

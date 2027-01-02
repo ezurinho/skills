@@ -1,5 +1,5 @@
 ---
-name: pyqt-dialogs
+name: dialogs
 description: Use when implementing PyQt/PySide6 dialogs - standard dialogs (QFileDialog, QMessageBox, QInputDialog, QColorDialog, QFontDialog), custom QDialog patterns, modal vs modeless dialogs, input validation, Qt 6 dialog APIs
 metadata:
   author: mte90

@@ -1,8 +1,6 @@
 ---
 name: crane-operations-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a crane operator in construction and industrial sites.
-  TRIGGERS - Use when a crane operator needs a scheduling & workload management for construction and industrial clients in construction and industrial sites.
+description: Plan schedules, caseloads and turnaround times for a crane operator in construction and industrial sites. TRIGGERS - Use when a crane operator needs a scheduling & workload management for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

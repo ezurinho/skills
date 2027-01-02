@@ -1,8 +1,6 @@
 ---
 name: corporate-law-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with companies, directors and investors.
-  TRIGGERS - Use when a corporate solicitor needs a records & documentation for companies, directors and investors in a commercial law firm.
+description: Create and maintain accurate, auditable records for work with companies, directors and investors. TRIGGERS - Use when a corporate solicitor needs a records & documentation for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

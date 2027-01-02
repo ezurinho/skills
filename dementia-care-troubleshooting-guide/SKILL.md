@@ -1,8 +1,6 @@
 ---
 name: dementia-care-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a dementia care specialist meets in care homes, hospitals and homes.
-  TRIGGERS - Use when a dementia care specialist needs a troubleshooting & problem solving for people living with dementia and their families in care homes, hospitals and homes.
+description: Diagnose and resolve common problems a dementia care specialist meets in care homes, hospitals and homes. TRIGGERS - Use when a dementia care specialist needs a troubleshooting & problem solving for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

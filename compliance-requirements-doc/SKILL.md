@@ -1,8 +1,6 @@
 ---
 name: compliance-requirements-doc
-description: |
-  Write compliance requirements.
-  TRIGGERS - Use when user needs help with compliance-requirements-doc related tasks.
+description: Write compliance requirements. TRIGGERS - Use when user needs help with compliance-requirements-doc related tasks.
 category: Product Management
 version: 1.0
 ---

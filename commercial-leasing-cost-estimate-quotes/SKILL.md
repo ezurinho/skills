@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a commercial leasing agent.
-  TRIGGERS - Use when a commercial leasing agent needs a cost estimates & quotes for landlords, tenants and investors in commercial properties and agency offices.
+description: Build transparent, defensible cost estimates and quotes as a commercial leasing agent. TRIGGERS - Use when a commercial leasing agent needs a cost estimates & quotes for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

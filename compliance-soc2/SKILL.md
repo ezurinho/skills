@@ -1,11 +1,6 @@
 ---
 name: compliance-soc2
-description: >-
-  Prepare SOC 2 Type I or Type II examination materials, system descriptions,
-  Trust Services Criteria selections, control tests and buyer report comparisons.
-  Use for service boundaries, complementary user controls, subservice carve-outs
-  and evidence gaps. Do not use for SOC 1, issuing an opinion, ISO certification
-  or deciding which unspecified assurance document a buyer wants.
+description: Prepare SOC 2 Type I or Type II examination materials, system descriptions, Trust Services Criteria selections, control tests and buyer report comparisons. Use for service boundaries, complementary user controls, subservice carve-outs and evidence gaps. Do not use for SOC 1, issuing an opinion, ISO certification or deciding which unspecified assurance document a buyer wants.
 license: MIT
 ---
 

@@ -1,12 +1,6 @@
 ---
 name: "detecting-correcting-hallucinations-llm-generated"
-description: >
-  Detect and auto-correct hallucinated API calls in LLM-generated Python code using deterministic
-  AST analysis and library introspection. Validates function signatures, parameter names, method
-  existence, and identifier references against a dynamically-built Knowledge Base of real API specs.
-  Use when: "check this generated code for hallucinated APIs", "validate these API calls are real",
-  "fix the fake parameters in this code", "verify this code against actual library signatures",
-  "detect hallucinations in this Python snippet", "auto-correct wrong API usage in generated code".
+description: "Detect and auto-correct hallucinated API calls in LLM-generated Python code using deterministic AST analysis and library introspection. Validates function signatures, parameter names, method existence, and identifier references against a dynamically-built Knowledge Base of real API specs. Use when: \"check this generated code for hallucinated APIs\", \"validate these API calls are real\", \"fix the fake parameters in this code\", \"verify this code against actual library signatures\", \"detect hallucinations in this Python snippet\", \"auto-correct wrong API usage in generated code\"."
 ---
 
 # Detecting and Correcting Hallucinations in LLM-Generated Code via AST Analysis

@@ -1,9 +1,6 @@
 ---
 name: conventional-commit-check
-description: >-
-  Checks a commit message against Conventional Commits 1.0.0 and reports the
-  type, the scope, and whether it is breaking. Use when the user asks if a
-  message matches that spec before committing.
+description: Checks a commit message against Conventional Commits 1.0.0 and reports the type, the scope, and whether it is breaking. Use when the user asks if a message matches that spec before committing.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/check_commit.py. Reads one local message

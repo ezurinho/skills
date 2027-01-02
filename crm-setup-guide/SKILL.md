@@ -1,8 +1,6 @@
 ---
 name: crm-setup-guide
-description: |
-  Design CRM setups with pipelines, automations, and workflows.
-  TRIGGERS - Use when user wants to set up a CRM, design sales pipelines, or configure deal stages.
+description: Design CRM setups with pipelines, automations, and workflows. TRIGGERS - Use when user wants to set up a CRM, design sales pipelines, or configure deal stages.
 ---
 
 # CRM Setup Guide

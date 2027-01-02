@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a corporate relationship manager in bank offices and client sites.
-  TRIGGERS - Use when a corporate relationship manager needs a scheduling & workload management for companies and institutions in bank offices and client sites.
+description: Plan schedules, caseloads and turnaround times for a corporate relationship manager in bank offices and client sites. TRIGGERS - Use when a corporate relationship manager needs a scheduling & workload management for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

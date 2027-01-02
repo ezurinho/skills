@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-quality-audit
-description: |
-  Audit the quality of dental hygienist work in a dental practice and drive measurable improvement.
-  TRIGGERS - Use when a dental hygienist needs a quality audit for patients needing preventive oral care and gum treatment in a dental practice.
+description: Audit the quality of dental hygienist work in a dental practice and drive measurable improvement. TRIGGERS - Use when a dental hygienist needs a quality audit for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

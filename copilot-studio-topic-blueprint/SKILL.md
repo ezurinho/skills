@@ -1,14 +1,6 @@
 ---
 name: copilot-studio-topic-blueprint
-description: >-
-  Use this skill whenever the user describes a Copilot Studio agent in a
-  sentence or two and wants a build-ready blueprint, or asks how to design,
-  scope, or structure an agent (its type, topics, tools, knowledge, or welcome
-  experience). Trigger on requests like "design a Copilot Studio agent that…",
-  "turn this use case into an agent", "how should I structure this agent", or a
-  pasted one-line use case. Do NOT trigger for testing an existing agent
-  (that is the test-planner skill) or for generic Power Platform flows unrelated
-  to an agent.
+description: Use this skill whenever the user describes a Copilot Studio agent in a sentence or two and wants a build-ready blueprint, or asks how to design, scope, or structure an agent (its type, topics, tools, knowledge, or welcome experience). Trigger on requests like "design a Copilot Studio agent that…", "turn this use case into an agent", "how should I structure this agent", or a pasted one-line use case. Do NOT trigger for testing an existing agent (that is the test-planner skill) or for generic Power Platform flows unrelated to an agent.
 ---
 
 Turn a one or two sentence use case into a build-ready Microsoft Copilot Studio

@@ -1,11 +1,6 @@
 ---
 name: continue-codex-work
-description: >-
-  Continues interrupted Codex work only after read-codex-history verifies rollout identity and
-  fork/compaction lineage — restores the original outcome, unfulfilled requests, and the next
-  action. Use when given a Codex Session ID, asked to pick up a prior Codex run, told Codex was
-  interrupted, fused, compacted or stuck, or asked to take over without `codex resume`. Not for a
-  conversation Codex already natively resumed.
+description: Continues interrupted Codex work only after read-codex-history verifies rollout identity and fork/compaction lineage — restores the original outcome, unfulfilled requests, and the next action. Use when given a Codex Session ID, asked to pick up a prior Codex run, told Codex was interrupted, fused, compacted or stuck, or asked to take over without `codex resume`. Not for a conversation Codex already natively resumed.
 argument-hint: "[session-id]"
 ---
 

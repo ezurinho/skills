@@ -1,11 +1,6 @@
 ---
-name: 16_DGIdb
-description: >
-  Query the DGIdb (Drug-Gene Interaction Database) for drug-gene interactions,
-  gene druggability categories, and drug target information. Use whenever the
-  user asks about drug targets, druggable genes, gene-drug interactions, or
-  wants to look up any entity (gene name, drug name, druggability category)
-  in DGIdb.
+name: dgidb
+description: Query the DGIdb (Drug-Gene Interaction Database) for drug-gene interactions, gene druggability categories, and drug target information. Use whenever the user asks about drug targets, druggable genes, gene-drug interactions, or wants to look up any entity (gene name, drug name, druggability category) in DGIdb.
 ---
 
 # DGIdb Query Skill

@@ -1,14 +1,9 @@
 ---
 name: cursor-local-dev-loop
-description: 'Optimize daily development workflow with Cursor IDE using Chat, Composer,
-  Tab, and Git integration.
+description: "'Optimize daily development workflow with Cursor IDE using Chat, Composer, Tab, and Git integration. Triggers on \"cursor workflow\", \"cursor development loop\", \"cursor productivity\", \"cursor daily workflow\", \"cursor dev flow\". '"
 
-  Triggers on "cursor workflow", "cursor development loop", "cursor productivity",
-  "cursor daily workflow",
 
-  "cursor dev flow".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

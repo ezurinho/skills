@@ -1,5 +1,5 @@
 ---
-name: 面向数据编程
+name: data-oriented-programming
 description: "以数据布局和访问模式为核心的编程范式，优化缓存利用率和内存访问性能。"
 license: MIT
 ---

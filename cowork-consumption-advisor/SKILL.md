@@ -1,16 +1,6 @@
 ---
 name: cowork-consumption-advisor
-description: |
-  Turns Microsoft 365 admin center Cost Management and Cowork usage exports (CSV) into an
-  interactive Cowork & Work IQ consumption report: service breakdown (prepaid vs pay-as-you-go),
-  spending-limit analysis per policy, group and user consumption, credits per task, forecasts,
-  per-department and per-manager roll-ups (users enriched via Microsoft Graph), and
-  evidence-backed recommendations. Use when the user runs "/analyze-cowork-consumption",
-  says "build a consumption report from these files", "analyze our Cowork consumption",
-  "how many Copilot Credits did we use", "Cowork spend by department or manager", or uploads
-  Consumption > Users / Groups / Policies / Agents and services or Cowork usage exports.
-  Do NOT use for Copilot licence adoption reporting (use the Copilot Adoption Dashboard skill),
-  for Copilot Studio credits in Power Platform admin center, or to change spending policies.
+description: "Turns Microsoft 365 admin center Cost Management and Cowork usage exports (CSV) into an interactive Cowork & Work IQ consumption report: service breakdown (prepaid vs pay-as-you-go), spending-limit analysis per policy, group and user consumption, credits per task, forecasts, per-department and per-manager roll-ups (users enriched via Microsoft Graph), and evidence-backed recommendations. Use when the user runs \"/analyze-cowork-consumption\", says \"build a consumption report from these files\", \"analyze our Cowork consumption\", \"how many Copilot Credits did we use\", \"Cowork spend by department or manager\", or uploads Consumption > Users / Groups / Policies / Agents and services or Cowork usage exports. Do NOT use for Copilot licence adoption reporting (use the Copilot Adoption Dashboard skill), for Copilot Studio credits in Power Platform admin center, or to change spending policies."
 license: MIT
 metadata:
   category: analysis

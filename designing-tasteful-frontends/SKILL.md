@@ -1,12 +1,6 @@
 ---
 name: designing-tasteful-frontends
-description: >-
-  Upgrades AI-built frontends (landing pages, portfolios, marketing sites) to premium, Awwwards-level quality.
-  Forces the agent to read the brief, infer a visual direction, set layout/motion/density dials, map requests
-  to official design systems, and run a strict 50+ item pre-flight checklist. Lazy-loads specialized aesthetic
-  profiles (Soft Tactile, Minimalist Editorial, Industrial Brutalist) and the Image-to-Code visual workflow.
-  Bans common AI tells like purple glows, Inter font defaults, em-dashes, and repetitive three-card grids.
-  Use when building highly aesthetic web frontends. Don't use for data-heavy dashboards, backend APIs, or strict brand compliance tasks like accessibility checks or layout standardizing—use `applying-marketing-web-standards` for those.
+description: Upgrades AI-built frontends (landing pages, portfolios, marketing sites) to premium, Awwwards-level quality. Forces the agent to read the brief, infer a visual direction, set layout/motion/density dials, map requests to official design systems, and run a strict 50+ item pre-flight checklist. Lazy-loads specialized aesthetic profiles (Soft Tactile, Minimalist Editorial, Industrial Brutalist) and the Image-to-Code visual workflow. Bans common AI tells like purple glows, Inter font defaults, em-dashes, and repetitive three-card grids. Use when building highly aesthetic web frontends. Don't use for data-heavy dashboards, backend APIs, or strict brand compliance tasks like accessibility checks or layout standardizing—use `applying-marketing-web-standards` for those.
 ---
 
 # Designing Tasteful Frontends: Anti-Slop Web Architecture

@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising customs broker.
-  TRIGGERS - Use when a customs broker needs a continuing professional development plan for importers and exporters in customs offices and freight operations.
+description: Plan and evidence continuing professional development for a practising customs broker. TRIGGERS - Use when a customs broker needs a continuing professional development plan for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

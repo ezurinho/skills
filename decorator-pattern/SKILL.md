@@ -1,5 +1,5 @@
 ---
-name: 装饰器模式
+name: decorator-pattern
 description: "动态给对象添加职责。在需要为对象增加功能但又不想改变类本身时使用。"
 license: MIT
 ---

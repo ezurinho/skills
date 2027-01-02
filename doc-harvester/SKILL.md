@@ -1,16 +1,6 @@
 ---
 name: doc-harvester
-description: >-
-  Mirror an external platform's documentation site into the current project as local
-  markdown files, so the coding agent can cross-check the official docs offline while
-  building. Use this whenever a documentation or wiki URL appears together with a request
-  to study, learn, fetch, download, mirror, save, scrape, or "vendor" the docs — including
-  phrasings like "изучи документацию", "скачай документацию по ссылке", "собери вики",
-  "study these docs", "pull the API docs into the repo", "I'm integrating with X, get its
-  docs". Use it even if the user just pastes a docs link and says "learn this" without
-  naming a tool, and even if they only give a deep link to one page. Prefer this skill over
-  ad-hoc WebFetch whenever the goal is to capture a whole documentation set rather than read
-  a single page.
+description: Mirror an external platform's documentation site into the current project as local markdown files, so the coding agent can cross-check the official docs offline while building. Use this whenever a documentation or wiki URL appears together with a request to study, learn, fetch, download, mirror, save, scrape, or "vendor" the docs — including phrasings like "изучи документацию", "скачай документацию по ссылке", "собери вики", "study these docs", "pull the API docs into the repo", "I'm integrating with X, get its docs". Use it even if the user just pastes a docs link and says "learn this" without naming a tool, and even if they only give a deep link to one page. Prefer this skill over ad-hoc WebFetch whenever the goal is to capture a whole documentation set rather than read a single page.
 ---
 
 # doc-harvester

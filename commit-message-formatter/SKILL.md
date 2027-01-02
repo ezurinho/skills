@@ -1,15 +1,9 @@
 ---
 name: commit-message-formatter
-description: 'Manage commit message formatter operations. Auto-activating skill for
-  DevOps Basics.
+description: "'Manage commit message formatter operations. Auto-activating skill for DevOps Basics. Triggers on: commit message formatter, commit message formatter Part of the DevOps Basics skill category. Use when working with commit message formatter functionality. Trigger with phrases like \"commit message formatter\", \"commit formatter\", \"commit\". '"
 
-  Triggers on: commit message formatter, commit message formatter
 
-  Part of the DevOps Basics skill category. Use when working with commit message formatter
-  functionality. Trigger with phrases like "commit message formatter", "commit formatter",
-  "commit".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

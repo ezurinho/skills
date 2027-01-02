@@ -1,11 +1,6 @@
 ---
 name: customer-discovery
-description: >
-  Use when the user says "run customer discovery", "help me interview customers",
-  "write customer interview questions", "validate my assumption", "talk to users",
-  "synthesize customer interviews", "what are my customers saying", "user research
-  for my startup", "mom test interview", "are we solving a real problem", or wants
-  to extract real insight from conversations with potential or existing customers.
+description: Use when the user says "run customer discovery", "help me interview customers", "write customer interview questions", "validate my assumption", "talk to users", "synthesize customer interviews", "what are my customers saying", "user research for my startup", "mom test interview", "are we solving a real problem", or wants to extract real insight from conversations with potential or existing customers.
 ---
 
 ## Overview

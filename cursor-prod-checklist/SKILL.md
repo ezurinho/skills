@@ -1,14 +1,9 @@
 ---
 name: cursor-prod-checklist
-description: 'Production readiness checklist for Cursor IDE setup: security, rules,
-  indexing, privacy, and team
+description: "'Production readiness checklist for Cursor IDE setup: security, rules, indexing, privacy, and team standards. Triggers on \"cursor production\", \"cursor ready\", \"cursor checklist\", \"optimize cursor setup\", \"cursor onboarding\". '"
 
-  standards. Triggers on "cursor production", "cursor ready", "cursor checklist",
-  "optimize cursor setup",
 
-  "cursor onboarding".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

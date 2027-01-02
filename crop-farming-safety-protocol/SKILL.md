@@ -1,8 +1,6 @@
 ---
 name: crop-farming-safety-protocol
-description: |
-  Work safely in farms and fields: a practical safety protocol for a crop farmer and agronomist and food companies, markets and land owners.
-  TRIGGERS - Use when a crop farmer and agronomist needs a safety protocol for food companies, markets and land owners in farms and fields.
+description: "Work safely in farms and fields: a practical safety protocol for a crop farmer and agronomist and food companies, markets and land owners. TRIGGERS - Use when a crop farmer and agronomist needs a safety protocol for food companies, markets and land owners in farms and fields."
 category: Crop Farming
 license: MIT
 version: 1.0

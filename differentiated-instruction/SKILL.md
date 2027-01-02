@@ -1,8 +1,6 @@
 ---
 name: differentiated-instruction
-description: |
-  Design differentiated instruction strategies.
-  TRIGGERS - Use when user needs help with differentiated-instruction related tasks.
+description: Design differentiated instruction strategies. TRIGGERS - Use when user needs help with differentiated-instruction related tasks.
 category: Education
 version: 1.0
 ---

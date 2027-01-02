@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-quality-audit
-description: |
-  Audit the quality of corporate relationship manager work in bank offices and client sites and drive measurable improvement.
-  TRIGGERS - Use when a corporate relationship manager needs a quality audit for companies and institutions in bank offices and client sites.
+description: Audit the quality of corporate relationship manager work in bank offices and client sites and drive measurable improvement. TRIGGERS - Use when a corporate relationship manager needs a quality audit for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

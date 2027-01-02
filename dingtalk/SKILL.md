@@ -1,5 +1,5 @@
 ---
-name: somark-to-dingtalk
+name: dingtalk
 description: Use SoMark to parse local PDF, image, Word, or PPT files once and create editable DingTalk documents, online spreadsheets, or AI Table records. Also use when a user explicitly supplies matching SoMark Markdown and JSON artifacts.
 ---
 

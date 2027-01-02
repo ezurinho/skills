@@ -1,8 +1,6 @@
 ---
 name: coworking-membership-design
-description: |
-  Design coworking memberships.
-  TRIGGERS - Use when user needs help with coworking-membership-design related tasks.
+description: Design coworking memberships. TRIGGERS - Use when user needs help with coworking-membership-design related tasks.
 category: Coworking
 version: 1.0
 ---

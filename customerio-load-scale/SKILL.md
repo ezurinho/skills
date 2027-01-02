@@ -1,10 +1,6 @@
 ---
 name: customerio-load-scale
-description: |
-  Create k6 load tests for Customer.io and implement a rate-limited BullMQ queue with Kubernetes
-  autoscaling.
-  Use when preparing for a traffic spike or choosing an architecture by daily event volume.
-  Trigger with "customer.io load test", "scale customer.io", "customer.io high volume".
+description: Create k6 load tests for Customer.io and implement a rate-limited BullMQ queue with Kubernetes autoscaling. Use when preparing for a traffic spike or choosing an architecture by daily event volume. Trigger with "customer.io load test", "scale customer.io", "customer.io high volume".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Bash(kubectl:*), Glob,
   Grep
 version: 1.15.0

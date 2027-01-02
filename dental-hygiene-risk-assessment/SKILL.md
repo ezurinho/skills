@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients needing preventive oral care and gum treatment in a dental practice.
-  TRIGGERS - Use when a dental hygienist needs a risk assessment for patients needing preventive oral care and gum treatment in a dental practice.
+description: Identify, score and control the risks in work for patients needing preventive oral care and gum treatment in a dental practice. TRIGGERS - Use when a dental hygienist needs a risk assessment for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

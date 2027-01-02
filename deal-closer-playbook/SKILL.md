@@ -1,7 +1,11 @@
 ---
 name: deal-closer-playbook
 description: Analyzes a deal in progress and generates a comprehensive closing strategy. Researches the target company, maps the buying committee, builds objection responses, creates competitive positioning, and outputs a tactical deal-playbook.md with next-best-actions and a mutual close plan.
-tools: Read, Write, WebSearch, Bash
+tools:
+- Read
+- Write
+- WebSearch
+- Bash
 model: inherit
 ---
 

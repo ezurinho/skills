@@ -1,8 +1,6 @@
 ---
 name: cs-win-back-campaign
-description: |
-  Design win-back campaigns.
-  TRIGGERS - Use when user needs help with cs-win-back-campaign related tasks.
+description: Design win-back campaigns. TRIGGERS - Use when user needs help with cs-win-back-campaign related tasks.
 category: Customer Success
 version: 1.0
 ---

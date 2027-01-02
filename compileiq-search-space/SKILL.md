@@ -1,15 +1,6 @@
 ---
 name: compileiq-search-space
-description: >
-  Use when picking the search_space= argument for Search(). Covers the three
-  provider classes (PtxasSearchSpace, NvccSearchSpace, LocalSearchSpaceBin),
-  how to pin a version/variant/tag, the attention-focused 'att' variant for
-  attention kernels (FlashAttention, GQA, MHA, MLA, FlashInfer Batch Decode),
-  air-gapped mirroring via CIQ_SEARCH_SPACES_DIR, and custom user-defined
-  search spaces built from compileiq.search_spaces.base primitives. Triggers
-  on "search space", "PtxasSearchSpace", "NvccSearchSpace", "air-gapped
-  compileiq", "offline compileiq", "CIQ_SEARCH_SPACES_DIR", "attention
-  variant", "ptxas att".
+description: Use when picking the search_space= argument for Search(). Covers the three provider classes (PtxasSearchSpace, NvccSearchSpace, LocalSearchSpaceBin), how to pin a version/variant/tag, the attention-focused 'att' variant for attention kernels (FlashAttention, GQA, MHA, MLA, FlashInfer Batch Decode), air-gapped mirroring via CIQ_SEARCH_SPACES_DIR, and custom user-defined search spaces built from compileiq.search_spaces.base primitives. Triggers on "search space", "PtxasSearchSpace", "NvccSearchSpace", "air-gapped compileiq", "offline compileiq", "CIQ_SEARCH_SPACES_DIR", "attention variant", "ptxas att".
 when_to_use: |
   - About to instantiate Search() and need to pick a search_space.
   - Network-restricted host that can't reach github.com/releases.

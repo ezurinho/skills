@@ -1,7 +1,6 @@
 ---
 name: crawling-web-applications
-description: >-
-  Crawls, navigates, and audits a web application's links, buttons, and interactive elements. Performs systematic backtracking to map page states, pop-ups, modals, and forms. Returns a mercilessly detailed QA report of working and broken paths, non-standard UI button elements, and interactive failures. Use when performing deep post-deployment testing, link checks, or visual/functional QA. Don't use for unit testing source code, static linting, or backend API performance benchmarking.
+description: Crawls, navigates, and audits a web application's links, buttons, and interactive elements. Performs systematic backtracking to map page states, pop-ups, modals, and forms. Returns a mercilessly detailed QA report of working and broken paths, non-standard UI button elements, and interactive failures. Use when performing deep post-deployment testing, link checks, or visual/functional QA. Don't use for unit testing source code, static linting, or backend API performance benchmarking.
 ---
 
 # Crawling and Auditing Web Applications

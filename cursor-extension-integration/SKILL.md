@@ -1,14 +1,9 @@
 ---
 name: cursor-extension-integration
-description: 'Integrate VS Code extensions with Cursor IDE: compatibility, Open VSX
-  registry, VSIX installation,
+description: "'Integrate VS Code extensions with Cursor IDE: compatibility, Open VSX registry, VSIX installation, conflict resolution, and essential extensions. Triggers on \"cursor extensions\", \"cursor vscode extensions\", \"cursor plugins\", \"cursor marketplace\", \"open vsx\", \"vsix install\". '"
 
-  conflict resolution, and essential extensions. Triggers on "cursor extensions",
-  "cursor vscode extensions",
 
-  "cursor plugins", "cursor marketplace", "open vsx", "vsix install".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: stick-figure-shorts
+name: deenukhan__stick-figure-shorts
 description: Makes original stick-figure story films (20–60 s, 16:9 for a YouTube channel by default, 9:16 on request) drawn entirely in code, with SVG and React in Remotion, voiced with ElevenLabs and timed word by word. The look is white round-head characters with ink outlines and stick limbs on moody one-light sets. Every idea is acted out by the characters and props; the only text is plain subtitles (no fact cards, no typography). Use whenever the user wants a stick-figure, stickman or "white head" cartoon story video, a faceless story or explainer video, a "you" second-person dilemma story, an animated fact story for a faceless YouTube or Instagram page, or asks to make "videos like this" from a stick-figure reference. Also use to plan a series for such a channel, or to fix the timing, subtitles or look of a film made with this skill.
 ---
 

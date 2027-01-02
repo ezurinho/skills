@@ -1,7 +1,12 @@
 ---
 name: competitor-intel-agent
 description: Monitors competitor websites, pricing, content changes, hiring patterns, and product updates. Generates intelligence reports with strategic implications and trend analysis. Stores history for longitudinal tracking.
-tools: Read, Write, WebSearch, WebFetch, Bash
+tools:
+- Read
+- Write
+- WebSearch
+- WebFetch
+- Bash
 model: inherit
 ---
 

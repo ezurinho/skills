@@ -1,8 +1,6 @@
 ---
 name: cosmetics-launch-plan
-description: |
-  Plan cosmetic product launches with marketing.
-  TRIGGERS - Use when user needs help with cosmetics-launch-plan related tasks.
+description: Plan cosmetic product launches with marketing. TRIGGERS - Use when user needs help with cosmetics-launch-plan related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

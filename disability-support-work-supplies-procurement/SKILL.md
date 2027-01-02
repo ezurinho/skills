@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in homes, day services and community settings.
-  TRIGGERS - Use when a disability support worker needs a supplies & procurement for people with disabilities and their families in homes, day services and community settings.
+description: Specify, source and manage the supplies and materials used in homes, day services and community settings. TRIGGERS - Use when a disability support worker needs a supplies & procurement for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

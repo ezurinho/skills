@@ -1,14 +1,6 @@
 ---
 name: docker-test-lab
-description: >-
-  Use when running functional, installation (`install.sh` / `uli`), permission,
-  or integration tests inside ephemeral remote Docker containers or temporary
-  Compose stacks via the `docker-remote` MCP server (`docker_run`,
-  `container_upload`, `docker_exec`, `compose_up`, `docker_rm`, `compose_down`).
-  Runs a `grill-me` scoping interview before provisioning and enforces guaranteed
-  container cleanup afterward. Do not use for inspecting or restarting persistent
-  production containers/stacks (use `docker-remote` instead) or authoring
-  `install.sh` scripts without running container tests (use `uli`).
+description: Use when running functional, installation (`install.sh` / `uli`), permission, or integration tests inside ephemeral remote Docker containers or temporary Compose stacks via the `docker-remote` MCP server (`docker_run`, `container_upload`, `docker_exec`, `compose_up`, `docker_rm`, `compose_down`). Runs a `grill-me` scoping interview before provisioning and enforces guaranteed container cleanup afterward. Do not use for inspecting or restarting persistent production containers/stacks (use `docker-remote` instead) or authoring `install.sh` scripts without running container tests (use `uli`).
 ---
 
 # Docker Test Lab

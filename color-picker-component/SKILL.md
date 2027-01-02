@@ -1,5 +1,5 @@
 ---
-name: WEB-081-color-picker-component
+name: color-picker-component
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

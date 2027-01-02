@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-feedback-complaints
-description: |
-  Collect feedback from critically ill patients and their families and handle complaints fairly and visibly.
-  TRIGGERS - Use when a critical care nurse needs a feedback & complaints handling for critically ill patients and their families in an intensive care unit.
+description: Collect feedback from critically ill patients and their families and handle complaints fairly and visibly. TRIGGERS - Use when a critical care nurse needs a feedback & complaints handling for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

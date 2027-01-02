@@ -1,17 +1,6 @@
 ---
 name: decision-strategy-prompts
-description: >
-  Help users make decisions, compare options, and develop strategy using structured
-  frameworks. Use this skill whenever the user asks Claude to help them decide
-  between options, choose a path forward, think through trade-offs, or build a
-  strategy. Trigger on phrases like: "help me choose between", "give me options",
-  "what should I do", "conservative vs aggressive", "ask me clarifying questions
-  first", "help me think through this", "what are my options for [career / project
-  / investment / tech choice]", or any request framed as a decision or strategic
-  question. Also trigger when the user wants 2–3 distinct strategic paths (e.g.,
-  "conservative, moderate, aggressive"). This skill produces structured, honest
-  decision support — not wishy-washy both-sides answers, but real strategic clarity.
-  Use it for career, technical, business, financial, and personal decisions alike.
+description: "Help users make decisions, compare options, and develop strategy using structured frameworks. Use this skill whenever the user asks Claude to help them decide between options, choose a path forward, think through trade-offs, or build a strategy. Trigger on phrases like: \"help me choose between\", \"give me options\", \"what should I do\", \"conservative vs aggressive\", \"ask me clarifying questions first\", \"help me think through this\", \"what are my options for [career / project / investment / tech choice]\", or any request framed as a decision or strategic question. Also trigger when the user wants 2–3 distinct strategic paths (e.g., \"conservative, moderate, aggressive\"). This skill produces structured, honest decision support — not wishy-washy both-sides answers, but real strategic clarity. Use it for career, technical, business, financial, and personal decisions alike."
 ---
 
 # Decision & Strategy Prompts Skill

@@ -1,8 +1,6 @@
 ---
 name: contract-compliance-gov
-description: |
-  Guide government contract compliance.
-  TRIGGERS - Use when user needs help with contract-compliance-gov related tasks.
+description: Guide government contract compliance. TRIGGERS - Use when user needs help with contract-compliance-gov related tasks.
 category: Government
 version: 1.0
 ---

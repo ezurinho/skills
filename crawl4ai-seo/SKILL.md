@@ -1,15 +1,6 @@
 ---
 name: crawl4ai-seo
-description: |
-  SEO-краулер сайтов на базе Crawl4AI.
-  Полный аудит страниц: title, meta, H1, canonical, breadcrumbs, навигация, внутренние ссылки.
-  Инвентаризация сайта, навигационный аудит, сравнение лендингов, анализ конкурентов.
-  Работает для Google и Яндекс SEO (Cyrillic URL, коммерческие факторы, региональность).
-  Связка с yandex-search-api, yandex-metrika, yandex-webmaster, scrapedo-web-scraper.
-  Triggers: crawl4ai, seo crawl, site audit, page inventory, site inventory,
-  on-page audit, internal links, internal linking audit, navigation audit,
-  landing comparison, competitor analysis, competitor pages, orphan pages,
-  technical seo, аудит сайта, краулер, перелинковка, навигационный аудит.
+description: "SEO-краулер сайтов на базе Crawl4AI. Полный аудит страниц: title, meta, H1, canonical, breadcrumbs, навигация, внутренние ссылки. Инвентаризация сайта, навигационный аудит, сравнение лендингов, анализ конкурентов. Работает для Google и Яндекс SEO (Cyrillic URL, коммерческие факторы, региональность). Связка с yandex-search-api, yandex-metrika, yandex-webmaster, scrapedo-web-scraper. Triggers: crawl4ai, seo crawl, site audit, page inventory, site inventory, on-page audit, internal links, internal linking audit, navigation audit, landing comparison, competitor analysis, competitor pages, orphan pages, technical seo, аудит сайта, краулер, перелинковка, навигационный аудит."
 ---
 
 # crawl4ai-seo

@@ -1,8 +1,6 @@
 ---
 name: developer-relations-plan
-description: |
-  Design developer relations plans.
-  TRIGGERS - Use when user needs help with developer-relations-plan related tasks.
+description: Design developer relations plans. TRIGGERS - Use when user needs help with developer-relations-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

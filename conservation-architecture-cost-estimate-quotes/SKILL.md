@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a conservation architect.
-  TRIGGERS - Use when a conservation architect needs a cost estimates & quotes for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Build transparent, defensible cost estimates and quotes as a conservation architect. TRIGGERS - Use when a conservation architect needs a cost estimates & quotes for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

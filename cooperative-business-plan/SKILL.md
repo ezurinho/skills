@@ -1,8 +1,6 @@
 ---
 name: cooperative-business-plan
-description: |
-  Plan cooperative businesses.
-  TRIGGERS - Use when user needs help with cooperative-business-plan related tasks.
+description: Plan cooperative businesses. TRIGGERS - Use when user needs help with cooperative-business-plan related tasks.
 category: Social Impact
 version: 1.0
 ---

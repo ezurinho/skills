@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-referral-coordination
-description: |
-  Refer people with disabilities and their families onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a disability support worker needs a referral & coordination for people with disabilities and their families in homes, day services and community settings.
+description: Refer people with disabilities and their families onward and coordinate with other professionals and services. TRIGGERS - Use when a disability support worker needs a referral & coordination for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
 name: cursor-agents-workflow
-description: |
-  Human handoff, branch names, reviewable (non-draft) PRs, the
-  `cursor` GitHub label, Bugbot, Claude, Greptile, and Codex review comments,
-  preview test steps, proof of work posted on the GitHub PR, and
-  review-doubt notes for Cursor agents. Use when a Cursor Cloud or
-  Cursor desktop agent implements a task, opens a GitHub PR,
-  asks a human to test, posts screenshots or videos, or handles Claude,
-  Bugbot, Greptile, or Codex code-review comments.
+description: Human handoff, branch names, reviewable (non-draft) PRs, the `cursor` GitHub label, Bugbot, Claude, Greptile, and Codex review comments, preview test steps, proof of work posted on the GitHub PR, and review-doubt notes for Cursor agents. Use when a Cursor Cloud or Cursor desktop agent implements a task, opens a GitHub PR, asks a human to test, posts screenshots or videos, or handles Claude, Bugbot, Greptile, or Codex code-review comments.
 ---
 
 # Cursor Agents Workflow

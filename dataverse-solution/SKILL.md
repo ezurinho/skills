@@ -1,15 +1,6 @@
 ---
 name: dataverse-solution
-description: >
-  Dataverse solution lifecycle with PAC CLI and the Python SDK: publisher and solution
-  creation, adding components, export/unpack, pack/import, and post-import validation.
-  USE FOR: create a solution, publisher prefix, add solution component, export solution,
-  unpack solution, pack solution, import solution, deploy to test or prod, promote
-  customizations between environments, managed vs unmanaged, import job status,
-  post-import validation, msdyn_solutionhistory errors.
-  DO NOT USE FOR: tables, columns, relationships, forms, views (use dataverse-metadata),
-  record writes (use dataverse-data), queries (use dataverse-query), connecting or MCP
-  setup (use dataverse-connect), role assignment (use dataverse-security).
+description: "Dataverse solution lifecycle with PAC CLI and the Python SDK: publisher and solution creation, adding components, export/unpack, pack/import, and post-import validation. USE FOR: create a solution, publisher prefix, add solution component, export solution, unpack solution, pack solution, import solution, deploy to test or prod, promote customizations between environments, managed vs unmanaged, import job status, post-import validation, msdyn_solutionhistory errors. DO NOT USE FOR: tables, columns, relationships, forms, views (use dataverse-metadata), record writes (use dataverse-data), queries (use dataverse-query), connecting or MCP setup (use dataverse-connect), role assignment (use dataverse-security)."
 ---
 
 # Dataverse Solution Lifecycle

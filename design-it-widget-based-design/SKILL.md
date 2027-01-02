@@ -1,5 +1,5 @@
 ---
-name: widget-based-design
+name: design-it-widget-based-design
 description: Web and App implementation guide for Widget-Based Design. Trigger when user wants modular blocks, iOS Home Screen aesthetics, and customizable mini-apps. 
 category: Creative & Media
 source: antigravity

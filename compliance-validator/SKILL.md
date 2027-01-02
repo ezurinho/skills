@@ -1,12 +1,6 @@
 ---
 name: compliance-validator
-description: >
-  Validates every reviewed section against the RFP's explicit requirements. Produces
-  a pass/fail compliance report with remediation notes. Runs after the empathy
-  reviewer because tone fixes can inadvertently remove compliance-critical language.
-  Trigger when the user says "check compliance," "validate the sections," "are we
-  compliant," "run the compliance check," or after the empathy reviewer has produced
-  sections/*-reviewed.md files.
+description: Validates every reviewed section against the RFP's explicit requirements. Produces a pass/fail compliance report with remediation notes. Runs after the empathy reviewer because tone fixes can inadvertently remove compliance-critical language. Trigger when the user says "check compliance," "validate the sections," "are we compliant," "run the compliance check," or after the empathy reviewer has produced sections/*-reviewed.md files.
 ---
 
 ## Inputs

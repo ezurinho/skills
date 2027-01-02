@@ -1,5 +1,5 @@
 ---
-name: app-platform-router
+name: digitalocean-labs__do-app-platform-skills
 version: 1.0.0
 min_doctl_version: "1.82.0"
 description: Routes DigitalOcean App Platform tasks to specialized sub-skills. Use when working with App Platform deployments, migrations, database configuration, networking, or troubleshooting.

@@ -1,7 +1,6 @@
 ---
 name: data-integrity
-description: >-
-  Protect data integrity and recoverability: RPO/RTO/RWO, backups vs snapshots, restore testing, and 'what you read is what you wrote'. Use for data risk reviews and backup strategy.
+description: "Protect data integrity and recoverability: RPO/RTO/RWO, backups vs snapshots, restore testing, and 'what you read is what you wrote'. Use for data risk reviews and backup strategy."
 ---
 
 # Data Integrity

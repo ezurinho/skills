@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-risk-assessment
-description: |
-  Identify, score and control the risks in work for clients, contractors and construction teams in construction sites.
-  TRIGGERS - Use when a site manager needs a risk assessment for clients, contractors and construction teams in construction sites.
+description: Identify, score and control the risks in work for clients, contractors and construction teams in construction sites. TRIGGERS - Use when a site manager needs a risk assessment for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

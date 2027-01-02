@@ -1,11 +1,6 @@
 ---
 name: customerio-cost-tuning
-description: |
-  Audit Customer.io profiles and event volume, then remove inactive people, deduplicate events and
-  sample noisy ones.
-  Use when the bill is rising or profile count needs a review.
-  Trigger with "reduce customer.io cost", "customer.io bill too high", "clean up customer.io
-  profiles".
+description: Audit Customer.io profiles and event volume, then remove inactive people, deduplicate events and sample noisy ones. Use when the bill is rising or profile count needs a review. Trigger with "reduce customer.io cost", "customer.io bill too high", "clean up customer.io profiles".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Glob, Grep
 version: 1.15.0
 license: MIT

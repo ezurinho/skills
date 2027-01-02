@@ -1,8 +1,6 @@
 ---
 name: competency-test
-description: |
-  Design competency tests for skill verification.
-  TRIGGERS - Use when user needs help with competency-test related tasks.
+description: Design competency tests for skill verification. TRIGGERS - Use when user needs help with competency-test related tasks.
 category: Education
 version: 1.0
 ---

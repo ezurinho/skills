@@ -1,5 +1,5 @@
 ---
-name: data-analysis
+name: data-analysis-v3
 description: 数据分析技能。当用户上传 Excel(.xlsx、.xls) 或 CSV 文件并要求分析时使用，基于三阶段分析法输出深度洞察，并生成一份可直接交付的专业可视化 HTML 报告。
 ---
 

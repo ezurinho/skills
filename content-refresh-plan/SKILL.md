@@ -1,8 +1,6 @@
 ---
 name: content-refresh-plan
-description: |
-  Plan content refresh strategies for older content.
-  TRIGGERS - Use when user needs help with content-refresh-plan related tasks.
+description: Plan content refresh strategies for older content. TRIGGERS - Use when user needs help with content-refresh-plan related tasks.
 category: Content Creation
 version: 1.0
 ---

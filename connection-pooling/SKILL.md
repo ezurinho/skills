@@ -1,5 +1,5 @@
 ---
-name: 数据库连接池管理
+name: connection-pooling
 description: "当设计数据库连接池时，分析连接池策略，优化性能配置，解决连接泄漏。验证连接池架构，设计监控方案，和最佳实践。"
 license: MIT
 ---

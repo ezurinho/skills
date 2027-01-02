@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-feedback-complaints
-description: |
-  Collect feedback from heritage bodies, owners of historic buildings and councils and handle complaints fairly and visibly.
-  TRIGGERS - Use when a conservation architect needs a feedback & complaints handling for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Collect feedback from heritage bodies, owners of historic buildings and councils and handle complaints fairly and visibly. TRIGGERS - Use when a conservation architect needs a feedback & complaints handling for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

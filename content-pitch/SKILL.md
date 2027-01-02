@@ -1,8 +1,6 @@
 ---
 name: content-pitch
-description: |
-  Write content pitches for shows, series, and films.
-  TRIGGERS - Use when user needs help with content-pitch related tasks.
+description: Write content pitches for shows, series, and films. TRIGGERS - Use when user needs help with content-pitch related tasks.
 category: Media
 version: 1.0
 ---

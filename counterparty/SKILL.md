@@ -1,5 +1,5 @@
 ---
-name: tyc-counterparty
+name: counterparty
 description: 贸易融资业务中对交易对手的多维风险评估，开证、议付节点识别违约风险
 category: banking
 version: 1.0

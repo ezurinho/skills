@@ -1,11 +1,7 @@
 ---
 name: conda
 version: 1.0.0
-description: >
-  Conda package and environment manager reference. Covers
-  environment creation and export, environment.yml, channels
-  (conda-forge, nvidia), Mamba fast solver, GPU/CUDA setup,
-  pip integration, conda-lock, and troubleshooting.
+description: Conda package and environment manager reference. Covers environment creation and export, environment.yml, channels (conda-forge, nvidia), Mamba fast solver, GPU/CUDA setup, pip integration, conda-lock, and troubleshooting.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

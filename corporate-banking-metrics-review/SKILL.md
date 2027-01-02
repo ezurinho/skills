@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a corporate relationship manager.
-  TRIGGERS - Use when a corporate relationship manager needs a metrics & outcomes review for companies and institutions in bank offices and client sites.
+description: Track, interpret and act on the outcome metrics that matter for a corporate relationship manager. TRIGGERS - Use when a corporate relationship manager needs a metrics & outcomes review for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

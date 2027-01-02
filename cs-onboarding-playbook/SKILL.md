@@ -1,8 +1,6 @@
 ---
 name: cs-onboarding-playbook
-description: |
-  Design customer onboarding playbooks.
-  TRIGGERS - Use when user needs help with cs-onboarding-playbook related tasks.
+description: Design customer onboarding playbooks. TRIGGERS - Use when user needs help with cs-onboarding-playbook related tasks.
 category: Customer Success
 version: 1.0
 ---

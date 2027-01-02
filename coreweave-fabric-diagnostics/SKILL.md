@@ -1,11 +1,6 @@
 ---
 name: coreweave-fabric-diagnostics
-description: |
-  Diagnose CoreWeave NCCL transport and RDMA configuration from supplied logs,
-  Pod resources and ibstat output. Use when multi-node training is slow, NET/Socket
-  appears, or checking whether InfiniBand and GPU Direct RDMA are engaged.
-  Trigger with "coreweave slow training", "is RDMA working", "NCCL fell back to TCP",
-  "GPUDirect RDMA", or "infiniband not used".
+description: Diagnose CoreWeave NCCL transport and RDMA configuration from supplied logs, Pod resources and ibstat output. Use when multi-node training is slow, NET/Socket appears, or checking whether InfiniBand and GPU Direct RDMA are engaged. Trigger with "coreweave slow training", "is RDMA working", "NCCL fell back to TCP", "GPUDirect RDMA", or "infiniband not used".
 allowed-tools: Read, Write, Edit, Glob, Bash(kubectl get:*), Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

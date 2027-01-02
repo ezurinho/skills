@@ -1,8 +1,6 @@
 ---
 name: divorce-planning-guide
-description: |
-  Plan divorce transitions.
-  TRIGGERS - Use when user needs help with divorce-planning-guide related tasks.
+description: Plan divorce transitions. TRIGGERS - Use when user needs help with divorce-planning-guide related tasks.
 category: Life Transitions
 version: 1.0
 ---

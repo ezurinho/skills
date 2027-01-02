@@ -1,5 +1,5 @@
 ---
-name: DEV-035-dependency-scanner
+name: dependency-scanner
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

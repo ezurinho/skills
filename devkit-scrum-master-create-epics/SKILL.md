@@ -6,12 +6,7 @@ triggers:
 non_triggers:
   - "escribe historias de usuario"
   - "planificación de sprint"
-description: >
-  Use this skill when the user wants to transform a product vision, PRD, or high-level requirement document
-  into structured Scrum Epics aligned with business value and technical architecture.
-  Trigger phrases: "desglosa este PRD en épicas", "convierte este documento en épicas de Scrum",
-  "crea épicas a partir de esta visión de producto", "genera épicas desde este requisito".
-  Do not use for writing User Stories, sprint planning, backlog grooming, or general Scrum coaching.
+description: "Use this skill when the user wants to transform a product vision, PRD, or high-level requirement document into structured Scrum Epics aligned with business value and technical architecture. Trigger phrases: \"desglosa este PRD en épicas\", \"convierte este documento en épicas de Scrum\", \"crea épicas a partir de esta visión de producto\", \"genera épicas desde este requisito\". Do not use for writing User Stories, sprint planning, backlog grooming, or general Scrum coaching."
 applyTo: "**"
 ---
 

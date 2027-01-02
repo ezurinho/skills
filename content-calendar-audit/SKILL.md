@@ -1,12 +1,6 @@
 ---
 name: content-calendar-audit
-description: >
-  Audit a Planable workspace's content calendar for a given period — surface what's
-  scheduled, what's missing, what has no date, and what might have publishing issues.
-  Use this skill when the user asks about upcoming content, wants to review the
-  calendar, says things like "what's scheduled this week", "check the calendar for
-  [client]", "what's going out next week", "any gaps in the schedule", "content audit",
-  "what do we have planned", or wants a weekly/monthly content overview for a workspace.
+description: Audit a Planable workspace's content calendar for a given period — surface what's scheduled, what's missing, what has no date, and what might have publishing issues. Use this skill when the user asks about upcoming content, wants to review the calendar, says things like "what's scheduled this week", "check the calendar for [client]", "what's going out next week", "any gaps in the schedule", "content audit", "what do we have planned", or wants a weekly/monthly content overview for a workspace.
 ---
 
 # Content calendar audit

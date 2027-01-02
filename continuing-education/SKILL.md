@@ -1,8 +1,6 @@
 ---
 name: continuing-education
-description: |
-  Plan continuing education programs for healthcare.
-  TRIGGERS - Use when user needs help with continuing-education related tasks.
+description: Plan continuing education programs for healthcare. TRIGGERS - Use when user needs help with continuing-education related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: crop-farming-intake-assessment
-description: |
-  Run a structured intake and initial assessment for food companies, markets and land owners in farms and fields.
-  TRIGGERS - Use when a crop farmer and agronomist needs a intake & initial assessment for food companies, markets and land owners in farms and fields.
+description: Run a structured intake and initial assessment for food companies, markets and land owners in farms and fields. TRIGGERS - Use when a crop farmer and agronomist needs a intake & initial assessment for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

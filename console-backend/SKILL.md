@@ -1,15 +1,6 @@
 ---
 name: console-backend
-description: >-
-  Backend Engineer. Builds the engine room the recompiled game runs on: syscalls, kernel stubs, file
-  and disc I/O, the IOP. Reads PS2Recomp runtime logs and turns every "Unimplemented PS2 stub",
-  "[Syscall TODO]", missing function, unhandled IOP RPC, failed disc read and untranslated
-  instruction into a ranked fix list: count, first PC and RA, and the exact fix tool (a TOML binding,
-  the runtime .cpp file to implement it in, an entry point and a recompile, or a game override).
-  With the user's PS2Recomp checkout it reads the real handler names and syscall numbers. Writes
-  nothing into the checkout; prints a table for console/STATE.md. Use when the user says
-  "unimplemented stub", "syscall TODO", "it crashes at boot", "fix the backend", "it can't find a
-  file", "the IOP", "what is syscall 0x3C", or after /console-tester reports a stop.
+description: "Backend Engineer. Builds the engine room the recompiled game runs on: syscalls, kernel stubs, file and disc I/O, the IOP. Reads PS2Recomp runtime logs and turns every \"Unimplemented PS2 stub\", \"[Syscall TODO]\", missing function, unhandled IOP RPC, failed disc read and untranslated instruction into a ranked fix list: count, first PC and RA, and the exact fix tool (a TOML binding, the runtime .cpp file to implement it in, an entry point and a recompile, or a game override). With the user's PS2Recomp checkout it reads the real handler names and syscall numbers. Writes nothing into the checkout; prints a table for console/STATE.md. Use when the user says \"unimplemented stub\", \"syscall TODO\", \"it crashes at boot\", \"fix the backend\", \"it can't find a file\", \"the IOP\", \"what is syscall 0x3C\", or after /console-tester reports a stop."
 argument-hint: "scan <log> [--repo PATH] [--markdown] | handlers --repo PATH | syscall <num>"
 ---
 

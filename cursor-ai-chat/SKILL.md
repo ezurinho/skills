@@ -1,12 +1,8 @@
 ---
 name: cursor-ai-chat
-description: 'Master Cursor AI Chat with @-mentions, inline edit, and conversation
-  patterns. Triggers on "cursor chat",
+description: "'Master Cursor AI Chat with @-mentions, inline edit, and conversation patterns. Triggers on \"cursor chat\", \"cursor ai chat\", \"ask cursor\", \"cursor conversation\", \"chat with cursor\", \"Cmd+L\", \"inline edit\". '"
 
-  "cursor ai chat", "ask cursor", "cursor conversation", "chat with cursor", "Cmd+L",
-  "inline edit".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

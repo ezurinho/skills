@@ -1,8 +1,6 @@
 ---
 name: conservation-plan-farm
-description: |
-  Create conservation plans for farmland with NRCS programs.
-  TRIGGERS - Use when user needs help with conservation-plan-farm related tasks.
+description: Create conservation plans for farmland with NRCS programs. TRIGGERS - Use when user needs help with conservation-plan-farm related tasks.
 category: Agriculture
 version: 1.0
 ---

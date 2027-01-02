@@ -1,8 +1,6 @@
 ---
 name: counselling-services-feedback-complaints
-description: |
-  Collect feedback from individuals seeking psychological support and handle complaints fairly and visibly.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a feedback & complaints handling for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Collect feedback from individuals seeking psychological support and handle complaints fairly and visibly. TRIGGERS - Use when a counsellor and psychotherapist needs a feedback & complaints handling for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

@@ -1,17 +1,9 @@
 ---
 name: create-maxcompute-data-source
-description: |-
-  创建 MaxCompute 类型数据源并验证连通性——将 MaxCompute 项目接入 Dataphin 作为数据源。
-  支持 Basic 和 DEV-PROD 两种项目模式。
+description: 创建 MaxCompute 类型数据源并验证连通性——将 MaxCompute 项目接入 Dataphin 作为数据源。 支持 Basic 和 DEV-PROD 两种项目模式。 触发场景： - 新接入 MaxCompute 数据仓库到 Dataphin - 为 Dataphin 项目配置 MaxCompute 数据源 - 验证 MaxCompute 数据源连通性 触发词：创建 MaxCompute 数据源、接入 MaxCompute、新建 MC 数据源、MaxCompute datasource、配置 MaxCompute。 关键限制：Type 固定 MAX_COMPUTE；DEV-PROD 项目需分两步创建（先生产后开发）；19 位 ID 必须字符串传参。
 
-  触发场景：
-  - 新接入 MaxCompute 数据仓库到 Dataphin
-  - 为 Dataphin 项目配置 MaxCompute 数据源
-  - 验证 MaxCompute 数据源连通性
 
-  触发词：创建 MaxCompute 数据源、接入 MaxCompute、新建 MC 数据源、MaxCompute datasource、配置 MaxCompute。
 
-  关键限制：Type 固定 MAX_COMPUTE；DEV-PROD 项目需分两步创建（先生产后开发）；19 位 ID 必须字符串传参。
 ---
 
 # 创建 MaxCompute 数据源并验证连通性

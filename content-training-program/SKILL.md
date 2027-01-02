@@ -1,8 +1,6 @@
 ---
 name: content-training-program
-description: |
-  Design content team training.
-  TRIGGERS - Use when user needs help with content-training-program related tasks.
+description: Design content team training. TRIGGERS - Use when user needs help with content-training-program related tasks.
 category: Content Creation
 version: 1.0
 ---

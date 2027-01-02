@@ -1,15 +1,6 @@
 ---
 name: design-coherence-engine
-description: >
-  Meta-skill that wraps the Game Design Skill Suite (21 skills, 8 tiers). Manages
-  change propagation, coherence checking, priority arbitration, and adaptive flow
-  between game design skills. Use this skill when: (1) starting a new game design
-  project and determining which skills to activate, (2) a design change in one area
-  may affect other areas, (3) checking whether all design elements are still aligned
-  with vision and pillars, (4) resolving conflicts between competing design demands,
-  (5) re-entering the design process after a playtest or discovery invalidates
-  assumptions, (6) the designer wants to start from a non-standard entry point
-  (e.g., starting from a mechanic idea rather than vision).
+description: "Meta-skill that wraps the Game Design Skill Suite (21 skills, 8 tiers). Manages change propagation, coherence checking, priority arbitration, and adaptive flow between game design skills. Use this skill when: (1) starting a new game design project and determining which skills to activate, (2) a design change in one area may affect other areas, (3) checking whether all design elements are still aligned with vision and pillars, (4) resolving conflicts between competing design demands, (5) re-entering the design process after a playtest or discovery invalidates assumptions, (6) the designer wants to start from a non-standard entry point (e.g., starting from a mechanic idea rather than vision)."
 category: game-development
 author: SDF-01
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: creator-program-design
-description: |
-  Design creator programs.
-  TRIGGERS - Use when user needs help with creator-program-design related tasks.
+description: Design creator programs. TRIGGERS - Use when user needs help with creator-program-design related tasks.
 category: Media
 version: 1.0
 ---

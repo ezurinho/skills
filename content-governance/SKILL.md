@@ -1,8 +1,6 @@
 ---
 name: content-governance
-description: |
-  Design content governance frameworks with standards.
-  TRIGGERS - Use when user needs help with content-governance related tasks.
+description: Design content governance frameworks with standards. TRIGGERS - Use when user needs help with content-governance related tasks.
 category: Content Creation
 version: 1.0
 ---

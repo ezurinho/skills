@@ -1,8 +1,6 @@
 ---
 name: dei-metrics-dashboard
-description: |
-  Design DEI metrics dashboards.
-  TRIGGERS - Use when user needs help with dei-metrics-dashboard related tasks.
+description: Design DEI metrics dashboards. TRIGGERS - Use when user needs help with dei-metrics-dashboard related tasks.
 category: HR & People
 version: 1.0
 ---

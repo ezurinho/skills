@@ -1,8 +1,6 @@
 ---
 name: daily-plan
-description: >-
-  Picks three outcomes for a workday and a not-today list from a longer task
-  dump. Use when the user asks to plan the day or to cut a task list down.
+description: Picks three outcomes for a workday and a not-today list from a longer task dump. Use when the user asks to plan the day or to cut a task list down.
 license: Apache-2.0
 metadata:
   category: productivity

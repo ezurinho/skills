@@ -1,8 +1,6 @@
 ---
 name: discharge-instructions
-description: |
-  Write discharge instructions for patient safety.
-  TRIGGERS - Use when user needs help with discharge-instructions related tasks.
+description: Write discharge instructions for patient safety. TRIGGERS - Use when user needs help with discharge-instructions related tasks.
 category: Healthcare
 version: 1.0
 ---

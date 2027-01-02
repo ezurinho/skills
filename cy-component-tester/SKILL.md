@@ -1,11 +1,6 @@
 ---
 name: cy-component-tester
-description: >-
-  Writes Cypress component tests that mount React or Vue components with cy.mount.
-  Use when an SDET or frontend dev says "write a component test for this", "test this
-  React component in Cypress", "mount this Vue component", or pastes a component with
-  its props and events. Produces specs covering props, user events, callback stubs, and
-  edge states, a draft the engineer runs with npx cypress run --component.
+description: Writes Cypress component tests that mount React or Vue components with cy.mount. Use when an SDET or frontend dev says "write a component test for this", "test this React component in Cypress", "mount this Vue component", or pastes a component with its props and events. Produces specs covering props, user events, callback stubs, and edge states, a draft the engineer runs with npx cypress run --component.
 license: MIT
 metadata:
   author: TheTestingAcademy

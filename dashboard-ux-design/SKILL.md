@@ -1,8 +1,6 @@
 ---
 name: dashboard-ux-design
-description: |
-  Design dashboard UX patterns.
-  TRIGGERS - Use when user needs help with dashboard-ux-design related tasks.
+description: Design dashboard UX patterns. TRIGGERS - Use when user needs help with dashboard-ux-design related tasks.
 category: UX Design
 version: 1.0
 ---

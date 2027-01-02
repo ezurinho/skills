@@ -1,5 +1,5 @@
 ---
-name: curl-search
+name: curlsearch
 description: "Web search using curl + multiple search engines (Baidu, Google, Bing, DuckDuckGo). Activates when user asks to search, look up, or query something online. Includes security enhancements: input sanitization, command injection protection, and URL encoding."
 metadata:
   requirements:

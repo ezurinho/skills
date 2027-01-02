@@ -1,5 +1,5 @@
 ---
-name: fantasy-qiqiguaiguai
+name: dacnay816y62-hub__fantasy-qiqiguaiguai-skill
 description: 将朋友圈碎片图片、截图、物件、人物与零散想法，整理成具有幽默、黑色幽默、玩梗和编辑感的社交内容；自动选择 T1 人像主体、T2 杂物拼贴或 T3 全图压字视觉模板，并输出可直接生成的视觉简报与成图提示词。Use when the user wants to turn life fragments, photos, screenshots, objects, portraits, pets, commute scenes, food, tickets, or loose ideas into a funny editorial social post, poster, cover image, visual brief, or image-generation prompt.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: data-archival-strategy
-description: |
-  Design data archival strategies.
-  TRIGGERS - Use when user needs help with data-archival-strategy related tasks.
+description: Design data archival strategies. TRIGGERS - Use when user needs help with data-archival-strategy related tasks.
 category: Data & Analytics
 version: 1.0
 ---

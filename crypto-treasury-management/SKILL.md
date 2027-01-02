@@ -1,8 +1,6 @@
 ---
 name: crypto-treasury-management
-description: |
-  Manage crypto treasury.
-  TRIGGERS - Use when user needs help with crypto-treasury-management related tasks.
+description: Manage crypto treasury. TRIGGERS - Use when user needs help with crypto-treasury-management related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

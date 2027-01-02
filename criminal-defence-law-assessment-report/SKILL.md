@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-assessment-report
-description: |
-  Assess clients accused of criminal offences and write a defensible findings report as a criminal defence solicitor.
-  TRIGGERS - Use when a criminal defence solicitor needs a assessment & findings report for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Assess clients accused of criminal offences and write a defensible findings report as a criminal defence solicitor. TRIGGERS - Use when a criminal defence solicitor needs a assessment & findings report for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

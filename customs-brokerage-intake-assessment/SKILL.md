@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-intake-assessment
-description: |
-  Run a structured intake and initial assessment for importers and exporters in customs offices and freight operations.
-  TRIGGERS - Use when a customs broker needs a intake & initial assessment for importers and exporters in customs offices and freight operations.
+description: Run a structured intake and initial assessment for importers and exporters in customs offices and freight operations. TRIGGERS - Use when a customs broker needs a intake & initial assessment for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

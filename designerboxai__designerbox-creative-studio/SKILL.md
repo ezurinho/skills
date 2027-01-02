@@ -1,5 +1,5 @@
 ---
-name: designerbox-creative-studio
+name: designerboxai__designerbox-creative-studio
 version: 0.1.0
 description: Generate and edit images with DesignerBox AI and manage the user's DesignerBox asset library through the DesignerBox REST API. Use when the user wants to create an image from a prompt, edit or restyle an existing image (background swap, style transfer, object removal, outpaint, product shots), check AI credit usage or model prices, or list, inspect, download or upload images and videos in their DesignerBox library, and has a paid DesignerBox account and API key. Generating, editing and uploading always preview first and need the user's approval; generating and editing spend AI credits.
 allowed-tools: Bash(./designerbox:*), Bash(curl:*), Bash(jq:*), Read

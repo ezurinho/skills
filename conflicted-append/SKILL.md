@@ -1,5 +1,5 @@
 ---
-name: privacy-conflicted-append
+name: conflicted-append
 description: A test fixture that composes privacy-request-review with the packages it calls.
 ---
 

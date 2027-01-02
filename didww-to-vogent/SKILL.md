@@ -1,11 +1,6 @@
 ---
 name: didww-to-vogent
-description: >
-  Connect a DIDWW phone number to a Vogent voice agent over SIP import.
-  Use whenever the user wants a Vogent agent on a real phone number via
-  DIDWW, mentions pairing DIDWW with Vogent, sip_import numbers,
-  sip.vogent.ai, warm transfers from a Vogent agent to a live person, or
-  debugging calls between the two.
+description: Connect a DIDWW phone number to a Vogent voice agent over SIP import. Use whenever the user wants a Vogent agent on a real phone number via DIDWW, mentions pairing DIDWW with Vogent, sip_import numbers, sip.vogent.ai, warm transfers from a Vogent agent to a live person, or debugging calls between the two.
 ---
 
 # DIDWW to Vogent

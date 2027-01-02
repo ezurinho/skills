@@ -1,11 +1,6 @@
 ---
 name: d365-fo-batch-job-health
-description: >-
-  Use this skill whenever the user shares a Dynamics 365 Finance & Operations (or Supply Chain
-  Management / Commerce) batch job history export, or asks why batch jobs are slow, failing,
-  colliding, or overloading the system, which jobs to reschedule, or how healthy their batch
-  schedule is. Run the bundled analyzer on the file BEFORE drawing any conclusions about batch
-  performance.
+description: Use this skill whenever the user shares a Dynamics 365 Finance & Operations (or Supply Chain Management / Commerce) batch job history export, or asks why batch jobs are slow, failing, colliding, or overloading the system, which jobs to reschedule, or how healthy their batch schedule is. Run the bundled analyzer on the file BEFORE drawing any conclusions about batch performance.
 ---
 
 Analyze a Batch job history export with the bundled `scripts/batch_health.py`, then explain the

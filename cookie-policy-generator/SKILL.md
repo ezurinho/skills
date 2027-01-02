@@ -1,5 +1,5 @@
 ---
-name: LEG-025-cookie-policy-generator
+name: cookie-policy-generator
 description: "Generated Transformative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

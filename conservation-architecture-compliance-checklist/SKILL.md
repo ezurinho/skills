@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-compliance-checklist
-description: |
-  Check work in historic buildings and design studios against the laws, standards and codes that govern a conservation architect.
-  TRIGGERS - Use when a conservation architect needs a compliance & standards checklist for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Check work in historic buildings and design studios against the laws, standards and codes that govern a conservation architect. TRIGGERS - Use when a conservation architect needs a compliance & standards checklist for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

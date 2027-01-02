@@ -1,8 +1,6 @@
 ---
 name: community-nursing-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a community nurse relies on.
-  TRIGGERS - Use when a community nurse needs a tools & equipment checklist for patients receiving care in their own homes in patients' homes and community clinics.
+description: Select, check and maintain the tools and equipment a community nurse relies on. TRIGGERS - Use when a community nurse needs a tools & equipment checklist for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-feedback-complaints
-description: |
-  Collect feedback from clients, contractors and construction teams and handle complaints fairly and visibly.
-  TRIGGERS - Use when a site manager needs a feedback & complaints handling for clients, contractors and construction teams in construction sites.
+description: Collect feedback from clients, contractors and construction teams and handle complaints fairly and visibly. TRIGGERS - Use when a site manager needs a feedback & complaints handling for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

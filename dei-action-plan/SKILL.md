@@ -1,8 +1,6 @@
 ---
 name: dei-action-plan
-description: |
-  Create DEI action plans with goals and initiatives.
-  TRIGGERS - Use when user needs help with dei-action-plan related tasks.
+description: Create DEI action plans with goals and initiatives. TRIGGERS - Use when user needs help with dei-action-plan related tasks.
 category: HR & People
 version: 1.0
 ---

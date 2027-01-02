@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-handover-briefing
-description: |
-  Hand over patients needing preventive oral care and gum treatment or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a dental hygienist needs a handover briefing for patients needing preventive oral care and gum treatment in a dental practice.
+description: Hand over patients needing preventive oral care and gum treatment or active work to another professional without losing critical detail. TRIGGERS - Use when a dental hygienist needs a handover briefing for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: corporate-law-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a commercial law firm.
-  TRIGGERS - Use when a corporate solicitor needs a supplies & procurement for companies, directors and investors in a commercial law firm.
+description: Specify, source and manage the supplies and materials used in a commercial law firm. TRIGGERS - Use when a corporate solicitor needs a supplies & procurement for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

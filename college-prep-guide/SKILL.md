@@ -1,8 +1,6 @@
 ---
 name: college-prep-guide
-description: |
-  Guide college preparation.
-  TRIGGERS - Use when user needs help with college-prep-guide related tasks.
+description: Guide college preparation. TRIGGERS - Use when user needs help with college-prep-guide related tasks.
 category: Parenting
 version: 1.0
 ---

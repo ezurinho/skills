@@ -1,8 +1,6 @@
 ---
 name: dairy-operations
-description: |
-  Plan dairy operations with milking, feed, and health programs.
-  TRIGGERS - Use when user needs help with dairy-operations related tasks.
+description: Plan dairy operations with milking, feed, and health programs. TRIGGERS - Use when user needs help with dairy-operations related tasks.
 category: Agriculture
 version: 1.0
 ---

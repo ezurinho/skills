@@ -1,8 +1,6 @@
 ---
 name: devops-metrics-dashboard
-description: |
-  Design DevOps metrics dashboards.
-  TRIGGERS - Use when user needs help with devops-metrics-dashboard related tasks.
+description: Design DevOps metrics dashboards. TRIGGERS - Use when user needs help with devops-metrics-dashboard related tasks.
 category: DevOps
 version: 1.0
 ---

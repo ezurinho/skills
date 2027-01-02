@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a customs broker relies on.
-  TRIGGERS - Use when a customs broker needs a tools & equipment checklist for importers and exporters in customs offices and freight operations.
+description: Select, check and maintain the tools and equipment a customs broker relies on. TRIGGERS - Use when a customs broker needs a tools & equipment checklist for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

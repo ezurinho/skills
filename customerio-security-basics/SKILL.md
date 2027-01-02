@@ -1,10 +1,6 @@
 ---
 name: customerio-security-basics
-description: |
-  Implement Customer.io secret storage, PII sanitizing, webhook signature checks, key rotation
-  steps and GDPR/CCPA deletion.
-  Use when reviewing an integration's security or handling an erasure request.
-  Trigger with "customer.io security", "customer.io gdpr delete", "rotate customer.io keys".
+description: Implement Customer.io secret storage, PII sanitizing, webhook signature checks, key rotation steps and GDPR/CCPA deletion. Use when reviewing an integration's security or handling an erasure request. Trigger with "customer.io security", "customer.io gdpr delete", "rotate customer.io keys".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Glob, Grep
 version: 1.15.0
 license: MIT

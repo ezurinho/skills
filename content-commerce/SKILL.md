@@ -2,7 +2,7 @@
 name: content-commerce
 description: "Turn your blog into a sales channel by embedding shoppable product cards in editorial content and tracking content-influenced revenue"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [content-commerce, shoppable-content, blog, editorial, seo, product-embedding, cms, headless]

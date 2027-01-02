@@ -1,8 +1,6 @@
 ---
 name: dietetics-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a dietitian.
-  TRIGGERS - Use when a dietitian needs a metrics & outcomes review for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Track, interpret and act on the outcome metrics that matter for a dietitian. TRIGGERS - Use when a dietitian needs a metrics & outcomes review for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

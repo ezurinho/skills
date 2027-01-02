@@ -1,7 +1,6 @@
 ---
 name: data-pipelines
-description: >-
-  Design reliable data/processing pipelines: correctness, freshness, completeness, late data, and idempotency per Google SRE. Use for ETL/stream reliability and pipeline SLOs.
+description: "Design reliable data/processing pipelines: correctness, freshness, completeness, late data, and idempotency per Google SRE. Use for ETL/stream reliability and pipeline SLOs."
 ---
 
 # Data Pipelines

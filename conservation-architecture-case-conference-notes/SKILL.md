@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a conservation architect needs a case conference & meeting notes for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a conservation architect needs a case conference & meeting notes for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

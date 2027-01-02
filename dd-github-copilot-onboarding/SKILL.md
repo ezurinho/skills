@@ -1,14 +1,6 @@
 ---
 name: dd-github-copilot-onboarding
-description: >-
-  Connects GitHub Copilot to Datadog so the user can see Copilot usage and license metrics for
-  the GitHub organizations they own. Checks whether a Copilot account is already connected
-  first; confirms which GitHub account will be connected and which organizations it collects,
-  and verifies those organizations allow usage-metrics collection before connecting. Can also
-  remove a connected account for cleanup. Use when the user wants Copilot usage metrics in
-  Datadog, or asks to connect or configure the Datadog GitHub Copilot integration. Not for
-  Copilot billing or cost data in Cloud Cost Management (use dd-github-costs-onboarding), or
-  for code in stack traces and pull request comments (use dd-github-onboarding).
+description: Connects GitHub Copilot to Datadog so the user can see Copilot usage and license metrics for the GitHub organizations they own. Checks whether a Copilot account is already connected first; confirms which GitHub account will be connected and which organizations it collects, and verifies those organizations allow usage-metrics collection before connecting. Can also remove a connected account for cleanup. Use when the user wants Copilot usage metrics in Datadog, or asks to connect or configure the Datadog GitHub Copilot integration. Not for Copilot billing or cost data in Cloud Cost Management (use dd-github-costs-onboarding), or for code in stack traces and pull request comments (use dd-github-onboarding).
 metadata:
   version: "1.0.0"
   author: datadog-labs

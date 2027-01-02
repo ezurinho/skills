@@ -1,8 +1,6 @@
 ---
 name: distance-learning-design
-description: |
-  Design distance learning programs.
-  TRIGGERS - Use when user needs help with distance-learning-design related tasks.
+description: Design distance learning programs. TRIGGERS - Use when user needs help with distance-learning-design related tasks.
 category: Education
 version: 1.0
 ---

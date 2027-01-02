@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-safety-protocol
-description: |
-  Work safely in nature reserves and countryside sites: a practical safety protocol for a conservation officer and landowners, visitors and conservation charities.
-  TRIGGERS - Use when a conservation officer needs a safety protocol for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: "Work safely in nature reserves and countryside sites: a practical safety protocol for a conservation officer and landowners, visitors and conservation charities. TRIGGERS - Use when a conservation officer needs a safety protocol for landowners, visitors and conservation charities in nature reserves and countryside sites."
 category: Conservation Practice
 license: MIT
 version: 1.0

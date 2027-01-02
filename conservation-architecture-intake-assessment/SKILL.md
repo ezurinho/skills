@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-intake-assessment
-description: |
-  Run a structured intake and initial assessment for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
-  TRIGGERS - Use when a conservation architect needs a intake & initial assessment for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Run a structured intake and initial assessment for heritage bodies, owners of historic buildings and councils in historic buildings and design studios. TRIGGERS - Use when a conservation architect needs a intake & initial assessment for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

@@ -1,17 +1,6 @@
 ---
 name: dataverse-admin
-description: >
-  Environment-level Microsoft Dataverse administration: bulk delete, retention and archival,
-  organization settings, OrgDB settings, recycle bin, audit, and a hard allowlist of 37 Power
-  Platform admin center toggles.
-  USE FOR: bulk delete records, schedule bulk delete job, cancel or pause bulk delete, data retention
-  policy, archive old records, enable auditing, audit retention, plugin trace log, org settings,
-  pac org update-settings, OrgDB settings, enable MCP server, Dataverse search, TDS endpoint,
-  recycle bin on or off, recycle bin cleanup days, app-level security roles toggle, multi-environment
-  settings rollout.
-  DO NOT USE FOR: record CRUD or sample data (use dataverse-data), tables and columns
-  (use dataverse-metadata), reading records (use dataverse-query), solution export or import
-  (use dataverse-solution), security roles and self-elevate (use dataverse-security).
+description: "Environment-level Microsoft Dataverse administration: bulk delete, retention and archival, organization settings, OrgDB settings, recycle bin, audit, and a hard allowlist of 37 Power Platform admin center toggles. USE FOR: bulk delete records, schedule bulk delete job, cancel or pause bulk delete, data retention policy, archive old records, enable auditing, audit retention, plugin trace log, org settings, pac org update-settings, OrgDB settings, enable MCP server, Dataverse search, TDS endpoint, recycle bin on or off, recycle bin cleanup days, app-level security roles toggle, multi-environment settings rollout. DO NOT USE FOR: record CRUD or sample data (use dataverse-data), tables and columns (use dataverse-metadata), reading records (use dataverse-query), solution export or import (use dataverse-solution), security roles and self-elevate (use dataverse-security)."
 ---
 
 # Dataverse Admin

@@ -1,8 +1,6 @@
 ---
 name: dex-design
-description: |
-  Design decentralized exchanges.
-  TRIGGERS - Use when user needs help with dex-design related tasks.
+description: Design decentralized exchanges. TRIGGERS - Use when user needs help with dex-design related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: deprival-superreaction
-description: |
-  当用户因失去(或即将失去)某样东西而做出不成比例的激烈反应,或在损失后急于"扳平"、无法止损时调用。典型触发信号:沉没成本陷阱、赌徒式加注、拍卖中的非理性竞价、无法放弃已投入大量资源的失败项目。不适用于一般的投资估值(用 value-assessment)或从众行为(用 misjudgment-checklist)。
+description: 当用户因失去(或即将失去)某样东西而做出不成比例的激烈反应,或在损失后急于"扳平"、无法止损时调用。典型触发信号:沉没成本陷阱、赌徒式加注、拍卖中的非理性竞价、无法放弃已投入大量资源的失败项目。不适用于一般的投资估值(用 value-assessment)或从众行为(用 misjudgment-checklist)。
 source_book: 《穷查理宝典》 查理·芒格
 source_chapter: 第十一讲 人类误判心理学(倾向十四)
 tags: [损失厌恶, 沉没成本, 决策偏差, 止损]

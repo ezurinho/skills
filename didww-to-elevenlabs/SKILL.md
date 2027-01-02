@@ -1,13 +1,6 @@
 ---
 name: didww-to-elevenlabs
-description: >
-  Connect a DIDWW phone number to an ElevenLabs voice agent over SIP, as
-  automatically as both platforms allow. Use whenever the user wants an
-  ElevenLabs agent (Agents Platform, Conversational AI) on a real phone
-  number via DIDWW, mentions pairing DIDWW with ElevenLabs, importing a
-  SIP trunk into ElevenLabs, sip.rtc.elevenlabs.io, live-agent transfers
-  (SIP REFER), or debugging calls between the two. Covers inbound,
-  outbound, transfers and verification.
+description: Connect a DIDWW phone number to an ElevenLabs voice agent over SIP, as automatically as both platforms allow. Use whenever the user wants an ElevenLabs agent (Agents Platform, Conversational AI) on a real phone number via DIDWW, mentions pairing DIDWW with ElevenLabs, importing a SIP trunk into ElevenLabs, sip.rtc.elevenlabs.io, live-agent transfers (SIP REFER), or debugging calls between the two. Covers inbound, outbound, transfers and verification.
 ---
 
 # DIDWW to ElevenLabs

@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a corporate relationship manager.
-  TRIGGERS - Use when a corporate relationship manager needs a ethics & professional standards for companies and institutions in bank offices and client sites.
+description: Apply the ethical codes and professional standards that govern a corporate relationship manager. TRIGGERS - Use when a corporate relationship manager needs a ethics & professional standards for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

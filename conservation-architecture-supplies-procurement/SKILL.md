@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in historic buildings and design studios.
-  TRIGGERS - Use when a conservation architect needs a supplies & procurement for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Specify, source and manage the supplies and materials used in historic buildings and design studios. TRIGGERS - Use when a conservation architect needs a supplies & procurement for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

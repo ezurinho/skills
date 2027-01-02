@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-new-client-onboarding
-description: |
-  Onboard importers and exporters smoothly into a customs broker's service in customs offices and freight operations.
-  TRIGGERS - Use when a customs broker needs a new client onboarding pack for importers and exporters in customs offices and freight operations.
+description: Onboard importers and exporters smoothly into a customs broker's service in customs offices and freight operations. TRIGGERS - Use when a customs broker needs a new client onboarding pack for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

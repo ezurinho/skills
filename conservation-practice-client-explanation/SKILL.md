@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-client-explanation
-description: |
-  Explain complex conservation officer matters to landowners, visitors and conservation charities in plain, honest language.
-  TRIGGERS - Use when a conservation officer needs a client explanation & communication guide for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Explain complex conservation officer matters to landowners, visitors and conservation charities in plain, honest language. TRIGGERS - Use when a conservation officer needs a client explanation & communication guide for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

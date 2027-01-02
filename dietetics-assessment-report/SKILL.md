@@ -1,8 +1,6 @@
 ---
 name: dietetics-assessment-report
-description: |
-  Assess patients needing nutrition support or dietary treatment and write a defensible findings report as a dietitian.
-  TRIGGERS - Use when a dietitian needs a assessment & findings report for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Assess patients needing nutrition support or dietary treatment and write a defensible findings report as a dietitian. TRIGGERS - Use when a dietitian needs a assessment & findings report for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

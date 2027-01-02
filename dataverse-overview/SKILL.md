@@ -1,14 +1,6 @@
 ---
 name: dataverse-overview
-description: >
-  Background orientation for Microsoft Dataverse work: the dataverse skill map,
-  hard rules, tool-capability matrix (MCP, Python SDK, dataverse CLI, PAC CLI,
-  Azure CLI, GitHub CLI, Web API), SDK method cheat-sheet, and the safe change lifecycle.
-  Load first for any Dataverse task, alongside the matching specialist dataverse-* skill.
-  USE FOR: Dataverse, Dynamics 365, Dynamics 365 Customer Engagement, CRM, Power Platform,
-  Power Apps model-driven apps, choosing between MCP / SDK / CLI / PAC, environment
-  confirmation, solution-first changes, pulling solutions to the repo.
-  DO NOT USE FOR: canvas apps, Power Automate flows, Business Central.
+description: "Background orientation for Microsoft Dataverse work: the dataverse skill map, hard rules, tool-capability matrix (MCP, Python SDK, dataverse CLI, PAC CLI, Azure CLI, GitHub CLI, Web API), SDK method cheat-sheet, and the safe change lifecycle. Load first for any Dataverse task, alongside the matching specialist dataverse-* skill. USE FOR: Dataverse, Dynamics 365, Dynamics 365 Customer Engagement, CRM, Power Platform, Power Apps model-driven apps, choosing between MCP / SDK / CLI / PAC, environment confirmation, solution-first changes, pulling solutions to the repo. DO NOT USE FOR: canvas apps, Power Automate flows, Business Central."
 user-invocable: false
 ---
 

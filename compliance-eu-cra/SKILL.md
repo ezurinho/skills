@@ -1,10 +1,6 @@
 ---
 name: compliance-eu-cra
-description: >-
-  Prepare EU Cyber Resilience Act reviews. Use for EU CRA product scope, remote
-  processing, economic operators and support periods to produce a product file,
-  conformity route and vulnerability handling register. Do not use for technical
-  vulnerability discovery, exploit development or issuing conformity declarations.
+description: Prepare EU Cyber Resilience Act reviews. Use for EU CRA product scope, remote processing, economic operators and support periods to produce a product file, conformity route and vulnerability handling register. Do not use for technical vulnerability discovery, exploit development or issuing conformity declarations.
 license: MIT
 ---
 

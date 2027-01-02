@@ -1,8 +1,6 @@
 ---
 name: digital-transformation-plan
-description: |
-  Plan digital transformation initiatives.
-  TRIGGERS - Use when user needs help with digital-transformation-plan related tasks.
+description: Plan digital transformation initiatives. TRIGGERS - Use when user needs help with digital-transformation-plan related tasks.
 category: Consulting
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: create-gh-release
-description: >-
-  Create (or backfill) a GitHub Release page for an existing, already-pushed
-  git tag. Use this skill when the user asks to "create a release", "publish
-  a release", "make a GitHub release", or "tạo release" for a version tag
-  that has already been tagged/deployed but has no release notes on GitHub
-  yet — not for cutting a new tag, not for triggering a build/deploy, and not
-  for app-store release notes.
+description: Create (or backfill) a GitHub Release page for an existing, already-pushed git tag. Use this skill when the user asks to "create a release", "publish a release", "make a GitHub release", or "tạo release" for a version tag that has already been tagged/deployed but has no release notes on GitHub yet — not for cutting a new tag, not for triggering a build/deploy, and not for app-store release notes.
 argument-hint: "[version_tag]"
 ---
 

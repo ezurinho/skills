@@ -1,18 +1,6 @@
 ---
 name: color-audit
-description: >-
-  Audit how color is used on a rendered screen or codebase against Isaac's
-  "Color for Designers" checklist. Takes a URL, local HTML file, screenshot or
-  source folder, captures pages with the agent-browser CLI and measures them
-  (greyscale test, 60-30-10, brand + neutrals, 50-900 scales, role names,
-  red/green discipline, one clickable color, hover/pressed/focus/disabled
-  states, dark mode, contrast, color-only signals, perceived lightness, tinted
-  greys and shadows, colors judged in place), then reports findings by severity
-  with an annotated sheet. Use when the user says audit the colors, check the
-  color, review the palette, greyscale test, 60-30-10, is my color usage good,
-  does the dark mode look right, color review, color QA, or asks to review
-  colors on a page, screenshot, PR or design before shipping. Report-only by
-  default.
+description: Audit how color is used on a rendered screen or codebase against Isaac's "Color for Designers" checklist. Takes a URL, local HTML file, screenshot or source folder, captures pages with the agent-browser CLI and measures them (greyscale test, 60-30-10, brand + neutrals, 50-900 scales, role names, red/green discipline, one clickable color, hover/pressed/focus/disabled states, dark mode, contrast, color-only signals, perceived lightness, tinted greys and shadows, colors judged in place), then reports findings by severity with an annotated sheet. Use when the user says audit the colors, check the color, review the palette, greyscale test, 60-30-10, is my color usage good, does the dark mode look right, color review, color QA, or asks to review colors on a page, screenshot, PR or design before shipping. Report-only by default.
 ---
 # Color audit
 

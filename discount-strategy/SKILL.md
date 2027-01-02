@@ -1,8 +1,6 @@
 ---
 name: discount-strategy
-description: |
-  Create strategic discount frameworks that protect margins while driving sales.
-  TRIGGERS - Use when user needs help with discount-strategy related tasks.
+description: Create strategic discount frameworks that protect margins while driving sales. TRIGGERS - Use when user needs help with discount-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

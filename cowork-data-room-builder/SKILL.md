@@ -1,7 +1,13 @@
 ---
 name: cowork-data-room-builder
 description: Prepare YOUR data room for a fundraise, acquisition, or bank diligence -- builds the checklist for your deal stage, sweeps your folders for what you already have, produces a gap report, and organizes everything into the structure buyers and investors expect. The sell-side complement to cowork-deal-room.
-tools: Read, Glob, Grep, Write, Bash, WebSearch
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Bash
+- WebSearch
 model: inherit
 ---
 

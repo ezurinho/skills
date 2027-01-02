@@ -1,8 +1,6 @@
 ---
 name: corporate-law-service-plan
-description: |
-  Design a realistic, measurable service plan for companies, directors and investors as a corporate solicitor.
-  TRIGGERS - Use when a corporate solicitor needs a service plan design for companies, directors and investors in a commercial law firm.
+description: Design a realistic, measurable service plan for companies, directors and investors as a corporate solicitor. TRIGGERS - Use when a corporate solicitor needs a service plan design for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: ddsdde-finite-difference-audit
-description: |
-  当用户要验证 DDSDDE/Jacobian/consistent tangent，出现 J2 塑性后仍返回弹性 De、Tsai-Wu frozen-damage stiffness，或遇到硬化表拐点/损伤阈值 active-set switch 时调用。对完整离散映射做 finite-difference audit，逐列归类中心、左/右单边、不可微或运行失败。局部回映/事务未通过时不用；CPA 主责状态更新，表示错误仅在本 skill 定位后交 `abaqus-tensor-voigt-adapter`。
+description: 当用户要验证 DDSDDE/Jacobian/consistent tangent，出现 J2 塑性后仍返回弹性 De、Tsai-Wu frozen-damage stiffness，或遇到硬化表拐点/损伤阈值 active-set switch 时调用。对完整离散映射做 finite-difference audit，逐列归类中心、左/右单边、不可微或运行失败。局部回映/事务未通过时不用；CPA 主责状态更新，表示错误仅在本 skill 定位后交 `abaqus-tensor-voigt-adapter`。
 ---
 
 # DDSDDE 完整映射有限差分审计

@@ -1,10 +1,6 @@
 ---
 name: create-project
-description: |-
-  管理 Dataphin 项目创建场景的需求拆解、公开项目查询与创建 API 覆盖边界。
-  当用户要创建 Dataphin 项目、初始化 Basic 或 DevProd 项目、检查项目是否已存在、确认项目依赖、配置项目白名单或准备项目创建参数时进入。
-  触发词：创建项目、新建项目、Dataphin 项目、项目初始化、DevProd、Basic、项目白名单、项目依赖、create project、project initialization。
-  关键限制：项目生命周期命令按模式拆分为 create-basic-project / create-dev-prod-project / update-basic-project / update-dev-prod-project / delete-project（无 create-project 形态）；创建命令走单一 --create-command JSON 对象参数而非扁平 flag；创建项目前必须确保数据板块与计算源已就绪（DevProd 需 dev/prod 两套计算源）；19 位大整数 ID 一律字符串传参。
+description: 管理 Dataphin 项目创建场景的需求拆解、公开项目查询与创建 API 覆盖边界。 当用户要创建 Dataphin 项目、初始化 Basic 或 DevProd 项目、检查项目是否已存在、确认项目依赖、配置项目白名单或准备项目创建参数时进入。 触发词：创建项目、新建项目、Dataphin 项目、项目初始化、DevProd、Basic、项目白名单、项目依赖、create project、project initialization。 关键限制：项目生命周期命令按模式拆分为 create-basic-project / create-dev-prod-project / update-basic-project / update-dev-prod-project / delete-project（无 create-project 形态）；创建命令走单一 --create-command JSON 对象参数而非扁平 flag；创建项目前必须确保数据板块与计算源已就绪（DevProd 需 dev/prod 两套计算源）；19 位大整数 ID 一律字符串传参。
 ---
 
 # 创建 Dataphin 项目 Skill

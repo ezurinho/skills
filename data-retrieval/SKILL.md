@@ -1,15 +1,6 @@
 ---
 name: data-retrieval
-description: >
-  Two-mode data management: (1) pre-collected datasets (FRED-MD/QD,
-  downloaded once by the user) with rich metadata, and
-  (2) runtime collection from APIs for series not in the pre-collected sets.
-  Use when the orchestrator needs data, when the user asks for data, or when
-  the user refreshes a pre-collected dataset. Also manages API connections, data quality
-  checks, and transformation pipelines. Always checks the dataset registry
-  before making API calls, because pre-collected data is faster and works
-  offline. Stored panels hold raw observations; transforms are applied
-  after loading.
+description: "Two-mode data management: (1) pre-collected datasets (FRED-MD/QD, downloaded once by the user) with rich metadata, and (2) runtime collection from APIs for series not in the pre-collected sets. Use when the orchestrator needs data, when the user asks for data, or when the user refreshes a pre-collected dataset. Also manages API connections, data quality checks, and transformation pipelines. Always checks the dataset registry before making API calls, because pre-collected data is faster and works offline. Stored panels hold raw observations; transforms are applied after loading."
 ---
 
 # Data retrieval

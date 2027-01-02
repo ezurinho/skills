@@ -1,11 +1,6 @@
 ---
 name: docs-generate
-description: >-
-  Generate or update Ansible collection documentation using collection_prep.
-  Use when module documentation needs updating, after changing module arguments
-  or return values, before releases, or when README needs regeneration.
-  Automatically updates module RST files and README.md with current module
-  information.
+description: Generate or update Ansible collection documentation using collection_prep. Use when module documentation needs updating, after changing module arguments or return values, before releases, or when README needs regeneration. Automatically updates module RST files and README.md with current module information.
 user-invocable: false
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a customs broker.
-  TRIGGERS - Use when a customs broker needs a cost estimates & quotes for importers and exporters in customs offices and freight operations.
+description: Build transparent, defensible cost estimates and quotes as a customs broker. TRIGGERS - Use when a customs broker needs a cost estimates & quotes for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

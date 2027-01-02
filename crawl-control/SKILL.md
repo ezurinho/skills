@@ -1,4 +1,5 @@
 ---
+name: crawl-control
 description: Authoring and auditing robots.txt and sitemap.xml — syntax, per-bot directives (Googlebot, Bingbot, GPTBot, Google-Extended, ClaudeBot, PerplexityBot, CCBot), AI-crawler policy, sitemap formats (URL, image, video, news, sitemap index), hreflang in sitemaps, lastmod hygiene, host/protocol rules, common conflicts (disallow + canonical, noindex in sitemap), validation tools, CI checks, per-page-type recipes, and a complete validation checklist. Use when writing or auditing robots.txt and sitemaps, or deciding an AI-crawler policy.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: counselling-services-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for individuals seeking psychological support are checked and sustained.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a follow-up & maintenance schedule for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Plan follow-up and maintenance so gains for individuals seeking psychological support are checked and sustained. TRIGGERS - Use when a counsellor and psychotherapist needs a follow-up & maintenance schedule for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

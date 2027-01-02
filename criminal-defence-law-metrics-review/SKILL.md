@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a criminal defence solicitor.
-  TRIGGERS - Use when a criminal defence solicitor needs a metrics & outcomes review for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Track, interpret and act on the outcome metrics that matter for a criminal defence solicitor. TRIGGERS - Use when a criminal defence solicitor needs a metrics & outcomes review for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

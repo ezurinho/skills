@@ -1,5 +1,5 @@
 ---
-name: "dbt"
+name: dbt-data-pipelines
 description: "dbt models, sources, tests, macros, incremental models, documentation, CI integration, Jinja patterns"
 ---
 

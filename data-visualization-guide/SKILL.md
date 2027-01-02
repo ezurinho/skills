@@ -1,8 +1,6 @@
 ---
 name: data-visualization-guide
-description: |
-  Guide data visualization best practices.
-  TRIGGERS - Use when user needs help with data-visualization-guide related tasks.
+description: Guide data visualization best practices. TRIGGERS - Use when user needs help with data-visualization-guide related tasks.
 category: Data & Analytics
 version: 1.0
 ---

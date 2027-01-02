@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-safety-protocol
-description: |
-  Work safely in a dental practice: a practical safety protocol for a dental hygienist and patients needing preventive oral care and gum treatment.
-  TRIGGERS - Use when a dental hygienist needs a safety protocol for patients needing preventive oral care and gum treatment in a dental practice.
+description: "Work safely in a dental practice: a practical safety protocol for a dental hygienist and patients needing preventive oral care and gum treatment. TRIGGERS - Use when a dental hygienist needs a safety protocol for patients needing preventive oral care and gum treatment in a dental practice."
 category: Dental Hygiene
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: dementia-care-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a dementia care specialist.
-  TRIGGERS - Use when a dementia care specialist needs a ethics & professional standards for people living with dementia and their families in care homes, hospitals and homes.
+description: Apply the ethical codes and professional standards that govern a dementia care specialist. TRIGGERS - Use when a dementia care specialist needs a ethics & professional standards for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

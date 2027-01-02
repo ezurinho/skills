@@ -1,8 +1,6 @@
 ---
 name: demolition-services-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in demolition sites.
-  TRIGGERS - Use when a demolition contractor needs a supplies & procurement for developers, councils and property owners in demolition sites.
+description: Specify, source and manage the supplies and materials used in demolition sites. TRIGGERS - Use when a demolition contractor needs a supplies & procurement for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

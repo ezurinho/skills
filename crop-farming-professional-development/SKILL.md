@@ -1,8 +1,6 @@
 ---
 name: crop-farming-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising crop farmer and agronomist.
-  TRIGGERS - Use when a crop farmer and agronomist needs a continuing professional development plan for food companies, markets and land owners in farms and fields.
+description: Plan and evidence continuing professional development for a practising crop farmer and agronomist. TRIGGERS - Use when a crop farmer and agronomist needs a continuing professional development plan for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

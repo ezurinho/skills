@@ -1,14 +1,6 @@
 ---
 name: compileiq-run-search
-description: >
-  Use when composing the Search(...) call and calling .start(). Covers the
-  four worker classes (MultiProcessWorker / IsoMultiProcessWorker / RayWorker
-  / AsyncWorker) and when to pick each, SearchConfiguration sizing rules,
-  dump_results checkpointing, tracker_config choice (Disabled / Loguru /
-  MLflow), num_workers/task_timeout semantics, and GPU clock locking for
-  stable measurements. Triggers on "Search()", "tuner.start()", "pool_size",
-  "num_workers", "task_timeout", "IsoMultiProcessWorker", "RayWorker",
-  "dump_results", "MLflow", "GPU clocks".
+description: Use when composing the Search(...) call and calling .start(). Covers the four worker classes (MultiProcessWorker / IsoMultiProcessWorker / RayWorker / AsyncWorker) and when to pick each, SearchConfiguration sizing rules, dump_results checkpointing, tracker_config choice (Disabled / Loguru / MLflow), num_workers/task_timeout semantics, and GPU clock locking for stable measurements. Triggers on "Search()", "tuner.start()", "pool_size", "num_workers", "task_timeout", "IsoMultiProcessWorker", "RayWorker", "dump_results", "MLflow", "GPU clocks".
 when_to_use: |
   - About to instantiate Search() and call .start().
   - Search converges too slow / too fast and the user is unsure how to size.

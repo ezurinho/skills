@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a conservation officer.
-  TRIGGERS - Use when a conservation officer needs a metrics & outcomes review for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Track, interpret and act on the outcome metrics that matter for a conservation officer. TRIGGERS - Use when a conservation officer needs a metrics & outcomes review for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

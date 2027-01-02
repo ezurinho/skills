@@ -1,8 +1,6 @@
 ---
 name: corporate-university
-description: |
-  Design corporate university programs.
-  TRIGGERS - Use when user needs help with corporate-university related tasks.
+description: Design corporate university programs. TRIGGERS - Use when user needs help with corporate-university related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: dietetics-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a dietitian.
-  TRIGGERS - Use when a dietitian needs a cost estimates & quotes for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Build transparent, defensible cost estimates and quotes as a dietitian. TRIGGERS - Use when a dietitian needs a cost estimates & quotes for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: corporate-sponsorship-plan
-description: |
-  Design corporate sponsorship programs.
-  TRIGGERS - Use when user needs help with corporate-sponsorship-plan related tasks.
+description: Design corporate sponsorship programs. TRIGGERS - Use when user needs help with corporate-sponsorship-plan related tasks.
 category: Nonprofit
 version: 1.0
 ---

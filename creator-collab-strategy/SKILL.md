@@ -1,8 +1,6 @@
 ---
 name: creator-collab-strategy
-description: |
-  Design collaboration strategies.
-  TRIGGERS - Use when user needs help with creator-collab-strategy related tasks.
+description: Design collaboration strategies. TRIGGERS - Use when user needs help with creator-collab-strategy related tasks.
 category: Creator Economy
 version: 1.0
 ---

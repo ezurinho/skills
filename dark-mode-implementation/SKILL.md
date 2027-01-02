@@ -1,8 +1,6 @@
 ---
 name: dark-mode-implementation
-description: |
-  Implement dark mode with theme systems.
-  TRIGGERS - Use when user needs help with dark-mode-implementation related tasks.
+description: Implement dark mode with theme systems. TRIGGERS - Use when user needs help with dark-mode-implementation related tasks.
 category: Development
 version: 1.0
 ---

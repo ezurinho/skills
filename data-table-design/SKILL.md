@@ -1,8 +1,6 @@
 ---
 name: data-table-design
-description: |
-  Design data table UX patterns.
-  TRIGGERS - Use when user needs help with data-table-design related tasks.
+description: Design data table UX patterns. TRIGGERS - Use when user needs help with data-table-design related tasks.
 category: UX Design
 version: 1.0
 ---

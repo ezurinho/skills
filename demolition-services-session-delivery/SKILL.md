@@ -1,8 +1,6 @@
 ---
 name: demolition-services-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for developers, councils and property owners in demolition sites.
-  TRIGGERS - Use when a demolition contractor needs a session delivery guide for developers, councils and property owners in demolition sites.
+description: Prepare for and deliver a professional session or appointment for developers, councils and property owners in demolition sites. TRIGGERS - Use when a demolition contractor needs a session delivery guide for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

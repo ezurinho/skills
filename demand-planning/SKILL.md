@@ -1,8 +1,6 @@
 ---
 name: demand-planning
-description: |
-  Plan demand with forecasting and procurement.
-  TRIGGERS - Use when user needs help with demand-planning related tasks.
+description: Plan demand with forecasting and procurement. TRIGGERS - Use when user needs help with demand-planning related tasks.
 category: Ecommerce
 version: 1.0
 ---

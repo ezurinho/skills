@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising site manager.
-  TRIGGERS - Use when a site manager needs a continuing professional development plan for clients, contractors and construction teams in construction sites.
+description: Plan and evidence continuing professional development for a practising site manager. TRIGGERS - Use when a site manager needs a continuing professional development plan for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

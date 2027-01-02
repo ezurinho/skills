@@ -1,12 +1,6 @@
 ---
 name: conversations-kanban
-description: >-
-  Generate a Markdown Kanban board of all non-archived Antigravity conversations
-  grouped by project across five statuses (Research and Q&A, Planning,
-  Implementing, Code Review, Done/Unarchived), with clickable conversation://
-  links. Use when the user asks for a Kanban board, status overview, or
-  project-grouped summary of active/non-archived conversations, or invokes
-  /conversations-kanban.
+description: Generate a Markdown Kanban board of all non-archived Antigravity conversations grouped by project across five statuses (Research and Q&A, Planning, Implementing, Code Review, Done/Unarchived), with clickable conversation:// links. Use when the user asks for a Kanban board, status overview, or project-grouped summary of active/non-archived conversations, or invokes /conversations-kanban.
 ---
 
 # Conversations Kanban Board

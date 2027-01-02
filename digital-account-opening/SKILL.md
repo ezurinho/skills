@@ -1,8 +1,6 @@
 ---
 name: digital-account-opening
-description: |
-  Design digital account opening flows.
-  TRIGGERS - Use when user needs help with digital-account-opening related tasks.
+description: Design digital account opening flows. TRIGGERS - Use when user needs help with digital-account-opening related tasks.
 category: Banking
 version: 1.0
 ---

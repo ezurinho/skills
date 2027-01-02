@@ -1,15 +1,6 @@
 ---
 name: compileiq-validate-result
-description: >
-  Use AFTER a Search has completed and BEFORE claiming any speedup or
-  shipping an ACF. Loads the dump_results CSV, extracts top-K candidates
-  (single-objective) or the Pareto front (multi-objective), re-measures each
-  against the no-ACF baseline with 100+ trials on fresh caches, runs Welch's
-  t-test plus Cohen's d, rejects three classic false-positive patterns
-  (lucky-min / higher-variance / multiple-comparisons-of-N), and saves the
-  validated winner as best.acf. Triggers on "validate result", "extract best
-  config", "Welch's t-test", "is my speedup real", "save best ACF", "pareto
-  front", "claim speedup", "ship config".
+description: Use AFTER a Search has completed and BEFORE claiming any speedup or shipping an ACF. Loads the dump_results CSV, extracts top-K candidates (single-objective) or the Pareto front (multi-objective), re-measures each against the no-ACF baseline with 100+ trials on fresh caches, runs Welch's t-test plus Cohen's d, rejects three classic false-positive patterns (lucky-min / higher-variance / multiple-comparisons-of-N), and saves the validated winner as best.acf. Triggers on "validate result", "extract best config", "Welch's t-test", "is my speedup real", "save best ACF", "pareto front", "claim speedup", "ship config".
 when_to_use: |
   - tuner.start() returned and there's a results CSV.
   - User wants to ship an ACF to production.

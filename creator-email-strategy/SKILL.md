@@ -1,8 +1,6 @@
 ---
 name: creator-email-strategy
-description: |
-  Design creator email strategies.
-  TRIGGERS - Use when user needs help with creator-email-strategy related tasks.
+description: Design creator email strategies. TRIGGERS - Use when user needs help with creator-email-strategy related tasks.
 category: Creator Economy
 version: 1.0
 ---

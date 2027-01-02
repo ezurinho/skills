@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-formal-report-writing
-description: |
-  Write formal reports as a customs broker that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a customs broker needs a formal report writing for importers and exporters in customs offices and freight operations.
+description: Write formal reports as a customs broker that stand up to scrutiny from any reader. TRIGGERS - Use when a customs broker needs a formal report writing for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: customerio-webhooks-events
-description: |
-  Build a Customer.io reporting webhook receiver that checks signatures, deduplicates events,
-  suppresses hard bounces and streams to BigQuery.
-  Use when tracking deliveries, opens, clicks or complaints.
-  Trigger with "customer.io webhook", "customer.io bounces", "customer.io events to bigquery".
+description: Build a Customer.io reporting webhook receiver that checks signatures, deduplicates events, suppresses hard bounces and streams to BigQuery. Use when tracking deliveries, opens, clicks or complaints. Trigger with "customer.io webhook", "customer.io bounces", "customer.io events to bigquery".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Glob, Grep
 version: 1.15.0
 license: MIT

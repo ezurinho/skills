@@ -1,16 +1,11 @@
 ---
 name: documenso-data-handling
-description: 'Handle document data, signatures, and PII in Documenso integrations.
+description: "'Handle document data, signatures, and PII in Documenso integrations. Use when managing document lifecycle, handling signed PDFs, or implementing data retention policies. Trigger with phrases like \"documenso data\", \"signed document\", \"document retention\", \"documenso PII\", \"download signed pdf\". '"
 
-  Use when managing document lifecycle, handling signed PDFs,
 
-  or implementing data retention policies.
 
-  Trigger with phrases like "documenso data", "signed document",
 
-  "document retention", "documenso PII", "download signed pdf".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.15.0
 license: MIT

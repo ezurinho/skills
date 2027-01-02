@@ -1,22 +1,7 @@
 ---
 license: Apache-2.0
 name: doca-flow
-description: >
-  DOCA Flow packet steering on NVIDIA NICs/DPUs, linked into a C
-  application: match/action pipes, ports, representors, forwarding,
-  hairpin, counters. Trigger on packet steering, classifier,
-  rule-matching, representor, hairpin or 5-tuple-to-queue questions even
-  when "DOCA Flow" is not named. Also covers pipe validation before
-  hardware programming, Flow/DOCA version match, Flow API errors, and
-  checking Flow API names against the installed headers.
-  First app: follow the local bundle (doca-setup, doca-programming-guide,
-  doca-flow, doca-public-knowledge-map). Stage 1 pull
-  nvcr.io/nvidia/doca/doca (NGC catalog tag, never invent); Stage 2 needs
-  a real NIC. Then ls samples inside the container; never emit main.c, a
-  Dockerfile, or hand-typed -l flags. Route software-only host pipelines,
-  plain DPDK `rte_flow`, kernel TC, OVS, BFB bring-up, and DPU OS
-  installation elsewhere. DPU OS installation is destructive and always
-  requires explicit confirmation.
+description: "DOCA Flow packet steering on NVIDIA NICs/DPUs, linked into a C application: match/action pipes, ports, representors, forwarding, hairpin, counters. Trigger on packet steering, classifier, rule-matching, representor, hairpin or 5-tuple-to-queue questions even when \"DOCA Flow\" is not named. Also covers pipe validation before hardware programming, Flow/DOCA version match, Flow API errors, and checking Flow API names against the installed headers. First app: follow the local bundle (doca-setup, doca-programming-guide, doca-flow, doca-public-knowledge-map). Stage 1 pull nvcr.io/nvidia/doca/doca (NGC catalog tag, never invent); Stage 2 needs a real NIC. Then ls samples inside the container; never emit main.c, a Dockerfile, or hand-typed -l flags. Route software-only host pipelines, plain DPDK `rte_flow`, kernel TC, OVS, BFB bring-up, and DPU OS installation elsewhere. DPU OS installation is destructive and always requires explicit confirmation."
 metadata:
   author: NVIDIA <doca-feedback@nvidia.com>
   kind: library

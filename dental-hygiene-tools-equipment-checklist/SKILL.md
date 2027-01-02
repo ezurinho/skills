@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a dental hygienist relies on.
-  TRIGGERS - Use when a dental hygienist needs a tools & equipment checklist for patients needing preventive oral care and gum treatment in a dental practice.
+description: Select, check and maintain the tools and equipment a dental hygienist relies on. TRIGGERS - Use when a dental hygienist needs a tools & equipment checklist for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

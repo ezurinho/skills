@@ -1,16 +1,11 @@
 ---
 name: customerio-upgrade-migration
-description: 'Plan and execute Customer.io SDK upgrades and migrations.
+description: "'Plan and execute Customer.io SDK upgrades and migrations. Use when upgrading customerio-node versions, migrating from legacy APIs, or updating to new SDK patterns. Trigger: \"upgrade customer.io\", \"customer.io migration\", \"update customer.io sdk\", \"customer.io breaking changes\". '"
 
-  Use when upgrading customerio-node versions, migrating from
 
-  legacy APIs, or updating to new SDK patterns.
 
-  Trigger: "upgrade customer.io", "customer.io migration",
 
-  "update customer.io sdk", "customer.io breaking changes".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Glob, Grep
 version: 1.15.0
 license: MIT

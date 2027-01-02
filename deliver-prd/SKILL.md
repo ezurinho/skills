@@ -1,10 +1,6 @@
 ---
 name: deliver-prd
-description: >-
-  Writes an engineering handoff from a problem and a scope the user already
-  agreed. Use when the user wants testable requirements, an explicit in-scope
-  and out-of-scope list, and one check per requirement. It does not open
-  tickets and it does not replace a one-page pitch.
+description: Writes an engineering handoff from a problem and a scope the user already agreed. Use when the user wants testable requirements, an explicit in-scope and out-of-scope list, and one check per requirement. It does not open tickets and it does not replace a one-page pitch.
 license: Apache-2.0
 metadata:
   category: product

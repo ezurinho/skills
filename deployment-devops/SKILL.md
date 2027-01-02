@@ -1,11 +1,6 @@
 ---
 name: deployment-devops
-description: >-
-  Unified DevOps suite: Docker/Compose, Kubernetes workloads, CI quality gates,
-  and multi-stage deployment pipelines with progressive delivery. Use when
-  writing Dockerfiles or Compose services, Kubernetes manifests, CI workflows,
-  or designing canary/rollback and environment promotion pipelines. 中文：Docker/
-  Compose、Kubernetes 清单、CI/CD 流水线、灰度发布、回滚与环境晋级时使用。
+description: "Unified DevOps suite: Docker/Compose, Kubernetes workloads, CI quality gates, and multi-stage deployment pipelines with progressive delivery. Use when writing Dockerfiles or Compose services, Kubernetes manifests, CI workflows, or designing canary/rollback and environment promotion pipelines. 中文：Docker/ Compose、Kubernetes 清单、CI/CD 流水线、灰度发布、回滚与环境晋级时使用。"
 version: "2.0.0"
 metadata:
   domain: "deployment-devops"

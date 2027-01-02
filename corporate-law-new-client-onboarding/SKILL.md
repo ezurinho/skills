@@ -1,8 +1,6 @@
 ---
 name: corporate-law-new-client-onboarding
-description: |
-  Onboard companies, directors and investors smoothly into a corporate solicitor's service in a commercial law firm.
-  TRIGGERS - Use when a corporate solicitor needs a new client onboarding pack for companies, directors and investors in a commercial law firm.
+description: Onboard companies, directors and investors smoothly into a corporate solicitor's service in a commercial law firm. TRIGGERS - Use when a corporate solicitor needs a new client onboarding pack for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

@@ -1,23 +1,6 @@
 ---
-name: databricks-to-zenml-migration
-description: >-
-  Migrate Databricks Workflows (Lakeflow Jobs) to idiomatic ZenML pipelines.
-  Handles concept mapping (Job->pipeline, Task->step, task values->artifact),
-  notebook refactoring, code translation for all Databricks task types
-  (notebook_task, python_wheel_task, sql_task, dbt_task, condition_task,
-  for_each_task, run_job_task, spark_jar_task), scheduling, retry config,
-  compute mapping, and flags unsupported patterns (file arrival triggers,
-  run_if semantics, shared cluster state, DBFS paths) for human review. Use
-  this skill whenever the user mentions Databricks migration, converting
-  Databricks Jobs or Workflows, porting workflows from Databricks, replacing
-  Databricks orchestration with ZenML, or asks how a Databricks concept maps
-  to ZenML -- even if they don't explicitly say "migrate". Also use when they
-  paste Databricks job JSON or notebook code and ask to make it work with
-  ZenML, or when they describe a workflow using Databricks terminology (task,
-  job, notebook_task, dbutils, task values, job clusters, condition_task,
-  for_each_task) in a ZenML context. If the user just asks a quick conceptual
-  question ("what's the ZenML equivalent of dbutils.jobs.taskValues?"), answer
-  it directly from the concept map -- no need to run the full migration workflow.
+name: databricks-migration
+description: Migrate Databricks Workflows (Lakeflow Jobs) to idiomatic ZenML pipelines. Handles concept mapping (Job->pipeline, Task->step, task values->artifact), notebook refactoring, code translation for all Databricks task types (notebook_task, python_wheel_task, sql_task, dbt_task, condition_task, for_each_task, run_job_task, spark_jar_task), scheduling, retry config, compute mapping, and flags unsupported patterns (file arrival triggers, run_if semantics, shared cluster state, DBFS paths) for human review. Use this skill whenever the user mentions Databricks migration, converting Databricks Jobs or Workflows, porting workflows from Databricks, replacing Databricks orchestration with ZenML, or asks how a Databricks concept maps to ZenML -- even if they don't explicitly say "migrate". Also use when they paste Databricks job JSON or notebook code and ask to make it work with ZenML, or when they describe a workflow using Databricks terminology (task, job, notebook_task, dbutils, task values, job clusters, condition_task, for_each_task) in a ZenML context. If the user just asks a quick conceptual question ("what's the ZenML equivalent of dbutils.jobs.taskValues?"), answer it directly from the concept map -- no need to run the full migration workflow.
 ---
 
 # Migrate Databricks Workflows to ZenML

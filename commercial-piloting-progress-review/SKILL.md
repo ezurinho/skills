@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-progress-review
-description: |
-  Review progress for airlines, passengers and cargo customers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a commercial pilot needs a progress review & adjustment for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Review progress for airlines, passengers and cargo customers against their plan and adjust it with evidence. TRIGGERS - Use when a commercial pilot needs a progress review & adjustment for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

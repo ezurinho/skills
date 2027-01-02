@@ -1,10 +1,6 @@
 ---
 name: copilot-plugin-authoring
-description: >-
-  Create, migrate, audit, and validate flat GitHub Copilot plugins and marketplaces with direct
-  agents, skills, hooks, extensions, MCP configuration, canonical source ownership, and isolated
-  runtime tests. Use when adding a plugin, repairing a manifest, packaging existing primitives, or
-  refreshing marketplace governance.
+description: Create, migrate, audit, and validate flat GitHub Copilot plugins and marketplaces with direct agents, skills, hooks, extensions, MCP configuration, canonical source ownership, and isolated runtime tests. Use when adding a plugin, repairing a manifest, packaging existing primitives, or refreshing marketplace governance.
 ---
 
 <!-- Generated from harness/github-copilot/plugins/copilot-plugin-development/skills/copilot-plugin-authoring/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

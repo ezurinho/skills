@@ -1,8 +1,6 @@
 ---
 name: dental-social-media
-description: |
-  Create social media strategies for dental practices.
-  TRIGGERS - Use when user needs help with dental-social-media related tasks.
+description: Create social media strategies for dental practices. TRIGGERS - Use when user needs help with dental-social-media related tasks.
 category: Dental
 version: 1.0
 ---

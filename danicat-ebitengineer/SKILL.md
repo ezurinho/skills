@@ -1,12 +1,6 @@
 ---
-name: ebitengineer
-description: >
-  Engineering architecture and best practices for building 2D games in Go using
-  Ebitengine (v2). Covers modular game architecture, scene state machines,
-  virtual resolution scaling, delta-time physics, zero-allocation draw loops,
-  sprite sheet and AnimationController playback, 4-byte aligned 44.1 kHz stereo
-  PCM audio, Kage shaders, and WebAssembly builds. Activate when building,
-  optimizing, or debugging 2D games in Go, or compiling Ebitengine games to WebAssembly.
+name: danicat-ebitengineer
+description: Engineering architecture and best practices for building 2D games in Go using Ebitengine (v2). Covers modular game architecture, scene state machines, virtual resolution scaling, delta-time physics, zero-allocation draw loops, sprite sheet and AnimationController playback, 4-byte aligned 44.1 kHz stereo PCM audio, Kage shaders, and WebAssembly builds. Activate when building, optimizing, or debugging 2D games in Go, or compiling Ebitengine games to WebAssembly.
 license: Apache-2.0
 metadata:
   category: game-dev

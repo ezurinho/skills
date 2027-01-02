@@ -1,8 +1,6 @@
 ---
 name: cs-feedback-loop
-description: |
-  Design customer feedback loops.
-  TRIGGERS - Use when user needs help with cs-feedback-loop related tasks.
+description: Design customer feedback loops. TRIGGERS - Use when user needs help with cs-feedback-loop related tasks.
 category: Customer Success
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-incident-report
-description: |
-  Respond to, record and learn from incidents involving landowners, visitors and conservation charities in nature reserves and countryside sites.
-  TRIGGERS - Use when a conservation officer needs a incident reporting & response for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Respond to, record and learn from incidents involving landowners, visitors and conservation charities in nature reserves and countryside sites. TRIGGERS - Use when a conservation officer needs a incident reporting & response for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

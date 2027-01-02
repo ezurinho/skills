@@ -1,9 +1,6 @@
 ---
 name: devkit-spring-java-patterns
-description: >
-  Skill de patrones Spring Boot Java para servicios backend mantenibles y alineados
-  con convenciones corporativas. Cubre controllers REST, servicios, repositorios JPA,
-  seguridad, validación, manejo global de excepciones y pruebas con JUnit5 + Mockito.
+description: Skill de patrones Spring Boot Java para servicios backend mantenibles y alineados con convenciones corporativas. Cubre controllers REST, servicios, repositorios JPA, seguridad, validación, manejo global de excepciones y pruebas con JUnit5 + Mockito.
 triggers:
   - "patron spring boot"
   - "spring java controller"

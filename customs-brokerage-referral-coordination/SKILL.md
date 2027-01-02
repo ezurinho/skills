@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-referral-coordination
-description: |
-  Refer importers and exporters onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a customs broker needs a referral & coordination for importers and exporters in customs offices and freight operations.
+description: Refer importers and exporters onward and coordinate with other professionals and services. TRIGGERS - Use when a customs broker needs a referral & coordination for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

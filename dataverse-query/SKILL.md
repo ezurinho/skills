@@ -1,15 +1,6 @@
 ---
 name: dataverse-query
-description: >
-  Reading and analyzing Microsoft Dataverse records with the Python SDK, the dataverse CLI, or MCP tools:
-  filtered reads, paging, lookups and $expand, SQL and FetchXML joins and aggregates,
-  $apply, QueryBuilder, pandas DataFrames, and Jupyter notebook exploration.
-  USE FOR: query Dataverse, read records, list records, filter, count, aggregate, group by,
-  join tables, FetchXML, client.query.sql, $apply, $expand, formatted values, lookup display names,
-  QueryBuilder, export to DataFrame or CSV, analyze data in pandas, Jupyter notebook, paging large tables.
-  DO NOT USE FOR: creating, updating, deleting, or importing records (use dataverse-data),
-  table, column, relationship, form, or view definitions (use dataverse-metadata),
-  solution export or deployment (use dataverse-solution).
+description: "Reading and analyzing Microsoft Dataverse records with the Python SDK, the dataverse CLI, or MCP tools: filtered reads, paging, lookups and $expand, SQL and FetchXML joins and aggregates, $apply, QueryBuilder, pandas DataFrames, and Jupyter notebook exploration. USE FOR: query Dataverse, read records, list records, filter, count, aggregate, group by, join tables, FetchXML, client.query.sql, $apply, $expand, formatted values, lookup display names, QueryBuilder, export to DataFrame or CSV, analyze data in pandas, Jupyter notebook, paging large tables. DO NOT USE FOR: creating, updating, deleting, or importing records (use dataverse-data), table, column, relationship, form, or view definitions (use dataverse-metadata), solution export or deployment (use dataverse-solution)."
 ---
 
 # Dataverse Queries

@@ -1,8 +1,6 @@
 ---
 name: direct-to-consumer
-description: |
-  Design DTC strategies with brand building.
-  TRIGGERS - Use when user needs help with direct-to-consumer related tasks.
+description: Design DTC strategies with brand building. TRIGGERS - Use when user needs help with direct-to-consumer related tasks.
 category: Ecommerce
 version: 1.0
 ---

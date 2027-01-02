@@ -1,8 +1,6 @@
 ---
 name: counselling-services-quality-audit
-description: |
-  Audit the quality of counsellor and psychotherapist work in clinics, schools, workplaces and online and drive measurable improvement.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a quality audit for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Audit the quality of counsellor and psychotherapist work in clinics, schools, workplaces and online and drive measurable improvement. TRIGGERS - Use when a counsellor and psychotherapist needs a quality audit for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

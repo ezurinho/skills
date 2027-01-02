@@ -1,5 +1,5 @@
 ---
-name: EDU-048-critical-thinking-exercise
+name: critical-thinking-exercise
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

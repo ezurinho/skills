@@ -1,5 +1,5 @@
 ---
-name: bioconductor-consensusclusterplus
+name: consensusclusterplus
 description: algorithm for determining cluster count and membership by stability evidence in unsupervised analysis
 when_to_use: "Use when: Unsupervised class discovery from gene expression data (e.g., microarray data).; Determining optimal cluster count and membership using consensus clustering resampling.; Generating consensus matrices, CDF plots, and tracking plots to assess cluster stability.; Calculating cluster-consensus and item-consensus metrics using the calcICL function.. Not for: For extremely large datasets without pre-computing distance matrices (use a pre-computed dist object instead to save time).; If you need non-resampling based clustering (use standard hclust or kmeans instead)."
 user-invocable: false

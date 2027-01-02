@@ -1,5 +1,5 @@
 ---
-name: bio-expression-matrix-counts-ingest
+name: counts-ingest
 description: Load gene expression count matrices from various formats including CSV, TSV, featureCounts, Salmon, kallisto, and 10X. Use when importing quantification results for downstream analysis.
 tool_type: python
 primary_tool: pandas

@@ -1,16 +1,11 @@
 ---
 name: deepgram-core-workflow-a
-description: 'Implement production pre-recorded speech-to-text with Deepgram.
+description: "'Implement production pre-recorded speech-to-text with Deepgram. Use when building audio transcription, batch processing, or implementing diarization and intelligence features. Trigger: \"deepgram transcription\", \"speech to text\", \"transcribe audio\", \"batch transcription\", \"deepgram nova\", \"diarize audio\". '"
 
-  Use when building audio transcription, batch processing,
 
-  or implementing diarization and intelligence features.
 
-  Trigger: "deepgram transcription", "speech to text", "transcribe audio",
 
-  "batch transcription", "deepgram nova", "diarize audio".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
 version: 1.14.0
 license: MIT

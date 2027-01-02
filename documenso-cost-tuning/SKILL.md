@@ -1,16 +1,11 @@
 ---
 name: documenso-cost-tuning
-description: 'Optimize Documenso usage costs and manage subscription efficiency.
+description: "'Optimize Documenso usage costs and manage subscription efficiency. Use when analyzing costs, optimizing document usage, or managing Documenso subscription tiers. Trigger with phrases like \"documenso costs\", \"documenso pricing\", \"optimize documenso spending\", \"documenso usage\". '"
 
-  Use when analyzing costs, optimizing document usage,
 
-  or managing Documenso subscription tiers.
 
-  Trigger with phrases like "documenso costs", "documenso pricing",
 
-  "optimize documenso spending", "documenso usage".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.15.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: data-culture-plan
-description: |
-  Build data-driven cultures.
-  TRIGGERS - Use when user needs help with data-culture-plan related tasks.
+description: Build data-driven cultures. TRIGGERS - Use when user needs help with data-culture-plan related tasks.
 category: Data & Analytics
 version: 1.0
 ---

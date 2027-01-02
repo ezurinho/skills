@@ -1,8 +1,6 @@
 ---
 name: corporate-law-incident-report
-description: |
-  Respond to, record and learn from incidents involving companies, directors and investors in a commercial law firm.
-  TRIGGERS - Use when a corporate solicitor needs a incident reporting & response for companies, directors and investors in a commercial law firm.
+description: Respond to, record and learn from incidents involving companies, directors and investors in a commercial law firm. TRIGGERS - Use when a corporate solicitor needs a incident reporting & response for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

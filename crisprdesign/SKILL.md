@@ -1,5 +1,5 @@
 ---
-name: bioconductor-crisprdesign
+name: crisprdesign
 description: Provides a comprehensive suite of functions to design and annotate CRISPR guide RNA (gRNAs) sequences. This includes on- and off-target search, on-target efficiency scoring, off-target scoring, full gene and TSS contextual annotations, and SNP annotation (human only). It currently support five types of CRISPR modalities (modes of perturbations): CRISPR knockout, CRISPR activation, CRISPR inhibition, CRISPR base editing, and CRISPR knockdown. All types of CRISPR nucleases are supported, including
 when_to_use: Use when: Provides a comprehensive suite of functions to design and annotate CRISPR guide RNA (gRNAs) sequences; Introduction to crisprDesign. Not for: Requires R ≥ 4.2.0 and Bioconductor ≥ 3.16
 user-invocable: false

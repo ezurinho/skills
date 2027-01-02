@@ -1,5 +1,5 @@
 ---
-name: DEV-032-database-scaling-advisor
+name: database-scaling-advisor
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

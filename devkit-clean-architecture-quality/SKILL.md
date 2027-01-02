@@ -1,8 +1,6 @@
 ---
 name: devkit-clean-architecture-quality
-description: >
-  Auditoria de calidad de arquitectura limpia y codigo para Java, Kotlin, Swift, Python y TypeScript
-  con hallazgos basados en evidencia, priorizados por severidad y plan de remediacion accionable.
+description: Auditoria de calidad de arquitectura limpia y codigo para Java, Kotlin, Swift, Python y TypeScript con hallazgos basados en evidencia, priorizados por severidad y plan de remediacion accionable.
 triggers:
   - "audita clean architecture"
   - "quality architecture review"

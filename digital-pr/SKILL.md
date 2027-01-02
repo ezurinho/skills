@@ -1,5 +1,5 @@
 ---
-name: seo-05-digital-pr
+name: digital-pr
 description: Digital PR (SEO). Use when the request involves: digital pr, press, data study. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

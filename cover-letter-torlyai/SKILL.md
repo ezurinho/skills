@@ -1,13 +1,10 @@
 ---
 name: cover-letter-torlyai
 title: /cover-letter
-description: '起草个性化求情信，说明出行目的、日期、资金来源和回国承诺。
+description: "'起草个性化求情信，说明出行目的、日期、资金来源和回国承诺。 按目的分变体（旅游/探亲/商务/其他）。输出可打印、A4、单页、 不超过 300 字。当用户说\"写求情信\"、\"求情信该写什么\"、\"如何向 领事馆说明我的出行目的\"时使用。(Schengen-master 技能)'"
 
-  按目的分变体（旅游/探亲/商务/其他）。输出可打印、A4、单页、
 
-  不超过 300 字。当用户说"写求情信"、"求情信该写什么"、"如何向
 
-  领事馆说明我的出行目的"时使用。(Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/cover-letter
 license: MIT

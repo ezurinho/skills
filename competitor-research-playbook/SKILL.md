@@ -1,9 +1,7 @@
 ---
 name: competitor-research-playbook
-description: 'Use this skill for competitor research and competitive analysis: select relevant benchmarks, reconstruct
-  product history, examine customer and channel evidence, and design a bounded experiment. 适用于竞品调研、对标选择、历史阶段分析、博客与合作渠道拆解；输出来源表与我方行动卡。
+description: "'Use this skill for competitor research and competitive analysis: select relevant benchmarks, reconstruct product history, examine customer and channel evidence, and design a bounded experiment. 适用于竞品调研、对标选择、历史阶段分析、博客与合作渠道拆解；输出来源表与我方行动卡。 '"
 
-  '
 metadata:
   author: Iris / Gingiris
   version: 1.4.0

@@ -1,8 +1,6 @@
 ---
 name: crop-farming-service-plan
-description: |
-  Design a realistic, measurable service plan for food companies, markets and land owners as a crop farmer and agronomist.
-  TRIGGERS - Use when a crop farmer and agronomist needs a service plan design for food companies, markets and land owners in farms and fields.
+description: Design a realistic, measurable service plan for food companies, markets and land owners as a crop farmer and agronomist. TRIGGERS - Use when a crop farmer and agronomist needs a service plan design for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

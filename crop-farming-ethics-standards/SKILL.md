@@ -1,8 +1,6 @@
 ---
 name: crop-farming-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a crop farmer and agronomist.
-  TRIGGERS - Use when a crop farmer and agronomist needs a ethics & professional standards for food companies, markets and land owners in farms and fields.
+description: Apply the ethical codes and professional standards that govern a crop farmer and agronomist. TRIGGERS - Use when a crop farmer and agronomist needs a ethics & professional standards for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

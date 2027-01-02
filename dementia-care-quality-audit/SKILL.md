@@ -1,8 +1,6 @@
 ---
 name: dementia-care-quality-audit
-description: |
-  Audit the quality of dementia care specialist work in care homes, hospitals and homes and drive measurable improvement.
-  TRIGGERS - Use when a dementia care specialist needs a quality audit for people living with dementia and their families in care homes, hospitals and homes.
+description: Audit the quality of dementia care specialist work in care homes, hospitals and homes and drive measurable improvement. TRIGGERS - Use when a dementia care specialist needs a quality audit for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

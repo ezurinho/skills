@@ -1,9 +1,6 @@
 ---
 name: devrel-hiring
-description: >-
-  Writes a DevRel role scorecard and job posting from the company type, the
-  role, and the funding driver the user states. Use when the user asks how to
-  hire a developer advocate or to draft a DevRel posting.
+description: Writes a DevRel role scorecard and job posting from the company type, the role, and the funding driver the user states. Use when the user asks how to hire a developer advocate or to draft a DevRel posting.
 license: MIT
 metadata:
   category: people

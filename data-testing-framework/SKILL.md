@@ -1,8 +1,6 @@
 ---
 name: data-testing-framework
-description: |
-  Build data testing frameworks.
-  TRIGGERS - Use when user needs help with data-testing-framework related tasks.
+description: Build data testing frameworks. TRIGGERS - Use when user needs help with data-testing-framework related tasks.
 category: Data & Analytics
 version: 1.0
 ---

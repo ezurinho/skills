@@ -1,13 +1,6 @@
 ---
 name: docs-suite
-description: >-
-  Generate a complete documentation set (API docs, architecture overview,
-  README, data model, user manuals) for a whole solution or multi-repo
-  workspace by fanning out parallel docs-writer subagents — one per
-  service/area — and synthesizing an index. Use when the user asks to
-  "document everything", "generate full docs", "udokumentuj cały projekt",
-  "pełna dokumentacja", "kompletna dokumentacja", or when the solution is
-  too large for a single pass (10+ projects or several repositories).
+description: Generate a complete documentation set (API docs, architecture overview, README, data model, user manuals) for a whole solution or multi-repo workspace by fanning out parallel docs-writer subagents — one per service/area — and synthesizing an index. Use when the user asks to "document everything", "generate full docs", "udokumentuj cały projekt", "pełna dokumentacja", "kompletna dokumentacja", or when the solution is too large for a single pass (10+ projects or several repositories).
 ---
 
 # Documentation Suite Orchestrator

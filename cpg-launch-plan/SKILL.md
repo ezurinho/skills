@@ -1,8 +1,6 @@
 ---
 name: cpg-launch-plan
-description: |
-  Plan consumer packaged goods launches for food products.
-  TRIGGERS - Use when user needs help with cpg-launch-plan related tasks.
+description: Plan consumer packaged goods launches for food products. TRIGGERS - Use when user needs help with cpg-launch-plan related tasks.
 category: Food & Beverage
 version: 1.0
 ---

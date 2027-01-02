@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-progress-review
-description: |
-  Review progress for importers and exporters against their plan and adjust it with evidence.
-  TRIGGERS - Use when a customs broker needs a progress review & adjustment for importers and exporters in customs offices and freight operations.
+description: Review progress for importers and exporters against their plan and adjust it with evidence. TRIGGERS - Use when a customs broker needs a progress review & adjustment for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

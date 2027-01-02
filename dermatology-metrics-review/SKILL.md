@@ -1,8 +1,6 @@
 ---
 name: dermatology-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a dermatologist.
-  TRIGGERS - Use when a dermatologist needs a metrics & outcomes review for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Track, interpret and act on the outcome metrics that matter for a dermatologist. TRIGGERS - Use when a dermatologist needs a metrics & outcomes review for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

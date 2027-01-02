@@ -1,14 +1,9 @@
 ---
 name: cursor-codebase-indexing
-description: 'Set up and optimize Cursor codebase indexing for semantic code search
-  and @Codebase queries.
+description: "'Set up and optimize Cursor codebase indexing for semantic code search and @Codebase queries. Triggers on \"cursor index\", \"codebase indexing\", \"index codebase\", \"cursor semantic search\", \"@codebase\", \"cursor embeddings\". '"
 
-  Triggers on "cursor index", "codebase indexing", "index codebase", "cursor semantic
-  search",
 
-  "@codebase", "cursor embeddings".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: dealership-marketing
-description: |
-  Create automotive dealership marketing strategies.
-  TRIGGERS - Use when user needs help with dealership-marketing related tasks.
+description: Create automotive dealership marketing strategies. TRIGGERS - Use when user needs help with dealership-marketing related tasks.
 category: Automotive
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: corporate-law-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a corporate solicitor.
-  TRIGGERS - Use when a corporate solicitor needs a ethics & professional standards for companies, directors and investors in a commercial law firm.
+description: Apply the ethical codes and professional standards that govern a corporate solicitor. TRIGGERS - Use when a corporate solicitor needs a ethics & professional standards for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

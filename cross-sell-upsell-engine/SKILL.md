@@ -1,8 +1,6 @@
 ---
 name: cross-sell-upsell-engine
-description: |
-  Design cross-sell and upsell engines.
-  TRIGGERS - Use when user needs help with cross-sell-upsell-engine related tasks.
+description: Design cross-sell and upsell engines. TRIGGERS - Use when user needs help with cross-sell-upsell-engine related tasks.
 category: Ecommerce
 version: 1.0
 ---

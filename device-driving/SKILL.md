@@ -1,9 +1,6 @@
 ---
 name: device-driving
-description: >-
-  Maestro-first playbook for driving a connected Android device or emulator: install and run
-  flows to navigate, interact, assert and capture screenshots/video; adb for logcat and as a
-  fallback. Used by the android-workflow Device agent (aw-device).
+description: "Maestro-first playbook for driving a connected Android device or emulator: install and run flows to navigate, interact, assert and capture screenshots/video; adb for logcat and as a fallback. Used by the android-workflow Device agent (aw-device)."
 ---
 
 # Device driving: Maestro first

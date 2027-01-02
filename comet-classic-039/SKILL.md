@@ -1,5 +1,5 @@
 ---
-name: comet
+name: comet-classic-039
 description: "Comet — OpenSpec + Superpowers dual-star development workflow. Start with /comet for automatic phase detection and dispatch to subcommands. Five phases: open → design → build → verify → archive."
 ---
 

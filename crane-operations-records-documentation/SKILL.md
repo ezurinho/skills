@@ -1,8 +1,6 @@
 ---
 name: crane-operations-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with construction and industrial clients.
-  TRIGGERS - Use when a crane operator needs a records & documentation for construction and industrial clients in construction and industrial sites.
+description: Create and maintain accurate, auditable records for work with construction and industrial clients. TRIGGERS - Use when a crane operator needs a records & documentation for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

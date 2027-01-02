@@ -1,7 +1,6 @@
 ---
 name: design-language-mastery
-description: >-
-  【主动必执·界面审美与排版工艺】构建网页 UI 或 macOS 原生界面时加载。含精选线上参考源速查、艺术指导原则、反 AI 模板套路与克制表达边界、当代字体搭配与中西文混排标尺。
+description: 【主动必执·界面审美与排版工艺】构建网页 UI 或 macOS 原生界面时加载。含精选线上参考源速查、艺术指导原则、反 AI 模板套路与克制表达边界、当代字体搭配与中西文混排标尺。
 ---
 
 # Design Language Mastery — 界面审美、艺术指导与排版工艺

@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with offshore, construction and salvage clients.
-  TRIGGERS - Use when a commercial diver needs a records & documentation for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Create and maintain accurate, auditable records for work with offshore, construction and salvage clients. TRIGGERS - Use when a commercial diver needs a records & documentation for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

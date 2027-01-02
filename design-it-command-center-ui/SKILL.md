@@ -1,5 +1,5 @@
 ---
-name: command-center-ui
+name: design-it-command-center-ui
 description: Web and App implementation guide for Command Center UI. Trigger when user wants monitoring systems, enterprise dashboards, NOCs, and global maps. 
 category: Creative & Media
 source: antigravity

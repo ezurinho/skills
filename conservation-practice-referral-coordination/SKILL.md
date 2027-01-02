@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-referral-coordination
-description: |
-  Refer landowners, visitors and conservation charities onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a conservation officer needs a referral & coordination for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Refer landowners, visitors and conservation charities onward and coordinate with other professionals and services. TRIGGERS - Use when a conservation officer needs a referral & coordination for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

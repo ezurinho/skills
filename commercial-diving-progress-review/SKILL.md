@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-progress-review
-description: |
-  Review progress for offshore, construction and salvage clients against their plan and adjust it with evidence.
-  TRIGGERS - Use when a commercial diver needs a progress review & adjustment for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Review progress for offshore, construction and salvage clients against their plan and adjust it with evidence. TRIGGERS - Use when a commercial diver needs a progress review & adjustment for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

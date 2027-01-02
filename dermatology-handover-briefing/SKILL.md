@@ -1,8 +1,6 @@
 ---
 name: dermatology-handover-briefing
-description: |
-  Hand over patients with skin, hair and nail conditions or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a dermatologist needs a handover briefing for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Hand over patients with skin, hair and nail conditions or active work to another professional without losing critical detail. TRIGGERS - Use when a dermatologist needs a handover briefing for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

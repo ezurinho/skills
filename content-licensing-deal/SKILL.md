@@ -1,8 +1,6 @@
 ---
 name: content-licensing-deal
-description: |
-  Structure content licensing deals.
-  TRIGGERS - Use when user needs help with content-licensing-deal related tasks.
+description: Structure content licensing deals. TRIGGERS - Use when user needs help with content-licensing-deal related tasks.
 category: Media
 version: 1.0
 ---

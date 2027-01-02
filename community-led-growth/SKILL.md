@@ -1,8 +1,6 @@
 ---
 name: community-led-growth
-description: |
-  Design community-led growth strategies.
-  TRIGGERS - Use when user needs help with community-led-growth related tasks.
+description: Design community-led growth strategies. TRIGGERS - Use when user needs help with community-led-growth related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: discovery-call-notes
-description: >-
-  Turns raw discovery-call notes into pains, the current stack, the cost of the
-  status quo, and a next step. Use when the user asks to write up a sales call
-  or discovery notes.
+description: Turns raw discovery-call notes into pains, the current stack, the cost of the status quo, and a next step. Use when the user asks to write up a sales call or discovery notes.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/check_discovery.py. No network and no extra packages.

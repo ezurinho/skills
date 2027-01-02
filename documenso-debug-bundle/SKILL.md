@@ -1,16 +1,11 @@
 ---
 name: documenso-debug-bundle
-description: 'Comprehensive debugging toolkit for Documenso integrations.
+description: "'Comprehensive debugging toolkit for Documenso integrations. Use when troubleshooting complex issues, gathering diagnostic information, or creating support tickets for Documenso problems. Trigger with phrases like \"debug documenso\", \"documenso diagnostics\", \"troubleshoot documenso\", \"documenso support ticket\". '"
 
-  Use when troubleshooting complex issues, gathering diagnostic information,
 
-  or creating support tickets for Documenso problems.
 
-  Trigger with phrases like "debug documenso", "documenso diagnostics",
 
-  "troubleshoot documenso", "documenso support ticket".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(node:*), Grep
 version: 1.15.0
 license: MIT

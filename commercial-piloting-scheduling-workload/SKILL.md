@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a commercial pilot in cockpits and flight operations.
-  TRIGGERS - Use when a commercial pilot needs a scheduling & workload management for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Plan schedules, caseloads and turnaround times for a commercial pilot in cockpits and flight operations. TRIGGERS - Use when a commercial pilot needs a scheduling & workload management for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

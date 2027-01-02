@@ -1,8 +1,6 @@
 ---
 name: data-storytelling-training
-description: |
-  Train teams in data storytelling.
-  TRIGGERS - Use when user needs help with data-storytelling-training related tasks.
+description: Train teams in data storytelling. TRIGGERS - Use when user needs help with data-storytelling-training related tasks.
 category: Data & Analytics
 version: 1.0
 ---

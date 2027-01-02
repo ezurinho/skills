@@ -1,16 +1,6 @@
 ---
 name: "compactrag-reducing-calls-token"
-description: |
-  Build multi-hop RAG systems that answer complex questions with only 2 LLM calls total,
-  regardless of reasoning depth. Applies CompactRAG's offline atomic QA decomposition and
-  online entity-consistent retrieval to slash token costs by 2-5x vs iterative RAG.
-  Trigger phrases:
-  - "build a multi-hop RAG pipeline"
-  - "reduce LLM calls in my RAG system"
-  - "answer complex questions over a knowledge base efficiently"
-  - "implement CompactRAG"
-  - "optimize token usage in retrieval-augmented generation"
-  - "build a cost-efficient question answering system"
+description: "Build multi-hop RAG systems that answer complex questions with only 2 LLM calls total, regardless of reasoning depth. Applies CompactRAG's offline atomic QA decomposition and online entity-consistent retrieval to slash token costs by 2-5x vs iterative RAG. Trigger phrases: - \"build a multi-hop RAG pipeline\" - \"reduce LLM calls in my RAG system\" - \"answer complex questions over a knowledge base efficiently\" - \"implement CompactRAG\" - \"optimize token usage in retrieval-augmented generation\" - \"build a cost-efficient question answering system\""
 ---
 
 # CompactRAG: Reducing LLM Calls and Token Overhead in Multi-Hop QA

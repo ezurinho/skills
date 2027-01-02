@@ -1,8 +1,6 @@
 ---
 name: consulting-toolkit
-description: |
-  Build consulting toolkits with frameworks.
-  TRIGGERS - Use when user needs help with consulting-toolkit related tasks.
+description: Build consulting toolkits with frameworks. TRIGGERS - Use when user needs help with consulting-toolkit related tasks.
 category: Consulting
 version: 1.0
 ---

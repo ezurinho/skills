@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for clients, contractors and construction teams in construction sites.
-  TRIGGERS - Use when a site manager needs a session delivery guide for clients, contractors and construction teams in construction sites.
+description: Prepare for and deliver a professional session or appointment for clients, contractors and construction teams in construction sites. TRIGGERS - Use when a site manager needs a session delivery guide for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

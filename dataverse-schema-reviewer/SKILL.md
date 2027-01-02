@@ -1,9 +1,6 @@
 ---
 name: dataverse-schema-reviewer
-description: >-
-  Use this skill whenever the user asks to review, audit, design, or improve a
-  Microsoft Dataverse table, entity schema, solution data model (`customizations.xml`),
-  or column and relationship structure, before recommending schema changes.
+description: Use this skill whenever the user asks to review, audit, design, or improve a Microsoft Dataverse table, entity schema, solution data model (`customizations.xml`), or column and relationship structure, before recommending schema changes.
 ---
 
 Audit a Microsoft Dataverse data model against Power Platform best practices using the structured checklist in `references/dataverse-audit-checklist.md`, and produce a prioritized, actionable review.

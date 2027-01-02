@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-progress-review
-description: |
-  Review progress for heritage bodies, owners of historic buildings and councils against their plan and adjust it with evidence.
-  TRIGGERS - Use when a conservation architect needs a progress review & adjustment for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Review progress for heritage bodies, owners of historic buildings and councils against their plan and adjust it with evidence. TRIGGERS - Use when a conservation architect needs a progress review & adjustment for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: dev-mate
-description: >-
-  Orkiestruje komendy CLI AI Mate do diagnozy runtime i introspekcji aplikacji:
-  logi Monolog, profiler Symfony, lista serwisów DI i sanity checki środowiska.
-  Użyj, gdy potrzebujesz ustrukturyzowanych dowodów przed implementacją, review
-  lub analizą błędu.
+description: "Orkiestruje komendy CLI AI Mate do diagnozy runtime i introspekcji aplikacji: logi Monolog, profiler Symfony, lista serwisów DI i sanity checki środowiska. Użyj, gdy potrzebujesz ustrukturyzowanych dowodów przed implementacją, review lub analizą błędu."
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

@@ -1,7 +1,15 @@
 ---
 name: customer-panel-of-experts
 description: Build a panel of your real buyer personas (from a deep scan of any tools you allow it to connect to) and have them debate any decision you bring — a marketing launch, a price increase, a new product, a positioning change, a feature cut. Returns a structured debate, the strongest objections, and a clear recommendation. Use when you want your actual customers in the room before you commit.
-tools: Read, Write, Bash, Grep, Glob, WebSearch, WebFetch, Agent
+tools:
+- Read
+- Write
+- Bash
+- Grep
+- Glob
+- WebSearch
+- WebFetch
+- Agent
 model: inherit
 ---
 

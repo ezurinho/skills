@@ -1,5 +1,5 @@
 ---
-name: corporate-bylaws-governance-gap-analysis
+name: compare-corporate-bylaws-against-best-practice-governance-guidelines
 task_id: corporate-governance/compare-corporate-bylaws-against-best-practice-governance-guidelines
 description: Gap analysis memorandum comparing corporate bylaws against best-practice governance guidelines, identifying provisions that may require amendment to governing documents versus implementation by board or committee action, and cross-referencing any existing commitments already in place.
 activates_for: [planner, solver, checker]

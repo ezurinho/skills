@@ -1,8 +1,6 @@
 ---
 name: defi-strategy
-description: |
-  Design DeFi investment strategies with risk management.
-  TRIGGERS - Use when user needs help with defi-strategy related tasks.
+description: Design DeFi investment strategies with risk management. TRIGGERS - Use when user needs help with defi-strategy related tasks.
 category: Finance
 version: 1.0
 ---

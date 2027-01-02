@@ -1,8 +1,6 @@
 ---
 name: design-thinking-session
-description: |
-  Facilitate design thinking sessions with empathy and ideation.
-  TRIGGERS - Use when user needs help with design-thinking-session related tasks.
+description: Facilitate design thinking sessions with empathy and ideation. TRIGGERS - Use when user needs help with design-thinking-session related tasks.
 category: Consulting
 version: 1.0
 ---

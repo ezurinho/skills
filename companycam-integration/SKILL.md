@@ -1,7 +1,6 @@
 ---
-name: companycam
-description: |
-  CompanyCam integration. Manage Organizations. Use when the user wants to interact with CompanyCam data.
+name: companycam-integration
+description: CompanyCam integration. Manage Organizations. Use when the user wants to interact with CompanyCam data.
 compatibility: Requires network access and a valid Membrane account (Free tier supported).
 license: MIT
 homepage: https://getmembrane.com

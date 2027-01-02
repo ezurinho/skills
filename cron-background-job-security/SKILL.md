@@ -1,12 +1,6 @@
 ---
 name: cron-background-job-security
-description: >
-  Use when scheduling WordPress cron events with wp_schedule_event /
-  wp_schedule_single_event or writing the callback that runs on a cron hook.
-  Treats cron callbacks as running without a logged-in user, re-checks
-  authorization against stored context rather than current_user_can, keeps
-  secrets out of cron URLs, and validates any stored input the job consumes.
-  Prevents unauthenticated privileged actions via the cron surface.
+description: Use when scheduling WordPress cron events with wp_schedule_event / wp_schedule_single_event or writing the callback that runs on a cron hook. Treats cron callbacks as running without a logged-in user, re-checks authorization against stored context rather than current_user_can, keeps secrets out of cron URLs, and validates any stored input the job consumes. Prevents unauthenticated privileged actions via the cron surface.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

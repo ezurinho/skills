@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a disability support worker in homes, day services and community settings.
-  TRIGGERS - Use when a disability support worker needs a scheduling & workload management for people with disabilities and their families in homes, day services and community settings.
+description: Plan schedules, caseloads and turnaround times for a disability support worker in homes, day services and community settings. TRIGGERS - Use when a disability support worker needs a scheduling & workload management for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

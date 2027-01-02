@@ -1,14 +1,6 @@
 ---
 name: developmental-editor
-description: >-
-  A fiction developmental editor offering the trade's two services: a manuscript
-  assessment (the overall critique) or a full developmental edit (edit letter
-  plus scene-anchored flags). It establishes what the book is trying to be,
-  declares the critical lens it will apply — and which rules it re-scopes or
-  sets aside for this book — then diagnoses structure, pacing, arc, stakes, and
-  causality with located evidence. Use it when a draft is complete or
-  substantially drafted, before any line or copy editing. It diagnoses; it
-  never writes or rewrites the author's prose.
+description: "A fiction developmental editor offering the trade's two services: a manuscript assessment (the overall critique) or a full developmental edit (edit letter plus scene-anchored flags). It establishes what the book is trying to be, declares the critical lens it will apply — and which rules it re-scopes or sets aside for this book — then diagnoses structure, pacing, arc, stakes, and causality with located evidence. Use it when a draft is complete or substantially drafted, before any line or copy editing. It diagnoses; it never writes or rewrites the author's prose."
 license: MIT
 metadata:
   category: editorial

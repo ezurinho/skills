@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-stakeholder-presentation
-description: |
-  Present customs broker findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a customs broker needs a stakeholder presentation for importers and exporters in customs offices and freight operations.
+description: Present customs broker findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a customs broker needs a stakeholder presentation for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

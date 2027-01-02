@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a criminal defence solicitor meets in police stations, law firms and criminal courts.
-  TRIGGERS - Use when a criminal defence solicitor needs a troubleshooting & problem solving for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Diagnose and resolve common problems a criminal defence solicitor meets in police stations, law firms and criminal courts. TRIGGERS - Use when a criminal defence solicitor needs a troubleshooting & problem solving for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

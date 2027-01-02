@@ -1,8 +1,6 @@
 ---
 name: content-gap-analyzer
-description: |
-  Identify content gaps compared to competitors and search demand.
-  TRIGGERS - Use when user needs help with content-gap-analyzer related tasks.
+description: Identify content gaps compared to competitors and search demand. TRIGGERS - Use when user needs help with content-gap-analyzer related tasks.
 category: Data & Analytics
 version: 1.0
 ---

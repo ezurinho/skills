@@ -1,12 +1,6 @@
 ---
 name: demo-builder
-description: >-
-  Demo Builder. Builds a demo showing how your product solves the problem, before the product exists.
-  Turns a small spec into one self-contained HTML page that runs anywhere with no server: sample
-  records, one button, every row moving through its statuses and a total counting up, with a banner
-  that always says it is a demo with sample data. Claude can then make it look and behave more like
-  the real thing for this buyer. Use when the user says "build a demo", "mock this up", "show how it
-  would work", "I need something to show them", "prototype", or "make a clickable demo".
+description: "Demo Builder. Builds a demo showing how your product solves the problem, before the product exists. Turns a small spec into one self-contained HTML page that runs anywhere with no server: sample records, one button, every row moving through its statuses and a total counting up, with a banner that always says it is a demo with sample data. Claude can then make it look and behave more like the real thing for this buyer. Use when the user says \"build a demo\", \"mock this up\", \"show how it would work\", \"I need something to show them\", \"prototype\", or \"make a clickable demo\"."
 argument-hint: "[check <spec> | build <spec>]"
 ---
 

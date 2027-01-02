@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with landowners, visitors and conservation charities.
-  TRIGGERS - Use when a conservation officer needs a records & documentation for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Create and maintain accurate, auditable records for work with landowners, visitors and conservation charities. TRIGGERS - Use when a conservation officer needs a records & documentation for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

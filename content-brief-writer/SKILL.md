@@ -1,8 +1,6 @@
 ---
 name: content-brief-writer
-description: |
-  Write content briefs for writers with requirements.
-  TRIGGERS - Use when user needs help with content-brief-writer related tasks.
+description: Write content briefs for writers with requirements. TRIGGERS - Use when user needs help with content-brief-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for people with disabilities and their families in homes, day services and community settings.
-  TRIGGERS - Use when a disability support worker needs a session delivery guide for people with disabilities and their families in homes, day services and community settings.
+description: Prepare for and deliver a professional session or appointment for people with disabilities and their families in homes, day services and community settings. TRIGGERS - Use when a disability support worker needs a session delivery guide for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

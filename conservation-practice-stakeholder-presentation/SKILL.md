@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-stakeholder-presentation
-description: |
-  Present conservation officer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a conservation officer needs a stakeholder presentation for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Present conservation officer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a conservation officer needs a stakeholder presentation for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

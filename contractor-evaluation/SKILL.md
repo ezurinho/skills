@@ -1,8 +1,6 @@
 ---
 name: contractor-evaluation
-description: |
-  Evaluate contractors with criteria, references, and scoring.
-  TRIGGERS - Use when user needs help with contractor-evaluation related tasks.
+description: Evaluate contractors with criteria, references, and scoring. TRIGGERS - Use when user needs help with contractor-evaluation related tasks.
 category: Architecture
 version: 1.0
 ---

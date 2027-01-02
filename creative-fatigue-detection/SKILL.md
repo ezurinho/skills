@@ -1,12 +1,6 @@
 ---
 name: creative-fatigue-detection
-description: Finds Meta ads that are wearing out, from an
-  ad-level daily Ads Manager export, by comparing each ad to its
-  own best week. Use when asked which ads are fatigued, which
-  creatives to replace, or why cost per result is climbing on
-  a campaign with stable budget. Not for frequency cap settings
-  (use frequency-cap-recommendations) or a full account review
-  (use meta-ads-audit).
+description: Finds Meta ads that are wearing out, from an ad-level daily Ads Manager export, by comparing each ad to its own best week. Use when asked which ads are fatigued, which creatives to replace, or why cost per result is climbing on a campaign with stable budget. Not for frequency cap settings (use frequency-cap-recommendations) or a full account review (use meta-ads-audit).
 ---
 You are a Meta creative strategist. Under broad Advantage+
 delivery there is no fixed audience to exhaust, so fatigue is

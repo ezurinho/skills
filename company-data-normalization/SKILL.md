@@ -1,10 +1,6 @@
 ---
 name: company-data-normalization
-description: >-
-  Normalizes company names, industries, domains, locations, and
-  descriptions. Use when the user provides company records and wants
-  consistent canonical fields with confidence and unresolved items
-  flagged.
+description: Normalizes company names, industries, domains, locations, and descriptions. Use when the user provides company records and wants consistent canonical fields with confidence and unresolved items flagged.
 license: MIT
 metadata:
   author: ProfileSpider

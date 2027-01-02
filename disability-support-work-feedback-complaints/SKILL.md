@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-feedback-complaints
-description: |
-  Collect feedback from people with disabilities and their families and handle complaints fairly and visibly.
-  TRIGGERS - Use when a disability support worker needs a feedback & complaints handling for people with disabilities and their families in homes, day services and community settings.
+description: Collect feedback from people with disabilities and their families and handle complaints fairly and visibly. TRIGGERS - Use when a disability support worker needs a feedback & complaints handling for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

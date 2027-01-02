@@ -1,8 +1,6 @@
 ---
 name: destination-wedding-planner
-description: |
-  Plan destination weddings with travel logistics.
-  TRIGGERS - Use when user needs help with destination-wedding-planner related tasks.
+description: Plan destination weddings with travel logistics. TRIGGERS - Use when user needs help with destination-wedding-planner related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

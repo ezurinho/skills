@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Community Manager
+name: communityhub
 description: "Manage community operations including growth, content, and moderation. Use when onboarding members, scheduling events, moderating discussions."
 author: BytesAgain
 homepage: https://bytesagain.com

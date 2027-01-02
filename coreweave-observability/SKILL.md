@@ -1,9 +1,6 @@
 ---
 name: coreweave-observability
-description: Review supplied CoreWeave GPU telemetry for missing or stale samples, wrong GPU/workload
-  labels, collector failures and reported zero values. Use before interpreting utilization, health or
-  cost from dashboards. Trigger with coreweave telemetry gaps, stale GPU metrics, empty Prometheus GPU
-  result, or coreweave observability evidence.
+description: Review supplied CoreWeave GPU telemetry for missing or stale samples, wrong GPU/workload labels, collector failures and reported zero values. Use before interpreting utilization, health or cost from dashboards. Trigger with coreweave telemetry gaps, stale GPU metrics, empty Prometheus GPU result, or coreweave observability evidence.
 allowed-tools: Read, Bash(python3:*)
 version: 2.0.0
 license: MIT

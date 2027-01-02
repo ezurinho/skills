@@ -1,8 +1,6 @@
 ---
 name: conveyancing-client-explanation
-description: |
-  Explain complex conveyancer matters to home buyers, sellers and lenders in plain, honest language.
-  TRIGGERS - Use when a conveyancer needs a client explanation & communication guide for home buyers, sellers and lenders in a conveyancing firm.
+description: Explain complex conveyancer matters to home buyers, sellers and lenders in plain, honest language. TRIGGERS - Use when a conveyancer needs a client explanation & communication guide for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

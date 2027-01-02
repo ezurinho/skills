@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-risk-assessment
-description: |
-  Identify, score and control the risks in work for companies and institutions in bank offices and client sites.
-  TRIGGERS - Use when a corporate relationship manager needs a risk assessment for companies and institutions in bank offices and client sites.
+description: Identify, score and control the risks in work for companies and institutions in bank offices and client sites. TRIGGERS - Use when a corporate relationship manager needs a risk assessment for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

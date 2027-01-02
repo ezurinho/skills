@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in bank offices and client sites.
-  TRIGGERS - Use when a corporate relationship manager needs a supplies & procurement for companies and institutions in bank offices and client sites.
+description: Specify, source and manage the supplies and materials used in bank offices and client sites. TRIGGERS - Use when a corporate relationship manager needs a supplies & procurement for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

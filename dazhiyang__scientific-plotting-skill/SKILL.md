@@ -1,8 +1,6 @@
 ---
-name: scientific-publication-plotter
-description: >-
-  Use when the user asks to plot for the paper, make a manuscript or journal figure, export a publication or thesis PDF, or prepare supplementary vector graphics—in R with ggplot2 only or Python with plotnine only.
-  Enforces vector PDF, 85 mm and 180 mm widths, one Times text size with no plot title, Wong discrete colors, viridis with quantile splits for continuous color, dense-scatter and map guidance, and a top-of-file parameter block.
+name: dazhiyang__scientific-plotting-skill
+description: Use when the user asks to plot for the paper, make a manuscript or journal figure, export a publication or thesis PDF, or prepare supplementary vector graphics—in R with ggplot2 only or Python with plotnine only. Enforces vector PDF, 85 mm and 180 mm widths, one Times text size with no plot title, Wong discrete colors, viridis with quantile splits for continuous color, dense-scatter and map guidance, and a top-of-file parameter block.
 ---
 
 # Scientific Publication Plotting Standard

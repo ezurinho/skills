@@ -1,11 +1,6 @@
 ---
 name: design-docs
-description: >
-  Author and manage Request for Comments (RFC) proposals and Architecture
-  Decision Records (ADRs). Covers collaborative design proposals, trade-off
-  analysis, spike evidence, proposal lifecycle states, and immutable decision
-  logs across design/rfc/ and design/adr/. Activate when proposing features,
-  evaluating architectural options, or recording engineering decisions.
+description: Author and manage Request for Comments (RFC) proposals and Architecture Decision Records (ADRs). Covers collaborative design proposals, trade-off analysis, spike evidence, proposal lifecycle states, and immutable decision logs across design/rfc/ and design/adr/. Activate when proposing features, evaluating architectural options, or recording engineering decisions.
 license: Apache-2.0
 metadata:
   category: coding

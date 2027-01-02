@@ -1,8 +1,6 @@
 ---
 name: dispute-resolution-clause
-description: |
-  Design dispute resolution clauses.
-  TRIGGERS - Use when user needs help with dispute-resolution-clause related tasks.
+description: Design dispute resolution clauses. TRIGGERS - Use when user needs help with dispute-resolution-clause related tasks.
 category: Legal
 version: 1.0
 ---

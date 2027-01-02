@@ -1,9 +1,6 @@
 ---
 name: devkit-clean-architecture
-description: >
-  Guía de arquitectura limpia para Kotlin server-side: reglas de dependencia,
-  límites de capas (domain/application/infrastructure/entrypoint), diseño de use cases,
-  puertos/adapters y validación de imports entre capas.
+description: "Guía de arquitectura limpia para Kotlin server-side: reglas de dependencia, límites de capas (domain/application/infrastructure/entrypoint), diseño de use cases, puertos/adapters y validación de imports entre capas."
 applyTo:
   - "**/*.kt"
 triggers:

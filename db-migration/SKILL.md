@@ -1,8 +1,6 @@
 ---
 name: db-migration
-description: |
-  Run database migrations safely with automatic tool detection, dry-run preview, destructive change warnings, backup, and rollback support.
-  Trigger phrases: "migration", "schema change", "veritabani guncelle", "add column", "create table", "alter table"
+description: "Run database migrations safely with automatic tool detection, dry-run preview, destructive change warnings, backup, and rollback support. Trigger phrases: \"migration\", \"schema change\", \"veritabani guncelle\", \"add column\", \"create table\", \"alter table\""
 ---
 
 # Database Migration

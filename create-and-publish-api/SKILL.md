@@ -1,8 +1,6 @@
 ---
 name: create-and-publish-api
-description: |
-  数据服务 API 创建与发布的完整流程。数据开发工程师通过 CLI 完成：查询项目 → 创建 SQL 模式 API → 发布到生产环境 → 验证发布结果。
-  触发场景：创建数据服务 API / 发布 API / SQL API / API 开发 / 直连数据源创建 API。
+description: 数据服务 API 创建与发布的完整流程。数据开发工程师通过 CLI 完成：查询项目 → 创建 SQL 模式 API → 发布到生产环境 → 验证发布结果。 触发场景：创建数据服务 API / 发布 API / SQL API / API 开发 / 直连数据源创建 API。
 ---
 
 # 数据服务 API 创建与发布

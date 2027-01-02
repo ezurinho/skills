@@ -1,16 +1,11 @@
 ---
 name: documenso-core-workflow-a
-description: 'Implement Documenso document creation and recipient management workflows.
+description: "'Implement Documenso document creation and recipient management workflows. Use when creating documents, managing recipients, adding signature fields, or building signing workflows with Documenso. Trigger with phrases like \"documenso document\", \"create document\", \"add recipient\", \"documenso signer\", \"signature field\". '"
 
-  Use when creating documents, managing recipients, adding signature fields,
 
-  or building signing workflows with Documenso.
 
-  Trigger with phrases like "documenso document", "create document",
 
-  "add recipient", "documenso signer", "signature field".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.15.0
 license: MIT

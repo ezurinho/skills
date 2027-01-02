@@ -1,5 +1,5 @@
 ---
-name: DataView
+name: dataview
 description: "Explore CSV and JSON files with quick queries, filters, and aggregation. Use when inspecting data, running queries, filtering rows, aggregating."
 version: "1.0.0"
 author: "BytesAgain"

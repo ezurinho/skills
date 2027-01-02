@@ -1,5 +1,5 @@
 ---
-name: bio-de-visualization
+name: de-visualization
 description: Visualize differential expression results using DESeq2/edgeR built-in functions. Covers plotMA, plotDispEsts, plotCounts, plotBCV, sample distance heatmaps, and p-value histograms. Use when visualizing differential expression results.
 tool_type: r
 primary_tool: DESeq2

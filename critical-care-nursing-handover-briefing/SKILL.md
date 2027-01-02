@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-handover-briefing
-description: |
-  Hand over critically ill patients and their families or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a critical care nurse needs a handover briefing for critically ill patients and their families in an intensive care unit.
+description: Hand over critically ill patients and their families or active work to another professional without losing critical detail. TRIGGERS - Use when a critical care nurse needs a handover briefing for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

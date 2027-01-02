@@ -1,15 +1,6 @@
 ---
 name: console-tester
-description: >-
-  Playtester. Runs the port again and again, reads every crash, ranks what to fix next and checks
-  nothing broke. run.py starts ps2EntryRunner with your game's ELF under a hard timeout, kills the
-  whole process tree, keeps the log in console/runs/ and calls the run PASS, HANG, CRASH or FAIL
-  (soak repeats it N times; --input replays a controller script). triage.py reads the runtime's own
-  log lines, clusters them by PC, names the function from your Ghidra CSV map, ranks them and names
-  the /console-* skill that owns each; compare shows fixed, still there and new. abdiff.py finds
-  the first divergence between PCSX2 and the port in register or memory dumps. Use when the user
-  says "run it", "does it boot", "test the port", "why did it crash", "what do I fix next", "did
-  that break anything", "run it 100 times", "compare with PCSX2", or after every build.
+description: Playtester. Runs the port again and again, reads every crash, ranks what to fix next and checks nothing broke. run.py starts ps2EntryRunner with your game's ELF under a hard timeout, kills the whole process tree, keeps the log in console/runs/ and calls the run PASS, HANG, CRASH or FAIL (soak repeats it N times; --input replays a controller script). triage.py reads the runtime's own log lines, clusters them by PC, names the function from your Ghidra CSV map, ranks them and names the /console-* skill that owns each; compare shows fixed, still there and new. abdiff.py finds the first divergence between PCSX2 and the port in register or memory dumps. Use when the user says "run it", "does it boot", "test the port", "why did it crash", "what do I fix next", "did that break anything", "run it 100 times", "compare with PCSX2", or after every build.
 argument-hint: "run.py boot|soak|last, triage.py scan|compare|lookup, abdiff.py regs|mem"
 ---
 

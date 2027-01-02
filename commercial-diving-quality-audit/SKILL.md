@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-quality-audit
-description: |
-  Audit the quality of commercial diver work in underwater work sites and support vessels and drive measurable improvement.
-  TRIGGERS - Use when a commercial diver needs a quality audit for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Audit the quality of commercial diver work in underwater work sites and support vessels and drive measurable improvement. TRIGGERS - Use when a commercial diver needs a quality audit for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

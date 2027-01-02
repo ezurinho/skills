@@ -1,12 +1,6 @@
 ---
 name: developer-interview-simulator
-description: >-
-  Simulates developer/engineering interviews: coding rounds, system design,
-  behavioral for engineers, and tech-specific Q&A. Use when the user wants mock
-  developer interview, coding interview practice, system design practice,
-  algorithm questions, technical interview prep, whiteboard practice, engineer
-  behavioral questions, CV/resume-based interview (analyze CV then tailor
-  questions), or interview stats.
+description: "Simulates developer/engineering interviews: coding rounds, system design, behavioral for engineers, and tech-specific Q&A. Use when the user wants mock developer interview, coding interview practice, system design practice, algorithm questions, technical interview prep, whiteboard practice, engineer behavioral questions, CV/resume-based interview (analyze CV then tailor questions), or interview stats."
 metadata:
   clawdbot:
     emoji: "💻"

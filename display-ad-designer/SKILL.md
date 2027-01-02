@@ -1,5 +1,5 @@
 ---
-name: MAR-034-display-ad-designer
+name: display-ad-designer
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

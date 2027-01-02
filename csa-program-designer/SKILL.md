@@ -1,8 +1,6 @@
 ---
 name: csa-program-designer
-description: |
-  Design community supported agriculture programs.
-  TRIGGERS - Use when user needs help with csa-program-designer related tasks.
+description: Design community supported agriculture programs. TRIGGERS - Use when user needs help with csa-program-designer related tasks.
 category: Agriculture
 version: 1.0
 ---

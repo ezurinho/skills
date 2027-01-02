@@ -2,8 +2,7 @@
 name: darlink-ai
 version: 1.0.4
 displayName: "Darlink AI — Smart Video Editing Powered by Conversational AI"
-description: >
-  Darlink-ai brings a new dimension to video editing by letting you direct changes through natural conversation rather than complex timelines. Trim dead air, reorder scenes, adjust pacing, apply color grading, and stitch segments together — all by describing what you want. Built for content creators, indie filmmakers, and social media teams who need fast turnaround without steep learning curves. Darlink-ai understands context across your edits, so follow-up instructions refine rather than restart. Supports mp4, mov, avi, webm, and mkv formats.
+description: Darlink-ai brings a new dimension to video editing by letting you direct changes through natural conversation rather than complex timelines. Trim dead air, reorder scenes, adjust pacing, apply color grading, and stitch segments together — all by describing what you want. Built for content creators, indie filmmakers, and social media teams who need fast turnaround without steep learning curves. Darlink-ai understands context across your edits, so follow-up instructions refine rather than restart. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": ["NEMO_TOKEN"], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 apiDomain: https://mega-api-prod.nemovideo.ai

@@ -1,11 +1,6 @@
 ---
 name: conceptual-cultural-index-metric
-description: >
-  Compute the Conceptual Cultural Index (CCI) to measure cultural specificity of sentences
-  using LLM-based generality estimates across culture sets. Use this skill when users ask to
-  "measure cultural specificity", "score how culture-specific a sentence is", "compare cultural
-  relevance across countries", "detect culturally loaded content", "evaluate cultural bias in text",
-  or "quantify how Japanese/American/etc. a sentence is".
+description: Compute the Conceptual Cultural Index (CCI) to measure cultural specificity of sentences using LLM-based generality estimates across culture sets. Use this skill when users ask to "measure cultural specificity", "score how culture-specific a sentence is", "compare cultural relevance across countries", "detect culturally loaded content", "evaluate cultural bias in text", or "quantify how Japanese/American/etc. a sentence is".
 ---
 
 # Conceptual Cultural Index (CCI) Metric

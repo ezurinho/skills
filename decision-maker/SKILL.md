@@ -1,12 +1,6 @@
 ---
 name: decision-maker
-description: |
-  Helps make high-quality decisions using proven frameworks from top experts.
-  Use when: deciding between options, facing difficult choices, setting up
-  decision processes, running pre-mortems, determining when to quit/continue,
-  or needing group input on a decision. Includes: SPADE, Nominal Group,
-  Kill Criteria, Pre-Mortem, Opportunity Cost frameworks.
-  Sources: Gokul Rajaram, Annie Duke, Shreyas Doshi.
+description: "Helps make high-quality decisions using proven frameworks from top experts. Use when: deciding between options, facing difficult choices, setting up decision processes, running pre-mortems, determining when to quit/continue, or needing group input on a decision. Includes: SPADE, Nominal Group, Kill Criteria, Pre-Mortem, Opportunity Cost frameworks. Sources: Gokul Rajaram, Annie Duke, Shreyas Doshi."
 ---
 
 # Decision-Maker Skill

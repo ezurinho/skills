@@ -1,20 +1,7 @@
 ---
 name: docs-cleaner
 disable-model-invocation: true
-description: >-
-  Consolidates redundant documentation while preserving all valuable content; keeps a doc
-  set truthful after things change. Modes: (1) POST-CHANGE GOVERNANCE — when code,
-  scripts, config, env vars, ports, paths, deployment, auth, tests, or a documented
-  procedure changed; also "which docs are now wrong", "check docs for inconsistencies",
-  "过时的命令/路径", "文档同步". Use it even when the user mentions only the change and never
-  the docs — updating them is part of the change, not optional cleanup.
-  (2) CONSOLIDATION — "clean up docs", "documentation bloat", "reduce documentation
-  sprawl", "consolidate documentation", "too many doc files", "merge redundant docs",
-  "merge these docs", "文档太多/太乱", multiple files covering the same topic, or
-  documentation exceeding 500 lines across multiple files on similar topics. Finds stale
-  copies of a fact changed in only one place, values that should never have been persisted
-  (counts, totals, "N items", restated summaries), rival definitions that drift apart,
-  and orphaned cross-references.
+description: "Consolidates redundant documentation while preserving all valuable content; keeps a doc set truthful after things change. Modes: (1) POST-CHANGE GOVERNANCE — when code, scripts, config, env vars, ports, paths, deployment, auth, tests, or a documented procedure changed; also \"which docs are now wrong\", \"check docs for inconsistencies\", \"过时的命令/路径\", \"文档同步\". Use it even when the user mentions only the change and never the docs — updating them is part of the change, not optional cleanup. (2) CONSOLIDATION — \"clean up docs\", \"documentation bloat\", \"reduce documentation sprawl\", \"consolidate documentation\", \"too many doc files\", \"merge redundant docs\", \"merge these docs\", \"文档太多/太乱\", multiple files covering the same topic, or documentation exceeding 500 lines across multiple files on similar topics. Finds stale copies of a fact changed in only one place, values that should never have been persisted (counts, totals, \"N items\", restated summaries), rival definitions that drift apart, and orphaned cross-references."
 ---
 
 # Docs Cleaner

@@ -1,5 +1,5 @@
 ---
-name: hannah-elena-client
+name: coworker
 description: Connect to Hannah and Elena agents from Serviceplan - specialized AI coworkers for marketing research and operations planning. Access via email or OpenAI-compatible API.
 homepage: https://sumike.ai
 user-invocable: true

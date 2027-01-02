@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a site manager.
-  TRIGGERS - Use when a site manager needs a cost estimates & quotes for clients, contractors and construction teams in construction sites.
+description: Build transparent, defensible cost estimates and quotes as a site manager. TRIGGERS - Use when a site manager needs a cost estimates & quotes for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: creator-seo-strategy
-description: |
-  Design creator SEO strategies.
-  TRIGGERS - Use when user needs help with creator-seo-strategy related tasks.
+description: Design creator SEO strategies. TRIGGERS - Use when user needs help with creator-seo-strategy related tasks.
 category: Creator Economy
 version: 1.0
 ---

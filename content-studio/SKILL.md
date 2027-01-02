@@ -1,17 +1,6 @@
 ---
 name: content-studio
-description: >
-  Content Studio — plans, writes and checks marketing content in Egyptian Arabic, White
-  (pan-Arab) Arabic and English without inventing anything. Ties a content strategy to a
-  business goal and the audience's awareness stage; pulls ideas from founder notes,
-  transcripts, interviews and voice-note transcripts; researches with cited sources;
-  outlines, drafts and edits; formats for LinkedIn, newsletters, short video and SEO pages;
-  repurposes one idea across channels; learns the founder's voice from writing samples; and
-  checks every number, quote and first-person story against the sources with a script.
-  Triggers: content strategy, content plan, content ideas, write a LinkedIn post, newsletter,
-  video script, SEO page, repurpose, founder voice, brand voice, fact-check my post, claim
-  check, استراتيجية محتوى, خطة محتوى, أفكار محتوى, اكتبلي بوست, نشرة, سكريبت فيديو,
-  صفحة SEO, حوّل الفكرة لكذا منصة, صوتي في الكتابة, راجع الأرقام اللي في البوست
+description: "Content Studio — plans, writes and checks marketing content in Egyptian Arabic, White (pan-Arab) Arabic and English without inventing anything. Ties a content strategy to a business goal and the audience's awareness stage; pulls ideas from founder notes, transcripts, interviews and voice-note transcripts; researches with cited sources; outlines, drafts and edits; formats for LinkedIn, newsletters, short video and SEO pages; repurposes one idea across channels; learns the founder's voice from writing samples; and checks every number, quote and first-person story against the sources with a script. Triggers: content strategy, content plan, content ideas, write a LinkedIn post, newsletter, video script, SEO page, repurpose, founder voice, brand voice, fact-check my post, claim check, استراتيجية محتوى, خطة محتوى, أفكار محتوى, اكتبلي بوست, نشرة, سكريبت فيديو, صفحة SEO, حوّل الفكرة لكذا منصة, صوتي في الكتابة, راجع الأرقام اللي في البوست"
 license: MIT
 metadata:
   author: "Mahmoud Omar — https://mahmoudomar.com"

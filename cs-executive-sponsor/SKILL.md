@@ -1,8 +1,6 @@
 ---
 name: cs-executive-sponsor
-description: |
-  Design executive sponsor programs.
-  TRIGGERS - Use when user needs help with cs-executive-sponsor related tasks.
+description: Design executive sponsor programs. TRIGGERS - Use when user needs help with cs-executive-sponsor related tasks.
 category: Customer Success
 version: 1.0
 ---

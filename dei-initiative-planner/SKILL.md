@@ -1,5 +1,5 @@
 ---
-name: HR-061-dei-initiative-planner
+name: dei-initiative-planner
 description: "Generated Generative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

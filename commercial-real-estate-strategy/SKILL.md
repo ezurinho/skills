@@ -1,8 +1,6 @@
 ---
 name: commercial-real-estate-strategy
-description: |
-  Design commercial real estate strategies.
-  TRIGGERS - Use when user needs help with commercial-real-estate-strategy related tasks.
+description: Design commercial real estate strategies. TRIGGERS - Use when user needs help with commercial-real-estate-strategy related tasks.
 category: Real Estate
 version: 1.0
 ---

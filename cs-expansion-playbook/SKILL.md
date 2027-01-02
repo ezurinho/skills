@@ -1,8 +1,6 @@
 ---
 name: cs-expansion-playbook
-description: |
-  Design expansion revenue playbooks.
-  TRIGGERS - Use when user needs help with cs-expansion-playbook related tasks.
+description: Design expansion revenue playbooks. TRIGGERS - Use when user needs help with cs-expansion-playbook related tasks.
 category: Customer Success
 version: 1.0
 ---

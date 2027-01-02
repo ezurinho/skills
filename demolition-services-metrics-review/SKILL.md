@@ -1,8 +1,6 @@
 ---
 name: demolition-services-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a demolition contractor.
-  TRIGGERS - Use when a demolition contractor needs a metrics & outcomes review for developers, councils and property owners in demolition sites.
+description: Track, interpret and act on the outcome metrics that matter for a demolition contractor. TRIGGERS - Use when a demolition contractor needs a metrics & outcomes review for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

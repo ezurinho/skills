@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-incident-report
-description: |
-  Respond to, record and learn from incidents involving heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
-  TRIGGERS - Use when a conservation architect needs a incident reporting & response for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Respond to, record and learn from incidents involving heritage bodies, owners of historic buildings and councils in historic buildings and design studios. TRIGGERS - Use when a conservation architect needs a incident reporting & response for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

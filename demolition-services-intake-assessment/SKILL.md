@@ -1,8 +1,6 @@
 ---
 name: demolition-services-intake-assessment
-description: |
-  Run a structured intake and initial assessment for developers, councils and property owners in demolition sites.
-  TRIGGERS - Use when a demolition contractor needs a intake & initial assessment for developers, councils and property owners in demolition sites.
+description: Run a structured intake and initial assessment for developers, councils and property owners in demolition sites. TRIGGERS - Use when a demolition contractor needs a intake & initial assessment for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

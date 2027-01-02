@@ -1,5 +1,5 @@
 ---
-name: cinematic-3d-video
+name: cumalibilgic__cinematic-3d-video
 description: Create advanced 3D-animation-style videos (product turntables, logo and title reveals, abstract motion graphics, camera fly-throughs, short cinematic scenes, social clips) by writing a Three.js scene, rendering it frame by frame in headless Chrome and encoding it with ffmpeg; a headless Blender path covers photoreal work. Use this skill whenever the user asks for a 3D video, 3D animation, motion-graphics clip, intro/outro, logo or title reveal, product showcase, camera fly-through, "cinematic" render, or any MP4 made from code, even if they never mention Three.js, WebGL, Blender or ffmpeg.
 ---
 

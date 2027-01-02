@@ -1,8 +1,6 @@
 ---
 name: data-collection-plan
-description: |
-  Plan data collection.
-  TRIGGERS - Use when user needs help with data-collection-plan related tasks.
+description: Plan data collection. TRIGGERS - Use when user needs help with data-collection-plan related tasks.
 category: Science & Research
 version: 1.0
 ---

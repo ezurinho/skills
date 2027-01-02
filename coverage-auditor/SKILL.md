@@ -1,9 +1,6 @@
 ---
-name: Coverage Auditor
-description: >-
-  Autonomous coverage auditor that scans, identifies, and FIXES all evaluation
-  gaps without asking. Generates missing tests, adds missing evaluators, and
-  ensures every dimension meets quality thresholds.
+name: coverage-auditor
+description: Autonomous coverage auditor that scans, identifies, and FIXES all evaluation gaps without asking. Generates missing tests, adds missing evaluators, and ensures every dimension meets quality thresholds.
 triggers:
   - "audit coverage"
   - "check my eval coverage"

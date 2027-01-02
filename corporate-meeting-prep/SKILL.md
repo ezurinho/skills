@@ -1,11 +1,6 @@
 ---
 name: corporate-meeting-prep
-description: >
-  RU-unique skill. Подготовка ОСУ / ОСА / Заседания СД — повестка дня,
-  уведомления (ст.36 ФЗ-14 / ст.52 ФЗ-208), документы для голосования, кворум
-  чек, удостоверение (нотариус для ООО — ст.67.1 ГК; регистратор для АО).
-  Differs от `/board-minutes` (which drafts протокол post-meeting): здесь —
-  pre-meeting workflow.
+description: "RU-unique skill. Подготовка ОСУ / ОСА / Заседания СД — повестка дня, уведомления (ст.36 ФЗ-14 / ст.52 ФЗ-208), документы для голосования, кворум чек, удостоверение (нотариус для ООО — ст.67.1 ГК; регистратор для АО). Differs от `/board-minutes` (which drafts протокол post-meeting): здесь — pre-meeting workflow."
 argument-hint: "[тип собрания] [тема]"
 user_invocable: true
 ported_from: null  # RU-unique

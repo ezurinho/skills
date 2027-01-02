@@ -1,20 +1,7 @@
 ---
 name: "conversation-non-verifiable-learning-self-evolving"
-description: |
-  Implements the CoNL (Conversation for Non-verifiable Learning) multi-agent
-  self-play framework for iteratively improving outputs on tasks without clear
-  right answers -- creative writing, code review, API design, UX copy, ethical
-  reasoning, and architectural decisions. Uses structured propose-critique-revise
-  conversations with diagnostic reward scoring to surface the highest-quality
-  solutions.
+description: "Implements the CoNL (Conversation for Non-verifiable Learning) multi-agent self-play framework for iteratively improving outputs on tasks without clear right answers -- creative writing, code review, API design, UX copy, ethical reasoning, and architectural decisions. Uses structured propose-critique-revise conversations with diagnostic reward scoring to surface the highest-quality solutions. Trigger phrases: - \"Improve this through self-critique\" or \"iteratively refine this\" - \"Use multi-agent critique to improve my code/writing/design\" - \"Run a propose-critique-revise loop on this\" - \"Help me evaluate and improve this where there's no single right answer\" - \"Self-play review this design decision\" - \"Meta-evaluate these critiques\""
 
-  Trigger phrases:
-  - "Improve this through self-critique" or "iteratively refine this"
-  - "Use multi-agent critique to improve my code/writing/design"
-  - "Run a propose-critique-revise loop on this"
-  - "Help me evaluate and improve this where there's no single right answer"
-  - "Self-play review this design decision"
-  - "Meta-evaluate these critiques"
 ---
 
 # CoNL: Multi-Agent Self-Play for Non-Verifiable Tasks

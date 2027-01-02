@@ -1,8 +1,6 @@
 ---
 name: content-accessibility
-description: |
-  Design content accessibility standards with WCAG.
-  TRIGGERS - Use when user needs help with content-accessibility related tasks.
+description: Design content accessibility standards with WCAG. TRIGGERS - Use when user needs help with content-accessibility related tasks.
 category: Content Creation
 version: 1.0
 ---

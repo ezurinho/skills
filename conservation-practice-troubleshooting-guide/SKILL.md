@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a conservation officer meets in nature reserves and countryside sites.
-  TRIGGERS - Use when a conservation officer needs a troubleshooting & problem solving for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Diagnose and resolve common problems a conservation officer meets in nature reserves and countryside sites. TRIGGERS - Use when a conservation officer needs a troubleshooting & problem solving for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

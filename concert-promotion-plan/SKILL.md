@@ -1,8 +1,6 @@
 ---
 name: concert-promotion-plan
-description: |
-  Plan concert promotions with marketing.
-  TRIGGERS - Use when user needs help with concert-promotion-plan related tasks.
+description: Plan concert promotions with marketing. TRIGGERS - Use when user needs help with concert-promotion-plan related tasks.
 category: Music Industry
 version: 1.0
 ---

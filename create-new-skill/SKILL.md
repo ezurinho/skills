@@ -1,8 +1,6 @@
 ---
 name: create-new-skill
-description: |
-  Use this skill to create a new skill for `autoware-harness`.
-  Describe the scope of the new skill in the argument.
+description: Use this skill to create a new skill for `autoware-harness`. Describe the scope of the new skill in the argument.
 allowed-tools: Bash Edit Glob Grep Read WebFetch Write
 disable-model-invocation: true
 ---

@@ -1,12 +1,6 @@
 ---
-name: lyria
-description: >
-  Generate 44.1 kHz stereo music, full songs with lyrics, and instrumental
-  tracks from text prompts or reference images using Google Lyria models
-  (lyria-3.5, lyria-3-clip-preview, lyria-3-pro-preview) via uv run
-  scripts/lyria.py, the gemini-api CLI, or Google Gen AI SDKs across Gemini
-  Enterprise / Vertex AI (global) and Gemini API. Activate when composing
-  soundtracks, generating songs, or creating audio from images.
+name: danicat-lyria
+description: Generate 44.1 kHz stereo music, full songs with lyrics, and instrumental tracks from text prompts or reference images using Google Lyria models (lyria-3.5, lyria-3-clip-preview, lyria-3-pro-preview) via uv run scripts/lyria.py, the gemini-api CLI, or Google Gen AI SDKs across Gemini Enterprise / Vertex AI (global) and Gemini API. Activate when composing soundtracks, generating songs, or creating audio from images.
 license: Apache-2.0
 metadata:
   category: media

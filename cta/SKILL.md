@@ -1,5 +1,5 @@
 ---
-name: linkedin-cta
+name: cta
 description: Design LinkedIn call-to-actions, drive saves/comments/follows, and optimize profiles for conversion. Use when the user asks about LinkedIn CTAs, comment prompts, save prompts, follow prompts, profile optimization, headline formulas, about section, featured section, or banner design. Do NOT use for post body writing (use storytelling) or hook/first lines (use hooks).
 ---
 

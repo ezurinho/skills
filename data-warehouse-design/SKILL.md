@@ -1,8 +1,6 @@
 ---
 name: data-warehouse-design
-description: |
-  Design data warehouse architectures.
-  TRIGGERS - Use when user needs help with data-warehouse-design related tasks.
+description: Design data warehouse architectures. TRIGGERS - Use when user needs help with data-warehouse-design related tasks.
 category: Development
 version: 1.0
 ---

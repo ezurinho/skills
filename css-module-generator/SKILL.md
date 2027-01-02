@@ -1,15 +1,9 @@
 ---
 name: css-module-generator
-description: 'Generate css module generator operations. Auto-activating skill for
-  Frontend Development.
+description: "'Generate css module generator operations. Auto-activating skill for Frontend Development. Triggers on: css module generator, css module generator Part of the Frontend Development skill category. Use when working with css module generator functionality. Trigger with phrases like \"css module generator\", \"css generator\", \"css\". '"
 
-  Triggers on: css module generator, css module generator
 
-  Part of the Frontend Development skill category. Use when working with css module
-  generator functionality. Trigger with phrases like "css module generator", "css
-  generator", "css".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

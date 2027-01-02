@@ -1,8 +1,6 @@
 ---
 name: content-cluster-planner
-description: |
-  Plan content clusters with pillar pages and supporting articles for SEO.
-  TRIGGERS - Use when user needs help with content-cluster-planner related tasks.
+description: Plan content clusters with pillar pages and supporting articles for SEO. TRIGGERS - Use when user needs help with content-cluster-planner related tasks.
 category: Content Creation
 version: 1.0
 ---

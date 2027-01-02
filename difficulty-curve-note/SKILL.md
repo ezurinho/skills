@@ -1,8 +1,6 @@
 ---
 name: difficulty-curve-note
-description: >-
-  Drafts a difficulty curve note from encounter lists and player power the user
-  supplies. Use when the user asks whether difficulty ramps too fast.
+description: Drafts a difficulty curve note from encounter lists and player power the user supplies. Use when the user asks whether difficulty ramps too fast.
 license: Apache-2.0
 metadata:
   category: gaming

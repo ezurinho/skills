@@ -1,8 +1,6 @@
 ---
 name: conveyancing-risk-assessment
-description: |
-  Identify, score and control the risks in work for home buyers, sellers and lenders in a conveyancing firm.
-  TRIGGERS - Use when a conveyancer needs a risk assessment for home buyers, sellers and lenders in a conveyancing firm.
+description: Identify, score and control the risks in work for home buyers, sellers and lenders in a conveyancing firm. TRIGGERS - Use when a conveyancer needs a risk assessment for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

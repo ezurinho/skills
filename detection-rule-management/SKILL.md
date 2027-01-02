@@ -1,9 +1,6 @@
 ---
-name: security-detection-rule-management
-description: >
-  Create, tune, and manage Elastic Security detection rules (SIEM and Endpoint). Use
-  for false positives, exceptions, new coverage, noisy rules, or rule management via
-  Kibana API.
+name: detection-rule-management
+description: Create, tune, and manage Elastic Security detection rules (SIEM and Endpoint). Use for false positives, exceptions, new coverage, noisy rules, or rule management via Kibana API.
 compatibility: >
   Requires the `elastic` CLI configured for the target cluster. The GitHub rule fetch
   needs Node.js 22+.

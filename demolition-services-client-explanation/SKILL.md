@@ -1,8 +1,6 @@
 ---
 name: demolition-services-client-explanation
-description: |
-  Explain complex demolition contractor matters to developers, councils and property owners in plain, honest language.
-  TRIGGERS - Use when a demolition contractor needs a client explanation & communication guide for developers, councils and property owners in demolition sites.
+description: Explain complex demolition contractor matters to developers, councils and property owners in plain, honest language. TRIGGERS - Use when a demolition contractor needs a client explanation & communication guide for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: python-fastapi-todo-app
+name: deep-agents-output
 description: "Creates a simple Todo API with FastAPI, SQLite, and basic CRUD operations."
 metadata:
   converted-from: claude-code

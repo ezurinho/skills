@@ -1,12 +1,6 @@
 ---
 name: course-quality-review
-description: |
-  Evidence-based course quality audit aligned with Quality Matters standards and the
-  Community of Inquiry framework. Reviews structural quality, teaching/social/cognitive
-  presence, and constructive alignment. Works standalone or reads the idstack project
-  manifest for richer analysis. Use when asked to review, audit, or score the quality of
-  a course design.
-  Framework phase: ADDIE Evaluate (formative), the backward design alignment check, a SAM review. (idstack)
+description: "Evidence-based course quality audit aligned with Quality Matters standards and the Community of Inquiry framework. Reviews structural quality, teaching/social/cognitive presence, and constructive alignment. Works standalone or reads the idstack project manifest for richer analysis. Use when asked to review, audit, or score the quality of a course design. Framework phase: ADDIE Evaluate (formative), the backward design alignment check, a SAM review. (idstack)"
 allowed-tools:
   - Bash
   - Read

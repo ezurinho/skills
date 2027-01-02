@@ -1,7 +1,6 @@
 ---
 name: design-assets-index
-description: >-
-  Index of ready-made design assets — stock photos, icon sets, fonts, color palettes, mockups, UI kits, and templates — sourced from awesome-design and design-resources-for-developers. Use this skill whenever the user needs a ready-made asset: placeholders, stock images, icon libraries, font picks, color palettes, device/browser mockups, or UI kits/templates — even if they just say "I need an image" or "find me an icon". Top picks are inline.
+description: "Index of ready-made design assets — stock photos, icon sets, fonts, color palettes, mockups, UI kits, and templates — sourced from awesome-design and design-resources-for-developers. Use this skill whenever the user needs a ready-made asset: placeholders, stock images, icon libraries, font picks, color palettes, device/browser mockups, or UI kits/templates — even if they just say \"I need an image\" or \"find me an icon\". Top picks are inline."
 ---
 
 # Design Assets Index

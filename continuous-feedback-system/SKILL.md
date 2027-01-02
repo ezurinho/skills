@@ -1,8 +1,6 @@
 ---
 name: continuous-feedback-system
-description: |
-  Design continuous feedback systems.
-  TRIGGERS - Use when user needs help with continuous-feedback-system related tasks.
+description: Design continuous feedback systems. TRIGGERS - Use when user needs help with continuous-feedback-system related tasks.
 category: HR & People
 version: 1.0
 ---

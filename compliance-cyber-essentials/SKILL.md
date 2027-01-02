@@ -1,10 +1,6 @@
 ---
 name: compliance-cyber-essentials
-description: >-
-  Prepare UK Cyber Essentials reviews. Use for Cyber Essentials, Danzell, BYOD and
-  Cyber Essentials Plus renewals to produce a scope statement, questionnaire
-  evidence pack and Plus preparation plan. Do not use for running scans, changing
-  devices or awarding certification.
+description: Prepare UK Cyber Essentials reviews. Use for Cyber Essentials, Danzell, BYOD and Cyber Essentials Plus renewals to produce a scope statement, questionnaire evidence pack and Plus preparation plan. Do not use for running scans, changing devices or awarding certification.
 license: MIT
 ---
 

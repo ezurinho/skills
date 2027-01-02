@@ -1,8 +1,6 @@
 ---
 name: content-design-system
-description: |
-  Design content design systems.
-  TRIGGERS - Use when user needs help with content-design-system related tasks.
+description: Design content design systems. TRIGGERS - Use when user needs help with content-design-system related tasks.
 category: UX Design
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: dermatology-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a dermatology outpatient clinic and minor surgery suite.
-  TRIGGERS - Use when a dermatologist needs a supplies & procurement for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Specify, source and manage the supplies and materials used in a dermatology outpatient clinic and minor surgery suite. TRIGGERS - Use when a dermatologist needs a supplies & procurement for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

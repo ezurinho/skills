@@ -1,10 +1,6 @@
 ---
 name: cursor-plan-archive
-description: >-
-  Archive Cursor plan files between ~/.cursor/plans (draft), workspace
-  .cursor/plans_planned (deferred/planned-work), and .cursor/plans_completed
-  (done). Use at the end of Plan-mode work, when registering planned-work, when
-  marking a plan done, or when the user asks to move/archive plans.
+description: Archive Cursor plan files between ~/.cursor/plans (draft), workspace .cursor/plans_planned (deferred/planned-work), and .cursor/plans_completed (done). Use at the end of Plan-mode work, when registering planned-work, when marking a plan done, or when the user asks to move/archive plans.
 ---
 
 # Cursor plan 归档（planned / completed）

@@ -1,8 +1,6 @@
 ---
 name: decision-log-system
-description: |
-  Design decision log systems.
-  TRIGGERS - Use when user needs help with decision-log-system related tasks.
+description: Design decision log systems. TRIGGERS - Use when user needs help with decision-log-system related tasks.
 category: Operations
 version: 1.0
 ---

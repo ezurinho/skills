@@ -1,8 +1,6 @@
 ---
 name: consulting-methodology-design
-description: |
-  Design consulting methodologies.
-  TRIGGERS - Use when user needs help with consulting-methodology-design related tasks.
+description: Design consulting methodologies. TRIGGERS - Use when user needs help with consulting-methodology-design related tasks.
 category: Consulting
 version: 1.0
 ---

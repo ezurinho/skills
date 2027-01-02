@@ -1,11 +1,7 @@
 ---
 name: dbeaver
 version: 1.0.0
-description: >
-  DBeaver universal database management tool reference. Covers
-  connections with SSH tunneling, SQL editor shortcuts and templates,
-  execution plans, ER diagrams, data transfer (import/export),
-  query history, and schema comparison.
+description: DBeaver universal database management tool reference. Covers connections with SSH tunneling, SQL editor shortcuts and templates, execution plans, ER diagrams, data transfer (import/export), query history, and schema comparison.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

@@ -1,8 +1,6 @@
 ---
 name: consulting-knowledge-management
-description: |
-  Design consulting knowledge management.
-  TRIGGERS - Use when user needs help with consulting-knowledge-management related tasks.
+description: Design consulting knowledge management. TRIGGERS - Use when user needs help with consulting-knowledge-management related tasks.
 category: Consulting
 version: 1.0
 ---

@@ -1,17 +1,6 @@
 ---
 name: copilot-studio-adaptive-card-builder
-description: >-
-  Use this skill whenever a user asks to create, generate, design, review,
-  validate, lint, troubleshoot, or improve an Adaptive Card for Microsoft
-  Copilot Studio standard-harness agents, including forms, confirmations,
-  approvals, welcome prompts, status cards, handoff cards, input mappings,
-  Action.Submit payloads, Power Fx card formulas, accessibility, host
-  compatibility, or paste-ready card JSON. The skill may run in a skills-capable
-  GitHub Copilot harness, but its generated package cannot render or be tested
-  there because that harness does not support Adaptive Cards or topic nodes.
-  Use it before claiming that Adaptive Card JSON is ready for a Copilot Studio
-  node. Do not use it to claim that generative instructions dynamically render
-  native cards.
+description: Use this skill whenever a user asks to create, generate, design, review, validate, lint, troubleshoot, or improve an Adaptive Card for Microsoft Copilot Studio standard-harness agents, including forms, confirmations, approvals, welcome prompts, status cards, handoff cards, input mappings, Action.Submit payloads, Power Fx card formulas, accessibility, host compatibility, or paste-ready card JSON. The skill may run in a skills-capable GitHub Copilot harness, but its generated package cannot render or be tested there because that harness does not support Adaptive Cards or topic nodes. Use it before claiming that Adaptive Card JSON is ready for a Copilot Studio node. Do not use it to claim that generative instructions dynamically render native cards.
 ---
 
 # Copilot Studio Adaptive Card Builder

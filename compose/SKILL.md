@@ -1,17 +1,6 @@
 ---
 name: compose
-description: >
-  Compose and Compose Multiplatform expert for UI development across Android, Desktop, iOS,
-  and Web. Covers state management, composition, animations, navigation, performance,
-  and design-to-code workflows, backed by source analysis from
-  androidx/androidx and JetBrains/compose-multiplatform-core. Use whenever the user mentions
-  Compose, @Composable, remember, LaunchedEffect, Scaffold, NavHost, NavDisplay, MaterialTheme,
-  LazyColumn, Modifier, recomposition, Compose Multiplatform/CMP, commonMain, expect/actual,
-  ComposeUIViewController, UIKitView, ComposeViewport, Res.drawable/Res.string, or any
-  Compose API. Also trigger on phrases like "design to compose", "build this UI",
-  "implement this design", or any modern Kotlin UI question — including casual mentions
-  like "my compose screen is slow". Plus focus topics: FocusRequester,
-  focusProperties, onPreviewKeyEvent, D-pad, TV remote, ChromeOS, androidx.tv.material3.
+description: "Compose and Compose Multiplatform expert for UI development across Android, Desktop, iOS, and Web. Covers state management, composition, animations, navigation, performance, and design-to-code workflows, backed by source analysis from androidx/androidx and JetBrains/compose-multiplatform-core. Use whenever the user mentions Compose, @Composable, remember, LaunchedEffect, Scaffold, NavHost, NavDisplay, MaterialTheme, LazyColumn, Modifier, recomposition, Compose Multiplatform/CMP, commonMain, expect/actual, ComposeUIViewController, UIKitView, ComposeViewport, Res.drawable/Res.string, or any Compose API. Also trigger on phrases like \"design to compose\", \"build this UI\", \"implement this design\", or any modern Kotlin UI question — including casual mentions like \"my compose screen is slow\". Plus focus topics: FocusRequester, focusProperties, onPreviewKeyEvent, D-pad, TV remote, ChromeOS, androidx.tv.material3."
 ---
 
 # Compose Expert Skill

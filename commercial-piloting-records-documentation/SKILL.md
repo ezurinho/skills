@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with airlines, passengers and cargo customers.
-  TRIGGERS - Use when a commercial pilot needs a records & documentation for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Create and maintain accurate, auditable records for work with airlines, passengers and cargo customers. TRIGGERS - Use when a commercial pilot needs a records & documentation for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

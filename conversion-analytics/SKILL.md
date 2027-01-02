@@ -1,8 +1,6 @@
 ---
 name: conversion-analytics
-description: |
-  Build conversion analytics with funnel analysis.
-  TRIGGERS - Use when user needs help with conversion-analytics related tasks.
+description: Build conversion analytics with funnel analysis. TRIGGERS - Use when user needs help with conversion-analytics related tasks.
 category: Data & Analytics
 version: 1.0
 ---

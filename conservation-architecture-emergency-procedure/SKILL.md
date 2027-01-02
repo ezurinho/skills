@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-emergency-procedure
-description: |
-  Respond to emergencies in historic buildings and design studios calmly, in role and in the right order.
-  TRIGGERS - Use when a conservation architect needs a emergency response procedure for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Respond to emergencies in historic buildings and design studios calmly, in role and in the right order. TRIGGERS - Use when a conservation architect needs a emergency response procedure for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: confluence-to-markdown
-description: >
-  Internal fetcher module for Confluence pages. Fetches content via Atlassian MCP (preferred),
-  REST API with Basic Auth (fallback), or browser DOM extraction via Claude in Chrome (last resort)
-  and returns Markdown. Used by /bedrock:learn and /bedrock:sync — not intended for direct user invocation.
+description: Internal fetcher module for Confluence pages. Fetches content via Atlassian MCP (preferred), REST API with Basic Auth (fallback), or browser DOM extraction via Claude in Chrome (last resort) and returns Markdown. Used by /bedrock:learn and /bedrock:sync — not intended for direct user invocation.
 user_invocable: false
 allowed-tools: Bash, Read, Write, WebFetch, ToolSearch, mcp__plugin_atlassian_atlassian__*, mcp__claude-in-chrome__*
 ---

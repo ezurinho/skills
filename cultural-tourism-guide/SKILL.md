@@ -1,8 +1,6 @@
 ---
 name: cultural-tourism-guide
-description: |
-  Create cultural tourism guides with experiences.
-  TRIGGERS - Use when user needs help with cultural-tourism-guide related tasks.
+description: Create cultural tourism guides with experiences. TRIGGERS - Use when user needs help with cultural-tourism-guide related tasks.
 category: Travel
 version: 1.0
 ---

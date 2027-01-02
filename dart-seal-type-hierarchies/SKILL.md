@@ -1,10 +1,6 @@
 ---
 name: dart-seal-type-hierarchies
-description: |-
-  Identify closed type hierarchies that are not declared `sealed`, and seal
-  them so the compiler can enforce switch exhaustiveness. Covers the same-library
-  requirement, the public-API breaking-change tradeoff, and the migration from
-  `is` cascades to exhaustive switches.
+description: Identify closed type hierarchies that are not declared `sealed`, and seal them so the compiler can enforce switch exhaustiveness. Covers the same-library requirement, the public-API breaking-change tradeoff, and the migration from `is` cascades to exhaustive switches.
 key_features:
   - Closed hierarchy detection
   - Exhaustiveness enforcement

@@ -1,8 +1,6 @@
 ---
 name: course-outline-writer
-description: |
-  Write online course outlines with modules.
-  TRIGGERS - Use when user needs help with course-outline-writer related tasks.
+description: Write online course outlines with modules. TRIGGERS - Use when user needs help with course-outline-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

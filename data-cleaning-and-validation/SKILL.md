@@ -1,16 +1,6 @@
 ---
 name: data-cleaning-and-validation
-description: >-
-  Profile, clean and validate data so it can be trusted: establish types and
-  grain, handle missing values, duplicates and outliers, catch joins that
-  multiply rows, fix encoding and unicode problems, normalise dates, timezones
-  and units, write validation rules and data contracts, and document every
-  transformation reproducibly. Use when data is messy, imported from CSV,
-  Excel, APIs or scraped sources, numbers don't reconcile, a join produces too
-  many rows, someone asks to "clean", "dedupe", "validate", "standardise" or
-  "check the quality of" a dataset, or before any analysis on unfamiliar data.
-  Works in SQL, pandas, R, spreadsheets or pipeline tools. Not for building
-  scheduled pipelines (etl-pipelines) or schema design (database-design).
+description: "Profile, clean and validate data so it can be trusted: establish types and grain, handle missing values, duplicates and outliers, catch joins that multiply rows, fix encoding and unicode problems, normalise dates, timezones and units, write validation rules and data contracts, and document every transformation reproducibly. Use when data is messy, imported from CSV, Excel, APIs or scraped sources, numbers don't reconcile, a join produces too many rows, someone asks to \"clean\", \"dedupe\", \"validate\", \"standardise\" or \"check the quality of\" a dataset, or before any analysis on unfamiliar data. Works in SQL, pandas, R, spreadsheets or pipeline tools. Not for building scheduled pipelines (etl-pipelines) or schema design (database-design)."
 metadata:
   category: analysis
   related: data-analysis, etl-pipelines, sql-and-queries, statistical-analysis, text-processing-and-regex, database-design, spreadsheet-modeling

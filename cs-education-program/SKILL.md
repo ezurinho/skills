@@ -1,8 +1,6 @@
 ---
 name: cs-education-program
-description: |
-  Design customer education programs.
-  TRIGGERS - Use when user needs help with cs-education-program related tasks.
+description: Design customer education programs. TRIGGERS - Use when user needs help with cs-education-program related tasks.
 category: Customer Success
 version: 1.0
 ---

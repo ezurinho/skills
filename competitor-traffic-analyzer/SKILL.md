@@ -1,8 +1,6 @@
 ---
 name: competitor-traffic-analyzer
-description: |
-  Analyze competitor website traffic sources and volumes.
-  TRIGGERS - Use when user needs help with competitor-traffic-analyzer related tasks.
+description: Analyze competitor website traffic sources and volumes. TRIGGERS - Use when user needs help with competitor-traffic-analyzer related tasks.
 category: Data & Analytics
 version: 1.0
 ---

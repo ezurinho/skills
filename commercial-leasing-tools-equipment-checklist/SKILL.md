@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a commercial leasing agent relies on.
-  TRIGGERS - Use when a commercial leasing agent needs a tools & equipment checklist for landlords, tenants and investors in commercial properties and agency offices.
+description: Select, check and maintain the tools and equipment a commercial leasing agent relies on. TRIGGERS - Use when a commercial leasing agent needs a tools & equipment checklist for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

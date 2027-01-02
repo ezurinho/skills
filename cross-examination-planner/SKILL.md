@@ -1,10 +1,7 @@
 ---
 disable-model-invocation: true
 name: cross-examination-planner
-description: >-
-  Plan ethical, issue-led cross-examination grounded in testimony, documents,
-  contradictions, perception, memory, bias, and admissible impeachment material.
-  Use for civil, criminal, arbitration, tribunal, or administrative hearings.
+description: Plan ethical, issue-led cross-examination grounded in testimony, documents, contradictions, perception, memory, bias, and admissible impeachment material. Use for civil, criminal, arbitration, tribunal, or administrative hearings.
 ---
 
 # Cross-Examination Planner

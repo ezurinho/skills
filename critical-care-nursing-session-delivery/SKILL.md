@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for critically ill patients and their families in an intensive care unit.
-  TRIGGERS - Use when a critical care nurse needs a session delivery guide for critically ill patients and their families in an intensive care unit.
+description: Prepare for and deliver a professional session or appointment for critically ill patients and their families in an intensive care unit. TRIGGERS - Use when a critical care nurse needs a session delivery guide for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

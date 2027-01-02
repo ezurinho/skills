@@ -1,8 +1,6 @@
 ---
 name: corporate-elearning-strategy
-description: |
-  Design corporate e-learning.
-  TRIGGERS - Use when user needs help with corporate-elearning-strategy related tasks.
+description: Design corporate e-learning. TRIGGERS - Use when user needs help with corporate-elearning-strategy related tasks.
 category: E-learning
 version: 1.0
 ---

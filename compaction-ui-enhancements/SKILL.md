@@ -1,5 +1,5 @@
 ---
-name: compaction-ui
+name: compaction-ui-enhancements
 version: 2.3.0
 description: "Background memory compaction with auto-trigger, chat summary paragraph, configurable threshold, model selector, settings tab, and result storage for OpenClaw Control UI."
 ---

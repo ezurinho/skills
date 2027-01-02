@@ -1,14 +1,6 @@
 ---
 name: cosmosdb-data-modeling
-description: >
-  Azure Cosmos DB data modeling best practices: embedding vs referencing,
-  document size limits, schema versioning, type discriminators, JSON serialization,
-  denormalization, and relationship patterns.
-  USE FOR: Cosmos DB document design, embedding related data, referencing large data,
-  2MB item limit, nesting depth, numeric precision, denormalize reads, schema versions,
-  type discriminator, polymorphic containers, JSON serialization, relationship references.
-  DO NOT USE FOR: partition key design (use cosmosdb-partition-key), query optimization
-  (use cosmosdb-query-optimization), SDK client code (use cosmosdb-sdk).
+description: "Azure Cosmos DB data modeling best practices: embedding vs referencing, document size limits, schema versioning, type discriminators, JSON serialization, denormalization, and relationship patterns. USE FOR: Cosmos DB document design, embedding related data, referencing large data, 2MB item limit, nesting depth, numeric precision, denormalize reads, schema versions, type discriminator, polymorphic containers, JSON serialization, relationship references. DO NOT USE FOR: partition key design (use cosmosdb-partition-key), query optimization (use cosmosdb-query-optimization), SDK client code (use cosmosdb-sdk)."
 ---
 
 # Azure Cosmos DB Data Modeling

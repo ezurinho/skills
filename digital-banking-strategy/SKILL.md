@@ -1,8 +1,6 @@
 ---
 name: digital-banking-strategy
-description: |
-  Create digital banking transformation strategies.
-  TRIGGERS - Use when user needs help with digital-banking-strategy related tasks.
+description: Create digital banking transformation strategies. TRIGGERS - Use when user needs help with digital-banking-strategy related tasks.
 category: Banking
 version: 1.0
 ---

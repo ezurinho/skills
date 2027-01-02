@@ -1,8 +1,6 @@
 ---
 name: directors-officers-guide
-description: |
-  Guide D&O insurance selection and coverage analysis.
-  TRIGGERS - Use when user needs help with directors-officers-guide related tasks.
+description: Guide D&O insurance selection and coverage analysis. TRIGGERS - Use when user needs help with directors-officers-guide related tasks.
 category: Insurance
 version: 1.0
 ---

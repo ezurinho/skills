@@ -1,14 +1,9 @@
 ---
 name: cursor-hello-world
-description: 'Create your first project using Cursor AI features: Tab, Chat, Composer,
-  and Inline Edit.
+description: "'Create your first project using Cursor AI features: Tab, Chat, Composer, and Inline Edit. Triggers on \"cursor hello world\", \"first cursor project\", \"cursor getting started\", \"try cursor ai\", \"cursor basics\", \"cursor tutorial\". '"
 
-  Triggers on "cursor hello world", "first cursor project", "cursor getting started",
-  "try cursor ai",
 
-  "cursor basics", "cursor tutorial".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

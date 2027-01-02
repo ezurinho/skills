@@ -1,8 +1,6 @@
 ---
 name: design-concept
-description: |
-  Develop architectural design concepts with narrative and vision.
-  TRIGGERS - Use when user needs help with design-concept related tasks.
+description: Develop architectural design concepts with narrative and vision. TRIGGERS - Use when user needs help with design-concept related tasks.
 category: Architecture
 version: 1.0
 ---

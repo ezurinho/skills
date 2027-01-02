@@ -1,8 +1,6 @@
 ---
 name: development-pro-forma
-description: |
-  Build development pro forma models.
-  TRIGGERS - Use when user needs help with development-pro-forma related tasks.
+description: Build development pro forma models. TRIGGERS - Use when user needs help with development-pro-forma related tasks.
 category: Real Estate
 version: 1.0
 ---

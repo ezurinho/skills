@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-referral-coordination
-description: |
-  Refer patients needing preventive oral care and gum treatment onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a dental hygienist needs a referral & coordination for patients needing preventive oral care and gum treatment in a dental practice.
+description: Refer patients needing preventive oral care and gum treatment onward and coordinate with other professionals and services. TRIGGERS - Use when a dental hygienist needs a referral & coordination for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: constitutive-domain-stabilization-audit
-description: |
-  当 UMAT 在低围压、p≈0、J2≈0、屈服尖点或近零分母处出现 NaN、不收敛，或用户准备加入 artificial cohesion、stiffness scaling、denominator clamp 时调用。用于先判物理可容许域，再把稳定化作为可追踪的模型变更审计；不用于物理域正常时的一般 cutback，也不替代材料参数标定。
+description: 当 UMAT 在低围压、p≈0、J2≈0、屈服尖点或近零分母处出现 NaN、不收敛，或用户准备加入 artificial cohesion、stiffness scaling、denominator clamp 时调用。用于先判物理可容许域，再把稳定化作为可追踪的模型变更审计；不用于物理域正常时的一般 cutback，也不替代材料参数标定。
 ---
 
 # 物理域守卫与稳定化模型变更审计

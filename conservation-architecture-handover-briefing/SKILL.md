@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-handover-briefing
-description: |
-  Hand over heritage bodies, owners of historic buildings and councils or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a conservation architect needs a handover briefing for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Hand over heritage bodies, owners of historic buildings and councils or active work to another professional without losing critical detail. TRIGGERS - Use when a conservation architect needs a handover briefing for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: dnasp
-description: Population genetics of pre-aligned DNA sequences or multi-sample VCFs
-  using selected DnaSP 6 methods. Use for diversity, neutrality statistics, linkage
-  disequilibrium, InDel polymorphism, divergence, MK, Ka/Ks and codon usage; not alignment,
-  phasing or clinical interpretation.
+description: Population genetics of pre-aligned DNA sequences or multi-sample VCFs using selected DnaSP 6 methods. Use for diversity, neutrality statistics, linkage disequilibrium, InDel polymorphism, divergence, MK, Ka/Ks and codon usage; not alignment, phasing or clinical interpretation.
 license: MIT
 metadata:
   version: 0.6.1

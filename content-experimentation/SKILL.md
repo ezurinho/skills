@@ -1,8 +1,6 @@
 ---
 name: content-experimentation
-description: |
-  Design content experiments.
-  TRIGGERS - Use when user needs help with content-experimentation related tasks.
+description: Design content experiments. TRIGGERS - Use when user needs help with content-experimentation related tasks.
 category: Content Creation
 version: 1.0
 ---

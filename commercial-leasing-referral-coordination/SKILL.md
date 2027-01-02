@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-referral-coordination
-description: |
-  Refer landlords, tenants and investors onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a commercial leasing agent needs a referral & coordination for landlords, tenants and investors in commercial properties and agency offices.
+description: Refer landlords, tenants and investors onward and coordinate with other professionals and services. TRIGGERS - Use when a commercial leasing agent needs a referral & coordination for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

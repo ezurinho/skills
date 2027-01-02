@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a critical care nurse.
-  TRIGGERS - Use when a critical care nurse needs a cost estimates & quotes for critically ill patients and their families in an intensive care unit.
+description: Build transparent, defensible cost estimates and quotes as a critical care nurse. TRIGGERS - Use when a critical care nurse needs a cost estimates & quotes for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

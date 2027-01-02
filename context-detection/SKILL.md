@@ -1,5 +1,5 @@
 ---
-name: montecarlo-context-detection
+name: context-detection
 description: Route data-related requests to the right Monte Carlo skill or workflow. USE WHEN alerts, incidents, data broken, stale, coverage gaps, data quality, or any ambiguous data observability request.
 when_to_use: |
   Invoke for ambiguous or incomplete data-observability requests that don't clearly name a specific skill.

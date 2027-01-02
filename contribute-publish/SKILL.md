@@ -1,12 +1,6 @@
 ---
 name: contribute-publish
-description: |
-  Publish one prepared OSS contribution action to GitHub after a fresh human
-  approval boundary. Shows the exact target, content, command, commit, and test
-  evidence before any mutation. Use when local preparation is complete and
-  the user explicitly asks to post a claim, create a Design Issue, comment, push
-  a branch, or open a pull request. Trigger with "/contribute-publish" or
-  "publish this prepared contribution".
+description: Publish one prepared OSS contribution action to GitHub after a fresh human approval boundary. Shows the exact target, content, command, commit, and test evidence before any mutation. Use when local preparation is complete and the user explicitly asks to post a claim, create a Design Issue, comment, push a branch, or open a pull request. Trigger with "/contribute-publish" or "publish this prepared contribution".
 allowed-tools:
   - Read
   - Bash(gh:*)

@@ -1,5 +1,5 @@
 ---
-name: bblocks-consuming
+name: consuming
 description: "Reference skill for consuming published OGC Building Blocks (bblocks) registers: register.json, annotated schemas, JSON-LD contexts, SHACL shapes, examples, and test reports. Covers validating data, resolving bblocks:// refs, semantic uplift, and the bblocks-client-python library. Use when an agent needs to integrate with, validate against, or query an existing OGC Building Blocks register."
 ---
 

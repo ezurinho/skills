@@ -1,8 +1,6 @@
 ---
 name: compliance-audit-insurance
-description: |
-  Conduct compliance audits for insurance agencies.
-  TRIGGERS - Use when user needs help with compliance-audit-insurance related tasks.
+description: Conduct compliance audits for insurance agencies. TRIGGERS - Use when user needs help with compliance-audit-insurance related tasks.
 category: Insurance
 version: 1.0
 ---

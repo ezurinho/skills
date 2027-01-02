@@ -1,11 +1,6 @@
 ---
 name: contractbeoordeling
-description: >
-  Contractbeoordeling volgens het onderhandelingsplaybook van de organisatie onder
-  Nederlands recht (Burgerlijk Wetboek), markering van afwijkingen en genereren van
-  redline-voorstellen. Gebruik bij het beoordelen van leveranciersovereenkomsten,
-  klantcontracten of andere commerciële overeenkomsten die een clausule-voor-clausule
-  analyse vereisen ten opzichte van standaardposities in de context van Nederlands recht.
+description: Contractbeoordeling volgens het onderhandelingsplaybook van de organisatie onder Nederlands recht (Burgerlijk Wetboek), markering van afwijkingen en genereren van redline-voorstellen. Gebruik bij het beoordelen van leveranciersovereenkomsten, klantcontracten of andere commerciële overeenkomsten die een clausule-voor-clausule analyse vereisen ten opzichte van standaardposities in de context van Nederlands recht.
 ---
 
 # Contractbeoordeling

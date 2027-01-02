@@ -1,8 +1,6 @@
 ---
 name: crop-farming-compliance-checklist
-description: |
-  Check work in farms and fields against the laws, standards and codes that govern a crop farmer and agronomist.
-  TRIGGERS - Use when a crop farmer and agronomist needs a compliance & standards checklist for food companies, markets and land owners in farms and fields.
+description: Check work in farms and fields against the laws, standards and codes that govern a crop farmer and agronomist. TRIGGERS - Use when a crop farmer and agronomist needs a compliance & standards checklist for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

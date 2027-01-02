@@ -1,8 +1,6 @@
 ---
 name: dementia-care-intake-assessment
-description: |
-  Run a structured intake and initial assessment for people living with dementia and their families in care homes, hospitals and homes.
-  TRIGGERS - Use when a dementia care specialist needs a intake & initial assessment for people living with dementia and their families in care homes, hospitals and homes.
+description: Run a structured intake and initial assessment for people living with dementia and their families in care homes, hospitals and homes. TRIGGERS - Use when a dementia care specialist needs a intake & initial assessment for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-stakeholder-presentation
-description: |
-  Present dental hygienist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a dental hygienist needs a stakeholder presentation for patients needing preventive oral care and gum treatment in a dental practice.
+description: Present dental hygienist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a dental hygienist needs a stakeholder presentation for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: data-visualization-story
-description: |
-  Create data visualization stories with narrative.
-  TRIGGERS - Use when user needs help with data-visualization-story related tasks.
+description: Create data visualization stories with narrative. TRIGGERS - Use when user needs help with data-visualization-story related tasks.
 category: Content Creation
 version: 1.0
 ---

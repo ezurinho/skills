@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a dental hygienist in a dental practice.
-  TRIGGERS - Use when a dental hygienist needs a scheduling & workload management for patients needing preventive oral care and gum treatment in a dental practice.
+description: Plan schedules, caseloads and turnaround times for a dental hygienist in a dental practice. TRIGGERS - Use when a dental hygienist needs a scheduling & workload management for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

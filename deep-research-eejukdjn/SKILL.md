@@ -1,5 +1,5 @@
 ---
-name: deep-research
+name: deep-research-eejukdjn
 description: "Deep Research Agent specializes in complex, multi-step research tasks that require planning, decomposition, and long-context reasoning across tools and files by we-crafted.com/agents/deep-research"
 ---
 

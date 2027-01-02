@@ -1,8 +1,6 @@
 ---
 name: crop-farming-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a crop farmer and agronomist meets in farms and fields.
-  TRIGGERS - Use when a crop farmer and agronomist needs a troubleshooting & problem solving for food companies, markets and land owners in farms and fields.
+description: Diagnose and resolve common problems a crop farmer and agronomist meets in farms and fields. TRIGGERS - Use when a crop farmer and agronomist needs a troubleshooting & problem solving for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

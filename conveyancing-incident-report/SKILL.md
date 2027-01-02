@@ -1,8 +1,6 @@
 ---
 name: conveyancing-incident-report
-description: |
-  Respond to, record and learn from incidents involving home buyers, sellers and lenders in a conveyancing firm.
-  TRIGGERS - Use when a conveyancer needs a incident reporting & response for home buyers, sellers and lenders in a conveyancing firm.
+description: Respond to, record and learn from incidents involving home buyers, sellers and lenders in a conveyancing firm. TRIGGERS - Use when a conveyancer needs a incident reporting & response for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

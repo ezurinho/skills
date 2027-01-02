@@ -1,8 +1,6 @@
 ---
 name: counselling-services-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a counsellor and psychotherapist in clinics, schools, workplaces and online.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a scheduling & workload management for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Plan schedules, caseloads and turnaround times for a counsellor and psychotherapist in clinics, schools, workplaces and online. TRIGGERS - Use when a counsellor and psychotherapist needs a scheduling & workload management for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

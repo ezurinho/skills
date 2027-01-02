@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a critical care nurse meets in an intensive care unit.
-  TRIGGERS - Use when a critical care nurse needs a troubleshooting & problem solving for critically ill patients and their families in an intensive care unit.
+description: Diagnose and resolve common problems a critical care nurse meets in an intensive care unit. TRIGGERS - Use when a critical care nurse needs a troubleshooting & problem solving for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

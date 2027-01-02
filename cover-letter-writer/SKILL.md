@@ -1,8 +1,6 @@
 ---
 name: cover-letter-writer
-description: |
-  Write personalized cover letters that connect experience to job requirements.
-  TRIGGERS - Use when user needs help with cover-letter-writer related tasks.
+description: Write personalized cover letters that connect experience to job requirements. TRIGGERS - Use when user needs help with cover-letter-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

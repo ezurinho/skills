@@ -1,14 +1,10 @@
 ---
 name: configuring-auto-scaling-policies
-description: 'Configure use when you need to work with auto-scaling.
+description: "'Configure use when you need to work with auto-scaling. This skill provides auto-scaling configuration with comprehensive guidance and automation. Trigger with phrases like \"configure auto-scaling\", \"set up elastic scaling\", or \"implement scaling\". '"
 
-  This skill provides auto-scaling configuration with comprehensive guidance and automation.
 
-  Trigger with phrases like "configure auto-scaling", "set up elastic scaling",
 
-  or "implement scaling".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.25.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

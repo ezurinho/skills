@@ -1,9 +1,6 @@
 ---
 name: cross-functional-brainstorming
-description: |
-  当用户需要启动AI项目的创意发现阶段，组织跨职能团队寻找AI应用场景时使用。
-  用户在问"我们该做什么AI项目"、"怎么找到AI落地场景"、"brainstorm AI ideas"时激活。
-  不适用于: 组织完全没有AI专业知识（无内外部顾问可用）、问题已明确定义无需创意探索的场景。
+description: "当用户需要启动AI项目的创意发现阶段，组织跨职能团队寻找AI应用场景时使用。 用户在问\"我们该做什么AI项目\"、\"怎么找到AI落地场景\"、\"brainstorm AI ideas\"时激活。 不适用于: 组织完全没有AI专业知识（无内外部顾问可用）、问题已明确定义无需创意探索的场景。"
 ---
 
 ## Source Metadata

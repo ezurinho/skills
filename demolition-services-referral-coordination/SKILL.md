@@ -1,8 +1,6 @@
 ---
 name: demolition-services-referral-coordination
-description: |
-  Refer developers, councils and property owners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a demolition contractor needs a referral & coordination for developers, councils and property owners in demolition sites.
+description: Refer developers, councils and property owners onward and coordinate with other professionals and services. TRIGGERS - Use when a demolition contractor needs a referral & coordination for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

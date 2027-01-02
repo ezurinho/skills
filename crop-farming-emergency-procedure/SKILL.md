@@ -1,8 +1,6 @@
 ---
 name: crop-farming-emergency-procedure
-description: |
-  Respond to emergencies in farms and fields calmly, in role and in the right order.
-  TRIGGERS - Use when a crop farmer and agronomist needs a emergency response procedure for food companies, markets and land owners in farms and fields.
+description: Respond to emergencies in farms and fields calmly, in role and in the right order. TRIGGERS - Use when a crop farmer and agronomist needs a emergency response procedure for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

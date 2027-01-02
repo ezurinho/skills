@@ -1,8 +1,6 @@
 ---
 name: devkit-kotlin-mcp-server-generator
-description: >-
-  Generate a complete Kotlin MCP server project with Clean Architecture, PostgreSQL/Exposed,
-  unit testing JaCoCo ≥40%, KMP support and the official io.modelcontextprotocol:kotlin-sdk library.
+description: Generate a complete Kotlin MCP server project with Clean Architecture, PostgreSQL/Exposed, unit testing JaCoCo ≥40%, KMP support and the official io.modelcontextprotocol:kotlin-sdk library.
 applyTo:
   - "**/*.kt"
   - "**/build.gradle.kts"

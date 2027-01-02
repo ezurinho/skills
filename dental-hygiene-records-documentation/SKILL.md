@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients needing preventive oral care and gum treatment.
-  TRIGGERS - Use when a dental hygienist needs a records & documentation for patients needing preventive oral care and gum treatment in a dental practice.
+description: Create and maintain accurate, auditable records for work with patients needing preventive oral care and gum treatment. TRIGGERS - Use when a dental hygienist needs a records & documentation for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

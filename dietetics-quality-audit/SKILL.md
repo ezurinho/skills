@@ -1,8 +1,6 @@
 ---
 name: dietetics-quality-audit
-description: |
-  Audit the quality of dietitian work in hospital wards, clinics and community settings and drive measurable improvement.
-  TRIGGERS - Use when a dietitian needs a quality audit for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Audit the quality of dietitian work in hospital wards, clinics and community settings and drive measurable improvement. TRIGGERS - Use when a dietitian needs a quality audit for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: data-catalog-design
-description: |
-  Design data catalogs with metadata management.
-  TRIGGERS - Use when user needs help with data-catalog-design related tasks.
+description: Design data catalogs with metadata management. TRIGGERS - Use when user needs help with data-catalog-design related tasks.
 category: Data & Analytics
 version: 1.0
 ---

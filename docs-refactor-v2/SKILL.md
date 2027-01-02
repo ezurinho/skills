@@ -1,7 +1,6 @@
 ---
 name: docs-refactor-v2
-description: Refactor an existing OpenClaw docs page with source-audited preservation,
-  restructuring, and verification.
+description: Refactor an existing OpenClaw docs page with source-audited preservation, restructuring, and verification.
 dependencies:
 - docs-audit-v2
 - docy

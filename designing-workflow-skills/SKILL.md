@@ -1,12 +1,6 @@
 ---
 name: designing-workflow-skills
-description: >-
-  Guides the design and structuring of workflow-based Claude Code skills
-  with multi-step phases, decision trees, subagent delegation, and
-  progressive disclosure. Use when creating skills that involve
-  sequential pipelines, routing patterns, safety gates, task tracking,
-  phased execution, or any multi-step workflow. Also applies when
-  reviewing or refactoring existing workflow skills for quality.
+description: Guides the design and structuring of workflow-based Claude Code skills with multi-step phases, decision trees, subagent delegation, and progressive disclosure. Use when creating skills that involve sequential pipelines, routing patterns, safety gates, task tracking, phased execution, or any multi-step workflow. Also applies when reviewing or refactoring existing workflow skills for quality.
 allowed-tools: Read Glob Grep TodoRead TodoWrite
 ---
 

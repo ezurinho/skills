@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-compliance-checklist
-description: |
-  Check work in homes, day services and community settings against the laws, standards and codes that govern a disability support worker.
-  TRIGGERS - Use when a disability support worker needs a compliance & standards checklist for people with disabilities and their families in homes, day services and community settings.
+description: Check work in homes, day services and community settings against the laws, standards and codes that govern a disability support worker. TRIGGERS - Use when a disability support worker needs a compliance & standards checklist for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

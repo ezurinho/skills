@@ -1,8 +1,6 @@
 ---
 name: customer-satisfaction-auto
-description: |
-  Create customer satisfaction surveys for auto service.
-  TRIGGERS - Use when user needs help with customer-satisfaction-auto related tasks.
+description: Create customer satisfaction surveys for auto service. TRIGGERS - Use when user needs help with customer-satisfaction-auto related tasks.
 category: Automotive
 version: 1.0
 ---

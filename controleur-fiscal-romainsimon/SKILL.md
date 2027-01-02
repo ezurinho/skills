@@ -1,16 +1,12 @@
 ---
 name: controleur-fiscal-romainsimon
 title: Simulation de Contrôle Fiscal DGFIP
-description: 'Inspecteur des finances publiques IA. Simule un contrôle fiscal DGFIP complet sur les comptes d''une
-
-  entreprise française (SASU, EURL, SAS, SARL). Analyse le FEC, la liasse fiscale, les charges déduites,
-
-  le compte courant d''associé, la TVA, l''IS selon 8 axes de vérification. Identifie les chefs de
-
-  redressement potentiels avec montants, base légale et niveaux de risque.
+description: "'Inspecteur des finances publiques IA. Simule un contrôle fiscal DGFIP complet sur les comptes d''une entreprise française (SASU, EURL, SAS, SARL). Analyse le FEC, la liasse fiscale, les charges déduites, le compte courant d''associé, la TVA, l''IS selon 8 axes de vérification. Identifie les chefs de redressement potentiels avec montants, base légale et niveaux de risque. Triggers: contrôle fiscal, redressement, vérification comptabilité, DGFIP, FEC, déductibilité, audit fiscal, tax audit'"
 
 
-  Triggers: contrôle fiscal, redressement, vérification comptabilité, DGFIP, FEC, déductibilité, audit fiscal, tax audit'
+
+
+
 author: romainsimon
 author_url: https://github.com/romainsimon/paperasse/tree/master/controleur-fiscal
 license: MIT

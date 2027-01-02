@@ -1,8 +1,6 @@
 ---
 name: design-build-proposal
-description: |
-  Write design-build proposals.
-  TRIGGERS - Use when user needs help with design-build-proposal related tasks.
+description: Write design-build proposals. TRIGGERS - Use when user needs help with design-build-proposal related tasks.
 category: Construction
 version: 1.0
 ---

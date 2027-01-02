@@ -1,5 +1,5 @@
 ---
-name: LEG-082-discovery-request-drafter
+name: discovery-request-drafter
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

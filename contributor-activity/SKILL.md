@@ -1,4 +1,5 @@
 ---
+name: contributor-activity
 description: Contributor activity over time — commits and added/deleted/net code lines per contributor, bucketed into custom time periods (n-week sprints with a start date, calendar months, quarters, or years). Produces structured TSV/JSON ready for charting plus a compact interpretation. Use for "who committed how much when", velocity trends, sprint retrospectives, and activity charts.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: crane-operations-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising crane operator.
-  TRIGGERS - Use when a crane operator needs a continuing professional development plan for construction and industrial clients in construction and industrial sites.
+description: Plan and evidence continuing professional development for a practising crane operator. TRIGGERS - Use when a crane operator needs a continuing professional development plan for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

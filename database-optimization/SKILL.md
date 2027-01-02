@@ -1,8 +1,6 @@
 ---
 name: database-optimization
-description: |
-  Optimize database performance with indexing and queries.
-  TRIGGERS - Use when user needs help with database-optimization related tasks.
+description: Optimize database performance with indexing and queries. TRIGGERS - Use when user needs help with database-optimization related tasks.
 category: Development
 version: 1.0
 ---

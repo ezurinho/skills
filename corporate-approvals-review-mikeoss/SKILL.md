@@ -1,5 +1,5 @@
 ---
-name: "corporate-approvals-review"
+name: corporate-approvals-review-mikeoss
 description: "Review transaction documents, resolutions, authority materials, and corporate records to assess whether the relevant company approvals appear complete and internally consistent."
 license: "CC-BY-4.0"
 metadata:

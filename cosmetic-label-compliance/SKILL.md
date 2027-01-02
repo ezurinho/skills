@@ -1,8 +1,6 @@
 ---
 name: cosmetic-label-compliance
-description: |
-  Create cosmetic labeling compliance checklists.
-  TRIGGERS - Use when user needs help with cosmetic-label-compliance related tasks.
+description: Create cosmetic labeling compliance checklists. TRIGGERS - Use when user needs help with cosmetic-label-compliance related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

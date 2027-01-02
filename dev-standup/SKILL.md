@@ -1,14 +1,6 @@
 ---
 name: dev-standup
-description: >-
-  Interactive "where was I" briefing at session start: pulls in-flight Linear issues, scans git
-  worktrees, then delivers a prioritized, descriptive briefing as an interactive HTML dashboard
-  (dependency graph, human-vs-agent action queues, per-issue narrative cards, text-selection
-  comments) plus an optional spoken briefing with voice Q&A. Two modes: all-issues standup, or a
-  deep-dive on one issue/worktree. Use when the user asks where things stand, what to work on,
-  says "standup", asks to be briefed on a specific issue or worktree ("brief me on DEV-63",
-  "幫我 standup", "語音跟我報告"), or returns to a project after time away — instead of
-  re-deriving state from git archaeology.
+description: "Interactive \"where was I\" briefing at session start: pulls in-flight Linear issues, scans git worktrees, then delivers a prioritized, descriptive briefing as an interactive HTML dashboard (dependency graph, human-vs-agent action queues, per-issue narrative cards, text-selection comments) plus an optional spoken briefing with voice Q&A. Two modes: all-issues standup, or a deep-dive on one issue/worktree. Use when the user asks where things stand, what to work on, says \"standup\", asks to be briefed on a specific issue or worktree (\"brief me on DEV-63\", \"幫我 standup\", \"語音跟我報告\"), or returns to a project after time away — instead of re-deriving state from git archaeology."
 ---
 
 # Dev Standup

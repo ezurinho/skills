@@ -1,8 +1,6 @@
 ---
 name: crowdfunding-strategy
-description: |
-  Design crowdfunding campaign strategies.
-  TRIGGERS - Use when user needs help with crowdfunding-strategy related tasks.
+description: Design crowdfunding campaign strategies. TRIGGERS - Use when user needs help with crowdfunding-strategy related tasks.
 category: Finance
 version: 1.0
 ---

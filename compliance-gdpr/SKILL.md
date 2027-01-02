@@ -1,10 +1,6 @@
 ---
 name: compliance-gdpr
-description: >-
-  Prepare EU GDPR processing reviews. Use for EU GDPR territorial scope, processor
-  reuse, lawful basis and international transfers to produce a purpose register and
-  rights, DPIA and transfer decision record. Do not use for UK-only legal advice or
-  implementing deletion systems.
+description: Prepare EU GDPR processing reviews. Use for EU GDPR territorial scope, processor reuse, lawful basis and international transfers to produce a purpose register and rights, DPIA and transfer decision record. Do not use for UK-only legal advice or implementing deletion systems.
 license: MIT
 ---
 

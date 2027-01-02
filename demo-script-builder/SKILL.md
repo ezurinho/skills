@@ -1,5 +1,5 @@
 ---
-name: MAR-064-demo-script-builder
+name: demo-script-builder
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

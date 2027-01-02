@@ -1,8 +1,6 @@
 ---
 name: dementia-care-client-explanation
-description: |
-  Explain complex dementia care specialist matters to people living with dementia and their families in plain, honest language.
-  TRIGGERS - Use when a dementia care specialist needs a client explanation & communication guide for people living with dementia and their families in care homes, hospitals and homes.
+description: Explain complex dementia care specialist matters to people living with dementia and their families in plain, honest language. TRIGGERS - Use when a dementia care specialist needs a client explanation & communication guide for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

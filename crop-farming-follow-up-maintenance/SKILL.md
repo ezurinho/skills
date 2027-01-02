@@ -1,8 +1,6 @@
 ---
 name: crop-farming-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for food companies, markets and land owners are checked and sustained.
-  TRIGGERS - Use when a crop farmer and agronomist needs a follow-up & maintenance schedule for food companies, markets and land owners in farms and fields.
+description: Plan follow-up and maintenance so gains for food companies, markets and land owners are checked and sustained. TRIGGERS - Use when a crop farmer and agronomist needs a follow-up & maintenance schedule for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

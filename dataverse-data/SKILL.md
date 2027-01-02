@@ -1,15 +1,6 @@
 ---
 name: dataverse-data
-description: >
-  Record-level writes to Microsoft Dataverse tables with the Python SDK, the dataverse CLI, or MCP tools:
-  create, update, delete, upsert with alternate keys, bulk CreateMultiple/UpsertMultiple,
-  CSV import, multi-table foreign-key loads, DataFrame write-back, and schema-driven sample data.
-  USE FOR: create Dataverse record, update record, delete record, upsert, alternate key upsert,
-  bulk import, CSV import, CreateMultiple, UpsertMultiple, @odata.bind lookup, associate records,
-  file column upload, seed data, generate sample data, multi-table import with FK dependencies.
-  DO NOT USE FOR: reading or analyzing records (use dataverse-query),
-  tables, columns, relationships, alternate key definitions, forms, views (use dataverse-metadata),
-  solution export or deployment (use dataverse-solution).
+description: "Record-level writes to Microsoft Dataverse tables with the Python SDK, the dataverse CLI, or MCP tools: create, update, delete, upsert with alternate keys, bulk CreateMultiple/UpsertMultiple, CSV import, multi-table foreign-key loads, DataFrame write-back, and schema-driven sample data. USE FOR: create Dataverse record, update record, delete record, upsert, alternate key upsert, bulk import, CSV import, CreateMultiple, UpsertMultiple, @odata.bind lookup, associate records, file column upload, seed data, generate sample data, multi-table import with FK dependencies. DO NOT USE FOR: reading or analyzing records (use dataverse-query), tables, columns, relationships, alternate key definitions, forms, views (use dataverse-metadata), solution export or deployment (use dataverse-solution)."
 ---
 
 # Dataverse Data Writes

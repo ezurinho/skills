@@ -1,15 +1,8 @@
 ---
 name: compliance-advisor
-description: |
-  コンプライアンス・内部統制支援の専門スキル。J-SOX/SOX対応、リスクコントロールマトリクス（RCM）作成、
-  内部監査計画策定をサポート。内部統制の整備・運用評価から監査対応まで一貫した支援を提供。
-  日英両言語のテンプレートを提供し、グローバル企業にも対応。COSO内部統制フレームワーク（2013年版）に準拠。
+description: "コンプライアンス・内部統制支援の専門スキル。J-SOX/SOX対応、リスクコントロールマトリクス（RCM）作成、 内部監査計画策定をサポート。内部統制の整備・運用評価から監査対応まで一貫した支援を提供。 日英両言語のテンプレートを提供し、グローバル企業にも対応。COSO内部統制フレームワーク（2013年版）に準拠。 Use when: creating J-SOX/SOX compliance documentation, building risk control matrices, planning internal audits, or assessing internal control effectiveness. Triggers: \"J-SOX\", \"SOX\", \"内部統制\", \"コンプライアンス\", \"RCM\", \"リスクコントロールマトリクス\", \"内部監査\", \"compliance\", \"internal control\", \"internal audit\", \"risk assessment\", \"COSO\""
 
-  Use when: creating J-SOX/SOX compliance documentation, building risk control matrices,
-  planning internal audits, or assessing internal control effectiveness.
 
-  Triggers: "J-SOX", "SOX", "内部統制", "コンプライアンス", "RCM", "リスクコントロールマトリクス",
-  "内部監査", "compliance", "internal control", "internal audit", "risk assessment", "COSO"
 ---
 
 # Compliance Advisor

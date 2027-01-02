@@ -1,8 +1,6 @@
 ---
 name: counselling-services-compliance-checklist
-description: |
-  Check work in clinics, schools, workplaces and online against the laws, standards and codes that govern a counsellor and psychotherapist.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a compliance & standards checklist for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Check work in clinics, schools, workplaces and online against the laws, standards and codes that govern a counsellor and psychotherapist. TRIGGERS - Use when a counsellor and psychotherapist needs a compliance & standards checklist for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

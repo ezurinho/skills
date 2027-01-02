@@ -1,8 +1,6 @@
 ---
 name: crypto-regulatory-strategy
-description: |
-  Design crypto regulatory strategies.
-  TRIGGERS - Use when user needs help with crypto-regulatory-strategy related tasks.
+description: Design crypto regulatory strategies. TRIGGERS - Use when user needs help with crypto-regulatory-strategy related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

@@ -1,23 +1,6 @@
 ---
 name: dirsal-llm-coding-council
-description: >-
-  Run a code or systems decision through one strict LLM council. A working
-  team drafts the plan. A decision ledger lists every real option, the
-  mistake that kills it, and the bugs it carries. Six seats then answer
-  and peer-review anonymously. The chairman picks only after every option
-  is disposed. Seats are The User, Contrarian, First Principles,
-  Expansionist, Outsider, and Executor. Team is router, researcher,
-  architect, assessor, planner, implementer, test-designer, reviewer,
-  red-team, and shipper. Installs into Claude, Codex, Gemini, Antigravity,
-  and Cursor. Native independent seats use Claude, Codex, and Antigravity
-  with Gemini; no automatic API fallback. Use when the user says
-  "coding council", "council this code", "council this change", "council
-  this design", "council this architecture", "council this system",
-  "council this API", "war room this design", or "pressure-test this
-  change", or brings a real tradeoff about architecture, implementation,
-  a production change, a schema, an API, or the security of a system.
-  Skip product bets, pricing, hiring, copy, pivots, factual lookups,
-  one-line fixes, and creation tasks.
+description: Run a code or systems decision through one strict LLM council. A working team drafts the plan. A decision ledger lists every real option, the mistake that kills it, and the bugs it carries. Six seats then answer and peer-review anonymously. The chairman picks only after every option is disposed. Seats are The User, Contrarian, First Principles, Expansionist, Outsider, and Executor. Team is router, researcher, architect, assessor, planner, implementer, test-designer, reviewer, red-team, and shipper. Installs into Claude, Codex, Gemini, Antigravity, and Cursor. Native independent seats use Claude, Codex, and Antigravity with Gemini; no automatic API fallback. Use when the user says "coding council", "council this code", "council this change", "council this design", "council this architecture", "council this system", "council this API", "war room this design", or "pressure-test this change", or brings a real tradeoff about architecture, implementation, a production change, a schema, an API, or the security of a system. Skip product bets, pricing, hiring, copy, pivots, factual lookups, one-line fixes, and creation tasks.
 ---
 
 # LLM Coding Council

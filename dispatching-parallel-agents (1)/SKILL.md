@@ -1,5 +1,5 @@
 ---
-name: dispatching-parallel-agents
+name: dispatching-parallel-agents (1)
 description: Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies
 ---
 

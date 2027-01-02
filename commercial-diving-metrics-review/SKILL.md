@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a commercial diver.
-  TRIGGERS - Use when a commercial diver needs a metrics & outcomes review for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Track, interpret and act on the outcome metrics that matter for a commercial diver. TRIGGERS - Use when a commercial diver needs a metrics & outcomes review for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

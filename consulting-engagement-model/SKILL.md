@@ -1,8 +1,6 @@
 ---
 name: consulting-engagement-model
-description: |
-  Design consulting engagement models.
-  TRIGGERS - Use when user needs help with consulting-engagement-model related tasks.
+description: Design consulting engagement models. TRIGGERS - Use when user needs help with consulting-engagement-model related tasks.
 category: Consulting
 version: 1.0
 ---

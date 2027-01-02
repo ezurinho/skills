@@ -1,8 +1,6 @@
 ---
 name: cycle-count-plan
-description: |
-  Plan cycle counting programs for accuracy.
-  TRIGGERS - Use when user needs help with cycle-count-plan related tasks.
+description: Plan cycle counting programs for accuracy. TRIGGERS - Use when user needs help with cycle-count-plan related tasks.
 category: Manufacturing
 version: 1.0
 ---

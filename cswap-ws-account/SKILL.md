@@ -1,5 +1,5 @@
 ---
-name: bingx-coinm-ws-account
+name: cswap-ws-account
 description: Subscribe to BingX Coin-M (inverse/coin-margined) perpetual futures WebSocket account data streams including balance updates, position changes, order updates, and account config changes. Also manages Listen Key lifecycle (generate, extend, delete). Use when the user asks about real-time Coin-M account updates, live coin-margined order status, streaming inverse futures position changes, or WebSocket account subscriptions for coin-margined perpetual futures.
 ---
 

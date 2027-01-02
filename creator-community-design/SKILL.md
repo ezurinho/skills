@@ -1,8 +1,6 @@
 ---
 name: creator-community-design
-description: |
-  Design creator communities.
-  TRIGGERS - Use when user needs help with creator-community-design related tasks.
+description: Design creator communities. TRIGGERS - Use when user needs help with creator-community-design related tasks.
 category: Creator Economy
 version: 1.0
 ---

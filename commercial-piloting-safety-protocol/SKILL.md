@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-safety-protocol
-description: |
-  Work safely in cockpits and flight operations: a practical safety protocol for a commercial pilot and airlines, passengers and cargo customers.
-  TRIGGERS - Use when a commercial pilot needs a safety protocol for airlines, passengers and cargo customers in cockpits and flight operations.
+description: "Work safely in cockpits and flight operations: a practical safety protocol for a commercial pilot and airlines, passengers and cargo customers. TRIGGERS - Use when a commercial pilot needs a safety protocol for airlines, passengers and cargo customers in cockpits and flight operations."
 category: Commercial Piloting
 license: MIT
 version: 1.0

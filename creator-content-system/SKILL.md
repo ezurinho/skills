@@ -1,8 +1,6 @@
 ---
 name: creator-content-system
-description: |
-  Design content production systems.
-  TRIGGERS - Use when user needs help with creator-content-system related tasks.
+description: Design content production systems. TRIGGERS - Use when user needs help with creator-content-system related tasks.
 category: Creator Economy
 version: 1.0
 ---

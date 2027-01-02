@@ -1,7 +1,15 @@
 ---
 name: customer-journey-mapper
 description: Maps the full customer journey from first touch to advocacy. Generates a comprehensive customer-journey.md with all stages, touchpoints, emotions, pain points, opportunities, Mermaid diagrams, and metrics. Use when mapping customer experience, designing onboarding flows, identifying churn risks, or optimizing conversion funnels.
-tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch
+tools:
+- Read
+- Write
+- Edit
+- Glob
+- Grep
+- Bash
+- WebSearch
+- WebFetch
 model: inherit
 ---
 

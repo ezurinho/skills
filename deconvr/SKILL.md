@@ -1,5 +1,5 @@
 ---
-name: bioconductor-deconvr
+name: deconvr
 description: This package provides a collection of functions designed for analyzing deconvolution of the bulk sample(s) using an atlas of reference omic signature profiles and a user-selected model. Users are given the option to create or extend a reference atlas and,also simulate the desired size of the bulk signature profile of the reference cell types.The package includes the cell-type-specific methylation atlas and, Illumina Epic B5 probe ids that can be used in deconvolution. Additionally,we included BS
 when_to_use: Use when: This package provides a collection of functions designed for analyzing deconvolution of the bulk sample(s) using an atla; output.lines=10 using findSignatures; output.lines=10 using BSmeth2Probe, deconvolute; output.lines=10 using simulateCellMix, findSignatures; output.lines=10 using simulateCellMix, findSignatures; Single-cell RNA-seq analysis (deconvR). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

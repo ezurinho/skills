@@ -1,8 +1,6 @@
 ---
 name: deep-work-system
-description: |
-  Design deep work systems for focus.
-  TRIGGERS - Use when user needs help with deep-work-system related tasks.
+description: Design deep work systems for focus. TRIGGERS - Use when user needs help with deep-work-system related tasks.
 category: Personal Development
 version: 1.0
 ---

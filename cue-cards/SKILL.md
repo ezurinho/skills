@@ -1,13 +1,6 @@
 ---
 name: cue-cards
-description: >
-  Generate spaced-repetition cue cards from a personal wiki page (source, concept,
-  entity or derived material). Cards test reasoning (why something holds, how a
-  mechanism runs, how two ideas differ, what breaks) in preference to bare definitions.
-  They are written once in Obsidian Spaced Repetition format and exported to an
-  Anki-importable TSV, so they work in either tool. Use when the user says "make cue
-  cards", "generate flashcards", "quiz me on", "revision cards for", "export to anki",
-  "turn this page into cards", or otherwise wants flashcards from wiki content.
+description: Generate spaced-repetition cue cards from a personal wiki page (source, concept, entity or derived material). Cards test reasoning (why something holds, how a mechanism runs, how two ideas differ, what breaks) in preference to bare definitions. They are written once in Obsidian Spaced Repetition format and exported to an Anki-importable TSV, so they work in either tool. Use when the user says "make cue cards", "generate flashcards", "quiz me on", "revision cards for", "export to anki", "turn this page into cards", or otherwise wants flashcards from wiki content.
 ---
 
 # Cue Card Generator

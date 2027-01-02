@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in customs offices and freight operations.
-  TRIGGERS - Use when a customs broker needs a supplies & procurement for importers and exporters in customs offices and freight operations.
+description: Specify, source and manage the supplies and materials used in customs offices and freight operations. TRIGGERS - Use when a customs broker needs a supplies & procurement for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

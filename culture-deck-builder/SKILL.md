@@ -1,8 +1,6 @@
 ---
 name: culture-deck-builder
-description: |
-  Build startup culture decks.
-  TRIGGERS - Use when user needs help with culture-deck-builder related tasks.
+description: Build startup culture decks. TRIGGERS - Use when user needs help with culture-deck-builder related tasks.
 category: Startup
 version: 1.0
 ---

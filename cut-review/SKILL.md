@@ -1,7 +1,6 @@
 ---
 name: cut-review
-description: |
-  AI 审片工作流：用成片抽帧、可选的音频试听与导出 QA，对当前时间线做有证据的审片，并把可执行修改落成编辑操作。Use when the user asks to 审片 / review the cut / check the edit / 成片质检 / QA the video / 交付前检查, or wants a second pass over a finished or nearly finished timeline with captions, motion graphics, transitions, colour or audio. Uses view_timeline_frames, view_asset_frames, listen_media, transcript/caption reads and verify_export.
+description: AI 审片工作流：用成片抽帧、可选的音频试听与导出 QA，对当前时间线做有证据的审片，并把可执行修改落成编辑操作。Use when the user asks to 审片 / review the cut / check the edit / 成片质检 / QA the video / 交付前检查, or wants a second pass over a finished or nearly finished timeline with captions, motion graphics, transitions, colour or audio. Uses view_timeline_frames, view_asset_frames, listen_media, transcript/caption reads and verify_export.
 user-invocable: true
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: coworking-marketing-plan
-description: |
-  Market coworking spaces.
-  TRIGGERS - Use when user needs help with coworking-marketing-plan related tasks.
+description: Market coworking spaces. TRIGGERS - Use when user needs help with coworking-marketing-plan related tasks.
 category: Coworking
 version: 1.0
 ---

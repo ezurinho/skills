@@ -1,8 +1,6 @@
 ---
 name: data-incident-response
-description: |
-  Design data incident response.
-  TRIGGERS - Use when user needs help with data-incident-response related tasks.
+description: Design data incident response. TRIGGERS - Use when user needs help with data-incident-response related tasks.
 category: Data & Analytics
 version: 1.0
 ---

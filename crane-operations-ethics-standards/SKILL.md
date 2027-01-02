@@ -1,8 +1,6 @@
 ---
 name: crane-operations-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a crane operator.
-  TRIGGERS - Use when a crane operator needs a ethics & professional standards for construction and industrial clients in construction and industrial sites.
+description: Apply the ethical codes and professional standards that govern a crane operator. TRIGGERS - Use when a crane operator needs a ethics & professional standards for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

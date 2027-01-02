@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients needing preventive oral care and gum treatment are checked and sustained.
-  TRIGGERS - Use when a dental hygienist needs a follow-up & maintenance schedule for patients needing preventive oral care and gum treatment in a dental practice.
+description: Plan follow-up and maintenance so gains for patients needing preventive oral care and gum treatment are checked and sustained. TRIGGERS - Use when a dental hygienist needs a follow-up & maintenance schedule for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

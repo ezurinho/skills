@@ -1,10 +1,6 @@
 ---
-name: econometric-diagnostics
-description: >
-  Residual diagnostics and model adequacy checks for VAR/BVAR models. Use when the
-  orchestrator reaches the diagnostics step of Stage 4 (estimation), whose results
-  feed the Stage 5 sensibility check, or when the user asks to check residuals,
-  test for autocorrelation, heteroskedasticity, normality, or structural breaks.
+name: diagnostics
+description: Residual diagnostics and model adequacy checks for VAR/BVAR models. Use when the orchestrator reaches the diagnostics step of Stage 4 (estimation), whose results feed the Stage 5 sensibility check, or when the user asks to check residuals, test for autocorrelation, heteroskedasticity, normality, or structural breaks.
 ---
 
 # Econometric diagnostics

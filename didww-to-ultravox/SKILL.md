@@ -1,12 +1,6 @@
 ---
 name: didww-to-ultravox
-description: >
-  Connect a DIDWW phone number to an Ultravox Realtime voice agent over
-  SIP. Use whenever the user wants an Ultravox agent on a real phone
-  number via DIDWW, mentions pairing DIDWW with Ultravox, an account SIP
-  domain, agent_ addresses, allowedCidrRanges, or debugging calls between
-  the two. Covers the address-based routing model that makes Ultravox
-  different from every number-import platform.
+description: Connect a DIDWW phone number to an Ultravox Realtime voice agent over SIP. Use whenever the user wants an Ultravox agent on a real phone number via DIDWW, mentions pairing DIDWW with Ultravox, an account SIP domain, agent_ addresses, allowedCidrRanges, or debugging calls between the two. Covers the address-based routing model that makes Ultravox different from every number-import platform.
 ---
 
 # DIDWW to Ultravox

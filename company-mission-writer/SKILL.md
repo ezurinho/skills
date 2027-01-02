@@ -1,8 +1,6 @@
 ---
 name: company-mission-writer
-description: |
-  Craft company mission and vision statements that inspire and differentiate.
-  TRIGGERS - Use when user needs help with company-mission-writer related tasks.
+description: Craft company mission and vision statements that inspire and differentiate. TRIGGERS - Use when user needs help with company-mission-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

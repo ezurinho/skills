@@ -1,8 +1,6 @@
 ---
 name: content-freelancer-management
-description: |
-  Manage content freelancers.
-  TRIGGERS - Use when user needs help with content-freelancer-management related tasks.
+description: Manage content freelancers. TRIGGERS - Use when user needs help with content-freelancer-management related tasks.
 category: Content Creation
 version: 1.0
 ---

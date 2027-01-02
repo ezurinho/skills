@@ -1,8 +1,6 @@
 ---
 name: devkit-git-workflow
-description: >
-  End-to-end git workflow for feature delivery: create branch from updated develop,
-  make atomic commits, run quality gates, push safely and prepare MR/PR.
+description: "End-to-end git workflow for feature delivery: create branch from updated develop, make atomic commits, run quality gates, push safely and prepare MR/PR."
 triggers:
   - "create feature branch"
   - "prepare commit and push"

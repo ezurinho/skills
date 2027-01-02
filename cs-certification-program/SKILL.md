@@ -1,8 +1,6 @@
 ---
 name: cs-certification-program
-description: |
-  Design customer certification programs.
-  TRIGGERS - Use when user needs help with cs-certification-program related tasks.
+description: Design customer certification programs. TRIGGERS - Use when user needs help with cs-certification-program related tasks.
 category: Customer Success
 version: 1.0
 ---

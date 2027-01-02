@@ -1,8 +1,6 @@
 ---
 name: counselling-services-referral-coordination
-description: |
-  Refer individuals seeking psychological support onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a referral & coordination for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Refer individuals seeking psychological support onward and coordinate with other professionals and services. TRIGGERS - Use when a counsellor and psychotherapist needs a referral & coordination for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

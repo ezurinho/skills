@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-emergency-procedure
-description: |
-  Respond to emergencies in bank offices and client sites calmly, in role and in the right order.
-  TRIGGERS - Use when a corporate relationship manager needs a emergency response procedure for companies and institutions in bank offices and client sites.
+description: Respond to emergencies in bank offices and client sites calmly, in role and in the right order. TRIGGERS - Use when a corporate relationship manager needs a emergency response procedure for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-progress-review
-description: |
-  Review progress for patients needing preventive oral care and gum treatment against their plan and adjust it with evidence.
-  TRIGGERS - Use when a dental hygienist needs a progress review & adjustment for patients needing preventive oral care and gum treatment in a dental practice.
+description: Review progress for patients needing preventive oral care and gum treatment against their plan and adjust it with evidence. TRIGGERS - Use when a dental hygienist needs a progress review & adjustment for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

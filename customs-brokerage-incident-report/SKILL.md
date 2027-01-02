@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-incident-report
-description: |
-  Respond to, record and learn from incidents involving importers and exporters in customs offices and freight operations.
-  TRIGGERS - Use when a customs broker needs a incident reporting & response for importers and exporters in customs offices and freight operations.
+description: Respond to, record and learn from incidents involving importers and exporters in customs offices and freight operations. TRIGGERS - Use when a customs broker needs a incident reporting & response for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-client-explanation
-description: |
-  Explain complex critical care nurse matters to critically ill patients and their families in plain, honest language.
-  TRIGGERS - Use when a critical care nurse needs a client explanation & communication guide for critically ill patients and their families in an intensive care unit.
+description: Explain complex critical care nurse matters to critically ill patients and their families in plain, honest language. TRIGGERS - Use when a critical care nurse needs a client explanation & communication guide for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

@@ -1,11 +1,7 @@
 ---
 name: couchbase
 version: 1.0.0
-description: >
-  Couchbase distributed document database reference. Covers
-  N1QL (SQL++ for JSON) queries, joins, array operations,
-  indexes, key-value sub-millisecond operations, sub-document
-  mutations, atomic counters, and SDK patterns.
+description: Couchbase distributed document database reference. Covers N1QL (SQL++ for JSON) queries, joins, array operations, indexes, key-value sub-millisecond operations, sub-document mutations, atomic counters, and SDK patterns.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

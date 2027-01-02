@@ -1,9 +1,6 @@
 ---
 name: dart-matcher-best-practices
-description: |-
-  Best practices for using `expect` and `package:matcher`.
-  Focuses on readable assertions, proper matcher selection, and avoiding
-  common pitfalls.
+description: Best practices for using `expect` and `package:matcher`. Focuses on readable assertions, proper matcher selection, and avoiding common pitfalls.
 license: Apache-2.0
 key_features:
   - Package matcher assertions

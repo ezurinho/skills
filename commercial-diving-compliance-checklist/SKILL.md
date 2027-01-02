@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-compliance-checklist
-description: |
-  Check work in underwater work sites and support vessels against the laws, standards and codes that govern a commercial diver.
-  TRIGGERS - Use when a commercial diver needs a compliance & standards checklist for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Check work in underwater work sites and support vessels against the laws, standards and codes that govern a commercial diver. TRIGGERS - Use when a commercial diver needs a compliance & standards checklist for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

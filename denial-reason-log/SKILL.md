@@ -1,8 +1,6 @@
 ---
 name: denial-reason-log
-description: >-
-  Turns denial letters the user pastes into a structured reason log. Use when
-  the user asks to organize claim denials before rework.
+description: Turns denial letters the user pastes into a structured reason log. Use when the user asks to organize claim denials before rework.
 license: Apache-2.0
 metadata:
   category: healthcare-ops

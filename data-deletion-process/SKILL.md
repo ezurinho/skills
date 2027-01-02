@@ -1,8 +1,6 @@
 ---
 name: data-deletion-process
-description: |
-  Design data deletion and right-to-forget processes.
-  TRIGGERS - Use when user needs help with data-deletion-process related tasks.
+description: Design data deletion and right-to-forget processes. TRIGGERS - Use when user needs help with data-deletion-process related tasks.
 category: Data & Analytics
 version: 1.0
 ---

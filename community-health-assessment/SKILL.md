@@ -1,8 +1,6 @@
 ---
 name: community-health-assessment
-description: |
-  Conduct community health needs assessments.
-  TRIGGERS - Use when user needs help with community-health-assessment related tasks.
+description: Conduct community health needs assessments. TRIGGERS - Use when user needs help with community-health-assessment related tasks.
 category: Healthcare
 version: 1.0
 ---

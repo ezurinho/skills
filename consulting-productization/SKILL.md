@@ -1,8 +1,6 @@
 ---
 name: consulting-productization
-description: |
-  Productize consulting services.
-  TRIGGERS - Use when user needs help with consulting-productization related tasks.
+description: Productize consulting services. TRIGGERS - Use when user needs help with consulting-productization related tasks.
 category: Consulting
 version: 1.0
 ---

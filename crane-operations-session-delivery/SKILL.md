@@ -1,8 +1,6 @@
 ---
 name: crane-operations-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for construction and industrial clients in construction and industrial sites.
-  TRIGGERS - Use when a crane operator needs a session delivery guide for construction and industrial clients in construction and industrial sites.
+description: Prepare for and deliver a professional session or appointment for construction and industrial clients in construction and industrial sites. TRIGGERS - Use when a crane operator needs a session delivery guide for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

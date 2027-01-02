@@ -1,8 +1,6 @@
 ---
 name: cron-job-planner
-description: |
-  Plan scheduled jobs with timing, dependencies, and monitoring.
-  TRIGGERS - Use when user needs help with cron-job-planner related tasks.
+description: Plan scheduled jobs with timing, dependencies, and monitoring. TRIGGERS - Use when user needs help with cron-job-planner related tasks.
 category: AI & Automation
 version: 1.0
 ---

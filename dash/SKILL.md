@@ -1,13 +1,6 @@
 ---
 name: dash
-description: >-
-  Use when building, reviewing, or debugging Plotly Dash apps: laying out pages with
-  dash.html/dash.dcc, wiring callbacks (Input/Output/State, chained callbacks, pattern-matching
-  ALL/MATCH, duplicate outputs), sharing data safely between callbacks, structuring multi-page
-  apps with Dash Pages, or diagnosing slow, stuck, or inconsistent callback behaviour. Produces a
-  stateless callback graph, a data-sharing strategy appropriate to payload size and concurrency,
-  and a test/deployment plan. Dash app development only, not general Plotly chart authoring or
-  non-Dash web frameworks.
+description: "Use when building, reviewing, or debugging Plotly Dash apps: laying out pages with dash.html/dash.dcc, wiring callbacks (Input/Output/State, chained callbacks, pattern-matching ALL/MATCH, duplicate outputs), sharing data safely between callbacks, structuring multi-page apps with Dash Pages, or diagnosing slow, stuck, or inconsistent callback behaviour. Produces a stateless callback graph, a data-sharing strategy appropriate to payload size and concurrency, and a test/deployment plan. Dash app development only, not general Plotly chart authoring or non-Dash web frameworks."
 compatibility: Supports Dash 2.9 through 4.x; the bundled example is verified on Dash 4.4.1. Version-gate features added after 2.9 as noted in the references.
 metadata:
   skill-author: 'Marie-Lynne Block'

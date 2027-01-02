@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-client-explanation
-description: |
-  Explain complex commercial leasing agent matters to landlords, tenants and investors in plain, honest language.
-  TRIGGERS - Use when a commercial leasing agent needs a client explanation & communication guide for landlords, tenants and investors in commercial properties and agency offices.
+description: Explain complex commercial leasing agent matters to landlords, tenants and investors in plain, honest language. TRIGGERS - Use when a commercial leasing agent needs a client explanation & communication guide for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

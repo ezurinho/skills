@@ -1,9 +1,6 @@
 ---
 name: consulting-report-search
-description: >-
-  Consulting and industry report search and QA skill that prioritizes iResearch
-  free reports. Use for consulting report search, industry report QA, iResearch
-  report lookup, and market research report search.
+description: Consulting and industry report search and QA skill that prioritizes iResearch free reports. Use for consulting report search, industry report QA, iResearch report lookup, and market research report search.
 ---
 
 # Consulting Report Search

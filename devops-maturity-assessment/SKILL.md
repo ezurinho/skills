@@ -1,8 +1,6 @@
 ---
 name: devops-maturity-assessment
-description: |
-  Assess DevOps maturity levels.
-  TRIGGERS - Use when user needs help with devops-maturity-assessment related tasks.
+description: Assess DevOps maturity levels. TRIGGERS - Use when user needs help with devops-maturity-assessment related tasks.
 category: DevOps
 version: 1.0
 ---

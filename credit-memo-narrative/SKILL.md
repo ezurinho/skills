@@ -1,7 +1,6 @@
 ---
 name: credit-memo-narrative
-description: |
-  Draft sourced descriptive credit-memo sections for a new-money, increase, or renewal request; recap only supplied financials. Leave rating, recommendation, and conditions to the banker. Use when the user says "write up this credit request", "draft the memo narrative", "start the approval package", "write the business description for this deal", or "draft the industry section". Do NOT use for spreads — use financial-statement-spread instead. Do NOT use for periodic monitoring — use credit-annual-review-packet instead. Do NOT use for standalone covenant tests — use covenant-compliance-check instead. Do NOT use for company background alone — use borrower-prospect-research instead. Do NOT use for document formatting — use docx instead.
+description: Draft sourced descriptive credit-memo sections for a new-money, increase, or renewal request; recap only supplied financials. Leave rating, recommendation, and conditions to the banker. Use when the user says "write up this credit request", "draft the memo narrative", "start the approval package", "write the business description for this deal", or "draft the industry section". Do NOT use for spreads — use financial-statement-spread instead. Do NOT use for periodic monitoring — use credit-annual-review-packet instead. Do NOT use for standalone covenant tests — use covenant-compliance-check instead. Do NOT use for company background alone — use borrower-prospect-research instead. Do NOT use for document formatting — use docx instead.
 license: MIT
 metadata:
   plugin: fsi-commercial-banking

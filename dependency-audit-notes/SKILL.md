@@ -1,9 +1,6 @@
 ---
 name: dependency-audit-notes
-description: >-
-  Reads a dependency diff and notes major bumps, new install scripts,
-  unmaintained packages, and license changes. Use when the user asks to review a
-  lockfile update or a dependency bump.
+description: Reads a dependency diff and notes major bumps, new install scripts, unmaintained packages, and license changes. Use when the user asks to review a lockfile update or a dependency bump.
 license: Apache-2.0
 metadata:
   category: dev-tools

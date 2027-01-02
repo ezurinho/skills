@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-safety-protocol
-description: |
-  Work safely in homes, day services and community settings: a practical safety protocol for a disability support worker and people with disabilities and their families.
-  TRIGGERS - Use when a disability support worker needs a safety protocol for people with disabilities and their families in homes, day services and community settings.
+description: "Work safely in homes, day services and community settings: a practical safety protocol for a disability support worker and people with disabilities and their families. TRIGGERS - Use when a disability support worker needs a safety protocol for people with disabilities and their families in homes, day services and community settings."
 category: Disability Support Work
 license: MIT
 version: 1.0

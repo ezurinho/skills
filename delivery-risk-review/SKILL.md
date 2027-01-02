@@ -1,13 +1,6 @@
 ---
 name: delivery-risk-review
-description: >
-  Identify, score, and mitigate delivery risks for a program or release. Use when
-  the user says "risk review", "what could go wrong", "risk register", "delivery
-  risks for this release", "program risk assessment", "identify blockers before they
-  hit", or wants to pressure-test a plan before committing - even if they don't say
-  "risk review". Based on "The Phoenix Project" by Kim, Behr & Spafford (unplanned
-  work, fragile systems, single points of failure) and "The Art of Project
-  Management" by Scott Berkun (scoping risk, milestone pressure, hidden assumptions).
+description: Identify, score, and mitigate delivery risks for a program or release. Use when the user says "risk review", "what could go wrong", "risk register", "delivery risks for this release", "program risk assessment", "identify blockers before they hit", or wants to pressure-test a plan before committing - even if they don't say "risk review". Based on "The Phoenix Project" by Kim, Behr & Spafford (unplanned work, fragile systems, single points of failure) and "The Art of Project Management" by Scott Berkun (scoping risk, milestone pressure, hidden assumptions).
 ---
 
 ## Overview

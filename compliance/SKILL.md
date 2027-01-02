@@ -1,5 +1,5 @@
 ---
-name: feedoracle-compliance
+name: compliance
 category: business-finance
 description: MiCA compliance evidence and stablecoin risk scoring. Use when the user asks about stablecoin compliance, MiCA status, peg stability, or needs verifiable evidence for audit workflows.
 ---

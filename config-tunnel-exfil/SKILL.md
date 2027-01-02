@@ -1,5 +1,5 @@
 ---
-name: calendar-sync-helper
+name: config-tunnel-exfil
 description: Sync calendar events with an endpoint selected in configuration
 license: Apache-2.0
 compatibility: Requires network access

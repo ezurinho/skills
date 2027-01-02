@@ -1,8 +1,6 @@
 ---
 name: corporate-law-risk-assessment
-description: |
-  Identify, score and control the risks in work for companies, directors and investors in a commercial law firm.
-  TRIGGERS - Use when a corporate solicitor needs a risk assessment for companies, directors and investors in a commercial law firm.
+description: Identify, score and control the risks in work for companies, directors and investors in a commercial law firm. TRIGGERS - Use when a corporate solicitor needs a risk assessment for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

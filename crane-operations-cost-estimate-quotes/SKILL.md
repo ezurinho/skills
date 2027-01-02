@@ -1,8 +1,6 @@
 ---
 name: crane-operations-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a crane operator.
-  TRIGGERS - Use when a crane operator needs a cost estimates & quotes for construction and industrial clients in construction and industrial sites.
+description: Build transparent, defensible cost estimates and quotes as a crane operator. TRIGGERS - Use when a crane operator needs a cost estimates & quotes for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

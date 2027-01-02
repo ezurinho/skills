@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a corporate relationship manager.
-  TRIGGERS - Use when a corporate relationship manager needs a cost estimates & quotes for companies and institutions in bank offices and client sites.
+description: Build transparent, defensible cost estimates and quotes as a corporate relationship manager. TRIGGERS - Use when a corporate relationship manager needs a cost estimates & quotes for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: coreweave-gpu-node-forensics
-description: |
-  Review NVIDIA Xid and row-remapper evidence for a CoreWeave GPU incident.
-  Use when a GPU throws an Xid, a training rank stalls, a device falls off the bus,
-  or deciding whether to restart a workload or escalate hardware recovery.
-  Trigger with "xid error", "gpu fell off the bus", "coreweave gpu dead",
-  "should I RMA this GPU", or "gpu node triage".
+description: Review NVIDIA Xid and row-remapper evidence for a CoreWeave GPU incident. Use when a GPU throws an Xid, a training rank stalls, a device falls off the bus, or deciding whether to restart a workload or escalate hardware recovery. Trigger with "xid error", "gpu fell off the bus", "coreweave gpu dead", "should I RMA this GPU", or "gpu node triage".
 allowed-tools: Read, Bash(python3:*), Bash(nvidia-smi -q:*), Bash(kubectl get:*), Bash(dmesg:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

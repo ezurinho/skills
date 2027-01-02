@@ -1,8 +1,6 @@
 ---
 name: dementia-care-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a dementia care specialist in care homes, hospitals and homes.
-  TRIGGERS - Use when a dementia care specialist needs a scheduling & workload management for people living with dementia and their families in care homes, hospitals and homes.
+description: Plan schedules, caseloads and turnaround times for a dementia care specialist in care homes, hospitals and homes. TRIGGERS - Use when a dementia care specialist needs a scheduling & workload management for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

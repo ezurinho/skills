@@ -1,8 +1,6 @@
 ---
 name: demand-forecaster
-description: |
-  Forecast demand for products and services with seasonal adjustments.
-  TRIGGERS - Use when user needs help with demand-forecaster related tasks.
+description: Forecast demand for products and services with seasonal adjustments. TRIGGERS - Use when user needs help with demand-forecaster related tasks.
 category: Data & Analytics
 version: 1.0
 ---

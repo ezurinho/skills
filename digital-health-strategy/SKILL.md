@@ -1,8 +1,6 @@
 ---
 name: digital-health-strategy
-description: |
-  Design digital health strategies with technology.
-  TRIGGERS - Use when user needs help with digital-health-strategy related tasks.
+description: Design digital health strategies with technology. TRIGGERS - Use when user needs help with digital-health-strategy related tasks.
 category: Healthcare
 version: 1.0
 ---

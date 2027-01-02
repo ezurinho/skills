@@ -1,15 +1,6 @@
 ---
 name: compileiq-author-objective
-description: >
-  Use when writing the objective_function= passed to Search(). Covers the two
-  legal signatures (compiler-only str vs mixed list), the baseline-knockout
-  branch, per-eval cache busting, framework-specific --apply-controls
-  injection (raw PTXAS, NVCC, Triton, Helion, cuTeDSL/FA4, FlashInfer),
-  correctness-before-timing, INVALID_SCORE handling, and the Debug-pack
-  O0/O3 ACF-injection canary that must pass before launching a search.
-  Triggers on "objective function", "apply-controls", "INVALID_SCORE",
-  "save_compiler_config", "baseline knockout", "BASELINE_CONFIG", "every config
-  returns the same score", "TypeError fromhex".
+description: Use when writing the objective_function= passed to Search(). Covers the two legal signatures (compiler-only str vs mixed list), the baseline-knockout branch, per-eval cache busting, framework-specific --apply-controls injection (raw PTXAS, NVCC, Triton, Helion, cuTeDSL/FA4, FlashInfer), correctness-before-timing, INVALID_SCORE handling, and the Debug-pack O0/O3 ACF-injection canary that must pass before launching a search. Triggers on "objective function", "apply-controls", "INVALID_SCORE", "save_compiler_config", "baseline knockout", "BASELINE_CONFIG", "every config returns the same score", "TypeError fromhex".
 when_to_use: |
   - About to write or modify the function passed as objective_function=.
   - Search runs but every config returns an identical score (canary fails).

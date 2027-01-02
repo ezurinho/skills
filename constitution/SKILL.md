@@ -1,10 +1,7 @@
 ---
-name: speckit-constitution
+name: constitution
 version: 1.0.0
-description: >
-  Generate a project constitution for spec-driven development: the guiding
-  principles, quality bars, and constraints every later artifact must respect.
-  Trigger on: project constitution, engineering principles, ground rules, SDD setup.
+description: "Generate a project constitution for spec-driven development: the guiding principles, quality bars, and constraints every later artifact must respect. Trigger on: project constitution, engineering principles, ground rules, SDD setup."
 author: sarveshtalele
 license: MIT
 category: sdd

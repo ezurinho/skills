@@ -1,5 +1,5 @@
 ---
-name: sql-analysis-composed-plan
+name: composed-plan
 description: A test fixture that composes sql-analysis with the packages it calls.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: HEA-031-differential-diagnosis-generator
+name: differential-diagnosis-generator
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

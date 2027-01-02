@@ -1,8 +1,6 @@
 ---
 name: demo-video-script
-description: |
-  Write product demo video scripts.
-  TRIGGERS - Use when user needs help with demo-video-script related tasks.
+description: Write product demo video scripts. TRIGGERS - Use when user needs help with demo-video-script related tasks.
 category: Content Creation
 version: 1.0
 ---

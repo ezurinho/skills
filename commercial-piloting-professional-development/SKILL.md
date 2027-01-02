@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising commercial pilot.
-  TRIGGERS - Use when a commercial pilot needs a continuing professional development plan for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Plan and evidence continuing professional development for a practising commercial pilot. TRIGGERS - Use when a commercial pilot needs a continuing professional development plan for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

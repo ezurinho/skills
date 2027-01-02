@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a conservation architect relies on.
-  TRIGGERS - Use when a conservation architect needs a tools & equipment checklist for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Select, check and maintain the tools and equipment a conservation architect relies on. TRIGGERS - Use when a conservation architect needs a tools & equipment checklist for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

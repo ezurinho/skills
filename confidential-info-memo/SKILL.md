@@ -1,8 +1,6 @@
 ---
 name: confidential-info-memo
-description: |
-  Write confidential information memorandums.
-  TRIGGERS - Use when user needs help with confidential-info-memo related tasks.
+description: Write confidential information memorandums. TRIGGERS - Use when user needs help with confidential-info-memo related tasks.
 category: Finance
 version: 1.0
 ---

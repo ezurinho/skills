@@ -1,8 +1,6 @@
 ---
 name: digital-nomad-plan
-description: |
-  Plan digital nomad lifestyles.
-  TRIGGERS - Use when user needs help with digital-nomad-plan related tasks.
+description: Plan digital nomad lifestyles. TRIGGERS - Use when user needs help with digital-nomad-plan related tasks.
 category: Life Transitions
 version: 1.0
 ---

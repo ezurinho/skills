@@ -1,5 +1,5 @@
 ---
-name: LEG-088-court-filing-formatter
+name: court-filing-formatter
 description: "Generated Agentic skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

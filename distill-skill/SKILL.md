@@ -1,13 +1,6 @@
 ---
 name: distill-skill
-description: >
-  Use when the user wants to extract reusable offensive security knowledge from
-  any source and generate a SKILL.md file. Trigger on: "distill this",
-  "extract skill from", "turn this into a skill", "generate skill from",
-  "convert this report/blog/book/walkthrough into a skill", or when the user
-  pastes raw security content (bug report, pentest report, CTF writeup, blog
-  post, ezine, book chapter) and wants it transformed into structured hunting
-  methodology.
+description: "Use when the user wants to extract reusable offensive security knowledge from any source and generate a SKILL.md file. Trigger on: \"distill this\", \"extract skill from\", \"turn this into a skill\", \"generate skill from\", \"convert this report/blog/book/walkthrough into a skill\", or when the user pastes raw security content (bug report, pentest report, CTF writeup, blog post, ezine, book chapter) and wants it transformed into structured hunting methodology."
 license: MIT
 compatibility: Designed for Claude Code.
 metadata:

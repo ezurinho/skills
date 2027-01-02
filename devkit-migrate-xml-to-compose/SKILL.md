@@ -1,9 +1,6 @@
 ---
 name: devkit-migrate-xml-to-compose
-description: >
-  Structured Android migration workflow from XML Views to Jetpack Compose.
-  Use this skill to plan, implement, validate and finalize an incremental UI
-  migration while preserving behavior and visual parity.
+description: Structured Android migration workflow from XML Views to Jetpack Compose. Use this skill to plan, implement, validate and finalize an incremental UI migration while preserving behavior and visual parity.
 triggers:
   - "migrate xml to compose"
   - "convert xml views to jetpack compose"

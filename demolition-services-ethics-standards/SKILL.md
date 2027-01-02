@@ -1,8 +1,6 @@
 ---
 name: demolition-services-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a demolition contractor.
-  TRIGGERS - Use when a demolition contractor needs a ethics & professional standards for developers, councils and property owners in demolition sites.
+description: Apply the ethical codes and professional standards that govern a demolition contractor. TRIGGERS - Use when a demolition contractor needs a ethics & professional standards for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

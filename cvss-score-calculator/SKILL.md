@@ -1,5 +1,5 @@
 ---
-name: SEC-009-cvss-score-calculator
+name: cvss-score-calculator
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

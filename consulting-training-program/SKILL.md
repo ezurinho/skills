@@ -1,8 +1,6 @@
 ---
 name: consulting-training-program
-description: |
-  Design consulting training programs.
-  TRIGGERS - Use when user needs help with consulting-training-program related tasks.
+description: Design consulting training programs. TRIGGERS - Use when user needs help with consulting-training-program related tasks.
 category: Consulting
 version: 1.0
 ---

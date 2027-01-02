@@ -1,20 +1,6 @@
 ---
 name: debug-model
-description: >
-  Debug a MAX model that loads, compiles, serves, and generates tokens but
-  whose output disagrees with a reference implementation. Use whenever parity
-  debugging stalls on scalar taps, the model returns gibberish or wrong greedy
-  tokens, logit cosine is high but argmax differs, or generation is coherent then
-  diverges. Applies during an architecture port, a quantization bring-up, a
-  multi-GPU conversion, or after a MAX upgrade. Triggers on "parity failure", "silent
-  corruption", "logits match but tokens diverge", "top-1 mismatch", "greedy
-  divergence", and "model serves but generates garbage". Not for crashes on load
-  or pre-serve scaffolding (use import-model). Mandates an eager pdb
-  step-through first for eager-eligible models, then reference-vs-MAX
-  tensor-dump comparators when the step-through doesn't localize the bug,
-  numerical verification of fixes
-  before recompiling, and a serve-vs-pipeline bisect when dumps match but text
-  diverges.
+description: Debug a MAX model that loads, compiles, serves, and generates tokens but whose output disagrees with a reference implementation. Use whenever parity debugging stalls on scalar taps, the model returns gibberish or wrong greedy tokens, logit cosine is high but argmax differs, or generation is coherent then diverges. Applies during an architecture port, a quantization bring-up, a multi-GPU conversion, or after a MAX upgrade. Triggers on "parity failure", "silent corruption", "logits match but tokens diverge", "top-1 mismatch", "greedy divergence", and "model serves but generates garbage". Not for crashes on load or pre-serve scaffolding (use import-model). Mandates an eager pdb step-through first for eager-eligible models, then reference-vs-MAX tensor-dump comparators when the step-through doesn't localize the bug, numerical verification of fixes before recompiling, and a serve-vs-pipeline bisect when dumps match but text diverges.
 compatibility: Requires pixi env with MAX installed, network access to Hugging Face Hub, and a GPU for dumping and serving.
 ---
 

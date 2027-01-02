@@ -1,14 +1,6 @@
 ---
 name: conditional-customer-success
-description: >-
-  Guide recurring human-relationship practices — success plans, health
-  evidence, renewal and expansion signals, QBRs, handoffs, escalation, and
-  closed-loop Voice of Customer. Do not use this skill for products without
-  accounts, renewals, QBRs, or a customer-success team, including some
-  internal tools, pure transactional products without recurring relationships,
-  and public services without account-based engagement. Load only when the
-  product context includes a recurring human relationship; decline or route
-  away otherwise.
+description: Guide recurring human-relationship practices — success plans, health evidence, renewal and expansion signals, QBRs, handoffs, escalation, and closed-loop Voice of Customer. Do not use this skill for products without accounts, renewals, QBRs, or a customer-success team, including some internal tools, pure transactional products without recurring relationships, and public services without account-based engagement. Load only when the product context includes a recurring human relationship; decline or route away otherwise.
 license: MIT
 metadata:
   tags: customer-success, success-plan, health-evidence, renewal, expansion,

@@ -1,9 +1,6 @@
 ---
 name: csharp-guidelines
-description: >-
-  Apply the C# coding and design guidelines by Dennis Doomen when writing, reviewing, or refactoring
-  C# code. Use this skill whenever you generate or evaluate C# to ensure it follows the established
-  rules for class design, member design, maintainability, naming, performance, testability, and more.
+description: Apply the C# coding and design guidelines by Dennis Doomen when writing, reviewing, or refactoring C# code. Use this skill whenever you generate or evaluate C# to ensure it follows the established rules for class design, member design, maintainability, naming, performance, testability, and more.
 user-invocable: true
 ---
 

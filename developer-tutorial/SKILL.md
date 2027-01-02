@@ -1,10 +1,6 @@
 ---
 name: developer-tutorial
-description: >-
-  Writes one developer tutorial that teaches a single skill, with checkpoints
-  a learner can resume from. Use when the user asks for a build-along tutorial
-  or an audit of a tutorial they already have. It is not a quickstart and it
-  is not an API reference.
+description: Writes one developer tutorial that teaches a single skill, with checkpoints a learner can resume from. Use when the user asks for a build-along tutorial or an audit of a tutorial they already have. It is not a quickstart and it is not an API reference.
 license: MIT
 metadata:
   category: education

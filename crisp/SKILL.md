@@ -1,12 +1,6 @@
 ---
 name: crisp
-description: >
-  Use this skill when the user wants shorter, more direct responses.
-  Activate on: "crisp mode", "go crisp", "/crisp", "be brief", "less tokens",
-  "cut the fluff", "shorter answers", "stop being verbose", "drop the filler",
-  "skip the pleasantries", "no fluff", "just the answer".
-  Do NOT activate for: "explain in detail", "walk me through", "full report",
-  or any question answerable correctly in one sentence without the skill.
+description: "Use this skill when the user wants shorter, more direct responses. Activate on: \"crisp mode\", \"go crisp\", \"/crisp\", \"be brief\", \"less tokens\", \"cut the fluff\", \"shorter answers\", \"stop being verbose\", \"drop the filler\", \"skip the pleasantries\", \"no fluff\", \"just the answer\". Do NOT activate for: \"explain in detail\", \"walk me through\", \"full report\", or any question answerable correctly in one sentence without the skill."
 ---
 
 # Crisp Mode

@@ -1,8 +1,6 @@
 ---
 name: dietetics-progress-review
-description: |
-  Review progress for patients needing nutrition support or dietary treatment against their plan and adjust it with evidence.
-  TRIGGERS - Use when a dietitian needs a progress review & adjustment for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Review progress for patients needing nutrition support or dietary treatment against their plan and adjust it with evidence. TRIGGERS - Use when a dietitian needs a progress review & adjustment for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

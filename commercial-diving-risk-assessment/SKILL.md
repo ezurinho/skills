@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-risk-assessment
-description: |
-  Identify, score and control the risks in work for offshore, construction and salvage clients in underwater work sites and support vessels.
-  TRIGGERS - Use when a commercial diver needs a risk assessment for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Identify, score and control the risks in work for offshore, construction and salvage clients in underwater work sites and support vessels. TRIGGERS - Use when a commercial diver needs a risk assessment for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

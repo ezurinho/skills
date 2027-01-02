@@ -1,8 +1,6 @@
 ---
 name: data-request-process
-description: |
-  Design data request processes.
-  TRIGGERS - Use when user needs help with data-request-process related tasks.
+description: Design data request processes. TRIGGERS - Use when user needs help with data-request-process related tasks.
 category: Data & Analytics
 version: 1.0
 ---

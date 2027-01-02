@@ -1,5 +1,5 @@
 ---
-name: Consulting Firm Methodology Selection
+name: consulting-firm-methodology-selection
 description: Compare and select between McKinsey fact-based approach and BCG Japan psychology-based consulting methodologies when choosing a consulting firm, defining engagement scope, or analyzing strategic implementation needs. Use this when evaluating trade-offs between project speed (3 months) and implementation depth (up to 70%).
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: Computer
+name: computer
 description: The universal computer skill - hardware diagnostics, system performance, computational tasks, binary operations, and everything about the physical machine. Use for computer management, optimization, troubleshooting, and understanding the machine itself.
 ---
 

@@ -1,15 +1,9 @@
 ---
 name: confluence-page-generator
-description: 'Generate confluence page generator operations. Auto-activating skill
-  for Enterprise Workflows.
+description: "'Generate confluence page generator operations. Auto-activating skill for Enterprise Workflows. Triggers on: confluence page generator, confluence page generator Part of the Enterprise Workflows skill category. Use when working with confluence page generator functionality. Trigger with phrases like \"confluence page generator\", \"confluence generator\", \"confluence\". '"
 
-  Triggers on: confluence page generator, confluence page generator
 
-  Part of the Enterprise Workflows skill category. Use when working with confluence
-  page generator functionality. Trigger with phrases like "confluence page generator",
-  "confluence generator", "confluence".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

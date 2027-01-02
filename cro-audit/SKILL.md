@@ -1,17 +1,6 @@
 ---
 name: cro-audit
-description: >
-  CRO Audit — reviews landing pages, product pages (PDP), checkouts and funnels and turns
-  each problem into an exact change you can test. Mobile review from uploaded screenshots,
-  fold by fold; ad-to-page message match; PDP and checkout audit with COD,
-  Click-to-WhatsApp and MENA payment notes; funnel drop-off diagnosis where every finding
-  is labelled "UI observation" or "supported by behaviour data" and names the data that
-  would confirm it; and fixes written as exact copy or visual changes with a hypothesis,
-  success metric and guardrail, ready for Experiment Coach. No invented benchmarks.
-  Triggers: CRO, conversion rate, landing page audit, product page, PDP, checkout,
-  cart abandonment, mobile review, message match, ad doesn't match page, funnel drop-off,
-  teardown, why aren't people buying, مراجعة صفحة الهبوط, صفحة المنتج, الـCheckout,
-  السلة, الموبايل, الإعلان مش زي الصفحة, الناس بتدخل ومش بتشتري, التحويل واقع, راجع صفحتي
+description: "CRO Audit — reviews landing pages, product pages (PDP), checkouts and funnels and turns each problem into an exact change you can test. Mobile review from uploaded screenshots, fold by fold; ad-to-page message match; PDP and checkout audit with COD, Click-to-WhatsApp and MENA payment notes; funnel drop-off diagnosis where every finding is labelled \"UI observation\" or \"supported by behaviour data\" and names the data that would confirm it; and fixes written as exact copy or visual changes with a hypothesis, success metric and guardrail, ready for Experiment Coach. No invented benchmarks. Triggers: CRO, conversion rate, landing page audit, product page, PDP, checkout, cart abandonment, mobile review, message match, ad doesn't match page, funnel drop-off, teardown, why aren't people buying, مراجعة صفحة الهبوط, صفحة المنتج, الـCheckout, السلة, الموبايل, الإعلان مش زي الصفحة, الناس بتدخل ومش بتشتري, التحويل واقع, راجع صفحتي"
 license: MIT
 metadata:
   author: "Mahmoud Omar — https://mahmoudomar.com"

@@ -1,9 +1,6 @@
 ---
 name: dash-discover
-description: |-
-  Diagnoses latent architectural modernization opportunities across Dart and
-  Flutter packages (language idioms, testing hygiene, CLI patterns, doc rot)
-  and prescribes matching specialized skills.
+description: Diagnoses latent architectural modernization opportunities across Dart and Flutter packages (language idioms, testing hygiene, CLI patterns, doc rot) and prescribes matching specialized skills.
 key_features:
   - Architectural Gap Diagnosis
   - Latent Modernization Discovery

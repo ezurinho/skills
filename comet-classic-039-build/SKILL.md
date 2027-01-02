@@ -1,5 +1,5 @@
 ---
-name: comet-build
+name: comet-classic-039-build
 description: "Comet Phase 3: Plan and Build. Invoke with /comet-build. Create plans and select execution method (subagent or direct) for implementation."
 ---
 

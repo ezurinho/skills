@@ -1,9 +1,6 @@
 ---
 name: docs-sync
-description: >-
-  Aktualizuje i porządkuje dokumentację po większych zmianach: scala duplikaty,
-  usuwa rozbieżności, aktualizuje odwołania i sprawdza spójność. Użyj, gdy
-  dokumenty wymagają przeglądu po zmianach w kodzie lub strukturze.
+description: "Aktualizuje i porządkuje dokumentację po większych zmianach: scala duplikaty, usuwa rozbieżności, aktualizuje odwołania i sprawdza spójność. Użyj, gdy dokumenty wymagają przeglądu po zmianach w kodzie lub strukturze."
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

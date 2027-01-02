@@ -1,8 +1,6 @@
 ---
 name: "devkit-postgresql-crud"
-description: >
-  Define los patrones de acceso a PostgreSQL con Exposed DSL y Flyway: tablas, repositorios,
-  dbQuery coroutine-safe, migraciones versionadas y configuración por entorno.
+description: "Define los patrones de acceso a PostgreSQL con Exposed DSL y Flyway: tablas, repositorios, dbQuery coroutine-safe, migraciones versionadas y configuración por entorno."
 applyTo:
   - "**/*.kt"
   - "**/resources/db/migration/*.sql"

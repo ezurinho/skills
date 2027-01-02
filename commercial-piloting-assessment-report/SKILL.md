@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-assessment-report
-description: |
-  Assess airlines, passengers and cargo customers and write a defensible findings report as a commercial pilot.
-  TRIGGERS - Use when a commercial pilot needs a assessment & findings report for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Assess airlines, passengers and cargo customers and write a defensible findings report as a commercial pilot. TRIGGERS - Use when a commercial pilot needs a assessment & findings report for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

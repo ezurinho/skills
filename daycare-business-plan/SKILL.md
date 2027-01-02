@@ -1,8 +1,6 @@
 ---
 name: daycare-business-plan
-description: |
-  Create daycare center business plans with licensing.
-  TRIGGERS - Use when user needs help with daycare-business-plan related tasks.
+description: Create daycare center business plans with licensing. TRIGGERS - Use when user needs help with daycare-business-plan related tasks.
 category: Childcare
 version: 1.0
 ---

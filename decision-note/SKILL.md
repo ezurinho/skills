@@ -1,5 +1,5 @@
 ---
-name: fixture-decision-note
+name: decision-note
 description: Turn one bounded objective into a reviewable decision note.
 ---
 

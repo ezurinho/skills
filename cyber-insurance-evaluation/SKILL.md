@@ -1,8 +1,6 @@
 ---
 name: cyber-insurance-evaluation
-description: |
-  Evaluate cyber insurance policies and coverage.
-  TRIGGERS - Use when user needs help with cyber-insurance-evaluation related tasks.
+description: Evaluate cyber insurance policies and coverage. TRIGGERS - Use when user needs help with cyber-insurance-evaluation related tasks.
 category: Cybersecurity
 version: 1.0
 ---

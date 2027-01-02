@@ -1,5 +1,5 @@
 ---
-name: HR-045-commission-plan-designer
+name: commission-plan-designer
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,5 +1,5 @@
 ---
-name: EDU-013-differentiated-instruction-planner
+name: differentiated-instruction-planner
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

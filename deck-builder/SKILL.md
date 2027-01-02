@@ -1,14 +1,6 @@
 ---
 name: deck-builder
-description: >
-  Build presentation decks end to end — outline first, then generate in Gamma.
-  FIRES whenever I mention a deck, slides, a presentation, a talk, a workshop,
-  a keynote, a "slide deck", a webinar, or anything slide-related — e.g.
-  "make me a deck", "build slides for", "I'm giving a talk on", "turn this into
-  a presentation", "outline a workshop on", "pitch deck for". Lean toward firing
-  when slides are even implied.
-  DO NOT fire on: [LIST CONTENT TYPES TO EXCLUDE — e.g. LinkedIn posts,
-  newsletters, blog drafts, one-pagers, ad copy].
+description: "Build presentation decks end to end — outline first, then generate in Gamma. FIRES whenever I mention a deck, slides, a presentation, a talk, a workshop, a keynote, a \"slide deck\", a webinar, or anything slide-related — e.g. \"make me a deck\", \"build slides for\", \"I'm giving a talk on\", \"turn this into a presentation\", \"outline a workshop on\", \"pitch deck for\". Lean toward firing when slides are even implied. DO NOT fire on: [LIST CONTENT TYPES TO EXCLUDE — e.g. LinkedIn posts, newsletters, blog drafts, one-pagers, ad copy]."
 ---
 
 # Deck Builder

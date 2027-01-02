@@ -1,12 +1,6 @@
 ---
 name: cosmosdb-tooling
-description: >
-  Azure Cosmos DB developer tooling guidance: VS Code extension for data inspection
-  and management, and Cosmos DB Emulator setup for local development and testing.
-  USE FOR: Cosmos DB VS Code extension, Cosmos DB Emulator, local development,
-  data inspection, container management, emulator setup, dev/test environment.
-  DO NOT USE FOR: SDK emulator SSL configuration (use cosmosdb-sdk),
-  production deployment, CI/CD pipelines.
+description: "Azure Cosmos DB developer tooling guidance: VS Code extension for data inspection and management, and Cosmos DB Emulator setup for local development and testing. USE FOR: Cosmos DB VS Code extension, Cosmos DB Emulator, local development, data inspection, container management, emulator setup, dev/test environment. DO NOT USE FOR: SDK emulator SSL configuration (use cosmosdb-sdk), production deployment, CI/CD pipelines."
 ---
 
 # Azure Cosmos DB Developer Tooling

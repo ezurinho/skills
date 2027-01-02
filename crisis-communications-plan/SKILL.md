@@ -1,8 +1,6 @@
 ---
 name: crisis-communications-plan
-description: |
-  Design crisis communications.
-  TRIGGERS - Use when user needs help with crisis-communications-plan related tasks.
+description: Design crisis communications. TRIGGERS - Use when user needs help with crisis-communications-plan related tasks.
 category: Communications
 version: 1.0
 ---

@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: costing-estimator
-description: >-
-  Build transparent, stage-based legal cost estimates and budgets with staffing,
-  rates, hours, assumptions, exclusions, disbursements, taxes, scenarios,
-  contingencies, and change controls. Use for engagement, matter planning,
-  litigation budgets, fixed or capped fees, tenders, or estimate updates.
+description: Build transparent, stage-based legal cost estimates and budgets with staffing, rates, hours, assumptions, exclusions, disbursements, taxes, scenarios, contingencies, and change controls. Use for engagement, matter planning, litigation budgets, fixed or capped fees, tenders, or estimate updates.
 ---
 
 # Costing Estimator

@@ -1,8 +1,6 @@
 ---
 name: crop-farming-feedback-complaints
-description: |
-  Collect feedback from food companies, markets and land owners and handle complaints fairly and visibly.
-  TRIGGERS - Use when a crop farmer and agronomist needs a feedback & complaints handling for food companies, markets and land owners in farms and fields.
+description: Collect feedback from food companies, markets and land owners and handle complaints fairly and visibly. TRIGGERS - Use when a crop farmer and agronomist needs a feedback & complaints handling for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

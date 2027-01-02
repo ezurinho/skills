@@ -1,11 +1,6 @@
 ---
 name: design-system-doc
-description: >
-  Document a design system component. Use when the user says "design system docs",
-  "document this for the design system", "add this to the design system",
-  "design token", "component library docs", "style guide", "design system entry",
-  or wants to formally document a pattern, component, or token for team-wide use
-  - even if they don't explicitly say "design system".
+description: Document a design system component. Use when the user says "design system docs", "document this for the design system", "add this to the design system", "design token", "component library docs", "style guide", "design system entry", or wants to formally document a pattern, component, or token for team-wide use - even if they don't explicitly say "design system".
 ---
 
 ## Overview

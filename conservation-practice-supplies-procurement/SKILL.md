@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in nature reserves and countryside sites.
-  TRIGGERS - Use when a conservation officer needs a supplies & procurement for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Specify, source and manage the supplies and materials used in nature reserves and countryside sites. TRIGGERS - Use when a conservation officer needs a supplies & procurement for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

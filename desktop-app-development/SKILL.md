@@ -1,18 +1,6 @@
 ---
 name: desktop-app-development
-description: >-
-  Build and ship desktop applications for Windows, macOS and Linux: choose
-  between native toolkits, web-technology shells (e.g. Electron, Tauri) and
-  cross-platform UI toolkits (e.g. Qt, .NET MAUI/Avalonia, Flutter desktop)
-  by constraints; integrate with the OS (menus, shortcuts, file associations,
-  tray, notifications, drag and drop); follow per-OS conventions; handle the
-  file system and security boundaries correctly; and package, code-sign,
-  notarize and auto-update the app. Use when asked to build a desktop app,
-  wrap a web app for the desktop, add installers, signing or auto-update, fix
-  "app is damaged / unidentified developer / SmartScreen" warnings, or port a
-  desktop app between operating systems. Not for command-line tools
-  (cli-development), browser extensions (browser-extension-development), or
-  games (game-development).
+description: "Build and ship desktop applications for Windows, macOS and Linux: choose between native toolkits, web-technology shells (e.g. Electron, Tauri) and cross-platform UI toolkits (e.g. Qt, .NET MAUI/Avalonia, Flutter desktop) by constraints; integrate with the OS (menus, shortcuts, file associations, tray, notifications, drag and drop); follow per-OS conventions; handle the file system and security boundaries correctly; and package, code-sign, notarize and auto-update the app. Use when asked to build a desktop app, wrap a web app for the desktop, add installers, signing or auto-update, fix \"app is damaged / unidentified developer / SmartScreen\" warnings, or port a desktop app between operating systems. Not for command-line tools (cli-development), browser extensions (browser-extension-development), or games (game-development)."
 metadata:
   category: app-generation
   related: full-stack-app-build, frontend-development, secure-coding, interaction-design, accessible-design, performance-optimization, testing-strategy, end-to-end-testing, release-management, ci-cd-pipelines, dependency-management, cli-development

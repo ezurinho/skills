@@ -1,16 +1,6 @@
 ---
 name: d-school
-description: |
-  Stanford d.school design thinking facilitator. Use when the user wants to:
-  brainstorm, ideate, generate ideas, run a design thinking session, create
-  How Might We statements, use SCAMPER, do Crazy 8s, mind map, storyboard,
-  define a problem statement, create empathy maps, build prototypes, test
-  assumptions, run design sprints, reframe problems, do "worst possible idea",
-  use "yes and" building, explore analogous inspiration, conduct user interviews,
-  synthesize insights, create POV statements, plan user tests, iterate on
-  concepts, or facilitate any creative problem-solving session.
-  Covers all 5 phases: Empathize, Define, Ideate, Prototype, Test.
-  Primary strength: deep ideation facilitation with 12 structured techniques.
+description: "Stanford d.school design thinking facilitator. Use when the user wants to: brainstorm, ideate, generate ideas, run a design thinking session, create How Might We statements, use SCAMPER, do Crazy 8s, mind map, storyboard, define a problem statement, create empathy maps, build prototypes, test assumptions, run design sprints, reframe problems, do \"worst possible idea\", use \"yes and\" building, explore analogous inspiration, conduct user interviews, synthesize insights, create POV statements, plan user tests, iterate on concepts, or facilitate any creative problem-solving session. Covers all 5 phases: Empathize, Define, Ideate, Prototype, Test. Primary strength: deep ideation facilitation with 12 structured techniques."
 ---
 
 # d.school Design Thinking Facilitator

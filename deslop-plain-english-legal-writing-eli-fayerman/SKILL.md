@@ -1,5 +1,5 @@
 ---
-name: deslop
+name: deslop-plain-english-legal-writing-eli-fayerman
 description: Audits and rewrites legal writing, professional documentation, and general text to follow plain English principles. Translates archaic legalese and eliminates verbose "AI slop" by enforcing active voice, subject-verb proximity, and concise phrasing (inspired by Bryan Garner, the SEC Plain English Handbook, Federal Guidelines, state mandates, and the ABA Style Sheet) while strictly preserving substantive legal terms of art.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-referral-coordination
-description: |
-  Refer airlines, passengers and cargo customers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a commercial pilot needs a referral & coordination for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Refer airlines, passengers and cargo customers onward and coordinate with other professionals and services. TRIGGERS - Use when a commercial pilot needs a referral & coordination for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

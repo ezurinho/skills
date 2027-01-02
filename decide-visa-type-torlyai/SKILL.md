@@ -1,23 +1,15 @@
 ---
 name: decide-visa-type-torlyai
 title: /decide-visa-type
-description: 'Wizard for choosing the right Schengen visa type for a France trip —
+description: "'Wizard for choosing the right Schengen visa type for a France trip — Type A (airport transit), Type C (short-stay, up to 90 days), Type D (long-stay, 90+ days), single-entry vs multi-entry, tourism/business/family-visit/study, and whether to apply at the French consulate or somewhere else (responsible-consulate rule for multi-country trips). Use when the user is unsure which visa to apply for, or asks \"single or multi-entry\", \"which visa type\", or is doing a complex itinerary touching multiple Schengen states. (Schengen-master skills)'"
 
-  Type A (airport transit), Type C (short-stay, up to 90 days),
 
-  Type D (long-stay, 90+ days), single-entry vs multi-entry,
 
-  tourism/business/family-visit/study, and whether to apply at the
 
-  French consulate or somewhere else (responsible-consulate rule for
 
-  multi-country trips). Use when the user is unsure which visa to
 
-  apply for, or asks "single or multi-entry", "which visa type", or
 
-  is doing a complex itinerary touching multiple Schengen states.
 
-  (Schengen-master skills)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/decide-visa-type
 license: MIT

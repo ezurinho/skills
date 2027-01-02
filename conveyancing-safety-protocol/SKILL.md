@@ -1,8 +1,6 @@
 ---
 name: conveyancing-safety-protocol
-description: |
-  Work safely in a conveyancing firm: a practical safety protocol for a conveyancer and home buyers, sellers and lenders.
-  TRIGGERS - Use when a conveyancer needs a safety protocol for home buyers, sellers and lenders in a conveyancing firm.
+description: "Work safely in a conveyancing firm: a practical safety protocol for a conveyancer and home buyers, sellers and lenders. TRIGGERS - Use when a conveyancer needs a safety protocol for home buyers, sellers and lenders in a conveyancing firm."
 category: Conveyancing
 license: MIT
 version: 1.0

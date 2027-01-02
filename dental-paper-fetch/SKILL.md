@@ -1,15 +1,6 @@
 ---
 name: dental-paper-fetch
-description: >-
-  Use when a task needs the full text of a dental or medical paper and only a PMID,
-  DOI, PMCID or title is at hand: before appraising a paper, reading its methods,
-  tables or figures, extracting numbers, or checking its funding and disclosure
-  statements. Downloads free, legal open-access PDFs (PubMed Central, OpenAlex
-  locations, Europe PMC, CORE, OpenAIRE, Semantic Scholar), saves each figure with its caption
-  and license, and files everything by topic in one library that it checks before
-  any download. Imports existing PDF folders into that library. Reports a paywalled
-  paper as NO_FREE_COPY with its link. Never uses Sci-Hub or similar sites and never
-  goes around a paywall, CAPTCHA or bot check.
+description: "Use when a task needs the full text of a dental or medical paper and only a PMID, DOI, PMCID or title is at hand: before appraising a paper, reading its methods, tables or figures, extracting numbers, or checking its funding and disclosure statements. Downloads free, legal open-access PDFs (PubMed Central, OpenAlex locations, Europe PMC, CORE, OpenAIRE, Semantic Scholar), saves each figure with its caption and license, and files everything by topic in one library that it checks before any download. Imports existing PDF folders into that library. Reports a paywalled paper as NO_FREE_COPY with its link. Never uses Sci-Hub or similar sites and never goes around a paywall, CAPTCHA or bot check."
 when_to_use: >-
   User asks to get, download, find, import or save a paper, its PDF or its figures,
   or to bring a folder of PDFs into the paper library;

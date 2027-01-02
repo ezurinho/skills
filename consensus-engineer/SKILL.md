@@ -1,11 +1,7 @@
 ---
 name: consensus-engineer
 version: 1.0.0
-description: |
-  AI solution architect for consensus-tools. Interactive multi-step skill that
-  analyzes your project, recommends consensus-tools integration, scaffolds setup,
-  and proves it works with auditability. Covers guard evaluation, consensus voting,
-  persona management, workflow orchestration, and MCP tool integration.
+description: AI solution architect for consensus-tools. Interactive multi-step skill that analyzes your project, recommends consensus-tools integration, scaffolds setup, and proves it works with auditability. Covers guard evaluation, consensus voting, persona management, workflow orchestration, and MCP tool integration.
 homepage: https://github.com/consensus-tools/consensus-tools
 source: https://github.com/consensus-tools/consensus-tools/tree/main/skills/consensus-engineer
 upstream:

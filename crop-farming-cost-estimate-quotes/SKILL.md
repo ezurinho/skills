@@ -1,8 +1,6 @@
 ---
 name: crop-farming-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a crop farmer and agronomist.
-  TRIGGERS - Use when a crop farmer and agronomist needs a cost estimates & quotes for food companies, markets and land owners in farms and fields.
+description: Build transparent, defensible cost estimates and quotes as a crop farmer and agronomist. TRIGGERS - Use when a crop farmer and agronomist needs a cost estimates & quotes for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

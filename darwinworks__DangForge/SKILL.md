@@ -1,5 +1,5 @@
 ---
-name: dang-value-investing
+name: darwinworks__DangForge
 description: 基于 MR Dang《价值投资功法》整理的中文价值投资分析技能。用于个股、行业、组合、估值、分红、仓位、风险排查、资源周期和事件驱动分析。
 ---
 

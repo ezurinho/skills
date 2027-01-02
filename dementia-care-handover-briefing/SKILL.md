@@ -1,8 +1,6 @@
 ---
 name: dementia-care-handover-briefing
-description: |
-  Hand over people living with dementia and their families or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a dementia care specialist needs a handover briefing for people living with dementia and their families in care homes, hospitals and homes.
+description: Hand over people living with dementia and their families or active work to another professional without losing critical detail. TRIGGERS - Use when a dementia care specialist needs a handover briefing for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

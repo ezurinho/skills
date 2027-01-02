@@ -1,5 +1,5 @@
 ---
-name: crypto-trend-sentiment
+name: crypto_trend_sentiment
 version: "1.0.0"
 description: "Cross-references CoinGecko trending crypto assets with discussions and hype on major social platforms (X, Reddit, TikTok, Threads) to gauge market sentiment."
 use_cases:

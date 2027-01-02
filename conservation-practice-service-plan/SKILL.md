@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-service-plan
-description: |
-  Design a realistic, measurable service plan for landowners, visitors and conservation charities as a conservation officer.
-  TRIGGERS - Use when a conservation officer needs a service plan design for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Design a realistic, measurable service plan for landowners, visitors and conservation charities as a conservation officer. TRIGGERS - Use when a conservation officer needs a service plan design for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

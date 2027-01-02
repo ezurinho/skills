@@ -1,10 +1,6 @@
 ---
 name: compliance-pcidss
-description: >-
-  Prepare PCI DSS validation reviews. Use for PCI DSS, SAQ eligibility, hosted
-  checkout scripts, ROC and AOC preparation to produce a payment boundary diagram
-  and validation responsibility matrix. Do not use for processing card details or
-  conducting live technical tests.
+description: Prepare PCI DSS validation reviews. Use for PCI DSS, SAQ eligibility, hosted checkout scripts, ROC and AOC preparation to produce a payment boundary diagram and validation responsibility matrix. Do not use for processing card details or conducting live technical tests.
 license: MIT
 ---
 

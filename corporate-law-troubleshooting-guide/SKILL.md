@@ -1,8 +1,6 @@
 ---
 name: corporate-law-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a corporate solicitor meets in a commercial law firm.
-  TRIGGERS - Use when a corporate solicitor needs a troubleshooting & problem solving for companies, directors and investors in a commercial law firm.
+description: Diagnose and resolve common problems a corporate solicitor meets in a commercial law firm. TRIGGERS - Use when a corporate solicitor needs a troubleshooting & problem solving for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

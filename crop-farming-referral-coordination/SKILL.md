@@ -1,8 +1,6 @@
 ---
 name: crop-farming-referral-coordination
-description: |
-  Refer food companies, markets and land owners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a crop farmer and agronomist needs a referral & coordination for food companies, markets and land owners in farms and fields.
+description: Refer food companies, markets and land owners onward and coordinate with other professionals and services. TRIGGERS - Use when a crop farmer and agronomist needs a referral & coordination for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

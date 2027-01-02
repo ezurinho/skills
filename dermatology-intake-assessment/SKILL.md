@@ -1,8 +1,6 @@
 ---
 name: dermatology-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
-  TRIGGERS - Use when a dermatologist needs a intake & initial assessment for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Run a structured intake and initial assessment for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite. TRIGGERS - Use when a dermatologist needs a intake & initial assessment for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

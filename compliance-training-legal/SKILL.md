@@ -1,8 +1,6 @@
 ---
 name: compliance-training-legal
-description: |
-  Design legal compliance training programs.
-  TRIGGERS - Use when user needs help with compliance-training-legal related tasks.
+description: Design legal compliance training programs. TRIGGERS - Use when user needs help with compliance-training-legal related tasks.
 category: Legal
 version: 1.0
 ---

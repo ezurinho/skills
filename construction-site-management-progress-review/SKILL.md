@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-progress-review
-description: |
-  Review progress for clients, contractors and construction teams against their plan and adjust it with evidence.
-  TRIGGERS - Use when a site manager needs a progress review & adjustment for clients, contractors and construction teams in construction sites.
+description: Review progress for clients, contractors and construction teams against their plan and adjust it with evidence. TRIGGERS - Use when a site manager needs a progress review & adjustment for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

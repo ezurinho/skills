@@ -1,7 +1,13 @@
 ---
 name: cowork-medical-bill-auditor
 description: Point Cowork at a folder of medical bills and insurance EOBs -- matches every bill to its explanation of benefits, catches duplicate charges, balance-billing, and bills that ignore your insurance, then drafts the dispute letters and phone scripts. Most medical bills contain errors; this finds them.
-tools: Read, Glob, Grep, Write, Bash, WebSearch
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Bash
+- WebSearch
 model: inherit
 ---
 

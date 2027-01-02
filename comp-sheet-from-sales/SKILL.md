@@ -1,8 +1,6 @@
 ---
 name: comp-sheet-from-sales
-description: >-
-  Lays sold comps the user supplies into a comparison sheet. Use when the user
-  asks to organize comparable sales without pricing advice.
+description: Lays sold comps the user supplies into a comparison sheet. Use when the user asks to organize comparable sales without pricing advice.
 license: Apache-2.0
 metadata:
   category: real-estate

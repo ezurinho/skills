@@ -1,8 +1,6 @@
 ---
 name: dao-operations-guide
-description: |
-  Guide DAO operations.
-  TRIGGERS - Use when user needs help with dao-operations-guide related tasks.
+description: Guide DAO operations. TRIGGERS - Use when user needs help with dao-operations-guide related tasks.
 category: Web3
 version: 1.0
 ---

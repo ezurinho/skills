@@ -1,8 +1,6 @@
 ---
 name: company-about-page
-description: |
-  Write company About pages with story, mission, values, and team.
-  TRIGGERS - Use when user needs help with company-about-page related tasks.
+description: Write company About pages with story, mission, values, and team. TRIGGERS - Use when user needs help with company-about-page related tasks.
 category: Content Creation
 version: 1.0
 ---

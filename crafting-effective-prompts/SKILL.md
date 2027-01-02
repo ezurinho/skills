@@ -1,7 +1,6 @@
 ---
 name: crafting-effective-prompts
-description: >-
-  Creates high-clarity, unambiguous, and effective prompts for LLMs and autonomous agents using structured prompt engineering techniques. Use when a user asks to craft, improve, refine, or write a prompt, design a complex instruction for an AI model, or convert a task query into a verbose prompt. Don't use for writing general product requirement documents (use refining-feature-requests) or for drafting autonomous goal specifications (use designing-goal-loops).
+description: Creates high-clarity, unambiguous, and effective prompts for LLMs and autonomous agents using structured prompt engineering techniques. Use when a user asks to craft, improve, refine, or write a prompt, design a complex instruction for an AI model, or convert a task query into a verbose prompt. Don't use for writing general product requirement documents (use refining-feature-requests) or for drafting autonomous goal specifications (use designing-goal-loops).
 ---
 
 # Crafting Effective Prompts

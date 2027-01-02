@@ -1,8 +1,6 @@
 ---
 name: corporate-retreat
-description: |
-  Plan corporate retreats with activities and outcomes.
-  TRIGGERS - Use when user needs help with corporate-retreat related tasks.
+description: Plan corporate retreats with activities and outcomes. TRIGGERS - Use when user needs help with corporate-retreat related tasks.
 category: Hospitality
 version: 1.0
 ---

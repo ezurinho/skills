@@ -1,10 +1,6 @@
 ---
 name: complexa-evaluate-pdbs
-description: >
-  Evaluate existing PDB folders with Proteina-Complexa CLI refolding and
-  analysis configs. Use for AF2/RF3/ESMFold/Boltz2 metrics, original-sequence
-  codesignability, explicitly requested redesign-based designability, and
-  replayable per-folder reports; this is a standalone analysis stage.
+description: Evaluate existing PDB folders with Proteina-Complexa CLI refolding and analysis configs. Use for AF2/RF3/ESMFold/Boltz2 metrics, original-sequence codesignability, explicitly requested redesign-based designability, and replayable per-folder reports; this is a standalone analysis stage.
 compatibility: "complexa CLI installed (pip install -e .); CUDA GPU; AF2_DIR (colabdesign) or RF3_CKPT_PATH+RF3_EXEC_PATH (rf3_latest); ESMFold weights for monomer paths"
 allowed-tools: Read, Write, AskUserQuestion
 ---

@@ -1,8 +1,6 @@
 ---
 name: culture-fit-assessment
-description: |
-  Design culture add assessment processes.
-  TRIGGERS - Use when user needs help with culture-fit-assessment related tasks.
+description: Design culture add assessment processes. TRIGGERS - Use when user needs help with culture-fit-assessment related tasks.
 category: HR & People
 version: 1.0
 ---

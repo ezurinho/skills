@@ -1,8 +1,6 @@
 ---
 name: cs-toolstack-design
-description: |
-  Design CS tool stacks.
-  TRIGGERS - Use when user needs help with cs-toolstack-design related tasks.
+description: Design CS tool stacks. TRIGGERS - Use when user needs help with cs-toolstack-design related tasks.
 category: Customer Success
 version: 1.0
 ---

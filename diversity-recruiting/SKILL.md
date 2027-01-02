@@ -1,8 +1,6 @@
 ---
 name: diversity-recruiting
-description: |
-  Design diversity recruiting strategies.
-  TRIGGERS - Use when user needs help with diversity-recruiting related tasks.
+description: Design diversity recruiting strategies. TRIGGERS - Use when user needs help with diversity-recruiting related tasks.
 category: HR & People
 version: 1.0
 ---

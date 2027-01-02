@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-referral-coordination
-description: |
-  Refer companies and institutions onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a corporate relationship manager needs a referral & coordination for companies and institutions in bank offices and client sites.
+description: Refer companies and institutions onward and coordinate with other professionals and services. TRIGGERS - Use when a corporate relationship manager needs a referral & coordination for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

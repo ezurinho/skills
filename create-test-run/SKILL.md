@@ -1,17 +1,6 @@
 ---
 name: create-test-run
-description: >-
-  Create a Kobiton test run from a test case or suite, then offer to monitor it.
-  When the user gives only partial details (or just a test case id), fill the
-  rest with sensible defaults that match the createTestRun schema, show a summary
-  of what will run, and ask to proceed or customize before creating. After the
-  run is created, offer monitoring in a single prompt — monitor + auto-open live
-  remediation (only when the org's live-remediation flag is ON), monitor only,
-  or don't monitor — and hand off to the monitor-test-run skill if chosen. Use
-  when the user asks to "create / kick off / start / run a test run", "run test
-  case X on N devices", or similar. Wraps the createTestRun MCP tool (and
-  getOrgSettings / listDevices for defaults); delegates the watch to
-  monitor-test-run.
+description: Create a Kobiton test run from a test case or suite, then offer to monitor it. When the user gives only partial details (or just a test case id), fill the rest with sensible defaults that match the createTestRun schema, show a summary of what will run, and ask to proceed or customize before creating. After the run is created, offer monitoring in a single prompt — monitor + auto-open live remediation (only when the org's live-remediation flag is ON), monitor only, or don't monitor — and hand off to the monitor-test-run skill if chosen. Use when the user asks to "create / kick off / start / run a test run", "run test case X on N devices", or similar. Wraps the createTestRun MCP tool (and getOrgSettings / listDevices for defaults); delegates the watch to monitor-test-run.
 allowed-tools: >-
   Read, Skill
 version: 1.0.0

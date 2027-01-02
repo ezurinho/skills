@@ -1,7 +1,6 @@
 ---
 name: de-summary
-description: Summarise pre-computed differential expression results with ranked gene lists, biological themes, and publication-ready
-  interpretation.
+description: Summarise pre-computed differential expression results with ranked gene lists, biological themes, and publication-ready interpretation.
 license: MIT
 metadata:
   version: 0.1.0

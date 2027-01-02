@@ -1,10 +1,6 @@
 ---
 name: compliance-eu-ai-act
-description: >-
-  Prepare EU AI Act reviews. Use for EU AI Act scope, high-risk systems, GPAI and
-  substantial modifications to produce an operator classification, obligation map
-  and monitoring file. Do not use for AIMS certification, binding legal opinions or
-  release authorization.
+description: Prepare EU AI Act reviews. Use for EU AI Act scope, high-risk systems, GPAI and substantial modifications to produce an operator classification, obligation map and monitoring file. Do not use for AIMS certification, binding legal opinions or release authorization.
 license: MIT
 ---
 

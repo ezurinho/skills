@@ -1,8 +1,6 @@
 ---
 name: demolition-services-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a demolition contractor.
-  TRIGGERS - Use when a demolition contractor needs a cost estimates & quotes for developers, councils and property owners in demolition sites.
+description: Build transparent, defensible cost estimates and quotes as a demolition contractor. TRIGGERS - Use when a demolition contractor needs a cost estimates & quotes for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

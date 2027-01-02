@@ -1,8 +1,6 @@
 ---
 name: dietetics-new-client-onboarding
-description: |
-  Onboard patients needing nutrition support or dietary treatment smoothly into a dietitian's service in hospital wards, clinics and community settings.
-  TRIGGERS - Use when a dietitian needs a new client onboarding pack for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Onboard patients needing nutrition support or dietary treatment smoothly into a dietitian's service in hospital wards, clinics and community settings. TRIGGERS - Use when a dietitian needs a new client onboarding pack for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

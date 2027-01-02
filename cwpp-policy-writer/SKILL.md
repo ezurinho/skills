@@ -1,5 +1,5 @@
 ---
-name: SEC-054-cwpp-policy-writer
+name: cwpp-policy-writer
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

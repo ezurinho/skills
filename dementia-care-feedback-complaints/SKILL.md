@@ -1,8 +1,6 @@
 ---
 name: dementia-care-feedback-complaints
-description: |
-  Collect feedback from people living with dementia and their families and handle complaints fairly and visibly.
-  TRIGGERS - Use when a dementia care specialist needs a feedback & complaints handling for people living with dementia and their families in care homes, hospitals and homes.
+description: Collect feedback from people living with dementia and their families and handle complaints fairly and visibly. TRIGGERS - Use when a dementia care specialist needs a feedback & complaints handling for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: dependency-update-report
-description: >-
-  依存関係の更新を1件レビューし、レポートを出力する。
-  dependency-update skillが起動したsubagentが、pull requestをレビューしてコメント投稿する時に実行する。
-  dependabotやrenovate、人間が作った1件の依存関係の更新を、ユーザーが手元のsessionでレビューする時にも使う。
+description: 依存関係の更新を1件レビューし、レポートを出力する。 dependency-update skillが起動したsubagentが、pull requestをレビューしてコメント投稿する時に実行する。 dependabotやrenovate、人間が作った1件の依存関係の更新を、ユーザーが手元のsessionでレビューする時にも使う。
 argument-hint: "[レビュー対象] [レポートの出力先]"
 ---
 

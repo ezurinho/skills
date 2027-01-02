@@ -1,5 +1,5 @@
 ---
-name: neumorphism
+name: design-it-neumorphism
 description: Web and App implementation guide for Neumorphism (Soft UI). Trigger when user wants soft shadows, extruded appearance, and light source simulation. 
 category: Creative & Media
 source: antigravity

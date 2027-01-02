@@ -1,8 +1,6 @@
 ---
 name: dental-treatment-plan
-description: |
-  Create dental treatment plan presentations.
-  TRIGGERS - Use when user needs help with dental-treatment-plan related tasks.
+description: Create dental treatment plan presentations. TRIGGERS - Use when user needs help with dental-treatment-plan related tasks.
 category: Dental
 version: 1.0
 ---

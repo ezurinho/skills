@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a commercial diver.
-  TRIGGERS - Use when a commercial diver needs a cost estimates & quotes for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Build transparent, defensible cost estimates and quotes as a commercial diver. TRIGGERS - Use when a commercial diver needs a cost estimates & quotes for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: dental-review-response
-description: |
-  Write responses to dental practice reviews.
-  TRIGGERS - Use when user needs help with dental-review-response related tasks.
+description: Write responses to dental practice reviews. TRIGGERS - Use when user needs help with dental-review-response related tasks.
 category: Dental
 version: 1.0
 ---

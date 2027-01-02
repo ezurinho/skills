@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a disability support worker needs a case conference & meeting notes for people with disabilities and their families in homes, day services and community settings.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a disability support worker needs a case conference & meeting notes for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

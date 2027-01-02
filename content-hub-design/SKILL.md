@@ -1,8 +1,6 @@
 ---
 name: content-hub-design
-description: |
-  Design content hubs with pillar and cluster.
-  TRIGGERS - Use when user needs help with content-hub-design related tasks.
+description: Design content hubs with pillar and cluster. TRIGGERS - Use when user needs help with content-hub-design related tasks.
 category: Content Creation
 version: 1.0
 ---

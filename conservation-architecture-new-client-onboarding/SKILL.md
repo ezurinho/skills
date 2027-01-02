@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-new-client-onboarding
-description: |
-  Onboard heritage bodies, owners of historic buildings and councils smoothly into a conservation architect's service in historic buildings and design studios.
-  TRIGGERS - Use when a conservation architect needs a new client onboarding pack for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Onboard heritage bodies, owners of historic buildings and councils smoothly into a conservation architect's service in historic buildings and design studios. TRIGGERS - Use when a conservation architect needs a new client onboarding pack for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

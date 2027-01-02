@@ -1,8 +1,6 @@
 ---
 name: coworking-community-plan
-description: |
-  Build coworking communities.
-  TRIGGERS - Use when user needs help with coworking-community-plan related tasks.
+description: Build coworking communities. TRIGGERS - Use when user needs help with coworking-community-plan related tasks.
 category: Coworking
 version: 1.0
 ---

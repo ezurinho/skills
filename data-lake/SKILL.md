@@ -1,8 +1,6 @@
 ---
-name: doris-debug-data-lake
-description: >
-  Use for Doris external catalog issues: Hive/Iceberg/Paimon/Hudi query failures,
-  metadata refresh, filesystem S3/HDFS connectivity, external MV rewrite misses.
+name: data-lake
+description: "Use for Doris external catalog issues: Hive/Iceberg/Paimon/Hudi query failures, metadata refresh, filesystem S3/HDFS connectivity, external MV rewrite misses."
 version: 0.2.0
 category: data-lake
 ---

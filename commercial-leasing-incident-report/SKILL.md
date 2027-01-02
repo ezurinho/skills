@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-incident-report
-description: |
-  Respond to, record and learn from incidents involving landlords, tenants and investors in commercial properties and agency offices.
-  TRIGGERS - Use when a commercial leasing agent needs a incident reporting & response for landlords, tenants and investors in commercial properties and agency offices.
+description: Respond to, record and learn from incidents involving landlords, tenants and investors in commercial properties and agency offices. TRIGGERS - Use when a commercial leasing agent needs a incident reporting & response for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: composing-slos
-description: >-
-  Compose multi-service reliability mathematically: serial vs parallel dependencies, hedging, and dependency budgets. Use when deriving platform or path SLOs from dependencies.
+description: "Compose multi-service reliability mathematically: serial vs parallel dependencies, hedging, and dependency budgets. Use when deriving platform or path SLOs from dependencies."
 ---
 
 # Composing SLOS

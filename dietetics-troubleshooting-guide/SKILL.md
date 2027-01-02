@@ -1,8 +1,6 @@
 ---
 name: dietetics-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a dietitian meets in hospital wards, clinics and community settings.
-  TRIGGERS - Use when a dietitian needs a troubleshooting & problem solving for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Diagnose and resolve common problems a dietitian meets in hospital wards, clinics and community settings. TRIGGERS - Use when a dietitian needs a troubleshooting & problem solving for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

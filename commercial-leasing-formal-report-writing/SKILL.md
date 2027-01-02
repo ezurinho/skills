@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-formal-report-writing
-description: |
-  Write formal reports as a commercial leasing agent that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a commercial leasing agent needs a formal report writing for landlords, tenants and investors in commercial properties and agency offices.
+description: Write formal reports as a commercial leasing agent that stand up to scrutiny from any reader. TRIGGERS - Use when a commercial leasing agent needs a formal report writing for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

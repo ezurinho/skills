@@ -1,5 +1,5 @@
 ---
-name: seo-15-database-pages
+name: database-pages
 description: Database-driven pages (SEO). Use when the request involves: database seo, directory. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

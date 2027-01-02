@@ -1,15 +1,6 @@
 ---
 name: cosmosdb-global-distribution
-description: >
-  Azure Cosmos DB global distribution best practices: multi-region writes,
-  consistency levels, conflict resolution, automatic failover, read regions,
-  and zone redundancy for high availability.
-  USE FOR: Cosmos DB multi-region, consistency levels, strong consistency,
-  bounded staleness, session consistency, eventual consistency, conflict resolution,
-  automatic failover, read regions, zone redundancy, global replication,
-  disaster recovery, geo-redundancy, multi-master.
-  DO NOT USE FOR: SDK preferred regions (use cosmosdb-sdk),
-  monitoring (use cosmosdb-monitoring).
+description: "Azure Cosmos DB global distribution best practices: multi-region writes, consistency levels, conflict resolution, automatic failover, read regions, and zone redundancy for high availability. USE FOR: Cosmos DB multi-region, consistency levels, strong consistency, bounded staleness, session consistency, eventual consistency, conflict resolution, automatic failover, read regions, zone redundancy, global replication, disaster recovery, geo-redundancy, multi-master. DO NOT USE FOR: SDK preferred regions (use cosmosdb-sdk), monitoring (use cosmosdb-monitoring)."
 ---
 
 # Azure Cosmos DB Global Distribution

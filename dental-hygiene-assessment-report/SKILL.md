@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-assessment-report
-description: |
-  Assess patients needing preventive oral care and gum treatment and write a defensible findings report as a dental hygienist.
-  TRIGGERS - Use when a dental hygienist needs a assessment & findings report for patients needing preventive oral care and gum treatment in a dental practice.
+description: Assess patients needing preventive oral care and gum treatment and write a defensible findings report as a dental hygienist. TRIGGERS - Use when a dental hygienist needs a assessment & findings report for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

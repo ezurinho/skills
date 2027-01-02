@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-formal-report-writing
-description: |
-  Write formal reports as a conservation architect that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a conservation architect needs a formal report writing for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Write formal reports as a conservation architect that stand up to scrutiny from any reader. TRIGGERS - Use when a conservation architect needs a formal report writing for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

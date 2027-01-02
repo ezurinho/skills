@@ -1,10 +1,6 @@
 ---
 name: discord-moderator
-description: >-
-  Automated Discord moderation with configurable rules and auto-responses.
-  Enforces server rules, manages disruptive behavior, detects raids, and
-  maintains a healthy community environment. Use when the user needs Discord
-  moderation, rule enforcement, or raid protection.
+description: Automated Discord moderation with configurable rules and auto-responses. Enforces server rules, manages disruptive behavior, detects raids, and maintains a healthy community environment. Use when the user needs Discord moderation, rule enforcement, or raid protection.
 version: "0.1.2"
 author: community
 license: MIT

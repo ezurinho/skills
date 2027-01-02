@@ -1,11 +1,6 @@
 ---
 name: cy-flaky-debugger
-description: >-
-  Diagnoses a flaky Cypress test and proposes deterministic fixes. Use when an SDET says
-  "this Cypress test is flaky", "passes locally but fails in CI", "element is detached
-  from the DOM", or pastes a spec that fails 1 in N runs. Root-causes detached DOM,
-  chained command pitfalls, animations, network races, and leaked state, and returns a
-  fix hypothesis the engineer confirms with repeated runs.
+description: Diagnoses a flaky Cypress test and proposes deterministic fixes. Use when an SDET says "this Cypress test is flaky", "passes locally but fails in CI", "element is detached from the DOM", or pastes a spec that fails 1 in N runs. Root-causes detached DOM, chained command pitfalls, animations, network races, and leaked state, and returns a fix hypothesis the engineer confirms with repeated runs.
 license: MIT
 metadata:
   author: TheTestingAcademy

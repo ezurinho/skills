@@ -1,12 +1,6 @@
 ---
 name: cspt
-description: >
-  Use when hunting Client-Side Path Traversal (CSPT) vulnerabilities where attacker-
-  controlled input is unsafely concatenated into the path component of a JavaScript
-  fetch() or XHR request. Trigger on: "CSPT", "client-side path traversal",
-  "fetch path traversal", "XHR path injection", "fetch concatenation", "../ in fetch",
-  "user input in fetch URL", "path component injection", fetch redirect chaining,
-  CSPT to XSS, open redirect fetch, "JavaScript fetch user input", DOM fetch injection.
+description: "Use when hunting Client-Side Path Traversal (CSPT) vulnerabilities where attacker- controlled input is unsafely concatenated into the path component of a JavaScript fetch() or XHR request. Trigger on: \"CSPT\", \"client-side path traversal\", \"fetch path traversal\", \"XHR path injection\", \"fetch concatenation\", \"../ in fetch\", \"user input in fetch URL\", \"path component injection\", fetch redirect chaining, CSPT to XSS, open redirect fetch, \"JavaScript fetch user input\", DOM fetch injection."
 license: MIT
 compatibility: Designed for Claude Code. Burp Suite recommended for active testing.
 metadata:

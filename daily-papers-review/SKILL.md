@@ -1,12 +1,8 @@
 ---
 name: daily-papers-review
-description: |
-  Review fetched papers and write evidence-based recommendations with reading priorities. English triggers: "review fetched papers", "generate paper recommendations". This is pipeline stage 2.
+description: "Review fetched papers and write evidence-based recommendations with reading priorities. English triggers: \"review fetched papers\", \"generate paper recommendations\". This is pipeline stage 2. 论文点评（3 步流水线的第 2 步）。读取富化后的论文数据，扫描笔记库，生成有态度的推荐点评， 保存推荐文件到 Obsidian，更新 history；git 自动化默认关闭。 触发词：\"论文点评\"、\"跑一下论文点评\""
 
-  论文点评（3 步流水线的第 2 步）。读取富化后的论文数据，扫描笔记库，生成有态度的推荐点评，
-  保存推荐文件到 Obsidian，更新 history；git 自动化默认关闭。
 
-  触发词："论文点评"、"跑一下论文点评"
 ---
 
 ## Language / 语言

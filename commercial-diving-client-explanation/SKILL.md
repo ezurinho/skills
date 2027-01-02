@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-client-explanation
-description: |
-  Explain complex commercial diver matters to offshore, construction and salvage clients in plain, honest language.
-  TRIGGERS - Use when a commercial diver needs a client explanation & communication guide for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Explain complex commercial diver matters to offshore, construction and salvage clients in plain, honest language. TRIGGERS - Use when a commercial diver needs a client explanation & communication guide for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

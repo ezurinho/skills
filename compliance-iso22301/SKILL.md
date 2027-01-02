@@ -1,10 +1,6 @@
 ---
 name: compliance-iso22301
-description: >-
-  Prepare ISO 22301 business continuity reviews. Use for ISO 22301, BCMS readiness,
-  supplier outages and minimum operating capacity to produce a business impact
-  analysis, continuity strategy and exercise record. Do not use for executing
-  disaster recovery or certifying a management system.
+description: Prepare ISO 22301 business continuity reviews. Use for ISO 22301, BCMS readiness, supplier outages and minimum operating capacity to produce a business impact analysis, continuity strategy and exercise record. Do not use for executing disaster recovery or certifying a management system.
 license: MIT
 ---
 

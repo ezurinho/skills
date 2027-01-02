@@ -1,5 +1,5 @@
 ---
-name: "cp-checklist-draft"
+name: cp-checklist-draft-mikeoss
 description: "Review the uploaded credit agreement or financing document and generate a comprehensive Conditions Precedent (CP) checklist."
 license: "CC-BY-4.0"
 metadata:

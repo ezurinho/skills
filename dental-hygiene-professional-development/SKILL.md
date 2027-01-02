@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising dental hygienist.
-  TRIGGERS - Use when a dental hygienist needs a continuing professional development plan for patients needing preventive oral care and gum treatment in a dental practice.
+description: Plan and evidence continuing professional development for a practising dental hygienist. TRIGGERS - Use when a dental hygienist needs a continuing professional development plan for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

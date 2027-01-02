@@ -1,5 +1,5 @@
 ---
-name: "commercial-lease-review"
+name: commercial-lease-review-mikeoss
 description: "Review the uploaded commercial lease and produce a comprehensive table-based legal review from the perspective of the party represented by the user/client."
 license: "CC-BY-4.0"
 metadata:

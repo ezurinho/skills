@@ -1,8 +1,6 @@
 ---
 name: crane-operations-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a crane operator meets in construction and industrial sites.
-  TRIGGERS - Use when a crane operator needs a troubleshooting & problem solving for construction and industrial clients in construction and industrial sites.
+description: Diagnose and resolve common problems a crane operator meets in construction and industrial sites. TRIGGERS - Use when a crane operator needs a troubleshooting & problem solving for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: 组合优于继承
+name: composition-over-inheritance
 description: "优先使用对象组合而非类继承来实现代码复用，获得更灵活的设计。"
 license: MIT
 ---

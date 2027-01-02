@@ -1,7 +1,13 @@
 ---
 name: cowork-vendor-comparison
 description: Drop a folder of vendor quotes, proposals, and SOWs on Cowork -- normalizes them into one comparison matrix, computes true total cost of ownership, surfaces the terms each vendor buried, and arms you with negotiation leverage points and reference-check questions.
-tools: Read, Glob, Grep, Write, Bash, WebSearch
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Bash
+- WebSearch
 model: inherit
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a site manager meets in construction sites.
-  TRIGGERS - Use when a site manager needs a troubleshooting & problem solving for clients, contractors and construction teams in construction sites.
+description: Diagnose and resolve common problems a site manager meets in construction sites. TRIGGERS - Use when a site manager needs a troubleshooting & problem solving for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

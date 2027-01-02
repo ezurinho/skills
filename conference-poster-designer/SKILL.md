@@ -1,8 +1,6 @@
 ---
 name: conference-poster-designer
-description: |
-  Design conference posters.
-  TRIGGERS - Use when user needs help with conference-poster-designer related tasks.
+description: Design conference posters. TRIGGERS - Use when user needs help with conference-poster-designer related tasks.
 category: Science & Research
 version: 1.0
 ---

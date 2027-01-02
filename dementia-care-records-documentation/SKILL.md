@@ -1,8 +1,6 @@
 ---
 name: dementia-care-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with people living with dementia and their families.
-  TRIGGERS - Use when a dementia care specialist needs a records & documentation for people living with dementia and their families in care homes, hospitals and homes.
+description: Create and maintain accurate, auditable records for work with people living with dementia and their families. TRIGGERS - Use when a dementia care specialist needs a records & documentation for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

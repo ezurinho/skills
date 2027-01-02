@@ -1,8 +1,6 @@
 ---
 name: concrete-pour-plan
-description: |
-  Plan concrete pour operations with logistics and quality.
-  TRIGGERS - Use when user needs help with concrete-pour-plan related tasks.
+description: Plan concrete pour operations with logistics and quality. TRIGGERS - Use when user needs help with concrete-pour-plan related tasks.
 category: Construction
 version: 1.0
 ---

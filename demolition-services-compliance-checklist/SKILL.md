@@ -1,8 +1,6 @@
 ---
 name: demolition-services-compliance-checklist
-description: |
-  Check work in demolition sites against the laws, standards and codes that govern a demolition contractor.
-  TRIGGERS - Use when a demolition contractor needs a compliance & standards checklist for developers, councils and property owners in demolition sites.
+description: Check work in demolition sites against the laws, standards and codes that govern a demolition contractor. TRIGGERS - Use when a demolition contractor needs a compliance & standards checklist for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

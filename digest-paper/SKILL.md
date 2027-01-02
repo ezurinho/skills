@@ -1,7 +1,6 @@
 ---
 name: digest-paper
-description: >
-  Summarize scientific papers for a wet-lab microbiologist building expertise in cancer immune biology, spatial immunofluorescence (non-transcriptomic), and ML in pathology. Trigger when the user uploads a PDF, shares a DOI/link/abstract, or asks to "summarize", "break down", "pull key points from", or "what techniques did they use" on a paper. Prioritize: immune cell biology and tumor microenvironment (TME) concepts, spatial IF analysis methods (multiplex IF, neighborhood analysis, cell proximity), ML architectures applied to pathology images, and literature gaps. Output structured digests with accessible explanations — assume strong wet-lab and basic ML background, but explain clinical pathology terms and immune biology concepts. Always highlight novel methods and flag opportunities for novel analysis or reproducible workflows.
+description: "Summarize scientific papers for a wet-lab microbiologist building expertise in cancer immune biology, spatial immunofluorescence (non-transcriptomic), and ML in pathology. Trigger when the user uploads a PDF, shares a DOI/link/abstract, or asks to \"summarize\", \"break down\", \"pull key points from\", or \"what techniques did they use\" on a paper. Prioritize: immune cell biology and tumor microenvironment (TME) concepts, spatial IF analysis methods (multiplex IF, neighborhood analysis, cell proximity), ML architectures applied to pathology images, and literature gaps. Output structured digests with accessible explanations — assume strong wet-lab and basic ML background, but explain clinical pathology terms and immune biology concepts. Always highlight novel methods and flag opportunities for novel analysis or reproducible workflows."
 ---
 
 # Paper Digest Skill

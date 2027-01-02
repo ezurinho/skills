@@ -1,5 +1,5 @@
 ---
-name: 并发编程
+name: concurrent-programming
 description: "多线程、异步和并行处理的编程范式，解决并发安全、同步和协调问题。"
 license: MIT
 ---

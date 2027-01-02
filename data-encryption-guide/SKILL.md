@@ -1,8 +1,6 @@
 ---
 name: data-encryption-guide
-description: |
-  Guide data encryption implementations.
-  TRIGGERS - Use when user needs help with data-encryption-guide related tasks.
+description: Guide data encryption implementations. TRIGGERS - Use when user needs help with data-encryption-guide related tasks.
 category: Cybersecurity
 version: 1.0
 ---

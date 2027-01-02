@@ -1,9 +1,6 @@
 ---
 name: "devkit-gitlab-cicd"
-description: >
-  Genera y valida pipelines GitLab CI cross-stack: Kotlin/Ktor, Python FastAPI, Android, iOS.
-  Modelo dos imágenes Docker (CI runner una sola vez + app por push), stages build/test/docker-build/docker-push/deploy,
-  GitLab Container Registry, staging automático en OpenShift y producción en Google Cloud Run con aprobación manual.
+description: "Genera y valida pipelines GitLab CI cross-stack: Kotlin/Ktor, Python FastAPI, Android, iOS. Modelo dos imágenes Docker (CI runner una sola vez + app por push), stages build/test/docker-build/docker-push/deploy, GitLab Container Registry, staging automático en OpenShift y producción en Google Cloud Run con aprobación manual."
 applyTo:
   - ".gitlab-ci.yml"
   - "Dockerfile"

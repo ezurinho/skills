@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-assessment-report
-description: |
-  Assess offshore, construction and salvage clients and write a defensible findings report as a commercial diver.
-  TRIGGERS - Use when a commercial diver needs a assessment & findings report for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Assess offshore, construction and salvage clients and write a defensible findings report as a commercial diver. TRIGGERS - Use when a commercial diver needs a assessment & findings report for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

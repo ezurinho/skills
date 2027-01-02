@@ -1,14 +1,9 @@
 ---
 name: cursor-sso-integration
-description: 'Configure SAML 2.0 and OIDC SSO for Cursor with Okta, Microsoft Entra
-  ID, and Google Workspace.
+description: "'Configure SAML 2.0 and OIDC SSO for Cursor with Okta, Microsoft Entra ID, and Google Workspace. Triggers on \"cursor sso\", \"cursor saml\", \"cursor oauth\", \"enterprise cursor auth\", \"cursor okta\", \"cursor entra\", \"cursor scim\". '"
 
-  Triggers on "cursor sso", "cursor saml", "cursor oauth", "enterprise cursor auth",
-  "cursor okta",
 
-  "cursor entra", "cursor scim".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

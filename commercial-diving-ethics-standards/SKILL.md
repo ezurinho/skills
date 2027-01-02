@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a commercial diver.
-  TRIGGERS - Use when a commercial diver needs a ethics & professional standards for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Apply the ethical codes and professional standards that govern a commercial diver. TRIGGERS - Use when a commercial diver needs a ethics & professional standards for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

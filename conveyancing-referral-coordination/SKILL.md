@@ -1,8 +1,6 @@
 ---
 name: conveyancing-referral-coordination
-description: |
-  Refer home buyers, sellers and lenders onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a conveyancer needs a referral & coordination for home buyers, sellers and lenders in a conveyancing firm.
+description: Refer home buyers, sellers and lenders onward and coordinate with other professionals and services. TRIGGERS - Use when a conveyancer needs a referral & coordination for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: digital-publishing-strategy
-description: |
-  Design digital publishing strategies with distribution.
-  TRIGGERS - Use when user needs help with digital-publishing-strategy related tasks.
+description: Design digital publishing strategies with distribution. TRIGGERS - Use when user needs help with digital-publishing-strategy related tasks.
 category: Journalism
 version: 1.0
 ---

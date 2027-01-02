@@ -1,8 +1,6 @@
 ---
 name: control-plan-manufacturing
-description: |
-  Create manufacturing control plans.
-  TRIGGERS - Use when user needs help with control-plan-manufacturing related tasks.
+description: Create manufacturing control plans. TRIGGERS - Use when user needs help with control-plan-manufacturing related tasks.
 category: Manufacturing
 version: 1.0
 ---

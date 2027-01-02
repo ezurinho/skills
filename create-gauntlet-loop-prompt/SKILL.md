@@ -1,15 +1,6 @@
 ---
 name: create-gauntlet-loop-prompt
-description: >
-  Interactively builds a "Gauntlet Loop" prompt — a goal-plus-quality-bar prompt
-  that a coding agent runs as a builder/critic loop until the output matches or
-  beats a reference standard. Use when the user says they want to "create a
-  gauntlet loop", "run a gauntlet loop", "write a gauntlet prompt", "set the bar
-  for a feature", or asks for help turning a vague feature idea into a
-  requirements-driven agent prompt. Works for greenfield products and for
-  changes to an existing codebase, with or without a reference implementation.
-  Do NOT use to actually implement the feature — this skill produces the prompt,
-  not the code.
+description: Interactively builds a "Gauntlet Loop" prompt — a goal-plus-quality-bar prompt that a coding agent runs as a builder/critic loop until the output matches or beats a reference standard. Use when the user says they want to "create a gauntlet loop", "run a gauntlet loop", "write a gauntlet prompt", "set the bar for a feature", or asks for help turning a vague feature idea into a requirements-driven agent prompt. Works for greenfield products and for changes to an existing codebase, with or without a reference implementation. Do NOT use to actually implement the feature — this skill produces the prompt, not the code.
 metadata:
   author: medley-tools
   version: 1.0.1

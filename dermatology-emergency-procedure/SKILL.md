@@ -1,8 +1,6 @@
 ---
 name: dermatology-emergency-procedure
-description: |
-  Respond to emergencies in a dermatology outpatient clinic and minor surgery suite calmly, in role and in the right order.
-  TRIGGERS - Use when a dermatologist needs a emergency response procedure for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Respond to emergencies in a dermatology outpatient clinic and minor surgery suite calmly, in role and in the right order. TRIGGERS - Use when a dermatologist needs a emergency response procedure for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

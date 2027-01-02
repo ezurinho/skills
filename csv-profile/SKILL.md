@@ -1,9 +1,6 @@
 ---
 name: csv-profile
-description: >-
-  Profiles a CSV file with row counts, empty cells, distinct values, and sample
-  values per column. Use when the user asks what is in a spreadsheet export or a
-  CSV before any analysis.
+description: Profiles a CSV file with row counts, empty cells, distinct values, and sample values per column. Use when the user asks what is in a spreadsheet export or a CSV before any analysis.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/profile_csv.py. No network and no extra

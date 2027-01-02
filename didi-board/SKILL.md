@@ -1,10 +1,6 @@
 ---
 name: didi-board
-description: |
-  Use when user provides a 口播稿 (spoken script) and wants it converted into an HTML
-  slide presentation with hand-drawn SVG illustrations for screen recording. Trigger on
-  "做板书", "口播稿转板书", "/board", "生成板书", "做背景板", or when user pastes a script
-  and wants visual slides for video recording.
+description: Use when user provides a 口播稿 (spoken script) and wants it converted into an HTML slide presentation with hand-drawn SVG illustrations for screen recording. Trigger on "做板书", "口播稿转板书", "/board", "生成板书", "做背景板", or when user pastes a script and wants visual slides for video recording.
 ---
 
 # 口播稿 → 板书 HTML 幻灯片

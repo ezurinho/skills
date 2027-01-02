@@ -1,10 +1,6 @@
 ---
 name: deepgram-incident-runbook
-description: |
-  Debug a Deepgram outage with a triage script, SEV1-SEV4 levels, fallback queue and replay, and a
-  post-incident review template.
-  Use when transcription fails, slows down or returns 5xx in production.
-  Trigger with "deepgram down", "deepgram outage", "deepgram 500 errors".
+description: Debug a Deepgram outage with a triage script, SEV1-SEV4 levels, fallback queue and replay, and a post-incident review template. Use when transcription fails, slows down or returns 5xx in production. Trigger with "deepgram down", "deepgram outage", "deepgram 500 errors".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(kubectl:*)
 version: 1.14.0
 license: MIT

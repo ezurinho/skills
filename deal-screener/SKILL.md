@@ -1,12 +1,6 @@
 ---
 name: deal-screener
-description: |
-  Screen a UK property investment deal from a Rightmove URL or address.
-  Pulls comps, yield, EPC, stamp duty, and rental data, then applies
-  underwriting criteria to produce a BUY/WATCH/PASS decision with reasoning.
-  Use when someone says "should I buy this?", "screen this property",
-  "is this a good deal?", or pastes a Rightmove URL.
-  Requires the Property MCP server (property-shared) to be connected.
+description: Screen a UK property investment deal from a Rightmove URL or address. Pulls comps, yield, EPC, stamp duty, and rental data, then applies underwriting criteria to produce a BUY/WATCH/PASS decision with reasoning. Use when someone says "should I buy this?", "screen this property", "is this a good deal?", or pastes a Rightmove URL. Requires the Property MCP server (property-shared) to be connected.
 license: Apache-2.0
 compatibility: Requires the BOUCH property MCP server (property-shared).
 metadata:

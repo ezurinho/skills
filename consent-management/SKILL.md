@@ -1,8 +1,6 @@
 ---
 name: consent-management
-description: |
-  Design consent management systems.
-  TRIGGERS - Use when user needs help with consent-management related tasks.
+description: Design consent management systems. TRIGGERS - Use when user needs help with consent-management related tasks.
 category: Data & Analytics
 version: 1.0
 ---

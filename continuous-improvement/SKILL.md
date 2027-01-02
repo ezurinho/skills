@@ -1,8 +1,6 @@
 ---
 name: continuous-improvement
-description: |
-  Design continuous improvement programs with metrics.
-  TRIGGERS - Use when user needs help with continuous-improvement related tasks.
+description: Design continuous improvement programs with metrics. TRIGGERS - Use when user needs help with continuous-improvement related tasks.
 category: Operations
 version: 1.0
 ---

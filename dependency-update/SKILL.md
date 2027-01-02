@@ -1,10 +1,6 @@
 ---
 name: dependency-update
-description: >
-  Use when the user says "bump a version", "upgrade dependencies", "check for
-  newer versions", "add a dependency", or "run audit" — for Java/Maven,
-  TypeScript/npm, or Python/pip projects. Routes to the correct package manager
-  based on project type declared in CLAUDE.md.
+description: Use when the user says "bump a version", "upgrade dependencies", "check for newer versions", "add a dependency", or "run audit" — for Java/Maven, TypeScript/npm, or Python/pip projects. Routes to the correct package manager based on project type declared in CLAUDE.md.
 ---
 
 # Dependency Update

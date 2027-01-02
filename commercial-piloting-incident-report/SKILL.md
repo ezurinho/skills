@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-incident-report
-description: |
-  Respond to, record and learn from incidents involving airlines, passengers and cargo customers in cockpits and flight operations.
-  TRIGGERS - Use when a commercial pilot needs a incident reporting & response for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Respond to, record and learn from incidents involving airlines, passengers and cargo customers in cockpits and flight operations. TRIGGERS - Use when a commercial pilot needs a incident reporting & response for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

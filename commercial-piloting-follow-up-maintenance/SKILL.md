@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for airlines, passengers and cargo customers are checked and sustained.
-  TRIGGERS - Use when a commercial pilot needs a follow-up & maintenance schedule for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Plan follow-up and maintenance so gains for airlines, passengers and cargo customers are checked and sustained. TRIGGERS - Use when a commercial pilot needs a follow-up & maintenance schedule for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

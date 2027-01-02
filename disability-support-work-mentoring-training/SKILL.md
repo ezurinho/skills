@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe disability support worker practice.
-  TRIGGERS - Use when a disability support worker needs a mentoring & training junior staff for people with disabilities and their families in homes, day services and community settings.
+description: Train and mentor junior colleagues toward competent, safe disability support worker practice. TRIGGERS - Use when a disability support worker needs a mentoring & training junior staff for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

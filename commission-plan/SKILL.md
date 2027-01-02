@@ -1,8 +1,6 @@
 ---
 name: commission-plan
-description: |
-  Create sales commission plans with tiers and accelerators.
-  TRIGGERS - Use when user needs help with commission-plan related tasks.
+description: Create sales commission plans with tiers and accelerators. TRIGGERS - Use when user needs help with commission-plan related tasks.
 category: HR & People
 version: 1.0
 ---

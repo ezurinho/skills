@@ -1,14 +1,9 @@
 ---
 name: cursor-keybindings
-description: 'Master Cursor keyboard shortcuts and customize keybindings for AI features
-  and editor commands.
+description: "'Master Cursor keyboard shortcuts and customize keybindings for AI features and editor commands. Triggers on \"cursor shortcuts\", \"cursor keybindings\", \"cursor keyboard\", \"cursor hotkeys\", \"cursor commands\", \"Cmd+K\", \"Cmd+L\", \"Cmd+I\". '"
 
-  Triggers on "cursor shortcuts", "cursor keybindings", "cursor keyboard", "cursor
-  hotkeys",
 
-  "cursor commands", "Cmd+K", "Cmd+L", "Cmd+I".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

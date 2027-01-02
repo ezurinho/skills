@@ -1,8 +1,6 @@
 ---
 name: dei-assessment
-description: |
-  Assess diversity, equity, and inclusion with metrics.
-  TRIGGERS - Use when user needs help with dei-assessment related tasks.
+description: Assess diversity, equity, and inclusion with metrics. TRIGGERS - Use when user needs help with dei-assessment related tasks.
 category: HR & People
 version: 1.0
 ---

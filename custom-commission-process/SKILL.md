@@ -1,8 +1,6 @@
 ---
 name: custom-commission-process
-description: |
-  Design commission processes.
-  TRIGGERS - Use when user needs help with custom-commission-process related tasks.
+description: Design commission processes. TRIGGERS - Use when user needs help with custom-commission-process related tasks.
 category: Arts & Crafts
 version: 1.0
 ---

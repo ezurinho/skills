@@ -1,8 +1,6 @@
 ---
 name: dietetics-feedback-complaints
-description: |
-  Collect feedback from patients needing nutrition support or dietary treatment and handle complaints fairly and visibly.
-  TRIGGERS - Use when a dietitian needs a feedback & complaints handling for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Collect feedback from patients needing nutrition support or dietary treatment and handle complaints fairly and visibly. TRIGGERS - Use when a dietitian needs a feedback & complaints handling for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

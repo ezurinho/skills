@@ -1,8 +1,6 @@
 ---
 name: consulting-rate-calculator
-description: |
-  Calculate consulting rates with market positioning.
-  TRIGGERS - Use when user needs help with consulting-rate-calculator related tasks.
+description: Calculate consulting rates with market positioning. TRIGGERS - Use when user needs help with consulting-rate-calculator related tasks.
 category: Freelance
 version: 1.0
 ---

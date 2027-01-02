@@ -2,7 +2,7 @@
 name: currency-hedging-management
 description: "Manage foreign exchange risk for multi-currency ecommerce with FX rate tracking, hedging strategies, and realized/unrealized gain-loss accounting"
 category: payments-checkout
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [currency, forex, hedging, multi-currency]

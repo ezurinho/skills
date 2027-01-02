@@ -1,8 +1,6 @@
 ---
 name: conflict-resolution-guide
-description: |
-  Guide conflict resolution with approaches.
-  TRIGGERS - Use when user needs help with conflict-resolution-guide related tasks.
+description: Guide conflict resolution with approaches. TRIGGERS - Use when user needs help with conflict-resolution-guide related tasks.
 category: Personal Development
 version: 1.0
 ---

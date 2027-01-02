@@ -1,8 +1,6 @@
 ---
 name: debt-payoff-strategy
-description: |
-  Design debt payoff strategies.
-  TRIGGERS - Use when user needs help with debt-payoff-strategy related tasks.
+description: Design debt payoff strategies. TRIGGERS - Use when user needs help with debt-payoff-strategy related tasks.
 category: Personal Finance
 version: 1.0
 ---

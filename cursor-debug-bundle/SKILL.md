@@ -1,14 +1,9 @@
 ---
 name: cursor-debug-bundle
-description: 'Debug AI suggestion quality, context issues, and code generation problems
-  in Cursor. Triggers on
+description: "'Debug AI suggestion quality, context issues, and code generation problems in Cursor. Triggers on \"debug cursor ai\", \"cursor suggestions wrong\", \"bad cursor completion\", \"cursor ai debug\", \"cursor hallucination\". '"
 
-  "debug cursor ai", "cursor suggestions wrong", "bad cursor completion", "cursor
-  ai debug",
 
-  "cursor hallucination".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

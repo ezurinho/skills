@@ -1,12 +1,8 @@
 ---
 name: cursor-tab-completion
-description: 'Master Cursor Tab autocomplete, ghost text, and AI code suggestions.
-  Triggers on "cursor completion",
+description: "'Master Cursor Tab autocomplete, ghost text, and AI code suggestions. Triggers on \"cursor completion\", \"cursor tab\", \"cursor suggestions\", \"cursor autocomplete\", \"cursor ghost text\", \"cursor copilot\". '"
 
-  "cursor tab", "cursor suggestions", "cursor autocomplete", "cursor ghost text",
-  "cursor copilot".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

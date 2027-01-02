@@ -1,10 +1,7 @@
 ---
 name: cuihua-error-handler
-description: |
-  🛡️ AI-powered error handling assistant that transforms fragile code into resilient systems.
-  Automatically generate comprehensive error handling, recovery strategies, and graceful degradation.
+description: 🛡️ AI-powered error handling assistant that transforms fragile code into resilient systems. Automatically generate comprehensive error handling, recovery strategies, and graceful degradation. Because every production system deserves bulletproof error handling.
   
-  Because every production system deserves bulletproof error handling.
 
 metadata:
   openclaw:

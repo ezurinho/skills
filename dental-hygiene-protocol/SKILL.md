@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-protocol
-description: |
-  Create dental hygiene protocols.
-  TRIGGERS - Use when user needs help with dental-hygiene-protocol related tasks.
+description: Create dental hygiene protocols. TRIGGERS - Use when user needs help with dental-hygiene-protocol related tasks.
 category: Dental
 version: 1.0
 ---

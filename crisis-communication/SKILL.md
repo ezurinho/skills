@@ -1,8 +1,6 @@
 ---
 name: crisis-communication
-description: |
-  Write crisis communication plans and statements for reputation management.
-  TRIGGERS - Use when user needs help with crisis-communication related tasks.
+description: Write crisis communication plans and statements for reputation management. TRIGGERS - Use when user needs help with crisis-communication related tasks.
 category: Content Creation
 version: 1.0
 ---

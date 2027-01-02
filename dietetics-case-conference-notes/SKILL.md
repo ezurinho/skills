@@ -1,8 +1,6 @@
 ---
 name: dietetics-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a dietitian needs a case conference & meeting notes for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a dietitian needs a case conference & meeting notes for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

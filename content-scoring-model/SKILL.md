@@ -1,8 +1,6 @@
 ---
 name: content-scoring-model
-description: |
-  Build content scoring models for quality.
-  TRIGGERS - Use when user needs help with content-scoring-model related tasks.
+description: Build content scoring models for quality. TRIGGERS - Use when user needs help with content-scoring-model related tasks.
 category: Content Creation
 version: 1.0
 ---

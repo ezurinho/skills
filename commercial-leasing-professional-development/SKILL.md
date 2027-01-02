@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising commercial leasing agent.
-  TRIGGERS - Use when a commercial leasing agent needs a continuing professional development plan for landlords, tenants and investors in commercial properties and agency offices.
+description: Plan and evidence continuing professional development for a practising commercial leasing agent. TRIGGERS - Use when a commercial leasing agent needs a continuing professional development plan for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

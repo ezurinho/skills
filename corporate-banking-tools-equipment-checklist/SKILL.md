@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a corporate relationship manager relies on.
-  TRIGGERS - Use when a corporate relationship manager needs a tools & equipment checklist for companies and institutions in bank offices and client sites.
+description: Select, check and maintain the tools and equipment a corporate relationship manager relies on. TRIGGERS - Use when a corporate relationship manager needs a tools & equipment checklist for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

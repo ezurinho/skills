@@ -1,8 +1,6 @@
 ---
 name: conference-presentation-prep
-description: |
-  Prepare conference presentations.
-  TRIGGERS - Use when user needs help with conference-presentation-prep related tasks.
+description: Prepare conference presentations. TRIGGERS - Use when user needs help with conference-presentation-prep related tasks.
 category: Science & Research
 version: 1.0
 ---

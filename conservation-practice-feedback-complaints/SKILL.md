@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-feedback-complaints
-description: |
-  Collect feedback from landowners, visitors and conservation charities and handle complaints fairly and visibly.
-  TRIGGERS - Use when a conservation officer needs a feedback & complaints handling for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Collect feedback from landowners, visitors and conservation charities and handle complaints fairly and visibly. TRIGGERS - Use when a conservation officer needs a feedback & complaints handling for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

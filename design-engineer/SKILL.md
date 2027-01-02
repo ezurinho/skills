@@ -1,16 +1,6 @@
 ---
 name: design-engineer
-description: >
-  Design engineering router and quick reference backed by emilkowalski/skills.
-  Use when building, polishing, debugging, or reviewing UI interactions, web or
-  Expo animations, choreographed transitions, drag/swipe/sheet gestures,
-  mobile-native web behavior, layout shifts (CLS), worst-case UI stress tests,
-  multi-variant UI prototypes, UI library choices, Sonner toasts, Apple-style
-  physical motion, or modern Swift. Also use when UI feels sluggish, janky,
-  jumpy, over-animated, or static, or when naming a motion effect. Not for
-  editable canvas artboards (claude-design), Markdown visuals or standalone
-  diagrams (documd-visuals, diagram-design, archify), or slide decks
-  (bento-slides).
+description: Design engineering router and quick reference backed by emilkowalski/skills. Use when building, polishing, debugging, or reviewing UI interactions, web or Expo animations, choreographed transitions, drag/swipe/sheet gestures, mobile-native web behavior, layout shifts (CLS), worst-case UI stress tests, multi-variant UI prototypes, UI library choices, Sonner toasts, Apple-style physical motion, or modern Swift. Also use when UI feels sluggish, janky, jumpy, over-animated, or static, or when naming a motion effect. Not for editable canvas artboards (claude-design), Markdown visuals or standalone diagrams (documd-visuals, diagram-design, archify), or slide decks (bento-slides).
 ---
 
 # Design Engineer

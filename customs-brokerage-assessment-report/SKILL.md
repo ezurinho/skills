@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-assessment-report
-description: |
-  Assess importers and exporters and write a defensible findings report as a customs broker.
-  TRIGGERS - Use when a customs broker needs a assessment & findings report for importers and exporters in customs offices and freight operations.
+description: Assess importers and exporters and write a defensible findings report as a customs broker. TRIGGERS - Use when a customs broker needs a assessment & findings report for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

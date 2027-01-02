@@ -1,11 +1,6 @@
 ---
 name: confluence-to-md
-description: |
-  Convert Confluence pages to clean GitHub-Flavored Markdown files. Use this skill whenever the user
-  wants to pull a Confluence page into the local repo, convert Confluence content to markdown, download
-  a spec from Confluence, or batch-convert multiple pages. Also triggers on Confluence URLs, page IDs,
-  or phrases like "pull this page", "download this spec", "confluence to md". Use this even if the user
-  just pastes a Confluence URL and says something vague like "get this" or "convert this".
+description: Convert Confluence pages to clean GitHub-Flavored Markdown files. Use this skill whenever the user wants to pull a Confluence page into the local repo, convert Confluence content to markdown, download a spec from Confluence, or batch-convert multiple pages. Also triggers on Confluence URLs, page IDs, or phrases like "pull this page", "download this spec", "confluence to md". Use this even if the user just pastes a Confluence URL and says something vague like "get this" or "convert this".
 ---
 
 # Confluence to Markdown

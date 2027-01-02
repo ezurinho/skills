@@ -1,17 +1,6 @@
 ---
 name: compare-across-jurisdictions
-description: >-
-  Produces a cited side-by-side comparison of one legal question across two or
-  more named jurisdictions, using a framework frozen before research, one
-  evidence status per cell (such as Stated or Not located) and one divergence label per row. Neutral comparative
-  research for counsel review — never legal advice, a forum
-  recommendation or an outcome prediction. Use when the user asks to "compare
-  paid leave rules across these states", "how is this point litigated in France
-  versus England", "what does each country say about X", "prepare a
-  per-jurisdiction position table", or "where do these jurisdictions diverge".
-  Do NOT use to test a document against legal or regulatory standards — use
-  identify-regulatory-gaps instead; to compare contract wording use
-  compare-key-terms, and a single-jurisdiction answer is legal-reasoning.
+description: Produces a cited side-by-side comparison of one legal question across two or more named jurisdictions, using a framework frozen before research, one evidence status per cell (such as Stated or Not located) and one divergence label per row. Neutral comparative research for counsel review — never legal advice, a forum recommendation or an outcome prediction. Use when the user asks to "compare paid leave rules across these states", "how is this point litigated in France versus England", "what does each country say about X", "prepare a per-jurisdiction position table", or "where do these jurisdictions diverge". Do NOT use to test a document against legal or regulatory standards — use identify-regulatory-gaps instead; to compare contract wording use compare-key-terms, and a single-jurisdiction answer is legal-reasoning.
 metadata:
   displayName: Compare across jurisdictions
   category: research

@@ -1,11 +1,7 @@
 ---
 name: deep-discussion
 displayName: 🗣️ 深度专家讨论
-description: |
-  Multi-agent deep discussion with intelligent Orchestrator coordination. 
-  Uses agenda checklist to track progress. Each agenda item goes through
-  3 rounds (Diverge → Discuss → Converge). Use for complex problems requiring 
-  diverse perspectives. Triggers on "深入讨论", "深度讨论", "专家讨论".
+description: Multi-agent deep discussion with intelligent Orchestrator coordination. Uses agenda checklist to track progress. Each agenda item goes through 3 rounds (Diverge → Discuss → Converge). Use for complex problems requiring diverse perspectives. Triggers on "深入讨论", "深度讨论", "专家讨论".
 license: MIT
 version: 3.3
 metadata:

@@ -1,13 +1,6 @@
 ---
 name: context-decay
-description: >
-  Revalidate persistent agent knowledge by classifying why it can become stale
-  and how quickly it changes, then retain, revise, externalize, enforce in code,
-  or retire it. Use when reviewing skills, stored instructions, facts, preferences,
-  assumptions, or workflows; when an owner, decision, or dependency changes; or
-  when self-improvement captures, reviews, or promotes a learning. Works
-  independently of self-improvement. Not for runtime context-window degradation,
-  unsaved task observations, or age-based deletion.
+description: Revalidate persistent agent knowledge by classifying why it can become stale and how quickly it changes, then retain, revise, externalize, enforce in code, or retire it. Use when reviewing skills, stored instructions, facts, preferences, assumptions, or workflows; when an owner, decision, or dependency changes; or when self-improvement captures, reviews, or promotes a learning. Works independently of self-improvement. Not for runtime context-window degradation, unsaved task observations, or age-based deletion.
 ---
 
 # Context Decay

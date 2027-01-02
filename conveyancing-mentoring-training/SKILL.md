@@ -1,8 +1,6 @@
 ---
 name: conveyancing-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe conveyancer practice.
-  TRIGGERS - Use when a conveyancer needs a mentoring & training junior staff for home buyers, sellers and lenders in a conveyancing firm.
+description: Train and mentor junior colleagues toward competent, safe conveyancer practice. TRIGGERS - Use when a conveyancer needs a mentoring & training junior staff for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

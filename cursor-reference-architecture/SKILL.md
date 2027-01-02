@@ -1,14 +1,9 @@
 ---
 name: cursor-reference-architecture
-description: 'Reference architecture for Cursor IDE projects: directory structure,
-  rules organization, indexing
+description: "'Reference architecture for Cursor IDE projects: directory structure, rules organization, indexing strategy, and team configuration patterns. Triggers on \"cursor architecture\", \"cursor project structure\", \"cursor best practices\", \"cursor file structure\". '"
 
-  strategy, and team configuration patterns. Triggers on "cursor architecture", "cursor
-  project structure",
 
-  "cursor best practices", "cursor file structure".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

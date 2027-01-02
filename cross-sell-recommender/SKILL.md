@@ -1,8 +1,6 @@
 ---
 name: cross-sell-recommender
-description: |
-  Build cross-sell recommendation strategies based on purchase history and behavior.
-  TRIGGERS - Use when user needs help with cross-sell-recommender related tasks.
+description: Build cross-sell recommendation strategies based on purchase history and behavior. TRIGGERS - Use when user needs help with cross-sell-recommender related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

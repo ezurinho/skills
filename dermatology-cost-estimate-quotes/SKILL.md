@@ -1,8 +1,6 @@
 ---
 name: dermatology-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a dermatologist.
-  TRIGGERS - Use when a dermatologist needs a cost estimates & quotes for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Build transparent, defensible cost estimates and quotes as a dermatologist. TRIGGERS - Use when a dermatologist needs a cost estimates & quotes for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

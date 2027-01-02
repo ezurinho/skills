@@ -1,8 +1,6 @@
 ---
 name: container-native-deployment
-description: >
-  Use when packaging a Spring Boot 3 application as an OCI image or GraalVM native executable.
-  Covers buildpacks, layered images, JVM containers, AOT hints, probes, security, and verification.
+description: Use when packaging a Spring Boot 3 application as an OCI image or GraalVM native executable. Covers buildpacks, layered images, JVM containers, AOT hints, probes, security, and verification.
 ---
 
 # Container and Native Deployment

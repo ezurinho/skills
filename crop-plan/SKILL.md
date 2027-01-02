@@ -1,8 +1,6 @@
 ---
 name: crop-plan
-description: |
-  Plan crop rotations with soil management and yields.
-  TRIGGERS - Use when user needs help with crop-plan related tasks.
+description: Plan crop rotations with soil management and yields. TRIGGERS - Use when user needs help with crop-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

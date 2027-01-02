@@ -1,14 +1,6 @@
 ---
 name: cx-error-analyzer
-description: >
-  エラーや例外シナリオを顧客体験(CX)の観点で体系的に分析し、改善優先度を付ける
-  スキル。6軸評価（影響度・頻度・復旧容易性・メッセージ品質・感情的影響・
-  ビジネスコスト）でスコアリングし、Impact vs Effort マトリクスで改善施策を
-  優先順位付けする。Use when analyzing error scenarios from customer experience
-  perspective, evaluating error message quality, prioritizing error UX improvements,
-  or creating CX-focused error analysis reports. Triggers: "CXエラー分析",
-  "error experience", "エラーUX改善", "customer experience error",
-  "エラーメッセージ品質", "error scenario analysis", "顧客体験エラー評価"
+description: "エラーや例外シナリオを顧客体験(CX)の観点で体系的に分析し、改善優先度を付ける スキル。6軸評価（影響度・頻度・復旧容易性・メッセージ品質・感情的影響・ ビジネスコスト）でスコアリングし、Impact vs Effort マトリクスで改善施策を 優先順位付けする。Use when analyzing error scenarios from customer experience perspective, evaluating error message quality, prioritizing error UX improvements, or creating CX-focused error analysis reports. Triggers: \"CXエラー分析\", \"error experience\", \"エラーUX改善\", \"customer experience error\", \"エラーメッセージ品質\", \"error scenario analysis\", \"顧客体験エラー評価\""
 ---
 
 # CX Error Analyzer（CXエラーシナリオ分析）

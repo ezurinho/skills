@@ -1,8 +1,6 @@
 ---
 name: dementia-care-new-client-onboarding
-description: |
-  Onboard people living with dementia and their families smoothly into a dementia care specialist's service in care homes, hospitals and homes.
-  TRIGGERS - Use when a dementia care specialist needs a new client onboarding pack for people living with dementia and their families in care homes, hospitals and homes.
+description: Onboard people living with dementia and their families smoothly into a dementia care specialist's service in care homes, hospitals and homes. TRIGGERS - Use when a dementia care specialist needs a new client onboarding pack for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: dart-modern-features
-description: |-
-  Guidelines for using modern Dart features (v3.0 - v3.10) such as Records,
-  Extension Types, Class Modifiers, Wildcards, Digit Separators, Null-Aware
-  Elements, and Dot Shorthands.
+description: Guidelines for using modern Dart features (v3.0 - v3.10) such as Records, Extension Types, Class Modifiers, Wildcards, Digit Separators, Null-Aware Elements, and Dot Shorthands.
 key_features:
   - Records & Extension Types
   - Class Modifiers & Wildcards

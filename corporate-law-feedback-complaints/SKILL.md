@@ -1,8 +1,6 @@
 ---
 name: corporate-law-feedback-complaints
-description: |
-  Collect feedback from companies, directors and investors and handle complaints fairly and visibly.
-  TRIGGERS - Use when a corporate solicitor needs a feedback & complaints handling for companies, directors and investors in a commercial law firm.
+description: Collect feedback from companies, directors and investors and handle complaints fairly and visibly. TRIGGERS - Use when a corporate solicitor needs a feedback & complaints handling for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

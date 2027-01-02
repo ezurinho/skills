@@ -1,5 +1,5 @@
 ---
-name: Datasets
+name: datasets
 description: "Browse and load ready-to-use AI/ML datasets with fast manipulation. Use when searching datasets, loading training data, transforming formats."
 version: "1.0.0"
 license: Apache-2.0

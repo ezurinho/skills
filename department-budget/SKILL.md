@@ -1,8 +1,6 @@
 ---
 name: department-budget
-description: |
-  Build department budgets with line items and justifications.
-  TRIGGERS - Use when user needs help with department-budget related tasks.
+description: Build department budgets with line items and justifications. TRIGGERS - Use when user needs help with department-budget related tasks.
 category: Finance
 version: 1.0
 ---

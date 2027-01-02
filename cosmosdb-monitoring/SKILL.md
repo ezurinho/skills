@@ -1,14 +1,6 @@
 ---
 name: cosmosdb-monitoring
-description: >
-  Azure Cosmos DB monitoring and diagnostics best practices: RU consumption
-  tracking, P99 latency monitoring, throttling alerts, Azure Monitor integration,
-  and diagnostic logging.
-  USE FOR: Cosmos DB monitoring, RU consumption, request units tracking,
-  P99 latency, throttling alerts, 429 monitoring, Azure Monitor, diagnostic logs,
-  metrics, alerts, performance monitoring, troubleshooting, observability.
-  DO NOT USE FOR: SDK diagnostics logging (use cosmosdb-sdk),
-  throughput right-sizing (use cosmosdb-throughput).
+description: "Azure Cosmos DB monitoring and diagnostics best practices: RU consumption tracking, P99 latency monitoring, throttling alerts, Azure Monitor integration, and diagnostic logging. USE FOR: Cosmos DB monitoring, RU consumption, request units tracking, P99 latency, throttling alerts, 429 monitoring, Azure Monitor, diagnostic logs, metrics, alerts, performance monitoring, troubleshooting, observability. DO NOT USE FOR: SDK diagnostics logging (use cosmosdb-sdk), throughput right-sizing (use cosmosdb-throughput)."
 ---
 
 # Azure Cosmos DB Monitoring & Diagnostics

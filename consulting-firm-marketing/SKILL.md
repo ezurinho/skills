@@ -1,8 +1,6 @@
 ---
 name: consulting-firm-marketing
-description: |
-  Design consulting firm marketing.
-  TRIGGERS - Use when user needs help with consulting-firm-marketing related tasks.
+description: Design consulting firm marketing. TRIGGERS - Use when user needs help with consulting-firm-marketing related tasks.
 category: Consulting
 version: 1.0
 ---

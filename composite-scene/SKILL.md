@@ -1,10 +1,6 @@
 ---
 name: composite-scene
-description: >
-  Merge a product, a subject, and a backdrop into one still via NexLLM MCP
-  generate_image using prompt-only composition. Use for "composite scene",
-  "product with model in scene", "merge subject and backdrop", or
-  "lifestyle composite still". No masking or layer API.
+description: Merge a product, a subject, and a backdrop into one still via NexLLM MCP generate_image using prompt-only composition. Use for "composite scene", "product with model in scene", "merge subject and backdrop", or "lifestyle composite still". No masking or layer API.
 ---
 
 # Composite scene

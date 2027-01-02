@@ -1,5 +1,5 @@
 ---
-name: bioconductor-deseq2
+name: deseq2
 description: Uses DESeq2 to estimate variance-mean dependence in count data from high-throughput sequencing assays and test for differential expression based on a model using the negative binomial distribution.
 when_to_use: "Use when: Two-group comparison (treatment vs control); Multi-factor design with blocking variables; Likelihood ratio test for complex designs; Time-series expression analysis; Allelic imbalance testing"
 user-invocable: false

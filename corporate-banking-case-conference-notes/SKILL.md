@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a corporate relationship manager needs a case conference & meeting notes for companies and institutions in bank offices and client sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a corporate relationship manager needs a case conference & meeting notes for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

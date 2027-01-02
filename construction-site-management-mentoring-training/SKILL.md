@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe site manager practice.
-  TRIGGERS - Use when a site manager needs a mentoring & training junior staff for clients, contractors and construction teams in construction sites.
+description: Train and mentor junior colleagues toward competent, safe site manager practice. TRIGGERS - Use when a site manager needs a mentoring & training junior staff for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

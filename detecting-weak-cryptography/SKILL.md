@@ -1,20 +1,6 @@
 ---
 name: detecting-weak-cryptography
-description: |
-  Scan a source tree for weak cryptographic primitives: MD5 / SHA-1
-  used for security purposes, DES / 3DES / RC4 ciphers, ECB block
-  mode, custom-built crypto (XOR loops, hand-rolled HMAC),
-  hardcoded IVs, predictable random (Math.random / java.util.Random
-  for crypto seeds), missing certificate verification
-  (verify=False, rejectUnauthorized: false).
-  Use when: pre-merge gate on crypto-touching code, audit before
-  SOC2 / PCI assessment, post-incident review when "we found a
-  weakness in our token signing."
-  Threshold: any call to a known-weak algorithm with non-test
-  context, OR cert verification explicitly disabled, OR a custom
-  crypto loop pattern.
-  Trigger with: "scan weak crypto", "find MD5 usage", "check ECB
-  mode", "audit ssl verify", "weak random".
+description: "Scan a source tree for weak cryptographic primitives: MD5 / SHA-1 used for security purposes, DES / 3DES / RC4 ciphers, ECB block mode, custom-built crypto (XOR loops, hand-rolled HMAC), hardcoded IVs, predictable random (Math.random / java.util.Random for crypto seeds), missing certificate verification (verify=False, rejectUnauthorized: false). Use when: pre-merge gate on crypto-touching code, audit before SOC2 / PCI assessment, post-incident review when \"we found a weakness in our token signing.\" Threshold: any call to a known-weak algorithm with non-test context, OR cert verification explicitly disabled, OR a custom crypto loop pattern. Trigger with: \"scan weak crypto\", \"find MD5 usage\", \"check ECB mode\", \"audit ssl verify\", \"weak random\"."
 allowed-tools:
   - Read
   - Bash(python3:*)

@@ -1,8 +1,6 @@
 ---
 name: data-lake-designer
-description: |
-  Design data lake architectures with zones and governance.
-  TRIGGERS - Use when user needs help with data-lake-designer related tasks.
+description: Design data lake architectures with zones and governance. TRIGGERS - Use when user needs help with data-lake-designer related tasks.
 category: AI & Automation
 version: 1.0
 ---

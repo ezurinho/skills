@@ -1,10 +1,6 @@
 ---
 name: commit-changes
-description: >-
-  Create a new branch on top of the latest origin/main or origin/master and
-  commit local changes with a Conventional Commit title and clear change
-  description. Use when the user asks to commit changes, create a commit,
-  or invoke the commit-changes skill.
+description: Create a new branch on top of the latest origin/main or origin/master and commit local changes with a Conventional Commit title and clear change description. Use when the user asks to commit changes, create a commit, or invoke the commit-changes skill.
 ---
 
 # Commit Changes

@@ -1,8 +1,6 @@
 ---
 name: corporate-law-referral-coordination
-description: |
-  Refer companies, directors and investors onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a corporate solicitor needs a referral & coordination for companies, directors and investors in a commercial law firm.
+description: Refer companies, directors and investors onward and coordinate with other professionals and services. TRIGGERS - Use when a corporate solicitor needs a referral & coordination for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

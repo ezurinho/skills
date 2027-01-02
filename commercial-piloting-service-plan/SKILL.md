@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-service-plan
-description: |
-  Design a realistic, measurable service plan for airlines, passengers and cargo customers as a commercial pilot.
-  TRIGGERS - Use when a commercial pilot needs a service plan design for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Design a realistic, measurable service plan for airlines, passengers and cargo customers as a commercial pilot. TRIGGERS - Use when a commercial pilot needs a service plan design for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

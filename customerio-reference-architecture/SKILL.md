@@ -1,16 +1,11 @@
 ---
 name: customerio-reference-architecture
-description: 'Implement Customer.io enterprise reference architecture.
+description: "'Implement Customer.io enterprise reference architecture. Use when designing integration layers, event-driven architectures, or enterprise-grade Customer.io setups. Trigger: \"customer.io architecture\", \"customer.io design\", \"customer.io enterprise\", \"customer.io integration pattern\". '"
 
-  Use when designing integration layers, event-driven architectures,
 
-  or enterprise-grade Customer.io setups.
 
-  Trigger: "customer.io architecture", "customer.io design",
 
-  "customer.io enterprise", "customer.io integration pattern".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Glob, Grep
 version: 1.15.0
 license: MIT

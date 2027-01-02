@@ -1,5 +1,5 @@
 ---
-name: skill-lab-composed
+name: composed
 description: A test fixture that composes skill-lab with the packages it calls.
 ---
 

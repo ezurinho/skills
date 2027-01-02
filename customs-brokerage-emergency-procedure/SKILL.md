@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-emergency-procedure
-description: |
-  Respond to emergencies in customs offices and freight operations calmly, in role and in the right order.
-  TRIGGERS - Use when a customs broker needs a emergency response procedure for importers and exporters in customs offices and freight operations.
+description: Respond to emergencies in customs offices and freight operations calmly, in role and in the right order. TRIGGERS - Use when a customs broker needs a emergency response procedure for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: deepgram-cost-tuning
-description: |
-  Optimize Deepgram spend with budget checks, ffmpeg silence removal, usage API reports and
-  per-job cost estimates.
-  Use when a transcription bill grows or a workload needs a price estimate.
-  Trigger with "reduce deepgram cost", "deepgram billing", "estimate deepgram price".
+description: Optimize Deepgram spend with budget checks, ffmpeg silence removal, usage API reports and per-job cost estimates. Use when a transcription bill grows or a workload needs a price estimate. Trigger with "reduce deepgram cost", "deepgram billing", "estimate deepgram price".
 allowed-tools: Read, Write, Edit, Bash(ffmpeg:*)
 version: 1.14.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: demolition-services-quality-audit
-description: |
-  Audit the quality of demolition contractor work in demolition sites and drive measurable improvement.
-  TRIGGERS - Use when a demolition contractor needs a quality audit for developers, councils and property owners in demolition sites.
+description: Audit the quality of demolition contractor work in demolition sites and drive measurable improvement. TRIGGERS - Use when a demolition contractor needs a quality audit for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

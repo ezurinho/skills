@@ -1,5 +1,5 @@
 ---
-name: bio-data-visualization-color-palettes
+name: color-palettes
 description: Select colormaps and qualitative palettes for scientific figures using perceptual-uniformity, color-vision-deficiency safety, and luminance-monotonicity criteria. Covers Crameri scientific colormaps, viridis/cividis/magma, Okabe-Ito categorical, ColorBrewer, and the rainbow/jet critique. Use when choosing palettes for heatmaps, scatter, networks, or any encoding where color carries quantitative or categorical meaning.
 tool_type: mixed
 primary_tool: viridis

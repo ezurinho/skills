@@ -1,5 +1,5 @@
 ---
-name: techstack-correlation
+name: correlation
 description: Correlation, confidence scoring, and conflict resolution across all tech-stack signals. Cross-validates and assigns High/Medium/Low confidence per technology.
 ---
 

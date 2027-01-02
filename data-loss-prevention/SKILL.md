@@ -1,8 +1,6 @@
 ---
 name: data-loss-prevention
-description: |
-  Design data loss prevention programs.
-  TRIGGERS - Use when user needs help with data-loss-prevention related tasks.
+description: Design data loss prevention programs. TRIGGERS - Use when user needs help with data-loss-prevention related tasks.
 category: Cybersecurity
 version: 1.0
 ---

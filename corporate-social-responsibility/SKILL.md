@@ -1,8 +1,6 @@
 ---
 name: corporate-social-responsibility
-description: |
-  Design CSR programs with community impact.
-  TRIGGERS - Use when user needs help with corporate-social-responsibility related tasks.
+description: Design CSR programs with community impact. TRIGGERS - Use when user needs help with corporate-social-responsibility related tasks.
 category: Sustainability
 version: 1.0
 ---

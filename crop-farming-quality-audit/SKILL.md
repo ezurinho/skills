@@ -1,8 +1,6 @@
 ---
 name: crop-farming-quality-audit
-description: |
-  Audit the quality of crop farmer and agronomist work in farms and fields and drive measurable improvement.
-  TRIGGERS - Use when a crop farmer and agronomist needs a quality audit for food companies, markets and land owners in farms and fields.
+description: Audit the quality of crop farmer and agronomist work in farms and fields and drive measurable improvement. TRIGGERS - Use when a crop farmer and agronomist needs a quality audit for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

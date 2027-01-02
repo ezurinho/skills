@@ -1,5 +1,5 @@
 ---
-name: material-design
+name: design-it-material-design
 description: Web and App implementation guide for Material Design. Trigger when user wants Google's aesthetic, elevation, motion, and consistent components. 
 category: Creative & Media
 source: antigravity

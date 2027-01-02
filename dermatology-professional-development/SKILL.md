@@ -1,8 +1,6 @@
 ---
 name: dermatology-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising dermatologist.
-  TRIGGERS - Use when a dermatologist needs a continuing professional development plan for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Plan and evidence continuing professional development for a practising dermatologist. TRIGGERS - Use when a dermatologist needs a continuing professional development plan for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

@@ -1,14 +1,9 @@
 ---
 name: d2-diagram-creator
-description: 'Create d2 diagram creator operations. Auto-activating skill for Visual
-  Content.
+description: "'Create d2 diagram creator operations. Auto-activating skill for Visual Content. Triggers on: d2 diagram creator, d2 diagram creator Part of the Visual Content skill category. Use when working with d2 diagram creator functionality. Trigger with phrases like \"d2 diagram creator\", \"d2 creator\", \"d2\". '"
 
-  Triggers on: d2 diagram creator, d2 diagram creator
 
-  Part of the Visual Content skill category. Use when working with d2 diagram creator
-  functionality. Trigger with phrases like "d2 diagram creator", "d2 creator", "d2".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

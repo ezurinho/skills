@@ -1,7 +1,6 @@
 ---
 name: credit-annual-review-packet
-description: |
-  Assemble a periodic credit-monitoring packet with no live transaction: prior/current financial comparison, covenant status, exceptions, public-record refresh, and factual changes. Leave rating and conclusion to the analyst. Use when the user says "put together the annual review", "build the credit monitoring review", "what changed on this credit since last year", "assemble the portfolio review packet", or "this borrower's annual is due". Do NOT use for new-money or renewal memos — use credit-memo-narrative instead. Do NOT use for standalone covenant tests — use covenant-compliance-check instead. Do NOT use for company background alone — use borrower-prospect-research instead. Do NOT use for document formatting — use docx instead.
+description: "Assemble a periodic credit-monitoring packet with no live transaction: prior/current financial comparison, covenant status, exceptions, public-record refresh, and factual changes. Leave rating and conclusion to the analyst. Use when the user says \"put together the annual review\", \"build the credit monitoring review\", \"what changed on this credit since last year\", \"assemble the portfolio review packet\", or \"this borrower's annual is due\". Do NOT use for new-money or renewal memos — use credit-memo-narrative instead. Do NOT use for standalone covenant tests — use covenant-compliance-check instead. Do NOT use for company background alone — use borrower-prospect-research instead. Do NOT use for document formatting — use docx instead."
 license: MIT
 metadata:
   plugin: fsi-commercial-banking

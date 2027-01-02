@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-safety-protocol
-description: |
-  Work safely in construction sites: a practical safety protocol for a site manager and clients, contractors and construction teams.
-  TRIGGERS - Use when a site manager needs a safety protocol for clients, contractors and construction teams in construction sites.
+description: "Work safely in construction sites: a practical safety protocol for a site manager and clients, contractors and construction teams. TRIGGERS - Use when a site manager needs a safety protocol for clients, contractors and construction teams in construction sites."
 category: Construction Site Management
 license: MIT
 version: 1.0

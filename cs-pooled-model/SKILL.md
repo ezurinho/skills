@@ -1,8 +1,6 @@
 ---
 name: cs-pooled-model
-description: |
-  Design pooled CS models.
-  TRIGGERS - Use when user needs help with cs-pooled-model related tasks.
+description: Design pooled CS models. TRIGGERS - Use when user needs help with cs-pooled-model related tasks.
 category: Customer Success
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: demolition-services-service-plan
-description: |
-  Design a realistic, measurable service plan for developers, councils and property owners as a demolition contractor.
-  TRIGGERS - Use when a demolition contractor needs a service plan design for developers, councils and property owners in demolition sites.
+description: Design a realistic, measurable service plan for developers, councils and property owners as a demolition contractor. TRIGGERS - Use when a demolition contractor needs a service plan design for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

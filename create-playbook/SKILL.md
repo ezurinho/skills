@@ -1,16 +1,6 @@
 ---
 name: create-playbook
-description: >-
-  Derives a contract review playbook from a set of precedent agreements —
-  signed deals or drafts carrying your side's negotiation markup — recurring positions, accepted alternatives and counsel
-  decisions — and delivers it as a four-column Word table. This is review
-  guidance synthesised from many precedents, never a new agreement drafted from
-  one. Use when the user asks to "build a playbook from these contracts",
-  "derive our standard positions from precedent", "create a negotiation guide
-  from these signed agreements", "what positions do our approved MSAs support",
-  or "turn these precedents into review guidance". Do NOT use to review or redline one
-  contract against a playbook — use review-contract instead; for field-by-field extraction across
-  documents use compare-key-terms.
+description: Derives a contract review playbook from a set of precedent agreements — signed deals or drafts carrying your side's negotiation markup — recurring positions, accepted alternatives and counsel decisions — and delivers it as a four-column Word table. This is review guidance synthesised from many precedents, never a new agreement drafted from one. Use when the user asks to "build a playbook from these contracts", "derive our standard positions from precedent", "create a negotiation guide from these signed agreements", "what positions do our approved MSAs support", or "turn these precedents into review guidance". Do NOT use to review or redline one contract against a playbook — use review-contract instead; for field-by-field extraction across documents use compare-key-terms.
 metadata:
   displayName: Create playbook
   category: analysis

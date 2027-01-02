@@ -1,11 +1,7 @@
 ---
 name: coredns
 version: 1.0.0
-description: >
-  CoreDNS cloud-native DNS server reference. Default Kubernetes DNS.
-  Covers Corefile configuration, plugin chains (forward, cache,
-  rewrite, hosts, etcd), Kubernetes service discovery, split DNS,
-  Prometheus metrics, and DNS troubleshooting.
+description: CoreDNS cloud-native DNS server reference. Default Kubernetes DNS. Covers Corefile configuration, plugin chains (forward, cache, rewrite, hosts, etcd), Kubernetes service discovery, split DNS, Prometheus metrics, and DNS troubleshooting.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

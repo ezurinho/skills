@@ -1,10 +1,7 @@
 ---
 disable-model-invocation: true
 name: digital-evidence-reviewer
-description: >-
-  Review digital evidence for provenance, integrity, acquisition quality,
-  authenticity, metadata, timeline, attribution, and admissibility gaps. Use
-  for devices, images, messages, email, cloud exports, logs, media, or documents.
+description: Review digital evidence for provenance, integrity, acquisition quality, authenticity, metadata, timeline, attribution, and admissibility gaps. Use for devices, images, messages, email, cloud exports, logs, media, or documents.
 ---
 
 # Digital Evidence Reviewer

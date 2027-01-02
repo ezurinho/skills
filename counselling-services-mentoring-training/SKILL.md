@@ -1,8 +1,6 @@
 ---
 name: counselling-services-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe counsellor and psychotherapist practice.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a mentoring & training junior staff for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Train and mentor junior colleagues toward competent, safe counsellor and psychotherapist practice. TRIGGERS - Use when a counsellor and psychotherapist needs a mentoring & training junior staff for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

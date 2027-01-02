@@ -1,8 +1,6 @@
 ---
 name: connected-car-platform
-description: |
-  Design connected car platforms.
-  TRIGGERS - Use when user needs help with connected-car-platform related tasks.
+description: Design connected car platforms. TRIGGERS - Use when user needs help with connected-car-platform related tasks.
 category: Automotive
 version: 1.0
 ---

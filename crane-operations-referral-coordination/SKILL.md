@@ -1,8 +1,6 @@
 ---
 name: crane-operations-referral-coordination
-description: |
-  Refer construction and industrial clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a crane operator needs a referral & coordination for construction and industrial clients in construction and industrial sites.
+description: Refer construction and industrial clients onward and coordinate with other professionals and services. TRIGGERS - Use when a crane operator needs a referral & coordination for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

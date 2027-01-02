@@ -1,5 +1,5 @@
 ---
-name: FIN-052-credit-risk-scorer
+name: credit-risk-scorer
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

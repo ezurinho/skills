@@ -1,5 +1,5 @@
 ---
-name: tyc-construction-bid
+name: construction-bid
 description: 建筑工程投标资质核查（TYC 独有），资质证书/注册人员/工程业绩/不良行为一站式核验
 category: industry
 version: 1.0

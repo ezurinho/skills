@@ -1,11 +1,6 @@
 ---
 name: configure-sonarcloud-collection
-description: >-
-  Adds SonarCloud (SonarQube Cloud) static analysis to an Ansible collection repo:
-  sonar-project.properties, GitHub Actions scanner workflow, XML coverage for Sonar,
-  and contributor-facing docs; includes fork/secret and assistant-safe patterns (see Security section).
-  Use when onboarding SonarCloud, wiring CI secrets, producing coverage.xml, or mirroring
-  ansible-collections setups like amazon.aws.
+description: "Adds SonarCloud (SonarQube Cloud) static analysis to an Ansible collection repo: sonar-project.properties, GitHub Actions scanner workflow, XML coverage for Sonar, and contributor-facing docs; includes fork/secret and assistant-safe patterns (see Security section). Use when onboarding SonarCloud, wiring CI secrets, producing coverage.xml, or mirroring ansible-collections setups like amazon.aws."
 user-invocable: true
 ---
 

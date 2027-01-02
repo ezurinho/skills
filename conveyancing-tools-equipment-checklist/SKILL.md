@@ -1,8 +1,6 @@
 ---
 name: conveyancing-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a conveyancer relies on.
-  TRIGGERS - Use when a conveyancer needs a tools & equipment checklist for home buyers, sellers and lenders in a conveyancing firm.
+description: Select, check and maintain the tools and equipment a conveyancer relies on. TRIGGERS - Use when a conveyancer needs a tools & equipment checklist for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

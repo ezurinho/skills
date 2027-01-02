@@ -1,8 +1,6 @@
 ---
 name: dental-team-training
-description: |
-  Design training programs for dental teams.
-  TRIGGERS - Use when user needs help with dental-team-training related tasks.
+description: Design training programs for dental teams. TRIGGERS - Use when user needs help with dental-team-training related tasks.
 category: Dental
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe commercial pilot practice.
-  TRIGGERS - Use when a commercial pilot needs a mentoring & training junior staff for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Train and mentor junior colleagues toward competent, safe commercial pilot practice. TRIGGERS - Use when a commercial pilot needs a mentoring & training junior staff for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

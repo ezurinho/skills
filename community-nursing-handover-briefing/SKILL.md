@@ -1,8 +1,6 @@
 ---
 name: community-nursing-handover-briefing
-description: |
-  Hand over patients receiving care in their own homes or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a community nurse needs a handover briefing for patients receiving care in their own homes in patients' homes and community clinics.
+description: Hand over patients receiving care in their own homes or active work to another professional without losing critical detail. TRIGGERS - Use when a community nurse needs a handover briefing for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

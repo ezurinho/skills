@@ -1,15 +1,9 @@
 ---
 name: creating-kubernetes-deployments
-description: 'Deploy applications to Kubernetes with production-ready manifests.
+description: "'Deploy applications to Kubernetes with production-ready manifests. Supports Deployments, Services, Ingress, HPA, ConfigMaps, Secrets, StatefulSets, and NetworkPolicies. Includes health checks, resource limits, auto-scaling, and TLS termination. Use when working with creating kubernetes deployments. Trigger with ''creating'', ''kubernetes'', ''deployments''. '"
 
-  Supports Deployments, Services, Ingress, HPA, ConfigMaps, Secrets, StatefulSets,
-  and NetworkPolicies.
 
-  Includes health checks, resource limits, auto-scaling, and TLS termination. Use
-  when working with creating kubernetes deployments. Trigger with ''creating'', ''kubernetes'',
-  ''deployments''.
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(kubectl:*)
 version: 1.29.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

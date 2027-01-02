@@ -1,8 +1,6 @@
 ---
 name: construction-waste-plan
-description: |
-  Create construction waste management and recycling plans.
-  TRIGGERS - Use when user needs help with construction-waste-plan related tasks.
+description: Create construction waste management and recycling plans. TRIGGERS - Use when user needs help with construction-waste-plan related tasks.
 category: Construction
 version: 1.0
 ---

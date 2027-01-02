@@ -7,11 +7,7 @@ tags:
   - json
   - reliability
   - agents
-description: >
-  Skill d'agent qui impose le décodage contraint pour toutes les sorties
-  destinées à être lues par du code (agents, outils, API, BDD).
-  Elle sépare explicitement la phase de raisonnement libre de la phase de
-  sortie structurée conforme à un schéma ou une grammaire.
+description: Skill d'agent qui impose le décodage contraint pour toutes les sorties destinées à être lues par du code (agents, outils, API, BDD). Elle sépare explicitement la phase de raisonnement libre de la phase de sortie structurée conforme à un schéma ou une grammaire.
 references:
   - title: Outlines – Structured Text Generation and JSON Schema enforcement
     url: https://dottxt-ai.github.io/outlines/latest/

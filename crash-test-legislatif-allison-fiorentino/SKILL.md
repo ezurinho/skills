@@ -1,5 +1,5 @@
 ---
-name: "crash-test-legislatif"
+name: crash-test-legislatif-allison-fiorentino
 description: "Crash-test d'un texte normatif (loi, proposition de loi, amendement, décret, accord collectif, clause type) : le texte est attaqué comme un logiciel par des scénarios de fait adverses pour trouver vides, effets de seuil, collisions de normes (y compris avec les règlements d'application non mis à jour), contournements, effets pervers, indéterminations, failles de droit transitoire, de preuve et de sanction ; chaque difficulté est contre-éprouvée sur la jurisprudence réelle et les régimes transversaux, qualifiée par sa nature, réparée par une réécriture elle-même testée, et le tout remis en rapport. Déclencher dès qu'on veut tester, éprouver, stress-tester un texte, en trouver les failles, angles morts, trous dans la raquette, effets pervers ou contournements, anticiper le contentieux d'une réforme, préparer une note critique ou un amendement, même sans dire « crash-test ». Pas pour un commentaire descriptif, les travaux préparatoires ni la vérification de références."
 ---
 

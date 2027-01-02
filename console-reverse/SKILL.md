@@ -1,15 +1,6 @@
 ---
 name: console-reverse
-description: >-
-  Reverse Engineer. Opens your own disc image, finds the game's code and maps how it works: the boot
-  ELF, every function, the design doc. Drives the whole port and is the entry point of the Console
-  pack. Reads ISO 9660 images without loading them whole, reads SYSTEM.CNF and the boot ELF
-  (segments, CRC-32 and PCSX2 CRC, IRX modules), writes a starter PS2Recomp TOML with real keys
-  only, and keeps console/STATE.md, the memory every /console-* skill reads first. Carries the
-  PS2Recomp rules: never clean the build, never edit generated code or headers, a build gate, and a
-  three-strike circuit breaker. Use when the user says "port my PS2 game", "recompile my game",
-  "open my ISO", "what's on this disc", "set up PS2Recomp", "where are we", "continue the port", or
-  at the start of any Console session.
+description: "Reverse Engineer. Opens your own disc image, finds the game's code and maps how it works: the boot ELF, every function, the design doc. Drives the whole port and is the entry point of the Console pack. Reads ISO 9660 images without loading them whole, reads SYSTEM.CNF and the boot ELF (segments, CRC-32 and PCSX2 CRC, IRX modules), writes a starter PS2Recomp TOML with real keys only, and keeps console/STATE.md, the memory every /console-* skill reads first. Carries the PS2Recomp rules: never clean the build, never edit generated code or headers, a build gate, and a three-strike circuit breaker. Use when the user says \"port my PS2 game\", \"recompile my game\", \"open my ISO\", \"what's on this disc\", \"set up PS2Recomp\", \"where are we\", \"continue the port\", or at the start of any Console session."
 argument-hint: "[iso|elf|state] <subcommand> [flags]"
 ---
 

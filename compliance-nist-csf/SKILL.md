@@ -1,10 +1,6 @@
 ---
 name: compliance-nist-csf
-description: >-
-  Prepare NIST CSF 2.0 reviews. Use for CSF 2.0 outcomes, Organizational Profiles,
-  Tiers and informative references to produce current and target organizational
-  profiles with an improvement plan. Do not use for certification, penetration
-  testing or deploying controls.
+description: Prepare NIST CSF 2.0 reviews. Use for CSF 2.0 outcomes, Organizational Profiles, Tiers and informative references to produce current and target organizational profiles with an improvement plan. Do not use for certification, penetration testing or deploying controls.
 license: MIT
 ---
 

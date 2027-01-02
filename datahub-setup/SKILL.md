@@ -1,7 +1,6 @@
 ---
 name: datahub-setup
-description: |
-  Use this skill when the user needs to set up a DataHub connection, install the DataHub CLI, configure authentication, verify connectivity, set default scopes, or create agent configuration profiles. Triggers on: "set up DataHub", "connect to DataHub", "install datahub CLI", "configure DataHub", "set default platform", "focus on domain X", "create profile", or any request to establish, configure, or troubleshoot DataHub connectivity.
+description: "Use this skill when the user needs to set up a DataHub connection, install the DataHub CLI, configure authentication, verify connectivity, set default scopes, or create agent configuration profiles. Triggers on: \"set up DataHub\", \"connect to DataHub\", \"install datahub CLI\", \"configure DataHub\", \"set default platform\", \"focus on domain X\", \"create profile\", or any request to establish, configure, or troubleshoot DataHub connectivity."
 user-invocable: true
 min-cli-version: 1.5.0.1rc1
 allowed-tools: Bash(datahub *), Bash(pip install *acryl-datahub*), Bash(which datahub), Bash(python3 -c *), Bash(python3 -m venv *), Bash(cat ~/.datahubenv)

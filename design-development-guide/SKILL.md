@@ -1,8 +1,6 @@
 ---
 name: design-development-guide
-description: |
-  Guide design development phase processes.
-  TRIGGERS - Use when user needs help with design-development-guide related tasks.
+description: Guide design development phase processes. TRIGGERS - Use when user needs help with design-development-guide related tasks.
 category: Architecture
 version: 1.0
 ---

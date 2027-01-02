@@ -1,8 +1,6 @@
 ---
 name: dermatology-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
-  TRIGGERS - Use when a dermatologist needs a session delivery guide for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Prepare for and deliver a professional session or appointment for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite. TRIGGERS - Use when a dermatologist needs a session delivery guide for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

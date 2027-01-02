@@ -1,10 +1,6 @@
 ---
 name: docs-to-skill
-description: >-
-  Turns a README, an API docs page, or CLI help text into a draft SKILL.md with
-  a when-to-use description, steps, and long material moved into references/.
-  Use when the user wants to package an existing tool or library as an agent
-  skill from docs they already have.
+description: Turns a README, an API docs page, or CLI help text into a draft SKILL.md with a when-to-use description, steps, and long material moved into references/. Use when the user wants to package an existing tool or library as an agent skill from docs they already have.
 license: Apache-2.0
 metadata:
   category: skill-authoring

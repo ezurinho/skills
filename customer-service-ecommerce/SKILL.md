@@ -1,8 +1,6 @@
 ---
 name: customer-service-ecommerce
-description: |
-  Design ecommerce customer service.
-  TRIGGERS - Use when user needs help with customer-service-ecommerce related tasks.
+description: Design ecommerce customer service. TRIGGERS - Use when user needs help with customer-service-ecommerce related tasks.
 category: Ecommerce
 version: 1.0
 ---

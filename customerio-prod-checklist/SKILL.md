@@ -1,16 +1,11 @@
 ---
 name: customerio-prod-checklist
-description: 'Execute Customer.io production deployment checklist.
+description: "'Execute Customer.io production deployment checklist. Use when preparing for production launch, auditing integration quality, or performing pre-launch validation. Trigger: \"customer.io production\", \"customer.io checklist\", \"deploy customer.io\", \"customer.io go-live\", \"customer.io launch\". '"
 
-  Use when preparing for production launch, auditing integration
 
-  quality, or performing pre-launch validation.
 
-  Trigger: "customer.io production", "customer.io checklist",
 
-  "deploy customer.io", "customer.io go-live", "customer.io launch".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(npx:*), Glob, Grep
 version: 1.15.0
 license: MIT

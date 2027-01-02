@@ -1,5 +1,5 @@
 ---
-name: HEA-083-community-health-worker-script
+name: community-health-worker-script
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

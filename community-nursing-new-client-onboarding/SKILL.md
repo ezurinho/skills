@@ -1,8 +1,6 @@
 ---
 name: community-nursing-new-client-onboarding
-description: |
-  Onboard patients receiving care in their own homes smoothly into a community nurse's service in patients' homes and community clinics.
-  TRIGGERS - Use when a community nurse needs a new client onboarding pack for patients receiving care in their own homes in patients' homes and community clinics.
+description: Onboard patients receiving care in their own homes smoothly into a community nurse's service in patients' homes and community clinics. TRIGGERS - Use when a community nurse needs a new client onboarding pack for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

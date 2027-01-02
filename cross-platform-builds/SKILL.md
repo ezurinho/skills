@@ -1,5 +1,5 @@
 ---
-name: Cross-Platform Build Expert
+name: cross-platform-builds
 risk_level: MEDIUM
 description: Expert in building desktop applications for Windows, macOS, and Linux with focus on platform-specific configurations, code signing, and distribution requirements
 version: 1.0.0

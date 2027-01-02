@@ -1,5 +1,5 @@
 ---
-name: contract-summary
+name: contract-summary-wordsmith-ai
 description: Summarises a contract or agreement in about one page so a lawyer or business reader can understand it quickly. Sets out what the contract is, who the parties are, the key commercial terms, what each party must do, what each party gets and what each party is exposed to, the key dates, and the points to watch (unusual, onerous, one-sided or missing terms, and anything that limits how far the reader can rely on the document). Every point is tied to a clause reference. Works for any type of contract and any governing law, and can be written from the point of view of one party. Use when someone asks to summarise a contract, pull out its key terms, or explain what an agreement says. Does not score risk, benchmark against market terms, give negotiation advice or redraft the contract.
 license: Proprietary. See the licence shown on the Lawve listing.
 metadata:

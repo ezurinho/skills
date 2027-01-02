@@ -1,8 +1,6 @@
 ---
 name: crypto-security-audit
-description: |
-  Conduct crypto security audits.
-  TRIGGERS - Use when user needs help with crypto-security-audit related tasks.
+description: Conduct crypto security audits. TRIGGERS - Use when user needs help with crypto-security-audit related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

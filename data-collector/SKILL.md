@@ -1,16 +1,6 @@
 ---
 name: data-collector
-description: >
-  관심 분야의 데이터를 자동 수집 → 분석 → 트렌드 리서치 보고서 생성.
-  "~트렌드 알려줘", "~시장 분석해줘", "~뭐가 뜨고 있어?", "~리서치해줘",
-  "데이터 수집해줘", "시장 조사", "경쟁사 분석", "투자 리서치", "트렌드 분석",
-  "요즘 뭐가 핫해?", "~분야 어때?", "~시장 현황", "~동향 파악",
-  화장품 트렌드, 주식 분석, IT 트렌드, 식품 트렌드, 부동산 시장, 게임 트렌드,
-  beauty trend, market research, competitor analysis, investment research,
-  데이터 자동 수집, 자동 분석, 리서치 보고서, 시장 브리핑, 산업 분석.
-  content-research 스킬과 다른 점: 이 스킬은 "데이터 기반 분석 보고서"를 생성하며,
-  과거 동향 → 현재 트렌드 → 미래 예측 구조의 심층 리서치를 제공한다.
-  자동화 요청 시 GitHub Actions + 수집 파이프라인 코드도 생성 가능.
+description: "관심 분야의 데이터를 자동 수집 → 분석 → 트렌드 리서치 보고서 생성. \"~트렌드 알려줘\", \"~시장 분석해줘\", \"~뭐가 뜨고 있어?\", \"~리서치해줘\", \"데이터 수집해줘\", \"시장 조사\", \"경쟁사 분석\", \"투자 리서치\", \"트렌드 분석\", \"요즘 뭐가 핫해?\", \"~분야 어때?\", \"~시장 현황\", \"~동향 파악\", 화장품 트렌드, 주식 분석, IT 트렌드, 식품 트렌드, 부동산 시장, 게임 트렌드, beauty trend, market research, competitor analysis, investment research, 데이터 자동 수집, 자동 분석, 리서치 보고서, 시장 브리핑, 산업 분석. content-research 스킬과 다른 점: 이 스킬은 \"데이터 기반 분석 보고서\"를 생성하며, 과거 동향 → 현재 트렌드 → 미래 예측 구조의 심층 리서치를 제공한다. 자동화 요청 시 GitHub Actions + 수집 파이프라인 코드도 생성 가능."
 allowed-tools: Bash(python *) Bash(pip *) Bash(mkdir *) Bash(cp *) Bash(cat *) Bash(curl *) WebSearch WebFetch
 argument-hint: "[키워드 또는 분야: 화장품/반도체/AI/부동산/인디게임 등]"
 ---

@@ -1,8 +1,6 @@
 ---
 name: deviation-investigation
-description: |
-  Investigate manufacturing deviations.
-  TRIGGERS - Use when user needs help with deviation-investigation related tasks.
+description: Investigate manufacturing deviations. TRIGGERS - Use when user needs help with deviation-investigation related tasks.
 category: Biotech
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: contribute
-description: |
-  Read-only OSS contribution audit and routing skill. Inspects public GitHub
-  issues, pull requests, repository policy, duplicate work, and contribution
-  readiness without creating files or changing GitHub state. Use when a user
-  asks what is in flight, whether an issue is suitable, or wants a safe first
-  look before preparing or publishing a contribution. Trigger with
-  "/contribute", "audit my contributions", or "qualify this issue".
+description: Read-only OSS contribution audit and routing skill. Inspects public GitHub issues, pull requests, repository policy, duplicate work, and contribution readiness without creating files or changing GitHub state. Use when a user asks what is in flight, whether an issue is suitable, or wants a safe first look before preparing or publishing a contribution. Trigger with "/contribute", "audit my contributions", or "qualify this issue".
 allowed-tools:
   - Read
   - Glob

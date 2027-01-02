@@ -1,12 +1,6 @@
 ---
 name: docs-drift
-description: >-
-  Audit existing documentation against the current .NET and Angular source
-  code and report drift: stale endpoints, broken README commands, removed
-  routes, renamed DTOs, outdated diagrams. Use whenever the user asks to
-  verify docs, check whether documentation is up to date, find stale or
-  outdated docs, or mentions "docs drift", "stale docs", "audyt dokumentacji",
-  "czy dokumentacja jest aktualna", "zweryfikuj dokumentację".
+description: "Audit existing documentation against the current .NET and Angular source code and report drift: stale endpoints, broken README commands, removed routes, renamed DTOs, outdated diagrams. Use whenever the user asks to verify docs, check whether documentation is up to date, find stale or outdated docs, or mentions \"docs drift\", \"stale docs\", \"audyt dokumentacji\", \"czy dokumentacja jest aktualna\", \"zweryfikuj dokumentację\"."
 ---
 
 # Documentation Drift Auditor

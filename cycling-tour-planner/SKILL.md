@@ -1,8 +1,6 @@
 ---
 name: cycling-tour-planner
-description: |
-  Plan cycling tours.
-  TRIGGERS - Use when user needs help with cycling-tour-planner related tasks.
+description: Plan cycling tours. TRIGGERS - Use when user needs help with cycling-tour-planner related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

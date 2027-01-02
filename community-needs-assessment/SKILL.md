@@ -1,8 +1,6 @@
 ---
 name: community-needs-assessment
-description: |
-  Conduct community needs assessments.
-  TRIGGERS - Use when user needs help with community-needs-assessment related tasks.
+description: Conduct community needs assessments. TRIGGERS - Use when user needs help with community-needs-assessment related tasks.
 category: Nonprofit
 version: 1.0
 ---

@@ -1,15 +1,6 @@
 ---
 name: daily-note
-description: >
-  Quickly capture notes, meeting summaries, ideas, or any context into a dated
-  markdown file. Trigger this skill whenever the user says "daily note",
-  "meeting note", "jot this down", "record this", "log this", or any variation
-  of wanting to save a note for later reference. Also trigger when the user
-  pastes meeting content and wants it saved, or says something like "remember
-  this for my weekly report". This skill appends to a single file per day so
-  multiple notes accumulate naturally. Even if the user doesn't explicitly say
-  "note" — if they're clearly trying to capture something for future reference,
-  use this skill.
+description: Quickly capture notes, meeting summaries, ideas, or any context into a dated markdown file. Trigger this skill whenever the user says "daily note", "meeting note", "jot this down", "record this", "log this", or any variation of wanting to save a note for later reference. Also trigger when the user pastes meeting content and wants it saved, or says something like "remember this for my weekly report". This skill appends to a single file per day so multiple notes accumulate naturally. Even if the user doesn't explicitly say "note" — if they're clearly trying to capture something for future reference, use this skill.
 ---
 
 # Daily Note

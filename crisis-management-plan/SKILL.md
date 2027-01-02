@@ -1,8 +1,6 @@
 ---
 name: crisis-management-plan
-description: |
-  Design crisis management plans.
-  TRIGGERS - Use when user needs help with crisis-management-plan related tasks.
+description: Design crisis management plans. TRIGGERS - Use when user needs help with crisis-management-plan related tasks.
 category: Operations
 version: 1.0
 ---

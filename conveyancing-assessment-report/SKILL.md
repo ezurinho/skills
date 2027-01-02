@@ -1,8 +1,6 @@
 ---
 name: conveyancing-assessment-report
-description: |
-  Assess home buyers, sellers and lenders and write a defensible findings report as a conveyancer.
-  TRIGGERS - Use when a conveyancer needs a assessment & findings report for home buyers, sellers and lenders in a conveyancing firm.
+description: Assess home buyers, sellers and lenders and write a defensible findings report as a conveyancer. TRIGGERS - Use when a conveyancer needs a assessment & findings report for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

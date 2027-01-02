@@ -1,8 +1,6 @@
 ---
 name: cross-selling-banking
-description: |
-  Create cross-selling strategies for banking products.
-  TRIGGERS - Use when user needs help with cross-selling-banking related tasks.
+description: Create cross-selling strategies for banking products. TRIGGERS - Use when user needs help with cross-selling-banking related tasks.
 category: Banking
 version: 1.0
 ---

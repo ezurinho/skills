@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-safety-protocol
-description: |
-  Work safely in commercial properties and agency offices: a practical safety protocol for a commercial leasing agent and landlords, tenants and investors.
-  TRIGGERS - Use when a commercial leasing agent needs a safety protocol for landlords, tenants and investors in commercial properties and agency offices.
+description: "Work safely in commercial properties and agency offices: a practical safety protocol for a commercial leasing agent and landlords, tenants and investors. TRIGGERS - Use when a commercial leasing agent needs a safety protocol for landlords, tenants and investors in commercial properties and agency offices."
 category: Commercial Leasing
 license: MIT
 version: 1.0

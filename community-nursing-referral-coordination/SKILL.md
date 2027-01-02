@@ -1,8 +1,6 @@
 ---
 name: community-nursing-referral-coordination
-description: |
-  Refer patients receiving care in their own homes onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a community nurse needs a referral & coordination for patients receiving care in their own homes in patients' homes and community clinics.
+description: Refer patients receiving care in their own homes onward and coordinate with other professionals and services. TRIGGERS - Use when a community nurse needs a referral & coordination for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

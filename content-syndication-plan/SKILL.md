@@ -1,8 +1,6 @@
 ---
 name: content-syndication-plan
-description: |
-  Plan content syndication with platforms and terms.
-  TRIGGERS - Use when user needs help with content-syndication-plan related tasks.
+description: Plan content syndication with platforms and terms. TRIGGERS - Use when user needs help with content-syndication-plan related tasks.
 category: Content Creation
 version: 1.0
 ---

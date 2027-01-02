@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Community Manager
+name: community-manager-cn
 description: "Plan Chinese community growth with content and engagement strategies. Use when building WeChat groups, planning content, boosting engagement."
 author: BytesAgain
 homepage: https://bytesagain.com

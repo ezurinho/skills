@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a site manager needs a case conference & meeting notes for clients, contractors and construction teams in construction sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a site manager needs a case conference & meeting notes for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

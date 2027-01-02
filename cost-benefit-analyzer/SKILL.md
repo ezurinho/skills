@@ -1,5 +1,5 @@
 ---
-name: FIN-083-cost-benefit-analyzer
+name: cost-benefit-analyzer
 description: "Generated Agentic skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

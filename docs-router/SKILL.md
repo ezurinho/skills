@@ -1,10 +1,6 @@
 ---
 name: docs-router
-description: >-
-  Word/PDF/PPTX/HTML→MD;MD/Word→PDF;new Word;PDF HTML/translate;Excel/xlsm/Mac;photo/signed scan;Mermaid;DOCX review;doc cleanup
-  Reads one bundled Daymade specialist. New slide decks use
-  deck-creator when installed; generic PDF reading/editing and spreadsheet
-  analysis stay with their own Skills. Retired ppt-creator stays manual-only.
+description: Word/PDF/PPTX/HTML→MD;MD/Word→PDF;new Word;PDF HTML/translate;Excel/xlsm/Mac;photo/signed scan;Mermaid;DOCX review;doc cleanup Reads one bundled Daymade specialist. New slide decks use deck-creator when installed; generic PDF reading/editing and spreadsheet analysis stay with their own Skills. Retired ppt-creator stays manual-only.
 ---
 
 # Daymade document router

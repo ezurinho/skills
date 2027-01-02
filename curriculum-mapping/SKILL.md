@@ -1,8 +1,6 @@
 ---
 name: curriculum-mapping
-description: |
-  Map curriculum with alignment to standards.
-  TRIGGERS - Use when user needs help with curriculum-mapping related tasks.
+description: Map curriculum with alignment to standards. TRIGGERS - Use when user needs help with curriculum-mapping related tasks.
 category: Education
 version: 1.0
 ---

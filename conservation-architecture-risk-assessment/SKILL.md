@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-risk-assessment
-description: |
-  Identify, score and control the risks in work for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
-  TRIGGERS - Use when a conservation architect needs a risk assessment for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Identify, score and control the risks in work for heritage bodies, owners of historic buildings and councils in historic buildings and design studios. TRIGGERS - Use when a conservation architect needs a risk assessment for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: course-creator-plan
-description: |
-  Plan online course businesses.
-  TRIGGERS - Use when user needs help with course-creator-plan related tasks.
+description: Plan online course businesses. TRIGGERS - Use when user needs help with course-creator-plan related tasks.
 category: Creator Economy
 version: 1.0
 ---

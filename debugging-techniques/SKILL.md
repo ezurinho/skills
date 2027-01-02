@@ -6,9 +6,12 @@ author: Happy Technologies LLC
 tags: [development, debugging, troubleshooting, logs, errors]
 platforms: [claude-code, claude-desktop, chatgpt, cursor, any]
 tools:
-  mcp: [SN-Query-Table, SN-Aggregate, SN-Execute-Background-Script, SN-Get-Record]
-  rest: [/api/now/table/syslog, /api/now/table/sys_script_execution_history]
-  native: [Bash, Read]
+- "mcp: [SN-Query-Table"
+- SN-Aggregate
+- SN-Execute-Background-Script
+- "SN-Get-Record] rest: [/api/now/table/syslog"
+- "/api/now/table/sys_script_execution_history] native: [Bash"
+- Read]
 complexity: intermediate
 estimated_time: 15-30 minutes
 ---

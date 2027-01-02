@@ -1,8 +1,6 @@
 ---
 name: contract-manufacturing-plan
-description: |
-  Plan contract manufacturing.
-  TRIGGERS - Use when user needs help with contract-manufacturing-plan related tasks.
+description: Plan contract manufacturing. TRIGGERS - Use when user needs help with contract-manufacturing-plan related tasks.
 category: Supply Chain
 version: 1.0
 ---

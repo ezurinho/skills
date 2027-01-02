@@ -1,8 +1,6 @@
 ---
 name: customer-reactivation
-description: |
-  Create customer reactivation strategies for dormant accounts and churned users.
-  TRIGGERS - Use when user needs help with customer-reactivation related tasks.
+description: Create customer reactivation strategies for dormant accounts and churned users. TRIGGERS - Use when user needs help with customer-reactivation related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

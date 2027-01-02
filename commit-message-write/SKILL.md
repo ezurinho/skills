@@ -1,9 +1,6 @@
 ---
 name: commit-message-write
-description: >-
-  Generuje treść commita na podstawie bieżących zmian i zapisuje ją do
-  `COMMIT_MESSAGE_DIR/commit-message.txt`. Użyj, gdy chcesz przygotować commit
-  message przed `$git-commit`.
+description: Generuje treść commita na podstawie bieżących zmian i zapisuje ją do `COMMIT_MESSAGE_DIR/commit-message.txt`. Użyj, gdy chcesz przygotować commit message przed `$git-commit`.
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

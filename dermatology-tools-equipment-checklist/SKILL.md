@@ -1,8 +1,6 @@
 ---
 name: dermatology-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a dermatologist relies on.
-  TRIGGERS - Use when a dermatologist needs a tools & equipment checklist for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Select, check and maintain the tools and equipment a dermatologist relies on. TRIGGERS - Use when a dermatologist needs a tools & equipment checklist for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

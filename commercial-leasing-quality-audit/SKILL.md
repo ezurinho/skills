@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-quality-audit
-description: |
-  Audit the quality of commercial leasing agent work in commercial properties and agency offices and drive measurable improvement.
-  TRIGGERS - Use when a commercial leasing agent needs a quality audit for landlords, tenants and investors in commercial properties and agency offices.
+description: Audit the quality of commercial leasing agent work in commercial properties and agency offices and drive measurable improvement. TRIGGERS - Use when a commercial leasing agent needs a quality audit for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

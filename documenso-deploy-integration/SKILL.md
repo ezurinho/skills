@@ -1,16 +1,11 @@
 ---
 name: documenso-deploy-integration
-description: 'Deploy Documenso integrations across different platforms and environments.
+description: "'Deploy Documenso integrations across different platforms and environments. Use when deploying to cloud platforms, containerizing applications, or setting up infrastructure for Documenso integrations. Trigger with phrases like \"deploy documenso\", \"documenso docker\", \"documenso kubernetes\", \"documenso cloud deployment\". '"
 
-  Use when deploying to cloud platforms, containerizing applications,
 
-  or setting up infrastructure for Documenso integrations.
 
-  Trigger with phrases like "deploy documenso", "documenso docker",
 
-  "documenso kubernetes", "documenso cloud deployment".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(docker:*), Bash(kubectl:*)
 version: 1.15.0
 license: MIT

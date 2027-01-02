@@ -1,8 +1,6 @@
 ---
 name: data-literacy-program
-description: |
-  Design data literacy programs.
-  TRIGGERS - Use when user needs help with data-literacy-program related tasks.
+description: Design data literacy programs. TRIGGERS - Use when user needs help with data-literacy-program related tasks.
 category: Data & Analytics
 version: 1.0
 ---

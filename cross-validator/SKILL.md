@@ -1,5 +1,5 @@
 ---
-name: DAT-036-cross-validator
+name: cross-validator
 description: "Generated Generative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

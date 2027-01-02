@@ -1,8 +1,6 @@
 ---
 name: cultural-immersion-plan
-description: |
-  Design cultural immersion trips.
-  TRIGGERS - Use when user needs help with cultural-immersion-plan related tasks.
+description: Design cultural immersion trips. TRIGGERS - Use when user needs help with cultural-immersion-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

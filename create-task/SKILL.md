@@ -1,13 +1,6 @@
 ---
 name: create-task
-description: >-
-  Draft or create GitHub Task issues using the repo's task template. Use when
-  the user asks for a task issue, chore, or concrete work item that is not a
-  bug or full feature, when type is task in issue frontmatter, or when
-  drafting an accepted root INTENT.md that is one chunk of work, including a
-  small idea that needs no breakdown. A task is a child only when the human
-  names a parent feature. A stand-alone task may reference a related feature or
-  another task, and that reference is not a parent.
+description: Draft or create GitHub Task issues using the repo's task template. Use when the user asks for a task issue, chore, or concrete work item that is not a bug or full feature, when type is task in issue frontmatter, or when drafting an accepted root INTENT.md that is one chunk of work, including a small idea that needs no breakdown. A task is a child only when the human names a parent feature. A stand-alone task may reference a related feature or another task, and that reference is not a parent.
 ---
 
 # Create Task Issue

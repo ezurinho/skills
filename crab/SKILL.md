@@ -1,10 +1,6 @@
 ---
-name: Crab Catch
-description: |
-  Crab Catch is a Web3 research skill that automatically collects and
-  organizes project data and potential risks from social media, websites,
-  code, and on-chain data, and produces a complete and objective
-  research report.
+name: crab
+description: Crab Catch is a Web3 research skill that automatically collects and organizes project data and potential risks from social media, websites, code, and on-chain data, and produces a complete and objective research report.
 metadata:
   author: NotevenDe
   version: 2.1.0

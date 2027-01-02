@@ -1,15 +1,9 @@
 ---
 name: dockerfile-generator
-description: 'Generate dockerfile generator operations. Auto-activating skill for
-  DevOps Basics.
+description: "'Generate dockerfile generator operations. Auto-activating skill for DevOps Basics. Triggers on: dockerfile generator, dockerfile generator Part of the DevOps Basics skill category. Use when working with dockerfile generator functionality. Trigger with phrases like \"dockerfile generator\", \"dockerfile generator\", \"dockerfile\". '"
 
-  Triggers on: dockerfile generator, dockerfile generator
 
-  Part of the DevOps Basics skill category. Use when working with dockerfile generator
-  functionality. Trigger with phrases like "dockerfile generator", "dockerfile generator",
-  "dockerfile".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

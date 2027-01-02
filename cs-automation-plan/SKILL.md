@@ -1,8 +1,6 @@
 ---
 name: cs-automation-plan
-description: |
-  Automate CS workflows.
-  TRIGGERS - Use when user needs help with cs-automation-plan related tasks.
+description: Automate CS workflows. TRIGGERS - Use when user needs help with cs-automation-plan related tasks.
 category: Customer Success
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: construction-technology-plan
-description: |
-  Plan construction technology adoption.
-  TRIGGERS - Use when user needs help with construction-technology-plan related tasks.
+description: Plan construction technology adoption. TRIGGERS - Use when user needs help with construction-technology-plan related tasks.
 category: Construction
 version: 1.0
 ---

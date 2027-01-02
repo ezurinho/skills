@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Court Prep Guide
+name: court-prep
 description: "Prepare court filings with document checklists and evidence timelines. Use when drafting legal docs, organizing evidence, building timelines."
 author: BytesAgain
 homepage: https://bytesagain.com

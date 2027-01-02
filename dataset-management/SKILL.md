@@ -1,5 +1,5 @@
 ---
-name: annotation-data
+name: dataset-management
 description: "Dataset annotation management — COCO labels, sequences, export, and Kaggle upload"
 version: 1.0.0
 entry: scripts/annotation_manager.py

@@ -1,14 +1,6 @@
 ---
-name: connectedhomeip-skill
-description: >-
-  AI Skill for Matter / CHIP (Connected Home over IP) firmware development on the
-  Espressif fork of project-chip/connectedhomeip. Used when users need to build,
-  commission, or customize Matter device examples on ESP32/ESP32-C3, implement
-  Zigbee Cluster Library (ZCL) attributes/callbacks, drive commissioning over
-  BLE/Wi-Fi/Bypass, and control devices with chip-tool or the python controller.
-  Trigger words: "Matter", "CHIP", "connectedhomeip", "project-chip", "chip-tool",
-  "CHIPDeviceManager", "ZCL", "cluster", "commissioning", "Rendezvous",
-  "OnOff", "Matter", "智能家居", "连接家庭", "Matter协议", "CHIP协议", "集群", "配网"
+name: connectedhomeip
+description: "AI Skill for Matter / CHIP (Connected Home over IP) firmware development on the Espressif fork of project-chip/connectedhomeip. Used when users need to build, commission, or customize Matter device examples on ESP32/ESP32-C3, implement Zigbee Cluster Library (ZCL) attributes/callbacks, drive commissioning over BLE/Wi-Fi/Bypass, and control devices with chip-tool or the python controller. Trigger words: \"Matter\", \"CHIP\", \"connectedhomeip\", \"project-chip\", \"chip-tool\", \"CHIPDeviceManager\", \"ZCL\", \"cluster\", \"commissioning\", \"Rendezvous\", \"OnOff\", \"Matter\", \"智能家居\", \"连接家庭\", \"Matter协议\", \"CHIP协议\", \"集群\", \"配网\""
 license: Apache-2.0
 metadata:
   author: Community

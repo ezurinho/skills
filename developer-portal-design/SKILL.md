@@ -1,8 +1,6 @@
 ---
 name: developer-portal-design
-description: |
-  Design developer portals.
-  TRIGGERS - Use when user needs help with developer-portal-design related tasks.
+description: Design developer portals. TRIGGERS - Use when user needs help with developer-portal-design related tasks.
 category: DevOps
 version: 1.0
 ---

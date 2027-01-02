@@ -1,8 +1,6 @@
 ---
 name: distributor-agreement
-description: |
-  Draft distributor agreement outlines with territories, terms, and performance requirements.
-  TRIGGERS - Use when user needs help with distributor-agreement related tasks.
+description: Draft distributor agreement outlines with territories, terms, and performance requirements. TRIGGERS - Use when user needs help with distributor-agreement related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: cra-compliance-plan
-description: |
-  Design CRA compliance plans.
-  TRIGGERS - Use when user needs help with cra-compliance-plan related tasks.
+description: Design CRA compliance plans. TRIGGERS - Use when user needs help with cra-compliance-plan related tasks.
 category: Banking
 version: 1.0
 ---

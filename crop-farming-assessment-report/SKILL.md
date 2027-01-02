@@ -1,8 +1,6 @@
 ---
 name: crop-farming-assessment-report
-description: |
-  Assess food companies, markets and land owners and write a defensible findings report as a crop farmer and agronomist.
-  TRIGGERS - Use when a crop farmer and agronomist needs a assessment & findings report for food companies, markets and land owners in farms and fields.
+description: Assess food companies, markets and land owners and write a defensible findings report as a crop farmer and agronomist. TRIGGERS - Use when a crop farmer and agronomist needs a assessment & findings report for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

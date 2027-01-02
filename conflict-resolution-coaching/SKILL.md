@@ -1,8 +1,6 @@
 ---
 name: conflict-resolution-coaching
-description: |
-  Design conflict resolution coaching.
-  TRIGGERS - Use when user needs help with conflict-resolution-coaching related tasks.
+description: Design conflict resolution coaching. TRIGGERS - Use when user needs help with conflict-resolution-coaching related tasks.
 category: Coaching
 version: 1.0
 ---

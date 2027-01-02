@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-progress-review
-description: |
-  Review progress for clients accused of criminal offences against their plan and adjust it with evidence.
-  TRIGGERS - Use when a criminal defence solicitor needs a progress review & adjustment for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Review progress for clients accused of criminal offences against their plan and adjust it with evidence. TRIGGERS - Use when a criminal defence solicitor needs a progress review & adjustment for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: demolition-services-formal-report-writing
-description: |
-  Write formal reports as a demolition contractor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a demolition contractor needs a formal report writing for developers, councils and property owners in demolition sites.
+description: Write formal reports as a demolition contractor that stand up to scrutiny from any reader. TRIGGERS - Use when a demolition contractor needs a formal report writing for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

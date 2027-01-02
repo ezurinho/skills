@@ -1,9 +1,6 @@
 ---
 name: daily-pulse
-description: >-
-  Generate a daily business snapshot — sales, labor cost, COGS, covers,
-  and P&L flash report — so the owner knows exactly where the business
-  stands every morning. Flags anomalies before they become problems.
+description: Generate a daily business snapshot — sales, labor cost, COGS, covers, and P&L flash report — so the owner knows exactly where the business stands every morning. Flags anomalies before they become problems.
 metadata:
   author: cosmicstack-labs
   version: 1.0.0

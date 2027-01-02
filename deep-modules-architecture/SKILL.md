@@ -1,10 +1,6 @@
 ---
 name: deep-modules-architecture
-description: >-
-  Prefers deep modules—rich behavior behind simple interfaces—over shallow
-  webs of tiny entangled pieces. Use when restructuring code, reviewing
-  boundaries, reducing complexity, or when the user mentions deep modules,
-  Ousterhout, shallow modules, or module maps.
+description: Prefers deep modules—rich behavior behind simple interfaces—over shallow webs of tiny entangled pieces. Use when restructuring code, reviewing boundaries, reducing complexity, or when the user mentions deep modules, Ousterhout, shallow modules, or module maps.
 ---
 
 # Deep modules architecture

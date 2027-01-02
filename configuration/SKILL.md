@@ -1,7 +1,6 @@
 ---
 name: configuration
-description: >-
-  Создание, анализ, изменение и проверка конфигураций 1С.
+description: Создание, анализ, изменение и проверка конфигураций 1С.
 allowed-tools:
   - Read
   - Glob

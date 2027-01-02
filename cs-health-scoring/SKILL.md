@@ -1,8 +1,6 @@
 ---
 name: cs-health-scoring
-description: |
-  Design customer health scoring models.
-  TRIGGERS - Use when user needs help with cs-health-scoring related tasks.
+description: Design customer health scoring models. TRIGGERS - Use when user needs help with cs-health-scoring related tasks.
 category: Customer Success
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: customer-segmentation-model
-description: |
-  Build customer segmentation models.
-  TRIGGERS - Use when user needs help with customer-segmentation-model related tasks.
+description: Build customer segmentation models. TRIGGERS - Use when user needs help with customer-segmentation-model related tasks.
 category: Data & Analytics
 version: 1.0
 ---

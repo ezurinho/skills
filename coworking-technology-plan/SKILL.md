@@ -1,8 +1,6 @@
 ---
 name: coworking-technology-plan
-description: |
-  Plan coworking technology.
-  TRIGGERS - Use when user needs help with coworking-technology-plan related tasks.
+description: Plan coworking technology. TRIGGERS - Use when user needs help with coworking-technology-plan related tasks.
 category: Coworking
 version: 1.0
 ---

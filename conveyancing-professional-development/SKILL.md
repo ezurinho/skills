@@ -1,8 +1,6 @@
 ---
 name: conveyancing-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising conveyancer.
-  TRIGGERS - Use when a conveyancer needs a continuing professional development plan for home buyers, sellers and lenders in a conveyancing firm.
+description: Plan and evidence continuing professional development for a practising conveyancer. TRIGGERS - Use when a conveyancer needs a continuing professional development plan for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

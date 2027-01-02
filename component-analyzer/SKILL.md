@@ -1,5 +1,5 @@
 ---
-name: 组件分析器
+name: component-analyzer
 description: "当审查React/Vue/Angular组件、规划组件架构、组件可重用性审计或性能优化时，分析前端组件设计。"
 license: MIT
 ---

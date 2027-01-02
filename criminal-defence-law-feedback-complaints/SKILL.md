@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-feedback-complaints
-description: |
-  Collect feedback from clients accused of criminal offences and handle complaints fairly and visibly.
-  TRIGGERS - Use when a criminal defence solicitor needs a feedback & complaints handling for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Collect feedback from clients accused of criminal offences and handle complaints fairly and visibly. TRIGGERS - Use when a criminal defence solicitor needs a feedback & complaints handling for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

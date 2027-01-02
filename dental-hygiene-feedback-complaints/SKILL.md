@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-feedback-complaints
-description: |
-  Collect feedback from patients needing preventive oral care and gum treatment and handle complaints fairly and visibly.
-  TRIGGERS - Use when a dental hygienist needs a feedback & complaints handling for patients needing preventive oral care and gum treatment in a dental practice.
+description: Collect feedback from patients needing preventive oral care and gum treatment and handle complaints fairly and visibly. TRIGGERS - Use when a dental hygienist needs a feedback & complaints handling for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

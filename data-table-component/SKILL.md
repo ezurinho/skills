@@ -1,5 +1,5 @@
 ---
-name: WEB-058-data-table-component
+name: data-table-component
 description: "Generated Agentic skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

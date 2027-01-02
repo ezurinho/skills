@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for people with disabilities and their families are checked and sustained.
-  TRIGGERS - Use when a disability support worker needs a follow-up & maintenance schedule for people with disabilities and their families in homes, day services and community settings.
+description: Plan follow-up and maintenance so gains for people with disabilities and their families are checked and sustained. TRIGGERS - Use when a disability support worker needs a follow-up & maintenance schedule for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

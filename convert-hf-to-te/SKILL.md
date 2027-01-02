@@ -1,9 +1,6 @@
 ---
 name: convert-hf-to-te
-description: >-
-  Adapt a Hugging Face PyTorch model for training with compatible Transformer Engine modules.
-  Replace a decoder layer, sublayer or individual operation and map its checkpoint weights.
-  Choose fusions that preserve the requested workload's behavior.
+description: Adapt a Hugging Face PyTorch model for training with compatible Transformer Engine modules. Replace a decoder layer, sublayer or individual operation and map its checkpoint weights. Choose fusions that preserve the requested workload's behavior.
 license: Apache-2.0
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep
 compatibility: >-

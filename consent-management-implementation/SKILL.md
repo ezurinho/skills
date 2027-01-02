@@ -1,8 +1,6 @@
 ---
 name: consent-management-implementation
-description: |
-  Implement consent management.
-  TRIGGERS - Use when user needs help with consent-management-implementation related tasks.
+description: Implement consent management. TRIGGERS - Use when user needs help with consent-management-implementation related tasks.
 category: Development
 version: 1.0
 ---

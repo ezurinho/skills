@@ -1,8 +1,6 @@
 ---
 name: community-nursing-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients receiving care in their own homes in patients' homes and community clinics.
-  TRIGGERS - Use when a community nurse needs a intake & initial assessment for patients receiving care in their own homes in patients' homes and community clinics.
+description: Run a structured intake and initial assessment for patients receiving care in their own homes in patients' homes and community clinics. TRIGGERS - Use when a community nurse needs a intake & initial assessment for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-risk-assessment
-description: |
-  Identify, score and control the risks in work for airlines, passengers and cargo customers in cockpits and flight operations.
-  TRIGGERS - Use when a commercial pilot needs a risk assessment for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Identify, score and control the risks in work for airlines, passengers and cargo customers in cockpits and flight operations. TRIGGERS - Use when a commercial pilot needs a risk assessment for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

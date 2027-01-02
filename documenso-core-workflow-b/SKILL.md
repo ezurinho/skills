@@ -1,16 +1,11 @@
 ---
 name: documenso-core-workflow-b
-description: 'Implement Documenso template-based workflows and direct signing links.
+description: "'Implement Documenso template-based workflows and direct signing links. Use when creating reusable templates, generating documents from templates, or implementing direct signing experiences. Trigger with phrases like \"documenso template\", \"signing link\", \"direct template\", \"reusable document\", \"template workflow\". '"
 
-  Use when creating reusable templates, generating documents from templates,
 
-  or implementing direct signing experiences.
 
-  Trigger with phrases like "documenso template", "signing link",
 
-  "direct template", "reusable document", "template workflow".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.15.0
 license: MIT

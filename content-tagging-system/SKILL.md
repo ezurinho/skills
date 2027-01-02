@@ -1,8 +1,6 @@
 ---
 name: content-tagging-system
-description: |
-  Design content tagging systems.
-  TRIGGERS - Use when user needs help with content-tagging-system related tasks.
+description: Design content tagging systems. TRIGGERS - Use when user needs help with content-tagging-system related tasks.
 category: Content Creation
 version: 1.0
 ---

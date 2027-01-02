@@ -1,8 +1,6 @@
 ---
 name: courier-service-plan
-description: |
-  Plan courier service operations with routing.
-  TRIGGERS - Use when user needs help with courier-service-plan related tasks.
+description: Plan courier service operations with routing. TRIGGERS - Use when user needs help with courier-service-plan related tasks.
 category: Transportation
 version: 1.0
 ---

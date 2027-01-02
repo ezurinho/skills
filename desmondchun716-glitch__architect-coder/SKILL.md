@@ -1,5 +1,5 @@
 ---
-name: architect-coder
+name: desmondchun716-glitch__architect-coder
 description: "Use for architecture-aware repository work: multi-file implementation, refactoring, migration, debugging, optimization, review, durable decisions, or acceptance. Avoid simple explanations, snippets, translations, exam writing, and one-off shell commands."
 ---
 

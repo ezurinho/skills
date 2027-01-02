@@ -1,8 +1,6 @@
 ---
 name: database-schema
-description: |
-  Design database schemas with tables, relationships, and indexes.
-  TRIGGERS - Use when user needs help with database-schema related tasks.
+description: Design database schemas with tables, relationships, and indexes. TRIGGERS - Use when user needs help with database-schema related tasks.
 category: Development
 version: 1.0
 ---

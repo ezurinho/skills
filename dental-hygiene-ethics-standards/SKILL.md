@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a dental hygienist.
-  TRIGGERS - Use when a dental hygienist needs a ethics & professional standards for patients needing preventive oral care and gum treatment in a dental practice.
+description: Apply the ethical codes and professional standards that govern a dental hygienist. TRIGGERS - Use when a dental hygienist needs a ethics & professional standards for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

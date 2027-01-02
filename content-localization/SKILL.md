@@ -1,8 +1,6 @@
 ---
 name: content-localization
-description: |
-  Plan content localization strategies for global audiences.
-  TRIGGERS - Use when user needs help with content-localization related tasks.
+description: Plan content localization strategies for global audiences. TRIGGERS - Use when user needs help with content-localization related tasks.
 category: Content Creation
 version: 1.0
 ---

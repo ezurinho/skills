@@ -1,13 +1,6 @@
 ---
 name: create-tests
-description: >-
-  Add unit tests for behavior that already exists in the codebase. Supports
-  Vitest, Flutter tests, and other TDD-style unit frameworks such as Jasmine.
-  Use when the user asks to test existing functionality, add coverage, or write
-  tests for a component, page, service, or widget. Tests for behavior that is
-  not in the tree yet belong on the root implementation PLAN.md.
-  plan-implementation writes that plan when it does not exist.
-  implement-next-step carries out the step once the plan exists.
+description: Add unit tests for behavior that already exists in the codebase. Supports Vitest, Flutter tests, and other TDD-style unit frameworks such as Jasmine. Use when the user asks to test existing functionality, add coverage, or write tests for a component, page, service, or widget. Tests for behavior that is not in the tree yet belong on the root implementation PLAN.md. plan-implementation writes that plan when it does not exist. implement-next-step carries out the step once the plan exists.
 ---
 
 # Create Tests for Existing Functionality

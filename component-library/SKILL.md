@@ -1,8 +1,6 @@
 ---
 name: component-library
-description: |
-  Design component libraries with documentation and examples.
-  TRIGGERS - Use when user needs help with component-library related tasks.
+description: Design component libraries with documentation and examples. TRIGGERS - Use when user needs help with component-library related tasks.
 category: Development
 version: 1.0
 ---

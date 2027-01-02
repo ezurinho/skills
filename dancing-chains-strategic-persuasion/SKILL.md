@@ -1,17 +1,6 @@
 ---
 name: "dancing-chains-strategic-persuasion"
-description: >
-  Apply Theory of Mind-based strategic persuasion to code reviews, PR rebuttals,
-  RFC objections, and technical disagreements. Uses the ToM-Strategy-Response (TSR)
-  pipeline from RebuttalAgent to model the reviewer's mental state, formulate a
-  targeted persuasion strategy, and generate a grounded response.
-  Trigger phrases:
-  - "Help me respond to this code review"
-  - "Write a rebuttal for this PR feedback"
-  - "How should I push back on this review comment"
-  - "Draft a response to this RFC objection"
-  - "Help me persuade the reviewer"
-  - "Respond to this technical critique"
+description: "Apply Theory of Mind-based strategic persuasion to code reviews, PR rebuttals, RFC objections, and technical disagreements. Uses the ToM-Strategy-Response (TSR) pipeline from RebuttalAgent to model the reviewer's mental state, formulate a targeted persuasion strategy, and generate a grounded response. Trigger phrases: - \"Help me respond to this code review\" - \"Write a rebuttal for this PR feedback\" - \"How should I push back on this review comment\" - \"Draft a response to this RFC objection\" - \"Help me persuade the reviewer\" - \"Respond to this technical critique\""
 ---
 
 # Strategic Persuasion via Theory of Mind for Technical Rebuttals

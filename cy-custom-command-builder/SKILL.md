@@ -1,11 +1,6 @@
 ---
 name: cy-custom-command-builder
-description: >-
-  Creates typed Cypress custom commands with Cypress.Commands.add and a matching
-  TypeScript declaration. Use when an SDET says "make this a custom command", "add a
-  cy.login command", "cache login with cy.session", or pastes setup steps repeated across
-  specs. Produces the command, its Chainable typing, and a cy.session-based login, a
-  draft the engineer compiles and runs before rolling it out.
+description: Creates typed Cypress custom commands with Cypress.Commands.add and a matching TypeScript declaration. Use when an SDET says "make this a custom command", "add a cy.login command", "cache login with cy.session", or pastes setup steps repeated across specs. Produces the command, its Chainable typing, and a cy.session-based login, a draft the engineer compiles and runs before rolling it out.
 license: MIT
 metadata:
   author: TheTestingAcademy

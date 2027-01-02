@@ -1,8 +1,6 @@
 ---
 name: dental-case-presentation
-description: |
-  Design case presentation frameworks for treatment.
-  TRIGGERS - Use when user needs help with dental-case-presentation related tasks.
+description: Design case presentation frameworks for treatment. TRIGGERS - Use when user needs help with dental-case-presentation related tasks.
 category: Dental
 version: 1.0
 ---

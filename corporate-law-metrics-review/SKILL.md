@@ -1,8 +1,6 @@
 ---
 name: corporate-law-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a corporate solicitor.
-  TRIGGERS - Use when a corporate solicitor needs a metrics & outcomes review for companies, directors and investors in a commercial law firm.
+description: Track, interpret and act on the outcome metrics that matter for a corporate solicitor. TRIGGERS - Use when a corporate solicitor needs a metrics & outcomes review for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

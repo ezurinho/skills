@@ -1,16 +1,6 @@
 ---
 name: dataverse-metadata
-description: >
-  Author and inspect the Microsoft Dataverse data model: tables, columns, choices, lookups,
-  1:N and N:N relationships, alternate keys, forms, and views.
-  USE FOR: create table, add column, add choice column, create lookup, create relationship,
-  many-to-many relationship, alternate key for upsert, create form, modify form, create view,
-  publish customizations, list columns, list relationships, inspect schema, publisher prefix,
-  metadata lock contention, EntityDefinitions errors.
-  DO NOT USE FOR: creating, updating, or deleting records (use dataverse-data),
-  reading or querying records (use dataverse-query), exporting or importing solutions
-  (use dataverse-solution), security roles (use dataverse-security), environment settings
-  (use dataverse-admin).
+description: "Author and inspect the Microsoft Dataverse data model: tables, columns, choices, lookups, 1:N and N:N relationships, alternate keys, forms, and views. USE FOR: create table, add column, add choice column, create lookup, create relationship, many-to-many relationship, alternate key for upsert, create form, modify form, create view, publish customizations, list columns, list relationships, inspect schema, publisher prefix, metadata lock contention, EntityDefinitions errors. DO NOT USE FOR: creating, updating, or deleting records (use dataverse-data), reading or querying records (use dataverse-query), exporting or importing solutions (use dataverse-solution), security roles (use dataverse-security), environment settings (use dataverse-admin)."
 ---
 
 # Dataverse Metadata

@@ -1,10 +1,6 @@
 ---
 name: create-app-scaffold
-description: >
-  Scaffold a TanStack app with tanstack create using --framework, --build-tool, --template,
-  --toolchain, --deployment, --add-ons, --blank, and --router-only. Covers flag
-  compatibility, non-interactive defaults, and intent-preserving command
-  construction.
+description: Scaffold a TanStack app with tanstack create using --framework, --build-tool, --template, --toolchain, --deployment, --add-ons, --blank, and --router-only. Covers flag compatibility, non-interactive defaults, and intent-preserving command construction.
 metadata:
   type: core
   library: tanstack-cli

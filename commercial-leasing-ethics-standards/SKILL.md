@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a commercial leasing agent.
-  TRIGGERS - Use when a commercial leasing agent needs a ethics & professional standards for landlords, tenants and investors in commercial properties and agency offices.
+description: Apply the ethical codes and professional standards that govern a commercial leasing agent. TRIGGERS - Use when a commercial leasing agent needs a ethics & professional standards for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

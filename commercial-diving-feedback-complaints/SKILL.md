@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-feedback-complaints
-description: |
-  Collect feedback from offshore, construction and salvage clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a commercial diver needs a feedback & complaints handling for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Collect feedback from offshore, construction and salvage clients and handle complaints fairly and visibly. TRIGGERS - Use when a commercial diver needs a feedback & complaints handling for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

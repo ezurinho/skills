@@ -1,8 +1,6 @@
 ---
 name: create-xr
-description: >-
-  Sets up a Unity project for XR. Use when user asks for XR, OpenXR, Quest
-  graphics or XR rig.
+description: Sets up a Unity project for XR. Use when user asks for XR, OpenXR, Quest graphics or XR rig.
 required_editor_version: ">=6000.1"
 category: game-development
 author: SDF-01

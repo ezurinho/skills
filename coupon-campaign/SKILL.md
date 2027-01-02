@@ -1,8 +1,6 @@
 ---
 name: coupon-campaign
-description: |
-  Plan coupon campaigns with distribution channels, tracking codes, and redemption analysis.
-  TRIGGERS - Use when user needs help with coupon-campaign related tasks.
+description: Plan coupon campaigns with distribution channels, tracking codes, and redemption analysis. TRIGGERS - Use when user needs help with coupon-campaign related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

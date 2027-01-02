@@ -1,5 +1,5 @@
 ---
-name: SEC-050-container-security-scanner
+name: container-security-scanner
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

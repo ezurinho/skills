@@ -1,8 +1,6 @@
 ---
 name: consulting-digital-strategy
-description: |
-  Design digital consulting strategies.
-  TRIGGERS - Use when user needs help with consulting-digital-strategy related tasks.
+description: Design digital consulting strategies. TRIGGERS - Use when user needs help with consulting-digital-strategy related tasks.
 category: Consulting
 version: 1.0
 ---

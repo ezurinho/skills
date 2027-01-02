@@ -1,5 +1,5 @@
 ---
-name: "compare-documents"
+name: compare-documents-mikeoss
 description: "Compare the uploaded documents in a structured table, highlighting key similarities, differences, risks, and follow-up points."
 license: "CC-BY-4.0"
 metadata:

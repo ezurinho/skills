@@ -1,23 +1,6 @@
 ---
-name: dagster-to-zenml-migration
-description: >-
-  Migrate Dagster assets, ops, graphs, jobs, and software-defined asset
-  workflows to idiomatic ZenML pipelines. Handles concept mapping
-  (asset->step output, job->pipeline, IOManager->artifact store/materializer +
-  explicit IO steps), asset-boundary planning, code translation, scheduling,
-  retry config, resources/config migration, and flags unsupported patterns
-  (asset selection, partitions/backfills, sensors, declarative automation,
-  freshness policies, observable source assets) for human review. Use this
-  skill whenever the user mentions Dagster migration, converting Dagster assets
-  or jobs, porting workflows from Dagster, replacing Dagster with ZenML, or
-  asks how a Dagster concept maps to ZenML -- even if they do not explicitly
-  say "migrate". Also use when they paste Dagster code and ask to make it work
-  with ZenML, or when they describe a workflow using Dagster terminology
-  (`@asset`, `@multi_asset`, `Definitions`, `IOManager`, `ConfigurableResource`,
-  partitions, sensors, asset checks) in a ZenML context. If the user just asks
-  a quick conceptual question ("what is the ZenML equivalent of an IOManager?"
-  or "how should I think about Dagster assets in ZenML?"), answer it directly
-  from the concept map -- no need to run the full migration workflow.
+name: dagster-migration
+description: Migrate Dagster assets, ops, graphs, jobs, and software-defined asset workflows to idiomatic ZenML pipelines. Handles concept mapping (asset->step output, job->pipeline, IOManager->artifact store/materializer + explicit IO steps), asset-boundary planning, code translation, scheduling, retry config, resources/config migration, and flags unsupported patterns (asset selection, partitions/backfills, sensors, declarative automation, freshness policies, observable source assets) for human review. Use this skill whenever the user mentions Dagster migration, converting Dagster assets or jobs, porting workflows from Dagster, replacing Dagster with ZenML, or asks how a Dagster concept maps to ZenML -- even if they do not explicitly say "migrate". Also use when they paste Dagster code and ask to make it work with ZenML, or when they describe a workflow using Dagster terminology (`@asset`, `@multi_asset`, `Definitions`, `IOManager`, `ConfigurableResource`, partitions, sensors, asset checks) in a ZenML context. If the user just asks a quick conceptual question ("what is the ZenML equivalent of an IOManager?" or "how should I think about Dagster assets in ZenML?"), answer it directly from the concept map -- no need to run the full migration workflow.
 ---
 
 # Migrate Dagster to ZenML

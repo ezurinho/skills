@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-feedback-complaints
-description: |
-  Collect feedback from importers and exporters and handle complaints fairly and visibly.
-  TRIGGERS - Use when a customs broker needs a feedback & complaints handling for importers and exporters in customs offices and freight operations.
+description: Collect feedback from importers and exporters and handle complaints fairly and visibly. TRIGGERS - Use when a customs broker needs a feedback & complaints handling for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

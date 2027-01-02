@@ -1,5 +1,5 @@
 ---
-name: "GitLab Stack Config Generator"
+name: config-generator
 description: "Generates service-specific configuration files for GitLab stack projects in ./config directory, using .env as the primary configuration source. Creates nginx, PostgreSQL, Redis, and custom service configs with strict validation for secrets, paths, and Docker best practices. Use when setting up service configurations, creating config templates, or ensuring configs follow stack patterns."
 ---
 

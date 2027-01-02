@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-service-plan
-description: |
-  Design a realistic, measurable service plan for companies and institutions as a corporate relationship manager.
-  TRIGGERS - Use when a corporate relationship manager needs a service plan design for companies and institutions in bank offices and client sites.
+description: Design a realistic, measurable service plan for companies and institutions as a corporate relationship manager. TRIGGERS - Use when a corporate relationship manager needs a service plan design for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

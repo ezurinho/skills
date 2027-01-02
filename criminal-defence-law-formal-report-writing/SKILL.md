@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-formal-report-writing
-description: |
-  Write formal reports as a criminal defence solicitor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a criminal defence solicitor needs a formal report writing for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Write formal reports as a criminal defence solicitor that stand up to scrutiny from any reader. TRIGGERS - Use when a criminal defence solicitor needs a formal report writing for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

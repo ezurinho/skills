@@ -1,5 +1,5 @@
 ---
-name: seo-06-content-clusters
+name: content-clusters
 description: Content clusters (SEO). Use when the request involves: topic cluster, pillar, hub and spoke. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

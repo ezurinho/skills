@@ -1,8 +1,6 @@
 ---
 name: cultural-festival-plan
-description: |
-  Plan cultural festivals.
-  TRIGGERS - Use when user needs help with cultural-festival-plan related tasks.
+description: Plan cultural festivals. TRIGGERS - Use when user needs help with cultural-festival-plan related tasks.
 category: Arts & Culture
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: discount-policy
-description: |
-  Design discount policies with guardrails.
-  TRIGGERS - Use when user needs help with discount-policy related tasks.
+description: Design discount policies with guardrails. TRIGGERS - Use when user needs help with discount-policy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

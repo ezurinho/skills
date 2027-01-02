@@ -1,8 +1,6 @@
 ---
 name: cs-journey-orchestrator
-description: |
-  Orchestrate customer journeys.
-  TRIGGERS - Use when user needs help with cs-journey-orchestrator related tasks.
+description: Orchestrate customer journeys. TRIGGERS - Use when user needs help with cs-journey-orchestrator related tasks.
 category: Customer Success
 version: 1.0
 ---

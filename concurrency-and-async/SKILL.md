@@ -1,17 +1,6 @@
 ---
 name: concurrency-and-async
-description: >-
-  Write and debug correct concurrent and asynchronous code: choosing between
-  threads, processes, async/await and event loops, actors, and worker pools;
-  avoiding data races, race conditions, deadlocks, livelocks and starvation;
-  managing shared state with locks, atomics, immutability or message passing;
-  structured concurrency, cancellation and timeouts; backpressure and bounded
-  queues; and testing concurrent code. Use when code runs in parallel or
-  asynchronously, when adding async/await, threads, goroutines, workers or
-  background jobs, when results are nondeterministic, something hangs or
-  deadlocks, an event loop is blocked, or throughput under load is poor. For
-  distributed-system consistency use system-design; for job scheduling use
-  scheduled-jobs.
+description: "Write and debug correct concurrent and asynchronous code: choosing between threads, processes, async/await and event loops, actors, and worker pools; avoiding data races, race conditions, deadlocks, livelocks and starvation; managing shared state with locks, atomics, immutability or message passing; structured concurrency, cancellation and timeouts; backpressure and bounded queues; and testing concurrent code. Use when code runs in parallel or asynchronously, when adding async/await, threads, goroutines, workers or background jobs, when results are nondeterministic, something hangs or deadlocks, an event loop is blocked, or throughput under load is poor. For distributed-system consistency use system-design; for job scheduling use scheduled-jobs."
 metadata:
   category: development
   related: debugging, performance-optimization, error-handling, testing-strategy, backend-development, system-design, scheduled-jobs, database-design

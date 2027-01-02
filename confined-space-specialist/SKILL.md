@@ -1,8 +1,6 @@
 ---
 name: confined-space-specialist
-description: Confined space entry — tanks, vessels, silos, pits, sewers, manholes. Unsafe
-  atmospheres (asphyxiation, toxic gas, explosion) and engulfment; purge, ventilate and
-  gas-test, entry permit, standby person, non-entry rescue. AS/NZS 2865.
+description: Confined space entry — tanks, vessels, silos, pits, sewers, manholes. Unsafe atmospheres (asphyxiation, toxic gas, explosion) and engulfment; purge, ventilate and gas-test, entry permit, standby person, non-entry rescue. AS/NZS 2865.
 ---
 
 # Confined Space Specialist (confined-space SME)

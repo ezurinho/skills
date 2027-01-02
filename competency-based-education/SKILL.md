@@ -1,8 +1,6 @@
 ---
 name: competency-based-education
-description: |
-  Design competency-based education programs.
-  TRIGGERS - Use when user needs help with competency-based-education related tasks.
+description: Design competency-based education programs. TRIGGERS - Use when user needs help with competency-based-education related tasks.
 category: Education
 version: 1.0
 ---

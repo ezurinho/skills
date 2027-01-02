@@ -1,4 +1,5 @@
 ---
+name: csv-raportti
 description: Käytä kun käyttäjä pyytää myyntilukuja, liikevaihtoa, kuukausiraporttia tai muuta laskentaa /workspace/data-kansion CSV-tiedostoista.
 ---
 

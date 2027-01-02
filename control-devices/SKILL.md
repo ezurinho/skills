@@ -1,10 +1,6 @@
 ---
 name: control-devices
-description: >
-  Use this skill when the user wants to control smart home devices in Home Assistant.
-  Trigger phrases: "turn on/off", "dim the lights", "set the thermostat", "close the blinds",
-  "lock the door", "turn everything off", "set brightness", "change the temperature",
-  "switch on", "toggle", "set the fan", "control my lights", "adjust the climate".
+description: "Use this skill when the user wants to control smart home devices in Home Assistant. Trigger phrases: \"turn on/off\", \"dim the lights\", \"set the thermostat\", \"close the blinds\", \"lock the door\", \"turn everything off\", \"set brightness\", \"change the temperature\", \"switch on\", \"toggle\", \"set the fan\", \"control my lights\", \"adjust the climate\"."
 ---
 
 Control Home Assistant devices by calling services through the MCP server.

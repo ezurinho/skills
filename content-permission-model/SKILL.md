@@ -1,8 +1,6 @@
 ---
 name: content-permission-model
-description: |
-  Design content permissions.
-  TRIGGERS - Use when user needs help with content-permission-model related tasks.
+description: Design content permissions. TRIGGERS - Use when user needs help with content-permission-model related tasks.
 category: Content Creation
 version: 1.0
 ---

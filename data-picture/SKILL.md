@@ -1,5 +1,5 @@
 ---
-name: taste-data-picture
+name: data-picture
 description: Make a page claim visible as a time trace, comparison, range, schedule or meter. Use it when the reader needs to see a relationship between quantities or events.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: communication-plan
-description: |
-  Design communication plans with audiences and channels.
-  TRIGGERS - Use when user needs help with communication-plan related tasks.
+description: Design communication plans with audiences and channels. TRIGGERS - Use when user needs help with communication-plan related tasks.
 category: Operations
 version: 1.0
 ---

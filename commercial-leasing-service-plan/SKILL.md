@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-service-plan
-description: |
-  Design a realistic, measurable service plan for landlords, tenants and investors as a commercial leasing agent.
-  TRIGGERS - Use when a commercial leasing agent needs a service plan design for landlords, tenants and investors in commercial properties and agency offices.
+description: Design a realistic, measurable service plan for landlords, tenants and investors as a commercial leasing agent. TRIGGERS - Use when a commercial leasing agent needs a service plan design for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

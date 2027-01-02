@@ -1,8 +1,6 @@
 ---
 name: dcf-model
-description: |
-  Build discounted cash flow models for company valuation.
-  TRIGGERS - Use when user needs help with dcf-model related tasks.
+description: Build discounted cash flow models for company valuation. TRIGGERS - Use when user needs help with dcf-model related tasks.
 category: Finance
 version: 1.0
 ---

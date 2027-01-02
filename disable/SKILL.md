@@ -1,10 +1,6 @@
 ---
 name: disable
-description: >
-  Disable a community skill installed through the hub without removing its
-  files. Use when the user wants to temporarily quiet a community skill
-  ("disable [skill]"), stop its hooks from firing while keeping its config,
-  or re-enable a previously disabled skill.
+description: Disable a community skill installed through the hub without removing its files. Use when the user wants to temporarily quiet a community skill ("disable [skill]"), stop its hooks from firing while keeping its config, or re-enable a previously disabled skill.
 argument-hint: "[skill name]"
 ---
 

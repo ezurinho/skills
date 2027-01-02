@@ -1,5 +1,5 @@
 ---
-name: meetling-default
+name: create-videoconference
 description: Default video conferences via Meetling. Instant calls always use /m/ rooms + share payload for Claw default sending. Scheduled calls return link + email invite template. Secure contacts loading (no env-controlled file paths).
 version: 1.3.0
 metadata:

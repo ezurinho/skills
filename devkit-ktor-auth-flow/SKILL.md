@@ -1,10 +1,6 @@
 ---
 name: devkit-ktor-auth-flow
-description: >
-    Fuente de verdad del sistema de autenticación para middleware Ktor: Argon2id password hashing,
-  JWT dual (access 50min + refresh 30d con rotación y detección de reutilización), endpoints REST
-  /auth/login|guest|refresh|logout y convenciones Koin DI. Usar cuando se toque auth, JWT, contraseñas,
-  roles o sesiones en el middleware Ktor.
+description: "Fuente de verdad del sistema de autenticación para middleware Ktor: Argon2id password hashing, JWT dual (access 50min + refresh 30d con rotación y detección de reutilización), endpoints REST /auth/login|guest|refresh|logout y convenciones Koin DI. Usar cuando se toque auth, JWT, contraseñas, roles o sesiones en el middleware Ktor."
 applyTo:
   - "src/**/*.kt"
 triggers:

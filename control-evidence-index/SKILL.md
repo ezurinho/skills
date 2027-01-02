@@ -1,8 +1,6 @@
 ---
 name: control-evidence-index
-description: >-
-  Indexes control evidence documents the user lists against controls they name.
-  Use when the user asks what evidence is on hand for a control.
+description: Indexes control evidence documents the user lists against controls they name. Use when the user asks what evidence is on hand for a control.
 license: Apache-2.0
 metadata:
   category: security-ops

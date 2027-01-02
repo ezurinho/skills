@@ -1,8 +1,6 @@
 ---
 name: decentralized-storage
-description: |
-  Design decentralized storage solutions.
-  TRIGGERS - Use when user needs help with decentralized-storage related tasks.
+description: Design decentralized storage solutions. TRIGGERS - Use when user needs help with decentralized-storage related tasks.
 category: Web3
 version: 1.0
 ---

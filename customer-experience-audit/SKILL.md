@@ -1,8 +1,6 @@
 ---
 name: customer-experience-audit
-description: |
-  Audit customer experiences across touchpoints.
-  TRIGGERS - Use when user needs help with customer-experience-audit related tasks.
+description: Audit customer experiences across touchpoints. TRIGGERS - Use when user needs help with customer-experience-audit related tasks.
 category: Consulting
 version: 1.0
 ---

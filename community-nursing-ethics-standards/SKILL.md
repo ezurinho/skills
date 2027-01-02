@@ -1,8 +1,6 @@
 ---
 name: community-nursing-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a community nurse.
-  TRIGGERS - Use when a community nurse needs a ethics & professional standards for patients receiving care in their own homes in patients' homes and community clinics.
+description: Apply the ethical codes and professional standards that govern a community nurse. TRIGGERS - Use when a community nurse needs a ethics & professional standards for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

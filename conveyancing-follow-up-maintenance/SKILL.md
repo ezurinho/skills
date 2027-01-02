@@ -1,8 +1,6 @@
 ---
 name: conveyancing-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for home buyers, sellers and lenders are checked and sustained.
-  TRIGGERS - Use when a conveyancer needs a follow-up & maintenance schedule for home buyers, sellers and lenders in a conveyancing firm.
+description: Plan follow-up and maintenance so gains for home buyers, sellers and lenders are checked and sustained. TRIGGERS - Use when a conveyancer needs a follow-up & maintenance schedule for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

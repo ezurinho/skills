@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-incident-report
-description: |
-  Respond to, record and learn from incidents involving critically ill patients and their families in an intensive care unit.
-  TRIGGERS - Use when a critical care nurse needs a incident reporting & response for critically ill patients and their families in an intensive care unit.
+description: Respond to, record and learn from incidents involving critically ill patients and their families in an intensive care unit. TRIGGERS - Use when a critical care nurse needs a incident reporting & response for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

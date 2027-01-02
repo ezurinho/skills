@@ -1,9 +1,6 @@
 ---
 name: dicom-metadata-extractor
-description: >
-  Extract metadata from DICOM medical images, anonymize protected health
-  information (PHI), and process imaging data for research or clinical
-  workflows. Supports pydicom integration.
+description: Extract metadata from DICOM medical images, anonymize protected health information (PHI), and process imaging data for research or clinical workflows. Supports pydicom integration.
 ---
 
 # DICOM Metadata & PHI Anonymization

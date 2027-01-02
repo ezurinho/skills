@@ -1,4 +1,5 @@
 ---
+name: commit-msg
 description: Generate commit messages for the uncommitted changes in this repo, one per logical change. Follows the project's commitlint config when one exists, otherwise Conventional Commits.
 disable-model-invocation: true
 ---

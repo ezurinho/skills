@@ -1,8 +1,6 @@
 ---
 name: course-outline-draft
-description: >-
-  Drafts a course outline from learning goals and time the user sets. Use when
-  the user asks for a course structure.
+description: Drafts a course outline from learning goals and time the user sets. Use when the user asks for a course structure.
 license: Apache-2.0
 metadata:
   category: curriculum

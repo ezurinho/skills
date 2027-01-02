@@ -1,10 +1,6 @@
 ---
 name: crispr-screen-analysis
-description: >
-  Use for analysis and interpretation of pooled CRISPR knockout, CRISPRi, or
-  CRISPRa screens and Perturb-seq: guide count QC, library coverage, replicate
-  correlation, gene essentiality, MAGeCK, BAGEL, drugZ, copy-number bias,
-  hit calling, and validation planning. Analysis only, not laboratory protocols.
+description: "Use for analysis and interpretation of pooled CRISPR knockout, CRISPRi, or CRISPRa screens and Perturb-seq: guide count QC, library coverage, replicate correlation, gene essentiality, MAGeCK, BAGEL, drugZ, copy-number bias, hit calling, and validation planning. Analysis only, not laboratory protocols."
 license: CC-BY-4.0
 ---
 

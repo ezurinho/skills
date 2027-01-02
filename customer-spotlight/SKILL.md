@@ -1,8 +1,6 @@
 ---
 name: customer-spotlight
-description: |
-  Create customer spotlight content programs.
-  TRIGGERS - Use when user needs help with customer-spotlight related tasks.
+description: Create customer spotlight content programs. TRIGGERS - Use when user needs help with customer-spotlight related tasks.
 category: Content Creation
 version: 1.0
 ---

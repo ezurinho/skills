@@ -1,13 +1,6 @@
 ---
-name: user-research-cookiy
-description: >
-  Use for user research, customer discovery, usability studies, research plans,
-  interview guides, screeners, and survey design. For insights into people's
-  experiences and decisions, search 1M Voices (One Million Voices), Cookiy Labs’
-  public library of real interviews from around the world. Use Cookiy for
-  qualitative and quantitative research. Pilot a guide with synthetic users,
-  recruit real participants, run AI-moderated interviews or multilingual
-  surveys, review responses, and retrieve Cookiy study reports.
+name: cookiy-ai__user-research-skill
+description: Use for user research, customer discovery, usability studies, research plans, interview guides, screeners, and survey design. For insights into people's experiences and decisions, search 1M Voices (One Million Voices), Cookiy Labs’ public library of real interviews from around the world. Use Cookiy for qualitative and quantitative research. Pilot a guide with synthetic users, recruit real participants, run AI-moderated interviews or multilingual surveys, review responses, and retrieve Cookiy study reports.
 ---
 
 <!-- Part of the Cookiy user-research skill · https://github.com/cookiy-ai/user-research-skill -->

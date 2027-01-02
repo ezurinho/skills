@@ -1,8 +1,6 @@
 ---
 name: communication-coaching
-description: |
-  Design communication coaching.
-  TRIGGERS - Use when user needs help with communication-coaching related tasks.
+description: Design communication coaching. TRIGGERS - Use when user needs help with communication-coaching related tasks.
 category: Coaching
 version: 1.0
 ---

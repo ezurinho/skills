@@ -1,11 +1,6 @@
 ---
 name: data-story
-description: >
-  Communicate data insights to non-technical stakeholders in a structured, persuasive format. Use when
-  the user says "present these findings", "explain this analysis to leadership", "make a data presentation",
-  "tell the story behind the data", "translate this into a business narrative", "make this insight
-  actionable", "stakeholder readout", "executive summary of results", or needs to turn analysis output
-  into a decision-ready document or slide deck.
+description: Communicate data insights to non-technical stakeholders in a structured, persuasive format. Use when the user says "present these findings", "explain this analysis to leadership", "make a data presentation", "tell the story behind the data", "translate this into a business narrative", "make this insight actionable", "stakeholder readout", "executive summary of results", or needs to turn analysis output into a decision-ready document or slide deck.
 ---
 
 ## Overview

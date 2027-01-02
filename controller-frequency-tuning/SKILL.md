@@ -1,9 +1,6 @@
 ---
 name: controller-frequency-tuning
-description: >-
-  Writes a controller rate and gain tuning note from stated loop rates and
-  symptoms. Use when the user reports a slow or unstable controller and gives
-  measured rates before changing gains on hardware.
+description: Writes a controller rate and gain tuning note from stated loop rates and symptoms. Use when the user reports a slow or unstable controller and gives measured rates before changing gains on hardware.
 license: Apache-2.0
 metadata:
   category: robotics

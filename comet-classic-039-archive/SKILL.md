@@ -1,5 +1,5 @@
 ---
-name: comet-archive
+name: comet-classic-039-archive
 description: "Comet Phase 5: Archive. Invoke with /comet-archive. Merge delta specs into main specs with OpenSpec semantics, archive change."
 ---
 

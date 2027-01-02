@@ -1,7 +1,6 @@
 ---
-name: contentclaw
-description: |
-  Turn papers, podcasts, and case studies into publish-ready social posts, infographics, and diagrams. Discovers trending topics via Exa, generates content with spec-first recipes, and creates images with fal.ai. Trigger on: "make a post from this", "turn this into content", "generate content", "discover topics", content recipes, brand graphs.
+name: content-claw
+description: "Turn papers, podcasts, and case studies into publish-ready social posts, infographics, and diagrams. Discovers trending topics via Exa, generates content with spec-first recipes, and creates images with fal.ai. Trigger on: \"make a post from this\", \"turn this into content\", \"generate content\", \"discover topics\", content recipes, brand graphs."
 version: 0.0.1
 metadata:
   openclaw:

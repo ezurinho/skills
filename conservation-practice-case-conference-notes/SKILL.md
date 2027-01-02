@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a conservation officer needs a case conference & meeting notes for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a conservation officer needs a case conference & meeting notes for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

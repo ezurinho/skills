@@ -1,5 +1,5 @@
 ---
-name: 组合模式
+name: composite-pattern
 description: "以树形结构组织对象，使客户端可以统一处理个体对象和组合对象。"
 license: MIT
 ---

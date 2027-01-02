@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a commercial leasing agent in commercial properties and agency offices.
-  TRIGGERS - Use when a commercial leasing agent needs a scheduling & workload management for landlords, tenants and investors in commercial properties and agency offices.
+description: Plan schedules, caseloads and turnaround times for a commercial leasing agent in commercial properties and agency offices. TRIGGERS - Use when a commercial leasing agent needs a scheduling & workload management for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

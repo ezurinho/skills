@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-formal-report-writing
-description: |
-  Write formal reports as a corporate relationship manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a corporate relationship manager needs a formal report writing for companies and institutions in bank offices and client sites.
+description: Write formal reports as a corporate relationship manager that stand up to scrutiny from any reader. TRIGGERS - Use when a corporate relationship manager needs a formal report writing for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

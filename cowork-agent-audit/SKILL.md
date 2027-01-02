@@ -1,5 +1,5 @@
 ---
-name: design-review-cowork
+name: cowork-agent-audit
 description: Comprehensive prototype review from multiple expert perspectives. Use this skill whenever you have a prototype (HTML, React, screenshot, or code) and need critical feedback from a Senior UX Designer, Accessibility Specialist, Frontend Engineer, and Design Critic. This skill analyzes design decisions, accessibility compliance, code quality, business impact, and user experience—then generates a detailed report with specific, actionable instructions you can use directly in Claude Code to fix issues. Trigger whenever you've built something in Claude Code and want expert-level review before shipping.
 compatibility: Requires the Anthropic Batch API or ability to spawn multiple parallel analysis agents
 ---

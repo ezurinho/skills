@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for importers and exporters in customs offices and freight operations.
-  TRIGGERS - Use when a customs broker needs a session delivery guide for importers and exporters in customs offices and freight operations.
+description: Prepare for and deliver a professional session or appointment for importers and exporters in customs offices and freight operations. TRIGGERS - Use when a customs broker needs a session delivery guide for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

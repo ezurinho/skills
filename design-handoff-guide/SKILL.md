@@ -1,8 +1,6 @@
 ---
 name: design-handoff-guide
-description: |
-  Design handoff guidelines for dev.
-  TRIGGERS - Use when user needs help with design-handoff-guide related tasks.
+description: Design handoff guidelines for dev. TRIGGERS - Use when user needs help with design-handoff-guide related tasks.
 category: UX Design
 version: 1.0
 ---

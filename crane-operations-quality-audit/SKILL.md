@@ -1,8 +1,6 @@
 ---
 name: crane-operations-quality-audit
-description: |
-  Audit the quality of crane operator work in construction and industrial sites and drive measurable improvement.
-  TRIGGERS - Use when a crane operator needs a quality audit for construction and industrial clients in construction and industrial sites.
+description: Audit the quality of crane operator work in construction and industrial sites and drive measurable improvement. TRIGGERS - Use when a crane operator needs a quality audit for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

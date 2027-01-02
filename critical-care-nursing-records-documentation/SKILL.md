@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with critically ill patients and their families.
-  TRIGGERS - Use when a critical care nurse needs a records & documentation for critically ill patients and their families in an intensive care unit.
+description: Create and maintain accurate, auditable records for work with critically ill patients and their families. TRIGGERS - Use when a critical care nurse needs a records & documentation for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: conveyancing-quality-audit
-description: |
-  Audit the quality of conveyancer work in a conveyancing firm and drive measurable improvement.
-  TRIGGERS - Use when a conveyancer needs a quality audit for home buyers, sellers and lenders in a conveyancing firm.
+description: Audit the quality of conveyancer work in a conveyancing firm and drive measurable improvement. TRIGGERS - Use when a conveyancer needs a quality audit for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

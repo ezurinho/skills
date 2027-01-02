@@ -1,12 +1,6 @@
 ---
 name: create-presentation
-description: >
-  Creates a reveal.js HTML presentation from markdown content, a topic
-  description, or rough notes. Use when the user asks to "create a
-  presentation", "make slides", "build a slide deck", "create a reveal.js
-  presentation", or provides content and asks for a presentation. Accepts
-  optional theme preference and output path. Do NOT use for PowerPoint,
-  Google Slides, Keynote, or W3C Slidy formats.
+description: Creates a reveal.js HTML presentation from markdown content, a topic description, or rough notes. Use when the user asks to "create a presentation", "make slides", "build a slide deck", "create a reveal.js presentation", or provides content and asks for a presentation. Accepts optional theme preference and output path. Do NOT use for PowerPoint, Google Slides, Keynote, or W3C Slidy formats.
 metadata:
   author: medley-tools
   version: 1.0.1

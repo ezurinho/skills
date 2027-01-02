@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a site manager relies on.
-  TRIGGERS - Use when a site manager needs a tools & equipment checklist for clients, contractors and construction teams in construction sites.
+description: Select, check and maintain the tools and equipment a site manager relies on. TRIGGERS - Use when a site manager needs a tools & equipment checklist for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

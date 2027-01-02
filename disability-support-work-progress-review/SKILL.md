@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-progress-review
-description: |
-  Review progress for people with disabilities and their families against their plan and adjust it with evidence.
-  TRIGGERS - Use when a disability support worker needs a progress review & adjustment for people with disabilities and their families in homes, day services and community settings.
+description: Review progress for people with disabilities and their families against their plan and adjust it with evidence. TRIGGERS - Use when a disability support worker needs a progress review & adjustment for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

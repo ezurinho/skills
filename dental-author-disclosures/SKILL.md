@@ -1,10 +1,6 @@
 ---
 name: dental-author-disclosures
-description: >-
-  Use when reviewing the disclosed or publicly documented financial and non-financial
-  relationships of authors of a dental paper, including grants, consulting, speaking,
-  employment, patents, equity, and professional affiliations. Produce a sourced
-  relationship register and explain potential relevance without alleging bias or misconduct.
+description: Use when reviewing the disclosed or publicly documented financial and non-financial relationships of authors of a dental paper, including grants, consulting, speaking, employment, patents, equity, and professional affiliations. Produce a sourced relationship register and explain potential relevance without alleging bias or misconduct.
 ---
 
 # Dental Author Disclosures

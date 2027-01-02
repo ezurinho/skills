@@ -1,9 +1,6 @@
 ---
 name: database-performance-auditor
-description: >
-  Audit SQL queries for performance anti-patterns and indexing needs. Use when 
-  users share slow queries, query plans (EXPLAIN), or schema DDLs and need 
-  optimization advice.
+description: Audit SQL queries for performance anti-patterns and indexing needs. Use when users share slow queries, query plans (EXPLAIN), or schema DDLs and need optimization advice.
 version: "1.0"
 tags: [sql, database, optimization, performance, dba]
 context_priority: high

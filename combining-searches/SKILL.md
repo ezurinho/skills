@@ -1,5 +1,5 @@
 ---
-name: qdrant-combining-searches
+name: combining-searches
 description: "Use when someone asks 'RRF or DBSF?', 'how to combine sparse and dense', 'how to combine scores from multiple searches?', 'custom fusion', or 'fusion is not producing good results'"
 ---
 

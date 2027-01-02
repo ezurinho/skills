@@ -1,12 +1,6 @@
 ---
-name: game-design
-description: >
-  Interactive 2D game design workflow and Game Design Document (GDD) authoring
-  guide. Structures co-creation through one-decision-at-a-time interviews
-  covering genre, camera projection, core loops, win/loss rules, controls, 2D HD
-  or pixel-art sprite pipelines, and procedural or AI audio and cutscenes into
-  GDD.md. Activate when conceptualizing a 2D game, defining mechanics, or
-  authoring a Game Design Document.
+name: danicat-game-design
+description: Interactive 2D game design workflow and Game Design Document (GDD) authoring guide. Structures co-creation through one-decision-at-a-time interviews covering genre, camera projection, core loops, win/loss rules, controls, 2D HD or pixel-art sprite pipelines, and procedural or AI audio and cutscenes into GDD.md. Activate when conceptualizing a 2D game, defining mechanics, or authoring a Game Design Document.
 license: Apache-2.0
 metadata:
   category: game-dev

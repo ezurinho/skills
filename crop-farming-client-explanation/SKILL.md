@@ -1,8 +1,6 @@
 ---
 name: crop-farming-client-explanation
-description: |
-  Explain complex crop farmer and agronomist matters to food companies, markets and land owners in plain, honest language.
-  TRIGGERS - Use when a crop farmer and agronomist needs a client explanation & communication guide for food companies, markets and land owners in farms and fields.
+description: Explain complex crop farmer and agronomist matters to food companies, markets and land owners in plain, honest language. TRIGGERS - Use when a crop farmer and agronomist needs a client explanation & communication guide for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

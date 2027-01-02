@@ -1,8 +1,6 @@
 ---
 name: dealer-network-strategy
-description: |
-  Design dealer network strategies.
-  TRIGGERS - Use when user needs help with dealer-network-strategy related tasks.
+description: Design dealer network strategies. TRIGGERS - Use when user needs help with dealer-network-strategy related tasks.
 category: Automotive
 version: 1.0
 ---

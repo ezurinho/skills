@@ -1,5 +1,5 @@
 ---
-name: tyc-contract-party
+name: contract-party
 description: 合同签署前的主体快速核验工具，自动查验对方工商状态/法定代表人/经营异常
 category: legal
 version: 1.0

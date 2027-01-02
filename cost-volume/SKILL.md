@@ -1,8 +1,6 @@
 ---
 name: cost-volume
-description: |
-  Write cost/price volumes for government proposals.
-  TRIGGERS - Use when user needs help with cost-volume related tasks.
+description: Write cost/price volumes for government proposals. TRIGGERS - Use when user needs help with cost-volume related tasks.
 category: Government
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: community-development-plan
-description: |
-  Create community development plans with priorities.
-  TRIGGERS - Use when user needs help with community-development-plan related tasks.
+description: Create community development plans with priorities. TRIGGERS - Use when user needs help with community-development-plan related tasks.
 category: Government
 version: 1.0
 ---

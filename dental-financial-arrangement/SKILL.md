@@ -1,8 +1,6 @@
 ---
 name: dental-financial-arrangement
-description: |
-  Design financial arrangement conversations for dental.
-  TRIGGERS - Use when user needs help with dental-financial-arrangement related tasks.
+description: Design financial arrangement conversations for dental. TRIGGERS - Use when user needs help with dental-financial-arrangement related tasks.
 category: Dental
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-feedback-complaints
-description: |
-  Collect feedback from airlines, passengers and cargo customers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a commercial pilot needs a feedback & complaints handling for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Collect feedback from airlines, passengers and cargo customers and handle complaints fairly and visibly. TRIGGERS - Use when a commercial pilot needs a feedback & complaints handling for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

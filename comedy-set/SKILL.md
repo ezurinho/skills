@@ -1,8 +1,6 @@
 ---
 name: comedy-set
-description: |
-  Write comedy sets with jokes, callbacks, and timing.
-  TRIGGERS - Use when user needs help with comedy-set related tasks.
+description: Write comedy sets with jokes, callbacks, and timing. TRIGGERS - Use when user needs help with comedy-set related tasks.
 category: Media
 version: 1.0
 ---

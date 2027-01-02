@@ -1,11 +1,6 @@
 ---
 name: competitors-analysis
-description: >-
-  Clones and audits competitor repositories into evidence-based intelligence with file:line
-  citations. Use to track competitors, add a competitor repo, review competitor code, compare
-  capabilities, build a competitor landscape, or check for code updates: 竞品分析 / 竞品 / competitor scan
-  / analyze competitor / compare with X / latest competitor code. Not for market research without
-  code (use deep-research).
+description: "Clones and audits competitor repositories into evidence-based intelligence with file:line citations. Use to track competitors, add a competitor repo, review competitor code, compare capabilities, build a competitor landscape, or check for code updates: 竞品分析 / 竞品 / competitor scan / analyze competitor / compare with X / latest competitor code. Not for market research without code (use deep-research)."
 context: fork
 agent: general-purpose
 argument-hint: "[competitor-url-or-search-query] [optional-product-name]"

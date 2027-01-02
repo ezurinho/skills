@@ -1,8 +1,6 @@
 ---
 name: conveyancing-compliance-checklist
-description: |
-  Check work in a conveyancing firm against the laws, standards and codes that govern a conveyancer.
-  TRIGGERS - Use when a conveyancer needs a compliance & standards checklist for home buyers, sellers and lenders in a conveyancing firm.
+description: Check work in a conveyancing firm against the laws, standards and codes that govern a conveyancer. TRIGGERS - Use when a conveyancer needs a compliance & standards checklist for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

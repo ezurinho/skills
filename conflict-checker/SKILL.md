@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: conflict-checker
-description: >-
-  Run structured, confidentiality-preserving legal conflict checks across
-  prospective clients, current and former clients, adverse parties, affiliates,
-  related people, matters, witnesses, funders, experts, and lawyer interests.
-  Use at intake and whenever parties, scope, staffing, or relationships change.
+description: Run structured, confidentiality-preserving legal conflict checks across prospective clients, current and former clients, adverse parties, affiliates, related people, matters, witnesses, funders, experts, and lawyer interests. Use at intake and whenever parties, scope, staffing, or relationships change.
 ---
 
 # Conflict Checker

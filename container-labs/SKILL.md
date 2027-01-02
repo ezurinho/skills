@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Dockerlabs
+name: container-labs
 description: "This is a collection of tutorials for learning how to use Docker with various tools. Contributions w docker-labs, php, containers, docker, docker-compose."
 ---
 

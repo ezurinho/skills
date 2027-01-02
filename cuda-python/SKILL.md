@@ -1,16 +1,6 @@
 ---
 name: cuda-python
-description: >-
-  Use for any task or question involving CUDA Python Core libraries: cuda-core, cuda-bindings
-  and cuda-pathfinder.
-  Use when asked to write, port, review, debug Python code that compiles and launches
-  its own CUDA kernels (Program, launch, LaunchConfig, Device, Stream, Buffer, Linker, CUDA graphs).
-  When porting PyCUDA or old CUDA bindings APIs to cuda.core and cuda.bindings.
-  When interacting with passing CuPy, PyTorch or Numba arrays and streams to a custom kernel.
-  When locating CUDA headers or libraries from Python, and for install questions about
-  cuda-python, cuda-core or conda.
-  Use before hand-rolling cuda.bindings driver / nvrtc / nvml calls for something cuda.core provides.
-  Not for plain CuPy, Numba or PyTorch array code, or for cuda.compute (CCCL).
+description: "Use for any task or question involving CUDA Python Core libraries: cuda-core, cuda-bindings and cuda-pathfinder. Use when asked to write, port, review, debug Python code that compiles and launches its own CUDA kernels (Program, launch, LaunchConfig, Device, Stream, Buffer, Linker, CUDA graphs). When porting PyCUDA or old CUDA bindings APIs to cuda.core and cuda.bindings. When interacting with passing CuPy, PyTorch or Numba arrays and streams to a custom kernel. When locating CUDA headers or libraries from Python, and for install questions about cuda-python, cuda-core or conda. Use before hand-rolling cuda.bindings driver / nvrtc / nvml calls for something cuda.core provides. Not for plain CuPy, Numba or PyTorch array code, or for cuda.compute (CCCL)."
 license: Apache-2.0
 metadata:
   author: NVIDIA

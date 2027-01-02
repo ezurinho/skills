@@ -1,7 +1,6 @@
 ---
 name: deception-and-shaping
-description: |
-  用于用户需要设计合法的竞争节奏、信息呈现、预期管理、奇正组合和造势，而不是正面蛮干时。触发信号包括“兵者诡道也”“怎么造势”“奇正怎么组合”“让对手误判但不违法”。不用于诈骗、隐瞒重大事实、操纵个人、窃密或现实伤害。
+description: 用于用户需要设计合法的竞争节奏、信息呈现、预期管理、奇正组合和造势，而不是正面蛮干时。触发信号包括“兵者诡道也”“怎么造势”“奇正怎么组合”“让对手误判但不违法”。不用于诈骗、隐瞒重大事实、操纵个人、窃密或现实伤害。
 source_book: 《孙子兵法》
 source_scope: 十三篇原文，规范底稿见 source/sunzi-original.txt
 tags: [sunzi, shaping, momentum, perception, tactics]

@@ -1,10 +1,6 @@
 ---
 name: deepgram-webhooks-events
-description: |
-  Build async Deepgram transcription with a callback server, signature checks, Redis job tracking
-  and duplicate handling.
-  Use when transcribing long recordings or testing callbacks locally with ngrok.
-  Trigger with "deepgram callback", "deepgram webhook", "async transcription".
+description: Build async Deepgram transcription with a callback server, signature checks, Redis job tracking and duplicate handling. Use when transcribing long recordings or testing callbacks locally with ngrok. Trigger with "deepgram callback", "deepgram webhook", "async transcription".
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.14.0
 license: MIT

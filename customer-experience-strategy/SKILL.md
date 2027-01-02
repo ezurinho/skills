@@ -1,8 +1,6 @@
 ---
 name: customer-experience-strategy
-description: |
-  Design CX strategies with journey mapping.
-  TRIGGERS - Use when user needs help with customer-experience-strategy related tasks.
+description: Design CX strategies with journey mapping. TRIGGERS - Use when user needs help with customer-experience-strategy related tasks.
 category: Consulting
 version: 1.0
 ---

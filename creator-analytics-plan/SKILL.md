@@ -1,8 +1,6 @@
 ---
 name: creator-analytics-plan
-description: |
-  Plan creator analytics tracking.
-  TRIGGERS - Use when user needs help with creator-analytics-plan related tasks.
+description: Plan creator analytics tracking. TRIGGERS - Use when user needs help with creator-analytics-plan related tasks.
 category: Creator Economy
 version: 1.0
 ---

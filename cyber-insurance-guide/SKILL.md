@@ -1,8 +1,6 @@
 ---
 name: cyber-insurance-guide
-description: |
-  Guide cyber insurance selection with coverage analysis.
-  TRIGGERS - Use when user needs help with cyber-insurance-guide related tasks.
+description: Guide cyber insurance selection with coverage analysis. TRIGGERS - Use when user needs help with cyber-insurance-guide related tasks.
 category: Insurance
 version: 1.0
 ---

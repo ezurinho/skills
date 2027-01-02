@@ -1,5 +1,5 @@
 ---
-name: 分布式一致性
+name: distributed-consistency
 description: "当实现分布式一致性时，分析一致性算法，优化数据同步，解决冲突处理。验证一致性模型，设计协调机制，和最佳实践。"
 license: MIT
 ---

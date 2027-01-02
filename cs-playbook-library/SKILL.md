@@ -1,8 +1,6 @@
 ---
 name: cs-playbook-library
-description: |
-  Build CS playbook libraries.
-  TRIGGERS - Use when user needs help with cs-playbook-library related tasks.
+description: Build CS playbook libraries. TRIGGERS - Use when user needs help with cs-playbook-library related tasks.
 category: Customer Success
 version: 1.0
 ---

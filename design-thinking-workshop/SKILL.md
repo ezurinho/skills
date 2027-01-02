@@ -1,8 +1,6 @@
 ---
 name: design-thinking-workshop
-description: |
-  Design design thinking workshops.
-  TRIGGERS - Use when user needs help with design-thinking-workshop related tasks.
+description: Design design thinking workshops. TRIGGERS - Use when user needs help with design-thinking-workshop related tasks.
 category: Consulting
 version: 1.0
 ---

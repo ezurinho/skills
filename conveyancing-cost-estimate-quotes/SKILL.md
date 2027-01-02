@@ -1,8 +1,6 @@
 ---
 name: conveyancing-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a conveyancer.
-  TRIGGERS - Use when a conveyancer needs a cost estimates & quotes for home buyers, sellers and lenders in a conveyancing firm.
+description: Build transparent, defensible cost estimates and quotes as a conveyancer. TRIGGERS - Use when a conveyancer needs a cost estimates & quotes for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

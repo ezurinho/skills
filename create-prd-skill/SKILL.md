@@ -1,5 +1,5 @@
 ---
-name: create-prd
+name: create-prd-skill
 description: 根据用户提供的业务上下文，生成结构化的 B端 PRD 文档（含初始内容）。当用户要求创建、撰写、生成 PRD、需求文档、产品方案、系统设计文档时自动触发，即使用户只说"帮我写个 PRD/方案/需求文档"。
 ---
 

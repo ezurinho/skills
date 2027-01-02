@@ -1,8 +1,6 @@
 ---
 name: counselling-services-intake-assessment
-description: |
-  Run a structured intake and initial assessment for individuals seeking psychological support in clinics, schools, workplaces and online.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a intake & initial assessment for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Run a structured intake and initial assessment for individuals seeking psychological support in clinics, schools, workplaces and online. TRIGGERS - Use when a counsellor and psychotherapist needs a intake & initial assessment for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

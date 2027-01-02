@@ -1,5 +1,5 @@
 ---
-name: bingx-coinm-market
+name: cswap-market
 description: Query BingX Coin-M (inverse/coin-margined) perpetual futures market data including contract info, mark price, funding rates, klines, order book depth, open interest, and 24h ticker. Use when the user asks about BingX Coin-M or inverse futures prices, order books, candlestick charts, funding rates, or market statistics.
 ---
 

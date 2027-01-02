@@ -2,23 +2,7 @@
 name: distil-cli
 metadata:
   version: "18.0.0"
-description: >
-  Use when building, training, improving or evaluating a task-specific small language model on
-  the distil labs platform, end to end or one step at a time: scoping the model with the user,
-  writing or tuning the task description, building or expanding a test set, generating or
-  relabelling training data, simulating whole conversations with tools, training a student with
-  fine-tuning or RL, iterating until the model reaches the teacher, and deploying and evaluating
-  it. Activate for phrasings like "build a model for X", "replace
-  our GPT calls with a small model", "train a student model", "build a test set from my
-  traces", "run a teacher eval", "generate synthetic data", "add more training data", "the
-  score is low, what now", "train an OCR model on my scans", "train a small model for our
-  support agent", "port my tools to tools.py", "write a tools.py for my tools", "evaluate the
-  model on my test scenarios", or
-  "keep iterating until the model is as good as it gets". Also
-  activate for distil labs lookups: distil CLI commands (distil auth, traces, dataset,
-  teacher-evaluation, student-evaluation, slm, deployment, inference-endpoint, api-keys, access-token), the distil
-  labs REST API, config.yaml parameters, supported student and teacher models, evaluation
-  metrics, or moving a seed dataset or training dataset into a Dataset.
+description: "Use when building, training, improving or evaluating a task-specific small language model on the distil labs platform, end to end or one step at a time: scoping the model with the user, writing or tuning the task description, building or expanding a test set, generating or relabelling training data, simulating whole conversations with tools, training a student with fine-tuning or RL, iterating until the model reaches the teacher, and deploying and evaluating it. Activate for phrasings like \"build a model for X\", \"replace our GPT calls with a small model\", \"train a student model\", \"build a test set from my traces\", \"run a teacher eval\", \"generate synthetic data\", \"add more training data\", \"the score is low, what now\", \"train an OCR model on my scans\", \"train a small model for our support agent\", \"port my tools to tools.py\", \"write a tools.py for my tools\", \"evaluate the model on my test scenarios\", or \"keep iterating until the model is as good as it gets\". Also activate for distil labs lookups: distil CLI commands (distil auth, traces, dataset, teacher-evaluation, student-evaluation, slm, deployment, inference-endpoint, api-keys, access-token), the distil labs REST API, config.yaml parameters, supported student and teacher models, evaluation metrics, or moving a seed dataset or training dataset into a Dataset."
 ---
 
 # Building Models

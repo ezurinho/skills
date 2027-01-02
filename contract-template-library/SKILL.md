@@ -1,8 +1,6 @@
 ---
 name: contract-template-library
-description: |
-  Build contract template libraries.
-  TRIGGERS - Use when user needs help with contract-template-library related tasks.
+description: Build contract template libraries. TRIGGERS - Use when user needs help with contract-template-library related tasks.
 category: Legal
 version: 1.0
 ---

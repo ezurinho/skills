@@ -1,8 +1,6 @@
 ---
 name: dei-strategy
-description: |
-  Design DEI strategies with metrics.
-  TRIGGERS - Use when user needs help with dei-strategy related tasks.
+description: Design DEI strategies with metrics. TRIGGERS - Use when user needs help with dei-strategy related tasks.
 category: HR & People
 version: 1.0
 ---

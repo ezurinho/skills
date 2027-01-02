@@ -1,5 +1,5 @@
 ---
-name: seo-18-country-targeting
+name: country-targeting
 description: Country targeting (SEO). Use when the request involves: geo targeting, cctld. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

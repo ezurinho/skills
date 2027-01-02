@@ -1,8 +1,6 @@
 ---
 name: counselling-services-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a case conference & meeting notes for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a counsellor and psychotherapist needs a case conference & meeting notes for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

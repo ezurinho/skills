@@ -1,7 +1,6 @@
 ---
 name: cost-hillclimb
-description: >-
-  Eval-driven cost-reduction search order (caching health, prompt audit, model-by-effort staircase walk, prompt hill-climb, and re-probe gates) to cut spend at equal-or-better quality.
+description: Eval-driven cost-reduction search order (caching health, prompt audit, model-by-effort staircase walk, prompt hill-climb, and re-probe gates) to cut spend at equal-or-better quality.
 ---
 
 > **Local scope note:** Migrated from `anthropics/skills` (`skills/claude-api/shared/evals/cost-hillclimb.md`, commit `c82f95b`). Specific caching behaviors, `effort` mechanics, and empirical multipliers in this document were measured on Claude Messages API / Claude model tiers; treat the search structure as reusable and re-measure all quantitative claims on your own model provider and eval. All `subskills/` and `references/` paths below are relative to the `llm-eval` skill root.

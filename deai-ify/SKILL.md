@@ -1,13 +1,7 @@
 ---
-name: humanizer
+name: deai-ify
 version: 3.0.3
-description: |
-  Remove signs of AI-generated writing from text. Use when editing or reviewing
-  text to make it sound more natural and human-written. Combines Wikipedia's
-  "Signs of AI writing" guide with 2025-2026 forensic detection research.
-  Covers: perplexity/burstiness metrics, Unicode artifacts, 24+ AI vocabulary
-  patterns, structural tells, and surgical humanization techniques. Includes
-  detection benchmarks for GPT-4o, Claude, Gemini models.
+description: "Remove signs of AI-generated writing from text. Use when editing or reviewing text to make it sound more natural and human-written. Combines Wikipedia's \"Signs of AI writing\" guide with 2025-2026 forensic detection research. Covers: perplexity/burstiness metrics, Unicode artifacts, 24+ AI vocabulary patterns, structural tells, and surgical humanization techniques. Includes detection benchmarks for GPT-4o, Claude, Gemini models."
 allowed-tools:
   - AskUserQuestion
 ---

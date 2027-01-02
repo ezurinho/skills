@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-new-client-onboarding
-description: |
-  Onboard clients accused of criminal offences smoothly into a criminal defence solicitor's service in police stations, law firms and criminal courts.
-  TRIGGERS - Use when a criminal defence solicitor needs a new client onboarding pack for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Onboard clients accused of criminal offences smoothly into a criminal defence solicitor's service in police stations, law firms and criminal courts. TRIGGERS - Use when a criminal defence solicitor needs a new client onboarding pack for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

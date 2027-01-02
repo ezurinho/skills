@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for companies and institutions are checked and sustained.
-  TRIGGERS - Use when a corporate relationship manager needs a follow-up & maintenance schedule for companies and institutions in bank offices and client sites.
+description: Plan follow-up and maintenance so gains for companies and institutions are checked and sustained. TRIGGERS - Use when a corporate relationship manager needs a follow-up & maintenance schedule for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

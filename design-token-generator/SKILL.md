@@ -1,5 +1,5 @@
 ---
-name: WEB-032-design-token-generator
+name: design-token-generator
 description: "Generated Analytical skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

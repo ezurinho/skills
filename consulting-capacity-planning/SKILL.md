@@ -1,8 +1,6 @@
 ---
 name: consulting-capacity-planning
-description: |
-  Plan consulting capacity.
-  TRIGGERS - Use when user needs help with consulting-capacity-planning related tasks.
+description: Plan consulting capacity. TRIGGERS - Use when user needs help with consulting-capacity-planning related tasks.
 category: Consulting
 version: 1.0
 ---

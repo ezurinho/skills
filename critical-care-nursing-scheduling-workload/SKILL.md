@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a critical care nurse in an intensive care unit.
-  TRIGGERS - Use when a critical care nurse needs a scheduling & workload management for critically ill patients and their families in an intensive care unit.
+description: Plan schedules, caseloads and turnaround times for a critical care nurse in an intensive care unit. TRIGGERS - Use when a critical care nurse needs a scheduling & workload management for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

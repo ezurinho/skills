@@ -1,5 +1,5 @@
 ---
-name: "credit-agreement-review"
+name: credit-agreement-review-mikeoss
 description: "Review the uploaded credit agreement and produce a comprehensive table-based legal review from the perspective of the party represented by the user/client."
 license: "CC-BY-4.0"
 metadata:

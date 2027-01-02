@@ -1,10 +1,6 @@
 ---
 name: compliance-cmmc
-description: >-
-  Prepare CMMC acquisition readiness reviews. Use for CMMC status, FCI and CUI
-  scope, assessment pathways and flow-down to produce a level, assessment,
-  affirmation and supplier obligations register. Do not use for conducting
-  certification assessments or submitting affirmations.
+description: Prepare CMMC acquisition readiness reviews. Use for CMMC status, FCI and CUI scope, assessment pathways and flow-down to produce a level, assessment, affirmation and supplier obligations register. Do not use for conducting certification assessments or submitting affirmations.
 license: MIT
 ---
 

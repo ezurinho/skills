@@ -1,8 +1,6 @@
 ---
 name: deposit-product-design
-description: |
-  Design deposit products with rates and features.
-  TRIGGERS - Use when user needs help with deposit-product-design related tasks.
+description: Design deposit products with rates and features. TRIGGERS - Use when user needs help with deposit-product-design related tasks.
 category: Banking
 version: 1.0
 ---

@@ -1,16 +1,11 @@
 ---
 name: documenso-enterprise-rbac
-description: 'Configure Documenso enterprise role-based access control and team management.
+description: "'Configure Documenso enterprise role-based access control and team management. Use when implementing team permissions, configuring organizational roles, or setting up enterprise access controls. Trigger with phrases like \"documenso RBAC\", \"documenso teams\", \"documenso permissions\", \"documenso enterprise\", \"documenso roles\". '"
 
-  Use when implementing team permissions, configuring organizational roles,
 
-  or setting up enterprise access controls.
 
-  Trigger with phrases like "documenso RBAC", "documenso teams",
 
-  "documenso permissions", "documenso enterprise", "documenso roles".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.15.0
 license: MIT

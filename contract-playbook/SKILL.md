@@ -1,8 +1,6 @@
 ---
 name: contract-playbook
-description: |
-  Create contract playbooks with fallback positions.
-  TRIGGERS - Use when user needs help with contract-playbook related tasks.
+description: Create contract playbooks with fallback positions. TRIGGERS - Use when user needs help with contract-playbook related tasks.
 category: Legal
 version: 1.0
 ---

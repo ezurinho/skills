@@ -1,9 +1,6 @@
 ---
 name: copilot-primitive-authoring
-description: >-
-  Author current GitHub Copilot agents, instructions, and VS Code prompts in this repository. Use
-  when asked to create or update a known primitive type with repository governance, dated
-  evidence, canonical sources, templates, synchronization, and type-specific validation.
+description: Author current GitHub Copilot agents, instructions, and VS Code prompts in this repository. Use when asked to create or update a known primitive type with repository governance, dated evidence, canonical sources, templates, synchronization, and type-specific validation.
 ---
 
 <!-- Generated from harness/github-copilot/skills/copilot-primitive-authoring/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

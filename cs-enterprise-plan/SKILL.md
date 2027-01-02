@@ -1,8 +1,6 @@
 ---
 name: cs-enterprise-plan
-description: |
-  Design enterprise CS programs.
-  TRIGGERS - Use when user needs help with cs-enterprise-plan related tasks.
+description: Design enterprise CS programs. TRIGGERS - Use when user needs help with cs-enterprise-plan related tasks.
 category: Customer Success
 version: 1.0
 ---

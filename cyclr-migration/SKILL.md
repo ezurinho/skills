@@ -1,12 +1,6 @@
 ---
 name: cyclr-migration
-description: >
-  This skill should be used when the user needs to analyze a Cyclr export,
-  parse Cyclr JSON files, migrate from Cyclr to Prismatic, convert Cyclr
-  cycles to CNI flows, map Cyclr steps to Prismatic equivalents, or interpret
-  Cyclr connector settings, field mappings, and cycle parameters. Relevant when
-  the user says "analyze Cyclr export", "migrate from Cyclr", "parse Cyclr JSON",
-  "convert Cyclr cycle to Prismatic", or "what does this Cyclr step map to".
+description: This skill should be used when the user needs to analyze a Cyclr export, parse Cyclr JSON files, migrate from Cyclr to Prismatic, convert Cyclr cycles to CNI flows, map Cyclr steps to Prismatic equivalents, or interpret Cyclr connector settings, field mappings, and cycle parameters. Relevant when the user says "analyze Cyclr export", "migrate from Cyclr", "parse Cyclr JSON", "convert Cyclr cycle to Prismatic", or "what does this Cyclr step map to".
 ---
 
 # Cyclr Migration

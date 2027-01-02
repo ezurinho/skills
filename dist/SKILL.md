@@ -1,10 +1,6 @@
 ---
-name: opc-ecommerce-infrastructure
-description: >
-  OPC e-commerce operations infrastructure. Provides a 69-chapter knowledge base,
-  100-entity domain ontology, 322 platform constraints, 9 domain skills,
-  and 878 production prompts (trilingual zh/en/ja).
-  Load this package to give any agent native cross-border e-commerce operational capability.
+name: dist
+description: OPC e-commerce operations infrastructure. Provides a 69-chapter knowledge base, 100-entity domain ontology, 322 platform constraints, 9 domain skills, and 878 production prompts (trilingual zh/en/ja). Load this package to give any agent native cross-border e-commerce operational capability.
 capabilities:
   - ecom-advertising: Diagnose and optimize Amazon PPC advertising campaigns — ACOS analysis, bid optimization, keyword harvesting
   - ecom-applicability: Determine whether AI is appropriate for a specific e-commerce task — answers 'should I use AI for X?' with boundary-aware reasoning

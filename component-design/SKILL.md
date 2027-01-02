@@ -1,4 +1,5 @@
 ---
+name: component-design
 description: Frontend component design — props API, slots, composability, atomic design, avoiding prop drilling, and component boundary decisions. Use when designing a component's API or reviewing a component library.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: crypto-content-strategy
-description: |
-  Design crypto content strategies.
-  TRIGGERS - Use when user needs help with crypto-content-strategy related tasks.
+description: Design crypto content strategies. TRIGGERS - Use when user needs help with crypto-content-strategy related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

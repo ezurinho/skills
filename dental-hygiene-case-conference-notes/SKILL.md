@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a dental hygienist needs a case conference & meeting notes for patients needing preventive oral care and gum treatment in a dental practice.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a dental hygienist needs a case conference & meeting notes for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

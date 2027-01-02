@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in underwater work sites and support vessels.
-  TRIGGERS - Use when a commercial diver needs a supplies & procurement for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Specify, source and manage the supplies and materials used in underwater work sites and support vessels. TRIGGERS - Use when a commercial diver needs a supplies & procurement for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

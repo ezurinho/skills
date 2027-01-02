@@ -1,8 +1,6 @@
 ---
 name: customer-analytics-dashboard
-description: |
-  Design customer analytics dashboards.
-  TRIGGERS - Use when user needs help with customer-analytics-dashboard related tasks.
+description: Design customer analytics dashboards. TRIGGERS - Use when user needs help with customer-analytics-dashboard related tasks.
 category: Data & Analytics
 version: 1.0
 ---

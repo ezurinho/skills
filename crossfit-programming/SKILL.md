@@ -1,8 +1,6 @@
 ---
 name: crossfit-programming
-description: |
-  Design CrossFit programming.
-  TRIGGERS - Use when user needs help with crossfit-programming related tasks.
+description: Design CrossFit programming. TRIGGERS - Use when user needs help with crossfit-programming related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

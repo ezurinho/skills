@@ -1,5 +1,5 @@
 ---
-name: WEB-044-dark-mode-toggler
+name: dark-mode-toggler
 description: "Generated Conversational skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

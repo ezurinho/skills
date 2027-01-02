@@ -1,8 +1,6 @@
 ---
 name: cross-browser-testing
-description: |
-  Plan cross-browser testing with compatibility matrix.
-  TRIGGERS - Use when user needs help with cross-browser-testing related tasks.
+description: Plan cross-browser testing with compatibility matrix. TRIGGERS - Use when user needs help with cross-browser-testing related tasks.
 category: Development
 version: 1.0
 ---

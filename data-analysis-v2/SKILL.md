@@ -1,5 +1,5 @@
 ---
-name: data-analysis
+name: data-analysis-v2
 description: 数据分析技能。当用户上传 Excel(.xlsx、.xls) 或 CSV 文件并要求分析时使用，基于三阶段分析法（结构理解 → 统计概况 → 发现挖掘）输出结构化的中文洞察。
 ---
 

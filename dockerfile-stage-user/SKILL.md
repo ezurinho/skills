@@ -1,9 +1,6 @@
 ---
 name: dockerfile-stage-user
-description: >-
-  Reports the last USER in each Dockerfile stage and the last HEALTHCHECK in
-  the file. Use when the user asks which user or health check a Dockerfile
-  sets before a build.
+description: Reports the last USER in each Dockerfile stage and the last HEALTHCHECK in the file. Use when the user asks which user or health check a Dockerfile sets before a build.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/read_stages.py. Reads one local Dockerfile.

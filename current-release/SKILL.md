@@ -1,10 +1,6 @@
 ---
 name: current-release
-description: >
-  Fetches the current release version from git tags, stable branches, or
-  galaxy.yml. Use this skill when you need to determine the latest published
-  collection version for version_added tags, changelog entries, or release
-  planning.
+description: Fetches the current release version from git tags, stable branches, or galaxy.yml. Use this skill when you need to determine the latest published collection version for version_added tags, changelog entries, or release planning.
 user-invocable: false
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: cors-configuration
-description: |
-  Configure CORS policies for APIs.
-  TRIGGERS - Use when user needs help with cors-configuration related tasks.
+description: Configure CORS policies for APIs. TRIGGERS - Use when user needs help with cors-configuration related tasks.
 category: Development
 version: 1.0
 ---

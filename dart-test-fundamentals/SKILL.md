@@ -1,9 +1,6 @@
 ---
 name: dart-test-fundamentals
-description: |-
-  Core concepts and best practices for `package:test`.
-  Covers `test`, `group`, lifecycle methods (`setUp`, `tearDown`), and
-  configuration (`dart_test.yaml`).
+description: Core concepts and best practices for `package:test`. Covers `test`, `group`, lifecycle methods (`setUp`, `tearDown`), and configuration (`dart_test.yaml`).
 license: Apache-2.0
 key_features:
   - Package test core concepts

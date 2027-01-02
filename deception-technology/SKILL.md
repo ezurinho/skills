@@ -1,8 +1,6 @@
 ---
 name: deception-technology
-description: |
-  Design deception technology deployments.
-  TRIGGERS - Use when user needs help with deception-technology related tasks.
+description: Design deception technology deployments. TRIGGERS - Use when user needs help with deception-technology related tasks.
 category: Cybersecurity
 version: 1.0
 ---

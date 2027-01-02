@@ -1,5 +1,5 @@
 ---
-name: dexed-cartridge-hunter
+name: dexed_cartridge_hunter
 description: Automatically collect, validate, deduplicate and catalog Yamaha DX7 32-voice .syx cartridges on macOS, Windows, Linux or Raspberry Pi without browser automation or interactive confirmations.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: dermatology-compliance-checklist
-description: |
-  Check work in a dermatology outpatient clinic and minor surgery suite against the laws, standards and codes that govern a dermatologist.
-  TRIGGERS - Use when a dermatologist needs a compliance & standards checklist for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Check work in a dermatology outpatient clinic and minor surgery suite against the laws, standards and codes that govern a dermatologist. TRIGGERS - Use when a dermatologist needs a compliance & standards checklist for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

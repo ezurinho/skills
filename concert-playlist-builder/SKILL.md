@@ -1,13 +1,6 @@
 ---
 name: concert-playlist-builder
-description: |
-  Extract artists from concert/festival lineups and create playlists to preview their music.
-  Use this skill when:
-  - User shares a concert, festival, or event URL and wants to discover the artists
-  - User asks to create playlists from a lineup (Apple Music, YouTube, Spotify)
-  - User wants to preview music before attending a show
-  - User mentions RA (Resident Advisor), Songkick, Bandsintown, or any event page with artists
-  Triggers: "create playlist from lineup", "extract artists from concert", "make a playlist for [event]", "preview the artists", "who's playing at [event]"
+description: "Extract artists from concert/festival lineups and create playlists to preview their music. Use this skill when: - User shares a concert, festival, or event URL and wants to discover the artists - User asks to create playlists from a lineup (Apple Music, YouTube, Spotify) - User wants to preview music before attending a show - User mentions RA (Resident Advisor), Songkick, Bandsintown, or any event page with artists Triggers: \"create playlist from lineup\", \"extract artists from concert\", \"make a playlist for [event]\", \"preview the artists\", \"who's playing at [event]\""
 ---
 
 # Concert Playlist Builder

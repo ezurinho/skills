@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a commercial diver relies on.
-  TRIGGERS - Use when a commercial diver needs a tools & equipment checklist for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Select, check and maintain the tools and equipment a commercial diver relies on. TRIGGERS - Use when a commercial diver needs a tools & equipment checklist for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

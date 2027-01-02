@@ -1,8 +1,6 @@
 ---
 name: dermatology-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a dermatologist in a dermatology outpatient clinic and minor surgery suite.
-  TRIGGERS - Use when a dermatologist needs a scheduling & workload management for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Plan schedules, caseloads and turnaround times for a dermatologist in a dermatology outpatient clinic and minor surgery suite. TRIGGERS - Use when a dermatologist needs a scheduling & workload management for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

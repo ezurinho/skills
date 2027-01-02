@@ -2,7 +2,7 @@
 name: day-trader-skill
 description: Suite of 11 modular day trading skills for US equities — scan thousands of charts, track SEC breaking news, time entries and exits, replay Monte Carlo odds with Time Machine, size positions, enforce risk limits, and paper trade with zero external dependencies.
 category: finance
-risk: safe
+risk: low
 source: community
 source_repo: "Jakeschincariol/day-trader-skill"
 author: "Jake Schincariol"

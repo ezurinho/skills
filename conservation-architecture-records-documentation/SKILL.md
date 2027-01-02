@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with heritage bodies, owners of historic buildings and councils.
-  TRIGGERS - Use when a conservation architect needs a records & documentation for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Create and maintain accurate, auditable records for work with heritage bodies, owners of historic buildings and councils. TRIGGERS - Use when a conservation architect needs a records & documentation for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

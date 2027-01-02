@@ -1,5 +1,5 @@
 ---
-name: bioconductor-cotan
+name: cotan
 description: Statistical and computational method to analyze the co-expression of gene pairs at single cell level. It provides the foundation for single-cell gene interactome analysis. The basic idea is studying the zero UMI counts' distribution instead of focusing on positive counts; this is done with a generalized contingency tables framework. COTAN can effectively assess the correlated or anti-correlated expression of gene pairs. It provides a numerical index related to the correlation and an approximate
 when_to_use: Use when: Statistical and computational method to analyze the co-expression of gene pairs at single cell level; Guided tutorial to COTAN V.2; Single-cell RNA-seq analysis (COTAN). Not for: Requires R ≥ 4.3 and Bioconductor ≥ 3.16
 user-invocable: false

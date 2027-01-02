@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-progress-review
-description: |
-  Review progress for landowners, visitors and conservation charities against their plan and adjust it with evidence.
-  TRIGGERS - Use when a conservation officer needs a progress review & adjustment for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Review progress for landowners, visitors and conservation charities against their plan and adjust it with evidence. TRIGGERS - Use when a conservation officer needs a progress review & adjustment for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: crane-operations-incident-report
-description: |
-  Respond to, record and learn from incidents involving construction and industrial clients in construction and industrial sites.
-  TRIGGERS - Use when a crane operator needs a incident reporting & response for construction and industrial clients in construction and industrial sites.
+description: Respond to, record and learn from incidents involving construction and industrial clients in construction and industrial sites. TRIGGERS - Use when a crane operator needs a incident reporting & response for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: dns-security
-description: |
-  Design DNS security strategies.
-  TRIGGERS - Use when user needs help with dns-security related tasks.
+description: Design DNS security strategies. TRIGGERS - Use when user needs help with dns-security related tasks.
 category: Cybersecurity
 version: 1.0
 ---

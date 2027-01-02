@@ -1,8 +1,6 @@
 ---
 name: devkit-mr-description-generator
-description: >
-  Generate an MR/PR description from branch commits and user-story context, asking for the
-  repository provider and adding GitLab Issue references only when GitLab is selected.
+description: Generate an MR/PR description from branch commits and user-story context, asking for the repository provider and adding GitLab Issue references only when GitLab is selected.
 triggers:
   - "generate mr description"
   - "prepare merge request"

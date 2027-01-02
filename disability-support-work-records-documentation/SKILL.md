@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with people with disabilities and their families.
-  TRIGGERS - Use when a disability support worker needs a records & documentation for people with disabilities and their families in homes, day services and community settings.
+description: Create and maintain accurate, auditable records for work with people with disabilities and their families. TRIGGERS - Use when a disability support worker needs a records & documentation for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

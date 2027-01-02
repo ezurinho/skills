@@ -1,5 +1,5 @@
 ---
-name: 数据流编程
+name: dataflow-programming
 description: "以数据流动为核心的编程范式，程序表示为节点间的数据转换图，天然支持并行执行。"
 license: MIT
 ---

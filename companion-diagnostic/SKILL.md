@@ -1,8 +1,6 @@
 ---
 name: companion-diagnostic
-description: |
-  Plan companion diagnostic development programs.
-  TRIGGERS - Use when user needs help with companion-diagnostic related tasks.
+description: Plan companion diagnostic development programs. TRIGGERS - Use when user needs help with companion-diagnostic related tasks.
 category: Biotech
 version: 1.0
 ---

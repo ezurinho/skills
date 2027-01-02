@@ -1,11 +1,7 @@
 ---
 name: dgraph
 version: 1.0.0
-description: >
-  Dgraph distributed graph database reference. Covers DQL query
-  language, schema with predicate types and indexes, mutations
-  (set/delete/upsert), graph traversals, filters, aggregation,
-  shortest path, reverse edges, and native GraphQL support.
+description: Dgraph distributed graph database reference. Covers DQL query language, schema with predicate types and indexes, mutations (set/delete/upsert), graph traversals, filters, aggregation, shortest path, reverse edges, and native GraphQL support.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

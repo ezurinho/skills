@@ -1,9 +1,6 @@
 ---
 name: contract-read-notes
-description: >-
-  Reads a contract or ABI the user pasted and notes who can move assets or
-  change the code, in their own words. Use when the user asks for a
-  smart-contract reading. The skill does not move funds or sign a transaction.
+description: Reads a contract or ABI the user pasted and notes who can move assets or change the code, in their own words. Use when the user asks for a smart-contract reading. The skill does not move funds or sign a transaction.
 license: Apache-2.0
 metadata:
   category: crypto-onchain

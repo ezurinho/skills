@@ -1,18 +1,6 @@
 ---
 name: copilot-agent-advisor
-description: |
-  Recommends which Microsoft 365 / Copilot Studio agent option fits a described
-  scenario — using Microsoft 365 Copilot as-is, building a standard (declarative)
-  agent, or building a custom (custom engine) agent — and which Copilot Studio
-  harness to build on (GitHub Copilot, standard, or Copilot chat). Use when
-  the user asks "which agent type should I build", "declarative vs custom engine
-  agent", "standard agent or custom agent", "should I use Copilot Studio or
-  Microsoft 365 Copilot", "which Copilot Studio harness", "help me choose a
-  Copilot agent", or describes an agent scenario and wants a recommendation.
-  Do NOT use to actually build, deploy, configure, or write code for an agent,
-  and do NOT use for non-agent product comparisons — this skill only advises on
-  the choice. For general capability questions about Microsoft 365 Copilot,
-  answer directly instead of invoking this skill.
+description: Recommends which Microsoft 365 / Copilot Studio agent option fits a described scenario — using Microsoft 365 Copilot as-is, building a standard (declarative) agent, or building a custom (custom engine) agent — and which Copilot Studio harness to build on (GitHub Copilot, standard, or Copilot chat). Use when the user asks "which agent type should I build", "declarative vs custom engine agent", "standard agent or custom agent", "should I use Copilot Studio or Microsoft 365 Copilot", "which Copilot Studio harness", "help me choose a Copilot agent", or describes an agent scenario and wants a recommendation. Do NOT use to actually build, deploy, configure, or write code for an agent, and do NOT use for non-agent product comparisons — this skill only advises on the choice. For general capability questions about Microsoft 365 Copilot, answer directly instead of invoking this skill.
 cowork:
   category: analysis
   icon: Lightbulb

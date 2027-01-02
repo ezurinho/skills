@@ -1,8 +1,6 @@
 ---
 name: dental-practice-marketing
-description: |
-  Market dental practices.
-  TRIGGERS - Use when user needs help with dental-practice-marketing related tasks.
+description: Market dental practices. TRIGGERS - Use when user needs help with dental-practice-marketing related tasks.
 category: Professional Services
 version: 1.0
 ---

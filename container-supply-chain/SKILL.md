@@ -1,15 +1,6 @@
 ---
 name: container-supply-chain
-description: >-
-  Production implementation guide for new container image supply-chain security:
-  OCI image signing, digest-first builds, GitHub artifact attestations, Cosign
-  keyless signing, optional Notation/ACR signing, Rekor audit lookup, SBOM
-  generation and attestation, vulnerability scanning, waiver governance,
-  SLSA Build track evidence, deployment admission gates, and artifact-leakage
-  prevention. USE FOR: implementing build-sign-attest-scan-verify pipelines,
-  hardening GHCR or ACR container release workflows, verifying image provenance,
-  configuring Kubernetes/AKS deployment gates, preventing Docker/package artifact
-  leakage, and producing auditable supply-chain records.
+description: "Production implementation guide for new container image supply-chain security: OCI image signing, digest-first builds, GitHub artifact attestations, Cosign keyless signing, optional Notation/ACR signing, Rekor audit lookup, SBOM generation and attestation, vulnerability scanning, waiver governance, SLSA Build track evidence, deployment admission gates, and artifact-leakage prevention. USE FOR: implementing build-sign-attest-scan-verify pipelines, hardening GHCR or ACR container release workflows, verifying image provenance, configuring Kubernetes/AKS deployment gates, preventing Docker/package artifact leakage, and producing auditable supply-chain records."
 compatibility: >-
   Assumes new projects. Prefer current Docker Buildx/build-push-action,
   Cosign v2+, GitHub artifact attestations, Syft, Grype, Trivy, and OCI

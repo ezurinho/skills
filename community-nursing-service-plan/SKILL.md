@@ -1,8 +1,6 @@
 ---
 name: community-nursing-service-plan
-description: |
-  Design a realistic, measurable service plan for patients receiving care in their own homes as a community nurse.
-  TRIGGERS - Use when a community nurse needs a service plan design for patients receiving care in their own homes in patients' homes and community clinics.
+description: Design a realistic, measurable service plan for patients receiving care in their own homes as a community nurse. TRIGGERS - Use when a community nurse needs a service plan design for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: compliance-soc1
-description: >-
-  Prepare SOC 1 financial reporting controls reviews. Use for SOC 1 Type I and II
-  reports, outsourced payroll and user entity controls to produce a service control
-  objective map and user auditor handoff. Do not use for SOC 2 assurance or issuing
-  an audit opinion.
+description: Prepare SOC 1 financial reporting controls reviews. Use for SOC 1 Type I and II reports, outsourced payroll and user entity controls to produce a service control objective map and user auditor handoff. Do not use for SOC 2 assurance or issuing an audit opinion.
 license: MIT
 ---
 

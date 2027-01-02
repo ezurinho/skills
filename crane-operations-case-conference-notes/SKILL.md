@@ -1,8 +1,6 @@
 ---
 name: crane-operations-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a crane operator needs a case conference & meeting notes for construction and industrial clients in construction and industrial sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a crane operator needs a case conference & meeting notes for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

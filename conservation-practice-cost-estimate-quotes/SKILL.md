@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a conservation officer.
-  TRIGGERS - Use when a conservation officer needs a cost estimates & quotes for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Build transparent, defensible cost estimates and quotes as a conservation officer. TRIGGERS - Use when a conservation officer needs a cost estimates & quotes for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

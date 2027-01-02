@@ -1,8 +1,6 @@
 ---
 name: "devkit-ia"
-description: >
-  Umbrella skill for AI architecture and delivery decisions across mobile and backend.
-  Routes to the right devkit IA sub-skill for agentic systems, LangChain, model strategy, and LLMOps.
+description: Umbrella skill for AI architecture and delivery decisions across mobile and backend. Routes to the right devkit IA sub-skill for agentic systems, LangChain, model strategy, and LLMOps.
 triggers:
   - "quiero arquitectura de IA"
   - "qué stack de IA usamos"

@@ -1,16 +1,11 @@
 ---
 name: documenso-observability
-description: 'Implement monitoring, logging, and tracing for Documenso integrations.
+description: "'Implement monitoring, logging, and tracing for Documenso integrations. Use when setting up observability, implementing metrics collection, or debugging production issues. Trigger with phrases like \"documenso monitoring\", \"documenso metrics\", \"documenso logging\", \"documenso tracing\", \"documenso observability\". '"
 
-  Use when setting up observability, implementing metrics collection,
 
-  or debugging production issues.
 
-  Trigger with phrases like "documenso monitoring", "documenso metrics",
 
-  "documenso logging", "documenso tracing", "documenso observability".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.15.0
 license: MIT

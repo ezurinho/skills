@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-handover-briefing
-description: |
-  Hand over landlords, tenants and investors or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a commercial leasing agent needs a handover briefing for landlords, tenants and investors in commercial properties and agency offices.
+description: Hand over landlords, tenants and investors or active work to another professional without losing critical detail. TRIGGERS - Use when a commercial leasing agent needs a handover briefing for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

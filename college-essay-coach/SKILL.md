@@ -1,8 +1,6 @@
 ---
 name: college-essay-coach
-description: |
-  Guide college application essay writing with prompts and structure.
-  TRIGGERS - Use when user needs help with college-essay-coach related tasks.
+description: Guide college application essay writing with prompts and structure. TRIGGERS - Use when user needs help with college-essay-coach related tasks.
 category: Content Creation
 version: 1.0
 ---

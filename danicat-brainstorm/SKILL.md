@@ -1,14 +1,6 @@
 ---
-name: brainstorm
-description: >
-  Divergent ideation and option-generation engine that breaks LLM mode collapse
-  using symmetry-breaking algorithms and optional parallel subagent dispatch.
-  Applies taboo deflection, assumption inversion, tension breaking,
-  cross-domain transfer, and testable bets to generate 3 high-conviction
-  proposals per run, or fans out identical instructions across N subagents
-  before reducing consensus and outlier breakthroughs. Activate on
-  brainstorm(N) or when exploring non-obvious solutions, architectures, or
-  creative directions.
+name: danicat-brainstorm
+description: Divergent ideation and option-generation engine that breaks LLM mode collapse using symmetry-breaking algorithms and optional parallel subagent dispatch. Applies taboo deflection, assumption inversion, tension breaking, cross-domain transfer, and testable bets to generate 3 high-conviction proposals per run, or fans out identical instructions across N subagents before reducing consensus and outlier breakthroughs. Activate on brainstorm(N) or when exploring non-obvious solutions, architectures, or creative directions.
 license: Apache-2.0
 metadata:
   category: workflows

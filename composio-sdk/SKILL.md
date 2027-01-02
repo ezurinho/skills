@@ -1,5 +1,5 @@
 ---
-name: composio
+name: composio-sdk
 description: Build AI agents and apps with Composio - access 200+ external tools with Tool Router or direct execution 
 category: Development & Code Tools
 source: composio

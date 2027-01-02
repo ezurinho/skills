@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-risk-assessment
-description: |
-  Identify, score and control the risks in work for landowners, visitors and conservation charities in nature reserves and countryside sites.
-  TRIGGERS - Use when a conservation officer needs a risk assessment for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Identify, score and control the risks in work for landowners, visitors and conservation charities in nature reserves and countryside sites. TRIGGERS - Use when a conservation officer needs a risk assessment for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

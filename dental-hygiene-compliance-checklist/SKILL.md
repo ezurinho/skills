@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-compliance-checklist
-description: |
-  Check work in a dental practice against the laws, standards and codes that govern a dental hygienist.
-  TRIGGERS - Use when a dental hygienist needs a compliance & standards checklist for patients needing preventive oral care and gum treatment in a dental practice.
+description: Check work in a dental practice against the laws, standards and codes that govern a dental hygienist. TRIGGERS - Use when a dental hygienist needs a compliance & standards checklist for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

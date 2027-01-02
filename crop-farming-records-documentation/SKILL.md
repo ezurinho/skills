@@ -1,8 +1,6 @@
 ---
 name: crop-farming-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with food companies, markets and land owners.
-  TRIGGERS - Use when a crop farmer and agronomist needs a records & documentation for food companies, markets and land owners in farms and fields.
+description: Create and maintain accurate, auditable records for work with food companies, markets and land owners. TRIGGERS - Use when a crop farmer and agronomist needs a records & documentation for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

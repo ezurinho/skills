@@ -1,14 +1,6 @@
 ---
 name: competitive-battlecard-builder
-description: >-
-  Build an interactive sales battlecard comparing your product or company
-  against one or more named competitors: their likely pitch, where you win,
-  where you're genuinely vulnerable, and objection-handling scripts. Use this
-  skill whenever someone asks for a battlecard, competitive positioning, "how
-  do we beat [competitor]", objection handling against a named competitor, or
-  a sales enablement comparison asset. Also use when someone wants to add a
-  competitor to an existing battlecard, update it with new intel, or
-  rescope/filter an existing one down to specific competitors or categories.
+description: "Build an interactive sales battlecard comparing your product or company against one or more named competitors: their likely pitch, where you win, where you're genuinely vulnerable, and objection-handling scripts. Use this skill whenever someone asks for a battlecard, competitive positioning, \"how do we beat [competitor]\", objection handling against a named competitor, or a sales enablement comparison asset. Also use when someone wants to add a competitor to an existing battlecard, update it with new intel, or rescope/filter an existing one down to specific competitors or categories."
 ---
 
 # Competitive Battlecard Builder

@@ -1,10 +1,6 @@
 ---
 name: daytona-sandboxes
-description: >
-  Run work in Daytona cloud sandboxes from a local agent: offload builds, tests,
-  scripts, scraping or browser checks, and run Claude Code or Codex remotely, one or
-  many in parallel. Use when asked to use Daytona, move a heavy or risky task to the
-  cloud, or start, steer, fork and collect results from remote agents on Daytona.
+description: "Run work in Daytona cloud sandboxes from a local agent: offload builds, tests, scripts, scraping or browser checks, and run Claude Code or Codex remotely, one or many in parallel. Use when asked to use Daytona, move a heavy or risky task to the cloud, or start, steer, fork and collect results from remote agents on Daytona."
 ---
 
 # Daytona Sandboxes

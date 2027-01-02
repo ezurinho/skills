@@ -1,16 +1,11 @@
 ---
 name: documenso-common-errors
-description: 'Diagnose and resolve common Documenso API errors and issues.
+description: "'Diagnose and resolve common Documenso API errors and issues. Use when encountering Documenso errors, debugging integration issues, or troubleshooting failed operations. Trigger with phrases like \"documenso error\", \"documenso 401\", \"documenso failed\", \"fix documenso\", \"documenso not working\". '"
 
-  Use when encountering Documenso errors, debugging integration issues,
 
-  or troubleshooting failed operations.
 
-  Trigger with phrases like "documenso error", "documenso 401",
 
-  "documenso failed", "fix documenso", "documenso not working".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.15.0
 license: MIT

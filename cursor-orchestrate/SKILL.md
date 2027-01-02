@@ -1,9 +1,6 @@
 ---
 name: cursor-orchestrate
-description: >-
-  Run a fleet of Cursor CLI workers on a large multi-part job while Claude does architecture,
-  decomposition and review. Triggers: "orchestrate with cursor", "cursor fleet", "fan out to
-  cursor agents", or a delegation too big for one worker.
+description: "Run a fleet of Cursor CLI workers on a large multi-part job while Claude does architecture, decomposition and review. Triggers: \"orchestrate with cursor\", \"cursor fleet\", \"fan out to cursor agents\", or a delegation too big for one worker."
 ---
 
 # Orchestrate a Cursor fleet (Claude plans, Cursor executes)

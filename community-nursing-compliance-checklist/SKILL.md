@@ -1,8 +1,6 @@
 ---
 name: community-nursing-compliance-checklist
-description: |
-  Check work in patients' homes and community clinics against the laws, standards and codes that govern a community nurse.
-  TRIGGERS - Use when a community nurse needs a compliance & standards checklist for patients receiving care in their own homes in patients' homes and community clinics.
+description: Check work in patients' homes and community clinics against the laws, standards and codes that govern a community nurse. TRIGGERS - Use when a community nurse needs a compliance & standards checklist for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

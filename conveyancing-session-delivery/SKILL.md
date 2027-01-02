@@ -1,8 +1,6 @@
 ---
 name: conveyancing-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for home buyers, sellers and lenders in a conveyancing firm.
-  TRIGGERS - Use when a conveyancer needs a session delivery guide for home buyers, sellers and lenders in a conveyancing firm.
+description: Prepare for and deliver a professional session or appointment for home buyers, sellers and lenders in a conveyancing firm. TRIGGERS - Use when a conveyancer needs a session delivery guide for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

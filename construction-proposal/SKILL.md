@@ -1,8 +1,6 @@
 ---
 name: construction-proposal
-description: |
-  Write construction project proposals for clients.
-  TRIGGERS - Use when user needs help with construction-proposal related tasks.
+description: Write construction project proposals for clients. TRIGGERS - Use when user needs help with construction-proposal related tasks.
 category: Construction
 version: 1.0
 ---

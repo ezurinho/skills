@@ -1,5 +1,5 @@
 ---
-name: master-thesis-studio
+name: darksider-9__master-thesis-studio-skill
 描述: "用于中文硕士论文项目，尤其是东南大学风格 Word 模板或已有草稿的论文工作流。用户需要初始化论文工作区、确认题目和大纲、生成或续写中文章节 Markdown、管理参考文献/图表/表格/公式/代码/数据资产、清洗占位符，或通过内置 Word/XML 脚本安全生成 DOCX 时使用。"
 description: Use this skill for Southeast University-style master's thesis projects from a Word template or existing draft, including optional reverse parsing of an existing DOCX, user intake, outline planning, chapter drafting, academic asset management, Markdown visualization, references, figures, tables, formulas, and safe DOCX generation through the bundled Word/XML scripts.
 ---

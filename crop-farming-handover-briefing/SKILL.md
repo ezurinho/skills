@@ -1,8 +1,6 @@
 ---
 name: crop-farming-handover-briefing
-description: |
-  Hand over food companies, markets and land owners or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a crop farmer and agronomist needs a handover briefing for food companies, markets and land owners in farms and fields.
+description: Hand over food companies, markets and land owners or active work to another professional without losing critical detail. TRIGGERS - Use when a crop farmer and agronomist needs a handover briefing for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

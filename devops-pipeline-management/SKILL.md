@@ -1,18 +1,7 @@
 ---
 name: devops-pipeline-management
-description: |
-  Expert for DevOps pipeline management, handling the complete lifecycle of pipelines on the quality and efficiency platform. Core capabilities:
-  1) Workspace management - Query workspace lists with filtering
-  2) Pipeline management - Create, query, update, and delete pipelines
-  3) Execution management - Execute and cancel pipelines, query execution records and details
-  4) Template management - Query pipeline templates and create pipelines from templates
+description: "Expert for DevOps pipeline management, handling the complete lifecycle of pipelines on the quality and efficiency platform. Core capabilities: 1) Workspace management - Query workspace lists with filtering 2) Pipeline management - Create, query, update, and delete pipelines 3) Execution management - Execute and cancel pipelines, query execution records and details 4) Template management - Query pipeline templates and create pipelines from templates Trigger scenarios: - Users need to search for workspaces or pipelines - Users need to execute or run pipelines - Users need to check pipeline execution status or logs - Users need to create, update, or delete pipelines - Users need to query pipeline templates"
 
-  Trigger scenarios:
-  - Users need to search for workspaces or pipelines
-  - Users need to execute or run pipelines
-  - Users need to check pipeline execution status or logs
-  - Users need to create, update, or delete pipelines
-  - Users need to query pipeline templates
 ---
 
 # DevOps Pipeline Management Skill

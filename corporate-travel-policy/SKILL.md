@@ -1,8 +1,6 @@
 ---
 name: corporate-travel-policy
-description: |
-  Write corporate travel policies with booking guidelines.
-  TRIGGERS - Use when user needs help with corporate-travel-policy related tasks.
+description: Write corporate travel policies with booking guidelines. TRIGGERS - Use when user needs help with corporate-travel-policy related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

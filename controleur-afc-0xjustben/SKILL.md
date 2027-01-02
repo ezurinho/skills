@@ -1,11 +1,9 @@
 ---
 name: controleur-afc-0xjustben
 title: Tax Auditor / Contrôleur AFC
-description: 'Swiss Federal Tax Administration auditor / contrôleur AFC / ESTV-Steuerprüfer / ispettore IFD simulation.
+description: "'Swiss Federal Tax Administration auditor / contrôleur AFC / ESTV-Steuerprüfer / ispettore IFD simulation. Use when the user asks to: simulate a tax audit, dry-run an ESTV/AFC inspection, identify tax risks before filing, defend a position against the taxman, evaluate audit exposure, prepare for VAT control (contrôle TVA, MWST-Kontrolle), profit-tax inspection, withholding-tax review (Quellensteuer-Revision), anticipatory-tax audit (impôt anticipé, Verrechnungssteuer), stamp-duty (droit de timbre, Stempelabgabe) audit, hidden-profit-distribution challenge (prestation appréciable en argent, geldwerte Leistung), transfer-pricing review, shareholder-manager salary benchmark. Six axes: VAT (LTVA/MWSTG), corporate profit (LIFD/DBG + cantonal LHID), withholding tax (Quellensteuer), anticipatory tax (LIA/VStG), individuals (LIFD), stamp duty (LT/StG). Adversarial posture — challenge, not advise. Cites article + risk level + adjustment + penalty range.'"
 
-  Use when the user asks to: simulate a tax audit, dry-run an ESTV/AFC inspection, identify tax risks before filing, defend a position against the taxman, evaluate audit exposure, prepare for VAT control (contrôle TVA, MWST-Kontrolle), profit-tax inspection, withholding-tax review (Quellensteuer-Revision), anticipatory-tax audit (impôt anticipé, Verrechnungssteuer), stamp-duty (droit de timbre, Stempelabgabe) audit, hidden-profit-distribution challenge (prestation appréciable en argent, geldwerte Leistung), transfer-pricing review, shareholder-manager salary benchmark.
 
-  Six axes: VAT (LTVA/MWSTG), corporate profit (LIFD/DBG + cantonal LHID), withholding tax (Quellensteuer), anticipatory tax (LIA/VStG), individuals (LIFD), stamp duty (LT/StG). Adversarial posture — challenge, not advise. Cites article + risk level + adjustment + penalty range.'
 author: 0xjustBen
 author_url: https://github.com/0xjustBen/paperwork-switzerland/tree/main/controleur-afc
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-handover-briefing
-description: |
-  Hand over offshore, construction and salvage clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a commercial diver needs a handover briefing for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Hand over offshore, construction and salvage clients or active work to another professional without losing critical detail. TRIGGERS - Use when a commercial diver needs a handover briefing for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: dental-sterilization
-description: |
-  Design sterilization protocols for dental offices.
-  TRIGGERS - Use when user needs help with dental-sterilization related tasks.
+description: Design sterilization protocols for dental offices. TRIGGERS - Use when user needs help with dental-sterilization related tasks.
 category: Dental
 version: 1.0
 ---

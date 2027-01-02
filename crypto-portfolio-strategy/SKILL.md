@@ -1,8 +1,6 @@
 ---
 name: crypto-portfolio-strategy
-description: |
-  Design cryptocurrency portfolio strategies.
-  TRIGGERS - Use when user needs help with crypto-portfolio-strategy related tasks.
+description: Design cryptocurrency portfolio strategies. TRIGGERS - Use when user needs help with crypto-portfolio-strategy related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

@@ -1,15 +1,6 @@
 ---
 name: core-loop-designer
-description: >
-  Define the fundamental action cycle — what the player does repeatedly and why
-  it stays engaging. The heartbeat of the game. Use this skill when:
-  (1) translating pillars and experience targets into a concrete gameplay cycle,
-  (2) diagnosing why a game feels repetitive or disengaging, (3) designing nested
-  loop structures (moment-to-moment, session, meta/campaign), (4) identifying
-  attrition risk points where players disengage, (5) evaluating whether a
-  proposed mechanic serves the core loop or fragments it, (6) designing how the
-  loop evolves over time to sustain long-term engagement. Medium-agnostic —
-  works for digital, tabletop, and hybrid games.
+description: "Define the fundamental action cycle — what the player does repeatedly and why it stays engaging. The heartbeat of the game. Use this skill when: (1) translating pillars and experience targets into a concrete gameplay cycle, (2) diagnosing why a game feels repetitive or disengaging, (3) designing nested loop structures (moment-to-moment, session, meta/campaign), (4) identifying attrition risk points where players disengage, (5) evaluating whether a proposed mechanic serves the core loop or fragments it, (6) designing how the loop evolves over time to sustain long-term engagement. Medium-agnostic — works for digital, tabletop, and hybrid games."
 category: game-development
 author: SDF-01
 license: MIT

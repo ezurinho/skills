@@ -1,16 +1,11 @@
 ---
 name: customerio-common-errors
-description: 'Diagnose and fix Customer.io common errors.
+description: "'Diagnose and fix Customer.io common errors. Use when troubleshooting API errors, delivery failures, campaign issues, or SDK exceptions. Trigger: \"customer.io error\", \"customer.io not working\", \"debug customer.io\", \"customer.io 401\", \"customer.io 429\". '"
 
-  Use when troubleshooting API errors, delivery failures,
 
-  campaign issues, or SDK exceptions.
 
-  Trigger: "customer.io error", "customer.io not working",
 
-  "debug customer.io", "customer.io 401", "customer.io 429".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*), Bash(npx:*)
 version: 1.15.0
 license: MIT

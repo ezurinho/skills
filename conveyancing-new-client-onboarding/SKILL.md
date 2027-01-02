@@ -1,8 +1,6 @@
 ---
 name: conveyancing-new-client-onboarding
-description: |
-  Onboard home buyers, sellers and lenders smoothly into a conveyancer's service in a conveyancing firm.
-  TRIGGERS - Use when a conveyancer needs a new client onboarding pack for home buyers, sellers and lenders in a conveyancing firm.
+description: Onboard home buyers, sellers and lenders smoothly into a conveyancer's service in a conveyancing firm. TRIGGERS - Use when a conveyancer needs a new client onboarding pack for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

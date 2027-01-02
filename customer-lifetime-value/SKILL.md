@@ -2,7 +2,7 @@
 name: customer-lifetime-value
 description: "Calculate and track the net profit value each customer generates, then automate retention strategies for your highest-value segments using platform tools"
 category: customer-crm
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [clv, ltv, customer-lifetime-value, retention, prediction, churn, rfm, machine-learning]

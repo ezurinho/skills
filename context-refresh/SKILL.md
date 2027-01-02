@@ -1,9 +1,6 @@
 ---
 name: context-refresh
-description: >-
-  Inicjalizuje lub odświeża kontekst projektu: wczytuje dokumenty startowe,
-  reguły, env i stan repo oraz tworzy manifest kontekstu. Użyj, gdy brakuje
-  ważnego manifestu, kontekst jest nieaktualny albo zadanie jest przekrojowe.
+description: "Inicjalizuje lub odświeża kontekst projektu: wczytuje dokumenty startowe, reguły, env i stan repo oraz tworzy manifest kontekstu. Użyj, gdy brakuje ważnego manifestu, kontekst jest nieaktualny albo zadanie jest przekrojowe."
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/scripts/file-process.mjs

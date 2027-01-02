@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with importers and exporters.
-  TRIGGERS - Use when a customs broker needs a records & documentation for importers and exporters in customs offices and freight operations.
+description: Create and maintain accurate, auditable records for work with importers and exporters. TRIGGERS - Use when a customs broker needs a records & documentation for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

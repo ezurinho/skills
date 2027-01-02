@@ -1,8 +1,6 @@
 ---
 name: credentialing-process
-description: |
-  Design provider credentialing processes.
-  TRIGGERS - Use when user needs help with credentialing-process related tasks.
+description: Design provider credentialing processes. TRIGGERS - Use when user needs help with credentialing-process related tasks.
 category: Healthcare
 version: 1.0
 ---

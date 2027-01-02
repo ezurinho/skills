@@ -1,5 +1,5 @@
 ---
-name: tyc-credit-rating
+name: credit-rating
 description: 企业信用评级 — 多维度信用评分 + 授信额度与利率建议，适用银行信贷 / 供应链金融 / 保理
 category: invest
 version: 1.0

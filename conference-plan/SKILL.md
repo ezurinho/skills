@@ -1,8 +1,6 @@
 ---
 name: conference-plan
-description: |
-  Plan conferences with tracks, speakers, and logistics.
-  TRIGGERS - Use when user needs help with conference-plan related tasks.
+description: Plan conferences with tracks, speakers, and logistics. TRIGGERS - Use when user needs help with conference-plan related tasks.
 category: Hospitality
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: SEC-015-detection-rule-creator
+name: detection-rule-creator
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

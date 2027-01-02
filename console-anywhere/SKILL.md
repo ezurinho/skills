@@ -1,16 +1,6 @@
 ---
 name: console-anywhere
-description: >-
-  Play Anywhere. Builds the port for Windows, Mac, Linux, Steam Deck, Android and PS Vita and
-  packages it without any game files inside. doctor checks this machine's tools for a target and
-  prints the exact install command for anything missing; plan prints the build steps taken from
-  PS2Recomp's own README, android/README.md and vita scripts; package makes a player folder in
-  console/dist/ (the runner, its libraries, an empty game/ folder, PLAYERS.md, a launch script,
-  .recomp.json) and refuses outright if a disc image, PS2 ELF, IRX module, recompiled runner source
-  or other game data is inside; guard runs that check on any folder; recomp-json writes the
-  project's optional .recomp.json. Use when the user says "put it on my Steam Deck", "build it for
-  Android", "play it on my phone", "on my TV", "Vita build", "Mac build", "package it", "make a
-  release folder", "is it safe to zip this", or after the port plays on the machine it was built on.
+description: Play Anywhere. Builds the port for Windows, Mac, Linux, Steam Deck, Android and PS Vita and packages it without any game files inside. doctor checks this machine's tools for a target and prints the exact install command for anything missing; plan prints the build steps taken from PS2Recomp's own README, android/README.md and vita scripts; package makes a player folder in console/dist/ (the runner, its libraries, an empty game/ folder, PLAYERS.md, a launch script, .recomp.json) and refuses outright if a disc image, PS2 ELF, IRX module, recompiled runner source or other game data is inside; guard runs that check on any folder; recomp-json writes the project's optional .recomp.json. Use when the user says "put it on my Steam Deck", "build it for Android", "play it on my phone", "on my TV", "Vita build", "Mac build", "package it", "make a release folder", "is it safe to zip this", or after the port plays on the machine it was built on.
 argument-hint: "doctor|plan|package|guard|recomp-json --target windows|macos|linux|steamdeck|android|vita|web"
 ---
 

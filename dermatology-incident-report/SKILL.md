@@ -1,8 +1,6 @@
 ---
 name: dermatology-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
-  TRIGGERS - Use when a dermatologist needs a incident reporting & response for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Respond to, record and learn from incidents involving patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite. TRIGGERS - Use when a dermatologist needs a incident reporting & response for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

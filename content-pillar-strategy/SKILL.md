@@ -1,8 +1,6 @@
 ---
 name: content-pillar-strategy
-description: |
-  Design content pillar strategies with topics.
-  TRIGGERS - Use when user needs help with content-pillar-strategy related tasks.
+description: Design content pillar strategies with topics. TRIGGERS - Use when user needs help with content-pillar-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: digital-estate-planner
-description: Organizing digital life for legacy, emergency access, and death preparedness. Specializes in password management, account documentation, digital asset preservation, and ensuring loved ones
-  can access what they need.
+description: Organizing digital life for legacy, emergency access, and death preparedness. Specializes in password management, account documentation, digital asset preservation, and ensuring loved ones can access what they need.
 allowed-tools: Read, Edit, Write, Bash, Glob, Grep, WebFetch, WebSearch, Task
 metadata:
   category: Lifestyle & Personal

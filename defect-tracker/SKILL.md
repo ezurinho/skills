@@ -1,8 +1,6 @@
 ---
 name: defect-tracker
-description: |
-  Design defect tracking systems with classification.
-  TRIGGERS - Use when user needs help with defect-tracker related tasks.
+description: Design defect tracking systems with classification. TRIGGERS - Use when user needs help with defect-tracker related tasks.
 category: Manufacturing
 version: 1.0
 ---

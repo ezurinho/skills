@@ -1,5 +1,5 @@
 ---
-name: LEG-031-dispute-resolution-clause-writer
+name: dispute-resolution-clause-writer
 description: "Generated Generative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe customs broker practice.
-  TRIGGERS - Use when a customs broker needs a mentoring & training junior staff for importers and exporters in customs offices and freight operations.
+description: Train and mentor junior colleagues toward competent, safe customs broker practice. TRIGGERS - Use when a customs broker needs a mentoring & training junior staff for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

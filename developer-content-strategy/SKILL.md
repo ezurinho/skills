@@ -1,8 +1,6 @@
 ---
 name: developer-content-strategy
-description: |
-  Design developer content strategy.
-  TRIGGERS - Use when user needs help with developer-content-strategy related tasks.
+description: Design developer content strategy. TRIGGERS - Use when user needs help with developer-content-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: community-guides
-description: >-
-  Create, adapt, or revise practical community guides with locally grounded
-  activities, participant worksheets, facilitator instructions, and maintenance
-  plans. Use for neighborhood preparedness, mutual support, shared projects,
-  and community learning programs. Do not use for travel guides, promotional
-  brochures, standalone policies, simple document formatting, or live incident response.
+description: Create, adapt, or revise practical community guides with locally grounded activities, participant worksheets, facilitator instructions, and maintenance plans. Use for neighborhood preparedness, mutual support, shared projects, and community learning programs. Do not use for travel guides, promotional brochures, standalone policies, simple document formatting, or live incident response.
 license: MIT
 metadata:
   source: "Original method informed by Ready Together; attribution and adaptation boundaries in references/source-pattern.md"

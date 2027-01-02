@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-compliance-checklist
-description: |
-  Check work in construction sites against the laws, standards and codes that govern a site manager.
-  TRIGGERS - Use when a site manager needs a compliance & standards checklist for clients, contractors and construction teams in construction sites.
+description: Check work in construction sites against the laws, standards and codes that govern a site manager. TRIGGERS - Use when a site manager needs a compliance & standards checklist for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

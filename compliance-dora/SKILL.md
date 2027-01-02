@@ -1,10 +1,6 @@
 ---
 name: compliance-dora
-description: >-
-  Prepare EU DORA operational resilience reviews. Use for DORA financial entities,
-  ICT subcontractors, major incident classification and resilience tests to produce
-  an ICT register, contract gap review and incident reporting plan. Do not use for
-  filing notices or treating every technology supplier as a financial entity.
+description: Prepare EU DORA operational resilience reviews. Use for DORA financial entities, ICT subcontractors, major incident classification and resilience tests to produce an ICT register, contract gap review and incident reporting plan. Do not use for filing notices or treating every technology supplier as a financial entity.
 license: MIT
 ---
 

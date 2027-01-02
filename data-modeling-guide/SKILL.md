@@ -1,8 +1,6 @@
 ---
 name: data-modeling-guide
-description: |
-  Design data models with normalization.
-  TRIGGERS - Use when user needs help with data-modeling-guide related tasks.
+description: Design data models with normalization. TRIGGERS - Use when user needs help with data-modeling-guide related tasks.
 category: Development
 version: 1.0
 ---

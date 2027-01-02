@@ -1,11 +1,6 @@
 ---
 name: cy-selector-strategist
-description: >-
-  Audits Cypress selectors and migrates them toward data-cy or data-testid attributes.
-  Use when an SDET says "our selectors keep breaking", "audit the selectors in this
-  spec", "what selector should I use in Cypress", or pastes a spec full of CSS classes,
-  nth-child, or XPath. Produces a ranked audit table, replacement selectors, and the exact
-  attributes the app team must add, a proposal the engineer and devs agree on first.
+description: Audits Cypress selectors and migrates them toward data-cy or data-testid attributes. Use when an SDET says "our selectors keep breaking", "audit the selectors in this spec", "what selector should I use in Cypress", or pastes a spec full of CSS classes, nth-child, or XPath. Produces a ranked audit table, replacement selectors, and the exact attributes the app team must add, a proposal the engineer and devs agree on first.
 license: MIT
 metadata:
   author: TheTestingAcademy

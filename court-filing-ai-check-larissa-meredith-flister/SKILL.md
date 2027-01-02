@@ -1,5 +1,5 @@
 ---
-name: court-filing-hygiene-check
+name: court-filing-ai-check-larissa-meredith-flister
 description: Pre-filing AI hygiene check for court and tribunal documents in England and Wales. Audits every cited authority, quotation, pinpoint and factual assertion in a skeleton argument, statement of case, witness statement, expert report, application or letter to the court; flags AI-related integrity risks; and produces a Filing Hygiene Report for the named responsible lawyer to sign off. Use when the user says 'check this before filing', 'hygiene check', 'pre-filing check', 'check the citations in this skeleton', 'was this AI-drafted', 'Ayinde check', or uploads a court document and asks whether it is safe to file. Does not carry out legal research or suggest new authorities.
 license: AGPL-3.0
 ---

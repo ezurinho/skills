@@ -1,5 +1,5 @@
 ---
-name: deAPI AI Media Suite (Community)
+name: deapi-community
 description: "The cheapest AI media API on the market. Generate images (Flux), music (AceStep), speech with voice cloning, transcribe video/audio, OCR, video generation, background removal, upscale, style transfer, and prompt enhancement — all through one unified API. Free $5 credit on signup."
 homepage: https://deapi.ai
 source: https://github.com/zrewolwerowanykaloryfer/deapi-clawdbot-skill

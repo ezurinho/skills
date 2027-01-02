@@ -1,8 +1,6 @@
 ---
 name: crypto-venture-fund
-description: |
-  Design crypto venture fund strategies.
-  TRIGGERS - Use when user needs help with crypto-venture-fund related tasks.
+description: Design crypto venture fund strategies. TRIGGERS - Use when user needs help with crypto-venture-fund related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

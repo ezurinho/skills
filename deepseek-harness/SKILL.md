@@ -1,5 +1,5 @@
 ---
-name: dsh-marker-reader
+name: deepseek-harness
 description: Decode the marker fixture used by the DeepSeek Harness integration example.
 ---
 

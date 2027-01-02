@@ -1,8 +1,6 @@
 ---
 name: crypto-accounting-guide
-description: |
-  Guide crypto accounting practices.
-  TRIGGERS - Use when user needs help with crypto-accounting-guide related tasks.
+description: Guide crypto accounting practices. TRIGGERS - Use when user needs help with crypto-accounting-guide related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

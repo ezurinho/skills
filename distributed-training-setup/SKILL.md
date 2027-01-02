@@ -1,15 +1,9 @@
 ---
 name: distributed-training-setup
-description: 'Configure distributed training setup operations. Auto-activating skill
-  for ML Training.
+description: "'Configure distributed training setup operations. Auto-activating skill for ML Training. Triggers on: distributed training setup, distributed training setup Part of the ML Training skill category. Use when working with distributed training setup functionality. Trigger with phrases like \"distributed training setup\", \"distributed setup\", \"distributed\". '"
 
-  Triggers on: distributed training setup, distributed training setup
 
-  Part of the ML Training skill category. Use when working with distributed training
-  setup functionality. Trigger with phrases like "distributed training setup", "distributed
-  setup", "distributed".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(python:*), Bash(pip:*)
 version: 1.0.0
 license: MIT

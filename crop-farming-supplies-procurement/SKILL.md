@@ -1,8 +1,6 @@
 ---
 name: crop-farming-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in farms and fields.
-  TRIGGERS - Use when a crop farmer and agronomist needs a supplies & procurement for food companies, markets and land owners in farms and fields.
+description: Specify, source and manage the supplies and materials used in farms and fields. TRIGGERS - Use when a crop farmer and agronomist needs a supplies & procurement for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

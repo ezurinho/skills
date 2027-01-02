@@ -1,11 +1,6 @@
 ---
 name: "devkit-environments-cicd"
-description: >
-  Skill GLOBAL agnóstica de estrategia de entornos para microservicios con GitLab CI.
-  Define el patrón canónico branch→entorno, naming de ramas release/Vx, scopes de variables
-  GitLab (development/staging/production), flujos de promoción, reglas CI YAML y el proceso
-  para generar la skill específica de cada microservicio. Usar cuando se quiera entender el
-  patrón de entornos, aplicarlo a un nuevo microservicio, o generar la skill de proyecto.
+description: Skill GLOBAL agnóstica de estrategia de entornos para microservicios con GitLab CI. Define el patrón canónico branch→entorno, naming de ramas release/Vx, scopes de variables GitLab (development/staging/production), flujos de promoción, reglas CI YAML y el proceso para generar la skill específica de cada microservicio. Usar cuando se quiera entender el patrón de entornos, aplicarlo a un nuevo microservicio, o generar la skill de proyecto.
 applyTo:
   - ".gitlab-ci.yml"
   - ".env.local.example"

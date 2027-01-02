@@ -1,11 +1,6 @@
 ---
 name: context-surfing
-description: >
-  Monitors context window health during large, long-running, multi-session, or
-  explicitly context-sensitive work. Uses bounded external anchors, one
-  cold-context review when self-recovery is uncertain, and a clean handoff on
-  real drift. Do not auto-activate merely because a medium task has an intent
-  frame and plan.
+description: Monitors context window health during large, long-running, multi-session, or explicitly context-sensitive work. Uses bounded external anchors, one cold-context review when self-recovery is uncertain, and a clean handoff on real drift. Do not auto-activate merely because a medium task has an intent frame and plan.
 ---
 
 # Context Surfing

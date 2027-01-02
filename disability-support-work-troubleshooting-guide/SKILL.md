@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a disability support worker meets in homes, day services and community settings.
-  TRIGGERS - Use when a disability support worker needs a troubleshooting & problem solving for people with disabilities and their families in homes, day services and community settings.
+description: Diagnose and resolve common problems a disability support worker meets in homes, day services and community settings. TRIGGERS - Use when a disability support worker needs a troubleshooting & problem solving for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

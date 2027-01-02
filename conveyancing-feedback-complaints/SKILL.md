@@ -1,8 +1,6 @@
 ---
 name: conveyancing-feedback-complaints
-description: |
-  Collect feedback from home buyers, sellers and lenders and handle complaints fairly and visibly.
-  TRIGGERS - Use when a conveyancer needs a feedback & complaints handling for home buyers, sellers and lenders in a conveyancing firm.
+description: Collect feedback from home buyers, sellers and lenders and handle complaints fairly and visibly. TRIGGERS - Use when a conveyancer needs a feedback & complaints handling for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: declutter-system
-description: |
-  Design decluttering systems.
-  TRIGGERS - Use when user needs help with declutter-system related tasks.
+description: Design decluttering systems. TRIGGERS - Use when user needs help with declutter-system related tasks.
 category: Home & DIY
 version: 1.0
 ---

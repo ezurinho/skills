@@ -1,8 +1,6 @@
 ---
 name: data-backup-strategy
-description: |
-  Design backup strategies with scheduling, retention, and recovery.
-  TRIGGERS - Use when user needs help with data-backup-strategy related tasks.
+description: Design backup strategies with scheduling, retention, and recovery. TRIGGERS - Use when user needs help with data-backup-strategy related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: crane-operations-emergency-procedure
-description: |
-  Respond to emergencies in construction and industrial sites calmly, in role and in the right order.
-  TRIGGERS - Use when a crane operator needs a emergency response procedure for construction and industrial clients in construction and industrial sites.
+description: Respond to emergencies in construction and industrial sites calmly, in role and in the right order. TRIGGERS - Use when a crane operator needs a emergency response procedure for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

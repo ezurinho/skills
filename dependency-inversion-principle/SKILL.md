@@ -1,5 +1,5 @@
 ---
-name: 依赖倒置原则
+name: dependency-inversion-principle
 description: "高层模块不应依赖低层模块，两者都应依赖于抽象。通过依赖抽象而非具体实现，降低模块间耦合。"
 license: MIT
 ---

@@ -1,8 +1,6 @@
 ---
 name: conveyancing-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a conveyancer meets in a conveyancing firm.
-  TRIGGERS - Use when a conveyancer needs a troubleshooting & problem solving for home buyers, sellers and lenders in a conveyancing firm.
+description: Diagnose and resolve common problems a conveyancer meets in a conveyancing firm. TRIGGERS - Use when a conveyancer needs a troubleshooting & problem solving for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

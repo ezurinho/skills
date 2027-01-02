@@ -1,16 +1,11 @@
 ---
 name: coreweave-ci-integration
-description: 'Unofficial CI integration for CoreWeave deployments using GitHub Actions.
+description: "'Unofficial CI integration for CoreWeave deployments using GitHub Actions. Use when automating container builds, deploying inference services from CI, or validating GPU manifests in pull requests. Trigger with phrases like \"coreweave CI\", \"coreweave github actions\", \"coreweave pipeline\", \"automate coreweave deploy\". '"
 
-  Use when automating container builds, deploying inference services from CI,
 
-  or validating GPU manifests in pull requests.
 
-  Trigger with phrases like "coreweave CI", "coreweave github actions",
 
-  "coreweave pipeline", "automate coreweave deploy".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gh:*), Bash(kubectl:*), Bash(python3:*)
 version: 2.0.0
 license: MIT

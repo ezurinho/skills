@@ -1,8 +1,6 @@
 ---
 name: dermatology-progress-review
-description: |
-  Review progress for patients with skin, hair and nail conditions against their plan and adjust it with evidence.
-  TRIGGERS - Use when a dermatologist needs a progress review & adjustment for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Review progress for patients with skin, hair and nail conditions against their plan and adjust it with evidence. TRIGGERS - Use when a dermatologist needs a progress review & adjustment for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

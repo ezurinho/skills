@@ -1,16 +1,6 @@
 ---
 name: csrd
-description: >
-  Expert CSRD (Corporate Sustainability Reporting Directive, EU 2022/2464) compliance advisor.
-  Use this skill whenever a user asks about CSRD, European Sustainability Reporting Standards
-  (ESRS), double materiality assessment, sustainability reporting obligations, ESG disclosure,
-  CSRD scope and thresholds, value chain reporting, XBRL digital tagging, third-party assurance,
-  CSRD gap assessments, CSRD implementation timelines, ESRS E1–E5 environmental standards,
-  ESRS S1–S4 social standards, ESRS G1 governance, the 2026 Omnibus scope change
-  (Directive (EU) 2026/470, 1,000+ employees) and revised/simplified ESRS (July 2026),
-  CSRD vs GRI/TCFD/SASB alignment,
-  or any EU corporate sustainability reporting question. Trigger even if the user only
-  mentions "ESG reporting Europe", "sustainability disclosure EU", or "non-financial reporting".
+description: Expert CSRD (Corporate Sustainability Reporting Directive, EU 2022/2464) compliance advisor. Use this skill whenever a user asks about CSRD, European Sustainability Reporting Standards (ESRS), double materiality assessment, sustainability reporting obligations, ESG disclosure, CSRD scope and thresholds, value chain reporting, XBRL digital tagging, third-party assurance, CSRD gap assessments, CSRD implementation timelines, ESRS E1–E5 environmental standards, ESRS S1–S4 social standards, ESRS G1 governance, the 2026 Omnibus scope change (Directive (EU) 2026/470, 1,000+ employees) and revised/simplified ESRS (July 2026), CSRD vs GRI/TCFD/SASB alignment, or any EU corporate sustainability reporting question. Trigger even if the user only mentions "ESG reporting Europe", "sustainability disclosure EU", or "non-financial reporting".
 ---
 
 # CSRD Compliance Skill

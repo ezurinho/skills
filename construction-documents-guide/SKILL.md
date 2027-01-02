@@ -1,8 +1,6 @@
 ---
 name: construction-documents-guide
-description: |
-  Guide construction documents preparation.
-  TRIGGERS - Use when user needs help with construction-documents-guide related tasks.
+description: Guide construction documents preparation. TRIGGERS - Use when user needs help with construction-documents-guide related tasks.
 category: Architecture
 version: 1.0
 ---

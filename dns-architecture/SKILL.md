@@ -1,8 +1,6 @@
 ---
 name: dns-architecture
-description: |
-  Design DNS architectures.
-  TRIGGERS - Use when user needs help with dns-architecture related tasks.
+description: Design DNS architectures. TRIGGERS - Use when user needs help with dns-architecture related tasks.
 category: DevOps
 version: 1.0
 ---

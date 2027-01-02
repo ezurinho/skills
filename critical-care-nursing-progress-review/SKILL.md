@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-progress-review
-description: |
-  Review progress for critically ill patients and their families against their plan and adjust it with evidence.
-  TRIGGERS - Use when a critical care nurse needs a progress review & adjustment for critically ill patients and their families in an intensive care unit.
+description: Review progress for critically ill patients and their families against their plan and adjust it with evidence. TRIGGERS - Use when a critical care nurse needs a progress review & adjustment for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

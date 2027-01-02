@@ -1,8 +1,6 @@
 ---
 name: customs-compliance-plan
-description: |
-  Design customs compliance plans.
-  TRIGGERS - Use when user needs help with customs-compliance-plan related tasks.
+description: Design customs compliance plans. TRIGGERS - Use when user needs help with customs-compliance-plan related tasks.
 category: Supply Chain
 version: 1.0
 ---

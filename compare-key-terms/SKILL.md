@@ -1,16 +1,6 @@
 ---
 name: compare-key-terms
-description: >-
-  Extracts one consistent schema of legal and commercial fields across several
-  documents and delivers a source-linked comparison in chat, a Word document, or
-  an Excel grid, every value carrying its exact quote and clause locator. Use when
-  the user asks for "a key terms spreadsheet for these contracts", "a contract
-  abstract of this portfolio", "compare these agreements side by side", "pull the
-  same fields out of each of these NDAs", "build me a review grid from these
-  documents", or "review these contracts against my column list". Do NOT use for
-  who-must-do-what-by-when duty and date tracking — use
-  extract-obligations-and-deadlines instead; for a document against legislation or
-  policy use identify-regulatory-gaps.
+description: Extracts one consistent schema of legal and commercial fields across several documents and delivers a source-linked comparison in chat, a Word document, or an Excel grid, every value carrying its exact quote and clause locator. Use when the user asks for "a key terms spreadsheet for these contracts", "a contract abstract of this portfolio", "compare these agreements side by side", "pull the same fields out of each of these NDAs", "build me a review grid from these documents", or "review these contracts against my column list". Do NOT use for who-must-do-what-by-when duty and date tracking — use extract-obligations-and-deadlines instead; for a document against legislation or policy use identify-regulatory-gaps.
 metadata:
   displayName: Compare key terms
   category: analysis

@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-stakeholder-presentation
-description: |
-  Present criminal defence solicitor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a criminal defence solicitor needs a stakeholder presentation for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Present criminal defence solicitor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a criminal defence solicitor needs a stakeholder presentation for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

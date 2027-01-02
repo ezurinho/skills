@@ -1,8 +1,6 @@
 ---
 name: demolition-services-incident-report
-description: |
-  Respond to, record and learn from incidents involving developers, councils and property owners in demolition sites.
-  TRIGGERS - Use when a demolition contractor needs a incident reporting & response for developers, councils and property owners in demolition sites.
+description: Respond to, record and learn from incidents involving developers, councils and property owners in demolition sites. TRIGGERS - Use when a demolition contractor needs a incident reporting & response for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

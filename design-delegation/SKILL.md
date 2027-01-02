@@ -1,10 +1,6 @@
 ---
 name: design-delegation
-description: >-
-  Use Pixi's native Codex design partner for substantive website visual direction,
-  difficult UX or content decisions, or an explicit request for design help.
-  The parent owns implementation and delivery. Small copy and CSS fixes stay
-  with the parent unless a specialist is requested.
+description: Use Pixi's native Codex design partner for substantive website visual direction, difficult UX or content decisions, or an explicit request for design help. The parent owns implementation and delivery. Small copy and CSS fixes stay with the parent unless a specialist is requested.
 ---
 
 # Design delegation

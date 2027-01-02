@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-safety-protocol
-description: |
-  Work safely in police stations, law firms and criminal courts: a practical safety protocol for a criminal defence solicitor and clients accused of criminal offences.
-  TRIGGERS - Use when a criminal defence solicitor needs a safety protocol for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: "Work safely in police stations, law firms and criminal courts: a practical safety protocol for a criminal defence solicitor and clients accused of criminal offences. TRIGGERS - Use when a criminal defence solicitor needs a safety protocol for clients accused of criminal offences in police stations, law firms and criminal courts."
 category: Criminal Defence Law
 license: MIT
 version: 1.0

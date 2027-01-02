@@ -1,8 +1,6 @@
 ---
 name: crm-optimization
-description: |
-  Optimize CRM systems for sales productivity.
-  TRIGGERS - Use when user needs help with crm-optimization related tasks.
+description: Optimize CRM systems for sales productivity. TRIGGERS - Use when user needs help with crm-optimization related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

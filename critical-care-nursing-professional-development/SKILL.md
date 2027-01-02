@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising critical care nurse.
-  TRIGGERS - Use when a critical care nurse needs a continuing professional development plan for critically ill patients and their families in an intensive care unit.
+description: Plan and evidence continuing professional development for a practising critical care nurse. TRIGGERS - Use when a critical care nurse needs a continuing professional development plan for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-quality-audit
-description: |
-  Audit the quality of commercial pilot work in cockpits and flight operations and drive measurable improvement.
-  TRIGGERS - Use when a commercial pilot needs a quality audit for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Audit the quality of commercial pilot work in cockpits and flight operations and drive measurable improvement. TRIGGERS - Use when a commercial pilot needs a quality audit for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

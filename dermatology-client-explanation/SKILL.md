@@ -1,8 +1,6 @@
 ---
 name: dermatology-client-explanation
-description: |
-  Explain complex dermatologist matters to patients with skin, hair and nail conditions in plain, honest language.
-  TRIGGERS - Use when a dermatologist needs a client explanation & communication guide for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Explain complex dermatologist matters to patients with skin, hair and nail conditions in plain, honest language. TRIGGERS - Use when a dermatologist needs a client explanation & communication guide for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

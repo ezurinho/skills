@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-safety-protocol
-description: |
-  Work safely in bank offices and client sites: a practical safety protocol for a corporate relationship manager and companies and institutions.
-  TRIGGERS - Use when a corporate relationship manager needs a safety protocol for companies and institutions in bank offices and client sites.
+description: "Work safely in bank offices and client sites: a practical safety protocol for a corporate relationship manager and companies and institutions. TRIGGERS - Use when a corporate relationship manager needs a safety protocol for companies and institutions in bank offices and client sites."
 category: Corporate Banking
 license: MIT
 version: 1.0

@@ -2,7 +2,7 @@
 name: customer-retention-engine
 description: "Build automated retention campaigns targeting at-risk customers with behavioral triggers, personalized offers, and churn prevention workflows"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [retention, churn-prevention, lifecycle]

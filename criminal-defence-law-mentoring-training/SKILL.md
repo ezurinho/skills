@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe criminal defence solicitor practice.
-  TRIGGERS - Use when a criminal defence solicitor needs a mentoring & training junior staff for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Train and mentor junior colleagues toward competent, safe criminal defence solicitor practice. TRIGGERS - Use when a criminal defence solicitor needs a mentoring & training junior staff for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

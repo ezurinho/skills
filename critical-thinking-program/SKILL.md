@@ -1,8 +1,6 @@
 ---
 name: critical-thinking-program
-description: |
-  Design critical thinking programs.
-  TRIGGERS - Use when user needs help with critical-thinking-program related tasks.
+description: Design critical thinking programs. TRIGGERS - Use when user needs help with critical-thinking-program related tasks.
 category: Education
 version: 1.0
 ---

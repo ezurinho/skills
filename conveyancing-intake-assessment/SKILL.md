@@ -1,8 +1,6 @@
 ---
 name: conveyancing-intake-assessment
-description: |
-  Run a structured intake and initial assessment for home buyers, sellers and lenders in a conveyancing firm.
-  TRIGGERS - Use when a conveyancer needs a intake & initial assessment for home buyers, sellers and lenders in a conveyancing firm.
+description: Run a structured intake and initial assessment for home buyers, sellers and lenders in a conveyancing firm. TRIGGERS - Use when a conveyancer needs a intake & initial assessment for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

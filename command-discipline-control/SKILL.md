@@ -1,7 +1,6 @@
 ---
 name: command-discipline-control
-description: |
-  用于用户面对团队执行混乱、命令不明、授权失衡、赏罚不信、领导者素质不足或上下不同欲时。触发信号包括“将者智信仁勇严”“法令孰行”“团队为什么执行不动”“赏罚怎么设”“将在军君命有所不受”。不用于独裁式控制、虐待管理或违法命令。
+description: 用于用户面对团队执行混乱、命令不明、授权失衡、赏罚不信、领导者素质不足或上下不同欲时。触发信号包括“将者智信仁勇严”“法令孰行”“团队为什么执行不动”“赏罚怎么设”“将在军君命有所不受”。不用于独裁式控制、虐待管理或违法命令。
 source_book: 《孙子兵法》
 source_scope: 十三篇原文，规范底稿见 source/sunzi-original.txt
 tags: [sunzi, leadership, discipline, organization, execution]

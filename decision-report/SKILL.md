@@ -1,19 +1,6 @@
 ---
 name: decision-report
-description: >-
-  Write a decision/analysis report that evaluates alternatives against explicit
-  criteria and recommends a way forward. Encodes the proven skeleton:
-  Problem, Background, Evaluation criteria, Alternatives (all scored against the
-  same fixed criteria, depth proportional to seriousness), Summary, with the
-  recurring grammar of aspect tables, symptom/cause tables, step procedures,
-  verdict headings and paired pro/con bullets. Wording is neutral and factual
-  (an internal report, not a sales pitch). Works for English or Swedish
-  reports. Use when the user asks to write a report, options analysis,
-  evaluation document, trade-off study, or a change-of-way-of-working proposal,
-  or to structure/rewrite an existing analysis document.
-  Triggers on: decision report, analysis report, options analysis, alternatives
-  evaluation, evaluation criteria, trade-off study, write report, change
-  proposal, decision-report.
+description: "Write a decision/analysis report that evaluates alternatives against explicit criteria and recommends a way forward. Encodes the proven skeleton: Problem, Background, Evaluation criteria, Alternatives (all scored against the same fixed criteria, depth proportional to seriousness), Summary, with the recurring grammar of aspect tables, symptom/cause tables, step procedures, verdict headings and paired pro/con bullets. Wording is neutral and factual (an internal report, not a sales pitch). Works for English or Swedish reports. Use when the user asks to write a report, options analysis, evaluation document, trade-off study, or a change-of-way-of-working proposal, or to structure/rewrite an existing analysis document. Triggers on: decision report, analysis report, options analysis, alternatives evaluation, evaluation criteria, trade-off study, write report, change proposal, decision-report."
 version: 1.1.0
 ---
 

@@ -1,16 +1,6 @@
 ---
 name: console-physics
-description: >-
-  Physics Tuner. Finds the numbers that decide how the game moves (speed,
-  gravity, grip, jump height, frame rate) and tunes them. Scans the user's own
-  game ELF for a float32 value stored in data or built in code (lui, ori or
-  addiu, then mtc1), shows the instructions that read it, lists frame-timing
-  candidates, and prints the exact pnach lines to test a new value in PCSX2
-  plus the PS2Recomp fix (TOML instruction patches or the data write
-  /console-mod bakes in). Reads only; writes nothing. Use when the user says
-  "make the car faster", "lower the gravity", "jump higher", "more grip",
-  "change the damage", "wider camera", "unlock 60 fps", "find the speed value",
-  or when /console-mod needs a number found.
+description: Physics Tuner. Finds the numbers that decide how the game moves (speed, gravity, grip, jump height, frame rate) and tunes them. Scans the user's own game ELF for a float32 value stored in data or built in code (lui, ori or addiu, then mtc1), shows the instructions that read it, lists frame-timing candidates, and prints the exact pnach lines to test a new value in PCSX2 plus the PS2Recomp fix (TOML instruction patches or the data write /console-mod bakes in). Reads only; writes nothing. Use when the user says "make the car faster", "lower the gravity", "jump higher", "more grip", "change the damage", "wider camera", "unlock 60 fps", "find the speed value", or when /console-mod needs a number found.
 argument-hint: "scan <ELF> --value N | fps <ELF> | patch <ELF> --addr 0x.. --float N"
 ---
 

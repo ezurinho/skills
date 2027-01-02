@@ -1,8 +1,6 @@
 ---
 name: context7-docs
-description: >
-  Use when work depends on current, version-specific documentation for a library,
-  SDK, framework, or API; it retrieves relevant docs and examples with Context7 (`ctx7`).
+description: Use when work depends on current, version-specific documentation for a library, SDK, framework, or API; it retrieves relevant docs and examples with Context7 (`ctx7`).
 ---
 
 # Context7 Docs Lookup

@@ -1,13 +1,7 @@
 ---
 name: composite-cells-cards
 version: 0.22.0
-description: >-
-  Use when a single value must render dense in Markdown but decompose into typed columns in
-  TSV/JSONL — before/after changes, fractions, shares, percentages, segment breakdowns, deltas
-  and goal polarity — or when building metric / role-matrix / verdict cards from one model
-  (Change<V>, Fraction, Share, Percent, Segments, Delta/Goal, MetricChange<T>, MultiSourceRow,
-  Verdict). This is Markout's most advanced tier. Requires the base `markout` pattern.
-  Don't decompile the assembly or web-search the API — these composite types are here.
+description: Use when a single value must render dense in Markdown but decompose into typed columns in TSV/JSONL — before/after changes, fractions, shares, percentages, segment breakdowns, deltas and goal polarity — or when building metric / role-matrix / verdict cards from one model (Change<V>, Fraction, Share, Percent, Segments, Delta/Goal, MetricChange<T>, MultiSourceRow, Verdict). This is Markout's most advanced tier. Requires the base `markout` pattern. Don't decompile the assembly or web-search the API — these composite types are here.
 ---
 
 # Composite cells & cards — one declaration, dense cell + decomposed columns

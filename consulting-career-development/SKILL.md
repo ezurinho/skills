@@ -1,8 +1,6 @@
 ---
 name: consulting-career-development
-description: |
-  Design consulting career paths.
-  TRIGGERS - Use when user needs help with consulting-career-development related tasks.
+description: Design consulting career paths. TRIGGERS - Use when user needs help with consulting-career-development related tasks.
 category: Consulting
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: dietetics-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
-  TRIGGERS - Use when a dietitian needs a incident reporting & response for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Respond to, record and learn from incidents involving patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings. TRIGGERS - Use when a dietitian needs a incident reporting & response for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

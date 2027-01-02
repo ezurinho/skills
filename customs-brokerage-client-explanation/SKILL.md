@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-client-explanation
-description: |
-  Explain complex customs broker matters to importers and exporters in plain, honest language.
-  TRIGGERS - Use when a customs broker needs a client explanation & communication guide for importers and exporters in customs offices and freight operations.
+description: Explain complex customs broker matters to importers and exporters in plain, honest language. TRIGGERS - Use when a customs broker needs a client explanation & communication guide for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a commercial pilot needs a case conference & meeting notes for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a commercial pilot needs a case conference & meeting notes for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

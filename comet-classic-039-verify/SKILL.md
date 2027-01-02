@@ -1,5 +1,5 @@
 ---
-name: comet-verify
+name: comet-classic-039-verify
 description: "Comet Phase 4: Verify and Close. Invoke with /comet-verify. Verify implementation matches design, handle development branch."
 ---
 

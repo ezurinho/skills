@@ -1,8 +1,6 @@
 ---
 name: design-brief-architecture
-description: |
-  Write architectural design briefs.
-  TRIGGERS - Use when user needs help with design-brief-architecture related tasks.
+description: Write architectural design briefs. TRIGGERS - Use when user needs help with design-brief-architecture related tasks.
 category: Architecture
 version: 1.0
 ---

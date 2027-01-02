@@ -1,5 +1,5 @@
 ---
-name: seo-06-content-refresh
+name: content-refresh
 description: Content audit and refresh (SEO). Use when the request involves: content audit, refresh, prune, thin content, duplicate content, cannibalization. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

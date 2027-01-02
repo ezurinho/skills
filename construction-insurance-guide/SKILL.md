@@ -1,8 +1,6 @@
 ---
 name: construction-insurance-guide
-description: |
-  Guide construction insurance.
-  TRIGGERS - Use when user needs help with construction-insurance-guide related tasks.
+description: Guide construction insurance. TRIGGERS - Use when user needs help with construction-insurance-guide related tasks.
 category: Construction
 version: 1.0
 ---

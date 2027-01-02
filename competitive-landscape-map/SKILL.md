@@ -1,8 +1,6 @@
 ---
 name: competitive-landscape-map
-description: |
-  Map competitive landscapes.
-  TRIGGERS - Use when user needs help with competitive-landscape-map related tasks.
+description: Map competitive landscapes. TRIGGERS - Use when user needs help with competitive-landscape-map related tasks.
 category: Product Management
 version: 1.0
 ---

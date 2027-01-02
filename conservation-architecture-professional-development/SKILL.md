@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising conservation architect.
-  TRIGGERS - Use when a conservation architect needs a continuing professional development plan for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Plan and evidence continuing professional development for a practising conservation architect. TRIGGERS - Use when a conservation architect needs a continuing professional development plan for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

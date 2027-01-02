@@ -1,8 +1,6 @@
 ---
 name: delegate-router
-description: |
-  Unified router for agent delegation and skill routing. Absorbs agents-router + skills-router.
-  Triggers on complex tasks, multi-step operations, research, exploration, or specialized skill needs.
+description: Unified router for agent delegation and skill routing. Absorbs agents-router + skills-router. Triggers on complex tasks, multi-step operations, research, exploration, or specialized skill needs.
 ---
 
 # Delegate Router (Unified)

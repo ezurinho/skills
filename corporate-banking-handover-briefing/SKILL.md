@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-handover-briefing
-description: |
-  Hand over companies and institutions or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a corporate relationship manager needs a handover briefing for companies and institutions in bank offices and client sites.
+description: Hand over companies and institutions or active work to another professional without losing critical detail. TRIGGERS - Use when a corporate relationship manager needs a handover briefing for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

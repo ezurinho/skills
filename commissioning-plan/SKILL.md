@@ -1,8 +1,6 @@
 ---
 name: commissioning-plan
-description: |
-  Create building commissioning plans with testing procedures.
-  TRIGGERS - Use when user needs help with commissioning-plan related tasks.
+description: Create building commissioning plans with testing procedures. TRIGGERS - Use when user needs help with commissioning-plan related tasks.
 category: Construction
 version: 1.0
 ---

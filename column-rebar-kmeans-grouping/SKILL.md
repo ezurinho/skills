@@ -1,17 +1,6 @@
 ---
 name: column-rebar-kmeans-grouping
-description: >
-  Machine-learning column reinforcement grouping and section-drafting workflow powered by
-  scikit-learn KMeans (基于 scikit-learn K-Means 聚类的柱配筋归并、截面大样与柱平法表出图技能).
-  Inspired by "当结构设计遇到机器学习" (venchy.online / 非解构), this skill ingests column
-  section geometry and design results from YJK wpj*.out files (plus optional .ydb plan coordinates),
-  Y-GAMA / NSMcp JSON exports, or CSV/Excel schedules; takes the governing upper/lower station maxima
-  (Asc, Asx, Asy, Asvx, Asvy, Uc, Rs); clusters columns via scikit-learn KMeans (section-partitioned
-  for drafting or joint section+result clustering) with auto-K Silhouette + steel-waste optimization;
-  computes safe governing envelopes (never centroid means); details 16G101-1 longitudinal & stirrup
-  reinforcement; and outputs ready-to-draft CAD DXF section detail sheets, 16G101-1 Excel column
-  schedules, an interactive HTML dashboard with scaled SVG cross-sections, and JSON payloads
-  (e.g., "柱配筋归并", "柱子聚类分类", "KMeans柱配筋", "柱截面归并出图", "classify columns with kmeans").
+description: Machine-learning column reinforcement grouping and section-drafting workflow powered by scikit-learn KMeans (基于 scikit-learn K-Means 聚类的柱配筋归并、截面大样与柱平法表出图技能). Inspired by "当结构设计遇到机器学习" (venchy.online / 非解构), this skill ingests column section geometry and design results from YJK wpj*.out files (plus optional .ydb plan coordinates), Y-GAMA / NSMcp JSON exports, or CSV/Excel schedules; takes the governing upper/lower station maxima (Asc, Asx, Asy, Asvx, Asvy, Uc, Rs); clusters columns via scikit-learn KMeans (section-partitioned for drafting or joint section+result clustering) with auto-K Silhouette + steel-waste optimization; computes safe governing envelopes (never centroid means); details 16G101-1 longitudinal & stirrup reinforcement; and outputs ready-to-draft CAD DXF section detail sheets, 16G101-1 Excel column schedules, an interactive HTML dashboard with scaled SVG cross-sections, and JSON payloads (e.g., "柱配筋归并", "柱子聚类分类", "KMeans柱配筋", "柱截面归并出图", "classify columns with kmeans").
 ---
 
 # Column Reinforcement K-Means Grouping & Section Drafting Skill

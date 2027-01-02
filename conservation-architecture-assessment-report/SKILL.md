@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-assessment-report
-description: |
-  Assess heritage bodies, owners of historic buildings and councils and write a defensible findings report as a conservation architect.
-  TRIGGERS - Use when a conservation architect needs a assessment & findings report for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Assess heritage bodies, owners of historic buildings and councils and write a defensible findings report as a conservation architect. TRIGGERS - Use when a conservation architect needs a assessment & findings report for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

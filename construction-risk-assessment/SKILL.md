@@ -1,8 +1,6 @@
 ---
 name: construction-risk-assessment
-description: |
-  Assess construction risks.
-  TRIGGERS - Use when user needs help with construction-risk-assessment related tasks.
+description: Assess construction risks. TRIGGERS - Use when user needs help with construction-risk-assessment related tasks.
 category: Construction
 version: 1.0
 ---

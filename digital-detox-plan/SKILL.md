@@ -1,8 +1,6 @@
 ---
 name: digital-detox-plan
-description: |
-  Design digital detox plans for healthier screen habits.
-  TRIGGERS - Use when user needs help with digital-detox-plan related tasks.
+description: Design digital detox plans for healthier screen habits. TRIGGERS - Use when user needs help with digital-detox-plan related tasks.
 category: Personal Development
 version: 1.0
 ---

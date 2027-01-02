@@ -1,5 +1,5 @@
 ---
-name: cyberpunk-ui
+name: design-it-cyberpunk-ui
 description: Web and App implementation guide for Cyberpunk UI. Trigger when user wants neon colors, dark backgrounds, high-tech dystopian aesthetics, and hacking interfaces. 
 category: Creative & Media
 source: antigravity

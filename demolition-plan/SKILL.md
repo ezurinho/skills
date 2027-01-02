@@ -1,8 +1,6 @@
 ---
 name: demolition-plan
-description: |
-  Create demolition plans with safety and disposal.
-  TRIGGERS - Use when user needs help with demolition-plan related tasks.
+description: Create demolition plans with safety and disposal. TRIGGERS - Use when user needs help with demolition-plan related tasks.
 category: Construction
 version: 1.0
 ---

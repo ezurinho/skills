@@ -1,11 +1,6 @@
 ---
 name: customerio-sdk-patterns
-description: |
-  Build a typed customerio-node wrapper with retries, batched event tracking and a validated
-  singleton client.
-  Use when creating shared Customer.io code or reviewing how an app calls customerio-node.
-  Trigger with "customer.io typed client", "customer.io singleton", "customer.io sdk best
-  practices".
+description: Build a typed customerio-node wrapper with retries, batched event tracking and a validated singleton client. Use when creating shared Customer.io code or reviewing how an app calls customerio-node. Trigger with "customer.io typed client", "customer.io singleton", "customer.io sdk best practices".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Glob, Grep
 version: 1.15.0
 license: MIT

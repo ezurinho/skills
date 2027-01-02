@@ -1,7 +1,6 @@
 ---
 name: data-pipeline-engineer
-description: 'Expert data engineer for ETL/ELT pipelines, streaming, data warehousing. Activate on: data pipeline, ETL, ELT, data warehouse, Spark, Kafka, Airflow, dbt, data modeling, star schema, streaming
-  data, batch processing, data quality. NOT for: API design (use api-architect), ML training (use ML skills), dashboards (use design skills).'
+description: "'Expert data engineer for ETL/ELT pipelines, streaming, data warehousing. Activate on: data pipeline, ETL, ELT, data warehouse, Spark, Kafka, Airflow, dbt, data modeling, star schema, streaming data, batch processing, data quality. NOT for: API design (use api-architect), ML training (use ML skills), dashboards (use design skills).'"
 allowed-tools: Read,Write,Edit,Bash(dbt:*,spark-submit:*,airflow:*,python:*)
 metadata:
   category: Data & Analytics

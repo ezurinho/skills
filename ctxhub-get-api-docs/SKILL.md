@@ -1,12 +1,6 @@
 ---
 name: ctxhub-get-api-docs
-description: >
-  Use this skill to get documentation for third-party APIs, SDKs, or libraries before
-  writing code that uses them, so you have the latest accurate docs instead of stale
-  training data. Triggers: any task like "use the OpenAI API", "call the Stripe API",
-  "use the Anthropic SDK", writing code against an external service, or when the user
-  mentions ctxhub, chub, or Context Hub. Fetch docs with the ctxhub CLI before answering.
-  For Z.ai GLM models, prefer the internal source entry zai/glm-coding.
+description: "Use this skill to get documentation for third-party APIs, SDKs, or libraries before writing code that uses them, so you have the latest accurate docs instead of stale training data. Triggers: any task like \"use the OpenAI API\", \"call the Stripe API\", \"use the Anthropic SDK\", writing code against an external service, or when the user mentions ctxhub, chub, or Context Hub. Fetch docs with the ctxhub CLI before answering. For Z.ai GLM models, prefer the internal source entry zai/glm-coding."
 ---
 
 # Get API Docs via ctxhub

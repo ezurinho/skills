@@ -1,8 +1,6 @@
 ---
 name: content-strategy-b2b
-description: |
-  Design B2B content strategies with pipeline impact.
-  TRIGGERS - Use when user needs help with content-strategy-b2b related tasks.
+description: Design B2B content strategies with pipeline impact. TRIGGERS - Use when user needs help with content-strategy-b2b related tasks.
 category: Content Creation
 version: 1.0
 ---

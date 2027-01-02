@@ -1,8 +1,6 @@
 ---
 name: construction-marketing
-description: |
-  Create marketing plans for construction companies.
-  TRIGGERS - Use when user needs help with construction-marketing related tasks.
+description: Create marketing plans for construction companies. TRIGGERS - Use when user needs help with construction-marketing related tasks.
 category: Construction
 version: 1.0
 ---

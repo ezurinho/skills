@@ -1,8 +1,6 @@
 ---
 name: dental-patient-education
-description: |
-  Create patient education materials for dental.
-  TRIGGERS - Use when user needs help with dental-patient-education related tasks.
+description: Create patient education materials for dental. TRIGGERS - Use when user needs help with dental-patient-education related tasks.
 category: Dental
 version: 1.0
 ---

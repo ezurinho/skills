@@ -1,8 +1,6 @@
 ---
 name: copywriting-formula
-description: |
-  Apply proven copywriting formulas (AIDA, PAS, BAB) to any content.
-  TRIGGERS - Use when user needs help with copywriting-formula related tasks.
+description: Apply proven copywriting formulas (AIDA, PAS, BAB) to any content. TRIGGERS - Use when user needs help with copywriting-formula related tasks.
 category: Content Creation
 version: 1.0
 ---

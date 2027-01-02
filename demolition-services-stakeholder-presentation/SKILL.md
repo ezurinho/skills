@@ -1,8 +1,6 @@
 ---
 name: demolition-services-stakeholder-presentation
-description: |
-  Present demolition contractor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a demolition contractor needs a stakeholder presentation for developers, councils and property owners in demolition sites.
+description: Present demolition contractor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a demolition contractor needs a stakeholder presentation for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

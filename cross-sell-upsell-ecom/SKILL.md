@@ -1,8 +1,6 @@
 ---
 name: cross-sell-upsell-ecom
-description: |
-  Design cross-sell and upsell strategies.
-  TRIGGERS - Use when user needs help with cross-sell-upsell-ecom related tasks.
+description: Design cross-sell and upsell strategies. TRIGGERS - Use when user needs help with cross-sell-upsell-ecom related tasks.
 category: Ecommerce
 version: 1.0
 ---

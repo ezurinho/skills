@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-quality-audit
-description: |
-  Audit the quality of conservation officer work in nature reserves and countryside sites and drive measurable improvement.
-  TRIGGERS - Use when a conservation officer needs a quality audit for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Audit the quality of conservation officer work in nature reserves and countryside sites and drive measurable improvement. TRIGGERS - Use when a conservation officer needs a quality audit for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

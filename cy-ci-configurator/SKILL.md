@@ -1,11 +1,6 @@
 ---
 name: cy-ci-configurator
-description: >-
-  Configures Cypress to run reliably in CI, with GitHub Actions as the default. Use when
-  an SDET says "run Cypress in GitHub Actions", "parallelize our Cypress suite", "save
-  screenshots and videos from CI", or pastes a slow or failing pipeline. Produces a
-  workflow using cypress-io/github-action, parallel containers, artifact uploads, and
-  retry settings, a draft the engineer runs in a branch before merging.
+description: Configures Cypress to run reliably in CI, with GitHub Actions as the default. Use when an SDET says "run Cypress in GitHub Actions", "parallelize our Cypress suite", "save screenshots and videos from CI", or pastes a slow or failing pipeline. Produces a workflow using cypress-io/github-action, parallel containers, artifact uploads, and retry settings, a draft the engineer runs in a branch before merging.
 license: MIT
 metadata:
   author: TheTestingAcademy

@@ -1,8 +1,6 @@
 ---
 name: consulting-agreement
-description: |
-  Draft consulting agreement outlines with deliverables.
-  TRIGGERS - Use when user needs help with consulting-agreement related tasks.
+description: Draft consulting agreement outlines with deliverables. TRIGGERS - Use when user needs help with consulting-agreement related tasks.
 category: HR & People
 version: 1.0
 ---

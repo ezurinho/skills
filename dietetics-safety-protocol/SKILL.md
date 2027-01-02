@@ -1,8 +1,6 @@
 ---
 name: dietetics-safety-protocol
-description: |
-  Work safely in hospital wards, clinics and community settings: a practical safety protocol for a dietitian and patients needing nutrition support or dietary treatment.
-  TRIGGERS - Use when a dietitian needs a safety protocol for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: "Work safely in hospital wards, clinics and community settings: a practical safety protocol for a dietitian and patients needing nutrition support or dietary treatment. TRIGGERS - Use when a dietitian needs a safety protocol for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings."
 category: Dietetics
 license: MIT
 version: 1.0

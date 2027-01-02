@@ -1,12 +1,6 @@
 ---
 name: direct-scene-breakdown
-description: >-
-  Breaks a written scene into events, bits and actions using Stanislavski's
-  analysis (given circumstances, super-objective, through-line, events,
-  objectives, subtext) so the scene can be staged and shot. Use when the user
-  says "scene breakdown", "analyse this scene", "what is this scene about",
-  "director's notes", "beats of the scene", "how should I stage this", or
-  before making a shot list.
+description: Breaks a written scene into events, bits and actions using Stanislavski's analysis (given circumstances, super-objective, through-line, events, objectives, subtext) so the scene can be staged and shot. Use when the user says "scene breakdown", "analyse this scene", "what is this scene about", "director's notes", "beats of the scene", "how should I stage this", or before making a shot list.
 license: MIT
 metadata:
   discipline: directing

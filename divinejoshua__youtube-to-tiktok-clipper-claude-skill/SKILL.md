@@ -1,5 +1,5 @@
 ---
-name: tiktok-clippers
+name: divinejoshua__youtube-to-tiktok-clipper-claude-skill
 description: This skill should be used when the user asks to "clip a YouTube video", "convert YouTube to TikTok", "make TikTok clips from a YouTube video", "split a video into short clips", "add captions to video clips", "make vertical video clips", "turn a YouTube video into shorts", or mentions wanting TikTok-style clips with gameplay like Subway Surfers or Minecraft in the background.
 version: 1.0.0
 ---

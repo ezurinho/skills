@@ -1,16 +1,11 @@
 ---
 name: deepgram-prod-checklist
-description: 'Execute Deepgram production deployment checklist.
+description: "'Execute Deepgram production deployment checklist. Use when preparing for production launch, auditing production readiness, or verifying deployment configurations. Trigger: \"deepgram production\", \"deploy deepgram\", \"deepgram prod checklist\", \"deepgram go-live\", \"production ready deepgram\". '"
 
-  Use when preparing for production launch, auditing production readiness,
 
-  or verifying deployment configurations.
 
-  Trigger: "deepgram production", "deploy deepgram", "deepgram prod checklist",
 
-  "deepgram go-live", "production ready deepgram".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(curl:*)
 version: 1.14.0
 license: MIT

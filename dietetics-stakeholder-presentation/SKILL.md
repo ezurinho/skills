@@ -1,8 +1,6 @@
 ---
 name: dietetics-stakeholder-presentation
-description: |
-  Present dietitian findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a dietitian needs a stakeholder presentation for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Present dietitian findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a dietitian needs a stakeholder presentation for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

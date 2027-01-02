@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-handover-briefing
-description: |
-  Hand over clients accused of criminal offences or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a criminal defence solicitor needs a handover briefing for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Hand over clients accused of criminal offences or active work to another professional without losing critical detail. TRIGGERS - Use when a criminal defence solicitor needs a handover briefing for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

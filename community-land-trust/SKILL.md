@@ -1,8 +1,6 @@
 ---
 name: community-land-trust
-description: |
-  Design community land trusts.
-  TRIGGERS - Use when user needs help with community-land-trust related tasks.
+description: Design community land trusts. TRIGGERS - Use when user needs help with community-land-trust related tasks.
 category: Social Impact
 version: 1.0
 ---

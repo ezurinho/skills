@@ -1,5 +1,5 @@
 ---
-name: competency-builder
+name: competency
 description: Guide competency framework development and operation. Use when building training that produces capability, when existing training doesn't produce competence, when structuring knowledge for multiple audiences, or when setting up feedback loops to surface gaps.
 license: MIT
 metadata:

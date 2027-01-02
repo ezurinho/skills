@@ -1,5 +1,5 @@
 ---
-name: bioconductor-demuxmix
+name: demuxmix
 description: A package for demultiplexing single-cell sequencing experiments of pooled cells labeled with barcode oligonucleotides. The package implements methods to fit regression mixture models for a probabilistic classification of cells, including multiplet detection. Demultiplexing error rates can be estimated, and methods for quality control are provided.
 when_to_use: Use when: A package for demultiplexing single-cell sequencing experiments of pooled cells labeled with barcode oligonucleotides; installation.install using install; quickstartSimulate using rbind, dmmSimulateHto; quickstartDdemuxmix using demuxmix, summary; quickstartHistogram using plotDmmHistogram; simulate using rbind, dmmSimulateHto. Not for: Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

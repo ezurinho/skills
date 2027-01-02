@@ -1,8 +1,6 @@
 ---
 name: counselling-services-formal-report-writing
-description: |
-  Write formal reports as a counsellor and psychotherapist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a formal report writing for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Write formal reports as a counsellor and psychotherapist that stand up to scrutiny from any reader. TRIGGERS - Use when a counsellor and psychotherapist needs a formal report writing for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

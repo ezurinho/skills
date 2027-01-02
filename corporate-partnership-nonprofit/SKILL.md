@@ -1,8 +1,6 @@
 ---
 name: corporate-partnership-nonprofit
-description: |
-  Design corporate partnerships.
-  TRIGGERS - Use when user needs help with corporate-partnership-nonprofit related tasks.
+description: Design corporate partnerships. TRIGGERS - Use when user needs help with corporate-partnership-nonprofit related tasks.
 category: Nonprofit
 version: 1.0
 ---

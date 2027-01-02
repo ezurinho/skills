@@ -1,8 +1,6 @@
 ---
 name: data-classification-system
-description: |
-  Design data classification systems.
-  TRIGGERS - Use when user needs help with data-classification-system related tasks.
+description: Design data classification systems. TRIGGERS - Use when user needs help with data-classification-system related tasks.
 category: Data & Analytics
 version: 1.0
 ---

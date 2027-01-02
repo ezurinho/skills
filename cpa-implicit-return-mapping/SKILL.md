@@ -1,7 +1,6 @@
 ---
 name: cpa-implicit-return-mapping
-description: |
-  当用户实现/审查一般小应变 CPA/CPPM，问题落在 signed F_trial、Δλ、separate F/G、non-associated flow、硬化或 local yield residual 时调用。先按几何路由：小应变关联 J2+标量各向同性硬化默认交 `j2-isotropic-hardening-radial-return`，已有 J2 CPA 的线性化审查/算法对比仍可用本 skill；Hill48/non-AFR 或一般 F≠G 严禁移植 J2 固定方向与 3G。Tsai-Wu 损伤不用；事务污染与预算耗尽分别组合事务/失败协议。
+description: 当用户实现/审查一般小应变 CPA/CPPM，问题落在 signed F_trial、Δλ、separate F/G、non-associated flow、硬化或 local yield residual 时调用。先按几何路由：小应变关联 J2+标量各向同性硬化默认交 `j2-isotropic-hardening-radial-return`，已有 J2 CPA 的线性化审查/算法对比仍可用本 skill；Hill48/non-AFR 或一般 F≠G 严禁移植 J2 固定方向与 3G。Tsai-Wu 损伤不用；事务污染与预算耗尽分别组合事务/失败协议。
 ---
 
 # CPA 隐式返回映射与 Δλ 联合状态更新

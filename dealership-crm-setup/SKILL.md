@@ -1,8 +1,6 @@
 ---
 name: dealership-crm-setup
-description: |
-  Guide CRM setup and optimization for dealerships.
-  TRIGGERS - Use when user needs help with dealership-crm-setup related tasks.
+description: Guide CRM setup and optimization for dealerships. TRIGGERS - Use when user needs help with dealership-crm-setup related tasks.
 category: Automotive
 version: 1.0
 ---

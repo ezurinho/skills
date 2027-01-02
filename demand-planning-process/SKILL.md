@@ -1,8 +1,6 @@
 ---
 name: demand-planning-process
-description: |
-  Design demand planning processes.
-  TRIGGERS - Use when user needs help with demand-planning-process related tasks.
+description: Design demand planning processes. TRIGGERS - Use when user needs help with demand-planning-process related tasks.
 category: Supply Chain
 version: 1.0
 ---

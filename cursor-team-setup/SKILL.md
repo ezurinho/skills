@@ -1,14 +1,9 @@
 ---
 name: cursor-team-setup
-description: 'Set up Cursor for teams: plan selection, member management, shared rules,
-  admin dashboard, and
+description: "'Set up Cursor for teams: plan selection, member management, shared rules, admin dashboard, and onboarding. Triggers on \"cursor team\", \"cursor organization\", \"cursor business\", \"cursor enterprise setup\", \"cursor admin\". '"
 
-  onboarding. Triggers on "cursor team", "cursor organization", "cursor business",
-  "cursor enterprise setup",
 
-  "cursor admin".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

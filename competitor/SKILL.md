@@ -1,5 +1,5 @@
 ---
-name: tyc-competitor
+name: competitor
 description: 行业竞争格局分析，批量获取多家竞争对手的工商/专利/招投标/资质数据，生成横向对比报告
 category: invest
 version: 1.0

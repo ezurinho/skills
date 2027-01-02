@@ -1,8 +1,6 @@
 ---
 name: dietetics-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
-  TRIGGERS - Use when a dietitian needs a risk assessment for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Identify, score and control the risks in work for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings. TRIGGERS - Use when a dietitian needs a risk assessment for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

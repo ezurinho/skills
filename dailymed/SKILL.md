@@ -1,10 +1,6 @@
 ---
-name: dailymed-query
-description: >
-  Query DailyMed for FDA drug label / package insert information. Use whenever
-  the user asks about drug labeling, SPL documents, prescribing information,
-  NDC codes, or needs to look up current FDA-approved drug details by name or
-  NDC. Supports single entity or batch queries.
+name: dailymed
+description: Query DailyMed for FDA drug label / package insert information. Use whenever the user asks about drug labeling, SPL documents, prescribing information, NDC codes, or needs to look up current FDA-approved drug details by name or NDC. Supports single entity or batch queries.
 ---
 
 # DailyMed Query Skill

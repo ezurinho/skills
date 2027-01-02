@@ -1,10 +1,6 @@
 ---
 name: create-feature
-description: >-
-  Draft or create GitHub Feature issues using the repo's feature template. Use
-  when the user asks for a feature issue, epic, or user-story-driven work item,
-  when type is feature in issue frontmatter, or when drafting an accepted root
-  INTENT.md that will be split into tasks. A one-chunk idea is not a feature.
+description: Draft or create GitHub Feature issues using the repo's feature template. Use when the user asks for a feature issue, epic, or user-story-driven work item, when type is feature in issue frontmatter, or when drafting an accepted root INTENT.md that will be split into tasks. A one-chunk idea is not a feature.
 ---
 
 # Create Feature Issue

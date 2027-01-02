@@ -1,8 +1,6 @@
 ---
 name: counselling-services-safety-protocol
-description: |
-  Work safely in clinics, schools, workplaces and online: a practical safety protocol for a counsellor and psychotherapist and individuals seeking psychological support.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a safety protocol for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: "Work safely in clinics, schools, workplaces and online: a practical safety protocol for a counsellor and psychotherapist and individuals seeking psychological support. TRIGGERS - Use when a counsellor and psychotherapist needs a safety protocol for individuals seeking psychological support in clinics, schools, workplaces and online."
 category: Counselling Services
 license: MIT
 version: 1.0

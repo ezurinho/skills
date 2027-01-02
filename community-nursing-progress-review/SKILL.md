@@ -1,8 +1,6 @@
 ---
 name: community-nursing-progress-review
-description: |
-  Review progress for patients receiving care in their own homes against their plan and adjust it with evidence.
-  TRIGGERS - Use when a community nurse needs a progress review & adjustment for patients receiving care in their own homes in patients' homes and community clinics.
+description: Review progress for patients receiving care in their own homes against their plan and adjust it with evidence. TRIGGERS - Use when a community nurse needs a progress review & adjustment for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

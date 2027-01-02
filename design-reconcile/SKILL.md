@@ -1,17 +1,6 @@
 ---
 name: design-reconcile
-description: >-
-  Answer every finding of an independent design review as the proposal's author,
-  under docs/design/<feature>/. Verifies each finding against the proposal and
-  the code, assigns ACCEPT, PARTIAL, REJECT or NEEDS-EVIDENCE with a reason,
-  appends the round to decision-log.md first, then writes the next
-  proposal-vN.md with a "Changes since" list and no unrelated edits. Never
-  approves the design and never creates proposal-approved.md. Use after a
-  review-vN.<model>.md exists and the user asks to reconcile the review, respond
-  to the findings or revise the proposal, such as "/design-reconcile
-  bulk-price-import". Do NOT use to write the review (design-review), to draft
-  the first proposal (design-author), for pushback on an idea that has no review
-  file (anti-sycophancy), or to change code (implementation-author).
+description: Answer every finding of an independent design review as the proposal's author, under docs/design/<feature>/. Verifies each finding against the proposal and the code, assigns ACCEPT, PARTIAL, REJECT or NEEDS-EVIDENCE with a reason, appends the round to decision-log.md first, then writes the next proposal-vN.md with a "Changes since" list and no unrelated edits. Never approves the design and never creates proposal-approved.md. Use after a review-vN.<model>.md exists and the user asks to reconcile the review, respond to the findings or revise the proposal, such as "/design-reconcile bulk-price-import". Do NOT use to write the review (design-review), to draft the first proposal (design-author), for pushback on an idea that has no review file (anti-sycophancy), or to change code (implementation-author).
 ---
 # Design reconcile
 

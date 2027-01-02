@@ -1,12 +1,6 @@
 ---
 name: defect-trend-analyzer
-description: >-
-  Analyzes defect data for trends such as density per module, leakage to production,
-  reopen rate, aging, and severity mix, then recommends actions. Use when a QA lead says
-  "analyze our bug trends", "which module has the most defects", "what is our defect
-  leakage", or pastes a Jira/Azure DevOps defect export. Produces a metrics table, the
-  notable trends, and ranked recommendations, as a draft for human review before it is
-  shared.
+description: Analyzes defect data for trends such as density per module, leakage to production, reopen rate, aging, and severity mix, then recommends actions. Use when a QA lead says "analyze our bug trends", "which module has the most defects", "what is our defect leakage", or pastes a Jira/Azure DevOps defect export. Produces a metrics table, the notable trends, and ranked recommendations, as a draft for human review before it is shared.
 license: MIT
 metadata:
   author: TheTestingAcademy

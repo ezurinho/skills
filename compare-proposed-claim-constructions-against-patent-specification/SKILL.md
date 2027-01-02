@@ -1,5 +1,5 @@
 ---
-name: compare-claim-constructions-patent-spec
+name: compare-proposed-claim-constructions-against-patent-specification
 task_id: intellectual-property/compare-proposed-claim-constructions-against-patent-specification
 description: Claim construction analysis memorandum evaluating proposed constructions for disputed patent terms against the patent specification, prosecution history, and opposing brief, prepared from the client's perspective.
 activates_for: [planner, solver, checker]

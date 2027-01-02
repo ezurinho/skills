@@ -1,8 +1,6 @@
 ---
 name: dataset-split-plan
-description: >-
-  Plans train/validation/test splits from sizes and leakage constraints the user
-  states. Use when the user asks how to split a dataset safely.
+description: Plans train/validation/test splits from sizes and leakage constraints the user states. Use when the user asks how to split a dataset safely.
 license: Apache-2.0
 metadata:
   category: data-science-ml

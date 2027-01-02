@@ -1,20 +1,6 @@
 ---
 name: console-graphics
-description: >-
-  Graphics Artist. Rebuilds the graphics: dumps every texture, lets you repaint
-  or replace them with your own art, finds the widescreen fix. Converts PS2
-  TIM2 textures (.tm2, 32/24/16-bit and 8/4-bit indexed) from the user's own
-  extracted disc to PNG, rebuilds them from edited PNGs at the same size and
-  format (GS registers kept, palettes refit or quantised), finds TIM2 blobs
-  inside archives and puts edited ones back, and lists the 4:3 aspect and FOV
-  constants in the ELF with 16:9 pnach lines to try in PCSX2. Reads the
-  packets the game sends the GS from a RAM dump (DMA chains, VIF codes, GIF
-  tags, every register write) and flags what breaks rendering. Writes to
-  console/textures/ and console/patches/, never into the disc image. Use when
-  the user says "dump the textures", "repaint", "replace this texture", "my own
-  art", "HD textures", "make it widescreen", "16:9", "the picture is
-  stretched", "black screen", "garbage textures", "nothing draws", or "how
-  does the port draw".
+description: "Graphics Artist. Rebuilds the graphics: dumps every texture, lets you repaint or replace them with your own art, finds the widescreen fix. Converts PS2 TIM2 textures (.tm2, 32/24/16-bit and 8/4-bit indexed) from the user's own extracted disc to PNG, rebuilds them from edited PNGs at the same size and format (GS registers kept, palettes refit or quantised), finds TIM2 blobs inside archives and puts edited ones back, and lists the 4:3 aspect and FOV constants in the ELF with 16:9 pnach lines to try in PCSX2. Reads the packets the game sends the GS from a RAM dump (DMA chains, VIF codes, GIF tags, every register write) and flags what breaks rendering. Writes to console/textures/ and console/patches/, never into the disc image. Use when the user says \"dump the textures\", \"repaint\", \"replace this texture\", \"my own art\", \"HD textures\", \"make it widescreen\", \"16:9\", \"the picture is stretched\", \"black screen\", \"garbage textures\", \"nothing draws\", or \"how does the port draw\"."
 argument-hint: "tim2.py <info|topng|frompng|scan|insert> | widescreen.py <scan|values> | gspacket.py <dma|vif|gif> [flags]"
 ---
 

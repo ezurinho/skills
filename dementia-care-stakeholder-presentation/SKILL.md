@@ -1,8 +1,6 @@
 ---
 name: dementia-care-stakeholder-presentation
-description: |
-  Present dementia care specialist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a dementia care specialist needs a stakeholder presentation for people living with dementia and their families in care homes, hospitals and homes.
+description: Present dementia care specialist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a dementia care specialist needs a stakeholder presentation for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

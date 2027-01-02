@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a criminal defence solicitor relies on.
-  TRIGGERS - Use when a criminal defence solicitor needs a tools & equipment checklist for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Select, check and maintain the tools and equipment a criminal defence solicitor relies on. TRIGGERS - Use when a criminal defence solicitor needs a tools & equipment checklist for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

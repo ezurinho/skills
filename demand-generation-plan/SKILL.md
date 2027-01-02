@@ -1,8 +1,6 @@
 ---
 name: demand-generation-plan
-description: |
-  Create demand generation plans with pipeline targets.
-  TRIGGERS - Use when user needs help with demand-generation-plan related tasks.
+description: Create demand generation plans with pipeline targets. TRIGGERS - Use when user needs help with demand-generation-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

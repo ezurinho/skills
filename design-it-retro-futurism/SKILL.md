@@ -1,5 +1,5 @@
 ---
-name: retro-futurism
+name: design-it-retro-futurism
 description: Web and App implementation guide for Retro Futurism. Trigger when user wants vintage future concepts, 1950s space age aesthetics, or atompunk vibes. 
 category: Creative & Media
 source: antigravity

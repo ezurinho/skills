@@ -1,15 +1,6 @@
 ---
 name: copilot-studio-mcp-readiness
-description: >-
-  Use this skill when someone wants to connect a Model Context Protocol (MCP)
-  server to a Microsoft Copilot Studio agent, is reviewing an MCP server before
-  a rollout, or is debugging why a tool never appears in the agent, why the
-  input schema came back truncated, or why a connection fails. Trigger on
-  requests like "can Copilot Studio use this MCP server", "why is this tool
-  missing from my agent", "review my MCP server before I add it", or a pasted
-  tools/list response, tool definition, or MCP connector OpenAPI file. Do NOT
-  trigger for MCP servers targeted at coding agents such as VS Code or Visual
-  Studio, which have a different constraint set.
+description: Use this skill when someone wants to connect a Model Context Protocol (MCP) server to a Microsoft Copilot Studio agent, is reviewing an MCP server before a rollout, or is debugging why a tool never appears in the agent, why the input schema came back truncated, or why a connection fails. Trigger on requests like "can Copilot Studio use this MCP server", "why is this tool missing from my agent", "review my MCP server before I add it", or a pasted tools/list response, tool definition, or MCP connector OpenAPI file. Do NOT trigger for MCP servers targeted at coding agents such as VS Code or Visual Studio, which have a different constraint set.
 ---
 
 Review an MCP server against the constraints Microsoft documents for Copilot

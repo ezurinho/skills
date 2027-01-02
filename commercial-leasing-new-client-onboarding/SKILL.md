@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-new-client-onboarding
-description: |
-  Onboard landlords, tenants and investors smoothly into a commercial leasing agent's service in commercial properties and agency offices.
-  TRIGGERS - Use when a commercial leasing agent needs a new client onboarding pack for landlords, tenants and investors in commercial properties and agency offices.
+description: Onboard landlords, tenants and investors smoothly into a commercial leasing agent's service in commercial properties and agency offices. TRIGGERS - Use when a commercial leasing agent needs a new client onboarding pack for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

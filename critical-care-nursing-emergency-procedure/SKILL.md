@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-emergency-procedure
-description: |
-  Respond to emergencies in an intensive care unit calmly, in role and in the right order.
-  TRIGGERS - Use when a critical care nurse needs a emergency response procedure for critically ill patients and their families in an intensive care unit.
+description: Respond to emergencies in an intensive care unit calmly, in role and in the right order. TRIGGERS - Use when a critical care nurse needs a emergency response procedure for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

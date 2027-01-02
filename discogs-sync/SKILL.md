@@ -1,12 +1,6 @@
 ---
 name: discogs-sync
-description: >
-  Add and remove albums from a Discogs wantlist or collection by artist and album name,
-  master ID, or release ID. Search marketplace pricing for vinyl, CD, and other formats.
-  List wantlist and collection contents. Use when the user asks to add or remove a record
-  from their Discogs wantlist or collection, check what's on their wantlist, look up
-  marketplace prices, or find what a record is selling for. Also supports bulk operations
-  via CSV/JSON file input.
+description: Add and remove albums from a Discogs wantlist or collection by artist and album name, master ID, or release ID. Search marketplace pricing for vinyl, CD, and other formats. List wantlist and collection contents. Use when the user asks to add or remove a record from their Discogs wantlist or collection, check what's on their wantlist, look up marketplace prices, or find what a record is selling for. Also supports bulk operations via CSV/JSON file input.
 metadata: {"openclaw":{"emoji":"🎵","requires":{"bins":["python3"]}}}
 ---
 

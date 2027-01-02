@@ -1,7 +1,6 @@
 ---
 name: debt-survival
-description: >-
-  Survival protocol for when income drops and debts pile up. Covers payment priority hierarchy, creditor negotiation, collector defense using FDCPA rights, validation letters, statute of limitations, settlement strategies, and what actually happens if you stop paying.
+description: Survival protocol for when income drops and debts pile up. Covers payment priority hierarchy, creditor negotiation, collector defense using FDCPA rights, validation letters, statute of limitations, settlement strategies, and what actually happens if you stop paying.
 metadata:
   category: money
   tagline: >-

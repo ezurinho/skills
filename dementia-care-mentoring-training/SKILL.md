@@ -1,8 +1,6 @@
 ---
 name: dementia-care-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe dementia care specialist practice.
-  TRIGGERS - Use when a dementia care specialist needs a mentoring & training junior staff for people living with dementia and their families in care homes, hospitals and homes.
+description: Train and mentor junior colleagues toward competent, safe dementia care specialist practice. TRIGGERS - Use when a dementia care specialist needs a mentoring & training junior staff for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

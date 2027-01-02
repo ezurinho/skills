@@ -1,8 +1,6 @@
 ---
 name: demolition-services-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising demolition contractor.
-  TRIGGERS - Use when a demolition contractor needs a continuing professional development plan for developers, councils and property owners in demolition sites.
+description: Plan and evidence continuing professional development for a practising demolition contractor. TRIGGERS - Use when a demolition contractor needs a continuing professional development plan for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

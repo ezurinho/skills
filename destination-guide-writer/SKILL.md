@@ -1,8 +1,6 @@
 ---
 name: destination-guide-writer
-description: |
-  Write destination guides with insider tips.
-  TRIGGERS - Use when user needs help with destination-guide-writer related tasks.
+description: Write destination guides with insider tips. TRIGGERS - Use when user needs help with destination-guide-writer related tasks.
 category: Travel
 version: 1.0
 ---

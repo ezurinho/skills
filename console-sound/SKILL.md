@@ -1,14 +1,6 @@
 ---
 name: console-sound
-description: >-
-  Sound Designer. Rips the music and sound effects and puts your own tracks back in. Decodes PS2 VAG
-  files and raw SPU2 ADPCM from sound banks (.bd) to WAV, finds VAGs hidden inside archives and disc
-  files, and encodes your own 16-bit WAV back to VAG at the original's sample rate, looping and size.
-  Everything it writes goes under console/audio/; it refuses a replacement bigger than the original
-  unless told otherwise, and never writes into the disc folder or the PS2Recomp checkout. Use when the
-  user says "rip the music", "extract the sound effects", "put my song in the game", "replace the
-  soundtrack", "convert this VAG", "what is in this .bd", "the music loops wrong", or after
-  /console-levels finds audio files on the disc.
+description: Sound Designer. Rips the music and sound effects and puts your own tracks back in. Decodes PS2 VAG files and raw SPU2 ADPCM from sound banks (.bd) to WAV, finds VAGs hidden inside archives and disc files, and encodes your own 16-bit WAV back to VAG at the original's sample rate, looping and size. Everything it writes goes under console/audio/; it refuses a replacement bigger than the original unless told otherwise, and never writes into the disc folder or the PS2Recomp checkout. Use when the user says "rip the music", "extract the sound effects", "put my song in the game", "replace the soundtrack", "convert this VAG", "what is in this .bd", "the music loops wrong", or after /console-levels finds audio files on the disc.
 argument-hint: "info|towav|fromwav|scan|split <file> [flags]"
 ---
 

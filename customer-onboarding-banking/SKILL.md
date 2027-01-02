@@ -1,8 +1,6 @@
 ---
 name: customer-onboarding-banking
-description: |
-  Design banking customer onboarding processes.
-  TRIGGERS - Use when user needs help with customer-onboarding-banking related tasks.
+description: Design banking customer onboarding processes. TRIGGERS - Use when user needs help with customer-onboarding-banking related tasks.
 category: Banking
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: devkit-android-xml-java-patterns
-description: >
-  Skill de patrones Android legacy con XML + Java. Cubre ViewBinding, Retrofit,
-  Room, MVVM legacy con LiveData y recomendaciones de migración gradual a Kotlin
-  y Jetpack Compose para proyectos existentes.
+description: Skill de patrones Android legacy con XML + Java. Cubre ViewBinding, Retrofit, Room, MVVM legacy con LiveData y recomendaciones de migración gradual a Kotlin y Jetpack Compose para proyectos existentes.
 triggers:
   - "patron android legacy"
   - "android xml java"

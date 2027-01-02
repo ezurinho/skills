@@ -1,13 +1,7 @@
 ---
 name: competitor-analyzer
-description: |
-  Analyze competitors across positioning, pricing, content strategy, strengths, and weaknesses.
+description: "Analyze competitors across positioning, pricing, content strategy, strengths, and weaknesses. TRIGGERS - Use this skill when: - User wants to analyze a competitor or set of competitors - User asks \"what are my competitors doing\" - User wants competitive intelligence or market positioning analysis - User mentions competitor research, competitive landscape, or SWOT"
   
-  TRIGGERS - Use this skill when:
-  - User wants to analyze a competitor or set of competitors
-  - User asks "what are my competitors doing"
-  - User wants competitive intelligence or market positioning analysis
-  - User mentions competitor research, competitive landscape, or SWOT
 ---
 
 # Competitor Analyzer

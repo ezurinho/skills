@@ -1,8 +1,6 @@
 ---
 name: dermatology-quality-audit
-description: |
-  Audit the quality of dermatologist work in a dermatology outpatient clinic and minor surgery suite and drive measurable improvement.
-  TRIGGERS - Use when a dermatologist needs a quality audit for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Audit the quality of dermatologist work in a dermatology outpatient clinic and minor surgery suite and drive measurable improvement. TRIGGERS - Use when a dermatologist needs a quality audit for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

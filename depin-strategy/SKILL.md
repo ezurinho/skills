@@ -1,8 +1,6 @@
 ---
 name: depin-strategy
-description: |
-  Design DePIN strategies.
-  TRIGGERS - Use when user needs help with depin-strategy related tasks.
+description: Design DePIN strategies. TRIGGERS - Use when user needs help with depin-strategy related tasks.
 category: Web3
 version: 1.0
 ---

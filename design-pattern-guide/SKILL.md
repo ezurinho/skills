@@ -1,8 +1,6 @@
 ---
 name: design-pattern-guide
-description: |
-  Apply design patterns to solve common software problems.
-  TRIGGERS - Use when user needs help with design-pattern-guide related tasks.
+description: Apply design patterns to solve common software problems. TRIGGERS - Use when user needs help with design-pattern-guide related tasks.
 category: Development
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: comet-open
+name: comet-classic-039-open
 description: "Comet Phase 1: Open. Invoke with /comet-open. Explore ideas through OpenSpec, confirm requirements clarification, then create change structure (proposal + design + tasks)."
 ---
 

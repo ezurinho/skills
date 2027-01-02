@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a commercial diver meets in underwater work sites and support vessels.
-  TRIGGERS - Use when a commercial diver needs a troubleshooting & problem solving for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Diagnose and resolve common problems a commercial diver meets in underwater work sites and support vessels. TRIGGERS - Use when a commercial diver needs a troubleshooting & problem solving for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

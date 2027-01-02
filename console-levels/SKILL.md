@@ -1,16 +1,6 @@
 ---
 name: console-levels
-description: >-
-  Level Designer. Maps the disc's data files, unpacks the archives the levels live in, and swaps in
-  your edits. Inventories an extracted PS2 disc (size, type by magic, entropy, a table-of-contents
-  guess with a confidence score), unpacks CRI AFS archives and detected table-of-contents archives
-  into a folder with an index.json, repacks them in the same order and alignment (keeping every offset
-  when your edits fit), diffs two files or folders to show which bytes a change touched, lists strings,
-  and reads the port's log to show which disc files a level loads. Writes under console/ and never
-  modifies the original disc files. Use when the user says "where are the levels", "unpack this
-  archive", "what's in DATA.BIN", "edit the level", "swap in my map", "what changed between these two
-  files", "which files does stage 3 load", or before /console-graphics or /console-sound needs a file
-  that sits inside an archive.
+description: Level Designer. Maps the disc's data files, unpacks the archives the levels live in, and swaps in your edits. Inventories an extracted PS2 disc (size, type by magic, entropy, a table-of-contents guess with a confidence score), unpacks CRI AFS archives and detected table-of-contents archives into a folder with an index.json, repacks them in the same order and alignment (keeping every offset when your edits fit), diffs two files or folders to show which bytes a change touched, lists strings, and reads the port's log to show which disc files a level loads. Writes under console/ and never modifies the original disc files. Use when the user says "where are the levels", "unpack this archive", "what's in DATA.BIN", "edit the level", "swap in my map", "what changed between these two files", "which files does stage 3 load", or before /console-graphics or /console-sound needs a file that sits inside an archive.
 argument-hint: "scan|unpack|repack|diff|strings|files <path> [flags]"
 ---
 

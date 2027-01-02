@@ -1,8 +1,6 @@
 ---
 name: conference-notes
-description: |
-  Write conference session notes with insights and action items.
-  TRIGGERS - Use when user needs help with conference-notes related tasks.
+description: Write conference session notes with insights and action items. TRIGGERS - Use when user needs help with conference-notes related tasks.
 category: Content Creation
 version: 1.0
 ---

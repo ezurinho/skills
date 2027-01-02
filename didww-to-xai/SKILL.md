@@ -1,13 +1,6 @@
 ---
 name: didww-to-xai
-description: >
-  Connect a DIDWW phone number to an xAI Grok Voice agent over SIP (xAI's
-  docs and console now say SpaceXSI). Use whenever the user wants Grok
-  answering a real phone number via DIDWW, mentions sip.voice.x.ai, xAI
-  or Grok voice agents, the Voice Agent Builder, console.x.ai, a Direct
-  SIP number, agent_id, realtime.call.incoming webhooks, or debugging
-  calls between DIDWW and Grok. Covers incoming calls and transfers to a
-  live person; xAI places no outbound calls.
+description: Connect a DIDWW phone number to an xAI Grok Voice agent over SIP (xAI's docs and console now say SpaceXSI). Use whenever the user wants Grok answering a real phone number via DIDWW, mentions sip.voice.x.ai, xAI or Grok voice agents, the Voice Agent Builder, console.x.ai, a Direct SIP number, agent_id, realtime.call.incoming webhooks, or debugging calls between DIDWW and Grok. Covers incoming calls and transfers to a live person; xAI places no outbound calls.
 ---
 
 # DIDWW to xAI (Grok Voice)

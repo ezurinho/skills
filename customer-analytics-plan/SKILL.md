@@ -1,8 +1,6 @@
 ---
 name: customer-analytics-plan
-description: |
-  Design customer analytics frameworks.
-  TRIGGERS - Use when user needs help with customer-analytics-plan related tasks.
+description: Design customer analytics frameworks. TRIGGERS - Use when user needs help with customer-analytics-plan related tasks.
 category: Data & Analytics
 version: 1.0
 ---

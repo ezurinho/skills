@@ -1,8 +1,6 @@
 ---
 name: community-nursing-emergency-procedure
-description: |
-  Respond to emergencies in patients' homes and community clinics calmly, in role and in the right order.
-  TRIGGERS - Use when a community nurse needs a emergency response procedure for patients receiving care in their own homes in patients' homes and community clinics.
+description: Respond to emergencies in patients' homes and community clinics calmly, in role and in the right order. TRIGGERS - Use when a community nurse needs a emergency response procedure for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

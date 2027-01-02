@@ -1,8 +1,6 @@
 ---
 name: discovery-call-script
-description: |
-  Write discovery call scripts for qualification.
-  TRIGGERS - Use when user needs help with discovery-call-script related tasks.
+description: Write discovery call scripts for qualification. TRIGGERS - Use when user needs help with discovery-call-script related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

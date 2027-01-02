@@ -1,8 +1,6 @@
 ---
 name: dermatology-service-plan
-description: |
-  Design a realistic, measurable service plan for patients with skin, hair and nail conditions as a dermatologist.
-  TRIGGERS - Use when a dermatologist needs a service plan design for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Design a realistic, measurable service plan for patients with skin, hair and nail conditions as a dermatologist. TRIGGERS - Use when a dermatologist needs a service plan design for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

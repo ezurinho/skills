@@ -1,8 +1,6 @@
 ---
 name: content-budget-planner
-description: |
-  Plan content budgets.
-  TRIGGERS - Use when user needs help with content-budget-planner related tasks.
+description: Plan content budgets. TRIGGERS - Use when user needs help with content-budget-planner related tasks.
 category: Content Creation
 version: 1.0
 ---

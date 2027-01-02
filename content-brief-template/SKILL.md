@@ -1,8 +1,6 @@
 ---
 name: content-brief-template
-description: |
-  Create content brief templates.
-  TRIGGERS - Use when user needs help with content-brief-template related tasks.
+description: Create content brief templates. TRIGGERS - Use when user needs help with content-brief-template related tasks.
 category: Content Creation
 version: 1.0
 ---

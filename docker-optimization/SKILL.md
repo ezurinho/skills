@@ -1,8 +1,6 @@
 ---
 name: docker-optimization
-description: |
-  Optimize Docker containers for production.
-  TRIGGERS - Use when user needs help with docker-optimization related tasks.
+description: Optimize Docker containers for production. TRIGGERS - Use when user needs help with docker-optimization related tasks.
 category: Development
 version: 1.0
 ---

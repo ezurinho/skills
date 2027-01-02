@@ -1,14 +1,6 @@
 ---
 name: complete-project-scope-code-review
-description: >-
-  Use when the whole project — not a diff — is the review target and the result must survive being
-  acted on: "review the entire codebase", "full quality review", "MoE review", "what is wrong with
-  this project", "audit everything before the next release", or a review whose findings will
-  become a plan someone implements. Runs ground-truth baseline, parallel expert lanes, integration,
-  an adversarial pass that tries to falsify the findings, severity calibration against production
-  reality, a reviewed plan, waved implementation in isolated worktrees, and a join review on every
-  merge. Not for judging one diff or PR (that is review-changes plus code-review-checklist), one
-  design document's gates (design-gate-audit), or one question (evidence-first-research).
+description: "Use when the whole project — not a diff — is the review target and the result must survive being acted on: \"review the entire codebase\", \"full quality review\", \"MoE review\", \"what is wrong with this project\", \"audit everything before the next release\", or a review whose findings will become a plan someone implements. Runs ground-truth baseline, parallel expert lanes, integration, an adversarial pass that tries to falsify the findings, severity calibration against production reality, a reviewed plan, waved implementation in isolated worktrees, and a join review on every merge. Not for judging one diff or PR (that is review-changes plus code-review-checklist), one design document's gates (design-gate-audit), or one question (evidence-first-research)."
 version: 1.0.0
 author: ai-badger
 license: MIT

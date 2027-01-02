@@ -1,11 +1,6 @@
 ---
 name: crowdsec
-description: >-
-  Deploy, configure, and operate CrowdSec Security Engine, cscli, remediation
-  components, acquisition pipelines, and AppSec WAF. Use for Linux or Docker
-  installation, detection-to-blocking design, incident review, and safe changes.
-  Do not use for generic firewall, Kubernetes, or reverse-proxy design; route
-  those to the named platform skill and use this skill for CrowdSec integration.
+description: Deploy, configure, and operate CrowdSec Security Engine, cscli, remediation components, acquisition pipelines, and AppSec WAF. Use for Linux or Docker installation, detection-to-blocking design, incident review, and safe changes. Do not use for generic firewall, Kubernetes, or reverse-proxy design; route those to the named platform skill and use this skill for CrowdSec integration.
 license: MIT
 compatibility: Requires CrowdSec/cscli for live operations; Docker is optional for container deployment.
 metadata:

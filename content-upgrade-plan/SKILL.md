@@ -1,8 +1,6 @@
 ---
 name: content-upgrade-plan
-description: |
-  Design content upgrades for lead capture.
-  TRIGGERS - Use when user needs help with content-upgrade-plan related tasks.
+description: Design content upgrades for lead capture. TRIGGERS - Use when user needs help with content-upgrade-plan related tasks.
 category: Content Creation
 version: 1.0
 ---

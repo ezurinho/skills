@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Coze Studio
+name: coze-studio
 description: "An AI agent development platform with all-in-one visual tools, simplifying agent creation, debugging coze studio, typescript, agent, agent-platform."
 author: BytesAgain
 homepage: https://bytesagain.com

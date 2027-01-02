@@ -1,8 +1,6 @@
 ---
 name: consulting-pricing-strategy
-description: |
-  Design consulting pricing.
-  TRIGGERS - Use when user needs help with consulting-pricing-strategy related tasks.
+description: Design consulting pricing. TRIGGERS - Use when user needs help with consulting-pricing-strategy related tasks.
 category: Consulting
 version: 1.0
 ---

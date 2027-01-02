@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a criminal defence solicitor.
-  TRIGGERS - Use when a criminal defence solicitor needs a ethics & professional standards for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Apply the ethical codes and professional standards that govern a criminal defence solicitor. TRIGGERS - Use when a criminal defence solicitor needs a ethics & professional standards for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

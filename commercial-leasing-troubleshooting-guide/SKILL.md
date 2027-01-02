@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a commercial leasing agent meets in commercial properties and agency offices.
-  TRIGGERS - Use when a commercial leasing agent needs a troubleshooting & problem solving for landlords, tenants and investors in commercial properties and agency offices.
+description: Diagnose and resolve common problems a commercial leasing agent meets in commercial properties and agency offices. TRIGGERS - Use when a commercial leasing agent needs a troubleshooting & problem solving for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

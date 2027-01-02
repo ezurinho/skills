@@ -1,5 +1,5 @@
 ---
-name: seo-06-content-gap
+name: content-gap
 description: Content gap (SEO). Use when the request involves: content gap, missing topics, decay. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Podman Desktop
+name: container-desktop
 description: "Podman Desktop is the best free and open source tool to work with Containers and Kubernetes for deve podman desktop, typescript, container, containers."
 author: BytesAgain
 homepage: https://bytesagain.com

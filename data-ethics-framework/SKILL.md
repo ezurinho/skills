@@ -1,8 +1,6 @@
 ---
 name: data-ethics-framework
-description: |
-  Design data ethics frameworks.
-  TRIGGERS - Use when user needs help with data-ethics-framework related tasks.
+description: Design data ethics frameworks. TRIGGERS - Use when user needs help with data-ethics-framework related tasks.
 category: Data & Analytics
 version: 1.0
 ---

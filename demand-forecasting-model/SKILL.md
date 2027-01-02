@@ -1,8 +1,6 @@
 ---
 name: demand-forecasting-model
-description: |
-  Build demand forecasting models.
-  TRIGGERS - Use when user needs help with demand-forecasting-model related tasks.
+description: Build demand forecasting models. TRIGGERS - Use when user needs help with demand-forecasting-model related tasks.
 category: Data & Analytics
 version: 1.0
 ---

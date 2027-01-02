@@ -1,8 +1,6 @@
 ---
 name: cost-optimization-cloud
-description: |
-  Optimize cloud costs.
-  TRIGGERS - Use when user needs help with cost-optimization-cloud related tasks.
+description: Optimize cloud costs. TRIGGERS - Use when user needs help with cost-optimization-cloud related tasks.
 category: DevOps
 version: 1.0
 ---

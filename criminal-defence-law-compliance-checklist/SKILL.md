@@ -1,8 +1,6 @@
 ---
 name: criminal-defence-law-compliance-checklist
-description: |
-  Check work in police stations, law firms and criminal courts against the laws, standards and codes that govern a criminal defence solicitor.
-  TRIGGERS - Use when a criminal defence solicitor needs a compliance & standards checklist for clients accused of criminal offences in police stations, law firms and criminal courts.
+description: Check work in police stations, law firms and criminal courts against the laws, standards and codes that govern a criminal defence solicitor. TRIGGERS - Use when a criminal defence solicitor needs a compliance & standards checklist for clients accused of criminal offences in police stations, law firms and criminal courts.
 category: Criminal Defence Law
 license: MIT
 version: 1.0

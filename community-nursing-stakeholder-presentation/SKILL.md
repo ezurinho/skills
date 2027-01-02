@@ -1,8 +1,6 @@
 ---
 name: community-nursing-stakeholder-presentation
-description: |
-  Present community nurse findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a community nurse needs a stakeholder presentation for patients receiving care in their own homes in patients' homes and community clinics.
+description: Present community nurse findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a community nurse needs a stakeholder presentation for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

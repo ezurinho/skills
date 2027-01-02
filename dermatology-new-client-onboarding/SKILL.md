@@ -1,8 +1,6 @@
 ---
 name: dermatology-new-client-onboarding
-description: |
-  Onboard patients with skin, hair and nail conditions smoothly into a dermatologist's service in a dermatology outpatient clinic and minor surgery suite.
-  TRIGGERS - Use when a dermatologist needs a new client onboarding pack for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Onboard patients with skin, hair and nail conditions smoothly into a dermatologist's service in a dermatology outpatient clinic and minor surgery suite. TRIGGERS - Use when a dermatologist needs a new client onboarding pack for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

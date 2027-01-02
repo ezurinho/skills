@@ -1,14 +1,6 @@
 ---
 name: completion-quality-gate-designer
-description: |
-  工程ごとの完了判定、品質ゲート、証跡、標準検証コマンド、例外運用を設計するスキル。
-  実装完了・テスト実施・品質確認完了・出荷可能を分離し、再利用可能な gate matrix を作る。
-  「全OK」「完了」などの曖昧な完了表現を排除し、証跡に基づく退出条件を定義する。
-  Use when defining Definition of Done, quality gates, exit criteria, release readiness gates,
-  evidence requirements, exception handling, or standardized verification commands.
-  Covers: definition of done, quality gate, exit criteria, release readiness, 完了判定, 品質ゲート.
-  Distinct from project-completeness-scorer (which scores) -- this skill designs
-  the gates and criteria themselves.
+description: "工程ごとの完了判定、品質ゲート、証跡、標準検証コマンド、例外運用を設計するスキル。 実装完了・テスト実施・品質確認完了・出荷可能を分離し、再利用可能な gate matrix を作る。 「全OK」「完了」などの曖昧な完了表現を排除し、証跡に基づく退出条件を定義する。 Use when defining Definition of Done, quality gates, exit criteria, release readiness gates, evidence requirements, exception handling, or standardized verification commands. Covers: definition of done, quality gate, exit criteria, release readiness, 完了判定, 品質ゲート. Distinct from project-completeness-scorer (which scores) -- this skill designs the gates and criteria themselves."
 ---
 
 # Completion Quality Gate Designer

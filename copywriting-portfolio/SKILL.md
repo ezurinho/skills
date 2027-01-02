@@ -1,8 +1,6 @@
 ---
 name: copywriting-portfolio
-description: |
-  Build copywriting portfolios.
-  TRIGGERS - Use when user needs help with copywriting-portfolio related tasks.
+description: Build copywriting portfolios. TRIGGERS - Use when user needs help with copywriting-portfolio related tasks.
 category: Writing
 version: 1.0
 ---

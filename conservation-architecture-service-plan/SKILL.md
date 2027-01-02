@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-service-plan
-description: |
-  Design a realistic, measurable service plan for heritage bodies, owners of historic buildings and councils as a conservation architect.
-  TRIGGERS - Use when a conservation architect needs a service plan design for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Design a realistic, measurable service plan for heritage bodies, owners of historic buildings and councils as a conservation architect. TRIGGERS - Use when a conservation architect needs a service plan design for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

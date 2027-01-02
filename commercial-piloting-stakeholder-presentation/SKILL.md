@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-stakeholder-presentation
-description: |
-  Present commercial pilot findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a commercial pilot needs a stakeholder presentation for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Present commercial pilot findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a commercial pilot needs a stakeholder presentation for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: DEV-071-custom-resource-designer
+name: custom-resource-designer
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

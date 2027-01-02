@@ -1,8 +1,6 @@
 ---
 name: diagnostic-assessment
-description: |
-  Conduct diagnostic assessments for organizational health.
-  TRIGGERS - Use when user needs help with diagnostic-assessment related tasks.
+description: Conduct diagnostic assessments for organizational health. TRIGGERS - Use when user needs help with diagnostic-assessment related tasks.
 category: Consulting
 version: 1.0
 ---

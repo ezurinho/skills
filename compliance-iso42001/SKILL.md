@@ -1,10 +1,6 @@
 ---
 name: compliance-iso42001
-description: >-
-  Prepare ISO/IEC 42001 AI management reviews. Use for ISO 42001 certification, AI
-  management systems and supplier model changes to produce an AIMS scope, impact
-  assessment and audit file. Do not use for legal classification, model deployment
-  or granting certification.
+description: Prepare ISO/IEC 42001 AI management reviews. Use for ISO 42001 certification, AI management systems and supplier model changes to produce an AIMS scope, impact assessment and audit file. Do not use for legal classification, model deployment or granting certification.
 license: MIT
 ---
 

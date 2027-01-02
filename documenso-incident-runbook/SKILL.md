@@ -1,16 +1,11 @@
 ---
 name: documenso-incident-runbook
-description: 'Manage incident response for Documenso integration issues.
+description: "'Manage incident response for Documenso integration issues. Use when diagnosing production incidents, handling outages, or responding to Documenso service disruptions. Trigger with phrases like \"documenso incident\", \"documenso outage\", \"documenso down\", \"documenso troubleshooting\". '"
 
-  Use when diagnosing production incidents, handling outages,
 
-  or responding to Documenso service disruptions.
 
-  Trigger with phrases like "documenso incident", "documenso outage",
 
-  "documenso down", "documenso troubleshooting".
 
-  '
 allowed-tools: Read, Bash(curl:*), Bash(kubectl:*), Grep
 version: 1.15.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: counselling-services-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a counsellor and psychotherapist.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a ethics & professional standards for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Apply the ethical codes and professional standards that govern a counsellor and psychotherapist. TRIGGERS - Use when a counsellor and psychotherapist needs a ethics & professional standards for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

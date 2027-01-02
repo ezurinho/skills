@@ -1,8 +1,6 @@
 ---
 name: demand-sensing
-description: |
-  Build demand sensing analytics systems.
-  TRIGGERS - Use when user needs help with demand-sensing related tasks.
+description: Build demand sensing analytics systems. TRIGGERS - Use when user needs help with demand-sensing related tasks.
 category: Data & Analytics
 version: 1.0
 ---

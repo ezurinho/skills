@@ -1,5 +1,5 @@
 ---
-name: SEC-060-dark-web-monitor
+name: dark-web-monitor
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

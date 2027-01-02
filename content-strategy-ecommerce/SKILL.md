@@ -1,8 +1,6 @@
 ---
 name: content-strategy-ecommerce
-description: |
-  Design ecommerce content strategies.
-  TRIGGERS - Use when user needs help with content-strategy-ecommerce related tasks.
+description: Design ecommerce content strategies. TRIGGERS - Use when user needs help with content-strategy-ecommerce related tasks.
 category: Content Creation
 version: 1.0
 ---

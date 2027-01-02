@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for heritage bodies, owners of historic buildings and councils are checked and sustained.
-  TRIGGERS - Use when a conservation architect needs a follow-up & maintenance schedule for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Plan follow-up and maintenance so gains for heritage bodies, owners of historic buildings and councils are checked and sustained. TRIGGERS - Use when a conservation architect needs a follow-up & maintenance schedule for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: cs-advocacy-program
-description: |
-  Design customer advocacy programs.
-  TRIGGERS - Use when user needs help with cs-advocacy-program related tasks.
+description: Design customer advocacy programs. TRIGGERS - Use when user needs help with cs-advocacy-program related tasks.
 category: Customer Success
 version: 1.0
 ---

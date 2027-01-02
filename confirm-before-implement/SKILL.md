@@ -1,12 +1,6 @@
 ---
 name: confirm-before-implement
-description: >-
-  Enforces alignment before coding: after Figma input, ask before adding any
-  copy, assets, or features not in the file; includes export-then-dev Figma
-  link prompts. Before backend work, present implementation alternatives in a
-  structured comparison (tables, short numbered flows, parameter checklist);
-  never add unrequested paths. Use for Figma, APIs, ambiguous features. Invoke
-  via @confirm-before-implement or 先确认再开发.
+description: "Enforces alignment before coding: after Figma input, ask before adding any copy, assets, or features not in the file; includes export-then-dev Figma link prompts. Before backend work, present implementation alternatives in a structured comparison (tables, short numbered flows, parameter checklist); never add unrequested paths. Use for Figma, APIs, ambiguous features. Invoke via @confirm-before-implement or 先确认再开发."
 ---
 
 # Confirm Before Implement（先对齐再开发）

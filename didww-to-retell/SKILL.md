@@ -1,12 +1,6 @@
 ---
 name: didww-to-retell
-description: >
-  Connect a DIDWW phone number to a Retell AI agent over custom telephony,
-  with full MCP automation: Retell's official MCP can create agents AND
-  import numbers. Use whenever the user wants a Retell agent on a real
-  phone number via DIDWW, mentions pairing DIDWW with Retell, custom
-  telephony, sip.retellai.com, import-phone-number, or debugging calls
-  between the two.
+description: "Connect a DIDWW phone number to a Retell AI agent over custom telephony, with full MCP automation: Retell's official MCP can create agents AND import numbers. Use whenever the user wants a Retell agent on a real phone number via DIDWW, mentions pairing DIDWW with Retell, custom telephony, sip.retellai.com, import-phone-number, or debugging calls between the two."
 ---
 
 # DIDWW to Retell

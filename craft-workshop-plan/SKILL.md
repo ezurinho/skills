@@ -1,8 +1,6 @@
 ---
 name: craft-workshop-plan
-description: |
-  Plan craft workshops.
-  TRIGGERS - Use when user needs help with craft-workshop-plan related tasks.
+description: Plan craft workshops. TRIGGERS - Use when user needs help with craft-workshop-plan related tasks.
 category: Arts & Crafts
 version: 1.0
 ---

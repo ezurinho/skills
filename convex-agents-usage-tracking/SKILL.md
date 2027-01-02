@@ -1,5 +1,5 @@
 ---
-name: "Convex Agents Usage Tracking"
+name: convex-agents-usage-tracking
 description: "Tracks LLM token consumption and usage metrics for billing, monitoring, and optimization. Use this to log token usage, calculate costs, generate invoices, and understand which agents or users consume the most resources."
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: contract-lifecycle-management
-description: |
-  Design contract lifecycle management systems.
-  TRIGGERS - Use when user needs help with contract-lifecycle-management related tasks.
+description: Design contract lifecycle management systems. TRIGGERS - Use when user needs help with contract-lifecycle-management related tasks.
 category: Legal
 version: 1.0
 ---

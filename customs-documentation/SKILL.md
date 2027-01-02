@@ -1,8 +1,6 @@
 ---
 name: customs-documentation
-description: |
-  Create customs documentation for international shipping.
-  TRIGGERS - Use when user needs help with customs-documentation related tasks.
+description: Create customs documentation for international shipping. TRIGGERS - Use when user needs help with customs-documentation related tasks.
 category: Manufacturing
 version: 1.0
 ---

@@ -1,15 +1,6 @@
 ---
 name: "dataset-analysis-report"
-description: >-
-  Takes messy spreadsheet or CSV files, inventories them, profiles the join
-  keys, cleans and joins the data, analyzes it with charts where useful, and
-  ships an answer-first report that leads with the finding and states its
-  caveats. Use when the user asks to "analyze these spreadsheets", "join these
-  CSV files", "what does this data show", "clean and combine these exports", or
-  "build a report from this data". Do NOT use for building a blank workbook or
-  tracker (use xlsx), valuation modeling (use dcf-valuation), completing a
-  three-statement template (use 3-statements), or reporting from a published
-  Power BI model.
+description: Takes messy spreadsheet or CSV files, inventories them, profiles the join keys, cleans and joins the data, analyzes it with charts where useful, and ships an answer-first report that leads with the finding and states its caveats. Use when the user asks to "analyze these spreadsheets", "join these CSV files", "what does this data show", "clean and combine these exports", or "build a report from this data". Do NOT use for building a blank workbook or tracker (use xlsx), valuation modeling (use dcf-valuation), completing a three-statement template (use 3-statements), or reporting from a published Power BI model.
 metadata:
   icon: DataTrending
 license: MIT

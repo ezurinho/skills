@@ -1,12 +1,6 @@
 ---
 name: compliance-auditor
-description: |
-  Audit feature specs against India's Digital Personal Data Protection (DPDP) Act. Use this skill when:
-  - Writing or reviewing any feature that handles user data (especially children's data)
-  - Auditing a spec's Personal Information section for completeness
-  - Checking a feature against DPDP Act 2023 requirements
-  - Preparing compliance documentation before engineering review
-  - Verifying masking, retention, and consent policies are defined for all PII
+description: "Audit feature specs against India's Digital Personal Data Protection (DPDP) Act. Use this skill when: - Writing or reviewing any feature that handles user data (especially children's data) - Auditing a spec's Personal Information section for completeness - Checking a feature against DPDP Act 2023 requirements - Preparing compliance documentation before engineering review - Verifying masking, retention, and consent policies are defined for all PII"
 ---
 
 # Compliance Auditor — DPDP Act 2023

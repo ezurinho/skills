@@ -1,8 +1,6 @@
 ---
 name: dementia-care-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in care homes, hospitals and homes.
-  TRIGGERS - Use when a dementia care specialist needs a supplies & procurement for people living with dementia and their families in care homes, hospitals and homes.
+description: Specify, source and manage the supplies and materials used in care homes, hospitals and homes. TRIGGERS - Use when a dementia care specialist needs a supplies & procurement for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

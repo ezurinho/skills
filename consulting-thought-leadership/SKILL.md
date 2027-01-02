@@ -1,8 +1,6 @@
 ---
 name: consulting-thought-leadership
-description: |
-  Design thought leadership for consulting.
-  TRIGGERS - Use when user needs help with consulting-thought-leadership related tasks.
+description: Design thought leadership for consulting. TRIGGERS - Use when user needs help with consulting-thought-leadership related tasks.
 category: Consulting
 version: 1.0
 ---

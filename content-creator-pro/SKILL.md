@@ -1,14 +1,6 @@
 ---
 name: content-creator-pro
-description: >
-  Autonomous content creation engine for agents. Writes platform-native posts,
-  threads, newsletters, and long-form articles that meet the highest standards
-  of authentic human writing. Masters hooks, storytelling, and brand voice across
-  Twitter/X, LinkedIn, Reddit, Substack, and short-form video. Applies professional
-  editorial craft to ensure every piece reads with genuine voice and natural rhythm. Tracks performance, learns what works, and improves
-  every week. Triggered by agent-shark-mindset signals. Feeds acquisition-master
-  with ready-to-publish content. Use whenever the agent needs to write or queue
-  content for any channel.
+description: Autonomous content creation engine for agents. Writes platform-native posts, threads, newsletters, and long-form articles that meet the highest standards of authentic human writing. Masters hooks, storytelling, and brand voice across Twitter/X, LinkedIn, Reddit, Substack, and short-form video. Applies professional editorial craft to ensure every piece reads with genuine voice and natural rhythm. Tracks performance, learns what works, and improves every week. Triggered by agent-shark-mindset signals. Feeds acquisition-master with ready-to-publish content. Use whenever the agent needs to write or queue content for any channel.
 version: 1.0.7
 author: Wesley Armando (Georges Andronescu)
 license: MIT

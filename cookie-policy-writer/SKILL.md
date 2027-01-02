@@ -1,8 +1,6 @@
 ---
 name: cookie-policy-writer
-description: |
-  Write cookie policies with consent.
-  TRIGGERS - Use when user needs help with cookie-policy-writer related tasks.
+description: Write cookie policies with consent. TRIGGERS - Use when user needs help with cookie-policy-writer related tasks.
 category: Legal
 version: 1.0
 ---

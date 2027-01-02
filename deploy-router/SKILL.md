@@ -1,5 +1,5 @@
 ---
-name: Deploy Router
+name: deploy-router
 description: Routes deploy requests and environment-specific handoffs.
 ---
 

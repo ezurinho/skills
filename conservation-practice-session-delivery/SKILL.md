@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for landowners, visitors and conservation charities in nature reserves and countryside sites.
-  TRIGGERS - Use when a conservation officer needs a session delivery guide for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Prepare for and deliver a professional session or appointment for landowners, visitors and conservation charities in nature reserves and countryside sites. TRIGGERS - Use when a conservation officer needs a session delivery guide for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

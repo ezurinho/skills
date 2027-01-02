@@ -1,8 +1,6 @@
 ---
 name: defi-lending-protocol
-description: |
-  Design DeFi lending protocols.
-  TRIGGERS - Use when user needs help with defi-lending-protocol related tasks.
+description: Design DeFi lending protocols. TRIGGERS - Use when user needs help with defi-lending-protocol related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

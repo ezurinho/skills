@@ -1,8 +1,6 @@
 ---
 name: customer-service-script
-description: |
-  Write customer service scripts for common scenarios.
-  TRIGGERS - Use when user needs help with customer-service-script related tasks.
+description: Write customer service scripts for common scenarios. TRIGGERS - Use when user needs help with customer-service-script related tasks.
 category: Ecommerce
 version: 1.0
 ---

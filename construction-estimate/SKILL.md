@@ -1,8 +1,6 @@
 ---
 name: construction-estimate
-description: |
-  Create construction cost estimates with labor, materials, and markup.
-  TRIGGERS - Use when user needs help with construction-estimate related tasks.
+description: Create construction cost estimates with labor, materials, and markup. TRIGGERS - Use when user needs help with construction-estimate related tasks.
 category: Construction
 version: 1.0
 ---

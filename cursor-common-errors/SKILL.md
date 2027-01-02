@@ -1,14 +1,9 @@
 ---
 name: cursor-common-errors
-description: 'Troubleshoot common Cursor IDE errors: authentication, completion, indexing,
-  API, and performance
+description: "'Troubleshoot common Cursor IDE errors: authentication, completion, indexing, API, and performance issues. Triggers on \"cursor error\", \"cursor not working\", \"cursor issue\", \"cursor problem\", \"fix cursor\", \"cursor crash\". '"
 
-  issues. Triggers on "cursor error", "cursor not working", "cursor issue", "cursor
-  problem",
 
-  "fix cursor", "cursor crash".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

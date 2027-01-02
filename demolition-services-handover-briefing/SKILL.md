@@ -1,8 +1,6 @@
 ---
 name: demolition-services-handover-briefing
-description: |
-  Hand over developers, councils and property owners or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a demolition contractor needs a handover briefing for developers, councils and property owners in demolition sites.
+description: Hand over developers, councils and property owners or active work to another professional without losing critical detail. TRIGGERS - Use when a demolition contractor needs a handover briefing for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

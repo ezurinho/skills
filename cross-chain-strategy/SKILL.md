@@ -1,8 +1,6 @@
 ---
 name: cross-chain-strategy
-description: |
-  Design cross-chain strategies.
-  TRIGGERS - Use when user needs help with cross-chain-strategy related tasks.
+description: Design cross-chain strategies. TRIGGERS - Use when user needs help with cross-chain-strategy related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

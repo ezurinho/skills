@@ -1,8 +1,6 @@
 ---
 name: dementia-care-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a dementia care specialist.
-  TRIGGERS - Use when a dementia care specialist needs a cost estimates & quotes for people living with dementia and their families in care homes, hospitals and homes.
+description: Build transparent, defensible cost estimates and quotes as a dementia care specialist. TRIGGERS - Use when a dementia care specialist needs a cost estimates & quotes for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: copilot-studio
-description: "Microsoft Copilot Studio agent building. Use when: creating Copilot agents,
-  multi-agent orchestration, autonomous agents, MCP integration, knowledge sources,
-  generative actions, Agent API for Power Pages, ALM for agents, testing agents."
+description: "\"Microsoft Copilot Studio agent building. Use when: creating Copilot agents, multi-agent orchestration, autonomous agents, MCP integration, knowledge sources, generative actions, Agent API for Power Pages, ALM for agents, testing agents.\""
 ---
 
 # Skill: Microsoft Copilot Studio

@@ -1,8 +1,6 @@
 ---
 name: demand-gen-scorecard
-description: |
-  Design demand gen scorecards.
-  TRIGGERS - Use when user needs help with demand-gen-scorecard related tasks.
+description: Design demand gen scorecards. TRIGGERS - Use when user needs help with demand-gen-scorecard related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

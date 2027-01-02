@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-risk-assessment
-description: |
-  Identify, score and control the risks in work for critically ill patients and their families in an intensive care unit.
-  TRIGGERS - Use when a critical care nurse needs a risk assessment for critically ill patients and their families in an intensive care unit.
+description: Identify, score and control the risks in work for critically ill patients and their families in an intensive care unit. TRIGGERS - Use when a critical care nurse needs a risk assessment for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

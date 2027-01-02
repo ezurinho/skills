@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-client-explanation
-description: |
-  Explain complex site manager matters to clients, contractors and construction teams in plain, honest language.
-  TRIGGERS - Use when a site manager needs a client explanation & communication guide for clients, contractors and construction teams in construction sites.
+description: Explain complex site manager matters to clients, contractors and construction teams in plain, honest language. TRIGGERS - Use when a site manager needs a client explanation & communication guide for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

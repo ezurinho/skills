@@ -1,5 +1,5 @@
 ---
-name: SEC-053-cspm-rule-designer
+name: cspm-rule-designer
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

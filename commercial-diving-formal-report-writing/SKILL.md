@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-formal-report-writing
-description: |
-  Write formal reports as a commercial diver that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a commercial diver needs a formal report writing for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Write formal reports as a commercial diver that stand up to scrutiny from any reader. TRIGGERS - Use when a commercial diver needs a formal report writing for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

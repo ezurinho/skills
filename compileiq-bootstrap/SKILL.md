@@ -1,13 +1,6 @@
 ---
 name: compileiq-bootstrap
-description: >
-  Use when starting a fresh CompileIQ project, hitting a hang on the first evaluation, or before
-  running any other compileiq-* skill. Verifies CUDA 13.3+, ptxas, GPU access,
-  that `from compileiq.ciq import Search` and friends resolve, and that
-  `PtxasSearchSpace().retrieve()` returns a real path. Documents the env vars
-  that control timeouts, caching, and search-space mirroring. Triggers on
-  "set up compileiq", "compileiq doesn't work", "first eval hangs", "where do
-  search spaces come from", "air-gapped compileiq".
+description: Use when starting a fresh CompileIQ project, hitting a hang on the first evaluation, or before running any other compileiq-* skill. Verifies CUDA 13.3+, ptxas, GPU access, that `from compileiq.ciq import Search` and friends resolve, and that `PtxasSearchSpace().retrieve()` returns a real path. Documents the env vars that control timeouts, caching, and search-space mirroring. Triggers on "set up compileiq", "compileiq doesn't work", "first eval hangs", "where do search spaces come from", "air-gapped compileiq".
 when_to_use: |
   - First time a user opens a CompileIQ project.
   - Search() hangs on its first evaluation (almost always a non-BLAS cause now).

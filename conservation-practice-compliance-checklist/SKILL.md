@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-compliance-checklist
-description: |
-  Check work in nature reserves and countryside sites against the laws, standards and codes that govern a conservation officer.
-  TRIGGERS - Use when a conservation officer needs a compliance & standards checklist for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Check work in nature reserves and countryside sites against the laws, standards and codes that govern a conservation officer. TRIGGERS - Use when a conservation officer needs a compliance & standards checklist for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

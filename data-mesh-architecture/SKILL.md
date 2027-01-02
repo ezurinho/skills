@@ -1,8 +1,6 @@
 ---
 name: data-mesh-architecture
-description: |
-  Design data mesh architectures with domains.
-  TRIGGERS - Use when user needs help with data-mesh-architecture related tasks.
+description: Design data mesh architectures with domains. TRIGGERS - Use when user needs help with data-mesh-architecture related tasks.
 category: Data & Analytics
 version: 1.0
 ---

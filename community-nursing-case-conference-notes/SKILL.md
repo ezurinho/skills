@@ -1,8 +1,6 @@
 ---
 name: community-nursing-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a community nurse needs a case conference & meeting notes for patients receiving care in their own homes in patients' homes and community clinics.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a community nurse needs a case conference & meeting notes for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

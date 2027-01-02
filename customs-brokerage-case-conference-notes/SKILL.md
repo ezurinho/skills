@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a customs broker needs a case conference & meeting notes for importers and exporters in customs offices and freight operations.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a customs broker needs a case conference & meeting notes for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

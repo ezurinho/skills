@@ -1,5 +1,5 @@
 ---
-name: daily_devotion
+name: daily-devotion
 description: Creates personalized daily devotions with verse of the day, pastoral message, structured prayer, and time-aware greetings
 version: 1.1.0
 author: Eric Kariuki

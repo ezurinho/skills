@@ -1,5 +1,5 @@
 ---
-name: deep-tech-research
+name: deep-tech-research-source
 description: Produce an exhaustive, build-grade research dossier on any computing technology — spec, internals, wire format, APIs, test surface, security, failure modes — with every claim tagged VERIFIED / UNVERIFIED / UNKNOWN so gaps stay visible instead of being smoothed into confident prose. Use whenever someone wants deep, complete, thorough, or in-depth research on a technology, protocol, language, file format, library, framework, or runtime, or wants to understand one well enough to BUILD with it, parse it, reverse-engineer it, or test it. Covers requests like "everything about X", "technical deep dive on X", "I need a reference for X", "how does X actually work internally", or "I'm writing a client/parser/plugin for X and need the whole surface". Also use when someone reports that earlier research missed something and wants the coverage checklist permanently updated. Trigger even when the word "research" never appears — "I need to know everything about gRPC before I write a client" is exactly this skill.
 ---
 

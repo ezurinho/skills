@@ -1,11 +1,6 @@
 ---
 name: compliance-iso27001
-description: >-
-  Prepare ISO/IEC 27001 information security management system readiness
-  reviews, risk treatment plans, Statements of Applicability, internal audit
-  packets and certificate scope checks. Use for Annex A selection, amendments,
-  supplier interfaces and recertification preparation. Do not use for issuing
-  certificates, SOC examinations or configuring technical safeguards.
+description: Prepare ISO/IEC 27001 information security management system readiness reviews, risk treatment plans, Statements of Applicability, internal audit packets and certificate scope checks. Use for Annex A selection, amendments, supplier interfaces and recertification preparation. Do not use for issuing certificates, SOC examinations or configuring technical safeguards.
 license: MIT
 ---
 

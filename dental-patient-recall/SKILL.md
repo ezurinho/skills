@@ -1,8 +1,6 @@
 ---
 name: dental-patient-recall
-description: |
-  Design patient recall systems for dental practices.
-  TRIGGERS - Use when user needs help with dental-patient-recall related tasks.
+description: Design patient recall systems for dental practices. TRIGGERS - Use when user needs help with dental-patient-recall related tasks.
 category: Dental
 version: 1.0
 ---

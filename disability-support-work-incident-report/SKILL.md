@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-incident-report
-description: |
-  Respond to, record and learn from incidents involving people with disabilities and their families in homes, day services and community settings.
-  TRIGGERS - Use when a disability support worker needs a incident reporting & response for people with disabilities and their families in homes, day services and community settings.
+description: Respond to, record and learn from incidents involving people with disabilities and their families in homes, day services and community settings. TRIGGERS - Use when a disability support worker needs a incident reporting & response for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

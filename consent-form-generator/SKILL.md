@@ -1,5 +1,5 @@
 ---
-name: HEA-013-consent-form-generator
+name: consent-form-generator
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

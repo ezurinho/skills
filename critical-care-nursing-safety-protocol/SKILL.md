@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-safety-protocol
-description: |
-  Work safely in an intensive care unit: a practical safety protocol for a critical care nurse and critically ill patients and their families.
-  TRIGGERS - Use when a critical care nurse needs a safety protocol for critically ill patients and their families in an intensive care unit.
+description: "Work safely in an intensive care unit: a practical safety protocol for a critical care nurse and critically ill patients and their families. TRIGGERS - Use when a critical care nurse needs a safety protocol for critically ill patients and their families in an intensive care unit."
 category: Critical Care Nursing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: content-cluster-strategy
-description: |
-  Design topic cluster strategies for authority.
-  TRIGGERS - Use when user needs help with content-cluster-strategy related tasks.
+description: Design topic cluster strategies for authority. TRIGGERS - Use when user needs help with content-cluster-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: content-performance-review
-description: |
-  Design content performance reviews.
-  TRIGGERS - Use when user needs help with content-performance-review related tasks.
+description: Design content performance reviews. TRIGGERS - Use when user needs help with content-performance-review related tasks.
 category: Content Creation
 version: 1.0
 ---

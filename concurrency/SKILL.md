@@ -1,5 +1,5 @@
 ---
-name: swift-concurrency-updates
+name: concurrency
 description: Swift 6.2 concurrency updates including default MainActor inference, @concurrent for background work, isolated conformances, and approachable concurrency migration. Use when adopting Swift 6.2 concurrency features or fixing data-race errors.
 allowed-tools: [Read, Glob, Grep]
 last_verified: 2026-07-16

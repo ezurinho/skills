@@ -1,8 +1,6 @@
 ---
 name: detailing-checklist
-description: |
-  Create vehicle detailing checklists with standards.
-  TRIGGERS - Use when user needs help with detailing-checklist related tasks.
+description: Create vehicle detailing checklists with standards. TRIGGERS - Use when user needs help with detailing-checklist related tasks.
 category: Automotive
 version: 1.0
 ---

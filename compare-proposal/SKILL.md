@@ -1,7 +1,6 @@
 ---
 name: compare-proposal
-description: >
-  Compare a user's grant application against a successful reference application and deliver a structured, actionable improvement report. Use this skill whenever the user provides two grant proposals for comparison, asks how to improve their grant application using a successful example as reference, mentions phrases like "compare my proposal", "review against a winning grant", "how does my application stack up", "make my grant more competitive", or uploads grant documents for feedback. Trigger even if the user only says something like "here's my grant and a successful one — what should I change?" Always use this skill when both a user's proposal and a reference/successful proposal are present in the conversation.
+description: Compare a user's grant application against a successful reference application and deliver a structured, actionable improvement report. Use this skill whenever the user provides two grant proposals for comparison, asks how to improve their grant application using a successful example as reference, mentions phrases like "compare my proposal", "review against a winning grant", "how does my application stack up", "make my grant more competitive", or uploads grant documents for feedback. Trigger even if the user only says something like "here's my grant and a successful one — what should I change?" Always use this skill when both a user's proposal and a reference/successful proposal are present in the conversation.
 ---
 
 # Grant Proposal Comparison Skill

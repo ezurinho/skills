@@ -1,14 +1,9 @@
 ---
 name: cursor-multi-repo
-description: 'Work with multiple repositories in Cursor: multi-root workspaces, monorepo
-  patterns, selective indexing,
+description: "'Work with multiple repositories in Cursor: multi-root workspaces, monorepo patterns, selective indexing, and cross-project context. Triggers on \"cursor multi repo\", \"cursor multiple projects\", \"cursor monorepo\", \"cursor workspace\", \"multi-root workspace\". '"
 
-  and cross-project context. Triggers on "cursor multi repo", "cursor multiple projects",
-  "cursor monorepo",
 
-  "cursor workspace", "multi-root workspace".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

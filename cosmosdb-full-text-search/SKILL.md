@@ -1,15 +1,6 @@
 ---
 name: cosmosdb-full-text-search
-description: >
-  Azure Cosmos DB full-text search best practices: enabling the capability flag,
-  defining fullTextPolicy, configuring fullTextIndexes, keyword matching with
-  FullTextContains functions, BM25 relevance ranking, and hybrid queries.
-  USE FOR: Cosmos DB full-text search, FTS, EnableNoSQLFullTextSearch,
-  fullTextPolicy, fullTextIndexes, FullTextContains, FullTextContainsAll,
-  FullTextContainsAny, FullTextScore, BM25 ranking, RANK, hybrid queries,
-  keyword search, inverted index, language-aware tokenization.
-  DO NOT USE FOR: vector search (use cosmosdb-vector-search),
-  regular query optimization (use cosmosdb-query-optimization).
+description: "Azure Cosmos DB full-text search best practices: enabling the capability flag, defining fullTextPolicy, configuring fullTextIndexes, keyword matching with FullTextContains functions, BM25 relevance ranking, and hybrid queries. USE FOR: Cosmos DB full-text search, FTS, EnableNoSQLFullTextSearch, fullTextPolicy, fullTextIndexes, FullTextContains, FullTextContainsAll, FullTextContainsAny, FullTextScore, BM25 ranking, RANK, hybrid queries, keyword search, inverted index, language-aware tokenization. DO NOT USE FOR: vector search (use cosmosdb-vector-search), regular query optimization (use cosmosdb-query-optimization)."
 ---
 
 # Azure Cosmos DB Full-Text Search

@@ -1,8 +1,6 @@
 ---
 name: crane-operations-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a crane operator.
-  TRIGGERS - Use when a crane operator needs a metrics & outcomes review for construction and industrial clients in construction and industrial sites.
+description: Track, interpret and act on the outcome metrics that matter for a crane operator. TRIGGERS - Use when a crane operator needs a metrics & outcomes review for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

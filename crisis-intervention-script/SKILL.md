@@ -1,5 +1,5 @@
 ---
-name: HEA-063-crisis-intervention-script
+name: crisis-intervention-script
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

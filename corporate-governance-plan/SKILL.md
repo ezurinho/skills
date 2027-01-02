@@ -1,8 +1,6 @@
 ---
 name: corporate-governance-plan
-description: |
-  Design corporate governance.
-  TRIGGERS - Use when user needs help with corporate-governance-plan related tasks.
+description: Design corporate governance. TRIGGERS - Use when user needs help with corporate-governance-plan related tasks.
 category: Legal
 version: 1.0
 ---

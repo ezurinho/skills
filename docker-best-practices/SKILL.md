@@ -1,8 +1,6 @@
 ---
 name: docker-best-practices
-description: |
-  Design Docker best practices guides.
-  TRIGGERS - Use when user needs help with docker-best-practices related tasks.
+description: Design Docker best practices guides. TRIGGERS - Use when user needs help with docker-best-practices related tasks.
 category: DevOps
 version: 1.0
 ---

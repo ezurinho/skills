@@ -1,8 +1,6 @@
 ---
 name: communication-charter
-description: |
-  Create communication charters with channels and norms.
-  TRIGGERS - Use when user needs help with communication-charter related tasks.
+description: Create communication charters with channels and norms. TRIGGERS - Use when user needs help with communication-charter related tasks.
 category: HR & People
 version: 1.0
 ---

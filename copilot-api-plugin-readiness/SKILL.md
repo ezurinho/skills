@@ -1,15 +1,6 @@
 ---
 name: copilot-api-plugin-readiness
-description: >-
-  Use this skill when someone is turning a REST API into an action for a
-  Microsoft 365 Copilot declarative agent (an API plugin), is reviewing an
-  OpenAPI description or an API plugin manifest before provisioning, or is
-  debugging why an API plugin function is never called, fails to authenticate,
-  or renders badly. Trigger on requests like "will this OpenAPI work as a
-  Copilot plugin", "review my API plugin before I provision it", "why does my
-  declarative agent not call this endpoint", or a pasted OpenAPI file or
-  ai-plugin.json. Do NOT trigger for Copilot Studio REST API tools, custom
-  connectors, or MCP plugins, which have different constraint sets.
+description: Use this skill when someone is turning a REST API into an action for a Microsoft 365 Copilot declarative agent (an API plugin), is reviewing an OpenAPI description or an API plugin manifest before provisioning, or is debugging why an API plugin function is never called, fails to authenticate, or renders badly. Trigger on requests like "will this OpenAPI work as a Copilot plugin", "review my API plugin before I provision it", "why does my declarative agent not call this endpoint", or a pasted OpenAPI file or ai-plugin.json. Do NOT trigger for Copilot Studio REST API tools, custom connectors, or MCP plugins, which have different constraint sets.
 ---
 
 Review an OpenAPI description, and the API plugin manifest when there is one,

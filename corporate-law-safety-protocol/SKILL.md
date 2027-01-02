@@ -1,8 +1,6 @@
 ---
 name: corporate-law-safety-protocol
-description: |
-  Work safely in a commercial law firm: a practical safety protocol for a corporate solicitor and companies, directors and investors.
-  TRIGGERS - Use when a corporate solicitor needs a safety protocol for companies, directors and investors in a commercial law firm.
+description: "Work safely in a commercial law firm: a practical safety protocol for a corporate solicitor and companies, directors and investors. TRIGGERS - Use when a corporate solicitor needs a safety protocol for companies, directors and investors in a commercial law firm."
 category: Corporate Law
 license: MIT
 version: 1.0

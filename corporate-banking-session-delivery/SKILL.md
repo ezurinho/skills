@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for companies and institutions in bank offices and client sites.
-  TRIGGERS - Use when a corporate relationship manager needs a session delivery guide for companies and institutions in bank offices and client sites.
+description: Prepare for and deliver a professional session or appointment for companies and institutions in bank offices and client sites. TRIGGERS - Use when a corporate relationship manager needs a session delivery guide for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: seo-02-core-updates
+name: core-updates
 description: Core updates and volatility (SEO). Use when the request involves: core update, algorithm update, ranking drop, helpful content. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

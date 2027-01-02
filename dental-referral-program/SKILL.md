@@ -1,8 +1,6 @@
 ---
 name: dental-referral-program
-description: |
-  Design referral programs for dental practices.
-  TRIGGERS - Use when user needs help with dental-referral-program related tasks.
+description: Design referral programs for dental practices. TRIGGERS - Use when user needs help with dental-referral-program related tasks.
 category: Dental
 version: 1.0
 ---

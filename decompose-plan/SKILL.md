@@ -1,9 +1,6 @@
 ---
 name: decompose-plan
-description: >-
-  Use when user wants to break down a PRD, GitHub issue, or design into an
-  implementation plan. Mentions "tracer bullets", "vertical slices", or has a
-  spec that needs decomposition before coding starts.
+description: Use when user wants to break down a PRD, GitHub issue, or design into an implementation plan. Mentions "tracer bullets", "vertical slices", or has a spec that needs decomposition before coding starts.
 ---
 
 # Decompose into Plan

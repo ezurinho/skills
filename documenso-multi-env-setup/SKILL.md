@@ -1,16 +1,11 @@
 ---
 name: documenso-multi-env-setup
-description: 'Configure Documenso across multiple environments (dev, staging, production).
+description: "'Configure Documenso across multiple environments (dev, staging, production). Use when setting up environment-specific configurations, managing API keys, or implementing environment promotion workflows. Trigger with phrases like \"documenso environments\", \"documenso staging\", \"documenso dev setup\", \"multi-environment documenso\". '"
 
-  Use when setting up environment-specific configurations, managing API keys,
 
-  or implementing environment promotion workflows.
 
-  Trigger with phrases like "documenso environments", "documenso staging",
 
-  "documenso dev setup", "multi-environment documenso".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.15.0
 license: MIT

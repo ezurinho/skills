@@ -1,8 +1,6 @@
 ---
 name: constituent-communication
-description: |
-  Design constituent communication strategies.
-  TRIGGERS - Use when user needs help with constituent-communication related tasks.
+description: Design constituent communication strategies. TRIGGERS - Use when user needs help with constituent-communication related tasks.
 category: Government
 version: 1.0
 ---

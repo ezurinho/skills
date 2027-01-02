@@ -1,8 +1,6 @@
 ---
 name: disaster-recovery-ops
-description: |
-  Design disaster recovery plans for operations.
-  TRIGGERS - Use when user needs help with disaster-recovery-ops related tasks.
+description: Design disaster recovery plans for operations. TRIGGERS - Use when user needs help with disaster-recovery-ops related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: cross-docking-plan
-description: |
-  Design cross-docking operations for efficiency.
-  TRIGGERS - Use when user needs help with cross-docking-plan related tasks.
+description: Design cross-docking operations for efficiency. TRIGGERS - Use when user needs help with cross-docking-plan related tasks.
 category: Transportation
 version: 1.0
 ---

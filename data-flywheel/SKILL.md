@@ -1,7 +1,6 @@
 ---
 name: data-flywheel
-description: |
-  应用从 AI for Everyone 蒸馏出的「数据飞轮 — AI产品自我强化的增长引擎」方法论。Use when the user needs practical guidance, diagnosis, workflow design, decision support, or an action plan related to data-flywheel.
+description: 应用从 AI for Everyone 蒸馏出的「数据飞轮 — AI产品自我强化的增长引擎」方法论。Use when the user needs practical guidance, diagnosis, workflow design, decision support, or an action plan related to data-flywheel.
 ---
 
 ## Source Metadata

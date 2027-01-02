@@ -1,11 +1,6 @@
 ---
 name: db-schema-docs
-description: >-
-  Document the database schema and data model of .NET projects using EF Core:
-  entities, relationships, keys, indexes, Mermaid ER diagrams, and migration
-  history. Use whenever the user asks to document the database, data model,
-  entities, tables, or schema, or mentions "ER diagram", "schemat bazy",
-  "model danych", "encje", "migracje", "database schema", "DbContext".
+description: "Document the database schema and data model of .NET projects using EF Core: entities, relationships, keys, indexes, Mermaid ER diagrams, and migration history. Use whenever the user asks to document the database, data model, entities, tables, or schema, or mentions \"ER diagram\", \"schemat bazy\", \"model danych\", \"encje\", \"migracje\", \"database schema\", \"DbContext\"."
 ---
 
 # Database Schema Documentation Generator

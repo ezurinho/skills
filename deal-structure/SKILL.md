@@ -1,8 +1,6 @@
 ---
 name: deal-structure
-description: |
-  Design deal structures with terms and conditions.
-  TRIGGERS - Use when user needs help with deal-structure related tasks.
+description: Design deal structures with terms and conditions. TRIGGERS - Use when user needs help with deal-structure related tasks.
 category: Consulting
 version: 1.0
 ---

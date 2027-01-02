@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-risk-assessment
-description: |
-  Identify, score and control the risks in work for people with disabilities and their families in homes, day services and community settings.
-  TRIGGERS - Use when a disability support worker needs a risk assessment for people with disabilities and their families in homes, day services and community settings.
+description: Identify, score and control the risks in work for people with disabilities and their families in homes, day services and community settings. TRIGGERS - Use when a disability support worker needs a risk assessment for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

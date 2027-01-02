@@ -1,5 +1,5 @@
 ---
-name: HEA-005-cpt-code-recommender
+name: cpt-code-recommender
 description: "Generated Transformative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

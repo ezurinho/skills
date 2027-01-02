@@ -1,18 +1,6 @@
 ---
 name: design-author
-description: >-
-  Author the design proposal for one feature from its brief. Reads
-  docs/design/<feature>/brief.md and the code it names, then writes
-  proposal-v1.md with numbered sections, facts labelled apart from assumptions,
-  concrete contracts, failure modes, alternatives, migration and tests, for a
-  different model to review. Writes no implementation code and never invents a
-  missing brief. Use when a feature folder under docs/design/ has or needs a
-  brief and the user asks to author the design, draft the proposal or start a
-  design cycle, such as "/design-author bulk-price-import" or "write the design
-  proposal for <feature>". Do NOT use for an open design interview with no
-  design folder (new-feature), to revise a proposal after a review
-  (design-reconcile), to review a proposal (design-review), or to write the code
-  (implementation-author).
+description: Author the design proposal for one feature from its brief. Reads docs/design/<feature>/brief.md and the code it names, then writes proposal-v1.md with numbered sections, facts labelled apart from assumptions, concrete contracts, failure modes, alternatives, migration and tests, for a different model to review. Writes no implementation code and never invents a missing brief. Use when a feature folder under docs/design/ has or needs a brief and the user asks to author the design, draft the proposal or start a design cycle, such as "/design-author bulk-price-import" or "write the design proposal for <feature>". Do NOT use for an open design interview with no design folder (new-feature), to revise a proposal after a review (design-reconcile), to review a proposal (design-review), or to write the code (implementation-author).
 ---
 # Design author
 

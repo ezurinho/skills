@@ -1,8 +1,6 @@
 ---
 name: corporate-law-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a corporate solicitor relies on.
-  TRIGGERS - Use when a corporate solicitor needs a tools & equipment checklist for companies, directors and investors in a commercial law firm.
+description: Select, check and maintain the tools and equipment a corporate solicitor relies on. TRIGGERS - Use when a corporate solicitor needs a tools & equipment checklist for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

@@ -1,14 +1,6 @@
 ---
 name: databricks-cluster-forensics
-description: |
-  Diagnose broken or unexplained Databricks compute — slow cold starts, failed
-  cluster launches, Photon paying its premium without the speedup, DBR-upgrade
-  landmines, and spot-interruption shuffle aborts — by correlating a cluster's
-  live event stream across API surfaces. Use when a Databricks cluster won't
-  start, died mid-run, is randomly slow to start, when planning a Databricks
-  Runtime upgrade, or when a job keeps failing on spot loss. Trigger with
-  "databricks cluster won't start", "cluster failed", "why is my cluster slow",
-  "NPIP_TUNNEL_SETUP_FAILURE", "databricks runtime upgrade", "photon not helping".
+description: Diagnose broken or unexplained Databricks compute — slow cold starts, failed cluster launches, Photon paying its premium without the speedup, DBR-upgrade landmines, and spot-interruption shuffle aborts — by correlating a cluster's live event stream across API surfaces. Use when a Databricks cluster won't start, died mid-run, is randomly slow to start, when planning a Databricks Runtime upgrade, or when a job keeps failing on spot loss. Trigger with "databricks cluster won't start", "cluster failed", "why is my cluster slow", "NPIP_TUNNEL_SETUP_FAILURE", "databricks runtime upgrade", "photon not helping".
 allowed-tools: Read, Write, Edit, Bash(databricks:*), Bash(jq:*), Bash(python3:*), Bash(bash:*), Glob, mcp__databricks-workspace-mcp__clusters_get, mcp__databricks-workspace-mcp__clusters_events, mcp__databricks-workspace-mcp__clusters_list
 version: 2.29.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

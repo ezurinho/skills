@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-compliance-checklist
-description: |
-  Check work in cockpits and flight operations against the laws, standards and codes that govern a commercial pilot.
-  TRIGGERS - Use when a commercial pilot needs a compliance & standards checklist for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Check work in cockpits and flight operations against the laws, standards and codes that govern a commercial pilot. TRIGGERS - Use when a commercial pilot needs a compliance & standards checklist for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

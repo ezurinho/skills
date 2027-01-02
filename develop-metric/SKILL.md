@@ -1,11 +1,6 @@
 ---
 name: develop-metric
-description: |-
-  指标开发：为没有技术实现的业务指标找来源表 → 定口径 SQL → 建计算任务产出结果表 → 登记自定义指标 → 回流关联。
-  触发场景：指标开发 / 找不到可用的技术指标 / 给业务指标做技术落地 / 找来源表算指标 / 新建自定义指标。
-  流程：list-catalog-assets 先找现成结果表 → list-tables 找来源表 → get-table-columns 校验字段 → 产出任务草案交 update-batch-task / submit-batch-task → 【控制台人工登记自定义指标】→ 核验注册 → 交回 manage-biz-metric 关联。
-  关键限制：创建自定义指标（CUSTOM_INDEX）与资产上架无 OpenAPI，必须输出控制台指引并暂停等人工；get-table-columns 走 --catalog 项目英文名，不认 --project-id；list-tables 必带 --cli-query 收窄输出。
-  触发词：指标开发、自定义指标、CUSTOM_INDEX、找来源表、汇总表、指标计算任务、develop metric。
+description: 指标开发：为没有技术实现的业务指标找来源表 → 定口径 SQL → 建计算任务产出结果表 → 登记自定义指标 → 回流关联。 触发场景：指标开发 / 找不到可用的技术指标 / 给业务指标做技术落地 / 找来源表算指标 / 新建自定义指标。 流程：list-catalog-assets 先找现成结果表 → list-tables 找来源表 → get-table-columns 校验字段 → 产出任务草案交 update-batch-task / submit-batch-task → 【控制台人工登记自定义指标】→ 核验注册 → 交回 manage-biz-metric 关联。 关键限制：创建自定义指标（CUSTOM_INDEX）与资产上架无 OpenAPI，必须输出控制台指引并暂停等人工；get-table-columns 走 --catalog 项目英文名，不认 --project-id；list-tables 必带 --cli-query 收窄输出。 触发词：指标开发、自定义指标、CUSTOM_INDEX、找来源表、汇总表、指标计算任务、develop metric。
 ---
 
 # 指标开发 Skill（找来源表 · 建计算任务 · 登记技术指标）

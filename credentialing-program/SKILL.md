@@ -1,8 +1,6 @@
 ---
 name: credentialing-program
-description: |
-  Design credentialing and micro-credentialing programs.
-  TRIGGERS - Use when user needs help with credentialing-program related tasks.
+description: Design credentialing and micro-credentialing programs. TRIGGERS - Use when user needs help with credentialing-program related tasks.
 category: Education
 version: 1.0
 ---

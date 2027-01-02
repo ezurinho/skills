@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-new-client-onboarding
-description: |
-  Onboard clients, contractors and construction teams smoothly into a site manager's service in construction sites.
-  TRIGGERS - Use when a site manager needs a new client onboarding pack for clients, contractors and construction teams in construction sites.
+description: Onboard clients, contractors and construction teams smoothly into a site manager's service in construction sites. TRIGGERS - Use when a site manager needs a new client onboarding pack for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

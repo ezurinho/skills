@@ -1,11 +1,6 @@
 ---
 name: data-analysis-discipline
-description: >-
-  Analytical judgment SSOT — load before analyzing CSVs, exports, funnels, or
-  diagnosing spikes/drops ("分析数据/排查异常/复盘数据"). Enforces North-Star anchoring,
-  raw archival, full baselines, right-censoring/scale controls, unknown-aware
-  rates, and primary-source checks. Not for charts (data-visualization-discipline),
-  HTML reports (report-with-html), or growth audits (product-growth).
+description: Analytical judgment SSOT — load before analyzing CSVs, exports, funnels, or diagnosing spikes/drops ("分析数据/排查异常/复盘数据"). Enforces North-Star anchoring, raw archival, full baselines, right-censoring/scale controls, unknown-aware rates, and primary-source checks. Not for charts (data-visualization-discipline), HTML reports (report-with-html), or growth audits (product-growth).
 ---
 
 # Data Analysis Discipline

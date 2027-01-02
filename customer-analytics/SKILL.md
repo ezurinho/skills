@@ -2,7 +2,7 @@
 name: customer-analytics
 description: "Analyze customer behavior with RFM scoring, purchase frequency tracking, churn prediction, and cohort analysis to improve retention strategy"
 category: data-analytics
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [customer-analytics, rfm, churn-prediction, purchase-frequency, cohort, retention, customer-data, segmentation]

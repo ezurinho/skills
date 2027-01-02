@@ -1,8 +1,6 @@
 ---
 name: counselling-services-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a counsellor and psychotherapist.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a metrics & outcomes review for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Track, interpret and act on the outcome metrics that matter for a counsellor and psychotherapist. TRIGGERS - Use when a counsellor and psychotherapist needs a metrics & outcomes review for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

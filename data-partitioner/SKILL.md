@@ -1,15 +1,9 @@
 ---
 name: data-partitioner
-description: 'Process data partitioner operations. Auto-activating skill for Data
-  Pipelines.
+description: "'Process data partitioner operations. Auto-activating skill for Data Pipelines. Triggers on: data partitioner, data partitioner Part of the Data Pipelines skill category. Use when working with data partitioner functionality. Trigger with phrases like \"data partitioner\", \"data partitioner\", \"data\". '"
 
-  Triggers on: data partitioner, data partitioner
 
-  Part of the Data Pipelines skill category. Use when working with data partitioner
-  functionality. Trigger with phrases like "data partitioner", "data partitioner",
-  "data".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

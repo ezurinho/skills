@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a commercial leasing agent.
-  TRIGGERS - Use when a commercial leasing agent needs a metrics & outcomes review for landlords, tenants and investors in commercial properties and agency offices.
+description: Track, interpret and act on the outcome metrics that matter for a commercial leasing agent. TRIGGERS - Use when a commercial leasing agent needs a metrics & outcomes review for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

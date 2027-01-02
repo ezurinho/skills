@@ -1,8 +1,6 @@
 ---
 name: commercial-diving-emergency-procedure
-description: |
-  Respond to emergencies in underwater work sites and support vessels calmly, in role and in the right order.
-  TRIGGERS - Use when a commercial diver needs a emergency response procedure for offshore, construction and salvage clients in underwater work sites and support vessels.
+description: Respond to emergencies in underwater work sites and support vessels calmly, in role and in the right order. TRIGGERS - Use when a commercial diver needs a emergency response procedure for offshore, construction and salvage clients in underwater work sites and support vessels.
 category: Commercial Diving
 license: MIT
 version: 1.0

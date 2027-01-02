@@ -1,8 +1,6 @@
 ---
 name: construction-site-management-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for clients, contractors and construction teams are checked and sustained.
-  TRIGGERS - Use when a site manager needs a follow-up & maintenance schedule for clients, contractors and construction teams in construction sites.
+description: Plan follow-up and maintenance so gains for clients, contractors and construction teams are checked and sustained. TRIGGERS - Use when a site manager needs a follow-up & maintenance schedule for clients, contractors and construction teams in construction sites.
 category: Construction Site Management
 license: MIT
 version: 1.0

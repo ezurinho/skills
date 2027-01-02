@@ -1,15 +1,6 @@
 ---
 name: dhanhq
-description: >
-  Use when the user mentions DhanHQ, Dhan API, or wants to trade on
-  Indian exchanges (NSE, BSE, MCX). Triggers for: place, modify, or
-  cancel stock/F&O/commodity orders on Dhan; fetch portfolio holdings
-  or positions; get live or historical market data; access option
-  chains with Greeks; check fund limits or margin; build any trading
-  automation for Indian markets; resolve NSE/BSE instrument IDs;
-  stream live WebSocket market feeds or order updates. Also trigger
-  for general questions about programmatic trading on Indian exchanges
-  if Dhan is the user's broker.
+description: "Use when the user mentions DhanHQ, Dhan API, or wants to trade on Indian exchanges (NSE, BSE, MCX). Triggers for: place, modify, or cancel stock/F&O/commodity orders on Dhan; fetch portfolio holdings or positions; get live or historical market data; access option chains with Greeks; check fund limits or margin; build any trading automation for Indian markets; resolve NSE/BSE instrument IDs; stream live WebSocket market feeds or order updates. Also trigger for general questions about programmatic trading on Indian exchanges if Dhan is the user's broker."
 compatibility: >
   Requires Python 3.8+ and the dhanhq package (pip install dhanhq).
   Order placement, modification, and cancellation require static IP

@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe commercial leasing agent practice.
-  TRIGGERS - Use when a commercial leasing agent needs a mentoring & training junior staff for landlords, tenants and investors in commercial properties and agency offices.
+description: Train and mentor junior colleagues toward competent, safe commercial leasing agent practice. TRIGGERS - Use when a commercial leasing agent needs a mentoring & training junior staff for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

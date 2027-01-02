@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe critical care nurse practice.
-  TRIGGERS - Use when a critical care nurse needs a mentoring & training junior staff for critically ill patients and their families in an intensive care unit.
+description: Train and mentor junior colleagues toward competent, safe critical care nurse practice. TRIGGERS - Use when a critical care nurse needs a mentoring & training junior staff for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

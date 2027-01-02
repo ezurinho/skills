@@ -1,17 +1,6 @@
 ---
 name: "cost-aware-selection-text-classification"
-description: |
-  Guides cost-aware model selection for text classification pipelines, applying multi-objective
-  trade-off analysis (F1 vs cost vs latency) to choose between fine-tuned encoders (BERT/RoBERTa/DistilBERT)
-  and LLM prompting (GPT-4o/Claude). Uses Pareto frontier analysis and a parameterized utility function
-  to recommend the right model for a given deployment regime.
-  Trigger phrases:
-  - "Which model should I use for text classification?"
-  - "Is GPT-4o overkill for my classification task?"
-  - "Help me pick a cost-effective NLP model"
-  - "Compare BERT vs LLM for classification cost"
-  - "Optimize my text classification pipeline for production"
-  - "Build a cost-aware NLP system"
+description: "Guides cost-aware model selection for text classification pipelines, applying multi-objective trade-off analysis (F1 vs cost vs latency) to choose between fine-tuned encoders (BERT/RoBERTa/DistilBERT) and LLM prompting (GPT-4o/Claude). Uses Pareto frontier analysis and a parameterized utility function to recommend the right model for a given deployment regime. Trigger phrases: - \"Which model should I use for text classification?\" - \"Is GPT-4o overkill for my classification task?\" - \"Help me pick a cost-effective NLP model\" - \"Compare BERT vs LLM for classification cost\" - \"Optimize my text classification pipeline for production\" - \"Build a cost-aware NLP system\""
 ---
 
 # Cost-Aware Model Selection for Text Classification

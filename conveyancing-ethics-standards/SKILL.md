@@ -1,8 +1,6 @@
 ---
 name: conveyancing-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a conveyancer.
-  TRIGGERS - Use when a conveyancer needs a ethics & professional standards for home buyers, sellers and lenders in a conveyancing firm.
+description: Apply the ethical codes and professional standards that govern a conveyancer. TRIGGERS - Use when a conveyancer needs a ethics & professional standards for home buyers, sellers and lenders in a conveyancing firm.
 category: Conveyancing
 license: MIT
 version: 1.0

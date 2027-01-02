@@ -1,5 +1,5 @@
 ---
-name: dashtask
+name: dashtask-taskmanager-crm-dashboards-bots-humans
 version: "1.9.1"
 description: Manage tasks, CRM leads, contacts, and settings via the DashTask REST API
 homepage: https://dashtask.ai

@@ -1,8 +1,6 @@
 ---
 name: demolition-services-emergency-procedure
-description: |
-  Respond to emergencies in demolition sites calmly, in role and in the right order.
-  TRIGGERS - Use when a demolition contractor needs a emergency response procedure for developers, councils and property owners in demolition sites.
+description: Respond to emergencies in demolition sites calmly, in role and in the right order. TRIGGERS - Use when a demolition contractor needs a emergency response procedure for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

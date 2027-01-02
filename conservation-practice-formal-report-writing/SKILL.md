@@ -1,8 +1,6 @@
 ---
 name: conservation-practice-formal-report-writing
-description: |
-  Write formal reports as a conservation officer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a conservation officer needs a formal report writing for landowners, visitors and conservation charities in nature reserves and countryside sites.
+description: Write formal reports as a conservation officer that stand up to scrutiny from any reader. TRIGGERS - Use when a conservation officer needs a formal report writing for landowners, visitors and conservation charities in nature reserves and countryside sites.
 category: Conservation Practice
 license: MIT
 version: 1.0

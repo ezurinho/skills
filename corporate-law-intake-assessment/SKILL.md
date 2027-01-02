@@ -1,8 +1,6 @@
 ---
 name: corporate-law-intake-assessment
-description: |
-  Run a structured intake and initial assessment for companies, directors and investors in a commercial law firm.
-  TRIGGERS - Use when a corporate solicitor needs a intake & initial assessment for companies, directors and investors in a commercial law firm.
+description: Run a structured intake and initial assessment for companies, directors and investors in a commercial law firm. TRIGGERS - Use when a corporate solicitor needs a intake & initial assessment for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

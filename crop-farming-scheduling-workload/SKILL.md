@@ -1,8 +1,6 @@
 ---
 name: crop-farming-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a crop farmer and agronomist in farms and fields.
-  TRIGGERS - Use when a crop farmer and agronomist needs a scheduling & workload management for food companies, markets and land owners in farms and fields.
+description: Plan schedules, caseloads and turnaround times for a crop farmer and agronomist in farms and fields. TRIGGERS - Use when a crop farmer and agronomist needs a scheduling & workload management for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

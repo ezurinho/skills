@@ -1,5 +1,5 @@
 ---
-name: color-blocking
+name: design-it-color-blocking
 description: Web and App implementation guide for Color Blocking. Trigger when user wants large color sections, striking layout divisions, and Mondrian-style grids. 
 category: Creative & Media
 source: antigravity

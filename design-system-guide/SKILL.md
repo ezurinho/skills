@@ -1,8 +1,6 @@
 ---
 name: design-system-guide
-description: |
-  Design system documentation guides.
-  TRIGGERS - Use when user needs help with design-system-guide related tasks.
+description: Design system documentation guides. TRIGGERS - Use when user needs help with design-system-guide related tasks.
 category: UX Design
 version: 1.0
 ---

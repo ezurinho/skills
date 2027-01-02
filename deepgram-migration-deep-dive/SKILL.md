@@ -1,10 +1,6 @@
 ---
 name: deepgram-migration-deep-dive
-description: |
-  Build a staged move to Deepgram from AWS Transcribe, Google Speech-to-Text or Whisper, with
-  option mapping, parallel tests and gradual traffic shifting.
-  Use when replacing a transcription provider.
-  Trigger with "migrate to deepgram", "aws transcribe to deepgram", "replace whisper".
+description: Build a staged move to Deepgram from AWS Transcribe, Google Speech-to-Text or Whisper, with option mapping, parallel tests and gradual traffic shifting. Use when replacing a transcription provider. Trigger with "migrate to deepgram", "aws transcribe to deepgram", "replace whisper".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*)
 version: 1.14.0
 license: MIT

@@ -1,13 +1,6 @@
 ---
-name: godoctor
-description: >
-  Developer tooling and architectural safety rules for Go. Orchestrates
-  high-level Go toolchain and static analysis utilities (gofmt, goimports,
-  go vet, modernize, golangci-lint, deadcode), guards edits with compiler
-  rollback gates, eliminates blind spots via Selene mutation testing, and
-  enables fast test and coverage analytics with TestQuery SQLite queries.
-  Activate when writing or refactoring Go code, fixing compilation or test
-  failures, auditing test thoroughness, or enforcing idiomatic Go standards.
+name: danicat-godoctor
+description: Developer tooling and architectural safety rules for Go. Orchestrates high-level Go toolchain and static analysis utilities (gofmt, goimports, go vet, modernize, golangci-lint, deadcode), guards edits with compiler rollback gates, eliminates blind spots via Selene mutation testing, and enables fast test and coverage analytics with TestQuery SQLite queries. Activate when writing or refactoring Go code, fixing compilation or test failures, auditing test thoroughness, or enforcing idiomatic Go standards.
 license: Apache-2.0
 metadata:
   category: coding

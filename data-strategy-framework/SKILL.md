@@ -1,8 +1,6 @@
 ---
 name: data-strategy-framework
-description: |
-  Design organizational data strategies.
-  TRIGGERS - Use when user needs help with data-strategy-framework related tasks.
+description: Design organizational data strategies. TRIGGERS - Use when user needs help with data-strategy-framework related tasks.
 category: Data & Analytics
 version: 1.0
 ---

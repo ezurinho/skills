@@ -1,8 +1,6 @@
 ---
 name: concierge-program
-description: |
-  Design concierge service programs.
-  TRIGGERS - Use when user needs help with concierge-program related tasks.
+description: Design concierge service programs. TRIGGERS - Use when user needs help with concierge-program related tasks.
 category: Hospitality
 version: 1.0
 ---

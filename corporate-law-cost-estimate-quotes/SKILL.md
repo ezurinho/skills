@@ -1,8 +1,6 @@
 ---
 name: corporate-law-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a corporate solicitor.
-  TRIGGERS - Use when a corporate solicitor needs a cost estimates & quotes for companies, directors and investors in a commercial law firm.
+description: Build transparent, defensible cost estimates and quotes as a corporate solicitor. TRIGGERS - Use when a corporate solicitor needs a cost estimates & quotes for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

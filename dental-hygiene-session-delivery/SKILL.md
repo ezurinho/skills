@@ -1,8 +1,6 @@
 ---
 name: dental-hygiene-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients needing preventive oral care and gum treatment in a dental practice.
-  TRIGGERS - Use when a dental hygienist needs a session delivery guide for patients needing preventive oral care and gum treatment in a dental practice.
+description: Prepare for and deliver a professional session or appointment for patients needing preventive oral care and gum treatment in a dental practice. TRIGGERS - Use when a dental hygienist needs a session delivery guide for patients needing preventive oral care and gum treatment in a dental practice.
 category: Dental Hygiene
 license: MIT
 version: 1.0

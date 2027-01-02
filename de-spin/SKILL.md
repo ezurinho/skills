@@ -1,13 +1,6 @@
 ---
 name: de-spin
-description: >-
-  Use when someone asks what is true, false, misleading, unsupported, unknown,
-  or genuinely complicated in a persuasive message, article, pitch,
-  advertisement, policy claim, or viral post. Analyze propaganda, spin,
-  selective framing, urgency, social proof, deceptive marketing, and
-  AI-generated persuasion by tracing claims to evidence and separating literal
-  truth from implied conclusions. Do not use to read deception from demeanor,
-  adjudicate intent, or replace broad domain research.
+description: Use when someone asks what is true, false, misleading, unsupported, unknown, or genuinely complicated in a persuasive message, article, pitch, advertisement, policy claim, or viral post. Analyze propaganda, spin, selective framing, urgency, social proof, deceptive marketing, and AI-generated persuasion by tracing claims to evidence and separating literal truth from implied conclusions. Do not use to read deception from demeanor, adjudicate intent, or replace broad domain research.
 license: MIT
 ---
 

@@ -1,14 +1,9 @@
 ---
 name: cursor-upgrade-migration
-description: 'Upgrade Cursor versions, migrate from VS Code, and transfer settings
-  between machines. Triggers on
+description: "'Upgrade Cursor versions, migrate from VS Code, and transfer settings between machines. Triggers on \"upgrade cursor\", \"update cursor\", \"cursor migration\", \"cursor new version\", \"vs code to cursor\", \"cursor changelog\". '"
 
-  "upgrade cursor", "update cursor", "cursor migration", "cursor new version", "vs
-  code to cursor",
 
-  "cursor changelog".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

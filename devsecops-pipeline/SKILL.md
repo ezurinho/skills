@@ -1,8 +1,6 @@
 ---
 name: devsecops-pipeline
-description: |
-  Design DevSecOps pipelines with security integration.
-  TRIGGERS - Use when user needs help with devsecops-pipeline related tasks.
+description: Design DevSecOps pipelines with security integration. TRIGGERS - Use when user needs help with devsecops-pipeline related tasks.
 category: Cybersecurity
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: cost-allocation-model
-description: |
-  Design cost allocation models.
-  TRIGGERS - Use when user needs help with cost-allocation-model related tasks.
+description: Design cost allocation models. TRIGGERS - Use when user needs help with cost-allocation-model related tasks.
 category: Finance
 version: 1.0
 ---

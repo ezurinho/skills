@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-service-plan
-description: |
-  Design a realistic, measurable service plan for people with disabilities and their families as a disability support worker.
-  TRIGGERS - Use when a disability support worker needs a service plan design for people with disabilities and their families in homes, day services and community settings.
+description: Design a realistic, measurable service plan for people with disabilities and their families as a disability support worker. TRIGGERS - Use when a disability support worker needs a service plan design for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

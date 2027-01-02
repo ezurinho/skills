@@ -1,10 +1,6 @@
 ---
 name: directory-research-planner
-description: >-
-  Turns an ICP or research goal into a plan for finding and scraping
-  suitable directories. Use when the user has a target audience but is
-  unsure where to find them, and wants source categories, queries, and
-  an extraction workflow.
+description: Turns an ICP or research goal into a plan for finding and scraping suitable directories. Use when the user has a target audience but is unsure where to find them, and wants source categories, queries, and an extraction workflow.
 license: MIT
 metadata:
   author: ProfileSpider

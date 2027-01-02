@@ -1,9 +1,6 @@
 ---
 name: deploy-readiness
-description: >-
-  Checks a written deploy plan for the rollback, the migration, and the health
-  check before anyone ships it. Use when the user asks if a Vercel, AWS, or
-  Docker deploy is ready to start.
+description: Checks a written deploy plan for the rollback, the migration, and the health check before anyone ships it. Use when the user asks if a Vercel, AWS, or Docker deploy is ready to start.
 license: Apache-2.0
 metadata:
   category: devops-cloud

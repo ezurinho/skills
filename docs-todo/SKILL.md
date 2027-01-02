@@ -1,9 +1,6 @@
 ---
 name: docs-todo
-description: >-
-  Wypisuje sekcje TODO z dokumentacji wskazanej przez `AGENTS.md` (README główny
-  i README modułów). Użyj, gdy potrzebujesz listy otwartych zadań
-  dokumentacyjnych bez ich implementacji.
+description: Wypisuje sekcje TODO z dokumentacji wskazanej przez `AGENTS.md` (README główny i README modułów). Użyj, gdy potrzebujesz listy otwartych zadań dokumentacyjnych bez ich implementacji.
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

@@ -1,16 +1,6 @@
 ---
 name: "deepread-document-structure-aware-reasoning"
-description: |
-  Structure-aware document reasoning that converts PDFs/long documents into hierarchically indexed
-  paragraphs with coordinate metadata, then uses a dual-tool "locate then read" strategy (Retrieve + ReadSection)
-  to answer complex questions requiring evidence scattered across distant document sections.
-  Trigger phrases:
-  - "analyze this PDF and answer questions about it"
-  - "find evidence across sections of this document"
-  - "search this long document for specific information"
-  - "extract structured answers from this report"
-  - "answer questions about this paper/filing/manual"
-  - "build a document QA pipeline"
+description: "Structure-aware document reasoning that converts PDFs/long documents into hierarchically indexed paragraphs with coordinate metadata, then uses a dual-tool \"locate then read\" strategy (Retrieve + ReadSection) to answer complex questions requiring evidence scattered across distant document sections. Trigger phrases: - \"analyze this PDF and answer questions about it\" - \"find evidence across sections of this document\" - \"search this long document for specific information\" - \"extract structured answers from this report\" - \"answer questions about this paper/filing/manual\" - \"build a document QA pipeline\""
 ---
 
 # DeepRead: Structure-Aware Document Reasoning

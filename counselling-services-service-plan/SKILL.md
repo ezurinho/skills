@@ -1,8 +1,6 @@
 ---
 name: counselling-services-service-plan
-description: |
-  Design a realistic, measurable service plan for individuals seeking psychological support as a counsellor and psychotherapist.
-  TRIGGERS - Use when a counsellor and psychotherapist needs a service plan design for individuals seeking psychological support in clinics, schools, workplaces and online.
+description: Design a realistic, measurable service plan for individuals seeking psychological support as a counsellor and psychotherapist. TRIGGERS - Use when a counsellor and psychotherapist needs a service plan design for individuals seeking psychological support in clinics, schools, workplaces and online.
 category: Counselling Services
 license: MIT
 version: 1.0

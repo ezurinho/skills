@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe conservation architect practice.
-  TRIGGERS - Use when a conservation architect needs a mentoring & training junior staff for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Train and mentor junior colleagues toward competent, safe conservation architect practice. TRIGGERS - Use when a conservation architect needs a mentoring & training junior staff for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

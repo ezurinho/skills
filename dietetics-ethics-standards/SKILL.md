@@ -1,8 +1,6 @@
 ---
 name: dietetics-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a dietitian.
-  TRIGGERS - Use when a dietitian needs a ethics & professional standards for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
+description: Apply the ethical codes and professional standards that govern a dietitian. TRIGGERS - Use when a dietitian needs a ethics & professional standards for patients needing nutrition support or dietary treatment in hospital wards, clinics and community settings.
 category: Dietetics
 license: MIT
 version: 1.0

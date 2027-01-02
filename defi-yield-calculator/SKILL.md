@@ -1,5 +1,5 @@
 ---
-name: FIN-078-defi-yield-calculator
+name: defi-yield-calculator
 description: "Generated Agentic skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

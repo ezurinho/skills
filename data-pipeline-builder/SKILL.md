@@ -1,7 +1,13 @@
 ---
 name: data-pipeline-builder
 description: Designs and builds ETL/ELT data pipelines. Takes data sources, destination, transformation requirements. Generates pipeline code (Python/SQL), scheduling config, error handling, monitoring setup, and data quality checks. Outputs data-pipeline-spec.md + implementation files.
-tools: Read, Write, Edit, Glob, Grep, Bash
+tools:
+- Read
+- Write
+- Edit
+- Glob
+- Grep
+- Bash
 model: inherit
 ---
 

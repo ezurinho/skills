@@ -1,8 +1,6 @@
 ---
 name: content-measurement
-description: |
-  Design content measurement frameworks with KPIs.
-  TRIGGERS - Use when user needs help with content-measurement related tasks.
+description: Design content measurement frameworks with KPIs. TRIGGERS - Use when user needs help with content-measurement related tasks.
 category: Content Creation
 version: 1.0
 ---

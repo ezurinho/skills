@@ -1,9 +1,6 @@
 ---
 name: competitor-snapshot
-description: >-
-  Compares products on a fixed rubric: who it is for, the job it does, pricing
-  if public, and what is not known. Use when the user asks for a competitor
-  snapshot or a market comparison.
+description: "Compares products on a fixed rubric: who it is for, the job it does, pricing if public, and what is not known. Use when the user asks for a competitor snapshot or a market comparison."
 license: Apache-2.0
 metadata:
   category: web-research

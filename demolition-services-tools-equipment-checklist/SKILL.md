@@ -1,8 +1,6 @@
 ---
 name: demolition-services-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a demolition contractor relies on.
-  TRIGGERS - Use when a demolition contractor needs a tools & equipment checklist for developers, councils and property owners in demolition sites.
+description: Select, check and maintain the tools and equipment a demolition contractor relies on. TRIGGERS - Use when a demolition contractor needs a tools & equipment checklist for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: cy-api-tester
-description: >-
-  Writes API tests in Cypress with cy.request and combines API setup with UI checks.
-  Use when an SDET says "write API tests in Cypress", "test this endpoint with
-  cy.request", "create the data through the API and check it in the UI", or pastes an
-  endpoint spec or curl command. Produces happy-path, auth, and negative tests asserting
-  status, headers, and body, a draft the engineer runs against a real environment.
+description: Writes API tests in Cypress with cy.request and combines API setup with UI checks. Use when an SDET says "write API tests in Cypress", "test this endpoint with cy.request", "create the data through the API and check it in the UI", or pastes an endpoint spec or curl command. Produces happy-path, auth, and negative tests asserting status, headers, and body, a draft the engineer runs against a real environment.
 license: MIT
 metadata:
   author: TheTestingAcademy

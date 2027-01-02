@@ -1,16 +1,11 @@
 ---
 name: customerio-advanced-troubleshooting
-description: 'Apply Customer.io advanced debugging and incident response.
+description: "'Apply Customer.io advanced debugging and incident response. Use when diagnosing complex delivery issues, investigating campaign failures, or running incident playbooks. Trigger: \"debug customer.io\", \"customer.io investigation\", \"customer.io troubleshoot\", \"customer.io incident\", \"customer.io not delivering\". '"
 
-  Use when diagnosing complex delivery issues, investigating
 
-  campaign failures, or running incident playbooks.
 
-  Trigger: "debug customer.io", "customer.io investigation",
 
-  "customer.io troubleshoot", "customer.io incident", "customer.io not delivering".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(npx:*), Glob, Grep
 version: 1.15.0
 license: MIT

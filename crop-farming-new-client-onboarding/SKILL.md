@@ -1,8 +1,6 @@
 ---
 name: crop-farming-new-client-onboarding
-description: |
-  Onboard food companies, markets and land owners smoothly into a crop farmer and agronomist's service in farms and fields.
-  TRIGGERS - Use when a crop farmer and agronomist needs a new client onboarding pack for food companies, markets and land owners in farms and fields.
+description: Onboard food companies, markets and land owners smoothly into a crop farmer and agronomist's service in farms and fields. TRIGGERS - Use when a crop farmer and agronomist needs a new client onboarding pack for food companies, markets and land owners in farms and fields.
 category: Crop Farming
 license: MIT
 version: 1.0

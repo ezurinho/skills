@@ -1,8 +1,6 @@
 ---
 name: content-acquisition-strategy
-description: |
-  Design content acquisition strategies.
-  TRIGGERS - Use when user needs help with content-acquisition-strategy related tasks.
+description: Design content acquisition strategies. TRIGGERS - Use when user needs help with content-acquisition-strategy related tasks.
 category: Media
 version: 1.0
 ---

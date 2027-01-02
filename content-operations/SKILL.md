@@ -1,8 +1,6 @@
 ---
 name: content-operations
-description: |
-  Design content operations with workflows and tools.
-  TRIGGERS - Use when user needs help with content-operations related tasks.
+description: Design content operations with workflows and tools. TRIGGERS - Use when user needs help with content-operations related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: customer-acquisition-plan
-description: |
-  Plan customer acquisition strategies.
-  TRIGGERS - Use when user needs help with customer-acquisition-plan related tasks.
+description: Plan customer acquisition strategies. TRIGGERS - Use when user needs help with customer-acquisition-plan related tasks.
 category: Startup
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: contract-automation
-description: |
-  Automate contract processes.
-  TRIGGERS - Use when user needs help with contract-automation related tasks.
+description: Automate contract processes. TRIGGERS - Use when user needs help with contract-automation related tasks.
 category: Legal
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: creator-monetization-mix
-description: |
-  Design creator monetization mixes.
-  TRIGGERS - Use when user needs help with creator-monetization-mix related tasks.
+description: Design creator monetization mixes. TRIGGERS - Use when user needs help with creator-monetization-mix related tasks.
 category: Creator Economy
 version: 1.0
 ---

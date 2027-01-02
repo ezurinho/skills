@@ -1,5 +1,5 @@
 ---
-name: bingx-coinm-trade
+name: cswap-trade
 description: BingX Coin-M (inverse/coin-margined) perpetual futures trading — place/cancel orders, manage positions, set leverage, and configure margin settings. Use when the user asks about BingX Coin-M or inverse futures trading, order placement, cancellation, position management, leverage, or margin type settings.
 ---
 

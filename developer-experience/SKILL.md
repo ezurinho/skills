@@ -1,8 +1,6 @@
 ---
 name: developer-experience
-description: |
-  Design developer experience with tooling and onboarding.
-  TRIGGERS - Use when user needs help with developer-experience related tasks.
+description: Design developer experience with tooling and onboarding. TRIGGERS - Use when user needs help with developer-experience related tasks.
 category: Development
 version: 1.0
 ---

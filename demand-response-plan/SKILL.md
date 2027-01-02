@@ -1,8 +1,6 @@
 ---
 name: demand-response-plan
-description: |
-  Design demand response programs for energy savings.
-  TRIGGERS - Use when user needs help with demand-response-plan related tasks.
+description: Design demand response programs for energy savings. TRIGGERS - Use when user needs help with demand-response-plan related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

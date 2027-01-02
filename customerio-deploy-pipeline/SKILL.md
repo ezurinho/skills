@@ -1,16 +1,11 @@
 ---
 name: customerio-deploy-pipeline
-description: 'Deploy Customer.io integrations to production cloud platforms.
+description: "'Deploy Customer.io integrations to production cloud platforms. Use when deploying to Cloud Run, Vercel, AWS Lambda, or Kubernetes with proper secrets management and health checks. Trigger: \"deploy customer.io\", \"customer.io cloud run\", \"customer.io kubernetes\", \"customer.io lambda\", \"customer.io vercel\". '"
 
-  Use when deploying to Cloud Run, Vercel, AWS Lambda, or Kubernetes
 
-  with proper secrets management and health checks.
 
-  Trigger: "deploy customer.io", "customer.io cloud run",
 
-  "customer.io kubernetes", "customer.io lambda", "customer.io vercel".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(gcloud:*), Bash(kubectl:*), Glob,
   Grep
 version: 1.15.0

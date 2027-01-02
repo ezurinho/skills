@@ -1,8 +1,6 @@
 ---
 name: crane-operations-formal-report-writing
-description: |
-  Write formal reports as a crane operator that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a crane operator needs a formal report writing for construction and industrial clients in construction and industrial sites.
+description: Write formal reports as a crane operator that stand up to scrutiny from any reader. TRIGGERS - Use when a crane operator needs a formal report writing for construction and industrial clients in construction and industrial sites.
 category: Crane Operations
 license: MIT
 version: 1.0

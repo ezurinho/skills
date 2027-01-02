@@ -1,8 +1,6 @@
 ---
 name: community-content-plan
-description: |
-  Plan community content strategies.
-  TRIGGERS - Use when user needs help with community-content-plan related tasks.
+description: Plan community content strategies. TRIGGERS - Use when user needs help with community-content-plan related tasks.
 category: Content Creation
 version: 1.0
 ---

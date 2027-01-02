@@ -1,8 +1,6 @@
 ---
 name: data-freshness-monitor
-description: |
-  Monitor data freshness and staleness.
-  TRIGGERS - Use when user needs help with data-freshness-monitor related tasks.
+description: Monitor data freshness and staleness. TRIGGERS - Use when user needs help with data-freshness-monitor related tasks.
 category: Data & Analytics
 version: 1.0
 ---

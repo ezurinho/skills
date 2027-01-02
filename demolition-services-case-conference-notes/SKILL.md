@@ -1,8 +1,6 @@
 ---
 name: demolition-services-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a demolition contractor needs a case conference & meeting notes for developers, councils and property owners in demolition sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a demolition contractor needs a case conference & meeting notes for developers, councils and property owners in demolition sites.
 category: Demolition Services
 license: MIT
 version: 1.0

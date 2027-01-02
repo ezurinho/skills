@@ -1,8 +1,6 @@
 ---
 name: corporate-law-stakeholder-presentation
-description: |
-  Present corporate solicitor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a corporate solicitor needs a stakeholder presentation for companies, directors and investors in a commercial law firm.
+description: Present corporate solicitor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a corporate solicitor needs a stakeholder presentation for companies, directors and investors in a commercial law firm.
 category: Corporate Law
 license: MIT
 version: 1.0

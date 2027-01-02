@@ -1,18 +1,6 @@
 ---
-name: research-ponytail
-description: >
-  Forces the simplest academic research process that is still credible,
-  testable, and sufficient for the user's goal. Prevents overthinking,
-  unnecessary literature branches, speculative hypotheses, redundant analyses,
-  oversized experiments, and endless verification. Use for research planning,
-  literature review, paper reading, hypothesis formation, method selection,
-  experiment design, data analysis, result verification, interpretation, and
-  research writing. Also use when the user says "research ponytail", "minimal
-  analysis", "minimum viable experiment", "shortest credible path", "do not
-  overthink", "연구를 단순하게", "최소한으로 검증", or complains that the
-  research process is too complex or long. Do NOT use to reduce the mandatory
-  scope of a systematic review, meta-analysis, replication protocol, safety
-  assessment, or other explicitly comprehensive task.
+name: dlwnsdn0285__research-ponytail
+description: Forces the simplest academic research process that is still credible, testable, and sufficient for the user's goal. Prevents overthinking, unnecessary literature branches, speculative hypotheses, redundant analyses, oversized experiments, and endless verification. Use for research planning, literature review, paper reading, hypothesis formation, method selection, experiment design, data analysis, result verification, interpretation, and research writing. Also use when the user says "research ponytail", "minimal analysis", "minimum viable experiment", "shortest credible path", "do not overthink", "연구를 단순하게", "최소한으로 검증", or complains that the research process is too complex or long. Do NOT use to reduce the mandatory scope of a systematic review, meta-analysis, replication protocol, safety assessment, or other explicitly comprehensive task.
 argument-hint: "[lite|full|ultra]"
 license: MIT
 ---

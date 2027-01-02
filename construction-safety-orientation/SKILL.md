@@ -1,8 +1,6 @@
 ---
 name: construction-safety-orientation
-description: |
-  Design safety orientations.
-  TRIGGERS - Use when user needs help with construction-safety-orientation related tasks.
+description: Design safety orientations. TRIGGERS - Use when user needs help with construction-safety-orientation related tasks.
 category: Construction
 version: 1.0
 ---

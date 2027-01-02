@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
-  TRIGGERS - Use when a conservation architect needs a session delivery guide for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Prepare for and deliver a professional session or appointment for heritage bodies, owners of historic buildings and councils in historic buildings and design studios. TRIGGERS - Use when a conservation architect needs a session delivery guide for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

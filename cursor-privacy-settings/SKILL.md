@@ -1,13 +1,9 @@
 ---
 name: cursor-privacy-settings
-description: 'Configure Cursor privacy mode, data handling, telemetry, and sensitive
-  file exclusion. Triggers on
+description: "'Configure Cursor privacy mode, data handling, telemetry, and sensitive file exclusion. Triggers on \"cursor privacy\", \"cursor data\", \"cursor security\", \"privacy mode\", \"cursor telemetry\", \"cursor data retention\". '"
 
-  "cursor privacy", "cursor data", "cursor security", "privacy mode", "cursor telemetry",
 
-  "cursor data retention".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

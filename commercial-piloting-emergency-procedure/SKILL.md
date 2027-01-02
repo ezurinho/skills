@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-emergency-procedure
-description: |
-  Respond to emergencies in cockpits and flight operations calmly, in role and in the right order.
-  TRIGGERS - Use when a commercial pilot needs a emergency response procedure for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Respond to emergencies in cockpits and flight operations calmly, in role and in the right order. TRIGGERS - Use when a commercial pilot needs a emergency response procedure for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

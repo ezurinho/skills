@@ -1,8 +1,6 @@
 ---
 name: delivery-follow-up
-description: |
-  Write delivery follow-up emails for satisfaction.
-  TRIGGERS - Use when user needs help with delivery-follow-up related tasks.
+description: Write delivery follow-up emails for satisfaction. TRIGGERS - Use when user needs help with delivery-follow-up related tasks.
 category: Ecommerce
 version: 1.0
 ---

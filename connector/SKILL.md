@@ -1,7 +1,6 @@
 ---
-name: sql-planner:connector
-description: >-
-  Wizard to generate a sql-planner connector for the current project. Creates a config file with domain knowledge, remote environments, and DB engine config.
+name: connector
+description: Wizard to generate a sql-planner connector for the current project. Creates a config file with domain knowledge, remote environments, and DB engine config.
 version: 1.1.0
 ---
 

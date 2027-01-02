@@ -1,8 +1,6 @@
 ---
 name: construction-claim-guide
-description: |
-  Guide construction claims.
-  TRIGGERS - Use when user needs help with construction-claim-guide related tasks.
+description: Guide construction claims. TRIGGERS - Use when user needs help with construction-claim-guide related tasks.
 category: Construction
 version: 1.0
 ---

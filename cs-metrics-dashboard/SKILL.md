@@ -1,8 +1,6 @@
 ---
 name: cs-metrics-dashboard
-description: |
-  Design CS metrics dashboards.
-  TRIGGERS - Use when user needs help with cs-metrics-dashboard related tasks.
+description: Design CS metrics dashboards. TRIGGERS - Use when user needs help with cs-metrics-dashboard related tasks.
 category: Customer Success
 version: 1.0
 ---

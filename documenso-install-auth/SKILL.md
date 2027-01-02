@@ -1,16 +1,11 @@
 ---
 name: documenso-install-auth
-description: 'Install and configure Documenso SDK/API authentication.
+description: "'Install and configure Documenso SDK/API authentication. Use when setting up a new Documenso integration, configuring API keys, or initializing Documenso in your project. Trigger with phrases like \"install documenso\", \"setup documenso\", \"documenso auth\", \"configure documenso API key\". '"
 
-  Use when setting up a new Documenso integration, configuring API keys,
 
-  or initializing Documenso in your project.
 
-  Trigger with phrases like "install documenso", "setup documenso",
 
-  "documenso auth", "configure documenso API key".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Bash(pnpm:*), Grep
 version: 1.15.0
 license: MIT

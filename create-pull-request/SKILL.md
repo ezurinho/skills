@@ -1,10 +1,6 @@
 ---
 name: create-pull-request
-description: >-
-  Create a GitHub pull request whose title and body summarize the branch
-  change. When the branch name is an issue number plus the issue title slug,
-  associate the pull request with that issue. Use when the user asks to open,
-  create, or submit a pull request.
+description: Create a GitHub pull request whose title and body summarize the branch change. When the branch name is an issue number plus the issue title slug, associate the pull request with that issue. Use when the user asks to open, create, or submit a pull request.
 ---
 
 # Create pull request

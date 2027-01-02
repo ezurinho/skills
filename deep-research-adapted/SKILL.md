@@ -1,9 +1,6 @@
 ---
-name: Deep research
-description: >-
-  Use when researching a complex or multi-angle topic that needs parallel
-  investigation, primary-source checks, and a cited report. Do not use for
-  simple factual lookups.
+name: deep-research-adapted
+description: Use when researching a complex or multi-angle topic that needs parallel investigation, primary-source checks, and a cited report. Do not use for simple factual lookups.
 ---
 # Deep Research
 

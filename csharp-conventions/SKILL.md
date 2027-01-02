@@ -1,13 +1,6 @@
 ---
 name: csharp-conventions
-description: >
-  General C# coding conventions covering latest language features (C# 13), nullable reference types,
-  naming conventions, formatting rules, exception handling, project structure, data access patterns,
-  validation, and structured logging. Apply this skill whenever writing, reviewing, or refactoring
-  C# code -- including when the user works with C# classes, interfaces, records, enums, or any .NET
-  code that should follow modern C# idioms and best practices, even if they do not explicitly ask
-  for "conventions" or "best practices." This does NOT cover async/await patterns (see csharp-async)
-  or XML documentation specifics (see csharp-docs).
+description: General C# coding conventions covering latest language features (C# 13), nullable reference types, naming conventions, formatting rules, exception handling, project structure, data access patterns, validation, and structured logging. Apply this skill whenever writing, reviewing, or refactoring C# code -- including when the user works with C# classes, interfaces, records, enums, or any .NET code that should follow modern C# idioms and best practices, even if they do not explicitly ask for "conventions" or "best practices." This does NOT cover async/await patterns (see csharp-async) or XML documentation specifics (see csharp-docs).
 user-invocable: false
 ---
 

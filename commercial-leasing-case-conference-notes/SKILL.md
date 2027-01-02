@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a commercial leasing agent needs a case conference & meeting notes for landlords, tenants and investors in commercial properties and agency offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a commercial leasing agent needs a case conference & meeting notes for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

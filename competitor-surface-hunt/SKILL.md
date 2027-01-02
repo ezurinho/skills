@@ -1,12 +1,6 @@
 ---
 name: competitor-surface-hunt
-description: >
-  Find a competitor's staging, demo, free trial, sandbox, or public dashboard.
-  Hunt subdomains, alt TLDs, certificate logs, and related product hosts, then
-  write a dated competitor-analysis markdown file. Use when the user names a
-  company or URL and asks for demo access, staging, subdomains, OSINT, or a
-  competitor analysis. Triggers: competitor demo, staging dashboard, find
-  sandbox, subdomain hunt, /competitor-surface-hunt.
+description: "Find a competitor's staging, demo, free trial, sandbox, or public dashboard. Hunt subdomains, alt TLDs, certificate logs, and related product hosts, then write a dated competitor-analysis markdown file. Use when the user names a company or URL and asks for demo access, staging, subdomains, OSINT, or a competitor analysis. Triggers: competitor demo, staging dashboard, find sandbox, subdomain hunt, /competitor-surface-hunt."
 ---
 
 # Competitor surface hunt

@@ -1,9 +1,6 @@
 ---
 name: contract-drafter
-description: |
-  Draft service agreements, freelance contracts, and business contracts.
-  TRIGGERS - Use when user wants a contract template, service agreement, or freelance agreement.
-  NOTE - Always include disclaimer that this is a template and should be reviewed by legal counsel.
+description: Draft service agreements, freelance contracts, and business contracts. TRIGGERS - Use when user wants a contract template, service agreement, or freelance agreement. NOTE - Always include disclaimer that this is a template and should be reviewed by legal counsel.
 ---
 
 # Contract Drafter

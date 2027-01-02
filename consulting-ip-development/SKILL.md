@@ -1,8 +1,6 @@
 ---
 name: consulting-ip-development
-description: |
-  Develop consulting intellectual property.
-  TRIGGERS - Use when user needs help with consulting-ip-development related tasks.
+description: Develop consulting intellectual property. TRIGGERS - Use when user needs help with consulting-ip-development related tasks.
 category: Consulting
 version: 1.0
 ---

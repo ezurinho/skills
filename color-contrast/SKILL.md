@@ -1,11 +1,6 @@
 ---
 name: color-contrast
-description: >
-  Load this skill when implementing or reviewing colour tokens, text or non-text
-  contrast, focus-indicator contrast, charts, or preference-driven colour states.
-  Do not load it for a task with no colour decision. Verify measured ratios:
-  text 4.5:1, large text 3:1, and required non-text information 3:1. Test the
-  supported light, dark, contrast and forced-colours states.
+description: "Load this skill when implementing or reviewing colour tokens, text or non-text contrast, focus-indicator contrast, charts, or preference-driven colour states. Do not load it for a task with no colour decision. Verify measured ratios: text 4.5:1, large text 3:1, and required non-text information 3:1. Test the supported light, dark, contrast and forced-colours states."
 ---
 
 # Color Contrast Accessibility Skill

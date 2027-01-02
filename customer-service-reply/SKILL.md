@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Customer Service Reply
+name: customer-service-reply
 description: "Generate customer service replies for inquiries, complaints, and refunds. Use when drafting support replies, handling refunds, writing FAQ answers."
 author: BytesAgain
 homepage: https://bytesagain.com

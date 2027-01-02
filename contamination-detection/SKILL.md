@@ -1,5 +1,5 @@
 ---
-name: bio-genome-assembly-contamination-detection
+name: contamination-detection
 description: Detect contamination and assess genome quality using CheckM, CheckM2, GTDB-Tk, and GUNC for metagenome-assembled genomes and isolate assemblies. Use when checking assemblies for contamination.
 tool_type: cli
 primary_tool: CheckM2

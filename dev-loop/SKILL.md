@@ -1,10 +1,6 @@
 ---
 name: dev-loop
-description: >-
-  Entry point of the dev-loop skill pack. Use at the start of a development task, or when unsure which
-  step comes next: identifies the current stage and size of the work, then names the one pack skill to
-  apply (spec-gate, runtime-judge, state-judge, change-discipline, delivery-gate).
-  Keeps small work light and selects applicable checks for larger or riskier work.
+description: "Entry point of the dev-loop skill pack. Use at the start of a development task, or when unsure which step comes next: identifies the current stage and size of the work, then names the one pack skill to apply (spec-gate, runtime-judge, state-judge, change-discipline, delivery-gate). Keeps small work light and selects applicable checks for larger or riskier work."
 ---
 # Dev loop
 

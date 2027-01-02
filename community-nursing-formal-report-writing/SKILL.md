@@ -1,8 +1,6 @@
 ---
 name: community-nursing-formal-report-writing
-description: |
-  Write formal reports as a community nurse that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a community nurse needs a formal report writing for patients receiving care in their own homes in patients' homes and community clinics.
+description: Write formal reports as a community nurse that stand up to scrutiny from any reader. TRIGGERS - Use when a community nurse needs a formal report writing for patients receiving care in their own homes in patients' homes and community clinics.
 category: Community Nursing
 license: MIT
 version: 1.0

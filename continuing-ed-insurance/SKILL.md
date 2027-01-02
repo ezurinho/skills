@@ -1,8 +1,6 @@
 ---
 name: continuing-ed-insurance
-description: |
-  Plan continuing education for insurance professionals.
-  TRIGGERS - Use when user needs help with continuing-ed-insurance related tasks.
+description: Plan continuing education for insurance professionals. TRIGGERS - Use when user needs help with continuing-ed-insurance related tasks.
 category: Insurance
 version: 1.0
 ---

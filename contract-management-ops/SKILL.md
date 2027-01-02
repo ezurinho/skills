@@ -1,8 +1,6 @@
 ---
 name: contract-management-ops
-description: |
-  Design contract management systems.
-  TRIGGERS - Use when user needs help with contract-management-ops related tasks.
+description: Design contract management systems. TRIGGERS - Use when user needs help with contract-management-ops related tasks.
 category: Operations
 version: 1.0
 ---

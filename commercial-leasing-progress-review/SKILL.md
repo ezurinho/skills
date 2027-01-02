@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-progress-review
-description: |
-  Review progress for landlords, tenants and investors against their plan and adjust it with evidence.
-  TRIGGERS - Use when a commercial leasing agent needs a progress review & adjustment for landlords, tenants and investors in commercial properties and agency offices.
+description: Review progress for landlords, tenants and investors against their plan and adjust it with evidence. TRIGGERS - Use when a commercial leasing agent needs a progress review & adjustment for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

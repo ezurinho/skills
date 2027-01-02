@@ -1,5 +1,5 @@
 ---
-name: editorial-design
+name: design-it-editorial-design
 description: Web and App implementation guide for Editorial Design. Trigger when user wants a magazine-inspired layout, large headlines, and elegant typography pairing. 
 category: Creative & Media
 source: antigravity

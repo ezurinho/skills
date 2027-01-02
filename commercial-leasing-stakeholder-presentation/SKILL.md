@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-stakeholder-presentation
-description: |
-  Present commercial leasing agent findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a commercial leasing agent needs a stakeholder presentation for landlords, tenants and investors in commercial properties and agency offices.
+description: Present commercial leasing agent findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a commercial leasing agent needs a stakeholder presentation for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

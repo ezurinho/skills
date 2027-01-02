@@ -1,13 +1,6 @@
 ---
 name: company-check
-description: |
-  Run a full due diligence check on a UK company or director. Cross-references
-  Companies House, Gazette insolvency, HMRC VAT, and the Disqualified Directors
-  register, then scores against a configurable risk profile (lender, journalist,
-  acquirer, AML, or your own). Produces a CLEAR / WATCH / FLAG verdict with
-  weighted reasons. Use when someone asks "check this company", "due diligence
-  on X", "is this company legit", "who owns X Ltd", "is this director
-  disqualified". Requires the UK Due Diligence MCP server.
+description: Run a full due diligence check on a UK company or director. Cross-references Companies House, Gazette insolvency, HMRC VAT, and the Disqualified Directors register, then scores against a configurable risk profile (lender, journalist, acquirer, AML, or your own). Produces a CLEAR / WATCH / FLAG verdict with weighted reasons. Use when someone asks "check this company", "due diligence on X", "is this company legit", "who owns X Ltd", "is this director disqualified". Requires the UK Due Diligence MCP server.
 license: Apache-2.0
 compatibility: "Requires UK Due Diligence MCP server."
 metadata:

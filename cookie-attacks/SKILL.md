@@ -1,11 +1,6 @@
 ---
 name: cookie-attacks
-description: >
-  Audit and attack session cookies via missing Secure/HttpOnly/SameSite attributes, overly broad
-  Domain/Path scope, non-expiring persistent cookies, absent __Host- and __Secure- prefixes,
-  browser cache leakage (Cache-Control: no-store missing), session token predictability via Burp
-  Sequencer analysis, server-side session not invalidated on logout, and SSO single-logout bypass.
-  Tools: Burp Suite Repeater/Sequencer, OWASP ZAP, EditThisCookie, Tamper Data, Cookiebro.
+description: "Audit and attack session cookies via missing Secure/HttpOnly/SameSite attributes, overly broad Domain/Path scope, non-expiring persistent cookies, absent __Host- and __Secure- prefixes, browser cache leakage (Cache-Control: no-store missing), session token predictability via Burp Sequencer analysis, server-side session not invalidated on logout, and SSO single-logout bypass. Tools: Burp Suite Repeater/Sequencer, OWASP ZAP, EditThisCookie, Tamper Data, Cookiebro."
 license: MIT
 compatibility: Designed for Claude Code. Requires Burp Suite or OWASP ZAP.
 metadata:

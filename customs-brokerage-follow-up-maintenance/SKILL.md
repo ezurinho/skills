@@ -1,8 +1,6 @@
 ---
 name: customs-brokerage-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for importers and exporters are checked and sustained.
-  TRIGGERS - Use when a customs broker needs a follow-up & maintenance schedule for importers and exporters in customs offices and freight operations.
+description: Plan follow-up and maintenance so gains for importers and exporters are checked and sustained. TRIGGERS - Use when a customs broker needs a follow-up & maintenance schedule for importers and exporters in customs offices and freight operations.
 category: Customs Brokerage
 license: MIT
 version: 1.0

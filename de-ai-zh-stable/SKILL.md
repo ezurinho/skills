@@ -1,8 +1,6 @@
 ---
 name: de-ai-zh-stable
-description: |
-  一次性对中文论文、课程作业、技术文档和通用中文进行去 AI 痕迹改写，并支持读取本地 `.txt`/`.md` 文件输出新文件。
-  保守整合自 aigc-v1、humanizer-zh 和 baibaiAIGC，尽量保留已验证的方法本体。
+description: 一次性对中文论文、课程作业、技术文档和通用中文进行去 AI 痕迹改写，并支持读取本地 `.txt`/`.md` 文件输出新文件。 保守整合自 aigc-v1、humanizer-zh 和 baibaiAIGC，尽量保留已验证的方法本体。
 ---
 
 # De-AI ZH Stable

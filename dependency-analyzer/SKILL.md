@@ -1,5 +1,5 @@
 ---
-name: 依赖分析器
+name: dependency-analyzer
 description: "当分析依赖时，检查漏洞，查找未使用的包，管理版本。分析和优化依赖。"
 license: MIT
 ---

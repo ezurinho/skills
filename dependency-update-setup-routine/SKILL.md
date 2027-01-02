@@ -1,9 +1,6 @@
 ---
 name: dependency-update-setup-routine
-description: >-
-  dependency-update skillの起動プロンプトを、実行に必要な値を質問して作る。
-  Claude Code on the webのroutineを作成・更新する手段があれば、routineの登録・更新まで行う。
-  ユーザーが手動で起動する。
+description: dependency-update skillの起動プロンプトを、実行に必要な値を質問して作る。 Claude Code on the webのroutineを作成・更新する手段があれば、routineの登録・更新まで行う。 ユーザーが手動で起動する。
 argument-hint: "[起動プロンプトだけ]"
 disable-model-invocation: true
 ---

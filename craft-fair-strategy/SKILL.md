@@ -1,8 +1,6 @@
 ---
 name: craft-fair-strategy
-description: |
-  Design craft fair strategies.
-  TRIGGERS - Use when user needs help with craft-fair-strategy related tasks.
+description: Design craft fair strategies. TRIGGERS - Use when user needs help with craft-fair-strategy related tasks.
 category: Arts & Crafts
 version: 1.0
 ---

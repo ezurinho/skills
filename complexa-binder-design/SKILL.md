@@ -1,10 +1,6 @@
 ---
 name: complexa-binder-design
-description: >
-  Plan, run or audit Proteina-Complexa binder co-design and independent
-  Boltz2/OpenFold3 validation. Use for existing-design validation handoffs,
-  hotspot-targeted campaigns and ranking on interface confidence and apo/holo
-  stability; preserve the co-designed sequence without an MPNN redesign step.
+description: Plan, run or audit Proteina-Complexa binder co-design and independent Boltz2/OpenFold3 validation. Use for existing-design validation handoffs, hotspot-targeted campaigns and ranking on interface confidence and apo/holo stability; preserve the co-designed sequence without an MPNN redesign step.
 license: Apache-2.0
 compatibility: "python>=3.10; numpy>=1.24; biotite (target prep + Boltz2 templates); pyyaml (target registration)"
 allowed-tools: Read, Write, AskUserQuestion

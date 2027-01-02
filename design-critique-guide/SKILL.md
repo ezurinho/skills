@@ -1,8 +1,6 @@
 ---
 name: design-critique-guide
-description: |
-  Guide design critique sessions.
-  TRIGGERS - Use when user needs help with design-critique-guide related tasks.
+description: Guide design critique sessions. TRIGGERS - Use when user needs help with design-critique-guide related tasks.
 category: UX Design
 version: 1.0
 ---

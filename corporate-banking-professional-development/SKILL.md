@@ -1,8 +1,6 @@
 ---
 name: corporate-banking-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising corporate relationship manager.
-  TRIGGERS - Use when a corporate relationship manager needs a continuing professional development plan for companies and institutions in bank offices and client sites.
+description: Plan and evidence continuing professional development for a practising corporate relationship manager. TRIGGERS - Use when a corporate relationship manager needs a continuing professional development plan for companies and institutions in bank offices and client sites.
 category: Corporate Banking
 license: MIT
 version: 1.0

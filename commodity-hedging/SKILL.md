@@ -1,8 +1,6 @@
 ---
 name: commodity-hedging
-description: |
-  Design commodity hedging strategies.
-  TRIGGERS - Use when user needs help with commodity-hedging related tasks.
+description: Design commodity hedging strategies. TRIGGERS - Use when user needs help with commodity-hedging related tasks.
 category: Finance
 version: 1.0
 ---

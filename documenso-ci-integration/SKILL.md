@@ -1,16 +1,11 @@
 ---
 name: documenso-ci-integration
-description: 'Configure CI/CD pipelines for Documenso integrations.
+description: "'Configure CI/CD pipelines for Documenso integrations. Use when setting up automated testing, deployment pipelines, or continuous integration for Documenso projects. Trigger with phrases like \"documenso CI\", \"documenso GitHub Actions\", \"documenso pipeline\", \"documenso automated testing\". '"
 
-  Use when setting up automated testing, deployment pipelines,
 
-  or continuous integration for Documenso projects.
 
-  Trigger with phrases like "documenso CI", "documenso GitHub Actions",
 
-  "documenso pipeline", "documenso automated testing".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.15.0
 license: MIT

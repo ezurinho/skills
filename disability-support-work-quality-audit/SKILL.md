@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-quality-audit
-description: |
-  Audit the quality of disability support worker work in homes, day services and community settings and drive measurable improvement.
-  TRIGGERS - Use when a disability support worker needs a quality audit for people with disabilities and their families in homes, day services and community settings.
+description: Audit the quality of disability support worker work in homes, day services and community settings and drive measurable improvement. TRIGGERS - Use when a disability support worker needs a quality audit for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

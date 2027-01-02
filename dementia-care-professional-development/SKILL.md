@@ -1,8 +1,6 @@
 ---
 name: dementia-care-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising dementia care specialist.
-  TRIGGERS - Use when a dementia care specialist needs a continuing professional development plan for people living with dementia and their families in care homes, hospitals and homes.
+description: Plan and evidence continuing professional development for a practising dementia care specialist. TRIGGERS - Use when a dementia care specialist needs a continuing professional development plan for people living with dementia and their families in care homes, hospitals and homes.
 category: Dementia Care
 license: MIT
 version: 1.0

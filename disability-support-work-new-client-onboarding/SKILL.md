@@ -1,8 +1,6 @@
 ---
 name: disability-support-work-new-client-onboarding
-description: |
-  Onboard people with disabilities and their families smoothly into a disability support worker's service in homes, day services and community settings.
-  TRIGGERS - Use when a disability support worker needs a new client onboarding pack for people with disabilities and their families in homes, day services and community settings.
+description: Onboard people with disabilities and their families smoothly into a disability support worker's service in homes, day services and community settings. TRIGGERS - Use when a disability support worker needs a new client onboarding pack for people with disabilities and their families in homes, day services and community settings.
 category: Disability Support Work
 license: MIT
 version: 1.0

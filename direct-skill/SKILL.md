@@ -1,5 +1,5 @@
 ---
-name: Direct Skill
+name: direct-skill
 description: Shipped by direct-tool
 ---
 

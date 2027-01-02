@@ -1,15 +1,6 @@
 ---
 name: discord-content-post
-description: >
-  Post creator content into a brand's Discord community — either a product brief or a
-  breakdown of one real top-performing video — and schedule it to recur. Picks the video,
-  writes the post in Discord markdown, asks which channel, and posts or schedules it via
-  the Discord API. Use when the user asks to "post to Discord", "send a brief to Discord",
-  "weekly Discord content", "share a video breakdown with the community", "schedule a
-  Discord post", or wants recurring creator education in an inactive server. Do NOT use to
-  build the brief itself (that is brief-creation), to analyse video performance for internal
-  reporting, or to message individual creators (that is per-creator outreach, not community
-  posting).
+description: Post creator content into a brand's Discord community — either a product brief or a breakdown of one real top-performing video — and schedule it to recur. Picks the video, writes the post in Discord markdown, asks which channel, and posts or schedules it via the Discord API. Use when the user asks to "post to Discord", "send a brief to Discord", "weekly Discord content", "share a video breakdown with the community", "schedule a Discord post", or wants recurring creator education in an inactive server. Do NOT use to build the brief itself (that is brief-creation), to analyse video performance for internal reporting, or to message individual creators (that is per-creator outreach, not community posting).
 ---
 
 # Discord Content Post

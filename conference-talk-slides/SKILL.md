@@ -1,11 +1,6 @@
 ---
 name: conference-talk-slides
-description: >-
-  Build or revise an editable PowerPoint conference talk, invited lecture, job talk or
-  academic forum presentation (大会报告、受邀讲座、学术论坛、会议模板套版、指定页修订).
-  Combine multiple studies, apply the supplied master, plan speaker notes and timing,
-  and trace native results tables to verified CSVs before delivery. For journal-club
-  paper walkthroughs, thesis defenses, HTML or equation-heavy decks use scholar-slides.
+description: Build or revise an editable PowerPoint conference talk, invited lecture, job talk or academic forum presentation (大会报告、受邀讲座、学术论坛、会议模板套版、指定页修订). Combine multiple studies, apply the supplied master, plan speaker notes and timing, and trace native results tables to verified CSVs before delivery. For journal-club paper walkthroughs, thesis defenses, HTML or equation-heavy decks use scholar-slides.
 ---
 
 # 学术大会演讲

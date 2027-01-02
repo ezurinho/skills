@@ -1,9 +1,6 @@
 ---
 name: debug-issue-with-datadog
-description: |
-  Establish root cause by combining Datadog telemetry with the Langfuse repo.
-  Use when investigating or triaging a user report, Linear or GitHub issue,
-  incident, or pasted production error.
+description: Establish root cause by combining Datadog telemetry with the Langfuse repo. Use when investigating or triaging a user report, Linear or GitHub issue, incident, or pasted production error.
 ---
 
 # Debug Issue with Datadog

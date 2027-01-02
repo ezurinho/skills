@@ -1,13 +1,6 @@
 ---
 name: direct-performance
-description: >-
-  Writes performance direction for actors, AI-generated characters and
-  voice-over using the Stanislavski system: magic if, objectives, physical
-  actions, emotional memory, subtext, tempo-rhythm and inner monologue — as
-  playable verbs, not result words. Use when the user says "direct the actor",
-  "performance notes", "how should she say this line", "Stanislavski",
-  "the acting feels fake", "emotion prompt for the character",
-  "voice-over direction", or "make the AI character act naturally".
+description: "Writes performance direction for actors, AI-generated characters and voice-over using the Stanislavski system: magic if, objectives, physical actions, emotional memory, subtext, tempo-rhythm and inner monologue — as playable verbs, not result words. Use when the user says \"direct the actor\", \"performance notes\", \"how should she say this line\", \"Stanislavski\", \"the acting feels fake\", \"emotion prompt for the character\", \"voice-over direction\", or \"make the AI character act naturally\"."
 license: MIT
 metadata:
   discipline: directing

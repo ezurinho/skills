@@ -1,8 +1,6 @@
 ---
 name: curriculum-design-framework
-description: |
-  Design curriculum frameworks with standards.
-  TRIGGERS - Use when user needs help with curriculum-design-framework related tasks.
+description: Design curriculum frameworks with standards. TRIGGERS - Use when user needs help with curriculum-design-framework related tasks.
 category: Education
 version: 1.0
 ---

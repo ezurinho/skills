@@ -1,8 +1,6 @@
 ---
 name: critical-care-nursing-referral-coordination
-description: |
-  Refer critically ill patients and their families onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a critical care nurse needs a referral & coordination for critically ill patients and their families in an intensive care unit.
+description: Refer critically ill patients and their families onward and coordinate with other professionals and services. TRIGGERS - Use when a critical care nurse needs a referral & coordination for critically ill patients and their families in an intensive care unit.
 category: Critical Care Nursing
 license: MIT
 version: 1.0

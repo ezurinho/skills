@@ -1,8 +1,6 @@
 ---
 name: counter-offer-response
-description: |
-  Draft counter-offer responses for retention.
-  TRIGGERS - Use when user needs help with counter-offer-response related tasks.
+description: Draft counter-offer responses for retention. TRIGGERS - Use when user needs help with counter-offer-response related tasks.
 category: HR & People
 version: 1.0
 ---

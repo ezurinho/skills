@@ -1,8 +1,6 @@
 ---
 name: conservation-architecture-stakeholder-presentation
-description: |
-  Present conservation architect findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a conservation architect needs a stakeholder presentation for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
+description: Present conservation architect findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a conservation architect needs a stakeholder presentation for heritage bodies, owners of historic buildings and councils in historic buildings and design studios.
 category: Conservation Architecture
 license: MIT
 version: 1.0

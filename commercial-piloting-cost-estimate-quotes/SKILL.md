@@ -1,8 +1,6 @@
 ---
 name: commercial-piloting-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a commercial pilot.
-  TRIGGERS - Use when a commercial pilot needs a cost estimates & quotes for airlines, passengers and cargo customers in cockpits and flight operations.
+description: Build transparent, defensible cost estimates and quotes as a commercial pilot. TRIGGERS - Use when a commercial pilot needs a cost estimates & quotes for airlines, passengers and cargo customers in cockpits and flight operations.
 category: Commercial Piloting
 license: MIT
 version: 1.0

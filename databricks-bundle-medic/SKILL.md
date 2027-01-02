@@ -1,19 +1,6 @@
 ---
 name: databricks-bundle-medic
-description: |
-  Fix the deploy-time foot-guns of Databricks Asset Bundles (DAB) and the
-  infrastructure operations around them: the bundle-bind gap for UC catalogs and
-  external locations, the "unexpected EOF reading terraform.tfstate" redeploy failure,
-  the schema-GRANT-ordering bug that fails the first deploy, customer-managed-key (CMK)
-  rotation that requires draining the whole workspace, and the PrivateLink cost leak
-  where S3/STS/Kinesis still traverse the NAT. Includes a PreToolUse hook that backs up
-  and validates the bundle's terraform state before every deploy, and a PostToolUse
-  hook that recognises the transient GRANT-ordering failure and recommends a single
-  retry. Use when a databricks bundle deploy fails, before rotating a CMK, when a UC
-  resource cannot be bound to a bundle, or when auditing PrivateLink networking cost.
-  Trigger with "bundle deploy failed", "unexpected EOF terraform.tfstate", "bundle bind
-  external location", "User does not have CREATE TABLE on Schema", "rotate CMK",
-  "privatelink still using NAT".
+description: "Fix the deploy-time foot-guns of Databricks Asset Bundles (DAB) and the infrastructure operations around them: the bundle-bind gap for UC catalogs and external locations, the \"unexpected EOF reading terraform.tfstate\" redeploy failure, the schema-GRANT-ordering bug that fails the first deploy, customer-managed-key (CMK) rotation that requires draining the whole workspace, and the PrivateLink cost leak where S3/STS/Kinesis still traverse the NAT. Includes a PreToolUse hook that backs up and validates the bundle's terraform state before every deploy, and a PostToolUse hook that recognises the transient GRANT-ordering failure and recommends a single retry. Use when a databricks bundle deploy fails, before rotating a CMK, when a UC resource cannot be bound to a bundle, or when auditing PrivateLink networking cost. Trigger with \"bundle deploy failed\", \"unexpected EOF terraform.tfstate\", \"bundle bind external location\", \"User does not have CREATE TABLE on Schema\", \"rotate CMK\", \"privatelink still using NAT\"."
 allowed-tools: Read, Write, Edit, Bash(databricks:*), Bash(terraform:*), Bash(jq:*), Bash(python3:*), Bash(bash:*), Glob, mcp__databricks-workspace-mcp__external_locations_list, mcp__databricks-workspace-mcp__storage_credentials_list
 version: 2.29.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

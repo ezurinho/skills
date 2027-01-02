@@ -1,8 +1,6 @@
 ---
 name: commercial-leasing-risk-assessment
-description: |
-  Identify, score and control the risks in work for landlords, tenants and investors in commercial properties and agency offices.
-  TRIGGERS - Use when a commercial leasing agent needs a risk assessment for landlords, tenants and investors in commercial properties and agency offices.
+description: Identify, score and control the risks in work for landlords, tenants and investors in commercial properties and agency offices. TRIGGERS - Use when a commercial leasing agent needs a risk assessment for landlords, tenants and investors in commercial properties and agency offices.
 category: Commercial Leasing
 license: MIT
 version: 1.0

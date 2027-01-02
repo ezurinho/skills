@@ -1,11 +1,6 @@
 ---
 name: construction-guide
-description: >
-  Operating guide for construction project documents — load before reading
-  drawings, specs, schedules, RFIs, submittals or bids. Data-access rules
-  (never read PDFs directly; rasterize first), AgentCM graph-guided vision,
-  drawing and cross-reference conventions, document precedence. Triggers:
-  'construction project', 'drawings', 'specs', 'sheet', 'RFI', 'submittal'.
+description: "Operating guide for construction project documents — load before reading drawings, specs, schedules, RFIs, submittals or bids. Data-access rules (never read PDFs directly; rasterize first), AgentCM graph-guided vision, drawing and cross-reference conventions, document precedence. Triggers: 'construction project', 'drawings', 'specs', 'sheet', 'RFI', 'submittal'."
 ---
 
 # Construction Management Skills for Claude Code

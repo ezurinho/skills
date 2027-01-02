@@ -1,8 +1,6 @@
 ---
 name: customer-data-platform
-description: |
-  Design customer data platform architectures.
-  TRIGGERS - Use when user needs help with customer-data-platform related tasks.
+description: Design customer data platform architectures. TRIGGERS - Use when user needs help with customer-data-platform related tasks.
 category: Data & Analytics
 version: 1.0
 ---

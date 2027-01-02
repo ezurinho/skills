@@ -1,8 +1,6 @@
 ---
 name: conference-planning
-description: |
-  Plan conferences.
-  TRIGGERS - Use when user needs help with conference-planning related tasks.
+description: Plan conferences. TRIGGERS - Use when user needs help with conference-planning related tasks.
 category: Event Management
 version: 1.0
 ---

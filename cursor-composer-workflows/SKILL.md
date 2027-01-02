@@ -1,12 +1,8 @@
 ---
 name: cursor-composer-workflows
-description: 'Master Cursor Composer for multi-file AI editing, scaffolding, and refactoring.
-  Triggers on "cursor composer",
+description: "'Master Cursor Composer for multi-file AI editing, scaffolding, and refactoring. Triggers on \"cursor composer\", \"multi-file edit\", \"cursor generate files\", \"composer workflow\", \"cursor scaffold\", \"Cmd+I\". '"
 
-  "multi-file edit", "cursor generate files", "composer workflow", "cursor scaffold",
-  "Cmd+I".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.19.0
 license: MIT

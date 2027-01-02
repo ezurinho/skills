@@ -1,17 +1,6 @@
 ---
 name: dashboard-building
-description: >-
-  Design and build dashboards that people actually use: start from the
-  audience and the decisions they make, define every metric precisely, lay out
-  by priority, choose filters and drill-downs deliberately, show freshness and
-  data quality, keep it fast, and pick the tool (BI platform, notebook app,
-  custom code, spreadsheet) by constraint. Use when someone asks for a
-  dashboard, KPI view, metrics page, monitoring or reporting screen, executive
-  scorecard, an admin analytics page in an app, or wants an existing dashboard
-  fixed because it is slow, ignored, cluttered or untrusted — in Looker, Power
-  BI, Tableau, Metabase, Superset, Grafana, Streamlit, a web framework or a
-  spreadsheet. For single charts see data-visualization; for a one-off answer
-  see data-analysis.
+description: "Design and build dashboards that people actually use: start from the audience and the decisions they make, define every metric precisely, lay out by priority, choose filters and drill-downs deliberately, show freshness and data quality, keep it fast, and pick the tool (BI platform, notebook app, custom code, spreadsheet) by constraint. Use when someone asks for a dashboard, KPI view, metrics page, monitoring or reporting screen, executive scorecard, an admin analytics page in an app, or wants an existing dashboard fixed because it is slow, ignored, cluttered or untrusted — in Looker, Power BI, Tableau, Metabase, Superset, Grafana, Streamlit, a web framework or a spreadsheet. For single charts see data-visualization; for a one-off answer see data-analysis."
 metadata:
   category: analysis
   related: data-visualization, data-analysis, sql-and-queries, frontend-development, observability, etl-pipelines, information-architecture, accessible-design

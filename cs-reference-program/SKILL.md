@@ -1,8 +1,6 @@
 ---
 name: cs-reference-program
-description: |
-  Design customer reference programs.
-  TRIGGERS - Use when user needs help with cs-reference-program related tasks.
+description: Design customer reference programs. TRIGGERS - Use when user needs help with cs-reference-program related tasks.
 category: Customer Success
 version: 1.0
 ---

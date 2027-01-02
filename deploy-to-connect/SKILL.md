@@ -1,12 +1,6 @@
 ---
 name: deploy-to-connect
-description: >-
-  Deploy or publish Python and R content to a Posit Connect server using
-  rsconnect-python or the R rsconnect package. Handles interactive apps and
-  dashboards, web APIs, rendered documents, and prepared bundles/manifests. Use
-  whenever the user asks to deploy, publish, or redeploy content to Posit
-  Connect, or mentions rsconnect. Consult this skill instead of guessing flags
-  or commands.
+description: Deploy or publish Python and R content to a Posit Connect server using rsconnect-python or the R rsconnect package. Handles interactive apps and dashboards, web APIs, rendered documents, and prepared bundles/manifests. Use whenever the user asks to deploy, publish, or redeploy content to Posit Connect, or mentions rsconnect. Consult this skill instead of guessing flags or commands.
 metadata:
   author: posit-pbc
   version: "4.0"

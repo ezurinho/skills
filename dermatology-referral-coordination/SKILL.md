@@ -1,8 +1,6 @@
 ---
 name: dermatology-referral-coordination
-description: |
-  Refer patients with skin, hair and nail conditions onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a dermatologist needs a referral & coordination for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
+description: Refer patients with skin, hair and nail conditions onward and coordinate with other professionals and services. TRIGGERS - Use when a dermatologist needs a referral & coordination for patients with skin, hair and nail conditions in a dermatology outpatient clinic and minor surgery suite.
 category: Dermatology
 license: MIT
 version: 1.0

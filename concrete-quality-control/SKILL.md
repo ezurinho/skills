@@ -1,8 +1,6 @@
 ---
 name: concrete-quality-control
-description: |
-  Design concrete QC programs.
-  TRIGGERS - Use when user needs help with concrete-quality-control related tasks.
+description: Design concrete QC programs. TRIGGERS - Use when user needs help with concrete-quality-control related tasks.
 category: Construction
 version: 1.0
 ---

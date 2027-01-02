@@ -1,5 +1,5 @@
 ---
-name: window-scenery
+name: dacnay816y62-hub__window-scenery-skill
 description: Generate photorealistic travel images from inside vehicles looking out through windows, with a consistent lower-left location badge. Use when the user asks for "车窗里的风景", "车窗美景", window-view scenery, travel photos from a car/train/boat/plane/cable-car window, or batch image prompts for locations viewed from transportation.
 ---
 

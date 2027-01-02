@@ -1,9 +1,7 @@
 ---
 name: credentials
 category: science
-description: >-
-  Instructions for handling API keys and credentials safely, verifying their
-  presence, and prompting the user to add them if missing using a safe protocol.
+description: Instructions for handling API keys and credentials safely, verifying their presence, and prompting the user to add them if missing using a safe protocol.
 ---
 
 # Safe Credentials Protocol

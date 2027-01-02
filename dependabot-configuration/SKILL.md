@@ -1,12 +1,6 @@
 ---
 name: dependabot-configuration
-description: >-
-  Create, review, and harden GitHub Dependabot configuration for new or
-  existing repositories. Use for .github/dependabot.yml, Dependabot version
-  updates, Dependabot security updates, grouped updates, multi-ecosystem
-  groups, private registries, Dependabot secrets, GitHub Actions updates,
-  Dependabot automation workflows, and zizmor validation of Dependabot and
-  workflow supply-chain hygiene.
+description: Create, review, and harden GitHub Dependabot configuration for new or existing repositories. Use for .github/dependabot.yml, Dependabot version updates, Dependabot security updates, grouped updates, multi-ecosystem groups, private registries, Dependabot secrets, GitHub Actions updates, Dependabot automation workflows, and zizmor validation of Dependabot and workflow supply-chain hygiene.
 compatibility: >-
   GitHub Dependabot configuration version 2, GitHub Actions, GitHub Advanced
   Security code scanning where available, and zizmor 1.x. Verify current

@@ -1,8 +1,6 @@
 ---
 name: dns-configuration
-description: |
-  Configure DNS records for domains and subdomains.
-  TRIGGERS - Use when user needs help with dns-configuration related tasks.
+description: Configure DNS records for domains and subdomains. TRIGGERS - Use when user needs help with dns-configuration related tasks.
 category: Development
 version: 1.0
 ---

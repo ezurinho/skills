@@ -1,8 +1,6 @@
 ---
 name: data-journalism-project
-description: |
-  Design data journalism projects.
-  TRIGGERS - Use when user needs help with data-journalism-project related tasks.
+description: Design data journalism projects. TRIGGERS - Use when user needs help with data-journalism-project related tasks.
 category: Journalism
 version: 1.0
 ---

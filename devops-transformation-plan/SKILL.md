@@ -1,8 +1,6 @@
 ---
 name: devops-transformation-plan
-description: |
-  Plan DevOps transformations.
-  TRIGGERS - Use when user needs help with devops-transformation-plan related tasks.
+description: Plan DevOps transformations. TRIGGERS - Use when user needs help with devops-transformation-plan related tasks.
 category: DevOps
 version: 1.0
 ---

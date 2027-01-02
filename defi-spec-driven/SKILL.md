@@ -1,14 +1,6 @@
 ---
 name: defi-spec-driven
-description: >
-  DeFi protocol specification using a 6-phase spec-driven methodology before any Solidity is written.
-  Use when: starting a DeFi protocol, designing smart contracts, building on EVM, planning economic
-  invariants, threat modeling a contract system, specifying Solidity interfaces, or planning fuzz tests.
-  Continues through implementation with per-function tracking against the spec.
-  Triggers on: "initialize protocol", "defi spec", "solidity spec", "protocol research",
-  "economic spec", "define invariants", "architecture spec", "design contracts", "threat model",
-  "security spec", "interface spec", "function spec", "test spec", "implement protocol",
-  "implement contract", "implement function", "pause work", "resume work", "quick fix".
+description: "DeFi protocol specification using a 6-phase spec-driven methodology before any Solidity is written. Use when: starting a DeFi protocol, designing smart contracts, building on EVM, planning economic invariants, threat modeling a contract system, specifying Solidity interfaces, or planning fuzz tests. Continues through implementation with per-function tracking against the spec. Triggers on: \"initialize protocol\", \"defi spec\", \"solidity spec\", \"protocol research\", \"economic spec\", \"define invariants\", \"architecture spec\", \"design contracts\", \"threat model\", \"security spec\", \"interface spec\", \"function spec\", \"test spec\", \"implement protocol\", \"implement contract\", \"implement function\", \"pause work\", \"resume work\", \"quick fix\"."
 license: CC-BY-4.0
 metadata:
   author: Gil Lopes Bueno
